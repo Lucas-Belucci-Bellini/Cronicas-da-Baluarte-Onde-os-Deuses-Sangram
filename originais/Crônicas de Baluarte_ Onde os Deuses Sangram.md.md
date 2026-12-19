@@ -197461,17 +197461,27 @@ Atrás das mesas, a placa da Grande Corrida do Churrasco continuava à espera da
 
 ### Depois da última mesa
 
-Rias ainda tinha no bolso um bilhete da oficina. No verso, alguém escrevera o horário de troca dos portais. A informação permitia que ela levasse Issei para ver os carros e voltasse a tempo de ajudar os visitantes que chegariam da Infinity. Sirzechs já conhecia a praça e não precisava de uma recepção nova. Guardou o papel enquanto as linhas de cor acendiam no chão. O festival tinha escala impossível; seu dia continuaria sendo feito de encontros marcados por pessoas que esperavam vê-la.
+Rias apalpou o bolso à procura do bilhete da oficina. No verso, alguém anotara os horários de troca dos portais. Consultou o papel e fez as contas. Dava para levar Issei aos carros e ainda voltar a tempo de ajudar quem chegasse da Infinity. Sirzechs já conhecia a praça, podia se virar sem outra recepção. Numa festa daquele tamanho, era assim que ela dividia o dia. Havia sempre alguém de encontro marcado com ela. Dobrou o bilhete e o guardou.
 
-A padaria da rua externa entregara a última fornada há pouco. A comerciante deixara uma nota perguntando se a cozinha queria a mesma quantidade no dia seguinte. Rias não respondeu em nome dos cozinheiros; levou o papel até a soldada da ALFA, que calculou o consumo real antes de confirmar metade da encomenda. A festa alterava o comércio além dos quarteirões comprados, mas ninguém tinha direito de prometer vendas futuras para impressionar um visitante. Issei levou a resposta de volta pelo portão e retornou com uma pequena sacola: pão que a comerciante guardara para a própria família Hyoudou. Não fazia parte do inventário da Baluarte. Rias achou bom lembrar que ainda existiam gestos fora das contas do evento.
+A última fornada da padaria da rua de fora viera com outro bilhete. A cozinha ia querer a mesma quantidade amanhã? Rias levou a consulta a quem entendia do assunto. Depois de contar o que efetivamente se comera, a soldado da ALFA encomendou metade. O movimento no comércio vizinho já dependia demais da festa para alguém ali prometer uma venda só para fazer bonito.
 
-O oitavo dia terminara com Kratos apagando a grelha e a criança escolhendo pão em vez da receita mais apimentada. Rias pensou que finalmente havia visto a festa inteira. Então a iluminação da avenida central diminuiu, e nove linhas de cor apareceram no chão, uma para cada setor. Não eram sirenes. As casas continuaram acesas, e os soldados que moravam nelas não correram para posições de combate. Abriram as portas para receber as delegações esperadas na manhã seguinte.
+Issei levou a resposta ao portão e voltou de sacola na mão. Pão que a comerciante guardara para os Hyoudou. Rias gostou de saber que aquela sacolinha não ia entrar em conta nenhuma da Baluarte.
 
-As linhas não ficaram vazias. Da oficina saiu a caminhonete de dois faróis, puxando um palco móvel onde os músicos tocavam de capacete. Atrás dela vieram o carro azul, a moto de rodas luminosas e uma churrasqueira sobre uma plataforma que Kratos jurou não ter autorizado a participar do desfile. Ele correu atrás, alcançou a plataforma sem esforço e descobriu Wade no posto de narrador, segurando uma pinça como microfone. A grelha estava apagada. Wade anunciou que aquela era uma prova de velocidade culinária. Kratos tomou a pinça e informou que a única velocidade aceita seria a de devolverem sua churrasqueira antes que a cozinheira notasse. Ela já estava no palco, rindo.
+Ao fim do oitavo dia, com Kratos apagando a grelha e a criança preferindo pão à receita mais apimentada, Rias julgava ter visto a festa inteira. Foi quando as luzes da avenida central baixaram e no chão se acenderam nove linhas, cada setor de uma cor.
 
-Outra linha de cor se abriu para a Terra Oca. O veículo cristalino avançou ao lado da caminhonete, sem fazer barulho, enquanto pilotos terrestres tentavam adivinhar qual peça tocava o chão. Bumblebee apareceu entre os dois como carro, virou robô ao chegar à marca do pátio e ergueu um painel: **NENHUM DE VOCÊS SABE ESTACIONAR**. Dante buzinou em protesto. Um grupo de sombras de Jin-Woo respondeu, uma por uma, reproduzindo a buzina em tons errados. Do convés da Infinity veio o aviso de que o som tinha chegado à nave; alguém lá em cima começou a acompanhá-lo numa bateria. A música da praça mudou de ritmo para seguir o erro das sombras.
+Nenhuma sirene. Nas casas, ainda iluminadas, os soldados abriram as portas com a tranquilidade de quem se preparava para uma visita. De manhã chegariam as delegações.
 
-Rias viu os nove setores inventarem entradas próprias em vez de esperar uma abertura oficial. A ECHO trouxe uma lanterna enorme montada num carro minúsculo. A TANGO respondeu com um caminhão que carregava apenas um cone dourado. O cone recebeu mais aplausos do que a caminhonete. Sirzechs, ao lado dela, perguntou se aquilo era uma competição. O Slayer, que não tinha recebido aviso de nenhuma das equipes, respondeu que provavelmente já era e que só descobririam as regras quando Wade tentasse ganhá-la. Pediu a Price que mantivesse livre a passagem residencial. Depois se colocou ao lado de Rias para ver qual setor seria o próximo a fazer uma entrada impossível de superar.
+A primeira linha mal tivera tempo de acender quando saiu da oficina a caminhonete dos dois faróis. Puxava um palco móvel com os músicos tocando de capacete. Atrás dela, o carro azul, a moto das rodas luminosas e, sobre uma plataforma, uma churrasqueira que Kratos jurava não ter autorizado a desfilar.
+
+Ele alcançou a plataforma em poucas passadas. No posto de narrador, Wade anunciava uma prova de velocidade culinária ao microfone de uma pinça. A grelha estava fria. Kratos tomou a pinça. A única velocidade que interessava era a de devolverem a churrasqueira antes que a cozinheira desse pela falta. Ela já estava no palco, rindo.
+
+Outra faixa de luz deu passagem à Terra Oca. De volta a Kuoh, o veículo cristalino emparelhou em silêncio com a caminhonete. Os pilotos da Terra tentavam adivinhar que peça dele tocava o chão quando Bumblebee se meteu entre os dois, ainda em forma de carro. Na marca do pátio, virou robô e ergueu um painel. **NENHUM DE VOCÊS SABE ESTACIONAR**
+
+Dante buzinou em protesto. Uma por uma, as sombras de Jin-Woo imitaram a buzina, cada qual errando o tom a seu modo. Veio da Infinity o aviso de que até no convés dava para ouvir. Lá em cima, alguém começou a acompanhar na bateria. Aqui embaixo, os músicos da praça acertaram o ritmo pelo erro das sombras.
+
+À vista de Rias, os nove setores inventaram suas próprias entradas. A ECHO trouxe uma lanterna colossal num carro minúsculo. A TANGO mandou um caminhão com um único cone dourado na carroceria. O cone arrancou mais aplausos que a caminhonete.
+
+Sirzechs quis saber se aquilo valia competição. Slayer, tão pego de surpresa quanto ele, desconfiava que a essa altura já valia. Saberiam as regras quando Wade tentasse ganhar. Pediu a Price que deixasse livre a passagem dos moradores e se pôs ao lado de Rias. Queria ver quem ia conseguir superar aquele cone.
 
 **Issei:**
 
@@ -197479,15 +197489,21 @@ Rias viu os nove setores inventarem entradas próprias em vez de esperar uma abe
 
 **Slayer:**
 
-— A estrutura, não. As possibilidades, um pouco. Wade só recebe a lista de coisas que podem funcionar depois que a oficina confirma que não há nada preso ao palco com fita.
+— A estrutura você já viu. O que dá pra fazer com ela, nem eu sei direito. Wade só recebe a lista do que funciona quando a oficina garante que não tem nada preso ao palco com fita.
 
-Deadpool, que ouvira do outro lado da praça, informou que fita era uma tecnologia subestimada. Price pediu que devolvesse a prancheta antes de defender a tese. Rias riu, mas acompanhou o Slayer até o mapa colocado na entrada. Os 27 quarteirões não eram um espaço vazio comprado para um espetáculo. Eram ruas onde soldados da Baluarte moravam, cozinhavam, reparavam veículos e dormiam quando o turno permitia. A casa dos Hyoudou, onde Issei e o grupo de Rias estavam, continuava próxima, com acesso próprio. O caminho dos visitantes precisava passar por esse bairro sem transformar cada porta residencial em atração.
+Do outro lado da praça, Deadpool protestou contra a desvalorização da fita como tecnologia. Price pediu a prancheta de volta antes da defesa da tese.
+
+Rias ainda ria quando acompanhou Slayer até o mapa da entrada. Em vinte e sete quarteirões de espetáculo, como fazer o visitante passar por ali sem pôr em exibição cada porta de casa? Atrás delas, os soldados cozinhavam, consertavam carros e dormiam quando o turno deixava. Ao menos a casa dos Hyoudou, onde ela e o grupo moravam com Issei, ficava logo ali fora, com acesso próprio.
 
 ### Nove setores, uma vizinhança
 
-O mapa tinha outra dificuldade: todos sabiam chegar ao palco, mas uma equipe vinda de fora não sabia sair dali para a própria hospedagem. As setas de retorno ficavam pequenas quando a luz cenográfica acendia. Sona pediu que apagassem a projeção por um minuto e caminhou com Rias desde a mesa até a rua residencial. Na terceira esquina, a placa “saída” apontava para um portão que abriria apenas no dia seguinte. A soldado que morava ao lado explicou que usava aquele caminho para voltar do turno e que ninguém a consultara quando a placa fora instalada.
+Para chegar ao palco, todo mundo sabia ler o mapa. Na volta, uma equipe de fora não achava o caminho da hospedagem. Bastava acenderem as luzes de cena para as setinhas de retorno sumirem no meio do brilho.
 
-VEGA tinha seguido o desenho aprovado. O desenho estava errado. O Slayer ouviu sem procurar um culpado no turno da montagem. Pediu que a soldado mostrasse o caminho que usava. Ela levou o grupo por uma rua com menos luz, onde as casas ficavam a poucos passos das instalações do festival. Rias ouviu panelas, uma conversa sobre uniformes lavados e uma televisão ligada. A rota de retorno passaria ali apenas para residentes; visitantes seriam encaminhados por uma passagem paralela. VEGA redesenhou ambas e fez os painéis indicar qual servia a qual grupo.
+Sona pediu um minuto sem projeção. Saiu com Rias da mesa rumo à rua das casas. Na terceira esquina, a placa de saída mandava que as duas atravessassem um portão que só abriria no dia seguinte. A soldado da casa ao lado, que passava por ali toda vez que voltava do turno, teria dito isso de saída. Se alguém tivesse perguntado.
+
+VEGA reproduzira à risca o desenho aprovado. Era o desenho que estava errado. Em vez de procurar quem montara a placa, Slayer pediu à soldado que lhes ensinasse o caminho de casa.
+
+Ela os levou por uma rua de luz mais fraca. A poucos passos da festa, Rias ouvia o bater de panelas, uma conversa sobre uniformes lavados, o som de uma televisão. Combinaram deixar aquela rua para os moradores e mandar os visitantes pela paralela. VEGA refez os traçados e indicou nos painéis a quem se destinava cada um.
 
 **Sona:**
 
@@ -197495,15 +197511,21 @@ VEGA tinha seguido o desenho aprovado. O desenho estava errado. O Slayer ouviu s
 
 **Slayer:**
 
-— E que os moradores são da Baluarte. Se não perguntarmos a eles, não adianta dizer que organizamos a festa para nossa gente.
+— São os nossos soldados. Como é que eu vou dizer que dei uma festa pra eles se nem perguntei por onde voltam pra casa?
 
-Issei quis saber se haveria alguma restrição de som. A soldado disse que motores, música e gente cantando no caminho de casa não a incomodavam. O que a faria levantar da cama seria o estrondo de uma bomba caindo. Deadpool, que aparecera com uma caixa de luzes, perguntou se a frase incluía os efeitos sonoros do palco. O Slayer pegou a lista dos efeitos. Eram gravações, sem explosões reais. A soldado pediu que deixassem o horário no quadro da rua para ninguém acordar achando que a guerra tinha alcançado Kuoh. Wade prometeu escrever “barulho de mentirinha” em letras grandes. Sona preferiu “efeitos cenográficos”. A placa usou a expressão dela e uma ilustração dele.
+Issei quis saber se precisavam maneirar no som. A soldado dormia bem com motores, música, até com a cantoria do pessoal voltando para casa. O que a faria pular da cama era um estrondo de bomba caindo.
 
-No fim do teste, a soldado encontrou o próprio nome no quadro de plantões de amanhã. Poderia assistir ao show depois de sair. Não pediu que mudassem a escala; apenas quis que o trajeto de volta continuasse livre quando a plateia se espalhasse. O Slayer anotou. Rias percebeu que esse tipo de pedido talvez nunca entrasse numa canção sobre a Baluarte, mas determinava se a festa seria lembrada com prazer pelos que acordariam ali depois.
+Wade apareceu com uma caixa de luzes. Isso incluía a sonoplastia do palco? Slayer examinou a lista. Tudo gravado. A soldado só pedia que pusessem a hora no quadro da rua. Ninguém ali queria acordar achando que a guerra chegara a Kuoh.
 
-VEGA projetou o mapa sobre uma mesa comum. Três quarteirões por setor: entrada e informação; oficinas; circuito fechado; mesas; palcos; pátio dos gigantes; portais; arena; mirante. A linha da corrida não atravessava as ruas das casas. Os portais tinham filas separadas e paravam de receber pessoas antes da troca de turno da Infinity. No pátio, Jaegers e máquinas de guerra ficariam com sistemas de demonstração inertes. A parte que parecia absurda era, justamente, a mais fácil de fotografar. A parte que demorara a noite inteira fora negociar por onde alguém com um prato quente voltaria à própria casa quando o palco enchesse.
+“Barulho de mentirinha”, propôs Wade, em letras bem grandes. Sona preferia “efeitos cenográficos”. A placa ficou com as palavras dela e a ilustração dele.
 
-Uma soldado apontou para a rua onde morava. O mapa enviava visitantes por um atalho que existia no desenho, mas passava diante da janela de quem entraria de serviço ao amanhecer. VEGA redesenhou a linha. Slayer não alegou que ela deveria aceitar barulho por ser da Baluarte. Ela aceitava motores e música; queria que a porta não virasse corredor. Issei percebeu a diferença. O bairro não temia uma festa. Queria continuar sendo bairro durante ela.
+Ao fim do teste, a soldado encontrou o próprio nome na escala do dia seguinte. Ainda dava para ver o show depois do turno. Só queria ter por onde passar quando a plateia se dispersasse. Slayer anotou o pedido. Rias duvidava que um dia alguém cantasse aquilo numa canção sobre a Baluarte. Mas, para quem acordaria ali depois, podia ser a diferença entre guardar ou não uma boa lembrança da festa.
+
+Sobre uma mesa comum, VEGA projetou os nove setores de três quadras cada. Por cima das ruas apareciam agora as atrações e os serviços. Informação na entrada, oficinas, circuito fechado, mesas, palcos, pátio dos gigantes, portais, arena e mirante.
+
+O traçado da corrida contornava as ruas residenciais. Cada portal tinha fila própria e parava de receber gente antes da troca de turno da Infinity. No pátio, os sistemas de demonstração dos Jaegers e das máquinas de guerra ficariam inertes. Qualquer um podia tirar dali a foto de uma proeza impossível. E eles tinham levado a noite inteira para acertar por onde um soldado levaria o prato quente para casa quando o palco enchesse.
+
+Ainda sobrou um atalho no desenho. Uma soldado apontou a janela diante da qual desfilariam os visitantes enquanto ela tentasse dormir para pegar o turno da aurora. VEGA desviou a linha. Issei entendeu enfim como alguém podia gostar de música e do som dos motores e ainda assim pedir que a porta da sua casa não virasse corredor.
 
 **Rias:**
 
@@ -197511,13 +197533,17 @@ Uma soldado apontou para a rua onde morava. O mapa enviava visitantes por um ata
 
 **Slayer:**
 
-— Ela já existia. Estamos pedindo emprestadas as ruas comuns por alguns dias. Se eu fingir que são cenário, quem mora aqui vai me lembrar na próxima assembleia.
+— A cidade já estava aqui. A gente pediu as ruas comuns emprestadas por uns dias. Se eu tratar isso como cenário, me lembram na próxima assembleia.
 
 ### A primeira chegada
 
-Uma caravana entrou pelo portão antes da hora anunciada. Não trazia autoridades. Era um grupo de mecânicos da Baluarte que trabalhara fora do distrito e decidira passar a noite em seus alojamentos antes de visitar os carros dos colegas. Vinham com duas motos, uma caminhonete customizada e um reboque que parecia pequeno até revelar uma segunda fileira de rodas. O guarda do portão pediu a lista de veículos. Um dos pilotos respondeu que o reboque tinha nome, mas ainda não tinha vaga. Wade, ouvindo, inventou para ele uma categoria no placar. A responsável pelo acesso mandou o mercenário guardar o giz até encontrarem espaço para as rodas reais.
+A história da caminhonete que acabara de desfilar começara um pouco antes, com a chegada de uma caravana adiantada. Eram mecânicos da Baluarte de volta de um serviço fora do distrito. Iam dormir nos próprios alojamentos e queriam ver os carros dos colegas. Chegaram com duas motos, a caminhonete customizada e um reboque de aspecto modesto até aparecer a segunda fileira de rodas.
 
-A fila não era longa; era barulhenta. Soldados residentes vieram reconhecer os amigos, discutir modificações e perguntar por que a caminhonete tinha um farol de cada cor. A equipe de fora explicava que reparara um lado numa oficina da Infinity e o outro em Kuoh. Dante apareceu com o vermelho, disposto a comparar a pintura. A soldada do portão lembrou que ambos precisavam sair da faixa de entrada. Eles deslocaram os carros para o pátio e continuaram a discussão sem bloquear ninguém.
+O guarda pediu a lista dos veículos. O reboque, disse um dos pilotos, já tinha nome. Vaga, ainda não. Wade tratou de lhe dar uma categoria no placar. A responsável pelo acesso mandou guardar o giz até acharem espaço para as rodas de verdade.
+
+Pelo barulho, a fila parecia muito maior. Os residentes vinham rever os amigos, discutir as modificações e, sobretudo, perguntar por que a caminhonete tinha um farol de cada cor. Um dos lados fora consertado na Infinity. O outro, em Kuoh.
+
+Dante trouxe o vermelho para comparar a pintura. A soldado do portão lembrou aos dois motoristas que a faixa de entrada ainda estava em uso. Mudaram a discussão e os carros para o pátio.
 
 **Rias:**
 
@@ -197531,55 +197557,79 @@ A fila não era longa; era barulhenta. Soldados residentes vieram reconhecer os 
 
 — Eles têm uma caminhonete com dois faróis diferentes. Isso já é cultura internacional.
 
-O Slayer deixou Wade conduzir o grupo à oficina, pois ele sabia onde havia vagas e conhecia os pilotos pelo nome. Price pediu apenas que não prometesse corrida naquela noite. Wade prometeu não anunciar nenhuma. Três minutos depois, a oficina inteira estava apostando qual farol parecia mais cansado. Ninguém precisou ligar um motor. Uma soldado desenhou no papelão de Wade duas pequenas luzes, uma de cada cor, e escreveu “empate técnico entre casas”.
+Slayer confiou a Wade a tarefa de levar os mecânicos à oficina. Conhecia os pilotos pelo nome e sabia onde havia vaga. Price só pediu que não prometesse uma corrida naquela noite. Wade deu a palavra de que não anunciaria nenhuma.
 
-A chegada espalhou gente pelos nove setores sem uma abertura formal. Um mecânico foi direto à cozinha, outro à lavanderia, dois pararam diante do carro da BRAVO para ler a placa de “veterano”. A soldada que o dirigia perguntou se tinham trazido a peça que pedira na semana anterior. Tinham esquecido, mas lembravam onde estava. Ela não se ofendeu: pediu que enviassem no próximo turno, depois os convidou para comer. Rias viu a diferença entre uma comitiva e pessoas que tinham endereço no lugar. A infraestrutura gigantesca da Baluarte podia trazer mundos até a praça; ainda precisava suportar alguém chegando tarde e descobrindo que esquecera uma peça.
+Três minutos depois, a oficina em peso apostava qual dos faróis tinha a cara mais cansada. Sem que se ligasse um motor sequer, uma soldado desenhou duas luzinhas no papelão, uma de cada cor. Embaixo escreveu “empate técnico entre casas”.
 
-Dois artistas da Terra Oca discordaram sobre onde sua apresentação deveria acontecer. Um queria o palco principal; outro dizia que a ressonância do instrumento só faria sentido num espaço menor, onde os ouvintes pudessem responder. Rias foi chamada porque ambos a conheciam de uma delegação anterior. Não escolheu por prestígio. Pediu que explicassem o que o público precisaria ver e ouvir. VEGA calculou que o palco pequeno receberia o primeiro grupo e os telões transmitiriam a resposta para o corredor central. O artista que preferia a praça temeu parecer excluído. Slayer disse que o tamanho do palco não seria anúncio de importância e pediu que o programa apresentasse os dois pelo trabalho, sem ranking. Eles aceitaram fazer um ensaio antes de decidir a duração.
+A caravana se desmanchou pelos nove setores do bairro. Um mecânico foi para a cozinha, outro para a lavanderia e dois pararam para ler a placa de “veterano” no carro da BRAVO. Tinham trazido a peça que a motorista pedira na semana passada? Esquecido de trazer, sim. De onde a tinham deixado, não. A soldado pediu que mandassem no próximo turno e os chamou para comer.
 
-O ensaio não aconteceu naquela noite. O técnico pediu que descansassem para preservar o instrumento e a voz. Deadpool anunciou que havia sido derrotado pela recomendação mais sensata do festival. A produtora respondeu que a recomendação vinha de alguém cujo trabalho era garantir que o show existisse amanhã. Por alguns minutos, os visitantes e a Baluarte concordaram em fazer a coisa menos espetacular disponível: guardar as caixas e dormir.
+Para Rias, ali estava a diferença entre uma comitiva e quem tinha endereço no lugar. A Baluarte podia trazer mundos à praça. Tinha de ter espaço também para quem voltava tarde e só ao chegar lembrava da peça esquecida.
 
-O primeiro grupo de convidados não veio por portal. Chegou numa pequena caravana pela rua de acesso, trazendo roupas de palco, instrumentos e uma pergunta que ninguém no posto esperava: onde poderiam guardar um cenário feito de papel fino sem que o vento dos veículos o destruísse? O guarda consultou o mapa. A área de carga prevista ficava perto da garagem, onde os motores ainda eram testados. Sugeriu o depósito do Palco das Vozes, mas não podia abrir a porta sem o responsável. O Slayer apareceu antes que a conversa virasse impaciência.
+Já os dois artistas da Terra Oca, conhecidos de Rias de uma delegação anterior, precisavam de ajuda para escolher um palco. Um queria o principal. O outro dizia que, para o instrumento ressoar como devia, precisava ouvir a resposta do público de perto.
+
+Rias deixou o prestígio de lado e perguntou o que a plateia precisava ver e ouvir. Pelos cálculos de VEGA, o primeiro grupo cabia no palco pequeno e os telões podiam levar a resposta ao corredor central. O artista que preferia a praça temia parecer excluído. Slayer pediu que os dois fossem apresentados pelo trabalho, sem classificação por importância ou tamanho de palco. Aceitaram ensaiar antes de acertar a duração.
+
+O ensaio ficou para depois. Para poupar instrumento e voz, o técnico receitou descanso naquela noite. Deadpool se declarou vencido pela recomendação mais sensata do festival. A produtora lembrou que quem a fizera tinha por ofício garantir que amanhã houvesse espetáculo. Por uns minutos, convidados e Baluarte concordaram em fazer a coisa menos espetacular ao alcance de todos. Guardar as caixas e dormir.
+
+Na virada para o nono dia chegou a primeira caravana de convidados. Veio pela rua de acesso, longe dos portais. Além de figurinos e instrumentos, trazia a pergunta que pegou o posto de surpresa. Onde guardar um cenário de papel tão fino que o vento dos carros seria capaz de destruí-lo?
+
+O guarda procurou no mapa a área de carga. Bem ao lado da garagem onde ainda testavam motores. Sugeriu o depósito do Palco das Vozes, mas só o responsável podia abrir a porta. Antes que a espera começasse a pesar, Slayer apareceu.
 
 — Você não precisa resolver isso sozinho — disse ao guarda. — Chama a produção do palco. Eles conhecem a carga.
 
-O responsável veio com um carrinho. Conferiu que os painéis caberiam na passagem e pediu que a caravana avançasse até uma cobertura lateral. Um dos músicos comentou que esperava encontrar máquinas impossíveis, não um homem medindo uma porta. O Slayer respondeu que máquinas impossíveis custavam ainda mais para consertar quando alguém ignorava a medida. A piada fez o visitante aceitar o atraso sem sentir que a apresentação era menos importante.
+O homem da produção veio com um carrinho. Mediu a passagem para conferir se os painéis cabiam e pediu à caravana que seguisse até uma cobertura lateral. Um dos músicos disse que viera ver máquinas impossíveis e ali estava, vendo um sujeito medir uma porta. Slayer respondeu que máquinas impossíveis saíam ainda mais caras de consertar quando se ignorava a medida. O músico riu. Já não parecia que deixavam seu espetáculo para depois.
 
-Rias acompanhou a chegada de uma segunda delegação, formada por técnicos da PPDC que vinham explicar uma exposição de Jaegers. Traziam uma maquete, fotografias autorizadas e uma caixa com peças de manutenção. Na lista enviada ao festival, a caixa fora descrita como “material de demonstração”, expressão que a segurança interpretara como equipamento ativo. Chief pediu que abrissem o recipiente no setor de inspeção. A técnica responsável ficou irritada: nada ali poderia ser ligado. O Slayer ouviu a explicação, viu as peças e pediu que corrigissem a descrição no registro. Não dispensou a inspeção porque conhecia a equipe; também não a prolongou para mostrar autoridade. A caixa seguiu para o pátio com os técnicos.
+Na segunda delegação, Rias reconheceu os técnicos da PPDC que falariam na exposição dos Jaegers. Trouxeram uma maquete, fotos autorizadas e uma caixa de peças de manutenção. Na lista, “material de demonstração”. Para a segurança, equipamento em condições de funcionar.
+
+Chief pediu que abrissem a caixa na inspeção. A técnica responsável se irritou. Nem se quisesse podia ligar alguma coisa ali dentro. Slayer ouviu, olhou as peças e pediu que acertassem a descrição no registro. A familiaridade com a equipe não lhes poupara a inspeção. Tampouco tiveram de perder tempo ali para fazer valer a palavra de alguém. A caixa seguiu com eles para o pátio.
 
 — Agora entendo por que a palavra “visitante” não basta — disse Rias.
 
 — Nem “soldado” — respondeu Chief. — Um mora aqui e está de folga. Outro está de serviço. O caminho de cada um muda.
 
-Na entrada, uma placa dizia onde pedir ajuda sem exigir que alguém conhecesse a cadeia de comando da Baluarte. Uma menina perguntou ao guarda se podia levar a avó até uma mesa com menos barulho. O soldado indicou a Praça das Mesas, mas percebeu que a rota passava pelo ensaio de um palco. Chamou uma colega que conhecia o caminho pela sombra. A avó agradeceu; a menina perguntou se o guarda também poderia ir ao show quando acabasse o turno. Ele disse que trocaria de posto antes do fim da música.
+Para pedir ajuda na entrada, bastava ler a placa, mesmo sem fazer ideia de quem mandava em quem na Baluarte. Uma menina perguntou ao guarda onde a avó podia sentar com menos barulho. Ele apontou a Praça das Mesas e se deu conta de que, para chegar lá, as duas cruzariam o ensaio de um palco. Chamou uma colega que conhecia o caminho pela sombra.
 
-Rias olhou para as casas atrás deles. Se a Baluarte tivesse montado apenas uma fachada impressionante, as pequenas dúvidas se acumulariam até que ninguém aproveitasse o dia. O distrito começava a funcionar porque havia gente que podia responder a uma pergunta banal sem precisar chamar o comandante para cada placa.
+A avó agradeceu. A menina quis saber se ele também ia poder ver o show depois do turno. Ia trocar de posto, disse ele, antes de acabar a música.
 
-Um portal de serviço trouxe caixas de ingredientes da Terra Oca. O responsável pela cozinha recusou metade: a lista tinha unidades de medida de outro mundo e ninguém sabia se “um barril” significava o mesmo volume. Jin-Woo apareceu com duas sombras carregando recipientes etiquetados. Price pediu que as deixasse ao lado da balança, não no meio da fila. Uma sombra obedeceu. A outra ficou segurando um barril no ar, aguardando uma instrução que não recebera. Deadpool colocou um chapéu de cozinheiro sobre a massa escura. Jin-Woo tirou o chapéu sem deixar o barril cair.
+Rias olhou para as casas atrás deles. Por mais bonita que fosse a fachada do distrito, bastava cada dúvida assim ter de chegar ao comandante para ninguém aproveitar o dia. E a menina já sabia até a hora de folga do guarda.
+
+Pelo portal de serviço chegou uma remessa de ingredientes da Terra Oca. O encarregado da cozinha recusou metade. Na lista se lia “um barril”. De quantos litros era um barril no outro mundo?
+
+Jin-Woo apareceu com duas sombras carregadas de recipientes etiquetados. Price indicou o espaço junto à balança para que deixassem a fila livre. Uma delas obedeceu. A outra ficou com um barril suspenso à espera da instrução que não chegava. Deadpool encaixou um chapéu de cozinheiro na massa escura. Jin-Woo retirou o chapéu sem deixar cair o barril.
 
 — Se a criatura consegue carregar uma tonelada, consegue esperar trinta segundos — disse Jin-Woo.
 
 — A fila não — respondeu a cozinheira.
 
-Foi ela quem decidiu a ordem. As sombras levaram suprimentos conforme as medidas eram confirmadas, e o portal voltou a funcionar sem bloquear os visitantes. Rias observou que um monarca capaz de mover um exército inteiro estava recebendo ordens de uma cozinha. Jin-Woo pareceu achar isso perfeitamente razoável. O jantar não sairia da sombra se faltasse sal na bancada.
+A cozinheira escolheu a ordem das entregas. A cada medida confirmada, as sombras levavam mais uma carga. No portal, os visitantes puderam voltar a circular. Rias viu um monarca capaz de mover um exército inteiro receber ordens de uma cozinha e achar perfeitamente razoável. Sem sal na bancada, de que sombra ia sair o jantar?
 
 ### O quarto aceso
 
-Mais tarde, Rias encontrou a representante dos soldados residentes diante de uma mesa cheia de sugestões. A mulher separava pedidos que a festa criara dos que já existiam antes dela. O banco baixo da praça ficaria. Uma cobertura temporária sairia ao fim do evento. A rua que os mecânicos usavam para voltar à oficina precisava de uma faixa mais clara, com ou sem visitantes. O Slayer estava presente, mas a representante não lhe entregou a decisão pronta para assinar. Pediu que escutasse dois soldados que discordavam sobre manter a passagem aberta durante a noite.
+Mais tarde, Rias encontrou a representante dos moradores diante da mesa de sugestões. De um lado os pedidos que nasceram da festa, de outro os que já vinham de antes. O banco baixo da praça ficava. A cobertura provisória sairia no fim. Com visitantes ou sem eles, faltava uma faixa mais clara na rua por onde os mecânicos voltavam à oficina.
 
-Um trabalhava cedo e queria silêncio. O outro chegava tarde e precisava passar sem contornar três quarteirões. Não discutiam se a Baluarte podia festejar. Discutiam como continuariam vivendo ali depois que os convidados fossem embora. Rias sugeriu um trajeto com luz baixa, sem conduzir público pelo setor residencial. VEGA mostrou duas opções. A representante pediu que as testassem a pé antes de escolher. O Slayer concordou. Guardou a caneta e acompanhou os dois pela rua.
+Slayer estava ali. Em vez de lhe passar uma decisão para assinar, a representante pediu que escutasse os dois soldados que discordavam sobre deixar a passagem aberta à noite.
 
-Wade veio atrás com um pequeno troféu para “melhor rota de volta para casa”. A representante pediu que não entregasse prêmio a uma decisão que ainda não tinham tomado. Ele carregou o troféu como lanterna improvisada, erguendo-o perto de uma placa que a luz do setor não alcançava. O objeto era inútil como autoridade e surpreendentemente útil para encontrar a seta. Wade prometeu não mencionar esse resultado no placar.
+Um se levantava cedo e queria dormir em paz. O outro voltava tarde e queria chegar em casa sem dar a volta em três quarteirões. A dúvida ia durar muito mais que a visita dos convidados.
 
-Na última ronda, a soldado do mapa passou pela banca de bicicletas. O mecânico havia deixado um bilhete para a menina: poderia retirar o veículo cedo, antes de o público ocupar a avenida. Rias leu a hora e percebeu que era anterior à primeira atração. A infraestrutura fora planejada por meses; uma retirada combinada na véspera ainda mudava a experiência de quem morava ali. A soldado colocou uma luz pequena junto à porta para que a criança a encontrasse sem atravessar a área de carga.
+Rias propôs um caminho com pouca luz que mantivesse o público fora das ruas residenciais. VEGA mostrou duas possibilidades. A representante quis percorrer ambas a pé antes de escolher. Slayer guardou a caneta e acompanhou os dois homens.
 
-Antes de dormir, o Slayer recebeu uma mensagem de uma das equipes de terra. O grupo não pedia autorização de combate. Queria confirmar se poderia manter aberta uma banca de reparos de bicicletas durante a programação maior, já que a rua técnica receberia carros de exposição. Price pensara em fechar tudo que não estivesse na lista. A soldado explicou que a banca servia moradores do bairro e que uma criança deixara a bicicleta ali para buscar no dia seguinte. O Slayer pediu a rota de acesso. Havia espaço para a banca sem invadir a pista. Price atualizou o quadro e reconheceu que a vida do distrito não precisava parar para a festa parecer organizada.
+Wade seguiu atrás com um trofeuzinho para a melhor rota de volta para casa. A representante pediu que poupasse o prêmio até terem uma decisão. Na falta de ganhador, Wade ergueu a taça à maneira de uma lanterna perto de uma placa fora do alcance das luzes do setor. Para achar a seta, servia maravilhosamente bem. Prometeu deixar a descoberta fora do placar.
+
+Na última ronda, a soldado que ajudara com o mapa parou na banca de bicicletas. Havia um bilhete do mecânico para uma menina. Podia buscar a bicicleta cedinho, antes que o público tomasse a avenida. Rias conferiu a hora. Bem antes da primeira atração. Depois de meses planejando o distrito, bastava um encontro combinado na véspera para mudar a experiência de alguém ali. A soldado pôs uma luz pequena junto à porta para a menina achá-la sem cruzar a área de carga.
+
+Antes de dormir, Slayer recebeu de uma equipe de terra uma mensagem que decidiria a sorte do bilhete. Nada sobre combate. Podiam manter aberta a banca de consertos durante o movimento maior, com os carros de exposição na rua técnica? Price pretendia fechar tudo que ficasse de fora da lista. A soldado explicou a quem a banca servia e falou na menina que lá deixara a bicicleta para buscar no dia seguinte.
+
+Slayer pediu para ver o acesso. Havia espaço de sobra sem avançar sobre a pista. Price atualizou o quadro, admitindo que o distrito não precisava parar de viver para a festa parecer organizada.
 
 — Eu comprei uma área para minha gente morar — disse o Slayer a Rias mais tarde, quando ela perguntou sobre a mensagem. — Se o evento impedir alguém de buscar a própria bicicleta, o mapa está errado.
 
-Rias pensou nos nove setores iluminados. O maior Evento Histórico da Baluarte começava com um limite muito pequeno: a bicicleta voltaria para sua dona. Ela não precisava saber ainda como o céu do mirante seria transformado; bastava entender por que o comandante se lembraria daquela banca quando todo mundo olhasse para cima.
+Ao olhar as nove linhas de luz, Rias pensou no quanto ficara simples, de repente, medir o êxito do maior Evento Histórico da Baluarte. A menina teria a bicicleta de volta. Que fizessem o que quisessem com o céu do mirante. Quando todos olhassem para cima, Rias sabia por que Slayer ainda se lembraria da banca.
 
-Mais tarde, Rias e Issei caminharam para casa pelo caminho que VEGA acabara de corrigir. Havia música distante, um motor sendo testado na oficina e soldados conversando numa varanda sobre quem lavaria a louça. Issei perguntou se o Slayer tinha intenção de dormir antes do dia maior. Rias viu a luz da casa dele acesa quase ao lado da sua. Então apagou. Um minuto depois, a oficina o chamou pelo rádio para perguntar sobre uma peça de exposição. Ele respondeu que o responsável era o mecânico de plantão e que a peça não sairia sem assinatura. A luz não voltou.
+Mais tarde, ela e Issei voltaram para casa pelo caminho que VEGA acabara de corrigir. Ouviram música distante, um motor em teste na oficina e, numa varanda, soldados discutindo de quem era a vez da louça.
+
+Issei quis saber se Slayer pretendia dormir antes do dia mais cheio da festa. Quase ao lado da casa dos Hyoudou, Rias viu a luz do quarto dele acesa. Então se apagou. Um minuto depois, pelo rádio, a oficina quis saber de uma peça de exposição. O responsável, respondeu Slayer, era o mecânico de plantão. Sem assinatura, a peça não saía.
+
+A luz continuou apagada.
 
 **Issei:**
 
@@ -197589,7 +197639,7 @@ Mais tarde, Rias e Issei caminharam para casa pelo caminho que VEGA acabara de c
 
 — Pelo menos até alguém descobrir onde está o interruptor da churrasqueira do Wade.
 
-Do outro lado da rua, Price já tinha descoberto. A churrasqueira estava desligada. O distrito pôde descansar algumas horas antes de descobrir o que tantos visitantes fariam juntos quando acordassem.
+Do outro lado da rua, Price já tinha descoberto. Estava desligada. Restavam ao distrito algumas horas de sono antes de saber o que aquela gente toda ia inventar ao acordar.
 
 <!-- fim do capítulo 79 -->
 
@@ -197597,43 +197647,59 @@ Do outro lado da rua, Price já tinha descoberto. A churrasqueira estava desliga
 
 ### Três músicas ao mesmo tempo
 
-Antes de qualquer ensaio, o Slayer encontrou a produtora do palco principal tentando explicar a um artista visitante por que ninguém lhe pedira traje formal. Ele trouxera roupa de apresentação e confundira a ausência de ternos entre os organizadores com falta de interesse. A produtora mostrou os soldados de uniforme, as ferramentas e os pontos de comunicação. Estavam vestidos para a função que cumpriam. Quem subisse ao palco usaria o que fosse adequado à própria arte; ninguém precisava imitar a aparência de outro mundo para ser recebido. O visitante relaxou quando viu a mesma regra aplicada a Dante, que chegara de casaco, e a Kratos, que não pretendia mudar coisa alguma para uma fotografia.
+Os ensaios nem tinham começado e um dos artistas já estava preocupado com a roupa. Slayer o encontrou perto do palco principal, de figurino pronto, à procura de um terno entre os organizadores. Ninguém pedira traje formal. Teriam tão pouco interesse assim na visita?
 
-Rias reconheceu uma postura que vira em reuniões da Baluarte. O Slayer não julgava respeito pela semelhança das roupas. Perguntou ao artista o que sua apresentação exigia: espaço para mover o instrumento e um banco firme. A produtora providenciou ambos. O visitante respondeu que preferia isso a uma recepção solene com o banco errado.
+A produtora mostrou o que cada soldado levava preso ao uniforme, das ferramentas ao comunicador. Estavam vestidos para o trabalho que faziam, como ele para subir ao palco. De onde quer que viessem, podiam se apresentar como eram. O homem sossegou quando viu que o acordo incluía Dante, de casaco, e Kratos, que não pretendia trocar coisa alguma por causa de uma fotografia.
 
-Na manhã dos ensaios, o primeiro som não veio do palco principal. Veio de três lugares. Um quarteto de Dicathen afinava instrumentos sob uma cobertura leve; uma banda de Hong Kong testava os microfones perto das mesas; no mirante, técnicos da Infinity calibravam uma apresentação que usaria o céu como tela. VEGA mostrou a Slayer um desenho de ondas sonoras que se cruzavam bem no meio do corredor central. Se todos começassem juntos, ninguém ouviria a própria apresentação.
+Rias já vira em reunião como Slayer media o respeito por outros critérios. Foi direto ao que o artista precisava para tocar. Espaço para mover o instrumento e um banco firme. A produtora conseguiu os dois. Melhor aquilo, disse o visitante, que uma recepção solene com o banco errado.
 
-Deadpool ofereceu uma solução: fazer os três grupos tocarem a mesma música, cada um ignorando os outros. A banda de Hong Kong recusou. O quarteto quis ouvir a proposta antes de recusá-la. O Slayer pediu a cada responsável cinco minutos de ensaio e levou Rias para o ponto onde as ondas se encontravam. Ali a melodia se tornava ruído. Não era risco de batalha; era o tipo de falha que transformava um festival grandioso numa experiência cansativa.
+Na manhã do nono dia, o primeiro som veio de três lados ao mesmo tempo. Sob uma cobertura leve, um quarteto de Dicathen afinava os instrumentos. Perto das mesas, uma banda de Hong Kong testava os microfones. No mirante, os técnicos da Infinity faziam os ajustes para um espetáculo que usaria o céu como tela.
 
-O problema durou exatamente até Bumblebee captar a batida das oficinas pelo rádio. Ele entrou na praça com a carroceria coberta de luzes e reproduziu o ritmo pelo próprio sistema de som. Um carro da TANGO respondeu com o grave do motor; os técnicos da Terra Oca fizeram o semáforo piscar no compasso. O quarteto, que recusara tocar a mesma canção, improvisou por cima daquilo. A banda de Hong Kong veio atrás. De repente havia três músicas distintas, um Transformer fazendo a ponte entre elas e uma fila de soldados batucando nas caixas de ferramentas. A praça inteira virou palco antes que alguém descobrisse quem tinha aberto a apresentação.
+VEGA mostrou a Slayer o ponto no meio do corredor central onde as ondas de som se cruzavam. Se todos começassem juntos, nem os músicos se ouviriam tocar ali.
 
-Wade surgiu no telão montado sobre o capô rosa. Chamou aquilo de *Primeiro Grande Engarrafamento Musical Interdimensional*. O sistema de tradução ofereceu versões do nome em seis línguas e uma delas apareceu no céu como projeção de vinte metros. Kezess, que acabara de sair do portal, ergueu os olhos para a própria comitiva e perguntou se aquela era a recepção diplomática. Dante passou derrapando dentro do trecho de demonstração, parou na marca e abriu a porta: disse que era, agora. Arthur riu antes de conseguir impedir.
+Deadpool sugeriu a mesma música para os três grupos, cada qual fazendo de conta que os outros não existiam. A banda de Hong Kong recusou. O quarteto teve a cortesia de ouvir a proposta antes de recusar.
 
-Rias esperou a reação do Slayer. Ele não pediu silêncio nem fingiu que aquilo constava no cronograma. Pegou um microfone, entrou no meio da batida e anunciou os dois limites que importavam: a pista continuava separada da praça e a saída das casas continuava livre. Depois apontou para Bumblebee.
+Slayer pediu a cada responsável cinco minutos de ensaio e levou Rias até o cruzamento das ondas. A melodia se desmanchava em ruído. Cinco minutos ali dentro bastavam para cansar qualquer um.
+
+Pelo rádio, Bumblebee pescou uma batida vinda das oficinas. Cruzou a praça de carroceria iluminada, reproduzindo o ritmo nos alto-falantes. Um carro da TANGO respondeu com o grave do motor. Os técnicos da Terra Oca puseram o semáforo a piscar no compasso.
+
+O quarteto que recusara a canção em comum improvisou por cima da batida. A banda de Hong Kong entrou logo depois. Três músicas distintas, um Transformer fazendo a ponte entre elas, uma fileira de soldados batucando nas caixas de ferramentas. Antes de se descobrir quem dera início ao show, já não havia um pedaço da praça que não fosse palco.
+
+No telão sobre o capô rosa apareceu Wade, anunciando o *Primeiro Grande Engarrafamento Musical Interdimensional*. Saíram seis traduções do nome. Uma delas, em letras de vinte metros no céu.
+
+Kezess mal saíra do portal. De olhos no alto, perguntou à comitiva se aquela era a recepção diplomática. Dante veio derrapando pelo trecho de demonstração, parou na marca, abriu a porta e disse que agora era. Arthur não conseguiu segurar a risada.
+
+Rias ficou à espera do que Slayer ia fazer. O comandante apanhou o microfone e entrou no ritmo com dois lembretes curtos. A pista continuava separada da praça. A saída das casas, livre. Então apontou para Bumblebee.
 
 **Slayer:**
 
 — Você começou. Então termina a música. Wade, se inventar uma quarta banda, vai ter de tocar nela.
 
-Wade agarrou um triângulo da cozinha e aceitou o desafio. O som metálico saiu atrasado, toda a praça percebeu, e o baterista resolveu repetir o erro como refrão. Quando a música enfim parou, ninguém soube dizer se tinha assistido a um ensaio, a uma corrida ou a um acidente artístico. O Slayer chamou de festa. A produtora pediu quinze minutos para descobrir que grupos ainda tinham horário. Rias ajudou, rindo da expressão de Kezess diante do letreiro que continuava flutuando sobre a própria cabeça.
+Wade arranjou um triângulo de cozinha e aceitou o desafio. Entrou tão fora do tempo que a praça inteira ouviu. O baterista gostou do erro e o repetiu até virar refrão.
+
+Ao fim da música, as opiniões se dividiram entre ensaio, corrida e acidente artístico. Slayer chamou de festa. A produtora pediu quinze minutos para descobrir que grupos ainda tinham horário. Rias foi ajudá-la, rindo da cara de Kezess com o letreiro ainda suspenso sobre a cabeça.
 
 **Slayer:**
 
-— Separar as caixas do palco dois. A música do mirante pode usar fones no ensaio e abrir no espetáculo. Wade, você não é o quarto palco.
+— Afastem as caixas do palco dois. No mirante, fones até acabar o ensaio. Podem abrir o som no espetáculo. Wade, você não é o quarto palco.
 
 **Deadpool:**
 
 — Ainda.
 
-Chief confirmou a mudança. Não comandava artistas, mas organizava turnos, caminhos e pontos de comunicação. Uma cantora pediu que retirassem dois guardas de uniforme da frente do palco porque o público pensaria que havia uma emergência. Chief explicou que eram os responsáveis pela passagem técnica. Os dois mudaram de posição, permanecendo equipados e visíveis para quem precisava encontrá-los. A cantora testou o microfone outra vez e disse que agora podia enxergar a plateia.
+Chief confirmou a mudança. Deixava aos artistas o que acontecia no palco. Por conta dele ficavam os turnos, os caminhos e os pontos de comunicação.
+
+Uma cantora pediu que tirassem da frente do palco dois guardas de uniforme. O público ia pensar que havia uma emergência. Chief explicou que os dois respondiam pela passagem técnica. Mudaram de lugar, equipados como antes e ainda à vista de quem os procurasse. A cantora voltou a testar o microfone. Agora conseguia ver a plateia.
 
 ### O coro que ninguém convidou
 
-Quando o quarteto de Dicathen terminou de afinar, a banda de Hong Kong ainda testava uma batida no setor vizinho. A primeira nota de um grupo caiu exatamente sobre o intervalo do outro. Bumblebee reconheceu o encaixe e repetiu os dois sons pelo rádio. Uma fileira de soldados que carregava cadeiras marcou o ritmo com passos. O resultado não parecia ensaio nem espetáculo: parecia uma cidade respondendo a si mesma por alguns segundos.
+Quando o quarteto enfim acabou de afinar, ouviu-se a primeira nota de Dicathen no intervalo exato entre duas batidas de Hong Kong, no setor vizinho. Bumblebee reconheceu a deixa e repetiu o par de sons no rádio. Uma fila de soldados carregados de cadeiras acertou os passos com a batida. Por uns segundos, Rias teve a impressão de ouvir uma rua respondendo à outra.
 
-Deadpool apareceu no microfone disposto a batizar a colaboração de “guerra dos três palcos”. A produtora do palco principal pediu que escutasse antes de anunciar. O terceiro som vinha do mirante: não era música, mas uma equipe conferindo o equipamento de projeção. Wade o tinha contado como instrumento sem perguntar a ninguém. A técnica do mirante explicou que a sequência era um teste e que precisaria terminar antes da apresentação noturna. Wade corrigiu o título para “duas bandas e uma máquina impaciente”. A plateia gostou mais da correção que da primeira piada.
+“Guerra dos três palcos”, ia anunciar Deadpool ao microfone. A produtora pediu que escutasse um pouquinho mais. O terceiro som vinha do mirante. Wade acabara de promover a instrumento o aparelho de projeção, que a equipe precisava testar antes da apresentação noturna. A técnica explicou em que consistia o teste e Wade corrigiu o título para “Duas bandas e uma máquina impaciente”. Pelo barulho da plateia, a emenda fizera mais sucesso que a piada.
 
-O Slayer foi ao mirante com Rias. Uma soldada da MIKE, que morava no distrito e assumira um turno extra por escolha própria, disse que o teste não podia mudar de horário sem alterar sua pausa. Ele perguntou quanto faltava. Nove minutos. Em vez de mandar os músicos esperar em silêncio, pediu que a produtora lhes explicasse a situação. O quarteto decidiu usar a pausa para conhecer os instrumentos da banda de Hong Kong. Um músico descobriu que ambos afinavam uma corda de modo parecido por motivos completamente diferentes. Começaram a trocar notas sem amplificação.
+Rias subiu com Slayer até o mirante. Uma soldado da MIKE, moradora dali, aceitara por vontade própria um turno extra. Se mudassem a hora do teste, de onde ia tirar o intervalo dela?
+
+Faltavam nove minutos. Slayer pediu à produtora que explicasse o atraso aos músicos. O quarteto resolveu aproveitar a pausa para conhecer os instrumentos da banda de Hong Kong. Uma das cordas, descobriram, eles afinavam quase do mesmo modo por razões inteiramente diferentes. Começaram a trocar notas sem amplificação.
 
 **Rias:**
 
@@ -197641,43 +197707,61 @@ O Slayer foi ao mirante com Rias. Uma soldada da MIKE, que morava no distrito e 
 
 **Slayer:**
 
-— Estou contando para ela poder ir descansar. Se eu mudar o relógio sem perguntar, ela perde a pausa e ganha outra promessa vaga.
+— Se eu mexer no relógio agora, ela perde a pausa e ganha mais uma promessa. Estou contando para ela poder ir.
 
-A soldada ouviu e respondeu que ele podia parar de explicar seu próprio turno por ela. O Slayer concordou. Ela confirmou pessoalmente aos músicos quando o teste terminou. Wade tentou dar pontos ao cronômetro; a técnica do mirante pediu que os guardasse para algo menos previsível.
+A soldado, que ouvira a conversa, avisou que sabia muito bem explicar o próprio turno. Slayer deu razão a ela. Ao fim dos nove minutos, ela mesma foi avisar os músicos. Wade ainda tentou dar pontos ao cronômetro. A técnica pediu que guardasse os pontos para uma disputa de resultado menos previsível.
 
 ### O palco que não cabia no mapa
 
-O ensaio do instrumento chegou com uma surpresa que os números não mostravam. Quando a primeira nota saiu, uma visitante de outra realidade reconheceu a sequência como parte de uma canção fúnebre. Para o músico, era uma abertura de celebração. A mulher não pediu que parassem; queria apenas saber o que seria anunciado antes da apresentação para que seus acompanhantes não pensassem que havia ocorrido uma perda. Rias conversou com os dois. O músico não pretendia apagar o significado que a melodia tinha para os visitantes. A mulher não queria transformar a própria tradição na única tradução possível. Escreveram uma introdução breve que nomeava as duas leituras, e o artista decidiu tocar a segunda parte da peça, menos ambígua, primeiro.
+O palco principal era tão largo que, mesmo entre apresentações de mundos diferentes, quase nunca precisavam desmontá-lo por inteiro. O instrumento de uma das delegações, porém, exigia uma ressonância mágica muito particular. Arthur reconheceu o padrão pouco antes que os técnicos fossem ligar a peça na tomada. Sugeriu tocar na área de contenção da arena e transmitir a apresentação ao palco.
 
-Slayer ouviu o ajuste e se lembrou de quando chegara a Argent D'Nur sem conhecer a palavra para uma ordem simples. Perguntou ao músico se a mudança feria a apresentação. Não, respondeu ele; agora as pessoas entenderiam que a música começava numa pergunta. Deadpool tentou resumir aquilo no microfone e ficou, pela primeira vez, sem uma piada imediata. Rias sugeriu que deixasse o músico apresentar a própria peça. Wade entregou-lhe o microfone com uma reverência exagerada, mas ficou quieto enquanto a primeira nota se espalhava pelo palco.
+O músico protestou. Como é que uma tela ia substituir o público? Rias foi ouvi-lo. O que importava, descobriu, era que o artista recebesse de volta a reação de quem escutava, mesmo longe do instrumento.
 
-A transmissão mostrou rostos diferentes: alguns fecharam os olhos; outros procuraram a origem da luz no teto. Um soldado que voltara de serviço parou ao lado da irmã e ouviu até o fim. Não era o show mais alto do festival. Rias percebeu que a Baluarte havia construído uma praça imensa e mesmo assim conseguira preservar um momento que precisava de silêncio.
+Shockwave propôs um microfone isolado, retorno imediato nos três telões e uma plateia pequena na própria arena. Na primeira experiência, a ressonância viajou pelo sistema em forma de luz dourada, sem tocar a estrutura do palco. Crianças na arquibancada estenderam os braços para as figuras que o som desenhava no ar. Nunca tinham ouvido o artista de tão longe, admitiu ele. Arthur deu graças por se ter metido entre o instrumento e uma tomada comum.
 
-A estrutura principal era larga o suficiente para receber apresentações de mundos diferentes sem desmontagem completa. Ainda assim, uma delegação trouxe um instrumento que só funcionava com uma ressonância mágica específica. Arthur reconheceu o padrão antes de os técnicos tentarem ligá-lo à rede elétrica. Pediu que mantivessem a demonstração na área de contenção da arena, com transmissão ao palco. O músico reclamou que uma tela não substituía estar diante do público. Rias foi ouvi-lo. Descobriu que a parte importante da apresentação era a resposta das pessoas ao som, não a presença física do objeto.
+Na primeira nota do ensaio surgiu uma questão que nenhum cálculo de VEGA antecipara. Uma visitante de outra realidade reconheceu a abertura de uma canção fúnebre. O músico a tocava em celebrações.
 
-Shockwave propôs uma solução: um microfone isolado e retorno imediato nos três telões, enquanto uma pequena plateia acompanharia de perto na arena. O músico testou. A ressonância atravessou o sistema como luz dourada, sem tocar as estruturas do palco. Nas arquibancadas, crianças ergueram os braços para ver as formas que o som desenhava no ar. O artista admitiu que nunca o tinham ouvido de tão longe. Arthur ficou satisfeito por não ter ligado o instrumento à tomada comum.
+A mulher procurou Rias. A música podia seguir. Mas o que diriam antes de tocar? As pessoas que a acompanhavam iam pensar que alguém tinha morrido. Na conversa com os dois, Rias descobriu que o artista fazia questão de respeitar aquela lembrança. E a visitante não pretendia que sua tradição valesse como única tradução possível.
+
+Escreveram juntos uma apresentação curta, dando à melodia os dois sentidos. O músico preferiu começar pela segunda parte da peça, que se prestava menos a mal-entendidos.
+
+Slayer se lembrou da chegada a Argent D'Nur, quando lhe faltava uma palavra para entender a mais simples das ordens. Quis saber se a inversão prejudicava a obra. Pelo contrário, disse o artista. Agora iam entender que a música começava com uma pergunta.
+
+Ao microfone, Deadpool tentou resumir o caso. Pela primeira vez, a piada lhe faltou. Rias sugeriu que o próprio músico apresentasse a peça. Wade lhe passou o microfone numa reverência exagerada. Assim que a primeira nota se espalhou pelo palco, ficou quieto.
+
+Na transmissão, uns fechavam os olhos, outros procuravam de onde vinha aquela luz no teto. Um soldado de volta do trabalho parou junto à irmã e ouviu até o fim. Rias achou bonito que a Baluarte, depois de construir uma praça imensa, tivesse conseguido guardar ali dentro o silêncio que aquela música pedia.
 
 ### Uma canção que encontrou outro caminho
 
-A visitante que reconhecera uma despedida na melodia ficou para ouvir o ensaio revisto. Não estava sozinha. Uma cozinheira da Baluarte, a caminho da própria pausa, parou perto dela e disse que aquela sequência lhe lembrava os primeiros dias em Hong Kong, quando a equipe aprendera a distinguir música de aviso pelo modo como as pessoas reagiam. Não era a mesma lembrança nem o mesmo mundo. As duas ouviram juntas sem exigir uma tradução única.
+Para ouvir a versão revista do ensaio, a visitante que ouvira uma despedida na música ganhou a companhia de uma cozinheira da Baluarte. A caminho do intervalo, a mulher parara ao lado dela com uma lembrança dos primeiros dias em Hong Kong. Na época, a equipe aprendera a distinguir uma música de um aviso pela reação das pessoas à volta. Cada uma ouviu a sequência com a lembrança do seu mundo, ali, lado a lado.
 
-O músico percebeu o grupo crescente e perguntou se devia levar a peça para o palco maior. A visitante respondeu que o espaço pequeno permitia escutar a respiração de quem tocava. A produtora concordou. Wade reclamou que sua competição imaginária de palcos perderia audiência se todos escolhessem o menor. A cozinheira disse que ele poderia ir lá e descobrir por que as pessoas ficavam. Foi. Voltou mais quieto que o habitual e, por alguns minutos, não registrou nenhum ponto.
+Com o grupo crescendo, o músico quis saber se devia levar a peça ao palco maior. Ali, disse a visitante, até dava para ouvir a respiração de quem tocava. A produtora concordou em ficar no pequeno.
 
-Do outro lado da praça, uma cantora da banda de Hong Kong perdeu a voz no meio do aquecimento. Disse que podia continuar se cantasse mais baixo. A banda preferiu deixar a parte dela para depois e convidou uma soldada da Baluarte que conhecia o refrão. A soldada recusou o microfone, mas se ofereceu para tocar um instrumento simples enquanto a cantora descansava. Não havia substituição grandiosa. A música mudou de forma porque uma pessoa precisava de água e tempo.
+Wade reclamou que a disputa imaginária de palcos ia ficar sem audiência se todos preferissem o menor. A cozinheira mandou que fosse lá escutar e descobrisse por que ninguém queria sair. Ele foi. Voltou mais calado do que de costume e levou alguns minutos até marcar outro ponto.
 
-O Slayer ouviu a nova versão e comentou com Price que a banda tinha feito em dois minutos o que algumas equipes demoravam horas para aceitar numa operação: trocar a função de alguém sem tratar a pausa como fraqueza. Price respondeu que a comparação era justa desde que ele não transformasse os músicos em exemplo num briefing. O comandante prometeu poupá-los. Rias, próxima o bastante para ouvir, percebeu que ele tinha palavras para explicar a própria experiência; escolhia quando elas serviam às pessoas e quando viravam peso sobre o que faziam.
+Do outro lado da praça, uma cantora de Hong Kong perdeu a voz no aquecimento. Ainda podia cantar baixinho, garantiu. O grupo decidiu guardar a parte dela para depois e chamou uma soldado da Baluarte que sabia o refrão. A soldado recusou o microfone, mas se ofereceu para acompanhar a banda num instrumento simples. Por causa de um copo de água e de uns minutos de descanso, a música ganhou outro arranjo.
+
+Slayer ouviu o resultado e comentou com Price que a banda levara dois minutos para fazer o que algumas equipes em operação levavam horas para aceitar. Mudar alguém de função sem tomar a necessidade de uma pausa por fraqueza.
+
+Price até concordava, desde que o comandante não resolvesse usar os músicos de exemplo na próxima reunião. Slayer prometeu poupá-los. Rias, que ouvira a conversa, percebeu que não lhe faltavam palavras para falar do que vivera. Ele sabia a hora em que serviam de ajuda e a hora em que viravam um peso nas costas dos outros.
 
 ### A lista de quem não aparecia
 
-O emblema perdido acabou levando à revisão de fechos em outras peças de uniforme usadas no festival. Não era uma reforma de toda a Baluarte naquela manhã. A oficina separou um lote de substituição para quem estivesse de serviço nos setores mais movimentados. Chief avisou aos soldados que podiam pedir o ajuste sem apresentar uma história heroica para justificar a troca. A mulher da limpeza encontrou menos emblemas no chão no dia seguinte; considerou esse resultado melhor que qualquer agradecimento formal.
+Nos bastidores, a mulher da limpeza mostrou a Rias uma segunda planilha. Naquela, em vez de lixo, havia uma luva de criança, uma peça de figurino, três bilhetes de portal e um pequeno emblema de equipe. Os achados e perdidos tinham balcão próprio no Portão da Baluarte. Só faltara anunciar o lugar durante os shows.
 
-Nos bastidores, a mulher da limpeza mostrou a Rias uma segunda planilha. Não era sobre lixo. Registrava objetos perdidos: uma luva infantil, uma peça de figurino, três bilhetes de portal e um pequeno emblema de equipe. A organização tinha decidido deixar tudo num balcão do Portão da Baluarte, mas ninguém anunciara o local durante os shows. Rias ajudou a levar o emblema até lá. Pertencia a um soldado que voltaria ao turno naquela noite e não queria explicar ao chefe como perdera a identificação numa apresentação de música.
+Rias ajudou a levar o emblema até lá. Pertencia a um soldado que pegaria serviço à noite e já temia ter de explicar ao chefe o sumiço da identificação num show de música.
 
-Chief encontrou o homem antes da troca. Pediu que conferisse o emblema, registrou a devolução e não fez sermão. O soldado contou que o havia retirado para uma fotografia com a filha. A menina aparecera com um uniforme de brinquedo e insistira em colocar os dois símbolos lado a lado. O emblema escorregara no momento da foto. Chief sugeriu um fecho melhor para o dia seguinte. A mulher da limpeza disse que já encontrara outros dois caídos na semana e pediu que a oficina testasse a peça. O problema virou tarefa de manutenção, não piada contra um pai distraído.
+Chief encontrou o homem antes da troca de turno. Pediu que conferisse a peça e anotou a devolução. Na ausência do sermão, o soldado acabou contando a história. A filha aparecera de uniforme de brinquedo para uma fotografia e queria os dois símbolos lado a lado. Assim que o pai desprendeu o emblema para a foto, ele escorregou.
 
-Rias voltou ao palco quando a banda de Hong Kong começava a tocar. A filha do soldado estava na primeira fila, mostrando a fotografia a quem quisesse ver. O Slayer apareceu com uma pequena sacola de fechos novos da oficina. Entregou-a a Chief e não ficou esperando aplauso. Uma festa que reunia mundos também podia melhorar um uniforme por causa de um objeto perdido no chão.
+Chief sugeriu um fecho melhor para o dia seguinte. A mulher da limpeza já recolhera outros dois naquela semana. Pediu um teste na oficina. Em vez de uma piada à custa de um pai distraído, saiu dali um pedido para a manutenção.
 
-Rias acompanhou o Slayer por trás dos painéis. Havia técnicos trocando cabos, cozinheiros medindo água, soldados indicando o caminho de volta às casas. Uma mulher da limpeza reclamou que os cartazes apontavam para o palco e não para os recipientes de descarte. Deadpool se ofereceu para desenhar setas gigantes. Ela pediu setas legíveis. Ele a acompanhou até a primeira placa, fez um desenho simples e foi elogiado por não acrescentar um rosto nele. Ficou ofendido durante quinze segundos.
+Naquela manhã, a revisão alcançou os fechos de outras peças dos uniformes usados na festa. Para começar, a oficina separou um lote para quem trabalhava nas áreas de maior movimento. Chief avisou que ninguém precisava apresentar uma história de heroísmo para pedir a troca. No dia seguinte, a mulher da limpeza acharia menos emblemas no chão. Preferia isso a um agradecimento formal.
+
+Quando Rias voltou ao palco, a banda de Hong Kong começava a tocar. Bem na primeira fila, a menina mostrava a fotografia a quem quisesse ver. Slayer apareceu com uma sacolinha de fechos novos da oficina, entregou-a a Chief e seguiu caminho. Do objeto perdido no chão da festa saíra um pequeno aperfeiçoamento no uniforme.
+
+Rias o seguiu por trás dos painéis. Passaram por técnicos trocando cabos, cozinheiros medindo água, soldados ensinando o caminho de volta às casas. Uma mulher da limpeza reclamou que os cartazes ensinavam a chegar ao palco, mas nenhum dizia onde jogar o lixo.
+
+Deadpool ofereceu setas gigantes. Ela pediu setas legíveis. Wade a acompanhou à primeira placa, fez o desenho mais simples que pôde e recebeu um elogio por ter resistido à ideia de pôr uma cara na seta. Ficou ofendido por quinze segundos.
 
 **Rias:**
 
@@ -197685,23 +197769,31 @@ Rias acompanhou o Slayer por trás dos painéis. Havia técnicos trocando cabos,
 
 **Slayer:**
 
-— Se eu precisar ouvir cada música pessoalmente para acreditar que o setor funciona, montei a equipe errada. Mas vou ver o fim daquela apresentação quando a cozinha terminar a troca.
+— Se eu tiver que ouvir cada música pra saber se o setor funciona, escolhi a equipe errada. Mas, assim que a cozinha trocar de turno, quero ver o fim daquela apresentação.
 
-Rias notou que ele falava bastante com todo mundo. Perguntava o que faltava, respondia a uma provocação, corrigia uma informação, aceitava uma correção. O comandante que ela encontrara em combate não era um homem condenado ao silêncio. Estava, naquela manhã, ocupado demais para fingir que sua imagem era mais importante que a festa.
+Rias reparou como ele conversava. Perguntava o que faltava, respondia a uma provocação, corrigia uma informação e aceitava que o corrigissem. Lembrou do comandante silencioso que conhecera em combate. Naquela manhã, o homem tinha mais o que fazer do que cuidar da própria fama.
 
 ### A primeira nota inteira
 
-O artista do instrumento mágico encontrou a visitante que reconhecera a melodia fúnebre. Ela contou que a segunda parte lhe lembrava uma celebração familiar. Ele disse que ambas tinham origem numa despedida antiga em seu mundo. Não precisaram decidir qual interpretação venceria. Trocaram os nomes das músicas que gostavam de tocar em casa. Rias viu os dois saírem por caminhos diferentes da praça, cada um levando uma pergunta que não havia trazido.
+Quando o artista do instrumento mágico reencontrou a visitante, soube que a segunda parte da peça lhe lembrava uma festa de família. Ele contou que, no mundo dele, tanto aquela parte quanto a primeira tinham nascido de uma despedida antiga. Trocaram nomes de canções que gostavam de tocar em casa. Rias os viu tomar caminhos diferentes na praça, cada qual levando consigo uma pergunta nova.
 
-Mais tarde, VEGA reuniu em um painel a situação atual dos palcos. A apresentação que atrasara por causa do vocalista aparecia no horário real, sem fingir que fora planejada assim. A banda pediu que não anunciassem culpa de ninguém. O sistema usou a frase “ordem ajustada para a apresentação”. Rias viu o músico chegar à arquibancada com a avó, agora sentada confortavelmente. O episódio deixara uma mudança pequena no painel e uma lembrança boa para os dois. A Baluarte podia controlar palcos gigantes; não controlava o tempo que alguém precisava para acompanhar a família até a cadeira.
+No intervalo seguinte foi a vez de faltar um dos vocalistas de Hong Kong. A avó dele não achava o caminho da arquibancada e a conversa se estendera. Ele avisou que precisava de dez minutos.
 
-No intervalo seguinte, a banda de Hong Kong perdeu um vocalista por um motivo que nem a Baluarte podia resolver com poder: ele ficara preso numa conversa com a avó, que não encontrava o caminho da arquibancada. O músico avisou que chegaria em dez minutos. Wade se ofereceu para cantar a primeira canção. A banda, Chief e metade da plateia disseram não ao mesmo tempo. A cantora principal preferiu trocar a ordem do repertório e começar por uma peça instrumental. O Slayer perguntou se ela precisava de outro microfone ou de mais tempo. Precisava que a entrada lateral continuasse livre quando o colega chegasse. Ele pediu isso à equipe do setor.
+Wade se ofereceu para cantar a primeira música. A banda, Chief e metade da plateia disseram não em uníssono. A cantora principal passou uma peça instrumental para o começo do repertório. Slayer ofereceu outro microfone ou mais tempo. Ela só precisava da entrada lateral desimpedida na chegada do colega. O comandante passou o pedido ao pessoal do setor.
 
-Rias encontrou a avó no caminho, guiada por uma soldado que morava na rua. Ela reconheceu o neto no telão e reclamou que ele sempre achava que podia correr mais que o relógio. Chegou à arquibancada quando a peça instrumental terminava. O vocalista entrou na música seguinte, sem que a plateia soubesse que a ordem fora alterada. Depois agradeceu à equipe, não ao Slayer especificamente. O comandante pareceu preferir assim.
+No caminho, Rias cruzou com a avó, guiada por uma soldado que morava ali. Ao reconhecer o neto no telão, a mulher reclamou que ele sempre achava que podia correr mais que o relógio. Os dois chegaram à arquibancada a tempo do fim do instrumental. Com a avó bem instalada, o vocalista entrou na música seguinte. Quem ouvia nem deu pela troca.
 
-No palco do quarteto, um cabo se soltou de uma luz cenográfica e deixou um lado da apresentação na sombra. Um técnico pediu três minutos para prender a peça. O músico disse que podia continuar sem aquela luz. A produtora concordou, mas desligou o circuito até que a área fosse conferida. O público viu a segunda canção quase no escuro, iluminada apenas pelas formas do instrumento. Algumas pessoas a acharam mais bonita. O técnico não aceitou isso como motivo para deixar o cabo solto: antes do próximo grupo, fixou-o corretamente. Rias gostou da distinção entre transformar um imprevisto em arte e usá-lo como desculpa para ignorar o reparo.
+Depois ele agradeceu à equipe inteira, sem destacar o comandante. A julgar pela reação de Slayer, era assim que preferia.
 
-No mirante, Shockwave confirmou que a apresentação noturna aguardava o sinal da plataforma remota. Wade pediu uma prévia nos telões. Recebeu um diagrama sem os detalhes que a equipe ainda precisava verificar. Disse que parecia uma lição de geometria. Shockwave respondeu que, se ele esperasse até a noite, veria a diferença. O Slayer ouviu a troca e perguntou ao sistema se a equipe tinha tempo de descanso antes da transmissão. Tinha. Mandou que o usassem. O maior festival da Baluarte não precisava de técnicos exaustos para parecer grande.
+Mais tarde, ao reunir num painel os horários dos palcos, VEGA registrou o começo efetivo da apresentação que o atraso do vocalista afetara. A pedido da banda, poupou o público da atribuição de culpas. “Ordem ajustada para a apresentação.” Tão pouco espaço ocupado no painel para guardar o tempo que um neto precisara para ver a avó bem sentada.
+
+No palco do quarteto, o cabo de uma luz de cena se soltou e mergulhou um lado da apresentação na sombra. O técnico pediu três minutos. O músico podia seguir sem a luz e a produtora concordou, desde que o circuito ficasse desligado até a revisão.
+
+A segunda canção se passou quase no escuro, à luz das figuras desenhadas pelo instrumento. Houve quem achasse mais bonito assim. Nem por isso o técnico deixou o cabo solto. Antes do grupo seguinte, estava preso no lugar. Rias gostou de ver que podiam tirar arte de um imprevisto sem deixar o reparo para outra hora.
+
+No mirante, Shockwave confirmou que ainda aguardavam o sinal da plataforma remota para a apresentação da noite. Wade pediu uma prévia nos telões. Deram-lhe um diagrama sem os detalhes que faltava verificar. Parecia uma aula de geometria, queixou-se. Se esperasse até a noite, disse Shockwave, veria a diferença.
+
+Slayer aproveitou a conversa para consultar o sistema. Sobrava um intervalo para a equipe antes da transmissão? Sobrava. Mandou que descansassem. O festival dispensava a contribuição de técnicos exaustos.
 
 **Akeno:**
 
@@ -197709,15 +197801,21 @@ No mirante, Shockwave confirmou que a apresentação noturna aguardava o sinal d
 
 **Slayer:**
 
-— Estou tentando não perder a parte em que todo mundo chega ao final inteiro. Depois quero ouvir a banda. Se Wade tocar o microfone outra vez, você me chama.
+— Quero ver se chegamos todos inteiros ao fim da festa. Depois vou ouvir a banda. Se o Wade puser a mão no microfone de novo, me chama.
 
-Akeno prometeu chamar. Encontrou-o meia hora depois na arquibancada, ouvindo uma música que não reconhecia. Ele perguntou quem a escrevera. Ela apontou para um dos músicos de Hong Kong. O Slayer ficou até o fim e foi agradecer. O artista comentou que esperava uma pergunta sobre o volume do palco. Recebeu uma sobre a letra. A resposta ocupou o tempo de duas músicas, e o comandante ouviu sem consultar o rádio a cada frase.
+Akeno prometeu avisar. Meia hora depois, deu com Slayer na arquibancada, ouvindo uma canção que não conhecia. À pergunta dele sobre quem a compusera, apontou um músico de Hong Kong.
 
-Quando os três palcos finalmente tocaram em horários alternados, a cidade pareceu ganhar profundidade. A música do quarteto acompanhou os visitantes até o portal; a banda de Hong Kong recebeu os que vinham da garagem; o mirante aguardou o pôr do sol. Ninguém precisou competir pelo volume. Deadpool, no microfone entre atrações, anunciou que a Baluarte acabara de inventar uma tecnologia revolucionária chamada “esperar a vez”. Chief cortou a transmissão antes que a frase ganhasse uma segunda parte.
+Slayer ficou até o fim e foi agradecer. O artista se preparou para uma pergunta sobre o volume. Ouviu uma sobre a letra. Levou duas músicas para responder, e o comandante escutou sem consultar o rádio a cada frase.
 
-O Slayer ouviu a primeira música inteira ao lado de Rias, sem tirar o uniforme; a arma continuava presa ao suporte da armadura. Uma criança perguntou se ele era parte da exposição. Ele respondeu que não, mas podia mostrar onde estava o palco seguinte. A menina apontou para a placa desenhada por Wade e disse que já sabia. O Slayer reconheceu, contra a vontade, que o desenho funcionara.
+Quando acertaram o revezamento dos três palcos, deu para ouvir a cidade inteira de outro jeito. O quarteto acompanhava os visitantes até o portal. Quem vinha da garagem era recebido pela banda de Hong Kong. O mirante aguardava o pôr do sol. Para se fazer ouvir, ninguém precisou aumentar o volume.
 
-Na rua seguinte, um motor respondeu ao fim da canção antes que o próximo grupo começasse. Dante e a mecânica da CHARLIE discutiam onde estacionar o vermelho para que os visitantes pudessem vê-lo sem fechar o caminho de carga. Wade ouviu o motor e tentou incluí-lo na disputa musical que ninguém tinha aceitado. A mecânica lhe entregou uma placa de orientação no lugar de um microfone. Ele a segurou, apontou para a oficina e anunciou que o palco seguinte tinha rodas, mas ainda precisava da autorização de quem morava naquela rua. Rias viu pessoas seguirem a indicação e outras ficarem para ouvir o quarteto. A festa podia ter vários centros sem exigir que todos escolhessem o mesmo.
+Num intervalo, Deadpool anunciou ao microfone que a Baluarte acabara de criar uma tecnologia revolucionária chamada “esperar a vez”. Chief suspendeu a transmissão antes da segunda parte.
+
+Aquela primeira música que Slayer pudera ouvir inteira, escutara ao lado de Rias, ainda de uniforme, a arma presa ao suporte da armadura. Uma criança quis saber se ele fazia parte da exposição. Ele disse que não, mas se ofereceu para mostrar o caminho do próximo palco. A menina apontou a placa de Wade. Já sabia. Com algum esforço, Slayer reconheceu a eficiência do desenho.
+
+Na rua seguinte, um motor aproveitou o breve silêncio entre duas canções para dar sua resposta. Dante e a mecânica da CHARLIE discutiam como deixar o vermelho à vista do público sem fechar o caminho de carga. Wade tentou inscrever o motor na disputa musical que ninguém aceitara. A mecânica lhe pôs na mão uma placa de orientação em vez de um microfone.
+
+Ele ergueu a placa, apontou a oficina e anunciou que o próximo palco tinha rodas e ainda dependia da licença dos moradores da rua. Parte do público seguiu a seta. Outros ficaram para ouvir o quarteto. Em Kuoh, cada um podia escolher onde ficava o centro da festa.
 
 <!-- fim do capítulo 80 -->
 
@@ -197725,7 +197823,9 @@ Na rua seguinte, um motor respondeu ao fim da canção antes que o próximo grup
 
 ### O carro que ninguém podia tocar
 
-Na Rua das Oficinas, uma faixa anunciava a exposição de veículos personalizados. Sob ela, um carro azul permanecia coberto por tecido cinza. Dante queria saber por que o dono o guardava se viera para mostrá-lo. O mecânico respondeu que a apresentação seria ao meio-dia e que, até lá, ninguém tocaria nos ajustes. Dante aproximou o dedo do tecido apenas para ver o homem levantar a chave de roda. Vergil, ao lado, observou que uma ameaça sem espada ainda podia ser convincente.
+Bem debaixo da faixa que anunciava a exposição de veículos personalizados na Rua das Oficinas, o carro azul se escondia sob um pano cinza. Para que o dono se dera o trabalho de trazer o carro se não queria mostrá-lo, perguntou Dante. A apresentação era ao meio-dia, respondeu o mecânico. Até lá, ninguém mexia nos ajustes.
+
+Dante esticou um dedo na direção do pano só para ver o homem erguer a chave de roda. A seu lado, Vergil observou que até uma ameaça sem espada podia ser convincente.
 
 **Dante:**
 
@@ -197733,87 +197833,137 @@ Na Rua das Oficinas, uma faixa anunciava a exposição de veículos personalizad
 
 **Mecânico:**
 
-— E eu só quero que o freio passe na inspeção antes de você inventar uma corrida.
+— E eu só queria que o freio passasse na inspeção antes de você inventar uma corrida.
 
-O Slayer chegou com Issei. Disse que a inscrição na exposição não autorizava ninguém a usar a pista. O mecânico abriu o capô para mostrar o trabalho feito por três soldados que moravam no setor: uma peça de um veículo da Infinity adaptada apenas como interface de diagnóstico, suspensão reconstruída para o circuito fechado e uma pintura com linhas que lembravam portais. Nenhum sistema de combate estava ligado ao carro. O orgulho dos três vinha de fazê-lo percorrer a curva mais lenta sem perder estabilidade, uma façanha menos vistosa que qualquer arma da Baluarte.
+Slayer chegou com Issei bem a tempo de lembrar que inscrição na exposição só dava direito a expor. Para entrar na pista era outra conversa.
+
+O mecânico abriu o capô. Mostrou a peça de um veículo da Infinity que os três soldados do setor responsáveis pelo projeto tinham adaptado para ler os dados do carro. Nenhum sistema de combate ligado a ele. As linhas na pintura lembravam portais, a suspensão fora refeita para o circuito fechado e o maior orgulho dos três, entre todas as proezas que se podiam admirar na Baluarte, era o jeito firme com que o azul fazia a curva mais lenta.
 
 ### Dois faróis, vinte e sete quarteirões
 
-A caminhonete dos mecânicos que tinham voltado na noite anterior entrou na Rua das Oficinas com os faróis de cores diferentes. Não foi colocada em exposição oficial. Os donos estacionaram para descarregar ferramentas e acabaram cercados por gente que queria conhecer o veículo. Um dos soldados abriu o compartimento de carga; outro mostrou uma pequena pintura feita por colegas da Infinity. A lataria parecia contar a reforma do bairro em camadas de tinta e arranhões.
+Na Rua das Oficinas, os faróis de cores diferentes da caminhonete dos mecânicos que voltaram na véspera fizeram mais pela exposição que a faixa na entrada. Os donos só tinham parado para descarregar ferramentas e já havia gente em volta querendo ver tudo. Um dos soldados abriu o compartimento de carga, outro mostrou uma pequena pintura que os colegas da Infinity tinham feito. Entre os riscos e as camadas de tinta dava quase para acompanhar a reforma do bairro.
 
-Deadpool inventou um “cortejo dos carros com histórias melhores que a ficha”. A soldada da BRAVO trouxe o veículo de porta colorida para mostrar a diferença entre reparo e estilo. Dante colocou o vermelho ao lado, alegando que beleza também era uma história. Vergil apareceu e perguntou por que todos os carros estavam voltados para o mesmo lado, se as pessoas vinham das duas esquinas. O comentário fez os donos mudarem a posição das máquinas sem que alguém tivesse planejado um desfile. A rua ficou cheia de pares improváveis: um carro de carga ao lado de outro feito para curvas, uma moto de serviço junto a uma máquina com rodas cristalinas inertes, um velho veículo de transporte que ninguém pensara em fotografar.
+Deadpool aproveitou para inaugurar o “Cortejo dos Carros com Histórias Melhores que a Ficha”. Com o veículo de porta colorida, a soldado da BRAVO se dispôs a mostrar a diferença entre reparo e estilo. Dante encostou o vermelho ao lado. Beleza, segundo ele, também era uma história.
 
-Os soldados residentes reconheceram os próprios carros no meio da visita. Uma mecânica comentou que passara meses vendo apenas a traseira da caminhonete quando ela saía com materiais. Agora queria ver a frente com os faróis acesos, só por um momento. O piloto ligou as luzes com o motor parado. Metade da rua aplaudiu o farol reparado na Infinity; a outra metade preferiu o de Kuoh. Wade escreveu um placar que não caberia em nenhuma tela de orientação depois do problema do carro fantasma. Issei pediu para guardar o papelão longe dos controles. O mercenário prometeu que a disputa existiria apenas onde alguém pudesse riscá-la com giz.
+Se o povo vinha das duas esquinas, por que todos os carros olhavam para o mesmo lado? Bastou Vergil fazer a pergunta para os donos organizarem, por conta própria, uma rua de pares improváveis. Um carro de carga ao lado de um feito para curvas. Uma moto de serviço junto de uma máquina de rodas cristalinas inertes. Até um velho transporte que nunca ocorrera a ninguém fotografar ganhou lugar.
 
-O Slayer veio ver por que a rua estava cheia. Perguntou aos donos se ainda conseguiam sair quando precisassem. Conseguiam, mas a caminhonete tinha ficado diante da passagem da lavanderia. Três soldados empurraram um carro leve para abrir o caminho, e a plateia ajudou a levar as caixas. A baderna não desapareceu. Mudou de posição e ganhou outra história: um visitante que viera ver pintura terminou carregando a caixa de ferramentas de uma equipe que acabara de conhecer.
+No meio da visita, os moradores redescobriam os próprios carros. Uma mecânica passara meses vendo só a traseira da caminhonete sempre que saía material da oficina. Podia ver a frente, com os dois faróis acesos, só um instante?
+
+O piloto ligou as luzes sem dar partida. Metade da rua aplaudiu o farol consertado na Infinity. A outra defendeu o de Kuoh. Quando Wade começou a marcar o placar, Issei, muito lembrado do carro fantasma, pediu que o papelão ficasse longe dos controles. Wade jurou que aquela disputa só ia existir onde desse para riscar com giz.
+
+Slayer veio descobrir a razão do ajuntamento. Os donos ainda conseguiam sair, se precisassem? Eles, sim. Já quem quisesse ir à lavanderia tinha uma caminhonete no caminho.
+
+Três soldados empurraram um dos carros leves para abrir passagem. A plateia se encarregou das caixas. A confusão simplesmente mudou de calçada e ganhou mais uma história para o cortejo. Um homem que viera ver a pintura se descobriu carregando ferramentas de uma equipe que acabava de conhecer.
 
 ### Rivalidade com regra
 
-O carro de Dante chegou à inspeção com uma pintura recém-feita que ainda cheirava a oficina. Vergil olhou para o capô e disse que o desenho parecia mais rápido que o motor. Dante respondeu que bastaria uma volta para descobrir. A mecânica responsável pelo circuito não entrou na disputa. Pediu que ambos mostrassem pneus, freios e os suportes usados para prender equipamentos que não faziam parte do carro original. Vergil trouxe a ficha completa. Dante trouxe a ficha dobrada dentro de uma luva e faltava uma assinatura.
+Na inspeção, a pintura nova do vermelho ainda cheirava a oficina. Para Vergil, o desenho no capô parecia mais rápido que o motor. Uma volta bastava para tirar a dúvida, devolveu Dante. A mecânica do circuito preferia começar pelos pneus, pelos freios e pelos suportes de tudo que os dois tinham acrescentado aos carros.
+
+Vergil apresentou a ficha em ordem. A de Dante saiu dobrada de dentro de uma luva, com uma assinatura a menos.
 
 — O carro está pronto — disse ele.
 
-— A assinatura indica quem conferiu a peça depois do último ajuste — respondeu a mecânica. — Pode ser você. Faça a inspeção comigo.
+— A assinatura é de quem conferiu a peça depois do último ajuste — disse a mecânica. — Pode ser a sua. Vem conferir comigo.
 
-Dante passou dez minutos ao lado dela, apontando cada fixação. Encontraram uma mangueira que encostaria no metal quente depois de duas voltas. Não havia problema na demonstração curta, mas a final do dia seguinte teria outro ritmo. A mecânica trocou o suporte e pediu que ele assinasse o ajuste. Vergil observou da porta. Dante perguntou se ainda achava o carro apenas bonito. Vergil disse que agora talvez chegasse inteiro ao fim. Para os dois, era quase uma declaração de afeto.
+Levaram dez minutos para passar por todas as fixações. Uma mangueira, depois de duas voltas, encostaria no metal quente. Na demonstração curta ia passar despercebida. Na final do dia seguinte, com outro ritmo, era outra história. A mecânica trocou o suporte e passou a ficha para Dante assinar.
 
-Issei acompanhou a inspeção e perguntou por que tanta atenção a um suporte se a Baluarte possuía veículos capazes de atravessar portais. O Slayer respondeu que o portal não diminuía o preço de uma roda solta numa curva com plateia. Na pista fechada, ninguém estava correndo para salvar uma cidade. Podiam escolher parar e fazer direito. A mecânica aprovou a resposta, mas avisou que ele também teria de trazer qualquer veículo pessoal à mesma mesa se quisesse participar.
+Da porta, Vergil acompanhou a revisão. Ainda achava o carro apenas bonito, quis saber Dante. Agora, disse o irmão, talvez chegasse inteiro ao fim. Vindo daqueles dois, era quase uma declaração de afeto.
+
+Issei acompanhara a inspeção. Por que tanta atenção a um suporte se a Baluarte fazia veículos passarem por portais? Portal nenhum, respondeu Slayer, diminuía o preço de uma roda solta numa curva diante de uma plateia. Ali, com a pista fechada, não tinham cidade para salvar. Podiam muito bem parar e fazer direito.
+
+A mecânica aprovou a resposta. Se o comandante quisesse trazer um carro dele, a mesa de inspeção era aquela mesma.
 
 ### Uma volta vista de dentro
 
-Quando Rias voltou à arquibancada, encontrou Sona explicando a um visitante por que a área de escape estava vazia apesar de haver tantos carros em exposição. Ele sugerira colocar uma barraca ali. Sona apontou para a curva e o motivo ficou evidente. Rias percebeu que a pista não era apenas uma faixa pintada; era também o espaço que a Baluarte escolhera não ocupar, mesmo quando cada metro poderia render mais fotografias.
+Na volta à arquibancada, Rias encontrou Sona explicando a um visitante o motivo de tanto espaço vazio na área de escape. Ele pensara em armar uma barraca ali. Sona lhe mostrou a curva e acabou a dúvida. Rias viu que a pista também se fazia de todos os metros que a Baluarte se recusava a ocupar, por melhores que fossem as fotos que dariam.
 
-Rias foi convidada para acompanhar uma demonstração como passageira, com capacete e cinto. Aceitou depois de conferir que o piloto era um dos mecânicos da casa e que a velocidade seria a mesma usada para mostrar a pista aos visitantes. Da arquibancada, o circuito parecera uma sequência de curvas. De dentro, cada marca no chão tinha uma função: uma linha indicava onde a área de escape começava, outra onde os pilotos reduziriam antes da entrada dos boxes. O mecânico mostrou o ponto em que o sol refletia no painel e podia esconder um semáforo. Por isso haviam mudado o ângulo da luz na véspera.
+Convidaram Rias para uma volta de demonstração como passageira. Um dos mecânicos da casa ia dirigir, na velocidade de costume para apresentar o circuito às visitas. Ela aceitou, pôs o capacete e prendeu o cinto.
+
+Lá de cima, uma curva depois da outra. Lá de dentro, uma linha no chão indicava onde começava a área de escape, outra onde reduzir para os boxes. O piloto lhe mostrou o ponto em que o reflexo do sol no painel podia esconder um semáforo inteiro. Na véspera tinham mudado o ângulo da luz por causa daquilo.
 
 — Você não precisa memorizar tudo — disse ele. — Só quero que saiba por que a pista não cruza a rua da sua casa.
 
-Rias viu o portão residencial ao longe. A corrida passava perto o bastante para que Issei ouvisse motores da janela e longe o bastante para não transformar a porta dele em obstáculo. Quando saiu do carro, não descreveu a volta como perigosa. Descreveu como uma maneira de ver quanto trabalho havia entre um ronco de motor e uma curva limpa. Dante disse que ela acabara de se tornar comentarista técnica e que Wade perderia o emprego. Wade respondeu que não recebia salário por comentar, o que Price considerou a melhor notícia do dia.
+Ao longe, Rias reconheceu o portão de casa. Perto o suficiente para Issei ouvir os motores da janela, longe o bastante para que a porta dele nunca virasse obstáculo no traçado.
 
-Dante encontrou seu nome numa tabela de pilotos de demonstração. Alguém escrevera “se aparecer no horário” ao lado. Ele acusou Vergil. Vergil respondeu que teria escrito “se aparecer com o carro”. Deadpool confessou a frase e propôs apostar um prato de sobremesa em quem completaria uma volta mais limpa. Price autorizou a disputa somente com veículos aprovados, pista fechada e velocidade limitada na área de plateia. Dante chamou isso de transformar uma rivalidade em aula de direção. O Slayer respondeu que, se a rivalidade sobrevivesse a uma curva feita direito, valeria assistir.
+Desceu do carro falando do trabalho que cabia entre o ronco de um motor e uma curva bem-feita, quando bem poderiam esperar que falasse do perigo. Dante anunciou que Rias virara comentarista técnica. Wade perderia o emprego. Ele lembrou que não recebia salário para comentar. A melhor notícia do dia, na opinião de Price.
 
-Optimus Prime aproximou-se da exposição com cuidado para não bloquear a passagem. Crianças pediram que escolhesse seu carro favorito. Ele disse que um veículo merecia ser julgado por quem poderia usá-lo e consertá-lo, não por seu tamanho ou origem. A resposta pareceu séria demais até que apontou para um carrinho construído por alunos da oficina do capítulo 64. Tinha uma roda menor e uma carroceria torta, mas o painel explicava cada reparo feito pelos próprios estudantes. Os construtores quase derrubaram a placa de tão rápido que correram para agradecer.
+Ao lado do nome de Dante, na tabela de pilotos de demonstração, alguém escrevera “se aparecer no horário”. Vergil, acusou o irmão. Vergil teria escrito “se aparecer com o carro”.
 
-Rias perguntou se Optimus participaria da volta. Ele disse que seu tamanho mudaria o circuito inteiro. Poderia acompanhar o desfile em área reservada, sem transformar uma pista feita para carros em prova de força. O Slayer concordou. A Baluarte organizava a maior exposição que já fizera sem exigir que toda presença extraordinária se convertesse em competição.
+Wade admitiu a autoria e propôs apostar um prato de sobremesa na volta mais limpa. Price só deixava com os carros aprovados, a pista fechada e a velocidade limitada junto à arquibancada. Para Dante, tinham conseguido fazer de uma rivalidade uma aula de direção. Para Slayer, se a rivalidade sobrevivesse a uma curva bem-feita, valia assistir.
+
+Optimus Prime se achegou à exposição com cuidado para deixar a passagem livre. As crianças queriam saber qual era o carro preferido dele. Para escolher, disse Optimus, mais que tamanho ou procedência importava saber quem podia usar o veículo e quem sabia consertá-lo.
+
+A resposta ameaçava ficar séria demais até ele apontar o carrinho que os alunos tinham construído nas aulas da oficina do Setor 2. Uma roda era menor, a carroceria torta, e o painel ao lado explicava cada conserto feito pela própria turma. Os construtores correram tão depressa para agradecer que quase derrubaram a placa.
+
+Rias perguntou se ele ia dar uma volta também. Para caber ali, explicou Optimus, teriam de mudar o circuito inteiro. Podia acompanhar o desfile na área reservada e deixar a pista para os carros, sem disputa de força. Slayer concordou. Até na maior exposição que já tinham feito havia lugar para um gigante que preferia assistir.
 
 ### O teste do azul
 
-O carro azul recebeu uma segunda fotografia, desta vez com os três mecânicos ao lado. O primeiro registro mostrava apenas a pintura refletida no telão; o novo mostrava as pessoas que passariam a tarde ouvindo o motor depois que a plateia fosse embora. Rias pediu uma cópia para o mural da casa. Um dos mecânicos brincou que a imagem talvez fosse usada para provar que ele saíra da oficina por cinco minutos. O Slayer respondeu que aquela era uma acusação que a Baluarte sobreviveria.
+Ao meio-dia, antes das baterias da classificação, o mecânico enfim tirou o pano cinza. Na luz do palco refletida pela pintura, as portas do azul pareciam ter duas pequenas aberturas para outro mundo. Os aplausos vieram antes do primeiro ronco do motor.
 
-O parafuso solto tornou-se motivo de conversa entre os visitantes que esperavam a próxima volta. Um deles dizia que, numa festa desse tamanho, qualquer parada pequena pareceria vergonha para a Baluarte. A mecânica ouviu e entregou-lhe o objeto retirado. Era leve, comum e sem história grandiosa. Explicou que justamente por isso poderia escapar ao olhar de quem procurava apenas falhas espetaculares. O homem pediu desculpas pelo comentário. Ela respondeu que preferia receber a pergunta durante a inspeção a ouvir uma desculpa depois de alguém tropeçar na pista.
+Na última curva da demonstração, o piloto ouviu um ruído curto. Encostou no box. Wade sugeriu ao microfone que a máquina estivesse fazendo suspense. O mecânico pediu que ele calasse a boca um minuto. Um parafuso solto do acabamento ficara enroscado perto da roda. Os freios estavam em ordem. O risco era o parafuso ir parar no caminho do próximo carro.
 
-O piloto do carro azul voltou para concluir a demonstração. Na curva final reduziu antes do ponto indicado, não porque tivesse medo do carro, mas porque a plateia infantil se levantara de uma vez ao ver a pintura refletida no telão. A distância de segurança era suficiente; o movimento ainda o distraiu. Disse isso ao sair. O responsável pelo setor ajustou a posição das primeiras cadeiras para a apresentação seguinte. O piloto não recebeu uma bronca por admitir o que percebeu. Recebeu agradecimento por deixar a próxima volta mais fácil de acompanhar.
+O piloto ainda queria terminar a volta. Slayer deixou a decisão com o mecânico, que retirou a peça, mostrou-a ao piloto e, depois de conferir o trecho, liberou a saída.
 
-Rias perguntou ao Slayer se ele conseguiria aceitar uma corrida em que ninguém tentasse chegar ao limite. Ele respondeu que uma demonstração tinha outro objetivo. Queria ver o que os pilotos fariam quando um detalhe inesperado mudasse a volta. Não torcia por falha, mas preferia conhecer a reação deles antes da final. Issei disse que isso soava menos divertido que escolher um vencedor. Dante, passando perto, anunciou que era possível fazer as duas coisas. Vergil respondeu que primeiro Dante precisava escolher um horário em que aparecesse na largada. A rivalidade voltou a ocupar o espaço que lhe cabia: uma provocação entre irmãos, não uma ordem para a oficina ignorar o trabalho.
+Quatro minutos. Wade fez questão de comentar que a Baluarte parara um carro inteiro por um parafuso. Uma criança à frente dele respondeu que era melhor perder quatro minutos do que o próximo piloto perder uma roda. Wade passou o microfone a ela por três segundos. A oficina, anunciou, acabava de contratar uma comentarista melhor que ele.
 
-Ao meio-dia, o mecânico retirou o tecido. A pintura refletiu a luz do palco como se o carro carregasse duas aberturas pequenas nas portas. A plateia aplaudiu antes que o motor ligasse. Na primeira volta de demonstração, o piloto ouviu um ruído curto na curva final e parou no box. Wade, com microfone, anunciou que a máquina talvez estivesse criando suspense. O mecânico o mandou calar por um minuto. Havia um parafuso de acabamento solto, preso perto da roda; não comprometia os freios, mas poderia cair na pista e atrapalhar o próximo carro.
+Na primeira fotografia do azul, só aparecia a pintura refletida no telão. Para a segunda, chamaram os três mecânicos que passariam a tarde de ouvido no motor, muito depois de a plateia ir embora. Rias pediu uma cópia para o mural de casa. Um dos três receava que servissem daquilo como prova de que saíra da oficina por cinco minutos. A Baluarte, disse Slayer, sobreviveria à acusação.
 
-O piloto quis terminar a volta. O Slayer pediu que o mecânico decidisse. O homem retirou a peça, mostrou ao piloto e liberou a saída depois de conferir o trecho. O atraso durou quatro minutos. Wade comentou que a Baluarte tinha parado um carro inteiro por um parafuso. Uma criança à frente dele respondeu que era melhor perder quatro minutos do que o próximo piloto perder uma roda. Wade entregou o microfone a ela por três segundos e disse que a oficina acabara de contratar uma comentarista mais competente.
+Enquanto o público aguardava a próxima volta, um visitante comentou que, numa festa daquelas, devia dar vergonha parar tudo por uma coisinha dessas. A mecânica ouviu e lhe pôs o parafuso na mão. Leve, comum. Justamente o que escapava a quem só sabia procurar falhas espetaculares.
+
+O homem pediu desculpas. Ela preferia que perguntasse durante a inspeção a ouvir um pedido de desculpas depois que alguém tropeçasse na pista.
+
+De volta para concluir a demonstração, o piloto do azul reduziu antes da marca na curva final. Ao descer, explicou por quê. Assim que apareceu a pintura no telão, as crianças da primeira fila se levantaram de uma vez. Embora estivessem a uma distância segura, o movimento o distraíra.
+
+O responsável pelo setor agradeceu o aviso e mudou a posição das primeiras cadeiras. O piloto, que podia ter levado uma bronca por admitir a distração, acabara de facilitar a volta de quem vinha depois.
+
+Rias perguntou a Slayer se ele aceitava assistir a uma corrida em que ninguém sequer tentasse chegar ao limite. Numa demonstração, respondeu ele, queria ver o que um piloto fazia quando um detalhe inesperado lhe mudava a volta. Longe de torcer por um defeito, preferia conhecer a reação antes da final.
+
+Issei achou bem menos divertido que escolher um vencedor. Dante, de passagem, declarou que dava para fazer as duas coisas. Desde que, lembrou Vergil, o irmão escolhesse primeiro uma hora para aparecer na largada. Agora que a oficina podia trabalhar em paz, os dois estavam livres para se provocar.
 
 ### A arquibancada inventa uma rivalidade
 
-Quando o carro azul voltou dos testes, um grupo de visitantes começou a cantar o nome da CHARLIE. Dante respondeu entrando na área de espera com o vermelho, ainda sem largada marcada. Vergil ouviu a torcida e disse que o irmão sempre encontrava uma plateia antes de encontrar um objetivo. Dante respondeu que o objetivo era fazê-lo parar de comentar do lado de fora. Wade anunciou os dois como se a rivalidade tivesse sido encomendada pela organização. A mecânica da pista corrigiu: cada piloto teria a própria volta; o público poderia comparar o que quisesse sem transformar um teste em compromisso de corrida.
+Quando o azul voltou dos testes, os visitantes começaram a cantar o nome da CHARLIE. Dante respondeu à torcida encostando o vermelho na área de espera, mesmo sem largada marcada. O irmão sempre arranjava plateia antes de arranjar objetivo, disse Vergil. O objetivo, Dante garantiu, era fazer Vergil parar de comentar do lado de fora.
 
-Na primeira volta, o azul fez uma curva limpa e saiu sem ruído desnecessário. Dante entrou depois e escolheu um traçado mais vistoso, ainda dentro do circuito. O som dos motores atravessou a área de oficinas, misturando-se à música dos palcos. A arquibancada reagiu como se assistisse a uma final. Um soldado de folga ergueu um desenho do carro da BRAVO e exigiu que também tivesse torcida, embora estivesse trabalhando naquela hora. Outro respondeu com a placa da caminhonete de dois faróis. Ninguém sabia mais quem competia, e essa era a melhor parte para Wade.
+Wade anunciou os irmãos como se a organização tivesse encomendado a rivalidade. A mecânica tratou de esclarecer que cada piloto tinha direito à própria volta. A plateia era livre para comparar. A oficina continuava livre de promessas de corrida.
 
-Rias viu a mecânica da CHARLIE rir antes de pedir que a próxima bateria esperasse. O carro de Dante voltara com uma peça vibrando de modo diferente. Ele ouviu o som, desceu e aceitou a revisão sem alegar que a torcida lhe dera direito a outra volta. Vergil aproveitou para comentar que o motor agora parecia tão dramático quanto a pintura. Dante mostrou a chave de ajuste e mandou que segurasse a luz enquanto consertava. O irmão segurou. A rivalidade continuou, mas a peça não ficaria solta para sustentar uma piada.
+Primeiro, a curva limpa do azul, sem um ruído a mais na saída. Depois, o desenho bem mais vistoso que Dante escolheu fazer com o vermelho, ainda dentro do traçado. O som chegou às oficinas misturado à música dos palcos. Pelo entusiasmo da arquibancada, podia ser a final.
 
-Wade distribuiu três títulos imaginários: precisão para o azul, apresentação para o vermelho e “campeão de aparecer sem correr” para o carro da BRAVO. A soldada que o dirigia pediu que ninguém colocasse o título na ficha de transporte. O mercenário respondeu que ainda se lembrava do carro fantasma. Guardou o giz. A arquibancada continuou discutindo por qual máquina torceria amanhã, enquanto os mecânicos de fato voltavam ao trabalho.
+Um soldado de folga ergueu um desenho do carro da BRAVO e exigiu torcida para ele também. O carro não pudera vir porque estava trabalhando. Outro levantou a placa da caminhonete de dois faróis. Para felicidade de Wade, ninguém mais fazia ideia de quem estava competindo.
+
+A mecânica da CHARLIE ainda ria quando pediu que segurassem a bateria seguinte. Uma peça no carro de Dante voltara vibrando de outro jeito. Ele mesmo ouviu e desceu para a revisão. Dessa vez nem a torcida ia lhe valer outra volta.
+
+O motor, disse Vergil, estava ficando tão dramático quanto a pintura. Dante mostrou a chave de ajuste e mandou que o irmão segurasse a luz enquanto ele consertava a peça. Vergil segurou.
+
+Dos três títulos que Wade inventou, o de precisão coube ao azul. O vermelho ganhou em apresentação e o carro da BRAVO saiu campeão de aparecer sem correr. A motorista tratou de pedir que o título ficasse fora da ficha de transporte. Wade ainda se lembrava do carro fantasma. Guardou o giz.
+
+Na arquibancada, a escolha da torcida de amanhã rendeu assunto para muito depois de os mecânicos voltarem ao serviço.
 
 ### O que se ganha sem correr
 
-Na saída, a turma da oficina mostrou a Rias uma lista de projetos para o dia seguinte. Não queriam construir um carro mais rápido que o azul; queriam fazer um painel em que visitantes pudessem ouvir como o som de um motor mudava quando uma peça estava mal ajustada. Um estudante já gravara exemplos no telefone. A mecânica pediu que retirassem qualquer dado de veículos em serviço e usassem apenas máquinas da aula. Eles concordaram. Se o painel funcionasse, até uma criança entenderia por que os mecânicos paravam um piloto antes que um ruído pequeno virasse dano maior.
+Na saída, a turma da oficina mostrou a Rias os projetos para o dia seguinte. Em vez de bater a velocidade do azul, queriam fazer o público ouvir num painel como uma peça mal ajustada mudava o som do motor. Um aluno já tinha exemplos gravados no telefone. A pedido da mecânica, concordaram em excluir os dados dos veículos de serviço e ficar só com as máquinas das aulas. Se desse certo, até uma criança entenderia por que paravam um carro por um barulhinho antes que o dano fosse maior.
 
-Issei se ofereceu para testar. O primeiro áudio lhe pareceu igual ao segundo. Um aluno explicou a diferença e o convidou a ouvir de novo, agora prestando atenção depois do terceiro segundo. Issei acertou. Rias viu seu entusiasmo crescer: ele não se tornara especialista, mas tinha uma pergunta nova para fazer quando voltasse à oficina. O Slayer disse aos estudantes que isso era um bom resultado para um festival. A atração não precisava formar engenheiros em uma tarde. Podia deixar as pessoas curiosas o bastante para respeitar quem fazia o trabalho.
+Issei se ofereceu para o teste e não ouviu diferença nenhuma entre as duas gravações. Um dos alunos explicou o que procurar e pediu atenção logo depois do terceiro segundo. Issei ouviu de novo. Dessa vez acertou.
 
-Depois dos prêmios, um estudante da oficina perguntou a Optimus se um carro pequeno podia realmente fazer diferença para uma organização de naves. Optimus apontou para o carrinho construído por ele e seus colegas. A pergunta correta, disse, era para quem o veículo fora feito. Um transporte que leva uma pessoa ao trabalho no horário certo não precisa ser do tamanho de um titã para mudar seu dia. O estudante respondeu que o carrinho ainda não levava ninguém. Era uma maquete. Optimus aceitou a correção: então a diferença estava no que tinham aprendido a consertar juntos, e o veículo seguinte seria melhor.
+Rias viu como se animou com a descoberta. Agora tinha uma pergunta a fazer na próxima visita. Slayer disse à turma que, para uma tarde de festa, estava ótimo. Podiam deixar para outra hora a formação de engenheiros. Por enquanto, a curiosidade já ensinava a respeitar o trabalho dos outros.
 
-O Slayer ouviu a conversa e ofereceu à turma um turno na oficina após o festival, se os responsáveis aceitassem. Não prometeu entregar peças militares nem um motor impossível. A mecânica propôs começar pelo suporte que quase atrapalhara Dante. O estudante quis saber se o famoso caçador de demônios deixaria que sua falha virasse aula. Dante disse que preferia chamar de “experimento educativo não planejado”. Vergil afirmou que a primeira metade da frase ainda estava em disputa. Rias saiu rindo, enquanto os alunos pediam para ver a mangueira que tinha provocado tanta conversa.
+Dante e Vergil deram suas voltas em horários diferentes. Cada um alegou que o outro pegara a pista melhor. Na medição, Dante levou vantagem na reta, Vergil teve mais precisão nas curvas.
 
-Dante e Vergil fizeram a volta em horários distintos, cada um alegando que o outro recebera pista melhor. A medição mostrou que Dante fora mais rápido numa reta, Vergil mais preciso nas curvas. O troféu da exposição não foi para nenhum dos dois. Foi entregue aos três mecânicos do carro azul e aos estudantes do carrinho, por categorias diferentes. Dante protestou que uma competição sem vitória dele era suspeita. Vergil respondeu que, pela primeira vez, concordava com o resultado. Issei riu; os mecânicos já discutiam como melhorar o parafuso.
+Os prêmios da exposição foram, cada qual em sua categoria, para os três mecânicos do azul e para os estudantes do carrinho. Dante desconfiava de qualquer competição que não terminasse em vitória dele. Pela primeira vez, disse Vergil, concordava com o resultado. Issei riu. Os mecânicos já discutiam o que fazer para melhorar o parafuso.
 
-Rias viu o Slayer parar para conversar com os pilotos derrotados e com quem limpava a pista. Ele entendia a importância do espetáculo, mas parecia igualmente satisfeito em ver uma oficina ganhar plateia. Uma festa com carros podia ser sobre velocidade. Naquele setor, era também sobre saber quem mantinha cada máquina inteira depois da volta.
+Depois da premiação, um aluno foi perguntar a Optimus que diferença podia fazer um carrinho para quem tinha naves. Optimus indicou o que ele e os colegas tinham construído. Para quem servia? Um transporte que levava uma pessoa ao trabalho na hora certa podia mudar o dia dela sem ter o tamanho de um titã.
 
-Perto do portal, um visitante da Infinity pediu que a oficina enviasse as gravações dos motores para a nave. Sua filha estava de serviço e perdera as voltas; queria mostrar a ela por que o bairro inteiro discutia um farol de cada cor. A mecânica concordou em separar áudios dos carros de demonstração, sem dados dos veículos em operação. Issei ofereceu-se para levar o arquivo até a recepção da nave no dia seguinte. Rias lembrou que ele já tinha confundido uma visita curta com uma tarde inteira na roleta de Wade. Issei prometeu avisar onde estaria e, desta vez, colocou o horário no telefone diante dela. A oficina riu; a casa Hyoudou teria uma mensagem antes que o silêncio da noite fizesse alguém procurá-lo outra vez.
+O deles ainda não levava ninguém, disse o rapaz. Era uma maquete. Optimus aceitou a correção. Então a diferença estava no que tinham aprendido a consertar juntos. O próximo já sairia melhor.
+
+Slayer, que ouvira a conversa, ofereceu à turma um turno na oficina depois da festa, com a permissão dos responsáveis. Sem promessas de peças militares ou motores impossíveis. Para começar, a mecânica sugeriu o suporte que quase complicara o dia de Dante.
+
+E o famoso caçador de demônios deixava usar o erro dele em aula? Dante preferia o termo “experimento educativo não planejado”. Vergil ainda tinha dúvidas quanto à primeira metade da frase. Rias saiu rindo. Os alunos já queriam ver a mangueira que rendera tanta conversa.
+
+Rias viu Slayer dar atenção aos pilotos derrotados e depois parar para conversar com quem limpava a pista. Parecia tão satisfeito com a plateia que a oficina conquistara quanto com o espetáculo da velocidade. Naquela rua, tão fácil quanto reconhecer quem ganhara na reta era saber quem mantinha os carros inteiros até o fim da volta.
+
+Junto ao portal, um visitante da Infinity pediu uma cópia das gravações para a nave. A filha estava de serviço e perdera as voltas. Queria mostrar a ela por que o bairro inteiro falava num farol de cada cor. A mecânica separaria os sons dos carros de demonstração, sem dados dos que estavam em serviço. Issei se ofereceu para entregar o arquivo na recepção da nave no dia seguinte.
+
+Rias lembrou a última vez que uma visita curta dele durara uma tarde inteira na roleta de Wade. Issei prometeu avisar onde estaria e, para divertimento da oficina, pôs o horário no telefone ali mesmo, diante dela. Dessa vez chegaria uma mensagem à casa dos Hyoudou antes que o silêncio da noite fizesse alguém sair à procura dele.
 
 <!-- fim do capítulo 81 -->
 
