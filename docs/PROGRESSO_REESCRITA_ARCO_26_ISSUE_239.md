@@ -8,8 +8,8 @@ Referências: [#239](https://github.com/Lucas-Belucci-Bellini/Cronicas-da-Baluar
 - Fase 1 integrada no PR #253. Fase 2 em revisão no PR #263.
 - Branch: `codex/issue-239-reescrita`.
 - Fase 1 concluída com 30/30 capítulos reescritos e conferidos contra `dea9908`. As revisões de 19–21 mantêm a reescrita do PR #241 e corrigem detalhes de continuidade.
-- Fase 2: 22/30 (31–60).
-- Acumulado de 52/60 capítulos reescritos e conferidos.
+- Fase 2: 24/30 (31–60).
+- Acumulado de 54/60 capítulos reescritos e conferidos.
 - Comentários da issue #239 estabelecem ainda fases 3 (61–90), 4 (91–120) e 5 (121–150), a executar em sequência após conclusão das anteriores.
 
 ## Contagens e commits
@@ -70,6 +70,8 @@ Contagem por tokens separados por espaços em branco, incluindo cabeçalhos e id
 | Capítulo 50 — Balance Breaker | 3267 | 3159 | Reescrito e conferido | `e847251` |
 | Capítulo 51 — Zeus e Kratos | 3628 | 3343 | Reescrito e conferido | `ddda761` |
 | Capítulo 52 — A Baluarte se enturma | 3461 | 3356 | Reescrito e conferido | `ddda761` |
+| Capítulo 53 — A área dos deuses | 3286 | 3110 | Reescrito e conferido | `a3abe2c` |
+| Capítulo 54 — Os jovens e as equipes | 3452 | 3229 | Reescrito e conferido | `a3abe2c` |
 
 ## Comparação editorial dos capítulos 1–4
 
@@ -176,6 +178,11 @@ Cada original foi lido integralmente antes da substituição. Os nove capítulos
 - **51** — Mantidos o desembarque, as posições da Baluarte, os convidados, a tensão entre Kratos e Zeus, a intervenção de Slayer, Loki, o chapéu de Millicas, a conversa com Ddraig e a maçã. Ajustadas a posição das lâminas, que não chegaram a sair das costas, e a volta de Slayer à escada.
 - **52** — Preservados os trinta ensaios, o café, a decisão de Issei, as interações das equipes com cada família, o truco, Odin e Rossweisse, a provocação de Loki e o chá. O baralho fica com o nobre, e a conferência distingue a lista do palácio das mensagens de retorno.
 
+## Comparação editorial dos capítulos 53–54
+
+- **53** — Preservados Arthur, Sylvie, a resposta conjunta de Issei e Ddraig, os 22 segundos, o chá na varanda, as fotos, os dois irmãos e o teste de Loki. Separado o fim dos exercícios de duração da prática de dispensar a armadura. Slayer já estava no pátio ao buscar as toalhas.
+- **54** — Mantidas as mesas e respectivas equipes, a autonomia de Asia, a antena de Sona, a conversa sobre paternidade, o treino discreto de Issei e o registro. Sairaorg fica na terceira noite e combina o treino na quarta, véspera do 55. Identificado Kratos como quem volta à mesa da Baluarte enquanto Zeus fica no bufê.
+
 ## Pendências de continuidade
 
 - O arquivo temporário antigo 22–24 não foi adotado automaticamente: tinha compressões e mudanças factuais em relação ao original.
@@ -183,7 +190,7 @@ Cada original foi lido integralmente antes da substituição. Os nove capítulos
 ## Validação
 
 - Numeração 1–150 íntegra e ordenada.
-- Capítulos 53–150 idênticos byte a byte, nos blobs Git, à base `a9e85e3`.
+- Capítulos 55–150 idênticos byte a byte, nos blobs Git, à base `a9e85e3`.
 - Nenhum outro arco ou arquivo narrativo de equipes alterado neste lote.
 - `git diff --check` passou nos commits narrativos.
 - `npm test --prefix site`: 14/14 após normalizar apenas as quebras de linha da cópia local para o formato LF do Git. A primeira execução com CRLF falhou no extrator do arsenal; o teste da base com LF passou. Não houve correção de código fora do escopo.
@@ -192,4 +199,4 @@ Cada original foi lido integralmente antes da substituição. Os nove capítulos
 
 ## Retomada exata
 
-Continuar no capítulo 53, na manhã do terceiro dia. Conferir até o início do 61.
+Continuar pelo capítulo 55, Contagem zero, e conferir até a passagem ao 61.
