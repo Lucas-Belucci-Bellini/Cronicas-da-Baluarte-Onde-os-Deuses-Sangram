@@ -36484,7 +36484,7 @@ Slayer olhou para Kratos e deixou que ele tivesse a última palavra. A música a
 
 ### Antes do treino
 
-O Azazel pediu que todo mundo chegasse cedo ao pátio. O Price levou água, toalhas e uma equipe médica de prontidão. O Slayer chegou por último, vindo da ponte, com o rádio preso ao pulso.
+Ainda era madrugada quando, a pedido de Azazel, todos se reuniram no pátio. Price levara água e toalhas, além de deixar uma equipe médica de prontidão. Slayer foi o último a chegar, direto da ponte, com o rádio preso ao pulso.
 
 **Azazel:**
 
@@ -36502,7 +36502,7 @@ O Azazel pediu que todo mundo chegasse cedo ao pátio. O Price levou água, toal
 
 — Então explica antes.
 
-O Azazel respirou fundo, olhou para Issei e contou que Kiba e Xenovia atacariam em sequência, sem golpes letais. O objetivo era ver se a armadura aparecia sem contagem quando o corpo reagisse antes da cabeça.
+Azazel tomou fôlego e se voltou para Issei. Kiba e Xenovia atacariam em sequência, sem golpes letais. Queria descobrir se, dando ao corpo a chance de reagir antes da cabeça, Issei conseguiria chamar a armadura sem contar.
 
 **Issei:**
 
@@ -36536,7 +36536,7 @@ O Azazel respirou fundo, olhou para Issei e contou que Kiba e Xenovia atacariam 
 
 — Certo.
 
-O Titus e o Sairaorg fizeram espaço no outro lado do pátio. O treino deles seria separado, mas o Sairaorg perguntou se podia observar a reação do Issei. O Slayer disse que ele podia assistir sem interferir.
+Na outra ponta do pátio, Titus e Sairaorg abriram espaço para o próprio treino. Sairaorg pediu para acompanhar a reação de Issei. Podia assistir, disse Slayer, desde que não interferisse.
 
 **Sairaorg:**
 
@@ -36546,7 +36546,7 @@ O Titus e o Sairaorg fizeram espaço no outro lado do pátio. O treino deles ser
 
 — Ótimo.
 
-O Issei olhou em volta: o Azazel com o caderno, o Price perto da água, Kiba e Xenovia com espadas de treino, Arthur no muro e o Tannin do lado de fora. Não era uma plateia esperando que ele falhasse. Era uma equipe pronta para parar quando ele pedisse.
+Issei reconheceu no pequeno círculo em torno dele Azazel de caderno em punho, Price junto à água, Kiba e Xenovia com as espadas de treino, Arthur no muro e Tannin do outro lado. Até há pouco, teria visto em todos aqueles olhos uma plateia à espera de um erro. Agora sabia que bastava erguer a mão direita e todos parariam por ele.
 
 **Issei:**
 
@@ -36554,13 +36554,13 @@ O Issei olhou em volta: o Azazel com o caderno, o Price perto da água, Kiba e X
 
 ### O pátio cheio
 
-Na manhã do quarto dia, o pátio dos fundos do palácio tinha gente demais.
+Àquela hora da madrugada, entre a quarta festa e a quinta, quase faltava espaço no pátio dos fundos do palácio.
 
-O Issei e o Tannin, que eram os de sempre. O Titus e o Sairaorg, que tinham marcado na véspera e estavam do outro lado do pátio, um de frente para o outro, já suando, já batendo. O Kiba e a Xenovia, que tinham ouvido do treino e vieram de espada na mão. O Arthur e a Sylvie, no muro. O Azazel, acordado desta vez, de café.
+Issei e Tannin já eram de casa. Do outro lado, cumprindo o combinado da véspera, Titus e Sairaorg já suavam na troca de golpes. Kiba e Xenovia tinham ouvido falar do exercício e se apresentado de espada em punho. Sylvie fazia companhia a Arthur no muro. Dessa vez, Azazel estava bem acordado, café na mão.
 
-E, encostado na parede do fundo, onde ninguém tinha visto ele chegar, o Slayer.
+E lá no fundo, encostado à parede, estava Slayer. Ninguém o vira tomar aquele lugar.
 
-O Issei congelou quando viu.
+Issei parou. Até ali achara que o comandante só viera acertar as condições do treino.
 
 **Issei:**
 
@@ -36578,15 +36578,15 @@ O Issei congelou quando viu.
 
 — Porque eu não vou estar no pátio na hora que você precisar. Eu vou estar na escada.
 
-O Issei não entendeu. O Slayer não explicou.
+A resposta deixou Issei na mesma. Slayer não ofereceu outra.
 
 ### Kiba e Xenovia
 
-O Azazel mandou o Kiba e a Xenovia atacarem.
+Azazel chamou Kiba e Xenovia para o primeiro ataque.
 
 **Azazel:**
 
-— Os dois juntos, por etapas. Issei, você aceita o teste? Se a armadura não vier, eles param antes de encostar.
+— Vocês dois juntos, por etapas. Se a armadura não vier, parem antes de encostar. Issei, aceita o teste?
 
 **Issei:**
 
@@ -36596,9 +36596,9 @@ O Azazel mandou o Kiba e a Xenovia atacarem.
 
 — Agora.
 
-Xenovia avançou com uma espada de madeira que Shirou ajustara para imitar o peso da Durandal. Kiba veio do outro lado, rápido, com duas espadas finas nascidas da mão dele.
+Xenovia avançou com a espada de madeira que Shirou ajustara para ter o peso da Durandal. Do outro lado veio Kiba, veloz, duas espadas finas brotando de suas mãos.
 
-O Issei levantou o braço esquerdo.
+Issei ergueu o braço esquerdo.
 
 **Issei:**
 
@@ -36608,15 +36608,15 @@ O Issei levantou o braço esquerdo.
 
 — NÃO CONTA!
 
-O Issei não contou. Fechou os olhos por meio segundo. Pensou no Ddraig. *Vem comigo.*
+Issei engoliu o dois. Por meio segundo fechou os olhos, com o pensamento em Ddraig. *Vem comigo.*
 
-A armadura veio.
+O vermelho correu pelo braço e pelo ombro.
 
-O braço. O ombro. O peito. As pernas. O capacete. Vermelha. Inteira. Num piscar de olhos.
+No tempo de um piscar de olhos já cobrira peito, pernas e cabeça. A armadura inteira.
 
-A espada da Xenovia bateu no ombro dela e ricocheteou. As duas do Kiba bateram nas costas e ricochetearam.
+A espada de Xenovia ricocheteou na placa do ombro de Issei. As duas de Kiba bateram nas costas dele e também voltaram.
 
-O Issei abriu os olhos dentro do capacete. Olhou para as mãos. Vermelhas. De metal.
+Issei abriu os olhos dentro do capacete. À frente do visor, viu as próprias mãos revestidas de metal vermelho.
 
 **Issei:**
 
@@ -36626,7 +36626,7 @@ O Issei abriu os olhos dentro do capacete. Olhou para as mãos. Vermelhas. De me
 
 — *Você não contou, parceiro.*
 
-A Xenovia já estava atacando de novo. O Issei desviou. Desviou do Kiba. Bloqueou a Xenovia com o antebraço. Empurrou o Kiba com o ombro, de leve, e o Kiba voou três metros e caiu de pé, rindo.
+Xenovia já vinha de novo. Issei se esquivou dela e de Kiba, aparou o ataque seguinte de Xenovia com o antebraço e deu um leve encontrão de ombro em Kiba. O rapaz voou três metros e caiu de pé, rindo.
 
 **Kiba:**
 
@@ -36642,31 +36642,31 @@ A Xenovia já estava atacando de novo. O Issei desviou. Desviou do Kiba. Bloqueo
 
 **Azazel:**
 
-— Tira a armadura. E chama de novo. O Branco entra e sai. Você só entrou.
+— Dispensa a armadura e chama de novo. O Branco entra e sai. Até agora você só entrou.
 
-O Issei pensou: *pode ir.* A armadura sumiu. Ele ficou de pé, de roupa de treino, no meio do pátio. Não caiu. Não ficou sem ar.
+*Pode ir.* Num instante, Issei se viu de roupa de treino no meio do pátio. Ainda em pé. Ainda respirando sem esforço.
 
 **Azazel:**
 
 — Chama.
 
-Veio.
+O metal voltou.
 
 **Azazel:**
 
 — Tira.
 
-Foi.
+Sumiu.
 
 **Azazel:**
 
 — Chama.
 
-Veio.
+Ali estava ele outra vez.
 
-Dez vezes. Vinte. Na vigésima, a Xenovia e o Kiba atacavam no meio da troca, e o Issei chamava a armadura no meio do golpe, e ela vinha a tempo, e ele tirava quando o golpe passava, e chamava de novo no próximo.
+Dez trocas. Vinte. Na vigésima, Xenovia e Kiba já atacavam entre uma e outra. A armadura vinha a tempo de receber cada golpe, sumia assim que ele passava e voltava para o próximo.
 
-Do outro lado do pátio, o Titus e o Sairaorg tinham parado de lutar para olhar.
+Do outro lado, Titus e Sairaorg tinham suspendido o próprio treino para assistir.
 
 **Sairaorg:**
 
@@ -36678,7 +36678,7 @@ Do outro lado do pátio, o Titus e o Sairaorg tinham parado de lutar para olhar.
 
 ### Meio segundo
 
-Na trigésima vez, o Issei sentou no chão. Não de cansaço. De cabeça cheia.
+Na trigésima troca, Issei se sentou na pedra. As pernas aguentavam mais. A cabeça estava cheia.
 
 **Issei:**
 
@@ -36692,13 +36692,13 @@ Na trigésima vez, o Issei sentou no chão. Não de cansaço. De cabeça cheia.
 
 — Eu tenho que pensar. Eu tenho que te chamar.
 
-O Slayer desencostou da parede. Atravessou o pátio. Parou na frente do Issei, sentado no chão.
+Slayer se afastou da parede, atravessou o pátio e parou diante do rapaz sentado.
 
 **Slayer:**
 
 — No poço dos gigantes. O que eu disse?
 
-O Issei pensou.
+Issei buscou na memória aquele dia entre os gigantes.
 
 **Issei:**
 
@@ -36724,7 +36724,7 @@ O Issei pensou.
 
 — Agora. Quieto. Sem chamar. Sem pensar em chamar.
 
-O Issei ficou. Sentado no chão do pátio. De olho aberto. Olhando para a armadura verde-escura na frente dele. Um minuto. Dois. O Kiba e a Xenovia pararam. O Titus e o Sairaorg pararam. O Arthur desceu do muro.
+Issei ficou de olhos abertos, sentado diante da armadura verde-escura. Um minuto se passou. Depois outro. Kiba e Xenovia pararam, assim como Titus e Sairaorg. Arthur desceu do muro.
 
 **Slayer:**
 
@@ -36738,7 +36738,7 @@ O Issei ficou. Sentado no chão do pátio. De olho aberto. Olhando para a armadu
 
 — Ouve melhor.
 
-O Issei ouviu. O vento no pátio. O Tannin respirando do outro lado do muro. A Sylvie mexendo a cauda. E, embaixo de tudo, dentro do braço esquerdo, uma coisa. Uma respiração. Funda. Calma. Do mesmo ritmo que a dele.
+Primeiro, o vento correndo pelo pátio. Depois, Tannin respirando além do muro, o roçar da cauda de Sylvie na pedra. E, por baixo de tudo, dentro do braço esquerdo, outra respiração. Funda, tranquila. Entrava e saía no mesmo compasso que a dele.
 
 **Issei:**
 
@@ -36748,13 +36748,13 @@ O Issei ouviu. O vento no pátio. O Tannin respirando do outro lado do muro. A S
 
 — Sempre esteve. Você nunca ouviu porque estava sempre chamando.
 
-O Issei ficou quieto mais um tempo. Ouvindo. Respirando junto.
+Por mais um pouco, os dois respiraram juntos no silêncio.
 
 **Slayer:**
 
 — Quando você chama alguém que está do seu lado, você não precisa gritar. Ele já está ouvindo.
 
-Ele virou as costas. Voltou para a parede.
+De volta à parede, Slayer se virou para Issei.
 
 **Slayer:**
 
@@ -36768,13 +36768,13 @@ Ele virou as costas. Voltou para a parede.
 
 — Xenovia, quando ele se levantar, ataca com a espada de treino. Para antes do contato se a armadura não vier.
 
-Issei se levantou, respirou uma vez e fez sinal. Xenovia avançou sem contagem, na direção do ombro dele.
+Issei se levantou, encheu o peito uma vez e deu o sinal. Xenovia avançou direto para o ombro dele.
 
-A armadura estava lá antes da espada.
+A armadura chegou primeiro.
 
-Issei nem percebeu que tinha chamado. Não pensou. Não fechou o olho. Não contou. A armadura só estava lá, vermelha, inteira. Xenovia reduziu o golpe como combinado; ainda assim, a espada de treino bateu na placa do ombro e quebrou ao meio.
+Issei estava de olhos abertos. Nem sequer se lembrava de ter chamado Ddraig, e ali estava ela, vermelha, completa. Xenovia conteve o golpe como haviam combinado. Ainda assim, ao bater na placa do ombro, a espada de treino se partiu ao meio.
 
-O pátio ficou quieto.
+Fez-se silêncio no pátio.
 
 **Ddraig:**
 
@@ -36788,7 +36788,7 @@ O pátio ficou quieto.
 
 — *Zero segundo. Contagem zero.*
 
-O Issei tirou o capacete. Só o capacete. Pensou em tirar, e ele foi, e o resto da armadura ficou. Olhou para a Xenovia, com metade da espada na mão.
+Bastou pensar em tirar o capacete para que ele desaparecesse, deixando o resto da armadura intacto. Issei encarou Xenovia. Ela segurava meia espada.
 
 **Xenovia:**
 
@@ -36798,17 +36798,17 @@ O Issei tirou o capacete. Só o capacete. Pensou em tirar, e ele foi, e o resto 
 
 — Ele faz outra.
 
-O Azazel começou a rir. Alto. Do jeito que ria quando uma coisa dava certo no laboratório. O Tannin soltou uma baforada de fogo para o céu, de contente. O Sairaorg bateu palma, sozinho, devagar.
+Azazel soltou a gargalhada que costumava reservar aos êxitos no laboratório. De pura alegria, Tannin soprou fogo para o céu. Sairaorg começou a aplaudir, sozinho, devagar.
 
-E o Titus, do outro lado do pátio, bateu o punho no peito. Uma vez.
+Lá do outro lado, Titus bateu uma vez com o punho no peito.
 
 ### Depois do zero
 
-O Azazel encerrou o treino. A equipe médica fez uma avaliação rápida do Issei, mas não encontrou ferimentos. Ele ainda tremia pelo esforço, e o Price insistiu que se sentasse antes de tentar tirar as peças que restavam da armadura.
+Azazel deu o treino por encerrado. A equipe médica examinou Issei e não encontrou ferimentos. Como ele ainda tremia do esforço, Price insistiu em que se sentasse antes de dispensar o restante da armadura.
 
 **Price:**
 
-— Capacete primeiro. Depois respira. Não precisa desmontar tudo de uma vez.
+— O capacete já foi. Agora respira. Não precisa tirar tudo de uma vez.
 
 **Issei:**
 
@@ -36818,7 +36818,7 @@ O Azazel encerrou o treino. A equipe médica fez uma avaliação rápida do Isse
 
 — Eu sei. Estou lembrando.
 
-O Issei pensou em tirar o capacete, e ele sumiu. A armadura dos ombros permaneceu. Depois ele a dispensou aos poucos, sem que o corpo caísse.
+Issei deixou as placas dos ombros onde estavam por mais um instante. Depois foi se livrando das peças aos poucos, sem perder o equilíbrio.
 
 **Issei:**
 
@@ -36840,7 +36840,7 @@ O Issei pensou em tirar o capacete, e ele sumiu. A armadura dos ombros permanece
 
 — O Shirou faz outra.
 
-Ela disse aquilo com um sorriso pequeno, mas a preocupação ainda estava no rosto. O Price verificou se ela tinha se machucado quando a lâmina quebrou. Ela mostrou as mãos: sem cortes.
+Xenovia devolveu a ele a frase com um sorriso tímido, ainda preocupada. Quando Price quis saber se ela se ferira com a quebra, mostrou as duas mãos. Nenhum corte.
 
 **Sairaorg:**
 
@@ -36858,9 +36858,9 @@ Ela disse aquilo com um sorriso pequeno, mas a preocupação ainda estava no ros
 
 — E escolher não significa atacar.
 
-O Sairaorg olhou para Titus e assentiu. Aquele treino entre os dois não tinha virado uma disputa. A conversa sobre força continuava mesmo quando ninguém estava lutando.
+Sairaorg concordou com Titus. Os dois tinham passado o treino sem transformar aquilo numa disputa. Até de mãos vazias, continuavam a conversa da véspera sobre força.
 
-O Issei mexeu o pulso. A joia verde estava apagada.
+Issei girou o pulso para ver a joia verde. Apagada.
 
 **Issei:**
 
@@ -36878,7 +36878,7 @@ O Issei mexeu o pulso. A joia verde estava apagada.
 
 — *Agora sabe.*
 
-O Slayer aproximou-se. Esperou até o Issei olhar para ele.
+Slayer se aproximou e esperou que Issei erguesse os olhos.
 
 **Slayer:**
 
@@ -36900,7 +36900,7 @@ O Slayer aproximou-se. Esperou até o Issei olhar para ele.
 
 — Certo.
 
-Ele não fez parecer uma derrota. O Azazel anotou “contagem zero” no caderno e perguntou se o Issei queria que o registro fosse compartilhado com a Rias. O Issei disse que sim.
+A naturalidade com que Slayer aceitou a resposta aliviou Issei. Azazel anotou “contagem zero” no caderno e pediu autorização para passar o registro a Rias. Issei concordou.
 
 **Koneko:**
 
@@ -36914,9 +36914,9 @@ Ele não fez parecer uma derrota. O Azazel anotou “contagem zero” no caderno
 
 — Não conta. Mostra.
 
-O Issei olhou para ela e entendeu. O que tinha conquistado não era só uma armadura mais rápida. Era uma resposta que podia escolher usar, e uma equipe que o ajudaria a continuar inteiro.
+Issei entendeu o pedido ao olhar para ela. Podia escolher o momento de mostrar a Koneko a armadura e contar com aquela gente toda para ajudá-lo a sair inteiro de dentro dela.
 
-O Tannin levantou a cabeça do outro lado do muro.
+Acima do muro, a cabeça de Tannin se ergueu.
 
 **Tannin:**
 
@@ -36930,11 +36930,11 @@ O Tannin levantou a cabeça do outro lado do muro.
 
 — Você pode vir porque quer. Não porque deve.
 
-O Slayer olhou para o dragão, satisfeito. O Issei guardou a resposta, sem precisar decidir naquele instante.
+Slayer olhou satisfeito para o dragão. Issei guardou o convite. Podia decidir depois.
 
 ### Uma pausa no pátio
 
-O Price trouxe outra garrafa de água e uma toalha limpa. O Issei pegou as duas sem reclamar. O resto do grupo começou a deixar o pátio, mas o Sairaorg parou perto do portão.
+Issei aceitou sem discutir a segunda garrafa de água e a toalha limpa que Price trouxe. O grupo já se dispersava quando Sairaorg parou junto ao portão.
 
 **Sairaorg:**
 
@@ -36952,7 +36952,7 @@ O Price trouxe outra garrafa de água e uma toalha limpa. O Issei pegou as duas 
 
 — Vou pensar.
 
-O Sairaorg assentiu e voltou para o Titus. Eles combinaram o horário de amanhã sem chamar aquilo de duelo.
+Sairaorg assentiu e voltou para junto de Titus. Marcaram a hora do próximo treino, sem falar em duelo.
 
 **Price:**
 
@@ -36966,7 +36966,7 @@ O Sairaorg assentiu e voltou para o Titus. Eles combinaram o horário de amanhã
 
 — Você quer ficar sozinho?
 
-O Issei olhou para o pátio vazio. O Tannin ainda estava no muro, a Sylvie pousara no ombro do Arthur, e o Azazel guardava o caderno. O Price esperava sem fazer parecer que a resposta certa era uma ou outra.
+Issei olhou em volta. O pátio ia se esvaziando. Tannin continuava junto ao muro, Sylvie pousara no ombro de Arthur e Azazel guardava o caderno. Price lhe dava tempo para escolher.
 
 **Issei:**
 
@@ -36976,7 +36976,7 @@ O Issei olhou para o pátio vazio. O Tannin ainda estava no muro, a Sylvie pousa
 
 — Então a gente vai.
 
-O Price e o Azazel saíram primeiro. O Arthur levou a Sylvie para o hangar. O Tannin abriu as asas e voltou para a montanha. O Slayer deu alguns passos, depois parou.
+Price e Azazel saíram primeiro. Arthur levou Sylvie para o hangar. Tannin abriu as asas rumo à montanha. Slayer deu alguns passos e parou.
 
 **Slayer:**
 
@@ -36986,9 +36986,9 @@ O Price e o Azazel saíram primeiro. O Arthur levou a Sylvie para o hangar. O Ta
 
 — Eu sei.
 
-O Issei sentou no chão do pátio. Não chamou a armadura. Falou com o Ddraig sobre como tinha sido ouvir a respiração dele. O Ddraig respondeu com histórias antigas e piadas ruins. A conversa durou até o Issei decidir que estava pronto para voltar.
+Quando se viu a sós com o parceiro, Issei se sentou na pedra e contou a Ddraig como fora ouvir a respiração dele. A armadura ficou de fora da conversa. Entre histórias antigas e piadas ruins do dragão, Issei levou o tempo que precisou até se sentir pronto para voltar.
 
-Na ponte, o Price perguntou ao Slayer se havia algo que ele precisava preparar para a noite seguinte.
+Na ponte, Price quis saber de Slayer o que ainda faltava preparar para a última noite.
 
 **Slayer:**
 
@@ -37002,11 +37002,11 @@ Na ponte, o Price perguntou ao Slayer se havia algo que ele precisava preparar p
 
 — A gente continua perto.
 
-O Price não perguntou “perto para quê”. Sabia que a resposta seria a mesma.
+Price dispensou a pergunta que lhe veio à cabeça. *Perto pra quê?* Já conhecia a resposta.
 
 ### O que o Slayer disse depois
 
-Quando todo mundo saiu do pátio, o Issei ficou. O Slayer também.
+Na ponte, Slayer ainda tinha na cabeça as últimas palavras que trocara com Issei. Já estavam sozinhos no pátio, pouco antes de ele deixar o rapaz na companhia de Ddraig, quando ouviu o agradecimento.
 
 **Issei:**
 
@@ -37024,13 +37024,13 @@ Quando todo mundo saiu do pátio, o Issei ficou. O Slayer também.
 
 — Eu disse isso no poço. Faz semanas. Você só ouviu hoje.
 
-O Issei riu, sem graça.
+Issei deu uma risada sem jeito.
 
 **Issei:**
 
 — Por que o senhor veio hoje? O senhor disse que não ia estar no pátio na hora que eu precisasse.
 
-O Slayer ficou quieto.
+Slayer levou um tempo para responder.
 
 **Slayer:**
 
@@ -37042,7 +37042,7 @@ O Slayer ficou quieto.
 
 **Slayer:**
 
-— Amanhã eu fico na escada. O Kratos fica do meu lado. O resto da Baluarte fica no salão. Você fica do lado da sua Buchou. Com a armadura pronta. Sem contar.
+— Amanhã eu fico na escada, com o Kratos do meu lado. O resto da Baluarte se espalha pelo salão. Você fica com a sua Buchou. Armadura pronta, sem contar.
 
 **Issei:**
 
@@ -37084,7 +37084,7 @@ O Slayer ficou quieto.
 
 — Você não deixa. Você confia que a equipe sabe cuidar de si mesma.
 
-O Issei ficou quieto. Sempre tinha pensado que proteger alguém era ficar na frente, mesmo quando não sabia o que fazer. O Slayer falava como se proteger também pudesse significar ouvir a instrução e deixar os outros cumprirem a parte deles.
+Issei sempre se imaginara na frente de quem queria proteger, mesmo quando não tinha ideia do que fazer ali. Nas palavras de Slayer, às vezes lhe cabia ouvir um pedido para sair e confiar em quem ficava.
 
 **Issei:**
 
@@ -37094,7 +37094,7 @@ O Issei ficou quieto. Sempre tinha pensado que proteger alguém era ficar na fre
 
 — Então começa por aí.
 
-O Issei parou de rir.
+Desapareceu do rosto de Issei o último vestígio do riso.
 
 **Issei:**
 
@@ -37108,7 +37108,7 @@ O Issei parou de rir.
 
 — O quê?
 
-O capacete virou para o palácio. Para uma janela alta, no andar dos deuses. Onde, por trás da cortina, uma sombra de cabelo comprido olhava para o pátio.
+O visor se voltou para uma janela alta do palácio, no andar dos deuses. Por trás da cortina, uma sombra de cabelos compridos observava o pátio.
 
 **Slayer:**
 
@@ -37116,7 +37116,7 @@ O capacete virou para o palácio. Para uma janela alta, no andar dos deuses. Ond
 
 ### O sinal no comunicador
 
-Naquela noite, Issei não conseguiu dormir. Foi até a sala comum da equipe Gremory, mas encontrou Kiba acordado, sentado perto da janela, com uma caneca de chá nas mãos.
+Ainda era noite quando Issei tentou dormir. Sem conseguir, foi à sala comum da equipe Gremory. Encontrou Kiba acordado junto à janela, uma caneca de chá entre as mãos.
 
 **Kiba:**
 
@@ -37130,7 +37130,7 @@ Naquela noite, Issei não conseguiu dormir. Foi até a sala comum da equipe Grem
 
 — Quando a gente está preocupado, faz.
 
-Issei sentou no chão, encostado na parede. A joia do Ddraig estava quieta.
+Issei sentou no chão, as costas contra a parede. A joia de Ddraig guardava silêncio.
 
 **Issei:**
 
@@ -37156,7 +37156,7 @@ Issei sentou no chão, encostado na parede. A joia do Ddraig estava quieta.
 
 — Não precisa ajudar. Só precisa ser verdade.
 
-Issei passou o polegar sobre a joia. Pensou no momento em que tinha chamado a armadura sem contar, e no medo que sentiu antes de conseguir.
+Passando o polegar na joia, Issei lembrou o instante em que a armadura viera sem contagem. Lembrou também o medo que sentira logo antes.
 
 **Issei:**
 
@@ -37166,13 +37166,13 @@ Issei passou o polegar sobre a joia. Pensou no momento em que tinha chamado a ar
 
 — Não. Acho que você vai ficar nervoso e fazer o que puder mesmo assim.
 
-Issei olhou para ele.
+Issei levantou os olhos para o amigo.
 
 **Kiba:**
 
 — É o que você faz sempre. Só precisa parar de achar que coragem é não sentir medo.
 
-O Issei tentou responder com uma piada, mas não achou nenhuma. Kiba entregou a caneca. O chá já estava frio.
+Dessa vez a piada que Issei procurou para responder não veio. Kiba passou a caneca a ele. O chá estava frio.
 
 **Issei:**
 
@@ -37186,7 +37186,7 @@ O Issei tentou responder com uma piada, mas não achou nenhuma. Kiba entregou a 
 
 — Então está horrível há uma hora.
 
-Os dois riram baixo. Quando Issei voltou ao quarto, o comunicador ainda estava no bolso. Ele tocou uma vez para testar. Uma luz verde acendeu. Do outro lado, Price respondeu imediatamente.
+Riram baixinho. De volta ao quarto, Issei apalpou o bolso à procura do comunicador. Bastou um toque de teste. A luz verde acendeu e Price respondeu na mesma hora.
 
 **Price, pelo comunicador:**
 
@@ -37204,17 +37204,17 @@ Os dois riram baixo. Quando Issei voltou ao quarto, o comunicador ainda estava n
 
 — Vou tentar.
 
-Ele guardou o aparelho e, dessa vez, dormiu por algumas horas.
+Guardou o aparelho. Dessa vez conseguiu dormir algumas horas.
 
 ### O plano de saída
 
-Na manhã seguinte, Price reuniu a equipe Gremory e os líderes da Baluarte numa sala de mapas. A Rias sentou ao lado de Issei. A Sona trouxe papel e lápis; Shockwave exibiu as rotas num painel sem som.
+Pela manhã, Price reuniu os líderes da Baluarte e a equipe Gremory na sala de mapas. Rias tomou o lugar ao lado de Issei. Sona veio de papel e lápis. No painel silencioso, Shockwave exibiu os caminhos de saída.
 
 **Price:**
 
 — A gente vai repetir o plano uma vez. Não porque esperamos problemas, mas para ninguém precisar improvisar no escuro.
 
-Ele marcou as portas principais. Kiba ficou responsável por guiar os jovens até o corredor leste. Akeno e Xenovia acompanhariam os feridos e os criados. Koneko ficaria perto da Asia. A Rias e Issei sairiam pelo jardim se o salão fosse evacuado.
+A partir das portas principais que Price assinalou, cada um localizou seu caminho. Kiba guiaria os jovens até o corredor leste. Akeno e Xenovia acompanhariam os feridos e os criados. Koneko se manteria perto de Asia. Se precisassem esvaziar o salão, Rias e Issei sairiam pelo jardim.
 
 **Issei:**
 
@@ -37232,7 +37232,7 @@ Ele marcou as portas principais. Kiba ficou responsável por guiar os jovens at�
 
 — Principalmente se você puder ficar. Não transforme a escolha dela num teste para você.
 
-Issei assentiu, sério. Rias segurou a mão dele por baixo da mesa.
+Issei fez que sim, sério. Por baixo da mesa, Rias segurou a mão dele.
 
 **Sona:**
 
@@ -37254,7 +37254,7 @@ Issei assentiu, sério. Rias segurou a mão dele por baixo da mesa.
 
 — Certo.
 
-Rias apontou para a parte do mapa onde ficava a varanda.
+O dedo de Rias parou na varanda desenhada no mapa.
 
 **Rias:**
 
@@ -37272,7 +37272,7 @@ Rias apontou para a parte do mapa onde ficava a varanda.
 
 — Já está em andamento.
 
-O plano não prometia que ninguém se machucaria. Prometia que ninguém precisaria adivinhar sozinho. Quando a reunião acabou, Issei ficou um pouco atrás.
+Ainda podiam sair feridos. Ao menos, em meio à confusão, ninguém teria de adivinhar sozinho por onde ir. Ao fim da reunião, Issei demorou um pouco para sair.
 
 **Issei:**
 
@@ -37290,13 +37290,13 @@ O plano não prometia que ninguém se machucaria. Prometia que ninguém precisar
 
 — É assim que um plano funciona. Cada um faz a sua parte.
 
-Issei guardou o mapa dobrado no bolso. Dessa vez, não perguntou se podia levar.
+Dobrou o mapa e o guardou no bolso sem perguntar, dessa vez, se podia levá-lo.
 
 ### O ensaio de evacuação
 
-Antes do jantar, Price conduziu um ensaio curto. Sem sirene, sem correria. Só pediu que todos saíssem do salão pelos caminhos combinados e encontrassem seus grupos no pátio.
+Antes do jantar, Price conduziu um ensaio breve. Dispensou sirenes e correria. Cada um devia deixar o salão pelo caminho combinado e encontrar seu grupo no pátio.
 
-O Issei terminou ao lado da Rias. A Koneko chegou com a Asia. O Kiba conduziu dois criados que não conheciam o corredor. A Sona anotou o tempo e marcou a porta que tinha ficado presa por uma mesa.
+Issei chegou ao lado de Rias, Koneko junto de Asia. Kiba trouxe dois criados que desconheciam o corredor. Sona anotou o tempo e marcou no papel uma porta que emperrara por causa de uma mesa.
 
 **Sona:**
 
@@ -37306,7 +37306,7 @@ O Issei terminou ao lado da Rias. A Koneko chegou com a Asia. O Kiba conduziu do
 
 — Então agora sabemos.
 
-O Slayer foi até a mesa e ajudou a movê-la. Não pediu que os convidados carregassem peso, mas deixou que observassem como o bloqueio era removido.
+Slayer foi ajudar a arrastar a mesa. Os convidados puderam acompanhar a desobstrução da porta sem ter de carregar peso.
 
 **Rias:**
 
@@ -37316,7 +37316,7 @@ O Slayer foi até a mesa e ajudou a movê-la. Não pediu que os convidados carre
 
 — O desconhecido costuma assustar mais que o treino.
 
-Issei voltou para buscar o casaco que tinha esquecido. O Slayer apontou para a porta certa, e ele retornou sem hesitar.
+Na volta para buscar o casaco esquecido, Issei viu Slayer indicar a porta certa. Fez o caminho de volta sem um instante de hesitação.
 
 **Slayer:**
 
@@ -37338,11 +37338,11 @@ Issei voltou para buscar o casaco que tinha esquecido. O Slayer apontou para a p
 
 — Chama a equipe.
 
-Issei respirou fundo e assentiu. O plano não tirava o medo, mas lhe dava uma coisa concreta para fazer com ele.
+Issei respirou fundo e assentiu. Ainda tinha medo. Ao menos agora sabia a quem chamar.
 
 ### A mesa antes da última noite
 
-O ensaio terminou e a equipe voltou ao refeitório. Issei sentou com Kiba, Koneko e Akeno, enquanto Rias conversava com Price perto da janela. A conversa começou com rotas de saída e terminou com uma discussão sobre qual sobremesa do palácio era melhor.
+De volta ao refeitório depois do ensaio, Issei se juntou a Kiba, Koneko e Akeno. Enquanto Rias conversava com Price à janela, o assunto à mesa passou das saídas do salão para os méritos das sobremesas do palácio.
 
 **Koneko:**
 
@@ -37360,7 +37360,7 @@ O ensaio terminou e a equipe voltou ao refeitório. Issei sentou com Kiba, Konek
 
 — Para o Issei, talvez seja.
 
-O Slayer passou pela mesa levando uma bandeja vazia. Issei o chamou.
+Ao ver Slayer passar com a bandeja vazia, Issei resolveu consultá-lo.
 
 **Issei:**
 
@@ -37378,7 +37378,7 @@ O Slayer passou pela mesa levando uma bandeja vazia. Issei o chamou.
 
 — Responde o suficiente.
 
-O Price apareceu atrás dele com um pedaço de bolo.
+Atrás de Slayer surgiu Price, de bolo na mão.
 
 **Price:**
 
@@ -37400,7 +37400,7 @@ O Price apareceu atrás dele com um pedaço de bolo.
 
 — Eu nem estava lá!
 
-A mesa riu. O Slayer deixou a bandeja na cozinha e voltou com um prato de torta. Colocou-o na frente de Koneko.
+Entre as risadas, Slayer foi devolver a bandeja à cozinha. Voltou com um prato de torta e o pôs diante de Koneko.
 
 **Slayer:**
 
@@ -37410,7 +37410,7 @@ A mesa riu. O Slayer deixou a bandeja na cozinha e voltou com um prato de torta.
 
 — Agora a torta ganhou.
 
-Por alguns minutos, falaram como colegas numa refeição comum. O Slayer não ficou muito tempo, mas, antes de sair, perguntou se todos tinham entendido as rotas e ouviu cada resposta sem pressa.
+Por alguns minutos, foi só mais um colega à mesa. Antes de sair, perguntou se todos tinham entendido por onde ir e ouviu, sem pressa, cada resposta.
 
 **Slayer:**
 
@@ -37432,7 +37432,7 @@ Por alguns minutos, falaram como colegas numa refeição comum. O Slayer não fi
 
 — É uma tentativa.
 
-Ele voltou para a ponte. O Price acompanhou com o olhar e, dessa vez, não fez piada. O grupo terminou a torta e guardou o mapa no bolso. Quando a noite chegou, ninguém precisou fingir que estava tudo bem; só precisaram ir juntos.
+Slayer voltou à ponte, acompanhado pelo olhar de Price, que dessa vez guardou as piadas. O grupo acabou com a torta e Issei guardou o mapa no bolso. À noite, puderam ir juntos sem que ninguém precisasse fingir tranquilidade.
 
 <!-- fim do capítulo 55 -->
 
@@ -37440,7 +37440,7 @@ Ele voltou para a ponte. O Price acompanhou com o olhar e, dessa vez, não fez p
 
 ### Antes da quinta noite
 
-No fim da tarde, a Akeno estava no convés quatro com a xícara vazia que tinha devolvido ao Price. Limpava a porcelana com um pano, embora ela já estivesse limpa.
+No fim da tarde, no convés quatro, Akeno ainda passava o pano na xícara que viera devolver a Price. A porcelana já estava limpa havia tempo.
 
 **Price:**
 
@@ -37454,13 +37454,13 @@ No fim da tarde, a Akeno estava no convés quatro com a xícara vazia que tinha 
 
 — E se ele aparecer?
 
-Ela parou de esfregar a xícara.
+O pano parou na borda da xícara.
 
 **Akeno:**
 
 — Eu não sei.
 
-O Slayer estava no corredor, conferindo os comunicadores. A Akeno olhou para ele.
+Akeno procurou no corredor o olhar de Slayer, ocupado com a conferência dos comunicadores.
 
 **Akeno:**
 
@@ -37478,7 +37478,7 @@ O Slayer estava no corredor, conferindo os comunicadores. A Akeno olhou para ele
 
 — Também não.
 
-Ela voltou a limpar a xícara, agora mais devagar. A Rias entrou com uma caixa de chá e pousou na mesa.
+O pano voltou a deslizar pela porcelana, mais devagar. Rias entrou com uma caixa de chá e a deixou sobre a mesa.
 
 **Rias:**
 
@@ -37494,13 +37494,13 @@ Ela voltou a limpar a xícara, agora mais devagar. A Rias entrou com uma caixa d
 
 **Rias:**
 
-— Você não precisa escolher um chá para decidir o que fazer com ele.
+— Akeno, pode escolher o chá agora e só decidir o que fazer quando encontrar seu pai.
 
 **Akeno:**
 
 — Eu sei.
 
-O Slayer entregou um comunicador a ela.
+Slayer separou um dos comunicadores para Akeno.
 
 **Slayer:**
 
@@ -37514,7 +37514,7 @@ O Slayer entregou um comunicador a ela.
 
 — Não vai ter. Só alguém sabendo onde você está.
 
-Ela guardou o comunicador no bolso. A Rias ofereceu-se para acompanhá-la, mas a Akeno preferiu ir sozinha. O Price entregou a lata de chá do mercado da esquina e não perguntou se ela queria dizer mais alguma coisa.
+Ela guardou o aparelho no bolso. Agradeceu a oferta de Rias de ir junto, mas preferia ir sozinha. Price lhe passou a lata do mercado da esquina, sem tentar arrancar mais nada dela.
 
 **Akeno:**
 
@@ -37524,7 +37524,7 @@ Ela guardou o comunicador no bolso. A Rias ofereceu-se para acompanhá-la, mas a
 
 — Quando quiser falar, você sabe onde fica a chaleira.
 
-Ela assentiu. Levou a lata consigo e deixou a xícara lavada no gancho. Na rampa, a Baluarte se preparava para a quinta noite: o Soap conferia o baralho, o Dante discutia com o barman por mensagem, e o Price testava o canal de retorno.
+Com um aceno, pendurou a xícara lavada no gancho e levou a lata. Na rampa, já nos preparativos para a quinta noite, Soap conferia o baralho, Dante discutia por mensagens com o barman e Price testava o canal de retorno.
 
 **Deadpool:**
 
@@ -37542,23 +37542,23 @@ Ela assentiu. Levou a lata consigo e deixou a xícara lavada no gancho. Na rampa
 
 — Então leva um prato vazio e descobre.
 
-Deadpool achou aquilo uma ótima estratégia e foi procurar um prato. A Akeno atravessou o portal sem que ninguém fizesse da decisão dela um anúncio.
+Encantado com a estratégia, Deadpool saiu em busca de um prato. Akeno pôde assim atravessar o portal sem que ninguém chamasse atenção para o que decidira.
 
 ### A quinta noite
 
-A quinta noite foi a mais bonita.
+De todas as noites, a quinta foi a mais bonita.
 
-Todo mundo que esteve lá disse isso depois. Os velhos, que não diziam que nada era bonito fazia séculos. Os jovens. Os criados. Os deuses.
+Nisso concordariam depois os jovens, os criados, os deuses e até os velhos que havia séculos não achavam bonito fosse o que fosse.
 
-Foi a noite em que o Optimus, que não cabia no salão, ajoelhou na praça do lado de fora, do lado da janela mais alta, e deixou as crianças da capital subirem na mão dele, uma de cada vez, para olhar o salão por cima. Foi a noite em que o Bumblebee tocou, pelo rádio, uma valsa antiga do Submundo que a Lady Venelana tinha dito que gostava, e o Lorde Gremory tirou a esposa para dançar pela primeira vez em trinta anos, e o salão inteiro abriu roda.
+Quem olhasse da janela mais alta veria Optimus ajoelhado na praça. Já que não cabia no salão, dava às crianças da capital a oportunidade de espiá-lo lá do alto. Uma a uma, subiam na palma dele. Do rádio de Bumblebee vinha uma valsa antiga do Submundo, a preferida de Lady Venelana. Ao ouvi-la, Lorde Gremory tirou a esposa para dançar pela primeira vez em trinta anos. O salão inteiro abriu roda.
 
-Foi a noite em que a Akeno serviu chá para o pai dela.
+E foi nessa noite que Akeno serviu chá ao pai.
 
 ### A praça
 
-Do lado de fora do palácio, o Optimus manteve uma das mãos aberta perto do chão. As crianças subiam com a ajuda dos adultos e sentavam na palma, duas ou três de cada vez. Ele levantava a mão devagar até a altura das janelas e esperava que elas apontassem o salão.
+Na praça, os adultos ajudavam os pequenos a se acomodar na mão aberta de Optimus, bem rente ao chão. A cada dois ou três passageiros, ele erguia devagar a palma até as janelas e esperava enquanto apontavam lá para dentro.
 
-Deadpool organizava a fila com uma placa feita às pressas: *UMA VOLTA POR CRIANÇA; ADULTOS TAMBÉM CONTAM COMO CRIANÇA SE PEDIREM COM EDUCAÇÃO*. Quando uma mãe perguntou quem era responsável pela atração, ele indicou Optimus.
+À frente da fila, Deadpool exibia uma placa improvisada. *UMA VOLTA POR CRIANÇA. ADULTOS TAMBÉM CONTAM COMO CRIANÇA SE PEDIREM COM EDUCAÇÃO.* Uma mãe quis saber quem respondia pela atração. Wade apontou para Optimus.
 
 **Deadpool:**
 
@@ -37588,7 +37588,7 @@ Deadpool organizava a fila com uma placa feita às pressas: *UMA VOLTA POR CRIAN
 
 — Não aprendi ainda.
 
-O Bumblebee tocou outra valsa pelo rádio. Algumas crianças bateram palma. Uma mulher do palácio ensinou os passos ao redor da mão do Optimus, e o Lorde Gremory viu pela janela. A dança dele com Venelana ficou mais lenta para que os dois pudessem assistir.
+Bumblebee emendou outra valsa pelo rádio. As crianças acompanharam com palmas e uma mulher do palácio ensinou os passos em volta da mão de Optimus. Da janela, Lorde Gremory viu a aula. Ele e Venelana diminuíram o ritmo para assistir.
 
 **Bumblebee (pelo rádio):**
 
@@ -37610,7 +37610,7 @@ O Bumblebee tocou outra valsa pelo rádio. Algumas crianças bateram palma. Uma 
 
 — Pergunte às crianças.
 
-As crianças disseram que era a melhor música da noite. O Optimus inclinou a cabeça, aceitando a avaliação. O Dante apareceu com dois pratos e perguntou se a mão servia como mesa. O Price fez um gesto para que ele não usasse a palma do Optimus como apoio.
+Por decisão unânime das crianças, aquela era a melhor música da noite. Optimus inclinou a cabeça, acatando o veredito. Dante chegou com dois pratos e uma consulta sobre a possibilidade de usar a mão como mesa. Price fez que não antes que ele encostasse os pratos na palma.
 
 **Dante:**
 
@@ -37624,7 +37624,7 @@ As crianças disseram que era a melhor música da noite. O Optimus inclinou a ca
 
 — Dividir entre mim e a música.
 
-O Optimus falou pelo alto-falante, tranquilo:
+A resposta veio na voz tranquila de Optimus pelo alto-falante.
 
 **Optimus:**
 
@@ -37634,13 +37634,15 @@ O Optimus falou pelo alto-falante, tranquilo:
 
 — Entendido.
 
-Ele recuou, mas deixou um dos pratos com uma das crianças. O Price não disse nada. A criança agradeceu e levou o doce até a mãe.
+Dante se retirou, mas deixou um dos pratos com uma criança. Price viu e guardou silêncio. A criança agradeceu e foi levar o doce à mãe.
 
-Do lado de dentro, a valsa atravessava as janelas abertas. Por alguns minutos, a praça e o salão pareceram parte da mesma festa, sem que a nave precisasse entrar no palácio.
+A valsa entrava pelas janelas abertas. Por alguns minutos, quem dançava na praça estava tão dentro da festa quanto os pares do salão.
 
-Ninguém viu ele chegar. Um homem alto, de cabelo preto, de barba curta, de roupa escura, de asas pretas escondidas, que ficou o tempo inteiro numa varanda lateral, sozinho. A Akeno viu. Ficou parada no meio do salão um tempo. Depois foi até a mesa do Price, pegou a lata de chá do mercado da esquina, esquentou água, serviu numa xícara simples e levou até a varanda. Pôs na balaustrada, do lado da mão dele. Não disse nada. Voltou.
+Só Akeno pareceu notar a chegada do homem alto, de barba curta, cabelos pretos e roupa escura. Mesmo com as asas negras escondidas, ela o reconheceria em qualquer lugar. Ele ficou sozinho numa varanda lateral.
 
-O Baraqiel ficou olhando para a xícara muito tempo. Depois tomou. Inteira. E ficou na varanda até o fim da festa, com a xícara vazia na mão.
+Por um tempo, Akeno não se mexeu do meio do salão. Depois recuperou a lata do mercado da esquina na mesa de Price, esquentou água e serviu o chá numa xícara simples. Levou-a até a varanda, pousou-a na balaustrada junto à mão do pai e voltou sem dizer palavra.
+
+Baraqiel levou muito tempo olhando para a xícara. Quando enfim a ergueu, bebeu até o último gole. Ficaria na varanda até o fim da festa, com a xícara vazia na mão.
 
 **Price (baixinho, para a Akeno, quando ela voltou):**
 
@@ -37658,7 +37660,7 @@ O Baraqiel ficou olhando para a xícara muito tempo. Depois tomou. Inteira. E fi
 
 — Ainda.
 
-A Akeno não voltou para a varanda. Ficou no meio do salão até a música acabar, com a lata vazia na mão. O Price foi até ela, mas não perguntou o que o pai tinha dito.
+Akeno deixou a música chegar ao fim ali mesmo no meio do salão, apertando a lata vazia. Price foi encontrá-la. A pergunta sobre o que o pai dissera ficou por conta dela.
 
 **Akeno:**
 
@@ -37676,7 +37678,7 @@ A Akeno não voltou para a varanda. Ficou no meio do salão até a música acaba
 
 — Não sei o que você devia fazer. Sei o que você escolheu fazer.
 
-Ela olhou para a varanda. O pai continuava ali, sem a xícara.
+Na varanda, a mão do pai ainda envolvia a porcelana vazia.
 
 **Akeno:**
 
@@ -37694,7 +37696,7 @@ Ela olhou para a varanda. O pai continuava ali, sem a xícara.
 
 — Aí você decide se quer dizer mesmo assim.
 
-O Slayer chegou para avisar que o canal do Price estava aberto e a rota de volta continuava livre. A Akeno assentiu. Não precisava voltar ainda.
+Slayer veio avisá-la de que o canal de Price seguia aberto e o caminho de volta estava livre. Akeno assentiu. Ainda não queria ir embora.
 
 **Slayer:**
 
@@ -37708,11 +37710,11 @@ O Slayer chegou para avisar que o canal do Price estava aberto e a rota de volta
 
 — Certo.
 
-Ele não ofereceu companhia nem mandou alguém vigiar a porta. Apenas deixou o canal ativo. A Akeno sentou perto da janela, com a música e o barulho do salão ao redor. Pela primeira vez desde que o pai aparecera, ela não precisava escolher entre ir até ele e fugir dele.
+Slayer deixou o canal aberto e a porta sem vigia. Akeno se sentou à janela, cercada pela música e pelas vozes do salão. Desde a chegada do pai, era a primeira vez que lhe ocorria que podia simplesmente ficar ali, sem ir atrás dele nem fugir.
 
 ### O Sirzechs na escada
 
-À meia-noite, o Sirzechs foi até o pé da escadaria, com duas taças na mão. Estendeu uma para o Slayer.
+A taça que Slayer segurava junto à escada vinha da noite anterior. À meia-noite, no fim da quarta festa, Sirzechs chegara com duas nas mãos e lhe oferecera uma.
 
 **Slayer:**
 
@@ -37722,11 +37724,11 @@ Ele não ofereceu companhia nem mandou alguém vigiar a porta. Apenas deixou o c
 
 — Eu sei. É para você segurar. Para parecer que está na festa.
 
-O Slayer olhou para a taça. Depois pegou. Segurou. Na luva enorme, a taça parecia um dedal.
+Slayer examinou a taça antes de aceitar. Na luva enorme, parecia um dedal.
 
 **Sirzechs:**
 
-— Quatro noites.
+— Quatro noites, já.
 
 **Slayer:**
 
@@ -37734,21 +37736,21 @@ O Slayer olhou para a taça. Depois pegou. Segurou. Na luva enorme, a taça pare
 
 **Sirzechs:**
 
-— Você não saiu daqui nenhuma vez.
+— E em todas elas eu encontro você aqui.
 
 **Slayer:**
 
-— Não.
+— É o meu posto.
 
 **Sirzechs:**
 
-— Nem para ver o seu pessoal. Eles estão se divertindo. O Soap ganhou do velho Astaroth no truco. O Dante ensinou o barman a fazer sundae. A minha mãe dançou.
+— Quase não sai nem pra ver seu pessoal. Estão se divertindo. O Soap ganhou do velho Astaroth no truco. O Dante ensinou o barman a fazer sundae. Até minha mãe dançou.
 
 **Slayer:**
 
 — Eu vi daqui.
 
-O Sirzechs ficou quieto um tempo. Depois olhou para a coluna do canto. O Loki estava lá. De novo. Como em todas as noites. Mas, naquela noite, ele não estava olhando para o salão. Estava olhando para fora. Para a janela grande do fundo do palácio, que dava para os jardins, e para depois dos jardins, para a floresta escura que cercava a capital.
+Sirzechs passou algum tempo calado antes de procurar Loki na coluna habitual. O deus, naquela noite, dera as costas ao salão. Olhava pela grande janela dos fundos, para além dos jardins, na direção da mata escura que cercava a capital.
 
 **Sirzechs:**
 
@@ -37768,13 +37770,13 @@ O Sirzechs ficou quieto um tempo. Depois olhou para a coluna do canto. O Loki es
 
 **Sirzechs:**
 
-— Eu posso mandar tirar ele daqui. Agora. Os quatro Maous juntos. Eu peço ao Odin. O Odin manda ele para casa.
+— Posso tirá-lo daqui agora. Nós quatro, os Maous, falamos com Odin. Basta uma palavra dele e Loki volta pra casa.
 
 **Slayer:**
 
 — E ele volta outro dia. Num dia em que eu não estou na escada.
 
-O Sirzechs não respondeu.
+Sirzechs ficou sem resposta.
 
 **Slayer:**
 
@@ -37784,13 +37786,13 @@ O Sirzechs não respondeu.
 
 — E se for grande demais?
 
-O capacete virou para ele.
+O visor se voltou para Sirzechs.
 
 **Slayer:**
 
 — Não vai ser.
 
-O Sirzechs olhou para a armadura um tempo. Depois tocou a taça dele na taça minúscula da luva do Slayer. Um tim pequeno, que ninguém no salão ouviu.
+Sirzechs estudou por um tempo a figura dentro da armadura. Depois encostou a taça na que se apequenava na luva de Slayer. Um *tim* que nenhum dos convidados ouviu.
 
 **Sirzechs:**
 
@@ -37802,7 +37804,7 @@ O Sirzechs olhou para a armadura um tempo. Depois tocou a taça dele na taça mi
 
 ### A vigília
 
-O Sirzechs não subiu de volta para a área elevada. Ficou perto do Slayer, com a taça vazia nas mãos. O salão esvaziava lentamente e a música perdia volume.
+Em vez de voltar à galeria, Sirzechs fez companhia a Slayer, a taça já vazia nas mãos. O salão perdia gente aos poucos e a música ia ficando mais baixa.
 
 **Sirzechs:**
 
@@ -37820,7 +37822,7 @@ O Sirzechs não subiu de volta para a área elevada. Ficou perto do Slayer, com 
 
 — O que ele faz quando acha que ninguém está olhando.
 
-O Sirzechs acompanhou a coluna do canto. O Loki conversava com um deus menor; os dois pararam quando uma criada passou com uma bandeja.
+Na coluna do canto, Sirzechs viu Loki conversar com um deus menor. Os dois se calaram à passagem de uma criada de bandeja em punho.
 
 **Sirzechs:**
 
@@ -37838,7 +37840,7 @@ O Sirzechs acompanhou a coluna do canto. O Loki conversava com um deus menor; os
 
 — Acredito. Só não tomo decisão por causa dele.
 
-Sirzechs olhou para a taça vazia. Na mão do Slayer, a dele parecia pequena demais.
+Sirzechs baixou os olhos para a própria taça vazia. Como podia a outra, igualzinha, parecer tão pequena?
 
 **Sirzechs:**
 
@@ -37864,21 +37866,21 @@ Sirzechs olhou para a taça vazia. Na mão do Slayer, a dele parecia pequena dem
 
 — Aí eu faço o que puder.
 
-Sirzechs assentiu. Não parecia satisfeito, mas a resposta não era uma promessa vazia. Ele voltou para o salão e ajudou um criado a recolher as taças. O Slayer continuou no pé da escadaria.
+Sirzechs assentiu, ainda insatisfeito. Pelo menos podia confiar no que ouvira. Deixou Slayer ao pé da escada e voltou ao salão, onde ajudou um criado a recolher as taças.
 
-Do outro lado do salão, a Rias chamou o irmão para dançar. Ele foi. A música recomeçou, baixa, e por alguns minutos o Slayer observou uma festa que ainda podia ser só uma festa.
+Do outro lado, Rias chamou o irmão para dançar. Ele aceitou. A música recomeçou baixinho e, por alguns minutos, Slayer ainda pôde assistir a uma festa que talvez terminasse só em festa.
 
 ### O que o Shockwave sentiu
 
-Às três da manhã, quando o salão já estava quase vazio, o comunicador do pulso da Asagi apitou.
+Às três daquela madrugada, com o salão quase vazio, apitou o comunicador no pulso de Asagi.
 
-Ela estava numa mesa do canto, com a Sona, que tinha ficado até tarde de novo. Olhou para a tela. Ficou branca.
+Sona tinha ficado até tarde de novo e dividia com ela uma mesa de canto. Viu Asagi empalidecer assim que leu a tela.
 
 **Asagi:**
 
 — Shockwave. Repete.
 
-A voz grave saiu do pulso dela. Baixa. Plana.
+Do pulso veio a voz grave, baixa, sem inflexão.
 
 **Shockwave:**
 
@@ -37890,9 +37892,9 @@ A voz grave saiu do pulso dela. Baixa. Plana.
 
 **Shockwave:**
 
-— Respirando devagar. Como um animal grande dormindo. Mas o calor que sai dele é maior que o do dragão Tannin. Muito maior.
+— Respiração lenta, como a de um animal grande adormecido. A emissão de calor supera em muito a do dragão Tannin.
 
-A Sona abriu o caderno do rádio. Anotou a hora. *3:04.* Depois, embaixo: *Assinatura na floresta. Leste. Dormindo. Maior que o Tannin.*
+Sona abriu o caderno do rádio. *3:04.* Na linha de baixo, anotou *Assinatura na floresta. Leste. Dormindo. Maior que o Tannin.*
 
 **Asagi:**
 
@@ -37906,13 +37908,13 @@ A Sona abriu o caderno do rádio. Anotou a hora. *3:04.* Depois, embaixo: *Assin
 
 — E quem trouxe?
 
-O olho amarelo devia estar parado, lá em cima, na ponte. A Asagi sabia sem ver.
+Asagi quase podia ver, na ponte lá em cima, a imobilidade do olho amarelo.
 
 **Shockwave:**
 
 — Às duas e quatorze, alguém saiu do palácio pela porta dos deuses e foi para a floresta. Voltou às duas e quarenta.
 
-A Asagi olhou para o salão. Para a coluna do canto da área dos deuses.
+Asagi procurou a coluna do canto na galeria dos deuses.
 
 Estava vazia.
 
@@ -37924,13 +37926,13 @@ Estava vazia.
 
 — Ele está olhando para a floresta faz uma hora.
 
-A Asagi olhou para o pé da escadaria. A armadura verde-escura não estava encostada na parede. Estava de pé. Virada para a janela grande do fundo. Para a floresta escura. Imóvel.
+Ao pé da escada, Slayer já não se apoiava na parede. Imóvel dentro da armadura verde-escura, encarava pela janela dos fundos a mata escura.
 
-E, do lado dela, de braços cruzados, de lâminas nas costas, sem ninguém ter chamado, o Kratos.
+A seu lado, sem que ninguém o tivesse chamado, estava Kratos, de braços cruzados, as lâminas nas costas.
 
 ### O alerta silencioso
 
-O comunicador da Asagi vibrou outra vez. Dessa vez, era o Price.
+Nova vibração no pulso de Asagi. Agora era Price.
 
 **Price (pelo comunicador):**
 
@@ -37942,7 +37944,7 @@ O comunicador da Asagi vibrou outra vez. Dessa vez, era o Price.
 
 **Price:**
 
-— Levem ela para o convés quatro e mantenham o canal aberto. Não avisem o salão ainda.
+— Leva a Sona para o convés quatro e deixa o canal aberto. Por enquanto, nada de avisar o salão.
 
 **Sona:**
 
@@ -37960,7 +37962,7 @@ O comunicador da Asagi vibrou outra vez. Dessa vez, era o Price.
 
 — Eu sei. Mesmo assim, fica com a Asagi até o Shockwave confirmar.
 
-O Slayer chegou à ponte pelo elevador. A primeira coisa que fez foi olhar para a tela, não para o Price.
+Ao sair do elevador na ponte, Slayer procurou a leitura na tela antes mesmo de se voltar para Price.
 
 **Slayer:**
 
@@ -37978,13 +37980,13 @@ O Slayer chegou à ponte pelo elevador. A primeira coisa que fez foi olhar para 
 
 — As equipes do perímetro estão respondendo. O corredor de serviço está vazio.
 
-O Price abriu um canal interno.
+Price chamou as equipes no canal interno.
 
 **Price:**
 
 — BRAVO, verificação visual do lado leste. Sem aproximação. CHARLIE, mantenham os veículos prontos no hangar. Médica, equipe de prontidão no convés quatro.
 
-As respostas chegaram uma a uma. Ninguém disparou alarme. Ninguém desceu para a floresta.
+As confirmações vieram uma de cada vez. Nenhum alarme soou. Ninguém desceu à mata.
 
 **Kratos:**
 
@@ -37998,7 +38000,7 @@ As respostas chegaram uma a uma. Ninguém disparou alarme. Ninguém desceu para 
 
 — Eu sei o cheiro.
 
-O Slayer olhou para ele. A mão do Kratos estava longe das lâminas, mas os ombros estavam tensos.
+Slayer se voltou para Kratos. As mãos estavam longe das lâminas, os ombros tensos.
 
 **Slayer:**
 
@@ -38008,13 +38010,13 @@ O Slayer olhou para ele. A mão do Kratos estava longe das lâminas, mas os ombr
 
 — Certo.
 
-O Shockwave ampliou o mapa da floresta. Uma marca vermelha piscava entre as árvores, sem se mover. O Price repetiu a ordem: ninguém se aproxima sem autorização. No salão, a quinta noite continuava terminando como uma festa.
+No mapa ampliado por Shockwave, uma marca vermelha pulsava entre as árvores sem sair do lugar. Price reiterou que ninguém devia se aproximar sem autorização. Lá embaixo, a quarta noite se despedia sem que os convidados percebessem a movimentação na ponte.
 
-Na ponte, a Baluarte esperava pela confirmação.
+A Baluarte ainda aguardava confirmação.
 
 ### A cozinha depois da música
 
-Quando a festa terminou, Akeno voltou ao convés quatro sem a xícara. Encontrou o Price na cozinha, lavando duas canecas que não eram dele. A Rias estava sentada na bancada, descalça, com os sapatos de festa no chão.
+Uma noite depois, ao fim da quinta festa, Akeno voltou ao convés quatro sem a xícara que servira ao pai. Price lavava na cozinha duas canecas que não eram dele. Descalça, Rias se sentara na bancada, os sapatos de festa largados no chão.
 
 **Price:**
 
@@ -38032,7 +38034,7 @@ Quando a festa terminou, Akeno voltou ao convés quatro sem a xícara. Encontrou
 
 — Voltei.
 
-Ela disse como se ainda estivesse verificando se aquilo era permitido. Price secou as mãos numa toalha e colocou água para ferver.
+Pela maneira como pronunciou a palavra, ainda parecia em dúvida se tinha esse direito. Price enxugou as mãos na toalha e pôs água para ferver.
 
 **Price:**
 
@@ -38050,7 +38052,7 @@ Ela disse como se ainda estivesse verificando se aquilo era permitido. Price sec
 
 — Não sei. Quando cheguei perto, não queria mais.
 
-Rias desceu da bancada e ficou ao lado dela. Não tentou abraçá-la, nem preencher o silêncio. A Akeno apoiou as mãos na mesa.
+Rias desceu da bancada e ficou ao lado dela. Até um abraço podia esperar. Akeno apoiou as duas mãos na mesa.
 
 **Akeno:**
 
@@ -38068,7 +38070,7 @@ Rias desceu da bancada e ficou ao lado dela. Não tentou abraçá-la, nem preenc
 
 — Não. Quer dizer que você decide o que faz com o que aconteceu. Não ele.
 
-Akeno olhou para o comunicador no pulso. O canal continuava aberto, mas ninguém tinha chamado.
+Akeno consultou o canal no pulso. Continuava aberto. Ninguém chamara.
 
 **Akeno:**
 
@@ -38086,7 +38088,7 @@ Akeno olhou para o comunicador no pulso. O canal continuava aberto, mas ninguém
 
 — Você tinha um botão.
 
-Ela respirou com mais calma. A chaleira começou a apitar. Price fez três chás: um para Akeno, um para Rias e um para si. O Slayer passou pela porta, conferiu que todas estavam bem e seguiu adiante.
+Akeno soltou o ar com mais calma. Ao apito da chaleira, Price preparou chá para ela, para Rias e para si. De passagem pela porta, Slayer conferiu se estavam bem e ia seguindo quando Akeno o chamou.
 
 **Akeno:**
 
@@ -38104,11 +38106,11 @@ Ela respirou com mais calma. A chaleira começou a apitar. Price fez três chás
 
 — Mas fico contente que voltou.
 
-Ele disse isso e continuou pelo corredor. Akeno segurou a caneca com as duas mãos. Não era uma solução. Era só uma noite em que ela pôde escolher, e isso já era alguma coisa.
+Ele seguiu pelo corredor. Akeno envolveu a caneca com as mãos. Daquela noite levaria ao menos a certeza de que fora dela a escolha.
 
 ### O que a equipe viu
 
-No caminho para a ponte, Price encontrou Soap e Ghost terminando o relatório da noite. Os dois tinham visto Akeno voltar, mas nenhum deles perguntou onde ela estivera.
+A caminho da ponte, Price encontrou Soap e Ghost às voltas com as últimas linhas do relatório. Ambos tinham visto Akeno voltar. Nenhum dos dois perguntara por onde ela andara.
 
 **Soap:**
 
@@ -38122,13 +38124,13 @@ No caminho para a ponte, Price encontrou Soap e Ghost terminando o relatório da
 
 — Isso importa.
 
-O Slayer, que vinha logo atrás, parou junto à porta.
+Logo atrás de Price, Slayer parou à porta.
 
 **Slayer:**
 
 — Importa mais do que o relatório.
 
-Soap ergueu os olhos do tablet.
+Soap desviou os olhos do tablet.
 
 **Soap:**
 
@@ -38146,9 +38148,9 @@ Soap ergueu os olhos do tablet.
 
 — Ela não nos deve uma explicação.
 
-O Price assentiu e guardou a cópia do relatório. A conversa mudou para a manutenção dos comunicadores, mas Akeno ainda estava no corredor quando ouviu a última frase. Ela não entrou. Só respirou fundo e seguiu para o quarto.
+Price guardou a cópia do relatório e passou à manutenção dos comunicadores. Ainda no corredor, Akeno ouvira as últimas palavras de Slayer. Seguiu para o quarto sem entrar, respirando fundo.
 
-Na ponte, o Shockwave projetou a leitura da floresta. Kratos confirmou que o cheiro era antigo, mas fraco. O Slayer decidiu manter a equipe em alerta sem interromper a festa.
+O cuidado com o que se podia afirmar vinha desde o alerta da madrugada anterior. Na ponte, diante da projeção da floresta, Kratos descrevera o cheiro como antigo, embora fraco. Slayer decidira manter a equipe de prontidão sem interromper a festa.
 
 **Shockwave:**
 
@@ -38174,13 +38176,13 @@ Na ponte, o Shockwave projetou a leitura da floresta. Kratos confirmou que o che
 
 — Obrigado.
 
-O comandante ficou na ponte até as leituras estabilizarem. Quando o Price ofereceu substituir seu turno, ele aceitou por uma hora. Não discutiu. O Shockwave registrou a troca e não fez comentário.
+Naquela madrugada, Slayer ficara na ponte até as leituras se estabilizarem. Quando Price se oferecera para cobrir uma hora do turno, ele aceitara sem discutir. Shockwave registrara a troca sem comentários.
 
 ### A valsa na ponte
 
-Depois de deixar o chá na cozinha, Akeno voltou à ponte. O rádio do Bumblebee ainda tocava a valsa do palácio, baixa o bastante para não atrapalhar os operadores. Ela ficou perto da porta, sem entrar no espaço de trabalho.
+Agora, terminada a quinta noite, era a valsa do palácio que ainda se ouvia na ponte, transmitida baixinho pelo rádio de Bumblebee. Depois de deixar o chá na cozinha, Akeno voltou até ali. Ficou à porta, fora do espaço dos operadores.
 
-O V fechou o livro. O Hajime tirou os pés do painel. O Price percebeu primeiro.
+Price foi o primeiro a notá-la. V fechou o livro e Hajime tirou os pés do painel.
 
 **Price:**
 
@@ -38190,7 +38192,7 @@ O V fechou o livro. O Hajime tirou os pés do painel. O Price percebeu primeiro.
 
 — Daqui está bom.
 
-O Slayer se aproximou, mas parou a uma distância confortável.
+Slayer se aproximou só o suficiente para conversar sem invadir o espaço dela.
 
 **Slayer:**
 
@@ -38208,7 +38210,7 @@ O Slayer se aproximou, mas parou a uma distância confortável.
 
 — Não. Só queria ouvir a música mais um pouco.
 
-O Bumblebee aumentou o volume um ponto. A melodia preencheu a ponte sem cobrir os sons dos painéis. Akeno fechou os olhos por alguns segundos.
+Bumblebee subiu o volume um ponto. A valsa se espalhou pela ponte, misturada aos sons dos painéis. Por alguns segundos, Akeno fechou os olhos.
 
 **Price:**
 
@@ -38218,7 +38220,7 @@ O Bumblebee aumentou o volume um ponto. A melodia preencheu a ponte sem cobrir o
 
 — Muito. Minha mãe cantarolava quando eu era pequena.
 
-O Slayer ficou quieto. O Price deixou que ela conduzisse a conversa.
+Nem Slayer nem Price tentaram adivinhar aonde ela queria chegar.
 
 **Akeno:**
 
@@ -38236,7 +38238,7 @@ O Slayer ficou quieto. O Price deixou que ela conduzisse a conversa.
 
 — Então não decida.
 
-Ela abriu os olhos. A música terminou. O Slayer não pediu que ficasse, e ela não precisou inventar uma desculpa para sair.
+Quando abriu os olhos, a música tinha acabado. Ninguém lhe pediu que ficasse. Podia ir embora sem inventar uma desculpa.
 
 **Akeno:**
 
@@ -38254,7 +38256,7 @@ Ela abriu os olhos. A música terminou. O Slayer não pediu que ficasse, e ela n
 
 — O Hajime lembra por você.
 
-O Hajime resmungou algo sobre não ser babá de botão. Akeno riu, despediu-se e voltou aos aposentos. O Price esperou a porta fechar antes de perguntar ao Slayer se ele queria ouvir outra música. O comandante respondeu que sim.
+Hajime resmungou que não era babá de botão. Akeno saiu rindo, despediu-se e voltou aos aposentos. Só quando a porta se fechou Price perguntou a Slayer se queria ouvir outra música. Queria.
 
 <!-- fim do capítulo 56 -->
 
