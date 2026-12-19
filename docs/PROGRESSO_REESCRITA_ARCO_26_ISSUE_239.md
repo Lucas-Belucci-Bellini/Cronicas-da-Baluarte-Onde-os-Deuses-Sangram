@@ -8,8 +8,8 @@ Referências: [#239](https://github.com/Lucas-Belucci-Bellini/Cronicas-da-Baluar
 - Fase 1 integrada no PR #253. Fase 2 em revisão no PR #263.
 - Branch: `codex/issue-239-reescrita`.
 - Fase 1 concluída com 30/30 capítulos reescritos e conferidos contra `dea9908`. As revisões de 19–21 mantêm a reescrita do PR #241 e corrigem detalhes de continuidade.
-- Fase 2: 18/30 (31–60).
-- Acumulado de 48/60 capítulos reescritos e conferidos.
+- Fase 2: 20/30 (31–60).
+- Acumulado de 50/60 capítulos reescritos e conferidos.
 - Comentários da issue #239 estabelecem ainda fases 3 (61–90), 4 (91–120) e 5 (121–150), a executar em sequência após conclusão das anteriores.
 
 ## Contagens e commits
@@ -66,6 +66,8 @@ Contagem por tokens separados por espaços em branco, incluindo cabeçalhos e id
 | Capítulo 46 — O treino com o Tannin | 3401 | 3195 | Reescrito e conferido | `05e0cca` |
 | Capítulo 47 — A irmã da Koneko | 3327 | 3149 | Reescrito e conferido | `85d5fa9` |
 | Capítulo 48 — Os jovens demônios | 3359 | 3179 | Reescrito e conferido | `85d5fa9` |
+| Capítulo 49 — A festa | 3521 | 3265 | Reescrito e conferido | `e847251` |
+| Capítulo 50 — Balance Breaker | 3267 | 3159 | Reescrito e conferido | `e847251` |
 
 ## Comparação editorial dos capítulos 1–4
 
@@ -162,6 +164,11 @@ Cada original foi lido integralmente antes da substituição. Os nove capítulos
 - **47** — Mantidos o desmaio, a história de Kuroka como Koneko a conhece, a notícia de Igris, a escolha do novo treino, as duas visitas de Akeno a Price e o convite como condição da travessia. Explicitado o trajeto do oito ao quatro. Diferenciados o relato de Koneko e a incerteza quanto à presença na floresta.
 - **48** — Preservados o contato visual de Sona, a recepção, Sairaorg, os dois olhares de Diodora, o acordo de observação, os sonhos, a escola, a resposta ao ancião, a confirmação da travessia e as duas festas. Corrigida a saída prematura de Sirzechs antes da conversa sobre a lista, assim como a contagem de palavras no aviso de Ghost.
 
+## Comparação editorial dos capítulos 49–50
+
+- **49** — Preservados os trajes, as apresentações no hotel, o rádio de Sona, o diálogo com Sairaorg, a dança de Price, a vigilância e a chegada de Kuroka e Bikou. Unificadas as duas versões da saída de Issei e Rias atrás de Koneko.
+- **50** — Mantidos o relato de Kuroka, a escolha de Koneko diante do ki, o despertar do Balance Breaker, o aceno de Slayer, o recuo, a volta, a apresentação ao conselho e o aviso sobre Odin e Zeus. A confirmação de que a ameaça acabou vem após a retirada e o atendimento de Asia. Price distingue a ausência de intervenção na luta do socorro posterior.
+
 ## Pendências de continuidade
 
 - O arquivo temporário antigo 22–24 não foi adotado automaticamente: tinha compressões e mudanças factuais em relação ao original.
@@ -169,7 +176,7 @@ Cada original foi lido integralmente antes da substituição. Os nove capítulos
 ## Validação
 
 - Numeração 1–150 íntegra e ordenada.
-- Capítulos 49–150 idênticos byte a byte, nos blobs Git, à base `a9e85e3`.
+- Capítulos 51–150 idênticos byte a byte, nos blobs Git, à base `a9e85e3`.
 - Nenhum outro arco ou arquivo narrativo de equipes alterado neste lote.
 - `git diff --check` passou nos commits narrativos.
 - `npm test --prefix site`: 14/14 após normalizar apenas as quebras de linha da cópia local para o formato LF do Git. A primeira execução com CRLF falhou no extrator do arsenal; o teste da base com LF passou. Não houve correção de código fora do escopo.
@@ -178,4 +185,4 @@ Cada original foi lido integralmente antes da substituição. Os nove capítulos
 
 ## Retomada exata
 
-Continuar pelo capítulo 49, A festa. Distinguir a festa dos jovens no hotel da recepção maior e seguir até a transição 60–61.
+Continuar pelo capítulo 51, Zeus e Kratos. A festa grande tem cinco noites. Conferir até a passagem ao 61.

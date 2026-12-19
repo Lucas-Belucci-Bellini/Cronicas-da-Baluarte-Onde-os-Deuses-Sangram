@@ -179895,7 +179895,9 @@ Dessa vez, Sirzechs se levantou para ir embora de vez. À porta, tornou a olhar 
 
 ### Cada um do seu jeito
 
-Na Infinity, a preparação começou no convés quatro, três horas antes da festa. O Price tinha avisado que a ida era voluntária. Mesmo assim, o corredor diante do alojamento de visitantes ficou cheio de gente procurando as próprias botas, ajeitando mangas e perguntando quem tinha visto seus comunicadores. Ninguém abriu o armário de trajes de gala: o convite de Sirzechs não mudava o jeito de a Baluarte entrar num salão.
+Três horas antes da festa, já era difícil atravessar o corredor em frente ao alojamento de visitantes no convés quatro. Price deixara claro que só iria quem quisesse. Pelo número de pessoas procurando botas, acertando as mangas ou perguntando pelos comunicadores, muita gente queria.
+
+O armário dos trajes de gala permaneceu fechado.
 
 **Soap:**
 
@@ -179913,7 +179915,7 @@ Na Infinity, a preparação começou no convés quatro, três horas antes da fes
 
 — Continua sendo a sua farda. E é com ela que você vai.
 
-O Soap olhou para a Tessia, que vestia a roupa de serviço da TANGO. Ela ajeitou a manga para deixar a linha verde costurada aparecer.
+Soap procurou apoio em Tessia. Já de uniforme de serviço da TANGO, ela acertou a manga para deixar bem à vista a linha verde da costura.
 
 **Tessia:**
 
@@ -179923,7 +179925,7 @@ O Soap olhou para a Tessia, que vestia a roupa de serviço da TANGO. Ela ajeitou
 
 — Então está decidido.
 
-Do outro lado, a Erika lembrava à equipe JULIETT que ninguém precisava trocar o uniforme de escola para agradar a um salão. O Tatsuya ajeitou a gola sem responder. A Miyuki disse que, se todos fossem assim, ao menos pareceriam uma equipe.
+Do outro lado do corredor, Erika defendia que a JULIETT não tinha de trocar o uniforme da escola só para agradar aos convidados do salão. Tatsuya ajeitou a gola em silêncio. Miyuki observou que, se todos fossem assim, pelo menos pareceriam uma equipe.
 
 **Erika:**
 
@@ -179937,7 +179939,7 @@ Do outro lado, a Erika lembrava à equipe JULIETT que ninguém precisava trocar 
 
 — É um problema diferente.
 
-O Dante apareceu com o casaco vermelho já vestido. O Price olhou para ele, para o casaco e para a escova de roupa que o Dante carregava.
+Dante chegou de casaco vermelho. Price estranhou o que ele trazia na mão. Uma escova de roupa.
 
 **Price:**
 
@@ -179955,7 +179957,7 @@ O Dante apareceu com o casaco vermelho já vestido. O Price olhou para ele, para
 
 — Pode dizer isso mais alto. A festa toda precisa saber.
 
-O Slayer apareceu na porta com a armadura de sempre, conferindo a trava da luva e o comunicador. A arma permanecia no suporte do equipamento, pronta para o turno na ponte. O Price olhou para ele e assentiu.
+Slayer surgiu à porta com a armadura de sempre. Conferia a trava da luva e o comunicador. A arma seguia presa ao suporte do equipamento para o turno na ponte. Price o cumprimentou com um aceno.
 
 **Price:**
 
@@ -179985,7 +179987,7 @@ O Slayer apareceu na porta com a armadura de sempre, conferindo a trava da luva 
 
 — A versão menos divertida venceu.
 
-O Slayer conferiu o rádio do Price, depois o de Soap e o de Ghost. Não pediu que ninguém sorrisse nem que decorasse uma lista de títulos. Só lembrou que os convidados eram jovens e não precisavam ser impressionados.
+Slayer conferiu os rádios de Price, Soap e Ghost. Poupou os três de decorar títulos e ensaiar sorrisos. Bastava lembrar que iam à festa de um grupo de jovens e que nenhum deles precisava sair de lá impressionado.
 
 **Slayer:**
 
@@ -180023,7 +180025,7 @@ O Slayer conferiu o rádio do Price, depois o de Soap e o de Ghost. Não pediu q
 
 — Então retiro o que disse.
 
-Rias esperava perto da rampa, já vestida para a festa. Antes de sair, o Slayer chamou-a.
+Já vestida para a festa, Rias esperava junto à rampa quando Slayer a chamou.
 
 **Slayer:**
 
@@ -180053,23 +180055,21 @@ Rias esperava perto da rampa, já vestida para a festa. Antes de sair, o Slayer 
 
 — Não prometo.
 
-Ela riu e atravessou o portal com os outros. O Slayer ficou na rampa até a luz azul desaparecer. Depois voltou à ponte, onde a festa podia ser acompanhada sem que a Baluarte ocupasse o centro dela.
+Rias atravessou o portal rindo. Slayer esperou na rampa até o último convidado passar e a luz azul se desfazer. Voltou então à ponte, de onde poderia acompanhar a festa sem desviar a atenção dos anfitriões.
 
-A festa foi no salão grande de um hotel da capital, no décimo quarto dia. O hotel era alto, de pedra escura, com janelas douradas, e tinha sido reservado inteiro pelas famílias para a reunião dos jovens demônios.
+Na capital, as famílias tinham reservado um hotel inteiro para o décimo quarto dia da visita. Era um edifício alto, de pedra escura e janelas douradas. No salão principal, os jovens demônios esperavam os convidados.
 
-A Baluarte foi como era. Uniformes de serviço, armas presas ao equipamento e comunicadores ativos. O convite dizia festa; não dizia que a equipe precisava fingir ser outra coisa.
+Quem aceitou o convite de Sirzechs chegou de uniforme, com os comunicadores ligados e as armas presas ao equipamento.
 
-Não todo mundo. O Price tinha dito "quem quiser". E quem quis foi.
+Os homens da 141 usavam as fardas verde-escuras de serviço, o emblema no ombro e as botas de sempre. Price, claro, não abriu mão do chapéu. Na TANGO, a linha verde na manga de Tessia se repetia na dos companheiros. A JULIETT veio da forma que Miyuki sugerira, toda de uniforme escolar, com Erika reclamando dos olhares pelo caminho. À frente da LIMA, vestida de preto, Anos distribuía sorrisos como se fosse o dono do hotel.
 
-A 141 desceu de farda de serviço, verde-escura, com o remendo no ombro e as botas de sempre. O Price de chapéu, porque convite nenhum fazia ele tirar o chapéu. A TANGO desceu com a linha verde costurada na manga, a Tessia sem trocar a roupa que escolhera para trabalhar. A JULIETT desceu de uniforme de escola, porque era o que usavam todos os dias, e a Erika reclamou dos olhares no caminho inteiro. A LIMA desceu de roupa preta, com o Anos na frente, sorrindo para todo mundo como se o hotel fosse dele.
+Optimus e BT, grandes demais para o salão, ficaram no hangar diante da tela. Cooper levou pipoca para os dois. Nenhum deles comia.
 
-O Optimus não desceu, porque não cabia no salão. O BT também não. Os dois ficaram no hangar, assistindo pela tela, e o Cooper levou pipoca para os dois, que não comiam.
+Kezess escolheu a túnica clara. Windsom trouxe o vaso.
 
-O Kezess desceu de túnica clara. O Windsom desceu com o vaso.
+Dante carregava a espada às costas, sobre o casaco vermelho. Deadpool, também de vermelho, mantinha as armas nos coldres e o rádio ligado.
 
-E o Dante desceu de casaco vermelho, com a espada às costas. O Deadpool manteve o traje vermelho, as armas nos coldres e o rádio ligado.
-
-Claro.
+À entrada, Price voltou ao assunto do casaco.
 
 **Price:**
 
@@ -180087,7 +180087,7 @@ Claro.
 
 — Olha. Eu lavei.
 
-O Price olhou para o casaco. Estava lavado. Era vermelho do mesmo jeito. Não exigiu outra roupa.
+Price inspecionou o tecido. Estava mesmo lavado. Continuava tão vermelho quanto antes. Desistiu de sugerir outra roupa.
 
 **Price:**
 
@@ -180099,63 +180099,63 @@ O Price olhou para o casaco. Estava lavado. Era vermelho do mesmo jeito. Não ex
 
 ### O salão
 
-O salão era enorme. Lustres de cristal. Mesas compridas cobertas de toalha branca. Comida de todos os tipos. Música de cordas tocando num canto. E gente. Muita gente bem vestida olhando para muita gente bem vestida, como o Sirzechs tinha dito.
+Lustres de cristal iluminavam as longas mesas de toalhas brancas e as travessas de comida que pareciam não ter fim. Num canto, músicos tocavam instrumentos de cordas. E por todo o imenso salão, exatamente como Sirzechs previra, gente bem vestida olhava para gente bem vestida.
 
-Quando a Baluarte entrou, o salão ficou quieto.
+A entrada da Baluarte cortou as conversas.
 
-Do mesmo jeito que o refeitório do convés seis tinha ficado quieto quando o grupo da Rias entrou, no primeiro dia a bordo. Uma onda. As mesas perto da porta primeiro. Depois as do meio. Depois as do fundo.
+Rias reconheceu de imediato o silêncio que se espalhava das mesas junto à porta às do centro e daí até o fundo. No primeiro café da manhã no convés seis, quem atravessara o salão sob todos aqueles olhos fora o grupo dela.
 
-E então, no meio do salão, o Sirzechs levantou a taça.
+Do meio dos convidados, Sirzechs ergueu a taça.
 
 **Sirzechs:**
 
 — Senhores. Senhoras. Os convidados da casa Gremory.
 
-E bebeu.
+Bebeu um gole.
 
-E o salão voltou a fazer barulho. Devagar. Uma onda ao contrário.
+As conversas recomeçaram pelo fundo e fizeram o caminho de volta até a porta.
 
 ### O Sirzechs apresenta
 
-O Sirzechs subiu três degraus da escadaria do salão e bateu de leve numa taça com uma colher.
+Sirzechs subiu três degraus da escadaria e tocou de leve a borda da taça com uma colher.
 
-O salão foi ficando quieto. Os jovens demônios, os pais deles que tinham vindo junto, os criados, a música de cordas no canto. Todo mundo virou para a escada.
+Primeiro se calaram os jovens, depois os pais e os criados. Quando os últimos acordes se extinguiram no canto do salão, todos olhavam para a escada.
 
 **Sirzechs:**
 
 — Boa noite. Eu prometi a algumas pessoas que ia explicar o que está em cima do castelo do meu pai. Eu achei que era melhor explicar com eles aqui.
 
-Ele estendeu a mão para o grupo de uniforme escuro, parado perto da porta.
+Com a palma aberta, indicou a comitiva que esperava perto da entrada.
 
 **Sirzechs:**
 
 — Esta é a Baluarte.
 
-Silêncio.
+Deu tempo para que ouvissem o nome.
 
 **Sirzechs:**
 
-— Eles vieram de muitos mundos. Eles moram numa nave de vinte e seis quilômetros que passou pelo corredor sem trem, porque foi convidada. Eu convidei. Eles não querem território. Não querem peças. Não querem servos. Eu perguntei, e o capitão deles me disse: nada.
+— Vieram de muitos mundos. Vivem numa nave de vinte e seis quilômetros que atravessou o corredor sem trem porque foi convidada. Por mim. Perguntei ao capitão o que queriam em troca. Terras? Peças? Servos? A resposta foi “nada”.
 
-Ele foi chamando, um por um. Do jeito que a Rias tinha feito no quadro do clube, um mês antes, com fotos e nomes. Só que agora as pessoas estavam ali.
+Começou a chamar um por um. Rias fizera coisa parecida um mês antes, com nomes e fotografias no quadro do clube. Agora, a cada nome, alguém respondia ali mesmo.
 
 **Sirzechs:**
 
 — Capitão John Price. Que me serviu chá do mercado da esquina e me deixou com vergonha do chá do meu pai.
 
-O Price levantou a taça de suco. Uma risada baixa correu o salão.
+Price brindou com a taça de suco. Um riso discreto percorreu o salão.
 
 **Sirzechs:**
 
 — Arthur Leywin, da equipe TANGO, e a Sylvie. Que é um dragão. Por favor, não chamem de bicho.
 
-A Sylvie abriu um olho dourado no ombro do Arthur. Um nobre jovem, perto da mesa de doces, deu um passo para trás.
+No ombro de Arthur, Sylvie abriu um olho dourado. Perto da mesa de doces, um jovem nobre recuou um passo.
 
 **Sirzechs:**
 
-— Anos Voldigoad. Da LIMA. Que é Rei Demônio no mundo dele. E que me avisou que, se alguém aqui disser que ele não é, ele não vai se ofender. Vai só achar engraçado.
+— Anos Voldigoad, da LIMA. Rei Demônio no mundo dele. Pediu que eu avisasse que, se alguém aqui duvidar do título, ele não vai se ofender. Vai achar engraçado.
 
-O Anos fez uma reverência elegante. Atrás dele, a Misa levantou a faixa bordada do fã-clube. O salão inteiro murmurou.
+Anos se curvou com elegância. Às costas dele, Misa ergueu a faixa bordada do fã-clube sob um coro de murmúrios.
 
 **Sirzechs:**
 
@@ -180165,33 +180165,37 @@ O Anos fez uma reverência elegante. Atrás dele, a Misa levantou a faixa bordad
 
 — Eu disse quatro!
 
-O salão riu. De verdade, desta vez.
+Dessa vez a gargalhada foi geral.
 
-O Sirzechs continuou. A JULIETT, com o Tatsuya quieto e a Miyuki sorrindo. A KILO, com o Kojou bocejando e a Yukina dando um cutucão nele. A Rory da DELTA, de preto, com a alabarda encostada numa coluna, que um criado não conseguiu tirar do lugar quando tentou guardar. O Soap, que fez uma reverência exagerada e quase derrubou uma bandeja. A Shea, que acenou com as duas orelhas. A Saber, de armadura azul, que fez a Xenovia, do outro lado do salão, endireitar as costas sem perceber.
+À menção da JULIETT, Miyuki sorriu por ela e por Tatsuya, que permaneceu calado. Na vez da KILO, Yukina deu uma cotovelada em Kojou no meio de um bocejo.
 
-E, no fim, ele olhou para fora. Para a janela alta do salão. Para o céu roxo.
+Rory, da DELTA, viera de preto. Um criado já tentara guardar a alabarda que ela deixara junto a uma coluna. Não conseguira tirá-la do lugar.
+
+Soap exagerou tanto na reverência que quase derrubou uma bandeja. Shea acenou com as duas orelhas. Do outro lado do salão, Xenovia endireitou as costas por reflexo ao ver Saber de armadura azul.
+
+Por fim, Sirzechs procurou o céu roxo pelas janelas altas.
 
 **Sirzechs:**
 
-— E quem manda neles não está aqui hoje. Ele disse que vocês precisam ver eles primeiro. Sem ele na porta.
+— O comandante deles não veio hoje. Disse que vocês precisavam conhecer a equipe primeiro. Sem ele na porta.
 
-Um velho, do fundo do salão, perguntou alto:
+Do fundo do salão, um dos velhos ergueu a voz.
 
 **Velho:**
 
 — E quando nós vamos ver ele?
 
-O Sirzechs sorriu.
+Sirzechs sorriu para o ancião.
 
 **Sirzechs:**
 
 — Na festa grande. Ele prometeu que desce.
 
-O salão ficou quieto um segundo. Depois a música de cordas voltou. E, devagar, os jovens demônios começaram a andar na direção do grupo de uniforme escuro. Uns com medo. Uns com curiosidade. Uma moça da família Agares foi direto até a Rory perguntar sobre a alabarda que ela carregava. Um rapaz da família Glasya-Labolas perguntou ao Soap se aquilo na cintura dele era arma de verdade. O Soap disse que sim. O rapaz perguntou se podia ver. O Price disse que não.
+Após uma breve pausa, as cordas retomaram a música. Os primeiros jovens se aproximaram da comitiva, uns receosos, outros curiosos. Uma moça dos Agares foi direto perguntar a Rory sobre a alabarda. Um rapaz dos Glasya-Labolas quis saber se a arma na cintura de Soap era de verdade. Soap disse que sim. Quando o rapaz pediu para ver, Price disse que não.
 
 ### A conversa começa
 
-Rias não precisou chamar todo mundo para perto. Fez o que fazia no clube: foi de grupo em grupo, apresentou os nomes e deixou que as conversas seguissem sozinhas.
+Rias fez como no clube. Circulou entre os grupos, apresentou quem ainda não se conhecia e deixou as conversas seguirem por conta própria.
 
 **Rias:**
 
@@ -180209,7 +180213,7 @@ Rias não precisou chamar todo mundo para perto. Fez o que fazia no clube: foi d
 
 — Ah. Isso eu posso mostrar.
 
-Ele explicou o comunicador, sem abrir canais nem transmitir nada. A Sona anotou os nomes das teclas e perguntou como a nave conseguia manter contato com equipes em outros conveses. O Shockwave respondeu pelo fone de Soap antes que ele precisasse inventar.
+Sem abrir nenhum canal nem transmitir, Soap apresentou o comunicador. Sona anotou os nomes das teclas e perguntou como as equipes se comunicavam entre os conveses. Antes que Soap precisasse improvisar, ouviu a resposta de Shockwave no fone.
 
 **Soap:**
 
@@ -180223,7 +180227,7 @@ Ele explicou o comunicador, sem abrir canais nem transmitir nada. A Sona anotou 
 
 — Eu sei. Mas “o botão grande” é mais rápido.
 
-Perto da janela, Serafall encontrou Deadpool. Eles compararam as varinhas, as espadas e as sobremesas da festa. O Deadpool tentou convencê-la de que o sundae era uma arma diplomática. A Serafall disse que já sabia disso antes dele nascer.
+Perto da janela, Serafall e Deadpool comparavam varinhas, espadas e sobremesas. Quando Deadpool tentou convencê-la do valor diplomático de um sundae, Serafall garantiu que sabia disso desde antes de ele nascer.
 
 **Serafall:**
 
@@ -180241,7 +180245,7 @@ Perto da janela, Serafall encontrou Deadpool. Eles compararam as varinhas, as es
 
 — Com a sobremesa.
 
-A alguns passos, o Sairaorg conversava com Arthur. Não falaram de títulos nem de herança. O Sairaorg perguntou sobre treinamento físico. Arthur respondeu que, na TANGO, resistência e controle importavam mais do que força isolada.
+A poucos passos dali, Sairaorg aproveitou a oportunidade de conversar com Arthur para perguntar sobre treino físico. Títulos e sucessão ficaram de fora. Arthur explicou que na TANGO a resistência e o controle valiam mais que a força por si só.
 
 **Sairaorg:**
 
@@ -180259,9 +180263,9 @@ A alguns passos, o Sairaorg conversava com Arthur. Não falaram de títulos nem 
 
 — Eu tento não desperdiçar o que aprendi.
 
-O Sairaorg assentiu, satisfeito com a resposta. A Xenovia ouviu metade da conversa e olhou para a Saber. As duas começaram a discutir postura e equilíbrio como se o salão tivesse virado uma sala de treino.
+Sairaorg assentiu, satisfeito. Xenovia ouviu metade da conversa, trocou um olhar com Saber e em pouco tempo as duas já discutiam postura e equilíbrio com a mesma concentração dos treinos no oito.
 
-No centro, o Issei mostrou ao Saji o braço esquerdo. Não ativou o Balance Breaker; só explicou que o dragão falava com ele. O Saji não pareceu assustado. Quis saber se o Issei podia pedir ao Ddraig que repetisse a frase, e o Issei respondeu que aquilo não funcionava como um gravador.
+No centro do salão, Issei mostrou a Saji o braço esquerdo. Sem recorrer ao Balance Breaker, contou como ouvia a voz do dragão. Saji, longe de se assustar, pediu que Ddraig repetisse a última frase. Issei tentou explicar que o dragão não funcionava como um gravador.
 
 **Ddraig:**
 
@@ -180279,9 +180283,9 @@ No centro, o Issei mostrou ao Saji o braço esquerdo. Não ativou o Balance Brea
 
 *Tudo bem. Ele perguntou com educação.*
 
-O Saji sorriu como se tivesse recebido uma resposta em voz alta. Rias viu a cena de longe e relaxou os ombros. A festa não tinha virado uma negociação e a Baluarte não parecia um bloco único de gente armada. Eram pessoas conversando, com limites claros e assuntos próprios.
+Saji sorriu como se tivesse ouvido a resposta em voz alta. De longe, Rias sentiu os ombros relaxarem. Temera passar a festa inteira negociando em nome dos visitantes. Agora, aonde quer que olhasse, cada um deles já tinha encontrado assunto e companhia.
 
-Na ponte da Infinity, Slayer acompanhava o canal que Soap abrira para a tripulação em serviço. Price, no salão, escutava pelo comunicador. Soap passou pela imagem carregando dois pratos.
+Na ponte da Infinity, Slayer acompanhava pelo canal que Soap abrira para os colegas de turno. No salão, Price escutava pelo comunicador. Foi quando Soap cruzou a imagem com dois pratos na mão.
 
 **Slayer (pelo comunicador):**
 
@@ -180315,11 +180319,11 @@ Na ponte da Infinity, Slayer acompanhava o canal que Soap abrira para a tripula�
 
 — É o primeiro passo.
 
-O Price desligou o som antes que a discussão se transformasse em uma campanha por sobremesas.
+Price cortou o som antes que começasse uma campanha em defesa da sobremesa.
 
 ### A Rias e o Price
 
-A Rias achou o Price perto da janela, de chapéu, com uma taça de suco na mão.
+Rias encontrou o capitão junto à janela, ainda de chapéu e com a taça de suco na mão.
 
 **Rias:**
 
@@ -180337,7 +180341,9 @@ A Rias achou o Price perto da janela, de chapéu, com uma taça de suco na mão.
 
 — Para vocês.
 
-A Rias ficou do lado dele. Olhou o salão. A Xenovia tinha achado a Saber e as duas estavam num canto, de costas retas, conversando sobre alguma coisa com as mãos, desenhando golpes no ar. O Kiba estava com a Erika perto da mesa de doces, os dois discutindo quem tinha durado mais na sala de treino. A Asia estava com a Ellie, que tinha descido de vestido rosa e fita no pulso, segurando a mão dela, mostrando os lustres. O Issei estava com o Dante, perto do buffet de sobremesa. Claro.
+Ao lado dele, Rias acompanhou o movimento do salão. Num canto, Xenovia e Saber já desenhavam golpes no ar, as costas muito retas. Perto dos doces, Kiba e Erika discutiam quem aguentara mais tempo na sala de treino. De vestido rosa, com a fita no pulso, Ellie segurava a mão de Asia e lhe mostrava os lustres.
+
+Quanto a Issei, nem precisou procurar. Estava com Dante no bufê de sobremesas.
 
 **Rias:**
 
@@ -180351,7 +180357,7 @@ A Rias ficou do lado dele. Olhou o salão. A Xenovia tinha achado a Saber e as d
 
 — Por terem vindo.
 
-O Price tomou um gole do suco.
+Price molhou os lábios no suco.
 
 **Price:**
 
@@ -180365,7 +180371,7 @@ O Price tomou um gole do suco.
 
 — Ele está vendo.
 
-A Rias olhou pela janela. Para o céu da capital. Longe, depois das montanhas, a mancha escura comprida, parada.
+Para além das luzes da capital e da linha das montanhas, Rias distinguiu a mancha comprida e imóvel da Infinity.
 
 **Rias:**
 
@@ -180377,7 +180383,7 @@ A Rias olhou pela janela. Para o céu da capital. Longe, depois das montanhas, a
 
 ### Uma dança entre uniformes
 
-A Sona aproximou-se da janela com duas taças de suco. Entregou uma à Rias e ficou do lado dela, olhando para a mancha da Infinity sobre o vale.
+Sona trouxe duas taças de suco. Entregou uma à amiga e se pôs a contemplar com ela a silhueta da nave sobre o vale.
 
 **Sona:**
 
@@ -180399,7 +180405,7 @@ A Sona aproximou-se da janela com duas taças de suco. Entregou uma à Rias e fi
 
 — Que risco também pode ser não conhecer alguém antes de decidir o que ele quer.
 
-Rias sorriu. A Sona ajeitou os óculos, como se não tivesse certeza se aquilo contava como uma vitória.
+Rias sorriu. Sona ajeitou os óculos, ainda em dúvida se podia contar aquilo como uma vitória.
 
 **Sona:**
 
@@ -180421,7 +180427,7 @@ Rias sorriu. A Sona ajeitou os óculos, como se não tivesse certeza se aquilo c
 
 — Esse é o meu receio.
 
-Do outro lado do salão, Serafall já puxava o Deadpool para perto da música. Ele olhou para o Price em busca de ajuda. O Price levantou a taça num brinde e não se mexeu.
+Junto aos músicos, Serafall arrastava Deadpool para a pista. Ele pediu socorro a Price com os olhos. O capitão ergueu a taça num brinde e não saiu do lugar.
 
 **Deadpool:**
 
@@ -180435,13 +180441,13 @@ Do outro lado do salão, Serafall já puxava o Deadpool para perto da música. E
 
 — A diferença é discutível.
 
-Serafall girou, a saia rosa se abrindo ao redor dela. Deadpool tentou acompanhar e quase esbarrou numa mesa. O Soap segurou a travessa antes que caísse, e o cozinheiro agradeceu com uma reverência.
+A saia rosa se abriu num giro. Deadpool tentou imitar o passo e por pouco não levou uma mesa junto. Soap salvou a travessa a tempo de merecer uma reverência do cozinheiro.
 
 **Serafall:**
 
 — Vem, Sona-chan!
 
-A Sona olhou para Rias, depois para a pista. Respirou fundo e aceitou a mão da irmã. A Rias ficou na janela por mais alguns segundos, então o Price estendeu a mão para ela.
+Sona olhou de Rias para a pista, tomou fôlego e aceitou a mão da irmã. Alguns segundos depois, para surpresa de Rias, Price lhe estendeu a dele.
 
 **Rias:**
 
@@ -180455,7 +180461,7 @@ A Sona olhou para Rias, depois para a pista. Respirou fundo e aceitou a mão da 
 
 — É um começo.
 
-Foram até a borda da pista, sem tentar acompanhar a música de cordas. A Rias ensinou dois passos simples; o Price contou o ritmo baixo, como se estivesse marcando uma caminhada.
+Na beirada da pista, Rias ensinou ao capitão dois passos simples. Sem muita relação com o que tocavam as cordas, Price começou a marcar o tempo baixinho, ao ritmo de uma caminhada.
 
 **Price:**
 
@@ -180469,9 +180475,9 @@ Foram até a borda da pista, sem tentar acompanhar a música de cordas. A Rias e
 
 — Então estou no meu elemento.
 
-O Sirzechs viu os dois e se juntou por alguns compassos. A Akeno puxou o Kiba, a Xenovia seguiu a Saber, e até a Koneko ficou alguns minutos perto da música, com o prato de doces nas mãos. O salão deixou de ser uma sala cheia de famílias observando a Baluarte. Virou uma festa de jovens tentando acompanhar o ritmo sem pisar nos pés uns dos outros.
+Sirzechs se juntou aos dois por alguns compassos. Akeno puxou Kiba para a dança e Xenovia foi atrás de Saber. Até Koneko passou uns minutos perto dos músicos com um prato de doces nas mãos. Os jovens que antes observavam os uniformes da Baluarte agora se concentravam em não pisar nos pés uns dos outros.
 
-Na ponte, o Slayer assistiu à transmissão. Quando o Price voltou a olhar para a câmera, o comunicador vibrou.
+Na ponte, Slayer continuava de olho na transmissão. Assim que Price voltou o rosto para a câmera, o comunicador vibrou.
 
 **Slayer (pelo comunicador):**
 
@@ -180495,53 +180501,53 @@ Na ponte, o Slayer assistiu à transmissão. Quando o Price voltou a olhar para 
 
 ### O gato
 
-A Koneko viu primeiro.
+Entre os convidados de Rias, Koneko foi a primeira a reparar no visitante.
 
-Estava sozinha, perto de uma das janelas altas do salão, com um prato de doce que não tinha comido. E, do lado de fora da janela, no parapeito, no escuro, tinha um gato.
+Afastara-se da música e estava sozinha perto de uma das janelas altas. Nem tinha tocado nos doces. Do outro lado do vidro, no escuro do parapeito, havia um gato.
 
-Preto. Pequeno. De olhos dourados.
+Pequeno, preto, de olhos dourados.
 
-Olhando para ela.
+Fitava Koneko.
 
-O prato caiu da mão da Koneko. Ninguém ouviu, porque a música estava alta.
+A música abafou o som do prato se espatifando no piso.
 
-O gato virou e pulou do parapeito para o jardim. E andou, devagar, sem pressa, em direção à floresta que ficava atrás do hotel.
+O gato se virou, saltou para o jardim e seguiu sem pressa rumo à floresta atrás do hotel.
 
-A Koneko foi atrás.
+Koneko saiu atrás dele.
 
-Issei viu o prato quebrado quando voltou da mesa de doces. Pela janela, enxergou Koneko entrando sozinha na trilha escura. Chamou Rias antes de sair; os dois seguiram sem gritar seu nome, para não assustá-la nem perder o caminho.
+Na volta da mesa de doces, Issei viu os cacos junto à janela.
 
 ### Antes de todo mundo
 
-O Issei viu a Koneko sair pela porta lateral do salão, rápido, de vestido, sem olhar para trás.
+Ao erguer os olhos, ainda viu Koneko atravessar depressa a porta lateral, o vestido acompanhando o passo. Ela nem olhou para trás.
 
-Ele largou o sundae na mesa. O Dante olhou para ele.
+Ele largou o sundae na mesa. Dante acompanhou a direção do olhar dele.
 
 **Dante:**
 
 — Vai.
 
-O Issei foi.
+Pela janela, Issei viu Koneko entrar sozinha na trilha escura. Chamou Rias e saiu pela lateral.
 
-A Rias viu o Issei sair. Largou a conversa com a Lady Venelana no meio de uma frase e foi atrás.
+Rias interrompeu a conversa com Venelana no meio de uma frase e o seguiu. Os dois evitaram gritar o nome de Koneko, com medo de assustá-la ou de perder o rastro na mata.
 
-Mas, antes de qualquer um deles, alguém já sabia.
+Outros já sabiam do gato havia mais tempo.
 
-No canto do salão, de farda de serviço e máscara, encostado na parede, o Ghost tinha visto o gato no parapeito dois minutos antes da Koneko. E, lá fora, na floresta, as sombras do Jin-Woo tinham visto o gato chegar uma hora antes. E, lá em cima, na ponte da Infinity, o Shockwave tinha visto, nos sensores, duas presenças novas aparecerem na floresta atrás do hotel. Uma com cheiro de gato. Outra com cheiro de macaco.
+Na sombra de um canto do salão, de farda e máscara, Ghost percebera o animal no parapeito dois minutos antes de Koneko. Uma hora antes, as sombras de Jin-Woo tinham visto a chegada dele à floresta. Na ponte, os sensores de Shockwave assinalaram duas presenças novas entre as árvores atrás do hotel. Uma com cheiro de gato. A outra, de macaco.
 
-O Ghost olhou para o Price, do outro lado do salão.
+Ghost procurou Price do outro lado do salão.
 
-O Price olhou de volta.
+O capitão sustentou o olhar.
 
-Nenhum dos dois se mexeu.
+Os dois permaneceram onde estavam.
 
-O comunicador no pulso do Price vibrou. Uma mensagem do Shockwave.
+No pulso de Price, o comunicador vibrou com uma mensagem de Shockwave.
 
 *Duas presenças. Floresta. Uma conhecida de Kuoh. O do macaco. Do portão.*
 
-O Price leu. Guardou o comunicador.
+Price leu e baixou o braço.
 
-O Ghost atravessou o salão até ele. Devagar. Sem chamar atenção.
+Ghost atravessou o salão sem pressa, discreto em meio aos convidados.
 
 **Ghost:**
 
@@ -180567,41 +180573,41 @@ O Ghost atravessou o salão até ele. Devagar. Sem chamar atenção.
 
 — Eu sei.
 
-O Ghost ficou parado do lado dele.
+Ghost esperou ao lado dele.
 
 **Ghost:**
 
 — A gente vai?
 
-O Price olhou para a janela. Para o céu. Para a mancha escura, lá longe.
+Pela janela, Price consultou o vulto distante da nave.
 
 **Price:**
 
 — Ninguém mandou.
 
-O Ghost não discutiu. Mas também não voltou para a parede. Ficou do lado do Price, com a farda de serviço, olhando para a porta lateral por onde a Koneko tinha saído.
+Sem discutir, Ghost permaneceu junto ao capitão. Daquele ponto via a porta lateral por onde Koneko saíra.
 
-E, no comunicador dos dois, ao mesmo tempo, chegou mais uma mensagem. Do Shockwave. Uma linha só.
+Os dois comunicadores vibraram ao mesmo tempo. Shockwave enviara uma única linha.
 
 *Ele está olhando. Esperem.*
 
 ### Na floresta
 
-A Koneko correu pela floresta atrás do gato preto.
+Na mata atrás do hotel, Koneko corria para não perder de vista o gato preto.
 
-Galhos batiam no rosto dela. O vestido rasgou num espinho. Ela não parou.
+Galhos lhe fustigavam o rosto. O vestido se prendeu num espinho e rasgou. Ela continuou correndo.
 
-Até que o gato parou. Numa clareira pequena, redonda, com a luz roxa do céu do Submundo entrando pelas árvores.
+Só numa pequena clareira redonda, onde a luz roxa se infiltrava por entre as copas, o gato parou.
 
-E o gato virou gente.
+Diante dela, tomou forma humana.
 
-Uma moça alta. De cabelo preto, comprido. De quimono preto, aberto nos ombros. Com orelhas de gato pretas na cabeça e duas caudas pretas balançando atrás. E os olhos dourados. Os mesmos.
+Era uma moça alta, de cabelos negros e compridos, o quimono preto aberto nos ombros. As orelhas felinas eram negras como as duas caudas que se moviam às costas dela. Os olhos continuavam os mesmos. Dourados.
 
 **Kuroka:**
 
 — Shirone.
 
-A Koneko parou. Do outro lado da clareira.
+Koneko estacou na outra extremidade da clareira.
 
 **Koneko:**
 
@@ -180611,11 +180617,11 @@ A Koneko parou. Do outro lado da clareira.
 
 — É o nome que eu te dei.
 
-Atrás da Kuroka, encostado numa árvore, de bastão no ombro, estava um rapaz de cabelo castanho, de roupa chinesa, com cara de quem estava achando tudo muito divertido. O Bikou.
+Atrás de Kuroka, de bastão no ombro, Bikou se apoiava numa árvore. O rapaz de cabelos castanhos e roupa chinesa parecia se divertir a valer.
 
-Ele olhou para cima. Para o céu. Para a mancha escura comprida, lá longe, depois das montanhas.
+Até erguer os olhos e avistar, além das montanhas, a mancha comprida e escura no céu.
 
-Parou de sorrir.
+O sorriso morreu.
 
 **Bikou:**
 
@@ -180637,15 +180643,15 @@ Parou de sorrir.
 
 — E daí que o cara do portão está naquilo. O que fez o Vali recuar.
 
-A Kuroka olhou para o céu. Por um instante. Depois olhou de volta para a Koneko. E sorriu.
+Kuroka concedeu à nave um olhar breve antes de voltar toda a atenção para Koneko. Sorriu.
 
 **Kuroka:**
 
 — Ele não vai descer por causa de uma briga de gatos.
 
-Lá em cima, na ponte da Infinity, de pé na janela grande, de costas para tudo, olhando para baixo, o Slayer não desceu.
+Na ponte da Infinity, de pé junto à janela grande, Slayer ficou onde estava.
 
-Mas também não tirou os olhos da clareira.
+Não tirou os olhos da clareira.
 
 <!-- fim do capítulo 49 -->
 
@@ -180657,17 +180663,17 @@ Mas também não tirou os olhos da clareira.
 
 — Vem comigo, Shirone.
 
-A Koneko ficou parada no meio da clareira. De vestido rasgado. De punhos fechados.
+Do outro lado da clareira, Koneko fechou os punhos. Um rasgão abria a saia do vestido de festa.
 
 **Kuroka:**
 
-— Você está desperdiçando o que é. Servindo de peça de xadrez para uma herdeira de família. Socando saco de areia até desmaiar. Eu sei. Eu vi. Eu ensino você. Do jeito certo. Senjutsu. Do jeito que a gente nasceu para usar.
+— Olha o que você está fazendo com o que nasceu pra ser. Virou peça de xadrez de uma herdeira e fica batendo num saco de areia até desmaiar. Eu sei, Shirone. Eu vi. Vem aprender senjutsu comigo. Do jeito certo, como a gente nasceu pra usar.
 
 **Koneko:**
 
 — Do jeito que te enlouqueceu.
 
-A Kuroka parou de sorrir por um instante.
+Por um instante, Kuroka perdeu o sorriso.
 
 **Kuroka:**
 
@@ -180681,13 +180687,13 @@ A Kuroka parou de sorrir por um instante.
 
 — Eu matei um homem que ia te usar do jeito que me usou.
 
-A Koneko não soube o que responder.
+Koneko ficou sem resposta.
 
-E o Issei chegou.
+Um ruído de galhos partidos anunciou a chegada de Issei.
 
 ### O Issei
 
-Ele saiu do meio das árvores sem ar, com o uniforme da Kuoh amassado e folhas presas no cabelo. Parou do lado da Koneko. Na frente dela, um pouco.
+Ele irrompeu entre as árvores sem fôlego, o uniforme da Kuoh amassado e folhas no cabelo. Parou junto de Koneko, meio passo à frente dela.
 
 **Issei:**
 
@@ -180701,7 +180707,7 @@ Ele saiu do meio das árvores sem ar, com o uniforme da Kuoh amassado e folhas p
 
 — Não.
 
-A Kuroka olhou para ele de cima a baixo. Achou graça.
+Kuroka o examinou dos pés à cabeça, divertida.
 
 **Kuroka:**
 
@@ -180711,9 +180717,9 @@ A Kuroka olhou para ele de cima a baixo. Achou graça.
 
 — O da Koneko-chan, hoje.
 
-A Kuroka riu.
+Kuroka soltou uma risada.
 
-E a Rias chegou. Do outro lado. De vestido de festa, de cabelo solto, de olhos acesos. Parou do lado do Issei.
+Rias chegou pelo outro lado, ainda de vestido de festa. Os cabelos soltos, os olhos acesos. Tomou posição ao lado de Issei.
 
 **Rias:**
 
@@ -180723,7 +180729,7 @@ E a Rias chegou. Do outro lado. De vestido de festa, de cabelo solto, de olhos a
 
 — A herdeira dos Gremory. Que bom. Agora eu levo duas lembranças da festa.
 
-Ela levantou a mão. O ar da clareira mudou. Ficou pesado. Uma névoa fina, escura, começou a subir do chão, entre as árvores, em volta da clareira inteira. Uma barreira.
+Bastou Kuroka erguer a mão para o ar pesar na clareira. Uma névoa escura subiu em fios finos entre os troncos e se fechou numa barreira em volta deles.
 
 **Bikou:**
 
@@ -180735,27 +180741,27 @@ Ela levantou a mão. O ar da clareira mudou. Ficou pesado. Uma névoa fina, escu
 
 ### A luta
 
-O Bikou foi para cima da Rias. O bastão dele cresceu no ar, girando. A Rias desviou. Acendeu o poder da destruição na mão, vermelho e preto. O Bikou desviou também, rindo.
+Bikou investiu contra Rias. O bastão se alongou enquanto girava no ar. Rias escapou e o poder da destruição se acendeu em sua mão, vermelho e preto. Bikou se esquivou rindo.
 
-A Kuroka foi para cima do Issei.
+Issei esperou que Kuroka avançasse também.
 
-Não com força. Com névoa. Com veneno no ar. O Issei sentiu a garganta fechar. Os olhos arderem. As pernas ficarem moles.
+A névoa chegou primeiro. Havia veneno no ar. A garganta de Issei se fechou, os olhos arderam e as pernas perderam a firmeza.
 
 **Boosted Gear:**
 
 — *Boost!*
 
-Não adiantou. O veneno estava dentro.
+A força veio. O veneno, porém, já estava dentro dele.
 
-O Issei caiu de joelho.
+Issei caiu de joelhos.
 
 **Koneko:**
 
 — Senpai!
 
-A Koneko correu. Ficou na frente dele. De punhos levantados. Contra a irmã.
+Koneko correu para a frente dele e ergueu os punhos contra a própria irmã.
 
-A Kuroka parou.
+Kuroka parou.
 
 **Kuroka:**
 
@@ -180781,25 +180787,25 @@ A Kuroka parou.
 
 — Eu sou igual a eles.
 
-E a Koneko sentiu. Pela primeira vez em anos. Uma coisa quente, viva, subindo de dentro dela. Das mãos. Do chão. Das árvores em volta. O ki. O senjutsu. O que ela tinha prometido nunca usar.
+Fazia anos que Koneko não sentia aquele calor vivo brotar dentro dela. Vinha das mãos, da terra sob os pés, das árvores em torno da clareira. O ki. O senjutsu que jurara nunca usar.
 
-Ela não usou. Ainda. Mas não empurrou para longe também.
+Ainda não o usou. Dessa vez, porém, resistiu ao impulso de afastá-lo.
 
-Deixou ali. Do lado. Como quem segura a porta.
+Deixou a porta entreaberta.
 
 ### O que o Issei quer
 
-O Issei, de joelho, sem ar, olhou para as costas da Koneko. Pequena. De vestido rasgado. Na frente dele. Contra a irmã.
+De joelhos, lutando por ar, Issei só conseguia ver as costas pequenas de Koneko. O vestido rasgado, os punhos erguidos diante da irmã. Ela o protegia.
 
-Olhou para a Rias, do outro lado da clareira, contra o Bikou. O vestido sujo de terra. O cabelo solto. Os olhos acesos.
+Do outro lado da clareira, Rias enfrentava Bikou de cabelo solto, os olhos em brasa e o vestido sujo de terra.
 
-Pensou no hangar. Na mão estendida no ar.
+Veio-lhe à memória a mão de Rias estendida no hangar.
 
-Pensou no Price dizendo "ninguém aqui é amigo de vocês ainda".
+A voz de Price avisando que ainda não eram amigos.
 
-Pensou no Dante dizendo "a gente só sabe do lado de quem a gente fica".
+Dante, diante de uma taça de sundae, dizendo que sabia de que lado ficar.
 
-Pensou no Arthur dizendo "para de olhar para trás".
+E Arthur na montanha, pedindo que parasse de olhar para trás.
 
 **Ddraig:**
 
@@ -180819,39 +180825,41 @@ Pensou no Arthur dizendo "para de olhar para trás".
 
 **Ddraig:**
 
-*Você tem que querer uma coisa mais do que tem medo de não conseguir. Uma coisa só. Sem olhar para trás.*
+*Escolhe uma coisa, parceiro. Uma só. Tem que querer isso mais do que tem medo de falhar. Sem olhar pra trás.*
 
-O Issei olhou para as costas da Koneko.
+À frente dele, Koneko continuava de pé.
 
-E soube o que queria.
+Issei soube o que queria.
 
-Queria que ninguém do grupo dele tivesse que ficar sozinho de novo. Nem a Koneko na frente da irmã. Nem a Rias na sacada, com o caderno vermelho, olhando um céu que não respondia. Nem a Sona na sala do rádio. Ninguém.
+Que ninguém do grupo voltasse a ficar sozinho. Nem Koneko diante da irmã, nem Rias na sacada com o caderno vermelho, esperando a resposta de um céu mudo. Nem Sona na sala do rádio.
 
-Levantou.
+Ninguém.
+
+Pôs-se de pé.
 
 ### Balance Breaker
 
-A joia verde no dorso da mão esquerda acendeu. Mais forte do que nunca. Tão forte que a clareira inteira ficou verde.
+A joia no dorso da mão esquerda brilhou com uma intensidade que Issei nunca vira. Por um instante a clareira inteira se tingiu de verde.
 
 **Boosted Gear:**
 
 — *Welsh Dragon Balance Breaker!*
 
-A armadura veio.
+A armadura se fechou ao redor dele.
 
-Vermelha. Inteira. Do pé à cabeça. Placas grossas, de escama de dragão, cobrindo o corpo todo. Asas nas costas. Um capacete com chifres, com uma faixa verde onde deviam estar os olhos. Joias verdes no peito, nos braços, nos joelhos.
+Placas vermelhas, grossas como escamas de dragão, cobriram Issei da cabeça aos pés. Das costas se abriram asas. Uma faixa verde atravessou a altura dos olhos no capacete de chifres. Joias da mesma cor brilharam no peito, nos braços e nos joelhos.
 
-A névoa da Kuroka bateu nela e não entrou.
+A névoa se desfez de encontro às placas sem conseguir entrar.
 
-O Issei ficou de pé, no meio da clareira, de armadura vermelha, respirando fundo, sentindo o veneno sair do corpo como água sai de um pano torcido.
+No meio da clareira, Issei encheu os pulmões. Sentiu o veneno deixar o corpo como água espremida de um pano.
 
-A Kuroka deu um passo para trás.
+Kuroka recuou um passo.
 
-O Bikou parou de girar o bastão.
+O bastão parou nas mãos de Bikou.
 
-A Rias, do outro lado, ficou olhando com a boca aberta.
+Rias, do outro lado, ficou boquiaberta.
 
-A Koneko virou. Olhou para cima. Para o capacete com chifres.
+Koneko se virou e teve de erguer o rosto para encontrar o visor sob os chifres.
 
 **Koneko:**
 
@@ -180861,43 +180869,43 @@ A Koneko virou. Olhou para cima. Para o capacete com chifres.
 
 — Sou eu.
 
-A voz saiu de dentro do capacete. Funda. Um pouco diferente.
+Dentro do capacete, até a voz dele ganhara uma gravidade estranha.
 
-A Koneko ficou olhando para a armadura vermelha muito tempo. E, pela primeira vez desde que tinha visto o gato no parapeito, ela quase sorriu.
+Koneko contemplou a armadura vermelha. Pela primeira vez desde que vira o gato no parapeito, chegou perto de sorrir.
 
 **Koneko:**
 
 — Parece com a dele.
 
-O Issei não entendeu na hora. Depois entendeu.
+Issei demorou um instante para entender de quem ela estava falando.
 
 ### Lá em cima
 
-Na ponte da Infinity, o painel inteiro piscou.
+Na ponte da Infinity, todos os painéis piscaram.
 
-Uma luz vermelha. Um número novo. Uma linha nova, subindo rápido numa tela que ninguém tinha olhado o dia inteiro.
+Uma tela esquecida desde a manhã se acendeu em vermelho. Surgiu um número novo e uma linha que subia depressa.
 
-O Shockwave virou o olho para ela.
+O olho de Shockwave se voltou para ela.
 
 **Shockwave:**
 
 — Assinatura nova. Floresta atrás do hotel. Portador do Dragão Vermelho. Balance Breaker. Nível de energia subindo.
 
-Ninguém respondeu. Na ponte, só tinha o V, no degrau, com o livro. E o Arthur, que tinha subido da festa no meio da noite porque a Sylvie disse que alguma coisa ia acontecer.
+Além de Shockwave, estavam na ponte V, com o livro no degrau de sempre, e Arthur, que deixara a festa no meio da noite a um aviso de Sylvie. Ela sentira que alguma coisa ia acontecer.
 
-E, na janela grande, de pé em cima da marca gasta no chão, o Slayer.
+E, diante da janela grande, Slayer ocupava as marcas gastas no piso.
 
-Ele virou o capacete. Não para a janela. Para a tela. Para a linha vermelha subindo.
+O capacete se desviou da vista da floresta para acompanhar a subida da linha vermelha.
 
-Ficou olhando um tempo.
+Arthur seguiu a direção do visor.
 
 **Arthur:**
 
 — Ele conseguiu.
 
-O Slayer não respondeu.
+Slayer não disse nada.
 
-Mas o Arthur, que estava do lado, viu uma coisa que nunca tinha visto, em todo o tempo que conhecia aquele homem. O capacete inclinou. Só um pouco. Para baixo. E voltou.
+Mas Arthur, bem ao lado dele, testemunhou um gesto que em todo o tempo que conhecia aquele homem nunca vira. O capacete baixou ligeiramente e tornou a subir.
 
 Um aceno.
 
@@ -180907,55 +180915,9 @@ Um aceno.
 
 *Não precisa ver.*
 
-O comunicador do Arthur vibrou. O Price perguntava se havia feridos e se a equipe médica devia descer.
-
-**Arthur:**
-
-— A Asia já está cuidando dos cortes. O Issei está consciente. A Koneko está com a Rias.
-
-**Price:**
-
-— E a ameaça?
-
-**Arthur:**
-
-— Foi embora.
-
-O Slayer apoiou a mão na borda da mesa. A linha de energia do Issei no painel começava a baixar.
-
-**Slayer:**
-
-— Deixa a equipe de prontidão. Se eles pedirem ajuda, a gente desce. Não antes.
-
-**Price:**
-
-— Entendido.
-
-**Arthur:**
-
-— Você confia que eles conseguem resolver isso?
-
-**Slayer:**
-
-— Confio neles. E confio que vão pedir ajuda se precisarem.
-
-O V fechou o livro no degrau. Na tela, a Rias mantinha os braços ao redor de Issei e Koneko. O Gasper e a Asia estavam perto. O Kiba, a Xenovia e a Akeno vigiavam as árvores. Ninguém ali estava sozinho.
-
-**Slayer:**
-
-— O Issei encontrou o que queria proteger. Agora precisa descansar antes de tentar de novo.
-
-**Arthur:**
-
-— Você vai dizer isso a ele?
-
-**Slayer:**
-
-— Amanhã. Hoje ele merece ficar com o grupo.
-
 ### O recuo
 
-Na clareira, o Bikou olhou para o Issei de armadura. Depois para o céu. Para a mancha escura comprida lá longe.
+Na clareira, Bikou mediu a armadura vermelha de Issei e depois procurou no céu a sombra comprida além das montanhas.
 
 **Bikou:**
 
@@ -180967,9 +180929,9 @@ Na clareira, o Bikou olhou para o Issei de armadura. Depois para o céu. Para a 
 
 **Bikou:**
 
-— Terminou, sim. O garoto acordou o dragão. A ruiva está querendo explodir a floresta. E tem uma nave de vinte e seis quilômetros olhando para a gente desde que a gente chegou. Eu senti. Você sentiu.
+— Terminou. O garoto acordou o dragão, a ruiva está a um passo de explodir a floresta e tem vinte e seis quilômetros de nave de olho na gente desde que chegamos. Eu senti. Você também.
 
-A Kuroka olhou para o céu. Pela primeira vez, séria.
+Pela primeira vez, Kuroka olhou a sério para o céu.
 
 **Kuroka:**
 
@@ -180977,9 +180939,9 @@ A Kuroka olhou para o céu. Pela primeira vez, séria.
 
 **Bikou:**
 
-— O cara do portão. Ele não desceu. Mas, se ele descer, eu não quero estar aqui. O Vali não quis estar no portão. Eu aprendi.
+— Ele mesmo. Ainda não desceu, mas, se descer, não quero estar aqui. Vali não quis ficar naquele portão. Aprendi com ele.
 
-A Kuroka ficou quieta. Depois olhou para a Koneko. Muito tempo.
+Kuroka guardou silêncio. Quando voltou a olhar para Koneko, demorou-se no rosto da irmã.
 
 **Kuroka:**
 
@@ -180997,35 +180959,83 @@ A Kuroka ficou quieta. Depois olhou para a Koneko. Muito tempo.
 
 — Da próxima vez, eu vou estar mais forte.
 
-A Kuroka sorriu. Um sorriso diferente. Quase orgulhoso.
+Dessa vez havia no sorriso de Kuroka algo muito próximo do orgulho.
 
-E os dois sumiram. Numa névoa escura, rápida, que se desfez entre as árvores.
+Uma névoa escura envolveu os dois. Quando os últimos fiapos se dissiparam entre as árvores, eles tinham sumido.
 
-A barreira caiu.
+A barreira cedeu.
 
 ### Depois
 
-A armadura do Issei sumiu devagar. Ele caiu sentado no chão da clareira, com o uniforme rasgado, sem força nenhuma.
+A armadura se desfez aos poucos. Sem forças para continuar de pé, Issei caiu sentado, o uniforme em farrapos.
 
-A Koneko sentou do lado dele.
+Koneko se sentou junto dele.
 
-A Rias chegou correndo. Abraçou os dois de uma vez. Do jeito da mãe dela, na varanda. Tão forte que doeu.
+Rias veio correndo e apertou os dois de uma vez nos braços. Tinha a mesma força do abraço da mãe na varanda. Chegava a doer.
 
-Ficaram os três ali, sentados no chão da floresta, debaixo do céu roxo, sem dizer nada.
+Por algum tempo, ficaram os três no chão da floresta, sob o céu roxo, sem dizer palavra.
 
-Pelas árvores, chegaram outros. O Kiba e a Xenovia, de espada na mão, atrasados, porque o salão era longe. A Akeno. A Asia, correndo, com a luz verde já acesa nas mãos. O Tannin, enorme, pousando na beira da clareira, que tinha sentido o Ddraig acordar lá das montanhas e vindo voando. O Azazel, de jaqueta escura sobre a roupa de sempre, com uma taça na mão, que não tinha largado.
+Kiba e Xenovia apareceram entre os troncos de espada em punho. Era longe do salão até ali. Akeno e Gasper vieram logo atrás, e Asia chegou correndo, as mãos já verdes de luz.
 
-E, encostado numa árvore, de farda de serviço, de máscara, o Ghost. Que ninguém tinha visto chegar.
+Tannin pousou na orla da clareira. Sentira o despertar de Ddraig lá nas montanhas e viera voando. Azazel, de jaqueta escura por cima da roupa de sempre, ainda trazia na mão a taça da festa.
 
-Ele olhou para o Issei. Para a Koneko. Para a Rias.
+Quando olharam para a árvore mais próxima, Ghost já estava lá, de farda e máscara, encostado no tronco.
 
-Não disse nada.
+Conferiu com os olhos o estado de Issei, Koneko e Rias.
 
-Depois virou e foi embora pela floresta. Sem pressa.
+Não trocou palavra com ninguém.
+
+Voltou por entre as árvores, sem pressa.
+
+Minutos depois, o comunicador de Arthur vibrou na ponte. Price queria saber se havia feridos e se devia mandar descer a equipe médica.
+
+**Arthur:**
+
+— A Asia já está cuidando dos cortes. O Issei está consciente. A Koneko está com a Rias.
+
+**Price:**
+
+— E a ameaça?
+
+**Arthur:**
+
+— Foi embora.
+
+Slayer apoiou a mão na borda da mesa. No painel, a curva de energia de Issei começava a descer.
+
+**Slayer:**
+
+— Deixa a equipe de prontidão. Se eles pedirem ajuda, a gente desce. Não antes.
+
+**Price:**
+
+— Entendido.
+
+**Arthur:**
+
+— Você confia que eles conseguem resolver isso?
+
+**Slayer:**
+
+— Confio neles. E confio que vão pedir ajuda se precisarem.
+
+No degrau, V fechou o livro. Na tela, Rias abraçava Issei e Koneko. Gasper e Asia estavam bem perto, enquanto Kiba, Xenovia e Akeno vigiavam as árvores. Ninguém na clareira estava sozinho.
+
+**Slayer:**
+
+— O Issei encontrou o que queria proteger. Agora precisa descansar antes de tentar de novo.
+
+**Arthur:**
+
+— Você vai dizer isso a ele?
+
+**Slayer:**
+
+— Amanhã. Hoje ele merece ficar com o grupo.
 
 ### O caminho de volta
 
-O Price chegou à clareira poucos minutos depois, com dois integrantes da equipe médica e uma manta térmica. Não trouxe armas à mostra. O Ghost já tinha deixado o salão e avisara que a luta tinha terminado.
+Avisado por Ghost do fim da luta, Price chegou pouco depois com dois integrantes da equipe médica e uma manta térmica. Nenhuma arma à mostra.
 
 **Price:**
 
@@ -181051,13 +181061,13 @@ O Price chegou à clareira poucos minutos depois, com dois integrantes da equipe
 
 — Bom. A gente tem um transporte pronto até o hotel. Sem sirene e sem chamar atenção.
 
-A Koneko ficou olhando para a floresta, no ponto onde a irmã tinha desaparecido. O Slayer falou pelo comunicador do Price, sem entrar na clareira.
+Koneko continuava olhando o ponto da mata onde a irmã desaparecera. A voz de Slayer veio pelo comunicador de Price, direto da nave.
 
 **Slayer (pelo comunicador):**
 
 — Koneko, você quer que alguém vá atrás dela?
 
-Ela olhou para a pulseira. A Rias não respondeu por ela. A Asia também não.
+Ela baixou os olhos para a pulseira. Rias e Asia esperaram que ela mesma respondesse.
 
 **Koneko:**
 
@@ -181075,7 +181085,7 @@ Ela olhou para a pulseira. A Rias não respondeu por ela. A Asia também não.
 
 — Se mudar de ideia, avisa. Não precisa decidir nada hoje.
 
-O canal fechou. O Issei recebeu uma manta e tentou levantar antes que o médico permitisse. O Price apontou para o chão.
+O canal se fechou. Assim que recebeu a manta, Issei tentou se levantar, sem esperar a liberação do médico. Price apontou para o chão.
 
 **Price:**
 
@@ -181093,7 +181103,7 @@ O canal fechou. O Issei recebeu uma manta e tentou levantar antes que o médico 
 
 — Entendido.
 
-O Deadpool apareceu na borda da clareira com o traje vermelho de sempre e a máscara torta. Trazia um saco de papel.
+Na borda da clareira surgiu Deadpool, de vermelho, a máscara torta e um saco de papel na mão.
 
 **Rias:**
 
@@ -181115,11 +181125,11 @@ O Deadpool apareceu na borda da clareira com o traje vermelho de sempre e a más
 
 — Tem chocolate?
 
-Ele abriu o saco. A Koneko pegou um pacote. O Issei pegou outro, depois olhou para a Asia para saber se podia comer. Ela assentiu.
+Deadpool abriu o saco. Koneko escolheu um pacote. Antes de abrir o dele, Issei consultou Asia com os olhos. Ela assentiu.
 
-O grupo caminhou até o círculo de transporte sem pressa. A Rias ficou ao lado da Koneko. O Issei foi acompanhado pela equipe médica, mas recusou a maca e seguiu apoiado no ombro do Kiba. Ninguém o apressou.
+Com a liberação da equipe médica, seguiram devagar para o círculo de transporte. Rias caminhou ao lado de Koneko. Issei recusou a maca e se apoiou no ombro de Kiba, os médicos junto deles.
 
-Na ponte, o Slayer viu todos voltarem pelo monitor. O Price deu o sinal de que estavam bem.
+Na ponte, Slayer acompanhou a volta pelo monitor até receber a confirmação de Price.
 
 **Price (pelo comunicador):**
 
@@ -181133,43 +181143,47 @@ Na ponte, o Slayer viu todos voltarem pelo monitor. O Price deu o sinal de que e
 
 — Já está feito.
 
-O Issei deitou no sofá do salão comum. A Koneko sentou no chão ao lado da Rias. A Asia trouxe água e deixou os biscoitos no centro da mesa. O salão foi ficando silencioso, uma pessoa de cada vez.
+No salão comum do quatro, Issei se estendeu no sofá e Koneko se sentou no chão ao lado de Rias. Asia trouxe água e pôs os biscoitos no centro da mesa. Uma a uma, as vozes foram se calando.
 
 ### A apresentação para os velhos
 
-Na manhã seguinte, o conselho das famílias se reuniu no pátio do castelo Gremory.
+Na manhã seguinte, os criados dispuseram trinta cadeiras de espaldar alto em meia-lua no gramado do castelo Gremory, de frente para a escadaria.
 
-Não foi o Sirzechs quem marcou. Foram os velhos. Depois da festa dos jovens, depois do ataque na floresta, depois do brilho vermelho que metade do Submundo tinha visto subir das árvores, eles queriam respostas. E queriam ali, embaixo da coisa.
+A convocação do conselho partira dos próprios anciãos. Depois da festa dos jovens, da luta na mata e daquele clarão vermelho que metade do Submundo vira acima das árvores, queriam explicações. E faziam questão de ouvi-las bem embaixo da coisa.
 
-Vieram trinta. Os mais velhos das famílias mais antigas. O de barba branca e capa preta com bordado dourado, o da reunião, na frente. Sentaram em cadeiras de espaldar alto que os criados tinham posto no gramado, em meia-lua, de frente para a escadaria. E olharam para cima. Todos. Ao mesmo tempo.
+Vieram os mais velhos das casas mais antigas. À frente, o homem de barba branca e capa preta bordada a ouro que interrogara Rias na reunião. Assim que ocuparam seus lugares, os trinta ergueram o rosto ao mesmo tempo.
 
-O Sirzechs desceu a escadaria sozinho. Parou no último degrau.
+Sirzechs desceu sozinho até o último degrau.
 
 **Sirzechs:**
 
 — Ontem eu apresentei a Baluarte aos jovens. Hoje eu apresento a vocês. Mas eu não vou falar muito. Eu pedi para eles mostrarem.
 
-O conselho havia recebido o plano naquela manhã: aeronaves sem armamento ativo, voo sobre o platô desocupado e visitantes no gramado separado das cadeiras. Os guardas do castelo confirmaram que ninguém permanecia na rota. Ainda assim, ouvir os motores de perto era outra coisa.
+O conselho recebera o plano naquela manhã. As aeronaves, sem armamento ativo, sobrevoariam o platô vazio. A delegação ocuparia uma área do gramado afastada das cadeiras. Os guardas já tinham confirmado que não havia ninguém no trajeto. Ainda assim, ouvir os motores de perto era outra coisa.
 
-Ele levantou a mão.
+Sirzechs ergueu a mão.
 
-Lá em cima, a Infinity respondeu.
+Do alto veio a resposta da Infinity.
 
-Primeiro, o som. Um trovão comprido, que não era trovão. Vinte pontos pretos saíram das asas da nave, em formação, e desceram em direção ao platô. Caças. Cinco de cada esquadrão. Os cinzas e lisos da ECHO. Os de duas caudas da FOXTROTT. Os feios, de canhão no nariz, da GOLF. Os compridos da HOTEL. Passaram acima da área desocupada, abriram em quatro direções, e um dos da HOTEL parou no ar, de pé, por um segundo, antes de girar e sumir no céu roxo.
+Um estrondo prolongado, como um trovão, anunciou vinte pontos escuros que se desprenderam das asas da nave. Desceram em formação sobre o platô, cinco de cada equipe. Os cinzentos de linhas suaves da ECHO, os de cauda dupla da FOXTROTT, os desajeitados da GOLF com o canhão no nariz e os compridos da HOTEL.
 
-Os velhos não se mexeram. Mas o de barba branca segurou o braço da cadeira.
+Sobre a área desocupada, abriram-se em quatro direções. Um dos aviões da HOTEL ficou de pé no ar por um segundo antes de girar e sumir no céu roxo.
 
-Depois, a luz azul. Uma coluna. Duas. Cinco. No gramado reservado, apareceram eles. O Optimus, de pé, enorme, cuja sombra alcançou as cadeiras. O Bumblebee, que se transformou de carro em robô e tocou no rádio um pedaço de hino de alguma coisa que ninguém conhecia. O BT e o Cooper. O Titus e, atrás dele, uma fileira de gigantes de armadura de todas as cores das bandeiras do salão de pedra, que bateram o punho no peito ao mesmo tempo, com um barulho que ecoou nas montanhas.
+Os anciãos se mantiveram imóveis. Só os dedos do homem de barba branca se apertaram no braço da cadeira.
 
-E, por último, uma fileira de gente comum. De uniforme escuro. A 141. A JULIETT. A LIMA, com o Anos na frente. A TANGO, com o Arthur e a Sylvie. A DELTA, com a Rory de alabarda no ombro. A QUEBEC, com as armas vivas respirando. A SIERRA, com o Jin-Woo e a sombra comprida dele no chão. A KILO, a PAPA, a INDIA, a NOVEMBER, com o capitão Nagumo de tapa-olho. Os da BRAVO não apareceram. Ou apareceram, e ninguém viu.
+No gramado reservado acendeu-se uma coluna azul. Outra. Cinco ao todo. A sombra de Optimus alcançou as cadeiras. Bumblebee passou de carro a robô ao som de um trecho de hino que ninguém reconheceu. Vieram BT e Cooper, depois Titus à frente de uma fileira de gigantes com armaduras de todas as cores das bandeiras do salão de pedra. Bateram juntos os punhos no peito. As montanhas devolveram o eco.
 
-O Sirzechs deixou o silêncio ficar comprido.
+Por fim, formou-se uma linha de figuras em uniforme escuro, pequenas em comparação. A 141, a JULIETT, a LIMA à frente da qual vinha Anos. A TANGO com Arthur e Sylvie, a DELTA com Rory de alabarda no ombro. Respiravam as armas vivas da QUEBEC. No chão, junto à SIERRA, estendia-se a sombra de Jin-Woo.
+
+Ali estavam ainda KILO, PAPA, INDIA e NOVEMBER, com o capitão Nagumo de tapa-olho. Da BRAVO, nem sinal. Talvez estivessem ali também.
+
+Sirzechs deu tempo aos anciãos para olhar.
 
 **Sirzechs:**
 
-— Isso é uma parte. Lá em cima tem quatro milhões e meio de pessoas. Tem quinhentos gigantes de oitenta metros. Tem uma frota inteira do lado de fora, em outro lugar. Tem um mundo embaixo do mundo onde eles moram quando não estão aqui.
+— Isso é só uma parte. Lá em cima vivem quatro milhões e meio de pessoas. Há quinhentos gigantes de oitenta metros. Em outro lugar, uma frota inteira. E há um mundo embaixo do mundo onde eles moram quando não estão aqui.
 
-O velho de barba branca falou. A voz não estava firme.
+A voz do ancião de barba branca vacilou.
 
 **Velho:**
 
@@ -181183,19 +181197,19 @@ O velho de barba branca falou. A voz não estava firme.
 
 — Ninguém com isso tudo quer nada.
 
-O Price, da fileira, deu um passo para a frente. De chapéu de pescador. De colete. Com a xícara de chá do mercado da esquina na mão, porque não tinha conseguido largar.
+Price avançou um passo para fora da fileira. De chapéu de pescador e colete, ainda segurava a xícara de chá do mercado da esquina.
 
 **Price:**
 
-— Senhor. Ontem à noite, um garoto de dezessete anos ficou na frente de uma amiga para ela não ir embora com quem ia machucar ela. Ele ganhou uma armadura por isso. A gente viu daqui de cima. A gente não desceu. Não precisou.
+— Senhor, ontem um garoto de dezessete anos se pôs na frente de uma amiga pra impedir que a levassem contra a vontade. Ganhou uma armadura por isso. Acompanhamos a luta lá de cima. Não foi preciso descer pra lutar por ele.
 
-Ele tomou um gole de chá.
+Tomou um gole.
 
 **Price:**
 
-— É isso que a gente quer. Ver gente assim. E não precisar descer.
+— É isso que queremos. Ver gente assim. E não precisar descer.
 
-O velho olhou para ele um tempo comprido. Depois olhou para cima. Para a nave. Para a janela grande, pequena daquela distância, onde ele não conseguia ver se tinha alguém.
+O ancião estudou Price por um longo momento. Procurou no casco a janela grande, tão pequena àquela distância que era impossível saber se alguém estava ali.
 
 **Velho:**
 
@@ -181205,19 +181219,19 @@ O velho olhou para ele um tempo comprido. Depois olhou para cima. Para a nave. P
 
 — Na festa grande. Ele prometeu.
 
-O velho não disse mais nada. Mas, quando o conselho levantou para ir embora, ele foi o último a sair do pátio. E, antes de entrar no círculo mágico, parou do lado do Optimus, olhou para cima, para o rosto de metal, e inclinou a cabeça. Um centímetro.
+Foi a última pergunta do velho. Quando o conselho se dispersou, ele ficou no pátio até os demais partirem. Antes de entrar no círculo mágico, parou junto a Optimus. Ergueu o rosto para o de metal e inclinou a cabeça um centímetro.
 
-O Optimus inclinou de volta.
+Optimus retribuiu a reverência.
 
 ### O aviso
 
-Mais tarde, de volta ao castelo Gremory, com o Issei dormindo num sofá e a Koneko dormindo no colo da Rias, o Azazel recebeu uma ligação.
+Mais tarde, já de volta ao castelo, Issei dormia no sofá e Koneko no colo de Rias quando o telefone de Azazel tocou.
 
-Atendeu na varanda grande. Olhando para a Infinity, parada no céu.
+Azazel foi atender na varanda grande, de frente para a Infinity.
 
-Ouviu muito tempo. Depois desligou. E ficou olhando para o celular.
+Ouviu por muito tempo. Mesmo depois de a ligação terminar, continuou olhando para o aparelho.
 
-O Sirzechs chegou do lado dele.
+Sirzechs veio lhe fazer companhia.
 
 **Sirzechs:**
 
@@ -181231,19 +181245,19 @@ O Sirzechs chegou do lado dele.
 
 — De quem?
 
-O Azazel guardou o celular.
+Azazel baixou o celular.
 
 **Azazel:**
 
-— Do velho de um olho só. O deus dos nórdicos. Odin. Ele aceitou o convite para a festa grande das famílias. Quer conversar sobre a paz. Quer saber se as três facções estão falando sério. E não vem sozinho. O Olimpo confirmou também. O Zeus vem.
+— Do velho de um olho só. Odin, o deus dos nórdicos. Aceitou o convite pra festa grande das famílias. Quer conversar sobre a paz, saber se as três facções estão falando sério. E tem mais. O Olimpo também confirmou. Zeus vem.
 
-O Sirzechs ficou quieto.
+Sirzechs esperou pelo resto.
 
 **Azazel:**
 
 — E todos eles ouviram falar de uma coisa no céu.
 
-O Sirzechs foi até o comunicador da varanda e pediu que abrissem uma linha para a ponte. O Price atendeu primeiro.
+Pelo comunicador da varanda, Sirzechs pediu uma linha com a ponte. A primeira voz que ouviu foi a de Price.
 
 **Price (pelo comunicador):**
 
@@ -181273,7 +181287,7 @@ O Sirzechs foi até o comunicador da varanda e pediu que abrissem uma linha para
 
 — Pergunta o que querem saber. A gente responde. Não vamos assustar as pessoas para provar que somos fortes.
 
-O Sirzechs fechou os olhos por um segundo. A festa seria maior do que qualquer coisa que tinha organizado. Mais deuses, mais famílias, mais razões para que um gesto fosse entendido errado.
+Sirzechs fechou os olhos por um instante. Nunca organizara uma festa daquela proporção. A cada deus, a cada família que se juntava aos convidados, aumentavam as chances de alguém interpretar mal um gesto.
 
 **Sirzechs:**
 
@@ -181291,7 +181305,7 @@ O Sirzechs fechou os olhos por um segundo. A festa seria maior do que qualquer c
 
 — A gente conversa e corrige. Você não precisa carregar a festa inteira sozinho.
 
-O Price entrou na linha.
+Price voltou à conversa.
 
 **Price:**
 
@@ -181305,7 +181319,7 @@ O Price entrou na linha.
 
 — Então deixa ele na mesa.
 
-O Sirzechs riu. Do lado dele, o Azazel guardou o celular no bolso e assentiu para o alto, como se a nave pudesse ver o gesto.
+Sirzechs riu. Azazel enfim guardou o telefone e assentiu para o céu, como se pudessem vê-lo lá de cima.
 
 **Sirzechs:**
 
@@ -181323,9 +181337,9 @@ O Sirzechs riu. Do lado dele, o Azazel guardou o celular no bolso e assentiu par
 
 — A Serafall já aprovou esse método.
 
-Os dois olharam para cima. Para o casco escuro de vinte e seis quilômetros.
+Os dois ergueram os olhos para os vinte e seis quilômetros de casco escuro.
 
-Lá dentro, de pé na janela grande, de costas para tudo, alguém continuava olhando para baixo.
+Lá dentro, de pé diante da janela grande, alguém olhava de volta.
 
 <!-- fim do capítulo 50 -->
 
