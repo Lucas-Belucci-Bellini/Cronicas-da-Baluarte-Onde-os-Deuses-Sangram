@@ -47916,7 +47916,9 @@ No mirante, os técnicos ainda montavam uma tela quando transmitiram por engano 
 
 Nos telões se atropelavam nomes, números e desenhos. Rias desistiu de acompanhar. No meio da praça, Slayer perguntou quem tinha ligado o placar à rede de exibição. Tony ergueu a mão com a cara de quem acabara de descobrir que convocara a vizinhança inteira para um teste inocente.
 
-— Desliga a pontuação dos canais de serviço — disse o Slayer. — A brincadeira fica na festa.
+**Slayer:**
+
+— Desliga a pontuação dos canais de serviço. A brincadeira fica na festa.
 
 Tony desligou a transmissão nos painéis de serviço. A pedido das equipes, os pontos continuaram correndo nas telas da praça. Ninguém disputava um prêmio de verdade. O que parecia importar a cada setor era inventar uma prova melhor antes que o vizinho tivesse a mesma ideia.
 
@@ -49524,7 +49526,9 @@ Na virada para o nono dia chegou a primeira caravana de convidados. Veio pela ru
 
 O guarda procurou no mapa a área de carga. Bem ao lado da garagem onde ainda testavam motores. Sugeriu o depósito do Palco das Vozes, mas só o responsável podia abrir a porta. Antes que a espera começasse a pesar, Slayer apareceu.
 
-— Você não precisa resolver isso sozinho — disse ao guarda. — Chama a produção do palco. Eles conhecem a carga.
+**Slayer:**
+
+— Você não precisa resolver isso sozinho. Chama a produção do palco. Eles conhecem a carga.
 
 O homem da produção veio com um carrinho. Mediu a passagem para conferir se os painéis cabiam e pediu à caravana que seguisse até uma cobertura lateral. Um dos músicos disse que viera ver máquinas impossíveis e ali estava, vendo um sujeito medir uma porta. Slayer respondeu que máquinas impossíveis saíam ainda mais caras de consertar quando se ignorava a medida. O músico riu. Já não parecia que deixavam seu espetáculo para depois.
 
@@ -49532,9 +49536,13 @@ Na segunda delegação, Rias reconheceu os técnicos da PPDC que falariam na exp
 
 Chief pediu que abrissem a caixa na inspeção. A técnica responsável se irritou. Nem se quisesse podia ligar alguma coisa ali dentro. Slayer ouviu, olhou as peças e pediu que acertassem a descrição no registro. A familiaridade com a equipe não lhes poupara a inspeção. Tampouco tiveram de perder tempo ali para fazer valer a palavra de alguém. A caixa seguiu com eles para o pátio.
 
-— Agora entendo por que a palavra “visitante” não basta — disse Rias.
+**Rias:**
 
-— Nem “soldado” — respondeu Chief. — Um mora aqui e está de folga. Outro está de serviço. O caminho de cada um muda.
+— Agora entendo por que a palavra “visitante” não basta.
+
+**Chief:**
+
+— Nem “soldado”. Um mora aqui e está de folga. Outro está de serviço. O caminho de cada um muda.
 
 Para pedir ajuda na entrada, bastava ler a placa, mesmo sem fazer ideia de quem mandava em quem na Baluarte. Uma menina perguntou ao guarda onde a avó podia sentar com menos barulho. Ele apontou a Praça das Mesas e se deu conta de que, para chegar lá, as duas cruzariam o ensaio de um palco. Chamou uma colega que conhecia o caminho pela sombra.
 
@@ -49546,9 +49554,13 @@ Pelo portal de serviço chegou uma remessa de ingredientes da Terra Oca. O encar
 
 Jin-Woo apareceu com duas sombras carregadas de recipientes etiquetados. Price indicou o espaço junto à balança para que deixassem a fila livre. Uma delas obedeceu. A outra ficou com um barril suspenso à espera da instrução que não chegava. Deadpool encaixou um chapéu de cozinheiro na massa escura. Jin-Woo retirou o chapéu sem deixar cair o barril.
 
-— Se a criatura consegue carregar uma tonelada, consegue esperar trinta segundos — disse Jin-Woo.
+**Jin-Woo:**
 
-— A fila não — respondeu a cozinheira.
+— Se a criatura consegue carregar uma tonelada, consegue esperar trinta segundos.
+
+**Cozinheira:**
+
+— A fila não.
 
 A cozinheira escolheu a ordem das entregas. A cada medida confirmada, as sombras levavam mais uma carga. No portal, os visitantes puderam voltar a circular. Rias viu um monarca capaz de mover um exército inteiro receber ordens de uma cozinha e achar perfeitamente razoável. Sem sal na bancada, de que sombra ia sair o jantar?
 
@@ -49570,7 +49582,11 @@ Antes de dormir, Slayer recebeu de uma equipe de terra uma mensagem que decidiri
 
 Slayer pediu para ver o acesso. Havia espaço de sobra sem avançar sobre a pista. Price atualizou o quadro, admitindo que o distrito não precisava parar de viver para a festa parecer organizada.
 
-— Eu comprei uma área para minha gente morar — disse o Slayer a Rias mais tarde, quando ela perguntou sobre a mensagem. — Se o evento impedir alguém de buscar a própria bicicleta, o mapa está errado.
+Mais tarde, Rias perguntou a Slayer sobre a mensagem.
+
+**Slayer:**
+
+— Eu comprei uma área para minha gente morar. Se o evento impedir alguém de buscar a própria bicicleta, o mapa está errado.
 
 Ao olhar as nove linhas de luz, Rias pensou no quanto ficara simples, de repente, medir o êxito do maior Evento Histórico da Baluarte. A menina teria a bicicleta de volta. Que fizessem o que quisessem com o céu do mirante. Quando todos olhassem para cima, Rias sabia por que Slayer ainda se lembraria da banca.
 
@@ -49810,9 +49826,13 @@ Na inspeção, a pintura nova do vermelho ainda cheirava a oficina. Para Vergil,
 
 Vergil apresentou a ficha em ordem. A de Dante saiu dobrada de dentro de uma luva, com uma assinatura a menos.
 
-— O carro está pronto — disse ele.
+**Dante:**
 
-— A assinatura é de quem conferiu a peça depois do último ajuste — disse a mecânica. — Pode ser a sua. Vem conferir comigo.
+— O carro está pronto.
+
+**Mecânica:**
+
+— A assinatura é de quem conferiu a peça depois do último ajuste. Pode ser a sua. Vem conferir comigo.
 
 Levaram dez minutos para passar por todas as fixações. Uma mangueira, depois de duas voltas, encostaria no metal quente. Na demonstração curta ia passar despercebida. Na final do dia seguinte, com outro ritmo, era outra história. A mecânica trocou o suporte e passou a ficha para Dante assinar.
 
@@ -49830,7 +49850,9 @@ Convidaram Rias para uma volta de demonstração como passageira. Um dos mecâni
 
 Lá de cima, uma curva depois da outra. Lá de dentro, uma linha no chão indicava onde começava a área de escape, outra onde reduzir para os boxes. O piloto lhe mostrou o ponto em que o reflexo do sol no painel podia esconder um semáforo inteiro. Na véspera tinham mudado o ângulo da luz por causa daquilo.
 
-— Você não precisa memorizar tudo — disse ele. — Só quero que saiba por que a pista não cruza a rua da sua casa.
+**Mecânico:**
+
+— Você não precisa memorizar tudo. Só quero que saiba por que a pista não cruza a rua da sua casa.
 
 Ao longe, Rias reconheceu o portão de casa. Perto o suficiente para Issei ouvir os motores da janela, longe o bastante para que a porta dele nunca virasse obstáculo no traçado.
 
@@ -50152,6 +50174,14 @@ Slayer escorregara tentando carregar um equipamento grande demais para a passage
 
 ### O problema da fotografia
 
+Do ponto mais alto do pátio dava para enquadrar o Jaeger, a silhueta da Infinity projetada ao longe e Optimus na mesma fotografia. Em dez minutos a fila empacou. Todo mundo queria o lugar bem no meio.
+
+Chief propôs distribuir horários. O fotógrafo responsável sugeriu três pontos de observação, cada qual favorecendo uma parte da exposição. A fila se dividiu. Uma senhora preferiu o da maquete. A máquina inteira era grande demais para caber na foto que mandaria à família. O mecânico sorriu. O trabalho dele cabia.
+
+Jin-Woo atravessou o pátio com as sombras encarregadas das peças de cenário. Uma delas parou no melhor lugar para a foto e ergueu a caixa como quem queria sair no retrato. Wade reclamou uma menção para a sombra nos créditos. Jin-Woo explicou que ela estava esperando licença para cruzar a fila.
+
+Rias reparou que, naquela hora, até as figuras mais extraordinárias do pátio andavam às voltas com os mesmos problemas de espaço, paciência e fotografias que saíam bem diferentes do que se imaginara.
+
 O fotógrafo entregava uma cópia digital a cada grupo, com os nomes conferidos pelos próprios participantes. A mulher da manutenção preferia ver o dela ao lado da oficina, onde trabalhava, em vez de sob a silhueta do Jaeger. Mako pediu a correção na hora. Se a exposição mostrava o que ligava cada pessoa à máquina, isso também valia para a legenda.
 
 A nova imagem lembrou a Rias o mapa das casas e as fichas da oficina. Para deixar o trabalho de alguém de fora bastava errar uma linha. E corrigir uma legenda, embora rendesse muito menos fotos que erguer um titã, fazia justiça a quem montara a festa.
@@ -50167,14 +50197,6 @@ Deadpool quis saber se tinha o mesmo direito de Optimus de interromper a exposi�
 No fim da tarde, a fila voltou a crescer. Um fotógrafo mais novo percebeu que, atrás da silhueta de Optimus, sumiam da parede os nomes dos mecânicos. Pediu licença para mudar de ângulo e incluir a placa. Optimus deu um passo, de olho na marcação do chão. Agora se viam a máquina, o Autobot e cada um dos nomes com toda a clareza.
 
 O mecânico que escrevera a placa pediu uma cópia para a oficina. O rapaz se encheu de orgulho. Para tirar aquela foto, mais que a lente cara, valera prestar atenção ao que ficava de fora.
-
-Do ponto mais alto do pátio dava para enquadrar o Jaeger, a silhueta da Infinity projetada ao longe e Optimus na mesma fotografia. Em dez minutos a fila empacou. Todo mundo queria o lugar bem no meio.
-
-Chief propôs distribuir horários. O fotógrafo responsável sugeriu três pontos de observação, cada qual favorecendo uma parte da exposição. A fila se dividiu. Uma senhora preferiu o da maquete. A máquina inteira era grande demais para caber na foto que mandaria à família. O mecânico sorriu. O trabalho dele cabia.
-
-Jin-Woo atravessou o pátio com as sombras encarregadas das peças de cenário. Uma delas parou no melhor lugar para a foto e ergueu a caixa como quem queria sair no retrato. Wade reclamou uma menção para a sombra nos créditos. Jin-Woo explicou que ela estava esperando licença para cruzar a fila.
-
-Rias reparou que, naquela hora, até as figuras mais extraordinárias do pátio andavam às voltas com os mesmos problemas de espaço, paciência e fotografias que saíam bem diferentes do que se imaginara.
 
 ### O caminhão que queria um crachá de gigante
 
@@ -50192,13 +50214,17 @@ A peça chegou ao pátio sem volta de circuito nem foto triunfal. Mako conferiu 
 
 ### Um ruído diferente
 
+Já na parte final da visita, uma luz da maquete se apagou. Ao ouvir um ruído diferente, alguns visitantes olharam para o Jaeger, à espera de que o gigante acordasse. O som vinha do ventilador de um palco. A máquina continuava desligada. Mako abriu o painel, achou um conector frouxo no sistema de demonstração e o responsável pela exposição o substituiu.
+
+Antes que um ventilador ganhasse fama de arma e o defeito virasse história de ataque, Slayer pediu que pusessem na placa o que de fato se passava. “Demonstração interrompida por manutenção.”
+
 Assim que a luz voltou, Mako ofereceu o microfone ao técnico para que contasse o que tinha feito. Ele hesitou. Preferia o outro lado da bancada. Mako ficou ao lado dele e dispensou o discurso. Em duas frases, mostrando o conector que trocara, ele explicou a inspeção. Da arquibancada, uma menina reconheceu a voz do tio e acenou. O técnico respondeu antes de voltar ao painel. Agora os visitantes conheciam mais um nome por trás da exposição.
 
 Com a máquina de verdade parada, Mako convidou o grupo a descobrir numa mesa interativa o que dois pilotos precisavam perceber juntos dentro de um Jaeger. Um participante mantinha a mão sobre um círculo. O outro, de olho no sinal de equilíbrio, cuidava de um indicador. Coisa simples, até o programa mudar de repente a distribuição do peso. Se um corrigisse antes de avisar ao outro, perdiam o equilíbrio.
 
 Duas crianças caíram na risada ao errar. A simulação, disse Raleigh, era gentil. Numa máquina de verdade, custava caro perder a hora de falar.
 
-Rias foi tentar com Issei. Ele se apressou a corrigir o indicador enquanto tirava a mão do círculo para explicar a manobra com um gesto. Na tela, o Jaeger virtual cambaleou. Na vez seguinte, Rias ia dizendo o que via e Issei esperava o sinal dela. Atravessaram o percurso.
+Rias foi tentar com Issei. Ele se apressou em pedir uma correção no indicador e tirou a mão do círculo para explicar a manobra com um gesto. Na tela, o Jaeger virtual cambaleou. Na vez seguinte, Rias ia dizendo o que via e Issei esperava o sinal dela. Atravessaram o percurso.
 
 Então já podiam pilotar um Jaeger? Mako deu a Issei o mérito de terem aprendido a conversar durante um teste de três minutos. O treino de verdade levava bem mais tempo e no festival ninguém saía autorizado a combater. Ele se deu por satisfeito com a pequena vitória.
 
@@ -50213,10 +50239,6 @@ Slayer se lembrou da primeira ponte que defendera com os Sentinelas. Por diferen
 No encerramento da visita, Mako abriu a parte de trás do painel interativo. Cabos comuns, uma placa que podia ser trocada e duas etiquetas com os nomes dos responsáveis pela adaptação para a festa. A menina que antes pedira para tocar na roda reconheceu numa delas o nome do tio. Ele trabalhara à noite para deixar a mesa pronta.
 
 Mako o chamou para a foto com os pilotos. O técnico recusou o centro, mas ficou junto à maquete, de peça consertada na mão. Para a menina, era a melhor foto do dia.
-
-Já na parte final da visita, uma luz da maquete se apagou. Ao ouvir um ruído diferente, alguns visitantes olharam para o Jaeger, à espera de que o gigante acordasse. O som vinha do ventilador de um palco. A máquina continuava desligada. Mako abriu o painel, achou um conector frouxo no sistema de demonstração e o responsável pela exposição o substituiu.
-
-Antes que um ventilador ganhasse fama de arma e o defeito virasse história de ataque, Slayer pediu que pusessem na placa o que de fato se passava. “Demonstração interrompida por manutenção.”
 
 Rias saiu do pátio com a impressão, bem-vinda, de ter visto menos poder que esperava e muito mais gente. A Baluarte trouxera titãs e naves à exposição e dera o microfone a quem conhecia os parafusos, os horários e a vida depois da batalha.
 
@@ -50260,6 +50282,8 @@ Arthur alcançou Slayer perto da saída. Lembrava do convite no Pátio dos Gigan
 
 Rias se ofereceu para fazer par com Slayer. Wade anunciou ao microfone o duelo que decidiria se a Baluarte era capaz de transportar material escolar.
 
+**Slayer:**
+
 — Se é tão fácil assim, Wade, depois vai você.
 
 O mercenário topou na hora.
@@ -50276,9 +50300,13 @@ Na vez seguinte, a mudança se deu do lado de Rias e foi ele quem viu primeiro. 
 
 — Fomos derrotados por gente que conversou melhor com os móveis.
 
-— Uma com a outra — corrigiu uma das vencedoras. — A gente conversou uma com a outra.
+**Uma das vencedoras:**
+
+— Uma com a outra. A gente conversou uma com a outra.
 
 Slayer deu razão a ela ali mesmo, para a arquibancada inteira ouvir. Rias quis saber o que ele faria num corredor de verdade.
+
+**Slayer:**
 
 — Protegia você. O cubo que se virasse.
 
@@ -50286,11 +50314,15 @@ Por isso Arthur gostava de pôr em jogo coisas pequenas. Podiam discutir o que f
 
 Na vez de Wade, Koneko pediu logo de saída que ele calasse a narração e prestasse atenção à parede. Ganhou sete segundos de silêncio e uma curva perfeita. Na segunda, Wade anunciou que estava vencendo. Toc. A quina do cubo raspou na borda.
 
-— Falou antes de ouvir — disse Koneko.
+**Koneko:**
+
+— Falou antes de ouvir.
 
 Wade pediu uma revanche em silêncio. Em coro, a arquibancada pediu o mesmo. Dessa vez, avançou mais duas curvas. Perdeu na última ao apontar a própria pontuação no quadro. Koneko lhe entregou o cubo para que ao menos o levasse de volta à mesa.
 
 No caminho para fora da pista, Rias perguntou a Slayer se o incomodava perder em público para gente da própria equipe.
+
+**Slayer:**
 
 — Não. Elas treinam pra dizer a um comandante que é hora de parar. Até quando ele quer seguir em frente. Se o pessoal aí só viu como elas são rápidas, perdeu o melhor.
 
@@ -50308,17 +50340,27 @@ Kezess se interessou pelo trabalho daqueles jovens. A força que dosavam com tan
 
 Issei chamou Rias para tentar. Ele guiaria o carrinho, ela cuidaria de manter a proteção bem leve.
 
+**Rias:**
+
 — É pra demonstrar ou pra ganhar, Ise?
+
+**Issei:**
 
 — Pra ganhar, se der.
 
 Koneko lembrou aos dois que só teriam uma chance. Bem no meio da ponte, alguém gritou o nome de Issei. Ele olhou para a arquibancada e o carrinho saiu da faixa. A ponte ficou inteira. Perderam pontos, mas ganharam uma foto de Issei boquiaberto diante de um brinquedo. Wade pediu a foto para o telão. Rias vetou a ideia, mas mudou de opinião quando Issei se dispôs a escrever a legenda.
 
-— “Distraído por incentivo da plateia” — leu ele.
+**Issei:**
 
-— É a versão gentil — disse Koneko.
+— “Distraído por incentivo da plateia” — leu em voz alta.
+
+**Koneko:**
+
+— É a versão gentil.
 
 Slayer ficou de fora da prova. Enquanto ajudava a ajeitar a ponte para os próximos, perguntou ao técnico se a borda de metal podia interferir nos sensores. Pela leitura, não. Kezess quis saber por que, em plena disputa de poderes, o comandante se ocupava de um detalhe daqueles.
+
+**Slayer:**
 
 — Já vi máquina errar por menos.
 
@@ -50328,15 +50370,19 @@ Desde que Kezess parara à entrada da arena, Arthur esperava alguma crítica ao 
 
 Uma criança desafiou Kezess a fazer o mesmo com uma mão só. Ele consultou Arthur com os olhos. Valia. As gotas subiram sem esforço até que, na terceira, soprou uma corrente de ar da arquibancada. Kezess ainda conseguiu corrigir o desvio a tempo de respeitar a linha.
 
-— Ela fez dois segundos mais rápido — observou a criança.
+**Criança:**
+
+— Ela fez dois segundos mais rápido.
 
 O juiz confirmou e Kezess aceitou a colocação. Arthur levaria de lembrança a cara dele naquela hora. Kezess ficara impressionado? Irritado? Difícil dizer.
 
 ### Uma contenção para um erro real
 
-Um visitante perguntou a Slayer se não caberia ali uma arena maior, onde pudessem ver toda a força de Rias ou de Kezess. O comandante indicou o mapa do distrito. Para aquilo seriam necessários outro lugar, outra equipe e, sobretudo, um bom motivo. Ali, para merecer aplausos, nenhum convidado tinha de provar até onde ia seu poder de destruição.
+Um visitante perguntou a Slayer se não caberia ali uma arena maior, onde pudessem ver toda a força de Rias ou de Kezess. O comandante indicou o mapa do distrito. Para aquilo seriam necessários outro lugar, outra equipe e, sobretudo, um bom motivo. Ali, para merecer aplausos, nenhum convidado tinha de provar até onde ia seu poder de destruição. Rias ouvira a conversa.
 
-— Eu gostei de poder mostrar onde paro — disse Rias, que ouvira a conversa.
+**Rias:**
+
+— Eu gostei de poder mostrar onde paro.
 
 O visitante voltou à arquibancada com outros olhos para a prova.
 
@@ -50344,9 +50390,13 @@ Na volta do intervalo, a soldada pediu ao juiz um treino curto com a mesma corre
 
 Duas, sim. Segurou a terceira e localizou a mudança no fluxo. Tentou a correção sugerida por Kezess, mas, naquele ritmo de consumo, ia ficar sem energia antes de acabar o tempo. Mudou então a mão de lugar. A posição perdia em elegância o que ganhava em estabilidade.
 
-— Você não aceitou meu método — disse Kezess.
+**Kezess:**
 
-— Aceitei a pergunta — respondeu ela. — A resposta que cabe no meu turno é outra.
+— Você não aceitou meu método.
+
+**Soldada das gotas:**
+
+— Aceitei a pergunta. A resposta que cabe no meu turno é outra.
 
 Arthur abafou um sorriso. Para Rias, a conversa já valera mais que a classificação. Em vez de insistir, Kezess pediu para ver o registro da reserva depois do treino. A soldada o abriu para ele. Inclinados sobre o mesmo número, os dois pareciam perfeitamente à vontade com a discordância.
 
@@ -50354,7 +50404,9 @@ No fim da rodada, um sensor acusou uma forma além do limite. A parede transpare
 
 Slayer deixou o serviço a cargo de quem conhecia a arena. O técnico desligou o campo, recolheu a peça com a ferramenta apropriada e mostrou que nada atravessara a parede. Com o chão limpo, a competição pôde recomeçar.
 
-— Posso anunciar que quase aconteceu uma calamidade dimensional? — pediu Deadpool.
+**Deadpool:**
+
+— Posso anunciar que quase aconteceu uma calamidade dimensional?
 
 Arthur negou. Um objeto que cabia no bolso acabara de parar uma competição entre gente capaz de rasgar montanhas. Para que enfeitar? Wade contou a verdade e o público riu.
 
@@ -50374,13 +50426,19 @@ Encantado, Wade já ia dar a notícia quando Price tomou o microfone. Rias desfe
 
 Surpreendido logo na primeira curva, pediu orientação a uma colega do lado de fora. Dali ela via o caminho melhor. Os dois terminaram juntos.
 
+**Mecânico:**
+
 — Agora eu sei por que o comandante perdeu. Aqui dentro, até você dizer qual é a parede, ela já andou.
 
 A versão corrigida voltou à oficina ilustrada. Alguém montou o cubo sobre uma miniatura de carro e batizou a invenção de “sem motor, máxima dificuldade”. Ainda às voltas com a lembrança do carro fantasma, o pessoal da pista pediu a Wade que não tentasse inscrever aquilo de verdade. Ele guardou a placa de papelão para exibir na praça. A história fizera a viagem de ida e volta entre os dois setores sem que precisassem esconder a derrota de ninguém.
 
 Pela passagem dos visitantes entrou outra lufada de ar. A soldada das gotas a percebeu antes do sensor. Kezess sugeriu fechar a passagem. Ela preferia treinar com vento, se o juiz permitisse. Para Arthur, o exercício de controle só valia se todos soubessem das condições. Avisou a arquibancada da corrente de ar com a maior naturalidade.
 
-— Dá um número de competidor pro vento! — gritou Wade, lá do fundo.
+**Deadpool:**
+
+— Dá um número de competidor pro vento! — gritou lá do fundo.
+
+**Soldada das gotas:**
 
 — Já ganhou de duas gotas minhas. Não precisa de ajuda pra se gabar.
 
@@ -50396,7 +50454,11 @@ Para conduzir o objeto frágil, ela gastou quase todo o tempo em pequenos ajuste
 
 À pergunta do juiz, a soldada respondeu que ia parar, pedir nova leitura e avisar o colega responsável pela contenção antes de mover o objeto.
 
+**Juiz:**
+
 — Mesmo se desse pra terminar nos segundos que faltam?
+
+**Soldada das gotas:**
 
 — Ganhar a prova não me dá o direito de fazer um teste com a plateia.
 
@@ -50414,11 +50476,17 @@ A caminho das mesas, Kezess repetiu as palavras da soldada sobre a leitura contr
 
 Rias saiu da final sem prêmio. O troféu da soldada das gotas, de vidro trabalhado pelos técnicos da Terra Oca, trazia gravados os nomes de quem montara a arena. Kezess pediu para examiná-lo e se demorou, para surpresa de Arthur, na leitura dos nomes.
 
-— Já deu pra entender a festa? — perguntou Arthur.
+**Arthur:**
+
+— Já deu pra entender a festa?
+
+**Kezess:**
 
 — Uma parte. Vocês dão um palco a talentos que uma guerra grande demais costuma esconder.
 
 A pedido da vencedora, o troféu ficaria na sala comum da equipe até o fim da festa. Se o levasse para o quarto, os outros teriam de pedir licença para vê-lo. Kezess perguntou se ela não preferia guardá-lo como conquista pessoal.
+
+**Soldada das gotas:**
 
 — Prefiro lembrar de quem treinou comigo e me corrigiu quando eu confundia velocidade com controle.
 
@@ -50444,15 +50512,21 @@ Era um carro difícil de perder de vista. Tinha na pintura as cores de todas as 
 
 Deadpool anunciou ao microfone que tinham um mistério. Price tomou o aparelho bem a tempo de evitar que a palavra “sequestro” virasse manchete.
 
-No registro que Arthur consultou, a oficina liberara o carro naquela manhã. O campo do destino estava vazio.
+No registro que Arthur consultou, a oficina liberara o carro naquela manhã. O campo do destino estava vazio. Kezess aguardava junto à exposição.
 
-— Vocês conseguem rastrear um portal — observou Kezess, que esperava junto à exposição. — Como perdem um automóvel?
+**Kezess:**
+
+— Vocês conseguem rastrear um portal. Como perdem um automóvel?
+
+**Arthur:**
 
 — É exatamente o que eu estou tentando descobrir.
 
 Slayer dispensou a ideia de mobilizar uma equipe de combate por causa de uma vaga. Pediu aos responsáveis pela exposição que conferissem os trajetos e o avisassem se houvesse algum acesso comprometido.
 
 Price aceitou a ajuda de Issei e Wade com uma condição. Nada de improvisar interrogatórios.
+
+**Deadpool:**
 
 — Posso pelo menos usar um chapéu de detetive?
 
@@ -50468,9 +50542,13 @@ Jin-Woo mandou suas sombras afastarem a fila da rota residencial. Segundo Wade, 
 
 Pela primeira vez naquela semana, Kezess deu voz a uma suspeita.
 
+**Kezess:**
+
 — Arthur, há alguma possibilidade de esses soldados estarem fazendo isso de propósito?
 
 Arthur apontou o cartaz de Wade.
+
+**Arthur:**
 
 — Enorme.
 
@@ -50484,7 +50562,9 @@ Rias deu a Price o lugar exato e a hora aproximada em que vira o carro, sob a co
 
 Wade já desenhara no papelão um chapéu de detetive quando chegou a primeira testemunha de uma fuga pelo portal. A segunda vira o carro na pista. A terceira conhecia até o antigo dono, um piloto da PPDC.
 
-— Um instante — pediu Rias. — O que cada um de vocês viu? Com os próprios olhos?
+**Rias:**
+
+— Um instante. O que cada um de vocês viu? Com os próprios olhos?
 
 Uma plataforma vazia. Uma faixa de tinta que, pensando bem, era do azul da CHARLIE. E uma placa de homenagem, que o terceiro visitante tomara pela ficha do carro.
 
@@ -50492,7 +50572,9 @@ No telefone de Sirzechs chegou uma foto da vaga vazia. “A Baluarte perdeu um c
 
 Wade achou a resposta sem graça.
 
-— É uma mensagem oficial — disse Grayfia. — Não precisa competir com você.
+**Grayfia:**
+
+— É uma mensagem oficial. Não precisa competir com você.
 
 A soldada que morava ali e cuidava do corredor de carga veio avisar que os caçadores de pistas tinham parado à porta da oficina. Os entregadores já não conseguiam passar.
 
@@ -50518,11 +50600,15 @@ Numa bancada ainda manchada de tinta, Wade instalou o quadro de pistas. Dividiu-
 
 No primeiro setor, uma atendente os encaminhou às mesas. No segundo, um mecânico jurou ter visto o carro perto do palco. No terceiro, uma menina mostrou a pintura aparecendo atrás de Optimus numa foto.
 
-— Três carros idênticos — concluiu Wade. — O prêmio aprendeu a se multiplicar.
+**Deadpool:**
+
+— Três carros idênticos. O prêmio aprendeu a se multiplicar.
 
 Arthur pôs as fotos em ordem. A das mesas era da época da preparação. No palco havia um carro com uma faixa parecida. Restou a da menina.
 
-— E por que vocês acham que essa é de hoje? — perguntou Kezess.
+**Kezess:**
+
+— E por que vocês acham que essa é de hoje?
 
 Chamaram a fotógrafa. Ela apontou um canto da imagem em que se podia ler o relógio do telão. Tinham a primeira hora confiável da manhã e um destino, o Pátio dos Gigantes.
 
@@ -50530,7 +50616,11 @@ Wade deu a pequena testemunha por contratada. A mãe avisou que a menina tinha u
 
 No caminho do pátio, Arthur quase acrescentou às provas um tapete de proteção fora do lugar. Um trabalhador explicou que o afastara para limpar o suco que uma criança derramara no chão.
 
-— Registram também o que descartam? — quis saber Kezess.
+**Kezess:**
+
+— Registram também o que descartam?
+
+**Arthur:**
 
 — Claro. Daqui a meia hora a gente estaria acusando o tapete outra vez.
 
@@ -50538,9 +50628,11 @@ Wade anotou “suco inocente”. À vista da foto que Arthur lhe mandou, Price q
 
 Optimus reconheceu a pintura. Vira o carro passar de motor desligado, numa plataforma baixa. O condutor lhe apresentara uma ficha de deslocamento assinada.
 
-— Por quem? — perguntou Kezess.
+**Kezess:**
 
-Por uma técnica de iluminação.
+— Por quem?
+
+A assinatura era de uma técnica de iluminação.
 
 A senhora de uma barraca de bebidas também reconheceu a plataforma. Lembrava do rangido de uma roda e apontou para o mirante. Wade ensaiou um agradecimento solene aos cidadãos que salvam o dia. A senhora preferia que tirassem o quadro de pistas da entrada da barraca. Arthur tratou disso. Kezess observou que, naquela festa, até o rumo de uma investigação dependia de quem tinha uma fila para atender.
 
@@ -50552,7 +50644,9 @@ Kezess pareceu decepcionado com a falta de um culpado. Explicou que não fazia q
 
 Arthur propôs mudar a frase e acertar como palco e oficina avisariam um ao outro. Wade ainda reivindicou o direito de eleger o “vilão do dia”.
 
-— Por mim, pode dar o título ao “depois” — disse a técnica. — Só não vá imprimir no meu crachá.
+**Técnica de iluminação:**
+
+— Por mim, pode dar o título ao “depois”. Só não vá imprimir no meu crachá.
 
 **Deadpool:**
 
@@ -50572,11 +50666,15 @@ No mirante, Rias encontrou os mecânicos que tinham preparado o carro. Um deles 
 
 A técnica mostrou a autorização.
 
+**Mecânico:**
+
 — Eu sei que assinaram. Só queria que alguém tivesse me avisado quando mudaram a hora da foto.
 
 A Kezess parecia simples tirar outra foto. O mecânico passou o dedo pelos nomes nas laterais do carro. Alguns daqueles turnos acabavam cedo. Tinham combinado a foto no pátio para caberem todos nela. Se esperassem o carro voltar, iam fotografar o cenário vazio.
 
-— E se a gente começar aqui? — propôs Arthur. — Pega o pessoal que sai cedo e depois leva o carro pro pátio pra quem chegar mais tarde.
+**Arthur:**
+
+— E se a gente começar aqui? Pega o pessoal que sai cedo e depois leva o carro pro pátio pra quem chegar mais tarde.
 
 A técnica cedeu o espaço. Aproveitariam a luz natural antes de ligar as projeções.
 
@@ -50592,7 +50690,9 @@ Para Wade, de tudo que acontecera desde a manhã, aquilo era o menos provável.
 
 Ainda restava levar o carro de volta. A equipe do palco ajustara as luzes para projetar sobre a pintura. O mecânico queria revisar as placas antes de mover o veículo outra vez. Price reuniu os dois. Com a foto do mirante pronta, dava para voltar pelo caminho curto a tempo da cerimônia e usar uma maquete nos testes seguintes.
 
-— Da próxima vez, antes de prometerem um carro ao palco, falem com a oficina — pediu o mecânico.
+**Mecânico:**
+
+— Da próxima vez, antes de prometerem um carro ao palco, falem com a oficina.
 
 A técnica concordou. Wade quis aquilo por escrito numa placa enorme, para poder ignorá-la com todo o drama que merecia. Price garantiu que ele seria o primeiro a ler.
 
@@ -50604,11 +50704,15 @@ Kezess pediu que a tirassem de circulação. A menina que fizera a foto ofereceu
 
 Rias encontrou Slayer junto ao carro, conferindo a grafia dos nomes nas placas. Ele quis saber se ela tinha gostado do caso.
 
+**Rias:**
+
 — Sobretudo do fim. Sem inimigo secreto.
 
 Estavam tão acostumados a ameaças descomunais, pensou Rias. E por pouco uma frase mal escrita não sumia com uma homenagem no meio da própria festa.
 
 Wade prometera ao público uma solução antes do pôr do sol. Quando a notícia de que o carro reaparecera chegou ao palco, pediu que Arthur e a técnica subissem com ele. Ela recusou o papel de culpada da piada. Arthur sugeriu que mostrassem a ficha corrigida em conjunto, com o “depois” em destaque e sem nomes. Wade aceitou.
+
+**Deadpool:**
 
 — O carro não fugiu, não foi roubado e, para minha decepção, ainda não aprendeu a dirigir sozinho. Estava no lugar onde a equipe o pôs, com autorização, para uma apresentação. Faltou avisar à oficina a que horas ele ia voltar.
 
@@ -50620,15 +50724,23 @@ Kezess quis saber por que dar tanta publicidade a um engano tão pequeno. Arthur
 
 No corredor, a menina encontrou Wade de cabeça descoberta e disse que ele parecia menos detetive. Wade explicava que aposentara invicto o personagem quando ela quis saber quantos casos ele resolvera. Começou pelo do carro. Arthur lembrou quem fizera a fotografia decisiva.
 
+**Deadpool:**
+
 — Retifico. Assistente da detetive mirim.
 
 A menina exigiu que o nome dela viesse primeiro.
 
-— Por que não chamam cada um pelo nome? — sugeriu Kezess.
+**Kezess:**
+
+— Por que não chamam cada um pelo nome?
+
+**Deadpool:**
 
 — Aí acaba metade da graça!
 
-— Mas fica bem mais fácil me achar nas fotos — disse a menina.
+**Menina:**
+
+— Mas fica bem mais fácil me achar nas fotos.
 
 Quando Wade quis anexar ao relato a foto com o chapéu, a menina disse que podia mostrar aos amigos, desde que não fingisse ter resolvido tudo sozinho. Arthur concordou. Para surpresa dos dois, Kezess pediu que incluíssem a imagem da menina apontando o relógio no telão. Era a ela que deviam a primeira hora confirmada.
 
@@ -50640,11 +50752,15 @@ A pequena fotógrafa reapareceu de aparelho na mão e pediu que posassem junto a
 
 Ao ver a foto na tela pequena da oficina, Slayer quis saber de Price se algum posto ficara descoberto. Chief mantivera todos os turnos. Arthur e Wade estavam livres naquele intervalo, e Kezess se juntara a eles por curiosidade. Slayer se deu por satisfeito. A segurança do circuito tinha mais o que fazer do que correr atrás de mistérios.
 
-— Pela primeira vez, Wade respeitou o limite combinado — admitiu Price.
+**Price:**
+
+— Pela primeira vez, Wade respeitou o limite combinado — admitiu.
 
 Wade surgiu na mesma hora, exigindo a frase no relatório oficial. Price aceitou, assim que ele devolvesse ao figurino o chapéu emprestado. Com a solenidade de quem entrega uma condecoração, Wade o retirou devagar.
 
 Arthur guardou uma cópia da foto. Quando Kezess lhe perguntou a razão, explicou que ali estava a prova de que três sujeitos com poderes e cargos fora de proporção tinham passado uma manhã inteira atrás de um carro para que os mecânicos aparecessem na cerimônia.
+
+**Kezess:**
 
 — Dito assim, soa ridículo.
 
@@ -50670,13 +50786,19 @@ Na hora do jantar do nono dia, Kratos levou algum tempo para achar um lugar onde
 
 Pelo corredor da cozinha voltava o pessoal do turno. Uma soldada com o uniforme encardido de poeira da oficina espiou pela porta. Ainda dava tempo de jantar? A cozinheira tinha guardado uma porção, como em qualquer dia de trabalho. Já a presença de Kratos à mesa era novidade, e a mulher deixou transparecer o espanto.
 
-— A mesa não está reservada em meu nome — disse ele.
+**Kratos:**
+
+— A mesa não está reservada em meu nome.
 
 Ela se sentou com os colegas e começou a contar como, na exposição dos Jaegers, antes mesmo de achar sua equipe, uma criança já lhe ensinara a usar a maquete. Morrera de vergonha.
 
-— Quando alguém lhe ensina alguma coisa numa festa, pode agradecer — disse Kratos. — Dá menos trabalho que fingir que já sabia.
+**Kratos:**
+
+— Quando alguém lhe ensina alguma coisa numa festa, pode agradecer. Dá menos trabalho que fingir que já sabia.
 
 Rias chegou na parte em que a soldada perdia o equilíbrio na simulação. A mulher interrompeu a história, sem saber se uma princesa do Submundo teria paciência para conversa de oficina.
+
+**Rias:**
 
 — Agora termina. Eu também errei quando fiz o teste com o Ise.
 
@@ -50698,7 +50820,11 @@ Wade falou baixo por quatro segundos. A cozinheira o despachou com uma pilha de 
 
 Quando a dupla sumiu de vista, Kratos retomou o jantar.
 
-— É sempre assim? — quis saber a menina.
+**Menina:**
+
+— É sempre assim?
+
+**Kratos:**
 
 — Nesta organização, o silêncio é uma atração mais rara do que qualquer nave.
 
@@ -50708,7 +50834,9 @@ Vinham à cozinha pratos de várias realidades. Um deles tinha parado na bancada
 
 A chamado de Kratos, veio o cozinheiro visitante. Ofendeu-se. Desde quando a comida dele oferecia perigo?
 
-— Sei que o molho é gostoso — disse a cozinheira da Baluarte. — Preciso saber o que o senhor pôs nele. Pode ter alguém com alergia na fila.
+**Cozinheira:**
+
+— Sei que o molho é gostoso. Preciso saber o que o senhor pôs nele. Pode ter alguém com alergia na fila.
 
 Repassaram a receita. Encontraram uma especiaria que precisava constar do aviso e fizeram uma placa com letras que se liam de longe. Ao lado da travessa original puseram outra, sem a especiaria.
 
@@ -50717,6 +50845,8 @@ A discussão chegou à mesa de um visitante de Dicathen. Conhecia bem o tempero.
 Cada um fez uma careta diferente. Pelo menos quanto à necessidade de avisar que o sabor era forte, chegaram a um acordo. A placa ganhou duas linhas e as famílias puderam escolher o jantar enquanto as tradições culinárias dos dois mundos seguiam em desacordo.
 
 Kratos ajudava a pôr as travessas em ordem quando um soldado o reconheceu dos tempos de campanha. A poucos quarteirões dali estavam em exposição naves e Jaegers. Ele não se sentia estranho ali, servindo comida?
+
+**Kratos:**
 
 — Já vi cidades em ruínas depois de guerras em que todos sabiam brandir uma arma. Quando a guerra acabava, poucos sabiam pôr uma mesa. Leve água àquele cozinheiro. Faz horas que ele está no calor.
 
@@ -50742,6 +50872,8 @@ O cozinheiro assentiu. A menina começou pela versão simples. Com a permissão 
 
 Rias foi receber Sirzechs, que acabava de chegar ao distrito. O irmão esperava ser conduzido a algum salão de recepção onde encontraria Slayer. Acabou entre uma pilha de travessas, Kratos e uma família jantando.
 
+**Sirzechs:**
+
 — Sobrou lugar para nós?
 
 A cozinheira indicou dois assentos. O pessoal da Baluarte continuou de uniforme e Sirzechs se deu muito bem sem recepção de gala. Conversaram enquanto uma soldada de plantão conferia a fila e um músico se preparava para tocar no setor vizinho.
@@ -50750,11 +50882,17 @@ A cozinheira indicou dois assentos. O pessoal da Baluarte continuou de uniforme 
 
 A filha de uma soldada da MIKE abriu sobre a mesa um baralhinho. Queria ensinar à mãe um jogo que aprendera na Infinity. Ainda faltava um pouco para a mulher sair do turno.
 
-— Precisa de alguém para guardar o lugar? — perguntou Kratos.
+**Kratos:**
+
+— Precisa de alguém para guardar o lugar?
+
+**Menina:**
 
 — Preciso de um adversário.
 
 Ele examinou as cartas.
+
+**Kratos:**
 
 — Não conheço as regras.
 
@@ -50768,7 +50906,11 @@ Recomeçaram em igualdade de condições.
 
 Antes da terceira rodada, Rias passou por lá e viu Kratos ponderar demoradamente a próxima jogada.
 
+**Rias:**
+
 — Quer ajuda?
+
+**Kratos:**
 
 — Ela armou uma armadilha honesta. Quero entender como fez.
 
@@ -50790,11 +50932,17 @@ Kratos deixou o lugar para o próximo jogador. Tivera bem menos sossego do que p
 
 Entre uma partida e outra, Sirzechs quisera saber até que ponto Kratos confiava naquela mistura de festa e prontidão da Baluarte.
 
+**Kratos:**
+
 — Não confio num nome. Muito menos numa festa. Na arena, pararam a prova por causa de uma peça fora do lugar. Aqui esperaram para saber o que havia na comida antes de servir. Slayer deixa no comando de cada setor quem conhece o trabalho melhor do que ele. Nisso confio. Amanhã podem errar. Por isso fazem tudo outra vez.
 
 Sirzechs reconheceu a cautela de quem já escutara promessas grandes demais.
 
-— Veio mesmo descansar, Kratos? — perguntou Rias.
+**Rias:**
+
+— Veio mesmo descansar, Kratos?
+
+**Kratos:**
 
 — Vim. Quase consegui.
 
@@ -50804,11 +50952,19 @@ Sirzechs entendeu o recado e pediu uma porção sem a especiaria forte.
 
 Tinha visto o desfile de carros de longe e perguntou à irmã se ela entendia por que Slayer fizera uma festa daquele tamanho.
 
+**Rias:**
+
 — Pra agradecer ao pessoal. Pra dar aos aliados uma chance de conversar sem uma guerra no meio. Pro bairro ver que isso tudo pertence a quem mora aqui. Sei lá, tenho um monte de palpites. Às vezes acho que ele quis ver se dava conta de organizar uma coisa só pelo prazer de estar nela.
 
 Kratos ouviu a última parte. À mesa, a faca sem fio da menina ia amassando o pão. Ajudou-a a escolher outra que cortasse e guardou para si sua opinião sobre os palpites de Rias.
 
-— Vocês o conhecem há mais tempo — disse Sirzechs a Kratos. — Ele sempre falou tanto quanto agora?
+Sirzechs se voltou para Kratos.
+
+**Sirzechs:**
+
+— Vocês o conhecem há mais tempo. Ele sempre falou tanto quanto agora?
+
+**Kratos:**
 
 — Quando tinha com quem falar e achava que valia a pena ser ouvido, sim. Também passou tempo demais respondendo apenas ao perigo. A Baluarte lhe dá outros assuntos.
 
@@ -50818,19 +50974,31 @@ Sirzechs guardou a resposta. Entre as perguntas que a irmã ainda faria ao coman
 
 Do palco mais distante veio a melodia que a menina ouvira na arena. Reconheceu a música e quis saber se Kratos sabia dançar.
 
+**Kratos:**
+
 — Não farei demonstrações.
 
-— Ninguém pediu uma — disse a mãe.
+**Mãe:**
+
+— Ninguém pediu uma.
 
 A menina só queria saber se ele gostava da música. Kratos pensou um pouco. Gostava, sobretudo porque daquela distância podia ouvi-la sem perder a conversa. Qualquer passo de dança teria dito menos a Rias que aquela resposta.
 
 Como era, perguntou Sirzechs à irmã, passar tanto tempo entre aliados capazes de transformar uma cidade inteira para uma festa?
 
+**Rias:**
+
 — Já me acostumei com o tamanho. Ainda acho incrível uma cozinheira poder dizer não a um monarca. Ou um mecânico parar o carro que todo mundo quer ver. Ou o Kratos achar um canto sossegado e o bairro continuar a vida dele.
 
-— Já foi mais sossegado — observou Kratos ao ouvir seu nome.
+Ao ouvir o próprio nome, Kratos fez uma ressalva.
+
+**Kratos:**
+
+— Já foi mais sossegado.
 
 Sirzechs se desculpou.
+
+**Kratos:**
 
 — Não estou mandando ninguém embora. Aprecio conversar sem que a cada frase me peçam uma lição sobre a guerra.
 
@@ -50864,7 +51032,9 @@ Aceitou o convite sem pedir reserva. De volta à cozinha, Rias pensou que era be
 
 Wade reapareceu com os pratos vazios e a notícia de que tinham descoberto a mesa secreta.
 
-— Metade desse pessoal veio porque você contou no microfone — corrigiu a cozinheira.
+**Cozinheira:**
+
+— Metade desse pessoal veio porque você contou no microfone.
 
 Kratos se levantou para ceder o lugar. A família insistiu que ficasse até acabar de comer. A cozinha abriu ao lado a mesa que Slayer fora buscar.
 
@@ -50872,17 +51042,23 @@ Na ponta, uma visitante recolhia receitas dos nove setores para um caderno. Como
 
 À proposta de Wade de classificar cada prato por “nível de caos”, a cozinheira recomendou a ele um caderno próprio. Aquele ia sair pela biblioteca. Wade aceitou, se Kratos provasse a sobremesa do topo da escala.
 
+**Kratos:**
+
 — Sobremesa dispensa escala.
 
 Provou um pedaço. Depois de consultar a mãe da menina, pediu outro para a pequena.
 
 Kratos ficou para terminar a sobremesa. A segunda mesa podia se virar muito bem sem um anfitrião. Um veterano da PPDC sentou perto dele e quis saber se o grandalhão também tinha dificuldade para achar sossego a bordo de uma nave.
 
+**Kratos:**
+
 — A Infinity tem bons lugares. O problema é Wade chegar primeiro.
 
 O velho piloto contou como, em Hong Kong, os técnicos aprendiam a reconhecer pelo som dos passos quem vinha com uma ideia para atrasar a manutenção. Trocaram histórias sem entrar no mérito de qual guerra fora pior. A menina do baralho ficou satisfeita em descobrir que homens assustadores falavam de gente inconveniente como qualquer vizinho.
 
 Antes de ir embora, a menina voltou para agradecer a Kratos pelo pão. Ele fez questão de dar o crédito à cozinha.
+
+**Menina:**
 
 — Mas o senhor soube qual me oferecer. E deixou que eu escolhesse.
 
@@ -50892,13 +51068,19 @@ No fim do turno, a cozinheira pediu ajuda para levar a louça à lavagem. Kratos
 
 Slayer cruzou com Kratos na última bandeja e quis saber se o tinham convocado para trabalhar.
 
+**Kratos:**
+
 — Estava aqui. Ajudei.
 
 Para Slayer, a explicação bastou.
 
 À porta, o comandante ainda perguntou se lhe faltava alguma coisa. Kratos declarou a comida boa e a música tolerável àquela distância.
 
+**Slayer:**
+
 — Vou registrar o elogio como aprovação do setor.
+
+**Kratos:**
 
 — Se Wade fizer disso um cartaz, negarei cada palavra.
 
@@ -50908,7 +51090,9 @@ Uma soldada do mirante veio buscar comida para a equipe que preparava a apresent
 
 A soldada se adiantou. De Kuoh não sairia nenhuma. Do bairro se veriam uma transmissão distante, luzes cenográficas e ainda um pedaço de céu no escuro.
 
-— Começaria pela parte escura — disse Kratos.
+**Kratos:**
+
+— Começaria pela parte escura.
 
 A soldada indicou o caminho de um recanto sem projeções que os moradores tinham pedido.
 
@@ -50926,13 +51110,17 @@ Ao sair da cozinha com Sirzechs, Rias teve a impressão de que a música soava m
 
 Enquanto a cozinha separava o jantar do pessoal do mirante, os técnicos testavam a projeção no Mirante das Estrelas ainda vazio. A primeira pessoa a ver o espetáculo foi um vizinho, da janela de casa. Durante alguns segundos a luz tomou a fachada inteira.
 
+**Morador:**
+
 — Vai ficar assim a noite toda?
 
 Pelo ângulo que Shockwave tinha calculado, aquela luz nem devia chegar à casa. A lente estava no lugar marcado no ensaio anterior. A marca é que saíra do lugar quando mudaram as cadeiras. Acertaram o suporte e repetiram o teste. Dessa vez a trajetória apareceu inteira dentro da área prevista. Na janela do vizinho, escuridão.
 
 Slayer agradeceu o aviso.
 
-— Até gosto da música — disse o morador. — Mas pego cedo no serviço. Prefiro escolher a hora de olhar pro céu.
+**Morador:**
+
+— Até gosto da música. Mas pego cedo no serviço. Prefiro escolher a hora de olhar pro céu.
 
 Rias ia se lembrar daquilo a noite toda. Para mexer no horizonte, a Baluarte ainda precisava pedir licença a um homem à janela.
 
@@ -50944,7 +51132,11 @@ Uma engenheira da UNSC e os técnicos da Terra Oca conferiram o sinal. Conforme 
 
 Wade se prontificou a improvisar.
 
-— Justamente por isso — disse a engenheira, entregando a ele o aviso por escrito.
+A engenheira lhe entregou o aviso por escrito.
+
+**Engenheira da UNSC:**
+
+— Justamente por isso.
 
 Ainda ajustavam o traçado quando apareceram os pilotos da oficina com uma proposta. Se a tela do mirante ia mostrar a partida, podiam desenhar com os faróis e a pintura de luz o primeiro trecho da viagem lá embaixo no circuito. Carros dos nove setores fariam juntos uma figura em movimento. Só de cima se veria o desenho inteiro.
 
@@ -50964,7 +51156,11 @@ A pedido de Slayer, a engenheira mostrou à dupla onde procurar a partida ao viv
 
 O menino trazia uma miniatura de nave. Assim que Optimus chegou ao mirante, foi recebê-lo com uma pergunta. Quando crescesse, conseguiria construir uma igual?
 
-— O que ela precisa fazer? — perguntou Optimus.
+**Optimus:**
+
+— O que ela precisa fazer?
+
+**Menino:**
 
 — Levar o pessoal pra conhecer outros mundos e trazer todo mundo de volta a tempo do jantar.
 
@@ -50996,6 +51192,8 @@ A mecânica da CHARLIE quis saber primeiro se ainda se liam as placas de orienta
 
 Dante chamou o dono da caminhonete de faróis diferentes para comparar os reflexos.
 
+**Dono da caminhonete:**
+
 — Parece que a minha veio de dois céus. Um em cada farol.
 
 Wade escreveu no papelão “melhor carro intergaláctico que ainda precisa de revisão”. O piloto avisou que a revisão terminara de manhã. Estava ali mesmo era para fazer companhia aos colegas.
@@ -51004,13 +51202,17 @@ Ao ver a rua iluminada, Optimus disse que os veículos sabiam contar histórias 
 
 Rias chamou Issei para espiar o carro da BRAVO. Na porta de outra cor, as estrelas brilhavam mais fracas.
 
-— Gosto mais assim — disse Issei. — Ainda dá pra ver onde consertaram.
+**Issei:**
+
+— Gosto mais assim. Ainda dá pra ver onde consertaram.
 
 A soldada que dirigia o carro apareceu com uma caixa de comida para o turno da noite. Por favor, que ninguém tomasse o carro por peça de exposição permanente. Em poucos minutos precisava voltar ao serviço. Wade anotou no quadro que o “céu móvel” tinha hora de ir embora. A soldada aprovou o título. Pelo menos iam lembrar que alguém ainda trabalhava com aquele carro.
 
 Quando Slayer voltou ao mirante, a praça elegia o reflexo mais bonito. Rias pediu o voto dele. O comandante apontou a janela que tinham deixado no escuro. O dono podia abrir a cortina e ver as luzes se quisesse.
 
 Entre os carros, escolheu a caminhonete. Mesmo debaixo de um céu só os faróis continuavam diferentes. Dante protestou que ele votara por simpatia.
+
+**Slayer:**
 
 — E desde quando uma votação do Wade funciona de outro jeito?
 
@@ -51032,7 +51234,9 @@ Na retomada da contagem, Jin-Woo recolheu por um instante as sombras do circuito
 
 Ao receber a imagem, a engenheira quis saber quem autorizara aquela segunda apresentação. Nove rádios responderam. Cada um confirmara o uso da pista. Visto em conjunto, o que os pilotos tinham feito excedia o tamanho de todos os telões.
 
-— Agora! — gritou Wade.
+**Deadpool (gritando):**
+
+— Agora!
 
 O foguete nem se mexera. Dante respondeu com a buzina. A arquibancada ensaiou uma comemoração e Price já estendia a mão para o microfone quando a voz de Slayer cobriu a dos outros.
 
@@ -51052,6 +51256,8 @@ Mesmo com a festa ali do outro lado do portal, a filha estava de serviço. Pediu
 
 Enquanto a contagem estava parada, Sirzechs e Grayfia tinham encontrado Slayer esperando um sinal de outro mundo com a paciência que dedicara à placa de um banco. Sirzechs achou graça, mas quis saber se a demora o preocupava.
 
+**Slayer:**
+
 — Prefiro uma pausa avisada a uma partida que ninguém sabe por que autorizou.
 
 Grayfia concordou. Restava explicar à plateia o que significava aquela luz vermelha. E lá estava Wade fazendo justamente isso. Pela primeira vez Sirzechs tinha ouvido o mercenário usar o microfone para acalmar os ânimos.
@@ -51068,7 +51274,11 @@ A engenheira quis copiar a resposta para o mural da equipe remota. O menino conc
 
 Uma amiga chegou tarde e ele lhe mostrou o cartão. Explicou à sua maneira a diferença entre a transmissão, os dados e a projeção. O foguete existia de verdade. As luzes eram o jeito que Kuoh tinha arranjado de ir junto.
 
+**Amiga:**
+
 — E de qual você gostou mais?
+
+**Menino:**
 
 — Gostei de saber onde aconteceu cada coisa.
 
@@ -51076,17 +51286,29 @@ A engenheira ouviu e pediu a frase emprestada para a apresentação do dia segui
 
 Shockwave registrou no painel a medição que tinha interrompido a contagem. Um desvio pequeno que poderia ter sido grave se passasse em branco. Chief consultou a engenheira sobre o resumo para o público. Devia incluir aquilo?
 
+**Engenheira da UNSC:**
+
 — Sim. Contem também que conferimos a leitura, repetimos o teste e só aí seguimos em frente.
 
 Slayer aprovou o texto. Podiam fazer a luz atravessar vinte e sete quarteirões sem precisar inventar um teste perfeito.
 
 Antes de a última projeção se apagar, chegaram os dados. A engenheira sorriu pela primeira vez na noite. Rias quis saber se tinha dado tudo certo.
 
+**Engenheira da UNSC:**
+
 — O que vocês vieram ver, sim. Completou o percurso previsto. Sobre o resto a gente vai trabalhar de manhã.
 
 A equipe remota já mandava uma lista comprida de verificações. Wade pediu licença para anunciar que “o futuro tinha sido inaugurado”. Podia anunciar o teste concluído, disse a engenheira. Dava de sobra.
 
-— Teste... — Wade fez uma pausa à altura do futuro inteiro. — Concluído!
+**Deadpool:**
+
+— Teste...
+
+Wade fez uma pausa à altura do futuro inteiro.
+
+**Deadpool:**
+
+— Concluído!
 
 A plateia voltou a aplaudir.
 
@@ -51096,11 +51318,15 @@ A engenheira pediu que evitassem os testes perto dos instrumentos. Ao menino bas
 
 Perto da borda do mirante, Kezess fitava o ponto onde a trilha sumira. Arthur quis saber o que achara.
 
+**Kezess:**
+
 — Um povo capaz de trazer o céu para perto de quem nunca vai viajar por ele deve se lembrar de quanta gente trabalhou para diminuir essa distância.
 
 Arthur achou de uma gentileza inesperada. Wade achou comprido para um cartaz. Slayer disse que dessa vez o cartaz era dispensável.
 
 Na placa com os nomes dos técnicos, Kezess parou de novo. O que levaria de lembrança, perguntou Arthur. A contagem interrompida. Arthur já esperava uma crítica.
+
+**Kezess:**
 
 — A partida eu poderia ter visto em qualquer tela. Para ver todos decidirem esperar por uma medida correta, com aquela gente impaciente na arquibancada, precisei vir até aqui.
 
@@ -51126,6 +51352,8 @@ Ao deixar o mirante, Rias esperava encontrar a festa perdendo o fôlego. Uma par
 
 No circuito, um piloto dava a última passada de pano no carro da demonstração. A equipe escolhera outro veículo para a final. Rias perguntou se ele se sentia deixado de lado.
 
+**Piloto:**
+
 — Gosto mais do que me deram pra fazer. Amanhã, na hora em que o sol bater na pista, vou estar lá pra avisar os finalistas em que ponto a luz pega primeiro.
 
 No fim da corrida, os troféus iam para os pilotos. Para largarem em condições iguais, alguém teria de descobrir quanto mudava a pista de uma noite para a manhã seguinte. Issei, que já conhecia o trajeto ao entardecer, quis acompanhar também a inspeção da manhã. O piloto concordou, desde que ele chegasse antes da largada e não resolvesse disputar o primeiro lugar numa volta de observação.
@@ -51136,11 +51364,19 @@ Rias guardou a cena. Passara por titãs no caminho até ali. Para ensinar a dife
 
 Nas beiradas do corredor central havia ilhas de descanso. Uma soldada lia uma mensagem da família. Dois mecânicos afundavam em cadeiras dobráveis. De copo d’água na mão, Sona conferia números. Rias se sentou a seu lado.
 
+**Rias:**
+
 — E aí? Deu pra se divertir?
+
+**Sona:**
 
 — Muito. Principalmente na hora em que a fila dos portais parou de dar a volta em cima da passagem.
 
+**Rias:**
+
 — Só você pra transformar uma festa em problema de circulação, Sona.
+
+**Sona:**
 
 — Eu me divirto bastante quando consigo chegar aonde quero sem perder meus amigos no caminho.
 
@@ -51156,13 +51392,23 @@ No meio do ruído da pista, outra coisa ficou gravada. A voz de um técnico avis
 
 Price pediu que suspendessem o áudio e saiu atrás deles. O outro caminho era seguro, mas fazia tempo que a saída reabrira. Shockwave isolou os trechos com os motores e a brincadeira pôde continuar. Para o dia seguinte, deixou anotado que teriam de conferir as gravações de serviço antes de usá-las na festa.
 
-— Eu gostava mais de quando os problemas vinham com explosões de mentirinha — suspirou Wade.
+Wade suspirou.
 
-— Uma família perdida também é problema — lembrou Price. — Desculpa se não dá um bom filme.
+**Deadpool:**
+
+— Eu gostava mais de quando os problemas vinham com explosões de mentirinha.
+
+**Price:**
+
+— Uma família perdida também é problema. Desculpa se não dá um bom filme.
 
 Rias levou a família até o portão certo. A mãe perguntou se tudo ali funcionava por tentativa e erro. Desde a primeira noite, o que Rias tinha visto?
 
+**Rias:**
+
 — Uma parte, sim. Mas sempre aparece alguém disposto a admitir que errou e a vir corrigir.
+
+**Mãe:**
 
 — Então eu vou ficar pra ver a banda. Só preciso que alguém me diga em que seta eu acredito agora.
 
@@ -51186,11 +51432,17 @@ Até que nem o grupo que viera assistir cabia mais.
 
 Slayer deu razão a Shockwave. Fizeram uma foto das equipes, uma dos moradores do distrito e outra dos visitantes. Wade reclamou da falta de grandiosidade. Depois viu a soldada que corrigira o mapa apontando a janela de casa no retrato dos moradores e pediu uma cópia.
 
-O próprio Slayer saíra ali por engano. Chamaram-no para mudar uma mesa de lugar bem na hora do clique.
+No retrato dos moradores, bem no canto, estava Slayer. Saíra ali por engano. Chamaram-no para mudar uma mesa de lugar bem na hora do clique.
 
-— Finalmente uma prova de que o comandante trabalha em festa! — anunciou Wade.
+**Deadpool:**
+
+— Finalmente uma prova de que o comandante trabalha em festa!
+
+**Slayer:**
 
 — Tem mais quarenta pessoas trabalhando nessa foto. Por que você escolheu logo a mim?
+
+**Deadpool:**
 
 — Todas importantes. Só uma pode tirar o microfone da minha mão.
 
@@ -51206,11 +51458,15 @@ Price jurou que não faria outra. Chief lhe mostrou que já havia uma terceira, 
 
 Sirzechs achou um espaço na arquibancada ao lado de Issei. O rapaz tentou apresentar os nove setores em ordem, se perdeu no meio do caminho e acabou apontando o mapa.
 
-— Conta do que você mais gostou — sugeriu Sirzechs.
+**Sirzechs:**
 
-Começou pelos carros, como Rias esperava. De repente estava falando da biblioteca da Infinity e de um livro que uma criança emprestara. O irmão comentou com ela que era mais fácil compreender a Baluarte quando até uma nave de guerra precisava registrar empréstimo de livro. Rias concordou. Tinham deixado uma conversa para depois, lá na mesa de Kratos. Talvez fosse um bom jeito de recomeçar.
+— Conta do que você mais gostou.
+
+Issei começou pelos carros, como Rias esperava. De repente estava falando da biblioteca da Infinity e de um livro que uma criança emprestara. O irmão comentou com ela que era mais fácil compreender a Baluarte quando até uma nave de guerra precisava registrar empréstimo de livro. Rias concordou. Tinham deixado uma conversa para depois, lá na mesa de Kratos. Talvez fosse um bom jeito de recomeçar.
 
 Sirzechs estendeu o telefone à irmã. Um conhecido perguntava se o festival era uma demonstração política da Baluarte.
+
+**Rias:**
 
 — Claro que tem política em abrir portais, receber delegações e mostrar do que a gente é capaz. Mas onde entram nessa pergunta os soldados que moram aqui?
 
@@ -51218,11 +51474,17 @@ Sirzechs também pensara nisso. Antes de responder com alguma frase bonita sobre
 
 Rias o levou à banca de reparos de bicicletas que continuara aberta. A menina para quem o mecânico deixara o bilhete já buscara a sua e pedalava devagar na área permitida, longe do circuito. Na banca, ele contou que a oficina da Baluarte lhe emprestara uma ferramenta. Devolveria depois da festa.
 
-— Isso aí não entra num comunicado diplomático — observou Sirzechs.
+**Sirzechs:**
+
+— Isso aí não entra num comunicado diplomático.
+
+**Rias:**
 
 — Podia pelo menos entrar no jeito de contar quem eles são. Levam naves pra outros mundos e ainda lembram que uma menina precisa de duas rodas pra voltar pra casa.
 
 Na volta, Sirzechs quis saber se ela confiava em Slayer o bastante para lhe fazer a pergunta que ainda guardava.
+
+**Rias:**
 
 — Confio pra perguntar. E pra ouvir a resposta, mesmo se não gostar dela.
 
@@ -51240,7 +51502,11 @@ Issei apareceu com um bilhete para a última demonstração dos carros. Iam assi
 
 A caminho do palco principal, Rias passou pela casa de Slayer. A porta estava encostada e uma caixa de ferramentas tomava metade da passagem. O comandante saía com um rádio numa mão e um prato na outra.
 
+**Slayer:**
+
 — Precisa de alguma coisa?
+
+**Rias:**
 
 — Só queria pôr você e o meu irmão pra conversar depois do show.
 
@@ -51248,7 +51514,11 @@ Conhecia Sirzechs de outras reuniões, disse Slayer, e faria gosto em conversar 
 
 Rias olhou para o rádio, para o prato, depois para ele.
 
-— Você vai conseguir assistir a alguma coisa? — perguntou.
+**Rias:**
+
+— Você vai conseguir assistir a alguma coisa?
+
+**Slayer:**
 
 — A abertura. E o Price me rende por meia hora. Se o Wade resolver trocar o nome do festival no palco, eu quero estar perto do interruptor do microfone.
 
@@ -51288,9 +51558,15 @@ Antes da curva do Setor 2, o primeiro carro de teste reduziu. Alguma coisa peque
 
 Sabotagem? Uma relíquia de outro mundo? O mecânico que recolheu a peça foi mostrar a Wade a presilha esquecida no último reparo da arquibancada.
 
-— A festa já dá trabalho que chega sem você inventar um vilão — disse o mecânico.
+**Mecânico:**
 
-— Não inventei nada. Só estava à espera de uma revelação teatral — respondeu Deadpool, a caminho dos achados e perdidos com a presilha.
+— A festa já dá trabalho que chega sem você inventar um vilão.
+
+Wade já levava a presilha para os achados e perdidos.
+
+**Deadpool:**
+
+— Não inventei nada. Só estava à espera de uma revelação teatral.
 
 Pelo rádio, Slayer ouviu o aviso da interrupção. Quanto tempo para conferir o trecho todo? Na conta de Price, vinte minutos. Iam esperar os vinte e, na retomada, ninguém compensaria o atraso no acelerador.
 
@@ -51328,9 +51604,15 @@ A mecânica voltou a examinar os pneus e o alinhamento. Tudo em ordem. Só quand
 
 Wade já discutia o destino da vaga quando percebeu que Slayer o escutava.
 
-— O piloto não é peça de reposição — disse o comandante. — Ele disse que não vai. A vaga fica vazia.
+**Slayer:**
 
-— E eu posso parar se achar que o meu carro está errado? — perguntou Wade.
+— O piloto não é peça de reposição. Ele disse que não vai. A vaga fica vazia.
+
+**Deadpool:**
+
+— E eu posso parar se achar que o meu carro está errado?
+
+**Slayer:**
 
 — Você pode e deve. Só não confunda sensação de risco com vontade de fazer um discurso.
 
@@ -51360,7 +51642,9 @@ Grayfia consultou a legenda, localizou o caminho da clínica e quis saber por qu
 
 Sob o olhar atento de Grayfia, ele corrigiu a placa. Sirzechs confessou a Rias que jamais se imaginara, em visita diplomática, conferindo setas de garagem.
 
-— Aqui você aprende depressa que uma seta errada vale mais que um discurso errado — respondeu ela.
+**Rias:**
+
+— Aqui você aprende depressa que uma seta errada dá mais trabalho que um discurso errado.
 
 ### A volta que não valia pontos
 
@@ -51376,11 +51660,19 @@ A última volta de teste se fez em silêncio da parte dos locutores. Na pista, u
 
 Slayer assistia ao lado de Rias, sem painel nas mãos.
 
-— Você vai assistir amanhã? — ela perguntou.
+**Rias:**
+
+— Você vai assistir amanhã?
+
+**Slayer:**
 
 — Vou dar a largada. Depois o Price assume e eu sento. Se der problema, volto pro posto.
 
+**Rias:**
+
 — Você está fazendo uma promessa condicional.
+
+**Slayer:**
 
 — É a única que posso fazer morando aqui. Mas a cadeira está reservada.
 
@@ -51408,7 +51700,9 @@ Issei voltou da inspeção e encontrou Asia distribuindo pão. Tinha lembrado de
 
 Akeno chamou Rias a um canto da praça. Os visitantes que vieram ver máquinas agora queriam saber onde era a escola, como se vivia perto de um portal e se a oficina ensinava alguma coisa às crianças.
 
-— A gente não é atração turística — disse uma soldada.
+**Soldada:**
+
+— A gente não é atração turística.
 
 Antes que alguém tomasse aquilo por ofensa, Akeno sugeriu que começassem perguntando se o morador queria conversar. Uns quiseram. Outros tomaram o caminho de casa.
 
@@ -51418,7 +51712,9 @@ Rias pensou no que escreveria para Sirzechs. Se a aproximação entre mundos fiz
 
 Price fechou a pista na hora prevista. No quadro da largada, um espaço em branco. Wade quis saber se deviam explicar a ausência.
 
-— Escreve só “não largará por decisão própria” — pediu o piloto.
+**Piloto:**
+
+— Escreve só “não largará por decisão própria”.
 
 Não queria servir de exemplo a ninguém nem alimentar um boato de acidente. Sona anotou palavra por palavra. A mecânica guardou as ferramentas e a peça defeituosa. Teria tempo para o conserto, sem o compromisso de pôr o carro na final.
 
