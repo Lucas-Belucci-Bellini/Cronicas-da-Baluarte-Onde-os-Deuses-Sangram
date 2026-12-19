@@ -218114,7 +218114,7 @@ A sala de reuniões do bloco científico tinha sido projetada para gente de dois
 
 Às nove da noite, a sala estava cheia.
 
-No degrau alto, Shockwave e Ratchet, sem holoforma, cada um com o próprio painel. Optimus Prime de pé no fundo, encostado na parede, os braços cruzados, ocupando o espaço de três portas. Na mesa baixa, o comandante, sem o sobretudo e sem a armadura, de camiseta escura e calça de campanha. Tony e Steve. A chefe da ala clínica do hospital do complexo, uma médica de cabelo grisalho cortado rente que Ratchet chamava de "doutora" e mais ninguém chamava de nada, porque ela respondia antes. Dois técnicos do laboratório de análises. A sargento Mara, pela logística. E Shirou Emiya, que ninguém tinha convidado e que tinha chegado com uma bandeja de bolinhos de arroz e uma desculpa.
+No degrau alto, Shockwave e Ratchet, sem holoforma, cada um com o próprio painel. Optimus Prime de pé no fundo, encostado na parede, os braços cruzados, ocupando o espaço de três portas. Na mesa baixa, o comandante, sem o sobretudo e sem a armadura, de camiseta escura e calça de campanha. Tony e Steve. Dois técnicos do laboratório de análises. A sargento Mara, pela logística. E Shirou Emiya, que ninguém tinha convidado e que tinha chegado com uma bandeja de bolinhos de arroz e uma desculpa.
 
 **Shirou:**
 
@@ -218246,13 +218246,13 @@ Shockwave queria um laboratório separado do bloco científico, perto da superf�
 
 — Eu monto. Vai parecer um consultório de bairro meio caro. Ninguém vai desconfiar. Tóquio tem consultório meio caro em todo lugar.
 
-**Doutora:**
-
-— Quero estar presente em toda coleta. Não pelo procedimento. Pelo paciente. O Ratchet é ótimo médico e péssima companhia para quem está com medo.
-
 **Ratchet:**
 
-— Isso é verdade e eu não vou discutir.
+— E eu estou em toda coleta. Não pelo procedimento. Pelo paciente. Quem tem medo de agulha não precisa de um cientista do lado. Precisa de um médico.
+
+**Shockwave:**
+
+— Concordo. Eu assusto pacientes.
 
 Shirou levantou a mão, como na escola.
 
@@ -218332,7 +218332,7 @@ O comandante esperou o último técnico chegar à porta.
 
 **Slayer:**
 
-— Está autorizado. Pesquisa voluntária, com as condições que vocês ouviram. Laboratório no prédio três, Stark monta. Ratchet e a doutora cuidam de quem vier. Shockwave conduz. Mara cuida do material. Emiya cozinha.
+— Está autorizado. Pesquisa voluntária, com as condições que vocês ouviram. Laboratório no prédio três, Stark monta. Ratchet cuida de quem vier. Shockwave conduz. Mara cuida do material. Emiya cozinha.
 
 Olhou para Steve.
 
@@ -218398,7 +218398,7 @@ Do lado de fora, a placa da porta estava virada para *Fechado*. As cortinas, bai
 
 Yoshimura abriu. Entraram Steve Rogers e um homem que ninguém ali conhecia.
 
-O homem era mais velho que Steve, largo, de jaleco branco por cima de uma camisa xadrez, com um bigode branco curto e mãos grandes demais para segurar xícara. Tinha a cara de médico de interior que já viu de tudo e perdeu a paciência com metade.
+O homem era mais velho que Steve, largo, de jaleco branco, com mãos grandes demais para segurar xícara. Tinha a cara de médico de interior que já viu de tudo e perdeu a paciência com metade.
 
 **Steve:**
 
@@ -218408,7 +218408,7 @@ O homem era mais velho que Steve, largo, de jaleco branco por cima de uma camisa
 
 — O horário foi escolha minha. Sentem, por favor.
 
-Os sete do Anteiku olharam para os dois do jeito que um gato olha para um cachorro que entrou em casa sem pedir. Não com raiva. Com cálculo. O cheiro deles era de humano. Era o cheiro mais comum da cidade, e ali dentro, naquela noite, era o cheiro mais estranho.
+Os sete do Anteiku olharam para os dois do jeito que um gato olha para um cachorro que entrou em casa sem pedir. Não com raiva. Com cálculo. O Steve tinha cheiro de humano, o mais comum da cidade, e ali dentro, naquela noite, o mais estranho. O homem do jaleco não tinha cheiro de gente nenhuma: metal limpo, óleo fino, um pouco de ozônio, como o ar depois de um raio.
 
 O homem do jaleco sentou numa cadeira, que reclamou.
 
@@ -218788,13 +218788,13 @@ Na parede, um quadro com um barco a vela. Touka parou na frente dele.
 
 Kaneki sentou na maca. O papel descartável estalou embaixo dele. Yoshimura ficou de pé ao lado da janela, de mãos para trás. Touka escolheu o canto de onde via a porta, a maca e todos os presentes ao mesmo tempo.
 
-Ratchet, em holoforma, lavava as mãos na pia. A doutora de cabelo grisalho preparava a bandeja. Shockwave, também em holoforma, estava sentado num banquinho baixo demais para ele, com o caderninho preto no joelho.
+Ratchet, em holoforma, lavava as mãos na pia e depois preparou a bandeja. Shockwave, também em holoforma, estava sentado num banquinho baixo demais para ele, com o caderninho preto no joelho.
 
 ### Antes de tudo
 
-A doutora puxou uma cadeira e sentou na frente de Kaneki, na altura dos olhos dele.
+Ratchet puxou uma cadeira e sentou na frente de Kaneki, na altura dos olhos dele.
 
-**Doutora:**
+**Ratchet:**
 
 — Antes de qualquer coisa, eu vou dizer tudo o que vai acontecer hoje. Se alguma coisa não estiver na lista, não acontece. Se você quiser parar no meio, levanta a mão. Não precisa falar. Combinado?
 
@@ -218802,9 +218802,9 @@ A doutora puxou uma cadeira e sentou na frente de Kaneki, na altura dos olhos de
 
 — Combinado.
 
-Ela leu a lista. Era curta. Exame físico, pressão, temperatura, batimentos. Duas amostras de sangue. Uma amostra de saliva. Uma imagem do corpo inteiro, feita pelo aparelho branco que parecia uma moldura de porta. Uma conversa.
+Ele leu a lista. Era curta. Exame físico, pressão, temperatura, batimentos. Duas amostras de sangue. Uma amostra de saliva. Uma imagem do corpo inteiro, feita pelo aparelho branco que parecia uma moldura de porta. Uma conversa.
 
-**Doutora:**
+**Ratchet:**
 
 — Hoje não tem comida. Hoje não tem kagune. Hoje a gente só conhece você.
 
@@ -218948,7 +218948,7 @@ Kaneki olhou para ele, surpreso. Shockwave já tinha voltado ao caderninho.
 
 ### Fim da tarde
 
-A conversa durou mais uma hora. A doutora perguntou sobre sono, sobre sede, sobre dor de cabeça, sobre o que ele sentia quando passava na frente de um açougue. Kaneki respondeu com exatidão, como tinha prometido, mesmo quando a resposta era embaraçosa. Tony anotava tudo sem que ninguém precisasse pedir. Ratchet guardou os tubos numa caixa térmica e lacrou a caixa na frente de Kaneki.
+A conversa durou mais uma hora. Ratchet perguntou sobre sono, sobre sede, sobre dor de cabeça, sobre o que ele sentia quando passava na frente de um açougue. Kaneki respondeu com exatidão, como tinha prometido, mesmo quando a resposta era embaraçosa. Tony anotava tudo sem que ninguém precisasse pedir. Ratchet guardou os tubos numa caixa térmica e lacrou a caixa na frente de Kaneki.
 
 **Ratchet:**
 
@@ -219014,7 +219014,7 @@ O V entrou, pôs o envelope no balcão e empurrou na direção de Kaneki.
 
 **V:**
 
-— Cópia de tudo o que fizeram hoje à tarde. A doutora disse que é seu e que você tem o direito de guardar onde quiser. E tem uma pessoa que quer falar com vocês. Ele não sai do laboratório nem amarrado, então eu sou o telefone.
+— Cópia de tudo o que fizeram hoje à tarde. O Ratchet disse que é seu e que você tem o direito de guardar onde quiser. E tem uma pessoa que quer falar com vocês. Ele não sai do laboratório nem amarrado, então eu sou o telefone.
 
 Ele estendeu a mão esquerda aberta sobre o balcão. A luva fez um pequeno estalo, e em cima da palma dele apareceu, com uns vinte centímetros de altura, translúcido e levemente roxo, um homem de terno escuro com um caderninho preto na mão.
 
@@ -219035,6 +219035,16 @@ Kaneki deu um passo para trás e quase derrubou a vassoura.
 **Touka:**
 
 — Tem pra mim.
+
+**Kaneki:**
+
+— Hoje à tarde ele estava de corpo inteiro. Do nosso tamanho.
+
+**V:**
+
+— Aquilo era a holoforma. É ele vindo em pessoa, com corpo, ocupando cadeira. Isso aqui é só a imagem dele, mandada do laboratório pela minha luva. Pode passar a mão.
+
+Touka passou. A mão atravessou o terno roxo sem encontrar nada. O pequeno Shockwave olhou para os dedos dela no meio do próprio peito com uma paciência absoluta.
 
 **Shockwave:**
 
@@ -219192,7 +219202,7 @@ Yoshimura esperou que o silêncio voltasse. Depois falou, com a mesma voz baixa 
 
 **Shockwave:**
 
-— Não. Não é o que me interessa. Separei as medições de laboratório e os laudos de necropsia. O resto está guardado, sem leitura.
+— Não. Não é o que me interessa. Separei as medições de laboratório e os laudos de necropsia. Os registros com nomes, distritos e classificações ficaram lacrados à parte. Ninguém lê.
 
 **Yoshimura:**
 
@@ -219324,7 +219334,7 @@ Disse sem nenhuma intenção. Kaneki sentiu o estômago apertar mesmo assim. Hid
 
 ### O que Kaneki lembrava
 
-Naquela tarde, no consultório do prédio três, a doutora não tirou sangue nem fez imagem. Pôs duas xícaras de café na mesa, uma para Kaneki e outra para ela, e disse que hoje era só conversa.
+Naquela tarde, no consultório do prédio três, Ratchet não tirou sangue nem fez imagem. Pôs duas xícaras de café na mesa, uma para Kaneki e outra na frente da própria holoforma, que não ia beber, porque conversa com uma xícara só parecia interrogatório. E disse que hoje era só conversa.
 
 Shockwave estava lá, em holoforma, no mesmo banquinho baixo. Ghost também, encostado na parede ao lado da janela, de máscara, braços cruzados. Kaneki não perguntou por quê. Desde a primeira vez no café, tinha a impressão de que Ghost estava sempre em algum lugar perto do que importava.
 
@@ -219384,15 +219394,15 @@ Shockwave anotou. Ghost, na janela, não se mexeu, mas Kaneki sentiu a atenção
 
 — Doutor Akihiro Kanou. Cirurgião do hospital do distrito. Pedido de transferência protocolado quarenta e oito horas depois da cirurgia do senhor Kaneki, para uma clínica particular cujo endereço consta nos registros e cujo prédio, segundo os registros da prefeitura, está fechado há quatro anos.
 
-A doutora levantou os olhos da xícara.
+Ratchet levantou os olhos da xícara que não bebia.
 
-**Doutora:**
+**Ratchet:**
 
 — Fechado.
 
 **JARVIS:**
 
-— Fechado, senhora. Os salários do doutor Kanou deixaram de ser pagos pelo hospital no mês seguinte. Não há registro de que outra instituição tenha começado a pagar. Não há registro de imóvel em nome dele. A linha telefônica foi cancelada.
+— Fechado, senhor. Os salários do doutor Kanou deixaram de ser pagos pelo hospital no mês seguinte. Não há registro de que outra instituição tenha começado a pagar. Não há registro de imóvel em nome dele. A linha telefônica foi cancelada.
 
 **Kaneki:**
 
@@ -219462,7 +219472,7 @@ Kaneki olhou para a xícara. O café tinha esfriado. Ele bebeu mesmo assim, porq
 
 ### O que fica em aberto
 
-A doutora acompanhou Kaneki até a escada. Shockwave ficou na sala, de pé, olhando para a janela fechada, as mãos nas costas, do jeito que tinha visto Yoshimura fazer.
+Ratchet acompanhou Kaneki até a escada. Shockwave ficou na sala, de pé, olhando para a janela fechada, as mãos nas costas, do jeito que tinha visto Yoshimura fazer.
 
 Ghost também ficou.
 
@@ -219990,7 +220000,7 @@ Todos se viraram.
 
 **Slayer:**
 
-— Eu ouvi o fim. Não existe "os ghouls do café são aliados e os outros são inimigos". Também não existe o contrário. Na nossa casa ninguém é julgado pelo que é. É julgado pelo que faz.
+— Eu ouvi o fim. Não existe "os ghouls do café são aliados e os outros são inimigos". Também não existe o contrário. Cada um a gente olha pelo que fizer.
 
 **Soap:**
 
@@ -220610,7 +220620,7 @@ Shirou estava de pé ao lado da porta, de avental, como um garçom nervoso.
 
 Kaneki olhou para o pote. Não teve coragem de abrir.
 
-Touka estava no canto de sempre. Yoshimura, na janela. Ratchet e a doutora, de jaleco. Shockwave, no banquinho, com o caderninho. Em cima da mesa, ao lado dos pratos, um copo d'água e um comprimido branco, pequeno, sem nenhuma marca.
+Touka estava no canto de sempre. Yoshimura, na janela. Ratchet, em holoforma, de jaleco. Shockwave, no banquinho, com o caderninho. Em cima da mesa, ao lado dos pratos, um copo d'água e um comprimido branco, pequeno, sem nenhuma marca.
 
 ### O comprimido
 
@@ -220626,15 +220636,11 @@ Pegou o comprimido entre dois dedos, com o mesmo cuidado com que o comandante pe
 
 **Shockwave:**
 
-— Se funcionar, você deve sentir o gosto diferente e o corpo deve aceitar a comida por algum tempo. Não sei quanto tempo. Se não funcionar, nada muda. O risco calculado é baixo. A doutora e o Ratchet discordam de mim sobre o quão baixo.
+— Se funcionar, você deve sentir o gosto diferente e o corpo deve aceitar a comida por algum tempo. Não sei quanto tempo. Se não funcionar, nada muda. O risco calculado é baixo. O Ratchet discorda de mim sobre o quão baixo.
 
 **Ratchet:**
 
-— Eu digo baixo. Ele diz desprezível. Eu sou médico. Médico não usa "desprezível".
-
-**Doutora:**
-
-— Você pode parar quando quiser, Kaneki. Mesmo depois de engolir. Se sentir qualquer coisa estranha, levanta a mão.
+— Eu digo baixo. Ele diz desprezível. Eu sou médico. Médico não usa "desprezível". — Virou para o rapaz. — Você pode parar quando quiser, Kaneki. Mesmo depois de engolir. Se sentir qualquer coisa estranha, levanta a mão.
 
 Kaneki pegou o comprimido. Olhou para Touka. Ela não disse nada, mas também não desviou o olhar.
 
@@ -220644,7 +220650,7 @@ Engoliu com a água.
 
 Esperaram vinte minutos.
 
-Ninguém falou muito. Ratchet media a pressão a cada cinco minutos. A doutora perguntava como ele estava. Kaneki dizia que estava igual. Shirou trocou o peso de um pé para o outro tantas vezes que Tony, que tinha subido para ver, puxou uma cadeira e o fez sentar.
+Ninguém falou muito. Ratchet media a pressão a cada cinco minutos e perguntava como ele estava. Kaneki dizia que estava igual. Shirou trocou o peso de um pé para o outro tantas vezes que Tony, que tinha subido para ver, puxou uma cadeira e o fez sentar.
 
 **Shockwave:**
 
@@ -220712,13 +220718,13 @@ Engoliu mesmo assim. Engoliu outra colher, e outra. Os olhos encheram d'água. E
 
 — Está tudo bem. Eu só queria comer até o fim.
 
-A doutora pôs a mão no ombro dele e não tirou.
+Ratchet pôs a mão no ombro dele e não tirou.
 
 ### Vinte e oito minutos depois
 
 Às cinco e quarenta e um, vinte e oito minutos depois da primeira colher de arroz, o corpo dele devolveu tudo.
 
-Foi exatamente como sempre. A náusea subindo de uma vez, o suor frio, a corrida até o banheiro do consultório. A doutora foi atrás com uma toalha. Touka levantou do canto, deu dois passos e parou na porta, de costas para o banheiro, de guarda.
+Foi exatamente como sempre. A náusea subindo de uma vez, o suor frio, a corrida até o banheiro do consultório. Ratchet foi atrás com uma toalha. Touka levantou do canto, deu dois passos e parou na porta, de costas para o banheiro, de guarda.
 
 Quando ele voltou, pálido, enxugando a boca, Shockwave estava de pé ao lado da mesa.
 
@@ -221156,11 +221162,11 @@ Kusaba, o mais novo da sala, levantou a mão.
 
 **Kusaba:**
 
-— É que... ela tem o quê, doze anos?
+— É que... ela tem o quê, treze anos?
 
 **Mado:**
 
-— Ela tem a idade de um ghoul de doze anos. Daqui a dez anos, ela vai ter a idade de um ghoul de vinte e dois, e vai caçar no seu bairro. Você prefere encontrar agora ou depois?
+— Ela tem a idade de um ghoul de treze anos. Daqui a dez anos, ela vai ter a idade de um ghoul de vinte e três, e vai caçar no seu bairro. Você prefere encontrar agora ou depois?
 
 Kusaba baixou a mão.
 
@@ -221982,7 +221988,7 @@ Pôs a sacola no chão, devagar.
 
 **Ryoko:**
 
-— Ela tem doze anos. Ela nunca machucou ninguém. Ela lê livros de bichos e aprende três kanjis por semana. Ela não sabe nem caçar. Eu nunca ensinei.
+— Ela tem treze anos. Ela nunca machucou ninguém. Ela lê livros de bichos e aprende três kanjis por semana. Ela não sabe nem caçar. Eu nunca ensinei.
 
 **Mado:**
 
@@ -222884,7 +222890,7 @@ Sentou na outra ponta do banco. Não perto.
 
 **Slayer:**
 
-— Não tenho por que negar. Kureo Mado ia cravar uma lâmina numa menina de uns doze anos que tinha acabado de se recusar a matá-lo. O meu pessoal estava lá para impedir isso. Impediu.
+— Não tenho por que negar. Kureo Mado ia cravar uma lâmina numa menina de uns treze anos que tinha acabado de se recusar a matá-lo. O meu pessoal estava lá para impedir isso. Impediu.
 
 **Amon:**
 
@@ -222990,7 +222996,7 @@ Amon fechou os olhos. Um segundo. Dois.
 
 **Slayer:**
 
-— É o que eu tenho. Na minha casa, a regra é simples. A gente julga cada um pelo que faz. Não pelo que é. Isso vale pra ghoul, pra humano e pro meu pessoal também.
+— É o que eu tenho.
 
 ### Quem é a sua casa
 
@@ -223560,7 +223566,7 @@ Amon passou a mão pelo rosto. Parecia um homem tentando acordar de um sonho que
 
 **Slayer:**
 
-— Os papéis dela vão chegar pelo caminho de sempre. Se alguém lá dentro quiser testar, ela faz o teste. Eu não vou pôr ninguém pra trabalhar do seu lado que não aguente o seu trabalho.
+— Quando um investigador perde o parceiro, o escritório central designa outro. Quase sempre alguém que acabou de sair da academia, mandado para aprender com um veterano. É o procedimento de vocês. Desta vez, vai ser ela. A ficha dela chega por esse caminho, com tudo no lugar. Se alguém lá dentro quiser testar, ela faz o teste. Eu não vou pôr ninguém pra trabalhar do seu lado que não aguente o seu trabalho.
 
 **Amon:**
 
@@ -223568,7 +223574,7 @@ Amon passou a mão pelo rosto. Parecia um homem tentando acordar de um sonho que
 
 **Slayer:**
 
-— Isso é ela entrando pela porta da frente com uma recomendação que a CCG nunca viu. O que vocês fazem com ela depois que ela entra é com vocês.
+— Isso é ela entrando pela porta da frente, pelo procedimento de vocês, com uma ficha que a CCG nunca viu igual. O que vocês fazem com ela depois que ela entra é com vocês.
 
 Amon ficou calado. Annette olhava para ele como se estivesse lendo uma bula.
 
@@ -224232,7 +224238,7 @@ Ele tirou do bolso interno um envelope fino e mostrou. Papel timbrado da CCG.
 
 **Amon:**
 
-— Isso chegou ontem à noite. Às onze e quarenta. Pelo sistema interno. Uma investigadora de segunda classe, transferida de outro escritório, designada como minha parceira a partir de hoje, com uma ficha de treinamento que eu nunca vi igual e um histórico que ninguém no escritório vai conseguir conferir antes de semana que vem.
+— Isso chegou ontem à noite. Às onze e quarenta. Pelo sistema interno. Uma investigadora de segunda classe, recém-formada pela academia, designada pelo escritório central como minha parceira a partir de hoje, como manda o procedimento quando alguém perde o parceiro. Com uma ficha de treinamento que eu nunca vi igual e um histórico que ninguém no escritório vai conseguir conferir antes de semana que vem.
 
 **Annette:**
 
@@ -224504,11 +224510,11 @@ O chefe do escritório saiu da sala dele com uma xícara na mão.
 
 **Amon:**
 
-— A investigadora Annette. Transferida. A designação chegou ontem à noite.
+— A investigadora Annette. Recém-formada. O escritório central mandou a designação ontem à noite.
 
 **Chefe:**
 
-— Chegou. Eu vi. Bem. — Ele olhou para Annette por cima dos óculos. — Bem-vinda ao vigésimo distrito, investigadora. É um distrito tranquilo. Era. Bem.
+— Chegou. Eu vi. E o exame de admissão também. Sangue, medição de células Rc, tudo normal. Normal até demais, para quem tem uma ficha dessas. Bem. — Ele olhou para Annette por cima dos óculos. — Bem-vinda ao vigésimo distrito, investigadora. É um distrito tranquilo. Era. Bem.
 
 **Annette:**
 
@@ -224518,7 +224524,7 @@ Kusaba, da mesa ao lado da do Amon, levantou a mão num cumprimento meio sem jei
 
 **Chefe:**
 
-— Bem. Procedimento. Toda transferência registra o equipamento no primeiro dia. Amon-kun, você cuida disso?
+— Bem. Procedimento. Todo investigador novo registra o equipamento no primeiro dia. Amon-kun, você cuida disso?
 
 **Amon:**
 
@@ -224828,7 +224834,7 @@ Kusaba riu, achando que era modéstia. Annette não corrigiu.
 
 **Kusaba:**
 
-— E a sua família? A ficha diz que você foi transferida de outro distrito. Seus pais também são da CCG?
+— E a sua família? A ficha diz que você acabou de sair da academia. Seus pais também são da CCG?
 
 **Annette:**
 
@@ -225058,7 +225064,7 @@ Akira não respondeu. Os dedos dela se fecharam na borda da caixa.
 
 **Akira:**
 
-— Ouvi falar de você. Na academia, hoje de manhã. Uma investigadora transferida que pôs uma espada no pescoço de um veterano do vigésimo no primeiro dia. — Pausa. — Meu pai teria achado isso ridículo.
+— Ouvi falar de você. Na academia, hoje de manhã. Uma investigadora nova que pôs uma espada no pescoço de um veterano do vigésimo no primeiro dia. — Pausa. — Meu pai teria achado isso ridículo.
 
 **Annette:**
 
@@ -225146,7 +225152,7 @@ Akira olhou para ele de um jeito que Annette não conseguiu ler. Não era raiva.
 
 **Akira:**
 
-— Tudo bem. Eu vou descobrir. — Ela fechou a caixa. — Eu me formo no fim do ano. Vou pedir para vir para cá.
+— Tudo bem. Eu vou descobrir. — Ela fechou a caixa.
 
 Pegou a caixa nos braços. Era pesada para o tamanho dela, mas ela não deixou que ninguém ajudasse.
 
@@ -225512,13 +225518,13 @@ Annette ficou parada. Depois o rosto dela fez aquela coisa que tinha feito no ap
 
 — Então de terno.
 
-Ele foi embora pela rua da direita. Ela ficou parada mais um minuto na esquina, depois pegou o celular e mandou uma mensagem para o Soap, toda em maiúsculas, que dizia só: *ELE ME CHAMOU PRA CORRER.*
+Ele foi embora pela rua da direita. Ela ficou parada mais um minuto na esquina, depois pegou o celular e mandou uma mensagem para o Soap que dizia só: *ele me chamou pra correr.*
 
 A resposta chegou em quatro segundos.
 
 **Soap:**
 
-— *ISSO É ÓTIMO. COMPRA UM AGASALHO.*
+— *Isso é ótimo. Compra um agasalho.*
 
 <!-- fim do capítulo 57 -->
 
@@ -225822,7 +225828,7 @@ Os três estavam sentados. Cada um com um copo d'água e um comprimido branco na
 
 — Ah. Então tá.
 
-Yoshimura estava na janela, como sempre. A doutora, com a prancheta. Shirou, na porta, de avental, segurando uma panela tampada com as duas mãos como quem segura uma coisa sagrada.
+Yoshimura estava na janela, como sempre. Ratchet, em holoforma, com a prancheta. Shirou, na porta, de avental, segurando uma panela tampada com as duas mãos como quem segura uma coisa sagrada.
 
 Tomaram juntos.
 

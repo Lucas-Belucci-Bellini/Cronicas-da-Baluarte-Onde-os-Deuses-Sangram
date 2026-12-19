@@ -80,13 +80,25 @@ Infinity camuflada; Baluarte no Distrito 20 com o complexo embaixo; Anteiku inta
 ## Estado ao fim do cap 60
 Anteiku intacto; Kaneki com memórias e amizade com Hide; Yoshimura vivo e mantendo o café como refúgio; Mado morto; Akira sabe que o Amon esconde algo; Amon e Annette parceiros; Ryoko e Hinami num apartamento da Baluarte, com a quinque do pai guardada e a decisão em aberto; pesquisa do Shockwave com avanço temporário; Aogiri aparece como nome (Yomo, rádio da CCG, força-tarefa para o 11º distrito). Nada de √A antecipado.
 
+## Revisão final dos caps 31–60 (PR #293)
+- Entrada da Annette na CCG: procedimento institucional. Quando um investigador perde o parceiro, o escritório central designa outro, em geral recém-formado pela academia. A ficha dela chega por esse caminho (JARVIS cuida, sem detalhe técnico). Investigadora de segunda classe, recém-formada (caps 51, 53, 54, 55, 56).
+- Exame de admissão da CCG (sangue e medição de células Rc) dá resultado humano normal: as células da Annette não são Rc, e o equipamento da CCG só mede Rc (cap 54).
+- Ala clínica: a "doutora" sem nome saiu. As funções dela passaram para o Ratchet, que já chefia o hospital (cap 5). Caps 32, 34, 35, 40 e 59.
+- Holoforma do Ratchet sem traços fixados (homem mais velho, de jaleco). Holoforma = presença com corpo; holograma do Shockwave no cap 34 = só imagem, mandada pela luva do V (a mão da Touka atravessa).
+- Cap 34: o JARVIS já lia de fora a rede administrativa e os relatórios de campo; o que o Shockwave trouxe de novo foram as medições da rede de pesquisa, que não sai do prédio. Registros com nomes lacrados.
+- Hinami: 13 anos nos caps 42, 45 e 49 (cânone: 13–14 no início de TG).
+- Akira: estudante da academia (como no cap 23); a fala sobre pedir o 20º distrito ao se formar saiu do cap 56.
+- Falas repetidas de "julgar pelo que faz, não pelo que é" reduzidas (cap 37 encurtado; cap 49 cortado; cap 57 mantido como opinião da Annette).
+
 ## Pendentes de aprovação do autor (caps 31–60)
-- Como os documentos da Annette entraram na CCG (o texto só diz que o JARVIS cuidou e que o Price não quis saber).
-- Idade da Annette (o texto a mostra como "menina" e não fixa número).
-- A "doutora" chefe da ala clínica (sem nome) e a aparência da holoforma do Ratchet (senhor de bigode branco).
-- Emprego da Ryoko numa loja de tecidos (costura bainhas); idade da Hinami ("uns doze anos").
-- Shockwave copiou dados de laboratório da CCG (cap 34) e guardou sem ler os nomes de ghouls, a pedido do Yoshimura.
-- Akira dizendo que vai pedir transferência para o 20º distrito ao se formar.
-- Os pendentes anteriores continuam: Tanner, compra dos prédios, aluguel, Rei do Cataclismo, idade e histórico do Milo, alcance das revelações.
+- Idade da Annette (nunca fixada nos arcos 20–26; o texto não fixa número).
+- Idade da Hinami no cap 22 ("talvez doze anos, talvez menos"): caps 1–30 só com autorização.
+- Emprego da Ryoko numa loja de tecidos (costura bainhas): acréscimo da fanfic.
+- Se a ala clínica deve ter um médico humano nomeado (opção já existente: Alice Leywin, curandeira, arcos 25–26) ou se fica com o Ratchet.
+- Aparência da holoforma do Ratchet.
+- Akira trabalhar no 20º distrito no futuro (no cânone ela vira parceira do Amon; aqui a Annette ocupa esse lugar).
+- Uso dos dados de laboratório copiados da CCG (cap 34).
+- Sargento Mara (cap 32): veio da primeira versão do arco; identidade não definida (a Mara do arco 26 é outra).
+- Os pendentes anteriores continuam: Tanner (criado sem fonte anterior), compra dos 50 prédios, aluguel dos membros, momento do Rei do Cataclismo, idade e histórico do Milo, alcance das revelações.
 
 > Este arquivo substitui o plano anterior (issue #227, versão de 14 caps) e o antigo PLANO_ARCO_27_INICIO_1_20.md.
