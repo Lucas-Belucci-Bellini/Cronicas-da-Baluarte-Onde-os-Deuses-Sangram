@@ -59004,77 +59004,241 @@ Ainda assim, antes de levá-los até lá, Slayer se demorou um pouco mais na Ter
 
 ### Depois da evacuação
 
-O Slayer não fingiu que a abertura do espaçoporto tinha devolvido a Terra às pessoas que partiram. Algumas naves escaparam; outras rotas ainda eram disputadas. A guerra mudou de forma, e os sobreviventes tentaram selar instalações por onde o Inferno alcançara o mundo humano. Onde havia equipamento contaminado, levantaram barreiras, registros e avisos que pareciam suficientes enquanto tudo permanecia quieto.
+As naves que conseguiram partir levaram gente para longe da invasão. Para trazer aquela gente de volta ainda faltava muito. Havia rotas em disputa, instalações por onde o Inferno alcançara a Terra e equipamento contaminado que os sobreviventes precisavam isolar.
 
-— Ninguém queria reabrir aquela porta — disse ele. — Eu também não. Mas querer não era uma medida de contenção.
+Selaram os acessos, levantaram barreiras, fizeram registros e afixaram avisos. Enquanto tudo ficou quieto, pareceu suficiente.
 
-Os primeiros sinais chegaram como discrepâncias pequenas: um sensor que registrava movimento num setor vazio, uma câmera que mostrava sombras onde a luz não chegava, um corpo de criatura que já devia estar inerte e mudara de lugar. O fuzileiro conhecia erros de instrumento. Pediu confirmação antes de chamar aquilo de outra invasão. A equipe de quarentena mandou duas leituras; ambas apontaram para o mesmo lugar. Quando uma patrulha deixou de responder, ele já estava a caminho.
+**Slayer:**
 
-Rias percebeu que, naquela parte da vida dele, a palavra "voltar" perdera o sentido que tinha antes de Marte. Ele voltava a bases, a corredores, a portais; não voltava a uma casa em que Daisy esperasse. O Slayer a ouviu dizer isso e corrigiu apenas uma parte: ainda havia pessoas na Terra para quem ele queria abrir caminho. A perda da própria casa não transformara todas as casas em lembranças. Essa diferença o impedira de tratar o mundo como um cenário de guerra que só existia para sua luta.
+— Ninguém queria reabrir aquela porta. Eu também não. Mas vontade nunca conteve muita coisa.
+
+Primeiro foi um sensor acusando movimento num setor vazio. Depois, na imagem de uma câmera, apareceram sombras onde nem chegava luz. O corpo de uma criatura, que àquela altura já devia estar bem morto, mudara de lugar.
+
+O fuzileiro conhecia as peças que um instrumento podia pregar. Antes de falar em outra invasão, pediu à equipe de quarentena que conferisse os dados. Recebeu duas leituras. Apontavam para o mesmo lugar.
+
+Quando uma patrulha parou de responder, ele já estava a caminho.
+
+**Rias:**
+
+— Você ainda fala em voltar, como antes de Marte. Mas, a essa altura, quando voltava, era a uma base, a um corredor, a um portal. Já não tinha aquela casa com a Daisy esperando por você.
+
+**Slayer:**
+
+— É. Só que tinha gente na Terra pra quem eu ainda queria abrir caminho. Eu tinha perdido a minha casa, Rias. As outras não tinham virado todas lembrança só por causa disso.
+
+Enquanto houvesse alguém querendo chegar em casa, seria difícil para ele olhar o mundo e ver ali apenas o lugar onde travava sua guerra.
 
 ### O que renascia nos corredores
 
-A instalação de quarentena tinha sido fechada com a convicção de que nada vivo voltaria a atravessá-la. Quando o Slayer entrou, encontrou sinais de criaturas que já enfrentara e de outras que pareciam ter sido refeitas a partir de restos. Não disse que cada corpo obedecia à mesma força. Aprendera a desconfiar de explicações completas dadas cedo demais. Sabia apenas que alguma inteligência mantinha o ciclo de retorno ativo e que os lacres exteriores já não a detinham.
+Ao selar a instalação de quarentena, a equipe julgara que nada vivo voltaria a passar por ali. Assim que entrou, o fuzileiro reconheceu sinais de criaturas que já enfrentara. Outras pareciam refeitas a partir de restos.
 
-Um técnico de contenção o acompanhou até a última porta segura. Mostrou quais canais de ventilação ainda ligavam os setores e quais tinham sido preenchidos. O Slayer pediu o nome dele para registrar a informação. O técnico respondeu e depois perguntou se o fuzileiro conseguiria lembrar de tantos nomes. Ele disse que não lembraria de todos sozinho; por isso os escrevia. O homem lhe entregou uma prancheta e ficou com uma cópia do mapa. Quando a comunicação falhou, ambos ainda tinham algo em mãos que não dependia do sinal.
+Era cedo para atribuir cada corpo em movimento à ação de uma mesma força. De uma coisa, porém, já estava convencido. Havia uma inteligência por trás daquelas voltas e ela já aprendera a vencer os lacres do lado de fora.
 
-No primeiro corredor, uma criatura avançou de um compartimento que parecia vazio. O Slayer a deteve, mas o impacto derrubou uma caixa de ferramentas e abriu uma passagem lateral. Outra forma apareceu atrás da grade. Não havia espaço para uma luta limpa. Ele recuou até uma porta resistente, fechou-a e marcou no mapa que aquele setor precisava de isolamento, não de uma equipe correndo atrás dele. A instalação respondia a cada movimento como se quisesse arrastá-lo para mais fundo.
+Um técnico de contenção o acompanhou até a última porta segura. Mostrou no mapa os canais de ventilação que ainda ligavam os setores e os que tinham sido preenchidos. O fuzileiro pediu o nome dele para anotar junto das indicações.
 
-Issei perguntou se já sentia medo de ficar preso outra vez. O Slayer disse que sim. O medo tinha mudado de objeto: antes temia que não encontrasse a saída; agora temia abrir uma saída para as criaturas enquanto a procurava. Passou a medir não só por onde podia avançar, mas o que deixaria atrás de si. Price, do lado de fora da sala, ouviu pelo canal e reconheceu a origem de uma exigência que o comandante repetia na Baluarte: nenhum corredor seria declarado livre apenas porque a equipe de frente o atravessara uma vez.
+O técnico deu o nome e quis saber se ele ia conseguir se lembrar de tanta gente.
+
+**Slayer:**
+
+— Sozinho, não. Por isso é que eu escrevo.
+
+O homem lhe passou uma prancheta e ficou com uma cópia do mapa. Quando a comunicação falhou, cada um ainda tinha em mãos a sua parte da conversa.
+
+No primeiro corredor, de um compartimento que parecia vazio, uma criatura se lançou sobre o fuzileiro. Conseguiu detê-la. Com a pancada, tombou uma caixa de ferramentas e abriu-se uma passagem lateral.
+
+Por trás da grade apareceu outra forma.
+
+Mal havia espaço para se mexer ali. Recuou até uma porta que parecia aguentar o impacto, fechou-a e fez uma anotação no mapa. Isolar o setor. A última coisa de que precisava era uma equipe correndo atrás dele por ali. A cada movimento seu, a instalação parecia encontrar um jeito de puxá-lo mais para dentro.
+
+**Issei:**
+
+— Você já estava com medo de ficar preso de novo?
+
+**Slayer:**
+
+— Estava. Só que antes eu tinha medo de não achar a saída. Agora, cada vez que achava uma, tinha medo de estar abrindo caminho para eles também. Eu avançava um trecho e já tinha que pensar no que estava deixando para trás.
+
+Do lado de fora da sala, Price acompanhava pelo canal da Infinity. Acabava de descobrir de onde vinha uma exigência que ouvira o comandante repetir vezes sem conta na Baluarte. A passagem da equipe da frente por um corredor, uma única vez, nunca bastava para dar o corredor por livre.
 
 ### A presença por trás do retorno
 
-Numa sala de controle, encontrou um registro antigo da evacuação da Terra. O vídeo mostrava passageiros atravessando um portão enquanto trabalhadores seguravam uma linha de segurança. O fuzileiro reconheceu a estação pelo desenho das placas, não pelos rostos. A gravação não tinha relação direta com o mecanismo que procurava. Mesmo assim, demorou alguns segundos para fechá-la: ali estava uma prova de que uma porta que abrira ainda tinha servido a alguém. O Inferno parecia capaz de trazer de volta seus mortos; a gravação lembrava que nem tudo o que acontecera antes estava ao alcance daquela força.
+Na sala de controle, os antigos registros da estação devolveram ao fuzileiro uma cena da evacuação da Terra.
 
-Rias quis saber se ele guardara a imagem. O Slayer respondeu que a copiou quando o sistema ainda funcionava, mas a perdeu numa travessia posterior. O que conservara fora a lembrança de um trabalhador segurando o portão com o ombro para deixar passar uma mulher com duas crianças. Não soube o nome de nenhum dos três. Quando começou a comandar equipes, passou a pedir que os registros de evacuação incluíssem quem mantivera o caminho aberto, não apenas quem atravessara por ele. Price comentou pelo canal que essa exigência gerava documentos enormes. O Slayer respondeu que perder um nome por falta de espaço era uma falha de formato, não motivo para deixar de registrá-lo.
+No vídeo, passageiros passavam por um portão enquanto os funcionários sustentavam a linha de segurança. Reconheceu a estação pelo desenho das placas. Dos rostos, nenhum lhe era familiar.
 
-O painel também continha a ordem de quarentena que vedara a instalação. Alguém marcara a contenção como concluída depois da última leitura sem movimento. O Slayer não julgou a equipe apenas com informações adquiridas depois. Naquele dia, a leitura parecia suficiente; a força que ressuscitava criaturas ainda não tinha sido identificada. A diferença entre erro e negligência importava. Azazel perguntou se ele manteria a instalação aberta para sempre por precaução. Ele respondeu que não: fecharia com os dados que tivesse, revisaria a decisão quando surgissem outros e manteria alguém capaz de admitir que o mapa mudara. A Baluarte não se tornara cautelosa por descobrir uma regra perfeita de segurança. Aprendera a revisar regras que pareciam perfeitas até o próximo sinal.
+A gravação em nada adiantava a busca pelo que fazia aquelas criaturas voltarem. Mesmo assim, levou alguns segundos para fechá-la. Ali, diante dos olhos dele, uma porta que conseguira abrir ainda servia a alguém. Por mais mortos que o Inferno trouxesse de volta, havia coisas que nem aquela força conseguia desfazer.
 
-Os registros indicavam que uma força no centro da instalação reanimava o que a contenção considerava terminado. Os sobreviventes lhe davam nomes diferentes; o Slayer aprenderia a chamá-la de Mãe dos Demônios. Não a descreveu como a origem de todo o Inferno. Era uma ameaça concreta naquela campanha, capaz de fazer mortos voltarem ao caminho dos vivos e de transformar uma quarentena em armadilha. Destruí-la não resolveria todas as guerras futuras. Resolveria aquele mecanismo de retorno.
+**Rias:**
 
-Sirzechs perguntou se podia comparar a criatura a uma entidade do próprio Submundo. O Slayer disse que comparações ajudavam a começar uma conversa, mas perigosamente pareciam encerrar outra. A Mãe dos Demônios tinha um corpo, meios de agir e uma relação com aquela instalação. Chamá-la de deusa, rainha ou demônio no sentido de DxD não acrescentaria uma informação verificada. Sirzechs aceitou e anotou os limites da analogia. Tinha passado tempo demais tentando traduzir o Inferno de DOOM com palavras de casa.
+— Você guardou o vídeo?
 
-O fuzileiro avançou por setores que conhecia de relatórios antigos e não reconheceu quando chegou. A arquitetura parecia familiar; as portas já não levavam ao que prometiam. Em alguns trechos, marcas deixadas por equipes anteriores apontavam para abrigos; em outros, uma seta fora movida depois de uma parede ceder. Ele seguiu as marcas só quando o mapa e o chão concordavam. Mais de uma vez precisou voltar para corrigir uma orientação que teria levado a próxima patrulha ao lugar errado. O tempo gasto com isso enfurecia a parte dele que queria alcançar o centro logo. Continuou fazendo, porque ainda lembrava a mulher que pintara a porta de um abrigo na Terra.
+**Slayer:**
+
+— Copiei enquanto o sistema ainda funcionava. Perdi numa travessia, mais tarde. Mas lembro de um sujeito segurando o portão com o ombro. Estava deixando passar uma mulher com duas crianças. Nunca soube o nome daqueles três.
+
+Quando começou a comandar equipes, Slayer passou a pedir que, nos registros de evacuação, junto dos nomes de quem saíra constassem os de quem mantivera a saída aberta.
+
+**Price:**
+
+— O senhor precisava ver o tamanho que ficam esses documentos.
+
+**Slayer:**
+
+— Se não cabe o nome, Price, a gente muda o formulário.
+
+Naquele mesmo painel estava a ordem de quarentena. Depois da última leitura sem movimento, alguém dera a contenção por concluída. Para quem assinara a ordem, aquele resultado parecia suficiente. Ninguém ainda identificara a força capaz de ressuscitar criaturas.
+
+Slayer tinha o cuidado de lembrar o que a equipe sabia naquele dia. Com o que ele próprio descobrira depois, seria fácil demais chamar de negligência um erro.
+
+**Azazel:**
+
+— E você? Ia deixar a instalação aberta pelo resto da vida por precaução?
+
+**Slayer:**
+
+— Eu teria fechado com os dados que eles tinham. Quando chegassem outros, ia rever a decisão. E queria alguém lá com coragem de me dizer que o mapa tinha mudado.
+
+Também na Baluarte já houvera regras que pareciam dar conta de tudo até chegar a leitura seguinte. A cautela vinha do trabalho de revê-las.
+
+Os registros apontavam para o centro da instalação. Dali, alguma coisa reanimava o que a equipe de contenção já dera por morto. Entre os sobreviventes corriam vários nomes. O que o fuzileiro aprendeu a usar foi Mãe dos Demônios.
+
+O nome podia sugerir que o Inferno inteiro tivesse nascido dela. O que ele sabia era que aquela criatura devolvia os mortos ao caminho dos vivos e fizera da quarentena uma armadilha. Se a destruísse, podia interromper o ciclo ali. Quanto às guerras que ainda viriam, não tinha garantia alguma.
+
+**Sirzechs:**
+
+— Posso comparar essa criatura a uma entidade do nosso Submundo?
+
+**Slayer:**
+
+— Para começar a conversa, pode. O perigo é achar que com isso já chegamos ao fim dela. Eu posso falar do corpo que ela tinha, de como agia, da ligação dela com aquela instalação. Se eu disser que era uma deusa, uma rainha ou o que vocês chamam de demônio, o que é que eu vou ter provado?
+
+Sirzechs anotou até onde cabia a comparação. Já fazia tempo que tentava entender o Inferno de Slayer usando as palavras que trouxera de casa.
+
+A caminho do centro, o fuzileiro passou por setores que, de tanto ler nos relatórios, pensava conhecer bem. As construções eram familiares. As portas é que já não davam onde deviam.
+
+Seguia as marcas que outras equipes tinham deixado a caminho dos abrigos só quando o mapa conferia com o que via no chão. Em certo ponto, alguém mudara uma seta de lugar depois da queda de uma parede. Mais de uma vez teve de refazer parte do percurso para corrigir uma indicação que mandaria a próxima patrulha para o lado errado.
+
+Dava raiva perder tempo naquilo, com o centro tão perto. Mas ele ainda se lembrava da mulher que pintara a porta de um abrigo para uma criança saber onde entrar.
 
 ### Uma decisão sob a luz vermelha
 
-O corredor mais próximo do núcleo tinha duas portas em sequência. A primeira abria com energia comum; a segunda exigia que o fuzileiro redirecionasse a alimentação de uma ala vazia. Ele confirmou com o técnico se a ala realmente estava vazia. O homem leu a lista de presença e disse que um dos nomes não tinha retorno registrado. O Slayer esperou enquanto uma terceira pessoa conferia a saída pelo posto médico. O funcionário estava vivo, ferido e fora do setor. Só então cortaram a energia. O atraso permitiu que uma criatura se movesse para outra posição, tornando o acesso mais difícil. Ele aceitou o custo. Não pisaria num corredor escuro comprado com a possibilidade de ter deixado alguém preso nele.
+Sob a luz vermelha do último corredor antes do núcleo, o fuzileiro encontrou duas portas em sequência. A primeira abriu com a energia da instalação. Para abrir a outra, teriam de desviar a alimentação de uma ala vazia.
 
-Quando a segunda porta se abriu, não houve a surpresa limpa que histórias de vitória costumavam oferecer. O ar vinha quente do núcleo e carregava um cheiro de metal queimado. Parte do piso cedera; cabos atravessavam a passagem como raízes. O Slayer precisou prender o equipamento ao corpo para não deixar nada cair numa abertura abaixo. Ouviu uma forma se mover antes de vê-la e recuou para um espaço onde podia manter a porta entre os dois. O primeiro ataque bateu no metal e deslocou a moldura. Ele esperou o intervalo, atingiu a criatura e atravessou antes que outra ocupasse o mesmo ponto. Cada metro exigia uma decisão pequena. Nenhuma parecia o momento em que uma lenda nasce.
+Pediu ao técnico que confirmasse se estava mesmo vazia.
 
-Perto do núcleo, o técnico de contenção conseguiu restabelecer o rádio por alguns minutos. Avisou que havia uma rota de extração pronta e que o Slayer podia voltar com os dados coletados. Não foi uma ordem covarde. A instalação inteira corria risco de ceder, e ninguém sabia se a criatura central podia ser atingida com o equipamento que ele tinha. O fuzileiro perguntou se a rota continuaria segura caso a fonte seguisse ativa. O técnico não prometeu. Disse que podiam selar a entrada, mas não garantir por quanto tempo.
+O homem correu a lista de presença. Faltava o registro de volta de um funcionário. Enquanto uma terceira pessoa conferia a saída pelo posto médico, o fuzileiro esperou.
 
-O Slayer contou aos visitantes que considerou recuar. Já não acreditava na ideia de que avançar era sempre coragem. Só escolheu continuar depois de localizar uma segunda rota para o técnico e de enviar os registros que tinha. Se ele caísse, alguém saberia onde o ciclo estava concentrado. O gesto também permitia que outra pessoa julgasse sua decisão mais tarde. Issei percebeu que isso era diferente de pedir aplauso por ficar sozinho.
+O funcionário estava vivo. Ferido, mas já fora da ala. Só então cortaram a energia. No tempo que a conferência levou, uma criatura mudou de posição, dificultando o acesso. Paciência. Ele não ia aceitar um caminho livre à custa de talvez ter trancado um homem no escuro.
 
-No centro, a Mãe dos Demônios não esperava numa sala feita para um duelo. O espaço vibrava com máquinas e matéria que a quarentena não conseguira classificar; formas menores se moviam entre pilares. O Slayer usou o terreno para não ficar cercado, derrubou as conexões que alimentavam a ressurreição e só então enfrentou a criatura. Contou a luta em movimentos suficientes para que entendessem o risco: a perda de cobertura, o instante em que a saída desapareceu sob destroços, a necessidade de escolher entre perseguir o alvo e fechar uma passagem pela qual mais formas surgiam. Fechou a passagem primeiro.
+Pela segunda porta veio uma lufada de ar quente com cheiro de metal queimado. Parte do chão tinha cedido. Cabos cruzavam o vão como raízes. O fuzileiro prendeu bem o equipamento junto ao corpo para não perder nada na abertura sob os pés.
 
-Quando a criatura caiu, o núcleo não se tornou seguro imediatamente. O fuzileiro esperou sinais de que o ciclo havia parado, marcou os corredores que ainda continham inimigos e enviou a confirmação. O técnico respondeu com o próprio nome antes de dizer que recebera a mensagem. O Slayer contou esse detalhe porque, depois de tantos rádios que terminaram em estática, a voz de uma pessoa específica foi a única prova de que alguém ainda poderia usar a informação.
+Ouviu a criatura se mover antes de vê-la e recuou até conseguir pôr a porta entre os dois. O primeiro golpe atingiu o metal com força suficiente para deslocar a moldura. No intervalo entre um golpe e outro, conseguiu atingir a criatura e passar antes que outra lhe tomasse o lugar.
+
+Já perto do núcleo, a voz do técnico voltou ao rádio. Por uns minutos, enfim, os dois puderam conversar. Havia uma rota de extração pronta. O fuzileiro podia voltar com os dados recolhidos.
+
+A instalação inteira ameaçava desabar. Ninguém sabia se o equipamento que ele levava ia sequer fazer efeito contra a criatura no centro. A sugestão merecia ser ouvida.
+
+**Slayer:**
+
+— Perguntei se dava para manter aquela rota segura com a fonte ainda funcionando. Ele me disse que dava para selar a entrada. Por quanto tempo ia aguentar, não pôde garantir.
+
+**Rias:**
+
+— Você pensou em voltar?
+
+**Slayer:**
+
+— Pensei. Já tinha passado da idade de achar que coragem era sempre dar mais um passo pra frente.
+
+Só decidiu prosseguir depois de achar uma segunda rota para o técnico e transmitir os registros de que dispunha. Se caísse, alguém saberia onde se concentrava a atividade que mantinha o ciclo. Issei pensou que, com tudo aquilo em mãos, alguém também poderia julgar depois se o fuzileiro fizera bem em ficar. Era um risco bem diferente de esperar que o aplaudissem por ir sozinho.
+
+A Mãe dos Demônios ocupava o centro de um espaço que vibrava com o trabalho das máquinas e de uma matéria que o pessoal da quarentena não soubera classificar. Formas menores se moviam entre os pilares. O fuzileiro aproveitou o terreno para escapar ao cerco e foi derrubando as conexões que alimentavam a ressurreição.
+
+Só então enfrentou a criatura.
+
+Perdeu o que lhe servia de abrigo. Viu a saída desaparecer sob os destroços. E, quando surgiu a oportunidade de ir atrás da Mãe dos Demônios, viu também a passagem por onde continuavam entrando outras formas.
+
+Fechou a passagem primeiro.
+
+Mesmo depois de a criatura cair, havia inimigos nos corredores. O fuzileiro esperou pelos sinais de que as ressurreições tinham cessado, marcou os trechos ainda ocupados e enviou a confirmação.
+
+Do outro lado, antes de acusar o recebimento da mensagem, o técnico disse o próprio nome.
+
+**Slayer:**
+
+— Depois de tanto rádio que acabava em estática, ouvir aquele nome... Ali eu soube que tinha pelo menos uma pessoa em condições de usar o que eu acabara de mandar.
 
 ### Ficar era outra coisa
 
-Antes de cruzar, o Slayer enviou ao técnico o mapa com os setores que ainda continham formas hostis e os pontos onde a alimentação deveria ser desligada. O homem perguntou por que ele gastava o último minuto com instruções se a passagem logo seria selada. Porque outras equipes poderiam entrar na instalação humana para desmontá-la, respondeu. Queria que encontrassem um aviso útil, não apenas a notícia de que ele tinha ido embora. O técnico repetiu a rota de extração para confirmar que o arquivo chegara inteiro. O Slayer corrigiu uma curva desenhada do lado errado e pediu reenvio. Só depois aceitou a contagem final.
+A rota de volta estava disponível. Ele podia sair, entregar os dados e ajudar na próxima contenção na Terra.
 
-Rias imaginou como a decisão teria sido contada na Terra: um homem desapareceu para manter o Inferno afastado. O relato dele tinha um técnico discutindo uma porta, uma terceira pessoa verificando uma lista de presença e um mapa com uma curva corrigida. Esses detalhes não diminuíam a coragem. Impediam que a memória do ato apagasse as pessoas que o tornaram possível. Sirzechs disse que sabia como governos transformavam escolhas difíceis em frases curtas. O Slayer pediu que, se um dia ele contasse aquela história ao próprio povo, preservasse a parte em que o técnico contestou a ordem. Sirzechs prometeu tentar; não prometeu que todos gostariam de ouvi-la.
+Mas encontrara uma passagem para o Inferno. Havia sinais de que outras forças podiam tomar o lugar deixado pela Mãe dos Demônios. Nada indicava que ele conseguiria destruir todas. E não havia equipe pronta para acompanhá-lo.
 
-No instante anterior ao fechamento, o fuzileiro ainda pensou em voltar. Não por arrependimento da decisão, mas porque sabia que talvez jamais encontrasse outra forma de ver a Terra. Lembrou a fotografia na sala de espera, a porta pintada do abrigo e Daisy numa manhã em que nada extraordinário acontecera. A lembrança não lhe deu uma certeza sobrenatural. Apenas confirmou para quem queria manter a passagem fechada. O som da comporta se propagou pelo chão; quando desapareceu, ficou sem a voz do técnico e sem o tempo contado por um rádio humano. Do outro lado, o Inferno continuava se movendo.
+Pediu ao técnico que, assim que ele atravessasse, selasse a passagem do lado humano.
 
-A rota de volta estava disponível. O Slayer podia sair da instalação, entregar os dados e participar da próxima contenção na Terra. Em vez disso, encontrou uma passagem que levava ao Inferno e sinais de que outras forças poderiam ocupar o espaço deixado pela Mãe dos Demônios. Não havia prova de que destruiria todas elas. Também não havia uma equipe pronta para seguir. Ele pediu ao técnico que selasse a passagem do lado humano depois que ele atravessasse.
+**Rias:**
 
-— Você escolheu ficar preso? — perguntou Rias.
+— Você escolheu ficar preso?
 
-— Escolhi impedir que o que restava tivesse uma estrada fácil até eles. Na época eu ainda achava que podia encontrar outra saída quando terminasse.
+**Slayer:**
 
-O técnico recusou a ordem uma vez. Queria saber se o fuzileiro compreendera que fechar o lado humano talvez fosse definitivo. O Slayer confirmou. Não exigiu que o homem gostasse da decisão. Pediu apenas que registrasse exatamente quem a tomara, para que a equipe não fosse responsabilizada por abandoná-lo. A transmissão terminou com uma contagem e o som de uma comporta fechando atrás dele.
+— Escolhi tirar do que tinha sobrado a estrada fácil até aquela gente. Na época eu ainda achava que podia dar um jeito de sair por outro lugar quando terminasse.
 
-O Inferno do outro lado não se organizava em missões com começo e fim. Havia caminhos que voltavam a lugares diferentes, fortalezas que pareciam surgir sobre ruínas antigas e forças cuja derrota não garantia silêncio no dia seguinte. O Slayer permaneceu lutando. A escolha que depois seria lembrada como uma promessa de guerra sem fim começou com uma passagem concreta, um técnico diante de um painel e pessoas na Terra que precisavam de tempo. Ela cresceu além do que ele pudera prometer naquele instante.
+O técnico se recusou a cumprir a ordem. Queria ter certeza de que o fuzileiro entendera o que podia significar fechar o lado humano. Talvez fosse definitivo.
 
-Rias olhou novamente para a janela da Infinity. A nave estava do lado de cá de uma rota de retirada, com Price, Chief e Shockwave cuidando para mantê-la aberta. O homem diante dela conhecera um período em que não havia ninguém do seu lado da porta para garantir isso. Ele não disse quanto tempo passara sozinho; naquela época deixara de contar em dias que uma casa pudesse reconhecer.
+**Slayer:**
 
-— Foi aí que você virou o Slayer? — perguntou Kiba.
+— Eu disse que tinha entendido. Não pedi que ele gostasse da decisão. Pedi que deixasse registrado direitinho quem tinha tomado aquela iniciativa. Não queria que depois acusassem a equipe de me abandonar.
 
-— Não de uma vez. Esse nome veio de outras pessoas, depois de outras guerras. Eu ainda era o fuzileiro que tentava impedir a próxima porta de abrir.
+Antes de cruzar, enviou ao técnico o mapa dos setores onde ainda havia criaturas e dos pontos em que seria preciso desligar a alimentação. O homem quis saber por que gastava o último minuto passando instruções se a entrada ia ser selada.
 
-A sala permaneceu quieta. A história não saltaria imediatamente para a armadura que Rias conhecia. Antes dela, haveria um povo que o encontrou perdido e teve motivos para desconfiar dele. O Slayer olhou para a posição da Infinity, confirmou que Shockwave ainda tinha a retirada e começou a contar como atravessara uma fronteira que não conhecia para chegar aos Sentinelas.
+**Slayer:**
+
+— Alguém ainda podia ter que entrar na instalação do lado da Terra para desmontar aquilo tudo. Até lá, saber que eu tinha ido embora não ia ser de muita ajuda.
+
+Para conferir se o arquivo chegara inteiro, o técnico repetiu a rota de extração. Uma curva no desenho estava virada para o lado errado. O fuzileiro corrigiu a curva, pediu o reenvio e só então deu o sinal para a contagem.
+
+Rias imaginou a notícia que chegaria à Terra. Um homem desaparecera para manter o Inferno afastado. Naquela frase não cabiam o técnico discutindo a ordem, a pessoa que fora conferir um nome no posto médico, a última curva do mapa.
+
+**Sirzechs:**
+
+— Se tem uma coisa que um governo sabe fazer é pegar uma escolha difícil e pôr em poucas palavras.
+
+**Slayer:**
+
+— Se um dia contar isso ao seu povo, deixe a parte em que o técnico me contrariou.
+
+**Sirzechs:**
+
+— Prometo tentar. Não prometo que todo mundo vai gostar de ouvir.
+
+O fuzileiro atravessou.
+
+Nos últimos instantes da contagem, ainda pensou em voltar. Talvez não encontrasse nunca mais um caminho para rever a Terra. Lembrou a foto deixada na sala de espera, a porta pintada do abrigo, Daisy numa manhã em que nada de extraordinário acontecera.
+
+Continuava sem saber se daria certo. Sabia por quem queria manter fechada aquela passagem.
+
+A comporta se fechou atrás dele. O som correu pelo chão. Quando se apagou, levou consigo a voz do técnico e o tempo contado por um rádio humano.
+
+À frente, o Inferno continuava em movimento.
+
+Havia caminhos que, percorridos de volta, iam dar em lugares diferentes. Fortalezas pareciam nascer sobre ruínas antigas. Derrotar uma força inteira não garantia silêncio sequer no dia seguinte. O fuzileiro continuou lutando.
+
+O que mais tarde seria lembrado como uma promessa de guerra sem fim começara com uma passagem, um homem diante de um painel e gente na Terra precisando de tempo. Cresceu muito além do que ele podia ter prometido naquele instante.
+
+Rias voltou a olhar pela janela da Infinity. Tinham uma rota de retirada e, deste lado dela, Price, Chief e Shockwave cuidando de mantê-la livre. Por quanto tempo o homem à sua frente ficara sem ninguém do lado dele da porta? Slayer já não contava aquele tempo em dias que alguém em casa pudesse reconhecer.
+
+**Kiba:**
+
+— Foi aí que você virou o Slayer?
+
+**Slayer:**
+
+— Não de uma vez. Esse nome veio de outras pessoas, depois de outras guerras. Eu ainda era o fuzileiro tentando impedir que a próxima porta se abrisse.
+
+Antes da armadura que Rias conhecia, havia a história de um povo que o encontrara perdido e tivera bons motivos para desconfiar dele.
+
+No silêncio da sala, Slayer conferiu a posição da Infinity. Shockwave ainda tinha a retirada em mãos. Podia contar como, ao atravessar uma fronteira que nem sabia que existia, fora dar com os Sentinelas.
 
 <!-- fim do capítulo 107 -->
 
@@ -59082,81 +59246,251 @@ A sala permaneceu quieta. A história não saltaria imediatamente para a armadur
 
 ### Um chão que não conhecia
 
-O Slayer deixou que a sala da Infinity ficasse em silêncio depois de contar o fechamento da passagem humana. Quando retomou, já não falava de uma base que podia marcar num mapa da Terra. Falava de atravessar o Inferno por tempo suficiente para perder a diferença entre uma semana e outra. Encontrava estruturas que pareciam mudar com as rotas, encontrava criaturas cuja força variava de uma região para outra e aprendia a não chamar descanso de segurança. Continuava humano; havia limites que o corpo cobrava mesmo quando ele se recusava a parar.
+Por algum tempo depois de contar como se fechara a passagem do lado humano, Slayer deixou a sala da Infinity em silêncio.
 
-— Eu não soube dizer quantos dias passaram — disse. — Em algum ponto, alcancei uma abertura que não levava de volta para casa. Saí porque não conseguiria continuar lutando naquele corredor sem cair. Quando vi o céu, não era o meu.
+Até ali ainda podia marcar num mapa da Terra a base de onde partira. No caminho que fez a seguir, perdeu até a noção de onde acabava uma semana e começava a outra. Com as rotas pareciam mudar também as construções. As criaturas que enfrentava numa região podiam ter uma força muito diferente da que conhecera na anterior.
 
-O terreno tinha pedras claras, vento frio e torres ao longe. Nenhum deles pertencia à Terra nem às bases da UAC. Ele tentou levantar e descobriu que a perna não o sustentava. A armadura daquele tempo segurava placas danificadas com tiras improvisadas. Ainda carregava uma arma, mas a munição estava quase no fim. Arrastou-se até uma depressão no chão para sair da vista da abertura. Não sabia se aquilo o escondia de criaturas infernais ou de habitantes do mundo novo. Não tinha força para fazer a distinção.
+Aprendeu a aproveitar um descanso sem se julgar a salvo. Por mais que teimasse em seguir, era humano. O corpo ainda tinha a última palavra.
 
-Rias perguntou se ele reconhecera algum sinal dos Sentinelas antes de desmaiar. O Slayer respondeu que viu marcas talhadas numa pedra e confundiu uma com orientação de trilha. Só mais tarde aprendeu que indicava uma fronteira protegida. Naquele momento, o símbolo não lhe ofereceu nome nem abrigo. Ele ouviu metal se mover à distância, procurou a arma com a mão e não conseguiu erguê-la a tempo.
+**Slayer:**
+
+— Não sei dizer quantos dias passei lá dentro. Uma hora encontrei uma abertura. Saí por ela porque, se continuasse lutando naquele corredor, ia cair. Quando vi o céu, soube que não tinha voltado pra casa.
+
+Pedras claras sob o corpo, vento frio e, ao longe, torres. Nada ali pertencia à Terra ou às bases da UAC.
+
+Tentou se levantar. A perna cedeu. Tiras improvisadas mantinham no lugar as placas avariadas da armadura. Ainda tinha a arma, quase sem munição. Arrastou-se até uma depressão no terreno, fora da vista de quem passasse pela abertura.
+
+Estava se escondendo das criaturas ou dos habitantes daquele lugar? Não tinha forças para descobrir a diferença.
+
+**Rias:**
+
+— Antes de perder os sentidos, você chegou a reconhecer algum sinal dos Sentinelas?
+
+**Slayer:**
+
+— Vi marcas talhadas numa pedra. Achei que uma delas indicava por onde passava uma trilha. Levei um tempo pra aprender que era sinal de fronteira protegida.
+
+Naquela hora, a marca não lhe disse nem onde estava, muito menos onde encontrar abrigo. Ouviu o ruído de metal em movimento ao longe. Tateou em busca da arma.
+
+Não conseguiu erguê-la a tempo.
 
 ### Quem o encontrou
 
-Uma patrulha aproximou-se com escudos. Não avançou como se tivesse encontrado um aliado, tampouco disparou antes de ver o que estava no chão. O primeiro soldado apontou a lâmina para a abertura atrás do fuzileiro; o segundo verificou se alguma criatura o seguia. O terceiro falou numa língua que ele não conhecia. O Slayer respondeu em sua própria língua, oferecendo frases que só tornavam a confusão mais evidente. Apontou para o portal e disse que não devia permanecer aberto. A patrulha entendeu o gesto, não as palavras.
+A patrulha se aproximou de escudos erguidos. Desconfiavam do que havia no chão, mas queriam ver o que era antes de disparar.
 
-— Eles acharam que você era uma ameaça? — perguntou Issei.
+O primeiro soldado apontou a lâmina para a abertura às costas do fuzileiro. O segundo foi conferir se alguma coisa vinha no encalço dele. O terceiro lhe dirigiu a palavra.
 
-— Eu estava armado, vinha de uma passagem ligada ao Inferno e mal conseguia explicar meu nome. Eles teriam sido irresponsáveis se me tratassem como visita.
+O fuzileiro respondeu na única língua que tinha à disposição. A cada frase ficava mais claro que ninguém ali o entendia. Apontou para o portal e insistiu que era perigoso deixá-lo aberto. Pelo menos o gesto a patrulha entendeu.
 
-Uma soldado tentou afastar a arma do alcance dele. Ele se moveu por reflexo e recebeu três escudos apontados na mesma direção. Parou. A soldado não tomou a arma para humilhá-lo; colocou-a numa caixa visível e indicou, com gestos, que a recuperaria apenas depois de haver uma decisão. O fuzileiro não acreditou em nenhuma promessa que não podia compreender. Também não tinha força para enfrentar a patrulha inteira sem abrir caminho para algo que talvez viesse pela passagem. Deixou que o ajudassem a levantar.
+**Issei:**
 
-A marca de contenção na pedra começou a brilhar quando a abertura se contraiu. Os Sentinelas se afastaram e mantiveram o fuzileiro entre dois escudos. Uma forma tentou atravessar e bateu contra o fechamento. O Slayer gritou um aviso numa língua incompreensível, mas a patrulha já havia visto. Um deles colocou o próprio corpo entre a passagem e o companheiro que carregava o estrangeiro. O fuzileiro lembrava aquele gesto mais claramente do que o rosto da pessoa. Foi a primeira prova de que havia, naquele mundo, gente que também recuava para proteger alguém.
+— Acharam que você era uma ameaça?
+
+**Slayer:**
+
+— Eu estava armado, tinha acabado de sair de uma passagem ligada ao Inferno e mal conseguia explicar meu nome. Ia ser uma irresponsabilidade me receberem como visita.
+
+Uma soldada tentou tirar a arma do alcance dele. O fuzileiro reagiu por reflexo e viu três escudos se virarem para ele de uma vez.
+
+Ficou quieto.
+
+A soldada guardou a arma numa caixa, à vista dele. Pelos gestos, só a devolveria depois que alguém decidisse o que fazer. Não parecia querer humilhá-lo. Ainda assim, o fuzileiro tinha pouca fé numa promessa que nem sabia se lhe tinham feito.
+
+Também não lhe restava força para enfrentar uma patrulha inteira sem deixar caminho livre para o que viesse pela passagem. Aceitou a ajuda que lhe ofereceram para se levantar.
+
+Na pedra, a marca de contenção começou a brilhar.
+
+À medida que a abertura se contraía, os Sentinelas recuavam, mantendo o fuzileiro entre dois escudos. Uma forma tentou passar. Bateu de encontro à abertura que se fechava.
+
+O fuzileiro gritou um aviso que ninguém pôde entender. A patrulha já tinha visto. Um dos soldados se pôs entre a passagem e o companheiro que carregava o estrangeiro.
+
+Do rosto daquele soldado, Slayer guardava uma lembrança vaga. Do passo que ele dera, lembrava-se muito bem. Acabara de descobrir que, naquele mundo, também havia quem recuasse para proteger outra pessoa.
 
 ### O caminho para a cidade
 
-Levaram-no numa maca rígida. Ele acordou mais de uma vez durante o trajeto, com torres maiores a cada despertar e vozes que ainda não conseguia separar por função. Havia um curador perto de sua cabeça e dois guardas ao lado da caixa da arma. Ninguém lhe disse que estava seguro. Ninguém podia dizer isso em palavras que ele entendesse. Quando tentou sentar, o curador pressionou seu ombro de volta à maca e apontou o ferimento na perna. O Slayer cedeu, irritado por depender de desconhecidos, mas capaz de reconhecer o cuidado.
+Recobrou os sentidos numa maca rígida. Tornou a perdê-los mais de uma vez no caminho para a cidade. A cada despertar, as torres estavam maiores. As vozes continuavam tão estranhas que ainda não distinguia quem dava as ordens.
 
-À entrada da cidade, uma criança olhou para ele por trás de um arco. Um adulto a puxou para perto. O fuzileiro virou o rosto para não obrigá-la a encarar um estranho ensanguentado trazido sob guarda. Rias viu que ele recordava a criança apesar de não saber seu nome. Perguntou se a encontrara de novo. Ele respondeu que, muito tempo depois, descobriu que ela tinha parentes entre os guardas do portão. Não sabia se era a mesma pessoa; jamais quis inventar uma ligação que não podia confirmar. O que lembrava era ter entendido, antes de compreender uma frase sequer, que a cidade continha famílias e não apenas guerreiros.
+Um curador seguia junto à cabeceira. Dois guardas acompanhavam a caixa da arma. Se alguém no grupo tentou lhe dizer que estava seguro, ele não tinha como saber.
 
-O portão se abriu depois de uma conversa entre o chefe da patrulha e oficiais da cidade. O Slayer escutou um termo repetido em tom de aviso. Mais tarde aprenderia que queriam saber de onde viera. Naquele instante ouviu apenas que sua presença causava uma discussão séria. A patrulha manteve o registro da abertura por onde o encontrara e de suas armas. Não o apresentou como prisioneiro condenado nem como salvador. Era um problema ainda sem categoria, ferido demais para explicar a si mesmo.
+Tentou se sentar. O curador apoiou a mão no ombro dele, empurrou-o de volta à maca e apontou para o ferimento na perna. Irritado por depender de gente que nunca vira, o fuzileiro cedeu. Ainda sabia reconhecer quando alguém cuidava dele.
 
-Sirzechs perguntou se a cidade o reconhecera por ter enfrentado as criaturas. O Slayer negou. Nenhum dos homens e mulheres que o carregaram sabia quantas portas fecharam antes daquela. Alguns viram uma ameaça vindo da fronteira; outros, uma testemunha útil. O que ele se tornaria entre eles dependia de decisões que ainda não tinham sido tomadas. Rias preferiu essa resposta à ideia de que o título que conhecia o acompanhara desde o primeiro passo.
+À entrada da cidade, de trás de um arco, uma criança o observava. Um adulto a puxou para perto. O fuzileiro virou o rosto. Quis poupar à criança a vista de um estranho ensanguentado, trazido sob guarda.
+
+**Rias:**
+
+— Você chegou a ver aquela criança de novo?
+
+**Slayer:**
+
+— Muito depois soube de uma que tinha parentes na guarda do portão. Se era a mesma, não sei. Sei que, antes de entender uma frase inteira naquela língua, eu já tinha entendido que ali moravam famílias. Até então, só tinha visto guerreiros.
+
+O portão demorou a abrir. Enquanto o chefe da patrulha discutia com os oficiais da cidade, o fuzileiro ouvia a mesma palavra, repetida num tom que lhe parecia de aviso. Mais tarde saberia que queriam descobrir de onde viera. Naquela hora entendeu apenas que sua presença dava motivo para uma discussão séria.
+
+A patrulha registrou a abertura perto da qual o encontrara e o armamento que trazia. Passou pelos portões ferido demais para se explicar, sem que os guardas tivessem sequer decidido que espécie de problema tinham em mãos.
+
+**Sirzechs:**
+
+— Saber que você já tinha enfrentado aquelas criaturas não contou a seu favor?
+
+**Slayer:**
+
+— Quem ali ia saber quantas portas eu tinha fechado antes de passar pela deles? Para uns, eu era uma ameaça que vinha da fronteira. Outros achavam que eu podia servir de testemunha.
+
+O que ele seria para aquela gente dependia de escolhas que ainda estavam por fazer. Rias preferia aquela incerteza a imaginá-lo chegando à cidade com o título que ela conhecia.
 
 ### Uma mesa com três versões
 
-Um curador limpou os ferimentos numa sala iluminada. A água do recipiente ficou escura quando retirou poeira e sangue seco, mas o Slayer pediu que não transformassem aquilo numa descrição da dor. A questão que importava era outra: o curador tratou uma pessoa cuja origem desconhecia, enquanto dois oficiais discutiam se ela podia permanecer ali. O fuzileiro ouviu as vozes como quem escuta uma briga atrás de vidro. Tentou dizer que a passagem era perigosa. Repetiu a palavra que usava para o Inferno. Um oficial reconheceu o tom de alerta e apontou para o símbolo da fronteira, mas a conversa ainda não tinha idioma comum.
+Numa sala bem iluminada, um curador começou a lavar os ferimentos do estrangeiro. A água na vasilha escureceu com a poeira e o sangue seco.
 
-A primeira versão do relatório dizia que um invasor armado fora encontrado perto de uma ruptura. A segunda falava de um sobrevivente humano arrastado de um campo de batalha. A terceira, feita pela patrulha, separava fatos observados de suspeitas: havia ferimentos, arma de origem desconhecida, uma abertura com resposta hostil e um homem que tentara avisá-los. O comandante dos guardas preferiu a terceira. Não porque acreditasse no estranho, mas porque as outras duas já decidiam o caso antes de verificar o que a fronteira mostrara.
+Slayer pediu aos visitantes que, naquela cena, prestassem menos atenção à dor que ele devia ter sentido e mais ao que se passava perto da mesa. Dois oficiais ainda discutiam se ele podia ficar. O curador, que sabia tanto da origem do ferido quanto os outros dois, já estava tratando dele.
 
-— Isso parece uma ata da Baluarte — disse Rias.
+Deitado, o fuzileiro ouvia a discussão como se houvesse um vidro entre eles. Tentou avisar do perigo da passagem. Repetiu a palavra que usava para o Inferno.
 
-— A gente aprendeu em lugares diferentes que escrever uma suspeita como fato pode matar alguém — respondeu o Slayer.
+Um oficial percebeu o tom de alerta e apontou para o símbolo da fronteira. Foi até onde conseguiram conversar.
 
-O curador quis retirar o restante da armadura. O fuzileiro resistiu quando tocaram numa placa presa ao peito. Não era desconfiança apenas: a tira segurava uma peça que pressionava uma costela ferida. Afastá-la de uma vez poderia piorar o dano. Ele gesticulou para mostrar o encaixe. O curador observou, chamou alguém que trabalhava com metal e retirou a peça aos poucos. O Slayer lembrou a surpresa de perceber que, embora não entendessem suas palavras, alguns sabiam parar e olhar quando um gesto fazia sentido. Foi seu primeiro acordo com a cidade.
+Na primeira versão do relatório, tinham encontrado um invasor armado perto de uma ruptura. Na segunda, um sobrevivente humano tirado de um campo de batalha.
+
+A patrulha apresentou uma terceira. Descrevia os ferimentos, uma arma de origem desconhecida, a reação hostil que vinha da abertura e a tentativa do homem de avisá-los.
+
+O comandante dos guardas escolheu a terceira. Continuava desconfiado do estranho. Mas, se aceitasse qualquer uma das outras duas, já teria decidido o caso antes mesmo de conferir o que se passara na fronteira.
+
+**Rias:**
+
+— Parece uma ata da Baluarte.
+
+**Slayer:**
+
+— A gente aprendeu em lugares diferentes que escrever uma suspeita como se fosse um fato pode matar alguém.
+
+Quando o curador quis tirar o que restava da armadura, o fuzileiro deixou que começasse o trabalho. Resistiu quando tocaram numa placa sobre o peito.
+
+A tira prendia uma peça que pressionava uma costela machucada. Se puxassem de uma vez, podiam agravar a lesão. Tentou mostrar por gestos como a peça se encaixava.
+
+Surpreendeu-o ver o curador parar para olhar. O homem chamou alguém que trabalhava com metal. Juntos, aos poucos, retiraram a peça.
+
+Foi o primeiro acordo que o fuzileiro conseguiu fazer com a cidade.
 
 ### A arena que ele não escolhera
 
-Ao recuperar a força suficiente para andar, soube que precisaria comparecer diante de autoridades. Interpretou a escolta como expulsão. Tentou perguntar por sua arma e recebeu de volta apenas a caixa fechada, carregada por outro soldado. Na praça de julgamento, viu os sacerdotes, guardas e pessoas que tinham vindo assistir. O nome que ouviu repetido não era o dele. Era a palavra que usavam para um estrangeiro de fora das muralhas.
+Quando recuperou força suficiente para andar, chegou a hora de comparecer diante das autoridades. Ao ver a escolta, achou que iam expulsá-lo.
 
-Os sacerdotes queriam saber se chegara como mensageiro de forças infernais. Um deles mostrou um desenho da passagem; o Slayer reconheceu a forma, apontou para a figura da criatura e fez um gesto de fechar a porta. Algumas pessoas entenderam que queria detê-la. Outras interpretaram que sabia abri-la. Sem idioma comum, uma mesma mão podia parecer aviso ou ameaça. Ele pediu que trouxessem alguém capaz de traduzi-lo. Ainda não havia ninguém.
+Tentou perguntar pela arma. Mostraram-lhe a caixa fechada, ainda nas mãos de outro soldado.
 
-A decisão provisória foi levá-lo à arena, onde prisioneiros e estrangeiros podiam provar o que conseguiam fazer diante da cidade. O Slayer não chamou isso de justiça. Estava ferido, não entendera os termos e não escolhera participar. Também não reduziu os Sentinelas a inimigos por causa da decisão. O curador contestou a rapidez do julgamento e obteve mais tempo para que a perna cicatrizasse. Um guarda insistiu que sua arma permanecesse guardada, mas providenciou uma lâmina de treino para que ele conhecesse o peso antes da prova. Em torno de uma instituição dura, pessoas ainda faziam escolhas próprias.
+Na praça de julgamento, entre guardas, sacerdotes e gente que viera assistir, ouviu repetirem um nome que não era o seu. Usavam aquela palavra para designar um estrangeiro vindo de fora das muralhas.
 
-Kiba perguntou se ele pensou em fugir. O Slayer disse que sim, até ver a patrulha trazer notícias de outra perturbação na fronteira. Se saísse sozinho, continuaria sem caminho conhecido e talvez deixasse para trás uma cidade que não sabia o que atravessava suas portas. Decidiu ficar tempo suficiente para tentar mostrar que o inimigo estava do outro lado da muralha. Não confundiu ficar com concordar com a arena.
+Os sacerdotes queriam saber se as forças do Inferno o tinham mandado como mensageiro. Um deles mostrou um desenho da passagem. O fuzileiro reconheceu a forma, apontou para a figura da criatura e fez com a mão o gesto de fechar uma porta.
 
-No corredor que levava ao alojamento provisório, ouviu pessoas discutindo sua chegada. Não compreendia as palavras, mas reconhecia o movimento de uma conversa dividida: alguém apontava para a arma guardada, outra pessoa para os panos do curador. A soldado da patrulha deixou que ele visse a caixa lacrada antes de colocá-la no depósito. Não era uma devolução, mas impedia que o desaparecimento da arma virasse mais uma razão para reagir por instinto. O fuzileiro pediu papel e desenhou o lacre com o próprio sinal ao lado. Ela entendeu que queria reconhecer a caixa depois. Acrescentou a assinatura dela na tábua. Nenhum dos dois podia chamar aquilo de confiança, mas já havia uma prova que ambos aceitavam verificar.
+Para alguns, queria deter a criatura. Para outros, acabava de mostrar que sabia abrir a passagem.
 
-Rias perguntou se ele odiara a cidade por enviá-lo à arena. O Slayer respondeu que odiara a decisão e temera o que ela significava. O curador, a soldado e o guarda que corrigira o relatório também pertenciam àquela cidade. Não precisava absolver a instituição para lembrar que pessoas dentro dela tinham impedido uma injustiça maior. Essa distinção seria mais difícil quando os Sentinelas passassem a chamá-lo de companheiro e quando autoridades mais poderosas pedissem obediência em nome de todos eles.
+Tentou pedir que buscassem alguém capaz de traduzir o que dizia. Ainda não havia quem pudesse.
+
+A decisão, por enquanto, foi mandá-lo à arena. Lá os prisioneiros e estrangeiros podiam mostrar à cidade o que sabiam fazer.
+
+**Slayer:**
+
+— Eu estava ferido. Não tinha entendido as condições. Ninguém perguntou se eu queria entrar lá. Se querem saber se achei justo, não achei.
+
+O curador também julgou que tinham se apressado. Contestou o prazo e conseguiu mais tempo para a perna cicatrizar. Um guarda insistiu que a arma continuasse no depósito, mas providenciou uma lâmina de treino para que o fuzileiro conhecesse o peso antes da prova.
+
+**Kiba:**
+
+— Você chegou a pensar em fugir?
+
+**Slayer:**
+
+— Até ver a patrulha voltar com notícia de outra perturbação na fronteira. Se eu fugisse, ia continuar sem saber pra onde ir. E deixava para trás uma cidade que talvez não soubesse o que estava passando pelas portas dela.
+
+Resolveu ficar pelo menos até conseguir mostrar que o inimigo vinha do outro lado da muralha. Continuava tão contrário à prova quanto antes.
+
+No corredor a caminho do alojamento provisório, deparou com outra discussão a seu respeito. Mesmo sem entender uma palavra, reconhecia os dois lados. Um apontava para a arma guardada. Outro, para os panos do curador.
+
+Antes de levar a caixa para o depósito, a soldada da patrulha mostrou-lhe o lacre. A arma ficaria longe dele, mas pelo menos não ia sumir sem explicação e dar ao fuzileiro mais um motivo para reagir por instinto.
+
+Ele pediu papel. Desenhou o lacre e pôs ao lado um sinal seu. A soldada entendeu que queria poder reconhecer a caixa depois e acrescentou a própria assinatura na tábua.
+
+Ainda não confiavam um no outro. Tinham, ao menos, uma coisa que ambos aceitavam conferir.
+
+**Rias:**
+
+— Você odiou a cidade por mandar você pra arena?
+
+**Slayer:**
+
+— Odiei a decisão. Tive medo do que ela podia significar. Mas o curador era daquela cidade. A soldada também. E o guarda que corrigiu o relatório. Posso achar injusto o que fizeram comigo e lembrar que esses três impediram uma injustiça maior.
+
+A distinção lhe daria mais trabalho quando os Sentinelas passassem a chamá-lo de companheiro e autoridades bem mais poderosas lhe pedissem obediência em nome de todos eles.
 
 ### Um nome emprestado
 
-Durante a recuperação, ele observou a rotina do lugar para distinguir cuidado de vigilância. O curador trocava os panos no mesmo horário, mesmo quando nenhum oficial estava presente. Um aprendiz trazia comida quente, mas deixava a bandeja fora do alcance sempre que a escolta se atrasava. O Slayer apontou para a bandeja e esperou. O jovem pareceu perceber o absurdo, aproximou-a e anotou a mudança numa pequena tábua. No dia seguinte, a comida já chegou onde o paciente podia pegá-la. A cidade não tinha decidido confiar nele; uma pessoa tinha decidido não usar a fome como parte da guarda.
+Nos dias de recuperação observou a rotina do alojamento, tentando descobrir até onde ia o cuidado e onde começava a vigilância.
 
-Quando conseguiu ficar de pé sem apoiar a parede, o fuzileiro pediu para ver o céu. Os guardas hesitaram. O curador propôs levá-lo a um pátio interno, cercado por muralhas e visível do posto. Lá, o Slayer viu gente atravessando uma ponte para trabalhar, uma criança levando um embrulho e um casal discutindo o peso de uma cesta. Até então, conhecera os Sentinelas como escudos, sacerdotes e oficiais. O pátio mostrou uma cidade que perderia mais do que uma guarnição se a passagem na fronteira abrisse. Ele tentou explicar ao curador por que apontava para as torres ao longe. O homem ofereceu outra hipótese, indicando que o ferimento o fazia confundir distâncias. Nenhum dos dois compreendeu o outro, mas ambos voltaram ao mapa naquela noite.
+O curador trocava os panos sempre à mesma hora, houvesse ou não um oficial presente. Um aprendiz trazia comida quente. Quando a escolta se atrasava, porém, deixava a bandeja longe demais para que o ferido a alcançasse.
 
-Uma patrulha chegou com notícias de marcas novas junto à pedra onde o estrangeiro fora encontrado. O comandante dos guardas trouxe a tábua desenhada por ele e colocou as duas informações lado a lado. As linhas coincidiam num trecho, mas não em todos. O Slayer percebeu uma rota secundária que não incluíra porque estava inconsciente quando passara por ali. Riscou o erro, desenhou o limite de sua lembrança e devolveu o carvão. Alguns oficiais esperavam que defendesse o primeiro desenho como prova de autoridade. Vê-lo corrigir a própria versão não o tornou confiável de imediato; tornou o aviso mais útil.
+Um dia, o fuzileiro apontou para a bandeja e esperou.
 
-Rias interrompeu o relato para perguntar se ele já pensava em liderar aquela patrulha. O Slayer quase riu. Mal conseguia andar, não falava a língua e ainda precisava de permissão para olhar o pátio. Queria que alguém fosse até a fronteira antes que outra criatura aparecesse. Se isso exigisse ficar para explicar um desenho, ficaria. A ideia de comandar os Sentinelas só existia na história vista de trás para frente. Na vida que acontecia naquele dia, era um homem ferido tentando não ser confundido com o que o perseguira.
+O rapaz olhou a distância entre o paciente e a comida. Pareceu se dar conta do absurdo. Aproximou a bandeja e anotou a mudança numa pequena tábua. No dia seguinte a comida já chegou ao alcance da mão.
 
-No dia anterior à prova, a soldado que recolhera sua arma levou água à sala onde ele esperava. Mostrou a própria identificação e falou devagar. Ele repetiu o som errado. Ela repetiu sem zombar e apontou para ele. O fuzileiro disse o nome pelo qual era chamado na Terra. Ela não conseguiu pronunciá-lo; deu-lhe o termo de estrangeiro que a cidade usava. Ele aceitou como ferramenta provisória, não como identidade nova. Precisavam de alguma forma de chamá-lo se a fronteira voltasse a abrir.
+A cidade ainda tinha lá suas dúvidas quanto ao estrangeiro. O aprendiz decidira por conta própria que a fome não precisava fazer parte da guarda.
 
-A soldado mostrou, numa tábua, três desenhos: a abertura, a criatura e o portão. Ele tomou o carvão, acrescentou uma linha que indicava o caminho por onde a forma tentara passar e riscou uma barreira no ponto de contenção. Ela chamou outro guarda. Os dois discutiram o desenho. Não solucionaram a desconfiança da cidade, mas levaram a tábua aos responsáveis pelo portão. Naquela noite, uma patrulha mudou de posição. O fuzileiro não soube disso até muito depois.
+Assim que conseguiu se manter em pé sem o apoio da parede, o fuzileiro pediu para ver o céu. Os guardas hesitaram. O curador propôs um pátio interno, cercado de muralhas, à vista do posto.
 
-O Slayer ergueu os olhos da mesa na Infinity. Rias tinha pedido que ele contasse quem fora antes de chegar à Baluarte. Agora ele lhe mostrava um tempo em que era novamente alguém sem tradução, armado, ferido e julgado por pessoas cuja casa não queria ameaçar. O nome que um dia receberia entre os Sentinelas não estava pronto. Tampouco a confiança que permitiria lutar ao lado deles.
+De lá viu gente atravessando uma ponte a caminho do trabalho. Uma criança levava um embrulho. Um casal discutia o peso de uma cesta.
 
-— Eles me chamaram de estrangeiro por muito tempo — disse. — O primeiro gesto que entendi não foi uma ordem de combate. Foi alguém mostrando onde havia água e esperando que eu pudesse pegar o copo sozinho.
+Até ali, apesar da criança junto ao arco, a cidade que ele conhecia era feita de escudos, sacerdotes e oficiais. No pátio pôde ver quanto mais que uma guarnição se perderia se a passagem da fronteira voltasse a abrir.
 
-Issei olhou para a janela e depois para as mãos do Slayer sobre a mesa. Perguntou se a arena fora a única forma de permanecer na cidade. O comandante respondeu que, naquele dia, parecia ser. Depois aprendera que uma cidade podia mudar suas próprias regras quando as pessoas que viviam nela decidiam ouvi-las em voz alta. Ainda não chegara a esse ponto. Primeiro teria de atravessar a arena e sobreviver ao modo como os Sentinelas viam um homem saído do Inferno.
+Tentou explicar ao curador por que apontava para as torres distantes. Pelo que conseguiu entender dos gestos do homem, o curador atribuía ao ferimento uma confusão dele com as distâncias. Nenhum conseguiu se fazer entender. À noite, os dois voltaram ao mapa.
+
+Uma patrulha chegou com notícias de marcas recentes junto à pedra onde o tinham encontrado. O comandante dos guardas trouxe a tábua que o fuzileiro desenhara e comparou os traçados.
+
+Num trecho as linhas coincidiam. Mais adiante, não.
+
+Faltava uma rota secundária no desenho do estrangeiro. Tinham passado por ali enquanto ele estava inconsciente. Riscou a parte errada, marcou o ponto até onde a memória alcançava e devolveu o carvão.
+
+Alguns oficiais tinham esperado que defendesse o próprio desenho para fazer valer a sua palavra. Mesmo depois da correção, continuavam com reservas a respeito dele. O aviso, porém, já lhes servia melhor.
+
+**Rias:**
+
+— Você já se imaginava à frente daquela patrulha?
+
+Slayer quase riu.
+
+**Slayer:**
+
+— Eu mal andava, não falava a língua deles e tinha que pedir licença para olhar o pátio. Queria que alguém fosse até a fronteira antes de aparecer outro bicho. Se fosse preciso ficar lá explicando o desenho, eu ficava.
+
+Só fazia sentido falar em comandar os Sentinelas para quem já soubesse o resto da história. Naquele dia, o ferido fazia o possível para que o distinguissem daquilo que o perseguira.
+
+Na véspera da prova, a soldada que recolhera a arma levou água à sala onde ele esperava. Mostrou a própria identificação e pronunciou o nome devagar. Ele tentou repetir. Errou.
+
+Ela disse outra vez, sem rir. Depois apontou para ele.
+
+O fuzileiro disse o nome pelo qual o chamavam na Terra. A soldada também não conseguiu pronunciá-lo. Acabou usando a palavra que já corria pela cidade, a que queria dizer estrangeiro.
+
+Por enquanto servia. Se a passagem voltasse a abrir, precisavam de algum jeito de chamá-lo.
+
+A soldada lhe mostrou numa tábua três desenhos. A abertura, a criatura, o portão. O fuzileiro pegou o carvão, traçou o caminho por onde a forma tentara passar e desenhou uma barreira no ponto de contenção.
+
+Ela chamou outro guarda. Os dois discutiram o desenho e levaram a tábua aos responsáveis pelo portão.
+
+Naquela noite uma patrulha mudou de posição. O estrangeiro só soube muito depois.
+
+Na Infinity, Slayer ergueu os olhos da mesa. Rias lhe pedira que contasse quem fora antes da Baluarte. Ali estava ele, de novo sem ter quem traduzisse suas palavras, ferido, trazido com uma arma e julgado por gente cuja casa tentava proteger. Ainda levaria tempo para que aceitassem lutar ao lado dele e lhe dessem o nome pelo qual ela o conhecia.
+
+**Slayer:**
+
+— Me chamaram de estrangeiro por muito tempo. Sabe qual foi o primeiro gesto que eu entendi? Alguém me mostrou onde estava a água e esperou até eu conseguir pegar o copo sozinho.
+
+Issei olhou pela janela, depois para as mãos de Slayer sobre a mesa.
+
+**Issei:**
+
+— Só passando pela arena para deixarem você ficar na cidade?
+
+**Slayer:**
+
+— Naquele dia, parecia que sim. Só mais tarde aprendi que até uma cidade pode mudar as próprias regras quando quem mora nela resolve ouvir em voz alta o que elas dizem.
+
+Ainda faltava muito para isso. Primeiro o estrangeiro teria de atravessar a arena e sobreviver ao que os Sentinelas esperavam de um homem saído do Inferno.
 
 <!-- fim do capítulo 108 -->
 
