@@ -8,8 +8,8 @@ Referências: [#239](https://github.com/Lucas-Belucci-Bellini/Cronicas-da-Baluar
 - Fase 1 integrada no PR #253. Fase 2 em revisão no PR #263.
 - Branch: `codex/issue-239-reescrita`.
 - Fase 1 concluída com 30/30 capítulos reescritos e conferidos contra `dea9908`. As revisões de 19–21 mantêm a reescrita do PR #241 e corrigem detalhes de continuidade.
-- Fase 2: 14/30 (31–60).
-- Acumulado de 44/60 capítulos reescritos e conferidos.
+- Fase 2: 16/30 (31–60).
+- Acumulado de 46/60 capítulos reescritos e conferidos.
 - Comentários da issue #239 estabelecem ainda fases 3 (61–90), 4 (91–120) e 5 (121–150), a executar em sequência após conclusão das anteriores.
 
 ## Contagens e commits
@@ -62,6 +62,8 @@ Contagem por tokens separados por espaços em branco, incluindo cabeçalhos e id
 | Capítulo 42 — A travessia | 3597 | 3350 | Reescrito e conferido | `ddd4d41` |
 | Capítulo 43 — A chegada | 3556 | 3346 | Reescrito e conferido | `bd6a3b3` |
 | Capítulo 44 — A casa Gremory | 3486 | 3285 | Reescrito e conferido | `bd6a3b3` |
+| Capítulo 45 — Os Maous | 3522 | 3375 | Reescrito e conferido | `05e0cca` |
+| Capítulo 46 — O treino com o Tannin | 3401 | 3195 | Reescrito e conferido | `05e0cca` |
 
 ## Comparação editorial dos capítulos 1–4
 
@@ -148,6 +150,11 @@ Cada original foi lido integralmente antes da substituição. Os nove capítulos
 - **43** — Preservados o reconhecimento do céu por Ddraig, o contato com a família, a reação do vale, a descida, a mensagem a Sona e a convocação dos nobres. As falas iniciais de Rias chegam pelo canal do quatro. Sirzechs abre as asas uma vez e Slayer acompanha a saída junto à porta. Mantida a menção de Akeno à mãe sem afirmar que houve reencontro.
 - **44** — Preservadas a delegação dos seis, a recepção, Millicas, os dois chás, os nobres, a planta, os criados, o pão, a visita dos Maous em preparação e a pergunta de Sirzechs. A coluna azul e a rampa passam a representar etapas do retorno. Diferenciado o trenzinho de serviço. A lista da BRAVO chega a Rias, que pede a exclusão das fotos pessoais, ainda por confirmar.
 
+## Comparação editorial dos capítulos 45–46
+
+- **45** — Preservados os três Maous, BT, a excursão de Serafall, a peça e a descoberta de Ajuka, a pressão no casco, a linha vermelha, Ghost com Falbium e a conversa política durante a refeição. Ajustada a data dos sanduíches à travessia e o avião ao aluguel. Mantida a duração relatada por Shockwave sem igualar o início da pressão ao instante em que Sona perdeu o sinal.
+- **46** — Preservados o plano de Azazel, a escolha de Issei, os dragões, Sylvie, o apoio na montanha, o conselho, os dez minutos ganhos e a explicação de Tannin a Sirzechs. Diferenciado o treino coletivo para o jogo dos duelos no 36. Arthur se aproxima uma única vez e permanece junto de Issei até dar o conselho.
+
 ## Pendências de continuidade
 
 - O arquivo temporário antigo 22–24 não foi adotado automaticamente: tinha compressões e mudanças factuais em relação ao original.
@@ -155,7 +162,7 @@ Cada original foi lido integralmente antes da substituição. Os nove capítulos
 ## Validação
 
 - Numeração 1–150 íntegra e ordenada.
-- Capítulos 45–150 idênticos byte a byte, nos blobs Git, à base `a9e85e3`.
+- Capítulos 47–150 idênticos byte a byte, nos blobs Git, à base `a9e85e3`.
 - Nenhum outro arco ou arquivo narrativo de equipes alterado neste lote.
 - `git diff --check` passou nos commits narrativos.
 - `npm test --prefix site`: 14/14 após normalizar apenas as quebras de linha da cópia local para o formato LF do Git. A primeira execução com CRLF falhou no extrator do arsenal; o teste da base com LF passou. Não houve correção de código fora do escopo.
@@ -164,4 +171,4 @@ Cada original foi lido integralmente antes da substituição. Os nove capítulos
 
 ## Retomada exata
 
-Retomar no capítulo 45, Os Maous, às oito da manhã do terceiro dia no Submundo. Prosseguir até a passagem ao 61.
+Continuar pelo 47, A irmã da Koneko, no sexto dia de treino. Retomar o limite estabelecido no 36 e acompanhar as consequências até o 61.
