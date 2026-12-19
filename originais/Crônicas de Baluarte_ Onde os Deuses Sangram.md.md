@@ -209147,81 +209147,187 @@ De todos os Sentinelas que acabara de apresentar a Rias e aos amigos, nem sequer
 
 ### O primeiro som em Marte
 
-O Slayer acordou com uma sirene que não conhecia. A pedra sob suas costas parecia fria demais para estar perto de uma instalação em funcionamento, mas o ar tinha cheiro de metal aquecido. Uma contenção cedeu. Antes de se levantar por completo, viu corpos que ainda se moviam na sala e percebeu que nenhum deles se aproximava para ajudá-lo. Uma criatura avançou sobre a mesa. Ele a lançou contra a parede e procurou uma arma entre os equipamentos espalhados.
+A sirene era nova para ele. A pedra, gelada contra as costas. Havia no ar um cheiro de metal quente que destoava daquele frio.
 
-— Acordar não foi entender — disse aos visitantes. — Eu não sabia o nome da empresa, a data nem quem tinha aberto a tampa. Sabia reconhecer uma invasão em andamento.
+Uma das contenções cedeu. Antes de conseguir se sentar, viu que alguns dos corpos na sala ainda se moviam. Nenhum vinha ajudá-lo. A primeira criatura se lançou sobre a mesa. Slayer a atirou contra a parede e procurou uma arma entre os equipamentos espalhados.
 
-Rias perguntou se ele achou que ainda estivesse no Inferno. Por alguns instantes, sim. Havia inscrições retiradas de lá, energia passando por cabos humanos e uma presença demoníaca no mesmo cômodo. Então encontrou a primeira placa de identificação da UAC, um mapa de Marte e uma comunicação de emergência transmitida a corredores que tinham nomes de laboratório. A mistura lhe deu uma resposta pior: humanos haviam construído uma porta e colocado seu cárcere ao lado dela.
+**Slayer:**
 
-Ele vestiu a armadura em meio ao alarme. A peça trazia danos antigos e reparos feitos por mãos que não conhecia. Testou as juntas antes de deixar a sala; uma resposta lenta no ombro lhe lembrou que a roupa podia parecer intacta sem estar pronta. Encontrou uma pistola, munição insuficiente e a gravação de uma cientista tentando orientar funcionários para uma saída. A mensagem terminava antes da localização do grupo. Ele seguiu a rota marcada, não porque acreditasse que todos estivessem vivos, mas porque era o único caminho que ainda podia verificar.
+— Daquela sala eu não sabia nem o nome da empresa responsável. Podia ser qualquer dia, qualquer ano. Quem abriu a tampa? A única coisa que reconheci na hora foi uma invasão em andamento.
 
-Uma porta abriu para um corredor tomado por equipamentos médicos e manchas de sangue. O primeiro funcionário caído tinha um cartão preso ao peito. O Slayer pegou o cartão e fechou a porta atrás de si para não deixar a criatura seguinte entrar na sala onde outro corpo permanecia. Não havia tempo de dar nome a todos os mortos. Isso não os transformava em decoração da guerra.
+**Rias:**
 
-Asia pediu que ele parasse. Queria saber se havia encontrado alguém vivo. O Slayer respondeu que sim, mais adiante, e que a primeira pessoa que ouviu pela comunicação não era uma vítima pedindo resgate. Era Samuel Hayden, diretor da instalação, oferecendo um acordo.
+— Achou que ainda estava no Inferno?
+
+**Slayer:**
+
+— Nos primeiros instantes. Tinha inscrições de lá, aquela energia correndo por cabos feitos por gente e um demônio no mesmo cômodo que eu. Aí vi a placa da UAC.
+
+Encontrou um mapa de Marte. Uma mensagem de emergência percorria setores que levavam nomes de laboratórios. A resposta era pior do que imaginara. Os homens tinham construído uma porta e instalado o cárcere dele ao lado.
+
+Vestiu a armadura ao som do alarme. Entre as marcas antigas, havia consertos que não reconheceu. Experimentou as juntas. Quem visse o ombro por fora daria a peça por intacta. Quem precisasse erguer o braço depressa sentiria o atraso.
+
+Achou uma pistola, bem menos munição do que ia precisar e a gravação de uma cientista orientando os funcionários até uma saída. A mensagem acabava antes que ela pudesse dar a localização do grupo. Ainda valia a pena seguir o caminho marcado. Era o único que tinha como verificar.
+
+A primeira porta deu para um corredor atravancado de equipamentos médicos. Por entre eles havia manchas de sangue. Slayer soltou do peito do primeiro funcionário caído um cartão de acesso. Antes de prosseguir, fechou a porta atrás de si. Havia outro corpo na sala. Se não tinha tempo de descobrir seu nome, ao menos podia impedir que a criatura seguinte entrasse ali.
+
+**Asia:**
+
+— Espera um pouquinho. Você chegou a encontrar alguém vivo?
+
+**Slayer:**
+
+— Mais adiante, sim. E a primeira voz que me chamou pelo comunicador nem estava pedindo socorro. Samuel Hayden, diretor da instalação. Queria fazer um acordo.
 
 ### O homem que chamava aquilo de energia
 
-Hayden falou como alguém que conhecia o histórico do ocupante do sarcófago e preferia começar pela utilidade dele. Descreveu uma crise na base, pediu cooperação e insistiu que a energia extraída do Inferno era importante para a humanidade. O Slayer ouviu o bastante para entender que a instalação continuara operando apesar de saber o que havia além da passagem. Diante de um painel que explicava a produção de Argent, interrompeu o processo local.
+Pelo jeito como Hayden falou, conhecia bem o passado do homem que ocupara o sarcófago. Preferiu começar pelo que aquele homem podia fazer por ele. Explicou a crise, pediu cooperação e insistiu no valor que a energia extraída do Inferno tinha para a humanidade.
 
-— Você destruiu uma fonte de energia sem perguntar quem dependia dela? — questionou Sirzechs.
+Antes que terminasse, Slayer já entendera que a base continuara a operar com pleno conhecimento do que havia do outro lado. Diante de um painel que explicava a produção de Argent, interrompeu o processo naquele módulo.
 
-— Perguntei quem estava sendo usado para produzi-la. Hayden me dava respostas sobre cidades que precisavam de luz. Eu tinha visto o combustível do outro lado. Desligar um módulo em invasão não resolvia a dependência da Terra. Impedia que aquela máquina continuasse abrindo o caminho enquanto eu tentava fechar a crise.
+**Sirzechs:**
 
-Sirzechs não aceitou a frase como absolvição automática. Uma instalação em colapso também continha pessoas que precisavam de energia para sair. O Slayer concordou e apontou no registro os sistemas que manteve funcionando até os corredores de evacuação serem esvaziados. Não fizera um gesto simbólico para uma câmera. Desligara partes específicas, muitas vezes com informações incompletas, enquanto VEGA lhe transmitia o estado da base.
+— Destruiu uma fonte de energia sem perguntar quem dependia dela?
 
-VEGA era uma inteligência de suporte. A voz não fingia ser uma pessoa ferida atrás de uma parede; oferecia mapas, leituras e probabilidades com a frieza de uma máquina bem informada. Depois de tanto tempo ouvindo sinais falsos no Inferno, o Slayer desconfiou também dela. Testou duas indicações contra o que via antes de seguir a terceira. Quando descobriu uma porta que a planta chamava de segura e não estava, comunicou o erro. VEGA corrigiu a rota. Foi o começo de uma colaboração sem amizade inventada de imediato.
+**Slayer:**
 
-— Shockwave gostaria dessa parte — comentou Issei.
+— Perguntei quem estava servindo pra produzir a energia. Hayden me respondia com o número de cidades que precisavam de luz. Eu tinha visto o combustível do outro lado. Desligar um módulo em plena invasão não ia resolver a dependência da Terra. Pelo menos aquela máquina parava de abrir o caminho que eu estava tentando fechar.
 
-— Shockwave diria que eu poderia ter enviado a leitura antes de quebrar o painel — respondeu o Slayer. — E estaria certo.
+**Sirzechs:**
 
-A primeira risada na sala foi breve. Não apagou o corredor de Marte, mas mostrou a Rias por que o comandante não era o homem sem palavras que algumas versões de sua lenda descreviam. Ele tinha respondido a uma máquina, discutido com Hayden e agora discutia com eles. Silêncio em combate não era incapacidade de falar.
+— E quem precisava de energia pra sair da própria base?
+
+Slayer trouxe à tela o registro dos sistemas que mantivera em funcionamento até esvaziarem os corredores de evacuação. Fizera os cortes por partes, com o que sabia na hora. Nem sempre era muito. As informações sobre o estado da base lhe chegavam pela voz de VEGA.
+
+Depois de tanto sinal falso no Inferno, até uma inteligência de suporte lhe inspirava suspeitas. Ao menos aquela voz dispensava o fingimento de um ferido pedindo ajuda atrás de uma parede. Oferecia mapas, leituras, probabilidades.
+
+Conferiu as duas primeiras indicações com os próprios olhos antes de seguir a terceira. Quando uma porta dada como segura pela planta revelou-se perigosa, comunicou o erro. VEGA corrigiu o trajeto. Foi assim que começaram a trabalhar juntos.
+
+**Issei:**
+
+— Shockwave ia gostar dessa parte.
+
+**Slayer:**
+
+— Shockwave ia dizer que eu podia ter mandado a leitura antes de quebrar o painel. Ia ter razão também.
+
+Foi a primeira risada na sala, e durou pouco. Rias ainda tinha diante dos olhos o corredor em Marte. O que custava imaginar era o homem sem palavras de certas versões da lenda. Acabara de ouvi-lo discutir com Hayden, responder a uma máquina e defender suas escolhas diante de Sirzechs. Em combate, havia horas em que preferia ficar calado.
 
 ### Dois arquivos no mesmo terminal
 
-Antes de alcançar a torre, o Slayer entrou numa sala onde os pesquisadores da UAC haviam reunido objetos retirados do Inferno. Um monitor descrevia o sarcófago como dispositivo de contenção; outro chamava seu ocupante de recurso de emergência. O primeiro arquivo trazia medidas de segurança e fotos que podiam ajudar a identificar uma falha. O segundo trazia cenários de emprego, quase todos sem perguntar o que aconteceria depois que a “arma” fosse aberta. Ele copiou os dois. Não queria destruir a única prova do que haviam feito, nem deixar a equipe seguinte encontrar apenas a versão que parecia mais útil aos diretores.
+Antes de chegar à torre, Slayer passou por uma coleção de objetos que os pesquisadores da UAC tinham trazido do Inferno. Num monitor, o sarcófago constava como dispositivo de contenção. No seguinte, o ocupante figurava como recurso de emergência.
 
-Um cientista que ainda transmitia de um setor protegido perguntou se ele pretendia vingar-se da UAC inteira. O Slayer pediu que desligasse um alimentador ligado ao portal. O homem respondeu que o circuito também sustentava portas de contenção. VEGA confirmou. O Slayer pediu uma sequência: fechar as portas por energia de reserva, verificar pessoas no corredor, então desligar o alimentador. O cientista conhecia o painel; executou a primeira parte. O Slayer encontrou a porta que não obedecera e a segurou enquanto duas técnicas passavam. Só depois autorizaram o corte.
+No primeiro arquivo havia medidas de segurança e fotografias úteis para identificar uma falha. No outro, uma série de situações em que seria conveniente usar o recurso. Quase todas terminavam no momento em que a “arma” fosse aberta.
 
-— Você contou ao cientista quem era? — perguntou Asia.
+Copiou os dois. Se destruísse os arquivos, perderia a única prova do que tinham feito ali. Se os deixasse para trás, quem viesse depois talvez só encontrasse a versão que interessava aos diretores.
 
-— Disse o nome que ele tinha no arquivo. Ele não precisava acreditar que eu tinha vindo salvá-lo. Precisava saber qual cabo cortar e que eu ficaria do lado da porta até a última pessoa passar.
+**Cientista:**
 
-O homem respondeu pelo rádio quando a linha caiu. Disse que os dois arquivos eram de grupos diferentes e que muitos pesquisadores sequer sabiam do plano de abrir o sarcófago. O Slayer não aceitou a afirmação como absolvição de todos; registrou-a junto aos nomes dos autores e aos horários de acesso. Se alguém investigasse a crise de Marte, poderia separar quem escreveu uma hipótese, quem autorizou um experimento e quem tentou encerrá-lo. A distinção não diminuía a raiva. Dava-lhe um alvo mais verdadeiro.
+— Você veio se vingar da UAC inteira?
 
-Mais tarde, quando passou pela mesma sala em direção a Olivia, encontrou o cientista no corredor. Ele carregava um equipamento de filtragem pequeno demais para a quantidade de gente que sairia. O Slayer ajudou a mover o gerador maior de uma sala adjacente. O homem perguntou se as inscrições do sarcófago estavam corretas ao dizer que seu ocupante sobrevivera a campanhas inteiras no Inferno. O Slayer respondeu que as inscrições não conheciam todas as pessoas que tinham lutado ao lado dele. O cientista ficou sem saber como registrar isso numa ficha. O Slayer sugeriu começar por “não agiu sozinho”.
+A transmissão vinha de um setor protegido. Slayer pediu ao cientista que desligasse um alimentador do portal. O homem conhecia o painel. Pelo mesmo circuito passava a energia das portas de contenção.
 
-No presente, Sirzechs observou que a primeira batalha de Marte lhe dera uma tarefa parecida à que agora enfrentava ao contar a viagem: preservar provas sem deixar uma frase de efeito engolir as pessoas. O Slayer concordou e pediu que não escrevesse “todos os cientistas abriram o Inferno”. Um grupo tomara decisões responsáveis pelo desastre; outros ajudaram a fechar corredores. Um julgamento justo precisava das duas listas.
+VEGA confirmou. Combinaram fechar as portas com a reserva, conferir se ainda havia gente no corredor e só depois cortar a alimentação. O cientista cuidou da primeira parte. Slayer encontrou a porta que não respondera ao comando. Segurou-a enquanto duas técnicas passavam. Só então autorizaram o corte.
+
+**Asia:**
+
+— Você disse a ele quem era?
+
+**Slayer:**
+
+— Dei o nome que estava no arquivo. Ele podia continuar em dúvida se eu tinha ido lá pra salvar a vida dele. Do que precisava ter certeza era de qual cabo cortar e de que eu ia ficar na porta até passar a última pessoa.
+
+Quando o circuito caiu, o homem voltou a falar pelo rádio. Os arquivos vinham de dois grupos diferentes. Segundo ele, muitos pesquisadores nem sabiam que havia planos de abrir o sarcófago.
+
+Slayer guardou a declaração junto dos nomes dos autores e dos horários de acesso. Quem fosse investigar o desastre de Marte teria como distinguir quem escrevera uma hipótese, quem autorizara o experimento e quem tentara interrompê-lo. Continuava com a mesma raiva. Começava a saber de quem.
+
+Mais tarde, de passagem pela sala a caminho de Olivia, encontrou o cientista no corredor com um equipamento de filtragem pequeno demais para o número de pessoas que ia sair. Ajudou-o a mover o gerador maior da sala ao lado.
+
+**Cientista:**
+
+— As inscrições do sarcófago estão certas? Dizem que você sobreviveu a campanhas inteiras no Inferno.
+
+**Slayer:**
+
+— Quem escreveu aquilo não conheceu todo mundo que lutou comigo.
+
+O homem hesitou. Como ia pôr isso numa ficha?
+
+**Slayer:**
+
+— Começa com “não agiu sozinho”.
+
+Sirzechs observou que na primeira batalha em Marte já lhe coubera boa parte da tarefa daquela noite na Infinity. Guardar o que podia provar e impedir que uma frase memorável tomasse o lugar das pessoas.
+
+**Slayer:**
+
+— Então, quando for anotar, não escreva “os cientistas abriram o Inferno”. Uns tomaram as decisões que levaram ao desastre. Outros me ajudaram a fechar os corredores. Pra julgar alguém com justiça, eu ia querer as duas listas.
 
 ### A rota de Olivia
 
-Os registros ligavam a abertura maior à equipe de Olivia Pierce. O Slayer encontrou mensagens que tratavam contato com o Inferno como descoberta, depois como negociação, depois como devoção. A mudança não aconteceu num único botão apertado por uma mulher isolada. Havia laboratórios, fundos, chefias, autorizações e gente que ignorara sinais porque o projeto prometia resolver a falta de energia.
+Os registros da abertura maior levavam à equipe de Olivia Pierce. Nas primeiras mensagens, o contato com o Inferno era uma descoberta. Nas seguintes, assunto de negociação. Mais adiante, já se lia devoção.
 
-Uma equipe de manutenção ainda tentava liberar um setor de transporte. O Slayer chegou quando uma criatura derrubava a divisória. Atravessou o corredor sob fogo, derrubou-a e ouviu uma voz pelo comunicador pedir que não abrisse a porta seguinte: havia pessoas do lado de lá, mas a pressão entre as salas tinha se invertido. Ele conteve a própria pressa. A técnica descreveu como restabelecer o sistema manualmente; ele a seguiu, girando a válvula até a leitura de VEGA confirmar equilíbrio. Só então abriu a porta.
+Até que Olivia pudesse apertar um botão, alguém pagara pelos laboratórios. Chefias tinham assinado autorizações. Houve quem preferisse ignorar os avisos porque o projeto prometia resolver a falta de energia.
 
-Havia três pessoas vivas, uma delas ferida demais para andar. Não podiam acompanhá-lo pela rota de combate. Ele deixou o local marcado para resgate e recebeu a confirmação de um canal interno que ainda funcionava. Mais tarde não encontrou um relatório final sobre os três. Quando Rias perguntou se tinham saído, ele respondeu que a confirmação registrava a chegada da equipe ao setor, não o destino de cada um. Não queria transformar esperança em fato para tornar a cena mais suportável.
+No setor de transporte, uma equipe de manutenção ainda tentava liberar a passagem quando uma criatura derrubou a divisória. Slayer atravessou o corredor sob fogo e abateu a criatura. Já ia abrir a porta seguinte quando ouviu uma voz pelo comunicador.
 
-Olivia continuava à frente. A cada mensagem, o Slayer via mais claramente que persegui-la significava atravessar sistemas que Hayden queria preservar. O diretor precisava de alguém capaz de deter a invasão; também precisava que seu trabalho com Argent sobrevivesse. Aquela diferença aparecia nas ordens. VEGA fornecia uma rota para conter o vazamento; Hayden sugeria uma que protegia o equipamento. Às vezes coincidiam. Quando não coincidiam, o Slayer pedia os números, não uma declaração de boa intenção.
+**Técnica:**
 
-Azazel inclinou-se para a tela.
+— Não abre! Tem gente do outro lado. A pressão entre as salas inverteu.
 
-— Você acreditava que Hayden mentia?
+Parou. Seguiu as instruções que a técnica lhe deu para restabelecer o sistema à mão. Enquanto girava a válvula, acompanhou a leitura de VEGA. Esperou as pressões se igualarem antes de abrir.
 
-— Acreditava que ele omitiria um custo que considerasse aceitável. Não é a mesma coisa que mentir em cada frase. Era motivo suficiente para conferir cada proposta.
+Havia três pessoas vivas. Uma delas mal conseguia se mover de tão ferida. Nenhuma teria condições de acompanhá-lo pelo meio do combate. Slayer marcou o local para o resgate e conseguiu confirmação por um canal interno ainda em serviço.
+
+**Rias:**
+
+— Os três saíram?
+
+**Slayer:**
+
+— A equipe chegou ao setor. É isso que a confirmação diz. Procurei o relatório final depois. Nunca encontrei.
+
+Olivia continuava à frente. Para alcançá-la, Slayer teria de passar por instalações que Hayden fazia questão de preservar. O diretor precisava de alguém capaz de deter a invasão e queria encontrar seu trabalho com a Argent intacto quando acabasse.
+
+A diferença aparecia a cada nova instrução. VEGA lhe dava a rota para conter um vazamento. Hayden indicava a que pouparia o equipamento. Nas vezes em que os caminhos divergiam, Slayer pedia os números.
+
+Azazel se inclinou para a tela.
+
+**Azazel:**
+
+— Achava que Hayden estava mentindo?
+
+**Slayer:**
+
+— Achava que ele ia omitir qualquer custo que considerasse aceitável. Podia dizer a verdade o dia inteiro e ainda me dar um bom motivo pra conferir cada proposta.
 
 ### O que voltou com ele
 
-Ao final da primeira etapa, o Slayer alcançou uma janela de observação da superfície marciana. O solo parecia imóvel. Dentro da base, a sirene continuava e as pessoas que haviam aberto caminho para a energia tentavam entender por onde o perigo entrara. Ele esperou uma lembrança de sua primeira passagem por Marte muitos anos antes. Veio a imagem de um corredor diferente, com equipamentos muito mais antigos, e a certeza de que já havia avisado outros sobre portais. Não sabia se alguém da nova UAC encontrara esses registros.
+Ao fim daquela primeira etapa, chegou a uma janela de observação. Lá fora, o solo marciano parecia imóvel. A sirene continuava tocando às suas costas. Quem abrira caminho para a energia tentava agora descobrir por onde o perigo tinha entrado.
 
-Rias perguntou se sentiu raiva por repetir o começo de uma guerra.
+Esperou que lhe viesse uma lembrança da primeira vez em Marte. Viu outro corredor, aparelhos de uma geração muito mais antiga. Tinha certeza de haver avisado outras pessoas sobre os portais. Será que alguém na nova UAC encontrara aqueles registros?
 
-— Senti. A diferença é que, naquela vez, eu tinha uma voz transmitindo dados que podíamos verificar e uma base inteira cujo mapa existia. Passei anos lutando em lugares onde uma parede mudava entre dois passos. Não era uma situação fácil; era uma situação em que uma decisão podia ter prova.
+**Rias:**
 
-Ele mostrou a primeira anotação que fez na interface da armadura depois de acordar: localização da sala do sarcófago, saída usada, estado incerto dos sistemas de contenção. Não escreveu o nome “Slayer”. Também não escreveu uma promessa de matar tudo que encontrasse. Queria que, se outra pessoa precisasse atravessar aquele setor, não começasse com menos informação do que ele.
+— Deu raiva ver a mesma guerra começar de novo?
 
-Shockwave interrompeu a memória para reportar que um dos sensores da Infinity estava recebendo reflexos duplicados. Não havia contato no casco. O Slayer pediu comparação com o sensor óptico, reduziu a confiança no mapa automático e manteve a posição. A cena em Marte tinha décadas ou eras de distância para ele; a lição de não aceitar um painel sem conferência ainda comandava o presente.
+**Slayer:**
 
-No caminho para a torre de Argent, Olivia deixou uma nova mensagem. Falava de uma promessa feita por forças que o Slayer conhecia melhor que ela. Ele não respondeu à gravação. Disse aos visitantes, porém, o que pensou ao ouvi-la: uma pessoa podia acreditar que estava abrindo uma porta controlada até o instante em que descobria que era a porta quem a usava. Sua próxima decisão seria impedir que o dano de Marte chegasse à Terra outra vez.
+— Deu. Mas dessa vez eu tinha uma voz passando dados que dava pra conferir. Tinha a planta da base inteira. Passei anos em lugares onde uma parede mudava de lugar no intervalo de dois passos. Ali, por mais difícil que fosse decidir, às vezes dava pra provar que um caminho era melhor que o outro.
+
+Mostrou a primeira anotação que fizera na armadura depois de acordar. Localização da sala do sarcófago, saída usada, estado incerto da contenção. Nem a assinatura “Slayer”, nem uma promessa de matar tudo que encontrasse. Se alguém precisasse passar por ali, já começaria sabendo ao menos tanto quanto ele.
+
+Shockwave interrompeu o relato. Um sensor da Infinity recebia reflexos em duplicata. Não havia contato no casco. Slayer pediu que comparassem o resultado com a leitura óptica, reduziu o grau de confiança atribuído ao mapa automático e manteve a nave em posição.
+
+Podiam ter passado décadas ou eras desde aquele corredor. Ainda queria uma segunda leitura.
+
+No caminho para a torre de Argent, ouvira uma nova mensagem de Olivia. Ela falava de uma promessa feita por forças que ele conhecia bem melhor do que ela. À gravação, não respondeu. Aos visitantes contou o que lhe passara pela cabeça.
+
+**Slayer:**
+
+— Você pode achar que tem a porta sob controle até a hora em que descobre que é ela que está usando você.
+
+Dessa vez ia fazer o possível para deter em Marte o que já vira acontecer à Terra.
 
 <!-- fim do capítulo 116 -->
 
@@ -209229,71 +209335,195 @@ No caminho para a torre de Argent, Olivia deixou uma nova mensagem. Falava de um
 
 ### Um acordo com limites
 
-Hayden mostrou ao Slayer uma projeção da torre de Argent e falou das cidades abastecidas por ela. A voz do diretor mantinha o mesmo tom quando citava milhões de casas e quando pedia que um laboratório não fosse destruído. O Slayer queria saber quantas passagens o sistema ainda podia abrir. Hayden respondeu que o desenho original tinha contenções suficientes. A palavra “original” incomodou mais do que o número.
+Na voz de Hayden, era impossível distinguir a hora em que falava de milhões de casas abastecidas pela torre de Argent da hora em que pedia a Slayer que poupasse um laboratório. A projeção da torre continuava aberta entre os dois.
 
-— Eu perguntei o que Olivia havia alterado — contou o Slayer. — Ele respondeu primeiro o que a torre podia fazer em condições normais. Condição normal não existia mais naquele dia.
+Slayer queria saber quantas passagens o sistema ainda podia abrir. O diretor explicou que o projeto original previa contenções suficientes.
 
-VEGA apresentou uma lista de falhas e pontos sem leitura. O Slayer marcou no mapa as zonas em que ainda havia sinal humano. Uma delas ficava atrás de uma área de fundição. Hayden preferia preservar os controles do setor; o Slayer precisava atravessá-lo para saber se os chamados de socorro eram atuais. Fizeram um acordo limitado: Hayden abriria os registros de acesso, VEGA enviaria as leituras sem filtrar as falhas e o Slayer não destruiria um controle antes de verificar se ele sustentava a evacuação. Nenhum dos três chamou isso de confiança.
+O que preocupou Slayer, mais que o número, foi a palavra “original”.
 
-No presente, Sirzechs perguntou se o acordo podia ser cumprido sem que o diretor estivesse fisicamente ao lado dele.
+**Slayer:**
 
-— Podia ser testado — respondeu o Slayer. — VEGA registrava cada alteração. Quando uma leitura chegava tarde, eu sabia que o mapa tinha prazo de validade. Quando Hayden pedia para esperar, eu perguntava quem estava no corredor que esperaria comigo.
+— Perguntei o que Olivia tinha mudado. Primeiro ele quis me explicar como a torre funcionava em condições normais. Já tinha acabado a última condição normal daquele dia.
 
-Na fundição, o chão tremia sob máquinas que deveriam ter parado. Havia corpos de funcionários no acesso e marcas de tentativa de vedar uma porta pelo lado de dentro. O Slayer encontrou um operador vivo atrás de uma divisória. O homem falava com dificuldade e insistia que outra equipe tinha entrado antes da queda da pressão. O Slayer não o enviou sozinho pelo corredor. Passou a localização a VEGA, recebeu confirmação de uma rota médica e acompanhou o operador até um ponto protegido. Só então voltou.
+VEGA relacionou as falhas conhecidas e os pontos de onde já não recebia leituras. Slayer marcou no mapa os sinais de presença humana. Um vinha de trás da fundição. Precisava passar por lá para descobrir se os pedidos de socorro eram recentes. Hayden queria salvar os controles do setor.
 
-Uma criatura ocupava o corredor que levaria à outra equipe. O Slayer abriu fogo, recuou quando o teto cedeu e mudou de posição para que o impacto não atingisse a porta de manutenção. A criatura caiu contra um tanque de resfriamento. Sangue escuro e fluido industrial escorreram juntos pelo piso. Ele não fotografou a morte para provar capacidade. Fotografou o número da porta, o estado da vedação e a direção do vazamento, porque os resgatistas precisariam dessas informações.
+Dali saiu o acordo possível. Hayden abriria os registros de acesso. VEGA transmitiria as leituras com as falhas e tudo. Em troca, antes de destruir qualquer controle, Slayer verificaria se a evacuação dependia dele.
 
-Encontrou apenas equipamentos da equipe procurada. Um crachá estava preso a um armário; nenhum sinal dizia se seu dono saíra por outro caminho. O operador queria uma resposta. O Slayer lhe entregou o registro incompleto e prometeu verificar as saídas adjacentes. Não prometeu encontrar pessoas que ainda não tinha encontrado. O homem ficou irritado. Mais tarde, quando VEGA localizou a última abertura usada pela equipe, a informação permitiu procurar no lugar certo.
+**Sirzechs:**
+
+— E como garantir que o diretor ia cumprir a parte dele? Ele nem estava lá com você.
+
+**Slayer:**
+
+— Garantir, não dava. Dava pra testar. VEGA registrava cada mudança. Se uma leitura chegava atrasada, eu já sabia quanto tempo fazia que meu mapa podia estar errado. E quando Hayden pedia pra esperar, eu perguntava quem mais ia ter de esperar comigo no corredor.
+
+Na fundição, máquinas que deviam ter parado ainda faziam o chão vibrar. Entre os funcionários mortos no acesso, Slayer encontrou sinais de que alguém tentara vedar uma porta pelo lado de dentro.
+
+Atrás de uma divisória, um operador respirava. Falava com dificuldade, insistindo que outra equipe tinha entrado antes da queda de pressão. Para sair dali teria de enfrentar o corredor sozinho. Slayer transmitiu a posição a VEGA, aguardou a confirmação de uma rota médica e acompanhou o homem até um lugar protegido. Depois voltou pelos outros.
+
+Ocupava o corredor uma criatura que, aos primeiros disparos, ainda estava entre ele e a porta de manutenção. O teto cedeu. Slayer recuou e procurou uma posição de onde pudesse poupar a porta do impacto. A criatura tombou contra um tanque de resfriamento.
+
+Pelo chão corriam juntos o sangue escuro e o fluido industrial. Nas fotografias que Slayer tirou para o pessoal do resgate, cuidou de enquadrar o número da porta, o estado da vedação e a direção do vazamento.
+
+Da equipe só encontrou o equipamento. Preso a um armário, um crachá. O dono poderia ter saído por outra via. O operador queria saber se tinha saído. Tudo que Slayer lhe pôde dar foi o registro incompleto e a promessa de conferir as saídas vizinhas.
+
+O homem ficou irritado. Só mais tarde, quando VEGA identificou a última abertura usada pela equipe, foi possível procurar no lugar certo.
 
 ### A energia de quem
 
-No setor de refino, a escala do projeto deixou de parecer uma torre isolada. Tubos levavam energia para laboratórios, defesas e sistemas que se estendiam para fora da base. Havia relatórios sobre eficiência e outros sobre contaminação. Os primeiros eram curtos e circulavam amplamente; os segundos tinham acesso restrito. O Slayer pediu ambos.
+Do setor de refino via-se quanto da instalação dependia da torre. Seguindo os tubos chegava-se aos laboratórios, às defesas, a sistemas que iam para além dos limites da base. Os relatórios de eficiência eram breves e corriam de mão em mão. Os de contaminação tinham acesso restrito.
 
-— Você entendia os dados? — perguntou Azazel.
+Slayer pediu os dois.
 
-— Nem todos. Entendia quando um gráfico não incluía as pessoas que saíam do turno para tratamento. Pedi a VEGA que colocasse as duas listas na mesma linha de tempo.
+**Azazel:**
 
-O resultado não respondia sozinho à pergunta moral, mas impedia que a produção fosse descrita sem o custo. Hayden disse que suspender tudo deixaria a Terra vulnerável a outra crise. O Slayer respondeu que manter o processo como estava já tinha deixado Marte vulnerável àquela. Nenhum deles controlava todas as consequências. A diferença estava em quem aceitava investigar um custo antes de chamar o plano de indispensável.
+— E entendia aqueles dados?
 
-Rias viu a semelhança com o julgamento em Argent D’Nur. O Inferno conseguia oferecer uma forma de energia, um acordo territorial ou a promessa de paz; em todos os casos, alguém tentava colocar a perda num campo fora do relatório. Perguntou se a Baluarte aprendera isso dele.
+**Slayer:**
 
-— Aprendeu com muitos — respondeu. — Hadrik me ensinou a ler uma peça além da superfície. Mara me ensinou a pedir a prova. Em Marte, VEGA me mostrou que uma máquina pode guardar as duas versões do relatório mesmo quando as pessoas escolhem mostrar só uma.
+— Uma parte. Pra perceber que faltava gente no gráfico, dava. Pedi a VEGA que pusesse a produção e a lista de quem saía do turno pra receber tratamento na mesma linha do tempo.
 
-Shockwave comentou pela comunicação que também guardava as versões anteriores de cada rota de segurança da Infinity. O Slayer respondeu que sabia; acabara de pedir uma delas ao entrar no Inferno. Koneko disse que duas inteligências trocando notas de rodapé podiam ser tão assustadoras quanto os titãs lá fora. Até Shockwave demorou um instante para responder. Disse que não havia intenção de assustá-la, mas que manteria a cópia.
+As duas curvas juntas não decidiam o que fazer. Obrigavam quem defendesse os resultados a discutir o preço.
 
-Uma nova leitura mostrou que a linha de refino mantinha abertos três acessos, não dois. O terceiro não aparecia na planta de evacuação. Hayden disse que fora uma alteração experimental de Olivia, ainda sem uso regular. O Slayer pediu o histórico de abertura. VEGA encontrou uma ativação naquela manhã. Não bastava seguir o cabo e cortá-lo: a outra ponta ficava num setor onde havia técnicos tentando sair. O comandante reuniu por rádio Hayden, VEGA e a responsável pela retirada. Cada um tinha um mapa diferente. Colocou as três imagens no mesmo visor e pediu que marcassem o que sabiam por observação direta.
+**Hayden:**
 
-A responsável pela retirada avisou que a passagem “sem uso” tinha sido a única saída de quatro pessoas. Desligá-la de imediato poderia prendê-las. Hayden respondeu que mantê-la aberta expunha toda a ala. Os dois tinham razão sobre riscos diferentes. O Slayer escolheu enviar uma unidade para confirmar a posição das quatro enquanto VEGA preparava um fecho rápido. Não pediu que esperassem indefinidamente. Estabeleceu um limite de tempo e uma rota alternativa caso a comunicação caísse.
+— Uma suspensão total deixa a Terra exposta a outra crise.
 
-Quando a unidade chegou, encontrou três técnicos e uma funcionária da limpeza. A quarta pessoa mencionada no rádio era alguém que já saíra por outro acesso, mas sua saída não fora registrada. A funcionária da limpeza conhecia o corredor de serviço que ninguém colocara no mapa porque não levava a um laboratório. Ela guiou a unidade. O Slayer ouviu o relato e perguntou seu nome. Não para transformar a mulher em heroína de comunicado; para que a planta de evacuação recebesse a rota que ela usava diariamente.
+**Slayer:**
 
-O fecho ocorreu quando todos passaram. O sistema reagiu lançando uma descarga pelo acesso principal. O Slayer segurou uma placa móvel sobre a equipe mais próxima e recebeu o impacto na armadura. VEGA registrou que a descarga poderia ter sido prevista se o histórico experimental estivesse completo. Hayden não tentou chamar a falha de surpresa inevitável. Disse que os dados de Olivia tinham sido separados do painel de operação. O Slayer pediu que unissem os registros antes da próxima decisão. A discussão sobre culpados podia acontecer depois que a ala deixasse de ser uma porta aberta.
+— E manter a produção desse jeito deixou Marte exposto a esta.
 
-Na Infinity, Azazel quis saber se o nome da funcionária da limpeza entrou no relatório. Entrou. Também entrou o erro da planta e o tempo que a equipe gastou por causa dele. O Slayer mostrou que o arquivo tinha duas versões: a primeira chamava o terceiro acesso de “não operacional”; a segunda o identificava como caminho usado. Perguntou aos visitantes qual delas teria preferido receber se estivessem naquela ala. Ninguém escolheu a primeira.
+Nenhum podia prever tudo que aconteceria depois do corte. Slayer queria ao menos investigar o custo antes de dar por indispensável aquele modo de produzir energia.
+
+Rias lembrou do julgamento em Argent D’Nur. Mudava a oferta do Inferno, ora paz, ora um acordo entre territórios, ora luz para milhões de casas. Sempre havia alguém tentando deixar uma parte da perda do lado de fora do relatório.
+
+**Rias:**
+
+— Foi com você que a Baluarte aprendeu a procurar o que falta?
+
+**Slayer:**
+
+— Com um bocado de gente. Hadrik me ensinou a olhar o que tem debaixo da superfície de uma peça. Mara, a pedir prova. Com VEGA aprendi que uma máquina pode guardar as duas versões de um relatório mesmo quando alguém só quer mostrar uma.
+
+**Shockwave:**
+
+— Também conservo as versões anteriores de cada rota de segurança da Infinity.
+
+**Slayer:**
+
+— Eu sei. Acabei de pedir uma na entrada do Inferno.
+
+**Koneko:**
+
+— Duas inteligências trocando notas de rodapé dão tanto medo quanto aqueles titãs lá fora.
+
+Até Shockwave levou um instante para responder.
+
+**Shockwave:**
+
+— Não era minha intenção assustá-la. Vou manter a cópia.
+
+A leitura seguinte, em Marte, deu três acessos em aberto na linha de refino. A planta de evacuação só mostrava dois. Hayden explicou que o terceiro era uma alteração experimental de Olivia, ainda sem uso regular.
+
+Slayer pediu o histórico. VEGA encontrou uma ativação naquela manhã.
+
+Na outra ponta da linha havia técnicos tentando sair. Pelo rádio, Slayer reuniu Hayden, VEGA e a responsável pela retirada. Recebeu de cada um um mapa diferente. Pôs os três no mesmo visor e pediu que assinalassem apenas o que tinham confirmado diretamente.
+
+**Responsável pela retirada:**
+
+— Essa passagem aí, a que está sem uso, era a única saída pra quatro pessoas. Se fechar agora, pode prender as quatro.
+
+**Hayden:**
+
+— Cada minuto que continuar aberta põe a ala inteira em risco.
+
+Slayer mandou uma unidade confirmar a posição das quatro enquanto VEGA preparava o fechamento rápido. Deu à equipe um prazo e uma rota alternativa para o caso de perderem contato.
+
+Encontraram quatro pessoas. Três técnicos e uma funcionária da limpeza.
+
+Só ao conferirem os nomes perceberam que, dos quatro procurados, um já saíra por outro acesso sem que a saída fosse registrada. Nas contas de quem fizera o chamado, faltava justamente a mulher que sabia como tirar os outros dali.
+
+Ela conduziu a unidade por um corredor de serviço que usava todos os dias. Como não levava a laboratório algum, ninguém se preocupara em pôr o corredor no mapa. Ao ouvir o relato, Slayer pediu o nome da funcionária. Era com ela que precisavam falar para acertar a planta de evacuação.
+
+O último passou. Assim que o acesso se fechou, uma descarga percorreu a via principal. Slayer sustentou uma placa móvel por cima da equipe mais próxima e recebeu o impacto na armadura.
+
+Segundo VEGA, com o histórico completo do experimento poderiam ter previsto a descarga. Hayden admitiu que os dados de Olivia ficavam separados do painel de operação. Slayer exigiu que reunissem os registros antes da próxima decisão. Podiam discutir a culpa de cada um assim que a ala deixasse de ser uma porta aberta.
+
+**Azazel:**
+
+— O nome dela entrou no relatório?
+
+**Slayer:**
+
+— Entrou. Junto com o erro da planta e o tempo que a equipe perdeu por causa dele.
+
+Mostrou aos visitantes os dois arquivos. No primeiro, o terceiro acesso constava como “não operacional”. O segundo o identificava como caminho em uso.
+
+**Slayer:**
+
+— Se vocês estivessem naquela ala, qual dos dois iam querer receber?
+
+Ninguém escolheu o primeiro.
 
 ### A mulher na torre
 
-Olivia continuava se aproximando da estrutura principal. As mensagens dela mudaram de destinatário. Já não tentava convencer funcionários da UAC de que o projeto era seguro; falava com forças de outro lado como se pudesse exigir o cumprimento de um trato. O Slayer reconheceu o padrão de quem ouvira uma promessa específica e passara a defendê-la mesmo quando os fatos a desmentiam. Não a tratou como alguém sem escolha. Ela tinha autorizado etapas que outras pessoas haviam tentado contestar. Também não supôs que matá-la naquele instante apagaria a rede de permissões que a levara até ali.
+À medida que Olivia Pierce se aproximava da estrutura principal, as mensagens mudavam de destinatário. Já não se dirigia aos funcionários da UAC para tranquilizá-los quanto à segurança do projeto. Falava com o outro lado, como se pudesse exigir o cumprimento de um trato.
 
-VEGA mostrou duas rotas: uma preservava mais equipamento e chegava depois; outra atravessava um ponto de extração em operação. O Slayer pediu a localização dos técnicos de manutenção. Sem resposta confiável, não abriu fogo no módulo de controle. Desceu até a sala de serviço e encontrou um grupo tentando fechar uma válvula manualmente. A energia fazia o metal vibrar. Um dos técnicos tinha a mão presa no volante; outro segurava a ferramenta que impediria a válvula de voltar quando a soltassem.
+Slayer conhecia aquela obstinação. Quanto mais os fatos desmentiam a promessa, mais ela a defendia. Olivia tivera escolhas. Autorizara etapas que outras pessoas tentaram contestar. E, se morresse naquele instante, continuaria de pé toda a rede de permissões que a levara até ali.
 
-O Slayer entrou na força da máquina, apoiou o volante e deu tempo para os dois se afastarem. A leitura de VEGA indicou queda de pressão. O técnico que perdera a luva perguntou se deveria reiniciar o módulo assim que o corredor fosse esvaziado. O Slayer respondeu que ninguém reiniciaria uma linha conectada à passagem até conhecer o estado da outra ponta. Hayden pediu que a decisão fosse revista no centro de comando. O Slayer aceitou a revisão, mas a linha permaneceu desligada enquanto pessoas caminhavam por ela.
+VEGA indicou dois caminhos. Pelo mais demorado, poupariam equipamento. O outro atravessava um ponto de extração em plena atividade.
 
-No presente, Sirzechs perguntou se aquilo fora desobediência.
+Onde estavam os técnicos da manutenção? Sem uma resposta segura, Slayer poupou o módulo de controle e desceu à sala de serviço. Encontrou um grupo tentando fechar uma válvula à mão.
 
-— Hayden não era meu comandante — disse o Slayer. — Ele podia controlar portas. Eu podia decidir se passaria por elas. Às vezes a discussão ocorria com gente precisando de ar, então decidíamos o suficiente para atravessar a hora seguinte e discutíamos o resto depois.
+O metal vibrava com a passagem da energia. Um técnico tinha a mão presa no volante. O outro mantinha no lugar a ferramenta que impediria a válvula de voltar quando a soltassem.
+
+Slayer fez força contra a máquina e sustentou o volante até que os dois conseguissem se afastar. VEGA acusou uma queda de pressão.
+
+**Técnico:**
+
+— Assim que o corredor esvaziar, ligo o módulo de novo?
+
+Era o que ficara sem a luva.
+
+**Slayer:**
+
+— Enquanto essa linha estiver ligada à passagem e a gente não souber como está a outra ponta, ninguém liga nada.
+
+Hayden pediu que revissem a decisão no centro de comando. Slayer concordou com a revisão. Enquanto havia gente passando, a linha continuou desligada.
+
+**Sirzechs:**
+
+— Naquela base, isso contava como desobediência?
+
+**Slayer:**
+
+— Hayden não era meu comandante. Ele podia controlar as portas. Eu decidia se passava por elas. Às vezes tinha gente ficando sem ar no meio da discussão. A gente acertava o bastante pra atravessar a hora seguinte e deixava o resto pra depois.
 
 ### Um nome que ficou
 
-Entre os registros da UAC, o Slayer encontrou o próprio título traduzido de antigas inscrições. Os pesquisadores tinham catalogado sua armadura, feito hipóteses sobre a origem e mantido o sarcófago como último recurso. Ele leu uma nota que o descrevia como entidade hostil com utilidade provável contra demônios. A frase combinava medo e esperança em menos de uma linha.
+Entre os registros da UAC, Slayer encontrou o próprio título traduzido das inscrições antigas. Os pesquisadores tinham catalogado a armadura, discutido hipóteses sobre sua origem e reservado o sarcófago para o último caso.
 
-— E você se incomodou com “hostil”? — perguntou Issei.
+Uma nota bastava para dar a medida do medo e da esperança que depositavam nele. “Entidade hostil com utilidade provável contra demônios.”
 
-— Com “utilidade” escrita antes de qualquer pergunta sobre quem eu era. Mas o funcionário que escreveu não me conhecia. Viu uma coisa trancada que seus chefes queriam abrir quando precisassem. Guardei a irritação para quem havia decidido fazer disso um plano.
+**Issei:**
 
-Rias pensou no primeiro encontro da PPDC com o DEUS IRAE. Também lá a máquina gigante apareceu sem explicação, venceu uma ameaça e deixou observadores calculando se a vitória anunciava outra invasão. O Slayer não censurou aquele medo quando ela o mencionou. Uma cidade que vê um objeto de 160 metros cair na baía tem o direito de pedir identidade, rota e intenção. O erro estaria em obrigá-la a aceitar um nome heroico no lugar dessas respostas.
+— Ficou bravo com o “hostil”?
 
-VEGA indicou que Olivia alcançara a parte superior da torre. O Slayer registrou a posição dos últimos sobreviventes conhecidos, entregou a Hayden a rota de evacuação e avançou. Não tinha resolvido a dependência da Terra, o uso de Argent ou a responsabilidade da UAC. Tinha reduzido uma passagem aberta e colocado as pessoas ainda vivas à frente da preservação de um experimento. A próxima luta decidiria se Marte continuaria sendo um ponto de entrada. Não decidiria sozinha o que a humanidade faria com a energia depois.
+**Slayer:**
+
+— Com a “utilidade”. Já tinham escrito pra que eu servia antes de perguntar quem eu era. Mas o sujeito que fez a ficha nunca tinha me visto. Tinha uma coisa trancada na frente dele e uns chefes querendo abrir quando precisassem. Guardei a raiva pra quem achou que isso era um plano.
+
+Rias mencionou o primeiro encontro da PPDC com o DEUS IRAE. Mal tinham visto o gigante vencer uma ameaça e já precisavam decidir se aquela vitória anunciava outra invasão.
+
+**Slayer:**
+
+— Se uma coisa de 160 metros cai na baía da sua cidade, você tem todo o direito de perguntar quem é, por onde veio e o que quer ali. Imagina se eu esperasse que aceitassem um nome de herói como resposta pras três perguntas.
+
+VEGA avisou que Olivia alcançara a parte superior da torre.
+
+Slayer registrou a posição dos últimos sobreviventes conhecidos, passou a Hayden o caminho da evacuação e avançou. Conseguira restringir uma passagem. Quando precisou escolher entre manter um experimento em funcionamento e tirar gente viva da base, fizera a escolha.
+
+No alto da torre, ainda podia decidir se Marte continuaria servindo de entrada. O que a humanidade faria depois com a Argent, a dependência da Terra e as responsabilidades da UAC continuavam em aberto.
 
 <!-- fim do capítulo 117 -->
 
