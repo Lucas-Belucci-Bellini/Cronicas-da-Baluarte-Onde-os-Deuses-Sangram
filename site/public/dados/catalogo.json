@@ -4,9 +4,9 @@
       "id": "cronicas-da-baluarte",
       "titulo": "Crônicas da Baluarte: Onde os Deuses Sangram",
       "original": "originais/Crônicas de Baluarte_ Onde os Deuses Sangram.md.md",
-      "bytes": 11373493,
-      "linhas": 210655,
-      "sha256": "e65cb47946c169eb6db881c2f1ffd2b06c193d24bbbae7036d1c6bdacd2720ae",
+      "bytes": 11353306,
+      "linhas": 210795,
+      "sha256": "df038965f5a40c672ee776fdeacbfb233311c22af0350fdf8967e04d4be4f645",
       "partes": [
         {
           "arquivo": "01-a-chegada-do-caos.md",
@@ -7840,10 +7840,10 @@
         {
           "arquivo": "26-o-outro-lado.md",
           "titulo": "O Outro Lado",
-          "bytes": 2782515,
-          "linhas": 60663,
+          "bytes": 2762328,
+          "linhas": 60803,
           "linha_inicial": 148052,
-          "sha256": "6ed8aef88a07a528655ddc957a85a77ec3de3abb240f1e31fc2a07c86e3fe1cc",
+          "sha256": "9dc4beea8a3f076324590c68519099a5903151c1a79e1263089cdeff0d298d0c",
           "extra": false,
           "capitulos": [
             {
@@ -8029,181 +8029,181 @@
             {
               "t": "Capítulo 31 — Os primeiros minutos",
               "n": "31",
-              "p": 4992,
+              "p": 4554,
               "x": false
             },
             {
               "t": "Capítulo 32 — O chá a bordo",
               "n": "32",
-              "p": 4773,
+              "p": 4444,
               "x": false
             },
             {
               "t": "Capítulo 33 — O convés doze",
               "n": "33",
-              "p": 4661,
+              "p": 4797,
               "x": false
             },
             {
               "t": "Capítulo 34 — A ponte",
               "n": "34",
-              "p": 4359,
+              "p": 4285,
               "x": false
             },
             {
               "t": "Capítulo 35 — De onde eles vêm",
               "n": "35",
-              "p": 4891,
+              "p": 4575,
               "x": false
             },
             {
               "t": "Capítulo 36 — O Ghost e o irmão",
               "n": "36",
-              "p": 4737,
+              "p": 4470,
               "x": false
             },
             {
               "t": "Capítulo 37 — Sombras e balanços",
               "n": "37",
-              "p": 4731,
+              "p": 4322,
               "x": false
             },
             {
               "t": "Capítulo 38 — A porta do porão",
               "n": "38",
-              "p": 4944,
+              "p": 4760,
               "x": false
             },
             {
               "t": "Capítulo 39 — O dragão e o Slayer",
               "n": "39",
-              "p": 4494,
+              "p": 4035,
               "x": false
             },
             {
               "t": "Capítulo 40 — O convite",
               "n": "40",
-              "p": 3823,
+              "p": 3516,
               "x": false
             },
             {
               "t": "Capítulo 41 — Vamos",
               "n": "41",
-              "p": 3587,
+              "p": 3224,
               "x": false
             },
             {
               "t": "Capítulo 42 — A travessia",
               "n": "42",
-              "p": 3597,
+              "p": 3350,
               "x": false
             },
             {
               "t": "Capítulo 43 — A chegada",
               "n": "43",
-              "p": 3556,
+              "p": 3346,
               "x": false
             },
             {
               "t": "Capítulo 44 — A casa Gremory",
               "n": "44",
-              "p": 3486,
+              "p": 3285,
               "x": false
             },
             {
               "t": "Capítulo 45 — Os Maous",
               "n": "45",
-              "p": 3522,
+              "p": 3375,
               "x": false
             },
             {
               "t": "Capítulo 46 — O treino com o Tannin",
               "n": "46",
-              "p": 3401,
+              "p": 3195,
               "x": false
             },
             {
               "t": "Capítulo 47 — A irmã da Koneko",
               "n": "47",
-              "p": 3327,
+              "p": 3149,
               "x": false
             },
             {
               "t": "Capítulo 48 — Os jovens demônios",
               "n": "48",
-              "p": 3359,
+              "p": 3179,
               "x": false
             },
             {
               "t": "Capítulo 49 — A festa",
               "n": "49",
-              "p": 3521,
+              "p": 3265,
               "x": false
             },
             {
               "t": "Capítulo 50 — Balance Breaker",
               "n": "50",
-              "p": 3267,
+              "p": 3159,
               "x": false
             },
             {
               "t": "Capítulo 51 — Zeus e Kratos",
               "n": "51",
-              "p": 3628,
+              "p": 3343,
               "x": false
             },
             {
               "t": "Capítulo 52 — A Baluarte se enturma",
               "n": "52",
-              "p": 3461,
+              "p": 3356,
               "x": false
             },
             {
               "t": "Capítulo 53 — A área dos deuses",
               "n": "53",
-              "p": 3286,
+              "p": 3110,
               "x": false
             },
             {
               "t": "Capítulo 54 — Os jovens e as equipes",
               "n": "54",
-              "p": 3452,
+              "p": 3229,
               "x": false
             },
             {
               "t": "Capítulo 55 — Contagem zero",
               "n": "55",
-              "p": 3505,
+              "p": 3471,
               "x": false
             },
             {
               "t": "Capítulo 56 — O que o Shockwave sente",
               "n": "56",
-              "p": 3329,
+              "p": 3233,
               "x": false
             },
             {
               "t": "Capítulo 57 — Antes do lobo",
               "n": "57",
-              "p": 3091,
+              "p": 3001,
               "x": false
             },
             {
               "t": "Capítulo 58 — O Loki e o Fenrir",
               "n": "58",
-              "p": 3506,
+              "p": 3216,
               "x": false
             },
             {
               "t": "Capítulo 59 — Uma cerveja",
               "n": "59",
-              "p": 3260,
+              "p": 3153,
               "x": false
             },
             {
               "t": "Capítulo 60 — Todo mundo fica sabendo",
               "n": "60",
-              "p": 3163,
+              "p": 3174,
               "x": false
             },
             {
@@ -8753,7 +8753,7 @@
           "titulo": "Entre Humanos e Monstros",
           "bytes": 154486,
           "linhas": 1941,
-          "linha_inicial": 208715,
+          "linha_inicial": 208855,
           "sha256": "51c4d8ea65fd1c2876e3fa337d4b3c11834638618922f11a0a17c75cf4c0f991",
           "extra": false,
           "capitulos": [
@@ -10155,14 +10155,14 @@
     }
   ],
   "verificacao": {
-    "quando": "2026-12-18T22:40:01.764Z",
+    "quando": "2026-12-19T04:20:53.818Z",
     "por": "site/scripts/preparar.ts",
     "historias": [
       {
         "id": "cronicas-da-baluarte",
         "ok": true,
-        "bytes": 11373493,
-        "sha256": "e65cb47946c169eb6db881c2f1ffd2b06c193d24bbbae7036d1c6bdacd2720ae",
+        "bytes": 11353306,
+        "sha256": "df038965f5a40c672ee776fdeacbfb233311c22af0350fdf8967e04d4be4f645",
         "partes": 27
       },
       {
