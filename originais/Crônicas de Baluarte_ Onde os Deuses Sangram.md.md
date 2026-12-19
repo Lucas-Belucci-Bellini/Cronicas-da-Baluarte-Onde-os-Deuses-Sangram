@@ -173875,81 +173875,83 @@ Para os demônios.
 
 ### O mapa
 
-O Sirzechs chegou na ponte às nove da manhã com um mapa debaixo do braço.
+Às nove em ponto da manhã, Sirzechs chegou à ponte com o mapa do Submundo debaixo do braço.
 
-Não era um mapa de papel. Era um rolo de pergaminho grosso, velho, amarrado com uma fita vermelha, que ele tinha mandado buscar no Submundo durante a noite. Um dos servos da família tinha aparecido num círculo mágico no quarto de hóspedes da casa de seis andares, lá embaixo, entregado o rolo para o Issei, que tinha descido pelo armário para buscar um casaco, e sumido de novo. O Issei tinha subido pelo armário com o rolo na mão e uma cara de quem não ia dormir mais naquela semana.
+Mandara buscá-lo durante a noite. Issei, que descera pelo armário para pegar um casaco, dera de cara com um servo dos Gremory saindo de um círculo mágico no quarto de hóspedes da casa de seis andares. O homem lhe entregara um rolo de pergaminho grosso e antigo, amarrado com uma fita vermelha, e sumira. Issei voltara pelo armário com o rolo na mão e a expressão de quem não ia dormir pelo resto da semana.
 
-Na ponte, estava todo mundo. O grupo inteiro da Rias, nos degraus. O Price, encostado no painel. O Arthur e a Sylvie. O Shockwave entre as colunas. O V no degrau. O Dante, que tinha aparecido do nada com um saco de pipoca e sentado no último degrau como quem vai ao cinema. O Anos, encostado na parede do fundo, de braços cruzados, com um sorriso tranquilo. O Kezess e o Windsom, de pé, mais atrás, perto do elevador, o Windsom com o vaso da planta prateada nos braços, porque não tinha onde deixar.
+Agora Issei dividia os degraus com o grupo de Rias e V. Price se apoiava no painel, Arthur e Sylvie estavam por perto e Shockwave ocupava o espaço entre as colunas. No último degrau, Dante surgira com um saco de pipoca e se instalara como quem espera começar o filme.
 
-E, na janela, de costas, o Slayer.
+Anos sorria de braços cruzados, encostado à parede do fundo. Perto do elevador, Kezess e Windsom esperavam de pé. Por falta de onde deixar o vaso, Windsom trouxera a planta prateada nos braços.
 
-O Sirzechs desceu os degraus. Parou a três metros dele, no mesmo lugar do dia anterior. Desamarrou a fita vermelha. Abriu o pergaminho.
+À janela, de costas para todos, estava Slayer.
+
+Sirzechs desceu até o ponto onde estivera na véspera, a três metros dele. Desatou a fita vermelha e começou a desenrolar o pergaminho.
 
 **Sirzechs:**
 
 — Shockwave. Posso pedir uma mesa?
 
-O olho amarelo piscou. E do chão, do lado do Sirzechs, subiu uma coisa lisa, de metal, na altura da cintura. Uma mesa. Ela não estava ali antes. O Sirzechs olhou para ela, achou graça, e estendeu o mapa em cima.
+O olho amarelo piscou. Ao lado de Sirzechs, uma superfície lisa de metal se ergueu do piso até a altura da cintura. Divertido com a rapidez do atendimento, o Lúcifer estendeu o mapa sobre a mesa recém-surgida.
 
 ### O Submundo do Sirzechs
 
-Era o Submundo.
+Visto de cima, o Submundo cabia naquela mesa.
 
-Desenhado à mão, com tinta escura, por alguém muito paciente, muito tempo atrás. Montanhas, rios, florestas. Cidades marcadas com pequenos castelos. Linhas finas dividindo territórios. E, escritos em letras antigas, nomes. Muitos nomes.
-
-**Sirzechs:**
-
-— Isso aqui é o lugar que nós chamamos de Submundo. Ele não fica embaixo de nada. É outro mundo. Do lado do mundo humano. Ligado a ele por passagens.
-
-O Slayer não virou.
+Havia muito tempo, alguém de paciência extraordinária desenhara a tinta escura cada montanha, rio e floresta. Pequenos castelos indicavam as cidades. Entre as linhas finas que demarcavam os territórios, nomes e mais nomes em caligrafia antiga.
 
 **Sirzechs:**
 
-— O céu lá é roxo. As pessoas que moram lá são demônios. Como eu. Como a minha irmã. Como a minha família. Não são todos iguais. Tem famílias antigas, de sangue puro, como a minha. Tem demônios reencarnados, que eram humanos e viraram demônios, como o garoto ali.
+— Chamamos esse lugar de Submundo. Apesar do nome, não fica embaixo de nada. É um mundo vizinho ao dos humanos, ligado a ele por passagens.
 
-Ele apontou com a cabeça para o Issei, nos degraus. O Issei ficou vermelho.
-
-**Sirzechs:**
-
-— Tem cidades. Tem escolas. Tem fazendas. Tem gente que planta, gente que vende, gente que estuda, gente que briga, gente que faz festa. Tem velhos que acham que tudo era melhor antes. Tem jovens que acham que tudo vai ser melhor depois.
-
-Ele pôs o dedo no mapa. Num território grande, com um castelo maior que os outros desenhado no meio.
+Slayer continuava de costas.
 
 **Sirzechs:**
 
-— Esse é o território da casa Gremory. A minha família. Meu pai e minha mãe moram aqui. A festa ia ser aqui.
+— Sob aquele céu roxo vivem demônios como eu, minha irmã e o resto da nossa família. Há casas antigas de sangue puro, como a nossa. E há demônios reencarnados, que nasceram humanos. É o caso daquele rapaz ali.
 
-O Slayer não se mexeu.
-
-**Sirzechs:**
-
-— Faz pouco tempo, nós fizemos as pazes. Com os anjos. Com os anjos caídos. O Azazel, ali, assinou. Eu assinei. Foi em Kuoh. Na escola da minha irmã. Lá embaixo.
-
-Ele olhou para a janela. Para a cidade.
+Nos degraus, Issei corou ao ver Sirzechs indicá-lo com um movimento da cabeça.
 
 **Sirzechs:**
 
-— O meu Submundo não é um lugar de onde se sai para comer gente. Tem demônio ruim, eu não vou mentir. Tem renegado. Tem família que ainda acha que guerra é a resposta para tudo. A gente caça os renegados. A gente segura as famílias. Nem sempre consegue. Mas tenta.
+— Temos cidades, escolas, fazendas. Gente que planta, vende, estuda, compra briga, dá festa. Os mais velhos juram que tudo era melhor antes. Os jovens têm certeza de que o melhor ainda vem.
 
-Ele parou. Tirou o dedo do mapa.
+Pousou o dedo sobre um território extenso. No centro se erguia o desenho de um castelo maior que os demais.
 
 **Sirzechs:**
 
-— E tem uma festa. Onde os jovens se apresentam para os velhos, e os velhos fingem que não estão nervosos com os jovens. A minha irmã ia se apresentar. O garoto ia junto, como servo dela. É uma coisa boba. É importante. As duas coisas.
+— Aqui ficam as terras da minha família, a casa Gremory. Meus pais moram aqui. É onde íamos dar a festa.
+
+Nenhum movimento junto à janela.
+
+**Sirzechs:**
+
+— Há pouco tempo fizemos as pazes com os anjos e os anjos caídos. Azazel, ali atrás, assinou o acordo. Eu também. Foi na escola da minha irmã, em Kuoh.
+
+Sirzechs ergueu os olhos para a cidade além do vidro.
+
+**Sirzechs:**
+
+— Do meu Submundo ninguém sai em bando pra devorar gente. Não vou mentir pro senhor. Temos demônios ruins, renegados, famílias que ainda veem na guerra a resposta pra tudo. Caçamos os renegados e tentamos conter essas famílias. Às vezes falhamos.
+
+Tirou o dedo do mapa.
+
+**Sirzechs:**
+
+— E temos essa festa. Os jovens se apresentam aos mais velhos, que fingem não estar nervosos com os jovens. Minha irmã ia se apresentar. O garoto iria com ela, como servo. É uma bobagem. E é importante também.
 
 ### O que o Slayer conhece
 
-O Slayer ficou quieto muito tempo.
+Seguiu-se um silêncio comprido.
 
-O Sirzechs esperou. Não falou mais nada. Tinha dito o que tinha para dizer.
+Sirzechs resistiu à tentação de preenchê-lo. Dissera o que precisava dizer.
 
-Lá atrás, nos degraus, o Dante parou de comer pipoca.
+No último degrau, Dante parou de mastigar.
 
-E, então, o capacete virou. Não o corpo. Só o capacete. Para o mapa em cima da mesa de metal. A faixa escura do visor ficou apontada para o pergaminho velho. Para o castelo grande. Para as cidades pequenas. Para as fazendas.
+Por fim, o capacete se voltou para a mesa de metal. O resto da armadura continuou de frente para a janela. A faixa escura do visor percorreu o pergaminho, do castelo dos Gremory às pequenas cidades e às fazendas.
 
-Ficou olhando um tempo.
+Demorou-se ali.
 
-Depois virou para o Sirzechs.
+Só depois se voltou para Sirzechs.
 
 **Slayer:**
 
@@ -173963,11 +173965,11 @@ Depois virou para o Sirzechs.
 
 — O que eu conheço não tem fazenda.
 
-O Sirzechs não respondeu. Não precisava.
+Sirzechs achou que aquilo dispensava resposta.
 
-O Slayer olhou para o mapa mais um segundo. Depois voltou a olhar para a janela.
+Slayer deu uma última olhada no mapa e tornou a encarar a janela.
 
-E disse uma palavra.
+Disse uma palavra.
 
 **Slayer:**
 
@@ -173975,21 +173977,21 @@ E disse uma palavra.
 
 ### Blz
 
-O silêncio na ponte durou exatamente o tempo que todo mundo levou para entender o que ele tinha dito.
+A ponte ficou em silêncio pelo tempo exato que cada um levou para entender o que acabara de ouvir.
 
-O Dante foi o primeiro. Engasgou com a pipoca. Tossiu. Bateu no peito. Tossiu mais. Começou a rir tossindo.
+Dante entendeu primeiro. Engasgou com a pipoca, bateu no peito para desengasgar e acabou rindo entre duas crises de tosse.
 
-O Price fechou os olhos. Passou a mão no rosto. Mas o Issei viu que ele estava sorrindo por trás da mão.
+Price fechou os olhos e passou a mão no rosto. Não foi rápido o bastante para esconder o sorriso de Issei.
 
-O Arthur cobriu a boca. A Sylvie, no ombro dele, fez um barulho que no corpo de dragão era uma gargalhada.
+Arthur cobriu a boca. Do ombro dele veio o ruído que, no corpo de dragão de Sylvie, equivalia a uma gargalhada.
 
-O Anos, encostado na parede, riu alto. Uma risada limpa, de quem estava se divertindo de verdade.
+Junto à parede, Anos riu alto, com gosto.
 
-O Kezess, perto do elevador, fechou os olhos devagar, como quem sente dor de cabeça.
+Kezess fechou os olhos devagar, como se começasse a sentir uma enxaqueca.
 
-O Windsom quase deixou o vaso cair. Mais uma vez.
+Ao lado dele, mais uma vez, Windsom quase deixou cair o vaso.
 
-E o Sirzechs ficou parado do lado da mesa de metal, com o mapa aberto, olhando para as costas da armadura com uma cara que a Rias nunca tinha visto nele. A cara de quem tinha preparado um discurso inteiro para convencer um rei e recebido como resposta uma gíria de aluno do ensino médio.
+Sirzechs continuou junto à mesa, o mapa aberto diante dele. Rias jamais vira aquela expressão no rosto do irmão. Tinha preparado um discurso para convencer um rei e recebido em resposta uma gíria de aluno do ensino médio.
 
 **Sirzechs (baixinho, para o Price):**
 
@@ -174009,45 +174011,45 @@ E o Sirzechs ficou parado do lado da mesa de metal, com o mapa aberto, olhando p
 
 ### Estão todos aqui?
 
-O Slayer virou.
+Slayer se virou.
 
-Inteiro, dessa vez. O corpo todo. De frente para a ponte. Para os degraus. Para o grupo da Rias, parado ali. Era a primeira vez, desde o hangar, que ele virava de frente para eles.
+Dessa vez, de corpo inteiro. Desde o hangar, era a primeira vez que encarava assim o grupo todo reunido.
 
-A faixa escura do visor passou por cada um. Devagar. A Rias. O Issei. A Akeno. O Kiba. A Koneko. A Xenovia. A Asia. O Gasper, que se escondeu atrás do Kiba. O Azazel. O Sirzechs.
+O visor passou por Rias, Issei, Akeno, Kiba, Koneko, Xenovia, Asia e Gasper, que se escondeu atrás de Kiba. Chegou a Azazel e Sirzechs.
 
-Parou na Rias.
+Voltou a Rias.
 
 **Slayer:**
 
 — Estão todos aqui?
 
-A Rias levou um segundo para entender que a pergunta era para ela.
+Ela levou um instante para perceber que cabia a ela responder.
 
 **Rias:**
 
 — Estamos.
 
-Ela olhou para o grupo. Contou com os olhos, por hábito. Todo mundo. Inteiro.
+Por hábito, conferiu os rostos nos degraus. Todos ali, inteiros.
 
 **Rias:**
 
 — Mas as armas não.
 
-O capacete inclinou um pouco. Como quem pergunta sem perguntar.
+O capacete se inclinou numa pergunta muda.
 
 **Rias:**
 
-— A gente subiu com os canhões vazios. Eu mandei todo mundo deixar as armas no prédio velho, em Kuoh. Para vocês saberem que a gente não vinha para brigar. A Durandal da Xenovia está no armário do clube. As espadas de reserva do Kiba também. E as coisas do Gasper. E...
+— Viemos com os canhões vazios. Pra deixar claro que não queríamos briga, pedi a todos que deixassem as armas no prédio velho, em Kuoh. A Durandal da Xenovia está no armário do clube. As espadas de reserva do Kiba também. As coisas do Gasper... E...
 
-Ela parou. Pensou.
+Rias interrompeu a lista e foi direto ao ponto.
 
 **Rias:**
 
-— Se a gente for para o Submundo, para uma festa onde tem famílias que acham que guerra é resposta para tudo, eu não quero o meu grupo sem as armas.
+— Se vamos a uma festa no Submundo com famílias que acham que a guerra resolve tudo, quero que a minha equipe tenha as armas de volta.
 
-A Xenovia, nos degraus, endireitou as costas. A mão dela foi para o lugar vazio na cintura.
+Nos degraus, Xenovia endireitou as costas. A mão procurou o espaço vazio na cintura.
 
-O Slayer olhou para a Rias mais um instante.
+Por mais um instante, o visor permaneceu voltado para Rias.
 
 **Slayer:**
 
@@ -174055,27 +174057,27 @@ O Slayer olhou para a Rias mais um instante.
 
 ### As armas
 
-Ele não fez gesto nenhum.
+Issei ficou atento às mãos do comandante.
 
-Não levantou a mão. Não disse palavra mágica. Não acendeu círculo nenhum no chão. Ficou só parado, de frente para eles, de braços soltos do lado do corpo.
+Continuaram soltas ao lado do corpo. Nenhuma palavra mágica, nenhum círculo aceso no chão.
 
-E o ar da ponte, na frente dos degraus, entre o grupo da Rias e a mesa de metal, ficou quente. Um calor seco, rápido, que passou pelo rosto do Issei como bafo de forno aberto. Uma luz vermelha, alaranjada, piscou no ar. Uma vez.
+Mesmo assim, uma onda de calor seco atingiu Issei no rosto, como se alguém abrisse a porta de um forno. Entre os degraus e a mesa, uma luz vermelho-alaranjada piscou uma única vez.
 
-E, no chão da ponte, em cima do metal liso, estavam as armas.
+Quando passou, lá estavam as armas, sobre o piso liso da ponte.
 
-A Durandal, deitada, enorme, a lâmina brilhando fraco. Ao lado, as espadas de reserva do Kiba, as que ele guardava no armário do clube, ainda dentro das bainhas, na mesma ordem em que estavam no armário. A caixa de papelão nova do Gasper, a menor, com o buraco virado para cima. O jogo de chá de porcelana branca com borda dourada da Akeno, inteiro, nem uma xícara quebrada, em cima da bandeja.
+A Durandal ocupava um bom pedaço do chão, a lâmina emitindo um brilho tênue. As espadas de reserva de Kiba jaziam ao lado, embainhadas, na mesma ordem em que ele as guardara. Veio também a caixa de papelão nova de Gasper, a menor, com o buraco virado para cima. Na bandeja de Akeno, o jogo de chá de porcelana branca com bordas douradas chegara sem uma lasca sequer.
 
-E, no meio de tudo, sem que ninguém entendesse por quê, o caderno vermelho da Rias. O do quadro. O que ela tinha deixado em cima da mesa do clube.
+Em meio a tudo aquilo, para surpresa até da dona, estava o caderno vermelho de Rias. O do quadro, deixado sobre a mesa do clube.
 
-Ninguém disse nada.
+Ninguém quebrou o silêncio.
 
-A Xenovia desceu os degraus devagar. Ajoelhou do lado da Durandal. Pôs a mão no cabo. A espada reconheceu a mão dela, e a lâmina brilhou mais forte, um instante, como quem cumprimenta.
+Xenovia desceu devagar e se ajoelhou ao lado da Durandal. Assim que tocou o cabo, a lâmina brilhou com mais intensidade por um instante. A espada a reconhecera.
 
-A Xenovia levantou a cabeça. Olhou para o Slayer.
+Ainda de joelhos, Xenovia ergueu os olhos para Slayer.
 
 **Xenovia:**
 
-— Ela estava trancada. O armário estava trancado. Com magia da Buchou.
+— Mas eu deixei ela trancada no armário. A Buchou selou a porta com magia.
 
 **Slayer:**
 
@@ -174085,9 +174087,9 @@ A Xenovia levantou a cabeça. Olhou para o Slayer.
 
 — Como...
 
-O Slayer não respondeu.
+Slayer guardou a resposta para si.
 
-A Akeno foi até o jogo de chá. Pegou uma xícara. Olhou dentro. Ainda tinha um fundinho do chá da última tarde antes das férias, seco.
+Akeno examinou uma das xícaras. No fundo ainda havia uma mancha seca do chá da última tarde antes das férias.
 
 **Akeno:**
 
@@ -174097,9 +174099,9 @@ A Akeno foi até o jogo de chá. Pegou uma xícara. Olhou dentro. Ainda tinha um
 
 — Ele trouxe o meu caderno.
 
-Ela pegou o caderno vermelho do chão. Abriu. Estava tudo lá. As fichas. As linhas. O alfinete vermelho na casa pequena, com "porque" escrito do lado.
+Rias apanhou o caderno e folheou as páginas. As fichas, as linhas, o alfinete vermelho sobre a casa pequena, com o “por quê?” ao lado. Tudo ali.
 
-A Rias olhou para o Slayer. Por cima do caderno.
+Por cima da capa, ela encarou o comandante.
 
 **Rias:**
 
@@ -174117,21 +174119,21 @@ A Rias olhou para o Slayer. Por cima do caderno.
 
 — O caderno é arma.
 
-A Rias ficou sem palavras.
+Dessa vez, Rias ficou sem resposta.
 
 ### Vamos
 
-O Slayer virou de novo. De costas para todos. De frente para a janela grande. Para a cidade lá embaixo, pequena, no meio, entre o mar e as montanhas.
+Slayer voltou a dar as costas à ponte. Além da janela, pequena entre o mar e as montanhas, Kuoh ocupava o centro da paisagem.
 
-Ficou um tempo assim. Olhando.
+Ele a contemplou por algum tempo.
 
-Depois falou. Não alto. Mas a voz dele encheu a ponte inteira. E, o Issei soube depois, encheu a nave inteira. Todos os conveses. O refeitório do seis. A estufa do nove. O hangar do doze. O porão. Cada corredor. Cada quarto.
+Falou sem erguer a voz. Issei só soube mais tarde que, naquele instante, o ouviram tão bem quanto ele no refeitório do seis, na estufa do nove, no hangar do doze e até no porão. A voz chegara a cada quarto e corredor da Infinity.
 
 **Slayer:**
 
 — Vamos.
 
-O olho amarelo do Shockwave, entre as colunas, acendeu mais forte.
+O olho amarelo de Shockwave brilhou com mais força entre as colunas.
 
 **Slayer:**
 
@@ -174141,7 +174143,7 @@ O olho amarelo do Shockwave, entre as colunas, acendeu mais forte.
 
 — Destino?
 
-O Slayer olhou para o mapa velho, ainda aberto em cima da mesa de metal. Para o castelo grande no meio do território Gremory.
+Slayer consultou o velho mapa, ainda aberto sobre a mesa de metal. O visor se deteve no castelo no centro das terras dos Gremory.
 
 **Slayer:**
 
@@ -174149,13 +174151,13 @@ O Slayer olhou para o mapa velho, ainda aberto em cima da mesa de metal. Para o 
 
 ### A nave acorda
 
-A nave acordou.
+A primeira resposta da Infinity chegou pelas solas dos pés de Issei.
 
-O Issei sentiu primeiro nos pés. Uma vibração. Fraca. Funda. Vindo de muito longe, lá de baixo. Depois a vibração subiu. Pelas paredes. Pelo chão. Pelos degraus. Até as mãos dele, apoiadas no corrimão.
+Uma vibração fraca e profunda, vinda de muito longe, subiu pelas paredes, correu pelo piso e pelos degraus até alcançar as mãos dele no corrimão.
 
-As telas do painel acenderam todas de uma vez. Linhas de luz correndo, números mudando rápido. O V fechou o livro e levantou do degrau. O Arthur foi até o painel, do lado do Shockwave, e começou a mexer em alguma coisa que o Issei não entendia. A Sylvie desceu do ombro dele para o painel e ficou ali, de olhos dourados bem abertos.
+Todas as telas se acenderam de uma vez. Linhas luminosas corriam entre números que mudavam depressa demais para Issei acompanhar. V fechou o livro e se levantou. Arthur tomou posição junto a Shockwave e começou a trabalhar no painel. Sylvie saltou do ombro dele para a superfície iluminada, de olhos dourados bem abertos.
 
-O Price pôs a mão no ombro do Sirzechs.
+Price tocou o ombro de Sirzechs.
 
 **Price:**
 
@@ -174167,13 +174169,13 @@ O Price pôs a mão no ombro do Sirzechs.
 
 **Price:**
 
-— A gente sabe ir para muito lugar. Não para o seu. O senhor diz para onde a gente vira.
+— Sabemos chegar a muitos lugares, mas ao seu ainda não. Vai ter que nos dizer onde virar.
 
-O Sirzechs olhou para o Price. Depois para o mapa. Depois para a janela grande, onde a cidade lá embaixo continuava parada, pequena, sem saber de nada.
+Do rosto de Price, Sirzechs passou ao mapa. Depois contemplou pela janela a cidade quieta lá embaixo, alheia a tudo.
 
-Ele tirou o paletó. Dobrou a manga da camisa branca. Foi até a mesa de metal. E pôs as duas mãos em cima do mapa, uma de cada lado do castelo grande.
+Tirou o paletó, arregaçou as mangas da camisa branca e pousou as mãos no pergaminho, uma de cada lado do castelo.
 
-Um círculo mágico acendeu embaixo das mãos dele. Vermelho. Com o brasão da casa Gremory no meio. O mesmo brasão que a Rias tinha pintado à mão, pequeno, torto, do lado da porta do avião.
+Sob as palmas, acendeu-se um círculo mágico vermelho. No centro, o brasão dos Gremory. O mesmo que Rias pintara à mão junto à porta do avião, pequeno e um pouco torto.
 
 **Sirzechs:**
 
@@ -174181,7 +174183,7 @@ Um círculo mágico acendeu embaixo das mãos dele. Vermelho. Com o brasão da c
 
 ### Preparação de partida
 
-O círculo vermelho no mapa continuou aceso, mas a ponte já tinha começado a mudar ao redor dele. O Shockwave abriu uma sequência de telas; o painel central se dividiu em setores, e as equipes de bordo responderam pelo comunicador, uma a uma.
+Enquanto o círculo ardia sobre o pergaminho, Shockwave abriu novas telas. O painel central se dividiu em setores. Pelo comunicador começaram a chegar as respostas das equipes de bordo.
 
 **Shockwave:**
 
@@ -174191,7 +174193,7 @@ O círculo vermelho no mapa continuou aceso, mas a ponte já tinha começado a m
 
 — BRAVO, conferência dos corredores. CHARLIE, transporte interno e hangares. MIKE, refeitório e suporte aos conveses. Confirmem quando estiverem prontos.
 
-As respostas vieram quase juntas, mas ninguém atropelou ninguém. O Issei conhecia aquela voz do Price dos rádios da escola. Ali, com o barulho da nave crescendo sob os pés, parecia maior. Mais segura.
+As confirmações vieram quase juntas, cada voz encontrando sua vez no canal. Issei conhecia a voz de Price dos rádios da escola. Ali, com o ruído da nave crescendo sob os pés, ela lhe transmitia ainda mais segurança.
 
 **Soap (pelo comunicador):**
 
@@ -174205,7 +174207,7 @@ As respostas vieram quase juntas, mas ninguém atropelou ninguém. O Issei conhe
 
 — Eu disse que ninguém deixou uma faixa no hangar.
 
-O capitão fechou os olhos por um instante.
+Price fechou os olhos por um segundo.
 
 **Slayer:**
 
@@ -174235,7 +174237,7 @@ O capitão fechou os olhos por um instante.
 
 — Entendido, chefe. Hoje eu sou o sujeito responsável. Não contem isso para o Soap.
 
-O agradecimento ao Soap surpreendeu Issei mais do que a repreensão. O Slayer acompanhava a preparação sem ficar parado esperando relatórios. Perguntava pelos setores, conferia os nomes, chamava cada equipe pelo canal correto. O capacete não escondia que ele conhecia aquelas vozes; quando alguém respondia, a mão dele passava para a linha seguinte no painel.
+O que surpreendeu Issei foi ouvir Slayer agradecer a Soap. Passou a observar o comandante de perto. Ele chamava cada equipe no canal certo, perguntava pelos setores e conferia nomes. Parecia reconhecer cada voz nas primeiras palavras. Mal alguém começava a responder e a mão dele já passava à linha seguinte do painel.
 
 **Slayer:**
 
@@ -174257,11 +174259,11 @@ O agradecimento ao Soap surpreendeu Issei mais do que a repreensão. O Slayer ac
 
 — Bom.
 
-O Price voltou-se para Rias e o grupo. Não havia pressa na voz, apesar de cada pessoa na ponte parecer saber exatamente onde devia estar.
+Na ponte, todos pareciam saber exatamente onde deviam estar. Para os visitantes, Price repetiu as orientações sem pressa.
 
 **Price:**
 
-— Para quem vai ficar no convés quatro, o elevador continua liberado. Não tentem usar as escadas vermelhas durante a travessia. Se uma porta fechar, não puxem. A equipe mais próxima vai encontrar vocês.
+— Quem preferir o convés quatro pode usar o elevador. Durante a travessia, evitem as escadas vermelhas. Se uma porta fechar, não puxem. A equipe mais próxima vai encontrar vocês.
 
 **Xenovia:**
 
@@ -174291,9 +174293,9 @@ O Price voltou-se para Rias e o grupo. Não havia pressa na voz, apesar de cada 
 
 — É por isso que eu disse “em geral”.
 
-O Issei riu. Até o Sirzechs sorriu, ainda com as mãos sobre o mapa. Por um instante, a ponte deixou de parecer o centro de uma nave capaz de atravessar mundos. Pareceu uma sala de trabalho cheia de gente que já tinha feito aquela preparação cem vezes e ainda encontrava tempo para provocar um ao outro.
+Issei riu. Até Sirzechs sorriu, as mãos ainda firmes no mapa. Por um instante, em meio aos preparativos para atravessar mundos, Issei só viu uma sala cheia de colegas que já tinham feito aquilo cem vezes e conheciam de cor as manias uns dos outros.
 
-O Sirzechs percebeu que todos esperavam a confirmação dele. Não como um rei dando ordem a um exército, mas como quem segurava a única referência que a nave ainda não tinha.
+Sirzechs percebeu que todos esperavam por ele. De pouco servia ali o título de Lúcifer. O que faltava à nave estava debaixo das mãos dele.
 
 **Sirzechs:**
 
@@ -174311,37 +174313,37 @@ O Sirzechs percebeu que todos esperavam a confirmação dele. Não como um rei d
 
 — Juntos.
 
-O Sirzechs assentiu. A resposta não era uma promessa vaga. O Slayer tinha acabado de repassar postos, confirmar os passageiros e organizar cada equipe que levaria a nave pelo corredor. A Baluarte não estava seguindo o príncipe por dever. Estava escolhendo acompanhá-lo.
+Sirzechs assentiu. Acabara de ver Slayer conferir os postos, os passageiros e as equipes que fariam a travessia. Sabia o peso daquele “juntos”. A Baluarte não lhe devia obediência. Ainda assim, escolhera acompanhá-lo.
 
 **Sirzechs:**
 
 — Então vamos.
 
-O Slayer olhou para o Price. O Price confirmou com a cabeça.
+Ao olhar de Slayer, Price respondeu com um aceno.
 
 **Slayer:**
 
 — Nave, iniciar partida.
 
-As luzes da ponte mudaram para o tom de navegação. Nos conveses, as mensagens de preparo chegaram sem alarme e sem gritaria. O trenzinho foi recolhido às estações. Os hangares travaram. As equipes fecharam as últimas portas e informaram que estavam nos postos.
+A iluminação da ponte mudou para o tom de navegação. Os avisos de partida chegaram aos conveses sem sirenes nem gritaria. O trenzinho foi recolhido às estações, os hangares travaram e as equipes fecharam as últimas portas antes de confirmar presença nos postos.
 
 **Shockwave:**
 
 — Todas as equipes confirmadas. Nenhum passageiro fora de área segura. Curso preparado.
 
-O Slayer olhou para as pessoas nos degraus.
+Slayer se dirigiu aos visitantes nos degraus.
 
 **Slayer:**
 
-— Se alguém de vocês mudar de ideia, falem agora. Ninguém vai ser levado contra a vontade.
+— Se alguém mudou de ideia, ainda dá tempo de falar. Ninguém vai contra a vontade.
 
-Rias olhou para o grupo. A Asia segurava a mão do Issei. A Xenovia tinha a Durandal de volta. A Koneko estava com o Gasper. O Azazel já olhava para os painéis como se estivesse tentando memorizar cada luz.
+Rias consultou os companheiros com o olhar. Asia segurava a mão de Issei. Xenovia tinha a Durandal de volta. Koneko fazia companhia a Gasper. Azazel já parecia empenhado em decorar cada luz dos painéis.
 
 **Rias:**
 
 — Estamos todos aqui.
 
-O Slayer não respondeu de imediato. Olhou para o mapa, para as luzes que marcavam os conveses e, por fim, para o Sirzechs. A rota não era uma estrada. Do outro lado daquele corredor havia um mundo com regras próprias, gente armada e motivos suficientes para desconfiar de uma nave desconhecida surgindo no céu.
+O visor percorreu o mapa e as luzes dos conveses antes de se deter em Sirzechs. Na outra ponta do corredor havia um mundo com regras próprias, gente armada e bons motivos para desconfiar de uma nave desconhecida surgindo no céu.
 
 **Slayer:**
 
@@ -174355,7 +174357,7 @@ O Slayer não respondeu de imediato. Olhou para o mapa, para as luzes que marcav
 
 — Principalmente para quem acha que não precisa ouvir instruções.
 
-O olhar dele passou por Dante, Vergil, Issei e Azazel.
+Price olhou, pela ordem, para Dante, Vergil, Issei e Azazel.
 
 **Dante:**
 
@@ -174373,7 +174375,7 @@ O olhar dele passou por Dante, Vergil, Issei e Azazel.
 
 — Às vezes. O resto do tempo alguém vai buscar você.
 
-O Issei soltou uma risada curta. A Rias também, embora ainda acompanhasse o mapa com atenção. A tensão não tinha sumido; só tinha espaço para respirar entre uma regra e outra.
+Issei soltou uma risada curta. Rias o acompanhou sem tirar os olhos do mapa. Entre uma instrução e outra, já conseguia respirar um pouco melhor.
 
 **Azazel:**
 
@@ -174391,7 +174393,7 @@ O Issei soltou uma risada curta. A Rias também, embora ainda acompanhasse o map
 
 — Mais de uma vez. A gente aprende.
 
-O Price apontou para as pulseiras de visita.
+Price indicou as pulseiras dos visitantes.
 
 **Price:**
 
@@ -174409,13 +174411,13 @@ O Price apontou para as pulseiras de visita.
 
 — Eu entendo.
 
-O Slayer inclinou a cabeça, como quem aceitava a resposta, mas ainda queria ter certeza.
+Slayer inclinou a cabeça, ainda atento a Asia.
 
 **Slayer:**
 
 — Bom. E se precisarem de alguma coisa, perguntem. Não precisam conhecer a nave inteira para serem bem-vindos nela.
 
-O Issei olhou para os corredores que desapareciam atrás da ponte. Desde que tinham chegado, cada porta parecia esconder um setor novo, uma equipe nova, alguma coisa que a Baluarte já considerava normal. Mesmo assim, o Slayer falava com eles como se houvesse espaço para todos ali.
+Issei espiou os corredores atrás da ponte. A cada porta pela qual passava desde a chegada, descobria uma equipe, um setor, uma novidade que para os moradores da Infinity era a coisa mais natural do mundo. Pelo jeito que Slayer falava, havia lugar para eles ali também.
 
 **Issei:**
 
@@ -174433,9 +174435,11 @@ O Issei olhou para os corredores que desapareciam atrás da ponte. Desde que tin
 
 — Você teria interrompido antes do resto.
 
-— Justo — disse o Issei.
+**Issei:**
 
-O Price riu pelo nariz. A Rias trocou um olhar com a Akeno; aquela conversa pequena fez mais pela confiança do grupo do que qualquer mapa ou explicação técnica. O Slayer não estava tentando parecer simpático. Estava prestando atenção. Para eles, aquilo bastava.
+— Justo.
+
+Price riu pelo nariz. Rias trocou um olhar com Akeno. Nenhum mapa ou explicação técnica lhe dera a tranquilidade de ouvir Slayer prever, com tamanha precisão, em que ponto Issei interromperia o discurso. Ele prestava atenção neles.
 
 **Slayer:**
 
@@ -174457,27 +174461,27 @@ O Price riu pelo nariz. A Rias trocou um olhar com a Akeno; aquela conversa pequ
 
 — Estou sempre falando sério sobre comida.
 
-O comentário quebrou o resto da tensão. A Rias assentiu; não era uma resposta cerimonial. Era um convite para confiar neles aos poucos, do jeito que a Baluarte parecia fazer tudo: um passo, uma conversa, uma refeição de cada vez.
+Rias assentiu, enfim à vontade para sorrir. A confiança naquela gente vinha crescendo assim, aos poucos, de conversa em conversa, muitas vezes à mesa.
 
 ### O último aceno
 
-O Issei correu para a janela grande.
+Issei disparou rumo à janela.
 
-Não pensou. Só correu. Desceu os degraus, passou pela mesa de metal, passou pelo Sirzechs, e parou do lado da marca gasta no chão. Do lado do Slayer. A três metros. No mesmo lugar da noite do Ddraig.
+Desceu os degraus, passou pela mesa de metal e por Sirzechs e só parou a três metros de Slayer, junto às marcas no piso, no mesmo lugar da madrugada com Ddraig.
 
-Lá embaixo, Kuoh. Pequena. A escola. O prédio velho, com a antena da Akeno no telhado. A casa de seis andares. O telhado de onde ele tinha acenado quarenta e uma vezes. A rua estreita. A casa pequena de dois andares, com o armário no fim do corredor do segundo andar.
+Lá embaixo, procurou a escola, o prédio velho com a antena de Akeno, a casa de seis andares e o telhado de onde acenara quarenta e uma vezes. Depois a rua estreita, a casa de dois andares e, no fim do corredor do segundo andar, o armário que agora sabia existir.
 
-O Issei levantou a mão. E acenou.
+Ergueu a mão e acenou.
 
-Para a cidade. Para a mãe dele, que estava fazendo almoço e achava que ele estava num acampamento de aeromodelismo. Para o pai, lendo jornal. Para a Sona, sozinha na sala do rádio.
+Para Kuoh. Para a mãe, que preparava o almoço acreditando na história do acampamento de aeromodelismo. Para o pai com seu jornal. Para Sona, sozinha na sala do rádio.
 
 Quarenta e três.
 
-Do lado dele, a armadura não se mexeu.
+A armadura continuou imóvel ao lado dele.
 
-Mas o Issei viu, no reflexo do vidro, a mão direita do Slayer, solta do lado do corpo, se abrir. Devagar. Os dedos que estavam fechados se abriram.
+Só pelo reflexo na janela Issei percebeu os dedos da mão direita de Slayer se abrirem devagar, um a um.
 
-E a nave começou a subir.
+A Infinity começou a subir.
 
 <!-- fim do capítulo 41 -->
 
@@ -174485,15 +174489,17 @@ E a nave começou a subir.
 
 ### Para cima
 
-A Infinity subiu devagar.
+A Infinity subia tão devagar que Issei ainda conseguia distinguir Kuoh quando chegou ao convés quatro com Rias e os outros.
 
-Do convés quatro, pela janela enorme, o grupo da Rias viu Kuoh ficar menor. A cidade, que já era pequena, virou um ponto no meio da costa. A costa virou uma linha. O mar virou uma mancha azul-escura. As nuvens passaram por baixo, brancas, e depois ficaram para trás.
+Da janela enorme, viram a cidade encolher até virar um ponto na costa. O litoral se reduziu a uma linha à beira de uma mancha azul-escura. Por baixo deles passaram nuvens brancas que logo ficaram para trás.
 
-O céu foi ficando mais escuro. Azul. Azul-marinho. Quase preto.
+O azul do céu se fechou em azul-marinho, depois num tom tão profundo que parecia preto.
 
-E as estrelas apareceram. De dia. Muitas.
+Em pleno dia, surgiu uma multidão de estrelas.
 
-A pulseira de Rias vibrou antes de a costa desaparecer. Uma mensagem de Sona esperava na tela: *Vi vocês subirem. O clube e a casa do Issei estão bem. Avisem quando chegarem.* Rias respondeu que Sirzechs guiava a nave e que ela enviaria notícia assim que fosse seguro abrir o canal de novo.
+Antes que a linha da costa sumisse, a pulseira de Rias vibrou. *Vi vocês subirem. O clube e a casa do Issei estão bem. Avisem quando chegarem.*
+
+Rias respondeu a Sona que Sirzechs guiava a nave. Assim que fosse seguro reabrir o canal, mandaria notícias.
 
 **Issei:**
 
@@ -174501,9 +174507,9 @@ A pulseira de Rias vibrou antes de a costa desaparecer. Uma mensagem de Sona esp
 
 **Rias:**
 
-— Ficou. E ainda está cuidando de Kuoh enquanto a gente viaja. Quando voltarmos, vou contar tudo sem fazer ela arrancar cada detalhe de mim.
+— Ficou. E continua cuidando de Kuoh por nós. Na volta, vou contar tudo sem fazer a Sona arrancar cada detalhe de mim.
 
-A Asia encostou as mãos no vidro.
+Asia pousou as duas mãos no vidro.
 
 **Asia:**
 
@@ -174513,15 +174519,17 @@ A Asia encostou as mãos no vidro.
 
 — Lá em cima sempre tem.
 
-Ele tinha descido da ponte com a Sylvie, para ficar com o grupo no convés quatro durante a travessia. O Price tinha pedido. "Eles vão ter medo. Fica com eles."
+Arthur e Sylvie tinham descido da ponte com eles a pedido de Price. “Eles vão ter medo. Fica com eles.”
 
-Não estavam só eles. A sala grande do convés quatro estava cheia. A família do Arthur, que a Rias ainda não tinha conhecido direito: uma mulher com uma caneca de chá, e um homem grande, de ombros largos, sentado no sofá com a Ellie no colo. Um urso enorme, do tamanho de um carro, deitado no tapete, que fez a Koneko parar na porta e o Gasper se esconder atrás da Koneko. O Elijah, encostado no urso, com a fita rosa no pulso. A Tessia, de pé, do lado da janela. O Kezess e o Windsom, perto do vaso da planta prateada, o Windsom regando de nervoso.
+A sala grande estava cheia. Rias mal tivera tempo de conhecer os pais de Arthur. Alice segurava uma caneca de chá. Reynolds, grande e largo de ombros, estava no sofá com Ellie no colo.
+
+No tapete, um urso do tamanho de um carro. Ao entrar, Koneko tinha parado em seco e Gasper se escondera atrás dela. Elijah, com a fita rosa no pulso, descansava encostado no animal. Tessia estava à janela. Perto de Kezess, Windsom descontava o nervosismo no regador, para benefício duvidoso da planta prateada.
 
 **Ellie:**
 
 — Asia-nee! Vem cá! Senta com a Boo!
 
-A Asia olhou para o urso. O urso olhou para a Asia. Bocejou. Tinha dentes do tamanho de dedos.
+Asia e o urso se entreolharam. Ele bocejou, revelando dentes do tamanho de dedos.
 
 **Asia:**
 
@@ -174533,13 +174541,13 @@ A Asia olhou para o urso. O urso olhou para a Asia. Bocejou. Tinha dentes do tam
 
 ### O corredor
 
-Na ponte, o Shockwave falou. E a voz dele saiu em todos os conveses ao mesmo tempo, plana, calma, sem pressa.
+Da ponte, a voz calma e uniforme de Shockwave chegou a todos os conveses ao mesmo tempo.
 
 **Shockwave:**
 
-— Entrada no corredor em trinta segundos. Rota calculada a partir da referência fornecida pelo senhor Lúcifer. Às pessoas do convés quatro, que eu sei que estão na janela grande: as formas ao fundo não são hostis. Não estão interessadas em nós.
+— Entrada no corredor em trinta segundos. Rota calculada a partir da referência do senhor Lúcifer. Aos ocupantes do convés quatro, que sei que estão junto à janela grande, informo que as formas ao fundo não são hostis. Não têm interesse em nós.
 
-O Kiba olhou para o Arthur.
+Kiba se voltou para Arthur.
 
 **Kiba:**
 
@@ -174553,21 +174561,23 @@ O Kiba olhou para o Arthur.
 
 — Dez segundos.
 
-A Rias pegou a mão do Issei sem perceber.
+Sem se dar conta, Rias pegou a mão de Issei.
 
 **Shockwave:**
 
 — Entrando.
 
-O céu preto, cheio de estrelas, rasgou.
+O céu estrelado se rasgou.
 
-Não teve barulho. Não teve tranco. Só, de repente, no lugar das estrelas, outra coisa. Uma estrada. Um corredor comprido, sem fim, feito de alguma coisa que não era luz e não era escuro. As paredes do corredor se mexiam como água vista de baixo. Cores que o Issei não sabia o nome passavam devagar por elas, em faixas. E, longe, muito longe, do lado de fora do corredor, no fundo, umas formas.
+Issei não ouviu nada. Nem sequer sentiu um solavanco. Onde um instante antes brilhavam estrelas, agora se abria uma estrada sem fim, um corredor feito de algo entre a luz e a escuridão. As paredes ondulavam como a superfície da água vista por quem mergulha. Faixas de cores que ele não saberia nomear deslizavam por elas.
 
-Grandes. Enormes. Maiores que a nave. Lentas. Passando, sem pressa, como baleias no fundo do mar. Sem rosto. Sem olho. Sem nada que o Issei pudesse chamar de corpo.
+E muito longe, para além das paredes, lá estavam as formas.
 
-Não estavam interessadas na nave. O Shockwave tinha razão. Elas passavam e não viravam.
+Maiores que a própria Infinity, passavam com a lentidão de baleias no fundo do mar. Issei procurou em vão um rosto, um olho, qualquer contorno que pudesse chamar de corpo.
 
-A Asia segurou o crucifixo pequeno que trazia no pescoço. A Xenovia segurou o cabo da Durandal. A Koneko segurou a manga do Gasper. O Gasper segurou a manga da Koneko. Ninguém sabia quem estava segurando quem.
+Shockwave tinha razão. Nenhuma delas se voltou para a nave.
+
+Asia fechou a mão sobre o crucifixo que trazia ao pescoço. Xenovia segurou o cabo da Durandal. Koneko e Gasper se agarraram cada um à manga do outro. Difícil saber qual dos dois amparava quem.
 
 **Akeno (baixinho):**
 
@@ -174583,15 +174593,15 @@ A Asia segurou o crucifixo pequeno que trazia no pescoço. A Xenovia segurou o c
 
 **Tessia:**
 
-— Algumas vezes. Na primeira, a gente saiu do nosso mundo para vir até o de vocês. Ninguém dormiu.
+— Algumas vezes. Na primeira, deixamos nosso mundo pra ir até o de vocês. Ninguém conseguiu dormir.
 
-O Elijah, encostado no urso, fechou os olhos. Respirou devagar. Quatro para dentro. Quatro parado. Quatro para fora. O Issei reparou e, sem saber por quê, fez igual.
+Apoiado no urso, Elijah fechou os olhos. Inspirou contando até quatro, reteve o ar por mais quatro tempos e soltou em outros quatro. Quando percebeu, Issei respirava junto com ele.
 
 ### O Lúcifer guia
 
-Na ponte, o Sirzechs estava de pé do lado da mesa de metal, com as duas mãos em cima do mapa, e o círculo vermelho aceso embaixo delas.
+Na ponte, o círculo vermelho permanecia aceso sob as mãos de Sirzechs, espalmadas sobre o pergaminho.
 
-Ele estava suando. O Price, do lado, reparou. A testa molhada. O maxilar apertado. A camisa branca grudada nas costas.
+A seu lado, Price reparou no suor que lhe escorria pela testa. O maxilar do Lúcifer estava tenso e a camisa branca já se colava às costas.
 
 **Price:**
 
@@ -174599,7 +174609,7 @@ Ele estava suando. O Price, do lado, reparou. A testa molhada. O maxilar apertad
 
 **Sirzechs:**
 
-— É longe. E é grande. Eu nunca levei uma coisa desse tamanho por um caminho desses.
+— É longe, capitão. Nunca guiei uma coisa desse tamanho por um caminho desses.
 
 **Price:**
 
@@ -174609,11 +174619,11 @@ Ele estava suando. O Price, do lado, reparou. A testa molhada. O maxilar apertad
 
 — Que consolo.
 
-No painel, o Arthur olhava para uma tela onde uma linha azul corria por dentro de um desenho do corredor. De vez em quando a linha tremia, e o Arthur mexia em alguma coisa, e a linha voltava ao lugar.
+No convés quatro, Arthur acompanhava pelo painel ligado à ponte o traçado do corredor. Uma linha azul corria por dentro dele. A cada oscilação, os dedos de Arthur se moviam sobre os controles e a linha voltava ao lugar.
 
 **Arthur:**
 
-— Shockwave. A referência do senhor Lúcifer está puxando para a esquerda.
+— Shockwave, a referência do senhor Lúcifer está puxando pra esquerda.
 
 **Shockwave:**
 
@@ -174623,21 +174633,21 @@ No painel, o Arthur olhava para uma tela onde uma linha azul corria por dentro d
 
 — Não. Esquerda está certo.
 
-O Shockwave virou o olho para ele.
+Na ponte, o olho amarelo girou para Sirzechs.
 
 **Sirzechs:**
 
-— Tem uma corrente ali. Atravessando. A gente usa para ir mais rápido. Confia em mim.
+— Tem uma corrente cruzando por ali. É a que usamos pra ganhar velocidade. Confia em mim.
 
-O olho amarelo ficou parado nele um instante.
+Por um instante, o olho se manteve fixo no Lúcifer.
 
 **Shockwave:**
 
 — Corrigindo de volta.
 
-A nave virou. Devagar. Para a esquerda. E o corredor em volta mudou de cor, ficou mais vermelho, mais roxo, e a nave ganhou velocidade. Sem tranco. Só mais rápido.
+A Infinity descreveu uma curva suave à esquerda. Faixas de vermelho e roxo se adensaram nas paredes do corredor. Sem que se sentisse um tranco, começaram a passar mais depressa.
 
-O Sirzechs sorriu, suado.
+Com o rosto banhado de suor, Sirzechs sorriu.
 
 **Sirzechs:**
 
@@ -174647,7 +174657,7 @@ O Sirzechs sorriu, suado.
 
 — Anotado.
 
-No degrau de cima, o Azazel, que não tinha conseguido ficar longe das telas, olhava a linha azul com a cara mais feliz do mundo.
+Azazel não conseguira se afastar das telas da ponte. Do degrau de cima, acompanhava o curso da linha azul com um sorriso de pura felicidade.
 
 **Azazel:**
 
@@ -174667,19 +174677,19 @@ No degrau de cima, o Azazel, que não tinha conseguido ficar longe das telas, ol
 
 ### Os gigantes
 
-No meio da travessia, a nave balançou.
+A meio caminho, a Infinity balançou.
 
-Não muito. Um pouco. Como um barco quando passa a onda de outro barco. As xícaras na mesa do convés quatro tremeram. O vaso da planta prateada balançou, e o Windsom segurou com as duas mãos. A Ellie riu, porque achou divertido.
+Foi leve, como o embalo de um barco ao receber a onda de outro. No quatro, a porcelana das xícaras tilintou sobre a mesa. Windsom agarrou o vaso da planta prateada com as duas mãos. Ellie achou a maior graça.
 
 **Shockwave:**
 
 — Turbulência lateral. Uma corrente cruzando o corredor. Nada fora do previsto.
 
-Pela câmera interna, numa tela pequena do lado da janela do convés quatro que o Arthur ligou para o grupo ver, apareceu o corredor da quilha. Lá embaixo, no fundo da nave. E, no meio dele, de pé, de costas para a câmera, o Optimus. Com as duas mãos espalmadas na parede de metal. Segurando. Do outro lado, o BT, com o Cooper dentro, de olho azul aceso, fazendo a mesma coisa.
+Arthur chamou a imagem de uma câmera interna na telinha ao lado da janela. Era o corredor da quilha, no fundo da nave. De costas para a câmera, Optimus firmava as duas mãos abertas contra a parede de metal. Do outro lado, BT fazia o mesmo, o olho azul aceso, Cooper a bordo.
 
-Dois gigantes segurando uma nave do tamanho de uma cidade com as mãos.
+Dois gigantes sustentando com as mãos uma nave do tamanho de uma cidade.
 
-O Kiba ficou olhando para a tela sem piscar.
+Kiba não conseguia desviar os olhos da tela.
 
 **Kiba:**
 
@@ -174693,7 +174703,7 @@ O Kiba ficou olhando para a tela sem piscar.
 
 — Por quê? A nave não aguenta sozinha?
 
-O Arthur pensou.
+Arthur levou um momento para escolher as palavras.
 
 **Arthur:**
 
@@ -174701,7 +174711,7 @@ O Arthur pensou.
 
 ### Um desvio pequeno
 
-O balançar passou, mas a nave não voltou imediatamente ao curso. A linha azul na tela do Arthur se curvou para baixo, desenhando uma barriga funda no meio da rota.
+As xícaras se aquietaram, mas a Infinity demorava a retomar o curso. Na tela diante de Arthur, a linha azul afundou numa curva pronunciada.
 
 **Arthur:**
 
@@ -174709,13 +174719,13 @@ O balançar passou, mas a nave não voltou imediatamente ao curso. A linha azul 
 
 **Shockwave:**
 
-— Uma corrente lateral está puxando a seção traseira. A correção automática vai compensar em quatro minutos.
+— Uma corrente lateral arrasta a popa. A correção automática deve compensar o desvio em quatro minutos.
 
 **Sirzechs:**
 
-— Não é a mesma corrente de antes. Esta está empurrando contra a direção do fluxo.
+— É outra corrente. Essa empurra a nave contra o fluxo.
 
-O Slayer entrou na ponte com o capacete preso debaixo do braço. Não correu. Mas todos abriram espaço para ele sem precisar receber ordem.
+Na ponte, todos abriram passagem para Slayer, que entrou sem pressa, o capacete debaixo do braço.
 
 **Slayer:**
 
@@ -174731,9 +174741,9 @@ O Slayer entrou na ponte com o capacete preso debaixo do braço. Não correu. Ma
 
 **Sirzechs:**
 
-— Consigo sentir a rota, mas ela está se partindo em duas. Uma delas volta para o caminho certo. A outra vai nos jogar para longe.
+— Ainda sinto a rota, mas ela se divide em duas. Um caminho nos põe de volta no curso. O outro vai nos levar pra longe.
 
-O Azazel se inclinou sobre o painel, sem tocar em nada.
+Azazel se debruçou sobre o painel sem encostar em nada.
 
 **Azazel:**
 
@@ -174745,9 +174755,9 @@ O Azazel se inclinou sobre o painel, sem tocar em nada.
 
 **Slayer:**
 
-— Então ninguém escolhe pela tela. Sirzechs, descreve o que sente. Shockwave, compara com os dados. Arthur, marca as duas possibilidades. Price, confirma se todos os conveses estão estáveis.
+— Então ninguém vai escolher pela tela. Sirzechs, me diga o que sente. Shockwave, confira com os dados. Arthur, marque as duas rotas. Price, veja se todos os conveses estão estáveis.
 
-Não houve grito nem corrida. As pessoas só começaram a trabalhar. O Slayer parou ao lado da mesa, perto o bastante para ouvir o Sirzechs e longe o bastante para não ocupar o lugar dele.
+Enquanto chegavam as primeiras confirmações pelo canal, Slayer se aproximou da mesa. Ficou ao alcance da voz de Sirzechs, deixando o mapa todo para ele.
 
 **Sirzechs:**
 
@@ -174759,7 +174769,7 @@ Não houve grito nem corrida. As pessoas só começaram a trabalhar. O Slayer pa
 
 **Azazel:**
 
-— Consigo ver um pulso na outra. A cada três segundos. Parece uma onda estacionária.
+— Na outra eu vejo um pulso de três em três segundos. Parece uma onda estacionária.
 
 **Slayer:**
 
@@ -174771,25 +174781,25 @@ Não houve grito nem corrida. As pessoas só começaram a trabalhar. O Slayer pa
 
 **Slayer:**
 
-— Shockwave, reduz para os motores auxiliares. Arthur, deixa a rota pronta. Quando o Sirzechs der o sinal, a gente cruza.
+— Shockwave, passe pros motores auxiliares. Arthur, prepare a rota. A gente cruza ao sinal de Sirzechs.
 
 **Shockwave:**
 
 — Reduzindo. Velocidade mínima segura em nove segundos.
 
-Sirzechs fechou os olhos. O brilho vermelho do mapa se estreitou sob suas mãos. O silêncio na ponte não era medo; era a atenção de uma equipe esperando o momento exato de agir.
+Sirzechs fechou os olhos. A faixa de luz vermelha sob suas mãos se estreitou. Na ponte e no painel do convés quatro, todos aguardavam a voz dele.
 
 **Sirzechs:**
 
 — Agora. Um pouco para a direita. Não, segura. Mais um palmo... aí.
 
-O Arthur moveu o controle. O corredor escorregou ao redor da Infinity. Por uma fração de segundo, as estrelas do outro lado das paredes pareceram correr para trás. A linha azul endireitou.
+Arthur moveu o controle. O corredor deslizou em torno da Infinity e, por uma fração de segundo, as estrelas além das paredes pareceram correr para trás. A linha azul se endireitou.
 
 **Shockwave:**
 
 — Curso estabilizado. A corrente contrária está atrás de nós.
 
-O Price confirmou pelo rádio que ninguém se machucara. Nos conveses, as xícaras tinham parado de tremer. O Slayer olhou para Sirzechs.
+Pelo rádio, Price confirmou que ninguém se machucara. Nos conveses, as xícaras estavam de novo em repouso. Slayer se voltou para Sirzechs.
 
 **Slayer:**
 
@@ -174799,9 +174809,11 @@ O Price confirmou pelo rádio que ninguém se machucara. Nos conveses, as xícar
 
 — Boa equipe.
 
-— É assim que funciona — disse o Slayer. — Você aponta o caminho. A gente ajuda a nave a chegar lá.
+**Slayer:**
 
-Sirzechs respirou fundo e riu, aliviado.
+— É assim que funciona. Você aponta o caminho. A gente ajuda a nave a chegar lá.
+
+Sirzechs respirou fundo. O alívio saiu numa risada.
 
 **Sirzechs:**
 
@@ -174815,7 +174827,7 @@ Sirzechs respirou fundo e riu, aliviado.
 
 — E sem pauta. Se chamar de surpresa, o Soap aparece com uma faixa.
 
-O canal abriu, como se Soap tivesse ouvido o próprio nome.
+O canal se abriu no mesmo instante.
 
 **Soap (pelo comunicador):**
 
@@ -174825,11 +174837,11 @@ O canal abriu, como se Soap tivesse ouvido o próprio nome.
 
 — Ninguém perguntou, MacTavish.
 
-Na ponte, alguém riu. A pressão diminuiu sem que ninguém fingisse que o risco não existira. O Issei, acompanhando o relato no monitor do convés quatro, percebeu que era isso que o Slayer fazia: deixava cada pessoa cumprir sua parte e não tentava carregar a nave inteira nas costas.
+Alguém riu na ponte. Pelo monitor do quatro, Issei acompanhara a manobra inteira. À primeira vista, parecera que Slayer ia assumir os controles. No fim, quem mantivera as mãos no mapa fora Sirzechs. Os dedos na tela ali ao lado eram os de Arthur. Issei começava a entender como o comandante dividia aquele peso.
 
 ### A sala comum
 
-Quando o alerta de corrente foi encerrado, o Arthur levou o grupo para a sala comum do convés quatro. Não era uma ordem para relaxarem; era só o jeito mais fácil de manter todos por perto enquanto a ponte terminava os ajustes. Uma mesa comprida ocupava o centro da sala, coberta por mapas, canecas diferentes e uma caixa de ferramentas que alguém esquecera ali.
+Encerrado o alerta de corrente, Arthur reuniu os visitantes na sala comum do quatro. Assim ficariam juntos até a ponte terminar os ajustes. Sobre a mesa comprida no centro da sala espalhavam-se mapas, canecas de todo tipo e uma caixa de ferramentas esquecida.
 
 **Kiba:**
 
@@ -174855,11 +174867,11 @@ Quando o alerta de corrente foi encerrado, o Arthur levou o grupo para a sala co
 
 — Era para ouvir.
 
-O Dante puxou uma cadeira ao contrário e sentou com os braços cruzados sobre o encosto.
+Dante virou uma cadeira ao contrário e se sentou com os braços cruzados no encosto.
 
 **Dante:**
 
-— Para registro, a ferramenta estava errada porque alguém guardou a chave inglesa no lugar das chaves de fenda.
+— Só pra constar, alguém guardou a chave inglesa no lugar das chaves de fenda. Foi por isso que eu peguei a ferramenta errada.
 
 **Koneko:**
 
@@ -174869,7 +174881,7 @@ O Dante puxou uma cadeira ao contrário e sentou com os braços cruzados sobre o
 
 — Torna diferente.
 
-Do outro lado, a Sylvie abriu um estojo de primeiros socorros e conferiu os lacres. A Asia se aproximou para ajudar. Não perguntou se podia; esperou a Sylvie olhar para ela e assentir.
+Do outro lado da mesa, Sylvie abriu um estojo de primeiros socorros e começou a conferir os lacres. Asia se aproximou e esperou. Bastou Sylvie erguer os olhos e assentir para que ela se pusesse a ajudar.
 
 **Asia:**
 
@@ -174877,7 +174889,7 @@ Do outro lado, a Sylvie abriu um estojo de primeiros socorros e conferiu os lacr
 
 **Sylvie:**
 
-— Ajudo quando precisam. Cada um tem a sua função, mas aqui ninguém fica parado vendo outra pessoa dar conta de tudo sozinha.
+— Dou uma mão quando precisam. Aqui todo mundo tem sua função, mas ninguém fica assistindo enquanto outra pessoa faz tudo sozinha.
 
 **Asia:**
 
@@ -174885,9 +174897,11 @@ Do outro lado, a Sylvie abriu um estojo de primeiros socorros e conferiu os lacr
 
 **Sylvie:**
 
-— Eu também. Foi uma das primeiras coisas que me fez ficar.
+— Eu também. Foi uma das primeiras coisas que me fizeram querer ficar.
 
-O Issei olhou para as paredes. Tinha fotos presas entre avisos de segurança: uma equipe coberta de graxa, uma mesa cheia de comida, um grupo dormindo no chão depois de alguma missão. Em uma delas, o Slayer aparecia com o visor do capacete erguido, uma caneca numa mão e um pedaço de bolo na outra. Ele estava rindo. Não era um sorriso para a câmera; alguém ao lado tinha dito alguma coisa e ele não conseguira segurar.
+Entre os avisos de segurança na parede, Issei encontrou fotografias. Uma equipe coberta de graxa. Uma mesa farta. Um grupo inteiro dormindo no chão depois de uma missão.
+
+Numa das fotos, Slayer aparecia com o visor erguido, uma caneca numa mão e uma fatia de bolo na outra. Estava rindo. Quem tirara a foto o pegara de surpresa, bem na hora em que alguém ao lado dissera alguma coisa engraçada.
 
 **Issei:**
 
@@ -174921,11 +174935,11 @@ O Issei olhou para as paredes. Tinha fotos presas entre avisos de segurança: um
 
 — Não parece que ele fala pouco com vocês.
 
-O Price apoiou as mãos na mesa.
+Price, que viera da ponte, apoiou as mãos na mesa.
 
 **Price:**
 
-— Ele fala quando tem algo para dizer. E também pergunta. Muita gente só lembra das ordens porque são as partes mais altas de uma missão.
+— Ele fala quando tem o que dizer. E faz perguntas também. As ordens acabam ficando na memória porque, numa missão, são a parte que se ouve mais alto.
 
 **Issei:**
 
@@ -174935,7 +174949,7 @@ O Price apoiou as mãos na mesa.
 
 — Boa ideia.
 
-Ninguém tinha percebido que ele entrara. Trazia duas bandejas, uma com sanduíches e outra com frutas. Colocou as duas na mesa e empurrou uma para o lado do grupo da Rias.
+Ninguém o vira entrar. Trazia duas bandejas, uma de sanduíches e outra de frutas. Pousou as duas na mesa e empurrou uma para perto dos visitantes.
 
 **Slayer:**
 
@@ -174945,11 +174959,11 @@ Ninguém tinha percebido que ele entrara. Trazia duas bandejas, uma com sanduíc
 
 — Obrigada.
 
-O Slayer indicou o estojo aberto.
+Slayer apontou para o estojo aberto.
 
 **Slayer:**
 
-— A Sylvie está montando um kit para deixar com vocês durante a chegada. Remédios, água, cobertor. Se faltar alguma coisa, a gente busca.
+— Sylvie está preparando um kit pra vocês terem à mão na chegada. Remédios, água, cobertor. Se faltar alguma coisa, a gente vai buscar.
 
 **Rias:**
 
@@ -174959,13 +174973,13 @@ O Slayer indicou o estojo aberto.
 
 — Não. A gente se preparou para perguntar o que falta.
 
-O Issei pegou um sanduíche. A Koneko pegou dois. A Ellie acordou de novo e anunciou que o dela precisava ter geleia. A sala comum se encheu de conversa, e o espaço entre visitantes e tripulação ficou um pouco menor.
+Issei pegou um sanduíche. Koneko ficou com dois. Ellie acordou de um cochilo para avisar que o dela precisava de geleia. As conversas se cruzavam sobre a mesa e já era difícil distinguir quem servia e quem era visita.
 
 **Deadpool:**
 
-— Então é oficial: a viagem interdimensional inclui lanche. A Baluarte continua sendo a organização mais civilizada do multiverso.
+— Agora é oficial. A viagem interdimensional inclui lanche. A Baluarte continua sendo a organização mais civilizada do multiverso.
 
-Ele apareceu na porta usando um avental que dizia *cozinha sob protesto*. A Sylvie olhou para o avental, depois para a bandeja vazia na mão dele.
+Deadpool surgiu à porta com um avental onde se lia *cozinha sob protesto*. Sylvie leu a inscrição e baixou os olhos para a bandeja vazia que ele trazia.
 
 **Sylvie:**
 
@@ -174999,13 +175013,13 @@ Ele apareceu na porta usando um avental que dizia *cozinha sob protesto*. A Sylv
 
 — Oito provas pequenas.
 
-O Gasper espiou por cima do ombro da Koneko. Deadpool baixou a voz e apontou para a caixa que ela segurava.
+Gasper espiou por cima do ombro de Koneko. Ao ver a caixa nas mãos dela, Deadpool baixou a voz.
 
 **Deadpool:**
 
-— Você quer que eu leve um prato até a caixa? Posso deixar do lado de fora. Sem obrigação social, sem discurso de boas-vindas e sem obrigar ninguém a sair.
+— Quer que eu leve um prato até a caixa? Deixo do lado de fora. Sem discurso de boas-vindas, sem compromisso social e sem precisar sair.
 
-O Gasper pensou. Depois assentiu.
+Gasper considerou a proposta e assentiu.
 
 **Gasper:**
 
@@ -175015,7 +175029,7 @@ O Gasper pensou. Depois assentiu.
 
 — Eu sabia que você era uma pessoa de cultura.
 
-Ele colocou um pedaço de bolo num prato e deixou perto da caixa, sem tentar espiar lá dentro. A Koneko pegou um garfo para o Gasper e voltou ao lugar. A Rias acompanhou a troca em silêncio.
+Deadpool deixou uma fatia de bolo num prato ao lado da caixa sem tentar olhar lá dentro. Koneko foi buscar um garfo para Gasper. Rias observou tudo em silêncio.
 
 **Rias:**
 
@@ -175029,15 +175043,15 @@ Ele colocou um pedaço de bolo num prato e deixou perto da caixa, sem tentar esp
 
 — Eu quis dizer esperar a pessoa decidir.
 
-Deadpool ficou sério por um segundo. O tom brincalhão não desapareceu; só deu lugar a algo mais cuidadoso.
+O cuidado com que Deadpool respondeu surpreendeu Rias tanto quanto a demora dele em fazer outra piada.
 
 **Deadpool:**
 
 — A nave tem espaço para todo mundo. Às vezes a pessoa precisa de um minuto para acreditar nisso.
 
-O Slayer não comentou. Só colocou uma caneca de chá perto da Asia e perguntou se ela queria açúcar. A resposta foi um sorriso tímido. Para a tripulação, eram gestos pequenos. Para os visitantes, eram sinais de que a viagem não exigia que ninguém fingisse estar confortável.
+Ao lado deles, Slayer deixou uma caneca de chá perto de Asia e quis saber se ela aceitava açúcar. Em resposta, ganhou um sorriso tímido. Aos poucos, os visitantes iam descobrindo que ali podiam deixar transparecer até o desconforto.
 
-O comunicador de Price chiou com uma confirmação do convés quatro: todos os passageiros estavam bem, as luzes estavam estáveis, e a corrente tinha ficado para trás. Price respondeu com um agradecimento, depois guardou o aparelho.
+O comunicador de Price chiou. A equipe do quatro confirmava que todos estavam bem, a iluminação se mantinha estável e a corrente ficara para trás. Price agradeceu e guardou o aparelho.
 
 **Issei:**
 
@@ -175055,13 +175069,13 @@ O comunicador de Price chiou com uma confirmação do convés quatro: todos os p
 
 — Não resolveu.
 
-Ela puxou a bandeja para longe dele. A risada que veio da sala foi baixa, mas espalhou-se por todos os cantos. Pela janela, o corredor continuava a passar. Dentro, a Infinity parecia menos uma nave enorme atravessando mundos e mais uma casa cheia de gente esperando a próxima conversa.
+Koneko puxou a bandeja para longe dele. Uma risada baixa se espalhou pela sala. Do outro lado da janela, as cores do corredor seguiam seu curso. Ali à mesa, entre o bolo e as canecas, Issei quase se sentia em casa.
 
 ### Lá embaixo
 
-Em Kuoh, na sala do rádio do prédio velho, a Sona Sitri estava sentada na frente do painel com o fone na cabeça.
+Em Kuoh, Sona Sitri acompanhava a partida de fones nos ouvidos, diante do painel da sala do rádio no prédio velho.
 
-Ela tinha ido para lá às nove da manhã, como fazia todo dia. Para conferir. Tinha anotado no caderno, com a letra certinha:
+Chegara às nove para a conferência diária. Na página aberta do caderno, três linhas na letra meticulosa de sempre.
 
 *9:12. Linha direta. Silêncio.*
 
@@ -175069,47 +175083,47 @@ Ela tinha ido para lá às nove da manhã, como fazia todo dia. Para conferir. T
 
 *9:47. Estalo. Nenhum.*
 
-Às dez e vinte e três, a agulha do painel principal, a que mostrava a faixa da nave, a que tinha ficado tremendo baixinho, fraca, quase nada, todos os dias desde que o Gasper e ela tinham achado a frequência, parou.
+Às dez e vinte e três, Sona percebeu o que faltava no painel principal. Desde o dia em que ela e Gasper encontraram a frequência da Infinity, a agulha daquela faixa tremia de leve, quase nada, mas tremia.
 
-Não caiu. Não pulou. Parou. Ficou no zero.
+Agora repousava no zero.
 
-A Sona olhou para ela.
+Sona esperou.
 
-Bateu no vidro com a ponta da caneta. A agulha não mexeu.
+Bateu de leve no vidro com a ponta da caneta. Nada.
 
-Trocou de faixa. Voltou. Zero.
+Mudou de faixa e voltou. Zero.
 
-Ela tirou o fone. Levantou. Saiu da sala do rádio. Subiu a escada estreita até o telhado do prédio velho. Lá em cima, a antena da Akeno, fininha, continuava apontada para o mar. Para o lugar onde, durante um mês, todo mundo tinha olhado sem ver nada.
+Tirou os fones e subiu pela escada estreita até o telhado do prédio velho. A antena fininha de Akeno continuava apontada para o mar, para o lugar onde, durante um mês, todos tinham procurado alguma coisa sem conseguir vê-la.
 
-A Sona ficou de pé do lado da antena. Olhou para o céu.
+Sona parou ao lado da antena e ergueu o rosto.
 
-Era o mesmo céu. Azul. Com umas nuvens brancas, devagar. Um avião comercial passando bem alto, deixando um risco.
+O mesmo azul, umas nuvens brancas à deriva e o risco deixado por um avião comercial bem no alto.
 
-Ela nunca tinha visto a nave. A camuflagem escondia tudo. O céu sempre tinha parecido vazio.
+Com a camuflagem da Infinity, Sona nunca chegara a ver a nave. Aquele pedaço de céu sempre parecera vazio.
 
-Mas agora estava vazio de verdade.
+Agora estava vazio de verdade.
 
-A Sona não sabia explicar como sabia. Não era magia. Não era nada que o painel mostrasse. Era só uma coisa no peito. A mesma coisa que se sente quando se entra numa casa onde uma pessoa morou muito tempo, e a pessoa foi embora, e os móveis ainda estão lá, mas a casa está diferente.
+Sona conhecia aquela sensação no peito. Era como entrar na casa de alguém que acabara de ir embora depois de morar ali muitos anos. Os móveis continuavam nos mesmos lugares e ainda assim se sentia a falta da pessoa assim que se abria a porta. Para isso, dispensava a magia e a agulha do painel.
 
-O céu de Kuoh estava diferente.
+O céu de Kuoh tinha mudado.
 
-Ela ficou ali um tempo. Depois tirou o celular do bolso e mandou uma mensagem para a Rias. Sabia que não ia chegar. Mandou mesmo assim.
+Depois de um tempo, tirou o celular do bolso e escreveu a Rias. Sabia que a mensagem não chegaria. Enviou mesmo assim.
 
 *O céu está vazio. Vazio de verdade. Boa viagem. Volta inteira.*
 
-E desceu para a sala do rádio. Sentou na frente do painel. Pôs o fone. E anotou no caderno:
+Desceu à sala do rádio, recolocou os fones e registrou no caderno o horário da partida.
 
 *10:23. A agulha parou. Eles foram.*
 
-Ficou olhando a linha muito tempo. Depois, embaixo, com a letra um pouco menos certinha que o normal, escreveu mais uma:
+Releu a frase várias vezes. Acrescentou mais uma linha, um pouco menos caprichada que de costume.
 
 *Torre Kuoh continua na escuta.*
 
 ### A janela
 
-No convés quatro, a Rias estava de pé na janela enorme, olhando o corredor entre os mundos passar.
+No convés quatro, Rias acompanhava pela janela enorme o movimento do corredor entre os mundos.
 
-O Issei estava do lado dela. A Akeno do outro. Atrás deles, a sala cheia. A Ellie dormindo no colo do pai. A Asia encostada na Boo, que tinha deixado e agora roncava. O Gasper e a Koneko sentados no chão, perto da Tessia. A Xenovia com a Durandal atravessada nos joelhos, limpando a lâmina com um pano, devagar, sem precisar. O Kiba conversando baixinho com o Elijah sobre respiração.
+Tinha Issei de um lado e Akeno do outro. Atrás deles, Ellie voltara a dormir no colo do pai. Boo aceitara Asia como companhia e agora roncava com a menina encostada nela. Gasper e Koneko estavam no chão, perto de Tessia. Com a Durandal atravessada nos joelhos, Xenovia passava um pano na lâmina já limpa. Kiba conversava em voz baixa com Elijah sobre respiração.
 
 **Rias:**
 
@@ -175131,7 +175145,7 @@ O Issei estava do lado dela. A Akeno do outro. Atrás deles, a sala cheia. A Ell
 
 — E agora eu estou levando eles para a casa dos meus pais.
 
-O Issei pensou nisso.
+Issei tentou imaginar a recepção.
 
 **Issei:**
 
@@ -175145,13 +175159,13 @@ O Issei pensou nisso.
 
 — Não. Eles. A Baluarte. Do Submundo.
 
-A Rias ficou quieta um tempo. Olhando as formas enormes passando lá no fundo, devagar, sem interesse.
+Rias acompanhou por um tempo a passagem das formas imensas, ainda indiferentes à nave.
 
 **Rias:**
 
-— Eu acho que ele já foi a um lugar de demônios e não foi legal. Para os demônios. E eu acho que ele disse "blz" mesmo assim.
+— Ele já esteve num lugar de demônios e não foi legal. Pros demônios. Mesmo assim, ouvi ele dizer “blz”.
 
-Ela sorriu.
+Um sorriso lhe veio aos lábios.
 
 **Rias:**
 
@@ -175161,9 +175175,9 @@ Ela sorriu.
 
 — Saída do corredor em dois minutos. Às pessoas do convés quatro: o céu do outro lado é roxo. É normal. Não é um defeito na janela.
 
-A Rias riu.
+Rias riu do aviso.
 
-O aviso também fez a sala se mexer. A Tessia recolheu o vaso prateado, e o Windsom se ofereceu para levá-lo, embora ela dissesse que conseguia sozinha. Ellie acordou com o anúncio e perguntou se o céu roxo era porque alguém tinha derramado suco no universo. O pai dela respondeu que, se fosse, a Infinity já teria mandado uma equipe de limpeza.
+Em volta dela, a sala despertou. Tessia recolheu o vaso prateado e Windsom se ofereceu para carregá-lo, apesar dos protestos dela de que dava conta sozinha. Ellie acordou querendo saber se o céu era roxo porque alguém derramara suco no universo. Reynolds explicou que, nesse caso, a Infinity já teria mandado uma equipe de limpeza.
 
 **Gasper:**
 
@@ -175181,9 +175195,9 @@ O aviso também fez a sala se mexer. A Tessia recolheu o vaso prateado, e o Wind
 
 — Aí continua roxo.
 
-Gasper pensou, sério, e assentiu. A Xenovia guardou o pano que usava para limpar a Durandal e prendeu a arma na cinta, como tinham combinado. A Akeno ofereceu chá à mulher do Arthur. A Asia verificou se Ellie queria se sentar perto da janela quando saíssem. As pequenas gentilezas foram ocupando o espaço entre a nave e o mundo novo.
+Gasper refletiu sobre aquilo com toda a seriedade e concordou. Xenovia guardou o pano e prendeu a Durandal à cintura, como combinado. Akeno ofereceu chá a Alice. Asia quis saber se Ellie gostaria de se sentar junto à janela para a chegada.
 
-Quando o corredor começou a clarear, a Rias chamou o Issei para perto. Não precisou dizer nada. Ele ficou ao lado dela, e juntos esperaram o primeiro pedaço do Submundo aparecer.
+À medida que o corredor clareava, Rias fez sinal para Issei se achegar. Os dois esperaram em silêncio pelo primeiro vislumbre do Submundo.
 
 <!-- fim do capítulo 42 -->
 

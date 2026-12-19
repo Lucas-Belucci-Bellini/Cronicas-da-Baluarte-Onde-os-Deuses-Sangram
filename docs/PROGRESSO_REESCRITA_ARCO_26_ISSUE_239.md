@@ -8,8 +8,8 @@ Referências: [#239](https://github.com/Lucas-Belucci-Bellini/Cronicas-da-Baluar
 - Fase 1 integrada no PR #253. Fase 2 em revisão no PR #263.
 - Branch: `codex/issue-239-reescrita`.
 - Fase 1 concluída com 30/30 capítulos reescritos e conferidos contra `dea9908`. As revisões de 19–21 mantêm a reescrita do PR #241 e corrigem detalhes de continuidade.
-- Fase 2: 10/30 (31–60).
-- Acumulado de 40/60 capítulos reescritos e conferidos.
+- Fase 2: 12/30 (31–60).
+- Acumulado de 42/60 capítulos reescritos e conferidos.
 - Comentários da issue #239 estabelecem ainda fases 3 (61–90), 4 (91–120) e 5 (121–150), a executar em sequência após conclusão das anteriores.
 
 ## Contagens e commits
@@ -58,6 +58,8 @@ Contagem por tokens separados por espaços em branco, incluindo cabeçalhos e id
 | Capítulo 38 — A porta do porão | 4944 | 4760 | Reescrito e conferido | `9200853` |
 | Capítulo 39 — O dragão e o Slayer | 4494 | 4035 | Reescrito e conferido | `5d83d90` |
 | Capítulo 40 — O convite | 3823 | 3516 | Reescrito e conferido | `5d83d90` |
+| Capítulo 41 — Vamos | 3587 | 3224 | Reescrito e conferido | `ddd4d41` |
+| Capítulo 42 — A travessia | 3597 | 3350 | Reescrito e conferido | `ddd4d41` |
 
 ## Comparação editorial dos capítulos 1–4
 
@@ -134,6 +136,11 @@ Cada original foi lido integralmente antes da substituição. Os nove capítulos
 - **39** — Preservadas a festa e a acolhida de Gasper, a vigília, as perguntas de Ddraig, o aceno lembrado, as dúvidas sobre Kuoh e a promessa de compartilhar provas. Diferenciados reconhecimento do cheiro e desconhecimento de sua origem. O elevador sobe do quatro sem passar pelos andares inferiores e Rias pergunta se Slayer voltará ao salão após ter entrado.
 - **40** — Mantidas a ligação, a distinção entre convite e decisão, a reação de Slayer, a explicação de Price, as conversas das equipes, o direito de Gasper escolher e a mensagem à esposa. A notícia no almoço é marcada como anterior ao chá da tarde. Ajustadas a concordância da contagem de dias e a participação de Sirzechs no aluguel.
 
+## Comparação editorial dos capítulos 41–42
+
+- **41** — Preservados o mapa, a comparação dos mundos, o “Blz”, as reações, a devolução das armas e objetos, o círculo dos Gremory, as orientações e o 43º aceno. Explicitada a ligação entre a descida de Issei pelo armário e a entrega do pergaminho. Sem alteração da hierarquia.
+- **42** — Mantidos os passageiros, as formas ao longe, Sirzechs como guia, as duas correntes, Optimus e BT, o lanche, a escuta de Sona e o aviso de dois minutos. Situado Arthur no painel do quatro em contato com a ponte para evitar sua presença simultânea nos dois locais. Marcada a descida dos visitantes após o aceno.
+
 ## Pendências de continuidade
 
 - O arquivo temporário antigo 22–24 não foi adotado automaticamente: tinha compressões e mudanças factuais em relação ao original.
@@ -141,7 +148,7 @@ Cada original foi lido integralmente antes da substituição. Os nove capítulos
 ## Validação
 
 - Numeração 1–150 íntegra e ordenada.
-- Capítulos 41–150 idênticos byte a byte, nos blobs Git, à base `a9e85e3`.
+- Capítulos 43–150 idênticos byte a byte, nos blobs Git, à base `a9e85e3`.
 - Nenhum outro arco ou arquivo narrativo de equipes alterado neste lote.
 - `git diff --check` passou nos commits narrativos.
 - `npm test --prefix site`: 14/14 após normalizar apenas as quebras de linha da cópia local para o formato LF do Git. A primeira execução com CRLF falhou no extrator do arsenal; o teste da base com LF passou. Não houve correção de código fora do escopo.
@@ -150,4 +157,4 @@ Cada original foi lido integralmente antes da substituição. Os nove capítulos
 
 ## Retomada exata
 
-Continuar pelo 41, Vamos. Sirzechs chega à ponte com o mapa às nove. Conferir a passagem ao 42 e seguir até o 61.
+Retomar no capítulo 43, A chegada. São 10h59 em Kuoh na saída do corredor, dois minutos após o aviso do 42. Prosseguir até a passagem ao 61.
