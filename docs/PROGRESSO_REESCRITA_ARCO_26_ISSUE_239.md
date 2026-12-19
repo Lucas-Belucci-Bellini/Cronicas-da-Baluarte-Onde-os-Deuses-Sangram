@@ -9,8 +9,8 @@ Referências: [#239](https://github.com/Lucas-Belucci-Bellini/Cronicas-da-Baluar
 - Branch: `codex/issue-239-fase-3`.
 - Fase 1 concluída com 30/30 capítulos reescritos e conferidos contra `dea9908`. As revisões de 19–21 mantêm a reescrita do PR #241 e corrigem detalhes de continuidade.
 - Fase 2 concluída: 30/30 (31–60).
-- Fase 3: 2/30 (61–90).
-- Acumulado de 62/90 capítulos reescritos e conferidos.
+- Fase 3: 4/30 (61–90).
+- Acumulado de 64/90 capítulos reescritos e conferidos.
 - Comentários da issue #239 estabelecem ainda fases 3 (61–90), 4 (91–120) e 5 (121–150), a executar em sequência após conclusão das anteriores.
 
 ## Contagens e commits
@@ -81,6 +81,8 @@ Contagem por tokens separados por espaços em branco, incluindo cabeçalhos e id
 | Capítulo 60 — Todo mundo fica sabendo | 3163 | 3174 | Reescrito e conferido | `f142da6` |
 | Capítulo 61 — De volta ao bairro | 3657 | 3681 | Reescrito e conferido | `1db77ce` |
 | Capítulo 62 — Vinte e sete quarteirões e uma planilha | 3484 | 3602 | Reescrito e conferido | `1db77ce` |
+| Capítulo 63 — A assembleia dos vizinhos | 3389 | 3442 | Reescrito e conferido | `686b17e` |
+| Capítulo 64 — A rua da oficina | 3212 | 3353 | Reescrito e conferido | `686b17e` |
 
 ## Comparação editorial dos capítulos 1–4
 
@@ -212,6 +214,11 @@ Cada original foi lido integralmente antes da substituição. Os nove capítulos
 - **61** — A chegada discreta liga a partida do 60 à descoberta dos 27 quarteirões. Preservados a realocação, a intervenção de Jin-Woo, o almoço, os reparos, a visita de Sirzechs ainda por marcar e o mapa do ruído. A pergunta de Rias sobre as memórias ocorre depois de ela e Issei saírem de casa. O caminhão anuncia a equipe na rua, pois os dois também viajaram. A cozinha é da casa Hyoudou.
 - **62** — Preservadas as compras em onze meses, as visitas, a rota de Issei, os custos, os cartões e a revisão do contrato. A oficina passa a ser situada no Setor 2, conforme o mapa. As falas de Wade ligam a surpresa ao orçamento. A autorização de uso comum não resolve a intervenção nas memórias, e a festa ainda depende de votação.
 
+## Comparação editorial dos capítulos 63–64
+
+- **63** — Preservados a escolha da placa, a fiscalização do comando, a rampa, as atas, a ronda, a faixa na chuva, o voto contrário e os uniformes. Os testes substituem recapitulações. O irmão de Marina passa de observador a participante. A referência ao Setor 6 indica o caminho conhecido pela família, sem criar um alojamento civil no distrito militar.
+- **64** — Mantidos o carro azul, o convite sem data, as aulas, a bucha do Vai e Volta, o limite de 40 quilos, as bicicletas, a perua e a recusa de exceções. As repetições sobre segurança dão lugar à diferença entre a primeira volta e o teste com peso. A oficina ganha usos que sobreviverão à exposição.
+
 ## Pendências de continuidade
 
 - O arquivo temporário antigo 22–24 não foi adotado automaticamente: tinha compressões e mudanças factuais em relação ao original.
@@ -219,7 +226,7 @@ Cada original foi lido integralmente antes da substituição. Os nove capítulos
 ## Validação
 
 - Numeração 1–150 íntegra e ordenada.
-- Capítulos 1–60 e 63–150 idênticos byte a byte à base da fase 3 `e6802ad`.
+- Capítulos 1–60 e 65–150 idênticos byte a byte à base da fase 3 `e6802ad`.
 - Nenhum outro arco ou arquivo narrativo de equipes alterado neste lote.
 - `git diff --check` passou nos commits narrativos.
 - `npm test --prefix site`: 14/14 após normalizar apenas as quebras de linha da cópia local para o formato LF do Git. A primeira execução com CRLF falhou no extrator do arsenal; o teste da base com LF passou. Não houve correção de código fora do escopo.
@@ -236,4 +243,4 @@ A revisão segue as issues #237 e #239 e o [mapa da #216](PLANO_ISSUE_216_EVENTO
 
 ## Próximo capítulo da fase 3
 
-Retomar pelo Capítulo 63 — A assembleia dos vizinhos. Conferir a transição do 90 ao 91 sem alterar o 91.
+Retomar pelo Capítulo 65 — Um portal com endereço. Conferir a transição do 90 ao 91 sem alterar o 91.

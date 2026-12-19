@@ -190781,9 +190781,9 @@ Acrescentaram a exigência de aviso prévio e autorização do conselho. A repre
 
 ### A lista de reclamações
 
-A representante dos soldados alojados convocou uma reunião aberta no pátio do Setor 3, com a ajuda de Sona e Rias. A equipe esperava meia dúzia de moradores. Apareceram mais de cem, alguns com cadeiras dobráveis, outros acompanhados de filhos que os visitavam e quase todos com uma lista de perguntas.
+Para a reunião aberta que a representante dos soldados convocara com a ajuda de Sona e Rias, esperavam meia dúzia de vizinhos. Passaram de cem. Pelo pátio do Setor 3, uns abriam cadeiras dobráveis, outros acomodavam os filhos que tinham vindo visitá-los. Quase todo mundo desdobrava uma folha de perguntas.
 
-Deadpool tentou assumir a mesa principal. Price o mandou sentar no fundo. O Slayer ficou de pé perto da saída com a armadura e o equipamento de serviço, mas com o mesmo jeito de quem conseguia ouvir a sala inteira.
+Wade bem que tentou se instalar à mesa principal. Price o despachou para o fundo. Perto da saída, de armadura e equipamento de serviço, Slayer parecia capaz de ouvir até os cochichos da última fila.
 
 **Moradora:**
 
@@ -190791,7 +190791,7 @@ Deadpool tentou assumir a mesa principal. Price o mandou sentar no fundo. O Slay
 
 **Hajime:**
 
-— Só nos dias de entrega. Vamos limitar o horário e a rota.
+— Só em dia de entrega. Vamos acertar por onde passam e até que horas.
 
 **Morador:**
 
@@ -190807,13 +190807,13 @@ Deadpool tentou assumir a mesa principal. Price o mandou sentar no fundo. O Slay
 
 **Price:**
 
-— Continua antes das dez.
+— Mesmo esse acaba o teste antes das dez.
 
-Rias anotou cada resposta como vizinha afetada pelo trânsito e pelo barulho. Sona fez uma coluna para responsáveis e outra para prazos. O Slayer não interrompeu ninguém, mesmo quando a pergunta se repetia. Quando um soldado perguntou se a Baluarte poderia tirá-los dos alojamentos para abrir espaço para o evento, ele respondeu diretamente.
+Rias anotava tudo que dizia respeito ao barulho e ao trânsito que chegavam à casa dos Hyoudou. Ao lado dela, Sona abriu duas colunas, uma para os responsáveis, outra para os prazos. Junto à saída, Slayer escutava até as perguntas repetidas. Pediu a palavra quando um soldado quis saber se teriam de ceder as casas para dar lugar à festa.
 
 **Slayer:**
 
-— As casas pertencem à Baluarte. Mas são o lar de vocês enquanto estiverem alojados aqui. Ninguém vai retirar um morador por causa de uma festa. Mudança de uso ou transferência precisa ser discutida antes com quem mora na casa. Se alguém disser o contrário, fala comigo.
+— A escritura é da Baluarte. Enquanto vocês moram aqui, a casa é de vocês. Ninguém sai de casa por causa de uma festa. Pra mudar o uso dela ou transferir alguém, primeiro temos que ouvir quem mora lá. Se disserem outra coisa, me procurem.
 
 **Morador:**
 
@@ -190821,19 +190821,19 @@ Rias anotou cada resposta como vizinha afetada pelo trânsito e pelo barulho. So
 
 **Slayer:**
 
-— Price, Sona ou a representante do seu setor. Está no acordo que assinamos. A Rias pode levar uma reclamação dos vizinhos de fora, mas a decisão sobre os alojamentos é nossa e de vocês.
+— Procura o Price, a Sona ou a representante do seu setor. Está no acordo. A Rias pode trazer a reclamação de quem mora do lado de fora. Sobre os alojamentos, decidimos nós e vocês.
 
-O homem pareceu surpreso por ele não dizer “minha equipe resolve”. Rias percebeu e acrescentou que os soldados alojados teriam representação nas decisões sobre os espaços compartilhados.
+A julgar pela surpresa do homem, ele esperava ouvir o habitual “minha equipe resolve”. Rias fez questão de lembrar que os soldados alojados também teriam representantes nas decisões sobre os espaços comuns.
 
 ### A votação da placa
 
-No final, Deadpool apresentou três placas. A primeira tinha uma caveira sorridente. A segunda, uma churrasqueira com asas. A terceira dizia simplesmente “Bem-vindos”.
+Encerradas as perguntas, Wade exibiu as três candidatas à entrada do bairro. Na primeira placa, uma caveira sorridente. Na segunda, uma churrasqueira de asas. Na última, apenas um “Bem-vindos”.
 
 **Deadpool:**
 
 — A terceira foi feita sob protesto artístico.
 
-Uma criança levantou a mão.
+Uma mão pequena se levantou entre as cadeiras.
 
 **Criança:**
 
@@ -190843,7 +190843,7 @@ Uma criança levantou a mão.
 
 — As outras crianças podem votar também.
 
-Depois de uma votação barulhenta, a placa simples venceu por pouco. Deadpool guardou as outras duas debaixo do braço.
+Por uma margem apertada, depois de uma barulheira e tanto, venceu o “Bem-vindos”. Deadpool recolheu as duas derrotadas debaixo do braço.
 
 **Price:**
 
@@ -190853,11 +190853,11 @@ Depois de uma votação barulhenta, a placa simples venceu por pouco. Deadpool g
 
 — Vou pendurar na minha garagem. Aqui é democracia. Na minha garagem é ditadura estética.
 
-O Slayer quase sorriu. A moradora que reclamara dos caminhões percebeu e sorriu também.
+A moradora que perguntara pelos caminhões pescou o começo de um sorriso em Slayer e sorriu também.
 
 ### Uma regra que vale para todos
 
-Antes da reunião acabar, Rias propôs um calendário de uso para o pátio e para as churrasqueiras. A Baluarte teria horários reservados para manutenção e treinamento; os moradores poderiam usar o espaço nos demais períodos.
+Antes que dispersassem, Rias propôs dividir os horários do pátio e das churrasqueiras. A Baluarte reservaria os períodos de manutenção e treino. No resto do tempo, o espaço ficaria à disposição dos moradores.
 
 **Slayer:**
 
@@ -190871,7 +190871,7 @@ Antes da reunião acabar, Rias propôs um calendário de uso para o pátio e par
 
 — Se for emergência, a gente explica. Se for festa, pede licença.
 
-Deadpool levantou a mão.
+Lá do fundo, outra vez a mão de Wade.
 
 **Deadpool:**
 
@@ -190881,13 +190881,11 @@ Deadpool levantou a mão.
 
 — Aí você pede licença duas vezes.
 
-O pátio riu. A reunião terminou com tarefas claras, responsáveis e um grupo de mensagens que Deadpool prometeu não transformar em canal de memes. A promessa durou até a primeira foto do Slayer segurando a placa nova.
-
-
+A risada correu o pátio. Já se sabia quem faria o quê e até quando. Saíram dali com um grupo de mensagens que Wade prometeu manter livre de memes. A promessa durou até alguém fotografar Slayer segurando a placa nova.
 
 ### Depois que as cadeiras foram guardadas
 
-Os moradores começaram a ir embora, mas uma senhora ficou perto da mesa, esperando a sala esvaziar. Trazia uma pasta azul e uma lista escrita à mão.
+Uma senhora de pasta azul ficou junto à mesa vendo o pátio esvaziar. Por entre as capas saía a ponta de uma folha escrita à mão.
 
 **Rias:**
 
@@ -190895,9 +190893,9 @@ Os moradores começaram a ir embora, mas uma senhora ficou perto da mesa, espera
 
 **Moradora:**
 
-— Quero saber quem vai estar aqui quando der problema. Não quando tiver festa. Quando a oficina quebrar alguma coisa, quando o portal assustar alguém, quando uma equipe chegar no meio da noite.
+— Quero saber quem vai estar aqui no dia em que a oficina quebrar alguma coisa. Quando um portal assustar alguém, quando a equipe chegar no meio da noite. Em dia de festa eu sei que vai ter gente.
 
-Sona puxou uma cadeira. O Slayer não respondeu por ela; sentou também e esperou.
+Sona puxou uma cadeira. Slayer se sentou com elas e deixou a mulher terminar.
 
 **Moradora:**
 
@@ -190913,7 +190911,7 @@ Sona puxou uma cadeira. O Slayer não respondeu por ela; sentou também e espero
 
 **Slayer:**
 
-— A administração publica um plantão. Um responsável por turno. Reclamações ficam registradas. Resposta em até dois dias, salvo emergência.
+— Vamos publicar a escala de plantão da administração. Um responsável por turno. A gente registra a reclamação e responde em até dois dias. Emergência tem que ser na hora.
 
 **Sona:**
 
@@ -190927,23 +190925,23 @@ Sona puxou uma cadeira. O Slayer não respondeu por ela; sentou também e espero
 
 — E se o problema for o senhor?
 
-O Slayer ficou quieto um momento.
+Dessa vez, Slayer levou um instante para responder.
 
 **Slayer:**
 
 — A reclamação vai para a Rias e para a Sona. Se for urgente, para o Price também.
 
-Rias olhou para ele, surpresa por aceitar um mecanismo de prestação de contas sem tentar controlar a interpretação.
+Rias o encarou. Se a queixa fosse contra ele, chegaria às duas sem que ele pudesse escolher o que contar. Pelo visto, Slayer estava de acordo com isso.
 
 **Rias:**
 
 — Vamos colocar isso por escrito.
 
-A mulher entregou a lista. Tinha perguntas sobre barulho, iluminação, circulação de caminhões e privacidade. Nenhuma era absurda. O Slayer leu até o fim e deixou a pasta com Sona.
+A senhora abriu a pasta azul e entregou a lista. Barulho, luzes, caminhões, privacidade. Perguntas bem razoáveis. Slayer leu até a última antes de passar a pasta a Sona.
 
 ### Uma ronda sem escolta
 
-Depois da reunião, Rias convidou o Slayer para caminhar pelo quarteirão. Ele manteve o capacete, a armadura e o equipamento; dispensou apenas a escolta. A rua estava mais tranquila; algumas luzes ainda brilhavam nas janelas.
+A convite de Rias, Slayer deu uma volta no quarteirão. Conservou o capacete, a armadura e o equipamento. A única coisa que dispensou foi a escolta. Poucas janelas ainda tinham luz àquela hora.
 
 **Rias:**
 
@@ -190961,7 +190959,7 @@ Depois da reunião, Rias convidou o Slayer para caminhar pelo quarteirão. Ele m
 
 — Então o problema começou antes da pergunta.
 
-Ela apontou para o caminhão que havia bloqueado a esquina pela manhã. Agora estava num pátio interno.
+Rias apontou para o pátio interno onde estava o caminhão que pela manhã trancara a esquina.
 
 **Rias:**
 
@@ -190975,7 +190973,7 @@ Ela apontou para o caminhão que havia bloqueado a esquina pela manhã. Agora es
 
 — Pode ser as duas coisas.
 
-Ele olhou para a placa discreta da entrada. Depois perguntou se Issei tinha gostado do jantar. Rias respondeu que sim, embora ele tivesse falado mais sobre a comida do que sobre a conversa.
+Slayer olhou o discreto “Bem-vindos” da entrada e mudou de assunto. Issei tinha gostado do jantar? Rias garantiu que sim, embora dele tivesse ouvido bem mais sobre a comida do que sobre a conversa.
 
 **Slayer:**
 
@@ -190985,13 +190983,13 @@ Ele olhou para a placa discreta da entrada. Depois perguntou se Issei tinha gost
 
 — Você também.
 
-O Slayer não contestou. Ao voltarem ao pátio, a equipe já tinha apagado as luzes externas.
+Essa ele deixou passar. Quando voltaram ao pátio, a equipe já apagara as luzes de fora.
 
 ### O quadro de plantão
 
-Na manhã seguinte, Sona colocou uma escala na entrada do refeitório. Price ficou no primeiro turno. Rias seria o contato dos moradores. O Slayer aparecia na linha de comando, mas não como único responsável.
+Na manhã seguinte, quem entrava no refeitório encontrava a escala afixada por Sona. Price abria o primeiro turno. Rias era o contato dos moradores. Na linha do comando, o nome de Slayer agora dividia espaço com outros.
 
-Deadpool leu a folha.
+Deadpool leu até o rodapé.
 
 **Deadpool:**
 
@@ -191009,16 +191007,13 @@ Deadpool leu a folha.
 
 — Também não.
 
-Deadpool escreveu “não fui reconhecido” num formulário e entregou à Sona. Ela guardou no arquivo. A assembleia tinha aprovado o quadro, e a Baluarte recebeu sua primeira reclamação.
-
-
-
+Num formulário, Wade escreveu “não fui reconhecido”. Sona recebeu a folha e a arquivou. Mal a assembleia aprovara o quadro, a Baluarte já tinha a primeira reclamação.
 
 ### A pergunta que ficou pendente
 
-A assembleia seguinte começou com a lista de reclamações da semana. O portão da oficina fechava tarde demais. A iluminação da praça apontava para uma janela. Um transporte chegou antes do horário. Nenhuma era uma crise, mas todas afetavam a vida de alguém.
+O portão da oficina ainda batia tarde demais. Uma luz da praça entrava pela janela de alguém. Um transporte chegara antes da hora. Foi com esses pequenos incômodos de uma semana na vizinhança que começou a assembleia seguinte.
 
-Sona leu cada item e registrou os responsáveis. O Slayer ficou no fundo até uma moradora perguntar se a equipe pretendia manter o controle dos portões para sempre.
+Sona lia as queixas e tomava os nomes de quem cuidaria de cada uma. Slayer só deixou o fundo do pátio quando uma moradora quis saber se o controle dos portões ficaria para sempre com a equipe.
 
 **Moradora:**
 
@@ -191036,11 +191031,11 @@ Sona leu cada item e registrou os responsáveis. O Slayer ficou no fundo até um
 
 — A gente conversa. Se for área da Baluarte, a decisão é nossa. Se afetar o bairro, não fazemos sem explicar.
 
-Sona anotou a distinção. Rias perguntou se os moradores poderiam pedir uma revisão anual. A representante propôs isso e a sala aprovou.
+Sona registrou a diferença entre os dois casos. A pedido de Rias, a representante propôs incluir as regras de acesso na revisão anual. A assembleia concordou.
 
 ### A ata de Deadpool
 
-Sona pediu a Deadpool que registrasse a reunião. Ele aceitou com entusiasmo e escreveu cada fala, incluindo seus próprios comentários. Quando leu a ata, havia frases como “a discussão ficou mais tensa que um pneu na curva” e “o Slayer olhou para a mesa como se ela devesse responder”.
+A pedido de Sona, Deadpool se encarregara da ata. Entusiasmado, anotou cada intervenção, inclusive as que fez para si mesmo. Na hora da leitura, os presentes ficaram sabendo que “a discussão ficou mais tensa que um pneu na curva” e que “o Slayer olhou para a mesa como se ela devesse responder”.
 
 **Sona:**
 
@@ -191054,7 +191049,7 @@ Sona pediu a Deadpool que registrasse a reunião. Ele aceitou com entusiasmo e e
 
 — Faz uma versão oficial.
 
-Deadpool suspirou, mas reescreveu. A versão divertida ficou no mural interno da Baluarte; a oficial foi enviada aos moradores. O Slayer leu as duas.
+Entre suspiros, Wade passou a reunião a limpo. Os moradores receberam a cópia oficial. A outra ganhou lugar no mural interno da Baluarte. Slayer leu as duas.
 
 **Slayer:**
 
@@ -191068,11 +191063,11 @@ Deadpool suspirou, mas reescreveu. A versão divertida ficou no mural interno da
 
 — E todos lembram o que aconteceu.
 
-Sona decidiu guardar ambas.
+Sona arquivou as duas versões.
 
 ### O caminho até a clínica
 
-Depois da reunião, uma moradora levou Rias e o Slayer até a clínica. Mostrou o caminho mais curto desde as casas e explicou que uma das rampas era difícil para cadeiras de rodas. A equipe médica ainda não tinha recebido essa observação.
+Ao fim da discussão, uma moradora levou Rias e Slayer pelo caminho mais curto entre as casas e a clínica. Numa das rampas, mostrou onde era difícil passar com uma cadeira de rodas. Era a primeira vez que a equipe médica ouvia falar da dificuldade.
 
 **Slayer:**
 
@@ -191090,11 +191085,11 @@ Depois da reunião, uma moradora levou Rias e o Slayer até a clínica. Mostrou 
 
 — Agora sabemos. Vamos corrigir.
 
-Rias acompanhou a equipe até a rampa. O trabalho foi marcado para o dia seguinte. O Slayer perguntou se a moradora gostaria de acompanhar a revisão e ela aceitou.
+Rias acompanhou a equipe na vistoria da rampa. O reparo ficou para o dia seguinte, e a moradora aceitou o convite de Slayer para conferir o resultado.
 
 ### Um mapa com os caminhos reais
 
-Sona colocou no quadro um novo mapa. Além dos setores, mostrava rotas acessíveis, pontos de água, área de descanso, clínica e os contatos de plantão. Issei ajudou a distribuir cópias. A equipe dos moradores indicou um caminho que os mapas oficiais não mostravam: uma passagem entre dois jardins, aberta por um portão baixo.
+No mapa novo que Sona prendeu ao quadro, além da divisão dos setores já se viam os caminhos acessíveis, a água, a área de descanso e a clínica. Ao lado, os contatos de plantão. Issei ajudava a distribuir cópias quando os moradores deram pela falta de uma passagem que nenhum mapa oficial registrava. Entre dois jardins havia um portão baixo.
 
 **Issei:**
 
@@ -191112,11 +191107,11 @@ Sona colocou no quadro um novo mapa. Além dos setores, mostrava rotas acessíve
 
 — Só se o portão continuar aberto.
 
-O Slayer concordou. A passagem foi registrada como rota comunitária.
+Com a concordância de Slayer, a passagem entrou no mapa como rota comunitária, sob a condição de manterem o portão aberto.
 
 ### O fim da assembleia
 
-A reunião terminou tarde. Deadpool guardou as cadeiras; Price verificou o pátio; Rias e Sona conversaram com os moradores que ainda tinham dúvidas. O Slayer permaneceu até a última pessoa sair.
+Já era tarde quando a assembleia se dispersou. Wade recolhia as cadeiras e Price conferia o pátio. Rias e Sona ainda esclareciam dúvidas. Slayer parecia disposto a esperar até a última pessoa ir embora.
 
 **Price:**
 
@@ -191134,17 +191129,17 @@ A reunião terminou tarde. Deadpool guardou as cadeiras; Price verificou o páti
 
 — Vou.
 
-Quando a praça esvaziou, ele ajudou a recolher o mapa que tinha caído perto do portão. A Baluarte estava aprendendo os caminhos do bairro; os moradores, por sua vez, começavam a saber a quem chamar.
+Quando a praça se esvaziou, Slayer ajudou a recolher o mapa caído junto ao portão. Já conhecia um atalho de que nem suspeitara ao chegar. E os moradores começavam a saber a quem procurar.
 
 ### A conversa que não entrou na ata
 
-Quando a última cadeira foi empilhada, uma adolescente esperou até que Sona fechasse a pasta. Chamava-se Marina e morava no Setor 6. Não queria falar diante de todo mundo: o irmão mais novo gostava de observar os treinos da Baluarte, mas ficava assustado quando os soldados passavam armados perto da escola.
+Uma pessoa ainda esperava. Marina, uma adolescente que conhecia bem o Setor 6, só se aproximou quando a última cadeira estava na pilha e Sona fechou a pasta. Não queria falar do irmão mais novo na frente de tanta gente. O menino adorava olhar os treinos da Baluarte. Mas bastava cruzar com soldados armados perto da escola para se assustar.
 
 **Marina:**
 
 — Ele não reclama. Só para de sair de casa.
 
-O Slayer ficou em silêncio por um instante. Price cruzou os braços, atento, sem tentar responder por ele.
+Price cruzou os braços e esperou em silêncio, tão atento quanto Slayer.
 
 **Slayer:**
 
@@ -191154,7 +191149,7 @@ O Slayer ficou em silêncio por um instante. Price cruzou os braços, atento, se
 
 — Às vezes. Principalmente quando o portão está aberto.
 
-Ele perguntou qual horário e qual caminho o garoto fazia. Marina desenhou a rota no mapa. O problema era simples de corrigir: bastava mudar a passagem de equipamento para a rua de serviço durante a saída das aulas.
+A pedido dele, Marina marcou no mapa o caminho do irmão e explicou os horários. Na saída das aulas, dava para levar o equipamento pela rua de serviço.
 
 **Slayer:**
 
@@ -191168,7 +191163,7 @@ Ele perguntou qual horário e qual caminho o garoto fazia. Marina desenhou a rot
 
 — Vou.
 
-No dia seguinte, o Slayer apareceu de armadura no horário combinado, mas ficou fora do caminho dos estudantes. Não falou com o garoto, nem exigiu que ele se acostumasse à presença dos soldados. Ficou com Price do outro lado da rua enquanto o fluxo de equipamento era transferido. O menino atravessou o portão, olhou para eles e seguiu para casa.
+Na hora combinada do dia seguinte, Marina pôde ver a armadura do outro lado da rua. Slayer e Price ficaram por lá, fora do caminho dos alunos, acompanhando a mudança no trajeto do equipamento. O menino passou pelo portão, olhou para os dois e foi para casa. Ninguém o chamou para conversar ou lhe pediu que se acostumasse.
 
 **Price:**
 
@@ -191178,13 +191173,13 @@ No dia seguinte, o Slayer apareceu de armadura no horário combinado, mas ficou 
 
 — Pequena para nós.
 
-Sona acrescentou a mudança ao registro da assembleia, sem citar o nome da família. A ata oficial ficou curta; o bairro, um pouco mais fácil de atravessar.
+A mudança entrou na ata pelas mãos de Sona. O nome da família ficou de fora.
 
 ### A primeira discordância do conselho
 
-Na manhã seguinte, os moradores votaram a proposta de manter a praça aberta até as dez da noite. A Baluarte queria fechar às nove, por causa da ronda. O placar terminou empatado.
+Pela manhã, a praça dividiu o conselho ao meio. Os moradores queriam mantê-la aberta até as dez da noite. Para encaixar a ronda, a Baluarte preferia fechar às nove. Contaram os votos. Empate.
 
-Deadpool apontou para os números.
+Wade indicou o placar.
 
 **Deadpool:**
 
@@ -191194,7 +191189,7 @@ Deadpool apontou para os números.
 
 — Significa que você deve ficar quieto por trinta segundos.
 
-Rias sugeriu um teste de duas semanas: a praça ficaria aberta até as dez, com uma ronda a pé e luzes nos caminhos. A equipe não levaria veículos para dentro do espaço comum. Se algum som parecesse explosão ou cobrisse o alerta do rádio, os representantes dos alojamentos voltariam a discutir a operação.
+Rias aproveitou os trinta segundos para propor uma experiência de duas semanas. Fechariam às dez, com os caminhos iluminados e a ronda a pé. Os veículos ficariam fora da área comum. Se o barulho abafasse o rádio ou soasse como uma explosão, os representantes dos alojamentos voltariam a discutir o combinado.
 
 **Slayer:**
 
@@ -191208,12 +191203,11 @@ Rias sugeriu um teste de duas semanas: a praça ficaria aberta até as dez, com 
 
 — A praça também é de vocês.
 
-Price e duas moradoras formaram o primeiro turno de ronda. Deadpool quis acompanhá-los com uma lanterna enorme; Sona trocou por uma lanterna normal. A praça fechou às dez naquela noite, sem incidente e sem discurso. A decisão não encerrou todas as dúvidas, mas provou que uma reunião podia mudar a rotina de verdade.
-
+Naquela noite, Price e duas moradoras fizeram a primeira ronda. Deadpool quis ir junto, munido de uma lanterna gigantesca que Sona trocou por uma comum. A praça fechou em paz às dez. Para quem passara a manhã discutindo o valor do próprio voto, ali estava, no relógio, uma hora a mais.
 
 ### A primeira revisão mensal
 
-Um mês depois da assembleia, Sona abriu a primeira revisão das regras da praça. As reclamações foram poucas: uma lixeira longe demais do banco, a iluminação de um caminho e o horário de entrega da oficina. O teste das dez da noite não tinha incomodado as casas próximas.
+Um mês depois, Sona abriu a primeira revisão das regras. A lista era curta. Uma lixeira longe demais do banco, um caminho mal iluminado, o horário das entregas na oficina. Das casas próximas à praça, nenhuma queixa sobre as dez da noite.
 
 **Moradora:**
 
@@ -191223,13 +191217,13 @@ Um mês depois da assembleia, Sona abriu a primeira revisão das regras da praç
 
 — Se isso mudar, avisa. Não queremos descobrir tarde demais.
 
-O Slayer apresentou a lista de ajustes já concluídos e os que ainda aguardavam material. Um morador perguntou por que a Baluarte não simplesmente fazia as mudanças sem reunião.
+Slayer separou os reparos já feitos dos que ainda dependiam da chegada de material. Um dos presentes quis saber por que a Baluarte não fazia logo as mudanças sem convocar reunião.
 
 **Slayer:**
 
 — Algumas coisas a gente pode resolver. Outras mudam o uso de um espaço de vocês. Aí precisamos conversar.
 
-Deadpool entregou a ata oficial e, junto, uma folha com desenhos das cadeiras usadas na primeira assembleia.
+Junto da ata oficial, Deadpool entregou uma folha coberta de desenhos das cadeiras da primeira assembleia.
 
 **Sona:**
 
@@ -191247,11 +191241,11 @@ Deadpool entregou a ata oficial e, junto, uma folha com desenhos das cadeiras us
 
 — Então a folha está historicamente correta.
 
-O conselho guardou os dois documentos. A revisão terminou em meia hora, mas deixou claro que as regras seriam revistas conforme o bairro mudasse.
+O conselho guardou ata e desenhos. Bastara meia hora para rever o primeiro mês. Conforme a rotina mudasse, as regras acompanhariam.
 
 ### A ronda com o irmão de Marina
 
-Marina perguntou se o irmão poderia participar da ronda da praça, desde que não precisasse falar com os soldados. Price concordou e ofereceu uma caminhada curta. A equipe manteria o uniforme e o equipamento, mas seguiria pelo lado da praça, sem passar pela escola. O garoto ficou perto da irmã e observou os postes de luz.
+Marina queria levar o irmão numa ronda da praça. Ele podia ir sem ter de conversar com os soldados? Price ofereceu uma caminhada curta pela lateral da praça, longe da escola. A equipe manteve o uniforme e o equipamento. O menino foi junto à irmã, de olho nos postes de luz.
 
 **Menino:**
 
@@ -191273,7 +191267,7 @@ Marina perguntou se o irmão poderia participar da ronda da praça, desde que n�
 
 — Algumas coisas, não.
 
-O menino sorriu de leve e apontou para o portão que agora ficava fechado durante a saída da escola. A equipe anotou o horário em que ele permanecia aberto para a feira e para a clínica.
+O menino esboçou um sorriso e apontou o portão que agora fechavam na saída da escola. A equipe anotou os horários em que precisava ficar aberto para a feira e para a clínica.
 
 **Marina:**
 
@@ -191283,17 +191277,17 @@ O menino sorriu de leve e apontou para o portão que agora ficava fechado durant
 
 — Obrigado por avisar.
 
-Ele não pediu que o garoto tirasse foto ou repetisse a visita. Quando a ronda terminou, cada um seguiu para sua casa. A confiança apareceu como aquela noite: sem anúncio, apenas a rotina ficando menos pesada.
+Ao fim da caminhada, cada um tomou o rumo de casa. Slayer deixou o menino ir sem lhe pedir foto ou insistir em que voltasse. Já tinham trocado algumas palavras por iniciativa do próprio garoto.
 
 ### A assembleia recebe um visitante
 
-Na reunião seguinte, a representante pediu que o irmão de Marina pudesse assistir sem participar. Ele sentou perto da saída com um caderno. A pauta era a circulação de veículos de serviço, assunto que ainda causava desconforto.
+Na reunião seguinte, a representante pediu licença para que o irmão de Marina só assistisse. Ele se sentou perto da saída com o caderno no colo. Voltaram à questão dos veículos de serviço.
 
 **Moradora:**
 
 — Quando os caminhões passam, as crianças não sabem onde ficar.
 
-O Slayer pediu que mostrassem o horário e o trecho. Price sugeriu limitar as entregas a uma janela da manhã, mas o mercado precisava receber produtos antes de abrir. Os moradores propuseram dividir a janela e deixar um corredor de pedestres protegido.
+A pedido de Slayer, localizaram o trecho e a hora do problema. Price sugeriu concentrar as entregas num único horário de manhã. O mercado, porém, precisava receber a mercadoria antes de abrir. Os moradores propuseram duas levas de entrega e um corredor protegido para os pedestres.
 
 **Price:**
 
@@ -191303,7 +191297,7 @@ O Slayer pediu que mostrassem o horário e o trecho. Price sugeriu limitar as en
 
 — Temos dois voluntários. Se vocês ensinarem.
 
-O irmão de Marina anotou algo e entregou o caderno à irmã. Ela leu a sugestão: pintar marcas no chão em vez de colocar mais placas. A mecânica desenhou uma faixa provisória e o conselho votou por testá-la.
+O menino escreveu no caderno e passou a página aberta a Marina. A irmã leu em voz alta. Em vez de mais placas, por que não pintar o chão? A mecânica fez um esboço da faixa e o conselho votou a favor de uma experiência.
 
 **Slayer:**
 
@@ -191317,11 +191311,11 @@ O irmão de Marina anotou algo e entregou o caderno à irmã. Ela leu a sugestã
 
 — Você ajuda a explicar por quê.
 
-O menino assentiu. A assembleia aprovou o teste. Ele não precisou falar na frente de todos para mudar a discussão; a irmã leu sua ideia, e todos trataram como proposta de verdade.
+O menino fez que sim. Viera para assistir e acabava de pôr em votação uma ideia sua, sem precisar se levantar da cadeira perto da saída.
 
 ### A faixa no chão
 
-Na manhã seguinte, a equipe pintou a marca temporária com material lavável. Dois moradores acompanharam o caminhão e indicaram onde os pedestres costumavam atravessar. O percurso ficou claro sem bloquear a entrega.
+Na manhã seguinte, com tinta lavável, a equipe marcou a passagem. Dois moradores acompanharam o caminhão e indicaram onde o pessoal costumava atravessar. Sobrou espaço para a entrega.
 
 **Marina:**
 
@@ -191331,7 +191325,7 @@ Na manhã seguinte, a equipe pintou a marca temporária com material lavável. D
 
 — Se apagar, a gente pinta outra vez ou tenta outro jeito.
 
-O menino chegou da escola e testou a faixa carregando a mochila. O caminhão de serviço esperou no ponto marcado. A passagem funcionou. Ele desenhou no caderno uma seta menor para a próxima esquina.
+Na volta da escola, ainda de mochila, ele fez a travessia. O caminhão de serviço esperou na marca. Já do outro lado, o menino desenhou no caderno uma seta menor para a próxima esquina.
 
 **Price:**
 
@@ -191341,17 +191335,17 @@ O menino chegou da escola e testou a faixa carregando a mochila. O caminhão de 
 
 — Temos alguém que conhece o caminho.
 
-O conselho marcou a revisão para a semana seguinte. A faixa era provisória, mas o respeito à sugestão não.
+A data da revisão ficou para a semana seguinte.
 
 ### O caminho na chuva
 
-Uma chuva forte caiu no dia do teste da faixa. A tinta lavável desbotou e formou uma poça no ponto em que os estudantes atravessavam. O conselho reuniu-se sob a marquise; dessa vez, o irmão de Marina falou por conta própria.
+Ainda no dia do teste caiu uma chuva forte. A tinta empalideceu. Bem na travessia dos estudantes juntou-se uma poça. Sob a marquise, onde o conselho se abrigou, o irmão de Marina tomou a palavra por conta própria.
 
 **Menino:**
 
 — A seta funciona, mas a poça empurra a gente para o caminhão.
 
-O Slayer pediu que ele mostrasse o ponto. Price chamou a manutenção e desviou a água para o canteiro, sem fechar a passagem. A equipe trocou a tinta por marcas antiderrapantes e moveu o sinalizador para antes da curva.
+Slayer pediu que mostrasse onde. Com a ajuda da manutenção, Price desviou a água para o canteiro sem fechar a passagem. No lugar da tinta vieram marcas antiderrapantes. O sinalizador passou para antes da curva.
 
 **Menino:**
 
@@ -191361,11 +191355,11 @@ O Slayer pediu que ele mostrasse o ponto. Price chamou a manutenção e desviou 
 
 — Era esse o objetivo.
 
-Na revisão seguinte, a faixa resistiu à chuva. A assembleia manteve o novo trajeto e acrescentou uma regra: toda mudança temporária teria teste em dia seco e em dia molhado, se afetasse circulação.
+A faixa aguentou a chuva até a revisão. A assembleia manteve o caminho e estendeu a experiência a toda mudança provisória que afetasse a circulação. Dali em diante, testariam tanto no seco quanto no molhado.
 
 ### A discordância continua
 
-O morador contrário ao evento participou da reunião. Não retirou a objeção, mas disse que o trajeto de serviço estava melhor. Perguntou se o circuito poderia ser desmontado logo após cada uso.
+Entre os presentes estava o morador contrário ao evento. Continuava contra, fez questão de dizer, embora reconhecesse a melhora no trajeto de serviço. Queria saber se desmontariam o circuito logo após cada uso.
 
 **Deadpool:**
 
@@ -191375,21 +191369,21 @@ O morador contrário ao evento participou da reunião. Não retirou a objeção,
 
 — Então escrevam isso.
 
-Sona registrou a condição. O Slayer agradeceu por ele continuar comparecendo, mesmo sem apoiar a ideia. A reunião não produziu unanimidade, mas produziu um limite claro que todos podiam fiscalizar.
+Sona acrescentou a condição ao registro. Slayer agradeceu ao homem por continuar vindo às reuniões. Mesmo quem discordava da festa poderia conferir, ao fim de cada uso da pista, se a rua estava livre.
 
 ### A discussão sobre o uniforme
 
-Na assembleia, uma soldado alojada perguntou como distinguir a patrulha regular de uma mobilização real. Ninguém pediu que a equipe trocasse de uniforme ou largasse armadura e armas: os residentes também eram militares e estavam acostumados a vê-las.
+Uma das soldados alojadas levantou outra questão. Como distinguir a ronda de sempre de uma mobilização de verdade? Todos ali conheciam a rotina militar. Ninguém tinha pedido que as equipes abrissem mão de armas, armaduras ou uniforme.
 
 **Price:**
 
-— Entendo o incômodo. Mas ninguém da Baluarte troca o uniforme, larga a arma ou tira o equipamento para parecer mais adequado a uma festa.
+— Entendo a preocupação. O uniforme e o equipamento, inclusive as armas, ficam com o pessoal da Baluarte até na festa.
 
 **Slayer:**
 
 — Não é desconfiança de vocês. Se precisarmos agir, não vamos pedir tempo para nos vestir. Podemos mudar a rota e avisar quando estamos em serviço.
 
-O conselho interno marcou rotas que preservavam o acesso aos alojamentos e à escola fora do perímetro. Portões e plataforma manteriam proteção reforçada; exercícios com detonações simuladas seriam avisados para ninguém confundir festa com bombardeio. A representante pediu uma revisão depois de um mês.
+O conselho interno traçou caminhos que mantinham livres os acessos aos alojamentos e à escola, já fora do perímetro. Os portões e a plataforma continuariam com proteção reforçada. Anunciariam os exercícios de detonação simulada para que ninguém confundisse a festa com um bombardeio. A representante pediu que voltassem ao assunto em um mês.
 
 **Moradora:**
 
@@ -191399,13 +191393,13 @@ O conselho interno marcou rotas que preservavam o acesso aos alojamentos e à es
 
 — Nome e turno no quadro. A ronda se apresenta quando alguém pergunta.
 
-O irmão de Marina levantou a mão. Disse que preferia quando Soap caminhava só de jaqueta, mas gostava de saber antes quando a equipe passaria. Soap não prometeu tirar o equipamento.
+O irmão de Marina levantou a mão. Preferia ver Soap passear só de jaqueta. Mas já ajudava muito saber quando a equipe ia passar. Soap ofereceu o que podia cumprir.
 
 **Soap:**
 
 — Vou manter o uniforme e o rádio. Posso falar com você antes de passar e pegar a rua de serviço quando sair da escola.
 
-O grupo aprovou o teste. A Baluarte continuava preparada; os moradores ganhavam uma palavra real sobre como ela circulava pelo bairro.
+O grupo aprovou o teste. Da próxima vez que o menino saísse da escola, saberia por onde Soap ia passar. E Soap, de uniforme e rádio, saberia por onde o menino viria.
 
 <!-- fim do capítulo 63 -->
 
@@ -191413,7 +191407,7 @@ O grupo aprovou o teste. A Baluarte continuava preparada; os moradores ganhavam 
 
 ### Barulho de ferramenta
 
-Na manhã seguinte, Rias e Issei visitaram o Setor 2. A oficina estava aberta, mas quieta. Os carros ficavam em elevadores, cada um com uma ficha de manutenção pendurada no para-brisa. Nenhuma arma estava exposta. Nenhum motor rugia.
+Na manhã seguinte, o que mais espantou Issei na oficina do Setor 2 foi o silêncio. Ele e Rias passaram entre carros suspensos nos elevadores, uma ficha de manutenção pendendo de cada para-brisa. Nenhuma arma em exposição. Nem o ronco de um motor para dar sinal de que a oficina já estava aberta.
 
 **Issei:**
 
@@ -191423,7 +191417,7 @@ Na manhã seguinte, Rias e Issei visitaram o Setor 2. A oficina estava aberta, m
 
 — O caos começa quando alguém entrega uma chave inglesa ao Dante.
 
-Como se tivesse ouvido, Dante apareceu carregando uma caixa de ferramentas.
+Como se esperasse a deixa, Dante entrou com uma caixa de ferramentas.
 
 **Dante:**
 
@@ -191433,7 +191427,7 @@ Como se tivesse ouvido, Dante apareceu carregando uma caixa de ferramentas.
 
 — Você sabe arremessar isso.
 
-O Slayer entrou na oficina e deixou uma chave sobre a bancada.
+Slayer veio logo atrás e pousou uma chave na bancada.
 
 **Slayer:**
 
@@ -191453,7 +191447,7 @@ O Slayer entrou na oficina e deixou uma chave sobre a bancada.
 
 ### O projeto de tunagem
 
-A mecânica explicou a Rias que a oficina também serviria para adaptar veículos terrestres à tecnologia da Infinity. Nada de corridas em ruas públicas: os testes seriam feitos numa pista fechada, ainda em construção, com barreiras, equipe médica e autorização local.
+Entre os serviços da oficina, explicou a mecânica a Rias, estava o de adaptar os veículos de terra à tecnologia da Infinity. Para testá-los, já construíam uma pista fechada, com autorização local, barreiras e equipe médica. As ruas da cidade ficavam fora de qualquer corrida.
 
 **Rias:**
 
@@ -191463,7 +191457,7 @@ A mecânica explicou a Rias que a oficina também serviria para adaptar veículo
 
 — Para testar os veículos, sim. Para fazer competição, não.
 
-Issei olhou para um carro baixo, azul, parcialmente desmontado.
+Um carro azul, tão baixo que parecia ainda mais desmontado do que estava, prendeu a atenção de Issei.
 
 **Issei:**
 
@@ -191481,11 +191475,11 @@ Issei olhou para um carro baixo, azul, parcialmente desmontado.
 
 — Potência não é desculpa para colocar os outros em risco.
 
-Issei assentiu. A frase lembrou-lhe o treino. Ter mais força só importava se soubesse onde parar.
+Issei conhecia bem aquela lição do pátio. De que servia toda a força da armadura se ele não soubesse a hora de parar?
 
 ### O primeiro convite
 
-Deadpool apareceu com um convite impresso: “Noite de motores, sem corrida, com exposição e comida”. A data estava em branco.
+Do convite que Deadpool trouxe impresso só faltava preencher a data. “Noite de motores, sem corrida, com exposição e comida”.
 
 **Price:**
 
@@ -191493,7 +191487,7 @@ Deadpool apareceu com um convite impresso: “Noite de motores, sem corrida, com
 
 **Deadpool:**
 
-— Estou planejando uma atividade comunitária com motores bonitos e nenhuma infração de trânsito.
+— Planejo uma atividade comunitária. Motores bonitos, zero infrações de trânsito.
 
 **Rias:**
 
@@ -191507,7 +191501,7 @@ Deadpool apareceu com um convite impresso: “Noite de motores, sem corrida, com
 
 — Então ainda não existe evento.
 
-Deadpool entregou o convite à Rias.
+Wade passou o papel a Rias.
 
 **Deadpool:**
 
@@ -191521,7 +191515,7 @@ Deadpool entregou o convite à Rias.
 
 — Isso é mais do que eu tinha ontem.
 
-Ele saiu cantarolando. O Slayer acompanhou a porta com o olhar.
+Ele saiu cantarolando. Slayer ficou de olho na porta por onde Wade sumira.
 
 **Price:**
 
@@ -191535,11 +191529,9 @@ Ele saiu cantarolando. O Slayer acompanhou a porta com o olhar.
 
 — Então vamos explicar antes que ele descubra sozinho.
 
-
-
 ### O carro que não podia sair
 
-Na tarde seguinte, a mecânica da CHARLIE organizou uma visita técnica para alguns moradores. O carro azul continuava no elevador, sem motor, e serviu de demonstração de como uma oficina segura trabalhava. Issei apareceu com Kiba e Saji; Rias veio com Sona.
+Na tarde seguinte, ainda no elevador e sem motor, o carro azul virou objeto de estudo dos moradores que a mecânica da CHARLIE convidara para uma visita técnica. Issei trouxe Kiba e Saji. Rias e Sona vieram juntas.
 
 **Mecânica:**
 
@@ -191553,7 +191545,7 @@ Na tarde seguinte, a mecânica da CHARLIE organizou uma visita técnica para alg
 
 — A gravidade não sabe que é rápida.
 
-O Slayer assistiu do lado de fora da área marcada. Apontou para uma trava escondida pela sombra. A mecânica mostrou a peça ao grupo e repetiu a sequência.
+Do lado de fora da área marcada, Slayer apontou uma trava que a sombra escondia. A mecânica voltou ao começo da demonstração, dessa vez com a peça bem à vista de todos.
 
 **Slayer:**
 
@@ -191569,7 +191561,7 @@ O Slayer assistiu do lado de fora da área marcada. Apontou para uma trava escon
 
 ### A disputa de ideias
 
-Saji queria que a oficina tivesse uma pequena área para personalização de veículos dos moradores. Sona perguntou quem pagaria as peças. A mecânica propôs oficinas abertas uma vez por semana, com material básico e supervisão.
+Saji queria um canto para os moradores personalizarem seus veículos. Antes que escolhesse onde, Sona quis saber quem pagaria as peças. A mecânica sugeriu começar abrindo a oficina uma vez por semana, com material básico e alguém para acompanhar os aprendizes.
 
 **Saji:**
 
@@ -191577,13 +191569,13 @@ Saji queria que a oficina tivesse uma pequena área para personalização de ve�
 
 **Mecânica:**
 
-— Então começa com manutenção simples. Não vamos instalar um motor de outro mundo no seu primeiro dia.
+— Então a primeira aula é de manutenção simples. Pode tirar da cabeça a ideia de instalar motor de outro mundo no primeiro dia.
 
 **Saji:**
 
 — Eu não ia pedir isso.
 
-Deadpool levantou a mão.
+Entre os visitantes, Wade levantou a mão.
 
 **Deadpool:**
 
@@ -191591,13 +191583,13 @@ Deadpool levantou a mão.
 
 **Price:**
 
-— Por isso você não está na oficina.
+— E é por isso que você fica do lado de cá da faixa.
 
-O grupo riu. Rias anotou a proposta para a assembleia. Sona deixou claro que a atividade só começaria com instrutor, lista de materiais e seguro. Não era uma recusa; era um caminho para fazer direito.
+Em meio às risadas, Rias pôs a ideia na pauta da assembleia. Sona já sabia o que precisavam apresentar para tirar a aula do papel. Um instrutor, a relação de materiais e o seguro.
 
 ### Uma chave emprestada
 
-Quando a visita terminou, a mecânica deu a Issei uma chave de roda velha, sem uso, para ele aprender a manusear. Ele tentou girá-la como se fosse uma espada. Kiba segurou seu pulso antes que atingisse uma prateleira.
+Ao fim da visita, a mecânica emprestou a Issei uma chave de roda aposentada para ele se acostumar com o peso. Issei tentou girá-la como uma espada. Por pouco Kiba não chegou tarde demais para deter o pulso do amigo a caminho de uma prateleira.
 
 **Kiba:**
 
@@ -191609,9 +191601,9 @@ Quando a visita terminou, a mecânica deu a Issei uma chave de roda velha, sem u
 
 **Slayer:**
 
-— Agora sabe com prova.
+— E agora a gente tem uma testemunha.
 
-Issei devolveu a chave e pediu desculpas. A mecânica aceitou e mostrou como segurá-la. O Slayer permaneceu na oficina até todos saírem, depois ajudou a baixar a porta.
+Issei devolveu a ferramenta com um pedido de desculpas. A mecânica aceitou as desculpas e mostrou a ele como pegar na chave. Depois que o último visitante saiu, Slayer ainda estava ali para ajudá-la a baixar a porta.
 
 **Mecânica:**
 
@@ -191629,32 +191621,29 @@ Issei devolveu a chave e pediu desculpas. A mecânica aceitou e mostrou como seg
 
 — A equipe estava aqui.
 
-Ela assentiu. Para ele, isso explicava tudo.
-
-
-
+A mecânica assentiu. Devia ter imaginado a resposta.
 
 ### Um projeto para a rua
 
-A oficina não servia apenas para os carros da Baluarte. A mecânica da CHARLIE propôs um dia por semana para ensinar manutenção simples aos moradores. A ideia precisava de instrutores, ferramentas de treino e um espaço que não interferisse nos reparos de serviço.
+A ideia de Saji voltou à mesa com a proposta da mecânica da CHARLIE para o dia de aula semanal. Além de separar ferramentas de treino e conseguir instrutores, precisavam reservar um lugar onde os aprendizes pudessem praticar sem atrasar os reparos dos carros da Baluarte.
 
-Saji quis se inscrever. Issei também. A Rias perguntou se haveria uma turma para quem nunca tinha segurado uma chave inglesa.
+Saji e Issei já queriam se inscrever. Rias tinha em mente quem nunca pegara numa chave inglesa. Haveria turma para eles?
 
 **Mecânica:**
 
-— Essa é a primeira turma. Ninguém começa com motor interdimensional.
+— É justamente com esses que eu quero começar. Motor interdimensional fica pra bem depois.
 
 **Deadpool:**
 
-— Eu já estava pensando em colocar um.
+— E eu que já ia pôr um no programa.
 
 **Slayer:**
 
-— Por isso você não está montando o currículo.
+— Por isso o programa é dela.
 
 ### A primeira aula
 
-No dia da oficina aberta, a mesa recebeu ferramentas identificadas e peças de treino. A mecânica mostrou como conferir pressão de pneus e reconhecer um desgaste irregular. Issei tentou adivinhar qual peça estava danificada e errou. Kiba acertou, mas não sabia explicar por quê. A professora pediu que os dois examinassem juntos.
+No dia da primeira aula, encontraram sobre a mesa as ferramentas identificadas e as peças para praticar. A mecânica ensinou a conferir a pressão dos pneus e a reconhecer marcas de desgaste irregular. Depois pediu que descobrissem qual peça estava ruim. Issei arriscou um palpite e errou. Kiba acertou sem saber explicar. Ela juntou os dois diante da mesma peça.
 
 **Issei:**
 
@@ -191668,7 +191657,7 @@ No dia da oficina aberta, a mesa recebeu ferramentas identificadas e peças de t
 
 — Agora vocês juntaram o que cada um percebeu.
 
-O Slayer assistia da porta. Issei o chamou para participar. Ele sentou e examinou uma peça sem identificar. A mecânica explicou o desgaste; o Slayer fez perguntas sobre o uso do veículo. Os três discutiram até chegar a uma conclusão.
+Da mesa, Issei chamou Slayer, que assistia à aula junto à porta. O comandante se sentou. Virou uma peça nas mãos e não soube dizer o que era. Quando a mecânica explicou o desgaste, quis saber em que condições usavam o veículo. Os três discutiram até chegar a uma conclusão.
 
 **Issei:**
 
@@ -191678,11 +191667,11 @@ O Slayer assistia da porta. Issei o chamou para participar. Ele sentou e examino
 
 — Não. Por isso perguntei.
 
-A resposta deixou Issei mais disposto a errar na próxima peça.
+Diante da peça seguinte, Issei já se sentiu mais à vontade para dar um palpite errado.
 
 ### Dante e a chave de roda
 
-Dante passou pela oficina e quis mostrar uma forma mais rápida de soltar uma roda. A mecânica recusou a demonstração porque ele não tinha colocado os calços. Dante resmungou, mas colocou.
+De passagem, Dante quis ensinar seu método rápido de soltar uma roda. A professora olhou para o carro, deu pela falta dos calços e recusou a demonstração. Dante tratou de colocar os calços, resmungando o tempo todo.
 
 **Dante:**
 
@@ -191692,19 +191681,19 @@ Dante passou pela oficina e quis mostrar uma forma mais rápida de soltar uma ro
 
 — Eu vi o que acontece quando alguém apressa o trabalho.
 
-O Slayer ficou do lado dela.
+Slayer tomou o partido da mecânica.
 
 **Slayer:**
 
 — Faz do jeito certo.
 
-Dante seguiu o procedimento. A roda saiu sem problema. Ele devolveu a ferramenta e reconheceu que a demonstração teria sido pior sem os calços.
+A roda saiu sem dificuldade. Ao devolver a ferramenta, Dante admitiu que sem os calços a aula teria tomado um rumo bem pior.
 
 ### O projeto dos moradores
 
-A turma quis criar um carrinho de carga para transportar compras do portão até as casas mais distantes. A CHARLIE ofereceu peças; a Sona registrou o orçamento; os moradores se dividiram em equipes. Issei ficou responsável por desenhar a caixa de transporte. Saji cuidou das rodas. Kiba verificou o equilíbrio.
+Um dos inconvenientes de morar longe do portão era ter de levar as compras até em casa. A turma decidiu construir um carrinho de carga. A CHARLIE cedeu peças, Sona pôs os custos no papel e os moradores dividiram o trabalho. Issei desenharia a caixa, Saji cuidaria das rodas e Kiba conferiria o equilíbrio do conjunto.
 
-Deadpool trouxe um motor pequeno. A mecânica colocou de lado até verificar potência e travas.
+Wade contribuiu com um motorzinho que a mecânica deixou de lado até poder conferir a potência e as travas.
 
 **Deadpool:**
 
@@ -191714,11 +191703,11 @@ Deadpool trouxe um motor pequeno. A mecânica colocou de lado até verificar pot
 
 — E vai ajudar quando soubermos se serve.
 
-Ele aceitou a espera.
+Dessa vez, Wade concordou em esperar.
 
 ### A primeira volta do carrinho
 
-O carrinho ficou pronto no fim da tarde. Os moradores fizeram a primeira volta sem carga. Issei empurrava; Kiba guiava; Saji observava as rodas. O veículo desviou um pouco para a direita, e a equipe marcou o ajuste. Na segunda volta, seguiu reto.
+No fim da tarde, o carrinho saiu vazio para a primeira volta. Kiba orientava Issei, que fazia força na alça. De olho nas rodas, Saji percebeu uma leve tendência a puxar para a direita. Marcaram o ajuste. Na segunda volta, o carrinho andou em linha reta.
 
 **Issei:**
 
@@ -191732,11 +191721,11 @@ O carrinho ficou pronto no fim da tarde. Os moradores fizeram a primeira volta s
 
 — Eu sei. Tem que testar carregado.
 
-A equipe acrescentou caixas vazias e repetiu o trajeto. O carrinho passou pela rampa e chegou ao pátio. Os moradores aplaudiram. O projeto não era rápido, bonito ou poderoso. Era útil.
+Para começar, empilharam caixas vazias. Atravessaram a rampa e chegaram ao pátio sob aplausos dos moradores. De bonito ou veloz o carrinho tinha pouco. Já para quem voltava do mercado com os braços cheios de sacolas, tinha lá seu encanto.
 
 ### O mural da oficina
 
-A mecânica pendurou o desenho do carrinho ao lado dos projetos da CHARLIE. Issei escreveu o nome “Vai e Volta”. Deadpool tentou sugerir “Carrinho do Caos”, mas a votação preferiu o nome de Issei.
+No mural da CHARLIE, entre os projetos da equipe, a mecânica pendurou o desenho da turma. Issei escreveu “Vai e Volta”. A sugestão de Wade, “Carrinho do Caos”, perdeu na votação.
 
 **Deadpool:**
 
@@ -191750,11 +191739,11 @@ A mecânica pendurou o desenho do carrinho ao lado dos projetos da CHARLIE. Isse
 
 — Isso é um argumento forte.
 
-Ele aceitou. A primeira turma terminou com uma lista de novas ideias e a promessa de repetir as aulas na semana seguinte.
+Vencido pelo argumento, Wade aceitou o nome. Daquela aula saíram uma lista de ideias novas e o compromisso de se encontrarem outra vez na semana seguinte.
 
 ### O teste que saiu torto
 
-Dois dias depois, a turma voltou para testar o carrinho com uma carga de caixas. A roda dianteira direita começou a vibrar ao passar pela rampa. Issei segurou a alça, mas a mecânica mandou todos se afastarem e calçou o veículo.
+Dois dias depois, na mesma rampa, veio o teste com as caixas cheias. A roda dianteira direita começou a vibrar. Issei se agarrou à alça, mas a mecânica afastou todos e calçou o carrinho.
 
 **Issei:**
 
@@ -191764,7 +191753,7 @@ Dois dias depois, a turma voltou para testar o carrinho com uma carga de caixas.
 
 — Apertou. A bucha está cedendo.
 
-Ele olhou para o carrinho, frustrado. Tinha desenhado a caixa e ajudado a montar o eixo; queria que a primeira versão funcionasse sem problemas.
+Issei olhou, desolado, da caixa que desenhara ao eixo que ajudara a montar. Queria tanto ter acertado de primeira.
 
 **Slayer:**
 
@@ -191778,7 +191767,7 @@ Ele olhou para o carrinho, frustrado. Tinha desenhado a caixa e ajudado a montar
 
 — Certo. E agora?
 
-Issei chamou Saji e a mecânica. Em vez de improvisarem um reforço, mediram a carga, anotaram a folga e buscaram uma bucha com a especificação correta. O conserto levou a tarde toda. Na segunda tentativa, o carrinho subiu a rampa sem desviar.
+Issei chamou Saji e a mecânica. A tentação era improvisar um reforço, mas foram medir a carga, anotar a folga e procurar uma bucha adequada. Lá se foi a tarde toda. Na segunda tentativa, o Vai e Volta subiu a rampa sem sair da linha.
 
 **Kiba:**
 
@@ -191788,7 +191777,7 @@ Issei chamou Saji e a mecânica. Em vez de improvisarem um reforço, mediram a c
 
 — A falha só foi útil porque vocês pararam antes que alguém se machucasse.
 
-Deadpool apareceu com uma placa: “Carrinho indestrutível”. A mecânica virou a placa para o lado em branco e escreveu: “Carga máxima: 40 quilos”.
+Wade trouxe uma placa novinha. “Carrinho indestrutível”. A mecânica virou a face em branco para cima e escreveu “Carga máxima de 40 quilos”.
 
 **Deadpool:**
 
@@ -191798,11 +191787,11 @@ Deadpool apareceu com uma placa: “Carrinho indestrutível”. A mecânica viro
 
 — A ciência salvou suas costas.
 
-O carrinho passou a servir às casas mais distantes, levando compras e ferramentas. A turma registrou cada manutenção no mural. O primeiro projeto comunitário da oficina não era uma máquina de corrida; era uma máquina que ajudava os vizinhos a chegar em casa.
+A cada manutenção, alguém da turma fazia uma anotação no mural. Nos intervalos, o Vai e Volta cumpria o que prometia o nome, levando compras e ferramentas às casas mais distantes e voltando ao portão para a próxima viagem.
 
 ### Uma proposta com motor
 
-No fim daquela semana, Deadpool voltou ao conselho da oficina com uma ideia: reservar uma área para demonstrações de tunagem, onde os moradores pudessem comparar motores e aprender sobre segurança veicular. Desta vez, trouxe um desenho, horários possíveis e uma lista de equipamentos de proteção.
+No fim da semana, Wade se apresentou ao conselho com um desenho, uma sugestão de horários e até uma lista de equipamentos de proteção. Queria um espaço de tunagem onde os moradores pudessem comparar motores e aprender a cuidar da segurança dos carros.
 
 **Mecânica:**
 
@@ -191812,7 +191801,7 @@ No fim daquela semana, Deadpool voltou ao conselho da oficina com uma ideia: res
 
 — Eu consigo ser organizado quando a ideia envolve barulho.
 
-O Slayer examinou o desenho. A demonstração seria dentro do galpão, com os motores presos à bancada, abafadores e limite de horário. Não haveria teste de velocidade na rua.
+No desenho que Slayer examinou, a demonstração cabia inteira no galpão. Motores fixos à bancada, abafadores e hora para acabar. Nenhum teste de velocidade na rua.
 
 **Slayer:**
 
@@ -191834,14 +191823,13 @@ O Slayer examinou o desenho. A demonstração seria dentro do galpão, com os mo
 
 — Ótimo. Ela também teme você.
 
-O conselho aprovou uma demonstração para a semana seguinte. A oficina ganhou uma atração possível; a rua continuou sendo rua.
-
+O conselho reservou um horário na semana seguinte para uma única demonstração. A oficina talvez ganhasse uma atração. A rua continuava livre.
 
 ### O turno de reparos
 
-Na segunda semana, a oficina abriu duas horas para pequenos reparos de bicicleta. A mecânica organizou uma fila e explicou que a equipe não faria consertos sem o dono por perto. Issei ajudou a calibrar pneus; Saji anotou as peças que precisavam ser compradas.
+Na segunda semana, a mecânica abriu duas horas para pequenos reparos em bicicletas. Quem entrasse na fila ficava para acompanhar o próprio conserto. Issei ajudava com os pneus. Saji anotava o que faltava comprar.
 
-Uma criança chegou com a corrente frouxa e perguntou se podia voltar para casa sozinha. O Slayer conferiu o trajeto com a mãe, que aguardava do lado de fora.
+Uma criança veio por causa da corrente frouxa e quis saber se podia voltar sozinha. Slayer conferiu o trajeto com a mãe, que esperava do lado de fora.
 
 **Slayer:**
 
@@ -191855,7 +191843,7 @@ Uma criança chegou com a corrente frouxa e perguntou se podia voltar para casa 
 
 — Então vai com ela.
 
-Deadpool, de avental, tentou entregar um certificado de “piloto de bicicleta”. A mãe aceitou o papel, mas a mecânica escreveu embaixo: “Revisão feita, 15h20”.
+De avental, Wade apareceu com um certificado de “piloto de bicicleta”. A mãe aceitou de bom grado. Na margem, a mecânica acrescentou “Revisão feita às 15h20”.
 
 **Deadpool:**
 
@@ -191865,11 +191853,11 @@ Deadpool, de avental, tentou entregar um certificado de “piloto de bicicleta�
 
 — Um recibo pode ser útil.
 
-Ao fechar, a oficina tinha revisado onze bicicletas e recebido quatro pedidos de aula. O trabalho ensinava manutenção e também criava uma desculpa para vizinhos se conhecerem.
+Em duas horas revisaram onze bicicletas. Entre os vizinhos que tinham puxado conversa na fila, quatro pediram para fazer aula.
 
 ### A primeira volta do carro antigo
 
-O morador que apresentara o carro antigo voltou com o veículo revisado. Não participaria de corrida; queria apenas mostrar como uma peça recuperada funcionava. A mecânica conduziu uma volta lenta dentro do circuito de serviço, acompanhada por dois observadores a pé.
+O dono do carro antigo que já passara pela oficina voltou com ele revisado. Corrida não lhe interessava. Queria mostrar uma peça recuperada em funcionamento. No circuito de serviço, a mecânica deu uma volta tão lenta que dois observadores a acompanharam a pé.
 
 **Issei:**
 
@@ -191879,7 +191867,7 @@ O morador que apresentara o carro antigo voltou com o veículo revisado. Não pa
 
 — Está. A gente está verificando freio e resposta, não velocidade.
 
-O carro parou no ponto marcado. O sistema de semáforo permaneceu vermelho até a autorização da equipe. O Slayer pediu que o morador explicasse o que tinha feito no motor, e todos ouviram a história de uma peça que passara por três oficinas até encontrar uma solução.
+O carro parou na marca e o sinal continuou vermelho até a equipe liberar a passagem. A pedido de Slayer, o dono contou o que fizera no motor. Uma única peça rendera uma peregrinação por três oficinas até que alguém achasse a solução.
 
 **Morador:**
 
@@ -191889,11 +191877,11 @@ O carro parou no ponto marcado. O sistema de semáforo permaneceu vermelho até 
 
 — Isso já vale a demonstração.
 
-Rias e Akeno chegaram no fim. Akeno perguntou se um dia poderia ajudar na parte elétrica. A mecânica respondeu que primeiro teria de participar da aula de segurança. A proposta de um evento automotivo começava a incluir histórias de cuidado, reparo e aprendizado, não apenas motores rugindo.
+Rias e Akeno pegaram o fim da história. Akeno já queria saber se um dia poderia ajudar na elétrica. Depois da aula de segurança, garantiu a mecânica. A lista de interessados na noite dos motores crescia pelos motivos mais variados.
 
 ### A prateleira das ferramentas emprestadas
 
-Os moradores pediram uma prateleira de ferramentas que pudessem emprestar para consertos simples. A mecânica separou chaves comuns, calibradores e bombas de ar; as peças de oficina continuariam restritas. Cada empréstimo teria um cartão com nome, prazo e estado do item.
+A pedido dos moradores, a mecânica reservou uma prateleira perto da entrada para empréstimos. Podiam levar chaves comuns, calibradores e bombas de ar, deixando num cartão o nome, o prazo e o estado da ferramenta. As peças de uso interno ficavam na oficina.
 
 **Deadpool:**
 
@@ -191907,7 +191895,7 @@ Os moradores pediram uma prateleira de ferramentas que pudessem emprestar para c
 
 — E conserta se der. Não é um interrogatório.
 
-Deadpool olhou para a prateleira.
+Wade avaliou a prateleira com ar desconfiado.
 
 **Deadpool:**
 
@@ -191917,11 +191905,11 @@ Deadpool olhou para a prateleira.
 
 — Ela já era. Só faltava deixar claro.
 
-A primeira ferramenta emprestada foi uma bomba de ar. Voltou no mesmo dia, com o cartão preenchido e um agradecimento escrito atrás. A prateleira permaneceu junto à entrada, ao alcance dos moradores.
+Uma bomba de ar inaugurou o serviço. Voltou no mesmo dia, com o cartão em ordem e um agradecimento no verso. A prateleira ficou onde estava, logo à mão de quem entrava.
 
 ### O carro que não era para correr
 
-Um casal trouxe uma perua antiga para a exposição da oficina. O veículo transportara os filhos durante anos, mas agora ficava parado. Eles queriam descobrir se ainda podia circular com segurança. A mecânica examinou pneus, freios e bateria; Issei ficou encarregado de registrar as observações.
+Um casal trouxe para a exposição a perua em que por anos levara os filhos de um lado para outro. Parada havia tempo, ainda serviria para pegar a rua? Issei ficou de ficha em punho anotando o que a mecânica encontrava nos pneus, nos freios e na bateria.
 
 **Morador:**
 
@@ -191929,9 +191917,9 @@ Um casal trouxe uma perua antiga para a exposição da oficina. O veículo trans
 
 **Mecânica:**
 
-— Então o objetivo é confiabilidade, não potência.
+— Então vamos fazer com que o senhor possa contar com ela. A potência fica como está.
 
-Deadpool olhou para o motor e começou a sugerir modificações. O Slayer apontou para a ficha de inspeção.
+Wade espiou o motor e começou a enumerar modificações possíveis. Slayer apontou a ficha nas mãos de Issei.
 
 **Slayer:**
 
@@ -191941,7 +191929,7 @@ Deadpool olhou para o motor e começou a sugerir modificações. O Slayer aponto
 
 — Freio, bateria e uma limpeza. Entendido.
 
-O casal acompanhou cada serviço. Na hora do teste, a perua fez uma volta curta e parou sem desviar. A senhora chorou de alívio, depois riu de si mesma.
+Os dois acompanharam o serviço até o teste. Ao fim de uma volta curta, a perua parou sem puxar para nenhum lado. A senhora chorou de alívio. Depois riu de si mesma.
 
 **Senhora:**
 
@@ -191951,11 +191939,11 @@ O casal acompanhou cada serviço. Na hora do teste, a perua fez uma volta curta 
 
 — É o carro de vocês.
 
-O veículo não entrou no circuito de demonstração. Ficou exposto com uma placa contando sua história, autorizada pelo casal.
+A perua ficou fora do circuito de demonstração. Com a permissão do casal, ganhou na exposição uma placa com a história das viagens em família.
 
 ### As mãos de Issei
 
-Issei quis tentar trocar uma roda depois de assistir à aula. A mecânica explicou o procedimento e o deixou fazer, supervisionado. Ele afrouxou os parafusos na ordem errada e percebeu ao comparar o manual.
+Depois de assistir à aula, Issei pediu a vez de trocar uma roda. A mecânica explicou e ficou com ele. Bastou consultar o manual para o próprio Issei descobrir que afrouxara os parafusos na ordem errada.
 
 **Issei:**
 
@@ -191965,7 +191953,7 @@ Issei quis tentar trocar uma roda depois de assistir à aula. A mecânica explic
 
 — O carro não tem pressa.
 
-O Slayer segurou a lanterna e esperou. Issei refez a sequência, levantou o veículo no ponto correto e instalou a roda. No fim, conferiu cada parafuso duas vezes.
+Com a lanterna nas mãos, Slayer deu a Issei o tempo de que precisava. O rapaz refez a sequência, ergueu o carro pelo ponto certo e instalou a roda. Conferiu cada parafuso. E tornou a conferir.
 
 **Slayer:**
 
@@ -191979,11 +191967,11 @@ O Slayer segurou a lanterna e esperou. Issei refez a sequência, levantou o veí
 
 — Uma descoberta útil em várias áreas da vida.
 
-Ele riu e limpou as mãos. A mecânica anotou o nome dele na próxima turma. Issei gostou de ter aprendido algo que podia usar fora do evento.
+Enquanto Issei ria e limpava as mãos, a mecânica o inscreveu na turma seguinte. Dava gosto aprender uma coisa que ainda lhe serviria quando a festa acabasse.
 
 ### A exibição de projetos
 
-No fim da semana, a oficina abriu uma mostra de projetos. O carrinho de carga, a perua restaurada, uma bicicleta e um motor desmontado ficaram em mesas diferentes. Cada grupo explicava o que tentara, o que dera errado e o que faria diferente.
+No fim da semana, abriram a mostra de projetos. Havia uma mesa para cada grupo, junto do carrinho, da perua restaurada, da bicicleta e do motor desmontado. Quem passava ouvia tanto a história dos erros quanto a dos acertos e podia perguntar o que fariam diferente.
 
 **Deadpool:**
 
@@ -192005,11 +191993,11 @@ No fim da semana, a oficina abriu uma mostra de projetos. O carrinho de carga, a
 
 — Então vou apresentar o desenho.
 
-Os moradores circularam pelas mesas e deixaram perguntas escritas. O evento de carros ganhava uma oficina que existiria depois do evento, com aulas e reparos práticos.
+À medida que os moradores passavam, deixavam perguntas por escrito nas mesas. Havia ali assunto para aulas e reparos muito depois da noite dos carros.
 
 ### A apresentação dos mecânicos
 
-Na mostra de projetos, a CHARLIE apresentou um motor recuperado. A equipe explicou que a peça tinha sido descartada porque parecia impossível encontrar reposição. Os moradores que consertaram a perua reconheceram uma conexão semelhante e trouxeram a peça que guardavam.
+O motor que a CHARLIE recuperara tinha sido dado por perdido. Ninguém encontrava uma peça de reposição. Ao ouvir a história, o casal da perua reconheceu uma conexão parecida e foi buscar a peça que guardava em casa.
 
 **Mecânica:**
 
@@ -192019,17 +192007,17 @@ Na mostra de projetos, a CHARLIE apresentou um motor recuperado. A equipe explic
 
 — Emprestar. Depois volta para a caixa.
 
-O motor voltou a funcionar por alguns segundos. A plateia aplaudiu, e a equipe desligou antes que esquentasse. Issei perguntou por que não tentavam deixá-lo rodando mais tempo.
+O motor trabalhou por alguns segundos. A equipe o desligou em meio aos aplausos, antes que esquentasse. Issei quis saber por que não o deixavam funcionar mais um pouco.
 
 **Mecânica:**
 
 — Porque já provamos o que precisávamos. Continuar só para fazer barulho seria gastar a peça.
 
-O Slayer assentiu. A demonstração mostrou habilidade sem transformar o equipamento em espetáculo descartável.
+Slayer concordou com um aceno. Havia uma peça que precisava voltar inteira para a caixa de alguém.
 
 ### A primeira corrida de carrinhos
 
-As crianças perguntaram se podiam fazer uma corrida com o “Vai e Volta”. O conselho autorizou uma atividade curta no pátio, com o carrinho vazio e empurrado a pé. Uma criança guiava, outra observava a linha, e um adulto acompanhava cada grupo.
+As crianças pediram uma corrida com o Vai e Volta. O conselho cedeu o pátio por alguns minutos. O carrinho iria vazio, empurrado a pé. Em cada grupo, uma criança guiava, outra cuidava da linha e um adulto acompanhava.
 
 **Issei:**
 
@@ -192043,7 +192031,7 @@ As crianças perguntaram se podiam fazer uma corrida com o “Vai e Volta”. O 
 
 — Posso ser o observador.
 
-Ele ficou ao lado da linha de chegada. A corrida terminou em empate porque os carrinhos tinham velocidades diferentes e ninguém concordou sobre quem cruzara primeiro. Deadpool quis inventar uma prorrogação; as crianças preferiram dar uma volta juntas.
+Foi assim que Issei conseguiu lugar na chegada. Os carrinhos andavam em ritmos diferentes e ninguém se entendeu sobre quem cruzara a linha primeiro. Declararam empate. Wade ofereceu uma prorrogação. As crianças preferiram dar uma volta juntas.
 
 **Deadpool:**
 
@@ -192053,11 +192041,11 @@ Ele ficou ao lado da linha de chegada. A corrida terminou em empate porque os ca
 
 — E terminou sem discussão.
 
-O carrinho foi guardado para uso diário. A atividade entrou no calendário da oficina, junto com a manutenção de bicicletas e as aulas de freio.
+O Vai e Volta retornou ao serviço das compras. No calendário da oficina, a corrida ganhou lugar junto dos reparos de bicicleta e das aulas sobre freios.
 
 ### O que fica depois da mostra
 
-Ao fechar a exposição, os moradores escolheram quais projetos continuariam. A perua seria revisada mensalmente; o carrinho permaneceria disponível; a turma de pneus ganharia uma segunda sessão. A equipe prometeu reservar horários, mas não tomar a oficina para si.
+Ao fechar a mostra, os moradores escolheram o que levar adiante. A perua voltaria todo mês para revisão. O carrinho ficaria à disposição de todos e a turma de pneus teria uma segunda aula. A equipe se comprometeu a reservar horários sem ocupar a oficina toda.
 
 **Rias:**
 
@@ -192073,13 +192061,13 @@ Ao fechar a exposição, os moradores escolheram quais projetos continuariam. A 
 
 ### A oficina aprende a dizer não
 
-No sábado, dois visitantes pediram para testar seus carros no circuito antes da vistoria. A mecânica recusou. Um deles insistiu que conhecia o próprio veículo; o outro disse que a equipe estava estragando o evento.
+No sábado, dois visitantes quiseram entrar no circuito antes da vistoria. Diante da recusa da mecânica, um alegou que conhecia o próprio carro. O outro reclamou que a equipe estava estragando a festa.
 
 **Mecânica:**
 
 — Não é pessoal. Nenhum carro entra antes da inspeção.
 
-O Slayer ficou ao lado dela, sem assumir a conversa.
+Slayer foi ficar ao lado dela. Deixou a palavra com a mecânica.
 
 **Visitante:**
 
@@ -192089,7 +192077,7 @@ O Slayer ficou ao lado dela, sem assumir a conversa.
 
 — Posso. Não vou.
 
-O visitante resmungou, mas entregou as chaves para a vistoria. Um pneu estava abaixo da pressão indicada. A equipe corrigiu o problema e fez o teste parado. O piloto agradeceu à mecânica por não ceder.
+Entre resmungos, o visitante entregou as chaves. Na inspeção apareceu um pneu abaixo da pressão indicada. A equipe corrigiu o problema e fez o teste com o carro parado. No fim, o piloto agradeceu à mecânica por ter insistido.
 
 **Issei:**
 
@@ -192099,7 +192087,7 @@ O visitante resmungou, mas entregou as chaves para a vistoria. Um pneu estava ab
 
 — Não. A regra existe para descobrir.
 
-Deadpool colocou uma placa junto à entrada: “Nenhuma exceção por carisma”. O Slayer permitiu que ficasse, desde que o horário de vistoria também estivesse legível.
+Na entrada, Wade pendurou o aviso “Nenhuma exceção por carisma”. Slayer deixou a placa ficar, desde que ainda desse para ler o horário da vistoria.
 
 <!-- fim do capítulo 64 -->
 
