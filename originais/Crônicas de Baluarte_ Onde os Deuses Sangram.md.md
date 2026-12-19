@@ -207549,63 +207549,235 @@ Ainda faltava muito para isso. Primeiro o estrangeiro teria de atravessar a aren
 
 ### A prova diante da cidade
 
-No dia da arena, o fuzileiro recebeu a lâmina de treino que tinham prometido. Ainda mancava. O curador repetiu diante dos sacerdotes que seu corpo precisava de repouso, e a soldado da patrulha confirmou que ele continuara tentando avisá-los sobre a fronteira. Nenhuma das duas intervenções cancelou a prova. Mudaram as condições: permitiram que ele entrasse sem armadura pesada e que a avaliação terminasse se o ferimento abrisse novamente. Ele não compreendeu todas as palavras, mas viu o curador marcar a perna e o guarda repetir o sinal de parada.
+No dia da prova, entregaram ao fuzileiro a lâmina de treino prometida. Ao vê-lo mancar, o curador tornou a insistir diante dos sacerdotes que aquele homem precisava de repouso. A soldada da patrulha confirmou que, mesmo ferido, o estrangeiro continuara tentando avisá-los do perigo na fronteira.
 
-A arena não foi, na memória dele, um palco de libertação. Havia pessoas assistindo a um estrangeiro que viera do Inferno e queriam saber se sabia enfrentar as criaturas que descrevia. Algumas esperavam que perdesse. Outras estavam curiosas. Poucas sabiam o que acontecera junto à pedra da fronteira. O fuzileiro reconheceu que a cidade tinha medo. Não aceitou que o medo tornasse justa qualquer decisão tomada em seu nome.
+A prova foi mantida. Conseguiram, porém, que o dispensassem da armadura pesada e que a avaliação terminasse se o ferimento voltasse a abrir. Das condições, o fuzileiro entendeu pouca coisa de ouvido. Viu o curador marcar a perna e o guarda repetir o sinal de parada.
 
-Quando o primeiro adversário entrou, ele percebeu que a prova tinha regras próprias. Havia limites marcados no chão e um fiscal que observava ambos os lados. O fuzileiro não conhecia as palavras dos sinais, então procurou os gestos que o guarda lhe mostrara. Parou quando a mão se ergueu. Recuou quando outro competidor ficou preso numa peça da arena. Não precisava gostar da instituição para evitar ferir uma pessoa além do necessário. O público reagiu primeiro como se a pausa fosse fraqueza. Depois viu o adversário se libertar e a luta continuar.
+Das pessoas que aguardavam o início da luta, poucas sabiam o que se passara junto à pedra da fronteira. Queriam ver se o estrangeiro saído do Inferno sabia enfrentar as criaturas que tentava descrever. Havia curiosos. Havia quem torcesse para que perdesse.
 
-Issei perguntou se ele vencera depressa. O Slayer respondeu que a primeira disputa demorou porque não sabia como aquela cidade media vitória. Acertou golpes que teria considerado decisivos em combate real e recuou ao notar que o fiscal não encerrara. O adversário também aprendera a temer a força do estranho. Num momento, ambos pararam para ouvir uma instrução que só um deles compreendia. O fuzileiro olhou para a soldado da patrulha junto à grade; ela repetiu o gesto do fiscal. Ele obedeceu. O resultado não veio apenas da lâmina. Veio da primeira vez em que aceitou que alguém daquela cidade lhe ensinasse uma regra enquanto todos olhavam.
+Mesmo lá de baixo, ele conseguia perceber o medo da cidade. Continuava achando injusto o que se permitiam fazer em nome daquele medo.
+
+Assim que entrou o primeiro adversário, o fuzileiro reparou nos limites marcados no chão e no fiscal que acompanhava os movimentos de um lado e do outro. Precisava reconhecer, em meio às ordens que não entendia, os gestos que o guarda lhe mostrara.
+
+Ao ver a mão erguida, parou.
+
+Quando um dos competidores ficou preso numa peça da arena, o fuzileiro recuou. Não gostava de estar ali e não via por que machucar aquele homem além do necessário. A princípio, a reação do público foi a que se podia esperar diante de um sinal de fraqueza. Depois viram o adversário se soltar e a luta recomeçar.
+
+**Issei:**
+
+— Você ganhou depressa?
+
+**Slayer:**
+
+— A primeira disputa levou um tempo. Eu nem sabia o que contava como vitória naquela cidade. Acertei golpes que, numa luta de verdade, teriam decidido o combate. Olhava para o fiscal, ele não dava por encerrado, eu recuava.
+
+O adversário já aprendera a temer a força do estranho. A certa altura, ambos pararam para ouvir uma instrução que só um deles entendia.
+
+O fuzileiro procurou junto à grade a soldada da patrulha. Ela repetiu o gesto do fiscal. Ele obedeceu.
+
+Para conseguir aquele resultado precisara, pela primeira vez diante da cidade inteira, aceitar que alguém dali lhe ensinasse uma regra em plena luta.
 
 ### Vencer não era pertencer
 
-Depois de mais de uma prova, os sacerdotes reconheceram que o estrangeiro podia lutar. Isso não respondeu de onde viera nem por que o Inferno parecia segui-lo. Alguns queriam mantê-lo sob guarda; outros propunham expulsá-lo antes que trouxesse outra ameaça. Um comandante dos Sentinelas pediu que a patrulha fosse ouvida, não só os sacerdotes. A soldado mostrou a tábua da passagem e explicou que o fuzileiro havia corrigido o próprio mapa quando descobriram uma rota que ele não vira. O detalhe impressionou menos que a luta, mas forneceu algo que uma arena não podia medir: disposição para deixar informação útil a pessoas que não confiavam nele.
+Ao fim de várias provas, os sacerdotes admitiram que o estrangeiro sabia lutar. Restava explicar de onde viera e por que o Inferno parecia vir atrás dele.
 
-O fuzileiro recebeu água e uma ordem que não entendeu. Pensou que o devolvessem ao portão. Em vez disso, conduziram-no a um alojamento de combatentes, perto de gente que podia observar seus movimentos e também conversar com ele. Não era prisão fechada. Tampouco era a entrada livre numa família. O curador continuaria tratando a perna. A arma de sua origem permaneceria guardada até que pudessem decidir o que fazer com ela. O Slayer disse aos visitantes da Infinity que passara aquela noite olhando a caixa lacrada do outro lado da sala, tentando descobrir se sobreviver à arena o fizera menos estrangeiro. Não fizera.
+Uns queriam mantê-lo sob guarda. Outros achavam melhor expulsá-lo antes que atraísse mais alguma coisa. Um comandante dos Sentinelas pediu que, além dos sacerdotes, ouvissem a patrulha.
 
-Rias lembrou como o grupo de Issei se sentira ao entrar na Infinity pela primeira vez. Eram convidados, com tradutores, comida e uma rota de volta. Mesmo assim, precisaram de dias para entender onde podiam andar. Para o fuzileiro ferido, sem idioma e com uma arma apreendida, a distância era maior. Perguntou quem lhe ofereceu a primeira conversa que não fosse interrogatório. Ele respondeu que veio de um soldado mais jovem que também perdera uma disputa na arena. O rapaz mostrou um hematoma no braço, apontou para o curativo na perna do estrangeiro e fez uma careta que não precisava de tradução. O fuzileiro riu pela primeira vez desde que saíra do Inferno.
+A soldada mostrou a tábua da passagem. Contou que, ao descobrir uma rota de que não sabia, o estrangeiro tinha corrigido o próprio mapa. A história impressionou bem menos que a luta. Estava ali, porém, algo que ninguém na arena pudera avaliar. Aquele homem se dera ao trabalho de deixar uma informação útil a pessoas que desconfiavam dele.
+
+Deram-lhe água e uma ordem que não entendeu. Achou que iam levá-lo de volta ao portão.
+
+Levaram-no ao alojamento dos combatentes.
+
+Ali, quem ficasse de olho nele teria também a oportunidade de conversar com ele. O curador seguiria tratando a perna. A arma trazida da Terra continuaria sob custódia até decidirem o que fazer com ela.
+
+**Slayer:**
+
+— Eu não estava trancado numa cela. Também não tinha sido recebido em família. Passei a noite olhando a caixa lacrada do outro lado da sala, tentando descobrir se, depois de sobreviver à arena, eu era um pouco menos estrangeiro.
+
+**Rias:**
+
+— E era?
+
+**Slayer:**
+
+— Não.
+
+Rias lembrou da primeira vez que o grupo de Issei pusera os pés na Infinity. Tinham sido convidados. Havia tradutores, comida e um caminho de volta. Mesmo assim, tinham levado dias para entender por onde podiam circular. Tentou imaginar o que seria chegar ferida, com a arma apreendida e sem falar a língua de ninguém.
+
+**Rias:**
+
+— Quem foi o primeiro a conversar com você sem ser para fazer perguntas?
+
+**Slayer:**
+
+— Um soldado mais novo. Também tinha perdido uma disputa na arena.
+
+O rapaz mostrou uma mancha roxa no braço, apontou o curativo na perna do estrangeiro e fez uma careta que dispensava tradução.
+
+Pela primeira vez desde que saíra do Inferno, o fuzileiro riu.
 
 ### Palavras para coisas pequenas
 
-No primeiro dia no alojamento, alguém deixou uma peça da armadura antiga sobre a mesa. Tinha sido limpa, mas não consertada. O fuzileiro reconheceu um amassado feito antes de atravessar a passagem e perguntou pelo restante. Tarek não sabia explicar onde ficara guardado. Trouxe uma ficha de inventário escrita numa língua que o estranho não lia. Sentaram-se juntos, apontando cada desenho e cada peça, até conseguir separar o que estava com o curador do que permanecia sob custódia dos guardas. O fuzileiro não recuperou tudo naquele dia. Recuperou a possibilidade de perguntar sem achar que toda ausência era roubo.
+O rapaz se chamava Tarek. Não era príncipe nem mestre de armas. Cumpria seus turnos no portão e treinava quando dava.
 
-Uma semana depois, Tarek pediu que ele o acompanhasse ao mercado dos soldados. O curador autorizou uma caminhada curta. O fuzileiro esperava vendedores de armas; encontrou ferramentas, pano, comida e uma mulher que consertava botas gastas. Ela olhou para a perna ferida e recusou fazer o ajuste de pé. Pediu que sentasse. Tarek traduziu o bastante para explicar que precisava de uma sola mais firme. A mulher fez o serviço e cobrou o mesmo que cobrara do soldado anterior. O fuzileiro não tinha moeda local. Tarek pagou, mas anotou o valor numa tábua e exigiu que ele ajudasse a organizar as ferramentas depois. A dívida não o transformou em protegido de ninguém. Deu a ambos um motivo para se encontrarem no dia seguinte.
+Logo no primeiro dia no alojamento, alguém deixou na mesa uma peça da velha armadura do fuzileiro. Tinham limpado a peça. O amassado, que ele reconhecia de antes da travessia, continuava lá.
 
-Rias perguntou por que lembrava o preço de uma bota quando tinha perdido a conta de tantos dias no Inferno. O Slayer respondeu que não lembrava o número exato. Lembrava a sensação de alguém lhe permitir dever uma quantia pequena em vez de tratá-lo como uma ameaça sem lugar na economia da cidade. Quando voltou ao posto para organizar ferramentas, descobriu que Tarek classificava lâminas por tamanho e Mara por função. Discutiram por gestos durante meia hora. Ninguém venceu. Deixaram duas prateleiras com etiquetas diferentes e uma terceira para peças sem categoria. A Baluarte faria coisas parecidas muito depois, quando mundos incompatíveis precisassem compartilhar uma oficina.
+Perguntou a Tarek pelo resto. Sem saber como explicar onde tinham guardado tudo, o rapaz trouxe uma ficha de inventário. O estrangeiro não sabia ler uma linha da ficha.
 
-O soldado jovem chamava-se Tarek. Não era príncipe nem mestre de armas. Trabalhava nos turnos do portão e treinava quando podia. Levou ao estrangeiro uma lista simples de palavras: água, porta, ferimento, espera, voltar. O fuzileiro aprendeu primeiro as que podia usar para não atrapalhar os outros. Tarek ria da pronúncia, mas corrigia até que um guarda de outro turno entendesse. Em troca, quis saber como ele chamava as criaturas da passagem. A palavra da Terra não bastava. Desenharam tipos diferentes no chão com carvão, marcando o que cada um vira.
+Sentaram-se juntos. De desenho em desenho, apontando as peças, acabaram por distinguir o que ficara com o curador do que estava em poder dos guardas. Ainda faltava muito para ter de volta tudo que era seu, mas o fuzileiro já podia perguntar pelo que faltava sem achar, a cada ausência, que o tinham roubado.
 
-O primeiro erro sério veio com a palavra para "abrir". O fuzileiro a confundiu com a ordem de "afastar" durante uma ronda. Quando um portão menor começou a subir, ele se moveu para cobri-lo, achando que deveria permitir a passagem de uma patrulha. Os guardas o detiveram. Não havia criatura ali, mas a confusão poderia deixar o caminho sem proteção na hora errada. Tarek levou-o de volta à mesa e pediu que repetisse os sinais de mão junto das palavras. O Slayer aceitou a correção sem fingir que o idioma seria aprendido apenas por determinação.
+Uma semana depois, com licença do curador para uma caminhada curta, acompanhou Tarek ao mercado dos soldados.
 
-A soldado que recolhera sua arma também ensinou a diferença entre termos que ele tratava como iguais. Um guardião podia ser alguém designado a uma porta; um Sentinela carregava deveres que atravessavam a cidade e suas fronteiras. Ele não podia reivindicar o segundo nome só por ter lutado na arena. Ela disse isso sem desprezo. O fuzileiro respondeu, na língua dele, que não viera buscar título algum. Ela não entendeu as palavras, mas reconheceu o gesto de negar o emblema que lhe mostrara.
+Esperava encontrar vendedores de armas. Viu ferramentas, pano, comida e uma mulher que consertava botas gastas. Bastou ela bater o olho na perna machucada para se recusar a fazer o ajuste com o dono da bota em pé. Mandou que sentasse.
 
-Sirzechs perguntou se o comandante se lembrava do nome dela. Ele respondeu que sim: Mara. Não sabia se a tradução atual reproduzia todos os sons que ouvira naquela época, mas esse era o nome que ela aceitava quando falava com ele. Rias viu o cuidado com que distinguiu o nome de uma pessoa das designações oficiais. Havia passado tempo entre os Sentinelas suficiente para não se referir a todos como "os guardas", embora tivesse chegado sem conseguir entendê-los.
+Tarek conseguiu traduzir o suficiente para explicar que ele precisava de uma sola mais firme. A mulher fez o serviço e cobrou o mesmo que cobrara do soldado anterior.
+
+O fuzileiro não tinha uma moeda daquela cidade. Tarek pagou, anotou a quantia numa tábua e cobrou do estrangeiro ajuda para arrumar as ferramentas. Já tinham motivo para se ver no dia seguinte.
+
+**Rias:**
+
+— Você perdeu a conta dos dias que passou no Inferno e lembra até quanto custou o conserto de uma bota?
+
+**Slayer:**
+
+— Quanto custou, não. Lembro como foi bom poder ficar devendo uma mixaria a alguém. Até ali eu era o sujeito perigoso que ninguém sabia onde pôr. Agora eu tinha hora para aparecer no posto e pagar uma dívida.
+
+No posto, descobriu que Tarek separava as lâminas por tamanho. A soldada da patrulha separava por função. Discutiram por gestos durante meia hora.
+
+Ninguém venceu. Deixaram duas prateleiras com etiquetas diferentes e uma terceira para as peças que não cabiam em categoria alguma.
+
+Muito mais tarde a Baluarte faria coisa parecida quando precisasse acomodar, numa mesma oficina, gente de mundos que mal concordavam sobre como chamar cada ferramenta.
+
+Foi Tarek quem trouxe ao fuzileiro uma lista curta de palavras para aprender. Água, porta, ferimento, espera, voltar.
+
+Começou pelas que podia usar para atrapalhar menos os outros. Tarek ria da pronúncia e corrigia quantas vezes fosse preciso até que um guarda de outro turno entendesse o que o estrangeiro queria dizer.
+
+Em troca, queria saber como ele chamava as criaturas que vinham pela passagem. A palavra que o fuzileiro trouxera da Terra dizia pouco. De carvão na mão, os dois se abaixaram e desenharam no chão os tipos diferentes, assinalando os que cada um tinha visto.
+
+O primeiro erro sério veio numa ronda. Confundiu a palavra para abrir com a ordem de se afastar. Quando um portão menor começou a subir, foi cobri-lo, certo de que devia dar passagem a uma patrulha. Os guardas o detiveram.
+
+Por sorte, não havia criatura alguma ali. Na hora errada, a mesma confusão podia deixar o caminho desprotegido.
+
+Tarek levou-o de volta à mesa. Dessa vez pediu que repetisse o sinal de mão junto com cada palavra. O fuzileiro obedeceu. Já tinha aprendido quanto valia a força de vontade sozinha na hora de entender uma ordem.
+
+A soldada que recolhera sua arma também ensinou a ele a diferença entre duas palavras que usava como se fossem uma só. Um guardião podia ter a seu cargo uma porta. Os deveres de um Sentinela se estendiam pela cidade e passavam de suas fronteiras.
+
+Mostrou-lhe o emblema e explicou, sem desprezo, que lutar na arena não lhe dava o direito de usar o segundo nome. Na língua da Terra, o fuzileiro respondeu que não tinha vindo atrás de título nenhum. Ela não entendeu a resposta. Reconheceu, porém, o gesto com que recusou o emblema.
+
+**Sirzechs:**
+
+— Você lembra o nome dela?
+
+**Slayer:**
+
+— Mara. Não sei se, do jeito que chega a vocês hoje, dá para ouvir todos os sons que eu ouvia na época. Mas era assim que ela aceitava que eu a chamasse.
+
+Rias notou quanto cuidado ele pusera em pronunciar aquelas duas sílabas. Quando chegou à fronteira, mal conseguia distinguir as vozes dos guardas. Agora, para falar de qualquer um deles, o cargo parecia dizer tão pouco.
 
 ### Uma mesa fora do alojamento
 
-A mesa não virou ritual de amizade naquela noite. Um dos soldados continuava achando que o estrangeiro atraíra a ruptura e saiu antes da sobremesa. Tarek não o repreendeu na frente do fuzileiro. Explicou que o homem perdera parentes numa fronteira anterior e que a presença de alguém vindo pelo mesmo tipo de abertura reabria uma pergunta que a cidade ainda não respondera. O fuzileiro não exigiu confiança como pagamento por ter vencido na arena. Perguntou se podia mostrar ao soldado o registro da patrulha, com as linhas que ele próprio corrigira. Tarek disse que podia oferecer, não obrigar a leitura.
+Certa noite, depois do turno, Tarek o chamou para comer com outros dois soldados. Desconfiado de que fosse mais uma avaliação, o fuzileiro pôs o mapa da fronteira no bolso e escolheu um lugar perto da saída.
 
-Dias depois, o soldado voltou para pegar o mapa. Leu em pé, fez uma pergunta que o fuzileiro não entendeu e ficou irritado com a falta de resposta. Mara traduziu: queria saber por que a segunda rota não aparecia no primeiro desenho. O fuzileiro apontou o ferimento na perna e a posição em que caíra junto à pedra. Mara explicou. O homem não pediu desculpas nem ofereceu amizade. Devolveu a tábua e disse que a patrulha seguinte verificaria o trecho que faltava. Para o Slayer, aquilo foi mais valioso do que uma reconciliação apressada: alguém que não confiava nele usaria uma informação correta sem precisar gostar de sua presença.
+A primeira questão em debate era quem tinha queimado o pão.
 
-No fim da semana, a cidade celebrava uma data que ele ainda não sabia pronunciar. Luzes pequenas apareceram nas pontes e crianças receberam fitas com símbolos dos portões. O fuzileiro pensou em evitar a praça, mas o curador pediu que caminhasse para testar a perna. Viu famílias se chamarem pelos nomes, soldados rirem fora do turno e comerciantes recolherem as mesas ao anoitecer. A festa de Kuoh viria muito depois; naquela primeira caminhada, ele entendeu por que uma comunidade precisava de dias que não fossem medidos apenas por ataque e reparo. Não quis interromper ninguém para contar sua guerra. Segurou uma fita que uma criança lhe ofereceu e perguntou a Tarek o que significava. A resposta levou tempo para ser traduzida. Era um desejo de que todos encontrassem a porta de casa.
+Ninguém pediu que contasse a vida inteira. Um dos soldados apontou para a comida e quis saber se na casa dele se comia coisa parecida. Tentou descrever um forno, errou três palavras e acabou desenhando a cozinha que perdera.
 
-Tarek o convidou a comer com outros dois soldados depois do turno. O fuzileiro achou que era uma avaliação disfarçada. Levou o mapa da fronteira no bolso e sentou perto da saída. A conversa começou com uma discussão sobre quem havia queimado o pão. Ninguém pediu sua história inteira. Um dos soldados apontou para a comida e quis saber se o estrangeiro tinha algo parecido em casa. O fuzileiro descreveu um forno, errou três palavras e acabou desenhando a cozinha que perdera. Tarek entendeu apenas o suficiente para dizer que o pão dali era melhor. Ele respondeu que não tinha como comparar até provarem o que Soap, anos depois, aprenderia a preparar na Infinity.
+Tarek entendeu o bastante para garantir que o pão dali era melhor. O fuzileiro contestou. Como é que iam comparar sem provar?
 
-Naquela noite, alguém lhe devolveu a tábua em que desenhara a rota da passagem. Mara tinha acrescentado o símbolo correto da fronteira ao lado da linha feita por ele. O mapa deixava de ser o aviso de um único homem, mas ainda preservava o que ele vira. O fuzileiro perguntou se podia mantê-lo. Tarek respondeu com a palavra para "cópia" e levou a tábua ao posto. Dois dias depois trouxe uma versão para o alojamento. Era um gesto pequeno num mundo que preparava guerras enormes; por isso ficou na memória do Slayer.
+Na mesa da Infinity, tantos anos depois, Slayer ainda tinha uma ressalva.
 
-Issei quis saber se Tarek e Mara acabaram se tornando amigos. O Slayer não se apressou em usar a palavra. Tarek lhe ensinara nomes e rira de seus erros; Mara confiara a ele um desenho que ainda podia salvar uma patrulha. Amizade veio depois, quando puderam discordar sem imaginar que toda divergência era prova de traição. Ao dizer isso, ele olhou para Price pela porta. Price respondera a muitos de seus planos com um não que o irritava, e continuava ao seu lado. Rias entendeu por que o comandante não queria reduzir vínculos antigos à primeira cena simpática que podia contar.
+**Slayer:**
+
+— E isso porque eles nunca provaram o pão que o Soap aprendeu a fazer aqui.
+
+Um dos soldados saiu antes da sobremesa. Continuava convencido de que o estrangeiro atraíra a ruptura. Tarek deixou que fosse, sem repreendê-lo diante do convidado. Contou que o homem perdera parentes noutra fronteira e agora tinha à mesa alguém que saíra de uma abertura como aquela. A cidade ainda lhe devia uma explicação.
+
+O fuzileiro quis saber se podia mostrar a ele o registro da patrulha com as linhas que corrigira. Podia oferecer, explicou Tarek. Obrigar o homem a ler era outra história.
+
+Ainda naquela noite devolveram ao estrangeiro a tábua da passagem. Ao lado da linha que traçara, Mara acrescentara o símbolo correto da fronteira. Agora o aviso vinha de mais de uma pessoa e ainda era possível ver ali o que ele próprio testemunhara.
+
+Pediu para ficar com a tábua. Tarek lhe respondeu com a palavra que significava cópia e levou o desenho ao posto. Dois dias depois apareceu com um exemplar para o alojamento. Em meio aos preparativos para guerras enormes, o rapaz tinha se lembrado de atender àquele pedido.
+
+Dias depois, o soldado que saíra antes da sobremesa voltou para buscar o mapa. Leu em pé. Fez uma pergunta e, como o fuzileiro não a entendeu, irritou-se com a demora da resposta.
+
+Mara traduziu. Por que faltava a segunda rota no primeiro desenho?
+
+O fuzileiro mostrou o ferimento na perna e indicou a posição em que caíra junto à pedra. Mara explicou o resto.
+
+O homem devolveu a tábua. A próxima patrulha, disse, ia conferir o trecho que faltava. Foi embora sem se desculpar, tão pouco disposto a fazer amizade quanto antes.
+
+**Slayer:**
+
+— Ele não gostava de me ver por ali. Continuava sem confiar em mim. E ia mandar verificar o caminho mesmo assim. Na hora, isso valeu mais pra mim do que se ele tivesse tentado fazer as pazes.
+
+No fim da semana, pontinhos de luz se acenderam nas pontes. A cidade comemorava uma data cujo nome o fuzileiro ainda não sabia pronunciar. As crianças ganhavam fitas com os símbolos dos portões.
+
+Teria evitado a praça, mas o curador queria que andasse um pouco para testar a perna. Viu famílias se chamando pelo nome, soldados rindo fora do turno, comerciantes recolhendo as mesas ao anoitecer. Faltava muito para a festa em Kuoh. Já naquela caminhada ele entendera a falta que fazia a uma comunidade ter dias que não se contassem por ataques e consertos.
+
+Não teve vontade de interromper ninguém para falar da sua guerra.
+
+Uma criança lhe ofereceu uma fita. Com ela na mão, perguntou a Tarek o que significava o símbolo. Levou um tempo para o rapaz conseguir traduzir o desejo que vinha junto com a fita.
+
+Que todos encontrassem a porta de casa.
+
+**Issei:**
+
+— O Tarek e a Mara acabaram virando seus amigos?
+
+Slayer demorou um pouco a responder.
+
+**Slayer:**
+
+— Tarek me ensinava os nomes das coisas e ria quando eu errava. Mara me confiou um desenho que ainda podia salvar uma patrulha. Amigos a gente ficou depois, quando deu para discordar sem que cada um achasse que o outro estava traindo alguém.
+
+Pela porta, olhou para Price. Quantas vezes aquele homem respondera a um plano seu com um não que o deixava furioso? E continuava ali. Rias entendeu a demora. Devia ser difícil fazer caber uma amizade inteira na primeira história engraçada que se tinha para contar.
 
 ### Um aviso que os dois mundos entendiam
 
-Uma patrulha retornou da fronteira com marcas novas. O fuzileiro reconheceu a direção em que a criatura tentara avançar antes de a passagem fechar. Não tinha autorização para comandar a investigação. Pediu a Tarek que levasse sua correção ao oficial do portão. Tarek insistiu que ele mesmo explicasse, usando as palavras que aprendera. A primeira tentativa saiu truncada. Mara repetiu a frase na língua da cidade e apontou a área desenhada. O oficial enviou uma dupla para verificar. Voltaram com prova de que a marca não era antiga.
+Uma patrulha voltou da fronteira com notícia de marcas novas. O fuzileiro reconheceu a direção em que a criatura tentara seguir antes de a abertura se fechar.
 
-Os sacerdotes receberam o relatório e continuaram desconfiando do estrangeiro. Tinham motivos próprios para proteger a cidade e outros interesses que ele ainda não compreendia. O comandante dos Sentinelas, porém, autorizou sua presença em reuniões de fronteira com escolta. Ele poderia observar e oferecer informação, sem liderar. O fuzileiro aceitou o limite. Na primeira reunião, passou quase todo o tempo tentando acompanhar uma conversa rápida demais para seu vocabulário. Mara escreveu três palavras na margem do mapa para que ele não perdesse o ponto principal: quando, onde, quantos. Eram perguntas que levaria depois a qualquer comando.
+Sem autoridade para conduzir a investigação, pediu a Tarek que levasse a correção ao oficial do portão. O rapaz insistiu que ele mesmo explicasse, com as palavras que já sabia.
 
-O Slayer interrompeu a lembrança para ouvir Shockwave. A Infinity ainda estava em posição segura; o titã no vale tinha desaparecido atrás de outra elevação. Ele agradeceu pela atualização e voltou à mesa. Kiba perguntou se aqueles primeiros dias o fizeram abandonar a ideia de voltar à Terra. Não. Ainda desejava regressar, avisar os sobreviventes e descobrir que outras portas permaneciam abertas. O que mudara era a percepção de que Argent D’Nur também tinha portas, famílias e gente que precisava entender o perigo antes de confiar nele. Ir embora sem deixar o mapa seria repetir o erro que temera cometer em Phobos.
+Na primeira tentativa, a frase saiu aos pedaços. Mara a repetiu na língua da cidade e apontou a região no desenho. O oficial mandou dois homens conferirem. Quando voltaram, traziam a prova de que a marca era recente.
 
-O fuzileiro aprendeu a pedir água antes de aprender a falar de guerra. Aprendeu a esperar um guarda terminar a frase antes de tentar adivinhar uma ordem. Aprendeu que vencer diante de uma cidade não fazia dela sua casa, mas sentar à mesa com pessoas específicas podia começar a transformar a distância. Quando outra ameaça enfim alcançasse os Sentinelas, ele já não seria apenas o estranho da arena. Ainda não era o Slayer. Era alguém capaz de avisar Mara e Tarek numa língua que ambos entendiam, e de ouvir a resposta.
+Os sacerdotes receberam o relatório com as mesmas reservas de antes a respeito do estrangeiro. Além de seus motivos para proteger a cidade, tinham outros interesses que ele ainda não compreendia.
 
-Rias não confundiu o começo daqueles vínculos com perdão por terem levado um ferido à arena. Perguntou se o Slayer algum dia voltou a falar com o curador sobre a decisão. Ele disse que sim, depois de aprender palavras suficientes para entender uma resposta difícil. O curador achava que a prova fora prematura, mas também admitia que sua objeção médica não bastara para protegê-lo. Os dois não transformaram a conversa em absolvição. Passaram a discutir, sempre que um estrangeiro chegava à cidade, quanto tempo uma pessoa precisava para se recuperar antes de poder responder por si. O Slayer guardara a pergunta mais que o julgamento.
+O comandante dos Sentinelas permitiu que, dali em diante, o fuzileiro assistisse às reuniões de fronteira sob escolta. Podia observar e contribuir com o que soubesse. O comando continuava com eles.
+
+Aceitou. Na primeira reunião, mal deu conta de acompanhar a conversa, rápida demais para o pouco que sabia da língua. Mara escreveu na margem do mapa três palavras para que ele não perdesse o essencial.
+
+Quando. Onde. Quantos.
+
+Anos depois, em todos os postos de comando que ocupasse, faria aquelas três perguntas.
+
+Na Infinity, Slayer interrompeu o relato para ouvir Shockwave. O titã sumira atrás de outra elevação no vale. A nave continuava em posição segura. Agradeceu pela atualização e voltou a atenção à mesa.
+
+**Kiba:**
+
+— Depois desses primeiros dias, você desistiu de voltar para a Terra?
+
+**Slayer:**
+
+— Não. Queria avisar os sobreviventes e descobrir que outras portas continuavam abertas. Só que Argent D’Nur também tinha portas. Tinha famílias. E tinha gente que precisava entender o perigo antes de acreditar em mim. Se eu fosse embora sem deixar o mapa, ia fazer justamente o que tive tanto medo de fazer em Phobos.
+
+O fuzileiro aprendera a pedir água antes de conseguir falar da guerra. Aprendera a esperar um guarda terminar a frase antes de adivinhar a ordem. E, à mesa com Tarek e Mara, a cidade começara a parecer um pouco menos distante do que no dia em que vencera na arena.
+
+Quando a ameaça chegasse aos Sentinelas, o estrangeiro já teria como avisar os dois numa língua que entendessem. E saberia ouvir a resposta. Ainda não era o Slayer.
+
+Para Rias, o começo daquelas amizades deixava uma questão em aberto.
+
+**Rias:**
+
+— Depois que aprendeu a língua, chegou a conversar com o curador sobre o que fizeram com você na arena?
+
+**Slayer:**
+
+— Cheguei. Quando já sabia palavras suficientes para entender uma resposta difícil. Ele achava que tinham me mandado para lá cedo demais. E admitiu que a objeção dele como curador não tinha bastado para me proteger.
+
+A conversa não absolveu a cidade. Mas, cada vez que chegava outro estrangeiro, os dois voltavam a discutir quanto tempo uma pessoa precisava para se recuperar antes de poder responder por si.
+
+De tudo o que ouvira a respeito do julgamento, foi essa a pergunta que Slayer guardou.
 
 <!-- fim do capítulo 109 -->
 
@@ -207613,71 +207785,257 @@ Rias não confundiu o começo daqueles vínculos com perdão por terem levado um
 
 ### O aviso em três palavras
 
-A notícia da fronteira chegou numa manhã de treino. Mara entrou no pátio antes da troca de turno e encontrou o fuzileiro ajudando Tarek a guardar lâminas. Usou as três palavras que lhe ensinara na margem do mapa: quando, onde, quantos. O terceiro número ainda não existia. Uma patrulha ouvira movimento além da pedra marcada e encontrara a contenção alterada, mas ninguém tinha atravessado para contar. O fuzileiro pediu para ir com eles. Mara respondeu que sua autorização era para observar reuniões sob escolta, não para liderar uma missão. Ele disse que não queria liderar; queria mostrar o som que reconhecia antes que um guarda o confundisse com outra coisa.
+Quando. Onde. Quantos.
 
-O comandante dos Sentinelas ouviu os dois. Autorizou o fuzileiro a acompanhar a primeira equipe apenas até um ponto de observação, com Tarek e Mara responsáveis por sua retirada. Uma segunda equipe ficaria junto ao portão da cidade. Os sacerdotes enviaram um representante para registrar qualquer alteração na pedra. Cada grupo via um perigo diferente: criaturas atravessando, uma fronteira sagrada sendo tocada e um estrangeiro armado chegando perto do lugar por onde viera. O fuzileiro percebeu que informar todos não faria desaparecer as diferenças. Pelo menos permitiria que discutissem o mesmo chão.
+Mara trouxe as palavras da margem do mapa para o pátio de treino numa manhã, pouco antes da troca de turno. Encontrou o fuzileiro ajudando Tarek a guardar as lâminas. Das três perguntas que ensinara ao estrangeiro, ainda devia a resposta à última.
 
-Na Infinity, Sirzechs interrompeu para perguntar quem tomava a decisão final naquela patrulha. O Slayer respondeu que o comandante dos Sentinelas, dentro das ordens da cidade, podia designar pessoas e retirar a equipe. O representante dos sacerdotes tinha autoridade sobre a interpretação da pedra e interesses próprios na informação. Ele não entendera essa separação no primeiro dia. Achara que qualquer um com emblema podia mandar em qualquer outro. Tarek lhe explicou, mais tarde, que uma cidade não era um único rosto dizendo sim ou não.
+Uma patrulha ouvira movimento além da pedra marcada. Tinham encontrado uma alteração na contenção. Ninguém atravessara para ver quantos havia do outro lado.
+
+O fuzileiro pediu para ir com eles.
+
+**Mara:**
+
+— Você tem autorização para assistir às reuniões sob escolta. Quem disse que pode ir à frente de uma patrulha?
+
+**Slayer:**
+
+— Não quero ir à frente. Conheço esse barulho. Quero mostrar a vocês qual é antes que um guarda confunda com outra coisa.
+
+O comandante dos Sentinelas ouviu ambos. O estrangeiro poderia acompanhar a primeira equipe até um ponto de observação. Dali não passaria. Tarek e Mara ficavam responsáveis por trazê-lo de volta. Uma segunda equipe permaneceria junto ao portão da cidade.
+
+Os sacerdotes mandaram um representante para registrar qualquer mudança na pedra.
+
+Havia quem temesse a passagem de criaturas, quem se preocupasse com o que podia ter tocado uma fronteira sagrada e quem visse perigo em levar um estrangeiro armado de volta ao lugar por onde entrara. O fuzileiro percebeu que, mesmo depois de passar a todos o que sabia, continuariam discordando. Pelo menos estariam discutindo o mesmo pedaço de chão.
+
+Na Infinity, Sirzechs interrompeu o relato.
+
+**Sirzechs:**
+
+— E de quem era a última palavra naquela patrulha?
+
+**Slayer:**
+
+— Do comandante dos Sentinelas, dentro das ordens que recebia da cidade. Ele escolhia quem ia e podia mandar retirar a equipe. Agora, quem tinha autoridade para interpretar a pedra era o representante dos sacerdotes. E ele tinha lá os interesses dele no que a gente ia descobrir.
+
+No primeiro dia, o fuzileiro achara que bastava ter um emblema para poder mandar em qualquer outro. Tarek precisou explicar a ele, mais tarde, que uma cidade tinha muito mais de uma cara para dizer sim e não.
 
 ### Uma marca recente
 
-A fronteira parecia igual à que ele lembrava, exceto pelo cheiro. Havia metal queimado no ar e uma linha escura sob o símbolo talhado na pedra. O fuzileiro se agachou sem tocar. A marca fora feita de dentro para fora; algo tinha pressionado a contenção tentando seguir a rota pela qual ele saíra. Mara chamou o sacerdote para ver. O homem ofereceu outra hipótese: talvez o próprio estrangeiro tivesse deixado a linha quando atravessou. O fuzileiro apontou para a poeira acumulada sobre seu rastro antigo e ausente na marca nova. Não bastava uma palavra contra outra. O chão oferecia uma comparação.
+Reconheceu a fronteira tal como se lembrava dela. O cheiro é que era novo. Cheirava a metal queimado.
 
-O sacerdote confirmou que a linha era recente, mas quis medir a pedra sozinho. O comandante esperou. Um ruído atravessou a abertura: não um grito, mas uma batida repetida que fazia a pedra vibrar. O fuzileiro reconheceu a cadência. Tinha ouvido algo parecido numa instalação antes de uma porta ceder. Disse a Tarek que precisavam recuar. Tarek traduziu. O sacerdote pediu mais tempo. Mara ergueu o escudo entre os dois e informou que, se a contenção rompesse, não haveria tempo para uma última medição. O comandante ordenou retirada para o ponto marcado.
+Sob o símbolo entalhado na pedra corria uma linha escura. O fuzileiro se agachou para ver de perto, sem tocar. Alguma coisa pressionara a contenção de dentro para fora, tentando tomar o caminho por onde ele próprio saíra.
 
-A pedra se abriu quando a equipe já recuava. Uma criatura surgiu e bateu contra o primeiro escudo. O impacto empurrou Mara meio passo, mas Tarek fechou a linha ao lado dela. O fuzileiro não avançou por cima dos dois. Apontou para uma saliência que prendia o pé da criatura, indicou a abertura menor e esperou que o comandante desse o sinal. Lançaram uma barreira móvel no ponto em que a forma se apoiava. Ela recuou, deixando espaço para fechar a passagem de contenção secundária. A luta durou pouco no relógio, mas o fuzileiro recordava cada decisão porque qualquer uma podia ter separado o grupo.
+Mara chamou o sacerdote para ver. O homem quis saber se o estrangeiro não teria deixado aquela linha na travessia.
 
-O sacerdote estava atrás da linha quando o segundo selo foi ativado. Não agradeceu ao estrangeiro. Pediu que o relatório descrevesse a pedra antes e depois do rompimento. Mara concordou, desde que o relatório também dissesse quem ordenara a retirada e quando. O representante fez uma marca na própria tábua. O fuzileiro não entendeu todas as palavras, mas viu que aquela pequena disputa sobre registro importaria depois que voltassem à cidade.
+O fuzileiro indicou o rastro antigo de sua passagem. Havia uma camada de poeira por cima. Mostrou em seguida a linha sob o símbolo. Nem sinal de pó.
+
+O sacerdote confirmou que a linha era recente. Quis ficar a sós com a pedra para fazer as medições. O comandante esperou.
+
+Da abertura veio uma batida. Outra, no mesmo intervalo. A cada batida a pedra vibrava.
+
+O fuzileiro conhecia aquele ritmo. Ouvira um som parecido numa instalação pouco antes de uma porta ceder. Disse a Tarek que precisavam recuar. Tarek traduziu.
+
+O sacerdote pediu mais tempo.
+
+Mara ergueu o escudo entre os dois.
+
+**Mara:**
+
+— Se a contenção romper, não vai sobrar tempo para uma última medida.
+
+O comandante mandou recuar até o ponto marcado.
+
+A equipe já se retirava quando a pedra se abriu. A criatura irrompeu contra o primeiro escudo. O impacto empurrou Mara meio passo para trás. Tarek fechou a linha junto dela.
+
+O fuzileiro conteve o impulso de passar à frente dos dois. Mostrou a saliência que prendia o pé da criatura, apontou a abertura menor e esperou o sinal do comandante.
+
+Lançaram uma barreira móvel no ponto em que a criatura se apoiava. Ela recuou o bastante para que fechassem a passagem de contenção secundária.
+
+No relógio, a luta durou pouco. Slayer lembrava cada escolha que tinham feito. Bastava uma delas ter sido outra para o grupo acabar separado.
+
+Quando ativaram o segundo selo, o sacerdote já estava atrás da linha. Não agradeceu ao estrangeiro. Pediu que descrevessem no relatório o estado da pedra antes e depois do rompimento.
+
+Mara concordou, contanto que também constasse ali quem dera a ordem de retirada e em que momento.
+
+O sacerdote fez uma marca na tábua. Faltavam ao fuzileiro algumas palavras para acompanhar a conversa inteira. Ainda assim, desconfiou de que iam voltar a discutir aquela anotação quando chegassem à cidade.
 
 ### O que cada um chamou de vitória
 
-Na volta, Tarek queria contar que tinham repelido a criatura. Mara corrigiu: tinham impedido uma travessia e fechado uma porta provisória; ainda precisavam saber o que pressionara a pedra e se outras fronteiras reagiriam. O sacerdote chamou o evento de prova da necessidade de reforçar os rituais. O comandante dos Sentinelas pediu inspeção de todas as passagens conhecidas e mais guardas para os turnos noturnos. O fuzileiro escreveu no mapa que a cadência ouvida antes do rompimento podia servir de aviso. Nenhum deles mentia sobre a própria parte. A confusão começaria se alguém transformasse sua parte na história inteira.
+No caminho de volta, Tarek já ensaiava como contar que tinham repelido a criatura.
 
-Rias reconheceu o tom da assembleia de Kuoh, onde um morador via bancos novos e outro via uma rota de caminhão bloqueada. A escala da fronteira era perigosa de outro modo, mas os personagens tinham a mesma necessidade de ouvir o que não cabia no brinde da vitória. Perguntou ao Slayer se fora nesse dia que a cidade lhe deu um lugar entre os Sentinelas. Ele respondeu que não. Permitiram que voltasse a observar e treinar; alguns guardas passaram a procurar seu aviso antes de entrar numa passagem. Havia diferença entre ser consultado e pertencer.
+**Mara:**
 
-Tarek levou-o ao refeitório depois da missão. Um dos soldados que deixara a mesa na semana anterior perguntou se a marca realmente fora feita de dentro para fora. O fuzileiro mostrou o desenho, indicou a poeira e esperou Mara traduzir. O homem questionou a medição do sacerdote, mas não culpou o estrangeiro pela ruptura. A conversa não os tornou amigos. Deu a eles um método para discordar da próxima vez sem fingir que a arena resolvera a origem de qualquer perigo.
+— A gente impediu uma travessia, Tarek. A porta que fechamos é provisória. Ainda temos que descobrir o que fez pressão na pedra e se vai acontecer o mesmo nas outras fronteiras.
+
+Para o sacerdote, o que tinham visto provava que era preciso reforçar os rituais. O comandante dos Sentinelas pediu que inspecionassem todas as passagens conhecidas e pusessem mais guardas nos turnos da noite. Na margem do mapa, o fuzileiro anotou que o ritmo das batidas podia dar algum aviso antes de outro rompimento.
+
+Rias se lembrou das assembleias de Kuoh. Um morador olhava a praça e via os bancos novos. Outro queria saber como ficava o caminho que o caminhão tinha bloqueado. Era possível ouvir uma verdade de cada um e ainda perder metade da história se, na hora do brinde, só se falasse do que dera certo.
+
+**Rias:**
+
+— Foi aí que deram a você um lugar entre os Sentinelas?
+
+**Slayer:**
+
+— Deixaram que eu continuasse observando e treinando. Alguns guardas começaram a me procurar antes de entrar numa passagem, para saber o que eu achava. Ser consultado era uma coisa. Ser um deles ainda ia levar tempo.
+
+Tarek o levou ao refeitório. Ali, o soldado que saíra da mesa antes da sobremesa na semana anterior quis saber se a marca tinha mesmo sido feita de dentro para fora.
+
+O fuzileiro mostrou o desenho, indicou onde havia poeira e esperou Mara traduzir.
+
+O soldado pôs em dúvida a medição do sacerdote. Dessa vez, quando falou da ruptura, não culpou o estrangeiro.
+
+Saíram dali tão pouco amigos quanto antes. Mas, na próxima vez que discordassem, já sabiam por onde começar. Por mais provas que o fuzileiro vencesse na arena, nenhuma diria o que tinha arranhado a pedra.
 
 ### Os nomes daquilo que protegiam
 
-Nos dias seguintes, o fuzileiro acompanhou reuniões em que ouviu termos que Tarek ainda não sabia traduzir para sua língua. Alguns Sentinelas falavam de dever com a cidade e suas famílias. Sacerdotes falavam de equilíbrio sagrado e dos poderes que protegiam Argent D’Nur. Mensageiros de autoridades mais distantes traziam promessas de força para enfrentar o Inferno. Nenhum argumento lhe parecia irrelevante, mas ele não aceitava que uma promessa de poder apagasse a pergunta simples: quem ficaria diante da próxima porta quando ela se abrisse?
+Nas reuniões dos dias seguintes, o fuzileiro ouviu termos que nem Tarek sabia como dizer na língua da Terra. Alguns Sentinelas falavam do dever com a cidade e com as famílias. Os sacerdotes, do equilíbrio sagrado e dos poderes que protegiam Argent D’Nur. De autoridades distantes vieram mensageiros com promessas de força para enfrentar o Inferno.
 
-Mara mostrou um mural com nomes de patrulhas antigas. Alguns soldados tinham morrido lutando contra ameaças que não vinham do Inferno; outros estavam ausentes por missões cuja localização o fuzileiro não entendia. Ela quis que percebesse que os Sentinelas existiam antes da chegada dele. A guerra que ele trouxera à atenção deles não era a única medida de sua história. O fuzileiro tocou o próprio peito e disse, na língua que ainda aprendia, que não queria tomar o lugar de ninguém. Mara corrigiu a conjugação, mas não a intenção.
+Ele queria entender o que cada um tinha a dizer. Mas, por maior que fosse a força prometida, ainda queria saber quem ia estar diante da próxima porta quando ela se abrisse.
 
-Uma autoridade perguntou se as armas da Terra poderiam ser reproduzidas. O fuzileiro explicou que não eram apenas forma e metal; dependiam de fabricação, munição e manutenção. Um sacerdote sugeriu que sua força pessoal talvez fosse um sinal de destino. Ele respondeu que tinha ferimentos, uma perna ainda sensível e um curador que o mandava descansar. Não pretendia humilhar a fé da cidade. Queria impedir que transformassem uma pessoa ferida num presságio antes de perguntarem como ela estava. O curador, presente na sala, confirmou que a perna precisava de mais tempo.
+Mara o levou a um mural onde se liam os nomes de patrulhas antigas. Havia ali homens que tinham morrido combatendo ameaças que nunca vieram do Inferno. Outros estavam em missão, tão longe que o fuzileiro nem conseguia entender onde ficavam os lugares de que ela falava.
 
-Sirzechs perguntou se já havia uma separação entre os que o viam como companheiro e os que o queriam como arma. O Slayer respondeu que essas posições não formavam dois grupos fáceis. A mesma pessoa podia cuidar da sua perna e pedir que fosse à fronteira cedo demais; outra podia desconfiar dele e ainda assim ouvir seu aviso. Aprender a língua não lhe deu acesso instantâneo aos motivos de todos. Deu uma chance de perguntar e de ser contrariado com palavras mais precisas que um escudo apontado.
+Mara queria que ele soubesse quanto tempo de história os Sentinelas tinham antes de sua chegada. A guerra para a qual ele chamara a atenção da cidade ocuparia uma parte daquele mural.
+
+O fuzileiro pôs a mão no peito. Na língua que ainda aprendia, disse que não queria tomar o lugar de ninguém.
+
+Mara corrigiu a conjugação. A intenção, deixou como estava.
+
+Uma das autoridades perguntou se seria possível reproduzir as armas da Terra. O fuzileiro explicou que, além da forma e do metal, elas dependiam de condições de fabricação, munição e manutenção. Um sacerdote sugeriu que a força do próprio estrangeiro talvez fosse sinal de um destino reservado a ele.
+
+**Slayer:**
+
+— Eu disse que tinha ferimentos, uma perna que ainda doía e um curador que vivia me mandando descansar. Não queria fazer pouco da fé deles. Só queria que, antes de me tomarem por um presságio, alguém se lembrasse de perguntar como eu estava.
+
+O curador, presente na sala, confirmou que a perna precisava de mais tempo.
+
+**Sirzechs:**
+
+— Já dava para separar quem via em você um companheiro de quem queria usar você como arma?
+
+**Slayer:**
+
+— Às vezes era a mesma pessoa. Podia cuidar da minha perna e me pedir que voltasse cedo demais para a fronteira. Outra desconfiava de mim e mesmo assim parava para ouvir meu aviso.
+
+Aprender a língua não lhe dera o dom de adivinhar os motivos daquela gente. Agora, pelo menos, podia perguntar. E quem discordasse dele já tinha como ser mais preciso do que apontando um escudo.
 
 ### Uma decisão que não saiu da sala
 
-A primeira discordância que ele entendeu por completo surgiu numa visita à enfermaria. A patrulha trouxera um guarda com o braço ferido pela pedra que vibrara durante o rompimento. O sacerdote queria estudar a marca antes que o curador limpasse o ferimento. Dizia que a reação podia revelar como o selo fora tocado. O curador respondeu que a pele da pessoa não era uma extensão da pedra. Podia preservar uma amostra do tecido retirado no tratamento, mas não deixaria o paciente esperando por um exame sem prazo. O guarda ouviu os dois e pediu que primeiro aliviassem a dor. O fuzileiro não precisou escolher um lado por eles; precisava lembrar que o próprio ferido tinha voz.
+A primeira discussão que o fuzileiro entendeu do começo ao fim aconteceu durante uma visita à enfermaria.
 
-O sacerdote aceitou a amostra e deixou a sala. Mais tarde, voltou para agradecer ao curador pela informação. Isso não apagou o conflito. Mostrou que uma instituição podia corrigir uma decisão específica sem resolver a disputa maior entre estudo, fé, comando e cuidado. O fuzileiro passou a perguntar, em cada relatório, se a pessoa afetada fora consultada. Mara achava a pergunta óbvia até ver quantos formulários tinham espaço para a pedra e nenhum para o guarda. Pediu a Tarek que acrescentasse uma linha. Os formulários seguintes ficaram menos elegantes e mais completos.
+A patrulha trouxera um guarda ferido no braço pela pedra que vibrara durante o rompimento. O sacerdote queria estudar a marca antes que o curador limpasse o ferimento. Pela reação, talvez descobrisse como tinham tocado o selo.
 
-Na reunião da noite, um oficial apresentou o ferimento como prova de que a fronteira exigia uma ofensiva imediata. O curador apresentou a mesma marca como prova de que o equipamento de proteção precisava ser revisto. O sacerdote falou do enfraquecimento do selo. O fuzileiro pediu que anotassem as três conclusões como hipóteses de pessoas com responsabilidades diferentes. O oficial não gostou da palavra hipótese. Mara respondeu que uma decisão de guerra podia ser firme sem fingir que conheciam a causa inteira. O comandante ordenou proteção adicional e investigação antes da incursão. Foi uma solução temporária, e todos sabiam que o próximo rompimento poderia tornar a discussão mais dura.
+**Curador:**
 
-O comando propôs uma incursão curta além da passagem. A justificativa era conhecer o mecanismo que pressionara o selo. O fuzileiro disse que não bastava enviar uma patrulha pelo mesmo ponto que quase cedeu. Precisavam de rota de retorno independente e de um meio de avisar a cidade se a passagem mudasse enquanto estivessem do outro lado. Um oficial respondeu que a demora permitiria ao inimigo reforçar a posição. Ambos tinham razão sobre riscos diferentes. O comandante adiou a incursão até que a segunda rota fosse testada. O sacerdote chamou o adiamento de prudente diante da pedra; Tarek o chamou de irritante. Nenhum dos dois desobedeceu.
+— A pele desse homem não faz parte da pedra. Posso guardar uma amostra do tecido que tirar no tratamento. Mas não vou deixar meu paciente esperando por um exame que ninguém sabe quando acaba.
 
-O fuzileiro ajudou a testar o equipamento de sinalização. Uma luz visível perto do portal não podia ser vista atrás de uma curva; o som se perdia quando a pedra vibrava. Mara propôs uma sequência de marcas ao longo do caminho. Tarek queria um mensageiro rápido. Construíram um teste com os dois métodos e descobriram que cada um falhava em situação diferente. O mapa recebeu duas rotas, uma para sair e outra para informar. O fuzileiro sentiu vontade de pedir apenas que o deixassem atravessar. Não pediu. Lembrava Phobos e a instalação de quarentena, onde a falta de uma saída custara mais do que a demora em preparar uma.
+O guarda ouvira os dois. Pediu que, antes de qualquer coisa, dessem um jeito de aliviar a dor.
 
-Rias observou que ele falava muito mais daquela discussão do que da criatura repelida. O Slayer respondeu que a criatura só se tornara a primeira de muitas. A decisão de não entrar sem rota de volta mudara a maneira como aquela unidade trabalhava, mesmo antes de ele ser parte dela. Alguns anos depois, pessoas usariam o procedimento sem saber que nascera de um estrangeiro que ainda confundia o nome da ferramenta com o da porta. Ele não precisava de crédito por cada marca no mapa. Precisava que alguém chegasse em casa depois de usá-lo.
+O fuzileiro não precisou escolher quem tinha razão por eles. Bastou-lhe guardar a ordem em que tinham falado. O homem com o braço ferido fora o último.
+
+O sacerdote aceitou a amostra e saiu. Mais tarde voltou para agradecer ao curador pela informação. Tinham conseguido se entender quanto àquele paciente, embora as divergências entre os que estudavam a pedra, os que zelavam pela fé, o comando e os curadores ainda estivessem longe do fim.
+
+Ao ler os relatórios, o fuzileiro passou a perguntar se tinham ouvido a pessoa afetada.
+
+Mara achava a pergunta uma obviedade. Até perceber quantos formulários reservavam espaço para a pedra e nenhum para o guarda. Pediu a Tarek que acrescentasse uma linha. Os formulários seguintes perderam em elegância e ganharam em informação.
+
+Na reunião daquela noite, um oficial usou o ferimento para defender uma ofensiva imediata na fronteira. Para o curador, a marca mostrava que precisavam rever o equipamento de proteção. O sacerdote falou no enfraquecimento do selo.
+
+O fuzileiro pediu que registrassem as três hipóteses, cada uma com a indicação de quem a formulara e do que cabia àquela pessoa cuidar.
+
+O oficial não gostou de ouvir a palavra hipótese.
+
+**Mara:**
+
+— Dá para tomar uma decisão firme numa guerra sem fingir que já sabemos tudo o que causou o rompimento.
+
+O comandante ordenou que reforçassem a proteção e investigassem o ocorrido antes de qualquer incursão. Todos sabiam que era uma resposta provisória. Bastava outra ruptura para que a discussão se tornasse ainda mais difícil.
+
+A incursão proposta pelo comando seria curta. Do outro lado da passagem, a patrulha tentaria descobrir o que pressionara o selo. O fuzileiro tinha duas objeções.
+
+**Slayer:**
+
+— Queriam ir pelo mesmo ponto que quase tinha cedido. Por onde iam voltar se cedesse de vez? E se a passagem mudasse enquanto estivessem do outro lado, como iam avisar a cidade?
+
+Era preciso ter um caminho de volta independente e um jeito de fazer chegar o aviso. Um oficial lembrou que, enquanto preparavam tudo isso, o inimigo também teria tempo para reforçar a posição.
+
+Os dois riscos eram reais. O comandante adiou a saída até que pudessem testar a segunda rota. O sacerdote, pelo que vira da pedra, chamou o adiamento de prudente. Tarek chamou de irritante. Ambos obedeceram.
+
+O fuzileiro ajudou nos testes do equipamento de sinalização. Perto do portal dava para ver a luz. Depois da primeira curva, sumia. O som se perdia quando a pedra começava a vibrar.
+
+Mara propôs uma sequência de marcas ao longo do trajeto. Tarek queria um mensageiro rápido. Experimentaram os dois métodos juntos e descobriram que falhavam em circunstâncias diferentes. No mapa ficaram dois caminhos. Um para sair, outro para levar a notícia.
+
+Mais de uma vez o fuzileiro teve vontade de pedir que simplesmente o deixassem atravessar. Lembrou, porém, o que a falta de uma saída lhe custara em Phobos e na instalação de quarentena. Podia aguentar a demora de preparar uma.
+
+**Rias:**
+
+— Você já falou muito mais dessa discussão do que do bicho que enfrentaram na fronteira.
+
+**Slayer:**
+
+— Aquele bicho foi o primeiro de muitos. Agora, resolver que ninguém entrava sem saber por onde voltar mudou o jeito de a unidade trabalhar. E olha que eu ainda nem fazia parte dela.
+
+Anos mais tarde, gente que nunca ouvira falar do estrangeiro que confundia o nome da ferramenta com o da porta usaria o procedimento.
+
+**Slayer:**
+
+— Não precisava ter meu nome em cada marca do mapa. Queria que, depois de usar o mapa, alguém chegasse em casa.
 
 ### A cidade depois do alarme
 
-Na tarde em que o selo foi reforçado, uma mulher pediu a Mara informação sobre o filho em serviço. A lista de guardas ainda não tinha voltado do portão. O fuzileiro viu a mãe esperar e lembrou a mulher da Terra que pintara um abrigo para uma criança. Quando o mensageiro trouxe a confirmação, Mara leu o nome em voz alta e só depois informou que a patrulha inteira estava bem. O Slayer percebeu que uma frase geral não substituía o nome que alguém procurava. Passaria a exigir o mesmo cuidado em relatórios da Baluarte, embora na época ainda não conhecesse essa palavra.
+Na tarde em que reforçaram o selo, uma mulher procurou Mara para saber do filho que estava de serviço. A lista de guardas ainda não voltara do portão.
 
-A cidade não entrou em festa por fechar uma única passagem. Algumas pessoas voltaram ao trabalho; outras deixaram oferendas junto às muralhas. Tarek foi buscar a bota consertada e disse que a sola resistira à primeira corrida real. A mulher do mercado pediu que não usasse isso como desculpa para deixá-la sem limpeza. O fuzileiro carregou uma caixa de ferramentas até o posto de Mara. Ela apontou que ele ainda mancava e tomou a metade mais pesada. Ele protestou. Ela respondeu, na língua que ele agora entendia, que dividir uma carga não transformava ninguém em fraco.
+Ao ver aquela mãe esperando, o fuzileiro lembrou outra mulher, na Terra, pintando a porta de um abrigo para uma criança.
 
-No dia seguinte, os guardas testaram o aviso novo com a mãe que esperara notícias. Ela conseguia encontrar a enfermaria, mas a placa do portão a mandava por um caminho usado apenas por patrulhas. Tarek quis dizer que civis não deveriam estar ali. Ela respondeu que era justamente por não pertencer à patrulha que precisava de uma placa compreensível. Mara mudou o desenho. O fuzileiro reconheceu outra lição que levaria consigo: quem constrói uma rota costuma já saber onde ela termina. Para saber se o mapa funciona, é preciso entregá-lo a alguém que precisa usá-lo pela primeira vez.
+Quando o mensageiro trouxe a confirmação, Mara leu em voz alta o nome do filho dela. Só depois informou que a patrulha inteira estava bem.
 
-Na Infinity, o Slayer terminou a lembrança e deixou que a janela mostrasse o vale por alguns segundos. Rias viu uma linha de ruínas, um titã distante e a nave mantendo sua posição. O comandante que tinha diante de si aprendera a discutir rotas de retirada com um povo que ainda não confiava nele. Também tinha aprendido a ser corrigido por Mara no peso de uma caixa. Essa mistura de guerra e vida comum era a parte que faltava aos relatos que o descreviam apenas como uma arma.
+O fuzileiro ainda não conhecia a palavra Baluarte. Um dia exigiria aquele mesmo cuidado nos relatórios da organização. Para quem espera ouvir um nome, até a notícia de que todos estão bem pode chegar pela metade.
 
-— Então você começou a pertencer quando eles lutaram com você? — perguntou Issei.
+A cidade não fez festa por causa de uma passagem fechada. Houve quem voltasse ao trabalho e quem fosse deixar oferendas junto às muralhas.
 
-— Comecei quando alguém esperou minha resposta antes de decidir por mim. Lutar junto veio depois. E nem todos que lutaram ao meu lado queriam proteger a mesma coisa.
+No mercado, Tarek foi buscar a bota consertada e contou à mulher que a sola aguentara a primeira corrida de verdade. Ela pediu que não usasse isso como desculpa para deixar de limpar a bota.
 
-O Slayer olhou para Sirzechs. Sabia que a frase abriria perguntas sobre sacerdotes, comando, crenças e interesses que mais tarde dividiriam Argent D’Nur. Não respondeu a todas naquela noite da memória. Primeiro queria que o grupo entendesse a cidade como um lugar onde Mara, Tarek, o curador e aquela mãe viviam. Só então faria sentido contar como uma guerra maior colocou cada um diante de escolhas que um mapa de fronteira não podia resolver.
+O fuzileiro levou uma caixa de ferramentas até o posto de Mara. Ela apontou para a perna que o fazia mancar e tomou para si a metade mais pesada da carga. Ele protestou.
 
-Sirzechs não pediu o nome de um traidor. Perguntou se o Slayer ainda sabia reconhecer, naquele tempo, quando uma discordância era honesta. O comandante respondeu que às vezes sim e às vezes só depois. Pessoas que defendiam ideias perigosas podiam amar sinceramente a cidade; outras usavam palavras nobres para esconder o que ganhariam com a guerra. A dificuldade não autorizava tratar todos como iguais. Exigia prestar atenção ao que cada decisão fazia com quem vivia atrás das muralhas. Rias guardou a resposta, porque sabia que o próximo trecho não permitiria que uma única vitória encerrasse a discussão.
+Dessa vez, entendeu cada palavra da resposta.
+
+**Mara:**
+
+— Dividir o peso com alguém não faz você ficar mais fraco.
+
+No dia seguinte, os guardas pediram à mãe que esperara notícias que experimentasse seguir a nova sinalização. Encontrou a enfermaria sem dificuldade. Já a placa do portão a mandava por um caminho reservado às patrulhas.
+
+Tarek quis dizer que civis não deviam passar por ali. A mulher respondeu que era justamente por não fazer parte da patrulha que precisava de uma placa que pudesse entender.
+
+Mara mudou o desenho.
+
+A quem traçara o caminho, o destino sempre parecera evidente. O fuzileiro aprendeu com aquela mulher a pôr um mapa à prova nas mãos de quem nunca tivesse feito o percurso.
+
+Por alguns segundos, Slayer ficou em silêncio. Pela janela da Infinity, Rias distinguiu uma linha de ruínas e um titã distante. A nave se mantinha em posição.
+
+O homem diante dela aprendera a discutir rotas de retirada com gente que ainda não confiava nele. Também tivera de ouvir de Mara que podia dividir o peso de uma caixa. Era desse homem que ela sentia falta nas histórias em que só se falava da arma que ele se tornara.
+
+**Issei:**
+
+— Então você começou a se sentir um deles quando lutaram ao seu lado?
+
+**Slayer:**
+
+— Comecei quando alguém esperou minha resposta antes de decidir por mim. Lutar junto veio depois. E nem todo mundo que lutou ao meu lado queria proteger a mesma coisa.
+
+Olhou para Sirzechs. Haveria muito a perguntar sobre as crenças dos sacerdotes, as escolhas do comando e os interesses que um dia dividiriam Argent D’Nur. Antes de contar a guerra que poria cada um diante de escolhas que não se resolviam num mapa, quisera que conhecessem a cidade onde viviam Mara, Tarek, o curador e aquela mãe.
+
+Sirzechs não lhe pediu o nome de um traidor.
+
+**Sirzechs:**
+
+— Naquele tempo, você ainda conseguia reconhecer uma discordância honesta?
+
+**Slayer:**
+
+— Às vezes. Outras, só depois. Tinha gente que amava aquela cidade de coração e defendia ideias perigosas. E tinha quem dissesse as coisas mais bonitas do mundo para esconder o que ia ganhar com a guerra. Só porque era difícil saber a diferença, eu não podia tratar todo mundo do mesmo jeito. Tinha que prestar atenção no que acontecia com as pessoas atrás da muralha cada vez que a gente decidia alguma coisa.
+
+Rias guardou a resposta. Pelo que começava a entender de Argent D’Nur, a próxima vitória também não ia encerrar aquela discussão.
 
 <!-- fim do capítulo 110 -->
 
