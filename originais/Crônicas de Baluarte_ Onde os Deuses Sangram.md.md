@@ -208729,77 +208729,151 @@ O resto da resposta teria de esperar pela baía.
 
 ## Capítulo 114 — Os que abriram a porta
 
-Tarek enviara ao conselho uma versão longa da campanha com Serrat e o Atlan. O documento descrevia os reparos, a ponte que continuava frágil e as rotas por onde o inimigo ainda podia entrar. No salão, a notícia que circulou primeiro dizia apenas que o Slayer vencera. Uma vitória resumida assim tornava fácil mandar outra unidade pela estrada sem esperar a avaliação de Mara. Foi nesse intervalo entre o que se sabia e o que se queria anunciar que a primeira autorização desapareceu.
+A primeira autorização sumiu entre uma versão e outra da vitória.
 
-Na Infinity, Rias perguntou se ele percebera a cópia imediatamente. O Slayer negou. Estava discutindo uma próxima operação e ainda acreditava que a rota de suprimentos tinha sido exposta por observação externa. A diferença importava: o inimigo podia estudar um comboio, mas a autorização continha uma mudança feita na noite anterior. Alguém tivera acesso de dentro. Ele pediu que Mara conduzisse a investigação porque já suspeitava de pessoas de quem gostava e sabia que isso podia distorcer seu julgamento.
+Quem lesse o relato de Tarek sobre a campanha com Serrat e o Atlan saberia dos reparos, da ponte ainda frágil e dos caminhos por onde o inimigo podia entrar. Quem ouvisse a notícia que corria pelo salão mandaria outra unidade pela estrada sem esperar a avaliação de Mara. Afinal, o Slayer tinha vencido.
+
+**Rias:**
+
+— Você percebeu logo que tinham feito uma cópia?
+
+**Slayer:**
+
+— Eu estava discutindo a operação seguinte. Achava que tinham descoberto a rota de suprimentos de tanto observar os comboios. Até saber que eles conheciam uma alteração feita na noite anterior. Pra saber daquilo, precisavam de alguém lá dentro.
+
+Pediu a Mara que conduzisse a investigação. Já começava a desconfiar de gente de quem gostava e sabia o quanto isso podia turvar a vista.
 
 ### A rota que vazou
 
-A oficial que pedira cautela encontrou o primeiro elo entre a rota de suprimentos e as emboscadas. Não era um soldado de guarda. Era uma autorização copiada para um canal que não precisava recebê-la. O responsável disse que fizera isso para agilizar a defesa; outro registro mostrou que a cópia seguira a alguém fora da cadeia de comando. A investigação não foi rápida. A guerra não esperou por ela.
+Mara, a oficial que insistira em esperar antes de pôr outra unidade na estrada, encontrou a primeira ligação entre as emboscadas e a rota dos comboios. Podiam dispensar a procura por um guarda que tivesse abandonado o posto. Alguém enviara uma cópia da autorização a um canal que nada tinha a ver com o transporte.
+
+O responsável alegou que assim ganhavam tempo na defesa. Em outro registro, Mara descobriu que a cópia seguira para fora da cadeia de comando.
 
 **Slayer:**
 
-— Eu queria um nome para colocar na frente do que tinha acontecido. Ela queria prova antes que eu transformasse metade do posto em suspeita. Estava certa. Quando veio a prova, já tínhamos perdido outras rotas.
+— Eu queria um nome. Mara queria prova antes que eu saísse acusando metade do posto. Tinha razão. O duro foi ver a gente perder outras rotas enquanto ela procurava.
 
-Sirzechs perguntou se o homem confessara. Parte, respondeu o Slayer. Falara de promessas de poder e de uma paz oferecida a quem cedesse acesso. Talvez acreditasse em tudo que lhe disseram; talvez soubesse que entregava pessoas. O comandante não afirmou conhecer a mente dele. Sabia o que os registros mostravam e o que a passagem aberta permitira.
+**Sirzechs:**
+
+— Ele confessou?
+
+**Slayer:**
+
+— Uma parte. Falou em promessas de poder, em paz pra quem desse passagem. Pode ter acreditado em cada palavra. Pode ter sabido que estava entregando gente. O que eu sei é até onde foi aquela cópia e o que entrou pela porta que abriram.
 
 ### O preço da palavra “irmãos”
 
-Alguns Sentinelas participaram da traição. Outros morreram tentando fechá-la. Outros ainda só descobriram a extensão do dano depois que o Slayer já fora isolado. Quando contou a Shirou que fora traído por irmãos de armas corrompidos, falava de um grupo real, não de todos os que haviam lhe dado abrigo.
+Houve Sentinelas que participaram da traição. Outros morreram na tentativa de fechar o acesso. Alguns só chegaram a saber da extensão do estrago quando já tinham isolado Slayer.
 
 **Slayer:**
 
-— Eu usava “os Sentinelas” numa frase porque era a maneira mais curta de dizer de onde vinha a traição. Também apagava a mulher que tentou me avisar e o ferreiro que ficou no portão. Quero que vocês saibam a diferença.
+— Eu disse ao Shirou que fui traído por irmãos de armas que se deixaram corromper. Falei “os Sentinelas”. Era um jeito rápido de explicar de onde veio a traição. Em duas palavras tirei da história a mulher que tentou me avisar e o ferreiro que ficou no portão. Quero que vocês saibam quem fez o quê.
 
-Rias ouviu o cuidado e pensou em como uma palavra podia unir pessoas para defender uma cidade e depois condená-las em bloco. O próprio nome “demônio” fizera isso entre ela e o Slayer por alguns instantes no primeiro encontro.
+Rias pensou em como uma palavra capaz de reunir tanta gente na defesa de uma cidade podia servir para condenar todos de uma vez. Bastara a palavra “demônio” para, por alguns instantes, decidir o rumo do primeiro encontro dos dois.
 
 **Rias:**
 
-— Você conseguiu dizer isso aos que sobreviveram?
+— Conseguiu dizer isso aos que sobreviveram?
 
 **Slayer:**
 
-— A alguns. A outros não vi de novo. Se encontrá-los, quero que saibam que não atribuo a eles o que não fizeram.
+— A alguns. Outros eu nunca mais vi. Se encontrar algum deles, quero que saiba que não estou pondo na conta dele o que não fez.
 
 ### O portão interno
 
-Antes de chegarem ao portão, a oficial montou uma mesa sobre dois caixotes no depósito vazio. Tinha autorizações, horários e três mapas que discordavam entre si. O Slayer perguntou qual era o verdadeiro. Ela respondeu que essa era precisamente a questão: uma cópia mostrava o deslocamento dos feridos, outra o dos suprimentos e a terceira misturava os dois. O vazamento seguira a versão mais recente, distribuída a poucas pessoas.
+A mesa onde Mara começou a reconstituir o caminho da cópia se apoiava em dois caixotes, num depósito vazio. Entre autorizações e horários, abriu três mapas. Nenhum batia com o outro.
 
-Tarek estava entre os que a receberam. Colocou a própria cópia na mesa antes que lhe pedissem. Hadrik também tinha acesso porque reparava o mecanismo de fechamento. Lira recebera apenas a rota médica. A oficial entrevistou os três com a mesma calma com que interrogou um homem que depois seria detido. O Slayer acompanhou parte da investigação e odiou ver os amigos tratados como possibilidades. Tarek percebeu.
+**Slayer:**
 
-— Se você me retirar da lista porque jogamos juntos, também não poderá colocar outro nela porque não conhece seu rosto — disse.
+— Qual é o verdadeiro?
 
-O Slayer não respondeu de imediato. A oficial continuou perguntando quem copiara as alterações e por qual canal. Era uma investigação feita por pessoas que poderiam estar erradas umas sobre as outras. Quando o registro revelou a autorização duplicada, Tarek foi o primeiro a pedir que verificassem seu próprio turno. A hora não coincidia. O culpado usara uma credencial de manutenção e passara a cópia adiante.
+**Mara:**
 
-A notícia do primeiro ataque chegou antes da ordem de prisão. Um impacto percorreu o piso do depósito e apagou metade das luzes. O mapa médico tornou-se o mais importante dos três: Lira avisou que havia pacientes nos corredores próximos ao acesso. Hadrik correu à casa de máquinas para tentar bloquear o mecanismo. Tarek reuniu uma unidade de retirada. O Slayer perguntou à oficial qual rota ainda estava sob controle. Ela apontou uma passagem estreita que cruzava a área de suprimentos. Ele não conhecia a instalação tão bem quanto os que trabalhavam nela; seguiu a indicação.
+— É o que eu quero saber. Olha aqui. Este mostra por onde saem os feridos. Este, por onde passam os suprimentos. No terceiro, juntaram os dois.
 
-No primeiro cruzamento, encontrou soldados lutando contra criaturas que tinham entrado por trás das linhas. Uma delas arrastava um homem pelo braço, deixando um rastro escuro sobre as pedras. O Slayer cortou o membro que o segurava e empurrou o ferido para a unidade de Tarek. A criatura voltou com a mandíbula partida, ainda tentando morder. Dois disparos da sentinela ao lado dele atingiram o corpo antes que o Slayer terminasse o golpe. Não houve espaço para trocar elogios. O corredor tremia e as portas de isolamento começavam a fechar.
+A informação que caíra nas mãos do inimigo acompanhava a versão mais recente. Pouca gente a recebera.
 
-Lira falava pelo rádio, indicando quais quartos tinham sido esvaziados. Uma voz diferente disse que o bloco sul estava livre. O Slayer reconheceu o código errado no fim da mensagem: era antigo, retirado depois da queda da torre. Pediu confirmação. Lira respondeu que havia três pacientes naquele bloco. A informação falsa viera de dentro do posto. Ele sentiu a raiva subir mais rápido que o pensamento, mas transmitiu apenas os dados: não fechar o sul, não usar o código antigo, localizar a origem da voz.
+Tarek era um deles. Pôs a própria cópia na mesa antes que pedissem. Hadrik também tinha acesso, por causa dos reparos no mecanismo que fechava o portão. Lira recebera só o mapa médico.
+
+Mara ouviu os três com a mesma calma que reservaria ao homem que acabaram prendendo. Slayer assistiu a uma parte das perguntas. Tarek viu na cara do amigo quanto lhe custava ver os três ali.
+
+**Tarek:**
+
+— Se me tirar da lista porque a gente joga junto, depois não vai poder pôr outro nela só porque nunca viu a cara dele.
+
+Slayer ficou sem resposta. Mara continuou perguntando por onde haviam passado as alterações e quem tinha feito as cópias. Qualquer um ali podia estar enganado a respeito do outro.
+
+Quando encontraram a autorização em duplicata, Tarek foi o primeiro a pedir que conferissem seu turno. A hora não coincidia. Quem encaminhara a cópia usara uma credencial de manutenção.
+
+Antes que saísse a ordem de prisão, o primeiro aviso do ataque veio pelo piso. A pancada apagou metade das luzes do depósito.
+
+De repente, só interessava um dos mapas. Lira tinha pacientes nos corredores junto ao acesso.
+
+Tinham aberto uma passagem dentro da cidade, perto dos depósitos, onde se andava sem a menor expectativa de encontrar combate. Hadrik correu para a casa de máquinas na esperança de travar o portão. Tarek juntou uma unidade de retirada.
+
+**Slayer:**
+
+— O que ainda está em nossas mãos?
+
+Mara apontou no mapa atualizado um caminho estreito que atravessava a área de suprimentos. A invasão já alterara parte do traçado. Ainda assim, ela conhecia aquela instalação melhor do que ele.
+
+**Slayer:**
+
+— Eu tinha força pra atravessar o fogo. Agora, qual corredor tinha criança, qual tinha suprimentos e qual estava vazio? Isso eu fui descobrindo com gente que me avisava enquanto corria.
+
+A retirada de feridos já começara. No primeiro cruzamento havia soldados às voltas com criaturas que lhes tinham surgido pelas costas. Uma delas arrastava um homem pelo braço. Deixava um rastro escuro nas pedras.
+
+Slayer cortou o membro que prendia o soldado e empurrou o ferido para os braços da unidade de Tarek. A criatura voltou, ainda tentando morder com a mandíbula partida. A sentinela ao lado dele acertou dois disparos no corpo antes que Slayer terminasse o golpe. Nem deu tempo de agradecer. O corredor tremia. As portas de isolamento começavam a se fechar.
+
+Pelo rádio, Lira ia dando os quartos por vazios, um a um. Outra voz entrou na conversa para liberar o bloco sul.
+
+O código no fim da mensagem era o que usavam antes da queda da torre.
+
+Slayer pediu confirmação. Lira ainda tinha três pacientes no sul. E a transmissão viera de dentro do posto.
+
+A raiva chegou antes que ele conseguisse formar um pensamento inteiro. Pelo rádio, deixou sair só o que os outros precisavam saber.
+
+**Slayer:**
+
+— Mantenham o sul aberto. Abandonem o código antigo. Descubram de onde veio essa voz.
 
 **Rias:**
 
-— Foi a mesma pessoa que vazou a rota?
+— Era a mesma pessoa que entregou a rota?
 
 **Slayer:**
 
-— Não sei. A transmissão foi interrompida antes de rastrearmos o emissor. Se eu disser que foi, transformo a suspeita em fato porque combina com a história. Vocês pediram a minha história; ela inclui coisas que nunca descobri.
+— Não sei. A transmissão caiu antes que a gente localizasse o emissor. Dizer que sim ia amarrar bem a história. Mas vocês pediram a minha, e tem coisas que eu nunca descobri.
 
-Hadrik conseguiu travar uma folha do portão. A outra continuou aberta, larga o suficiente para mais criaturas passarem. O Slayer avançou até o eixo, destruiu o que o mantinha ativo e sentiu o metal descer. Ficou sob a folha por segundos para permitir que Tarek passasse com o último ferido visível. A armadura gemeu sob o peso. Ele poderia sustentar a peça por mais tempo, mas não sabia se isso preservaria ou condenaria os outros corredores. A oficial deu o sinal de fechamento pela linha secundária. Ele recuou.
+Hadrik travou uma folha do portão. Pela outra ainda entravam criaturas. Slayer alcançou o eixo, destruiu o que o mantinha em movimento e sentiu o metal descer.
 
-Do lado seguro, Tarek contou os soldados e constatou uma ausência. A oficial ainda coordenava duas unidades pela comunicação. O Slayer tentou voltar. Tarek o segurou pelo mesmo braço que segurara na ponte, anos antes, e apontou o rádio: ela estava viva, falava, tinha uma saída. O Slayer ouviu a voz dela confirmar a rota. Pela primeira vez naquela batalha, confiou numa pessoa que não conseguia ver.
+Firmou-se debaixo da folha. Tarek passou com o último ferido que Slayer conseguia ver. A armadura gemeu. Ele aguentava mais tempo ali. O que aconteceria aos outros corredores se segurasse a porta aberta por mais alguns segundos?
 
-Quando a oficial saiu, havia sangue seco na gola e raiva suficiente para dispensar ajuda. Lira a levou à enfermaria mesmo assim. Hadrik sentou no chão da casa de máquinas ao lado de um mecanismo destruído que passara meses construindo. O homem detido seria julgado; as pessoas retiradas precisavam de água; as que morreram teriam nomes. Nenhuma dessas tarefas coube inteiramente ao Slayer.
+Pela linha secundária, Mara deu o sinal. Slayer recuou.
 
-Ele terminou a lembrança sem chamar aquilo de vitória. O portão fora fechado, mas os traidores tinham demonstrado que conheciam rotas e medos de dentro da cidade. Sirzechs entendeu por que a Infinity se preparara como se a travessia pudesse exigir uma guerra sem fim: o inferno que o Slayer conhecia não dependia apenas de monstros visíveis à frente da nave.
+Do lado seguro, Tarek contou os soldados. Faltava uma pessoa.
 
-A passagem traída não ficava numa muralha externa. Abria perto de depósitos e corredores que as pessoas usavam sem esperar combate. A escolha do lugar foi o que a tornou devastadora. O Slayer chegou quando unidades já retiravam feridos. Não podia chegar a todas as salas ao mesmo tempo. Seguiu o mapa atualizado pela oficial que investigara o vazamento, mesmo sabendo que partes tinham sido alteradas pela incursão.
+Mara ainda coordenava duas unidades pelo rádio. Slayer fez menção de voltar. Tarek o pegou pelo mesmo braço que segurara na ponte, anos antes e apontou para o aparelho.
+
+Estava viva. Estava falando. Tinha uma saída.
+
+Ouviu a voz de Mara confirmar o trajeto. Pela primeira vez desde o ataque, confiou em alguém que não podia ver.
+
+Ela saiu com sangue seco na gola e raiva bastante para dispensar ajuda. Lira a levou à enfermaria mesmo assim.
+
+Na casa de máquinas, Hadrik sentou no chão ao lado dos restos de um mecanismo que levara meses para construir. Faltava dar água a quem saíra, nome a quem morrera, julgamento ao detido. Em nenhuma dessas tarefas o trabalho cabia inteiro a Slayer.
+
+Ele sequer usou a palavra vitória ao chegar ao fim da lembrança. Tinham fechado o portão. Do outro lado, havia quem conhecesse por dentro os caminhos da cidade e os medos de quem vivia ali.
+
+Sirzechs entendeu melhor o alerta de preparação para uma guerra sem fim. O Inferno que motivara toda aquela mobilização podia chegar à Infinity por outros meios além dos monstros que avistavam à frente.
+
+**Xenovia:**
+
+— Quando encontrou os responsáveis, matou algum deles?
 
 **Slayer:**
 
-— A força que eu recebera me permitia atravessar o fogo. Não me permitia saber qual corredor tinha crianças, qual tinha suprimentos e qual já estava vazio. Pessoas me deram essa informação enquanto corriam.
-
-Xenovia perguntou se ele matou os responsáveis quando os encontrou. O Slayer disse que lutou contra quem tentava manter a passagem aberta. Um dos homens acusados foi detido por Sentinelas do próprio posto. Outro morreu numa área que ele não alcançou. Não transformaria a investigação inteira em uma cena em que ele entregava a sentença sozinho.
+— Lutei com quem tentava manter a passagem aberta. Os Sentinelas do posto prenderam um dos acusados. Outro morreu num trecho onde eu nem cheguei.
 
 **Xenovia:**
 
@@ -208807,49 +208881,79 @@ Xenovia perguntou se ele matou os responsáveis quando os encontrou. O Slayer di
 
 **Slayer:**
 
-— Queria que a porta nunca tivesse sido aberta. Depois queria que alguém respondesse pelas vidas perdidas. A raiva não me dava o direito de inventar culpa para preencher lacunas.
+— Queria que aquela porta nunca tivesse sido aberta. Depois, queria que alguém respondesse pelos mortos. Onde faltava prova, a minha raiva não me dava o direito de escolher um culpado.
 
 ### O título como armadilha
 
-No julgamento do homem que copiara a rota, Mara apresentou as autorizações e os horários. Ele admitiu ter transmitido a informação, mas disse que esperava uma negociação. Segundo sua versão, quem o procurara prometera interromper os ataques a um setor se recebesse acesso a outro. Lira perguntou quais pessoas viviam no setor oferecido. Ele respondeu que recebera a garantia de que estava vazio. Mara mostrou o registro de moradia. Havia famílias ali.
+No julgamento, Mara apresentou as autorizações e os horários. O homem admitiu ter transmitido a rota. Esperava uma negociação. Em troca do acesso a um setor, tinham prometido interromper os ataques a outro.
 
-O Slayer contou que quis interromper a audiência. Não para contestar o documento, mas porque a explicação soava como alguém tentando repartir vidas alheias em colunas. Tarek o segurou pelo antebraço. A decisão cabia às pessoas que ouviam a prova, inclusive às que perderam parentes. Se o Slayer avançasse, a audiência passaria a ser sobre ele. Ficou sentado e ouviu até o fim.
+**Lira:**
+
+— E quem morava no setor que você ofereceu?
+
+**Acusado:**
+
+— Me garantiram que estava vazio.
+
+Mara abriu o registro de moradia. Havia famílias ali.
+
+Slayer quis interromper a audiência. Ouvindo o homem explicar a troca, quase podia ver as vidas alheias arrumadas em duas colunas, prontas para a conta fechar.
+
+Tarek segurou seu antebraço. Entre os que ouviam as provas e tinham de decidir o que fazer com elas havia gente que perdera parentes. Bastava Slayer se levantar e a audiência inteira passaria a girar em torno dele.
+
+Ficou sentado. Ouviu até o fim.
 
 **Xenovia:**
 
-— Você acreditou que ele pensava estar salvando alguém?
+— Você acredita que ele achava que ia salvar alguém?
 
 **Slayer:**
 
-— Acredito que ele disse isso. Não sei em que momento deixou de verificar a promessa porque era conveniente. A prova da rota e as pessoas que morreram não dependiam de eu conhecer a intenção inteira dele.
+— Acredito que ele disse isso. Não sei a que altura ficou conveniente parar de conferir a promessa. Pra provar que ele entregou a rota e que houve mortes, ninguém precisava entrar na cabeça dele.
 
-O julgamento não fechou todas as perguntas. Havia outros canais comprometidos. Um encarregado de portão desaparecera antes de prestar depoimento. Uma pessoa que alertara Mara sobre as autorizações foi atacada a caminho de casa e sobreviveu. Hadrik encontrou alterações no mecanismo que não tinham sido feitas pelo homem detido. A traição era maior que uma assinatura, mas não havia prova para dar rosto a todos os envolvidos. O conselho queria anunciar que o problema fora resolvido. Mara se recusou a confirmar.
+Restavam canais comprometidos. Um encarregado do portão desaparecera antes de depor. A pessoa que alertara Mara sobre as autorizações fora atacada no caminho de casa e sobrevivera. Hadrik descobrira no mecanismo alterações que o detido não fizera.
 
-O Slayer voltou ao corredor interno depois que retiraram os corpos. A pedra ainda guardava marcas do combate. Uma porta da enfermaria tinha a dobradiça arrancada; na parede, alguém escrevera os nomes de três pessoas levadas para outro abrigo para que as famílias não as procurassem entre os mortos. Ele reconheceu uma letra de Lira. Na passagem, Tarek encontrou a peça do jogo que perdera na evacuação anterior, agora usada como marcador num mapa improvisado. Guardou-a sem fazer piada.
+Tinham a assinatura de um homem e indícios do trabalho de vários. Quando o conselho quis anunciar que tudo estava resolvido, Mara se recusou a confirmar.
 
-— Eu podia ter passado aquele dia inteiro procurando alguém para matar — disse o Slayer. — Havia inimigos reais. Também havia uma dobradiça para consertar, gente para transferir e uma lista de vivos que precisava chegar às famílias. Eu não fiz tudo isso. Aprendi a não atrapalhar quem fazia.
+Depois que levaram os corpos, Slayer voltou ao corredor. Ainda se viam na pedra as marcas da luta. Uma porta da enfermaria perdera a dobradiça. Ao lado, na parede, reconheceu a letra de Lira nos nomes de três pessoas transferidas para outro abrigo. Assim as famílias não as procurariam entre os mortos.
 
-Rias lembrou a pergunta que fizera ao irmão no capítulo 94: se deveriam contar ao grupo o que ela vira. Na época pensara sobretudo no peso da imagem. Agora entendia que uma imagem sem contexto poderia transformar o Slayer numa resposta simples: monstro de um lado, herói solitário do outro. A história que ouviram tinha pessoas colaborando, errando, discordando e sendo traídas. A gravidade do Inferno ficava maior, não menor, por causa disso.
+Tarek encontrou num mapa improvisado, servindo de marcador, a peça do jogo que perdera na evacuação anterior. Guardou-a sem uma piada.
 
-Um novo aviso veio da ponte da Infinity. Shockwave detectara movimento próximo à torre distante; não se dirigia à nave. Chief recomendou manter a posição de observação e todas as equipes nos postos. O Slayer pediu que a decisão fosse registrada com as condições de revisão. Sirzechs ouviu a precisão e pensou em Mara: a pessoa que obrigara um comandante lendário a distinguir hipótese de prova ainda influenciava uma nave de outro mundo.
+**Slayer:**
+
+— Eu podia ter gasto o dia inteiro procurando alguém pra matar. Inimigo tinha. Também tinha uma dobradiça pra consertar, gente pra transferir e uma lista de vivos que precisava chegar às famílias. Eu não fiz tudo isso. Aprendi a sair da frente de quem fazia.
+
+Rias lembrou da conversa com o irmão ao voltar à festa. Quando discutiram se deviam contar aos amigos o que ela vira, sua preocupação era o peso das imagens. Agora pensava no que elas teriam facilidade de esconder. Dava para voltar de lá com um monstro de um lado e um herói solitário do outro. Ouvir como aquelas pessoas tinham se ajudado, errado, discutido e traído umas às outras tornava o Inferno ainda mais difícil de encarar.
+
+Da ponte da Infinity chegou outro aviso. Shockwave detectara movimento junto à torre distante. Nada vinha na direção da nave. Chief recomendou que mantivessem a posição de observação e todas as equipes nos postos. Slayer pediu que registrassem a decisão junto com as condições que os fariam revê-la.
+
+Na precisão do pedido, Sirzechs reconheceu a influência de uma mulher que, em outro mundo, fizera aquele comandante distinguir uma hipótese de uma prova.
 
 **Sirzechs:**
 
-— Ela saberia que você lembra do trabalho dela?
+— Será que ela sabe que você ainda lembra do trabalho dela?
 
 **Slayer:**
 
-— Se estiver em algum lugar onde possa ouvir, espero que sim. Na época eu disse poucas vezes. Ela teria preferido que eu entregasse os registros no prazo. Isso eu fazia, na maior parte dos dias.
+— Se estiver em algum lugar onde possa ouvir, espero que sim. Na época, falei pouco. Ia gostar mais que eu entregasse meus registros no prazo. Isso eu fazia.
 
-Issei quis perguntar o que acontecera depois com Tarek, Lira e Hadrik. O Slayer percebeu antes que ele terminasse. Disse que chegariam a essa parte, mas que não transformaria os três em uma lista de destinos lançada ao fim de uma batalha. Ainda havia decisões que tomaram juntos, e depois viria o primeiro cárcere. A Infinity mantinha sua posição no Inferno do presente; a narrativa dele também se aproximava da parte que o deixara sozinho por muito tempo.
-
-Depois da incursão, algumas pessoas passaram a esperar que o Doom Slayer consertasse sozinho o que uma rede de decisões havia quebrado. Ele podia vencer combates. Não podia fazer o conselho admitir uma cadeia de erros antes que o próximo acesso fosse aberto. O título lhe dava entrada em salas onde outros soldados não entravam; também fazia com que suas dúvidas fossem tratadas como fraqueza.
+Houve uma pausa.
 
 **Slayer:**
 
-— Em uma reunião, disseram que minha presença bastava para impedir outro ataque. Perguntei quantos portões a minha presença cobria ao mesmo tempo. Ninguém respondeu.
+— Na maioria dos dias.
 
-Sirzechs apreciou a pergunta. Governantes também são convidados a parecer suficientes quando as instituições falham. Era uma maneira perigosa de elogiar alguém.
+Issei chegou a mencionar Tarek, Lira e Hadrik. Antes que terminasse a pergunta, Slayer prometeu contar o que acontecera aos três. Ainda teriam decisões a tomar juntos. Custava-lhe despachar os amigos numa lista ao fim de uma batalha. Depois viria o primeiro cárcere.
+
+Do lado de fora, a Infinity mantinha posição no Inferno. Na história, aproximava-se o tempo comprido que ele passara sozinho.
+
+Logo depois da incursão, o título de Doom Slayer lhe abrira salas vedadas aos outros soldados. Dentro delas, qualquer dúvida sua passava por fraqueza. Esperavam que desse conta sozinho do que tantos tinham ajudado a quebrar. Podia vencer batalhas. Como fazer o conselho reconhecer aquela sucessão de erros antes que abrissem outro acesso?
+
+**Slayer:**
+
+— Numa reunião disseram que bastava eu estar na cidade pra impedir outro ataque. Perguntei quantos portões a minha presença cobria ao mesmo tempo. Estou esperando a resposta até hoje.
+
+Sirzechs conhecia aquele elogio perigoso. Quando as instituições falhavam, era comum pedirem a um governante que parecesse suficiente.
 
 **Sirzechs:**
 
@@ -208857,9 +208961,9 @@ Sirzechs apreciou a pergunta. Governantes também são convidados a parecer sufi
 
 **Slayer:**
 
-— Não naquele dia. Ainda havia gente defendendo o lugar e precisando de ajuda. Mas comecei a entender que a guerra seria usada por alguns para obter poder dentro dos próprios muros. O Inferno não precisava vencer todos os soldados se convencesse alguns a abrir uma porta.
+— Naquele dia, não. Tinha gente defendendo a cidade que ainda precisava de mim. Mas comecei a perceber quanta gente ia usar a guerra pra ganhar poder do lado de dentro dos muros. O Inferno podia se poupar o trabalho de vencer todos os soldados se convencesse uns poucos a abrir uma porta.
 
-Akeno olhou para a ponte. A Infinity mantinha três rotas, postos separados e autoridade distribuída. Não era perfeita; podia falhar. Mas a organização tinha sido construída por um homem que conhecia o preço de confiar em uma única pessoa no portão.
+Akeno olhou para a ponte. Três rotas, postos separados, autoridade repartida. Também ali alguma coisa podia falhar. Mas o homem que ajudara a organizar aquela nave conhecia o preço de deixar uma só pessoa de guarda no portão.
 
 <!-- fim do capítulo 114 -->
 
@@ -208867,85 +208971,175 @@ Akeno olhou para a ponte. A Infinity mantinha três rotas, postos separados e au
 
 ### O intervalo depois do portão
 
-O Slayer deixou a imagem do julgamento desaparecer da tela. Por um instante, a única luz na sala de observação veio do vale além da Infinity. Um dos titãs cruzou a linha mais distante das ruínas e sumiu atrás de uma elevação. Shockwave confirmou que não se aproximava. O comandante manteve o relato no ponto em que tinha parado, embora Issei esperasse a continuação imediata da traição.
+Ao sumir da tela a imagem do julgamento, só a luz do vale entrou na sala de observação. Um titã cruzou a última linha de ruínas e desapareceu atrás de uma elevação. Shockwave confirmou que ele seguia longe da Infinity.
 
-— Depois do portão, eu não entrei direto num sarcófago — disse o Slayer. — Ainda houve campanha, perdas e gente fazendo escolhas próprias. Se eu juntar tudo numa frase, parece que um traidor abriu uma porta e a história seguinte começou em Marte. Não foi assim.
+Issei ainda esperava saber como a traição terminara quando Slayer fez questão de voltar à cidade.
 
-Mara preservou as autorizações do julgamento. Hadrik fez uma segunda inspeção nas dobradiças e encontrou alterações que não pertenciam ao homem detido. Lira manteve uma lista de pacientes removidos para que famílias não os procurassem entre os mortos. Tarek discutiu com o Slayer porque ele queria perseguição antes que as rotas estivessem verificadas. Nenhum deles esperou autorização de um mito para executar o trabalho.
+**Slayer:**
 
-O Slayer voltou à oficina e viu o Atlan parado. Uma das placas externas ainda mostrava o impacto do vale que haviam defendido. Poderia ter pedido que o colocassem em marcha para seguir o inimigo. Hadrik apresentou o relatório da junta: uma nova pancada do mesmo lado podia impedir a abertura do cockpit. Mara apresentou o mapa: o caminho mais curto passava pelo setor evacuado, onde as últimas famílias ainda recolhiam pertences. Ele assinou a suspensão da saída.
+— Do jeito que eu contava antes, parecia que um traidor tinha aberto um portão, eu tinha entrado num sarcófago e a próxima coisa que me aconteceu foi acordar em Marte. Ainda houve campanha. Perdemos gente. E os que ficaram tinham seus próprios planos.
 
-— Você aceitou? — perguntou Sirzechs.
+Mara guardou as autorizações apresentadas no julgamento. Foi numa segunda inspeção das dobradiças que Hadrik descobriu as alterações que o detido não fizera. Lira manteve a lista de pacientes transferidos à disposição das famílias. Tarek foi brigar com Slayer, que já queria sair em perseguição ao inimigo com as rotas por verificar.
 
-— Reclamei durante a reunião inteira. Aceitei o resultado e ajudei a abrir a rota segura. Não há mérito em obedecer só quando a ordem coincide com o que eu queria fazer.
+Na oficina, o Atlan ainda trazia numa placa externa a marca da batalha no vale. Slayer podia ter pedido que o pusessem em marcha.
 
-Rias reconheceu a impaciência na voz dele. O Slayer que agora comandava a Infinity também detestava esperar diante de uma ameaça; a diferença estava em saber quais pessoas pagariam por sua pressa. Ele não disfarçou esse aprendizado como se tivesse nascido pronto.
+Hadrik abriu o relatório da junta. Outra pancada daquele lado e talvez não conseguissem mais abrir a cabine. Mara, por sua vez, mostrou por onde passava o caminho mais curto. O setor constava como evacuado. As últimas famílias ainda recolhiam seus pertences.
+
+Slayer assinou a suspensão da saída.
+
+**Sirzechs:**
+
+— Você aceitou?
+
+**Slayer:**
+
+— Reclamei a reunião inteira. Aceitei o resultado e fui ajudar a abrir a rota segura. Que mérito eu ia ter em obedecer só no dia em que a ordem fosse fazer o que eu já queria?
+
+Rias ainda ouvia a impaciência na voz dele. O homem que comandava a Infinity detestava tanto quanto aquele piloto ficar parado diante de uma ameaça. Aprendera, a custo, a reconhecer quem pagaria por sua pressa.
 
 ### Uma campanha dentro do Inferno
 
-Mais tarde, a frente se deslocou para o próprio Inferno. A oportunidade parecia simples nos relatórios: o adversário estava enfraquecido e uma ofensiva poderia impedir novos ataques a Argent D’Nur. O Slayer explicou por que desconfiava da palavra “simples”. Um corredor aberto não mostrava as saídas laterais. Uma força que recuava podia estar reunindo outras atrás dela. Ainda assim, permanecer na defesa significava assistir a mais cidades serem testadas uma por vez.
+Quando a frente avançou para dentro do próprio Inferno, os relatórios descreviam uma oportunidade simples. O inimigo se enfraquecera. Uma ofensiva podia poupar Argent D’Nur de novos ataques.
 
-Thira trouxe uma rota para o centro de decisão do inimigo. Valen assegurou uma entrada, mas o apoio que poderia enviar dependia de autoridades que não compartilhavam todas as prioridades da ofensiva. O Slayer aceitou a informação sem fingir que aceitava o controle político sobre cada soldado. Pediu a localização dos postos de retirada e deixou claro que não chamaria uma missão de concluída enquanto gente enviada com ele estivesse desaparecida.
+**Slayer:**
 
-Na primeira passagem, a superfície parecia congelada. O metal dos degraus grudava nas luvas e havia corpos antigos presos sob camadas translúcidas. Issei se aproximou do vidro da Infinity, embora a paisagem do presente fosse outra. O Slayer notou.
+— Eu já tinha aprendido a desconfiar desse “simples”. Da entrada de um corredor você não vê as saídas dos lados. Se um grupo recua, pode estar indo buscar os outros. Mas ficar na defesa era assistir a eles testarem nossas cidades uma por uma.
 
-— A região que vocês estão vendo agora não é aquela — disse. — O Inferno muda de cenário e de método. Minha memória de um lugar não dá a vocês um mapa completo do outro.
+Thira trouxe uma rota até onde o inimigo tomava as decisões. Valen garantiu uma entrada. Quanto ao apoio que poderia mandar, dependia de autoridades que tinham suas próprias prioridades para a ofensiva.
 
-Akeno perguntou se ele procurava vingar o portão. Em parte, respondeu. A traição tornara pessoal uma guerra que já era pessoal desde a Terra. Mas também havia uma decisão estratégica: se a força adversária podia escolher onde abrir passagens, impedir apenas a próxima travessia deixaria todas as outras cidades na mesma situação. Ele queria descobrir quem mantinha a rede e até onde ia a autoridade que prometia acordos em troca de vidas alheias.
+Slayer aceitou a informação. Continuou a contestar o direito daquelas autoridades de dispor de cada soldado. Pediu a localização dos postos de retirada e avisou que, enquanto faltasse alguém dos que enviassem com ele, a missão estaria em aberto.
 
-Rias percebeu que a pergunta não tinha uma resposta simples. Sirzechs também conhecia a tentação de procurar uma única assinatura por trás de um sistema inteiro. Pediu ao Slayer que dissesse o que realmente encontrara, sem atribuir a um conselho distante cada ordem de um soldado que vira.
+Na primeira passagem, tudo parecia congelado. O metal dos degraus grudava nas luvas. Sob camadas translúcidas distinguiam-se corpos antigos, presos lá embaixo.
 
-— Encontrei líderes, mensageiros e gente que se dizia indispensável — respondeu. — Nem todos diziam a verdade sobre o próprio alcance. Quem promete encerrar uma guerra com uma chave pode estar vendendo a chave da sua porta.
+Issei chegou mais perto do vidro.
+
+**Slayer:**
+
+— É outro lugar, Issei. Muda a paisagem e muda o que o Inferno faz com você. Do que eu lembro de lá, vocês não tiram um mapa daqui.
+
+**Akeno:**
+
+— Você foi atrás de vingança pelo portão?
+
+**Slayer:**
+
+— Também. Eu ia dizer que a traição tornou a guerra pessoal, mas já era pessoal desde a Terra. Queria saber quem mantinha aquela rede de passagens. Enquanto eles pudessem escolher onde abrir a próxima, a gente ia salvar uma cidade e deixar todas as outras como estavam. E quem andava oferecendo acordos em troca de vidas alheias? Até onde ia o poder de quem fazia a promessa?
+
+Rias já tinha perdido a conta de quantas perguntas cabiam na de Akeno. Sirzechs conhecia a tentação de procurar uma única assinatura por trás de uma organização inteira.
+
+**Sirzechs:**
+
+— E o que você de fato encontrou? Uma coisa é ver um soldado cumprir uma ordem. Outra é saber de que conselho ela partiu.
+
+**Slayer:**
+
+— Encontrei líderes, mensageiros e um bocado de gente que se dizia indispensável. Mentiam bastante sobre o tamanho da própria autoridade. Desconfie de quem promete acabar com uma guerra se você entregar uma chave. Pode ser a chave da sua porta que ele está vendendo.
 
 ### O julgamento que não se encerrou
 
-Nas profundezas, o Slayer foi submetido a um julgamento por um conselho do Inferno. A sentença pretendia mantê-lo lá para sempre. Ele não aceitou a legitimidade de uma corte que usava cidades como material de barganha; atacou. A resposta não foi uma saída aberta, mas uma queda para uma região de punição. Quando voltou a falar disso, evitou a pose de invencível.
+Nas profundezas do Inferno, um conselho o levou a julgamento e o condenou a ficar ali para sempre. Que direito tinha de julgá-lo uma corte que punha cidades inteiras em negociação? Slayer atacou.
 
-— Perdi aquele confronto — disse. — Fui lançado para baixo. Tive de encontrar outro caminho, e algumas pessoas que eu queria proteger continuaram do outro lado enquanto eu fazia isso.
+**Slayer:**
 
-Kiba pediu que descrevesse o que viu no fundo. O Slayer falou de passagens que mudavam conforme a energia, de provas feitas para confundir lembrança com sinal de caminho e de uma presença que ofereceu ajuda com interesses próprios. Não transformou cada imagem que o Inferno lhe mostrou em registro histórico. Viu sua antiga vida, a perda de Daisy e rostos dos Sentinelas em sequências que tentavam fazer da culpa uma direção. A lembrança verdadeira era uma parte da armadilha; o caminho sugerido por ela podia ser falso.
+— Perdi. Me jogaram lá embaixo, numa região de punição. Enquanto eu tentava achar outro caminho, ficou do lado de lá gente que eu queria proteger.
 
-Uma lança presa a corrente lhe deu alcance para atravessar pontos que antes o isolavam. Testou o mecanismo antes de saltar com todo o peso. A primeira tentativa falhou porque prendeu a ponta numa borda que se soltou. A segunda encontrou rocha firme. O deslocamento brusco feriu o ombro; continuar vivo exigia saber exatamente quanto a ferramenta suportava. No rádio, já sem contato confiável com os Sentinelas, registrou o que podia para quem viesse depois.
+**Kiba:**
 
-Asia perguntou por que falava de uma arma como se fosse também uma corda de resgate.
+— O que você encontrou no fundo?
 
-— Porque era — respondeu ele. — Se eu só contar o que ela atravessou, vocês não vão entender por que guardei a medida da corrente e onde ela não alcançava.
+**Slayer:**
 
-Na campanha que seguiu, recuperou a armadura que passaria a ser reconhecida em outra era e enfrentou a força que o conselho enviara para mantê-lo preso. Também encontrou verdades difíceis sobre as alianças que haviam prometido proteger Argent D’Nur. O Slayer não deu aos visitantes uma lista de culpados para decorar. Disse o nome de quem podia confirmar, distinguiu testemunhos de impressões e falou da escolha que tomou quando lhe ofereceram uma paz condicionada a deixar o Inferno sob controle de outro poder.
+— Passagens que mudavam de lugar conforme a energia. E alguém disposto a me ajudar que tinha bastante interesse no que eu ia fazer depois. Mas o pior eram as provas. Como é que você distingue uma lembrança de uma indicação do caminho?
 
-Antes de recuperar a armadura, encontrou a marca de uma patrulha de Novik sob gelo escuro. Reconheceu a forma de amarrar o equipamento, mas não conhecia o destino dos soldados. Uma visão mostrou uma discussão no palácio e uma morte que mudava a história contada ao povo. O Slayer não tomou a visão como prova completa. Procurou uma segunda fonte: uma arma preservada, inscrições de serviço e o testemunho de Thira, que ainda precisava decidir em quem podia confiar. A pergunta deixou de ser apenas quem vencera uma disputa antiga. Era por que a versão oficial exigia que tantos sobreviventes escondessem o que tinham visto.
+Viu a vida que levara em casa. Perdeu Daisy outra vez. Depois vinham rostos dos Sentinelas, numa sequência em que, a cada nova imagem, a culpa o empurrava para uma direção. Podia ter certeza de que vivera aquilo e ainda assim estar seguindo uma pista falsa.
 
-Quando Marok surgiu diante do último caminho, o Slayer viu um homem colocado como resposta pronta para uma crise política. A Khan Maykr o apresentava como símbolo capaz de substituir um comandante imprevisível. Marok tinha força, convicções e uma história própria; não era um manequim para o duelo. Lutaram num espaço onde uma queda podia levar ambos a outra região da punição. O Slayer tentou desarmá-lo quando percebeu que ele ainda respondia à voz que prometera protegê-lo. A luta não permitiu uma conversa longa. No fim, a decisão de Marok e a intervenção da Khan Maykr tiraram dele a chance de perguntar tudo que queria.
+Uma lança presa a uma corrente lhe permitiu vencer distâncias que o mantinham isolado. Na primeira tentativa, a borda onde a ponta se firmara veio abaixo. Por sorte, testara o apoio antes de saltar com todo o peso. Na segunda, encontrou rocha firme. O tranco lhe machucou o ombro.
 
-— Você o teria levado de volta para julgamento? — perguntou Sirzechs.
+Precisou conhecer com exatidão os limites daquela corrente. Mesmo quando já mal conseguia contato com os Sentinelas, deixou no rádio o que pôde registrar para quem viesse depois.
 
-— Se ele tivesse parado de atacar e houvesse caminho, sim. Não sei se teria aceitado. O fato de eu querer essa possibilidade não muda o que aconteceu na plataforma.
+**Asia:**
 
-O Arquiteto ajudou o Slayer a sair da queda e a reconstruir sua proteção. A armadura nova respondeu de modo diferente à energia reunida durante a campanha. Ele testou cada fecho, como Hadrik o ensinara, e encontrou um ponto que precisava de ajuste. Quem oferecia a peça queria que a usasse imediatamente contra o conselho. O Slayer exigiu alguns minutos. Uma armadura capaz de sobreviver a um golpe não valia a pena se prendesse seu braço no momento de puxar alguém de um corredor.
+— Você fala dessa lança como se ela também fosse uma corda de resgate.
 
-Rias perguntou se essa armadura era a mesma encontrada na sala de Marte. O Slayer respondeu que havia continuidade entre peças, reparos e registros, mas não uma fotografia capaz de congelar todos os séculos intermediários. Uma oficina havia mudado as juntas; outra reforçara o visor; os pesquisadores da UAC a encontrariam num estado posterior. Quando chamava tudo de armadura Praetor numa conversa rápida, encurtava uma história de trabalho que não era só dele.
+**Slayer:**
 
-— Eu não aceitei que alguém me desse uma guerra administrada como se isso fosse salvação — disse. — Mas recusar aquela oferta não apagou os mortos da campanha. Não voltei ao começo com todos vivos porque venci um adversário.
+— E era. Se eu só te contar o que a ponta dela atravessou, como é que vou explicar por que lembro até hoje a medida da corrente e onde ela não alcançava?
 
-Sirzechs observou que nem mesmo a palavra “fim” significava a mesma coisa para todos numa guerra. O Slayer concordou. A sequência que acabara de contar tivera um desfecho próprio. Não era o último momento da era dos Sentinelas, e tampouco mostrava a origem de cada marca encontrada depois no sarcófago de Marte.
+Na campanha que se seguiu, enfrentou a força enviada pelo conselho para mantê-lo preso e descobriu o que escondiam algumas das alianças firmadas em defesa de Argent D’Nur. Aos visitantes, citou os nomes que podia confirmar. Quando a explicação dependia da palavra de alguém, dizia de quem. Em outras passagens, tudo o que tinha era uma impressão.
+
+Ainda antes de recuperar a armadura, encontrou sob gelo escuro a marca de uma patrulha de Novik. Reconheceu o jeito de prender o equipamento. Dos soldados, nenhum sinal que lhe dissesse o que fora feito deles.
+
+Uma visão lhe mostrou uma discussão no palácio e uma morte que mudava a história contada ao povo. Depois do que lhe tinham mostrado nas profundezas, precisava de outra fonte. Procurou respostas numa arma preservada, nas inscrições de serviço e no testemunho de Thira, que ainda tentava decidir em quem confiar.
+
+A certa altura, interessava-lhe menos quem vencera aquela disputa antiga do que saber por que, para a história oficial se sustentar, tantos sobreviventes precisavam calar o que tinham visto.
+
+No último caminho, encontrou Marok. A Khan Maykr oferecia um substituto para um comandante imprevisível e fazia daquele homem a solução para uma crise política. Do outro lado da plataforma, Slayer encontrou alguém com força, convicções e uma história própria.
+
+Lutaram ali mesmo. Um passo em falso podia arrastar os dois para outra região de punição. Ao perceber que Marok ainda respondia à voz que lhe prometera proteção, Slayer tentou desarmá-lo. Mal houve espaço para falar. No fim, a decisão de Marok e a intervenção da Khan Maykr lhe tiraram a chance de fazer as perguntas que faltavam.
+
+**Sirzechs:**
+
+— Teria levado Marok de volta pra ser julgado?
+
+**Slayer:**
+
+— Se ele parasse de atacar e ainda houvesse um caminho, sim. Não sei se ele iria. Eu queria ter tido essa possibilidade. O que aconteceu na plataforma foi outra coisa.
+
+O Arquiteto o ajudara a sair de onde caíra e a reconstruir sua proteção. A armadura recuperada reagia de outra forma à energia reunida durante a campanha. Queriam que a usasse imediatamente contra o conselho. Slayer exigiu alguns minutos para testar cada fecho, como Hadrik ensinara. Um deles precisava de ajuste. De que lhe serviria aguentar um golpe se, na hora de puxar alguém de um corredor, o braço travasse?
+
+**Rias:**
+
+— Foi essa a armadura que encontraram na sala em Marte?
+
+**Slayer:**
+
+— Tem peças, consertos e registros que ligam uma à outra. Só não tenho uma fotografia de cada século que passou. Uma oficina mudou as juntas, outra reforçou o visor. Quando os pesquisadores da UAC a encontraram, já estava diferente outra vez. Eu digo “armadura Praetor” e economizo o trabalho de contar uma história que pertence a um monte de gente.
+
+Ofereceram-lhe paz naquela campanha. A condição era entregar o controle do Inferno a outro poder.
+
+**Slayer:**
+
+— Queriam me dar uma guerra administrada e chamar isso de salvação. Recusei. Também não ganhei de volta um único dos nossos mortos quando venci um adversário.
+
+Sirzechs observou que, numa guerra, até a palavra “fim” significava coisas diferentes para cada um. Slayer concordou. Aquela campanha tivera seu desfecho. A era dos Sentinelas continuara depois dela. E ainda faltava muito até que se pudesse explicar sequer uma parte das marcas no sarcófago de Marte.
 
 ### A lacuna antes de 2016
 
-Azazel abriu duas imagens no visor: a armadura depois daquela campanha e o sarcófago registrado muito tempo mais tarde pela UAC. Queria saber qual batalha ocorrera entre uma e outra. O Slayer não respondeu com uma data fabricada. Tinha lembranças de operações posteriores, perseguições pelo Inferno e uma armadilha preparada para alguém que insistia em entrar nas zonas proibidas. Também havia registros danificados, versões dos inimigos e períodos cuja duração não conseguia traduzir para o calendário humano. Não trataria um fragmento como um filme contínuo.
+Azazel abriu no visor, lado a lado, a imagem da armadura ao fim da campanha e a do sarcófago registrado muito mais tarde pela UAC.
 
-— Você se lembra de ser capturado? — perguntou Rias.
+**Azazel:**
 
-— De parte. Lembro do chão cedendo, do peso da estrutura, de continuar tentando sair enquanto vozes recuavam. A próxima lembrança inteira é a mesa de pedra em Marte. Entre as duas há imagens quebradas. Alguns arquivos dizem que me selaram depois do desabamento. Não vou afirmar que vi cada mão que fechou o sarcófago.
+— Qual foi a batalha que ficou no meio dessas duas imagens?
 
-Houve silêncio. O relato do Inferno não lhe custava apenas recordar violência; exigia admitir onde sua própria memória falhava. Rias imaginou quantas vezes alguém pedira uma versão limpa dessa passagem e recebera uma frase curta porque não queria ouvir a parte incerta.
+Slayer lembrava de outras operações, de perseguições pelo Inferno. Lembrava de uma armadilha preparada para quem insistia em entrar nas zonas proibidas. Para ligar uma coisa à outra, teria de recorrer a arquivos danificados, relatos dos inimigos e períodos cuja duração nem sabia traduzir para o calendário humano. Não tinha como dar a Azazel uma data.
 
-Shockwave transmitiu que os sensores da Infinity continuavam estáveis. O Slayer agradeceu e pediu que a rota de retorno permanecesse testada. Não era um gesto para encerrar o assunto. Estavam dentro do lugar que produzira a armadilha; ele conhecia o suficiente para não confiar numa janela calma como garantia.
+**Rias:**
 
-— Há outro selo mais tarde — disse a Sirzechs, que fizera uma anotação. — Depois de Davoth. Não o coloquem antes de Marte. São acontecimentos diferentes, separados por guerras inteiras.
+— Lembra de terem capturado você?
 
-Sirzechs riscou a linha que havia desenhado entre os dois e refez a cronologia. Issei olhou para ele, surpreso com a simplicidade do gesto. O irmão de Rias respondeu que uma história grande demais para ser mantida na cabeça merecia papel. Uma anotação corrigida diante da pessoa que esteve lá era mais útil do que uma certeza elegante.
+**Slayer:**
 
-O Slayer voltou a encarar o vale. Naquele momento de sua vida antiga, não conhecia a Infinity, a Baluarte ou a PPDC. Conhecia pedra, armadura, uma ausência de tempo impossível de medir e a sensação de acordar em território onde outras pessoas haviam decidido o destino do seu corpo. Quando finalmente abriu os olhos em Marte, não saberia ainda se qualquer nome dos Sentinelas continuava vivo.
+— De parte. O chão cedeu. Lembro do peso da estrutura e das vozes ficando longe enquanto eu ainda tentava sair. A próxima lembrança inteira que tenho é de uma mesa de pedra em Marte. No meio tem umas imagens soltas. Alguns arquivos dizem que me selaram depois do desabamento. Eu não vi cada mão que fechou o sarcófago.
+
+Por um tempo ninguém falou. Rias se perguntou quantas vezes alguém teria pedido que contasse aquela passagem sem a menor disposição para ouvi-lo dizer onde a memória falhava. E quantas vezes, percebendo isso, ele teria resolvido a questão com uma frase curta.
+
+Shockwave avisou que os sensores da Infinity se mantinham estáveis. Slayer agradeceu e pediu que continuassem a testar o caminho de volta. Estavam no Inferno que lhe preparara a armadilha. A calma além do vidro valia por aquele instante.
+
+Sirzechs fez uma anotação. Slayer viu a linha que traçara no papel.
+
+**Slayer:**
+
+— Tem outro selo bem mais tarde, depois de Davoth. Não ponha esse antes de Marte. Entre um e outro cabem guerras inteiras.
+
+Sirzechs riscou a linha e refez a ordem dos acontecimentos. Percebeu o ar surpreso de Issei.
+
+**Sirzechs:**
+
+— Quando a história já não cabe na cabeça, eu recorro ao papel. É bom poder errar enquanto quem estava lá ainda está sentado aqui pra me corrigir.
+
+Slayer voltou a olhar o vale. Quando a estrutura cedera, nunca ouvira falar em Infinity, Baluarte ou PPDC. Havia a pedra, a armadura e uma ausência de tempo impossível de medir. Ia abrir os olhos num lugar onde outros tinham decidido o destino do seu corpo.
+
+De todos os Sentinelas que acabara de apresentar a Rias e aos amigos, nem sequer saberia dizer se um ainda vivia.
 
 <!-- fim do capítulo 115 -->
 

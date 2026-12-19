@@ -11,9 +11,9 @@ Referências: [#239](https://github.com/Lucas-Belucci-Bellini/Cronicas-da-Baluar
 - Fase 2 concluída: 30/30 (31–60).
 - Fase 3 concluída com 30/30 capítulos (61–90) no [PR #288](https://github.com/Lucas-Belucci-Bellini/Cronicas-da-Baluarte-Onde-os-Deuses-Sangram/pull/288).
 - Fase 3 incorporada à main pelo PR #288. Base da fase 4 em `ca346e6`.
-- Fase 4 em andamento com 23/30 capítulos (91–120).
-- Acumulado de 113/120 capítulos reescritos e conferidos.
-- Progresso geral de 113/150 capítulos do Arco 26.
+- Fase 4 em andamento com 25/30 capítulos (91–120).
+- Acumulado de 115/120 capítulos reescritos e conferidos.
+- Progresso geral de 115/150 capítulos do Arco 26.
 - Os capítulos 121–150 estão reservados para a fase 5 da issue #239.
 
 ## Contagens e commits
@@ -135,6 +135,8 @@ Contagem por tokens separados por espaços em branco, incluindo cabeçalhos e id
 | Capítulo 111 — A força oferecida | 2656 | 2565 | Reescrito e conferido | `e0ef90a` |
 | Capítulo 112 — O gigante que ainda não era o DEUS IRAE | 2526 | 2287 | Reescrito e conferido | `e0ef90a` |
 | Capítulo 113 — Metal, asas e gente no chão | 2557 | 2405 | Reescrito e conferido | `e0ef90a` |
+| Capítulo 114 — Os que abriram a porta | 2414 | 2276 | Reescrito e conferido | `538a3a2` |
+| Capítulo 115 — O que a prisão não explica | 2037 | 1945 | Reescrito e conferido | `538a3a2` |
 
 ## Comparação editorial dos capítulos 1–4
 
@@ -377,6 +379,11 @@ Cada original foi lido integralmente antes da substituição. Os nove capítulos
 - **112** — O percurso da ponte liga o treino com Hadrik à defesa do reservatório, à ação da infantaria e ao desenho da menina. Reunidas as descrições da queda. O Atlan original precede as modificações e os 160 metros da baía no Arco 1. A roda do carro azul e os caminhos de Kuoh ligam a missão à festa.
 - **113** — O movimento das asas liga o ensaio ao voo e a ponte deslocada leva ao novo mapa de queda. Preservados o gerador, os voos afetados, o caminhão, a junta, a seta e os dois relatos. Mantida a autonomia de Serrat, ligado ao Slayer no Arco 25 e no capítulo 6, sem antecipar a restauração do Atlan do Arco 1.
 
+## Comparação editorial dos capítulos 114–115
+
+- **114** — A investigação de Mara desemboca numa única sequência no portão interno. Mantidos os três mapas, a voz sem identificação, o resgate, o julgamento e as pistas sem resposta. Recuperada a conversa da festa sem citar o número do capítulo. A fala a Shirou no Arco 3 se refere aos traidores, preservando os Sentinelas que resistiram e a vigilância na Infinity.
+- **115** — A suspensão da partida do Atlan conduz à campanha de Thira e Valen. Mantidos o julgamento infernal, Daisy, a corrente, Novik, Marok, a Khan Maykr, o Arquiteto e a história da Praetor. Separados o fim da campanha, o desabamento posterior e o selo após Davoth, sem criar datas ou atribuir a captura a Revelations. A mesa prepara o despertar em Marte.
+
 ## Pendências de continuidade
 
 - O arquivo temporário antigo 22–24 não foi adotado automaticamente: tinha compressões e mudanças factuais em relação ao original.
@@ -384,7 +391,7 @@ Cada original foi lido integralmente antes da substituição. Os nove capítulos
 ## Validação
 
 - Numeração 1–150 íntegra e ordenada.
-- Capítulos 1–90 e 114–150 idênticos byte a byte à base da fase 4 `ca346e6`.
+- Capítulos 1–90 e 116–150 idênticos byte a byte à base da fase 4 `ca346e6`.
 - Nenhum outro arco ou arquivo narrativo de equipes alterado neste lote.
 - `git diff --check` passou nos commits narrativos.
 - `npm test --prefix site`: 14/14 após normalizar apenas as quebras de linha da cópia local para o formato LF do Git. A primeira execução com CRLF falhou no extrator do arsenal; o teste da base com LF passou. Não houve correção de código fora do escopo.
@@ -415,4 +422,4 @@ Os arcos 1 e 3 registram o relato anterior sobre os Sentinelas, a Praetor e o se
 
 ## Próximo capítulo da fase 4
 
-Retomar pelo Capítulo 114 — Os que abriram a porta. Conferir a transição do 120 ao 121 sem alterar o 121.
+Retomar pelo Capítulo 116 — A mesa de pedra. Conferir a transição do 120 ao 121 sem alterar o 121.
