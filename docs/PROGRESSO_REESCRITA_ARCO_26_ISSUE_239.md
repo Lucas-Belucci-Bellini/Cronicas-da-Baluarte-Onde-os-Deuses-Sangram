@@ -8,8 +8,8 @@ Referências: [#239](https://github.com/Lucas-Belucci-Bellini/Cronicas-da-Baluar
 - Fase 1 integrada no PR #253. Fase 2 em revisão no PR #263.
 - Branch: `codex/issue-239-reescrita`.
 - Fase 1 concluída com 30/30 capítulos reescritos e conferidos contra `dea9908`. As revisões de 19–21 mantêm a reescrita do PR #241 e corrigem detalhes de continuidade.
-- Fase 2: 16/30 (31–60).
-- Acumulado de 46/60 capítulos reescritos e conferidos.
+- Fase 2: 18/30 (31–60).
+- Acumulado de 48/60 capítulos reescritos e conferidos.
 - Comentários da issue #239 estabelecem ainda fases 3 (61–90), 4 (91–120) e 5 (121–150), a executar em sequência após conclusão das anteriores.
 
 ## Contagens e commits
@@ -64,6 +64,8 @@ Contagem por tokens separados por espaços em branco, incluindo cabeçalhos e id
 | Capítulo 44 — A casa Gremory | 3486 | 3285 | Reescrito e conferido | `bd6a3b3` |
 | Capítulo 45 — Os Maous | 3522 | 3375 | Reescrito e conferido | `05e0cca` |
 | Capítulo 46 — O treino com o Tannin | 3401 | 3195 | Reescrito e conferido | `05e0cca` |
+| Capítulo 47 — A irmã da Koneko | 3327 | 3149 | Reescrito e conferido | `85d5fa9` |
+| Capítulo 48 — Os jovens demônios | 3359 | 3179 | Reescrito e conferido | `85d5fa9` |
 
 ## Comparação editorial dos capítulos 1–4
 
@@ -155,6 +157,11 @@ Cada original foi lido integralmente antes da substituição. Os nove capítulos
 - **45** — Preservados os três Maous, BT, a excursão de Serafall, a peça e a descoberta de Ajuka, a pressão no casco, a linha vermelha, Ghost com Falbium e a conversa política durante a refeição. Ajustada a data dos sanduíches à travessia e o avião ao aluguel. Mantida a duração relatada por Shockwave sem igualar o início da pressão ao instante em que Sona perdeu o sinal.
 - **46** — Preservados o plano de Azazel, a escolha de Issei, os dragões, Sylvie, o apoio na montanha, o conselho, os dez minutos ganhos e a explicação de Tannin a Sirzechs. Diferenciado o treino coletivo para o jogo dos duelos no 36. Arthur se aproxima uma única vez e permanece junto de Issei até dar o conselho.
 
+## Comparação editorial dos capítulos 47–48
+
+- **47** — Mantidos o desmaio, a história de Kuroka como Koneko a conhece, a notícia de Igris, a escolha do novo treino, as duas visitas de Akeno a Price e o convite como condição da travessia. Explicitado o trajeto do oito ao quatro. Diferenciados o relato de Koneko e a incerteza quanto à presença na floresta.
+- **48** — Preservados o contato visual de Sona, a recepção, Sairaorg, os dois olhares de Diodora, o acordo de observação, os sonhos, a escola, a resposta ao ancião, a confirmação da travessia e as duas festas. Corrigida a saída prematura de Sirzechs antes da conversa sobre a lista, assim como a contagem de palavras no aviso de Ghost.
+
 ## Pendências de continuidade
 
 - O arquivo temporário antigo 22–24 não foi adotado automaticamente: tinha compressões e mudanças factuais em relação ao original.
@@ -162,7 +169,7 @@ Cada original foi lido integralmente antes da substituição. Os nove capítulos
 ## Validação
 
 - Numeração 1–150 íntegra e ordenada.
-- Capítulos 47–150 idênticos byte a byte, nos blobs Git, à base `a9e85e3`.
+- Capítulos 49–150 idênticos byte a byte, nos blobs Git, à base `a9e85e3`.
 - Nenhum outro arco ou arquivo narrativo de equipes alterado neste lote.
 - `git diff --check` passou nos commits narrativos.
 - `npm test --prefix site`: 14/14 após normalizar apenas as quebras de linha da cópia local para o formato LF do Git. A primeira execução com CRLF falhou no extrator do arsenal; o teste da base com LF passou. Não houve correção de código fora do escopo.
@@ -171,4 +178,4 @@ Cada original foi lido integralmente antes da substituição. Os nove capítulos
 
 ## Retomada exata
 
-Continuar pelo 47, A irmã da Koneko, no sexto dia de treino. Retomar o limite estabelecido no 36 e acompanhar as consequências até o 61.
+Continuar pelo capítulo 49, A festa. Distinguir a festa dos jovens no hotel da recepção maior e seguir até a transição 60–61.

@@ -178365,17 +178365,17 @@ Em silêncio, Sirzechs deixou a cesta junto à cabeça de Issei adormecido. Aind
 
 ### O desmaio
 
-A Koneko desmaiou no sexto dia de treino.
+Quando Asia entrou na sala de treino, o saco de areia ainda balançava.
 
-Foi na sala de treino do convés oito, que o Price tinha emprestado para o grupo da Rias treinar quando não estivessem nas montanhas. Ela estava sozinha, socando um saco de areia pendurado do teto, fazia quatro horas. Sem parar. Sem beber água. Sem comer.
+Era o sexto dia de treino. Price cedera a sala do convés oito ao grupo de Rias para os dias em que não fossem às montanhas. Naquela manhã, Koneko passara quatro horas sozinha diante do saco pendurado no teto, golpeando sem parar nem para comer ou beber água.
 
-A Asia achou ela no chão, do lado do saco, de olhos fechados, respirando fraco.
+Asia a encontrou desmaiada no chão, a respiração tão fraca que precisou se abaixar para ouvi-la.
 
 **Asia:**
 
 — Koneko-chan!
 
-A luz verde acendeu nas mãos da Asia. A Koneko abriu os olhos devagar. Olhou para o teto. Depois para a Asia.
+Sob o brilho verde das mãos de Asia, Koneko abriu os olhos aos poucos. Primeiro distinguiu o teto. Depois, o rosto da amiga.
 
 **Koneko:**
 
@@ -178393,11 +178393,11 @@ A luz verde acendeu nas mãos da Asia. A Koneko abriu os olhos devagar. Olhou pa
 
 — Você está se machucando!
 
-A Koneko não respondeu. Fechou os olhos de novo.
+Koneko fechou os olhos sem responder.
 
 ### A enfermaria
 
-A Asia chamou o comunicador da pulseira. A equipe médica respondeu em menos de um minuto. O Price veio com eles, seguido pelo Slayer, que tinha acabado de sair da ponte. Ninguém levantou a Koneko à força; a médica se ajoelhou ao lado dela e pediu permissão para examinar seus sinais.
+Asia acionou o comunicador da pulseira. Em menos de um minuto teve resposta da equipe médica. Price veio com o pessoal da enfermaria e Slayer chegou logo atrás, direto da ponte. Antes que alguém tentasse erguer Koneko, a médica se ajoelhou ao lado dela.
 
 **Médica:**
 
@@ -178419,13 +178419,13 @@ A Asia chamou o comunicador da pulseira. A equipe médica respondeu em menos de 
 
 — Você desmaiou. Deixa a gente cuidar de você um pouco.
 
-A Koneko abriu os olhos. A Asia estava com as mãos verdes e o rosto preocupado. A médica esperava sem tocar nela. O Price ficou perto da porta, abrindo espaço para que não se juntasse uma multidão.
+Ao abrir os olhos, Koneko viu que a luz verde ainda cobria as mãos de Asia. A médica aguardava, sem tocá-la. Junto à porta, Price cuidava para que não se juntassem curiosos.
 
 **Koneko:**
 
 — Pode olhar.
 
-A médica checou os sinais vitais, a respiração e a hidratação. Não encontrou ferimentos além dos nós dos dedos ralados e de um cansaço extremo. O Slayer ouviu o relatório sem interromper e depois olhou para a Koneko.
+A médica conferiu os sinais vitais, a respiração e a hidratação. Além do cansaço extremo, só encontrou os nós dos dedos ralados. Slayer ouviu até o fim e se voltou para Koneko.
 
 **Slayer:**
 
@@ -178447,7 +178447,7 @@ A médica checou os sinais vitais, a respiração e a hidratação. Não encontr
 
 — A Asia vai porque quer, não porque você precisa de guarda.
 
-A Koneko olhou para a Asia. A Asia já segurava a garrafa, esperando que ela se levantasse no próprio ritmo.
+Asia já tinha a garrafa na mão. Esperou sem pressa que Koneko se erguesse.
 
 **Koneko:**
 
@@ -178457,15 +178457,15 @@ A Koneko olhou para a Asia. A Asia já segurava a garrafa, esperando que ela se 
 
 — Vou.
 
-O Slayer saiu primeiro e pediu ao corredor para liberar o elevador. Não ficou esperando na porta do quarto. Não transformou um desmaio em interrogatório nem em relatório diante de todos. Só garantiu que a Koneko tivesse água, comida, atendimento e uma pessoa de confiança ao lado.
+Slayer saiu na frente para pedir que liberassem o elevador. Certificou-se de que Koneko teria água, comida e atendimento, com alguém de confiança por perto. Deixou que as duas seguissem sem ele.
 
-No caminho, a Koneko perguntou à Asia se podia voltar a treinar à tarde. A Asia respondeu que primeiro ela precisava dormir. Não era uma ordem da Baluarte, nem uma regra de Azazel. Era o pedido de uma amiga que tinha acabado de encontrá-la no chão.
+A meio caminho, Koneko quis saber se podia voltar ao treino à tarde. Asia pediu que ela dormisse primeiro. Não falava em nome de Azazel nem da Baluarte. Ainda tinha diante dos olhos a imagem da amiga caída no chão.
 
 ### O que a Koneko não quer usar
 
-A Rias chegou meia hora depois. O Azazel também. A Koneko estava sentada num banco, encostada na parede, com uma toalha nos ombros e uma garrafa de água que a Asia tinha obrigado ela a pegar.
+Meia hora depois, Rias e Azazel chegaram ao quarto. Koneko estava sentada num banco junto à parede, com uma toalha nos ombros. Segurava a garrafa de água que Asia insistira que ela aceitasse.
 
-O Azazel ficou de pé na frente dela, de braços cruzados.
+Azazel cruzou os braços diante dela.
 
 **Azazel:**
 
@@ -178477,7 +178477,7 @@ O Azazel ficou de pé na frente dela, de braços cruzados.
 
 **Azazel:**
 
-— Você tem um poder que não está usando. O poder da sua raça. Nekomata. Senjutsu. O controle do ki. Se você usar, você vai ficar mais forte do que socando saco de areia por quatro horas.
+— Você é nekomata, Koneko. Tem o poder da sua raça, o senjutsu. Controlar o ki vai te dar mais força do que quatro horas batendo num saco de areia.
 
 **Koneko:**
 
@@ -178487,51 +178487,51 @@ O Azazel ficou de pé na frente dela, de braços cruzados.
 
 — Por quê?
 
-A Koneko apertou a garrafa de água com as duas mãos.
+O plástico da garrafa cedeu um pouco entre os dedos de Koneko.
 
 **Koneko:**
 
 — Porque foi assim que a minha irmã enlouqueceu.
 
-A sala ficou quieta.
+O quarto ficou em silêncio.
 
 ### O passado
 
-A Rias sentou do lado dela no banco. Não disse nada. Só sentou.
+Rias tomou o lugar ao lado de Koneko no banco.
 
-Depois de um tempo, a Koneko falou. Baixo. Sem olhar para ninguém.
-
-**Koneko:**
-
-— Eu tinha uma irmã. Mais velha. Kuroka. A gente era nekomata. Gato. A gente não tinha pai nem mãe. Só uma tinha a outra.
-
-Ela parou.
+Esperou até a voz da menina voltar, baixa, os olhos ainda na garrafa.
 
 **Koneko:**
 
-— Um demônio pegou a gente. Fez a minha irmã serva dele. Ela era forte. Muito forte. Ela aprendeu senjutsu. Ficou mais forte. E mais. E um dia, ela ficou forte demais. O poder engoliu ela. Ela matou o mestre dela.
+— Minha irmã mais velha se chamava Kuroka. Éramos duas nekomata. Duas gatinhas. Sem pai nem mãe. Tudo que eu tinha era ela. E ela só tinha a mim.
 
-A Asia segurou a mão da Koneko. A Koneko deixou.
-
-**Koneko:**
-
-— Ela fugiu. Virou renegada. E eu fiquei. Pequena. Todo mundo dizia que eu ia ficar igual a ela. Que gato que tem senjutsu enlouquece. Queriam me matar antes de eu enlouquecer.
-
-Ela olhou para a Rias.
+Koneko precisou parar um instante.
 
 **Koneko:**
 
-— O irmão da Buchou não deixou. Ele me deu para a Buchou. A Buchou me deu um nome novo. Koneko.
+— Um demônio pegou a gente e fez dela uma serva. A Kuroka já era forte. Depois que aprendeu senjutsu, ficou cada vez mais forte. Até que um dia foi demais. O poder engoliu a minha irmã. Ela matou o próprio mestre.
 
-A Rias pôs a mão na cabeça dela. Devagar.
+Asia pegou a mão dela. Koneko deixou.
 
 **Koneko:**
 
-— Eu não quero ficar igual a ela. Eu não quero usar o poder que fez ela matar o mestre. Eu não quero.
+— Ela fugiu e virou renegada. Eu fiquei pra trás. Era pequena. Diziam que eu ia acabar igual a ela, que todo gato que aprendia senjutsu ficava louco. Queriam me matar antes que acontecesse comigo.
 
-Ninguém disse nada. Nem o Azazel.
+Pela primeira vez, ergueu os olhos para Rias.
 
-O Slayer estava encostado à porta. Não tinha entrado na sala até a Koneko terminar. Quando os olhos dela encontraram os dele, ele não pediu que repetisse nada nem tentou preencher o silêncio.
+**Koneko:**
+
+— O irmão da Buchou impediu. Foi ele quem me entregou pra ela. E a Buchou me deu outro nome. Koneko.
+
+Rias pousou a mão de leve sobre os cabelos dela.
+
+**Koneko:**
+
+— Eu não quero ficar igual à minha irmã. Não quero usar o poder que fez ela matar o mestre. Não quero.
+
+Nem Azazel tentou responder.
+
+À porta, Slayer esperara o fim do relato para entrar. Encontrou o olhar de Koneko e dispensou as explicações que ela já dera aos outros.
 
 **Slayer:**
 
@@ -178543,9 +178543,9 @@ O Slayer estava encostado à porta. Não tinha entrado na sala até a Koneko ter
 
 **Azazel:**
 
-— Eu disse que você tem esse poder. Não que precisa usá-lo hoje.
+— Eu disse que você tem esse poder. Não que tenha de usar hoje.
 
-A Koneko olhou para ele. O Azazel não se defendeu. Parecia ter percebido o peso que a recomendação carregava para ela.
+Koneko o encarou. Azazel pareceu finalmente entender o que ela ouvira quando ele lera a lista de treinos.
 
 **Azazel:**
 
@@ -178567,17 +178567,17 @@ A Koneko olhou para ele. O Azazel não se defendeu. Parecia ter percebido o peso
 
 — Amanhã você decide de novo.
 
-A Rias passou o polegar pela mão da Koneko, sem apertar. O Issei ficou quieto, sem procurar uma frase que resolvesse tudo. A Asia respirou devagar ao lado dela.
+Rias acariciou com o polegar a mão de Koneko. Até Issei, que ouvira tudo em silêncio, resistiu à vontade de encontrar uma frase que resolvesse aquilo. Ao lado dela, Asia respirava devagar.
 
 **Koneko:**
 
 — Se eu ficar forte demais, podem me parar?
 
-O Slayer olhou para a Rias e para o Azazel. Depois voltou à Koneko.
+Slayer trocou um olhar com Rias e Azazel antes de responder.
 
 **Slayer:**
 
-— A gente monta o treino junto com você. Define sinais para parar, combina quem acompanha e testa aos poucos. Se você não quiser começar, a gente não começa.
+— Se quiser tentar, você monta o treino com a gente. Escolhe quem fica perto, combina um sinal pra parar. A gente experimenta aos poucos. Se não quiser começar, nem começa.
 
 **Koneko:**
 
@@ -178585,13 +178585,13 @@ O Slayer olhou para a Rias e para o Azazel. Depois voltou à Koneko.
 
 **Slayer:**
 
-— Então quem estiver com você ajuda a parar. Mas isso não significa que você vai virar sua irmã. Você é você.
+— Quem estiver com você ajuda. Ter que pedir ajuda não quer dizer que vai virar a sua irmã. Você é você.
 
-A Koneko baixou os olhos. Não pareceu convencida; pareceu apenas cansada demais para discutir. A Rias pediu ao Azazel uma pausa nos treinos de força. Ele concordou, desta vez sem apresentar outra alternativa imediatamente.
+Koneko baixou os olhos. Pelo rosto dela, era difícil saber se acreditava naquilo ou só estava cansada demais para discutir. Rias pediu uma pausa nos treinos de força. Pela primeira vez, Azazel concordou sem correr a oferecer uma alternativa.
 
 **Azazel:**
 
-— Quando estiver pronta, a gente conversa sobre opções. Pode ser senjutsu, pode ser outra coisa. Não vou pôr isso na sua folha amanhã.
+— Quando estiver pronta, a gente vê o que é melhor. Senjutsu ou outra coisa. Amanhã isso fica fora da sua folha.
 
 **Koneko:**
 
@@ -178601,7 +178601,7 @@ A Koneko baixou os olhos. Não pareceu convencida; pareceu apenas cansada demais
 
 — Quer que alguém fique?
 
-Ela olhou para a Rias e para a Asia.
+O olhar dela procurou Rias e Asia.
 
 **Koneko:**
 
@@ -178611,25 +178611,25 @@ Ela olhou para a Rias e para a Asia.
 
 — Certo.
 
-Ele saiu com o Azazel. No corredor, pediu que a equipe cancelasse o treino da Koneko e deixasse registrado que a decisão partira dela, sem transformar isso em punição. O Azazel ouviu e não protestou.
+Slayer saiu com Azazel. No corredor, pediu à equipe que cancelasse o treino de Koneko. Fez questão de que constasse no registro que ela escolhera parar. Aquilo não era uma punição. Azazel ouviu sem protestar.
 
 ### As sombras sentem
 
-Naquela noite, a Koneko não conseguiu dormir.
+Naquela noite o sono não veio.
 
-Saiu do quarto do convés quatro e foi andando pelos corredores, sem rumo. Seguindo nada. Nenhum cheiro. Só andando.
+Koneko deixou o quarto do convés quatro e se pôs a andar. Dessa vez não seguia cheiro algum.
 
-E, no corredor escuro, mais escuro que os outros, o das luzes fracas no teto, o Jin-Woo estava sentado no chão. Do mesmo jeito da primeira vez. Encostado na parede. Com uma perna dobrada.
+Mesmo assim, foi parar no corredor de luzes fracas. Jin-Woo estava lá, sentado no chão exatamente como no primeiro dia, as costas na parede e uma perna dobrada.
 
-Ele tinha dois pacotes de doce de chocolate na mão.
+Na mão, dois pacotinhos de chocolate.
 
 **Jin-Woo:**
 
 — Eu imaginei que você vinha.
 
-A Koneko sentou do lado dele. Com o espaço de sempre. Pegou um dos doces.
+Ela se sentou à distância de sempre e aceitou um dos pacotes.
 
-Comeram em silêncio um tempo.
+Comeram um pouco em silêncio.
 
 **Jin-Woo:**
 
@@ -178643,11 +178643,11 @@ Comeram em silêncio um tempo.
 
 — Eu não quero te assustar.
 
-A Koneko parou de mastigar.
+Ela parou de mastigar.
 
 **Jin-Woo:**
 
-— As sombras saem à noite. Algumas. Para olhar em volta. Eu deixo. É costume. Num lugar novo, eu quero saber o que tem em volta.
+— Quando chegamos a um lugar novo, deixo algumas sombras saírem à noite. Gosto de saber o que há por perto. É um hábito.
 
 **Koneko:**
 
@@ -178655,35 +178655,35 @@ A Koneko parou de mastigar.
 
 **Jin-Woo:**
 
-— Nas florestas em volta do castelo, tem uma presença nova. Chegou ontem. Fica longe. Não chega perto. Mas olha para o castelo. E para a nave. E para os quartos do convés quatro.
+— Desde ontem tem uma presença nova na mata em volta do castelo. Mantém distância, mas fica olhando pro castelo, pra nave... pros quartos do convés quatro.
 
-A Koneko não disse nada.
+Koneko esperou que ele terminasse.
 
 **Jin-Woo:**
 
 — É um gato.
 
-O doce caiu da mão da Koneko.
+O chocolate escapou da mão dela.
 
-O Jin-Woo pegou o doce no chão. Limpou na jaqueta. Devolveu. Com cuidado. Sem pressa.
+Jin-Woo o recolheu do chão, limpou a embalagem na jaqueta e devolveu com cuidado.
 
 **Jin-Woo:**
 
-— Eu não vou fazer nada. Ninguém vai. Ninguém aqui faz nada sem o comandante mandar. Mas eu queria que você soubesse. Antes de ela chegar perto. Para você não ser pega de surpresa.
+— Não vou fazer nada. Nem eu nem ninguém daqui, sem ordem do comandante. Só queria que você soubesse antes que ela chegasse mais perto. Pra não ser pega de surpresa.
 
-A Koneko pegou o doce. Ficou segurando. Não comeu.
+Koneko segurou o doce sem voltar a comer.
 
 **Koneko:**
 
 — Como você sabe que é ela?
 
-O Jin-Woo olhou para a própria sombra no chão. Por um instante, as duas luzes vermelhas do Igris apareceram nela. Depois sumiram.
+Jin-Woo olhou para a sombra no piso. As duas luzes vermelhas de Igris apareceram por um breve instante e se apagaram.
 
 **Jin-Woo:**
 
 — O Igris diz que o cheiro é parecido com o seu. Só que mais triste.
 
-A Koneko respirou pelo nariz. Queria perguntar como um cavaleiro de sombra sabia distinguir tristeza pelo cheiro. Queria perguntar se a pessoa na floresta era mesmo Kuroka, se estava ferida, se tinha visto a nave. As perguntas ficaram presas antes de virarem voz.
+Koneko puxou o ar pelo nariz. Como um cavaleiro de sombra distinguia tristeza pelo cheiro? Seria mesmo Kuroka? Estava ferida? Tinha visto a nave? Tantas perguntas se apertaram na garganta que nenhuma saiu.
 
 **Koneko:**
 
@@ -178691,7 +178691,7 @@ A Koneko respirou pelo nariz. Queria perguntar como um cavaleiro de sombra sabia
 
 **Jin-Woo:**
 
-— Não. As sombras ficam longe. Não entram na floresta dela e não vão chegar perto do castelo sem eu mandar.
+— Não. As sombras ficam longe. Não entram na mata onde ela está nem se aproximam do castelo sem ordem minha.
 
 **Koneko:**
 
@@ -178699,9 +178699,9 @@ A Koneko respirou pelo nariz. Queria perguntar como um cavaleiro de sombra sabia
 
 **Jin-Woo:**
 
-— Eu aviso você e a Rias. A decisão de falar com ela é sua. A gente não vai cercar ninguém só porque eu reconheci um cheiro.
+— Aviso você e a Rias. Cabe a você decidir se quer conversar. Não vamos cercar alguém por causa de um cheiro.
 
-A Koneko encostou a cabeça na parede. O corredor tinha o zumbido baixo da ventilação e uma faixa de luz azul no chão. A nave inteira dormia, mas a presença de um lugar novo ainda parecia grande demais para caber no peito.
+Koneko apoiou a cabeça na parede. Só se ouvia o zumbido da ventilação. Seguiu com os olhos a faixa de luz azul no piso. A nave dormia e, de repente, a floresta lá embaixo parecia perto demais.
 
 **Koneko:**
 
@@ -178719,7 +178719,7 @@ A Koneko encostou a cabeça na parede. O corredor tinha o zumbido baixo da venti
 
 — Também não precisa descobrir hoje.
 
-Ela olhou para a mão dele. O Jin-Woo segurava outro pacote de chocolate, mas não o abriu. Deixou entre os dois, onde ela podia pegar se quisesse.
+Jin-Woo tinha mais um pacote de chocolate. Em vez de abri-lo, deixou-o no chão entre os dois, ao alcance dela.
 
 **Koneko:**
 
@@ -178737,9 +178737,9 @@ Ela olhou para a mão dele. O Jin-Woo segurava outro pacote de chocolate, mas n�
 
 — Eu imaginei que você vinha.
 
-Não era a mesma coisa. A Koneko percebeu. Ele não tinha previsto o que ela faria; só tinha deixado um lugar vazio ao lado dele.
+Só então ela entendeu a diferença. Ele não sabia de antemão o que ela faria. Tinha apenas reservado um lugar ao lado dele, por via das dúvidas.
 
-A Koneko apertou o doce até ele quebrar na embalagem.
+O chocolate se partiu dentro da embalagem apertada na mão de Koneko.
 
 **Koneko:**
 
@@ -178753,11 +178753,11 @@ A Koneko apertou o doce até ele quebrar na embalagem.
 
 — Por avisar.
 
-Ela ficou ali, do lado dele, até amanhecer. Não dormiu. Mas também não chorou.
+Koneko ficou ao lado dele até o amanhecer. Não conseguiu dormir. Também não chorou.
 
 ### Um treino escolhido
 
-Às sete, a Koneko entrou na sala de treino. Não pegou a toalha nem foi até o saco de areia. Ficou no centro do piso, esperando que o Azazel aparecesse. Ele chegou com o Issei, ainda dolorido da montanha, e parou quando viu o jeito como ela estava parada.
+Às sete, Koneko entrou na sala de treino. Passou direto pela toalha e pelo saco de areia e esperou bem no centro do piso. Ao chegar com Issei, ainda dolorido da montanha, Azazel percebeu a diferença e parou.
 
 **Azazel:**
 
@@ -178767,7 +178767,7 @@ Ela ficou ali, do lado dele, até amanhecer. Não dormiu. Mas também não choro
 
 — Quero escolher um.
 
-O Slayer e o Price estavam na sala ao lado, revisando os horários do convés. O Slayer ouviu, mas não se meteu até ela olhar na direção dele.
+Na sala ao lado, Slayer e Price reviam os horários do convés. Slayer ouviu a conversa, mas só se aproximou quando Koneko olhou na direção dele.
 
 **Koneko:**
 
@@ -178779,7 +178779,7 @@ O Slayer e o Price estavam na sala ao lado, revisando os horários do convés. O
 
 **Azazel:**
 
-— Posso trabalhar controle de força e resistência sem ativar o ki. Série curta, pausa entre cada uma. Você decide quando acabou.
+— Podemos treinar controle de força e resistência sem ativar o ki. Séries curtas, com intervalos. Você diz quando chega.
 
 **Koneko:**
 
@@ -178801,7 +178801,7 @@ O Slayer e o Price estavam na sala ao lado, revisando os horários do convés. O
 
 — Eu sei. A oferta continua.
 
-O Price colocou um cronômetro no chão e deixou a Koneko escolher o primeiro exercício. Ela pediu movimentos de base, sem saco de areia. Queria aprender a perceber quando os braços começavam a falhar antes que o corpo apagasse.
+Price deixou um cronômetro no chão. Para começar, Koneko escolheu movimentos de base, longe do saco de areia. Queria reconhecer o momento em que os braços começavam a falhar, antes que o resto do corpo apagasse.
 
 **Issei:**
 
@@ -178819,7 +178819,7 @@ O Price colocou um cronômetro no chão e deixou a Koneko escolher o primeiro ex
 
 — Então faz devagar.
 
-O Azazel começou a contar as repetições. A Asia ficou perto com água. A Rias observava da porta, sem chamar aquilo de vitória. Koneko completou a primeira série, descansou e pediu mais uma. Quando o corpo tremeu, ela parou por vontade própria.
+Azazel contou as repetições. Asia esperou por perto com água. Da porta, Rias viu Koneko completar a primeira série, descansar e pedir outra. Ao primeiro tremor, a própria Koneko interrompeu o exercício.
 
 **Slayer:**
 
@@ -178833,15 +178833,15 @@ O Azazel começou a contar as repetições. A Asia ficou perto com água. A Rias
 
 — Você percebeu e parou. É assim que se aprende a confiar no próprio limite.
 
-Ela não sorriu. Mas voltou à posição inicial, respirou fundo e começou outra série curta. Dessa vez, não estava tentando vencer o medo de uma vez. Estava escolhendo o próximo movimento.
+Sem sorrir, ela respirou fundo e retomou a posição inicial para outra série curta. Por enquanto, bastava decidir qual seria o próximo movimento.
 
-No intervalo, a Koneko olhou para a mão aberta. Não havia luz nem energia visível nela. Só os dedos, marcados pelo treino do dia anterior.
+Na pausa, abriu a mão. Nem luz nem sinal de energia. Só as marcas do treino da véspera nos dedos.
 
 **Koneko:**
 
 — Talvez um dia eu queira aprender a controlar o senjutsu.
 
-O Azazel manteve o caderno fechado.
+Azazel ouviu sem abrir o caderno.
 
 **Azazel:**
 
@@ -178879,13 +178879,13 @@ O Azazel manteve o caderno fechado.
 
 — Melhor.
 
-A Rias sorriu, e a Koneko voltou ao exercício. O plano continuava sendo dela. Pela primeira vez desde que ouvira a palavra “senjutsu”, não parecia uma escolha entre obedecer ao medo ou obedecer ao Azazel.
+Rias sorriu ao vê-la recomeçar. Pela primeira vez desde que Azazel mencionara o senjutsu, Koneko tinha uma escolha além de ceder ao medo ou seguir a folha de treino.
 
 ### Akeno
 
-No mesmo dia, de manhã, a Akeno recebeu o treino que o Azazel tinha dito que ela não ia gostar.
+Ainda naquela manhã, chegou a vez de Akeno descobrir por que Azazel dissera que ela não ia gostar do treino.
 
-Ela leu a folha. Uma linha só. Dobrou a folha no meio. Devolveu para o Azazel sem dizer nada.
+Leu a única linha da folha, dobrou o papel ao meio e o devolveu sem uma palavra.
 
 **Azazel:**
 
@@ -178897,7 +178897,7 @@ Ela leu a folha. Uma linha só. Dobrou a folha no meio. Devolveu para o Azazel s
 
 **Azazel:**
 
-— Você tem dois poderes. O de demônio e o outro. O que veio do seu pai. A luz sagrada. O raio. Se você juntar os dois...
+— Você tem o poder de demônio e tem o que herdou do seu pai. A luz sagrada, o raio. Se conseguir juntar os dois...
 
 **Akeno:**
 
@@ -178911,31 +178911,31 @@ Ela leu a folha. Uma linha só. Dobrou a folha no meio. Devolveu para o Azazel s
 
 — Não fala o nome dele.
 
-O sorriso de sempre da Akeno não estava ali. Nem o sorriso apertado. Nada. Só um rosto parado, frio, que o Issei, se estivesse ali, não teria reconhecido.
+Nem sombra do sorriso que Akeno costumava manter mesmo à custa de esforço. Se estivesse ali, Issei teria dificuldade em reconhecer aquele rosto frio e imóvel.
 
-O Azazel olhou para ela muito tempo. Depois suspirou. Pegou a folha de volta.
+Depois de um longo olhar, Azazel suspirou e aceitou a folha de volta.
 
 **Azazel:**
 
 — Tá. Por enquanto.
 
-A Akeno virou e foi embora. Atravessou o corredor do convés oito rápido, sem olhar para os lados. Passou pela sala do Price sem perceber que a porta estava aberta.
+Akeno atravessou o corredor do oito a passos rápidos, sem olhar para os lados. Já de volta ao convés quatro, passou pela sala de Price sem perceber a porta aberta.
 
-O Price, lá dentro, viu ela passar.
+Da cadeira, Price a viu passar.
 
-Não chamou. Não perguntou. Esperou.
+Deixou a porta como estava.
 
-Meia hora depois, a Akeno voltou pelo mesmo corredor, mais devagar. Parou na porta aberta. O Price estava sentado na cadeira dele, com a chaleira no fogo.
+Meia hora depois, os passos voltaram mais lentos. Akeno parou à porta. O capitão ainda estava na cadeira e a chaleira, no fogo.
 
 **Price:**
 
 — Quer?
 
-A Akeno entrou. Sentou no sofá gasto. Não disse nada.
+Ela entrou e se acomodou no sofá gasto sem dizer nada.
 
-O Price serviu o chá. Do mercado da esquina. Passou a xícara. Esperou ela pegar.
+Price preparou o chá do mercado da esquina e lhe ofereceu a xícara. Esperou que ela a pegasse.
 
-Ficaram os dois em silêncio. Muito tempo.
+Passou um bom tempo até Akeno falar.
 
 **Akeno:**
 
@@ -178953,21 +178953,21 @@ Ficaram os dois em silêncio. Muito tempo.
 
 — Não precisa funcionar hoje.
 
-A Akeno olhou para a xícara. Tomou um gole.
+Akeno estudou o chá antes de provar.
 
 **Akeno:**
 
 — Então para que o senhor serviu?
 
-O Price tirou o chapéu. Pôs no joelho.
+Price tirou o chapéu e o apoiou no joelho.
 
 **Price:**
 
 — Para você saber onde fica a xícara, no dia em que funcionar.
 
-A Akeno não respondeu. Mas tomou o chá inteiro. E, quando saiu, deixou a xícara lavada no gancho da parede, do lado das outras.
+Akeno não respondeu. Tomou o chá até o fim e, antes de sair, lavou a xícara e a pendurou no gancho ao lado das outras.
 
-Na manhã seguinte, voltou à sala do Price. Dessa vez, a chaleira ainda estava fria. Ela não pediu chá; sentou no sofá e ficou olhando o corredor pela porta aberta.
+Na manhã seguinte, voltou antes que Price pusesse a água para ferver. Sem pedir chá, sentou-se no sofá e ficou observando o corredor pela porta aberta.
 
 **Price:**
 
@@ -178981,7 +178981,7 @@ Na manhã seguinte, voltou à sala do Price. Dessa vez, a chaleira ainda estava 
 
 — Tudo bem.
 
-O Slayer entrou para deixar uma pasta sobre a mesa. Viu a Akeno e parou à porta, esperando que o Price dissesse se ela queria companhia. A Akeno levantou os olhos.
+Slayer chegou com uma pasta para deixar na mesa. Ao ver Akeno, deteve-se na soleira, à espera de um sinal de Price. Foi ela quem levantou os olhos.
 
 **Akeno:**
 
@@ -178999,7 +178999,7 @@ O Slayer entrou para deixar uma pasta sobre a mesa. Viu a Akeno e parou à porta
 
 — Aí você nunca treina isso.
 
-Ela pareceu procurar uma segunda condição escondida na resposta.
+Akeno esperou, à procura de alguma condição escondida naquela resposta.
 
 **Akeno:**
 
@@ -179013,7 +179013,7 @@ Ela pareceu procurar uma segunda condição escondida na resposta.
 
 — Você não precisa decidir o resto da vida hoje.
 
-A Akeno soltou o ar. O sorriso ainda não voltou, mas a expressão deixou de parecer trancada.
+O ar escapou devagar dos pulmões dela. A tensão no rosto cedeu um pouco, embora o sorriso não voltasse.
 
 **Akeno:**
 
@@ -179027,21 +179027,23 @@ A Akeno soltou o ar. O sorriso ainda não voltou, mas a expressão deixou de par
 
 — Se um dia quiser falar dele, a gente escuta. Se não quiser, também.
 
-A Akeno olhou para a chaleira vazia.
+Akeno olhou para a chaleira vazia.
 
 **Akeno:**
 
 — Hoje eu quero chá.
 
-O Price se levantou e encheu a chaleira. O Slayer deixou a pasta e saiu sem acrescentar conselho. Quando o chá ficou pronto, a Akeno pegou a xícara sozinha. Não falou do pai. Falou da música que ouvia quando era pequena, do cheiro de chuva na floresta e de como a nave fazia um ruído baixo diferente à noite.
+Price se levantou para encher a chaleira. Slayer deixou a pasta e saiu. Quando a água ferveu, a própria Akeno foi buscar a xícara no gancho.
 
-O Price não tentou conduzir a conversa para outro lugar. A xícara ficou entre as mãos dela até a luz da manhã atravessar a janela.
+Naquela manhã, em vez de falar do pai, contou a Price sobre a música que ouvia quando pequena, o cheiro de chuva na floresta e o modo como o ruído baixo da nave mudava à noite.
+
+Price deixou que ela escolhesse o caminho da conversa. A luz da manhã atravessou a janela e Akeno ainda tinha a xícara entre as mãos.
 
 ### A terceira pergunta
 
-Naquela noite, o Sirzechs subiu à ponte de novo.
+Naquela noite, Sirzechs voltou à ponte.
 
-O Slayer estava na janela, como sempre. O Sirzechs parou do lado, a três metros, como sempre.
+Encontrou Slayer à janela e tomou o lugar de costume, três metros ao lado dele.
 
 **Sirzechs:**
 
@@ -179053,13 +179055,13 @@ O Slayer estava na janela, como sempre. O Sirzechs parou do lado, a três metros
 
 **Sirzechs:**
 
-— O casco aguentou o aperto. Mas quem fez a nave andar fui eu. Eu estava puxando para casa. Eu fui o trilho.
+— O casco aguentou a pressão, mas fui eu que fiz a nave avançar. Estava puxando vocês pra casa. Eu fui o trilho.
 
 **Slayer:**
 
 — Metade.
 
-O Sirzechs suspirou. Sorriu, cansado.
+Sirzechs soltou um suspiro acompanhado de um sorriso cansado.
 
 **Sirzechs:**
 
@@ -179073,11 +179075,11 @@ O Sirzechs suspirou. Sorriu, cansado.
 
 — Então o que falta?
 
-O Slayer ficou quieto. Lá embaixo, no castelo, uma luz acendeu numa janela. A do quarto do Millicas, o Sirzechs sabia.
+Enquanto Slayer pensava, uma luz se acendeu no castelo. Mesmo daquela altura, Sirzechs reconheceu a janela do quarto de Millicas.
 
 **Slayer:**
 
-— O trem passa porque ele é convidado. Os trilhos são um convite que alguém deixou aberto há muito tempo. Todo dia, o corredor vê o trem e sabe que ele foi chamado. Então deixa passar.
+— O trem passa porque é convidado. Os trilhos são um convite que alguém deixou aberto há muito tempo. Todo dia o corredor reconhece o trem, sabe que foi chamado e deixa passar.
 
 **Sirzechs:**
 
@@ -179085,9 +179087,9 @@ O Slayer ficou quieto. Lá embaixo, no castelo, uma luz acendeu numa janela. A d
 
 **Slayer:**
 
-— A nave não tinha trilho. Tinha convite. Você subiu num avião, com a sua irmã, com os canhões vazios, e pediu. Pediu direito. Na frente de todo mundo. O corredor não sabe ler papel. Mas sabe quando alguém foi chamado de verdade.
+— Não tinha trilhos. Tinha um convite. Você e sua irmã subiram num avião com os canhões vazios. E você fez o pedido direito, diante de todos. O corredor não sabe ler papel. Mas sabe quando alguém foi chamado de verdade.
 
-O Sirzechs ficou olhando para a janela. Para o reflexo dele no vidro, do lado do reflexo escuro do capacete.
+No vidro, Sirzechs viu seu reflexo ao lado do contorno escuro do capacete.
 
 **Sirzechs:**
 
@@ -179105,7 +179107,7 @@ O Sirzechs ficou olhando para a janela. Para o reflexo dele no vidro, do lado do
 
 — A gente teria voltado para Kuoh em pedaços.
 
-O Sirzechs riu. Não conseguiu evitar. Uma risada curta, surpresa.
+A surpresa arrancou de Sirzechs uma risada curta, involuntária.
 
 **Sirzechs:**
 
@@ -179119,13 +179121,13 @@ O Sirzechs riu. Não conseguiu evitar. Uma risada curta, surpresa.
 
 — Por quê?
 
-O capacete virou para ele.
+O visor se voltou para ele.
 
 **Slayer:**
 
 — Porque fazia muito tempo que ninguém convidava.
 
-O Sirzechs não perguntou mais nada naquela noite. Ficou ali, do lado da armadura, olhando o castelo, até a luz do quarto do Millicas apagar.
+Sirzechs guardou o resto das perguntas. Ficou ao lado da armadura, os olhos no castelo, até a luz do quarto de Millicas se apagar.
 
 <!-- fim do capítulo 47 -->
 
@@ -179133,15 +179135,15 @@ O Sirzechs não perguntou mais nada naquela noite. Ficou ali, do lado da armadur
 
 ### A Sona chega
 
-A Sona chegou ao Submundo de trem, como todo mundo.
+Sona fez a viagem ao Submundo pelo caminho habitual. Veio de trem.
 
-Desceu na estação da capital com o grupo dela atrás, de uniforme da Kuoh, de óculos, com a mala na mão e o caderno do rádio debaixo do braço. O Saji carregava três malas. Ninguém tinha pedido. Ele tinha se oferecido.
+Desembarcou na capital à frente do grupo, de uniforme da Kuoh e óculos, a mala numa mão e o caderno do rádio debaixo do braço. Saji se oferecera para carregar três malas e agora dava um jeito de equilibrar as três.
 
-A primeira coisa que a Sona fez, quando saiu da estação, foi olhar para cima.
+Assim que saiu da estação, Sona ergueu o rosto.
 
-Lá longe, depois das montanhas, no céu em cima do território Gremory, dava para ver. Uma mancha escura. Comprida. Parada.
+Além das montanhas, uma mancha escura e comprida pairava imóvel sobre o território dos Gremory.
 
-A Sona ficou olhando um tempo. O Saji parou do lado dela, com as três malas.
+Quando Saji a alcançou com a bagagem, ela ainda olhava para cima.
 
 **Saji:**
 
@@ -179157,23 +179159,23 @@ A Sona ficou olhando um tempo. O Saji parou do lado dela, com as três malas.
 
 **Sona:**
 
-— Eu nunca disse o tamanho. Eu nunca vi.
+— Eu nunca disse o tamanho, Saji. Nunca cheguei a ver.
 
-Ela ajeitou os óculos.
+Ajustou os óculos.
 
 **Sona:**
 
 — Agora eu vi.
 
-E, sem ninguém do grupo dela ver, ela abriu o caderno do rádio, na última página, embaixo da linha "Torre Kuoh continua na escuta", e escreveu, com a letra certinha:
+Sem que os colegas percebessem, abriu o caderno na última página e acrescentou uma linha logo abaixo de “Torre Kuoh continua na escuta”.
 
 *Submundo. Estação da capital. 14:10. Contato visual. Finalmente.*
 
 ### Uma visita à Infinity
 
-Naquela noite, a Rias levou a Sona ao platô. Não para uma reunião, explicou; só para que ela visse a nave de perto antes do encontro dos jovens. O Saji carregou as malas até o círculo azul e continuou segurando uma delas mesmo depois de a Rias dizer que não precisava.
+Naquela noite, Rias levou Sona ao platô. Explicou que queria lhe mostrar a nave de perto antes da reunião dos jovens. Saji fez questão de levar as malas até o círculo azul e continuou agarrado a uma delas mesmo depois de Rias dispensar a ajuda.
 
-O elevador abriu no hangar do convés doze. A Sona olhou para cima, depois para o corredor que seguia em direção à ponte. O casco não cabia em nenhuma imagem que ela tinha recebido.
+As portas do elevador se abriram no hangar do doze. Sona examinou a altura do teto e a extensão do corredor que levava à ponte. Nenhuma imagem que recebera dava conta do tamanho daquele casco.
 
 **Sona:**
 
@@ -179191,7 +179193,7 @@ O elevador abriu no hangar do convés doze. A Sona olhou para cima, depois para 
 
 — Eu sei.
 
-O Slayer esperava perto do elevador, com a armadura e o equipamento de sempre. Cumprimentou a Sona com um aceno e apontou para a pulseira de visitante que o Price lhe entregava.
+Slayer esperava junto ao elevador, com a armadura e o equipamento de sempre. Saudou Sona com um aceno e indicou a pulseira de visitante que Price acabava de entregar a ela.
 
 **Slayer:**
 
@@ -179209,7 +179211,7 @@ O Slayer esperava perto do elevador, com a armadura e o equipamento de sempre. C
 
 — Eu vim para ver a nave. Vou aproveitar.
 
-O Saji colocou as malas no chão e olhou para o corredor.
+Saji enfim pousou as malas e espiou o corredor.
 
 **Saji:**
 
@@ -179239,7 +179241,9 @@ O Saji colocou as malas no chão e olhou para o corredor.
 
 — Não o suficiente para entregar minha mala.
 
-O Deadpool levou a mão ao peito, fingindo ter sido ferido. O Price pegou uma mala e indicou o elevador. A Sona foi com eles, perguntando sobre os níveis, os turnos e o alcance do rádio de bordo. O Shockwave respondeu com números. O Slayer traduziu os termos que ela ainda não conhecia sem tratá-la como se não pudesse entender.
+Deadpool levou a mão ao peito como se tivesse recebido um golpe mortal. Price tomou uma das malas e apontou o elevador.
+
+Durante o trajeto, Sona quis saber dos conveses, dos turnos e do alcance do rádio de bordo. Shockwave forneceu os números. Quando aparecia um termo novo, Slayer explicava o significado e deixava o resto do raciocínio por conta dela.
 
 **Sona:**
 
@@ -179255,7 +179259,7 @@ O Deadpool levou a mão ao peito, fingindo ter sido ferido. O Price pegou uma ma
 
 **Slayer:**
 
-— O Shockwave detectava a frequência. Não conseguia responder sem revelar a nave.
+— Shockwave captava a frequência. Se respondesse, revelaria a nave.
 
 **Sona:**
 
@@ -179265,7 +179269,7 @@ O Deadpool levou a mão ao peito, fingindo ter sido ferido. O Price pegou uma ma
 
 — Eu entendo.
 
-Ele não apresentou aquilo como uma boa decisão. Só reconheceu que o silêncio tinha sido difícil para ela. A Sona anotou a resposta no caderno, junto com a hora e o nome de quem tinha confirmado.
+Sona esperou uma defesa daquela decisão. Não veio. Ele parecia ter entendido o que lhe custara aquele mês de silêncio. Ela registrou a resposta com a hora e o nome de quem a dera.
 
 **Sona:**
 
@@ -179283,11 +179287,11 @@ Ele não apresentou aquilo como uma boa decisão. Só reconheceu que o silêncio
 
 — Essa é a estratégia certa.
 
-Eles deixaram as malas num alojamento de visitantes e seguiram até uma janela do convés quatro. A nave cobria o céu do castelo, mas, dali, dava para ver as luzes da capital. A Sona abriu o caderno mais uma vez.
+Deixaram a bagagem no alojamento de visitantes e seguiram até a janela do quatro. A Infinity cobria o céu do castelo, mas de lá se enxergavam as luzes da capital. Sona procurou a anotação daquela tarde.
 
 *14:10. Contato visual. Finalmente.*
 
-Embaixo, acrescentou: *Recepção: direta. Nenhuma resposta completa ainda.*
+Na linha de baixo, acrescentou *Recepção direta. Nenhuma resposta completa ainda.*
 
 **Rias:**
 
@@ -179305,19 +179309,19 @@ Embaixo, acrescentou: *Recepção: direta. Nenhuma resposta completa ainda.*
 
 — Não tenho dúvida.
 
-O Slayer soltou um riso curto. A Sona percebeu e olhou para ele, mas não perguntou. A manhã seguinte já traria perguntas suficientes.
+Sona surpreendeu um riso curto de Slayer e ficou olhando para ele. Deixou passar. Já tinha perguntas suficientes para a manhã seguinte.
 
 ### A sala da reunião
 
-A reunião dos jovens demônios foi no dia seguinte, num prédio antigo da capital, numa sala comprida, alta, com um balcão em cima, em meia-lua, onde os velhos sentavam.
+No dia seguinte, os jovens demônios se reuniram num prédio antigo da capital. No alto da sala comprida, um balcão em meia-lua reservava aos mais velhos a vista de todo o salão.
 
-Embaixo, no chão da sala, ficavam os jovens. Os herdeiros das famílias. Cada um com o seu grupo atrás.
+Lá embaixo, cada herdeiro ocupava um lugar à frente dos próprios servos.
 
-A Rias entrou com o dela. O Issei, a Akeno, o Kiba, a Koneko, a Xenovia, a Asia, o Gasper. Todos de uniforme da Kuoh, porque a Rias tinha decidido assim. "Nós somos alunos. Vamos como alunos."
+Rias entrou seguida por Issei, Akeno, Kiba, Koneko, Xenovia, Asia e Gasper. Todos de uniforme da Kuoh, por decisão dela. “Somos alunos. Vamos como alunos.”
 
-Na sala, já tinham outros.
+Alguns herdeiros já tinham chegado.
 
-Um rapaz alto, de cabelo preto curto, de ombros largos, de casaco aberto, com um rosto calmo e uma presença que enchia o canto inteiro onde ele estava. O Issei sentiu o Ddraig se mexer no braço.
+Num canto, Issei reparou num rapaz alto, de cabelos pretos curtos, ombros largos e casaco aberto. O rosto era sereno, mas a presença dele parecia ocupar aquele lado inteiro da sala. Ddraig se mexeu no braço de Issei.
 
 **Ddraig:**
 
@@ -179331,7 +179335,7 @@ Um rapaz alto, de cabelo preto curto, de ombros largos, de casaco aberto, com um
 
 — Rias. Prima.
 
-O Sairaorg Bael. O herdeiro da casa Bael. Primo da Rias. Ele apertou a mão dela. Depois olhou para o grupo dela. Para o Issei. Ficou um tempo olhando para o braço esquerdo do Issei.
+Sairaorg Bael, herdeiro da casa Bael, apertou a mão da prima. Ao examinar o grupo que a acompanhava, deteve os olhos no braço esquerdo de Issei.
 
 **Sairaorg:**
 
@@ -179345,55 +179349,55 @@ O Sairaorg Bael. O herdeiro da casa Bael. Primo da Rias. Ele apertou a mão dela
 
 — O prazer vai ser meu. Um dia.
 
-O Issei não soube se aquilo era ameaça ou elogio.
+Ameaça ou elogio? Issei preferiu não perguntar.
 
-Do outro lado, uma moça de óculos, séria, de cabelo comprido, de terno. A herdeira dos Agares. Um rapaz de cabelo verde e tatuagens, de cara de quem procurava briga, encostado na parede, olhando para todo mundo com desprezo. O herdeiro dos Glasya-Labolas.
+Do outro lado estava a herdeira dos Agares, séria, de cabelos longos, óculos e terno. Encostado à parede, o herdeiro dos Glasya-Labolas, um rapaz tatuado de cabelo verde, distribuía olhares de desprezo à procura de quem comprasse briga.
 
-E, mais perto da porta, um rapaz de cabelo claro, de sorriso suave, educado, de roupa branca impecável. Diodora Astaroth.
+Perto da porta, Diodora Astaroth destoava pela delicadeza do sorriso e pelo branco impecável da roupa. Tinha cabelos claros e modos corteses.
 
-Ele sorriu para a Rias. Fez uma reverência elegante.
+Saudou Rias com um sorriso e uma reverência elegante.
 
 Depois olhou para a Asia.
 
 ### O olhar
 
-Foi um olhar curto. Um segundo. Talvez dois.
+Um segundo. Talvez dois.
 
-Mas foi longo o bastante.
+Bastou.
 
-A Asia não percebeu. Estava olhando para o teto alto da sala, para os lustres, com a boca um pouco aberta.
+Asia, de boca entreaberta, admirava os lustres do teto alto. Nem percebeu.
 
-O Issei percebeu. Não soube por que não gostou. Só não gostou.
+Issei percebeu. Não saberia dizer o que havia de errado naquele olhar. Só sabia que não gostara.
 
-E, lá em cima, no balcão em meia-lua onde os velhos ainda não tinham chegado, numa coluna de sombra entre duas janelas altas onde nenhum demônio da sala tinha reparado que tinha alguém, o Ghost também percebeu.
+Outra pessoa viu. No balcão ainda vazio dos anciãos, na sombra de uma coluna entre duas janelas altas, Ghost passara despercebido a todos os demônios do salão.
 
-Ele estava ali desde antes de a sala abrir. Price e Rias haviam combinado a observação de segurança após a discussão sobre as fotos em Kuoh. Ela sabia que Ghost estaria por perto, embora não soubesse em qual coluna. A ordem era observar e avisar, sem intervir sozinho.
+Estava ali desde antes da abertura das portas. Depois da conversa sobre as fotos de Kuoh, Price e Rias tinham combinado a presença dele. Rias sabia que Ghost ficaria por perto, embora ignorasse o lugar exato. Cabia a ele observar e avisar. Nada de agir por conta própria.
 
-Ele olhou o Diodora olhar para a Asia.
+Ghost acompanhou o olhar de Diodora até Asia.
 
-E, numa linha que só ele e o Shockwave podiam ler, pelo comunicador no pulso, mandou uma mensagem de quatro palavras.
+Pelo comunicador no pulso, escreveu no canal que só ele e Shockwave podiam ler.
 
 *Astaroth. Olha a loira. Errado.*
 
-A resposta do Shockwave veio em dois segundos.
+Dois segundos depois veio a resposta.
 
 *Registrado. Não interfira.*
 
-O Ghost não interferiu. Mas não tirou o olho do Diodora o resto da reunião.
+Ghost obedeceu. Pelo resto da reunião, manteve Diodora à vista.
 
 ### A briga
 
-A reunião ainda nem tinha começado quando o rapaz de cabelo verde e tatuagens resolveu provocar a herdeira dos Agares. Uma frase atravessada. Depois outra. A moça de óculos respondeu, fria. Ele chegou perto demais. Os servos dos dois se levantaram.
+Antes mesmo de a reunião começar, o herdeiro dos Glasya-Labolas provocou a herdeira dos Agares. Uma frase atravessada, outra. A moça de óculos respondeu com frieza. Quando ele se aproximou demais, os servos das duas casas se puseram de pé.
 
-O Sairaorg andou até o meio deles.
+Sairaorg se colocou entre eles.
 
-Não disse nada. Só pôs a mão no ombro do rapaz de tatuagens. Uma vez.
+Sem dizer uma palavra, pousou a mão uma única vez no ombro do rapaz tatuado.
 
-O rapaz voou até a parede do fundo da sala e não levantou mais.
+O herdeiro foi parar na parede do fundo e ficou no chão.
 
-O Sairaorg voltou para o canto dele como quem tinha ido buscar um copo d'água.
+Sairaorg voltou ao seu canto com a tranquilidade de quem saíra para buscar um copo de água.
 
-A sala ficou em silêncio. O Issei engoliu seco.
+No silêncio que se seguiu, Issei engoliu em seco.
 
 **Issei (baixinho):**
 
@@ -179411,43 +179415,43 @@ A sala ficou em silêncio. O Issei engoliu seco.
 
 — Só treinando.
 
-O Issei olhou para a própria mão. Pensou no Tannin. Pensou em correr sem olhar para trás.
+Issei examinou a própria mão. Lembrou-se de Tannin às suas costas e da primeira vez em que correra sem olhar para trás.
 
 ### Os sonhos
 
-Os velhos chegaram. Sentaram no balcão em meia-lua. Os Maous chegaram depois, e sentaram no meio. O Sirzechs. A Serafall, de vestido cor-de-rosa, acenando para a Sona, que fingiu que não viu. O Ajuka, ainda com o caderninho. O Falbium, bocejando.
+Os anciãos tomaram seus lugares no balcão. Os quatro Maous ocuparam o centro. Sirzechs, Serafall de vestido cor-de-rosa acenando para Sona, Ajuka com o inseparável caderno e Falbium em pleno bocejo. Sona fez de conta que não viu o aceno.
 
-Um dos velhos pediu que cada herdeiro dissesse o seu objetivo.
+Um dos anciãos pediu aos herdeiros que dissessem o que pretendiam alcançar.
 
-O Sairaorg disse que queria ser Maou. Ninguém riu.
+Sairaorg queria ser Maou. Ninguém riu.
 
-A Rias disse que queria vencer os Rating Games e ser reconhecida. Os velhos acenaram com a cabeça, educados.
+Rias queria vencer os Rating Games e conquistar reconhecimento. No balcão, algumas cabeças assentiram por cortesia.
 
-A Sona disse que queria abrir uma escola de Rating Game. Para todos. Para os de família alta e para os de família baixa. Para os reencarnados.
+Sona queria abrir uma escola de Rating Game. Na mesma escola estudariam os filhos das grandes casas, os das famílias de posição mais modesta e os demônios reencarnados.
 
 Os velhos riram.
 
-Não alto. Pior. Uma risada pequena, de quem acha que ouviu uma piada de criança.
+Foi pior por ser uma risadinha baixa, indulgente, daquelas com que os adultos recebem uma ideia engraçadinha de criança.
 
-O Saji, atrás da Sona, ficou vermelho. Abriu a boca. A Sona pôs a mão no braço dele sem olhar.
+Atrás de Sona, Saji ficou vermelho. Mal abriu a boca e sentiu a mão dela em seu braço. Sona nem precisou se virar.
 
-Lá em cima, no balcão, a Serafall levantou. Bateu a varinha de brinquedo na mesa.
+No alto, Serafall se levantou e bateu a varinha de brinquedo na mesa.
 
 **Serafall:**
 
 — Quem riu da minha irmã?
 
-Ninguém respondeu. Ninguém riu mais.
+Não houve resposta. Também não se ouviu outra risada.
 
 ### A pergunta da sala
 
-No fim da reunião, quando os herdeiros já estavam saindo, um dos velhos, o de barba branca e capa preta com bordado dourado, o mesmo que tinha perguntado "o que é isso, Gremory?" no jardim do castelo, chamou a Rias.
+Os herdeiros já se encaminhavam para a saída quando um dos anciãos chamou Rias. Ela reconheceu a barba branca e a capa preta bordada a ouro. Era o mesmo que gritara “O que é isso, Gremory?” no jardim do castelo.
 
 **Velho:**
 
 — Rias Gremory.
 
-A Rias parou. Virou.
+Rias se voltou para o balcão.
 
 **Velho:**
 
@@ -179461,7 +179465,7 @@ A Rias parou. Virou.
 
 — O que eles querem?
 
-A Rias pensou. Pensou no Price, na sala igual à da casa pequena, dizendo "nada". Pensou no Slayer, dizendo "blz". Pensou no caderno vermelho, que estava na mochila dela, com o alfinete na casa pequena e "porque" escrito do lado.
+Lembrou-se da resposta de Price à mesa. “Nada.” Da aceitação de Slayer na ponte. “Blz.” Na mochila, ainda levava o caderno vermelho com o alfinete sobre a casa pequena e a pergunta ao lado. *Por quê?*
 
 **Rias:**
 
@@ -179479,21 +179483,21 @@ A Rias pensou. Pensou no Price, na sala igual à da casa pequena, dizendo "nada"
 
 — E você acredita?
 
-A Rias olhou para ele. Para a barba branca. Para a capa. Para os olhos velhos, desconfiados, de quem tinha visto muita guerra e esperava ver mais.
+Sob a barba branca e a imponência da capa, Rias reconheceu a desconfiança de quem já tinha visto muita guerra e esperava assistir a outra.
 
 **Rias:**
 
-— Eu subi num avião com os canhões vazios para conhecer eles, senhor. Eles podiam ter me derrubado. Me deixaram pousar. Me deram chá. Me trouxeram para casa.
+— Subi num avião de canhões vazios pra conhecê-los, senhor. Podiam ter me derrubado. Em vez disso, me deixaram pousar, me ofereceram chá e me trouxeram pra casa.
 
-Ela fez uma reverência pequena.
+Inclinou a cabeça numa reverência breve.
 
 **Rias:**
 
 — Eu acredito.
 
-E saiu, sem esperar resposta.
+Saiu antes que ele respondesse.
 
-O Slayer estava do lado de fora, perto da escadaria. Tinha esperado sem entrar na reunião. A Sona quase passou direto por ele, mas parou ao ver a pulseira de visitante no próprio pulso.
+Perto da escadaria, Slayer aguardava sem ter entrado na reunião. Sona quase passou direto. A pulseira de visitante em seu pulso a fez parar.
 
 **Slayer:**
 
@@ -179515,7 +179519,7 @@ O Slayer estava do lado de fora, perto da escadaria. Tinha esperado sem entrar n
 
 — É.
 
-Ela olhou para a porta fechada. O Saji saiu logo depois, ainda carregando uma das malas, embora agora estivesse vazia.
+Ela olhou para a porta fechada. Logo Saji saiu por ali, carregando ainda uma das malas, agora vazia.
 
 **Sona:**
 
@@ -179527,13 +179531,13 @@ Ela olhou para a porta fechada. O Saji saiu logo depois, ainda carregando uma da
 
 **Sona:**
 
-— Eu sei. Mas eu quero que a escola seja minha ideia, não só uma coisa que minha irmã precisa defender.
+— Eu sei. Só queria que, quando falassem da escola, lembrassem da minha ideia. E não de uma coisa que minha irmã precisou defender.
 
-O Slayer não respondeu logo. Viu o Saji devolver a mala ao lugar e esperou até os dois irmãos se encontrarem no corredor.
+Slayer esperou Saji guardar a mala e os dois irmãos se encontrarem no corredor antes de responder.
 
 **Slayer:**
 
-— Então continua sendo sua ideia. Você não precisa pedir a alguém para achar que ela merece existir.
+— A ideia continua sendo sua. Você não precisa que alguém lá dentro diga que ela merece existir.
 
 **Sona:**
 
@@ -179551,13 +179555,13 @@ O Slayer não respondeu logo. Viu o Saji devolver a mala ao lugar e esperou até
 
 — Não é simples. Mas é possível.
 
-O Saji chegou ao lado dela. A Sona fechou o caderno e o guardou debaixo do braço. O Slayer não ofereceu para responder pelos velhos nem para mandar alguém calá-los. Apenas abriu espaço para ela sair da sala sem precisar voltar atrás.
+Quando Saji se juntou a ela, Sona fechou o caderno e o acomodou debaixo do braço. Slayer deu passagem aos dois. Não se ofereceu para enfrentar os velhos em nome dela. Sona pôde ir embora sem retirar uma palavra do que dissera.
 
-O Ghost, na coluna de sombra entre as janelas, viu o velho ficar parado no balcão muito tempo depois que a sala esvaziou.
+Do alto do balcão, Ghost viu o ancião de barba branca permanecer imóvel enquanto o salão se esvaziava.
 
-Depois viu o Diodora Astaroth, já na porta, virar a cabeça uma última vez. Para o corredor por onde o grupo da Rias tinha saído. Por onde a Asia tinha saído.
+Já à porta, Diodora Astaroth ainda virou a cabeça uma última vez para o corredor por onde saíra o grupo de Rias. Por onde saíra Asia.
 
-O Ghost mandou mais uma mensagem.
+Ghost voltou ao canal de Shockwave.
 
 *Ele olhou de novo.*
 
@@ -179565,9 +179569,9 @@ O Ghost mandou mais uma mensagem.
 
 ### O trem e a nave
 
-A Sona achou o Sirzechs na escadaria do prédio, depois da reunião, sozinho, olhando para cima.
+Sona encontrou Sirzechs sozinho na escadaria, de rosto erguido para o céu.
 
-Ela parou do lado dele. De óculos. De caderno do rádio debaixo do braço.
+Ajustou os óculos e parou a seu lado com o caderno debaixo do braço.
 
 **Sona:**
 
@@ -179585,7 +179589,7 @@ Ela parou do lado dele. De óculos. De caderno do rádio debaixo do braço.
 
 — Por isso que você foi bem.
 
-A Sona não respondeu. Olhou para onde ele olhava. Para a mancha escura, comprida, parada no céu roxo, longe, em cima do vale Gremory.
+Sona acompanhou o olhar dele. Além das montanhas, sobre o vale dos Gremory, o vulto alongado da Infinity recortava o céu roxo.
 
 **Sona:**
 
@@ -179597,9 +179601,9 @@ A Sona não respondeu. Olhou para onde ele olhava. Para a mancha escura, comprid
 
 **Sona:**
 
-— Eu fiquei na janela do vagão o caminho inteiro. Olhando o corredor. E pensando que aquilo ali, aquela nave, passou pelo mesmo corredor. Sem trilho. Eu anotei a hora em que a agulha parou, lá em Kuoh. Dez e vinte e três. E eu fiquei a viagem inteira tentando entender como.
+— Fiz a viagem inteira junto à janela do vagão. Olhava pro corredor e tentava entender como aquela nave tinha passado por ali sem trilhos. Anotei até a hora em que a agulha parou em Kuoh. Dez e vinte e três. E ainda não sei como.
 
-O Sirzechs sorriu.
+Sirzechs sorriu ao reconhecer a pergunta.
 
 **Sirzechs:**
 
@@ -179617,13 +179621,13 @@ O Sirzechs sorriu.
 
 — E qual é a resposta?
 
-O Sirzechs pensou. Pensou no casco que devolvia a pressão. No Tannin, falando do dragão velho do outro lado. Na mão esquerda dele no corredor, puxando para casa. Na voz seca, na ponte escura: *Porque fazia muito tempo que ninguém convidava.*
+Sirzechs pensou na pressão que o casco devolvia, no velho dragão da história de Tannin e na própria mão esquerda puxando a nave para casa. Por fim, ouviu de novo a voz seca na ponte escura. *Porque fazia muito tempo que ninguém convidava.*
 
 **Sirzechs:**
 
 — Ela foi convidada. E quem convidou foi junto.
 
-A Sona ficou quieta. Depois abriu o caderno do rádio, numa página nova, e escreveu, com a letra pequena e certinha dela: *Como atravessou: convite + quem convidou junto. (Lorde Lúcifer. Confirmar com o Shockwave.)*
+Depois de um instante de reflexão, Sona abriu uma página nova. Na letra miúda e precisa de sempre, escreveu *Travessia = convite + presença de quem convidou. (Lorde Lúcifer. Confirmar com Shockwave.)*
 
 **Sirzechs:**
 
@@ -179635,9 +179639,9 @@ A Sona ficou quieta. Depois abriu o caderno do rádio, numa página nova, e escr
 
 ### A última metade
 
-Naquela noite, na ponte, o Sirzechs não perguntou nada.
+Naquela noite, Sirzechs voltou à ponte sem perguntas.
 
-Ficou do lado da armadura, na janela, um tempo comprido, em silêncio. Foi o Slayer quem falou primeiro. Pela primeira vez.
+Passou um bom tempo junto à janela, ao lado da armadura. Pela primeira vez, coube a Slayer puxar conversa.
 
 **Slayer:**
 
@@ -179651,13 +179655,13 @@ Ficou do lado da armadura, na janela, um tempo comprido, em silêncio. Foi o Sla
 
 — E o resto é motor.
 
-O Sirzechs riu.
+Sirzechs riu, enfim satisfeito.
 
 **Sirzechs:**
 
 — E o resto é motor.
 
-Ficaram mais um tempo. Lá embaixo, o castelo estava todo aceso. Os criados preparavam a festa dos jovens, no hotel da capital, para dali a dois dias. E, depois dela, a festa grande, a das famílias, a que tinha sido adiada um mês por causa de uma coisa no céu.
+Do alto, os dois viam o castelo inteiro aceso. Os criados cuidavam dos preparativos para a festa dos jovens, dali a dois dias, no hotel da capital. Depois viria a grande festa das famílias, adiada havia um mês por causa de uma coisa no céu.
 
 **Sirzechs:**
 
@@ -179669,9 +179673,9 @@ Ficaram mais um tempo. Lá embaixo, o castelo estava todo aceso. Os criados prep
 
 **Sirzechs:**
 
-— Para todo mundo. Na festa dos jovens, para os jovens. Na festa grande, para os velhos. Os conselhos. As famílias. Quem mais vier. Eu quero que eles vejam quem está em cima do castelo do meu pai. Do meu jeito. Antes que inventem do jeito deles.
+— Aos jovens no hotel. Na festa grande, aos mais velhos, aos conselhos, às famílias, a quem mais vier. Quero mostrar quem está sobre o castelo do meu pai. Do meu jeito, antes que inventem uma versão só deles.
 
-O Slayer ficou quieto.
+Slayer levou um momento para responder.
 
 **Slayer:**
 
@@ -179683,23 +179687,23 @@ O Slayer ficou quieto.
 
 **Slayer:**
 
-— Na dos jovens, não. Eles precisam ver vocês primeiro. Sem eu na porta.
+— À dos jovens, não. Primeiro eles precisam ver vocês sem me encontrar de guarda na porta.
 
 **Sirzechs:**
 
 — E na grande?
 
-O capacete virou para ele.
+O capacete se voltou para Sirzechs.
 
 **Slayer:**
 
 — Na grande eu desço.
 
-O Sirzechs fez uma reverência. Mais funda do que a das outras noites. E desceu para o castelo, para escrever, a noite inteira, um discurso que ele ia jogar fora na hora e falar de cabeça.
+Sirzechs se curvou numa reverência mais profunda que a das noites anteriores e tomou o caminho da saída. Ainda tinha pela frente uma noite inteira de trabalho num discurso que, na hora, acabaria deixando de lado para falar de cabeça.
 
 ### A lista de convidados
 
-O Price puxou uma cadeira para a mesa da ponte. Sirzechs ainda estava perto da porta quando o Slayer apontou para ela.
+Ele mal chegara à porta quando Price puxou uma cadeira junto à mesa da ponte. Slayer indicou o assento.
 
 **Slayer:**
 
@@ -179737,7 +179741,7 @@ O Price puxou uma cadeira para a mesa da ponte. Sirzechs ainda estava perto da p
 
 — Anota no planejamento: Deadpool não abre portas.
 
-O Sirzechs riu e começou a contar quem estaria no salão. Sona, Sairaorg, Rias e os herdeiros das casas principais. Alguns levavam os próprios servos. Outros viriam com parentes que queriam observar de perto a pessoa que carregava o Dragão Vermelho.
+Rindo, Sirzechs enumerou os convidados do salão. Sona, Sairaorg, Rias, os herdeiros das principais casas. Alguns iriam com seus servos. Outros levariam parentes curiosos para ver de perto o portador do Dragão Vermelho.
 
 **Sirzechs:**
 
@@ -179753,7 +179757,7 @@ O Sirzechs riu e começou a contar quem estaria no salão. Sona, Sairaorg, Rias 
 
 **Price:**
 
-— A gente pode deixar uma equipe pequena no salão. De uniforme e equipada como sempre, com as armas nos coldres; sem fila de apresentação.
+— Podemos deixar um grupo pequeno no salão, de uniforme, equipamento habitual e armas nos coldres. Sem fila de apresentação.
 
 **Slayer:**
 
@@ -179767,7 +179771,7 @@ O Sirzechs riu e começou a contar quem estaria no salão. Sona, Sairaorg, Rias 
 
 — Vou estar na nave. Se aparecer uma pergunta que a Rias não queira responder, me chama.
 
-O Sirzechs anotou isso na folha do discurso e depois riscou. Pareceu lembrar que o Slayer não gostava de transformar um encontro numa cerimônia.
+Sirzechs anotou a oferta na folha do discurso e logo a riscou. Parecia ter se lembrado do pouco gosto de Slayer por cerimônias.
 
 **Sirzechs:**
 
@@ -179777,7 +179781,7 @@ O Sirzechs anotou isso na folha do discurso e depois riscou. Pareceu lembrar que
 
 — Eles podem conhecer a equipe. O cargo não precisa chegar antes da pessoa.
 
-O Price recostou-se na cadeira. O Sirzechs olhou em volta, para a ponte onde o Shockwave voltava a monitorar os painéis e o Arthur cruzava com uma caneca de chá.
+Price se recostou na cadeira. Sirzechs contemplou o movimento da ponte. Shockwave já voltara aos painéis e Arthur passava com uma caneca de chá.
 
 **Sirzechs:**
 
@@ -179799,7 +179803,7 @@ O Price recostou-se na cadeira. O Sirzechs olhou em volta, para a ponte onde o S
 
 — Essa é exatamente a atitude que faz as negociações demorarem.
 
-O Sirzechs olhou para a lista que tinha começado a escrever. Em vez de preparar nomes e títulos, anotou uma frase: *A Baluarte veio porque foi convidada.*
+Na folha em que começara a listar nomes e títulos, Sirzechs escreveu uma única frase. *A Baluarte veio porque foi convidada.*
 
 **Sirzechs:**
 
@@ -179811,15 +179815,15 @@ O Sirzechs olhou para a lista que tinha começado a escrever. Em vez de preparar
 
 **Sirzechs:**
 
-— Eu passei a noite inteira escrevendo um discurso que vou jogar fora.
+— Vou passar a noite inteira escrevendo um discurso que vou jogar fora.
 
 **Price:**
 
 — Então pelo menos aproveita o papel.
 
-O Sirzechs dobrou a folha e guardou no bolso. Pela janela, as luzes do castelo ainda estavam acesas. Na capital, a festa dos jovens começava a tomar forma. E, na Infinity, ninguém preparava uma entrada triunfal. Só organizavam quem estaria disponível para conversar.
+Sirzechs dobrou a folha e guardou-a no bolso. As luzes do castelo continuavam acesas. Na capital, a festa dos jovens começava a tomar forma. Na Infinity, a única lista em preparação era a de quem estaria disponível para conversar.
 
-O Sirzechs recebeu uma mensagem no celular. A Sona perguntava se poderia chegar um pouco mais cedo ao hotel para conferir a lista dos convidados. Ele mostrou a tela ao Slayer.
+O celular vibrou. Sona queria chegar mais cedo ao hotel para conferir a lista dos convidados. Sirzechs mostrou a mensagem a Slayer.
 
 **Slayer:**
 
@@ -179841,7 +179845,7 @@ O Sirzechs recebeu uma mensagem no celular. A Sona perguntava se poderia chegar 
 
 — Então você decide.
 
-O Sirzechs respondeu que a Sona podia chegar quando quisesse. Depois guardou o celular, mais leve do que estava quando entrara na ponte.
+Sirzechs escreveu a Sona que chegasse quando quisesse. Ao guardar o celular, sentia-se mais leve do que ao entrar na ponte.
 
 **Sirzechs:**
 
@@ -179873,9 +179877,9 @@ O Sirzechs respondeu que a Sona podia chegar quando quisesse. Depois guardou o c
 
 **Price:**
 
-— Ele já escreveu um que vai jogar fora.
+— Ele já tem um discurso pra jogar fora.
 
-O Sirzechs levantou-se para ir embora. Na porta, olhou de volta para o grupo: uma equipe já habituada a trabalhar junta e, ainda assim, disposta a abrir espaço para mais gente.
+Dessa vez, Sirzechs se levantou para ir embora de vez. À porta, tornou a olhar para aquelas pessoas tão acostumadas a trabalhar juntas e ainda dispostas a abrir espaço para quem chegava.
 
 **Sirzechs:**
 
