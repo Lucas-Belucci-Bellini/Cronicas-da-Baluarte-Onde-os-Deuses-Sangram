@@ -140,13 +140,15 @@ Dante abriu as mãos, aceitando. O Slayer voltou o capacete para o hangar inteir
 
 **Slayer:**
 
-— Em Kuoh, nós chegamos depressa demais. Ocupamos vinte e sete quarteirões, mudamos lembranças de pessoas que não tinham nada a ver com a nossa guerra e chamamos isso de cobertura. Funcionou. Foi também um erro, e nós ainda devemos explicação por ele.
+— Em Kuoh, a gente tinha um colégio, um prazo e um inimigo com nome. Aqui tem uma cidade de trinta milhões e um órgão do governo inteiro dedicado a caçar coisas que parecem gente. Terreno diferente, ritmo diferente.
 
-Sung Jin-Woo, na fileira da ALFA, não se mexeu. Várias cabeças viraram na direção dele, e ele sustentou os olhares sem baixar os olhos.
+Ele deixou o capacete correr pelas fileiras.
 
 **Slayer:**
 
-— Aqui, vamos fazer diferente. Primeiro vamos conhecer esta cidade. Depois, e só depois, vamos decidir se ela precisa de nós, e de que forma. Nenhuma relação oficial com governo, polícia ou com esse órgão antes de eu saber com quem estou falando. Nenhuma memória alterada. Nenhuma patrulha armada.
+— Primeiro a gente lê a cidade. Depois eu decido o que fazer com ela. Ninguém faz contato com governo, polícia ou com esse órgão sem ordem minha. Arma fica embaixo da camuflagem. Se alguém vir o que não devia, o Jin-Woo resolve.
+
+Na fileira da ALFA, Sung Jin-Woo fez um leve aceno com a cabeça. Não precisava de mais explicação do que essa.
 
 **Soldado:**
 
@@ -162,17 +164,17 @@ O fuzileiro assentiu devagar. Não parecia satisfeito, e o Slayer não esperava 
 
 Na fileira da TANGO, Arthur Leywin trocou um olhar com Sylvie, empoleirada no ombro dele em forma de raposa.
 
-**Sylvie (mentalmente):** *Ele está falando de Kuoh para todo mundo, mas está olhando para o Jin-Woo.*
+**Sylvie (mentalmente):** *Ele falou "coisas que parecem gente" e o Dante sorriu.*
 
-**Arthur (mentalmente):** *Está olhando para todos nós. Todo mundo aceitou aquilo.*
+**Arthur (mentalmente):** *O Dante sorri para qualquer coisa que tenha dente.*
 
 ### O olho que observa
 
 Depois da formação, Shockwave voltou ao laboratório de observação, uma sala de paredes curvas no terceiro convés, onde dezenas de telas mostravam a cidade de cima. Não eram câmeras apontadas para janelas. Eram dados que a própria cidade publicava: mapas de trânsito, horários de trem, boletins meteorológicos, transmissões de televisão e rádio, avisos de obras, registros públicos de imóveis.
 
-O Slayer tinha sido claro na noite anterior. A Infinity enxergaria a cidade como um visitante atento enxerga uma cidade nova. Leria tudo que estivesse exposto. Não entraria em sistemas fechados, não gravaria rostos e não montaria perfil de ninguém.
+A primeira fase, por decisão dele mesmo, seria só de leitura pública. Os sistemas fechados da cidade ficariam para depois, quando ele soubesse exatamente o que procurar neles.
 
-Shockwave tinha concordado com cada item. Não por obediência. Por método.
+Não era escrúpulo. Era método.
 
 **Shockwave:**
 
@@ -210,7 +212,7 @@ Ratchet ficou mais um momento olhando as telas. Em uma delas, um homem de terno 
 
 Ao meio-dia, Price recebeu a primeira autorização de descida.
 
-Não era uma missão. O papel, que ele preferiu imprimir, dizia apenas: *Grupos de até quatro integrantes, com camuflagem óptica ativa, podem circular pelo vigésimo distrito entre as dez e as vinte e duas horas para reconhecimento civil. Objetivo: conhecer a cidade. Proibido: abordagem de autoridades, uso de armas fora de legítima defesa, entrada em propriedade alheia, alteração de memória, registro de imagem de pessoas.*
+Não era uma missão. O papel, que ele preferiu imprimir, dizia apenas: *Grupos de até quatro integrantes, com camuflagem óptica ativa, podem circular pelo vigésimo distrito entre as dez e as vinte e duas horas para reconhecimento civil. Objetivo: conhecer a cidade. Proibido: abordagem de autoridades sem ordem, arma à vista. Exposição acidental: comunicar a ALFA (Sung Jin-Woo) na hora.*
 
 Soap leu por cima do ombro dele.
 
@@ -260,21 +262,19 @@ Na ponte, o Slayer assinou a última autorização do dia. Jin-Woo apareceu na p
 
 — Comandante. Se alguém lá embaixo nos vir quando não devia, o que fazemos?
 
-O Slayer entendeu a pergunta inteira. Em Kuoh, a resposta tinha sido apagar a lembrança. Era rápido, era limpo, e era exatamente o tipo de coisa que tinha deixado uma dívida.
-
 **Slayer:**
 
-— Pedimos desculpas e explicamos o que for possível explicar. Se não for possível, saímos. O que a pessoa viu, ela fica sabendo.
+— Você cuida. Igual a Kuoh. Só o que a pessoa viu, nada além disso.
 
 **Jin-Woo:**
 
-— E se isso nos expuser?
+— E se for alguém da CCG?
 
 **Slayer:**
 
-— Então nos expõe. Prefiro ser descoberto a ser um ladrão de lembranças.
+— Aí você me chama antes. Quero saber o que eles sabem antes de decidir o que eles esquecem.
 
-Jin-Woo inclinou a cabeça. Não era uma ordem que ele precisasse ouvir de novo, mas tinha precisado ouvir a primeira vez.
+Jin-Woo inclinou a cabeça. Atrás dele, a sombra no chão da ponte se mexeu um pouco, como um cachorro que ouve o próprio nome.
 
 ### Tóquio, uma terça-feira
 
@@ -636,11 +636,9 @@ O Slayer abriu a primeira pasta. Planta do prédio, escritura, impostos pagos, f
 
 — Duzentos e doze. Os outros trezentos e oitenta e oito têm moradores.
 
-Ninguém na sala disse nada, mas Leila sentiu a tensão subir como sentia sempre que a palavra moradores aparecia perto da palavra Baluarte. Ela tinha estado em Kuoh.
-
 **Leila:**
 
-— Ninguém vai sair. Todos os contratos de aluguel serão mantidos como estão, com o mesmo valor e o mesmo prazo. Ninguém vai ter a memória mexida, ninguém vai ser transferido, ninguém vai receber proposta para sair. Para eles, o prédio mudou de dono. Só isso.
+— E ninguém vai sair. Morador antigo é a melhor camuflagem que existe: sabe quem é de fora, reclama do barulho, chama o síndico. Todos os contratos ficam como estão, mesmo valor, mesmo prazo. Para eles, o prédio mudou de dono. Só isso.
 
 **Price:**
 
@@ -1262,25 +1260,33 @@ No segundo nível ficaram a pesquisa e a medicina. Ratchet chefiava a ala médic
 
 **Shockwave:**
 
-— A biologia deles. Se um dia alguém permitir.
+— A biologia deles. Quando houver material.
 
 **Ratchet:**
 
-— E se ninguém permitir?
+— E quando vai haver?
 
 **Shockwave:**
 
-— Então o laboratório vai ser muito limpo e muito inútil. Prefiro isso a um laboratório útil com alguém preso dentro.
-
-Ratchet olhou para ele com alguma surpresa, que disfarçou mal.
+— Quando o comandante decidir que vale o risco de alguém notar. Um ghoul que some vira boato. Uma amostra recolhida por gente estranha vira investigação da CCG. Prefiro que o material venha até mim.
 
 **Ratchet:**
 
-— Você mudou.
+— Venha até você.
 
 **Shockwave:**
 
-— Eu vi o que aconteceu em Kuoh. E vi o que aconteceu no Inferno. Os dois começaram com alguém achando que sabia o suficiente.
+— Num distrito com essa densidade, alguma coisa sempre aparece. A paciência é o instrumento mais barato deste laboratório.
+
+Ratchet olhou para as três salas brancas e vazias.
+
+**Ratchet:**
+
+— É o único instrumento deste laboratório.
+
+**Shockwave:**
+
+— Por enquanto.
 
 No terceiro nível, um elevador de carga subia até um ponto da cidade onde a Infinity podia baixar um feixe de transporte sem que ninguém visse. Chief chamava aquilo de porta dos fundos. Wade chamava de elevador para o céu. A placa na parede, escrita por Leila, dizia apenas *Acesso restrito*.
 
@@ -4696,49 +4702,45 @@ Shockwave tinha ouvido em silêncio. Quando Ghost terminou, ele se inclinou para
 
 **Slayer:**
 
-— Não.
+— O relatório da polícia, pode puxar. Sem deixar rastro.
 
 **Shockwave:**
 
-— O túnel é um lugar público. O sangue foi deixado lá.
+— Eu nunca deixo.
 
 **Slayer:**
 
-— O sangue é de alguém. Alguém que não sabe que existimos, não deu permissão e talvez esteja tentando sobreviver numa cidade que paga para matá-lo. Eu não vou recolher o sangue de uma pessoa do chão para pôr numa lâmina sem que ela saiba.
+— A ficha do rapaz, não precisa. O Ghost está perto dele. O que o rapaz souber, a gente vai saber.
 
 **Shockwave:**
 
-— E a ficha do rapaz?
+— E o sangue do túnel?
 
 **Slayer:**
 
-— É do rapaz. Se ele quiser contar alguma coisa, ele conta.
+— Ainda não.
 
 **Shockwave:**
 
-— E o relatório da polícia?
+— É um lugar público. O sangue foi deixado lá.
 
 **Slayer:**
 
-— Está num sistema fechado. Você sabe a regra.
+— E a CCG passou por lá de madrugada. Se aparecer gente nossa raspando concreto no mesmo dia, a gente vira a linha de investigação deles. Não quero ser a pista de ninguém.
 
 Shockwave ficou quieto. Não era uma pausa de raiva. Era uma pausa de cálculo, e todos na mesa sabiam.
 
 **Shockwave:**
 
-— Então eu vou trabalhar com o que é público. Vai ser lento.
+— Então vou trabalhar com o que é público por mais algum tempo. Vai ser lento.
 
 **Slayer:**
 
-— Que seja lento.
+— Vai aparecer coisa melhor que sangue no chão. Quando aparecer, quero vivo, falando e disposto a voltar na semana seguinte. Um que volta vale cem lâminas.
 
 **Shockwave:**
 
-— Eu não discordo da regra. Quero que saiba disso. Eu só acho que, se tivermos que ajudar alguém um dia, vamos precisar saber o que esse alguém é. E saber leva tempo. Prefiro começar agora.
-
-**Slayer:**
-
-— Comece com o que é público. Se um dia alguém quiser ser estudado, ele vai pedir. E aí você vai ter tudo que precisa.
+— Concordo com a matemática.
 
 ### Duas versões
 
@@ -6138,9 +6140,9 @@ Leila pensou.
 
 **Leila:**
 
-— Para quem machuca gente indefesa, alguns de nós são muito. Para o resto, não. A gente tem regras, e a primeira delas é não fazer mal a quem não fez mal a ninguém.
+— Para quem mexe com o que é nosso, alguns de nós são muito. E agora estes prédios, e quem mora neles, são nossos. Para o resto, a gente é só a administração que conserta elevador.
 
-Touka sentiu alguma coisa apertar no peito. *Quem não fez mal a ninguém.* Lembrou de Yoshimura dizendo a Kaneki que ninguém no Anteiku matava para comer. Pensou se essa regra valeria para eles. Pensou se essa mulher de óculos fazia ideia do que estava falando.
+Touka sentiu alguma coisa apertar no peito. *O que é nosso.* Olhou pela janela para o Anteiku, do outro lado da rua, dentro do quarteirão que aquela mulher acabava de chamar de deles. Pensou se o café contava. Pensou se essa mulher de óculos fazia ideia do que estava falando.
 
 Achou que não. Achou que talvez sim.
 
@@ -6184,7 +6186,7 @@ E nada explicava por que ninguém da CCG tinha aparecido ainda.
 
 À noite, depois de fechar, ela ficou na cozinha enquanto Yoshimura lavava as últimas xícaras.
 
-Contou tudo. Price, os cinquenta prédios, "não trabalhamos com o governo de vocês", Leila, as pastas, "para quem machuca gente indefesa, alguns de nós são muito". Contou da pergunta que tinha feito e se arrependido de ter feito.
+Contou tudo. Price, os cinquenta prédios, "não trabalhamos com o governo de vocês", Leila, as pastas, "para quem mexe com o que é nosso, alguns de nós são muito". Contou da pergunta que tinha feito e se arrependido de ter feito.
 
 Yoshimura ouviu sem interromper. Secou a última xícara, guardou no armário, dobrou o pano.
 
@@ -6268,81 +6270,73 @@ Soap parou o hashi no meio do caminho.
 
 ### Uma voz contra
 
-Da mesa ao lado, um soldado da equipe ECHO, um sargento de cabelo raspado chamado Tanner, virou o banco para ficar de frente para eles. Não era hostil. Era só alguém que tinha passado a semana pensando e queria dizer em voz alta.
+Da mesa ao lado, um soldado da equipe ECHO, um sargento de cabelo raspado chamado Tanner, virou o banco para ficar de frente para eles.
 
 **Tanner:**
 
-— Desculpa me meter. Mas a gente tá falando de gente que come gente. Literalmente. O Ghost achou um rapaz com a costela quebrada por um deles. Aquela mulher que morreu nas vigas, a da praça, a do relatório da CCG com trinta e tantos alfinetes vermelhos. Eu não tô dizendo pra gente sair caçando. Tô dizendo que talvez tomar café lá toda semana não seja a melhor ideia.
-
-Ninguém respondeu de imediato. Era uma posição razoável, e todo mundo na mesa sabia disso.
-
-Price fechou o relatório.
+— Desculpa me meter. Mas é gente que come gente. A gente toma café lá toda semana. Isso não é meio burro?
 
 **Price:**
 
-— Tanner, quem quebrou a costela do rapaz?
+— Olha o mapa, Tanner. O café fica do lado do prédio três. Em volta dele mora gente nossa e seiscentas famílias que agora são responsabilidade nossa. O gerente segura o distrito mais calmo de Tóquio, segundo os números da própria CCG. Se esse café fechar amanhã, quem ocupa o lugar dele?
+
+Tanner pensou.
 
 **Tanner:**
 
-— Um ghoul.
+— Os que comem na rua.
 
 **Price:**
 
-— Qual?
+— Os que comem na rua. O distrito é nosso agora. Quem mantém ele calmo interessa. Quem bagunça responde.
 
 **Tanner:**
 
-— Sei lá. Um rapaz alto, segundo o Ghost. Da universidade.
+— Então é tática.
 
 **Price:**
 
-— E quem tirou o rapaz ferido de perto dele?
+— É vizinhança. Tática de quem vai ficar.
 
-Tanner hesitou.
+**Soap:**
+
+— E o café é bom.
+
+**Gaz:**
+
+— Ele vai repetir isso até o fim da guerra.
 
 **Tanner:**
 
-— A garota do café. Pelo que o Shockwave reconstruiu.
+— Que guerra?
 
-**Price:**
+**Soap:**
 
-— E o rapaz que caiu na própria vida sem pedir, depois de um acidente que alguém causou, e que agora dobra guardanapo e ensina kanji pra uma criança na hora da chuva. Esse fez o quê?
+— Sempre tem uma.
 
-Tanner abriu a boca e fechou.
+### Kratos
 
-**Price:**
+Kratos tinha entrado para buscar água no meio da conversa. Encheu a jarra sem olhar para ninguém.
 
-— Eu não tô dizendo que você tá errado em ter cuidado. Você tá certo. Tenha cuidado. Mas a gente já esteve em lugar onde alguém decidiu que um povo inteiro era culpado pelo que alguns faziam. Você sabe como isso terminou. Eu sei. A gente não faz isso.
+**Tanner:**
 
-### O que o Slayer disse
+— E o senhor? Acha o quê?
 
-Mais tarde, quando o refeitório estava quase vazio, Kratos entrou para buscar água. Ouviu o fim de uma conversa entre Gaz e Tanner, que continuavam no mesmo assunto em voz mais baixa.
-
-Kratos encheu a jarra. Não olhou para eles.
+Kratos tampou a jarra.
 
 **Kratos:**
 
-— Na minha terra, os deuses decidiam que certas criaturas eram monstros. Decidiam antes de elas nascerem. Algumas eram. Muitas só tinham tido o azar de existir do jeito errado no lugar errado.
-
-Tampou a jarra.
-
-**Kratos:**
-
-— Eu matei muitas das duas. Só aprendi a diferença tarde demais.
+— Acho que o velho do café cheira a quem já lutou muito e escolheu parar. Esses são os que eu menos temo. São também os que eu menos gostaria de obrigar a voltar.
 
 Saiu. Tanner ficou olhando a porta.
 
 **Gaz:**
 
-— Você sabe que o comandante pensa igual, né?
+— Ele sente cheiro agora?
 
-**Tanner:**
+**Soap:**
 
-— Sei. Ele falou no primeiro dia. "Ninguém aqui caça por espécie." Eu só... queria ter certeza de que todo mundo tinha pensado nisso de verdade.
-
-**Gaz:**
-
-— Agora pensou.
+— Ele tem um filho adolescente, Gaz. Ele sente cheiro de tudo.
 
 ### A outra mesa
 
@@ -6416,7 +6410,7 @@ Yoshimura sorriu um pouco.
 
 **Price:**
 
-— É uma resposta de quem já viu muita guerra. Guerra começa sempre do mesmo jeito: alguém decide que o outro lado inteiro é culpado. Depois disso, ninguém mais pergunta quem fez o quê.
+— É uma resposta de soldado. A gente julga o alvo pelo que ele faz. O resto é propaganda.
 
 ### Cuidado dos dois lados
 
@@ -6502,7 +6496,7 @@ A sala de reunião do nível um tinha uma mesa oval, doze cadeiras e uma tela gr
 
 O Slayer estava sentado na cabeceira. Sem capacete. Era raro, e quem estava na sala sabia que isso queria dizer que a conversa ia ser longa.
 
-**Doom Slayer:**
+**Slayer:**
 
 — Price.
 
@@ -6520,7 +6514,7 @@ O Slayer estava sentado na cabeceira. Sem capacete. Era raro, e quem estava na s
 
 O Slayer passou a mão pelo rosto.
 
-**Doom Slayer:**
+**Slayer:**
 
 — O que vocês propõem?
 
@@ -6528,7 +6522,7 @@ O Slayer passou a mão pelo rosto.
 
 — Uma conversa reservada. O gerente, e quem ele quiser trazer. No escritório do sebo, depois do fechamento. A gente conta o suficiente pra eles entenderem que não somos da CCG, não somos caçadores e não estamos aqui por causa deles. E a gente mostra que não está mentindo.
 
-**Doom Slayer:**
+**Slayer:**
 
 — Mostrar como?
 
@@ -6546,13 +6540,13 @@ Ninguém falou por alguns segundos.
 
 — Eles têm mais a perder que nós, se contarem.
 
-**Doom Slayer:**
+**Slayer:**
 
 — Não é por isso que eles não vão contar. Eles não vão contar porque também estão escondendo quem são. Quem vive escondido sabe o que custa a verdade de outro.
 
 Ele se levantou.
 
-**Doom Slayer:**
+**Slayer:**
 
 — Autorizado. Revelação parcial. Organização, origem de fora, intenção. Nada da nave, nada do nível dois, nada de números. Price conduz. Leila na sala. Ghost e Kratos também, porque são os dois que eles mais precisam ver sem disfarce. Ninguém armado.
 
@@ -6560,7 +6554,7 @@ Ele se levantou.
 
 — Entendido.
 
-**Doom Slayer:**
+**Slayer:**
 
 — E Price. Se eles quiserem ir embora no meio, deixa ir.
 
@@ -6976,19 +6970,33 @@ Price pensou antes de responder. Ghost, da parede, olhou para ele.
 
 **Price:**
 
-— É a resposta que eu tenho. A gente não veio conquistar nada, nem mandar em ninguém, nem mudar quem manda nesta cidade. Não somos polícia daqui. Não somos juiz daqui. Já erramos feio uma vez, num lugar onde a gente se meteu demais e mexeu no que não devia. Aprendemos.
+— É a resposta que eu tenho. Este distrito agora está sob a nossa responsabilidade. Não pedimos licença a governo nenhum pra isso e não vamos pedir. O que acontece aqui dentro passa a nos interessar. Vocês estão aqui dentro.
 
 **Touka:**
 
-— Erraram como?
+— Isso é uma ameaça?
 
-Price olhou para Leila. Foi Leila quem respondeu.
+**Price:**
+
+— É o contrário.
+
+**Touka:**
+
+— E se a gente sair daqui e contar pra todo mundo o que viu?
+
+Price olhou para Leila. Foi Leila quem respondeu, sem mudar o tom de quem preenche formulário.
 
 **Leila:**
 
-— Num lugar onde estivemos antes, alguém decidiu que era mais prático fazer as pessoas esquecerem que tinham nos visto. Mexemos na memória de gente que não tinha pedido nada. Funcionou. E foi errado. A gente não faz mais isso. Em lugar nenhum.
+— Tem gente nossa que faz as pessoas esquecerem o que viram. Com precisão. Se o comandante quisesse, vocês três iam acordar amanhã sem lembrar desta sala, e a gente continuaria comprando café do mesmo jeito.
 
-Touka olhou para Kaneki sem querer. Kaneki entendeu por quê. Se tivessem querido apagar o que ele tinha visto, o túnel, a noite do Nishiki, a ambulância, teriam podido. E tinham escolhido o contrário: contar.
+Touka sentiu o estômago gelar.
+
+**Leila:**
+
+— Ele não quis. Precisa de vocês sabendo.
+
+Touka olhou para Kaneki sem querer. Kaneki entendeu por quê. O túnel, a noite do Nishiki, a ambulância. Eles podiam ter apagado tudo isso de qualquer um, a qualquer hora. E tinham escolhido contar.
 
 ### O que Yoshimura perguntou
 
@@ -7132,7 +7140,7 @@ Mas o chão da calçada tinha rachado sob os pés dele. Só um pouco. Uma linha 
 
 O projetor muda a luz, Yoshimura lembrou. Não muda o peso.
 
-**Doom Slayer:**
+**Slayer:**
 
 — Senhor Yoshimura.
 
@@ -7146,7 +7154,7 @@ O homem se abaixou para passar pela porta. A sineta tocou. Ele olhou para ela co
 
 Yoshimura não ofereceu a mesa do canto. Ofereceu o balcão, onde ele mesmo trabalhava, onde os clientes antigos se sentavam para conversar. O comandante olhou para as banquetas de madeira, avaliou alguma coisa, e ficou de pé.
 
-**Doom Slayer:**
+**Slayer:**
 
 — Melhor não. Elas não foram feitas pra mim.
 
@@ -7154,7 +7162,7 @@ Yoshimura não ofereceu a mesa do canto. Ofereceu o balcão, onde ele mesmo trab
 
 — O senhor Soap me disse a mesma coisa sobre as cadeiras.
 
-**Doom Slayer:**
+**Slayer:**
 
 — O MacTavish quebrou uma?
 
@@ -7168,7 +7176,7 @@ Yoshimura preparou o café sem pressa. Moeu os grãos na hora. Aqueceu a água a
 
 O comandante pegou a xícara entre dois dedos, com um cuidado que parecia exagerado e talvez não fosse. Bebeu.
 
-**Doom Slayer:**
+**Slayer:**
 
 — É bom.
 
@@ -7176,7 +7184,7 @@ O comandante pegou a xícara entre dois dedos, com um cuidado que parecia exager
 
 — Obrigado.
 
-**Doom Slayer:**
+**Slayer:**
 
 — Faz tempo que não bebo nada que alguém fez com essa atenção.
 
@@ -7184,7 +7192,7 @@ O comandante pegou a xícara entre dois dedos, com um cuidado que parecia exager
 
 O comandante pôs a xícara no balcão. Olhou para o salão vazio, para as mesas, para a vitrine escura e a rua lá fora.
 
-**Doom Slayer:**
+**Slayer:**
 
 — Posso desligar isto? Não gosto de conversar com alguém por trás de uma mentira, mesmo uma de luz.
 
@@ -7204,7 +7212,7 @@ Yoshimura não se mexeu. Olhou para a armadura de alto a baixo, sem pressa. Depo
 
 — Obrigado.
 
-**Doom Slayer:**
+**Slayer:**
 
 — Pelo quê?
 
@@ -7214,7 +7222,7 @@ Yoshimura não se mexeu. Olhou para a armadura de alto a baixo, sem pressa. Depo
 
 ### Dois velhos
 
-**Doom Slayer:**
+**Slayer:**
 
 — O Price me contou da cidade imaginária.
 
@@ -7222,7 +7230,7 @@ Yoshimura não se mexeu. Olhou para a armadura de alto a baixo, sem pressa. Depo
 
 — Imaginei que contaria.
 
-**Doom Slayer:**
+**Slayer:**
 
 — Disse que o senhor perguntou se duas espécies podiam viver no mesmo lugar.
 
@@ -7230,7 +7238,7 @@ Yoshimura não se mexeu. Olhou para a armadura de alto a baixo, sem pressa. Depo
 
 — E ele disse que dependia do que cada um faz com o que precisa.
 
-**Doom Slayer:**
+**Slayer:**
 
 — Eu concordo com ele. Mas vim aqui porque queria ouvir o que o senhor acha.
 
@@ -7240,7 +7248,7 @@ Yoshimura pegou um pano e começou a secar uma xícara que já estava seca. Era 
 
 — Eu acho que já fui o tipo de criatura que os humanos têm razão em temer. Há muitos anos. Fiz coisas que não vou contar ao senhor esta noite, e talvez nunca. Depois, por razões que também não vou contar, decidi que ia passar o resto da vida tentando garantir que outros como eu não precisassem fazer as mesmas coisas.
 
-**Doom Slayer:**
+**Slayer:**
 
 — E conseguiu?
 
@@ -7250,23 +7258,23 @@ Yoshimura pegou um pano e começou a secar uma xícara que já estava seca. Era 
 
 O comandante ficou calado um tempo.
 
-**Doom Slayer:**
+**Slayer:**
 
 — Eu também matei muito.
 
 Disse sem ênfase. Como um fato.
 
-**Doom Slayer:**
+**Slayer:**
 
-— Muito mais do que o senhor, provavelmente. Por muito mais tempo. A maior parte do que eu matei merecia. Não tenho dúvida disso. Mas houve uma época em que eu era só uma arma apontada pra frente, e não perguntava o que havia na frente. Aprendi a perguntar depois. Tarde.
+— Muito mais do que o senhor, provavelmente. Por muito mais tempo. Tudo o que eu matei merecia. Não perco sono com nenhum.
 
 **Yoshimura:**
 
-— O que fez o senhor aprender?
+— Então o senhor não se parece comigo.
 
-**Doom Slayer:**
+**Slayer:**
 
-— Gente. A mesma coisa que o senhor, eu acho.
+— Me pareço numa coisa. Também tenho gente pra quem voltar no fim do dia.
 
 Yoshimura pôs a xícara seca na prateleira.
 
@@ -7276,7 +7284,7 @@ Yoshimura pôs a xícara seca na prateleira.
 
 — Posso fazer uma pergunta que talvez seja impertinente?
 
-**Doom Slayer:**
+**Slayer:**
 
 — Pode.
 
@@ -7286,7 +7294,7 @@ Yoshimura pôs a xícara seca na prateleira.
 
 O comandante olhou para ele de um jeito diferente. Direto. Sério.
 
-**Doom Slayer:**
+**Slayer:**
 
 — Não. Se eu quisesse mostrar isso, não precisava ter vindo.
 
@@ -7294,9 +7302,9 @@ O comandante olhou para ele de um jeito diferente. Direto. Sério.
 
 — Então por quê?
 
-**Doom Slayer:**
+**Slayer:**
 
-— Porque o senhor cuida de gente que ninguém mais cuida, num lugar onde isso pode custar a sua vida. Eu faço a mesma coisa em outro tamanho. Quis conhecer alguém que faz o mesmo trabalho que eu. Não vim decidir o que vocês são. Não vim dizer como vocês devem viver. Vim conversar com outro velho que está cansado de ver os seus morrerem.
+— Porque o senhor segura este distrito, e este distrito agora é meu. Quero conhecer quem divide a rua comigo. E porque o senhor cuida de gente que ninguém mais cuida. Eu faço a mesma coisa em outro tamanho.
 
 Yoshimura ficou imóvel.
 
@@ -7304,9 +7312,17 @@ No alto da escada, Kaneki sentiu os olhos arderem sem saber por quê.
 
 **Yoshimura:**
 
-— É raro alguém me chamar de velho e eu não me ofender.
+— É raro alguém dizer que este distrito é dele na minha frente e eu não me ofender.
 
-**Doom Slayer:**
+**Slayer:**
+
+— Não disse que era só meu.
+
+**Yoshimura:**
+
+— Notei. E o senhor parece jovem demais para falar com tanta certeza.
+
+**Slayer:**
 
 — Eu sou mais velho que o senhor.
 
@@ -7314,7 +7330,7 @@ No alto da escada, Kaneki sentiu os olhos arderem sem saber por quê.
 
 — Não parece.
 
-**Doom Slayer:**
+**Slayer:**
 
 — Ninguém nunca acredita.
 
@@ -7322,7 +7338,7 @@ No alto da escada, Kaneki sentiu os olhos arderem sem saber por quê.
 
 O comandante terminou o café. Pôs a xícara no pires com o mesmo cuidado de antes.
 
-**Doom Slayer:**
+**Slayer:**
 
 — Tenho uma última coisa pra dizer, e depois vou embora.
 
@@ -7330,21 +7346,21 @@ O comandante terminou o café. Pôs a xícara no pires com o mesmo cuidado de an
 
 — Diga.
 
-**Doom Slayer:**
+**Slayer:**
 
-— Tenho dois cientistas comigo. Um é médico, chama-se Ratchet. O outro é... outra coisa. Chama-se Shockwave. Os dois estão estudando o que conseguiram observar sobre a sua espécie, de longe, sem tocar em ninguém, porque eu proibi que tocassem em alguém sem permissão.
+— Tenho dois cientistas comigo. Um é médico, chama-se Ratchet. O outro é... outra coisa. Chama-se Shockwave. Os dois estão estudando o que conseguiram observar sobre a sua espécie, de longe. Mandei esperar por gente que viesse por vontade própria. Amostra roubada responde uma pergunta. Gente que volta responde cem.
 
 Yoshimura esperou.
 
-**Doom Slayer:**
+**Slayer:**
 
 — Eles têm uma hipótese. Ainda é só uma hipótese. Eles acham que talvez exista um jeito de a sua espécie se alimentar sem depender só do que depende hoje. Não sabem se é possível. Não sabem quanto tempo levaria. Não sabem se funcionaria pra todos. Mas acham que vale a pena perguntar.
 
 O pano parou na mão de Yoshimura.
 
-**Doom Slayer:**
+**Slayer:**
 
-— Eu não vou prometer nada. Não sei se vai dar certo. E não vou deixar ninguém pesquisar nada sem que vocês queiram, entendam e possam parar quando quiserem. Mas se o senhor tiver interesse em ouvir o que eles pensam, a gente pode conversar de novo. Com eles. E com quem o senhor quiser trazer.
+— Eu não vou prometer nada. Não sei se vai dar certo. Mas se o senhor tiver interesse em ouvir o que eles pensam, a gente pode conversar de novo. Com eles. E com quem o senhor quiser trazer.
 
 Yoshimura pôs o pano no balcão. Olhou para as próprias mãos.
 
@@ -7360,7 +7376,7 @@ O comandante fez que sim. Tocou o peito. A estática chiou, e o sobretudo verde 
 
 Na porta, se abaixou para passar. Antes de sair, olhou para cima, direto para o alto da escada, onde a porta estava entreaberta.
 
-**Doom Slayer:**
+**Slayer:**
 
 — Boa noite, Kaneki.
 
@@ -7446,13 +7462,13 @@ Touka olhava para a tela com uma expressão que Kaneki nunca tinha visto nela. N
 
 Foi o comandante quem respondeu. Falou devagar.
 
-**Doom Slayer:**
+**Slayer:**
 
 — Eu passei mais tempo do que você consegue imaginar lutando contra demônios. Demônios de verdade. Criaturas que existem pra destruir, que não têm nada dentro além disso, que não amam ninguém e não têm filhos que leem livros na chuva.
 
 Olhou para Touka.
 
-**Doom Slayer:**
+**Slayer:**
 
 — Vocês não são demônios. Eu sei a diferença. Vocês são gente que nasceu com uma fome que ninguém escolheria ter. Isso é outra coisa.
 
@@ -7482,13 +7498,13 @@ Yoshimura fez que sim, devagar.
 
 ### As regras
 
-**Doom Slayer:**
+**Slayer:**
 
 — Há regras. Não são negociáveis.
 
 Ele contou nos dedos.
 
-**Doom Slayer:**
+**Slayer:**
 
 — Ninguém participa sem querer. Ninguém participa sem entender o que vai acontecer. Qualquer um pode parar a qualquer momento, sem dar motivo, e o que foi coletado é destruído se a pessoa pedir. Nada sai desta sala nem do laboratório. Nenhum nome vai pra relatório nenhum. E se em algum momento a pesquisa começar a fazer mal a alguém, ela para. Sem discussão.
 
@@ -7496,7 +7512,7 @@ Ele contou nos dedos.
 
 — Eu teria preferido condições menos restritivas.
 
-**Doom Slayer:**
+**Slayer:**
 
 — Eu sei.
 

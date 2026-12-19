@@ -24,9 +24,9 @@ Infinity camuflada; Baluarte no Distrito 20; Anteiku intacto; Kaneki transformad
 - Milo (14) cuida do sebo; inventou a "regra" de desconto do primeiro dia. Gato cinza "Supervisor" dorme na pasta 31.
 - Hinami aprende kanji com o Kaneki; compra livros no sebo com Ryoko (cap 22). Membros da Baluarte veem as duas sem saber o que são.
 - Mado já matou o pai da Hinami (antes do arco) e diz que mãe e filha "ainda estão no distrito". Mado marca os 50 prédios com alfinetes verdes; Amon anotou o nome da empresa e "Máscara de pano. Quem é?". Nenhuma investigação aberta.
-- Tanner (sargento, equipe ECHO) é a voz interna contra o café; Price e Kratos respondem; regra do Slayer: "ninguém aqui caça por espécie".
+- Tanner (sargento, equipe ECHO) questiona o café; Price responde com lógica de vizinhança (o distrito é da Baluarte; quem o mantém calmo interessa).
 - Cap 26: Slayer autoriza revelação parcial (organização, origem de fora, intenção; nada da nave, nível dois ou números). Na sala: Price, Leila, Ghost, Kratos, sem armas.
-- Cap 28: Leila admite o erro de Kuoh (memórias alteradas) e diz que a Baluarte não faz mais isso.
+- Cap 28: Leila lembra que a Baluarte pode apagar memórias (Jin-Woo) e que o comandante escolheu contar porque precisa deles sabendo.
 - Cap 29: Slayer vai ao Anteiku às 23h, desliga a camuflagem (armadura gasta, sem capacete), conversa de igual para igual e oferece a pesquisa. Cumprimenta o Kaneki, que escutava da escada.
 - Cap 30: Ratchet e Shockwave por tela. Hipótese: variação humana (células Rc em humanos comuns em quantidade mínima). Pesquisa só sobre a dependência alimentar, voluntária, revogável, sem nomes em relatório. Kaneki se oferece; Ratchet pede que pense. Ninguém coletou nada ainda.
 
@@ -38,3 +38,6 @@ Infinity camuflada; Baluarte no Distrito 20; Anteiku intacto; Kaneki transformad
 
 
 > Este arquivo substitui o plano anterior (issue #227, versão de 14 caps).
+
+## Correção editorial (issue #255, 19/12)
+Revisão aplicada aos caps 1-30: sem culpa por Kuoh, sem proibição de alterar memórias (Jin-Woo continua disponível), Distrito 20 sob controle da Baluarte, sem doutrina nova nem arrependimento do Slayer, menos discurso moral. Conflitos internos ficam com Kaneki, Amon e Yoshimura.
