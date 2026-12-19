@@ -215434,7 +215434,7 @@ O Slayer estava na cabeceira, sem capacete. Quem estava na sala sabia que isso q
 
 **Price:**
 
-— Origem, tamanho por alto e intenção. Sem a nave, sem o complexo, sem números.
+— Origem, tamanho por alto e intenção. Sem a nave, sem o complexo, sem número de efetivo.
 
 **Ratchet:**
 
@@ -215452,7 +215452,7 @@ Ele se levantou.
 
 **Slayer:**
 
-— Autorizado. Origem, tamanho por alto, intenção e o que a Baluarte é para quem é dela. Se perguntarem o que acontece se contarem, digam a verdade. Nada da nave, nada do complexo, nada de números. Price conduz, porque a rua é dele. Stark responde pelos prédios. Rogers e Thor vão junto, porque o gerente precisa ver que não é só uma equipe. Ghost, porque o rapaz conhece. Kratos, porque eles precisam ver um de nós que não nasceu humano. Ninguém armado.
+— Autorizado. Origem, tamanho por alto, intenção e o que a Baluarte é para quem é dela. Se perguntarem o que acontece se contarem, digam a verdade. Nada da nave, nada do complexo, nada de número de gente nem de armas. Os prédios a rua já conhece; desses o Stark pode falar. Price conduz, porque a rua é dele. Stark responde pelos prédios. Rogers e Thor vão junto, porque o gerente precisa ver que não é só uma equipe. Ghost, porque o rapaz conhece. Kratos, porque eles precisam ver um de nós que não nasceu humano. Ninguém armado.
 
 **Price:**
 
@@ -216513,3 +216513,8547 @@ Não sabia se a hipótese estava certa. Não sabia se a pesquisa ia funcionar. N
 Mas sabia que, pela primeira vez em muito tempo, tinha uma pergunta que valia a pena fazer.
 
 <!-- fim do capítulo 30 -->
+
+## Capítulo 31 — A pergunta de Kaneki
+
+### Segunda-feira
+
+Kaneki atravessou a rua numa segunda-feira, às sete e dez da manhã, antes de o Anteiku abrir.
+
+Tinha passado o domingo inteiro ensaiando o que ia dizer. Ensaiou no banho, ensaiou lavando a louça, ensaiou deitado no escuro do apartamento olhando para o teto. Em todas as versões, a frase saía razoável. Quando empurrou a porta do sebo e a sineta tocou, não lembrava de nenhuma.
+
+Milo estava no balcão, com o tablet do catálogo e um pão de leite pela metade.
+
+**Milo:**
+
+— A gente só abre às dez.
+
+**Kaneki:**
+
+— Eu sei. Desculpa. Eu queria falar com... o comandante. Se ele estiver aí. Se não estiver, eu volto outro dia.
+
+Milo parou de mastigar. Olhou para Kaneki por cima dos óculos remendados com fita, do jeito que olhava para um livro que tinha chegado sem capa.
+
+**Milo:**
+
+— Você é o do café.
+
+**Kaneki:**
+
+— Sou.
+
+**Milo:**
+
+— Espera aí.
+
+Desapareceu pela porta dos fundos. Kaneki ficou sozinho entre as estantes. Reconheceu a seção onde Rize tinha passado os dedos pelas lombadas, naquela tarde de sábado, e desviou os olhos para outro lugar.
+
+Quem desceu a escada não foi o comandante. Foi Tony Stark, de roupão por cima da camisa e caneca na mão.
+
+**Tony:**
+
+— Senhor Kaneki. Sete da manhã. Isso é ou muito grave ou muito educado.
+
+**Kaneki:**
+
+— Acho que é educado. Eu não queria atrapalhar o expediente do senhor.
+
+**Tony:**
+
+— Ninguém aqui tem expediente, tem plantão. Sobe. Ele está acordado. Ele está sempre acordado. É uma das coisas mais irritantes nele.
+
+### O andar de cima
+
+O escritório estava como Kaneki lembrava: as pastas azuis nos cantos, a persiana baixada para a rua, o gato cinza dormindo em cima da pasta trinta e um. O comandante estava de pé junto da janela, outra vez de sobretudo verde. Lia uma folha impressa. Baixou a folha quando Kaneki entrou.
+
+**Slayer:**
+
+— Bom dia.
+
+**Kaneki:**
+
+— Bom dia. Desculpa vir assim.
+
+**Slayer:**
+
+— Você atravessou a rua. Não precisa pedir desculpa por isso.
+
+Tony sentou numa das cadeiras e cruzou as pernas, com a cara de quem não tinha nenhuma intenção de sair. O comandante não pediu que saísse.
+
+Kaneki ficou parado no meio da sala. As mãos não sabiam onde ficar.
+
+**Kaneki:**
+
+— No sábado, o senhor Shockwave falou da dependência. Do porquê de a gente só poder comer... aquilo. E eu disse que podia ajudar. Eu continuo querendo ajudar. Não vim desistir.
+
+**Slayer:**
+
+— Eu sei. Você não tem cara de quem desiste.
+
+**Kaneki:**
+
+— Eu vim perguntar uma coisa que eu não perguntei no sábado, porque tinha gente na sala e eu fiquei com vergonha.
+
+O comandante esperou. Não fez cara de paciência. Só esperou.
+
+**Kaneki:**
+
+— Eu vou poder comer de novo? Comida normal. Não estou perguntando sobre os outros. Sobre a espécie, sobre a hipótese. Estou perguntando sobre mim.
+
+Saiu mais baixo do que ele queria.
+
+**Kaneki:**
+
+— A minha mãe fazia um ensopado de batata quando eu ficava doente. Ela morreu quando eu tinha dez anos. Eu nunca aprendi a fazer, mas eu lembro o gosto. Eu ia aprender. Tinha anotado no caderno que ia aprender este ano.
+
+Ninguém riu. Tony pousou a caneca no braço da cadeira, devagar.
+
+**Kaneki:**
+
+— Agora, se eu tentar, o gosto vai ser de barro. Ou pior. Eu sei porque eu tentei com outras coisas. Eu queria saber se isso é para sempre. Só isso.
+
+### Quem sabe responder
+
+O comandante olhou para ele por um tempo que pareceu longo.
+
+**Slayer:**
+
+— Eu não sei.
+
+Kaneki fez que sim. Era a resposta que ele esperava, e ainda assim alguma coisa no peito afundou um pouco.
+
+**Slayer:**
+
+— E não vou chutar. Você merece a resposta de quem entende do assunto.
+
+Virou a cabeça para o lado.
+
+**Slayer:**
+
+— JARVIS. Chama o Shockwave. Pessoalmente, não na tela.
+
+**JARVIS:**
+
+— Ele está no meio de uma série de análises, senhor. Devo dizer que é urgente?
+
+**Slayer:**
+
+— Diz que tem uma pergunta boa esperando por ele.
+
+**JARVIS:**
+
+— Isso costuma funcionar melhor do que urgência.
+
+Kaneki olhou em volta, procurando de onde vinha a voz. Tony apontou vagamente para o teto.
+
+**Tony:**
+
+— Ele mora na casa toda. Não liga. Ele é mais educado do que eu.
+
+**JARVIS:**
+
+— Não é uma competição difícil, senhor.
+
+### O cientista de terno
+
+Shockwave chegou doze minutos depois, pela escada dos fundos, em holoforma humana. Era um homem alto e magro, de terno roxo-escuro mal ajustado nos ombros, como se a roupa tivesse sido desenhada por alguém que tinha estudado roupas mas nunca tinha usado uma. Os olhos eram comuns. O olhar, não. Kaneki teve a impressão de estar sendo medido em várias unidades ao mesmo tempo.
+
+**Shockwave:**
+
+— Qual é a pergunta?
+
+O comandante fez um gesto curto para Kaneki.
+
+Kaneki repetiu. Mais firme, dessa vez. A comida, o gosto de barro, o ensopado de batata. Não sabia por que tinha incluído o ensopado de novo. Pareceu importante.
+
+Shockwave ouviu sem interromper. Quando Kaneki terminou, ficou alguns segundos em silêncio.
+
+**Shockwave:**
+
+— Descreva o que acontece quando você tenta comer.
+
+**Kaneki:**
+
+— Tudo tem gosto ruim. Não sem gosto. Ruim. Pão tem gosto de... massa crua com alguma coisa estragada. Carne cozida, igual. Fruta é a pior. E depois de engolir, o corpo devolve. Sempre. Às vezes na hora, às vezes meia hora depois.
+
+**Shockwave:**
+
+— Café?
+
+**Kaneki:**
+
+— Café é normal. O gosto é o mesmo de antes. Água também.
+
+**Shockwave:**
+
+— Você sente fome de comida comum? A vontade, não a capacidade.
+
+Kaneki pensou.
+
+**Kaneki:**
+
+— Sinto. Quando passo na frente de uma padaria, a cabeça ainda lembra que pão é bom. O corpo não concorda.
+
+**Shockwave:**
+
+— Então o problema tem pelo menos duas partes. A percepção do gosto e a rejeição digestiva. Podem ter a mesma causa. Podem não ter.
+
+Anotou alguma coisa num caderninho de capa preta que tirou do bolso do terno. Kaneki achou estranho um cientista daquele tamanho, num corpo de verdade, carregar um caderninho. Gostou disso também.
+
+### A porta
+
+A porta do escritório abriu sem que ninguém batesse.
+
+Touka estava no batente, de uniforme do Anteiku, avental dobrado no braço. Tinha o rosto de quem subiu a escada correndo e não queria que ninguém percebesse.
+
+**Touka:**
+
+— O Yoshimura está perguntando por você. A gente abre em vinte minutos.
+
+**Kaneki:**
+
+— Touka. Eu já ia...
+
+**Touka:**
+
+— Eu vi você atravessando a rua pela janela da cozinha. Às sete da manhã.
+
+Olhou para o comandante, para Tony, para o homem de terno roxo que ela não conhecia. Os olhos pararam em Shockwave.
+
+**Touka:**
+
+— Quem é esse?
+
+**Shockwave:**
+
+— O da direita na tela, no sábado.
+
+Touka ficou parada. Depois cruzou os braços.
+
+**Touka:**
+
+— Claro.
+
+**Slayer:**
+
+— Entra, se quiser. Não é segredo.
+
+**Touka:**
+
+— Não vou entrar. Só quero saber uma coisa.
+
+Falou para Shockwave, não para o comandante.
+
+**Touka:**
+
+— Ele é a cobaia de vocês agora?
+
+**Shockwave:**
+
+— Não. Cobaia é quem não escolhe. Ele fez uma pergunta. Eu estava decidindo se ela é respondível.
+
+**Touka:**
+
+— E se não for?
+
+**Shockwave:**
+
+— Então eu digo que não é. Não tenho interesse em manter alguém esperando por uma resposta que não existe. É ineficiente e é cruel. Nessa ordem de relevância para mim, mas o resultado é o mesmo.
+
+Tony fez um som que podia ser uma risada engolida.
+
+Touka olhou para Kaneki.
+
+**Touka:**
+
+— Você não sabe o que eles vão fazer com o que tirarem de você.
+
+**Kaneki:**
+
+— Eu sei o que eles disseram no sábado.
+
+**Touka:**
+
+— Dizer é fácil.
+
+**Slayer:**
+
+— É. Por isso você vai ver.
+
+Touka virou o rosto para ele.
+
+**Slayer:**
+
+— Tudo o que for feito com ele, você pode acompanhar, se ele quiser. Você, o Yoshimura, quem ele escolher. Desconfiar é sensato. Desconfiar de olho fechado é que não serve pra nada.
+
+Touka não respondeu. Mas não saiu.
+
+### Respondível
+
+Shockwave guardou o caderninho.
+
+**Shockwave:**
+
+— A pergunta é respondível. Não hoje. Provavelmente não este mês. Para responder, eu preciso entender por que o seu corpo recusa o que um corpo humano aceita, se as duas coisas partem do mesmo projeto. Essa é a pergunta que já estava na mesa no sábado. A sua é uma versão menor e mais útil dela.
+
+**Kaneki:**
+
+— Mais útil?
+
+**Shockwave:**
+
+— Uma pergunta grande e geral produz teorias. Uma pergunta pequena e concreta produz experimentos. Você me deu um ensopado de batata. É um objetivo mensurável.
+
+Kaneki não sabia se ria ou se chorava. Fez as duas coisas um pouco, sem som, e passou a manga do casaco nos olhos.
+
+**Shockwave:**
+
+— Aceito investigar. Com as condições do comandante, que continuam valendo. E com uma minha.
+
+**Kaneki:**
+
+— Qual?
+
+**Shockwave:**
+
+— Quando eu perguntar o que você sente, você responde com exatidão. Mesmo que a resposta seja embaraçosa. Dados ruins atrasam tudo.
+
+**Kaneki:**
+
+— Eu posso fazer isso.
+
+**Shockwave:**
+
+— Ótimo.
+
+Virou-se para o comandante.
+
+**Shockwave:**
+
+— Vou precisar de mais que eu e Ratchet.
+
+**Slayer:**
+
+— Eu sei. Hoje à noite.
+
+Touka puxou Kaneki pela manga.
+
+**Touka:**
+
+— Vinte minutos. Agora quinze.
+
+Desceram a escada juntos. No meio da rua, antes da porta do Anteiku, Touka parou.
+
+**Touka:**
+
+— Ensopado de batata.
+
+**Kaneki:**
+
+— Eu sei. Foi idiota.
+
+**Touka:**
+
+— Não falei que foi idiota.
+
+Entrou no café sem olhar para trás. Kaneki ficou um segundo na calçada, com o sol da manhã na nuca, e depois entrou também.
+
+<!-- fim do capítulo 31 -->
+
+## Capítulo 32 — A autorização
+
+### Bloco científico, nível quatro
+
+A sala de reuniões do bloco científico tinha sido projetada para gente de dois tamanhos. Metade da mesa ficava na altura de um homem; a outra metade, num degrau de concreto, na altura do peito de um Autobot. Quem desenhou tinha sido Shockwave, e ninguém nunca discutiu, porque o resultado funcionava e porque discutir com Shockwave sobre funcionalidade era uma forma lenta de perder.
+
+Às nove da noite, a sala estava cheia.
+
+No degrau alto, Shockwave e Ratchet, sem holoforma, cada um com o próprio painel. Optimus Prime de pé no fundo, encostado na parede, os braços cruzados, ocupando o espaço de três portas. Na mesa baixa, o comandante, sem o sobretudo e sem a armadura, de camiseta escura e calça de campanha. Tony e Steve. A chefe da ala clínica do hospital do complexo, uma médica de cabelo grisalho cortado rente que Ratchet chamava de "doutora" e mais ninguém chamava de nada, porque ela respondia antes. Dois técnicos do laboratório de análises. A sargento Mara, pela logística. E Shirou Emiya, que ninguém tinha convidado e que tinha chegado com uma bandeja de bolinhos de arroz e uma desculpa.
+
+**Shirou:**
+
+— Me disseram que a reunião era sobre comida.
+
+**Tony:**
+
+— Te disseram errado. É sobre não comida.
+
+**Shirou:**
+
+— Então eu sou mais necessário ainda.
+
+Ninguém o mandou embora. A bandeja ficou no meio da mesa, e o primeiro bolinho foi do comandante.
+
+### A pergunta
+
+**Slayer:**
+
+— Hoje de manhã o rapaz do café atravessou a rua e me perguntou se ia voltar a comer o que comia antes. Shockwave aceitou investigar. Agora eu quero que todo mundo nesta sala saiba o que é o trabalho, pra ninguém fazer outra coisa achando que está ajudando.
+
+Olhou para Shockwave.
+
+**Slayer:**
+
+— Fala.
+
+Shockwave projetou na parede uma única linha de texto.
+
+**Shockwave:**
+
+— Objetivo: uma alternativa alimentar que permita a um ghoul se sustentar sem depender de carne humana.
+
+**Shockwave:**
+
+— Restrição um: preservar as capacidades naturais do organismo. Força, regeneração, kagune, sentidos. Não estamos tentando produzir um humano. Estamos tentando produzir um ghoul que tenha mais opções no cardápio.
+
+**Tony:**
+
+— Coloca "cardápio" no relatório oficial. Eu quero ver isso escrito.
+
+**Shockwave:**
+
+— Já está.
+
+**Shockwave:**
+
+— Restrição dois: as condições do comandante para participação. Voluntários, informados, livres para sair, material destruído a pedido, nenhum nome fora do laboratório, interrupção imediata se houver dano.
+
+**Shockwave:**
+
+— Restrição três: não temos prazo. Quem me pedir uma data vai receber uma estimativa com margem de erro tão grande que não vai servir para nada.
+
+**Steve:**
+
+— Isso é uma ameaça?
+
+**Shockwave:**
+
+— É um aviso educado.
+
+### O que já existe
+
+Ratchet tomou a palavra. Falava com as mãos, o que, num robô de seis metros, fazia o ar da sala se mexer.
+
+**Ratchet:**
+
+— O que a gente tem hoje são os laudos da CCG, que o JARVIS tirou dos servidores deles há um mês, e o prontuário do garoto no hospital do distrito, antes e depois da cirurgia. Nada mais. Nenhuma amostra de ghoul vivo. Nenhum exame feito por nós.
+
+**Ratchet:**
+
+— Os laudos da CCG são bons. Eles abrem muito ghoul morto e fazem muita arma com o que tiram. Sabem mais sobre como os ghouls lutam do que sobre como os ghouls vivem. Sobre digestão, quase nada. Ninguém lá dentro se perguntou por que um ghoul vomita pão. Para eles, é só um jeito de identificar suspeito.
+
+**Slayer:**
+
+— A CCG tem tecido guardado?
+
+**Ratchet:**
+
+— Muito. No laboratório de quinques e no depósito de provas.
+
+**Slayer:**
+
+— Shockwave?
+
+**Shockwave:**
+
+— Tecido de ghoul morto serve para entender estrutura. Não serve para entender metabolismo. Um fígado num frasco não digere nada.
+
+**Slayer:**
+
+— Mas serve.
+
+**Shockwave:**
+
+— Serve para uma parte.
+
+**Slayer:**
+
+— Então pega. Os dados deles, pode puxar tudo. Tecido, só se der pra tirar sem deixar rastro. Se alguém do depósito der falta de um frasco, a CCG começa a procurar ladrão, e ladrão leva a gente.
+
+**Mara:**
+
+— Logística consegue. Eles terceirizam o transporte de material entre o laboratório central e os escritórios de distrito. Caminhão de empresa pequena, motorista mal pago, carga mal conferida.
+
+**Tony:**
+
+— Eu adoro quando ela fala assim.
+
+**Mara:**
+
+— Não adora nada, o senhor só gosta de não ter que fazer.
+
+### O que vai precisar
+
+O resto da noite foi lista.
+
+Shockwave queria um laboratório separado do bloco científico, perto da superfície, onde um voluntário pudesse entrar sem ver nada do que estava embaixo. O comandante concordou antes que ele terminasse a frase. Steve sugeriu um dos apartamentos vagos do prédio três, no segundo andar, de fundo, com janela para o pátio. Era o mesmo andar da enfermaria que tinham montado nas primeiras semanas.
+
+**Steve:**
+
+— A escada dos fundos sai no sebo. Quem vem do café atravessa a rua, entra pela loja e sobe. Nenhum vizinho vê nada além de um rapaz comprando livro.
+
+**Ratchet:**
+
+— Vou precisar de equipamento de exame de verdade lá em cima. Não posso levar o garoto para o hospital lá de baixo.
+
+**Tony:**
+
+— Eu monto. Vai parecer um consultório de bairro meio caro. Ninguém vai desconfiar. Tóquio tem consultório meio caro em todo lugar.
+
+**Doutora:**
+
+— Quero estar presente em toda coleta. Não pelo procedimento. Pelo paciente. O Ratchet é ótimo médico e péssima companhia para quem está com medo.
+
+**Ratchet:**
+
+— Isso é verdade e eu não vou discutir.
+
+Shirou levantou a mão, como na escola.
+
+**Shirou:**
+
+— Quando vocês forem testar comida, quem faz a comida?
+
+Shockwave virou o olho para ele.
+
+**Shockwave:**
+
+— Um padrão controlado de alimentos simples. Arroz, pão, batata, proteína cozida sem tempero.
+
+**Shirou:**
+
+— Sem tempero? Vocês querem saber se ele consegue comer e vão dar arroz sem tempero? Ninguém consegue comer isso nem sendo humano.
+
+**Shockwave:**
+
+— Tempero é variável.
+
+**Shirou:**
+
+— Fome também é.
+
+Shockwave ficou alguns segundos olhando para ele.
+
+**Shockwave:**
+
+— O argumento tem mérito. A rejeição pode ter componente de percepção. Uma comida boa e uma comida ruim podem produzir dados diferentes. Você fica responsável pela cozinha experimental. Duas versões de tudo: controle e preparada.
+
+**Shirou:**
+
+— Eu aceito.
+
+**Tony:**
+
+— Parabéns, você acabou de virar cientista.
+
+**Shirou:**
+
+— Eu sempre fui. Cozinha é química que dá para comer.
+
+### O fundo da sala
+
+Optimus não tinha dito nada a noite inteira. Quando a lista terminou, e as pessoas começaram a se levantar, ele falou, e a sala parou.
+
+**Optimus:**
+
+— Comandante. Uma observação.
+
+**Slayer:**
+
+— Fala.
+
+**Optimus:**
+
+— A CCG classifica essas pessoas pelo que comem. Se esta pesquisa der certo, alguém na cidade vai entender que a classificação não é tão firme quanto parece. Essa ideia vai ter consequências. Algumas boas. Algumas não.
+
+**Slayer:**
+
+— Eu sei.
+
+**Optimus:**
+
+— Eu sei que sabe. Só quis que fosse dito em voz alta, uma vez, nesta sala.
+
+**Slayer:**
+
+— Foi dito.
+
+Optimus inclinou a cabeça e não acrescentou nada. Não precisava. Era o único ali que conseguia pôr uma pergunta inteira no ar e deixá-la parada, sem exigir resposta, e todo mundo saía da sala com ela.
+
+### A autorização
+
+O comandante esperou o último técnico chegar à porta.
+
+**Slayer:**
+
+— Está autorizado. Pesquisa voluntária, com as condições que vocês ouviram. Laboratório no prédio três, Stark monta. Ratchet e a doutora cuidam de quem vier. Shockwave conduz. Mara cuida do material. Emiya cozinha.
+
+Olhou para Steve.
+
+**Slayer:**
+
+— Rogers, você fala com o Yoshimura. Ele decide como isso chega ao café. Não a gente.
+
+**Steve:**
+
+— Entendido.
+
+**Slayer:**
+
+— E todo mundo ajuda quando o Shockwave pedir. Departamento nenhum desta base está ocupado demais pra isso.
+
+Na saída, Shirou ficou para trás recolhendo a bandeja vazia. Shockwave desceu do degrau alto e parou ao lado dele, o olho vermelho a dois metros acima da cabeça do rapaz.
+
+**Shockwave:**
+
+— Emiya. Duas versões de tudo.
+
+**Shirou:**
+
+— Eu ouvi.
+
+**Shockwave:**
+
+— Inclusive ensopado de batata.
+
+Shirou olhou para cima.
+
+**Shirou:**
+
+— Por que ensopado de batata?
+
+**Shockwave:**
+
+— Porque é o objetivo mensurável.
+
+Foi embora pelo corredor largo, devagar, como um prédio que resolveu andar. Shirou ficou com a bandeja nas mãos, sem entender. No dia seguinte, perguntou ao Price. Price contou. Shirou passou a semana inteira testando receitas de ensopado de batata na cozinha do refeitório, e ninguém da base reclamou do almoço.
+
+Na sexta-feira, o laboratório de análises recebeu o primeiro pedido de material do Shockwave. O hospital mandou um técnico para o prédio três. A oficina mandou um Autobot em holoforma para carregar móveis. A administração abriu uma pasta nova, a de número quarenta e dois, e o gato cinza, no dia seguinte, foi dormir em cima dela.
+
+<!-- fim do capítulo 32 -->
+
+## Capítulo 33 — Uma questão de confiança
+
+### Depois das dez
+
+Yoshimura chamou nove pessoas.
+
+Não era uma reunião. Ele nunca usou essa palavra. Disse a cada um, separadamente, no balcão ou na sala dos fundos, na hora de entregar o pacote, que no sábado o café ficaria aberto até mais tarde e que ele gostaria de conversar com quem quisesse ouvir. Não explicou sobre o quê. Quem conhecia Yoshimura sabia que, quando ele não explicava, era porque a coisa precisava ser dita olhando nos olhos.
+
+Vieram sete.
+
+Ryoko, com Hinami, que adormeceu num sofá da sala dos fundos antes de começar. Um casal de idade que tinha uma lavanderia no distrito vizinho e vinham buscar pacote havia mais de vinte anos. Uma moça de vinte e poucos anos, que trabalhava num escritório de contabilidade e nunca tinha dito o sobrenome a ninguém. Um homem magro, de barba rala, que entregava jornal de bicicleta antes do amanhecer. Touka, de braços cruzados, encostada no balcão. E Kaneki, que não precisava de convite e mesmo assim tinha recebido um.
+
+Do lado de fora, a placa da porta estava virada para *Fechado*. As cortinas, baixadas.
+
+Às dez e quinze, bateram duas vezes.
+
+### Os de fora
+
+Yoshimura abriu. Entraram Steve Rogers e um homem que ninguém ali conhecia.
+
+O homem era mais velho que Steve, largo, de jaleco branco por cima de uma camisa xadrez, com um bigode branco curto e mãos grandes demais para segurar xícara. Tinha a cara de médico de interior que já viu de tudo e perdeu a paciência com metade.
+
+**Steve:**
+
+— Boa noite. Desculpem o horário.
+
+**Yoshimura:**
+
+— O horário foi escolha minha. Sentem, por favor.
+
+Os sete do Anteiku olharam para os dois do jeito que um gato olha para um cachorro que entrou em casa sem pedir. Não com raiva. Com cálculo. O cheiro deles era de humano. Era o cheiro mais comum da cidade, e ali dentro, naquela noite, era o cheiro mais estranho.
+
+O homem do jaleco sentou numa cadeira, que reclamou.
+
+**Ratchet:**
+
+— Eu sou o médico. Na tela, no outro dia, eu era o branco e vermelho. Isto aqui é a minha versão de caber em sala de estar. Não gosto dela. Mas o sofá agradece.
+
+Touka bufou alguma coisa que era quase uma risada. O casal da lavanderia se entreolhou sem entender. Yoshimura não explicou. Explicaria depois, para quem perguntasse.
+
+### O que Yoshimura disse
+
+Yoshimura ficou de pé atrás do balcão, onde ficava sempre. Falou baixo, como sempre falava, e todo mundo se calou para ouvir.
+
+**Yoshimura:**
+
+— Vocês conhecem os vizinhos do outro lado da rua. Alguns de vocês já desconfiavam que eles não eram apenas uma empresa de imóveis. Não são. Não vou dizer o que são, porque não é meu para dizer, e porque o que importa esta noite é outra coisa.
+
+**Yoshimura:**
+
+— Eles têm entre eles um médico e um cientista. Os dois querem estudar por que o nosso corpo só aceita um tipo de alimento. Não para nos curar. Ninguém está falando em cura. Para ver se existe outro caminho. Talvez exista. Talvez não.
+
+O casal da lavanderia não se mexeu. O entregador de jornal riu baixo, pelo nariz.
+
+**Entregador:**
+
+— Outro caminho.
+
+**Yoshimura:**
+
+— Sim.
+
+**Entregador:**
+
+— Com todo o respeito, senhor Yoshimura. O senhor é o homem mais sensato que eu conheço. E está me dizendo que dois humanos querem ajudar a gente a comer.
+
+Ratchet levantou a mão grande.
+
+**Ratchet:**
+
+— Correção técnica. Nenhum de nós dois é humano.
+
+**Entregador:**
+
+— Isso devia me acalmar?
+
+**Ratchet:**
+
+— Não sei. Acalmou o garoto ali.
+
+Kaneki ficou vermelho até as orelhas.
+
+### O medo
+
+A senhora da lavanderia falou pela primeira vez. Tinha a voz fina, educada, de quem passou a vida falando com cliente no balcão.
+
+**A senhora:**
+
+— Doutor. Eu tenho sessenta e oito anos. Vi muita coisa. Já vi gente que prometeu ajudar a nossa gente. Um homem, quando eu era moça, dizia que tinha um remédio. Muitos foram. Nenhum voltou.
+
+A sala ficou em silêncio.
+
+**A senhora:**
+
+— Quem estuda um bicho estuda para quê? Para saber como ele funciona. E quem sabe como um bicho funciona sabe como matar ele melhor. A CCG faz isso há cinquenta anos. Por que vocês seriam diferentes?
+
+Steve abriu a boca. Ratchet levantou a mão de novo, e Steve fechou.
+
+**Ratchet:**
+
+— A senhora tem razão em perguntar. Não vou dizer que a gente é diferente. Dizer é barato. Vou dizer como funciona, e a senhora decide.
+
+Contou nos dedos, do jeito que o comandante tinha contado.
+
+**Ratchet:**
+
+— Ninguém participa sem querer. Ninguém participa sem saber o que vai acontecer antes. Quem quiser sair, sai, na hora, sem explicar. Quem pedir, a gente destrói tudo o que foi tirado dessa pessoa, na frente dela, se ela quiser ver. Nenhum nome sai do laboratório. Se fizer mal a alguém, para. E qualquer um pode trazer alguém de confiança para olhar tudo o que a gente faz. O Yoshimura. A moça ali, que está com cara de que vai me morder.
+
+**Touka:**
+
+— Eu não estou com cara de nada.
+
+**Ratchet:**
+
+— Está, sim. E é bom que esteja.
+
+**A senhora:**
+
+— E o que vocês ganham?
+
+Ratchet pensou antes de responder. Era a primeira pergunta da noite que ele pareceu não ter preparado.
+
+**Ratchet:**
+
+— O cientista ganha a resposta. Ele é assim, é a coisa que ele mais gosta no universo. Eu ganho um paciente a menos que precise fazer o que faz para comer. E o comandante ganha um distrito mais tranquilo. Ele não esconde isso. Um distrito tranquilo é bom para os prédios dele.
+
+**O marido:**
+
+— Pelo menos é honesto.
+
+**Ratchet:**
+
+— Tem que ser. Mentiroso não consegue paciente que volta.
+
+### O que não muda
+
+A moça do escritório de contabilidade falou em seguida, quase num sussurro.
+
+**Moça:**
+
+— E se der certo, a gente deixa de ser o que é?
+
+**Ratchet:**
+
+— Não.
+
+Disse rápido, sem pensar, e depois repetiu mais devagar.
+
+**Ratchet:**
+
+— Não. Ninguém vai mexer no que vocês são. A força continua. A cura continua. O kagune continua. Se der certo, vocês ganham uma possibilidade a mais. Não perdem nada do que têm. Se algum dia alguém propuser tirar alguma coisa de vocês, eu sou o primeiro a sair da sala. E quem manda em mim já disse a mesma coisa.
+
+**Moça:**
+
+— Por quê? Para vocês não seria mais seguro a gente ser mais fraca?
+
+Steve respondeu, dessa vez sem esperar a mão de Ratchet.
+
+**Steve:**
+
+— Porque vocês não são um problema pra gente resolver. São vizinhos. Ninguém aqui quer vizinho mais fraco. Quer vizinho que não precise caçar ninguém.
+
+A moça olhou para ele por muito tempo. Depois olhou para as próprias mãos no colo.
+
+### Esperança
+
+Ninguém decidiu nada naquela noite. Yoshimura não pediu que decidissem. O casal da lavanderia foi embora primeiro, de braço dado, a senhora dizendo ao marido, na porta, que ia pensar e que ele também ia pensar e que iam conversar em casa. O entregador de jornal foi embora sem se despedir, mas parou na calçada e ficou um tempo olhando para o sebo do outro lado da rua, com as mãos nos bolsos.
+
+A moça do escritório foi a última. Na porta, perguntou a Yoshimura, sem que ninguém ouvisse, se era verdade que um dia ela poderia almoçar com as colegas de trabalho sem precisar fingir. Yoshimura disse que não sabia. Ela disse obrigada mesmo assim.
+
+Ryoko ficou para pegar Hinami no colo. Antes de sair, parou diante de Ratchet.
+
+**Ryoko:**
+
+— A minha filha gosta de chocolate. Ela nunca comeu. Viu na televisão. Pergunta todo ano no aniversário qual é o gosto.
+
+Ratchet não disse nada. Pela primeira vez na noite, a holoforma pareceu pequena demais para o que tinha dentro.
+
+**Ryoko:**
+
+— Não estou pedindo nada. Só queria que o senhor soubesse.
+
+Saiu com a menina dormindo no ombro, o guarda-chuva amarelo pendurado no braço.
+
+### O voluntário
+
+Quando ficaram só Yoshimura, Touka, Kaneki, Steve e Ratchet, Kaneki se levantou.
+
+**Kaneki:**
+
+— Eu já disse no outro sábado e já disse ao comandante. Mas quero dizer de novo, na frente do senhor Yoshimura e da Touka, porque eles têm que ouvir de mim.
+
+Olhou para Yoshimura.
+
+**Kaneki:**
+
+— Eu quero participar. Primeiro. Antes dos outros. Se alguma coisa der errado, é melhor que dê errado comigo, que ainda tenho corpo de humano por dentro em metade das coisas. E se der certo, os outros vão ver que deu certo com alguém daqui.
+
+Yoshimura não respondeu de imediato. Tirou os óculos, limpou as lentes na ponta do avental e pôs de novo.
+
+**Yoshimura:**
+
+— Você pensou bem?
+
+**Kaneki:**
+
+— Pensei a semana inteira.
+
+**Yoshimura:**
+
+— Então eu vou junto na primeira vez.
+
+**Touka:**
+
+— Eu também.
+
+Todos olharam para ela.
+
+**Touka:**
+
+— Que foi? Alguém tem que ficar de olho nesse idiota. O senhor Yoshimura vai ser educado demais pra reclamar se eles fizerem alguma coisa errada.
+
+**Ratchet:**
+
+— Combinado. Segunda-feira, quatro da tarde, prédio três, pela loja. Tragam perguntas. Tragam quantas quiserem.
+
+Steve e Ratchet saíram. A sineta tocou atrás deles.
+
+Touka pegou o avental do encosto da cadeira, dobrou e desdobrou duas vezes sem perceber.
+
+**Touka:**
+
+— Se eles te machucarem, eu mordo o médico.
+
+**Kaneki:**
+
+— Ele é um robô de seis metros.
+
+**Touka:**
+
+— Eu sei. Eu mordo assim mesmo.
+
+<!-- fim do capítulo 33 -->
+
+## Capítulo 34 — Células RC
+
+### Uma pergunta muito importante
+
+Na manhã daquela segunda-feira, às onze e trinta e oito, um rapaz de jaqueta de couro, cabelo curto e um sorriso de quem nunca tinha sido expulso de lugar nenhum por mais de uma semana entrou no saguão da sede central da CCG e foi direto para o balcão de atendimento ao público.
+
+O saguão era enorme, limpo, cheio de vidro. Na parede, cartazes com rostos desenhados e números de telefone. Num canto, uma fila de cidadãos esperando para registrar denúncias. Atrás do balcão, três funcionárias de uniforme e um senhor de óculos que carimbava papéis sem olhar para eles.
+
+O rapaz era o V. A luva de camuflagem fazia dele um morador qualquer de Tóquio. O resto ele fazia sozinho.
+
+**V:**
+
+— Bom dia. Eu queria registrar o meu gato.
+
+A funcionária do meio, uma moça de franja reta e crachá de estagiária, piscou.
+
+**Funcionária:**
+
+— Perdão?
+
+**V:**
+
+— Como ghoul. Ele só come carne. Nunca vi ele comer outra coisa. Ração, não. Peixe, não. Só carne. E morde gente.
+
+Ele pôs o celular no balcão. Na tela, a foto de um gato laranja muito gordo, dormindo de barriga para cima num tapete.
+
+Dentro da orelha esquerda do V, uma voz sem nenhuma entonação falou, num canal que ninguém mais ouvia:
+
+**Shockwave (no canal):**
+
+*Mantenha-os falando. Preciso de quatro minutos dentro da rede interna. Não a de atendimento. A do laboratório.*
+
+A estagiária olhou para a foto. Olhou para o V. Olhou para a colega da direita, que tinha parado de digitar.
+
+**Funcionária:**
+
+— Senhor, gatos não são ghouls.
+
+**V:**
+
+— Como vocês sabem? Já testaram?
+
+**Funcionária:**
+
+— Ghouls são... humanoides. Gatos são gatos.
+
+**V:**
+
+— Então ele é um gato ghoul. Uma categoria nova. Eu posso dar nome? Eu queria que fosse "Classe Laranja".
+
+O senhor de óculos parou de carimbar.
+
+A colega da direita se inclinou para a estagiária e cochichou alguma coisa. A estagiária balançou a cabeça. A colega da esquerda, que estava atendendo uma senhora com uma denúncia sobre o vizinho, pediu licença à senhora e veio ver também. A fila inteira de cidadãos agora olhava para o balcão.
+
+**Shockwave (no canal):**
+
+*Rede administrativa: nada novo, essa o JARVIS já lê de fora. Sigo para a de pesquisa. Ela não tem saída para a rua, por isso você está aí dentro. Três minutos.*
+
+**V:**
+
+— Olha, eu sei que parece bobagem. Mas ele mordeu o meu vizinho na semana passada. O vizinho ficou com medo. Eu fiquei com medo. Se ele virar ghoul de vez, eu quero que conste que eu avisei. Responsabilidade civil, sabe?
+
+**Senhor de óculos:**
+
+— Senhor. O seu gato está com raiva?
+
+**V:**
+
+— Raiva de quê? Ele é muito bem tratado.
+
+**Senhor de óculos:**
+
+— Raiva, a doença.
+
+**V:**
+
+— Ah. Não. Ele é vacinado. Ele só é mau.
+
+A estagiária tapou a boca com a mão. Não estava claro se ia rir ou chorar.
+
+O senhor de óculos tirou os óculos, limpou com a ponta da gravata e pôs de volta, como quem precisa ver melhor uma coisa que não queria ver.
+
+**Senhor de óculos:**
+
+— A CCG não registra animais.
+
+**V:**
+
+— Nem os que comem carne?
+
+**Senhor de óculos:**
+
+— Todos os gatos comem carne.
+
+**V:**
+
+— Todos? — O V levou a mão ao peito, chocado. — Então vocês têm um problema muito maior do que eu imaginava.
+
+**Shockwave (no canal):**
+
+*Banco de laudos de necropsia. Registros de medição de células Rc. Protocolos de laboratório para fabricação de quinques. Copiando. Noventa segundos. Não deixe que chamem a segurança. A segurança tem acesso a outra rede, e eu não terminei de entender essa.*
+
+Um investigador de terno, maleta na mão, que passava pelo saguão a caminho do elevador, parou para ver o que era a pequena aglomeração. A estagiária explicou em voz baixa. O investigador olhou para a foto do gato. Olhou para o V. Abriu a boca. Fechou a boca. Foi embora para o elevador sem dizer nada, o que o V considerou, pessoalmente, uma vitória.
+
+**V:**
+
+— Tá bom. Tá bom. Vocês não registram gato. Mas e se ele *comer* um ghoul? Aí ele ganha alguma coisa? Uma recompensa? Uma medalha? Ele ia ficar lindo de medalha.
+
+**Shockwave (no canal):**
+
+*Concluído. Nenhum registro de acesso gravado. Saia.*
+
+**Senhor de óculos:**
+
+— Senhor, por favor. Tem gente esperando.
+
+**V:**
+
+— Claro, claro. Desculpa o incômodo. — Ele recolheu o celular, fez uma pequena reverência para cada funcionária e uma maior para o senhor de óculos. — Se ele virar ghoul de verdade, eu volto.
+
+**Senhor de óculos:**
+
+— Não volte.
+
+O V saiu pela porta giratória assobiando. A estagiária ficou mais um minuto olhando para a porta. Depois anotou no caderno de ocorrências, na linha das onze e quarenta e dois, com a letra caprichada de quem não sabe o que mais fazer: *cidadão pediu registro de gato. Orientado.*
+
+Na calçada, o V enfiou as mãos nos bolsos da jaqueta e falou para o ar.
+
+**V:**
+
+— E aí? Valeu o gato?
+
+**Shockwave (no canal):**
+
+*Valeu. Seis anos de laudos de laboratório da CCG. Eles medem as células Rc há décadas e nunca perguntaram o que elas são. Só quanto há. É o melhor material que tenho desde que chegamos.*
+
+**V:**
+
+— De nada.
+
+**Shockwave (no canal):**
+
+*Não agradeci.*
+
+**V:**
+
+— Eu sei. Eu agradeci por você.
+
+### O consultório meio caro
+
+O apartamento do segundo andar do prédio três tinha sido, até a semana anterior, dois quartos vazios e uma cozinha sem fogão. Na segunda-feira às quatro da tarde, era um consultório.
+
+Tony tinha cumprido a promessa. Parecia exatamente um consultório de bairro um pouco caro demais para o bairro: piso claro, uma maca com papel descartável, um armário de vidro com caixas etiquetadas, uma pia de aço, uma planta que ninguém ia lembrar de regar. Os aparelhos eram brancos, discretos, sem marca. Nenhum deles existia no Japão. Nenhum deles parecia não existir.
+
+Na parede, um quadro com um barco a vela. Touka parou na frente dele.
+
+**Touka:**
+
+— Por que um barco?
+
+**Tony:**
+
+— Todo consultório tem um barco. É lei. Pesquisei.
+
+Kaneki sentou na maca. O papel descartável estalou embaixo dele. Yoshimura ficou de pé ao lado da janela, de mãos para trás. Touka escolheu o canto de onde via a porta, a maca e todos os presentes ao mesmo tempo.
+
+Ratchet, em holoforma, lavava as mãos na pia. A doutora de cabelo grisalho preparava a bandeja. Shockwave, também em holoforma, estava sentado num banquinho baixo demais para ele, com o caderninho preto no joelho.
+
+### Antes de tudo
+
+A doutora puxou uma cadeira e sentou na frente de Kaneki, na altura dos olhos dele.
+
+**Doutora:**
+
+— Antes de qualquer coisa, eu vou dizer tudo o que vai acontecer hoje. Se alguma coisa não estiver na lista, não acontece. Se você quiser parar no meio, levanta a mão. Não precisa falar. Combinado?
+
+**Kaneki:**
+
+— Combinado.
+
+Ela leu a lista. Era curta. Exame físico, pressão, temperatura, batimentos. Duas amostras de sangue. Uma amostra de saliva. Uma imagem do corpo inteiro, feita pelo aparelho branco que parecia uma moldura de porta. Uma conversa.
+
+**Doutora:**
+
+— Hoje não tem comida. Hoje não tem kagune. Hoje a gente só conhece você.
+
+Touka, do canto, relaxou um centímetro. Kaneki percebeu, porque estava olhando para ela sem querer.
+
+### A agulha
+
+A agulha não entrou.
+
+Ratchet tentou uma vez, no braço esquerdo, e a ponta dobrou contra a pele como se tivesse encostado num pneu. Ele olhou para a agulha torta por um segundo, com a expressão de um homem que esqueceu uma coisa óbvia.
+
+**Ratchet:**
+
+— Certo. Laudo da CCG, página onze. Pele de ghoul não aceita agulha comum.
+
+**Kaneki:**
+
+— Desculpa.
+
+**Ratchet:**
+
+— Não pede desculpa pela sua pele, garoto. Ela está fazendo o trabalho dela.
+
+Abriu uma gaveta e tirou outra agulha, preta, mais grossa, que alguém do laboratório tinha preparado de manhã a partir de uma especificação de Shockwave. Essa entrou. Kaneki sentiu uma pressão funda e depois nada. O tubo encheu de vermelho escuro.
+
+Shockwave anotou alguma coisa.
+
+**Shockwave:**
+
+— A especificação estava correta. Bom saber antes de precisar.
+
+**Touka:**
+
+— Vocês previram isso?
+
+**Shockwave:**
+
+— Previ que a primeira tentativa podia falhar. Preparei a segunda. É o que se faz.
+
+Touka não respondeu. Mas Kaneki viu que ela tinha gostado da resposta, do jeito que ela gostava das coisas: sem admitir.
+
+### A imagem
+
+O aparelho de moldura de porta levou quarenta segundos. Kaneki ficou de pé dentro dele, braços abertos, sentindo um calor leve que subia dos pés até a cabeça. Quando saiu, Tony já tinha virado a tela para a sala.
+
+Era o corpo dele. Esqueleto, órgãos, vasos, em camadas que Tony fazia aparecer e sumir com um dedo. Kaneki nunca tinha se visto por dentro. Achou que ia sentir nojo. Sentiu uma coisa parecida com respeito.
+
+**Ratchet:**
+
+— Esqueleto humano. Coração humano, um pouco maior que a média. Pulmões, rins, fígado, tudo onde deveria estar, no tamanho que deveria ter.
+
+Tony tocou a tela. Uma camada nova apareceu, em vermelho, espalhada pelo corpo inteiro como uma neblina fina, mais densa em alguns pontos.
+
+**Shockwave:**
+
+— Concentração de células Rc.
+
+A neblina era mais forte nas costas, um pouco acima da cintura, onde formava uma mancha compacta. Era mais forte também em volta do olho esquerdo. E no abdômen, na altura de um órgão que Kaneki não reconheceu.
+
+**Kaneki:**
+
+— O que é isso?
+
+**Ratchet:**
+
+— Isso não é seu. Quer dizer, agora é. Mas não nasceu com você.
+
+Kaneki ficou olhando.
+
+**Ratchet:**
+
+— O prontuário da cirurgia diz que você recebeu órgãos da moça do acidente. Os registros não dizem quais. A imagem diz. Esse é um deles. O laudo da CCG chama de kakuhou. É onde o corpo de um ghoul guarda e produz o que alimenta o kagune.
+
+Ninguém falou por um tempo. Yoshimura, na janela, fechou os olhos por um instante.
+
+### O que Shockwave via
+
+Shockwave levantou do banquinho e foi até a tela. Na holoforma humana, ficava ainda mais evidente o quanto ele não sabia o que fazer com o próprio corpo: andava como quem calcula cada passo.
+
+**Shockwave:**
+
+— Vou dizer o que eu vejo. Separo em três categorias: o que os dados mostram, o que eu deduzo e o que eu suponho. Peço que não confundam as três.
+
+**Shockwave:**
+
+— O que os dados mostram: as células Rc existem em toda parte no seu corpo. No sangue, nos músculos, na pele. Em quantidade muito maior que em um humano comum. Elas se concentram em três lugares: o órgão das costas, o olho e esse órgão transplantado.
+
+**Shockwave:**
+
+— O que eu deduzo, a partir dos laudos da CCG e de tecido de outros ghouls que obtivemos sem que ninguém saiba de onde: as células Rc são o mecanismo da regeneração. Elas reconstroem tecido muito depressa, e para isso consomem muita energia. O kagune é feito delas. É células Rc em forma líquida que endurecem quando saem do corpo. Um músculo que o corpo fabrica sob demanda e depois recolhe.
+
+**Touka:**
+
+— A gente sabe disso. Qualquer ghoul sabe.
+
+**Shockwave:**
+
+— Vocês sabem o que acontece. Eu estou descrevendo por que acontece. São coisas diferentes, e a segunda serve para mudar a primeira.
+
+Touka fechou a boca.
+
+**Shockwave:**
+
+— O que eu suponho, e marco como suposição: o seu corpo, o dela, o do senhor Yoshimura, foram construídos com o mesmo projeto do corpo humano. A diferença está numa única linha desse projeto, que manda produzir células Rc em excesso. Essa é a hipótese da variação humana. Ela é minha, não é de mais ninguém nesta cidade. A CCG não pensa assim. Os seus livros também não. Pode estar errada.
+
+**Kaneki:**
+
+— E se estiver certa?
+
+**Shockwave:**
+
+— Então eu preciso explicar por que uma diferença numa linha do projeto produz uma diferença tão grande na digestão. E não consigo. Ainda.
+
+### A coisa que não fecha
+
+Shockwave tocou na tela, na região do estômago de Kaneki.
+
+**Shockwave:**
+
+— Este é o problema. O seu sistema digestivo é humano na forma. Estômago, intestino, tudo no lugar. Mas a CCG registra que ghouls rejeitam alimento comum desde o nascimento. Não é uma doença que aparece depois. É parte do projeto.
+
+**Shockwave:**
+
+— Se as células Rc gastam tanta energia, o corpo de vocês precisa de uma fonte muito específica e muito concentrada. A explicação mais simples seria: só a carne humana tem o que as células Rc precisam. Mas a explicação mais simples não explica o gosto. Um corpo que precisa de um nutriente não precisa achar o pão repugnante. Pode só não se interessar por ele. O de vocês faz mais do que não se interessar. Rejeita.
+
+**Ratchet:**
+
+— Duas portas fechadas. Uma é o que o corpo precisa. A outra é o que o corpo recusa. Não sabemos se a chave é a mesma.
+
+**Yoshimura:**
+
+— E qual das duas o senhor vai tentar abrir primeiro?
+
+Shockwave olhou para ele. Era a primeira vez na tarde que olhava diretamente para Yoshimura.
+
+**Shockwave:**
+
+— A segunda. Se eu entender por que o corpo recusa, talvez consiga convencer o corpo a aceitar por algum tempo. Isso não resolve a primeira porta. Mas dá ao Kaneki o ensopado.
+
+Kaneki olhou para ele, surpreso. Shockwave já tinha voltado ao caderninho.
+
+### Fim da tarde
+
+A conversa durou mais uma hora. A doutora perguntou sobre sono, sobre sede, sobre dor de cabeça, sobre o que ele sentia quando passava na frente de um açougue. Kaneki respondeu com exatidão, como tinha prometido, mesmo quando a resposta era embaraçosa. Tony anotava tudo sem que ninguém precisasse pedir. Ratchet guardou os tubos numa caixa térmica e lacrou a caixa na frente de Kaneki.
+
+**Ratchet:**
+
+— O número desta caixa é o seu nome, a partir de hoje. Ninguém mais sabe. Se quiser que ela suma, pede. Some na sua frente.
+
+**Kaneki:**
+
+— Eu não vou pedir.
+
+**Ratchet:**
+
+— Eu sei. A regra existe assim mesmo.
+
+Na escada, descendo para o sebo, Touka andava dois degraus atrás.
+
+**Touka:**
+
+— Ele disse que vai tentar a segunda porta.
+
+**Kaneki:**
+
+— Disse.
+
+**Touka:**
+
+— Você entendeu o que isso quer dizer? Ele não está procurando um jeito de vocês, de nós, deixarmos de precisar de... aquilo. Ainda não. Está procurando um jeito de enganar o corpo.
+
+**Kaneki:**
+
+— Eu entendi.
+
+**Touka:**
+
+— E você está feliz com isso.
+
+Kaneki parou no último degrau. Pensou antes de responder.
+
+**Kaneki:**
+
+— Estou. Porque é uma pergunta que ele acha que consegue responder. As outras são grandes demais. Essa cabe numa mesa.
+
+Touka passou por ele e empurrou a porta da loja. Milo, no balcão, levantou a cabeça do tablet e disse boa tarde para os três. Yoshimura agradeceu. Touka não disse nada.
+
+### Um gato laranja
+
+Às nove da noite, o Anteiku já estava de portas fechadas e cadeiras viradas em cima das mesas. Touka secava xícaras. Kaneki varria. Yoshimura fazia as contas do dia no caderno grosso, com a caneta-tinteiro de sempre.
+
+Bateram no vidro.
+
+Era um rapaz de jaqueta de couro, com um envelope pardo debaixo do braço e um sorriso que Touka, por algum motivo, detestou na hora.
+
+**Touka:**
+
+— Fechado.
+
+**V:**
+
+— Eu sei. Sou da casa da frente. Entrega pro Kaneki.
+
+Yoshimura levantou os olhos do caderno e fez um gesto. Touka abriu a porta com a cara de quem abre a porta para um fiscal.
+
+O V entrou, pôs o envelope no balcão e empurrou na direção de Kaneki.
+
+**V:**
+
+— Cópia de tudo o que fizeram hoje à tarde. A doutora disse que é seu e que você tem o direito de guardar onde quiser. E tem uma pessoa que quer falar com vocês. Ele não sai do laboratório nem amarrado, então eu sou o telefone.
+
+Ele estendeu a mão esquerda aberta sobre o balcão. A luva fez um pequeno estalo, e em cima da palma dele apareceu, com uns vinte centímetros de altura, translúcido e levemente roxo, um homem de terno escuro com um caderninho preto na mão.
+
+Kaneki deu um passo para trás e quase derrubou a vassoura.
+
+**Shockwave:**
+
+— Boa noite. Esqueci uma informação hoje à tarde. É relevante para a leitura do envelope.
+
+**Touka:**
+
+— Você... é pequeno.
+
+**Shockwave:**
+
+— Estou no laboratório. Isto é uma projeção. O tamanho não tem importância.
+
+**Touka:**
+
+— Tem pra mim.
+
+**Shockwave:**
+
+— Irrelevante. — Ele abriu o caderninho, que era tão translúcido quanto ele. — Na página três do envelope, há uma tabela que compara a concentração de células Rc no sangue do Kaneki com a de um ghoul adulto comum e com a de um humano comum. Os valores de comparação não são meus. São da CCG. Seis anos de medições de laboratório, feitas em ghouls mortos por investigadores. É a maior série de dados sobre a sua espécie que existe nesta cidade, e eles nunca a usaram para nada além de classificar perigo.
+
+Yoshimura pousou a caneta.
+
+**Yoshimura:**
+
+— Dados da CCG.
+
+**Shockwave:**
+
+— Sim.
+
+**Touka:**
+
+— Como é que vocês têm dados da CCG?
+
+**Shockwave:**
+
+— Copiei hoje de manhã. Da rede interna de pesquisa da sede central. Os relatórios de campo o JARVIS já tinha, de fora. As medições do laboratório ficam numa rede que não sai do prédio. Para ler, era preciso estar lá dentro.
+
+O Anteiku ficou em silêncio. A xícara na mão de Touka parou de girar no pano.
+
+**Kaneki:**
+
+— Copiou... como?
+
+O V levantou a mão livre, como um aluno.
+
+**V:**
+
+— Essa parte é minha. Eu fui lá e perguntei se podia registrar o meu gato como ghoul.
+
+Silêncio.
+
+**Kaneki:**
+
+— Você tem gato?
+
+**V:**
+
+— Não. Peguei a foto da internet. Um gato laranja gordo. Escolhi pela cara de culpado.
+
+**Shockwave:**
+
+— O V tem equipamento que conversa com redes. Eu usei o V como ponte. Ele precisava ficar dentro do prédio, perto o bastante, por tempo suficiente. A pergunta sobre o gato manteve quatro funcionários e um investigador ocupados por seis minutos e onze segundos. Foi mais eficiente do que eu esperava.
+
+**V:**
+
+— Eu perguntei se o gato ganhava medalha se comesse um ghoul.
+
+**Shockwave:**
+
+— Essa parte foi desnecessária.
+
+**V:**
+
+— Essa parte foi arte.
+
+Touka pôs a xícara no balcão. Com muito cuidado. Do jeito que alguém pousa uma coisa para não jogá-la na cabeça de outra pessoa.
+
+**Touka:**
+
+— Deixa eu ver se eu entendi. Puxar papel deles pela internet, tudo bem, eu já tinha engolido isso. Mas hoje vocês *entraram* na sede da CCG. *Na sede da CCG.* E copiaram os arquivos de dentro. Com um gato.
+
+**V:**
+
+— Com a foto de um gato.
+
+**Touka:**
+
+— VOCÊS FIZERAM O QUÊ?!
+
+O grito bateu no vidro da vitrine e voltou. Kaneki se encolheu. Yoshimura não se mexeu. O pequeno Shockwave na palma do V não teve nenhuma reação, a não ser anotar alguma coisa no caderninho.
+
+### A indignação, a calma e a lógica
+
+**Touka:**
+
+— Vocês moram do outro lado da rua! *A gente* mora do outro lado da rua! Se eles descobrirem, se eles puxarem uma câmera, um nome, um *gato*, de onde vocês acham que eles vão começar a procurar?
+
+**V:**
+
+— Do gato, provavelmente. Boa sorte pra eles.
+
+**Touka:**
+
+— Isso não é piada!
+
+**V:**
+
+— É um pouco piada. — Ele encolheu os ombros, sem pressa. — Olha. As câmeras do saguão gravaram um cara esquisito perguntando de gato. Eles têm uns dez desses por semana, aposto. O caderno de ocorrências diz "orientado". A rede deles não tem uma linha de registro de que alguém entrou. Ninguém vai procurar nada, porque ninguém sabe que tem alguma coisa pra procurar.
+
+**Touka:**
+
+— Você não *sabe* isso.
+
+**Shockwave:**
+
+— Ele não sabe. Eu sei. A probabilidade de que percebam a cópia nas próximas semanas é baixa. A probabilidade de que a associem a esta rua é menor ainda. Não é zero. Nada é zero.
+
+**Touka:**
+
+— E se não for zero pra gente?
+
+**Shockwave:**
+
+— Então a responsabilidade é nossa. O comandante autorizou a operação ontem à noite, com essa condição. Se alguém vier, vem atrás de nós.
+
+**Touka:**
+
+— Ótimo. E vocês vão estar do outro lado da rua, a dez metros daqui, quando vierem.
+
+**Shockwave:**
+
+— Sim. Essa é uma das razões pelas quais não vão vir.
+
+Ela abriu a boca. Fechou. Não sabia se aquilo era arrogância ou só um fato, e o pior é que ele falava como se fosse só um fato.
+
+**Touka:**
+
+— Você invadiu a CCG por causa de um *ensopado*.
+
+**Shockwave:**
+
+— Invadi por causa de dados. O ensopado é a aplicação.
+
+Kaneki, apoiado na vassoura, fez um barulho estranho. Touka se virou para ele.
+
+**Touka:**
+
+— Você está rindo?
+
+**Kaneki:**
+
+— Não. — Estava. — Desculpa. É o gato.
+
+### O que ficou de fora
+
+Yoshimura esperou que o silêncio voltasse. Depois falou, com a mesma voz baixa com que falava aos clientes.
+
+**Yoshimura:**
+
+— Senhor Shockwave. Esses arquivos. Eles têm nomes?
+
+**Shockwave:**
+
+— Têm. Classificações, distritos, suspeitas, apelidos dados pelos investigadores. Alguns são deste distrito.
+
+**Yoshimura:**
+
+— O senhor leu?
+
+**Shockwave:**
+
+— Não. Não é o que me interessa. Separei as medições de laboratório e os laudos de necropsia. O resto está guardado, sem leitura.
+
+**Yoshimura:**
+
+— Eu gostaria de pedir que continue assim.
+
+O pequeno Shockwave olhou para ele por um segundo.
+
+**Shockwave:**
+
+— Concordo. Os nomes são irrelevantes para a pesquisa. E entendo que, para o senhor, são o contrário de irrelevantes.
+
+Yoshimura inclinou a cabeça um pouco. Era um agradecimento.
+
+**Kaneki:**
+
+— E o V? Não foi perigoso pra você?
+
+**V:**
+
+— O mais perigoso foi um investigador que parou pra ver a confusão. Ele olhou pra foto do gato, olhou pra mim, abriu a boca e desistiu. Acho que eu quebrei ele um pouco.
+
+**Touka:**
+
+— Da próxima vez, avisa antes.
+
+**V:**
+
+— Avisar antes estraga.
+
+Touka jogou o pano de prato nele. O V pegou no ar com a mão livre, dobrou e devolveu ao balcão, sem tremer a palma onde estava a projeção.
+
+**Shockwave:**
+
+— Encerrando. Tenho trabalho. Kaneki, a página três. Leia antes de dormir. Touka, a sua indignação foi registrada.
+
+**Touka:**
+
+— Registrada onde?
+
+**Shockwave:**
+
+— No caderno.
+
+A projeção apagou no meio da frase seguinte, se havia uma.
+
+O V recolheu a mão, fez uma meia reverência para Yoshimura e saiu. Do outro lado do vidro, atravessou a rua assobiando.
+
+Touka ficou olhando para a porta.
+
+**Touka:**
+
+— Eu odeio essa gente.
+
+**Yoshimura:**
+
+— Odeia?
+
+Ela pegou outra xícara e voltou a secar. Com força.
+
+**Touka:**
+
+— ...Odeio um pouco.
+
+Mais tarde, no laboratório lá embaixo, Shockwave escreveu no alto de uma folha em branco, com letra pequena e regular: *A dependência e a rejeição devem ser investigadas separadamente.* Depois sublinhou *rejeição* duas vezes e começou a trabalhar.
+
+<!-- fim do capítulo 34 -->
+
+## Capítulo 35 — O caso de Rize
+
+### O refeitório da universidade
+
+Hide comeu dois pratos de curry e meia porção de batata frita que era de Kaneki.
+
+**Hide:**
+
+— Você vai comer isso?
+
+**Kaneki:**
+
+— Não.
+
+**Hide:**
+
+— Você nunca vai comer nada. Você virou planta. Faz fotossíntese.
+
+Puxou a bandeja. Kaneki deixou. Era o mesmo jogo de toda quarta-feira desde que Hide tinha saído do hospital: Kaneki comprava alguma coisa barata para ter uma bandeja na frente, Hide reclamava que ele não comia, e no fim Hide comia. Ninguém em volta achava nada estranho. Dois amigos, um que comia demais e outro que estava sempre de dieta.
+
+Hide ainda tinha uma cicatriz pequena na testa, perto da linha do cabelo, e às vezes, quando ria muito, levava a mão às costelas por reflexo. Não falava do túnel. Kaneki também não.
+
+**Hide:**
+
+— E o café? Ainda está trabalhando lá?
+
+**Kaneki:**
+
+— Estou.
+
+**Hide:**
+
+— A moça brava continua brava?
+
+**Kaneki:**
+
+— Continua.
+
+**Hide:**
+
+— Ótimo. Gente que muda muito de humor cansa.
+
+Pegou uma batata.
+
+**Hide:**
+
+— E o sebo da frente? Aquele menino de óculos de fita me vendeu um livro de astronomia que eu nem queria. Ele fala tanto que, quando você vê, já pagou.
+
+**Kaneki:**
+
+— É o Milo.
+
+**Hide:**
+
+— Você conhece todo mundo daquela rua agora.
+
+Disse sem nenhuma intenção. Kaneki sentiu o estômago apertar mesmo assim. Hide notava tudo. Sempre tinha notado. A única coisa que Kaneki não sabia era quanto ele escolhia não dizer.
+
+**Hide:**
+
+— Fico feliz, sabe. Antes você só conhecia livro.
+
+### O que Kaneki lembrava
+
+Naquela tarde, no consultório do prédio três, a doutora não tirou sangue nem fez imagem. Pôs duas xícaras de café na mesa, uma para Kaneki e outra para ela, e disse que hoje era só conversa.
+
+Shockwave estava lá, em holoforma, no mesmo banquinho baixo. Ghost também, encostado na parede ao lado da janela, de máscara, braços cruzados. Kaneki não perguntou por quê. Desde a primeira vez no café, tinha a impressão de que Ghost estava sempre em algum lugar perto do que importava.
+
+**Shockwave:**
+
+— Quero saber como você se tornou o que é. O que você viu, o que ouviu, o que te disseram. Em ordem. Sem interpretar. Se não lembrar, diga que não lembra.
+
+Kaneki segurou a xícara com as duas mãos.
+
+Contou.
+
+A moça de cabelo roxo na cafeteria. Os livros da Takatsuki, que os dois liam. O sábado no sebo, a primeira edição com a capa original, a saída já de noite. A rua sem iluminação, a obra com tapumes. O braço dela no dele. Depois, o rosto dela mudando. Os olhos. A coisa que saiu das costas dela. A mordida no ombro.
+
+**Kaneki:**
+
+— E aí as vigas caíram. Eu não vi de onde. Só ouvi o barulho, um barulho grande de metal, e depois eu estava no chão e não sentia as pernas. Eu vi a mão dela, debaixo do aço. Ela não se mexia.
+
+**Shockwave:**
+
+— Você viu o rosto dela depois disso?
+
+**Kaneki:**
+
+— Não. Só a mão.
+
+**Shockwave:**
+
+— Alguém confirmou para você que ela morreu?
+
+Kaneki pensou.
+
+**Kaneki:**
+
+— A enfermeira disse que ela foi declarada morta pelo médico. Na mesma noite.
+
+**Shockwave:**
+
+— Declarada morta. Foram essas as palavras?
+
+**Kaneki:**
+
+— Foram. Eu lembro porque achei estranho. Ela não disse "ela morreu". Disse "ela consta como". Como se fosse papel.
+
+Shockwave anotou. Ghost, na janela, não se mexeu, mas Kaneki sentiu a atenção dele mudar de lugar.
+
+### O cirurgião
+
+**Kaneki:**
+
+— O médico se chamava Kanou. Eu nunca vi o rosto dele. Quando acordei, ele já tinha ido embora. Pediu transferência dois dias depois da cirurgia, a enfermeira disse. Deixou tudo documentado.
+
+**Shockwave:**
+
+— JARVIS.
+
+**JARVIS:**
+
+— Doutor Akihiro Kanou. Cirurgião do hospital do distrito. Pedido de transferência protocolado quarenta e oito horas depois da cirurgia do senhor Kaneki, para uma clínica particular cujo endereço consta nos registros e cujo prédio, segundo os registros da prefeitura, está fechado há quatro anos.
+
+A doutora levantou os olhos da xícara.
+
+**Doutora:**
+
+— Fechado.
+
+**JARVIS:**
+
+— Fechado, senhora. Os salários do doutor Kanou deixaram de ser pagos pelo hospital no mês seguinte. Não há registro de que outra instituição tenha começado a pagar. Não há registro de imóvel em nome dele. A linha telefônica foi cancelada.
+
+**Kaneki:**
+
+— Ele sumiu?
+
+**JARVIS:**
+
+— Os registros públicos deixaram de vê-lo, senhor. Isso não é a mesma coisa que sumir. Mas é parecido.
+
+### O que o prontuário não diz
+
+Shockwave virou o caderninho para Kaneki. Era uma lista curta, em letra pequena.
+
+**Shockwave:**
+
+— Vou dizer o que me interessa nisso, e por quê. Não estou acusando ninguém. Estou listando o que não se encaixa.
+
+**Shockwave:**
+
+— Um: um transplante de órgãos entre uma pessoa e um ghoul nunca foi registrado em nenhum laudo da CCG a que tive acesso. Ou o doutor Kanou fez uma coisa que ninguém tinha feito, numa emergência, numa noite de sábado, ou já tinha feito antes e não registrou.
+
+**Shockwave:**
+
+— Dois: ele escolheu os órgãos. Os registros dizem "órgãos da doadora", sem lista. A imagem da semana passada mostra que um deles é o kakuhou. Um cirurgião competente, diante de um rapaz com o abdome aberto, transplanta o que é necessário para salvar o rapaz. O kakuhou não é necessário para isso. Ou ele não sabia o que estava transplantando, ou sabia.
+
+**Shockwave:**
+
+— Três: ele declarou morta uma mulher sem documento e assinou a certidão. O que aconteceu com o corpo depois, os registros não dizem. Quarto: ele saiu dois dias depois para um endereço que não existe.
+
+Fechou o caderninho.
+
+**Shockwave:**
+
+— Cada uma dessas coisas pode ter explicação comum. Médicos erram. Médicos se demitem. Registros se perdem. Juntas, elas formam um padrão que eu não consigo explicar com o que sei. E o padrão importa para a minha pesquisa, porque o doutor Kanou pode saber mais sobre a fisiologia de vocês do que qualquer pessoa nesta cidade.
+
+**Kaneki:**
+
+— Ou pode não saber nada.
+
+**Shockwave:**
+
+— Ou pode não saber nada. As duas hipóteses permanecem abertas.
+
+### Ghost
+
+Ghost falou pela primeira vez. A voz, por trás do pano, era baixa e seca.
+
+**Ghost:**
+
+— A obra.
+
+Todos olharam para ele.
+
+**Ghost:**
+
+— Eu anotei a moça do cabelo roxo antes do acidente. Ia ao café às quintas e não tocava no doce. Eu passei pela obra três dias depois. Os cabos que seguravam as vigas foram trocados depois do acidente, a polícia levou os velhos. O relatório da polícia diz falha de manutenção. A empresa diz que a manutenção estava em dia. Ninguém foi preso. O caso foi arquivado em nove dias.
+
+**Kaneki:**
+
+— O senhor acha que alguém derrubou as vigas?
+
+**Ghost:**
+
+— Eu acho que nove dias é rápido. Só isso.
+
+Kaneki olhou para a xícara. O café tinha esfriado. Ele bebeu mesmo assim, porque era a única coisa naquela sala que tinha o gosto certo.
+
+### O que fica em aberto
+
+A doutora acompanhou Kaneki até a escada. Shockwave ficou na sala, de pé, olhando para a janela fechada, as mãos nas costas, do jeito que tinha visto Yoshimura fazer.
+
+Ghost também ficou.
+
+**Ghost:**
+
+— Quer que eu procure o médico?
+
+**Shockwave:**
+
+— Quero. Mas a decisão não é minha.
+
+**Ghost:**
+
+— Vou falar com o Price.
+
+**Shockwave:**
+
+— Diga a ele que não preciso do doutor Kanou. Preciso das respostas dele. Se o comandante decidir buscar, quero estar presente quando ele for encontrado. Se o comandante decidir não buscar, sigo sem ele. A pesquisa não depende de uma pessoa. Só fica mais lenta.
+
+**Ghost:**
+
+— Anotado.
+
+Na rua, Kaneki atravessou para o Anteiku com as mãos nos bolsos. Era fim de tarde. Touka estava na porta, varrendo a calçada que não precisava ser varrida.
+
+**Touka:**
+
+— E aí?
+
+**Kaneki:**
+
+— Hoje só conversa.
+
+**Touka:**
+
+— Sobre o quê?
+
+Kaneki pensou em Rize, debaixo do aço. Na mão imóvel. Na palavra *consta*, dita como se fosse papel.
+
+**Kaneki:**
+
+— Sobre como eu vim parar aqui.
+
+Touka parou de varrer. Olhou para ele um tempo. Depois voltou a varrer, mais devagar.
+
+**Touka:**
+
+— Entra. O Yoshimura fez café.
+
+Naquela noite, no relatório da 141, ao lado do nome do doutor Kanou, Ghost escreveu uma única palavra: *pendente*. Price leu, assinou embaixo e levou o relatório para cima.
+
+<!-- fim do capítulo 35 -->
+
+## Capítulo 36 — O gourmet
+
+### Um cliente de lilás
+
+Ele entrou numa quinta-feira, às três e meia, com o sol baixo batendo na vitrine, e o Anteiku inteiro soube antes que ele abrisse a boca.
+
+Não pelo cheiro. Pelo menos não só pelo cheiro, embora Kaneki tenha sentido, do balcão, o mesmo arrepio que sentia quando Touka ou Yoshimura passavam perto dele: o cheiro do outro lado. Soube pela roupa. Terno de corte estreito, cor de vinho, camisa lilás com o colarinho aberto, um lenço de seda dobrado no bolso que combinava com nada e, de algum modo, com tudo. Cabelo arroxeado penteado com cuidado para parecer despenteado. Era alto, magro, bonito de um jeito que parecia ensaiado no espelho.
+
+Parou na porta. Fechou os olhos. Respirou fundo, devagar, como quem entra numa padaria às seis da manhã.
+
+**Tsukiyama:**
+
+— *Magnifique.*
+
+Touka, que limpava uma mesa, endureceu os ombros.
+
+O homem abriu os olhos e sorriu para o salão inteiro.
+
+**Tsukiyama:**
+
+— Kirishima-san. Que alegria. Você continua com a expressão de quem quer me jogar pela janela. É reconfortante saber que algumas coisas não mudam.
+
+**Touka:**
+
+— Tsukiyama. Senta onde quiser. Pede o que quiser. E vai embora.
+
+**Tsukiyama:**
+
+— Encantadora como sempre.
+
+### O salão
+
+Escolheu a mesa do meio, de onde via tudo. Pediu um café de Kilimanjaro, que o Anteiku não tinha, e depois aceitou, com um suspiro teatral, o da casa. Kaneki levou a xícara. Tsukiyama não olhou para a xícara. Olhou para ele.
+
+Foi um olhar longo. Não era o olhar de um cliente para um garçom. Era o olhar de alguém que lê o cardápio de um restaurante muito bom e descobre um prato que não esperava.
+
+**Tsukiyama:**
+
+— Você é novo.
+
+**Kaneki:**
+
+— Algumas semanas.
+
+**Tsukiyama:**
+
+— E o tapa-olho? Acidente?
+
+**Kaneki:**
+
+— Uma infecção. Já está passando.
+
+**Tsukiyama:**
+
+— Que pena. Olhos são a parte mais honesta do rosto.
+
+Kaneki voltou para o balcão com a bandeja. Sentiu o olhar nas costas o caminho inteiro.
+
+Do canto, na mesa de sempre, Soap e Gaz tomavam o segundo cappuccino da tarde. Tinham vindo sozinhos naquela quinta, sem Price e sem Ghost. Soap acompanhou o homem de lilás desde a porta com uma expressão de genuíno encanto.
+
+**Soap:**
+
+— Olha a roupa desse cara.
+
+**Gaz:**
+
+— Estou vendo.
+
+**Soap:**
+
+— Eu quero uma camisa dessa cor.
+
+**Gaz:**
+
+— Não quer, não.
+
+**Soap:**
+
+— Quero. Pra usar no casamento de alguém que eu não goste.
+
+Tsukiyama virou a cabeça para eles. Devagar. Respirou de novo, discretamente desta vez, como um sommelier que não quer ser notado fungando a taça.
+
+Fez uma cara que nenhum dos dois soube ler.
+
+### O cheiro errado
+
+Para Tsukiyama, o salão do Anteiku tinha uma partitura. Conhecia de cor. O cheiro de café, de madeira encerada, do sabonete de lavanda que Yoshimura usava nas mãos. O cheiro dos ghouls da casa, que ele sabia distinguir um a um. O cheiro dos clientes humanos, que vinham e iam, uns mais apetitosos, outros menos, todos parecidos.
+
+Naquela tarde, a partitura estava errada em dois compassos.
+
+O primeiro era o rapaz do tapa-olho. Ghoul, sem dúvida. Mas por baixo do cheiro de ghoul havia outro, humano, que não deveria estar ali. Não era o cheiro de um humano que esteve perto de um ghoul. Era o cheiro de alguém que era as duas coisas ao mesmo tempo, misturadas como dois vinhos no mesmo copo. Tsukiyama nunca tinha sentido nada parecido. Sentiu a boca encher de saliva e engoliu, elegantemente.
+
+O segundo eram os dois homens do canto. Humanos. Cheiro de humano, inconfundível. Um de sabão barato e pólvora, o outro de óleo de arma e chá preto. E nenhum dos dois tinha medo.
+
+Não era coragem. Tsukiyama conhecia coragem. Coragem cheirava a suor frio e adrenalina, e era deliciosa. Aqueles dois não tinham nada disso. Estavam sentados num café cheio de ghouls, e sabiam, porque olhavam para Kirishima e para o rapaz do tapa-olho do jeito que se olha para colegas de trabalho, e estavam completamente tranquilos.
+
+Humanos tranquilos num salão de ghouls. Isso não existia.
+
+### Do outro lado da rua
+
+Às quatro e quinze, Tsukiyama deixou o dinheiro na mesa, uma nota alta demais, sem pedir troco, e saiu. Não foi embora. Atravessou a rua.
+
+A sineta do Hanamichi tocou. Milo levantou a cabeça do tablet.
+
+**Milo:**
+
+— Boa tarde! Bem-vindo ao Hanamichi!
+
+**Tsukiyama:**
+
+— Boa tarde, jovem. Me disseram que esta casa tem a coleção da Takatsuki Sen do antigo proprietário.
+
+**Milo:**
+
+— Tem! Dezessete, quer dizer, dezesseis, um foi vendido. Primeira edição do primeiro romance, dois autografados, e uma edição de bolso com uma anotação na margem que eu acho que é da própria autora, mas não tenho como provar.
+
+**Tsukiyama:**
+
+— Uma anotação da própria autora.
+
+**Milo:**
+
+— Talvez. A letra parece. Eu comparei com a do autógrafo. Tem um "não" sublinhado três vezes na página oitenta e sete.
+
+Tsukiyama encostou a mão no peito.
+
+**Tsukiyama:**
+
+— Eu vou levar.
+
+**Milo:**
+
+— Você nem perguntou o preço.
+
+**Tsukiyama:**
+
+— Jovem, quem pergunta o preço de uma anotação sublinhada três vezes não merece lê-la.
+
+Milo ficou um segundo sem fala, o que, para ele, era um recorde.
+
+Tony desceu a escada nesse momento, de camisa amarrotada, com um café na mão. Parou no último degrau. Os dois homens se olharam: dois sujeitos que tinham passado a vida inteira convencidos de que eram a pessoa mais bem-vestida de qualquer sala.
+
+**Tony:**
+
+— Bonito lenço.
+
+**Tsukiyama:**
+
+— Bonito relógio. Suíço?
+
+**Tony:**
+
+— Algo assim.
+
+**Tsukiyama:**
+
+— A casa mudou de dono, me disseram. Uma empresa de imóveis.
+
+**Tony:**
+
+— Uma empresa de imóveis que gosta de livro.
+
+**Tsukiyama:**
+
+— Uma combinação rara.
+
+**Tony:**
+
+— Somos uma empresa rara.
+
+Tsukiyama sorriu, pagou em dinheiro, recebeu o livro embrulhado em papel pardo pelas mãos cuidadosas de Milo e saiu. Na calçada, olhou para o alto do prédio número três. Não viu nada. Só um prédio bem cuidado, com janelas limpas. Mais adiante na rua, no telhado de outro prédio, uma plataforma de pouso que um prédio residencial de Tóquio não costuma ter.
+
+### O relatório
+
+**Tony:**
+
+— JARVIS.
+
+**JARVIS:**
+
+— Já estou olhando, senhor.
+
+**Tony:**
+
+— Quem é esse?
+
+**JARVIS:**
+
+— Shuu Tsukiyama. Estudante de terceiro ano da Universidade Kamii, mesma universidade do senhor Kaneki, curso diferente. Família rica, empresa de importação com sede em outro distrito. Nenhum registro na polícia. Nenhum registro na CCG. Frequentador do Anteiku, segundo as anotações do tenente Riley, há pelo menos seis semanas.
+
+**Tony:**
+
+— Ghoul?
+
+**JARVIS:**
+
+— Não tenho como confirmar, senhor. A senhorita Kirishima o tratou com uma hostilidade que ela costuma reservar aos da espécie dela que não aprova. E o sargento MacTavish acabou de me mandar uma mensagem pelo fone.
+
+**Tony:**
+
+— O que diz?
+
+**JARVIS:**
+
+— Diz, cito: "o cara de lilás cheirou o Kaneki como quem cheira um bife e depois cheirou a gente como quem acha um cabelo na sopa". Fim da citação.
+
+Tony bebeu o café.
+
+**Tony:**
+
+— Põe no relatório do Price. Com a frase do Soap. Exatamente assim.
+
+**JARVIS:**
+
+— Já está, senhor.
+
+### Fechamento
+
+No fim do expediente, quando o café já estava vazio, Touka encostou no balcão do lado de Kaneki.
+
+**Touka:**
+
+— O Tsukiyama.
+
+**Kaneki:**
+
+— O de lilás.
+
+**Touka:**
+
+— É. Ele vem às vezes. Gasta muito, fala demais e todo mundo aqui finge que gosta dele porque ele paga bem e o Yoshimura não proíbe ninguém de entrar.
+
+**Kaneki:**
+
+— Ele é perigoso?
+
+Touka demorou para responder.
+
+**Touka:**
+
+— Ele tem um apelido. Entre os nossos. Chamam ele de Gourmet.
+
+**Kaneki:**
+
+— Por quê?
+
+**Touka:**
+
+— Porque ele não come para sobreviver. Come para provar.
+
+Kaneki sentiu um frio descer pela nuca.
+
+**Touka:**
+
+— Ele olhou para você o tempo inteiro. Eu vi.
+
+**Kaneki:**
+
+— Eu também vi.
+
+**Touka:**
+
+— Então você já sabe o que eu vou dizer.
+
+Pendurou o avental e saiu sem dizer.
+
+Naquela noite, num apartamento amplo de outro distrito, Shuu Tsukiyama abriu o livro de bolso na página oitenta e sete, passou o dedo pelo "não" sublinhado três vezes, e não leu uma única linha. Pensava num cheiro. Num rapaz de tapa-olho que era duas coisas ao mesmo tempo. E em como seria, um dia, sentir aquilo de perto.
+
+<!-- fim do capítulo 36 -->
+
+## Capítulo 37 — Um convite suspeito
+
+### Biblioteca central
+
+Kaneki gostava da biblioteca central da Kamii porque ninguém ali olhava para ninguém. Era o único lugar da universidade onde um rapaz de tapa-olho que não comia podia passar quatro horas sem que alguém perguntasse se ele estava bem.
+
+Na terça-feira, alguém perguntou.
+
+**Tsukiyama:**
+
+— Você está bem? Está relendo a mesma página há dez minutos.
+
+Estava sentado na cadeira em frente, do outro lado da mesa comprida, com o livro de bolso da Takatsuki aberto diante dele. Kaneki não tinha ouvido ele chegar. Não tinha sentido o cheiro. Isso o assustou mais do que a pergunta.
+
+**Kaneki:**
+
+— Tsukiyama-san.
+
+**Tsukiyama:**
+
+— Você lembra o meu nome. Que honra.
+
+**Kaneki:**
+
+— A Touka disse.
+
+**Tsukiyama:**
+
+— Ah, a Kirishima-san. Imagino o que mais ela disse.
+
+Ergueu o livro, mostrando a capa.
+
+**Tsukiyama:**
+
+— Comprei no sebo da frente do café. Página oitenta e sete. Tem uma anotação na margem que o menino de óculos jura ser da própria autora. Um "não" sublinhado três vezes. Você leu esse romance?
+
+**Kaneki:**
+
+— Li. Duas vezes.
+
+**Tsukiyama:**
+
+— Então sabe o que acontece na página oitenta e sete.
+
+Kaneki sabia. Era a cena em que a protagonista decide não voltar para casa.
+
+**Kaneki:**
+
+— É quando ela decide ficar.
+
+**Tsukiyama:**
+
+— E a autora escreveu "não" ao lado. Três vezes. O que você acha que ela quis dizer?
+
+Kaneki pensou. Não queria pensar, não queria conversar, queria que aquele homem fosse embora. Mas a pergunta era boa. Era o tipo de pergunta que ele passava a vida esperando que alguém fizesse.
+
+**Kaneki:**
+
+— Que ela não concordava com a personagem. Ou que discordava de si mesma por ter escrito aquilo. Ou que a personagem queria voltar e ela não deixou.
+
+Tsukiyama fechou o livro devagar. Os olhos brilharam.
+
+**Tsukiyama:**
+
+— Três respostas. Você me deu três respostas e nenhuma é tola. Sabe quantas pessoas desta universidade eu conheço que conseguiriam fazer isso?
+
+**Kaneki:**
+
+— Não.
+
+**Tsukiyama:**
+
+— Nenhuma.
+
+### O convite
+
+Ficaram duas horas. Kaneki não tinha planejado ficar nem dez minutos. Tsukiyama falou de Takatsuki, de Kafka, de um poeta francês de quem Kaneki nunca tinha ouvido falar e que, segundo Tsukiyama, só podia ser lido em voz alta e com a janela aberta. Falava bem. Escutava melhor. Quando Kaneki dizia alguma coisa, ele ficava em silêncio, inclinado para a frente, como se cada palavra fosse um pedaço de alguma coisa preciosa.
+
+No fim, guardou o livro no bolso do paletó.
+
+**Tsukiyama:**
+
+— Domingo à noite eu recebo alguns amigos para jantar. Gente que gosta de livro, de música, de conversa. Gente como nós.
+
+Disse *nós* com um peso pequeno, quase imperceptível.
+
+**Tsukiyama:**
+
+— Eu adoraria que você viesse.
+
+**Kaneki:**
+
+— Eu não...
+
+**Tsukiyama:**
+
+— Não precisa responder agora. Pense. Eu mando o endereço.
+
+Levantou, fez uma pequena reverência e foi embora. Kaneki ficou olhando para a cadeira vazia. Percebeu que a mão estava tremendo e não soube dizer se era medo ou alguma outra coisa, mais vergonhosa, parecida com estar contente.
+
+### Touka
+
+Contou para Touka naquela tarde, na cozinha do Anteiku, enquanto lavavam a louça. Não tinha pretendido contar. Saiu.
+
+Touka parou de enxugar o prato que estava enxugando.
+
+**Touka:**
+
+— Ele te convidou para jantar.
+
+**Kaneki:**
+
+— Com amigos. Gente que gosta de livro.
+
+**Touka:**
+
+— Kaneki.
+
+Pôs o prato na bancada. Virou para ele.
+
+**Touka:**
+
+— Você entendeu o que é o "jantar"?
+
+**Kaneki:**
+
+— Eu...
+
+**Touka:**
+
+— O Tsukiyama não convida ninguém para comer. Ele convida para ser comido. Ou para ver alguém ser comido. Ele frequenta lugares que a gente não frequenta. Ele tem amigos que o Yoshimura não deixaria passar pela porta. E ele cheira você desde a primeira vez que entrou aqui como se você fosse a última fatia do bolo.
+
+**Kaneki:**
+
+— Ele falou de Takatsuki por duas horas. Ele leu tudo. Ele entende de verdade.
+
+**Touka:**
+
+— E daí? Gente má lê livro também. Às vezes lê mais.
+
+Kaneki não respondeu.
+
+**Touka:**
+
+— Não vai.
+
+**Kaneki:**
+
+— Eu não disse que ia.
+
+**Touka:**
+
+— Você não disse que não ia.
+
+Ficaram em silêncio. A torneira pingou duas vezes. Touka pegou o prato de novo e voltou a enxugar, com mais força do que o prato merecia.
+
+### Sala de reunião da 141
+
+Naquela noite, no complexo, a 141 se reuniu na sala pequena de sempre, a que tinha mapa do distrito na parede e uma cafeteira que ninguém lavava. Price leu o relatório em voz alta. A frase do Soap estava lá, exatamente como ele tinha dito. Gaz riu de novo. Soap fez uma reverência sentado.
+
+**Price:**
+
+— O Ghost viu o Tsukiyama na biblioteca com o garoto hoje. Duas horas. Saiu com cara de quem ganhou na loteria.
+
+**Ghost:**
+
+— O garoto também.
+
+**Price:**
+
+— E a Kirishima, no fim da tarde, estava com cara de quem ia quebrar um prato.
+
+**Soap:**
+
+— Então é isso. O de lilás quer comer o Kaneki. Simples. Eu sigo ele, a gente descobre onde é o jantar, e no domingo a gente aparece primeiro.
+
+**Gaz:**
+
+— E faz o quê? Bate num estudante rico de terno numa casa cheia de gente? Com que motivo?
+
+**Soap:**
+
+— Com o motivo de que ele é um ghoul que come gente e quer comer o nosso garçom.
+
+**Gaz:**
+
+— O nosso garçom também é ghoul. A Touka também. O gerente também. Se o critério é ser ghoul que já comeu gente, a gente vai bater no café inteiro.
+
+Soap abriu a boca e fechou.
+
+**Soap:**
+
+— Tá. Então qual é o critério? Os do Anteiku são nossos e o resto não? Fica mais fácil.
+
+A porta abriu. O comandante entrou sem se anunciar, como sempre fazia na sala da 141, e encostou no batente.
+
+**Slayer:**
+
+— Não fica.
+
+Todos se viraram.
+
+**Slayer:**
+
+— Eu ouvi o fim. Não existe "os ghouls do café são aliados e os outros são inimigos". Também não existe o contrário. Na nossa casa ninguém é julgado pelo que é. É julgado pelo que faz.
+
+**Soap:**
+
+— Então o de lilás...
+
+**Slayer:**
+
+— O de lilás, até agora, falou de livro numa biblioteca e convidou um rapaz para jantar. Se ele encostar no rapaz, ele responde pelo que fez. Se encostar em alguém sob a nossa proteção, responde pra mim. Até lá, é um cliente esquisito com um lenço bonito.
+
+**Gaz:**
+
+— E o Kaneki?
+
+**Slayer:**
+
+— O Kaneki é um homem adulto que vai decidir se vai ou não a um jantar.
+
+Price olhou para o comandante.
+
+**Price:**
+
+— E se ele decidir ir?
+
+**Slayer:**
+
+— Aí a gente fica de olho. Ghost.
+
+**Ghost:**
+
+— Sim.
+
+**Slayer:**
+
+— Não deixa ninguém morrer. Mas não decide por ele. O garoto precisa aprender quem é quem na cidade dele. A gente não vai estar aqui pra sempre pra apontar.
+
+Saiu do jeito que tinha entrado. Soap ficou olhando para a porta fechada.
+
+**Soap:**
+
+— Eu odeio quando ele tem razão.
+
+**Price:**
+
+— Então você odeia muito.
+
+### O endereço
+
+A mensagem chegou na quarta-feira de manhã, num cartão de papel grosso dentro de um envelope lilás, deixado na caixa de correio do prédio de Kaneki. Ninguém tinha dado o endereço a Tsukiyama. Kaneki ficou parado no corredor do térreo, olhando para o envelope nas mãos, pensando nisso.
+
+Dentro, uma linha escrita à mão, com tinta escura: o nome de um restaurante, um bairro, um horário. Domingo, dez da noite. Embaixo, uma frase em francês que ele não entendia.
+
+Kaneki guardou o cartão no bolso do casaco.
+
+Passou o dia inteiro sentindo o papel ali, contra o peito. Na aula. No trem. No balcão do Anteiku, servindo café, desviando dos olhos de Touka. Não tinha decidido nada. Sabia que Touka tinha razão. Sabia também que, em dois meses daquela vida nova, ninguém, nem Yoshimura, nem Touka, nem Hide, tinha conversado com ele por duas horas sobre a página oitenta e sete.
+
+Precisava decidir o que fazer com Tsukiyama. Não com o jantar. Com ele.
+
+<!-- fim do capítulo 37 -->
+
+## Capítulo 38 — Nishiki e Kimi
+
+### O pátio de farmácia
+
+Nishiki voltou à universidade numa quinta-feira, depois de quase um mês sem aparecer.
+
+Kaneki o viu de longe, no mesmo banco do pátio do prédio de farmácia onde o tinha encontrado pela primeira vez. Estava mais magro. Muito mais. O rosto tinha ângulos que não tinha antes, os óculos pareciam grandes demais, e havia uma mancha amarelada, de hematoma já velho, descendo do maxilar até o pescoço. Touka tinha feito aquilo. Kaneki se lembrava do barulho.
+
+Ao lado dele, a moça de cabelo curto. A mesma do primeiro dia. Segurava dois copos de café de máquina e estendia um para ele.
+
+Kaneki pensou em dar meia-volta. Nishiki levantou os olhos antes que ele pudesse.
+
+Não houve nada. Nenhum sorriso, nenhuma ameaça. Nishiki só olhou para ele, cansado, e depois desviou o olhar para o copo de café na mão.
+
+Kaneki foi até lá. Não sabia por quê.
+
+**Kaneki:**
+
+— Nishio-senpai.
+
+**Nishiki:**
+
+— Kaneki.
+
+**Kaneki:**
+
+— Você voltou.
+
+**Nishiki:**
+
+— Eu tenho prova de bioquímica sexta. Se reprovar de novo, perco a bolsa.
+
+Disse como se fosse a coisa mais óbvia do mundo. Kaneki quase riu.
+
+A moça olhou de um para o outro.
+
+**Kimi:**
+
+— Vocês se conhecem?
+
+**Nishiki:**
+
+— É o calouro de letras. O amigo do loiro barulhento.
+
+**Kimi:**
+
+— Ah! O do caderno de química!
+
+Sorriu para Kaneki. Era um sorriso aberto, sem nada escondido atrás.
+
+**Kimi:**
+
+— Kimi. Nishino Kimi. Eu sou a namorada desse rabugento.
+
+**Kaneki:**
+
+— Kaneki Ken. Muito prazer.
+
+**Nishiki:**
+
+— Kimi.
+
+**Kimi:**
+
+— O quê? Eu não posso ser educada com seus colegas?
+
+Nishiki não respondeu. Bebeu o café. Kaneki percebeu que ele bebia de verdade, com gosto, como Kaneki bebia no Anteiku, e entendeu que a moça sabia. Tinha de saber. Ninguém leva café para um ghoul sem saber que é a única coisa que ele consegue beber.
+
+### A porta dos fundos
+
+Naquela noite, às onze, Yoshimura ouviu baterem na porta dos fundos do Anteiku. Três batidas, espaçadas. Ninguém usava aquela porta além dos que vinham buscar pacote, e Yoshimura conhecia o ritmo de cada um.
+
+Aquele ele não conhecia.
+
+Abriu. Nishiki estava no beco, de capuz, as mãos enfiadas nos bolsos, olhando para o chão.
+
+**Yoshimura:**
+
+— Nishio-kun.
+
+**Nishiki:**
+
+— Eu sei que eu não sou bem-vindo. Eu sei o que eu fiz. No rio, com o garoto. O senhor tem razão de me mandar embora.
+
+**Yoshimura:**
+
+— Eu ainda não disse nada.
+
+Nishiki levantou os olhos. Estavam vermelhos, e não era da fome.
+
+**Nishiki:**
+
+— Faz três semanas que eu não como. Desde a Touka. Eu não consigo caçar no meu território, eu perdi o território, outros dois tomaram enquanto eu estava no chão. Eu tentei em outro distrito e quase me pegaram. E a Kimi... a Kimi fica me olhando e eu fico olhando para ela e...
+
+Parou. Fechou a boca com força.
+
+**Nishiki:**
+
+— Eu não vou encostar nela. Nunca. Mas ela está na minha casa toda noite e eu não durmo direito há uma semana porque o cheiro dela...
+
+**Yoshimura:**
+
+— Entre, Nishio-kun.
+
+### Do outro lado da rua
+
+Kimi tinha ficado na esquina, como Nishiki pediu. Fazia frio. Ela estava encostada no muro, de braços cruzados, olhando para a porta do beco, e não tinha reparado nos dois homens que saíram do sebo e pararam ao ver uma moça sozinha numa rua escura às onze da noite.
+
+**Gaz:**
+
+— Boa noite. Está tudo bem?
+
+Kimi se assustou. Depois viu o rosto dele, comum, de rapaz educado, e relaxou um pouco.
+
+**Kimi:**
+
+— Tudo. Estou esperando uma pessoa.
+
+**Gaz:**
+
+— No beco do café?
+
+Kimi não respondeu.
+
+Soap, do lado de Gaz, apontou para o sebo com o polegar.
+
+**Soap:**
+
+— A gente tem chá lá dentro. E aquecedor. Pode esperar lá, se quiser. A porta fica de frente pro beco, você vê quando ele sair.
+
+**Kimi:**
+
+— Ele?
+
+**Soap:**
+
+— Ninguém espera uma amiga no beco do café às onze da noite com essa cara.
+
+Kimi riu, sem querer. Era um riso cansado.
+
+Aceitou o chá. Sentou no banquinho perto da vitrine do Hanamichi, com a xícara nas duas mãos e os olhos na porta do beco do outro lado da rua. Gaz sentou numa cadeira a uma distância educada. Soap foi procurar biscoito na cozinha dos fundos e demorou de propósito.
+
+### O que Kimi sabia
+
+**Gaz:**
+
+— O nome dele é Nishiki, não é? O rapaz de óculos.
+
+Kimi virou o rosto, alarmada.
+
+**Gaz:**
+
+— Calma. O café é nosso vizinho. A gente conhece todo mundo que entra e sai.
+
+**Kimi:**
+
+— Então vocês sabem o que tem no café.
+
+Gaz ficou em silêncio um segundo. Era uma pergunta que ele podia não responder. Respondeu.
+
+**Gaz:**
+
+— Sabemos.
+
+Kimi olhou para o chá.
+
+**Kimi:**
+
+— Eu descobri há uns seis meses. Ele tinha se machucado, um corte feio no braço, e quando eu fui ajudar o corte fechou na minha frente. Em dez segundos. E aí os olhos dele mudaram. Ficaram pretos, com aquele vermelho no meio. Ele ficou com tanto medo que eu achei que ele ia desmaiar. Ele, não eu.
+
+**Gaz:**
+
+— E você?
+
+**Kimi:**
+
+— Eu fiquei. Eu sou estudante de farmácia. Eu tinha lido os laudos da CCG na aula. Eu sabia o que ele era. Eu fiquei olhando para ele e pensei: ele está com medo de mim. Não de me machucar. De eu ir embora.
+
+Bebeu o chá.
+
+**Kimi:**
+
+— Então eu não fui.
+
+Gaz não disse nada. Pensou em todas as salas de operação em que tinha estado, em todos os mundos, em todas as vezes em que alguém tinha classificado alguém do lado errado de uma linha.
+
+**Gaz:**
+
+— Ele já machucou alguém?
+
+**Kimi:**
+
+— Já. Muita gente, eu acho. Antes. Ele não me conta tudo. Eu sei que ele não é bom. Eu sei que ele foi cruel com o seu vizinho, o garoto do tapa-olho. Ele me contou, chorando, uma semana depois. Ele não é um anjo, moço. Ele é um idiota com fome que eu amo.
+
+Soap voltou com um prato de biscoitos. Tinha ouvido a última frase da porta da cozinha. Pôs o prato no colo de Kimi sem dizer nada e sentou no chão, encostado na estante, de pernas cruzadas.
+
+Pela vitrine, viram a porta do beco abrir. Nishiki saiu com um pacote de papel pardo debaixo do braço. Parou na esquina, procurando por ela. Kimi levantou, pôs a xícara no balcão, fez uma reverência para os dois.
+
+**Kimi:**
+
+— Obrigada pelo chá.
+
+**Gaz:**
+
+— Volta quando quiser.
+
+Ela atravessou a rua quase correndo. Nishiki viu de onde ela vinha. Olhou para o sebo, para a vitrine iluminada, para os dois homens lá dentro. Ficou parado um segundo, entendendo alguma coisa. Depois pegou a mão dela e foram embora juntos.
+
+### O aviso
+
+Na sexta-feira, depois da prova de bioquímica, Nishiki esperou Kaneki na saída do prédio de letras.
+
+**Nishiki:**
+
+— O Yoshimura me deu comida ontem.
+
+**Kaneki:**
+
+— Eu sei. Ele me contou.
+
+**Nishiki:**
+
+— Não vou agradecer pra você. Não é com você.
+
+**Kaneki:**
+
+— Tá.
+
+Nishiki olhou para os lados. Baixou a voz.
+
+**Nishiki:**
+
+— Disseram que você andou conversando com o Tsukiyama.
+
+**Kaneki:**
+
+— Quem disse?
+
+**Nishiki:**
+
+— Todo mundo do nosso lado sabe com quem o Tsukiyama conversa. Ele faz questão.
+
+Chegou mais perto.
+
+**Nishiki:**
+
+— Escuta, calouro. Eu fui cruel com você. Eu sei disso. Mas eu fiz aquilo porque eu estava com fome e com raiva e você estava no meu território. O Tsukiyama não precisa de nenhuma dessas coisas. Ele faz porque gosta. Ele te convidou pra jantar?
+
+Kaneki não respondeu. Foi resposta suficiente.
+
+**Nishiki:**
+
+— Não vai. Eu sei o que é esse jantar. Você não vai ser convidado. Você vai ser o prato.
+
+### A resposta
+
+Naquela noite, Kaneki escreveu uma resposta num cartão simples, comprado na papelaria da esquina. Escreveu e reescreveu três vezes. A versão final era curta.
+
+*Tsukiyama-san, agradeço muito o convite e a conversa da biblioteca, que foi a melhor que eu tive em muito tempo. Mas não vou poder ir no domingo. Kaneki.*
+
+Deixou o cartão com Touka, que conhecia alguém que conhecia alguém que sabia onde Tsukiyama morava. Touka leu antes de guardar. Não comentou. Mas na hora de ir embora, na porta, disse boa noite para ele. Era a primeira vez em uma semana.
+
+No relatório da 141 daquela noite, Gaz escreveu uma página inteira sobre a moça da esquina. Price leu duas vezes. Depois levou para cima e deixou na mesa do comandante, com um bilhete preso por um clipe: *O que o Shockwave quer provar no laboratório, essa menina prova numa quitinete.*
+
+Na manhã seguinte, o bilhete tinha voltado para a mesa de Price com uma palavra escrita embaixo, em letra grande e apertada: *Anotado.*
+
+<!-- fim do capítulo 38 -->
+
+## Capítulo 39 — O preço das escolhas
+
+### Uma mensagem às onze
+
+O telefone de Nishiki vibrou às onze e dez de domingo, uma hora e dez minutos depois do horário do jantar para o qual Kaneki não tinha ido.
+
+Era do número de Kimi. Não era ela.
+
+Uma foto. Kimi deitada num banco de madeira comprido, de olhos fechados, as mãos amarradas com uma fita de seda lilás. Atrás dela, o vitral quebrado de uma igreja. Embaixo, uma frase.
+
+*Traga o rapaz do tapa-olho. Sem ele, a refeição começa sem os convidados.*
+
+Nishiki chegou ao Anteiku onze minutos depois, correndo, sem capuz, o rosto molhado de suor frio. Bateu na porta da frente com os punhos fechados, as duas mãos. Kaneki desceu a escada de pijama. Ainda estava no quarto de cima, porque tinha ficado até tarde ajudando Yoshimura com o inventário.
+
+**Nishiki:**
+
+— Ele pegou a Kimi.
+
+Mostrou o telefone. Kaneki leu. Sentiu o sangue sumir do rosto.
+
+**Kaneki:**
+
+— É por minha causa. Eu recusei o jantar.
+
+**Nishiki:**
+
+— Eu não ligo de quem é a culpa! Eu não consigo sozinho! Eu não como direito há três semanas, eu não tenho força nem pra levantar um kagune decente, e ele...
+
+A voz quebrou.
+
+**Nishiki:**
+
+— Ele vai comer ela na minha frente. É isso que ele quer. Ele quer que eu veja.
+
+Kaneki já estava calçando os sapatos.
+
+### O homem da janela
+
+Ghost estava no telhado do prédio sete quando viu os dois saírem correndo do Anteiku. Tinha ouvido a batida na porta pelo microfone que o JARVIS mantinha apontado para a rua. Tinha visto a foto no reflexo da vitrine, mal, de longe, o suficiente.
+
+**Ghost:**
+
+— Price.
+
+**Price (rádio):**
+
+— Estou ouvindo. O JARVIS já pegou a localização do telefone da moça. Igreja abandonada, catorze minutos a pé. Doze correndo.
+
+**Ghost:**
+
+— Vou atrás.
+
+**Price (rádio):**
+
+— Vai. Ordens do comandante continuam valendo. Ninguém morre. Ninguém decide por eles.
+
+**Ghost:**
+
+— E se o de lilás tentar?
+
+**Price (rádio):**
+
+— Se ele tentar matar alguém e ninguém lá dentro conseguir impedir, você impede. Se alguém lá dentro conseguir, você assiste. É a cidade deles, Simon. Eles precisam aprender a ganhar nela.
+
+Ghost não respondeu. Desceu pela escada de incêndio sem fazer barulho.
+
+### A igreja
+
+A igreja estava abandonada havia muitos anos. O telhado tinha buracos, e a lua entrava por eles em colunas pálidas. Os bancos de madeira estavam empilhados contra as paredes, menos um, no centro da nave, onde Kimi dormia com as mãos amarradas.
+
+Tsukiyama estava no altar. Tinha trocado o terno vinho por um branco. Segurava uma taça de vinho tinto que não bebia.
+
+**Tsukiyama:**
+
+— Kaneki-kun. Você veio.
+
+Abriu os braços, como um anfitrião que recebe os primeiros convidados.
+
+**Tsukiyama:**
+
+— Eu fiquei triste com o seu bilhete. Muito triste. Era educado, era gentil, e era um não. Eu não estou acostumado com um não, Kaneki-kun. Então eu pensei: se ele não vem à mesa, a mesa vai até ele.
+
+**Kaneki:**
+
+— Solta ela.
+
+**Tsukiyama:**
+
+— Ela é o aperitivo. Um ghoul que ama uma humana. É tão raro, tão bonito, tão absurdo. Eu queria que você provasse comigo. Imagine. Você, que é as duas coisas. Ela, que é a coisa que o Nishio deseja e não se permite. Seria uma refeição inesquecível.
+
+Nishiki avançou.
+
+Não durou nada. Tsukiyama se moveu como se dançasse. Um kagune escuro, liso, em espiral, saiu do braço dele e virou uma lâmina. Nishiki voou contra os bancos empilhados. O barulho da madeira quebrando encheu a nave.
+
+Kaneki tentou. Sentiu a coisa nas costas acordar, a mesma coisa que tinha saído no túnel, mas não saiu. Fazia dias que ele não comia. A coisa se mexeu e voltou a dormir, como um cachorro que levanta a cabeça e decide que não vale a pena.
+
+Tsukiyama o acertou duas vezes antes que ele entendesse de onde vinham os golpes.
+
+### Do alto
+
+No coro, atrás do que restava do órgão, Ghost estava deitado de bruços com o rifle apoiado na balaustrada. A mira estava no peito de Tsukiyama desde que ele tinha aberto os braços no altar.
+
+Não atirou.
+
+Tsukiyama pegou Kaneki pelo pescoço e o levantou do chão. Kaneki chutou o ar. O dedo de Ghost encostou no gatilho.
+
+**Ghost (baixo):**
+
+— Vamos, garoto.
+
+E então a porta lateral da igreja explodiu para dentro.
+
+### Kirishima
+
+Touka não disse nada. Entrou com o kagune já aberto, as asas cor de brasa saindo das costas como duas chamas, e Tsukiyama teve de largar Kaneki para se defender.
+
+Por alguns segundos, ela foi melhor. Era mais rápida, mais leve, mais furiosa. Os projéteis das asas arrancavam pedaços do terno branco. Tsukiyama recuava, rindo, e o riso dele começou a ficar menos elegante.
+
+Depois o kagune dela falhou.
+
+Kaneki viu acontecer. As asas piscaram, como uma lâmpada com mau contato. Touka também não comia direito havia dias. Ela comia o mínimo, sempre o mínimo, porque não suportava a sala dos fundos e porque achava que precisar era fraqueza.
+
+Tsukiyama percebeu também.
+
+**Tsukiyama:**
+
+— Ah, Kirishima-san. Que pena. Você também está com fome.
+
+Ela foi jogada contra o altar.
+
+Kaneki se arrastou até ela. Estava no chão, ofegando, o sangue escorrendo da testa. Os olhos dela estavam pretos e vermelhos, e as asas mal brilhavam.
+
+**Kaneki:**
+
+— Touka.
+
+**Touka:**
+
+— Sai daqui, idiota.
+
+**Kaneki:**
+
+— Você precisa comer.
+
+**Touka:**
+
+— Não tem nada pra...
+
+Ele estendeu o braço.
+
+Touka olhou para o braço. Olhou para ele. Entendeu. O rosto dela fez uma careta de nojo, de raiva, de alguma outra coisa que ele não soube ler.
+
+**Touka:**
+
+— Você é muito burro.
+
+E mordeu.
+
+### O que Ghost viu
+
+Do coro, Ghost viu a moça morder o braço do rapaz, e o kagune dela acender de novo, inteiro, vermelho e laranja, iluminando a nave como um incêndio.
+
+Viu o de óculos levantar dos destroços dos bancos, cambaleando, e se jogar nas pernas do de branco para segurá-lo no chão.
+
+Viu o de branco ser atingido uma vez, e outra, e outra, até parar de rir e começar a se arrastar para longe.
+
+Viu a moça das asas de fogo parar em cima dele, pronta para acabar com aquilo, e depois parar.
+
+**Touka:**
+
+— Se você chegar perto dele de novo, eu termino.
+
+Tsukiyama não respondeu. Ficou deitado no chão de pedra, o terno branco sujo de poeira e sangue, olhando para o teto quebrado e para as colunas de lua.
+
+Ghost tirou o dedo do gatilho.
+
+### Kimi
+
+Nishiki desamarrou a fita lilás com as mãos tremendo. Kimi estava viva, respirando, com um corte pequeno no couro cabeludo e um galo na testa. Tinha sido drogada, só isso. Nishiki encostou a testa na dela e ficou assim, sem dizer nada, por muito tempo.
+
+Ghost desceu do coro pela escada dos fundos e parou na entrada da nave, longe o bastante para não assustar ninguém, perto o bastante para ser visto.
+
+Touka se virou de uma vez, o kagune já se armando de novo.
+
+**Touka:**
+
+— Quem é?
+
+**Ghost:**
+
+— Vizinho.
+
+Ela reconheceu a máscara. O kagune se apagou devagar.
+
+**Touka:**
+
+— Você estava aqui o tempo inteiro.
+
+**Ghost:**
+
+— Estava.
+
+**Touka:**
+
+— E não fez nada.
+
+**Ghost:**
+
+— Não precisei.
+
+Touka ficou olhando para ele. Ghost atravessou a nave, ajoelhou ao lado de Kimi, tomou o pulso dela com dois dedos, olhou as pupilas com uma lanterna pequena.
+
+**Ghost:**
+
+— Ela vai ficar bem. Sedativo. Acorda em uma hora com dor de cabeça. Se quiserem, tem médico no prédio três. Se não quiserem, levem pra casa e deixem dormir.
+
+Nishiki olhou para Touka. Touka olhou para Kaneki.
+
+**Kaneki:**
+
+— Casa.
+
+Ghost fez que sim. Levantou. Na saída, parou ao lado de Tsukiyama, que ainda estava deitado no chão de pedra. Olhou para ele de cima.
+
+**Ghost:**
+
+— Bonito terno.
+
+E saiu.
+
+### Na volta
+
+Voltaram a pé. Nishiki carregou Kimi nas costas. Touka andava na frente, sem olhar para trás. Kaneki ia no meio, apertando o braço onde ela tinha mordido. Já estava fechando.
+
+**Kaneki:**
+
+— Touka.
+
+**Touka:**
+
+— Não.
+
+**Kaneki:**
+
+— Eu só ia agradecer.
+
+**Touka:**
+
+— Eu sei. Por isso: não.
+
+Andaram mais um quarteirão.
+
+Kaneki pensou em Tsukiyama, no chão da igreja. Em Nishiki, que tinha quebrado as costelas dele num túnel e agora carregava uma humana nas costas como quem carrega a própria vida. Em Touka, que odiava precisar e tinha precisado. Em Yoshimura, que alimentava quem batia na porta dos fundos, até quem não merecia. Em todos os ghouls que ele ainda não conhecia, e que não eram nem Yoshimura nem Tsukiyama, mas alguma coisa no meio.
+
+Tinha pensado, nas primeiras semanas, que os ghouls eram um lado. Que havia os humanos e havia eles. Não era assim. Eram muitos lados. Alguns se alimentavam sem matar e outros matavam por prazer. Alguns amavam humanos e outros os colecionavam. Alguns odiavam a fome e outros a cultivavam como um vinho.
+
+Era uma cidade inteira escondida dentro da outra. E ele ainda nem conhecia as ruas.
+
+Na esquina do Anteiku, Nishiki parou. Ajeitou Kimi nas costas.
+
+**Nishiki:**
+
+— Kaneki.
+
+**Kaneki:**
+
+— Sim.
+
+**Nishiki:**
+
+— Valeu.
+
+Foi embora antes que Kaneki pudesse responder.
+
+<!-- fim do capítulo 39 -->
+
+## Capítulo 40 — A primeira tentativa
+
+### Duas versões de tudo
+
+A mesa do consultório do prédio três tinha duas fileiras de pratos.
+
+Na fileira da esquerda, a versão de controle: arroz branco, um pedaço de pão de forma, batata cozida, um quadrado de peixe no vapor, tudo sem sal, tudo em porções do tamanho de uma colher. Na fileira da direita, a versão de Shirou: o mesmo arroz, mas com gergelim tostado e uma gota de shoyu; o pão em fatia grossa, torrado na manteiga; a batata amassada com cebolinha; o peixe com gengibre. E, num pote tampado, no fim da fileira, uma porção pequena de ensopado de batata.
+
+Shirou estava de pé ao lado da porta, de avental, como um garçom nervoso.
+
+**Shirou:**
+
+— Fiz onze versões do ensopado essa semana. Essa é a melhor. O Price comeu três pratos. O Soap chorou um pouco, mas ele chora com tudo.
+
+Kaneki olhou para o pote. Não teve coragem de abrir.
+
+Touka estava no canto de sempre. Yoshimura, na janela. Ratchet e a doutora, de jaleco. Shockwave, no banquinho, com o caderninho. Em cima da mesa, ao lado dos pratos, um copo d'água e um comprimido branco, pequeno, sem nenhuma marca.
+
+### O comprimido
+
+**Shockwave:**
+
+— Vou explicar o que é isto e o que não é.
+
+Pegou o comprimido entre dois dedos, com o mesmo cuidado com que o comandante pegava as xícaras do Anteiku.
+
+**Shockwave:**
+
+— Não é cura. Não é um nutriente. Não substitui nada. É uma tentativa de interferir, por algumas horas, no mecanismo que faz o seu corpo rejeitar comida comum. Baseia-se no que aprendi com o seu sangue, com o tecido da CCG e com dez dias de simulação. A formulação é minha e não vou descrevê-la, porque descrevê-la não ajuda ninguém nesta sala.
+
+**Shockwave:**
+
+— Se funcionar, você deve sentir o gosto diferente e o corpo deve aceitar a comida por algum tempo. Não sei quanto tempo. Se não funcionar, nada muda. O risco calculado é baixo. A doutora e o Ratchet discordam de mim sobre o quão baixo.
+
+**Ratchet:**
+
+— Eu digo baixo. Ele diz desprezível. Eu sou médico. Médico não usa "desprezível".
+
+**Doutora:**
+
+— Você pode parar quando quiser, Kaneki. Mesmo depois de engolir. Se sentir qualquer coisa estranha, levanta a mão.
+
+Kaneki pegou o comprimido. Olhou para Touka. Ela não disse nada, mas também não desviou o olhar.
+
+Engoliu com a água.
+
+### Vinte minutos
+
+Esperaram vinte minutos.
+
+Ninguém falou muito. Ratchet media a pressão a cada cinco minutos. A doutora perguntava como ele estava. Kaneki dizia que estava igual. Shirou trocou o peso de um pé para o outro tantas vezes que Tony, que tinha subido para ver, puxou uma cadeira e o fez sentar.
+
+**Shockwave:**
+
+— Agora. Controle primeiro. Arroz.
+
+Kaneki pegou uma colher do arroz branco. Pôs na boca.
+
+Mastigou.
+
+O rosto mudou devagar. Não era a careta de sempre, a careta de quem morde barro. Era outra coisa. Uma surpresa.
+
+**Shockwave:**
+
+— Descreva.
+
+**Kaneki:**
+
+— É... menos ruim. Não é bom. Mas não tem gosto de estragado. Tem gosto de papelão molhado.
+
+**Shockwave:**
+
+— Papelão molhado é melhor do que antes?
+
+**Kaneki:**
+
+— Muito melhor.
+
+Shockwave anotou. Kaneki viu a caneta se mexer rápido, e pela primeira vez a letra regular dele pareceu um pouco apressada.
+
+**Shockwave:**
+
+— Agora a versão do Emiya.
+
+Kaneki pegou a batata amassada com cebolinha. Mastigou. Ficou parado.
+
+**Kaneki:**
+
+— Eu sinto a cebolinha.
+
+Ninguém se mexeu.
+
+**Kaneki:**
+
+— Não sinto a batata. A batata ainda é papelão. Mas a cebolinha... a cebolinha tem gosto de cebolinha.
+
+Shirou, na cadeira, levou a mão à boca.
+
+### O ensopado
+
+Kaneki abriu o pote.
+
+O cheiro subiu, quente, e por um segundo ele estava de novo no apartamento pequeno de quando tinha dez anos, febril, enrolado num cobertor, e a mãe estava no fogão, de costas, cantarolando alguma coisa que ele nunca lembrou o nome.
+
+Pegou uma colher. Levou à boca.
+
+Era papelão. Com cebolinha, com um fundo de alguma coisa que podia ser cenoura, com o calor, mas era papelão. Não era o ensopado. Não era nem perto.
+
+Engoliu mesmo assim. Engoliu outra colher, e outra. Os olhos encheram d'água. Ele não parou.
+
+**Ratchet:**
+
+— Garoto.
+
+**Kaneki:**
+
+— Está tudo bem. Eu só queria comer até o fim.
+
+A doutora pôs a mão no ombro dele e não tirou.
+
+### Vinte e oito minutos depois
+
+Às cinco e quarenta e um, vinte e oito minutos depois da primeira colher de arroz, o corpo dele devolveu tudo.
+
+Foi exatamente como sempre. A náusea subindo de uma vez, o suor frio, a corrida até o banheiro do consultório. A doutora foi atrás com uma toalha. Touka levantou do canto, deu dois passos e parou na porta, de costas para o banheiro, de guarda.
+
+Quando ele voltou, pálido, enxugando a boca, Shockwave estava de pé ao lado da mesa.
+
+**Shockwave:**
+
+— Resultado. A percepção do gosto foi parcialmente alterada. A rejeição digestiva não foi alterada, ou foi adiada por menos de meia hora. É insuficiente.
+
+Disse assim, sem amortecer. Kaneki fez que sim.
+
+**Shockwave:**
+
+— Mas a primeira porta se mexeu. A cebolinha é um dado. A diferença entre o papelão e o estragado é um dado. Se a percepção pode ser alterada, o mecanismo é acessível. A segunda porta é mais funda. Preciso de mais tempo.
+
+**Kaneki:**
+
+— Quanto?
+
+**Shockwave:**
+
+— Eu disse que não daria prazo. Mantenho.
+
+### Touka
+
+Touka não esperou ninguém sair.
+
+**Touka:**
+
+— E isso é tudo?
+
+Todos olharam para ela.
+
+**Touka:**
+
+— Ele tomou o remédio de vocês, sentiu gosto de papelão e vomitou. Igual a sempre. A única diferença é que dessa vez tinha plateia.
+
+**Shockwave:**
+
+— Correto.
+
+**Touka:**
+
+— Correto. Ótimo.
+
+Virou para Kaneki.
+
+**Touka:**
+
+— Você vai fazer isso de novo? E de novo, e de novo, até eles cansarem? E se nunca funcionar? Você vai passar o resto da vida vomitando ensopado no banheiro de um consultório com um barco na parede?
+
+Kaneki não respondeu logo.
+
+**Kaneki:**
+
+— Eu senti a cebolinha, Touka.
+
+**Touka:**
+
+— E daí?
+
+**Kaneki:**
+
+— Daí que, um mês atrás, eu não sentia nada. Só o estragado. Hoje eu senti uma coisa. Uma coisa pequena, verde, que tem gosto de cebolinha. Eu sei que é pouco. Mas é mais do que zero.
+
+**Touka:**
+
+— Pouco é pouco.
+
+**Kaneki:**
+
+— É. Mas não é zero.
+
+Touka ficou olhando para ele. Depois olhou para Shockwave, que estava parado ao lado da mesa, o caderninho fechado na mão, esperando sem nenhuma pressa que a conversa terminasse.
+
+**Touka:**
+
+— E você? Acha que vai conseguir?
+
+**Shockwave:**
+
+— Não sei. Não tenho motivo para achar que não. Tenho motivos para achar que vai ser difícil. Se eu achasse que é impossível, eu teria dito hoje, e não estaria mais aqui.
+
+**Touka:**
+
+— Isso é um sim?
+
+**Shockwave:**
+
+— É um "continuo trabalhando".
+
+Touka soltou o ar pelo nariz.
+
+**Touka:**
+
+— Vocês são todos iguais. Ninguém responde nada direito.
+
+Pegou o casaco e saiu. Mas, na porta, parou e olhou para Shirou, que ainda estava sentado na cadeira, olhando o pote vazio de ensopado.
+
+**Touka:**
+
+— O cheiro estava bom.
+
+Shirou levantou a cabeça. Ela já tinha ido.
+
+### O que ficou na mesa
+
+Yoshimura foi o último a sair. Parou diante de Shockwave antes de descer.
+
+**Yoshimura:**
+
+— Obrigado pela honestidade, senhor Shockwave.
+
+**Shockwave:**
+
+— É a única forma de trabalhar que conheço.
+
+**Yoshimura:**
+
+— Eu sei. É por isso que agradeço.
+
+Naquela noite, no laboratório do complexo, Shockwave abriu o caderninho e escreveu, embaixo da linha que tinha sublinhado duas semanas antes: *Tentativa 1. Percepção: alteração parcial. Rejeição: inalterada. Insuficiente.* E, embaixo, em letra igualmente pequena e regular: *Continuar.*
+
+No refeitório do prédio um, Shirou fez a décima segunda versão do ensopado de batata, e Price comeu dois pratos.
+
+<!-- fim do capítulo 40 -->
+
+## Capítulo 41 — A família Fueguchi
+
+### Quarta-feira de kanji
+
+Hinami aprendia três kanjis por semana, às quartas-feiras, numa mesa do Anteiku perto da janela, entre as quatro e as cinco da tarde, quando o movimento era menor.
+
+A ideia tinha sido de Kaneki. Ela tinha aparecido com o livro de contos infantis, o mesmo da mochila de lona azul, e perguntado o que significava uma palavra. Ele explicou. Ela perguntou outra. Na terceira, ele foi buscar um bloco de papel e uma caneta, e a aula começou sem que nenhum dos dois decidisse que era uma aula.
+
+Naquela quarta-feira, os kanjis eram *casa*, *chuva* e *esperar*.
+
+**Hinami:**
+
+— Por que esperar tem o sinal do coração?
+
+**Kaneki:**
+
+— Porque quem espera fica com o coração parado num lugar. Pelo menos é o que eu acho. Não sei se é a explicação certa.
+
+**Hinami:**
+
+— Eu gosto da sua.
+
+Desenhou o kanji devagar, com a língua presa entre os dentes, apagando e refazendo o último traço três vezes. Kaneki esperou. Era bom nisso.
+
+Do balcão, Touka acompanhava os dois com o canto do olho enquanto preparava um pedido. Fingia que não. Kaneki sabia que ela fingia, e ela sabia que ele sabia, e nenhum dos dois falava nada.
+
+### Ryoko
+
+Ryoko chegou às cinco em ponto, como sempre. Trazia um guarda-chuva fechado, embora não chovesse, e uma sacola de papel da loja de tecidos onde trabalhava três manhãs por semana, costurando bainhas.
+
+**Ryoko:**
+
+— Hinami. Agradeceu ao Kaneki-kun?
+
+**Hinami:**
+
+— Ainda não. A gente não acabou.
+
+**Ryoko:**
+
+— Então acabem.
+
+Sentou numa cadeira ao lado e ficou olhando a filha escrever. Kaneki viu, de perto, o que não tinha visto da primeira vez: as olheiras, o jeito como ela se virava para a porta cada vez que a sineta tocava, mesmo quando sabia que era só um cliente.
+
+Quando Hinami foi lavar as mãos sujas de tinta, Ryoko falou baixo.
+
+**Ryoko:**
+
+— Ela fala de você em casa. Do senhor que ensina kanji. Acha que você sabe todas as palavras do mundo.
+
+**Kaneki:**
+
+— Eu não sei nem metade das que ela pergunta.
+
+**Ryoko:**
+
+— Ela não precisa saber disso.
+
+Sorriu um pouco. Era a primeira vez que Kaneki a via sorrir.
+
+**Ryoko:**
+
+— O pai dela também lia para ela. Toda noite. Ele inventava vozes. Era péssimo nas vozes. Ela ria tanto que não dormia.
+
+Kaneki não perguntou o que tinha acontecido com ele. Sabia o suficiente. Touka tinha contado, numa noite, depois do fechamento: um investigador da CCG, um homem de cabelo branco e olhos esbugalhados, que carregava uma maleta prateada e sorria quando trabalhava.
+
+### O sebo
+
+Na saída, Hinami puxou a mão da mãe na direção do outro lado da rua.
+
+**Hinami:**
+
+— Mãe, só um pouquinho. O Milo disse que chegou um livro de bichos.
+
+Ryoko hesitou. Olhou para o sebo, para a vitrine iluminada, para o menino de óculos remendados que acenava lá de dentro com o entusiasmo de quem tinha esperado a tarde inteira por aquela visita.
+
+**Ryoko:**
+
+— Só um pouquinho.
+
+O livro de bichos era uma enciclopédia ilustrada de animais do mundo, edição dos anos setenta, com a capa descolando. Hinami sentou no chão do sebo, entre duas estantes, e abriu no colo. Milo sentou do lado, apontando os bichos que conhecia e inventando fatos sobre os que não conhecia.
+
+Ryoko ficou de pé perto da porta.
+
+Foi aí que viu o homem do canto.
+
+Ele estava sentado numa cadeira de madeira que parecia pequena demais, perto da janela dos fundos, com um livro aberto no colo. Careca, de barba cheia, ombros que ocupavam a largura de duas cadeiras. O casaco cinza estava esticado nas costas como se fosse rasgar se ele respirasse fundo. Lia devagar, os lábios se mexendo de leve, um dedo grosso acompanhando a linha.
+
+Ryoko sentiu o corpo inteiro se retesar. Não sabia por quê. O cheiro dele era de humano. Mas por baixo do cheiro de humano havia outra coisa, ferro quente e pedra, e aquilo nenhum humano tinha.
+
+O homem levantou os olhos do livro. Olhou para ela. Olhou para a menina no chão, com a enciclopédia no colo.
+
+Voltou a ler.
+
+### Kratos e a enciclopédia
+
+Foi Hinami quem falou com ele primeiro. Ryoko não conseguiu impedir.
+
+**Hinami:**
+
+— O senhor sabe o que é este bicho?
+
+Tinha levantado do chão, com a enciclopédia aberta nos braços, e estava parada na frente dele, apontando para uma página. O homem enorme olhou para baixo.
+
+Era um urso. Um urso pardo, de pé nas patas traseiras, num rio, com um peixe na boca.
+
+**Kratos:**
+
+— Urso.
+
+**Hinami:**
+
+— Eu sei que é urso. Mas que urso? Tem muitos. O Milo não sabe.
+
+**Milo (do chão):**
+
+— Eu sei metade!
+
+Kratos olhou para a página mais um tempo.
+
+**Kratos:**
+
+— Esse é do norte. Vive perto da água. Come peixe quando o rio sobe. No inverno, dorme.
+
+**Hinami:**
+
+— O inverno inteiro?
+
+**Kratos:**
+
+— O inverno inteiro.
+
+**Hinami:**
+
+— E não fica com fome?
+
+**Kratos:**
+
+— Come muito antes. Guarda.
+
+Hinami pensou nisso com uma seriedade enorme.
+
+**Hinami:**
+
+— O senhor já viu um?
+
+**Kratos:**
+
+— Já.
+
+**Hinami:**
+
+— De perto?
+
+**Kratos:**
+
+— Muito perto.
+
+**Hinami:**
+
+— E o que aconteceu?
+
+Kratos ficou calado um segundo.
+
+**Kratos:**
+
+— Eu e o meu filho fomos embora. O urso ficou com o rio dele.
+
+Hinami arregalou os olhos.
+
+**Hinami:**
+
+— O senhor tem um filho?
+
+**Kratos:**
+
+— Tenho.
+
+**Hinami:**
+
+— Ele lê?
+
+**Kratos:**
+
+— Mais do que eu.
+
+Hinami sorriu, satisfeita, como se aquilo explicasse tudo. Voltou para o chão, ao lado de Milo, e abriu a página seguinte.
+
+Ryoko ficou olhando para o homem. Ele já tinha voltado para o livro dele. Mas ela viu que ele não virava a página. Tinha ficado parado na mesma linha, ouvindo a menina ler o nome dos bichos em voz alta, errando metade.
+
+### No balcão
+
+Na hora de pagar, Tony desceu a escada. Ryoko estendeu o dinheiro para a enciclopédia. Ele recusou.
+
+**Tony:**
+
+— Essa capa está descolando. Com a capa descolando, livro não tem preço. É regra da casa.
+
+**Ryoko:**
+
+— Eu não posso aceitar.
+
+**Tony:**
+
+— Então paga a capa. Cinquenta ienes.
+
+Ryoko olhou para ele, depois para a filha, que abraçava a enciclopédia como abraçava o guarda-chuva amarelo. Pagou cinquenta ienes.
+
+Na porta, já com a mão da filha na dela, parou e olhou para trás, para o canto do sebo. O homem careca levantou a cabeça. Ela fez uma pequena reverência. Ele fez que sim, uma vez.
+
+### O rádio
+
+Do outro lado da rua, no Anteiku, Yoshimura secava xícaras.
+
+Às sete e quinze, Steve entrou pela porta da frente, coisa que nunca fazia em horário de movimento. Foi direto ao balcão.
+
+**Steve:**
+
+— Senhor Yoshimura. Uma palavra.
+
+Foram para a cozinha. Touka foi atrás sem que ninguém chamasse.
+
+**Steve:**
+
+— A escuta pegou o rádio da CCG hoje à tarde. O escritório do vigésimo distrito pediu reforço de pessoal para uma operação de busca nas próximas semanas. Nome do responsável: Mado. Alvo: "fêmea adulta e juvenil, família Fueguchi, último paradeiro conhecido no setor norte".
+
+A xícara parou na mão de Yoshimura.
+
+**Steve:**
+
+— Eles têm o nome. Não têm o endereço. Ainda.
+
+Touka apertou a borda da bancada até os nós dos dedos ficarem brancos.
+
+**Touka:**
+
+— Ele vai achar elas. O de cabelo branco. Ele achou o pai.
+
+**Yoshimura:**
+
+— Obrigado, senhor Rogers.
+
+**Steve:**
+
+— O comandante já sabe. Achei que o senhor também devia saber hoje.
+
+Yoshimura pôs a xícara na prateleira. Ficou olhando para ela.
+
+Do salão, ouviram a sineta tocar e a voz de Kaneki dizer boa noite a um cliente. Uma voz calma, contente, de quem tinha passado a tarde ensinando o kanji de *esperar* para uma menina que acreditava que ele sabia todas as palavras do mundo.
+
+<!-- fim do capítulo 41 -->
+
+## Capítulo 42 — Os investigadores
+
+### Seis e quarenta da manhã
+
+Amon chegava ao escritório do vigésimo distrito às seis e quarenta da manhã, vinte minutos antes de qualquer outra pessoa. Fazia isso desde o primeiro dia. Ninguém tinha pedido. Ele achava que um investigador que chegava na hora já estava atrasado.
+
+Naquela segunda-feira, Mado já estava lá.
+
+Sentado na mesa dele, de casaco, com uma xícara de chá frio e o mapa do distrito aberto na frente. Os alfinetes verdes continuavam nos cinquenta prédios, como uma pequena floresta. Os vermelhos tinham mudado. Tinham se juntado no setor norte.
+
+**Mado:**
+
+— Bom dia, Amon-kun.
+
+**Amon:**
+
+— Bom dia, Mado-san. O senhor dormiu aqui?
+
+**Mado:**
+
+— Eu não durmo quando o cheiro está bom.
+
+Disse com um sorriso que mostrava todos os dentes. Amon conhecia aquele sorriso. Era o mesmo de quando Mado encontrava uma pista que os outros tinham deixado passar.
+
+### O pedido de reforço
+
+Às oito, a sala de reuniões tinha seis investigadores, uma secretária com um bloco de notas e o chefe do escritório, um homem de cinquenta anos que dizia "bem" antes de cada frase e nunca terminava nenhuma reunião antes do horário.
+
+Mado falou de pé, com o mapa projetado na parede.
+
+**Mado:**
+
+— A fêmea e a juvenil do caso Fueguchi não saíram do distrito. Ghouls com filhote raramente mudam de território. O filhote não sabe se esconder, e a mãe não arrisca um território novo com um filhote que não sabe se esconder. Elas estão aqui. No setor norte. Num raio de um quilômetro e meio.
+
+**Chefe:**
+
+— Bem. E como o senhor sabe disso?
+
+**Mado:**
+
+— Porque o macho morreu tentando chegar a elas. Ele estava indo para algum lugar quando o encontrei. Eu refiz o trajeto. Termina no setor norte.
+
+Mostrou fotos. Ruas, prédios baixos, uma loja de tecidos, um parque pequeno.
+
+**Mado:**
+
+— Peço três duplas por quatro semanas. Vigilância de rotina, sem abordagem. Quero saber os horários de quem compra comida que não come, de quem sai de casa sempre no mesmo dia, de quem leva a criança para a escola e não leva para o médico.
+
+Kusaba, o mais novo da sala, levantou a mão.
+
+**Kusaba:**
+
+— Mado-san, a criança. Se encontrarmos, o protocolo é o mesmo?
+
+**Mado:**
+
+— O protocolo é o protocolo, Kusaba-kun.
+
+**Kusaba:**
+
+— É que... ela tem o quê, doze anos?
+
+**Mado:**
+
+— Ela tem a idade de um ghoul de doze anos. Daqui a dez anos, ela vai ter a idade de um ghoul de vinte e dois, e vai caçar no seu bairro. Você prefere encontrar agora ou depois?
+
+Kusaba baixou a mão.
+
+O chefe disse "bem" e aprovou duas duplas por três semanas. Mado agradeceu como se tivesse recebido exatamente o que pediu.
+
+### No corredor
+
+Amon alcançou Mado no corredor.
+
+**Amon:**
+
+— Mado-san.
+
+**Mado:**
+
+— Hm?
+
+**Amon:**
+
+— O Kusaba não estava errado em perguntar.
+
+Mado parou. Virou a cabeça para ele, devagar, com aquele jeito de pássaro que tinha.
+
+**Mado:**
+
+— Eu não disse que ele estava errado. Disse que o protocolo é o protocolo.
+
+**Amon:**
+
+— Eu sei. Eu sigo o protocolo. Eu acredito nele. Se existe uma ameaça, ela precisa ser contida antes que alguém morra. É para isso que a gente existe.
+
+**Mado:**
+
+— Muito bem.
+
+**Amon:**
+
+— Mas o senhor fala da menina como se ela fosse... uma coisa que vai acontecer. Não uma coisa que já fez alguma coisa.
+
+Mado ficou olhando para ele. O sorriso não sumiu, mas mudou de forma.
+
+**Mado:**
+
+— Amon-kun. Quantos anos você tinha quando entrou na academia?
+
+**Amon:**
+
+— Dezoito.
+
+**Mado:**
+
+— E antes disso?
+
+Amon não respondeu. Mado sabia. Todo mundo sabia, nos corredores, mais ou menos. O orfanato. O padre. O que o padre era.
+
+**Mado:**
+
+— Você cresceu dentro de uma casa com um ghoul que parecia gente boa. Que dava comida, que dava cama, que contava história. Você sabe melhor do que ninguém nesta sala o que acontece quando a gente olha para um deles e vê uma criança, ou um pai, ou um padre.
+
+Amon sentiu o estômago apertar.
+
+**Mado:**
+
+— Eu não odeio a menina, Amon-kun. Eu não odeio ninguém. Eu só não esqueço o que eles são.
+
+Bateu de leve no ombro dele e seguiu pelo corredor, a maleta prateada balançando na mão.
+
+Amon ficou parado. Pensou no padre. Pensou no porão da igreja. Pensou que Mado tinha razão sobre quase tudo, e que esse quase era o problema.
+
+### A maleta
+
+À tarde, saíram para o setor norte. Andaram três horas. Mado parava em lugares que não pareciam ter nada: um poste, uma lixeira, a escada de um prédio residencial baixo. Em cada um, abria a maleta só o suficiente para que o ar entrasse, e ficava parado, olhando para os lados.
+
+Amon sabia o que ele estava fazendo. Não gostava.
+
+**Amon:**
+
+— O senhor está espalhando o cheiro.
+
+**Mado:**
+
+— Estou.
+
+**Amon:**
+
+— O cheiro do macho.
+
+**Mado:**
+
+— A quinque dele. Uma boa peça. Firme, leve, obediente. Ele lutou bem. Ficou ainda melhor depois.
+
+Disse isso com carinho. Amon desviou os olhos.
+
+**Mado:**
+
+— Quem amou alguém reconhece o cheiro. Mesmo morto. Principalmente morto. Uma criança que perdeu o pai vai sentir esse cheiro no ar e vai querer saber de onde vem. E a mãe vai atrás da criança. Família, Amon-kun, é a maior fraqueza de qualquer espécie.
+
+**Amon:**
+
+— Inclusive a nossa?
+
+Mado não respondeu. Fechou a maleta.
+
+### O que Amon viu
+
+Na volta, cortaram caminho pela rua comercial do setor norte. Era fim de tarde. As lojas começavam a fechar. Numa loja de tecidos, uma mulher de casaco de lã cinza dobrava retalhos na vitrine.
+
+Mado não olhou para ela. Amon também não. Não tinham nenhum motivo para olhar.
+
+Mas Amon viu, por acaso, uma menina sentada na escada lateral da loja, esperando, com um guarda-chuva amarelo no colo e uma enciclopédia de bichos aberta nos joelhos. Lia em voz alta para ninguém, errando o nome de um peixe.
+
+Ele pensou na menina que não conhecia. Pensou que podia ser qualquer menina. Que a cidade estava cheia delas.
+
+Seguiu andando.
+
+Dois quarteirões depois, Mado parou de repente.
+
+**Mado:**
+
+— Volta.
+
+**Amon:**
+
+— O quê?
+
+**Mado:**
+
+— A loja de tecidos.
+
+Ficou parado, de olhos fechados, o nariz levantado. Depois abriu os olhos. Brilhavam.
+
+**Mado:**
+
+— A menina na escada. Ela levantou a cabeça quando passamos. Quando eu passei com a maleta. Olhou na nossa direção. Para a maleta, Amon-kun. Não para nós.
+
+Amon sentiu o frio subir pelas costas.
+
+**Amon:**
+
+— Pode ter sido qualquer coisa. Um barulho. Uma criança olha para tudo.
+
+**Mado:**
+
+— Pode.
+
+Pegou o caderno do bolso do casaco e anotou o endereço da loja com uma letra pequena, apertada, cuidadosa.
+
+**Mado:**
+
+— Amanhã a gente começa por aqui.
+
+### Escritório, onze da noite
+
+Amon ficou até tarde. Releu o relatório do caso Fueguchi do começo ao fim. As fotos do macho. A descrição da fuga. A frase de Mado no fim do relatório, escrita com a mesma letra pequena e cuidadosa: *Fêmea e juvenil permanecem ativas no distrito. Prioridade.*
+
+Do outro lado da sala, o mapa com os alfinetes. Os verdes, nos cinquenta prédios, esquecidos por enquanto. Os vermelhos, todos juntos agora num quarteirão só do setor norte, em volta de uma loja de tecidos.
+
+Amon apagou a luz da mesa e ficou um tempo no escuro, olhando para eles.
+
+Na sala de escuta do complexo, embaixo do distrito, o JARVIS registrou às vinte e três horas e doze minutos uma ligação do investigador Mado para a central, pedindo a ficha de funcionários de uma loja de tecidos no setor norte. Marcou a gravação como prioritária e mandou uma cópia para Price, outra para o comandante e uma terceira, por decisão própria, para Kratos.
+
+<!-- fim do capítulo 42 -->
+
+## Capítulo 43 — O medo de Hinami
+
+### O que Hinami percebeu
+
+Hinami percebeu na terça-feira.
+
+Não foi uma coisa só. Foram várias coisas pequenas, que sozinhas não queriam dizer nada. A mãe chegou da loja de tecidos uma hora mais cedo. Não tirou o casaco. Trancou a porta duas vezes e depois foi conferir se tinha trancado. Fez o jantar, que era só chá, e não sentou para tomar. Ficou de pé na janela da cozinha, olhando a rua pela fresta da cortina.
+
+E à noite, quando achou que Hinami estava dormindo, abriu o armário e começou a pôr roupas numa bolsa.
+
+Hinami ficou deitada no escuro, de olhos abertos, ouvindo o barulho do zíper.
+
+Pensou no cheiro. Na tarde anterior, na escada da loja de tecidos, ela tinha sentido o cheiro do pai. Só por um segundo. Forte, claro, inconfundível, misturado com o cheiro de metal frio. Tinha levantado a cabeça e olhado para a rua, e só tinha visto dois homens de casaco andando, um alto e moreno, outro magro de cabelo branco, com uma maleta prateada na mão.
+
+Depois o cheiro tinha ido embora. Ela achou que tinha imaginado. Às vezes imaginava. Às vezes, de noite, tinha certeza de que o pai estava na sala, e de manhã não estava.
+
+Não contou para a mãe. Não queria que a mãe ficasse triste.
+
+Mas agora a mãe estava fazendo uma bolsa no escuro, e Hinami entendeu que não tinha imaginado.
+
+### Quarta-feira, sem kanji
+
+Na quarta-feira, Hinami chegou ao Anteiku às quatro, como sempre, mas não abriu o caderno.
+
+Kaneki sentou na frente dela com o bloco e a caneta. Ela ficou olhando para o tampo da mesa.
+
+**Kaneki:**
+
+— Hoje são *mar*, *luz* e *caminho*. Eu escolhi uns fáceis porque semana passada você reclamou que *esperar* tinha traço demais.
+
+Ela não respondeu.
+
+**Kaneki:**
+
+— Hinami?
+
+**Hinami:**
+
+— Eu senti o cheiro do papai.
+
+Kaneki pôs a caneta na mesa.
+
+**Hinami:**
+
+— Segunda-feira. Na escada da loja. Era ele. Eu tenho certeza. Mas misturado com uma coisa de metal. E tinha dois homens passando. Um deles tinha uma maleta. E aí ontem a mamãe chegou mais cedo e trancou a porta duas vezes e de noite ela fez uma bolsa.
+
+A voz estava firme. As mãos, embaixo da mesa, não estavam.
+
+**Hinami:**
+
+— Eu sei o que é a maleta, Kaneki-san. A mamãe nunca me contou, mas eu sei. Eu ouvi a Touka-san falando com o senhor Yoshimura uma vez. A CCG faz armas com... com a gente.
+
+Kaneki não sabia o que dizer. Toda palavra que vinha parecia pequena demais.
+
+Touka chegou por trás e sentou do lado de Hinami, na mesma cadeira, empurrando a menina para o canto com o quadril, como faria com uma irmã.
+
+**Touka:**
+
+— Ei.
+
+**Hinami:**
+
+— Oi, Touka-san.
+
+**Touka:**
+
+— Você está com medo.
+
+**Hinami:**
+
+— Estou.
+
+**Touka:**
+
+— Ótimo.
+
+Kaneki olhou para ela, espantado. Touka não olhou para ele.
+
+**Touka:**
+
+— Medo é o que faz a gente olhar para os lados antes de atravessar a rua. Quem não tem medo atravessa sem olhar e é atropelado. Você sentiu um cheiro estranho e contou. Isso foi esperto. Muito mais esperto do que muito adulto que eu conheço.
+
+Hinami fungou.
+
+**Hinami:**
+
+— Eu não contei pra mamãe.
+
+**Touka:**
+
+— Então a gente conta junto. Quando ela chegar.
+
+**Hinami:**
+
+— Ela vai ficar triste.
+
+**Touka:**
+
+— Ela já está triste. Ela vai ficar menos sozinha.
+
+Hinami pensou. Depois fez que sim, devagar.
+
+Kaneki pegou a caneta de novo e escreveu, no alto da folha, o kanji de *caminho*. Empurrou o bloco para ela.
+
+**Kaneki:**
+
+— Enquanto a sua mãe não chega.
+
+Hinami olhou para o kanji. Pegou a caneta. Desenhou.
+
+### Ryoko e Yoshimura
+
+Às cinco, Ryoko chegou. Hinami contou, com Touka de um lado e Kaneki do outro. Ryoko ouviu sem interromper. Quando a filha terminou, abraçou-a com tanta força que Hinami soltou um gemido.
+
+Depois Yoshimura levou Ryoko para a sala dos fundos e fechou a porta. Kaneki e Touka ficaram do lado de fora, com Hinami entre os dois, fingindo que não ouviam. Ouviam tudo.
+
+**Yoshimura:**
+
+— A senhora não pode voltar à loja.
+
+**Ryoko:**
+
+— Eu preciso do dinheiro.
+
+**Yoshimura:**
+
+— A senhora precisa estar viva. A sua filha precisa disso mais do que de dinheiro.
+
+**Ryoko:**
+
+— E para onde eu vou? A gente já mudou uma vez. Eu não tenho mais ninguém. Eu não tenho documento que não seja falso. Eu não tenho...
+
+**Yoshimura:**
+
+— A senhora tem este café.
+
+Silêncio.
+
+**Yoshimura:**
+
+— Fiquem aqui em cima por alguns dias. Há um quarto. É pequeno, mas tem janela e tem porta que tranca. Ninguém da CCG nunca entrou aqui por motivo de trabalho. Enquanto isso, a gente pensa.
+
+**Ryoko:**
+
+— E o apartamento? As nossas coisas?
+
+**Yoshimura:**
+
+— As coisas esperam.
+
+Ryoko não respondeu. Kaneki ouviu, pela porta, um som que podia ser choro e podia ser só respiração.
+
+### Uta
+
+Mais tarde, depois que Ryoko e Hinami subiram para o quarto pequeno, Yoshimura chamou Kaneki na cozinha.
+
+**Yoshimura:**
+
+— Amanhã, depois da aula, você vai com a Touka ao quarto distrito. Tem uma pessoa lá que eu quero que você conheça. Ele faz máscaras.
+
+**Kaneki:**
+
+— Máscaras?
+
+**Yoshimura:**
+
+— Os nossos usam máscara quando precisam ser vistos e não reconhecidos. Eu espero que você nunca precise. Mas os próximos dias podem ser difíceis, e eu prefiro que você tenha uma e não use do que precise e não tenha.
+
+A loja ficava numa rua estreita do quarto distrito, entre uma oficina de motos e um bar fechado. A vitrine tinha máscaras penduradas em fios invisíveis, umas bonitas, outras assustadoras, todas olhando para a rua.
+
+O dono se chamava Uta. Era magro, alto, coberto de tatuagens até o pescoço, com piercings nas orelhas e no lábio, e os olhos, sempre, de ghoul: pretos, com a íris vermelha. Não escondia. Dentro da loja dele, ninguém escondia nada.
+
+**Uta:**
+
+— Então você é o Kaneki.
+
+Falava devagar, com um meio sorriso preguiçoso, como alguém que acabou de acordar de um cochilo bom.
+
+**Uta:**
+
+— O Yoshimura falou de você. Disse que você não come, que lê muito e que trabalha bem. E que os vizinhos da frente do café são gente estranha.
+
+**Touka:**
+
+— Ele não disse isso.
+
+**Uta:**
+
+— Disse com outras palavras.
+
+Tirou as medidas do rosto de Kaneki com uma fita métrica e os dedos, como um alfaiate. Perguntou do tapa-olho. Kaneki explicou o olho esquerdo. Uta sorriu mais.
+
+**Uta:**
+
+— Então vamos deixar um olho só. Fica honesto. É bom ter uma máscara honesta.
+
+### O medo do café
+
+Voltaram ao Anteiku já de noite. Yoshimura estava no balcão, sozinho, com a luz baixa. Lá em cima, ouvia-se a voz de Hinami lendo em voz alta, para a mãe, um conto do livro de capa mole.
+
+**Kaneki:**
+
+— Como elas estão?
+
+**Yoshimura:**
+
+— A menina está lendo. A mãe está ouvindo. Por enquanto, é o melhor que se pode pedir.
+
+Touka sentou num banco do balcão.
+
+**Touka:**
+
+— Ele vai achar elas aqui.
+
+**Yoshimura:**
+
+— Talvez.
+
+**Touka:**
+
+— E aí? A gente faz o quê? Briga com a CCG? O senhor sabe o que acontece com um café que briga com a CCG.
+
+**Yoshimura:**
+
+— Sei.
+
+**Touka:**
+
+— Então?
+
+Yoshimura não respondeu logo. Olhou pela vitrine para o outro lado da rua, para o prédio número três, onde a luz do escritório do andar de cima estava acesa, como quase sempre.
+
+**Yoshimura:**
+
+— Então a gente faz o que pode, Touka. E torce para que seja suficiente.
+
+Ninguém disse mais nada. Lá em cima, a voz de Hinami chegou ao fim do conto. Houve um silêncio. Depois a voz de Ryoko, baixa, pedindo mais um.
+
+<!-- fim do capítulo 43 -->
+
+## Capítulo 44 — A posição da Baluarte
+
+### A gravação
+
+O JARVIS tocou a gravação duas vezes na sala do comandante, no nível administrativo do complexo.
+
+A primeira era a ligação de Mado para a central, pedindo a ficha de funcionários da loja de tecidos. A segunda, de duas horas depois, era a conversa de rádio entre duas duplas de investigadores combinando os turnos de vigilância da rua comercial do setor norte. A voz de Mado aparecia nas duas. Calma, educada, quase alegre.
+
+Na sala estavam Price, Ghost, Steve, Tony e Kratos. O comandante, de pé, de braços cruzados, em frente ao mapa do distrito na parede. Na mesa, as anotações da 141 sobre a família Fueguchi: os horários do Anteiku, as aulas de kanji das quartas-feiras, a enciclopédia de bichos.
+
+**JARVIS:**
+
+— A mãe e a filha estão no andar de cima do Anteiku desde ontem à noite, senhor. A loja de tecidos já recebeu duas visitas de investigadores hoje, uma de manhã e outra no almoço. O dono informou que a funcionária não apareceu e não avisou. Os investigadores pediram o endereço dela. O endereço da ficha é falso. Eles vão descobrir que é falso até amanhã.
+
+**Price:**
+
+— E aí vão procurar por onde ela costuma andar. A rua do café é uma delas.
+
+**JARVIS:**
+
+— Sim, capitão.
+
+### O que o Steve perguntou
+
+Steve falou primeiro. Estava sentado na ponta da mesa, as mãos fechadas uma sobre a outra.
+
+**Steve:**
+
+— Eu queria entender o que a gente faz aqui. Não é retórica. Eu quero saber mesmo. A CCG é a lei desta cidade. Esse investigador está fazendo o trabalho dele, do jeito que a cidade mandou. A gente vai impedir a lei de trabalhar?
+
+**Tony:**
+
+— Pergunta justa, Capitão.
+
+O comandante não se virou do mapa.
+
+**Slayer:**
+
+— A gente não está aqui para impedir a CCG de trabalhar. Ela caça o que mata gente. Que cace. Quando um ghoul pegar alguém nos nossos prédios, eu mesmo levo o endereço para eles.
+
+**Slayer:**
+
+— Mas aquela mulher não matou ninguém. Busca pacote no café há anos. Costura bainha três manhãs por semana. A menina aprende kanji e pergunta qual é o urso. Aquele homem quer as duas porque elas nasceram do jeito que nasceram e porque o pai delas virou uma maleta. Ele mesmo diz. Nas palavras dele: daqui a dez anos.
+
+Virou-se para a sala.
+
+**Slayer:**
+
+— Eu não condeno ninguém pelo que pode fazer daqui a dez anos. Se fosse assim, metade desta base estaria morta, e eu primeiro.
+
+Ninguém respondeu. Steve fez que sim devagar, como quem confirma uma coisa que já sabia.
+
+**Steve:**
+
+— Era isso que eu queria ouvir dito.
+
+### Kratos
+
+Kratos estava encostado na parede do fundo, longe da mesa, como ficava sempre nas reuniões. Não tinha dito nada desde que entrara. Quando falou, todos se viraram.
+
+**Kratos:**
+
+— Eu fico com elas.
+
+O comandante olhou para ele.
+
+**Kratos:**
+
+— A mãe e a menina. Eu fico com elas. Eu já vi a menina. Ela me perguntou sobre um urso. Eu vi a mãe olhar para mim como se eu fosse o urso.
+
+Deu um passo à frente.
+
+**Kratos:**
+
+— Esse homem caça famílias. Ele disse. Começa pelo pai, depois a mãe, depois o filho. Ele usa um para pegar o outro. Eu conheço esse tipo. Eu já fui esse tipo, antes de ter um filho. Sei como ele pensa, porque eu pensava assim.
+
+A voz não mudou de tom. Continuou grave, lenta, como pedra arrastada.
+
+**Kratos:**
+
+— Um pai que perdeu tudo tem uma coisa que os outros não têm. Sabe o preço exato de uma criança. Eu sei. Eu fico com elas.
+
+O comandante ficou olhando para ele por um tempo.
+
+**Slayer:**
+
+— Fica.
+
+### Como
+
+**Price:**
+
+— Com que ordens?
+
+**Slayer:**
+
+— As de sempre. Ninguém sob a nossa proteção morre.
+
+**Price:**
+
+— Elas estão sob a nossa proteção?
+
+**Slayer:**
+
+— Moram no distrito. Comem do café da frente. A menina compra livro no nosso sebo. Estão.
+
+**Tony:**
+
+— Só para constar, porque alguém vai ter que escrever isso depois: a gente não está dizendo que o Distrito 20 é um país. A gente está dizendo que essas duas são nossas.
+
+**Slayer:**
+
+— É a mesma frase que eu disse, Stark. Com mais palavras.
+
+**Tony:**
+
+— É meu trabalho, mais palavras.
+
+Price voltou ao assunto.
+
+**Price:**
+
+— E se o Mado chegar nelas?
+
+**Slayer:**
+
+— Kratos impede.
+
+**Price:**
+
+— Até onde?
+
+O comandante olhou para Kratos. Kratos olhou de volta.
+
+**Slayer:**
+
+— Até onde precisar. A CCG não é inimiga. O Mado também não é, enquanto for só um homem com um mapa. Se ele for um homem com uma lâmina em cima de uma criança, ele escolheu o que é. Kratos decide no lugar. Eu confio na decisão dele.
+
+**Kratos:**
+
+— Entendido.
+
+**Ghost:**
+
+— E o parceiro? O alto, o Amon.
+
+**Slayer:**
+
+— O Amon não fez nada. Se ele levantar a arma pra elas, mesma regra. Se não levantar, ninguém encosta nele.
+
+### O apartamento
+
+Steve tinha mais uma coisa.
+
+**Steve:**
+
+— O Yoshimura escondeu as duas no andar de cima do café. É o lugar mais seguro que ele tem. Mas se o Mado vier até a rua, o café é o primeiro lugar que ele olha. Temos duzentos e doze apartamentos vagos, metade deles com gente nossa morando do lado. Eu posso oferecer um. Hoje.
+
+**Slayer:**
+
+— Oferece. Não impõe. Elas decidem, com o Yoshimura.
+
+**Steve:**
+
+— Claro.
+
+**Kratos:**
+
+— Eu vou junto.
+
+Steve olhou para ele.
+
+**Kratos:**
+
+— A mãe precisa ver quem vai ficar de guarda. Ninguém aceita guarda que não viu.
+
+### O andar de cima do Anteiku
+
+Foram às nove da noite, pela porta dos fundos. Yoshimura os recebeu na cozinha e subiu a escada na frente.
+
+O quarto pequeno tinha um colchão no chão, uma janela com cortina e uma cadeira. Hinami estava no colchão, lendo a enciclopédia de bichos com uma lanterna. Ryoko estava na cadeira, de casaco ainda.
+
+Quando Kratos entrou, abaixando a cabeça para passar pela porta, Ryoko levantou de uma vez e ficou entre ele e a filha.
+
+Kratos parou. Não deu mais nenhum passo.
+
+**Hinami:**
+
+— Mãe, é o senhor do urso.
+
+**Ryoko:**
+
+— Eu sei quem é.
+
+Steve explicou. O apartamento vago, num prédio da Baluarte, a duas quadras. Gente deles nos apartamentos dos lados. Porta reforçada, janela para o pátio. Sem contrato, sem nome na campainha. Pelo tempo que precisassem.
+
+Ryoko ouviu tudo sem tirar os olhos de Kratos.
+
+**Ryoko:**
+
+— E ele?
+
+**Kratos:**
+
+— Eu fico perto.
+
+**Ryoko:**
+
+— Perto como?
+
+**Kratos:**
+
+— O bastante para ouvir a senhora chamar. Longe o bastante para a senhora não precisar me ver.
+
+Ryoko olhou para ele por muito tempo.
+
+**Ryoko:**
+
+— Por quê? O senhor nem conhece a gente.
+
+Kratos pensou antes de responder. Pareceu escolher entre várias respostas e ficar com a menor.
+
+**Kratos:**
+
+— A sua filha perguntou se o urso não fica com fome no inverno.
+
+Ryoko não entendeu. Ou entendeu tudo. Ficou parada, de pé, entre o homem enorme e a filha, e o corpo dela, que estava retesado desde que ele entrou, foi amolecendo aos poucos.
+
+**Ryoko:**
+
+— A gente fica aqui mais uma noite. O senhor Yoshimura já arrumou o quarto. Amanhã a gente decide.
+
+**Steve:**
+
+— Claro.
+
+**Kratos:**
+
+— Eu fico na rua.
+
+Desceu a escada. Yoshimura acompanhou os dois até a porta dos fundos.
+
+### Na rua
+
+Naquela noite, quem passou pela rua do Anteiku depois da meia-noite viu um homem enorme, careca, de casaco cinza, sentado no degrau da porta do sebo, do outro lado da rua, sem fazer nada. Não lia. Não fumava. Não olhava o celular. Só ficava ali, com as mãos nos joelhos, olhando para a janela de cortina fechada do andar de cima do café.
+
+Às três da manhã, a cortina se mexeu. Uma menina olhou pela fresta. Viu o homem no degrau. Ficou olhando um tempo.
+
+Depois a cortina voltou ao lugar, e não se mexeu mais até de manhã.
+
+<!-- fim do capítulo 44 -->
+
+## Capítulo 45 — Ryoko
+
+### A decisão
+
+Ryoko decidiu na manhã seguinte, às sete, olhando a filha dormir no colchão do quarto pequeno, com a enciclopédia aberta em cima do peito.
+
+Iam para o apartamento da Baluarte. Steve tinha mostrado as fotos no telefone: dois quartos, uma cozinha pequena, uma janela para o pátio com uma árvore. Hinami tinha visto a árvore e perguntado se dava para ler embaixo. Steve disse que sim. Hinami disse que então estava decidido.
+
+Mas antes, Ryoko precisava voltar ao apartamento velho.
+
+**Yoshimura:**
+
+— Não precisa.
+
+**Ryoko:**
+
+— Precisa. Tem uma caixa debaixo da cama. As coisas dele. Os óculos de leitura, o caderno onde ele anotava as palavras novas que a Hinami aprendia, as fotos. É tudo o que sobrou. Se a CCG entrar lá e levar, ela nunca mais vai ver o rosto do pai.
+
+**Yoshimura:**
+
+— Eu posso mandar alguém buscar.
+
+**Ryoko:**
+
+— Ninguém sabe onde está. Ninguém sabe o que é. Eu vou e volto. Meia hora.
+
+Yoshimura não insistiu. Conhecia aquele tom. Era o mesmo dele, muitos anos antes, quando ninguém conseguia convencê-lo de nada.
+
+### Hinami fica
+
+Hinami acordou às oito e encontrou a mãe de casaco.
+
+**Hinami:**
+
+— Aonde você vai?
+
+**Ryoko:**
+
+— Buscar umas coisas no apartamento. Volto antes do almoço. Você fica com a Touka.
+
+**Hinami:**
+
+— Eu quero ir.
+
+**Ryoko:**
+
+— Não.
+
+**Hinami:**
+
+— Mas...
+
+**Ryoko:**
+
+— Hinami.
+
+A menina se calou. Ryoko se ajoelhou na frente dela, pegou o rosto dela com as duas mãos.
+
+**Ryoko:**
+
+— Você sabe o que eu vou buscar?
+
+**Hinami:**
+
+— As coisas do papai.
+
+**Ryoko:**
+
+— Os óculos. E o caderno das suas palavras.
+
+Os olhos de Hinami se encheram d'água.
+
+**Hinami:**
+
+— O caderno das palavras?
+
+**Ryoko:**
+
+— Esse mesmo. Ele anotou até *borboleta*. Você lembra? Você escreveu errado três vezes.
+
+**Hinami:**
+
+— Eu lembro.
+
+**Ryoko:**
+
+— Então espera aqui. Eu trago. Depois você mostra ao Kaneki-kun.
+
+Beijou a testa da filha e desceu. Touka estava na cozinha, de braços cruzados.
+
+**Touka:**
+
+— Meia hora.
+
+**Ryoko:**
+
+— Meia hora.
+
+### O apartamento velho
+
+O prédio ficava no setor norte, a três quadras da loja de tecidos. Era baixo, de quatro andares, com a escada externa enferrujada e caixas de correio tortas na entrada. Ryoko não ia lá havia quase dois meses, desde a noite em que o marido saiu pela porta dizendo que voltava logo e não voltou.
+
+Subiu a escada com a chave na mão.
+
+O corredor do terceiro andar estava vazio. A porta do apartamento estava fechada, como ela tinha deixado. Ninguém tinha arrombado. Ela respirou. Olhou para os lados. Sentiu o cheiro do corredor: poeira, comida dos vizinhos, umidade.
+
+Nada mais.
+
+Entrou.
+
+O apartamento estava igual. O sofá com a manta dobrada. A mesa da cozinha com as duas cadeiras e o banquinho de Hinami. O calendário na parede, ainda no mês em que tudo tinha acabado. Ryoko não olhou para nada disso. Foi direto ao quarto, ajoelhou e puxou a caixa de debaixo da cama.
+
+Abriu.
+
+Os óculos estavam lá. O caderno também, de capa verde, com a letra do marido na primeira página: *Palavras da Hinami*. E as fotos, num envelope. Ryoko não abriu o envelope. Sabia que, se abrisse, não ia conseguir levantar.
+
+Pôs tudo numa sacola. Levantou.
+
+E sentiu o cheiro.
+
+### O cheiro
+
+Era ele.
+
+O marido. Forte, claro, inconfundível. Entrando pela porta da sala, que ela tinha deixado encostada. Misturado com metal frio.
+
+Ryoko ficou parada no meio do quarto com a sacola apertada contra o peito. O corpo inteiro quis correr para a porta, para o cheiro, para ele. A cabeça sabia. A cabeça sabia exatamente o que era.
+
+Uma voz, da sala. Calma, educada, quase alegre.
+
+**Mado:**
+
+— Ele também gostava deste apartamento. Dava para ver. Quem cuida tanto de um lugar tão pequeno é porque ama o que tem dentro.
+
+Ryoko não respondeu.
+
+**Mado:**
+
+— Pode sair do quarto, senhora Fueguchi. Eu prefiro olhar para quem eu estou conversando.
+
+Ela saiu. Devagar.
+
+Mado estava de pé na sala, perto da mesa da cozinha. O casaco comprido, as luvas, o cabelo branco despenteado. Os olhos grandes, esbugalhados, fixos nela com uma atenção total. A maleta prateada estava aberta no chão. O que tinha saído de dentro estava na mão dele.
+
+Ryoko reconheceu. Claro que reconheceu. Era o kagune do marido. Dobrado, endurecido, transformado numa lâmina longa e branca que se mexia de leve na ponta, como uma coisa viva. O cheiro dele saía daquilo. O cheiro inteiro dele.
+
+**Mado:**
+
+— Uma boa peça. Firme, leve, obediente. A senhora deve se orgulhar.
+
+### O que Ryoko pediu
+
+Ryoko não atacou. Sabia que não ia ganhar. Tinha comido pouco nas últimas semanas, sempre pouco, para sobrar para a filha. O kagune dela, que já não era forte, estava fraco. E o homem na frente dela tinha matado o marido, que era mais forte do que ela.
+
+Pôs a sacola no chão, devagar.
+
+**Ryoko:**
+
+— Eu tenho uma filha.
+
+**Mado:**
+
+— Eu sei. Ela me viu na rua, anteontem. Ela reconheceu o pai.
+
+**Ryoko:**
+
+— Ela tem doze anos. Ela nunca machucou ninguém. Ela lê livros de bichos e aprende três kanjis por semana. Ela não sabe nem caçar. Eu nunca ensinei.
+
+**Mado:**
+
+— Ainda.
+
+**Ryoko:**
+
+— Nunca. Eu nunca vou ensinar. A gente come o que o café dá. Ninguém morre por nossa causa. Ninguém. Eu juro.
+
+Mado inclinou a cabeça.
+
+**Mado:**
+
+— A senhora acredita nisso. Eu vejo que acredita. Mas sabe o que eu aprendi em trinta anos, senhora Fueguchi? Que os pais sempre acreditam. É o que os torna tão fáceis de achar.
+
+Ergueu a lâmina.
+
+**Ryoko:**
+
+— Por favor. Faz o que quiser comigo. Mas deixa ela. Deixa ela crescer. Por favor.
+
+**Mado:**
+
+— A senhora vai ver que é melhor assim. Ela vai crescer sem ter que fazer o que a senhora fez. Sem ter que pedir.
+
+### A porta
+
+A porta do apartamento não abriu. Saiu do batente.
+
+Saiu inteira, com as dobradiças, com a fechadura, com um pedaço da parede, e voou pela sala até bater na parede da cozinha. O calendário caiu.
+
+Mado se virou.
+
+No vão onde a porta estava, havia um homem que mal cabia no vão. Careca, de barba cheia, casaco cinza esticado nos ombros. Tinha os punhos fechados ao lado do corpo. Não tinha arma nenhuma.
+
+Respirava devagar, como quem subiu três andares sem pressa.
+
+**Kratos:**
+
+— Afaste-se dela.
+
+Mado olhou para ele de cima a baixo, sem medo, com curiosidade. Farejou o ar.
+
+**Mado:**
+
+— Humano.
+
+**Kratos:**
+
+— Afaste-se dela.
+
+**Mado:**
+
+— Interessante. Um humano que defende ghoul. Eu não vejo isso há muito tempo. Você é da família dela?
+
+**Kratos:**
+
+— Não.
+
+**Mado:**
+
+— Então é o quê?
+
+Kratos entrou na sala. O piso rangeu sob o peso dele. Parou entre Mado e Ryoko, de frente para a lâmina branca, a meio metro da ponta.
+
+**Kratos:**
+
+— Sou quem está entre vocês dois.
+
+Atrás dele, Ryoko caiu de joelhos, a sacola com os óculos e o caderno apertada contra o peito.
+
+E Mado sorriu, com todos os dentes, e apertou o cabo da quinque.
+
+<!-- fim do capítulo 45 -->
+
+## Capítulo 46 — Kratos
+
+### Meio metro
+
+A lâmina branca veio de baixo para cima, rápida, curvando no ar como um chicote que tinha aprendido a pensar.
+
+Kratos não recuou. Levantou a mão esquerda e fechou.
+
+A lâmina parou.
+
+Parou dentro da mão dele, presa entre os dedos grossos, a ponta a um palmo do queixo. Tremia, tentando continuar o movimento, como um bicho que alguém segura pela nuca. Um fio fino de sangue escorreu do punho de Kratos até o cotovelo. Ele não olhou para o sangue.
+
+Mado olhou. Pela primeira vez desde que entrara no apartamento, o sorriso sumiu.
+
+**Mado:**
+
+— Isso não é possível.
+
+**Kratos:**
+
+— Já vi muita coisa que não era possível.
+
+Atrás dele, sem tirar os olhos de Mado, falou para Ryoko.
+
+**Kratos:**
+
+— Vá.
+
+Ryoko não se mexeu.
+
+**Kratos:**
+
+— Pegue o que veio buscar e vá. Desça pela escada de trás. Tem um homem de máscara lá embaixo. Ele leva a senhora de volta.
+
+**Ryoko:**
+
+— E o senhor?
+
+**Kratos:**
+
+— Eu conheço o caminho.
+
+Ryoko levantou. Abraçou a sacola. Passou por trás de Kratos, rente à parede, sem olhar para a lâmina que tinha o cheiro do marido. Na porta arrancada, parou um segundo.
+
+**Ryoko:**
+
+— Obrigada.
+
+E desceu.
+
+### Dois homens
+
+Ficaram os dois na sala. A lâmina ainda presa na mão de Kratos. Mado ainda segurando o cabo.
+
+Mado foi o primeiro a falar. A voz tinha voltado ao tom de antes, educado, curioso, mas os olhos não. Os olhos faziam contas.
+
+**Mado:**
+
+— Você não é ghoul. Eu sentiria. E não é um humano comum. Nenhum humano comum segura uma quinque com a mão. Quem é você?
+
+**Kratos:**
+
+— Ninguém que você precise conhecer.
+
+**Mado:**
+
+— Ah, mas eu preciso. Você sabe o que acabou de fazer? Você deixou uma ghoul adulta fugir. Ela vai voltar para a filha. A filha vai crescer. Um dia, vai comer alguém. Talvez alguém que você ama. E você vai lembrar deste dia.
+
+**Kratos:**
+
+— Talvez.
+
+**Mado:**
+
+— Talvez?
+
+**Kratos:**
+
+— Talvez cresça. Talvez coma alguém. Talvez não. Você não sabe. Eu também não. A diferença é que eu não mato uma criança pelo que eu não sei.
+
+Mado puxou o cabo. A lâmina não saiu da mão de Kratos.
+
+**Mado:**
+
+— A minha mulher foi morta por um deles. A minha filha cresceu sem mãe. Ninguém perguntou ao ghoul se ele tinha família antes de comer a minha.
+
+**Kratos:**
+
+— E então você decidiu caçar famílias.
+
+**Mado:**
+
+— Eu decidi que família não é desculpa.
+
+Kratos olhou para ele. Um olhar longo, sem raiva, que Mado, que já tinha olhado nos olhos de centenas de criaturas que queriam matá-lo, não soube ler.
+
+**Kratos:**
+
+— Eu perdi uma família também. Mulher e filha. Há muito tempo.
+
+**Mado:**
+
+— E não quis vingança?
+
+**Kratos:**
+
+— Quis. Tive. Matei tudo o que estava no caminho. Deuses. Monstros. Gente que não tinha nada a ver com aquilo. Muitos. Não sobrou ninguém para matar. E elas continuaram mortas.
+
+Ninguém disse nada por um tempo. Do lado de fora, na rua, um carro passou.
+
+**Kratos:**
+
+— Depois eu tive outro filho. E aprendi que um pai que caça os filhos dos outros não protege o dele. Só ensina ao dele como se caça.
+
+### O que Mado entendeu
+
+Mado sorriu de novo. Mas era um sorriso diferente. Cansado. Quase triste.
+
+**Mado:**
+
+— Você fala como um homem que se arrependeu.
+
+**Kratos:**
+
+— Falo como um homem que aprendeu tarde.
+
+**Mado:**
+
+— Eu não tenho tempo de aprender tarde. Eu tenho uma filha que está na academia, que vai ser investigadora, que vai sair para as ruas daqui a um ano e encontrar uma dessas coisas que você deixou crescer. Eu prefiro limpar a rua antes que ela chegue.
+
+**Kratos:**
+
+— Então limpe a rua dos que matam. Esta mulher não matou.
+
+**Mado:**
+
+— Ainda.
+
+**Kratos:**
+
+— Você repete muito essa palavra.
+
+### A escada
+
+Passos na escada. Rápidos, pesados. Uma voz grave, chamando.
+
+**Amon:**
+
+— Mado-san!
+
+Kratos soltou a lâmina.
+
+Ela voltou para Mado como um elástico, e ele cambaleou um passo para trás, a lâmina se dobrando de volta para dentro do cabo. Kratos não aproveitou. Não avançou. Só ficou onde estava, com a mão ferida aberta ao lado do corpo, pingando no chão do apartamento dos Fueguchi.
+
+Amon apareceu no vão da porta arrancada. Alto, moreno, de casaco, com a própria maleta na mão e o rosto suado. Viu Mado. Viu o homem enorme. Viu a porta no chão da cozinha. Ficou parado.
+
+**Amon:**
+
+— Mado-san, o senhor está...
+
+**Mado:**
+
+— Estou bem, Amon-kun.
+
+Amon olhou para Kratos. Kratos olhou para Amon.
+
+Foi um segundo. Amon ia lembrar daquele segundo por muito tempo. O homem enorme não estava com medo. Não estava com raiva. Olhava para ele como se o conhecesse, ou como se conhecesse alguém parecido com ele, de outro tempo.
+
+**Kratos:**
+
+— Seu parceiro está vivo. Leve-o para casa.
+
+E passou por Amon, no vão da porta, sem encostar nele, sem pressa. Desceu a escada. Os degraus de metal gemiam sob cada passo.
+
+Amon não o seguiu. Depois, no relatório, não soube explicar por quê.
+
+### Na rua
+
+Ghost estava no beco atrás do prédio, com Ryoko. Ela segurava a sacola com as duas mãos e tremia inteira. Quando Kratos apareceu na esquina, Ghost viu o sangue na mão dele.
+
+**Ghost:**
+
+— Feio?
+
+**Kratos:**
+
+— Não.
+
+**Ghost:**
+
+— Você deixou ele vivo.
+
+**Kratos:**
+
+— Ele estava com a lâmina em cima da mãe. Agora não está. Hoje, é suficiente.
+
+**Ghost:**
+
+— E amanhã?
+
+Kratos não respondeu. Olhou para trás, para o prédio baixo de escada enferrujada.
+
+**Kratos:**
+
+— Amanhã ele vai atrás da menina. Ele não sabe fazer outra coisa.
+
+### A noite
+
+Ryoko voltou ao Anteiku pela porta dos fundos às duas da tarde. Subiu a escada. Abraçou a filha. Abriu a sacola. Hinami viu os óculos do pai e o caderno verde com a letra dele, *Palavras da Hinami*, e ficou um tempo enorme sem dizer nada, passando o dedo pela capa. Depois abriu. Encontrou *borboleta*, escrita três vezes errado, e riu e chorou ao mesmo tempo.
+
+Kratos voltou para o degrau do sebo. A mão já tinha sido enfaixada por Ratchet, que reclamou durante quinze minutos sobre deuses que seguravam armas com a mão como se fosse um esporte. Sentou e ficou olhando para a janela do andar de cima do Anteiku.
+
+O apartamento novo, da Baluarte, ficou para o dia seguinte. Ryoko estava cansada demais. Hinami não queria largar o caderno.
+
+Às onze e meia da noite, Hinami acordou.
+
+Não sabia o que a tinha acordado. Ficou deitada no escuro, ao lado da mãe, que dormia de casaco, com a respiração pesada de quem não dormia havia dias.
+
+E então sentiu.
+
+O cheiro do pai. Entrando pela fresta da janela. Fraco, distante, vindo de algum lugar da cidade, perto da água. Chamando.
+
+Hinami olhou para a mãe dormindo. Olhou para o caderno verde no travesseiro. Pensou que, se o pai estava lá fora, em algum lugar, ela não podia deixar que ele ficasse sozinho. Não de novo.
+
+Levantou sem fazer barulho. Calçou os sapatos. Abriu a janela.
+
+### Do outro lado da rua
+
+No degrau do sebo, Kratos viu a janela abrir.
+
+Viu a menina sair pelo parapeito, descer pela calha com a agilidade de quem tinha nascido para aquilo, pular os dois últimos metros e cair de pé na calçada sem nenhum som. Viu ela parar no meio da rua, de nariz levantado, farejando. Viu ela virar na direção do rio e começar a correr.
+
+Kratos levantou.
+
+**Kratos:**
+
+— JARVIS. Acorde o café.
+
+**JARVIS:**
+
+— Já estou, senhor. A senhorita Kirishima está atendendo o telefone agora.
+
+Do quarto de cima do Anteiku, um grito. Ryoko. Depois passos na escada, a porta da frente abrindo com força. Touka saiu para a rua de pijama, os olhos já pretos e vermelhos. Kaneki, logo atrás, de casaco por cima da camiseta, com uma coisa preta na mão: a máscara de couro que Uta tinha entregado naquela tarde, com o olho único e o zíper na boca.
+
+Os três se olharam no meio da rua: o homem enorme, a moça de pijama, o rapaz com a máscara na mão.
+
+**Touka:**
+
+— O rio.
+
+**Kratos:**
+
+— O rio.
+
+Ninguém disse mais nada. Os três correram.
+
+<!-- fim do capítulo 46 -->
+
+## Capítulo 47 — O fim de Kureo Mado
+
+### Debaixo da ponte
+
+O cheiro vinha de baixo da ponte da avenida, na margem do rio, no mesmo trecho de concreto e mato onde Ghost corria toda noite e onde os ghouls do distrito caçavam quando não tinham outra escolha.
+
+Mado tinha cravado a lâmina branca no chão, entre duas pedras, como uma bandeira. Ela se mexia de leve na ponta. O vento do rio levava o cheiro para a cidade inteira.
+
+Ele estava sentado num bloco de concreto, a alguns metros, de casaco, as mãos nos joelhos. Ao lado dele, no chão, a segunda maleta, ainda fechada.
+
+Amon estava de pé atrás dele, na sombra do pilar da ponte. Não queria estar ali. Tinha dito isso, no carro, duas vezes. Mado tinha respondido que ele não precisava fazer nada. Só olhar.
+
+**Amon:**
+
+— Ela é uma criança, Mado-san.
+
+**Mado:**
+
+— Você já disse.
+
+**Amon:**
+
+— E o homem do apartamento? Se ele vier?
+
+**Mado:**
+
+— Se ele vier, eu finalmente vou saber o que ele é.
+
+Hinami apareceu às onze e quarenta e oito, correndo pelo caminho da margem, descalça, de pijama, com os sapatos na mão porque tinha perdido um no caminho e tinha voltado para buscar e depois tinha desistido de calçar.
+
+Parou a dez metros da lâmina. Ficou olhando.
+
+**Hinami:**
+
+— Papai?
+
+### A armadilha
+
+Mado se levantou devagar.
+
+**Mado:**
+
+— Boa noite, mocinha.
+
+Hinami olhou para ele. Para o cabelo branco. Para os olhos grandes. Para a lâmina branca cravada no chão, que tinha o cheiro inteiro do pai e não era o pai.
+
+Entendeu.
+
+O rosto dela mudou de uma vez. Não foi medo. Foi uma coisa pior que medo, que Amon, na sombra do pilar, nunca ia esquecer: o rosto de uma criança entendendo uma coisa que nenhuma criança devia entender.
+
+**Hinami:**
+
+— O senhor fez isso com ele.
+
+**Mado:**
+
+— Eu fiz.
+
+Puxou a lâmina do chão. Ela se dobrou na mão dele, obediente.
+
+**Mado:**
+
+— Não precisa ter medo. Vai ser rápido. Muito mais rápido do que a vida que você teria.
+
+Hinami não correu. Ficou parada, os sapatos na mão, olhando para a lâmina que tinha sido o pai.
+
+### Touka
+
+A asa de fogo veio do alto da ponte.
+
+Touka caiu entre Hinami e Mado com o kagune aberto, os projéteis já disparando antes de os pés tocarem o chão. Mado girou a lâmina branca e aparou a maior parte. Dois o acertaram no ombro. Ele recuou um passo, rindo.
+
+**Mado:**
+
+— Ah. O coelho.
+
+Touka não respondeu. Estava de pijama, descalça, com uma máscara de coelho amarrada de qualquer jeito no rosto, e tremia inteira de raiva.
+
+**Touka:**
+
+— Hinami. Corre.
+
+**Hinami:**
+
+— Touka-san...
+
+**Touka:**
+
+— Corre!
+
+Atrás deles, no caminho da margem, outra figura chegou correndo. Um rapaz magro, de casaco, com uma máscara de couro preto cobrindo o rosto: um olho só aberto, uma fileira de dentes desenhada sobre um zíper fechado no lugar da boca.
+
+Amon saiu da sombra do pilar. A mão foi à maleta.
+
+### Kaneki e Amon
+
+Kaneki viu Amon antes de Amon terminar de abrir a maleta. Correu para ele. Não pensou. Não sabia o que ia fazer quando chegasse. Só sabia que, se aquele homem entrasse na luta entre Touka e Mado, Touka morria.
+
+A quinque de Amon era um bastão longo, escuro, pesado. Amon girou com força e técnica, e Kaneki sentiu o primeiro golpe nas costelas como uma batida de carro. Rolou no chão. Levantou. Sentiu a coisa nas costas acordar.
+
+Dessa vez, ela não voltou a dormir.
+
+O kagune saiu como tinha saído no túnel: vermelho, vivo, em tentáculos que se mexiam sozinhos e que ele mal controlava. Amon recuou dois passos. Olhou para aquilo com uma expressão que não era só medo. Era espanto.
+
+Lutaram. Kaneki não sabia lutar. Amon sabia muito. Mas Kaneki era mais forte, mais rápido, e não se cansava, e cada golpe de Amon que acertava fechava em segundos. Em algum momento, Kaneki derrubou o bastão da mão dele. Em outro, Amon estava no chão, de costas, e Kaneki estava em cima, com os tentáculos erguidos no ar como quatro lanças.
+
+Amon olhou para ele. Para o olho único, vermelho, pela abertura da máscara.
+
+Esperou.
+
+Kaneki não desceu as lanças.
+
+**Kaneki:**
+
+— Eu não quero matar ninguém.
+
+A voz saiu abafada pela máscara. Tremia.
+
+**Kaneki:**
+
+— Eu não quero que você mate ninguém. Por favor. Vai embora. Vai embora daqui.
+
+Amon ficou olhando. Os tentáculos recuaram devagar, para dentro das costas do rapaz, como se tivessem vergonha. Kaneki levantou de cima dele e correu de volta, na direção da ponte.
+
+Amon ficou deitado no concreto, sem conseguir se mexer. Não porque estivesse ferido. Porque nada do que ele sabia sobre ghouls servia para explicar o que tinha acabado de acontecer.
+
+### Hinami
+
+Do outro lado, debaixo da ponte, Touka estava perdendo.
+
+Mado tinha aberto a segunda maleta. A segunda quinque era diferente da primeira, curta, cheia de lâminas pequenas, e ele usava as duas juntas com uma precisão que Touka não conseguia acompanhar. Ela tinha comido de Kaneki na igreja, uma semana antes. Não tinha comido nada desde então. As asas começavam a falhar.
+
+Um golpe a jogou contra o pilar. Ela caiu. Tentou levantar. Não conseguiu.
+
+Mado parou na frente dela. Ergueu a lâmina branca.
+
+**Mado:**
+
+— Coelhos são rápidos. Mas sempre param para respirar.
+
+E então alguma coisa o acertou de lado.
+
+Não era Touka. Era Hinami.
+
+Hinami, que não tinha corrido. Hinami, que tinha ficado parada no caminho da margem, com os sapatos na mão, olhando a lâmina do pai bater na única pessoa que tinha mandado ela fugir. Das costas dela tinha saído uma coisa que ninguém tinha ensinado a ela: um kagune largo, curvo, em forma de pétalas, que Amon, se estivesse olhando, teria reconhecido. Era parecido com a lâmina branca. Era do pai. E era da mãe. Era dela.
+
+Mado voou contra o pilar oposto. As duas quinques caíram da mão dele.
+
+Hinami ficou de pé, no meio do concreto, com as pétalas abertas atrás dela, ofegando. Olhava para Mado caído. Para o sangue que escorria da testa dele, da boca, do lado do corpo, onde as pétalas tinham entrado.
+
+Mado tentou levantar. Não conseguiu. Ficou de joelhos, as mãos no chão.
+
+Hinami deu um passo na direção dele. Depois parou.
+
+**Hinami:**
+
+— Não.
+
+Ninguém tinha perguntado nada. Ela disse assim mesmo.
+
+**Hinami:**
+
+— Eu não vou. Eu não sou o senhor.
+
+As pétalas recuaram para dentro das costas dela. Ela virou e correu até Touka, que estava encostada no pilar, e se ajoelhou do lado dela, chorando.
+
+### O fim
+
+Mado ficou de joelhos no concreto. Olhou para as duas meninas. Olhou para a lâmina branca, caída a um metro da mão dele.
+
+Esticou o braço.
+
+Ninguém viu de onde Kratos veio. Ele estava na margem desde o começo, no escuro, do outro lado do pilar. Tinha visto tudo. Tinha visto a menina correr e não correr. Tinha visto a moça das asas lutar e cair. Tinha visto o rapaz da máscara poupar o investigador. Tinha visto a menina parar.
+
+Tinha esperado, porque eles estavam ganhando sozinhos.
+
+Agora Mado estava com a mão na lâmina, e a lâmina estava levantando, e a menina estava de costas.
+
+Kratos pisou na lâmina.
+
+Mado olhou para cima. Viu o homem do apartamento. Viu os olhos dele.
+
+**Mado:**
+
+— Você.
+
+**Kratos:**
+
+— Eu avisei.
+
+**Mado:**
+
+— Ela vai crescer.
+
+**Kratos:**
+
+— Vai.
+
+Foi rápido. Não houve luta. Mado não teve tempo de entender e não sentiu nada depois do primeiro instante. Quando Kratos se endireitou, o investigador da CCG estava deitado de lado no concreto, de olhos abertos para o rio, imóvel, com a mão ainda estendida na direção da lâmina branca que tinha sido de outro pai.
+
+### Não olhe
+
+Hinami tinha virado a cabeça com o barulho. Kratos atravessou o concreto em três passos e se ajoelhou na frente dela, tapando a visão com o corpo inteiro.
+
+**Kratos:**
+
+— Não olhe.
+
+**Hinami:**
+
+— O senhor...
+
+**Kratos:**
+
+— Eu sei. Não olhe. Olhe para mim.
+
+Hinami olhou. Para o rosto enorme, careca, de barba. Para os olhos, que não estavam bravos.
+
+**Kratos:**
+
+— Você parou. Você teve o poder de terminar e parou. Isso foi seu. Isso ninguém tira de você. O resto é meu. Não é seu. Entendeu?
+
+Hinami não respondeu. Fez que sim, chorando.
+
+Kratos pegou a lâmina branca do chão, com cuidado, pelo cabo. Olhou para ela um momento. Depois entregou para Touka.
+
+**Kratos:**
+
+— É do pai dela. Ela decide o que fazer, quando puder decidir.
+
+Touka pegou com as mãos tremendo.
+
+### Amon
+
+Amon chegou correndo pelo caminho da margem, mancando, com o bastão na mão.
+
+Viu Touka no chão, com a máscara de coelho torta. Viu a menina de pijama. Viu o rapaz da máscara de couro, parado a alguns metros, ofegando. Viu o homem enorme, careca, de casaco cinza, de pé entre todos eles.
+
+E viu Mado, deitado de lado no concreto, de olhos abertos para o rio.
+
+Parou.
+
+O homem enorme olhou para ele. Era o mesmo olhar do apartamento. Sem medo, sem raiva. Como se o conhecesse.
+
+Amon levantou o bastão. Não sabia por quê. Não ia conseguir fazer nada com aquilo. Sabia disso. Levantou assim mesmo.
+
+O homem não se mexeu.
+
+**Kratos:**
+
+— Ele ia matar uma criança.
+
+Amon não respondeu. O bastão tremia na mão dele.
+
+**Kratos:**
+
+— Eu não vou lutar com você. Você não fez nada. Vá para perto dele. Ele não devia ficar sozinho.
+
+Pegou a menina no colo. Ela se agarrou ao pescoço dele. Touka levantou, apoiada em Kaneki, a lâmina branca enrolada no casaco dele. Os quatro foram embora pelo caminho da margem, na direção da cidade, sem pressa, e ninguém olhou para trás.
+
+Amon largou o bastão. Andou até Mado. Ajoelhou no concreto ao lado dele.
+
+Fechou os olhos do parceiro com a mão.
+
+Ficou ali, de joelhos, debaixo da ponte, até as sirenes chegarem.
+
+<!-- fim do capítulo 47 -->
+
+## Capítulo 48 — O investigador solitário
+
+### O relatório
+
+Amon escreveu o relatório três vezes.
+
+A primeira versão tinha onze páginas. Descrevia tudo: o apartamento do setor norte, a porta arrancada do batente, o homem enorme segurando a quinque de Mado com a mão nua. A ponte. A menina. A moça das asas de fogo e a máscara de coelho. O rapaz da máscara de couro, de olho único, que o tinha derrubado e poupado. E o homem enorme outra vez, de pé no concreto, dizendo que Mado ia matar uma criança.
+
+O chefe do escritório leu, disse "bem" três vezes, e devolveu.
+
+**Chefe:**
+
+— Bem. Amon-kun. Bem. Você está me dizendo que um humano matou o investigador Mado com as mãos.
+
+**Amon:**
+
+— Estou dizendo que ele não tinha kagune. Os olhos não mudaram. O cheiro... eu não sinto cheiro como eles, mas ele não reagiu como um deles. Ele segurou a quinque com a mão. Sangrou. O sangue era vermelho comum.
+
+**Chefe:**
+
+— Bem. Existem ghouls de classificação alta que controlam o kagune muito bem. Que conseguem não mostrar os olhos. Você está cansado. Perdeu um parceiro. Ninguém espera que...
+
+**Amon:**
+
+— Eu sei o que eu vi.
+
+O chefe ficou olhando para ele por cima dos óculos.
+
+**Chefe:**
+
+— Bem. Reescreva.
+
+A segunda versão tinha seis páginas. Amon tirou as frases que o chefe tinha sublinhado em vermelho, mas não mudou nenhum fato. O chefe devolveu de novo.
+
+A terceira versão foi aceita. Classificava o assassino de Mado como "indivíduo de grande porte, não identificado, possível ghoul de classe S com controle avançado de sinais externos". Classificava o rapaz da máscara de couro como "ghoul juvenil, kagune do tipo rinkaku, codinome provisório Olho Único". A menina e a moça das asas entravam como "fêmea juvenil do caso Fueguchi" e "ghoul do tipo ukaku, máscara de coelho". Não havia nada sobre o apartamento. Não havia nada sobre a frase do homem enorme.
+
+Amon assinou. Depois foi ao banheiro do escritório e ficou cinco minutos com as mãos apoiadas na pia, olhando para a água escorrendo.
+
+### A mesa de Mado
+
+A mesa de Mado ficou como estava por uma semana. Ninguém teve coragem de mexer.
+
+A xícara de chá frio. O caderno de capa preta com a letra pequena e apertada. A maleta prateada vazia, encostada no pé da cadeira. O mapa do distrito na parede, com os alfinetes. Os vermelhos, juntos no setor norte. Os verdes, nos cinquenta prédios, esquecidos.
+
+Amon sentava na mesa dele, do outro lado da sala, e olhava para a mesa vazia.
+
+Kusaba trouxe um café num dos dias. Pôs na mesa de Amon sem dizer nada e ficou parado do lado, desconfortável.
+
+**Kusaba:**
+
+— Eu sinto muito, Amon-san.
+
+**Amon:**
+
+— Obrigado.
+
+**Kusaba:**
+
+— Ele era... ele era o melhor de nós. Todo mundo diz.
+
+**Amon:**
+
+— Era.
+
+**Kusaba:**
+
+— Você vai pegar o caso? O do grandão?
+
+Amon olhou para ele.
+
+**Amon:**
+
+— O caso foi para o escritório central. O chefe disse que eu estou emocionalmente envolvido.
+
+**Kusaba:**
+
+— E está?
+
+Amon não respondeu. Bebeu o café, que estava doce demais, e Kusaba foi embora.
+
+### O funeral
+
+O funeral foi numa quinta-feira de chuva fina. Muitos investigadores de terno preto, guarda-chuvas pretos, flores brancas. Um diretor da sede central disse algumas palavras sobre dedicação e sacrifício. Ninguém falou da maleta. Ninguém falou do sorriso.
+
+Na primeira fila, uma moça loira, de cabelo comprido preso, de terno preto, sentava muito reta, sem chorar. Tinha os olhos do pai, grandes, mas sem nada do brilho de pássaro. Olhava para o retrato sobre o caixão com uma fixidez que Amon reconheceu, porque era a mesma dele.
+
+Akira Mado. Amon sabia o nome. Nunca tinha falado com ela.
+
+No fim, quando as pessoas começaram a ir embora debaixo dos guarda-chuvas, Amon ficou parado no fundo da sala, olhando para ela. Pensou em ir até lá. Pensou no que diria. Pensou que teria de dizer *eu estava lá*. Que teria de dizer *eu não consegui*. Que teria de dizer *um homem que não era ghoul matou o seu pai porque o seu pai ia matar uma criança*, e que essa frase não estava em nenhum relatório e ele não sabia se era verdade.
+
+Não foi.
+
+Akira saiu pela porta lateral, sozinha, sem guarda-chuva.
+
+### O que Amon acreditava
+
+À noite, Amon voltou à ponte.
+
+Não sabia por quê. A fita amarela já tinha sido retirada. O concreto tinha sido lavado. A margem estava como sempre, mato e pedra e o barulho do rio. Ele sentou no mesmo bloco onde Mado tinha sentado, de casaco, as mãos nos joelhos.
+
+Pensou no orfanato. No padre. Em como tinha aprendido, aos quatorze anos, que a pessoa que te dá comida e cama pode ser o monstro. Em como tinha passado a vida inteira, desde então, separando o mundo em dois: os que precisam ser protegidos e os que precisam ser contidos. A CCG tinha dado nome a essa separação. Tinha dado uma arma. Tinha dado um parceiro que pensava igual.
+
+E agora o parceiro estava morto, e quem tinha matado era um homem que defendia ghouls, e quem tinha poupado Amon era um ghoul que pedia por favor.
+
+Amon não mudou de ideia naquela noite. Continuava acreditando que a CCG existia por um motivo. Que havia ghouls que matavam e precisavam ser parados. Que o trabalho dele era bom.
+
+Mas pela primeira vez desde o orfanato, não sabia mais exatamente onde passava a linha.
+
+### O que a Baluarte viu
+
+Do outro lado do rio, no telhado de um depósito, Ghost estava deitado de bruços, olhando pela luneta.
+
+**Ghost:**
+
+— Ele voltou à ponte.
+
+**Price (rádio):**
+
+— Sozinho?
+
+**Ghost:**
+
+— Sozinho. Sentado onde o Mado sentou. Faz quarenta minutos que não se mexe.
+
+**Price (rádio):**
+
+— Arma?
+
+**Ghost:**
+
+— A maleta está no carro. Ele nem trouxe.
+
+Silêncio no rádio.
+
+**Price (rádio):**
+
+— O Kratos quer saber se ele está bem.
+
+**Ghost:**
+
+— O Kratos quer saber se ele está bem?
+
+**Price (rádio):**
+
+— Palavras dele.
+
+Ghost ficou olhando para o homem sentado no bloco de concreto.
+
+**Ghost:**
+
+— Não está. Mas vai ficar de pé. Tem cara disso.
+
+### No andar de cima do sebo
+
+No escritório do andar de cima do sebo, o comandante leu o relatório da 141 daquela noite inteiro, em pé, ao lado da janela. Leu também a cópia do relatório de Amon que o JARVIS tinha tirado do sistema da CCG. As três versões. Com as frases sublinhadas em vermelho.
+
+**Tony:**
+
+— Ele contou a verdade na primeira. Os chefes mandaram tirar.
+
+**Slayer:**
+
+— Eu vi.
+
+**Tony:**
+
+— A CCG agora está procurando um ghoul de classe S muito grande e muito educado. Pode ser útil. Ninguém vai procurar um humano.
+
+**Slayer:**
+
+— Ele não está procurando um ghoul.
+
+Pôs o relatório na mesa.
+
+**Slayer:**
+
+— O parceiro dele estava errado. Morreu errado. O garoto não sabia, e não foi culpa dele. Ninguém aqui vai tratar esse homem como se fosse o Mado.
+
+**Tony:**
+
+— Ninguém estava pensando em tratar.
+
+**Slayer:**
+
+— Eu sei. Estou dizendo pra ficar dito.
+
+Olhou pela janela. Do outro lado da rua, o Anteiku estava fechado, com a luz do andar de cima acesa. Ryoko e Hinami ainda estavam lá. Iam para o apartamento novo no dia seguinte.
+
+**Slayer:**
+
+— JARVIS. Onde ele mora?
+
+**JARVIS:**
+
+— O investigador Amon, senhor? Num apartamento de um quarto no décimo nono distrito. Vive sozinho. Corre toda manhã às cinco e meia, no parque do bairro.
+
+**Slayer:**
+
+— Cinco e meia.
+
+**Tony:**
+
+— Você vai lá?
+
+**Slayer:**
+
+— Vou conversar com ele.
+
+**Tony:**
+
+— Às cinco e meia da manhã.
+
+**Slayer:**
+
+— Ele vai estar acordado. Gente como ele não dorme essa semana.
+
+<!-- fim do capítulo 48 -->
+
+## Capítulo 49 — Uma conversa com Slayer
+
+### O parque
+
+O parque do décimo nono distrito, às cinco e vinte da manhã, tinha três coisas: um senhor fazendo alongamento ao lado de um banco, um gato dormindo dentro de um vaso de concreto e uma névoa baixa que ainda não tinha decidido se ia virar garoa.
+
+Slayer chegou a pé. Casaco escuro, mãos nos bolsos, sem pressa. Sentou no banco que ficava na curva da pista de corrida, onde qualquer um que desse a volta inteira teria de passar duas vezes.
+
+Às cinco e trinta e dois, Kotaro Amon passou pela primeira vez.
+
+Corria do jeito que tinha sido ensinado a correr: passada curta, ombros soltos, respiração contada. Usava agasalho cinza e uma faixa no punho direito. Os olhos estavam vermelhos de quem não tinha dormido, mas o ritmo não tinha caído nem um pouco. Viu o homem no banco, registrou o homem no banco e continuou.
+
+Na segunda volta, diminuiu.
+
+Na terceira, parou a dez passos do banco, com as mãos nos joelhos, e ficou olhando.
+
+**Amon:**
+
+— O senhor estava aqui há quinze minutos.
+
+**Slayer:**
+
+— Dezesseis.
+
+**Amon:**
+
+— E não está correndo.
+
+**Slayer:**
+
+— Não. Vim falar com você.
+
+Amon endireitou o corpo. A mão direita foi, por reflexo, para onde ficaria a maleta. Não havia maleta. Era um investigador de folga, num parque, às cinco e meia, de agasalho.
+
+**Amon:**
+
+— Quem é o senhor?
+
+**Slayer:**
+
+— Meu nome é Slayer. O homem que estava embaixo da ponte naquela noite trabalha comigo.
+
+O senhor do alongamento terminou de se alongar e foi embora. O gato não acordou.
+
+Amon não se mexeu. Ficou um tempo comprido parado na pista, com o peito ainda subindo e descendo, olhando para o homem do banco como quem tenta decidir se aquilo era uma confissão, uma ameaça ou uma piada.
+
+**Amon:**
+
+— O senhor está me dizendo isso.
+
+**Slayer:**
+
+— Estou.
+
+**Amon:**
+
+— A mim. Um investigador da CCG.
+
+**Slayer:**
+
+— A você. Por isso vim a pé, sentei num banco aberto e esperei você passar três vezes. Se quiser me prender, vai precisar de reforço, e eu não vou fugir enquanto você liga. Mas eu preferia conversar primeiro.
+
+Amon olhou em volta. O parque estava vazio. Não havia ninguém nas árvores, ninguém nos carros estacionados, ninguém atrás dele. Ou havia, e ele não conseguia ver, o que era pior.
+
+Sentou na outra ponta do banco. Não perto.
+
+### O que aconteceu
+
+**Amon:**
+
+— Ele matou o meu parceiro.
+
+**Slayer:**
+
+— Matou.
+
+**Amon:**
+
+— O senhor não vai negar.
+
+**Slayer:**
+
+— Não tenho por que negar. Kureo Mado ia cravar uma lâmina numa menina de uns doze anos que tinha acabado de se recusar a matá-lo. O meu pessoal estava lá para impedir isso. Impediu.
+
+**Amon:**
+
+— Era uma ghoul.
+
+**Slayer:**
+
+— Era uma criança. As duas coisas são verdade. Para mim, a segunda decidiu.
+
+Amon apertou as mãos uma na outra entre os joelhos. Os nós dos dedos estavam esfolados. Tinha batido em alguma coisa nos últimos dias, provavelmente numa parede.
+
+**Amon:**
+
+— O senhor não sabe o que eles fazem.
+
+**Slayer:**
+
+— Sei bastante. Meu pessoal está nesta cidade desde o primeiro dia com os olhos abertos. Já vimos a fita amarela em volta de beco suficiente. — Slayer tirou as mãos dos bolsos e apoiou os antebraços nos joelhos. — Não estou aqui para dizer que ghoul é bonzinho, Amon. Alguns são exatamente o que a sua academia ensinou. O ghoul que matou a esposa do Mado existiu. O padre do orfanato onde você cresceu existiu.
+
+Amon virou a cabeça bruscamente.
+
+**Amon:**
+
+— Como o senhor sabe disso?
+
+**Slayer:**
+
+— Eu tenho gente muito boa em achar coisas. Desculpe. Não ia usar isso contra você. Só quero que entenda que eu não estou fingindo que o mundo de vocês é simples.
+
+### Proteção e condenação
+
+**Amon:**
+
+— Então o senhor entende por que a CCG existe.
+
+**Slayer:**
+
+— Entendo. E não vim pedir que você saia dela.
+
+Amon franziu a testa. Não esperava isso.
+
+**Slayer:**
+
+— Se você fosse um homem pior, eu não teria vindo. Teria deixado você enterrar o seu parceiro, odiar a sombra de um homem grande e continuar a vida. Mas eu vi o relatório que você escreveu.
+
+**Amon:**
+
+— O relatório é interno.
+
+**Slayer:**
+
+— Eu sei. Você reescreveu três vezes. Na primeira versão, escreveu que o ghoul de máscara de um olho só teve você no chão e não terminou. Na última, tirou isso.
+
+Amon não respondeu. Ficou olhando para o chão de terra batida da pista.
+
+**Amon:**
+
+— Ele disse que não queria matar ninguém.
+
+**Slayer:**
+
+— E não matou.
+
+**Amon:**
+
+— Um ghoul não diz isso.
+
+**Slayer:**
+
+— Aquele disse.
+
+O vento mexeu a névoa. Lá do outro lado do parque, uma bicicleta passou com um entregador de leite.
+
+**Amon:**
+
+— O que o senhor quer de mim?
+
+**Slayer:**
+
+— Que você pense numa coisa. Só uma. — Levantou um dedo. — Tem diferença entre proteger alguém e condenar todo mundo que se parece com quem te machucou. O Mado não via essa diferença. Ele tinha motivo para não ver, eu não estou dizendo que não tinha. Mas não via. A mulher que ele encurralou na semana passada, naquele apartamento, estava pedindo para ele poupar a filha. É uma costureira. Faz bainha de calça três manhãs por semana. Nunca caçou ninguém.
+
+**Amon:**
+
+— Isso o senhor não pode provar.
+
+**Slayer:**
+
+— Não preciso provar pra você. Você viu a quinque que ele levou naquela noite. Sabe de quem ela foi feita. Viu o rosto dele quando você chegou naquele apartamento. E viu o seu também, no reflexo da lâmina, se olhou direito.
+
+Amon fechou os olhos. Um segundo. Dois.
+
+**Amon:**
+
+— Justiça não é escolher quem o senhor acha que merece viver.
+
+**Slayer:**
+
+— Concordo. Justiça é responder pelo que se fez. Por isso eu estou aqui, em vez de deixar você descobrir sozinho. O homem que matou o seu parceiro responde a mim. E eu respondo pelo que ele fez. Não vou entregá-lo à CCG. Também não vou fingir que não aconteceu.
+
+**Amon:**
+
+— Isso não é responder. Isso é assumir.
+
+**Slayer:**
+
+— É o que eu tenho. Na minha casa, a regra é simples. A gente julga cada um pelo que faz. Não pelo que é. Isso vale pra ghoul, pra humano e pro meu pessoal também.
+
+### Quem é a sua casa
+
+Amon ficou em silêncio por quase um minuto. Quando falou, a voz estava mais baixa.
+
+**Amon:**
+
+— A sua casa.
+
+**Slayer:**
+
+— É um jeito de dizer.
+
+**Amon:**
+
+— Não parece que o senhor está dizendo de um jeito.
+
+Slayer quase sorriu.
+
+**Slayer:**
+
+— Você é observador. O Mado te ensinou isso ou você já veio assim?
+
+**Amon:**
+
+— Ele me ensinou a olhar para as mãos das pessoas.
+
+**Slayer:**
+
+— E o que as minhas dizem?
+
+Amon olhou. As mãos de Slayer estavam paradas sobre os joelhos, abertas, com cicatrizes antigas nos nós dos dedos e uma linha fina e clara atravessando a palma esquerda.
+
+**Amon:**
+
+— Que o senhor já matou muita gente.
+
+**Slayer:**
+
+— Já. E estou sentado num banco, de mãos abertas, conversando com um homem que tem todos os motivos pra me odiar. Tira as suas conclusões.
+
+Amon soltou o ar devagar. Pela primeira vez desde que tinha parado de correr, os ombros dele desceram um pouco.
+
+**Amon:**
+
+— Eu não sei o que fazer com isso.
+
+**Slayer:**
+
+— Não precisa saber hoje. Vou te dizer o que eu sei: você vai continuar na CCG. Vai continuar caçando ghoul que mata gente. E vai continuar se lembrando de um ghoul de máscara que podia ter te matado e não matou. Essas três coisas vão ficar brigando dentro da sua cabeça por um bom tempo.
+
+**Amon:**
+
+— E o senhor quer que eu faça o quê com essa briga?
+
+**Slayer:**
+
+— Que você não fique sozinho com ela.
+
+Amon riu. Foi um som curto, sem humor nenhum.
+
+**Amon:**
+
+— Vão me dar um parceiro novo. É o procedimento. Algum investigador de segunda classe que vai ter medo de mim.
+
+**Slayer:**
+
+— Talvez.
+
+Slayer levantou do banco. Ajeitou o casaco. Olhou para o céu, que finalmente tinha decidido pela garoa.
+
+**Slayer:**
+
+— Corre amanhã, no mesmo horário?
+
+**Amon:**
+
+— Todo dia.
+
+**Slayer:**
+
+— Então talvez a gente se veja de novo.
+
+Foi embora pelo mesmo caminho por onde tinha vindo, sem olhar para trás. Amon ficou sentado no banco até a garoa molhar o agasalho inteiro. O gato acordou, olhou para ele, decidiu que não valia a pena e voltou a dormir.
+
+### Uma ideia
+
+No carro, a duas quadras do parque, Price esperava com o motor desligado e um copo de café na mão. Ghost estava no banco de trás. Não tinha aparecido no parque, o que significava que tinha estado no parque o tempo todo.
+
+**Price:**
+
+— E então?
+
+**Slayer:**
+
+— Ele é um bom homem que acabou de perder o pai.
+
+**Price:**
+
+— O Mado não era o pai dele.
+
+**Slayer:**
+
+— Era o mais perto disso que ele teve.
+
+Slayer fechou a porta. Ficou um tempo olhando para frente, com a garoa escorrendo no para-brisa.
+
+**Ghost:**
+
+— Ele vai ganhar parceiro novo.
+
+**Slayer:**
+
+— Vai. E eu estou pensando em quem.
+
+Price virou devagar no banco do motorista.
+
+**Price:**
+
+— Você está pensando em pôr alguém nosso do lado de um investigador da CCG.
+
+**Slayer:**
+
+— Estou pensando em pôr alguém nosso do lado daquele investigador da CCG. É diferente.
+
+**Price:**
+
+— Quem?
+
+Slayer pegou o celular. Abriu a lista de contatos. Ficou com o polegar parado sobre um nome.
+
+**Slayer:**
+
+— Alguém que não tem medo de ninguém, não sabe mentir e está pedindo pra descer da nave desde o dia em que a gente chegou.
+
+Ghost, do banco de trás, deixou escapar um som que podia ser uma risada.
+
+**Ghost:**
+
+— Ah.
+
+**Price:**
+
+— Você não está falando sério.
+
+**Slayer:**
+
+— Liga o carro, John.
+
+<!-- fim do capítulo 49 -->
+
+## Capítulo 50 — Annette
+
+### O convés de treino
+
+A Infinity Dreadnought continuava onde sempre esteve desde a chegada: parada sobre Tóquio, acima das nuvens, invisível para quem olhasse para cima. Dentro dela, o convés de treino do setor da ALFA estava com as luzes em meia potência, porque era madrugada no horário de bordo e quase todo mundo dormia.
+
+Quase.
+
+Annette estava no meio do tatame, descalça, com o uniforme da Baluarte apertado demais nos ombros e o círculo azul no peito brilhando fraco, como brilha uma luz que nunca apaga de verdade. Tinha uma katana na mão. Estava parada havia vinte minutos na mesma posição, com a lâmina ainda dentro da bainha, os olhos fechados, a respiração tão lenta que um observador desatento acharia que tinha dormido em pé.
+
+Do outro lado do tatame, um boneco de treino de material sintético esperava.
+
+Annette abriu os olhos.
+
+O som veio depois. Um estalo seco, a bainha batendo de volta no lugar, e o boneco, que um segundo antes estava inteiro, deslizou em duas metades para o chão.
+
+**Annette:**
+
+— Lento.
+
+Falou para ninguém. Pegou a metade de cima do boneco, olhou o corte, franziu o nariz.
+
+**Annette:**
+
+— Muito lento.
+
+**Slayer:**
+
+— Pra quem?
+
+Annette girou tão rápido que a metade do boneco voou da mão dela e quicou duas vezes no chão. Slayer estava encostado na porta do convés. Price, atrás dele, com os braços cruzados. Ghost, mais atrás ainda, meio no escuro.
+
+O rosto dela mudou inteiro.
+
+**Annette:**
+
+— Pai!
+
+Atravessou o tatame correndo e parou a um passo dele, como quem lembra no último instante que tem gente olhando. Depois desistiu de lembrar e abraçou assim mesmo.
+
+**Slayer:**
+
+— Oi, garota.
+
+**Annette:**
+
+— Você desceu sem me avisar. Faz semanas. O Soap manda foto de comida e eu não posso comer a comida. O Gaz manda foto de livro. O Ghost não manda nada.
+
+**Ghost:**
+
+— Eu mando relatório.
+
+**Annette:**
+
+— Relatório não é foto.
+
+Ela soltou Slayer, deu um passo para trás e farejou o ar. Uma vez. Duas. Inclinou a cabeça.
+
+**Annette:**
+
+— Você tem cheiro de chuva. De parque. De um homem que corre muito e não dorme. — Pausa. — E de luto. Mas o luto não é seu.
+
+Price fechou os olhos por um segundo.
+
+**Price:**
+
+— É disso que eu estava falando.
+
+### A proposta
+
+Sentaram na beirada do tatame. Slayer contou tudo. Não resumiu e não suavizou: a família Fueguchi, a costureira que pediu pela filha, Mado, a ponte, Kratos, a menina que se recusou a matar, o homem que perdeu o parceiro. O relatório reescrito três vezes. O banco do parque.
+
+Annette ouviu calada. Quando Slayer terminou, ela ficou um tempo olhando para a katana atravessada no colo.
+
+**Annette:**
+
+— O Kratos fez certo.
+
+**Slayer:**
+
+— Fez.
+
+**Annette:**
+
+— Mas o homem que corre não acha.
+
+**Slayer:**
+
+— Não acha. Ainda não sabe o que acha. É por isso que eu vim aqui.
+
+**Annette:**
+
+— Você quer que eu fale com ele?
+
+**Slayer:**
+
+— Quero que você trabalhe com ele. A CCG vai dar um parceiro novo pra ele. Eu quero que seja você.
+
+Annette piscou. Uma vez, devagar.
+
+**Annette:**
+
+— Na CCG.
+
+**Slayer:**
+
+— Na CCG.
+
+**Annette:**
+
+— Os que caçam ghoul.
+
+**Slayer:**
+
+— Esses.
+
+**Annette:**
+
+— Pai. — Ela apontou para o próprio peito, para o círculo azul. — Eu sou uma coisa que come coisas.
+
+**Slayer:**
+
+— Você é minha filha. Que, sim, come bastante.
+
+**Price:**
+
+— É exatamente esse o problema, chefe. Com todo o respeito à garota. Ela fala o que sente. Ela cheira as pessoas. Ela vai entrar num prédio cheio de investigador que passa o dia procurando quem não é humano.
+
+**Annette:**
+
+— Eu consigo não cheirar as pessoas.
+
+Price olhou para ela.
+
+**Annette:**
+
+— Consigo não falar que cheirei. — Corrigiu. — É diferente. Estou aprendendo.
+
+**Price:**
+
+— Está aprendendo há quanto tempo?
+
+**Annette:**
+
+— Desde que você me ensinou. Você disse que aqui a gente espera a pessoa contar. Eu esperei o Pai contar. Ele contou.
+
+Ghost, no escuro, fez um barulho que poderia ser tosse.
+
+### Por que ela
+
+Slayer apoiou os cotovelos nos joelhos.
+
+**Slayer:**
+
+— Vou te dizer por que você, e aí você decide. Não é ordem.
+
+**Annette:**
+
+— Não é?
+
+**Slayer:**
+
+— Não. Se você disser que não, eu volto lá embaixo e penso em outra coisa.
+
+Ela ajeitou o corpo. Ficou séria de um jeito que não combinava com a cara de menina.
+
+**Slayer:**
+
+— Primeiro: você não mente. Aquele homem acabou de descobrir que confiou a vida inteira num sistema que não sabe a diferença entre uma costureira e um monstro. Ele não vai aceitar ninguém que finja. Você não sabe fingir.
+
+**Annette:**
+
+— Sei um pouco.
+
+**Slayer:**
+
+— Não sabe. Segundo: você sente o que eles são antes de qualquer um. Ghoul, humano, coisa pior. Isso pode impedir que ele mate alguém que não precisava morrer. Ou que alguém mate ele.
+
+**Annette:**
+
+— E terceiro?
+
+**Slayer:**
+
+— Terceiro: você entende o que é ter fome de uma coisa que as pessoas acham horrível. E ter alguém dizendo que você vale pelo que faz com ela, não pelo que ela é.
+
+Annette ficou muito quieta.
+
+**Annette:**
+
+— Ele vai saber? O que eu sou?
+
+**Slayer:**
+
+— Vai saber que você é minha. O resto, você conta quando quiser, se quiser. Do mesmo jeito que ele vai te contar dele quando quiser.
+
+**Price:**
+
+— E a ALFA?
+
+**Slayer:**
+
+— Ela continua na ALFA. Isso não muda. Trabalha com ele de dia, responde a você no resto. Se precisar, a equipe inteira está a um telefonema.
+
+**Price:**
+
+— E continua respondendo a mim no dia a dia.
+
+**Slayer:**
+
+— Continua. E você continua tendo o direito de reclamar disso todo dia.
+
+**Price:**
+
+— Vou usar.
+
+### A resposta
+
+Annette levantou. Andou até o boneco cortado, pegou as duas metades, encaixou uma na outra como quem testa se um quebra-cabeça ainda serve. Não servia. Pôs as duas no chão de novo, com cuidado.
+
+**Annette:**
+
+— Ele é bom?
+
+**Slayer:**
+
+— O homem que corre? É. Está ferido e com raiva, mas é.
+
+**Annette:**
+
+— Ele vai me odiar.
+
+**Slayer:**
+
+— Talvez, no começo.
+
+**Annette:**
+
+— Tudo bem. — Ela voltou e parou na frente dele. — Eu quero ir.
+
+**Slayer:**
+
+— Tem certeza?
+
+**Annette:**
+
+— Tenho. Eu quero descer. Quero ver a cidade. Quero comer a comida que o Soap manda foto. — Pausa. — E quero conhecer alguém que caça monstros e ainda não sabe se eu sou um.
+
+Price soltou o ar pelo nariz.
+
+**Price:**
+
+— Deus me ajude.
+
+**Ghost:**
+
+— Ele não vai.
+
+### Ajustes
+
+O resto da madrugada foi logística.
+
+Tony desceu para o convés com um tablet, dois rolos de tecido e o humor de quem tinha sido acordado às quatro da manhã.
+
+**Tony:**
+
+— Então. Vamos esconder a lâmpada.
+
+**Annette:**
+
+— Não é uma lâmpada.
+
+**Tony:**
+
+— É um círculo azul brilhante no meio do peito. Em Tóquio, isso é uma lâmpada. Ou uma tatuagem muito ruim. — Ele girou em volta dela, medindo com o tablet. — O uniforme fica. Por baixo. Ninguém tira esse uniforme, já entendi, ele segura o que tem que segurar. Por cima, a gente põe terno de investigador. Camisa, gravata, sobretudo. Tecido mais grosso na frente.
+
+**Annette:**
+
+— Gravata?
+
+**Tony:**
+
+— Todo investigador da CCG usa gravata. É a lei. Não a lei de verdade, mas a lei da moda deles, que é pior.
+
+**Annette:**
+
+— O uniforme já aperta.
+
+**Tony:**
+
+— O uniforme aperta, eu sei. Nele eu não mexo sem o Ratchet do lado, então você vai aguentar. O que eu posso fazer é o terno não apertar também. De graça. Porque eu sou generoso e porque o seu pai ia me pedir de qualquer jeito.
+
+Ghost passou para ela uma pasta fina. Dentro, uma foto de Amon de agasalho, outra de terno, a planta do escritório da CCG do vigésimo distrito e uma folha com letra miúda.
+
+**Ghost:**
+
+— Kotaro Amon. Investigador de primeira classe. Treina sozinho. Não bebe. Come mal. Corre às cinco e meia. Não gosta de piada.
+
+**Annette:**
+
+— Eu não sei piada.
+
+**Ghost:**
+
+— Então vocês vão se dar bem.
+
+**Annette:**
+
+— E a parte dos papéis? Pra eu entrar lá?
+
+**Slayer:**
+
+— Isso é com o JARVIS e comigo. Não se preocupa.
+
+Annette olhou para a foto de Amon um tempo comprido. Passou o polegar pela borda.
+
+**Annette:**
+
+— Ele tem cara de quem segura o choro.
+
+**Price:**
+
+— Annette.
+
+**Annette:**
+
+— Eu não falei pra ele. Falei pra vocês.
+
+**Price:**
+
+— ...Justo.
+
+### O parque, outra vez
+
+Na manhã seguinte, às cinco e trinta e um, Kotaro Amon passou pela curva da pista e viu o mesmo banco.
+
+Desta vez, havia duas pessoas sentadas nele.
+
+Uma era o homem do dia anterior, de casaco escuro, mãos nos bolsos. A outra era uma moça de cabelo branco muito curto, de terno escuro e sobretudo, com uma gravata que claramente tinha sido amarrada por outra pessoa. Estava sentada com as costas retas demais e tinha uma bolsa comprida, de pano, apoiada no ombro, do tamanho exato de uma espada.
+
+Amon parou. Não deu mais nenhuma volta.
+
+A moça farejou o ar uma vez, discretamente, e não disse nada. Parecia ter algum esforço em não dizer nada.
+
+Slayer levantou.
+
+**Slayer:**
+
+— Bom dia, investigador.
+
+**Amon:**
+
+— O senhor voltou.
+
+**Slayer:**
+
+— Eu disse que talvez voltasse. — Ele apontou para a moça com a cabeça. — Kotaro Amon, essa é a Annette. Minha filha. Ela é da equipe ALFA da Baluarte, que é a casa de que eu falei ontem.
+
+Amon olhou para Annette. Annette olhou de volta, sem piscar, com uma curiosidade tão direta que era quase desconfortável.
+
+**Slayer:**
+
+— A CCG vai te dar um parceiro novo. Eu vim te oferecer outro. Se você aceitar, ela vai trabalhar do seu lado. Vai seguir as regras de vocês lá dentro. Vai te contar a verdade aqui fora. Se você não aceitar, a gente se levanta, vai embora e você nunca mais vê nenhum de nós dois nesse parque.
+
+Annette levantou também. Fez uma reverência que obviamente tinha ensaiado. Saiu um pouco torta.
+
+**Annette:**
+
+— Prazer. Você tem cheiro de quem não dorme.
+
+Slayer fechou os olhos.
+
+Amon, pela primeira vez em uma semana, sentiu alguma coisa no rosto que não era raiva nem cansaço. Não soube dizer o que era.
+
+<!-- fim do capítulo 50 -->
+
+## Capítulo 51 — A família mais louca
+
+### As perguntas de Amon
+
+Amon não sentou. Ficou de pé na pista, com o agasalho úmido de suor e de névoa, olhando de um para o outro.
+
+**Amon:**
+
+— Sua filha.
+
+**Slayer:**
+
+— Minha filha.
+
+**Amon:**
+
+— Ela não se parece com o senhor.
+
+**Annette:**
+
+— Eu sou adotada. Mais ou menos. É complicado.
+
+**Slayer:**
+
+— É complicado.
+
+Amon passou a mão pelo rosto. Parecia um homem tentando acordar de um sonho que não fazia sentido nenhum, e ao mesmo tempo um homem que tinha parado de esperar que as coisas fizessem sentido.
+
+**Amon:**
+
+— Eu não escolho o meu parceiro. O escritório escolhe.
+
+**Slayer:**
+
+— Eu sei.
+
+**Amon:**
+
+— Então como o senhor pretende...
+
+**Slayer:**
+
+— Os papéis dela vão chegar pelo caminho de sempre. Se alguém lá dentro quiser testar, ela faz o teste. Eu não vou pôr ninguém pra trabalhar do seu lado que não aguente o seu trabalho.
+
+**Amon:**
+
+— Isso é falsificação.
+
+**Slayer:**
+
+— Isso é ela entrando pela porta da frente com uma recomendação que a CCG nunca viu. O que vocês fazem com ela depois que ela entra é com vocês.
+
+Amon ficou calado. Annette olhava para ele como se estivesse lendo uma bula.
+
+**Amon:**
+
+— E se eu disser que vou contar tudo? Ao meu chefe. Ao escritório central. Que um homem que comanda o assassino do meu parceiro quer pôr a filha dele dentro da CCG.
+
+**Slayer:**
+
+— Então conta. Eu não vou te impedir.
+
+**Amon:**
+
+— O senhor diz isso porque sabe que ninguém vai acreditar.
+
+**Slayer:**
+
+— Digo isso porque é a sua escolha. Você já escreveu um relatório que ninguém acreditou. Se quiser escrever outro, escreve. — Slayer encolheu os ombros. — Mas eu vim aqui duas vezes, a pé, sem arma. Acho que você já sabe que eu não sou o que o seu relatório precisaria que eu fosse.
+
+### O que é a Baluarte
+
+**Amon:**
+
+— Baluarte. O senhor disse ontem "a minha casa". Hoje disse "Baluarte". O que é isso?
+
+Slayer olhou para Annette. Annette olhou de volta e não disse nada, o que, para ela, era uma vitória pessoal.
+
+**Slayer:**
+
+— É uma família grande que tem muita gente armada. Somos de longe. Chegamos aqui faz pouco tempo, compramos uns prédios, abrimos um sebo e estamos tentando entender este lugar antes de fazer qualquer besteira com ele.
+
+**Amon:**
+
+— De longe de onde?
+
+**Slayer:**
+
+— Essa parte vai ter que esperar.
+
+**Amon:**
+
+— E o homem da ponte?
+
+**Slayer:**
+
+— É um dos nossos. É pai também. Já enterrou uma família inteira uma vez. Quando viu um homem levantar uma lâmina pra uma menina que tinha acabado de poupar a vida dele, não pensou duas vezes. Eu teria feito o mesmo. A diferença é que eu provavelmente teria sido menos educado.
+
+Amon fechou a mão.
+
+**Amon:**
+
+— Ele era o meu parceiro.
+
+**Slayer:**
+
+— Eu sei. E ninguém lá em casa vai fingir que isso não pesa. Mas eu não vou te pedir desculpas por uma criança estar viva.
+
+A névoa tinha virado garoa de novo. Amon olhou para o chão.
+
+**Amon:**
+
+— O que o senhor quer que eu seja para vocês?
+
+**Slayer:**
+
+— Nada que você não queira ser. Você continua na CCG. Continua investigador. Continua caçando ghoul que mata gente, e eu espero sinceramente que você pegue cada um deles. Ninguém vai te pedir pra largar o seu distintivo, nem pra entregar a sua gente, nem pra mudar de lado. Não tem lado pra mudar. — Ele estendeu a mão. — O que eu ofereço é isso. Uma parceira que não mente. Uma casa onde você pode chegar sem precisar explicar o que viu embaixo daquela ponte. E um monte de gente que vai te encher a paciência.
+
+Amon olhou para a mão. Não pegou.
+
+Slayer não recolheu a mão.
+
+**Slayer:**
+
+— Bem-vindo à Baluarte. A família mais louca que você vai ter na sua vida.
+
+**Amon:**
+
+— Eu não disse sim.
+
+**Slayer:**
+
+— Eu sei. A porta fica aberta mesmo assim. É assim que funciona lá em casa.
+
+Recolheu a mão, enfim, sem pressa, e a pôs de volta no bolso.
+
+**Slayer:**
+
+— Vou deixar vocês dois conversarem. Ela não morde. — Pausa. — Ela não morde *você*.
+
+**Annette:**
+
+— Pai.
+
+**Slayer:**
+
+— Tô indo.
+
+### Corrida
+
+Slayer foi embora pela trilha. Amon e Annette ficaram de pé, um de cada lado do banco, como dois animais que não sabiam se iam brigar.
+
+**Annette:**
+
+— Você vai terminar de correr?
+
+**Amon:**
+
+— O quê?
+
+**Annette:**
+
+— Você para sempre na terceira volta? O Ghost disse que você dá oito.
+
+Amon ficou olhando para ela.
+
+**Amon:**
+
+— Você vai correr. De terno.
+
+**Annette:**
+
+— O terno é emprestado. O Tony disse que se eu rasgar, ele faz outro e cobra do meu pai.
+
+Ela pôs a bolsa comprida no banco, tirou o sobretudo, dobrou com cuidado exagerado e deixou em cima. Afrouxou a gravata. Olhou para ele, esperando.
+
+Amon, depois de um momento, voltou a correr.
+
+Annette correu do lado dele.
+
+Na primeira volta, ela ficou exatamente no ritmo dele, passada por passada, sem esforço nenhum. Na segunda, também. Na terceira, Amon acelerou, um pouco por teste, um pouco por orgulho. Ela acelerou junto. Na quarta, ele forçou de verdade. Ela continuou do lado, respirando como quem está sentada num sofá.
+
+**Amon:**
+
+— Você... treina?
+
+**Annette:**
+
+— Todo dia. Com o Price. Com o Soap. Com o Pai, quando ele deixa. Com a espada, sozinha.
+
+**Amon:**
+
+— A bolsa. É uma espada.
+
+**Annette:**
+
+— É.
+
+**Amon:**
+
+— Uma espada de verdade.
+
+**Annette:**
+
+— Eu fiz.
+
+Ele quase tropeçou.
+
+**Amon:**
+
+— Você fez uma espada.
+
+**Annette:**
+
+— Fiz. É uma história comprida. Eu conto se você quiser. Você quer?
+
+**Amon:**
+
+— ...Depois.
+
+**Annette:**
+
+— Tá.
+
+Na oitava volta, Amon parou com as mãos nos joelhos, o peito em fogo. Annette parou do lado, ajeitou a gravata frouxa e não estava nem vermelha.
+
+### O café da manhã
+
+Comeram numa loja de conveniência na esquina do parque. Ele comprou um onigiri e um café em lata. Ela comprou quatro onigiris, dois pães de melão, um pote de macarrão instantâneo, um iogurte, uma banana e um saquinho de amendoim, e pagou com um maço de notas que alguém claramente tinha separado para ela em envelopes por dia da semana.
+
+Sentaram no muro baixo do lado de fora. Amon comeu devagar. Annette comeu tudo, metodicamente, na ordem em que tinha comprado.
+
+**Amon:**
+
+— Você sempre come assim?
+
+**Annette:**
+
+— Assim é pouco. Mas o Price disse pra comprar pouco na primeira vez pra ninguém olhar.
+
+**Amon:**
+
+— Isso é pouco.
+
+**Annette:**
+
+— É.
+
+Ele não perguntou mais nada sobre isso. Ela notou que ele não perguntou e anotou mentalmente que ele era educado.
+
+**Annette:**
+
+— Posso perguntar uma coisa?
+
+**Amon:**
+
+— Pode.
+
+**Annette:**
+
+— Você gostava dele? Do Mado?
+
+Amon ficou parado com a lata de café a meio caminho da boca.
+
+**Amon:**
+
+— Isso não é coisa que se pergunta assim.
+
+**Annette:**
+
+— Desculpa. Eu ainda estou aprendendo isso. — Ela olhou para a banana na mão. — O Price diz que eu tenho que esperar a pessoa contar. Mas você não vai contar se ninguém perguntar. Dá pra ver.
+
+Amon pôs a lata no muro. Ficou olhando a rua, onde o primeiro ônibus do dia passava vazio.
+
+**Amon:**
+
+— Ele era difícil. Era cruel às vezes. Ele me ensinou tudo o que eu sei sobre esse trabalho. — Pausa longa. — Eu gostava dele.
+
+**Annette:**
+
+— Então eu sinto muito.
+
+Disse simplesmente, sem enfeite, sem baixar a voz. Ele olhou para ela e viu que era verdade, do jeito mais inteiro que uma frase pode ser verdade.
+
+**Amon:**
+
+— O seu pai mandou matá-lo.
+
+**Annette:**
+
+— Não mandou. O Kratos decidiu na hora. O Pai disse que ele podia decidir na hora. — Ela dobrou a casca da banana em quatro. — Mas o Pai assume. Ele sempre assume. É por isso que ele foi falar com você e não mandou outro.
+
+**Amon:**
+
+— E você acha certo?
+
+**Annette:**
+
+— Acho certo a menina estar viva. — Ela pensou um pouco. — E acho triste você estar sozinho. As duas coisas.
+
+Amon não respondeu por muito tempo.
+
+### A resposta
+
+Quando ela terminou o último amendoim, ele estava com os cotovelos nos joelhos, olhando as próprias mãos, as dos nós esfolados.
+
+**Amon:**
+
+— O escritório vai mandar alguém de qualquer jeito.
+
+**Annette:**
+
+— O Pai disse.
+
+**Amon:**
+
+— Vai ser alguém que me olha como se eu fosse quebrar. Ou como se eu tivesse culpa.
+
+**Annette:**
+
+— Eu não acho que você vai quebrar.
+
+**Amon:**
+
+— Por quê?
+
+**Annette:**
+
+— Você correu oito voltas sem dormir. E não chorou na frente de ninguém. — Ela inclinou a cabeça. — Isso não é bom, mas não é quebrado.
+
+Amon soltou um som pelo nariz que, se ele estivesse de outro humor, seria uma risada.
+
+Levantou. Jogou a lata no lixo, o papel do onigiri no outro lixo, separado, como se faz. Ficou parado diante dela.
+
+**Amon:**
+
+— Escritório do vigésimo distrito. Oito horas. Se os seus papéis estiverem lá, você vai precisar mostrar o que sabe. Eles não vão facilitar.
+
+**Annette:**
+
+— Tudo bem.
+
+**Amon:**
+
+— E você vai seguir as regras lá dentro. Todas.
+
+**Annette:**
+
+— O Pai também disse.
+
+**Amon:**
+
+— E se em algum momento eu achar que você está mentindo pra mim, acabou.
+
+Annette levantou, pegou o sobretudo dobrado e a bolsa comprida.
+
+**Annette:**
+
+— Eu não minto. Mas se eu não puder contar uma coisa, eu vou dizer que não posso contar. Isso vale?
+
+Amon pensou.
+
+**Amon:**
+
+— Vale.
+
+Estendeu a mão. Ela olhou para a mão por um segundo, como tinha visto Slayer fazer, e depois apertou. Apertou forte demais. Amon não deixou transparecer.
+
+**Annette:**
+
+— Parceiro.
+
+**Amon:**
+
+— Ainda não. Amanhã, se você passar.
+
+**Annette:**
+
+— Eu passo.
+
+Não era arrogância. Ela disse do jeito que se diz que vai chover.
+
+<!-- fim do capítulo 51 -->
+
+## Capítulo 52 — A admiradora de Vergil
+
+### A pedra de amolar
+
+Na noite antes do escritório, Annette não voltou para a nave. Dormiu, ou pelo menos ficou, num apartamento vago do prédio sete, que Steve tinha aberto para ela com uma chave, um colchão dobrado e a recomendação de não comer o que estava na geladeira, porque a geladeira era do vizinho de baixo e tinha sido guardada ali por engano.
+
+Às dez da noite, estava sentada no chão da sala vazia, de pernas cruzadas, com a katana desembainhada sobre um pano branco e uma pedra de amolar molhada ao lado.
+
+Soap e Gaz apareceram com duas sacolas de comida do restaurante da esquina. Bateram na porta aberta por educação.
+
+**Soap:**
+
+— Entrega pra investigadora.
+
+**Annette:**
+
+— Eu ainda não sou investigadora.
+
+**Gaz:**
+
+— Entrega pra futura investigadora, então. Trouxemos frango, arroz e aquele negócio frito que você gostou na foto.
+
+Annette pôs a pedra de lado com cuidado e abriu as sacolas. Começou a comer sem parar de olhar para a lâmina.
+
+Soap sentou no chão, do outro lado do pano. Olhou a espada com o interesse de quem gosta de coisas afiadas por profissão.
+
+**Soap:**
+
+— Posso?
+
+**Annette:**
+
+— Olhar pode. Encostar não.
+
+**Soap:**
+
+— Justo.
+
+A lâmina era longa, levemente curva, com o aço de um cinza escuro que ficava quase azul na luz da lâmpada pendurada no teto. A linha do fio era limpa. Perto do cabo, onde uma espada antiga teria a assinatura do ferreiro, havia uma marca pequena, gravada à mão, meio torta: um círculo.
+
+**Gaz:**
+
+— Isso é o seu...
+
+**Annette:**
+
+— É o meu peito. — Ela apontou com os pauzinhos para o círculo azul debaixo da camiseta. — Eu não sei escrever o meu nome em japonês bonito. Então pus isso.
+
+**Soap:**
+
+— Ficou bom.
+
+**Annette:**
+
+— Ficou torto.
+
+**Soap:**
+
+— Ficou bom e torto. As melhores coisas são assim.
+
+### A espada do outro
+
+Gaz pegou um pedaço do frango dela, que ela deixou, o que era sinal de afeto raríssimo.
+
+**Gaz:**
+
+— Sempre quis perguntar. Você tem a God Arc. Por que fazer uma espada?
+
+Annette parou de mastigar. Ficou olhando para a lâmina um tempo.
+
+**Annette:**
+
+— A God Arc é minha. É parte de mim, quase. Ela come. Ela grita. Ela é enorme. — Pausa. — Ela é ótima pra matar coisa grande.
+
+**Gaz:**
+
+— E a espada?
+
+**Annette:**
+
+— A espada é pra eu aprender a não precisar de coisa grande.
+
+Ela limpou os dedos no guardanapo e começou a contar.
+
+Tinha sido na Infinity, num dos longos intervalos entre um mundo e outro, quando metade da Baluarte treinava para não enlouquecer de tédio. Annette costumava ir ao convés onde a ALFA treinava espada. Não para treinar. Para olhar.
+
+E quem ela olhava era o Vergil.
+
+Ele treinava sozinho, quase sempre de madrugada, quando o convés estava vazio. Não falava com ninguém. Não pedia que ninguém saísse, mas também não parecia notar quem estava. Ficava parado no meio do tatame com a Yamato na bainha e a mão no cabo, por minutos. Às vezes por meia hora. E de repente não estava mais parado. Os bonecos de treino caíam em pedaços antes de o som da lâmina voltando para a bainha chegar à parede do fundo.
+
+**Annette:**
+
+— Eu nunca vi ninguém se mover daquele jeito. Nem o Pai. O Pai é mais forte. Muito mais forte. Mas o Pai é um martelo. O Vergil é... — Ela procurou a palavra. — Uma linha. Ele não gasta nada. Nenhum passo a mais. Nenhum barulho a mais. Ele decide e já aconteceu.
+
+**Soap:**
+
+— Você tem uma paixonite pelo Vergil.
+
+**Annette:**
+
+— Não. — Disse sem ofensa nenhuma, com a firmeza de quem corrige um dado. — Eu quero ser como ele quando ele está segurando a espada. Só nessa hora. No resto do tempo ele é chato.
+
+Gaz engasgou com o frango.
+
+**Annette:**
+
+— Eu sabia que ele nunca ia me emprestar a Yamato. Nem pra treinar. Nem um minuto. A Yamato é dele do jeito que a God Arc é minha. Então eu nem pedi. Fui na forja.
+
+### A forja
+
+A forja da Infinity ficava num setor de engenharia onde quase ninguém da ALFA ia, cheio de calor, barulho e gente que trabalhava com metal o dia inteiro e não gostava de visitas. Annette pediu um canto. Deram, mais por curiosidade que por boa vontade.
+
+**Annette:**
+
+— A primeira quebrou quando eu temperei. A segunda entortou. A terceira ficou boa, mas pesada demais na ponta. A quarta eu fiz curta demais porque fiquei com raiva da terceira.
+
+**Gaz:**
+
+— Quantas você fez?
+
+**Annette:**
+
+— Onze.
+
+**Soap:**
+
+— Onze espadas.
+
+**Annette:**
+
+— Essa é a décima primeira. As outras eu derreti e usei o aço de novo. Então, de certo jeito, essa é as onze. — Pensou. — Isso faz sentido?
+
+**Soap:**
+
+— Pra mim faz.
+
+**Annette:**
+
+— O Dante descobriu na sétima. Apareceu na forja comendo pizza e ficou rindo. Disse que eu estava fazendo a espada do irmão dele de mentira. Eu disse que não. Que a do irmão dele faz coisas que a minha nunca vai fazer, e que eu não quero que faça. Eu quero uma espada que corta o que uma espada boa corta. O resto tem que vir de mim.
+
+**Gaz:**
+
+— E o que o Dante disse?
+
+**Annette:**
+
+— Disse que eu era mais esperta que o Vergil. E me deu um conselho sobre o peso do cabo. O conselho era bom. Depois roubou a minha comida.
+
+Soap riu alto, com a risada larga que fazia todo mundo em volta rir junto. Annette não riu, mas os cantos da boca dela subiram um pouco.
+
+### Uma visita
+
+Alguém bateu na porta aberta.
+
+Não foi uma batida. Foram duas pancadas exatas, espaçadas, com o nó de um dedo.
+
+Vergil estava no corredor. Casaco azul, cabelo branco penteado para trás, as mãos para trás do corpo. Não entrou. Olhou para Soap, para Gaz, para as sacolas de comida e, por fim, para a lâmina no pano branco.
+
+O apartamento ficou muito quieto.
+
+**Vergil:**
+
+— O Slayer disse que você vai à CCG amanhã.
+
+**Annette:**
+
+— Vou.
+
+**Vergil:**
+
+— Com isso.
+
+Não era pergunta. Annette ficou de pé, devagar. Não pegou a espada. Ficou ao lado dela, com as mãos abertas, como quem apresenta.
+
+**Annette:**
+
+— Com isso.
+
+Vergil olhou a lâmina sem se aproximar. Ficou olhando por um tempo que pareceu longo demais para uma espada só. Os olhos dele foram do fio para a curva, da curva para o cabo, do cabo para o círculo torto gravado no aço.
+
+**Vergil:**
+
+— O cabo está um dedo longo demais.
+
+**Annette:**
+
+— Eu sei. Foi o conselho do Dante.
+
+**Vergil:**
+
+— O Dante está errado. Corte um dedo.
+
+**Annette:**
+
+— Tá.
+
+Ele ficou mais um segundo. Depois deu meia-volta e foi embora pelo corredor, sem pressa, sem dizer mais nada.
+
+Soap esperou o som dos passos sumir na escada.
+
+**Soap:**
+
+— Isso foi... um elogio?
+
+Annette estava parada no meio da sala, olhando para a porta vazia. Tinha as mãos fechadas com força dos lados do corpo e o rosto vermelho até as orelhas.
+
+**Annette:**
+
+— Ele olhou. — A voz saiu muito baixa. — Ele olhou de verdade.
+
+**Gaz:**
+
+— E criticou o cabo.
+
+**Annette:**
+
+— Ele *olhou*.
+
+Sentou de novo no chão, devagar, e passou o resto da noite cortando um dedo do cabo com uma serra emprestada do Steve, com a paciência de quem desmonta uma bomba.
+
+### Os papéis
+
+À meia-noite, o telefone dela vibrou. Era a voz do JARVIS, baixa e educada como sempre.
+
+**JARVIS:**
+
+— Senhorita Annette. Os seus documentos para o escritório do vigésimo distrito estão onde deveriam estar. A sua apresentação está marcada para as oito. O investigador Amon foi notificado pela via regular às vinte e três e quarenta.
+
+**Annette:**
+
+— Notificado pela via regular.
+
+**JARVIS:**
+
+— Exatamente, senhorita.
+
+**Annette:**
+
+— O Price vai querer saber como.
+
+**JARVIS:**
+
+— O capitão Price pediu expressamente para não saber, senhorita. Disse, e cito, "não quero saber, não me conta, não deixa ela me contar".
+
+**Annette:**
+
+— Tá. Eu não conto.
+
+### De manhã
+
+Ela acordou às cinco, antes do despertador. Tomou banho, vestiu o uniforme da Baluarte por baixo, que apertava nos ombros como sempre, e por cima a camisa, a calça e o sobretudo que o Tony tinha feito, que não apertavam em lugar nenhum. O círculo azul ficou escondido atrás de três camadas de tecido. Ela conferiu no espelho do banheiro, de frente e de lado, duas vezes.
+
+Ficou cinco minutos lutando contra a gravata.
+
+Perdeu.
+
+Às seis e quarenta, Ghost bateu na porta, entrou sem esperar resposta, olhou para a gravata, suspirou por trás da máscara e refez o nó em quatro segundos.
+
+**Ghost:**
+
+— Presta atenção que amanhã você faz sozinha.
+
+**Annette:**
+
+— Tá.
+
+Ele fez de novo, mais devagar. Ela olhou com a mesma concentração com que olhava o Vergil treinar.
+
+Às sete e meia, Annette saiu do prédio sete com a bolsa comprida no ombro, o cabo da espada agora um dedo mais curto, e andou para o ponto de ônibus. Tinha o endereço do escritório escrito na mão, porque não confiava no celular, e uma banana no bolso do sobretudo, porque não confiava na CCG para ter café da manhã.
+
+Na janela do terceiro andar do sebo, Slayer a viu dobrar a esquina.
+
+**Price:**
+
+— Ela vai ficar bem.
+
+**Slayer:**
+
+— Eu sei.
+
+**Price:**
+
+— Então por que você está aí parado na janela há vinte minutos?
+
+**Slayer:**
+
+— Porque é a primeira vez que ela vai trabalhar sem nenhum de nós do lado.
+
+Price não respondeu. Ficou do lado dele, olhando a esquina vazia, até o ônibus passar.
+
+<!-- fim do capítulo 52 -->
+
+## Capítulo 53 — Minha nova parceira
+
+### Ponto de ônibus
+
+Amon estava esperando no ponto de ônibus, a um quarteirão do escritório, às sete e quarenta e cinco. De terno, sobretudo, maleta prateada na mão. Tinha dormido três horas, o que era duas a mais que na noite anterior.
+
+Annette desceu do ônibus, viu Amon, conferiu o endereço escrito na mão, viu que era ali mesmo, e veio na direção dele com a bolsa comprida no ombro.
+
+**Annette:**
+
+— Bom dia, parceiro.
+
+**Amon:**
+
+— Ainda não.
+
+**Annette:**
+
+— Bom dia, ainda-não-parceiro.
+
+Ele olhou para ela de cima a baixo. Terno bem cortado. Sobretudo novo. Gravata com um nó perfeito.
+
+**Amon:**
+
+— Quem fez a sua gravata?
+
+**Annette:**
+
+— O Ghost. Amanhã eu faço sozinha.
+
+**Amon:**
+
+— Hm.
+
+Ele tirou do bolso interno um envelope fino e mostrou. Papel timbrado da CCG.
+
+**Amon:**
+
+— Isso chegou ontem à noite. Às onze e quarenta. Pelo sistema interno. Uma investigadora de segunda classe, transferida de outro escritório, designada como minha parceira a partir de hoje, com uma ficha de treinamento que eu nunca vi igual e um histórico que ninguém no escritório vai conseguir conferir antes de semana que vem.
+
+**Annette:**
+
+— Tá.
+
+**Amon:**
+
+— Como?
+
+Annette pensou. Dava para ver que ela pensava; os olhos dela iam para cima e para a esquerda, como se a resposta estivesse escrita no ar.
+
+**Annette:**
+
+— Isso eu não posso contar.
+
+Amon ficou olhando para ela.
+
+**Annette:**
+
+— Você disse que valia. Se eu dissesse que não posso, em vez de mentir.
+
+**Amon:**
+
+— ...Vale.
+
+Ele guardou o envelope. Olhou o relógio.
+
+**Amon:**
+
+— A gente tem quinze minutos. Vamos dar a volta no quarteirão. Tem coisa que você precisa saber antes de entrar.
+
+### Como funciona
+
+Andaram devagar, pela calçada do lado da sombra. Amon falava em voz baixa, de frases curtas, como quem dita um relatório.
+
+**Amon:**
+
+— A CCG é dividida por distritos. Cada distrito tem um escritório. Esse é o do vigésimo. Os investigadores trabalham em dupla. Um mais experiente, um menos. Você vai ser a menos.
+
+**Annette:**
+
+— Tá.
+
+**Amon:**
+
+— Tem classes. A gente sobe conforme o tempo e os resultados, até a classe especial, que quase ninguém alcança. Os ghouls também têm classes, de acordo com o perigo. Começa no C. Depois tem as letras com S, uma, duas, três. Quanto mais alta a classe, mais gente vai atrás.
+
+**Annette:**
+
+— Por que vocês dão nota pra eles?
+
+**Amon:**
+
+— Para saber quanto mandar. E quem mandar.
+
+**Annette:**
+
+— Ah. Faz sentido.
+
+**Amon:**
+
+— A gente investiga. Desaparecimento, corpo, denúncia. Cruza informação. Quando confirma, faz a operação. Às vezes a dupla resolve. Às vezes precisa de um esquadrão.
+
+**Annette:**
+
+— E as maletas?
+
+Amon levantou a dele um pouco, sem parar de andar.
+
+**Amon:**
+
+— Quinque. A arma da CCG. Cada uma é feita do kakuhou de um ghoul morto. O laboratório processa, e ela vira isso aqui. Quando eu abro, ela se forma. Ghoul se regenera rápido demais para arma comum. Bala, faca, não adianta muito. A quinque adianta, porque é feita da mesma coisa que eles.
+
+Annette olhou para a maleta um tempo.
+
+**Annette:**
+
+— Ela tem cheiro.
+
+**Amon:**
+
+— O quê?
+
+**Annette:**
+
+— A sua maleta. Tem cheiro do que era antes. — Ela parou. Lembrou do Price. — Desculpa. Isso eu devia ter esperado.
+
+Amon não respondeu logo. Continuou andando.
+
+**Amon:**
+
+— Você sente o cheiro deles. Dos ghouls.
+
+**Annette:**
+
+— Sinto. E de humanos. E de outras coisas.
+
+**Amon:**
+
+— Então você também sente o meu.
+
+**Annette:**
+
+— Sinto. Você tem cheiro de sabão barato, ferro e de quem chorou no banho e não contou pra ninguém.
+
+Amon parou de andar. Ela parou também.
+
+**Annette:**
+
+— Isso eu também devia ter esperado. — Pausa. — Desculpa. Eu estou tentando.
+
+Ele ficou um tempo comprido de pé na calçada, olhando para frente. Depois voltou a andar.
+
+**Amon:**
+
+— Lá dentro você não fala sobre cheiro. Com ninguém. Nem comigo, na frente dos outros. Se você sentir alguma coisa, diz "tenho uma suspeita". Só isso.
+
+**Annette:**
+
+— "Tenho uma suspeita."
+
+**Amon:**
+
+— Isso.
+
+**Annette:**
+
+— Tá. É bom. Parece de detetive.
+
+### As regras dela
+
+Dobraram a segunda esquina. O escritório aparecia agora no fim da rua: um prédio cinza de cinco andares, com o símbolo da CCG em cima da entrada e uma fila de carros pretos estacionados na frente.
+
+**Amon:**
+
+— Você vai responder ao chefe do escritório. E a mim, em campo. Se eu disser para recuar, você recua.
+
+**Annette:**
+
+— Eu respondo ao Price também.
+
+**Amon:**
+
+— Quem é Price?
+
+**Annette:**
+
+— O capitão Price. Ele é quem cuida de mim na minha equipe, a ALFA. Eu continuo nela. O Pai disse que isso não muda. Eu trabalho com você de dia, e quando eu não estou com você, eu sou da ALFA.
+
+**Amon:**
+
+— Isso não funciona assim.
+
+**Annette:**
+
+— Funciona assim pra mim. — Ela não disse com desafio, só como quem constata. — Mas se o Price me mandar fazer alguma coisa que vá contra o que eu prometi pra você, eu digo pra ele que não posso. E se você me mandar fazer alguma coisa que vá contra a minha família, eu digo pra você que não posso. Aí a gente conversa.
+
+Amon olhou para ela de lado.
+
+**Amon:**
+
+— E o seu pai? Se ele mandar?
+
+**Annette:**
+
+— O Pai não manda essas coisas. Ele pergunta. — Pensou um pouco. — Ele mandou eu vir. Não. Ele perguntou se eu queria vir. E eu quis.
+
+**Amon:**
+
+— Por quê?
+
+**Annette:**
+
+— Porque eu queria descer da nave. — Ela parou, percebeu o que tinha dito, e acrescentou, sem mudar o tom: — Isso eu não posso contar.
+
+**Amon:**
+
+— Você acabou de contar.
+
+**Annette:**
+
+— Então esquece.
+
+Amon, para a própria surpresa, sentiu o canto da boca se mexer. Escondeu com a mão, fingindo coçar o queixo.
+
+### Quanto tempo
+
+Faltavam cinco minutos. Pararam no outro lado da rua, diante do prédio cinza. Amon ajeitou o sobretudo.
+
+**Amon:**
+
+— Uma última coisa.
+
+**Annette:**
+
+— Tá.
+
+**Amon:**
+
+— Quanto tempo você pretende ficar?
+
+**Annette:**
+
+— Ficar?
+
+**Amon:**
+
+— Aqui. Nisso. Comigo. Uma semana? Até o seu pai mudar de ideia?
+
+Annette olhou para o prédio, depois para ele.
+
+**Annette:**
+
+— Enquanto a gente estiver nesta cidade. E enquanto você quiser. Se um dia você não quiser mais, você fala, e eu volto pra ALFA e ninguém fica bravo.
+
+**Amon:**
+
+— Ninguém?
+
+**Annette:**
+
+— O Soap ia ficar um pouco. Ele gosta de você e ainda nem te conhece.
+
+**Amon:**
+
+— Quem é Soap?
+
+**Annette:**
+
+— Você vai conhecer. Ele faz um negócio frito muito bom.
+
+Amon soltou o ar. Olhou para o símbolo da CCG em cima da porta, o mesmo que tinha visto todos os dias desde que tinha saído da academia. Pensou no Mado, que tinha atravessado aquela porta todos os dias com ele, com o sorriso torto e a maleta que não devia ter levado naquela noite.
+
+Pensou que nunca tinha atravessado aquela porta com alguém que não sabia mentir.
+
+**Amon:**
+
+— Vamos.
+
+Atravessaram a rua juntos. Na porta de vidro, o porteiro cumprimentou Amon, olhou para a moça de cabelo branco ao lado dele, olhou para a bolsa comprida no ombro dela, e não perguntou nada, porque não era pago para perguntar.
+
+**Annette:**
+
+— Bom dia.
+
+**Porteiro:**
+
+— B-bom dia.
+
+Lá dentro, o saguão tinha cheiro de café, papel, ferro e, por baixo de tudo, de muitas maletas prateadas. Annette sentiu todos eles de uma vez. Não disse nada.
+
+Estava aprendendo.
+
+<!-- fim do capítulo 53 -->
+
+## Capítulo 54 — A arma não importa
+
+### O escritório
+
+O escritório do vigésimo distrito ocupava o terceiro andar inteiro. Mesas em fileiras, arquivos de metal, um quadro branco com fotos e setas, uma máquina de café que fazia barulho de avião. Às oito e dois, quando Amon entrou com Annette, doze pessoas estavam lá dentro. Às oito e três, as doze estavam olhando.
+
+A mesa do Mado continuava como antes. Ninguém tinha tido coragem de esvaziar. Annette passou por ela, viu o porta-retratos virado para baixo, e não disse nada.
+
+O chefe do escritório saiu da sala dele com uma xícara na mão.
+
+**Chefe:**
+
+— Bem. Amon-kun. Bem. Essa é a...
+
+**Amon:**
+
+— A investigadora Annette. Transferida. A designação chegou ontem à noite.
+
+**Chefe:**
+
+— Chegou. Eu vi. Bem. — Ele olhou para Annette por cima dos óculos. — Bem-vinda ao vigésimo distrito, investigadora. É um distrito tranquilo. Era. Bem.
+
+**Annette:**
+
+— Obrigada. — Ela fez a reverência ensaiada. Saiu menos torta que no parque. — Eu vou me esforçar.
+
+Kusaba, da mesa ao lado da do Amon, levantou a mão num cumprimento meio sem jeito. Os outros continuaram olhando. Um investigador mais velho, de mangas arregaçadas e braços grossos, encostado no arquivo do fundo, olhava mais que todos.
+
+**Chefe:**
+
+— Bem. Procedimento. Toda transferência registra o equipamento no primeiro dia. Amon-kun, você cuida disso?
+
+**Amon:**
+
+— Cuido.
+
+Ele se virou para Annette, ali mesmo, no meio da sala. Não baixou a voz. Se ia acontecer, ia acontecer na frente de todo mundo.
+
+**Amon:**
+
+— Investigadora. Mostre a sua arma.
+
+### Só preciso disso
+
+Annette tirou a bolsa comprida do ombro. Desamarrou o cordão. Tirou de dentro a katana, na bainha escura, e segurou na horizontal, com as duas mãos, do jeito que se apresenta uma coisa que importa.
+
+**Annette:**
+
+— Só preciso disso.
+
+O silêncio no escritório mudou de qualidade. A máquina de café terminou o ciclo com um último ronco e parou.
+
+**Kusaba:**
+
+— Isso é... uma espada.
+
+**Annette:**
+
+— É.
+
+**Kusaba:**
+
+— Uma espada normal?
+
+**Annette:**
+
+— Uma espada boa.
+
+O investigador mais velho desencostou do arquivo.
+
+**Investigador:**
+
+— Com todo o respeito, investigadora. — Não havia respeito nenhum na voz, mas também não havia maldade. Era a voz de um homem que tinha enterrado colegas. — Isso aí é aço. Um ghoul fecha um corte de aço antes de você puxar a lâmina de volta. É por isso que a gente usa quinque. — Ele apontou para as maletas prateadas nas mesas. — A gente luta com eles usando o que eles são. Não é bonito, mas é o que funciona. Uma katana não é uma quinque.
+
+**Annette:**
+
+— Eu sei.
+
+**Investigador:**
+
+— Então o que você pretende fazer com ela?
+
+Annette pensou na pergunta com seriedade. Olhou para a maleta dele, depois para ele.
+
+**Annette:**
+
+— Mostrar.
+
+**Investigador:**
+
+— Mostrar o quê?
+
+**Annette:**
+
+— Uma luta de treino. Você com a sua. Eu com a minha. — Pausa. — Diga seu tempo.
+
+O investigador ficou olhando para ela. Olhou para Amon. Amon não disse nada e não desviou os olhos. O chefe abriu a boca, disse "bem" baixinho, e fechou de novo.
+
+**Investigador:**
+
+— Sala de treino. Agora.
+
+### A sala de treino
+
+A sala de treino ficava no subsolo. Piso de borracha, paredes acolchoadas até a metade, um armário com quinques de treino e uma faixa vermelha pintada no chão marcando o limite da área de luta.
+
+Metade do escritório desceu junto. A outra metade inventou um motivo para descer cinco minutos depois.
+
+O investigador abriu a maleta. A quinque se formou na mão dele, longa, segmentada, com um brilho de osso polido. Ele girou o pulso uma vez para sentir o peso, com a naturalidade de quem fazia aquilo havia vinte anos.
+
+**Investigador:**
+
+— Treino. Ninguém se machuca. Quem tocar primeiro no ponto vital do outro, ganha.
+
+**Annette:**
+
+— Tá.
+
+**Amon:**
+
+— Annette.
+
+Ela olhou para ele.
+
+**Amon:**
+
+— Ninguém se machuca.
+
+**Annette:**
+
+— Ninguém se machuca. Eu prometi.
+
+Ela entrou na área marcada. Tirou o sobretudo, dobrou com cuidado, pôs no chão fora da faixa vermelha. Ficou de terno e gravata, com a katana embainhada na mão esquerda.
+
+Não assumiu nenhuma posição. Ficou parada, de pé, com os olhos semicerrados.
+
+Kusaba, ao lado de Amon, cochichou.
+
+**Kusaba:**
+
+— Ela vai lutar de gravata?
+
+**Amon:**
+
+— Parece que sim.
+
+O investigador avançou.
+
+### O tempo
+
+Depois, ninguém conseguiu descrever direito o que aconteceu.
+
+Kusaba disse que viu o investigador avançar, viu a quinque descer num arco longo, e que a moça de cabelo branco não estava mais onde a quinque desceu. Um investigador de segunda classe, que tinha descido atrasado, disse que ouviu um estalo seco antes de ver qualquer coisa. Outro disse que não ouviu nada. O chefe disse "bem" quatro vezes seguidas e depois não disse mais nada pelo resto da manhã.
+
+Amon viu um pouco mais que os outros, porque estava olhando para ela e não para a quinque. Viu que ela não se mexeu até o último instante possível. Viu que, quando se mexeu, não houve nenhum movimento a mais do que o necessário. Viu que a lâmina saiu da bainha e que ele não conseguiu ver o caminho dela.
+
+E viu o fim.
+
+O investigador estava parado no meio da área, com a quinque ainda erguida no fim do arco que não tinha acertado nada. Annette estava diante dele, perto, muito perto, de lado. A ponta da katana tocava a pele do pescoço dele, logo abaixo do queixo, sem cortar. Não havia uma gota de sangue. Não havia sequer uma marca.
+
+Ninguém tinha olhado o relógio. Cada um, depois, contou um tempo diferente.
+
+A sala de treino ficou em silêncio absoluto.
+
+O investigador engoliu em seco. A pele do pescoço dele se mexeu contra a ponta da lâmina, e a lâmina, com a mesma precisão, recuou exatamente o necessário para não cortar.
+
+**Annette:**
+
+— A arma em si não importa. O que importa é quem está portando.
+
+Ela recolheu a katana. A lâmina voltou para a bainha com um clique pequeno e limpo. Deu um passo para trás, saiu da área, pegou o sobretudo dobrado no chão e vestiu.
+
+**Annette:**
+
+— Obrigada pelo treino.
+
+E fez a reverência. Saiu reta, dessa vez.
+
+### O que eles viram
+
+O investigador mais velho baixou a quinque devagar. Levou a mão ao pescoço, no lugar onde a ponta tinha encostado. Olhou para os dedos. Estavam limpos.
+
+**Investigador:**
+
+— Isso não foi treino de academia.
+
+**Annette:**
+
+— Não. Foi treino de casa.
+
+Ele olhou para ela um longo tempo. Depois olhou para Amon.
+
+**Investigador:**
+
+— Amon. Onde você arrumou isso?
+
+**Amon:**
+
+— Ela foi designada.
+
+**Investigador:**
+
+— Por quem?
+
+**Amon:**
+
+— Pelo sistema.
+
+O investigador soltou uma risada curta, sem alegria nenhuma, mas também sem raiva. Fechou a maleta. A quinque se recolheu para dentro dela com um som de coisa viva.
+
+**Investigador:**
+
+— Uma espada não fere ghoul.
+
+**Annette:**
+
+— Não fere o suficiente. Eu sei. — Ela ajeitou a gravata, que o movimento tinha soltado um pouco. — Mas uma espada que chega antes deixa a quinque do meu parceiro chegar depois.
+
+Amon, do outro lado da faixa, não mudou de expressão. Mas Kusaba, que estava do lado dele, notou que ele tinha parado de apertar a alça da maleta.
+
+O investigador mais velho passou por Annette a caminho da escada. Parou ao lado dela.
+
+**Investigador:**
+
+— Seja o que você for, investigadora, você não é um combatente comum.
+
+**Annette:**
+
+— Não.
+
+**Investigador:**
+
+— Isso não é elogio.
+
+**Annette:**
+
+— Eu sei. — Pausa. — Mas eu vou guardar como se fosse.
+
+Ele subiu a escada sem responder. Os outros foram subindo atrás, aos poucos, em grupos de dois e três, cochichando. Ninguém olhou para trás. Todos olharam para trás.
+
+<!-- fim do capítulo 54 -->
+
+## Capítulo 55 — Depois da demonstração
+
+### A sala do chefe
+
+O chefe chamou Amon na sala dele às nove e meia. Annette ficou do lado de fora, sentada na cadeira de visitante junto à porta, com a bolsa comprida no colo e as costas retas, olhando para a parede como se a parede fosse fazer uma prova.
+
+A porta era de vidro fosco. Dava para ouvir quase tudo.
+
+**Chefe:**
+
+— Bem. Amon-kun. Sente-se. Bem.
+
+**Amon:**
+
+— Prefiro ficar de pé.
+
+**Chefe:**
+
+— Como quiser. Bem. A ficha dela. Eu li a ficha dela três vezes hoje de manhã. Está tudo certo. Os carimbos estão certos. As assinaturas estão certas. As notas da academia são as melhores que eu já vi. — Ele tirou os óculos. — Essa é a parte que me incomoda.
+
+**Amon:**
+
+— Que esteja certo?
+
+**Chefe:**
+
+— Que esteja *tão* certo. Ninguém tem uma ficha tão limpa. Eu tenho trinta anos de casa e a minha tem uma advertência por atraso. — Pausa. — E a sala de treino. Você viu o que eu vi.
+
+**Amon:**
+
+— Vi.
+
+**Chefe:**
+
+— E?
+
+Amon ficou em silêncio. Do lado de fora, Annette ouviu o silêncio, e esperou junto.
+
+**Amon:**
+
+— E ela vai trabalhar comigo. Se alguma coisa na ficha não for o que parece, o senhor vai saber por mim primeiro.
+
+**Chefe:**
+
+— Por você.
+
+**Amon:**
+
+— Por mim.
+
+**Chefe:**
+
+— Bem. — O chefe pôs os óculos de volta. — O escritório central vai querer saber da demonstração. Alguém já ligou para alguém, tenho certeza. Vão pedir relatório.
+
+**Amon:**
+
+— Eu escrevo.
+
+**Chefe:**
+
+— Você escreve relatório demais ultimamente. — Não era crítica. Era quase gentil. — Vai. Vocês dois. Tem trabalho.
+
+### Kusaba
+
+Kusaba alcançou Annette na máquina de café. Ela estava tentando entender os botões.
+
+**Kusaba:**
+
+— É o terceiro. O de cima. O segundo sai água quente com gosto de café de ontem.
+
+**Annette:**
+
+— Obrigada.
+
+Ela apertou o terceiro. A máquina rugiu.
+
+**Kusaba:**
+
+— Aquilo lá embaixo foi incrível. Sério. Eu nunca vi o veterano daquele jeito. — Ele baixou a voz. — De onde você vem? Que escola de espada é essa? Seu mestre é famoso?
+
+Annette pensou no Vergil, de madrugada, no tatame vazio, sem saber que ela olhava.
+
+**Annette:**
+
+— Eu aprendi olhando alguém que é muito melhor que eu.
+
+**Kusaba:**
+
+— Quem?
+
+**Annette:**
+
+— Alguém que não sabe que me ensinou.
+
+Kusaba riu, achando que era modéstia. Annette não corrigiu.
+
+**Kusaba:**
+
+— E a sua família? A ficha diz que você foi transferida de outro distrito. Seus pais também são da CCG?
+
+**Annette:**
+
+— Meu pai não é da CCG.
+
+**Kusaba:**
+
+— O que ele faz?
+
+Ela pegou o café da máquina. Segurou com as duas mãos, devagar, porque estava quente.
+
+**Annette:**
+
+— Ele cuida de muita gente.
+
+**Kusaba:**
+
+— Médico?
+
+**Annette:**
+
+— Não. — Ela soprou o café. — Isso eu não posso contar.
+
+Kusaba ficou um pouco sem jeito, achou que tinha tocado num assunto delicado, pediu desculpas e voltou para a mesa dele. Annette ficou ali, com o café, e pensou que teria sido muito mais fácil dizer quem era o pai dela, quanta gente armada ele tinha e o que essa gente achava de quem olhasse torto para ela. Pensou que o Pai ia rir se ouvisse isso. E depois ia ficar sério e dizer que não.
+
+Não disse. Não era isso que ela tinha ido fazer ali.
+
+### Os olhares
+
+O resto da manhã foi um corredor de olhares.
+
+Annette sentou na mesa ao lado da de Amon, que estava vazia desde a transferência de alguém que ela não conhecia. Leu o manual de procedimentos internos que Amon pôs na frente dela, as duzentas e quarenta páginas, em cinquenta minutos, e devolveu.
+
+**Amon:**
+
+— Você leu?
+
+**Annette:**
+
+— Li.
+
+**Amon:**
+
+— Página cento e doze.
+
+**Annette:**
+
+— Protocolo de comunicação em campo quando a dupla se separa. Contato a cada quinze minutos. Se o parceiro não responder duas vezes, aciona o escritório.
+
+Amon pegou o manual de volta e não perguntou mais nada.
+
+Dois investigadores da fileira de trás passaram pela mesa dela três vezes, em direções diferentes, sem nenhum motivo aparente. Uma moça do arquivo veio pedir uma assinatura que não precisava ser pedida pessoalmente. Alguém deixou um bilhete na mesa de Kusaba, que Kusaba leu, dobrou e jogou fora sem mostrar para ninguém, mas Annette, que tinha bons olhos e não tinha visto o bilhete, viu Kusaba olhar para ela antes de jogar.
+
+O veterano da sala de treino não apareceu mais no andar. Alguém disse que tinha ido ao escritório central. Alguém disse que tinha ido almoçar mais cedo. Ninguém disse para quê.
+
+**Annette:**
+
+— Eles não gostam de mim.
+
+**Amon:**
+
+— Eles não sabem o que você é.
+
+**Annette:**
+
+— Você também não sabe.
+
+**Amon:**
+
+— Não. — Ele virou uma página de um relatório. — Mas eu já decidi não me importar até você me contar.
+
+Annette olhou para ele um tempo. Depois voltou a olhar para a parede.
+
+**Annette:**
+
+— Isso foi gentil.
+
+**Amon:**
+
+— Foi prático.
+
+**Annette:**
+
+— Foi gentil e prático. O Soap diz que as melhores coisas são assim.
+
+**Amon:**
+
+— Quem é Soap?
+
+**Annette:**
+
+— Você já perguntou ontem.
+
+**Amon:**
+
+— E você não respondeu.
+
+**Annette:**
+
+— Ele faz um negócio frito.
+
+**Amon:**
+
+— Isso não é uma resposta.
+
+**Annette:**
+
+— É a parte mais importante.
+
+### O primeiro caso
+
+Às duas da tarde, o chefe passou pela mesa deles e deixou uma pasta.
+
+**Chefe:**
+
+— Bem. Desaparecimento. Um entregador de quarenta e um anos, sem antecedentes. Sumiu na quinta, na rota do setor leste. A família deu queixa ontem. Pode ser ghoul. Pode ser dívida. Pode ser outra mulher. Bem. Vocês descobrem.
+
+Amon abriu a pasta. Uma foto, um mapa com a rota marcada em vermelho, três páginas de depoimentos. Annette leu por cima do ombro dele. Era um caso pequeno. Do tipo que o Mado teria dado a um investigador de segunda classe para ver se ele sabia trabalhar.
+
+Amon fechou a pasta.
+
+**Amon:**
+
+— Antes de sair, tem uma coisa que eu preciso fazer.
+
+**Annette:**
+
+— Tá.
+
+Ele levantou e foi até a mesa do Mado. Ficou parado diante dela. O porta-retratos virado. A caneca com o fundo manchado de chá. Uma gaveta entreaberta com papéis amassados.
+
+Ninguém no escritório tinha tido coragem de esvaziar aquela mesa.
+
+**Amon:**
+
+— A família dele vem buscar as coisas amanhã. Alguém precisa encaixotar.
+
+Annette veio do lado dele. Não disse nada. Pegou uma caixa de papelão vazia que estava debaixo da mesa de Kusaba, montou, e pôs no chão, aberta, esperando.
+
+Amon pegou a caneca primeiro.
+
+Encaixotaram tudo em vinte minutos, sem conversar. Annette dobrava os papéis que Amon entregava. Amon decidia o que ia e o que ficava. Quando chegou no porta-retratos, ele parou. Não virou para ver. Entregou a ela virado para baixo, e ela embrulhou num jornal, virado para baixo, e pôs no alto da caixa.
+
+Depois, pegaram a pasta do entregador e saíram para o setor leste. O escritório inteiro viu os dois saírem juntos.
+
+Ninguém disse nada. Todos anotaram.
+
+<!-- fim do capítulo 55 -->
+
+## Capítulo 56 — A filha de Mado
+
+### A caixa
+
+Akira Mado chegou ao escritório do vigésimo distrito às quatro da tarde do dia seguinte, de uniforme da academia, cabelo loiro preso num rabo baixo e o rosto sem nenhuma expressão que pudesse ser lida de fora.
+
+Amon a viu entrar pela porta de vidro e se levantou tão depressa que a cadeira dele bateu na mesa de trás.
+
+Annette, ao lado, sentiu o cheiro antes de ver o rosto. Papel novo, sabonete de hotel, chá preto, e uma coisa mais funda, por baixo, que ela tinha sentido no Amon no primeiro dia no parque. A mesma coisa. Mais nova. Mais crua.
+
+Não disse nada.
+
+**Amon:**
+
+— Akira-san.
+
+**Akira:**
+
+— Investigador Amon.
+
+Ela fez uma reverência curta, exata, sem um grau a mais do que o necessário. O escritório inteiro tinha parado de fingir que trabalhava.
+
+**Akira:**
+
+— Vim buscar as coisas do meu pai. O chefe disse que estavam prontas.
+
+**Amon:**
+
+— Estão. Eu... — Ele parou. Recomeçou. — Eu encaixotei ontem. Está tudo aqui.
+
+Ele foi até a mesa vazia onde a caixa esperava. Akira foi atrás. Annette ficou onde estava, a dois passos, sem saber se devia ir junto ou ficar, e decidiu ficar.
+
+Akira abriu a caixa. Olhou dentro sem tocar em nada. A caneca. Os papéis. O porta-retratos embrulhado em jornal, no alto.
+
+**Akira:**
+
+— Quem embrulhou isso?
+
+**Amon:**
+
+— A minha parceira.
+
+Akira levantou os olhos. Pela primeira vez, olhou para Annette.
+
+### A substituta
+
+O olhar de Akira passou por Annette inteira em dois segundos. O cabelo branco. O terno novo. A gravata com um nó que, naquele dia, Annette tinha feito sozinha e que estava um pouco torto. A bolsa comprida apoiada na mesa.
+
+**Akira:**
+
+— Parceira.
+
+**Annette:**
+
+— Annette. Muito prazer.
+
+**Akira:**
+
+— Você é a substituta do meu pai.
+
+Não era uma pergunta, e não era bem uma acusação. Era uma constatação, dita com a mesma voz com que se lê um registro.
+
+Annette pensou antes de responder. Akira viu que ela pensou, e isso pareceu irritá-la mais do que se não tivesse pensado.
+
+**Annette:**
+
+— Não. Eu sou a parceira dele. O seu pai ninguém substitui.
+
+**Akira:**
+
+— Você nem conhecia o meu pai.
+
+**Annette:**
+
+— Não. — Ela olhou para Amon, depois para Akira. — Mas eu conheço quem sente falta dele.
+
+Akira não respondeu. Os dedos dela se fecharam na borda da caixa.
+
+**Akira:**
+
+— Ouvi falar de você. Na academia, hoje de manhã. Uma investigadora transferida que pôs uma espada no pescoço de um veterano do vigésimo no primeiro dia. — Pausa. — Meu pai teria achado isso ridículo.
+
+**Annette:**
+
+— Talvez.
+
+**Akira:**
+
+— Ele dizia que quem luta bonito luta pra ser visto. E quem luta pra ser visto morre.
+
+**Annette:**
+
+— Ele estava certo sobre muita coisa, eu acho.
+
+**Akira:**
+
+— Você acha.
+
+**Annette:**
+
+— Eu não conhecia ele. Então eu só posso achar.
+
+Akira olhou para ela mais um segundo e voltou a olhar para a caixa. Annette, que não sabia mentir, também não sabia fingir que não tinha sentido o cheiro de choro guardado. Mas guardou.
+
+### O que Amon não disse
+
+**Akira:**
+
+— Investigador Amon. Posso fazer uma pergunta?
+
+**Amon:**
+
+— Pode.
+
+**Akira:**
+
+— Como ele morreu?
+
+A sala ficou em silêncio. Kusaba, três mesas adiante, abaixou a cabeça sobre um relatório que não estava lendo.
+
+Amon tinha ensaiado aquela resposta. Tinha ensaiado no chuveiro, no parque, no ônibus, na frente da mesa vazia. Tinha uma versão pronta, a mesma do relatório: uma operação noturna, um ghoul de classificação alta, possivelmente classe S, um segundo ghoul com máscara de um olho só, a ponte, o rio. Tudo verdade. Tudo incompleto.
+
+Abriu a boca.
+
+**Amon:**
+
+— Foi numa operação. À noite. Embaixo da ponte do setor norte. A gente estava atrás de dois ghouls. Apareceram mais. — Ele parou. — Ele lutou até o fim.
+
+**Akira:**
+
+— Quem matou o meu pai?
+
+**Amon:**
+
+— O relatório diz...
+
+**Akira:**
+
+— Eu li o relatório. — A voz dela não subiu. Ficou mais baixa, mais firme. — Eu li as duas páginas. Eu perguntei pra você.
+
+Amon ficou olhando para ela. Viu o rosto do Mado no rosto dela, a mesma linha do queixo, o mesmo jeito de esperar uma resposta como quem espera uma presa sair da toca.
+
+Pensou na frase que não estava em relatório nenhum. *Um homem que não era ghoul matou o seu pai porque o seu pai ia matar uma criança.*
+
+Não conseguiu.
+
+**Amon:**
+
+— Eu não sei.
+
+Akira ficou parada.
+
+**Amon:**
+
+— Eu não sei quem era. Eu não consegui ver direito. Eu estava no chão. — Isso era verdade, pelo menos em parte. — Eu sinto muito, Akira-san. Eu devia ter estado do lado dele.
+
+Akira olhou para ele de um jeito que Annette não conseguiu ler. Não era raiva. Era uma coisa mais fria e mais cansada, de quem percebe que há uma porta fechada e decide que vai abrir sozinha, um dia.
+
+**Akira:**
+
+— Você está escondendo alguma coisa.
+
+**Amon:**
+
+— ...
+
+**Akira:**
+
+— Tudo bem. Eu vou descobrir. — Ela fechou a caixa. — Eu me formo no fim do ano. Vou pedir para vir para cá.
+
+Pegou a caixa nos braços. Era pesada para o tamanho dela, mas ela não deixou que ninguém ajudasse.
+
+### Annette e Akira
+
+Annette abriu a porta de vidro para ela. Foi o único gesto que fez.
+
+Na porta, Akira parou. Olhou para Annette uma última vez, de perto.
+
+**Akira:**
+
+— Você sabe alguma coisa também.
+
+Annette sustentou o olhar.
+
+**Annette:**
+
+— Isso eu não posso contar.
+
+**Akira:**
+
+— Não pode, ou não quer?
+
+**Annette:**
+
+— Não pode. Não é meu pra contar.
+
+**Akira:**
+
+— Então é de quem?
+
+Annette não respondeu. Akira olhou para ela mais um momento, depois desceu a escada com a caixa nos braços, sem olhar para trás.
+
+### O depois
+
+Amon ficou parado no meio do escritório até ouvir a porta lá de baixo fechar. Depois voltou para a mesa e sentou. Pegou uma caneta. Não escreveu nada.
+
+Annette sentou na mesa ao lado.
+
+**Annette:**
+
+— Você não contou.
+
+**Amon:**
+
+— Não conseguiria.
+
+**Annette:**
+
+— Eu sei.
+
+**Amon:**
+
+— E você? O que você teria dito? Que o seu pai e a sua família acharam que o pai dela tinha que morrer?
+
+Annette ficou quieta um bom tempo. Quando falou, falou devagar, como quem anda num lugar escuro sem ter certeza de onde está o chão.
+
+**Annette:**
+
+— Eu não ia dizer isso. Porque não foi isso. O Pai não achou nada antes. O Kratos decidiu na hora, porque uma criança ia morrer.
+
+**Amon:**
+
+— Isso não muda nada pra ela.
+
+**Annette:**
+
+— Não muda. — Ela olhou para a porta de vidro. — Eu acho certo a menina estar viva. Eu acho errado aquela moça ter que carregar uma caixa sozinha. Eu não sei juntar as duas coisas. Eu não vou fingir que sei. E eu não vou dizer que o que a minha família fez foi bonito só porque foi a minha família.
+
+Amon olhou para ela.
+
+**Annette:**
+
+— O Pai também não sabe juntar, eu acho. Ele só assume.
+
+**Amon:**
+
+— Isso não é suficiente.
+
+**Annette:**
+
+— Não. Mas é o que tem.
+
+Ficaram os dois sentados, um ao lado do outro, olhando para a mesa vazia do Mado. Na janela, a tarde ia virando noite. Kusaba passou por eles com duas xícaras de café da máquina, apertou o terceiro botão as duas vezes, pôs uma em cada mesa e foi embora sem dizer nada.
+
+Annette bebeu a dela. Amon deixou a dele esfriar.
+
+<!-- fim do capítulo 56 -->
+
+## Capítulo 57 — Entre o dever e a confiança
+
+### A rota do entregador
+
+O entregador desaparecido se chamava Mori, tinha quarenta e um anos e fazia a mesma rota havia doze: setor leste, de moto, caixas de bebida para bares e lojinhas, das seis da manhã às duas da tarde. Na quinta-feira, tinha feito onze das quatorze entregas. A moto foi achada no sábado, estacionada atrás de um prédio em obras, com a chave na ignição e o capacete no banco.
+
+Amon e Annette refizeram a rota a pé, de um ponto ao outro, durante dois dias.
+
+No primeiro dia, Amon falou com os donos dos onze lugares que tinham recebido a entrega e com os três que não tinham. Anotou horários. Cruzou com o mapa. Marcou em vermelho o prédio em obras.
+
+**Amon:**
+
+— Se for ghoul, foi aqui. Prédio vazio, sem câmera, perto de dois becos com saída para o canal. A moto ficou à vista. Ghoul que caça sozinho não liga para a moto. Leva só o que importa.
+
+Annette andou em volta do prédio uma vez. Depois outra, mais devagar. Parou nos dois becos. Parou na margem do canal.
+
+Voltou.
+
+**Annette:**
+
+— Tenho uma suspeita.
+
+**Amon:**
+
+— Diga.
+
+**Annette:**
+
+— Não foi ghoul.
+
+Amon olhou para ela.
+
+**Amon:**
+
+— Como você sabe?
+
+**Annette:**
+
+— Você disse pra eu dizer "tenho uma suspeita". Eu disse.
+
+**Amon:**
+
+— Annette.
+
+Ela olhou em volta. Não havia ninguém perto. Baixou a voz assim mesmo.
+
+**Annette:**
+
+— Aqui não passa ghoul há muito tempo. Nos becos, sim, um, faz tempo, semanas. Aqui, não. E aqui tem cheiro de óleo de moto, de cigarro de marca barata e de um homem com muito medo. Medo de outro jeito. Medo de quem deve dinheiro.
+
+**Amon:**
+
+— Você não pode saber isso pelo cheiro.
+
+**Annette:**
+
+— Não. Isso eu sei pelo cigarro. Tem doze bitucas atrás daquele pilar. Ninguém fuma doze cigarros esperando pra ser comido. Fuma esperando alguém que não quer encontrar.
+
+Amon ficou olhando para o pilar. Depois foi até lá, se agachou, contou as bitucas com a ponta da caneta.
+
+Doze.
+
+### Mori
+
+No segundo dia, seguindo a suspeita, eles foram às agiotas do bairro em vez de aos becos. Na terceira, um senhor de camisa havaiana, depois de muita conversa e de olhar demais para a bolsa comprida no ombro de Annette, admitiu que Mori devia dinheiro. Muito. Que tinha vencido na quinta. Que ele não tinha aparecido.
+
+Acharam Mori às sete da noite, num quarto alugado em Chiba, na casa de um primo, sem barba feita, sem dinheiro, com a cara de quem não dormia havia uma semana.
+
+Quando viu o terno de investigador na porta, achou que era o fim do mundo.
+
+**Mori:**
+
+— Eu pago! Eu pago, eu juro, eu só precisava de mais tempo!
+
+**Amon:**
+
+— Somos da CCG. Não da agiota.
+
+**Mori:**
+
+— ...CCG?
+
+**Annette:**
+
+— A sua família acha que você foi comido.
+
+Mori sentou no chão e começou a chorar.
+
+### O banco da estação
+
+Na volta, perderam o último trem rápido e ficaram esperando o lento num banco da plataforma, quase vazia. Amon segurava a maleta no colo com as duas mãos. Annette comia um pacote de biscoito que tinha comprado na máquina, dois de cada vez.
+
+**Amon:**
+
+— Se você não estivesse comigo, eu teria passado a semana procurando um ghoul.
+
+**Annette:**
+
+— Você teria achado o Mori depois.
+
+**Amon:**
+
+— Depois. Quando a família já tivesse feito o enterro de um caixão vazio. — Ele olhou para os trilhos. — O Mado teria olhado aquele prédio e dito "ghoul". E teria ido atrás. E se achasse algum ghoul no caminho, ia resolver dois casos por um.
+
+**Annette:**
+
+— Mesmo se não fosse o ghoul que levou o Mori?
+
+**Amon:**
+
+— Nenhum ghoul levou o Mori.
+
+**Annette:**
+
+— Eu sei. Estou perguntando se ele ia se importar.
+
+Amon demorou para responder.
+
+**Amon:**
+
+— Não.
+
+O trem lento apareceu no fim da plataforma, longe ainda, com a luz amarela tremendo no escuro.
+
+### O que é justiça
+
+**Amon:**
+
+— Posso te perguntar uma coisa?
+
+**Annette:**
+
+— Pode.
+
+**Amon:**
+
+— O que é justiça, para você?
+
+Annette parou de comer biscoito. Pensou. Ele já tinha percebido que ela sempre pensava de verdade antes de responder, e que isso fazia as respostas dela demorarem um pouco e pesarem muito.
+
+**Annette:**
+
+— Eu não sei a palavra direito. O Pai fala pouco dela. — Pausa. — Eu sei o que eu acho. Eu acho que cada um responde pelo que fez. Não pelo que é. Se um ghoul mata gente, ele responde. Se um humano mata gente, ele responde. Se eu fizer uma coisa errada, eu respondo, e o Price grita comigo.
+
+**Amon:**
+
+— E se a lei disser outra coisa?
+
+**Annette:**
+
+— A lei de vocês diz que ghoul é ghoul. Que basta ser. — Ela olhou para ele. — Você acredita nisso?
+
+**Amon:**
+
+— Eu acreditava.
+
+**Annette:**
+
+— E agora?
+
+**Amon:**
+
+— Agora eu não sei. E isso me assusta mais que qualquer ghoul.
+
+Annette não respondeu. Não tentou convencer. Pegou mais dois biscoitos e ofereceu um a ele. Ele recusou. Ela comeu os dois.
+
+**Amon:**
+
+— Você não vai tentar me convencer?
+
+**Annette:**
+
+— De quê?
+
+**Amon:**
+
+— Do que o seu pai acha. Do que a sua família acha. É pra isso que você está aqui, não é?
+
+Annette olhou para ele com uma surpresa honesta.
+
+**Annette:**
+
+— Não. Eu estou aqui pra trabalhar com você. O que você acha é seu. — Pausa. — O Pai disse que ia ficar brigando dentro da sua cabeça por um tempo. Eu não vou entrar na briga. Só vou ficar do lado, caso você precise de alguém pra segurar o casaco.
+
+### Um teste
+
+O trem parou. As portas abriram. Entraram, sentaram num banco comprido quase vazio. Um senhor dormia na outra ponta, com a cabeça encostada na janela.
+
+Amon esperou o trem andar. Depois falou, sem olhar para ela.
+
+**Amon:**
+
+— E se um dia eu achar o homem da ponte? E quiser prendê-lo?
+
+Annette não respondeu de imediato. Olhou para o reflexo dos dois na janela escura.
+
+**Annette:**
+
+— Aí você tenta.
+
+**Amon:**
+
+— E você?
+
+**Annette:**
+
+— Eu digo que não posso ajudar. E não minto pra você sobre isso. E não fico no seu caminho. — Ela pensou. — Mas eu acho que ele não ia deixar você prender ele. E eu acho que ele não ia te machucar.
+
+**Amon:**
+
+— Você está me dizendo que não ia me impedir.
+
+**Annette:**
+
+— Estou dizendo que a decisão é sua. Eu não mando em você. O Pai também não. Se mandasse, não tinha ido conversar com você num banco de parque. Tinha ido de outro jeito.
+
+Amon ficou quieto. O trem passou por uma ponte. A luz da cidade entrou pela janela em faixas e saiu.
+
+**Amon:**
+
+— Eu preciso pensar.
+
+**Annette:**
+
+— Tá.
+
+**Amon:**
+
+— Não hoje. Talvez não essa semana.
+
+**Annette:**
+
+— Tá. Eu espero.
+
+E esperou. Não fez mais nenhuma pergunta até a estação do vigésimo distrito. Ficou olhando a janela, contando as luzes, com o pacote de biscoito vazio dobrado em quatro na mão.
+
+### Cinco e meia
+
+Na saída da estação, onde os dois caminhos se separavam, Amon parou.
+
+**Amon:**
+
+— Annette.
+
+**Annette:**
+
+— Hm?
+
+**Amon:**
+
+— Amanhã. Cinco e meia. No parque.
+
+Ela olhou para ele, sem entender.
+
+**Amon:**
+
+— Você corre bem. É mais fácil correr com alguém do lado.
+
+Annette ficou parada. Depois o rosto dela fez aquela coisa que tinha feito no apartamento do prédio sete quando o Vergil foi embora: ficou vermelho até as orelhas.
+
+**Annette:**
+
+— Tá. Cinco e meia. Eu vou.
+
+**Amon:**
+
+— De agasalho. Não de terno.
+
+**Annette:**
+
+— Eu não tenho agasalho.
+
+**Amon:**
+
+— Então de terno.
+
+Ele foi embora pela rua da direita. Ela ficou parada mais um minuto na esquina, depois pegou o celular e mandou uma mensagem para o Soap, toda em maiúsculas, que dizia só: *ELE ME CHAMOU PRA CORRER.*
+
+A resposta chegou em quatro segundos.
+
+**Soap:**
+
+— *ISSO É ÓTIMO. COMPRA UM AGASALHO.*
+
+<!-- fim do capítulo 57 -->
+
+## Capítulo 58 — A opinião de Touka
+
+### O boato
+
+O boato chegou ao Anteiku numa quarta-feira, no meio da tarde, junto com Nishiki.
+
+Ele entrou, sentou no balcão, pediu um café que não ia pagar e esperou Touka chegar perto o bastante para ninguém mais ouvir.
+
+**Nishiki:**
+
+— Ficou sabendo da investigadora nova?
+
+**Touka:**
+
+— Que investigadora?
+
+**Nishiki:**
+
+— No escritório do vigésimo. Parceira do grandão, o Amon. Cabelo branco, curtinho. Anda com uma espada numa bolsa. Uma espada mesmo, de samurai. Dizem que pôs um veterano no chão no primeiro dia sem encostar nele.
+
+Touka parou de limpar o balcão.
+
+**Touka:**
+
+— Quem diz?
+
+**Nishiki:**
+
+— Gente. — Ele bebeu o café. — Um conhecido de um conhecido tem um primo que limpa o prédio deles à noite. Ouviu os investigadores falando. Disseram que ela é estranha. Que fareja o ar como cachorro. Que ninguém sabe de onde ela veio.
+
+Kaneki, que estava arrumando xícaras na prateleira de trás, deixou uma escorregar e pegou no ar antes de bater no chão.
+
+**Touka:**
+
+— Fareja o ar.
+
+**Nishiki:**
+
+— Foi o que disseram. — Ele deu de ombros. — Bom. Agora o vigésimo tem um investigador que perdeu o parceiro e quer vingança, e uma maluca com uma espada que fareja. Ótimo distrito pra se viver. Parabéns pra todo mundo.
+
+Ele foi embora sem pagar. Touka ficou olhando para a porta. Depois olhou pela vitrine, para o outro lado da rua, para o sebo com a placa de madeira na porta.
+
+### Depois do fechamento
+
+Naquela noite, depois do fechamento, Touka não subiu para trocar de roupa. Sentou numa das mesas do salão, de avental ainda, e esperou.
+
+Kaneki sentou na frente dela. Yoshimura, atrás do balcão, fazia o último bule do dia, devagar, do jeito que fazia quando queria que uma conversa tivesse tempo de começar sozinha.
+
+Às nove e dez, bateram no vidro.
+
+Eram Kratos e Price. Kratos, com o casaco cinza da camuflagem, tinha de abaixar a cabeça para passar pela porta. Price trazia o chapéu na mão.
+
+Yoshimura os tinha chamado. Touka sabia. Não tinha pedido, mas sabia.
+
+**Yoshimura:**
+
+— Sentem-se, por favor.
+
+Sentaram. A mesa, que era para quatro, ficou pequena.
+
+Yoshimura serviu cinco xícaras e sentou na cabeceira.
+
+**Yoshimura:**
+
+— A Touka tem uma coisa para dizer. Eu pedi que ela dissesse aqui, com os senhores presentes, e não em outro lugar, pelas costas. Acho que é o mínimo que se deve a quem salvou a Hinami.
+
+Touka não olhou para ele. Olhou para Kratos.
+
+### O que Touka pensa
+
+**Touka:**
+
+— A Hinami está viva por sua causa.
+
+**Kratos:**
+
+— Está viva porque parou. A parte que eu fiz foi menor.
+
+**Touka:**
+
+— Não começa. Eu estava lá. — Ela respirou fundo. — Eu não vou dizer que você fez errado. Eu ia matar aquele homem com as minhas mãos se conseguisse. Eu tentei. Não consegui. Você conseguiu. Então eu não tenho moral pra falar nada sobre isso.
+
+**Kratos:**
+
+— Mas vai falar.
+
+**Touka:**
+
+— Vou.
+
+Ela pôs as duas mãos na mesa, espalmadas.
+
+**Touka:**
+
+— Você matou um investigador da CCG dentro do vigésimo distrito. Um investigador famoso. Daqueles que têm foto no jornal da corporação. Sabe o que acontece agora?
+
+**Kratos:**
+
+— Eles mandam mais.
+
+**Touka:**
+
+— Eles mandam mais. Já mandaram. O Nishiki veio hoje contar que tem gente nova no escritório. Vão revirar o distrito inteiro. Vão bater na porta de todo mundo que tem cara de quem não come. E quem vai pagar por isso não são vocês, que têm cinquenta prédios e um monte de gente armada. São os ghouls deste distrito que não fizeram nada. Que não estavam embaixo daquela ponte. Que comem o que o Yoshimura dá e não caçam ninguém.
+
+O silêncio ficou na mesa um tempo.
+
+**Touka:**
+
+— É isso que eu penso. Eu não acho que você fez errado. Eu acho que você fez uma coisa que tinha preço. E que o preço não é só seu.
+
+Kratos não desviou os olhos.
+
+**Kratos:**
+
+— Você está certa.
+
+Touka piscou. Não esperava isso.
+
+**Kratos:**
+
+— Eu sabia, quando fiz. Não tinha outro jeito de a menina sair viva daquela ponte. Escolhi a menina. Escolheria de novo. — Ele pôs a xícara na mesa, com cuidado, porque as mãos dele eram grandes demais para xícaras. — Mas você está certa sobre o preço. Ele não é só meu. Isso eu lamento.
+
+### O que a Baluarte faz com isso
+
+Price falou pela primeira vez.
+
+**Price:**
+
+— Lamentar é pouco, então eu vou dizer o que a gente vai fazer.
+
+Touka virou para ele.
+
+**Price:**
+
+— Desde a noite da ponte, a gente dobrou o pessoal que olha este distrito. Eu não vou dizer quantos nem onde. Mas se a CCG começar a bater em porta, a gente sabe antes. Se alguém daqui precisar sumir por uma semana, tem apartamento. Se alguém precisar de um médico que não faz pergunta, tem médico. — Pausa. — E a gente não vai fazer nenhuma outra coisa barulhenta neste distrito sem antes conversar com o senhor Yoshimura.
+
+**Touka:**
+
+— Nenhuma.
+
+**Price:**
+
+— Nenhuma que eu possa evitar. Se alguém levantar uma lâmina pra uma criança na frente de um dos meus, eu não vou mandar ele ligar pra cá antes.
+
+Touka quase sorriu. Não sorriu.
+
+**Touka:**
+
+— E a investigadora nova? A da espada? A que fareja?
+
+Price não respondeu. Kratos também não. Os dois ficaram olhando para as xícaras com o mesmo interesse súbito.
+
+Kaneki percebeu. Touka percebeu que Kaneki percebeu. Yoshimura, na cabeceira, bebeu um gole de café sem pressa nenhuma.
+
+**Touka:**
+
+— ...Eu não quero saber, né?
+
+**Price:**
+
+— Hoje, não.
+
+### Kaneki
+
+Kaneki tinha ficado calado a conversa inteira. Quando falou, falou para a xícara.
+
+**Kaneki:**
+
+— Eu não matei ele. O outro. O Amon.
+
+Todos olharam para ele.
+
+**Kaneki:**
+
+— Eu tive ele no chão. Eu podia. Eu não quis. E o Kratos matou o Mado, porque precisava, e eu fiquei aliviado. — Ele apertou a xícara. — Eu fiquei aliviado que um homem morreu. E fiquei feliz que eu não fui quem matou. As duas coisas ao mesmo tempo. Isso é... isso é covardia?
+
+Kratos olhou para ele um tempo.
+
+**Kratos:**
+
+— Não.
+
+**Kaneki:**
+
+— Como você sabe?
+
+**Kratos:**
+
+— Porque covarde não se pergunta. — Ele pegou a xícara de novo. — Você poupou um homem que estava tentando te matar. Isso custou mais do que matar. Eu sei. Eu já fiz as duas coisas.
+
+Kaneki não respondeu. Mas os ombros dele baixaram um pouco.
+
+### O que o Anteiku é
+
+Yoshimura esperou que todos tivessem terminado o café. Depois pousou a xícara no pires, sem barulho nenhum, e cruzou as mãos sobre a mesa.
+
+**Yoshimura:**
+
+— Eu vou pedir uma coisa a todos os que estão nesta mesa. Aos meus e aos senhores.
+
+Ninguém se mexeu.
+
+**Yoshimura:**
+
+— Este café existe há muitos anos. Ele não existe porque eu sou forte, nem porque sou esperto. Existe porque é pequeno. Porque é silencioso. Porque os ghouls deste distrito sabem que aqui ninguém caça, ninguém briga, ninguém traz guerra para dentro. E porque os humanos deste distrito acham que aqui só se vende um café um pouco caro e um bolo bom.
+
+Ele olhou para Touka. Depois para Kaneki.
+
+**Yoshimura:**
+
+— Vão vir tempos piores. A Touka está certa. Vão vir mais investigadores, e talvez vão vir outras coisas, que não são investigadores, e que não gostam de lugares como este. Quando vierem, o Anteiku vai continuar fazendo o que sempre fez. Abrindo às oito. Servindo café. Dando um lugar à mesa para quem precisar. Não vou mudar isso. Não por medo da CCG. Não por gratidão aos senhores. — Ele inclinou a cabeça para Kratos e Price, com toda a cortesia do mundo. — Por nada.
+
+**Price:**
+
+— Ninguém aqui está pedindo pro senhor mudar.
+
+**Yoshimura:**
+
+— Eu sei. Mas eu quis dizer em voz alta. Às vezes as coisas precisam ser ditas em voz alta para ficarem de pé.
+
+Ele levantou e começou a recolher as xícaras. A conversa tinha acabado. Todo mundo à mesa entendeu.
+
+### A Hinami manda dizer
+
+Na porta, quando Kratos já estava abaixando a cabeça para sair, Touka chamou.
+
+**Touka:**
+
+— Ei.
+
+Ele parou.
+
+**Touka:**
+
+— A Hinami manda dizer que aprendeu o kanji de "urso". E que quer mostrar.
+
+**Kratos:**
+
+— Amanhã. Depois das cinco.
+
+**Touka:**
+
+— Ela vai estar esperando desde as quatro.
+
+**Kratos:**
+
+— Eu sei.
+
+Touka ficou parada na porta. Hesitou.
+
+**Touka:**
+
+— Eu não vou te agradecer.
+
+**Kratos:**
+
+— Não precisa.
+
+**Touka:**
+
+— ...Obrigada por ela.
+
+Fechou a porta antes que ele pudesse responder.
+
+<!-- fim do capítulo 58 -->
+
+## Capítulo 59 — Uma esperança temporária
+
+### A segunda versão
+
+Semanas depois da primeira tentativa, o consultório do prédio três tinha a mesma mesa e duas fileiras de pratos de novo. Só que agora havia três cadeiras na frente da mesa, em vez de uma.
+
+Shockwave tinha pedido voluntários. Kaneki tinha levantado a mão antes de ele terminar a frase, como da primeira vez. Touka tinha demorado dois dias para responder e, quando respondeu, respondeu com uma condição: "se não funcionar comigo, ninguém fica sabendo". Nishiki tinha aparecido no sebo sem ser chamado, numa terça à tarde, e perguntado ao Milo, no balcão, de cara fechada, se era verdade que o pessoal lá de baixo estava fazendo um remédio pra ghoul comer comida de gente, porque ele tinha uma namorada que cozinhava muito mal e que ficava magoada quando ele não comia.
+
+Os três estavam sentados. Cada um com um copo d'água e um comprimido branco na frente.
+
+**Shockwave:**
+
+— Esta é a segunda formulação. A primeira falhou de um jeito útil. Aprendi com a falha. Esta não é cura. Não alimenta as células Rc. Vocês continuam precisando do que precisam. Não muda o kagune, não muda os olhos, não muda a regeneração. Se mudar alguma dessas coisas, eu paro e jogo fora.
+
+**Ratchet:**
+
+— E se ele não parar, eu paro.
+
+**Shockwave:**
+
+— O que ela tenta fazer é uma coisa só. Fazer o corpo de vocês aceitar comida comum por algum tempo, sem rejeitar. Não sei quanto tempo. Não sei se funciona igual nos três. Os dados da CCG sugerem que os corpos de vocês variam mais do que eles registram. Por isso três.
+
+**Nishiki:**
+
+— E se eu vomitar no seu tapete?
+
+**Shockwave:**
+
+— O tapete é do Stark.
+
+**Nishiki:**
+
+— Ah. Então tá.
+
+Yoshimura estava na janela, como sempre. A doutora, com a prancheta. Shirou, na porta, de avental, segurando uma panela tampada com as duas mãos como quem segura uma coisa sagrada.
+
+Tomaram juntos.
+
+### Kaneki
+
+Esperaram o tempo que Shockwave mandou esperar. Ninguém falou. Nishiki batia o pé no chão. Touka olhava para a parede. Kaneki olhava para a panela na mão do Shirou.
+
+**Shockwave:**
+
+— Pão primeiro. É o que vocês mais rejeitam. Se o pão passar, o resto passa.
+
+Kaneki pegou o pão torrado na manteiga. Pôs na boca. Mastigou.
+
+Parou.
+
+Não era barro. Não era papelão. Não era nada do que tinha sido nos últimos meses. Era pão. Pão torrado, com manteiga, com o gosto um pouco queimado na borda, do jeito que pão torrado tem que ser.
+
+Ele engoliu. Esperou. O estômago não se revoltou.
+
+**Kaneki:**
+
+— É pão.
+
+A voz saiu estranha. Ele pegou outro pedaço. Comeu. Era pão de novo.
+
+**Kaneki:**
+
+— É *pão*.
+
+Shirou já estava atravessando a sala com a panela. Tirou a tampa. O cheiro do ensopado de batata encheu o consultório inteiro, e Kaneki, que tinha conseguido não chorar no hospital, nem no espelho, nem no túnel, nem na noite em que descobriu o que precisava comer, começou a chorar antes da primeira colherada.
+
+Comeu assim mesmo. Uma colher. Duas. A batata desmanchava. O caldo tinha um fundo doce de cebola e um pouco de pimenta, que a mãe dele nunca punha, mas que não estragava nada.
+
+**Kaneki:**
+
+— Não é igual ao dela.
+
+**Shirou:**
+
+— Desculpa. Eu tentei...
+
+**Kaneki:**
+
+— Não. Não é isso. — Ele limpou o rosto com a manga. — Não é igual. É muito bom. É que eu lembro do dela. Eu ainda lembro.
+
+Shirou não disse mais nada. Pôs mais uma concha no prato.
+
+### Nishiki
+
+Nishiki mordeu o pão como quem morde um inimigo. Mastigou. Fez uma careta.
+
+**Nishiki:**
+
+— É... — Mastigou mais. — É menos ruim.
+
+**Shockwave:**
+
+— Defina.
+
+**Nishiki:**
+
+— Antes era tipo comer areia molhada. Agora é tipo comer... papel. Papel com manteiga. — Engoliu. Esperou. Não vomitou. — Eu consigo engolir. Não é gostoso. Mas eu consigo.
+
+**Shockwave:**
+
+— Resposta parcial. Anotado.
+
+**Nishiki:**
+
+— Parcial.
+
+**Shockwave:**
+
+— Funciona em você menos que nele. Ainda não sei por quê. Vou descobrir.
+
+Nishiki olhou para o prato. Pensou na Kimi, nos jantares queimados, no jeito como ela ficava olhando para o prato dele cheio no fim da noite, sem dizer nada.
+
+**Nishiki:**
+
+— Papel com manteiga já dá. — Disse baixo, para ninguém. — Pra ela já dá.
+
+### Touka
+
+Touka não tinha tocado em nada da mesa.
+
+Tinha trazido uma coisa de casa. Um embrulho pequeno de papel de seda, que tirou do bolso do casaco e pôs na mesa na frente dela, sem explicar nada a ninguém.
+
+Dentro, um bolinho caseiro. Um pouco torto. Com açúcar demais por cima.
+
+**Kaneki:**
+
+— Isso é...
+
+**Touka:**
+
+— Cala a boca.
+
+Ela olhou para o bolinho um tempo comprido. A Yoriko fazia aqueles bolinhos desde o primeiro ano. Trazia para a escola em caixinhas, toda semana, e oferecia para Touka primeiro, sempre primeiro, e Touka recusava, sempre, com uma desculpa diferente, e quando não dava para recusar comia na frente dela, sorrindo, e depois ia para o banheiro e vomitava tudo. Fazia anos. Fazia anos que ela comia os bolinhos da melhor amiga e vomitava os bolinhos da melhor amiga e nunca, nem uma vez, tinha sentido o gosto deles.
+
+Pegou o bolinho. Mordeu.
+
+Ficou parada.
+
+Ninguém na sala respirou. Nem Shockwave, que não precisava respirar, mexeu o lápis.
+
+Touka mastigou devagar. Os olhos dela foram ficando molhados e ela não fez nada para impedir. Engoliu. Mordeu de novo. Mastigou.
+
+**Touka:**
+
+— É doce.
+
+Disse para o bolinho, não para ninguém da sala.
+
+**Touka:**
+
+— Ela põe açúcar demais. — Uma lágrima caiu na mesa. — Ela põe açúcar demais, e eu nunca soube.
+
+Comeu o bolinho inteiro, até a última migalha, e ficou olhando para o papel de seda vazio na frente dela.
+
+### O que dura
+
+Ratchet examinou os três depois, com o aparelho branco. Kaneki deixou o olho mudar de cor sozinho, quando pediram, e mudou como sempre. Touka abriu as asas por um segundo, no meio do consultório, só o suficiente para Ratchet ver, e fechou de novo. Nishiki se recusou a mostrar o kagune, mas deixou tirar sangue.
+
+**Ratchet:**
+
+— Tudo no lugar. Nada mudou. Exatamente o que ele prometeu.
+
+**Shockwave:**
+
+— Eu não prometi. Eu previ.
+
+**Ratchet:**
+
+— Dá no mesmo, quando acerta.
+
+O efeito não durou igual nos três, e não durou muito em nenhum. Shockwave anotou os tempos no caderninho e não leu os números em voz alta, porque, como ele mesmo disse, ainda não sabia o que eles queriam dizer e não ia fingir que sabia. Quando passou, passou devagar. O pão voltou a ter gosto de nada, depois de papelão. O estômago voltou a lembrar o que era.
+
+Kaneki percebeu a mudança no meio da terceira concha de ensopado. Pousou a colher.
+
+**Kaneki:**
+
+— Acabou.
+
+**Shockwave:**
+
+— Sim.
+
+**Kaneki:**
+
+— Mas aconteceu. — Ele olhou para o prato. — Aconteceu, e eu senti o gosto. E dá pra fazer de novo.
+
+**Shockwave:**
+
+— Dá pra fazer de novo. Não todo dia. Não ainda. Não sei qual é o limite. Vou descobrir.
+
+Kaneki sorriu. Era a primeira vez em semanas que sorria daquele jeito, inteiro, sem metade do rosto pedindo desculpa.
+
+Touka não sorriu.
+
+### Duas reações
+
+Ela ficou sentada, olhando para o papel de seda, até os outros começarem a sair. Kaneki esperou por ela na porta.
+
+**Kaneki:**
+
+— Touka-chan?
+
+**Touka:**
+
+— Isso é pior.
+
+**Kaneki:**
+
+— O quê?
+
+**Touka:**
+
+— Isso. — Ela apontou para o papel. — Antes eu não sabia o gosto. Eu comia e vomitava e era só mais uma coisa que eu tinha que fazer pra ninguém desconfiar. Agora eu sei. Agora eu sei que ela põe açúcar demais. E amanhã eu vou comer o bolinho dela de novo e vai ter gosto de barro e eu vou *saber* o que eu estou perdendo.
+
+Kaneki não soube o que dizer. Ficou parado.
+
+Shockwave, que ainda estava no banquinho, falou sem levantar os olhos do caderninho.
+
+**Shockwave:**
+
+— A sua objeção é procedente.
+
+Touka virou para ele, com o rosto ainda molhado.
+
+**Touka:**
+
+— O quê?
+
+**Shockwave:**
+
+— Uma melhora temporária cria uma comparação que antes não existia. Isso tem custo. Não é o custo que eu estava medindo. Vou medir também. — Ele anotou alguma coisa. — Obrigado. Eu não tinha pensado nisso.
+
+Touka ficou olhando para ele. Era a primeira vez que ouvia o Shockwave agradecer alguma coisa a alguém.
+
+**Touka:**
+
+— ...Você vai continuar?
+
+**Shockwave:**
+
+— Vou. Isto não é o fim da pesquisa. É o começo de uma pesquisa mais demorada. O que vocês sentiram hoje é real e é temporário. As duas coisas. Não vou dizer que é mais do que é.
+
+Touka pegou o papel de seda vazio, dobrou em quatro e guardou no bolso. Levantou.
+
+Na porta, passou por Kaneki sem olhar para ele. Mas, já no corredor, falou por cima do ombro, baixo, do jeito que falava as coisas que não queria que ninguém ouvisse.
+
+**Touka:**
+
+— Na próxima vez, eu trago dois.
+
+<!-- fim do capítulo 59 -->
+
+## Capítulo 60 — Aquilo que permanece
+
+### Oito da manhã
+
+O Anteiku abriu às oito, como sempre.
+
+Kaneki chegou às sete e quinze, como sempre, e varreu a calçada que Touka ia varrer de novo às sete e meia, como sempre. Ligou a máquina de moer. Conferiu as xícaras. Pôs o avental, que agora tinha o nome dele bordado no bolso, em linha marrom. Ninguém tinha avisado que ia bordar. Um dia, estava lá.
+
+Às oito e dez, Hide entrou.
+
+**Hide:**
+
+— Bom dia, garçom de luxo.
+
+**Kaneki:**
+
+— Bom dia. Você não tem aula?
+
+**Hide:**
+
+— Tenho. Às dez. Vim tomar café com o meu melhor amigo antes, que é uma coisa que gente decente faz. — Sentou no balcão. — O de sempre. E aquele bolo de ontem, se tiver.
+
+Kaneki serviu. Hide comeu o bolo em quatro mordidas e contou, entre uma e outra, que tinha uma prova de literatura comparada na semana seguinte, que o professor era um sádico, e que precisava que Kaneki explicasse um livro inteiro do Takatsuki em vinte minutos, porque não tinha lido.
+
+**Kaneki:**
+
+— Qual?
+
+**Hide:**
+
+— O do bode preto.
+
+**Kaneki:**
+
+— Esse eu li três vezes.
+
+**Hide:**
+
+— Eu sei. Por isso eu vim aqui e não na biblioteca.
+
+Kaneki explicou. Hide anotou num guardanapo. No meio da explicação, Kaneki parou de repente, lembrando de uma coisa. Do sebo, da capa preta, de uma moça de óculos que gostava do mesmo livro. Do beco. Dos dentes. Do hospital. Do espelho. Do túnel, com Hide caído no chão e Nishiki rindo.
+
+Lembrava de tudo. Cada coisa no lugar dela. Nenhuma tinha sumido.
+
+**Hide:**
+
+— Kaneki? Travou?
+
+**Kaneki:**
+
+— Não. — Ele voltou a si. — Só lembrei de uma coisa.
+
+**Hide:**
+
+— Boa ou ruim?
+
+Kaneki pensou.
+
+**Kaneki:**
+
+— As duas. Mas é minha.
+
+Hide olhou para ele um segundo a mais do que o normal. Depois sorriu e roubou um sachê de açúcar do pote.
+
+**Hide:**
+
+— Você ficou esquisito esse ano. Sabia?
+
+**Kaneki:**
+
+— Sabia.
+
+**Hide:**
+
+— Eu gosto. Combina com você.
+
+### As encomendas do Yoshimura
+
+No meio da manhã, um homem de cabelo grisalho e casaco escuro entrou pela porta dos fundos com duas caixas de isopor e desceu direto para o porão, sem cumprimentar ninguém além de Yoshimura, com um aceno de cabeça. Era Yomo, que trazia as encomendas do Anteiku havia anos e que falava, segundo Touka, umas quarenta palavras por mês.
+
+Naquele dia, falou mais.
+
+Kaneki, que tinha descido para buscar mais café, ouviu da escada.
+
+**Yomo:**
+
+— No décimo primeiro. Estão juntando gente.
+
+**Yoshimura:**
+
+— Quem?
+
+**Yomo:**
+
+— Não sei quem manda. Usam máscara. Chamam o grupo de Aogiri. Estão chamando os ghouls do distrito para entrar. Quem não entra, some.
+
+Yoshimura ficou um tempo calado.
+
+**Yoshimura:**
+
+— A árvore.
+
+**Yomo:**
+
+— Acho que sim.
+
+**Yoshimura:**
+
+— Obrigado, Renji. Fique atento.
+
+Yomo subiu. Passou por Kaneki na escada, olhou para ele um segundo, e não disse nada. Kaneki ficou parado no degrau com o pacote de café nas mãos, e a palavra ficou com ele, estranha, sem significado ainda: *Aogiri*.
+
+### A sala de escuta
+
+No complexo embaixo do distrito, às três da tarde, o JARVIS juntou três coisas que não estavam juntas.
+
+Uma: um pedido do escritório central da CCG, interceptado na rede que ele lia de fora, para reforço de pessoal no décimo primeiro distrito, com a palavra "organização" sublinhada no texto. Duas: um relatório de campo do décimo primeiro, de dois dias antes, sobre o sumiço de seis ghouls conhecidos da CCG numa mesma semana, sem nenhum corpo encontrado. Três: um telefonema do senhor Yoshimura para o capitão Price, ao meio-dia, curto, educado, com uma palavra que ele tinha ouvido de manhã de um velho conhecido e achou que os vizinhos deviam ouvir também: Aogiri.
+
+Marcou as três como relacionadas. Mandou para Price, para o comandante e para Shockwave.
+
+Shockwave respondeu em dois minutos.
+
+**Shockwave:**
+
+— Seis ghouls desaparecidos sem corpo não é caçada. É recrutamento. Ou estoque.
+
+**Price:**
+
+— Ou as duas coisas.
+
+**Shockwave:**
+
+— Ou as duas coisas. Dados insuficientes.
+
+O comandante leu tudo duas vezes, em pé, junto da janela do escritório em cima do sebo. Do outro lado da rua, Touka limpava a vitrine do Anteiku com mais força do que a vitrine precisava.
+
+**Slayer:**
+
+— Ninguém mexe em nada ainda. A gente olha.
+
+**Price:**
+
+— Até quando?
+
+**Slayer:**
+
+— Até a gente saber quem está embaixo da máscara. Não vou entrar numa briga sem saber de quem é a briga.
+
+### O parque, cinco e meia
+
+No dia seguinte, às cinco e meia, no parque do décimo nono distrito, Amon e Annette davam a sétima volta na pista. Ela estava de agasalho cinza, novo, com a etiqueta ainda pendurada nas costas, porque o Soap tinha comprado na noite anterior e ela não tinha conseguido descobrir onde se tirava a etiqueta sem rasgar.
+
+**Amon:**
+
+— A etiqueta.
+
+**Annette:**
+
+— Eu sei. Eu não sei tirar.
+
+**Amon:**
+
+— Tesoura.
+
+**Annette:**
+
+— Eu não tenho tesoura.
+
+**Amon:**
+
+— Amanhã eu trago.
+
+Correram mais meia volta em silêncio. O gato que dormia no vaso de concreto tinha acordado e acompanhava os dois com os olhos, achando aquilo tudo um desperdício de energia.
+
+**Amon:**
+
+— O chefe disse ontem que o escritório central está montando uma força para o décimo primeiro distrito. Alguma coisa grande. Podem chamar gente de outros escritórios.
+
+**Annette:**
+
+— A gente?
+
+**Amon:**
+
+— Talvez.
+
+**Annette:**
+
+— Tá.
+
+**Amon:**
+
+— Você não pergunta o que é?
+
+**Annette:**
+
+— Você vai me contar quando souber. — Ela olhou para ele de lado. — E eu tenho uma suspeita.
+
+**Amon:**
+
+— Que suspeita?
+
+**Annette:**
+
+— Que a minha família também já está olhando pra lá.
+
+Amon não diminuiu o passo. Mas demorou para responder.
+
+**Amon:**
+
+— Isso é uma coisa que você pode me contar?
+
+**Annette:**
+
+— Isso é uma suspeita. Suspeita eu posso.
+
+Ele quase sorriu. Ela viu. Não comentou, o que, para ela, ainda era um esforço, e que ela fez assim mesmo.
+
+### O apartamento do pátio
+
+No prédio da Baluarte a duas quadras do sebo, no apartamento com a janela para o pátio, Ryoko costurava a bainha de uma calça do Soap, que tinha descoberto que ela costurava e agora trazia uma calça por semana, sentada perto da luz. Na mesa da cozinha, Hinami escrevia kanji num caderno novo, ao lado do verde, o das *Palavras da Hinami*, que agora ficava sempre aberto ao lado do outro, como um irmão mais velho.
+
+A lâmina branca que tinha sido do pai dela estava enrolada num pano, no alto do armário do quarto. Ela ainda não tinha decidido o que fazer com ela. Ninguém tinha perguntado. Kratos tinha dito que a decisão era dela, quando pudesse decidir, e ninguém naquela casa tinha pressa.
+
+Às cinco e dez, bateram na porta. Hinami correu.
+
+Era Kratos, com o casaco cinza e um livro grosso de capa dura debaixo do braço, com um urso na capa.
+
+**Hinami:**
+
+— O senhor atrasou dez minutos!
+
+**Kratos:**
+
+— Eu sei.
+
+**Hinami:**
+
+— Eu aprendi "urso". E "rio". E "pai".
+
+Kratos ficou parado na porta.
+
+**Kratos:**
+
+— Mostre.
+
+Ela mostrou. Ele sentou no chão da cozinha, porque as cadeiras eram pequenas demais, e olhou os três kanji um por um, com a mesma atenção com que olhava qualquer coisa que importasse. Ryoko, na janela, não levantou os olhos da costura, mas parou a agulha por um momento.
+
+### O que permanece
+
+À noite, depois do fechamento, Kaneki ficou sozinho no salão do Anteiku, sentado numa das mesas, com um livro aberto que não estava lendo.
+
+Pensou no que tinha acontecido desde a noite do beco. Pensou no que tinha perdido: a comida, a vida comum, a certeza de que era só um estudante. Pensou no que tinha ficado: Hide, roubando açúcar do pote. Yoshimura, contando o caixa com a caneta-tinteiro. Touka, que ainda gritava com ele todo dia, mas agora gritava *com* ele e não *para* ele. Hinami, viva, aprendendo a escrever "pai". O gosto do ensopado, que tinha voltado por algumas horas e ido embora, mas que tinha voltado.
+
+E as pessoas do outro lado da rua, que tinham chegado de um lugar que ele ainda não entendia e que tinham decidido, sem que ninguém pedisse, ficar.
+
+Pensou na palavra que tinha ouvido na escada. *Aogiri.* Não sabia o que queria dizer. Sabia que não era uma palavra boa.
+
+Fechou o livro. Apagou a luz.
+
+Do outro lado da rua, a luz do escritório em cima do sebo continuava acesa. Alguém lá em cima também estava pensando naquela palavra.
+
+<!-- fim do capítulo 60 -->
