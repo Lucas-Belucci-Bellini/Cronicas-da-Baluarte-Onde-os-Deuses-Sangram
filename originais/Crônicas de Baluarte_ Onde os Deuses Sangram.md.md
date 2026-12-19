@@ -193387,7 +193387,7 @@ Carregou duas cadeiras e voltou para assistir à partida. Até a hora de fechar 
 
 ### Um convite para jantar
 
-Rias convidou a equipe para jantar em casa. Não a Baluarte inteira, explicou, apenas alguns representantes. Deadpool apareceu com uma lista de convidados que tinha quarenta e sete nomes.
+Quando Rias convidou a Baluarte para jantar em casa, teve o cuidado de explicar que a mesa comportava só alguns representantes da equipe. A lista que Wade lhe passou tinha quarenta e sete nomes.
 
 **Rias:**
 
@@ -193397,17 +193397,17 @@ Rias convidou a equipe para jantar em casa. Não a Baluarte inteira, explicou, a
 
 — É uma amostra representativa.
 
-Price reduziu a lista para seis: Slayer, Price, Soap, Deadpool, Rias e Issei. Kratos recusou por preferir ficar no pátio, mas mandou uma caixa de frutas. A Asia foi junto para entregá-la e acabou convidada também.
+Sob a caneta de Price, sobraram seis. Ele mesmo, Slayer, Soap e Deadpool, mais Rias e Issei. Kratos preferiu ficar no pátio, mas mandou uma caixa de frutas. Asia se ofereceu para acompanhar a entrega e acabou incluída no jantar.
 
 ### A travessia da rua
 
-O grupo atravessou a rua a pé. Deadpool levou uma sobremesa comprada, pois Price havia proibido que ele cozinhasse. O Slayer carregou a caixa de frutas. Issei abriu a porta e os recebeu como se aquela fosse a coisa mais normal do mundo.
+A viagem foi a pé, de um lado da rua ao outro. Slayer se encarregou da caixa. Wade levou a sobremesa, comprada por ordem expressa de Price, que o proibira de cozinhar. Issei abriu a porta com a naturalidade de quem recebia aquela gente toda noite.
 
 **Issei:**
 
 — Bem-vindos. Tirem os sapatos.
 
-O Slayer olhou para as botas pesadas.
+Slayer baixou os olhos para as botas pesadas.
 
 **Slayer:**
 
@@ -193421,7 +193421,7 @@ O Slayer olhou para as botas pesadas.
 
 — Certo.
 
-Deadpool limpou as botas no tapete sem tirar o traje nem o equipamento e mostrou o desenho de um pato colado na lateral. Rias perguntou por que ele tinha aquilo.
+Wade conservou o traje e o equipamento, esfregou as botas no tapete e mostrou o desenho de um pato colado na lateral. Rias quis saber em que ocasião ele achara que precisaria daquilo.
 
 **Deadpool:**
 
@@ -193429,7 +193429,7 @@ Deadpool limpou as botas no tapete sem tirar o traje nem o equipamento e mostrou
 
 ### Conversa sem protocolo
 
-O jantar não teve pauta, relatório ou mapa. Rias perguntou sobre a rotina da nave. Price contou histórias curtas da equipe. Issei quis saber qual era o pior hábito do Slayer.
+À mesa, livres por uma noite de mapas, relatórios e pautas de reunião, Rias quis saber como era um dia comum na nave. Entre duas histórias curtas de Price, Issei aproveitou para investigar qual era o pior hábito de Slayer.
 
 **Price:**
 
@@ -193451,19 +193451,19 @@ O jantar não teve pauta, relatório ou mapa. Rias perguntou sobre a rotina da n
 
 — E ainda assim você responde.
 
-Rias serviu mais comida. O Slayer aceitou. Issei percebeu que o comandante estava mais à vontade do que na sala de reuniões.
+Quando Rias passou oferecendo mais comida, Slayer aceitou. Issei nunca o vira tão à vontade na sala de reuniões.
 
 **Issei:**
 
-— A casa de vocês fica mesmo quase do lado da minha?
+— Então, com vocês morando aqui do lado...
 
 **Price:**
 
-— Sim.
+— Sim?
 
 **Issei:**
 
-— Então, se eu bater no portão, alguém atende?
+— Se eu bater no portão, alguém vem atender?
 
 **Slayer:**
 
@@ -193479,7 +193479,7 @@ Rias serviu mais comida. O Slayer aceitou. Issei percebeu que o comandante estav
 
 ### O que significa ser vizinho
 
-Depois do jantar, Rias e Slayer ficaram no portão. Do outro lado, as luzes do pátio da Baluarte estavam acesas. Não pareciam as luzes de uma base militar. Pareciam as de um bairro ocupado por gente que ainda tinha tarefas para terminar.
+Terminado o jantar, Rias e Slayer foram até o portão. Pelas luzes do pátio em frente, ainda havia gente com serviço por acabar. Àquela distância, a base militar parecia um prolongamento da rua dos Hyoudou.
 
 **Rias:**
 
@@ -193501,13 +193501,11 @@ Depois do jantar, Rias e Slayer ficaram no portão. Do outro lado, as luzes do p
 
 — E também sustentam.
 
-Ele olhou para a rua, para a casa de Issei, para as janelas acesas. Não respondeu, mas também não encerrou a conversa. Rias tomou isso como sinal de que ele continuaria pensando.
-
-
+Ele percorreu com o olhar a rua e as janelas acesas da casa de Issei. Ficou ali com ela. Para Rias, o tempo que ele levou em silêncio valeu como sinal de que a conversa continuaria na cabeça dele.
 
 ### A noite sem agenda
 
-Depois do jantar, Issei convidou os membros da Baluarte para uma partida de videogame. A Rias achou que poucos aceitariam. Em meia hora, Soap, Dante, Deadpool, Price e até o Hajime estavam na sala. O Slayer ficou perto da porta, observando.
+Lá dentro, Issei convidara a Baluarte para uma partida de videogame. Rias achou que poucos topariam. Em meia hora, além de Soap, Deadpool e Price, a sala já abrigava Dante e até Hajime. Slayer acompanhou os primeiros lances da porta.
 
 **Issei:**
 
@@ -193521,7 +193519,7 @@ Depois do jantar, Issei convidou os membros da Baluarte para uma partida de vide
 
 — Eu ensino.
 
-Ele sentou. Issei explicou os controles sem rir quando o Slayer segurou o controle ao contrário. Na primeira rodada, o comandante perdeu. Na segunda, ganhou sem dizer nada.
+Slayer se sentou com o controle de cabeça para baixo. Sem rir, Issei lhe ensinou para que servia cada botão. O comandante perdeu a primeira rodada. Na segunda, sem dizer uma palavra, ganhou.
 
 **Deadpool:**
 
@@ -193535,17 +193533,17 @@ Ele sentou. Issei explicou os controles sem rir quando o Slayer segurou o contro
 
 — Não foi. Você olhou o mapa antes de todo mundo.
 
-O Price apontou para a tela.
+Price indicou o mapa na tela.
 
 **Price:**
 
 — Ele faz isso até jogando.
 
-A Rias ficou vendo a equipe discutir regras, provocar uns aos outros e negociar revanche. Não havia hierarquia naquela sala por alguns minutos. Só vizinhos tentando ganhar.
+Rias viu a sala se dividir entre quem discutia as regras, quem provocava os derrotados e quem já negociava a revanche. Por alguns minutos, pouco importava quem era o comandante. Eram vizinhos e todos queriam ganhar.
 
 ### A visita do conselho
 
-Na manhã seguinte, Sona recebeu dois representantes dos moradores que queriam revisar os procedimentos de emergência. O Slayer participou da conversa e explicou quais áreas poderiam ser fechadas durante uma evacuação. Não prometeu que todos os riscos desapareceriam; mostrou onde os moradores encontrariam informação e ajuda.
+Na manhã seguinte, Sona recebeu dois representantes dos moradores para rever o que fazer numa emergência. Com eles, Slayer percorreu as áreas que talvez precisassem fechar numa evacuação. Onde ainda havia risco, mostrou a quem recorrer e onde procurar notícias.
 
 **Representante:**
 
@@ -193555,18 +193553,15 @@ Na manhã seguinte, Sona recebeu dois representantes dos moradores que queriam r
 
 — A equipe designada para o bairro. A nave não é o bairro inteiro.
 
-O representante anotou. Aquela resposta tranquilizou mais do que prometer uma presença impossível.
+O homem anotou o nome da equipe de serviço. Pareceu sair mais tranquilo sabendo com quem contar na ausência da nave do que se lhe tivessem prometido que ela ficaria ali para sempre.
 
 ### Uma lembrança simples
 
-Ao final do dia, o Issei deixou um pacote de jogos na sala comum. O Slayer o encontrou, leu o bilhete e guardou o pacote na prateleira. Não chamou ninguém. Mais tarde, quando Soap perguntou se teria revanche, o Slayer respondeu que sim.
-
-
-
+Ao fim do dia, Issei deixou um pacote de jogos na sala comum. Slayer leu o bilhete e pôs o pacote na prateleira sem anunciar a novidade. Mais tarde, quando Soap quis saber se ia ter revanche, pôde responder que sim.
 
 ### Os convidados que faltaram
 
-Depois do jantar, Deadpool perguntou se podia convidar mais gente para a próxima refeição. Rias explicou que a casa não era o pátio da Baluarte. Deadpool aceitou, mas pediu uma mesa maior para o evento comunitário.
+Desde o jantar, Wade vinha tentando ampliar a lista para a próxima refeição. Rias lembrou que o pátio da Baluarte era bem maior que a casa dos Hyoudou. Ele se rendeu, sob protesto, e pediu uma mesa maior no encontro comunitário.
 
 **Rias:**
 
@@ -193576,17 +193571,17 @@ Depois do jantar, Deadpool perguntou se podia convidar mais gente para a próxim
 
 — Eu sei. Mas é difícil quando tem tanta gente interessante.
 
-O Slayer olhou para a rua.
+Slayer mediu com os olhos a rua entre as duas casas.
 
 **Slayer:**
 
 — A gente vai encontrar um jeito.
 
-A resposta deixou Deadpool satisfeito.
+Para Wade, bastava.
 
 ### A manhã sem agenda
 
-No dia seguinte, o Slayer passou o comando do turno a Price por uma hora e caminhou até o mercado local, ainda com armadura, arma e comunicador. Issei o encontrou na esquina e perguntou se ele estava perdido. O comandante respondeu que tentava descobrir qual café os moradores preferiam.
+No dia seguinte, Slayer entregou o turno a Price por uma hora e saiu a pé, de armadura, arma e comunicador. Na esquina, Issei quis saber se ele tinha se perdido a caminho do mercado. Estava tentando descobrir, explicou o comandante, qual era o café preferido dos vizinhos.
 
 **Issei:**
 
@@ -193600,7 +193595,7 @@ No dia seguinte, o Slayer passou o comando do turno a Price por uma hora e camin
 
 — Isso é pesquisa de campo se você fizer perguntas.
 
-Na fila, uma senhora reconheceu a equipe e quis saber se o bairro seria fechado por causa das obras. O Slayer explicou que a rua permaneceria aberta aos moradores e que os bloqueios seriam anunciados com antecedência. Ela sugeriu um caminho alternativo para a feira de sábado. Ele anotou o nome da rua.
+Na fila, uma senhora o reconheceu como um dos homens da Baluarte. Iam fechar o bairro para as obras? Slayer garantiu a passagem dos moradores pela rua e o aviso prévio de qualquer bloqueio. A mulher sugeriu um desvio para a feira de sábado. Ele anotou o nome da rua.
 
 **Senhora:**
 
@@ -193610,7 +193605,7 @@ Na fila, uma senhora reconheceu a equipe e quis saber se o bairro seria fechado 
 
 — Se afeta o caminho de vocês, preciso lembrar.
 
-O café veio forte demais. Issei provou e fez careta.
+Veio um café tão forte que Issei fez careta ao primeiro gole.
 
 **Issei:**
 
@@ -193620,11 +193615,11 @@ O café veio forte demais. Issei provou e fez careta.
 
 — Só uma vez.
 
-Issei riu. O Slayer terminou a xícara, comprou pão para a equipe e voltou sem pedir escolta. O passeio levou menos de uma hora, mas ele aprendeu o nome do mercado, o horário da feira e o caminho que precisava permanecer livre.
+Enquanto Issei ria, Slayer acabou a xícara. Comprou pão para a equipe e voltou como viera, sem escolta. Em menos de uma hora, descobrira o nome do mercado, o horário da feira e que caminho manter desimpedido.
 
 ### O jantar no pátio
 
-Naquela noite, Price convidou Rias, Issei e os moradores do conselho para jantar. A mesa foi montada no pátio, longe da sala de reuniões. Ninguém levou documentos. O Soap preparou frango e legumes; Akeno trouxe uma sobremesa; Deadpool ficou proibido de anunciar o cardápio pelo megafone.
+Naquela noite, Price chamou Rias, Issei e os moradores do conselho para jantar no pátio. A papelada ficou na sala de reuniões. Soap fez frango com legumes. Akeno trouxe a sobremesa. Deadpool recebeu instruções expressas de manter o cardápio longe do megafone.
 
 **Deadpool:**
 
@@ -193634,7 +193629,7 @@ Naquela noite, Price convidou Rias, Issei e os moradores do conselho para jantar
 
 — Você está sentado longe dela.
 
-O Slayer sentou entre Issei e uma moradora do Setor 6. No começo, ouviu mais do que falou. Depois, Issei perguntou como ele tinha conhecido Price. A resposta virou uma história curta de uma retirada que quase deu errado, interrompida por Soap para corrigir a parte em que todos tinham ficado presos dentro de um caminhão.
+Sentado entre Issei e uma moradora do Setor 6, Slayer passou o início da refeição ouvindo. Bastou Issei perguntar como conhecera Price para sair a história de uma retirada por pouco malograda. Quando chegou à parte em que todos ficaram presos num caminhão, Soap pediu para corrigir o relato.
 
 **Soap:**
 
@@ -193652,12 +193647,11 @@ O Slayer sentou entre Issei e uma moradora do Setor 6. No começo, ouviu mais do
 
 — E porque você parou de acelerar.
 
-Rias observou o grupo discutir detalhes pequenos, sem protocolo entre eles. O jantar acabou tarde. Os convidados foram embora pelo portão da frente; não houve transporte reservado nem visita oficial. Quando o pátio ficou vazio, o Slayer ajudou Soap a levar os pratos para a cozinha.
-
+Rias os viu passar boa parte da noite disputando pormenores da história. Já era tarde quando as visitas foram embora pelo portão da frente, sem transporte reservado nem despedida oficial. No pátio vazio, Slayer ajudou Soap a levar a louça para dentro.
 
 ### O almoço de domingo
 
-A ideia de reunir os vizinhos no pátio voltou no almoço de domingo, por sugestão dos soldados alojados. Cada casa de serviço trouxe alguma coisa. A cozinha manteve o fogão e as mesas, mas não escolheu o cardápio. Um pelotão trouxe arroz; outro, salada; familiares visitantes chegaram com sobremesa; Deadpool surgiu com três caixas de refrigerante e uma bandeja coberta.
+No domingo, por sugestão dos soldados alojados, voltaram a juntar as mesas no pátio. A cozinha entrou com o fogão e os móveis. O cardápio foi se revelando conforme chegavam as travessas de cada casa de serviço. Arroz de um pelotão, salada de outro, sobremesas dos parentes de visita. Wade surgiu com três caixas de refrigerante e uma bandeja coberta.
 
 **Price:**
 
@@ -193675,7 +193669,7 @@ A ideia de reunir os vizinhos no pátio voltou no almoço de domingo, por sugest
 
 — A mesa ainda está decidindo.
 
-Os moradores provaram primeiro. Era uma torta de maçã razoável, apesar da cobertura de cores duvidosas. Issei serviu uma fatia para o Slayer e perguntou se ele fazia alguma coisa além de comandar missões.
+Os moradores tomaram a dianteira na prova. Sob uma cobertura de cores duvidosas, havia uma torta de maçã bastante razoável. Issei cortou uma fatia para Slayer e quis saber o que mais ele fazia na vida além de comandar missões.
 
 **Slayer:**
 
@@ -193685,7 +193679,7 @@ Os moradores provaram primeiro. Era uma torta de maçã razoável, apesar da cob
 
 — Ele também guarda bilhetes que diz que não são importantes.
 
-O Slayer olhou para ela, mas não negou. Price contou que, na nave, o comandante guardava mensagens de gente que a equipe tinha ajudado. O Slayer mudou de assunto perguntando quem precisava de mais comida.
+O olhar de Slayer fez Rias saber que ele ouvira. Não houve desmentido. Price contou das mensagens que o comandante guardava na nave, de gente a quem a equipe ajudara. Slayer aproveitou a primeira pausa para perguntar quem queria repetir.
 
 **Issei:**
 
@@ -193695,11 +193689,11 @@ O Slayer olhou para ela, mas não negou. Price contou que, na nave, o comandante
 
 — Foi uma pergunta útil.
 
-O almoço seguiu com conversas atravessadas entre as mesas. Kratos chegou mais tarde e trouxe pão. Sentou perto da saída, mas ficou até o café. Quando a refeição terminou, os vizinhos lavaram as próprias travessas e a equipe guardou as mesas.
+As conversas cruzavam de uma mesa à outra quando Kratos chegou com o pão. Escolheu, como de costume, um lugar perto da saída e só se levantou depois do café. Ao fim do almoço os moradores lavaram as próprias travessas e a equipe recolheu as mesas.
 
 ### O vizinho do outro lado
 
-Ao fim do dia, Issei chamou o Slayer para ver uma goteira no telhado da garagem. A água não atingia a casa, mas escorria para o caminho entre as propriedades. Slayer chamou a manutenção e ficou com Issei segurando a escada.
+No fim da tarde, Issei chamou Slayer para ver a goteira no telhado da garagem. A casa continuava seca, mas a água corria pelo caminho entre as propriedades. Slayer chamou a manutenção e dividiu com Issei a tarefa de segurar a escada.
 
 **Issei:**
 
@@ -193709,7 +193703,7 @@ Ao fim do dia, Issei chamou o Slayer para ver uma goteira no telhado da garagem.
 
 — Você avisou. Agora estamos consertando.
 
-A equipe vedou a calha antes do anoitecer. Issei ofereceu chá; o Slayer aceitou e ficou na cozinha por alguns minutos. Rias perguntou se ele sempre respondia chamados de vizinho tão rápido.
+Conseguiram vedar a calha antes que escurecesse. Por alguns minutos, na cozinha dos Hyoudou, Slayer tomou o chá que Issei ofereceu. Rias quis saber se ele atendia todo chamado de vizinho àquela velocidade.
 
 **Slayer:**
 
@@ -193727,13 +193721,13 @@ A equipe vedou a calha antes do anoitecer. Issei ofereceu chá; o Slayer aceitou
 
 — E para avisar quando tiver bolo.
 
-O Slayer guardou o contato no comunicador. Não fez comentário; só perguntou que horas o bolo ficaria pronto.
+Ao guardar o contato no comunicador, Slayer fez uma única pergunta. A que horas saía o bolo?
 
 ### O passeio depois do almoço
 
-Depois do almoço comunitário, a representante convidou Rias e Issei para caminhar pelos nove setores sem mapa. Queria que conhecessem os lugares pelo uso, não pelo nome da planilha. O Slayer acompanhou; Price ficou com a equipe de serviço.
+Naquela tarde de domingo, antes de Issei lhe mostrar a goteira, Slayer fizera com ele e Rias uma volta pelos nove setores. A representante os convidara para o passeio com uma condição. Nada de mapa. Queria apresentar os lugares pelo uso que tinham, livres dos nomes da planilha. Price ficara de serviço com a equipe.
 
-Passaram pela feira, pela entrada da clínica, por uma quadra onde crianças em visita treinavam e por um jardim cuidado por veteranos alojados. Em cada lugar, alguém interrompia o trajeto para cumprimentar Rias ou oferecer uma informação.
+Na feira, à porta da clínica, na quadra onde as crianças de visita treinavam, no jardim cultivado pelos veteranos alojados, sempre aparecia alguém para cumprimentar Rias ou dar uma informação.
 
 **Issei:**
 
@@ -193741,9 +193735,9 @@ Passaram pela feira, pela entrada da clínica, por uma quadra onde crianças em 
 
 **Moradora:**
 
-— Não. Mas sei quem perguntar.
+— Nem perto disso. Mas sei a quem perguntar.
 
-O Slayer andava um pouco atrás, ouvindo as explicações. No Setor 8, uma mulher perguntou se os visitantes do Submundo poderiam participar de uma aula de culinária. Rias respondeu que sim, se a cozinha estivesse disponível.
+Slayer vinha um pouco atrás, atento à conversa. No Setor 8, uma mulher perguntou se podiam incluir os visitantes do Submundo numa aula de culinária. Havendo cozinha disponível, respondeu Rias, podiam.
 
 **Slayer:**
 
@@ -193759,7 +193753,7 @@ O Slayer andava um pouco atrás, ouvindo as explicações. No Setor 8, uma mulhe
 
 ### A conversa no muro
 
-No fim do passeio, Issei sentou no muro baixo diante de sua casa. O Slayer ficou ao lado. Por um momento, nenhum dos dois falou. Do outro lado da rua, Deadpool carregava caixas para a oficina enquanto Soap lhe dava instruções que ele fingia não ouvir.
+De volta do passeio, Issei se sentara no muro baixo diante de casa e Slayer ficara a seu lado. Passaram um tempo calados, vendo Wade carregar caixas para a oficina e fingir que não ouvia uma palavra das instruções de Soap.
 
 **Issei:**
 
@@ -193785,7 +193779,7 @@ No fim do passeio, Issei sentou no muro baixo diante de sua casa. O Slayer ficou
 
 — Também sei quando vocês estão discutindo sobre quem esqueceu a louça.
 
-Issei riu e admitiu que geralmente era ele. Rias apareceu à porta e confirmou. O Slayer perguntou se precisavam de ajuda com o telhado; Issei disse que estava resolvido.
+Issei riu e confessou que quase sempre era ele. Da porta, Rias confirmou. Mais tarde, de volta ao muro depois do conserto, Slayer ainda quis saber se faltava alguma coisa no telhado. Tudo resolvido, garantiu Issei.
 
 **Issei:**
 
@@ -193795,13 +193789,13 @@ Issei riu e admitiu que geralmente era ele. Rias apareceu à porta e confirmou. 
 
 — Vou lembrar.
 
-Ele não prometeu uma amizade perfeita nem tratou os dois como subordinados. Apenas aceitou o convite. Rias chamou todos para um chá, e o Slayer atravessou a rua com o rádio e a arma no equipamento, mas sem urgência.
+Slayer aceitou o convite. Foi assim que naquela tarde, a convite de Rias, ele atravessou a rua para o chá na cozinha dos Hyoudou, com o rádio e a arma presos ao equipamento e toda a calma de quem vai à casa de um vizinho.
 
 ### A noite dos nomes
 
-Naquela noite, os moradores trouxeram fotos e lembranças para identificar os pontos do mapa. Uma senhora mostrou uma imagem antiga da feira, quando o terreno da praça ainda era vazio. Um jovem contou que aprendera a andar de bicicleta na rua do Setor 6.
+À noite, os moradores trouxeram fotografias para identificar no mapa os lugares de suas lembranças. Na imagem da feira que uma senhora mostrou, a praça ainda era um terreno vazio. Um rapaz apontou a rua do Setor 6 onde aprendera a andar de bicicleta.
 
-O Slayer ouviu sem interromper. Quando chegou sua vez, não tinha fotografia para mostrar.
+Slayer ouviu todas as histórias. Quando chegou sua vez, tinha as mãos vazias.
 
 **Rias:**
 
@@ -193815,11 +193809,11 @@ O Slayer ouviu sem interromper. Quando chegou sua vez, não tinha fotografia par
 
 — Então a gente guarda espaço para as próximas.
 
-O quadro de mapas recebeu cópias das fotos, com permissão dos donos. A vizinhança começou a parecer mais antiga do que a presença da Baluarte nela.
+Com a licença dos donos, as fotos ganharam cópias no quadro dos mapas. Ali estava um bairro bem mais velho que a chegada da Baluarte.
 
 ### A visita à casa do Issei
 
-No fim de tarde, Rias convidou alguns moradores para conhecer a casa de Issei. Não foi uma recepção oficial; a ideia era mostrar o quão perto as casas ficavam. Akeno serviu chá, Kiba trouxe um jogo de tabuleiro e Issei tentou explicar as regras sem lembrar a ordem correta.
+Num fim de tarde, Rias convidou alguns moradores para verem com os próprios olhos como a casa de Issei ficava perto. Akeno passou o chá, Kiba trouxe um jogo de tabuleiro e Issei embaralhou a ordem das regras ainda na explicação.
 
 **Issei:**
 
@@ -193833,7 +193827,7 @@ No fim de tarde, Rias convidou alguns moradores para conhecer a casa de Issei. N
 
 — É assim que eu explico.
 
-O Slayer ficou de fora da primeira partida, mas aceitou jogar a segunda. Rias formou dupla com ele. Issei tentou negociar regras novas no meio do jogo; o Slayer apontou que o combinado era seguir o manual.
+Slayer deixou passar a primeira partida. Na segunda, fez dupla com Rias. A cada tentativa de Issei de negociar regras novas, o comandante o remetia ao manual que todos tinham concordado em seguir.
 
 **Rias:**
 
@@ -193843,11 +193837,11 @@ O Slayer ficou de fora da primeira partida, mas aceitou jogar a segunda. Rias fo
 
 — Estamos jogando.
 
-Eles perderam por um ponto. O Slayer pediu revanche e, dessa vez, seguiu as regras sem precisar conferir o manual a cada rodada.
+Perderam por um ponto. Na revanche que Slayer pediu, já conseguiu passar rodadas inteiras sem consultar o manual.
 
 ### Uma lembrança de casa
 
-Depois do jogo, uma moradora contou que sua família também tinha recebido vizinhos recém-chegados. Ela ofereceu uma receita para o próximo almoço. O Slayer perguntou se poderia ajudar a cozinhar.
+Depois do jogo, uma moradora lembrou que a família dela também tinha o costume de receber os recém-chegados. Ofereceu uma receita para o próximo almoço. Slayer se candidatou a ajudar na cozinha.
 
 **Moradora:**
 
@@ -193861,21 +193855,21 @@ Depois do jogo, uma moradora contou que sua família também tinha recebido vizi
 
 — Só quando as instruções são claras.
 
-Rias mostrou onde estavam as facas. O Slayer cortou tudo em pedaços iguais, sob a supervisão da moradora. Issei brincou que, se os eventos históricos não dessem certo, podiam abrir um restaurante.
+Rias mostrou a gaveta das facas. Sob a supervisão da moradora, Slayer cortou os legumes em pedaços do mesmo tamanho. Issei sugeriu que, se a carreira de organizadores de eventos históricos desse errado, abrissem um restaurante.
 
 **Slayer:**
 
-— Primeiro precisamos decidir se ele sabe lavar a louça.
+— Primeiro quero saber se o sócio aí sabe lavar a louça.
 
 **Issei:**
 
 — Eu sei. Só não gosto.
 
-O almoço foi marcado para a semana seguinte. A conversa saiu do protocolo e virou uma coisa simples: vizinhos combinando uma refeição.
+Marcaram o almoço para a semana seguinte com a mesma facilidade com que se marcava uma partida na casa ao lado.
 
 ### O portão entre as casas
 
-Ao sair, Rias sugeriu abrir um portão pequeno entre o jardim da Baluarte e o caminho comunitário. Isso encurtaria o trajeto até a casa de Issei, mas deixaria o pátio visível da rua.
+Já de saída, Rias sugeriu um portão pequeno entre o jardim da Baluarte e o caminho comunitário. Encurtaria a caminhada até a casa dos Hyoudou, embora também expusesse o pátio aos olhares de quem passasse pela rua.
 
 **Slayer:**
 
@@ -193889,7 +193883,7 @@ Ao sair, Rias sugeriu abrir um portão pequeno entre o jardim da Baluarte e o ca
 
 — Ainda não sei o que é melhor.
 
-Price mediu a distância e pediu uma fechadura com abertura pelo lado de dentro. Os moradores aprovaram um teste de um mês, com o portão fechado à noite. Issei ficou contente, mas concordou que o acesso precisava ser controlado.
+Price mediu a distância e pediu uma fechadura que abrisse por dentro. Os moradores aceitaram experimentar por um mês, fechando o portão à noite. Issei gostou do atalho e concordou com o controle da entrada.
 
 **Issei:**
 
@@ -193905,11 +193899,11 @@ Price mediu a distância e pediu uma fechadura com abertura pelo lado de dentro.
 
 ### A noite da varanda
 
-Depois do chá, Rias e o Slayer ficaram alguns minutos na varanda. A casa estava quieta. Do outro lado da rua, a equipe recolhia as mesas da tarde. O comandante observava sem parecer que esperava uma chamada.
+Depois do chá, Rias e Slayer aproveitaram a quietude da varanda por alguns minutos. Em frente à casa, do outro lado da rua, a equipe recolhia as mesas da tarde. Pela primeira vez em muito tempo, ele parecia capaz de assistir à cena sem esperar o rádio chamar.
 
 **Rias:**
 
-— Você parece menos distante quando não está dentro da armadura.
+— Quando dá pra ver seu rosto, você parece menos distante do que fechado nessa armadura.
 
 **Slayer:**
 
@@ -193919,7 +193913,7 @@ Depois do chá, Rias e o Slayer ficaram alguns minutos na varanda. A casa estava
 
 — Eu sei. Só que agora as pessoas conseguem ver quando você está cansado.
 
-Ele apoiou os braços no parapeito. Disse que costumava medir um lugar pelo número de saídas e pontos de defesa. Ali, estava começando a saber quem acendia as luzes e quem deixava café na cozinha.
+Com os braços no parapeito, Slayer contou que costumava medir um lugar pelas saídas e pelos pontos de defesa. Ali começava a reconhecer quem acendia as luzes e quem deixava café pronto na cozinha.
 
 **Slayer:**
 
@@ -193929,11 +193923,11 @@ Ele apoiou os braços no parapeito. Disse que costumava medir um lugar pelo núm
 
 — É melhor para morar.
 
-Issei abriu a porta e perguntou se eles ainda queriam sobremesa. O Slayer respondeu que sim. Rias sorriu, satisfeita por ele não transformar toda conversa em estratégia.
+Issei abriu a porta para oferecer sobremesa. Slayer quis. Rias sorriu. Era bom poder encerrar uma conversa com ele desse jeito, sem voltar à estratégia.
 
 ### A mesa de amanhã
 
-Antes de sair, o Slayer ajudou a mover uma mesa para o almoço da semana seguinte. A moradora que trouxera a receita pediu para deixá-la perto da sombra. Ele perguntou qual lado recebia sol à tarde.
+Antes de ir, Slayer ajudou a mudar de lugar uma mesa para o almoço da semana seguinte. A vizinha da receita pediu que a deixassem à sombra. Ele quis saber de que lado batia o sol à tarde.
 
 **Moradora:**
 
@@ -193951,11 +193945,11 @@ Antes de sair, o Slayer ajudou a mover uma mesa para o almoço da semana seguint
 
 — Vou colocar uma cadeira na sombra.
 
-Ele ajudou a posicioná-la. No dia seguinte, a mesa ficou cheia. O Slayer sentou junto dos vizinhos e ouviu a história da receita, que passara por três gerações da família. A Baluarte ganhava raízes sem precisar fincá-las à força.
+Ele mesmo ajudou a pôr a cadeira no lugar. No dia seguinte, a mesa já estava cheia. Entre os vizinhos, Slayer ouviu como a receita do próximo almoço passara por três gerações da família. Talvez fosse assim que começassem as raízes de que Rias falara no portão.
 
 ### A receita compartilhada
 
-No almoço seguinte, a moradora trouxe a receita de família. O Slayer cortou os legumes como havia aprendido; Issei ficou responsável pelo arroz e quase esqueceu a panela. Price retirou a tampa quando começou a ferver.
+Na semana combinada, a moradora trouxe a receita. Slayer cortou os legumes como aprendera. Encarregado do arroz, Issei por pouco não esqueceu a panela no fogo. Quando a água começou a ferver, foi Price quem ergueu a tampa.
 
 **Issei:**
 
@@ -193977,11 +193971,11 @@ No almoço seguinte, a moradora trouxe a receita de família. O Slayer cortou os
 
 — Com alguém do lado.
 
-A moradora ensinou os temperos enquanto a equipe cozinhava. Kratos apareceu, provou e pediu a receita por escrito. Deadpool propôs chamá-la de “Prato Histórico”; a família preferiu manter o nome original, e a cozinha anotou de quem tinha aprendido.
+A vizinha foi ensinando os temperos à medida que cozinhavam. Kratos apareceu, provou e pediu a receita por escrito. Wade quis batizá-la de “Prato Histórico”. A família preferiu o nome original, e a cozinha fez questão de anotar com quem aprendera a prepará-la.
 
 ### O fim do almoço
 
-Depois de comer, todos ajudaram a lavar as panelas. O Slayer conversou com a soldado alojada sobre a família que recebia nos fins de semana e ouviu que a filha estudava mecânica fora dali. Ele indicou a oficina aberta, sem garantir vaga; a mecânica já tinha uma lista de espera.
+À volta das panelas que todos ajudavam a lavar, a soldado contou a Slayer sobre os parentes que recebia nos fins de semana. A filha estudava mecânica fora dali. Ele sugeriu as aulas abertas na oficina, com a ressalva de que a mecânica já tinha uma lista de espera e ele não podia garantir uma vaga.
 
 **Moradora:**
 
@@ -193991,17 +193985,17 @@ Depois de comer, todos ajudaram a lavar as panelas. O Slayer conversou com a sol
 
 — E se não gostar, também está tudo bem.
 
-A família saiu com um pote de comida para levar. Issei ficou com a tarefa de guardar as cadeiras e, pela primeira vez, terminou antes de todos os outros.
+A família levou para casa um pote de comida. Issei ficou de guardar as cadeiras e, pela primeira vez, acabou antes de todo mundo.
 
 ### A filha da mecânica
 
-Na semana seguinte, a filha da moradora visitou a oficina. Ela trouxe um caderno cheio de desenhos de motores, mas ficou quieta ao ver tantos soldados e ferramentas. Issei a apresentou à mecânica e mostrou a lista de aulas.
+Na semana seguinte, a filha veio à oficina com um caderno cheio de desenhos de motores. Em meio a tantos soldados e ferramentas, perdeu a fala. Issei a apresentou à mecânica e lhe mostrou a relação das aulas.
 
 **Mecânica:**
 
 — Você pode começar observando. Não precisa provar nada hoje.
 
-O Slayer deixou uma cadeira perto da bancada e voltou ao pátio. A jovem ficou para assistir à aula de freios. Ao final, fez uma pergunta sobre uma peça que ninguém tinha mencionado.
+Slayer pôs uma cadeira junto à bancada e voltou ao pátio. A jovem ficou para a aula de freios. No fim, quebrou o silêncio com uma pergunta sobre uma peça em que ninguém mais reparara.
 
 **Mecânica:**
 
@@ -194011,11 +194005,11 @@ O Slayer deixou uma cadeira perto da bancada e voltou ao pátio. A jovem ficou p
 
 — Agora você tem uma razão para voltar.
 
-Ela sorriu e guardou o caderno. A oficina ganhava mais uma aluna, sem transformar a visita em recrutamento.
+Ela fechou o caderno com um sorriso. Viera assistir a uma aula e já tinha assunto para a próxima, sem que ninguém tentasse recrutá-la.
 
 ### A mensagem de boa-noite
 
-Quando voltou para a própria casa, o Slayer encontrou no comunicador uma mensagem de Issei: “A próxima partida é minha”. Ele respondeu: “Vamos ver”. Rias viu a tela e perguntou se aquilo contava como aceitar o desafio.
+Na volta para casa, já na varanda, Slayer encontrou uma mensagem de Issei no comunicador. “A próxima partida é minha.” Respondeu “Vamos ver”. Rias leu na tela e quis saber se aquilo valia como aceitar o desafio.
 
 **Slayer:**
 
@@ -194025,7 +194019,7 @@ Quando voltou para a própria casa, o Slayer encontrou no comunicador uma mensag
 
 — É assim que começam as rivalidades.
 
-Ele guardou o aparelho e apagou a luz da varanda. Do outro lado da rua, a casa de Issei ainda estava acesa.
+Slayer guardou o comunicador e apagou a luz da varanda. Do outro lado da rua, na casa de Issei, a luz continuava acesa.
 
 <!-- fim do capítulo 67 -->
 
@@ -194033,9 +194027,9 @@ Ele guardou o aparelho e apagou a luz da varanda. Do outro lado da rua, a casa d
 
 ### Entrega noturna
 
-Pouco depois da meia-noite, um caminhão entrou no Setor 9. O motor estava desligado; era puxado por um veículo elétrico. A caixa no reboque tinha o selo de logística, mas nenhum registro de conteúdo.
+Passava pouco da meia-noite quando o caminhão chegou ao Setor 9. Vinha de motor desligado, a reboque de um veículo elétrico. Na caixa que trazia, o selo da logística. No espaço reservado à descrição da carga, um branco.
 
-Shockwave bloqueou o portão. Price acordou o Slayer. Deadpool apareceu antes dos dois, usando um capacete de bicicleta.
+Shockwave travou o portão. Price acordou Slayer. Quando os dois chegaram, Deadpool já os esperava de capacete de bicicleta.
 
 **Slayer:**
 
@@ -194055,21 +194049,21 @@ Shockwave bloqueou o portão. Price acordou o Slayer. Deadpool apareceu antes do
 
 **Deadpool:**
 
-— Também tem iluminação.
+— A iluminação vem junto.
 
 ### Inspeção
 
-O Slayer mandou abrir. Dentro havia treliças para palco, caixas de som, cabos, refletores e uma estrutura dobrável que parecia grande demais para o pátio. Nada era perigoso por si só, mas a escala não combinava com a “tarde comunitária”.
+A uma ordem de Slayer, abriram a caixa. Entre os cabos e os refletores, havia treliças de palco, caixas de som e uma estrutura dobrável que, aberta, talvez nem coubesse no pátio. Não se via ali nada perigoso. Difícil era imaginar em que parte de uma “tarde comunitária” entrava aquilo tudo.
 
 **Slayer:**
 
 — Quem autorizou?
 
-Deadpool levantou a mão devagar.
+Uma mão se ergueu devagar. A de Deadpool.
 
 **Deadpool:**
 
-— Eu submeti a proposta.
+— A proposta foi minha.
 
 **Price:**
 
@@ -194093,7 +194087,7 @@ Deadpool levantou a mão devagar.
 
 ### A decisão
 
-O Slayer não mandou devolver tudo. Pediu que guardassem o material até a assembleia revisar o plano e que nada fosse montado sem autorização.
+Devolver a carga podia esperar. Slayer mandou recolher tudo até que a assembleia examinasse o plano. Sem autorização, nem uma peça sairia do lugar.
 
 **Slayer:**
 
@@ -194107,7 +194101,7 @@ O Slayer não mandou devolver tudo. Pediu que guardassem o material até a assem
 
 — Então age como se soubesse.
 
-Deadpool ficou sério por um instante. Disse que queria fazer algo grande para comemorar a volta de todos, mas entendeu que a equipe não podia decidir pelos moradores.
+Por um instante, Wade perdeu a graça. Queria comemorar em grande estilo a volta de todo mundo. Admitiu que se adiantara ao decidir em nome dos moradores.
 
 **Rias:**
 
@@ -194121,23 +194115,21 @@ Deadpool ficou sério por um instante. Disse que queria fazer algo grande para c
 
 — Aí você mostra a proposta de novo.
 
-O caminhão foi levado para o depósito. Quando o portão fechou, um dos moradores apareceu de roupão e perguntou se estava tudo bem.
+Já levavam o caminhão para o depósito quando o ruído do portão se fechando trouxe à rua um morador de roupão. Quis saber se estava tudo bem.
 
 **Slayer:**
 
 — Está. Desculpa pelo barulho.
 
-O morador aceitou e voltou para casa. O Slayer esperou a luz da janela apagar antes de seguir para o pátio.
-
-
+Satisfeito, o homem entrou. Antes de seguir para o pátio, Slayer esperou que a luz na janela dele se apagasse.
 
 ### O que havia na caixa
 
-De manhã, o inventário revelou que a caixa misteriosa continha refletores, tecido para bandeiras, cordões de luz e um projetor. Nenhum explosivo, equipamento militar ou dispositivo de portal. Deadpool insistiu que a caixa era “artisticamente suspeita”, o que não ajudou a equipe de segurança.
+À luz do dia, por baixo dos refletores, ainda apareceram tecido para bandeiras, cordões de luz e um projetor. Nem sinal de explosivos, equipamento militar ou dispositivo de portal. Para desespero dos seguranças, Deadpool queria classificar a caixa como “artisticamente suspeita”.
 
 **Price:**
 
-— Você podia ter colocado isso no manifesto.
+— Custava pôr essa lista no manifesto?
 
 **Deadpool:**
 
@@ -194149,7 +194141,7 @@ De manhã, o inventário revelou que a caixa misteriosa continha refletores, tec
 
 ### A luz na janela
 
-Antes da montagem definitiva, uma soldado alojada convidou Rias e a mecânica para olhar a praça do quarto onde os sobrinhos visitantes descansavam. O refletor coberto no teste anterior tinha resolvido aquele ponto, mas a nova treliça poderia colocar outra luz na mesma janela.
+Antes que se decidisse a montagem, uma das soldados chamou Rias e a mecânica para ver a praça da janela do alojamento. Os sobrinhos dela dormiam ali quando vinham de visita. A cobertura no refletor resolvera o problema no teste anterior. Com a altura da nova treliça, porém, o clarão podia voltar a bater bem na cortina.
 
 **Moradora:**
 
@@ -194159,7 +194151,7 @@ Antes da montagem definitiva, uma soldado alojada convidou Rias e a mecânica pa
 
 — Nem eu. Vamos testar com vocês aqui.
 
-Deadpool ficou do lado de fora com o rádio. A cada ajuste, a criança avisava se a cortina voltava a brilhar. Na terceira tentativa, a luz passou a iluminar só o chão de acesso. Price anotou a posição no mapa para que outro turno não a mudasse por engano.
+Lá fora, Deadpool acompanhou pelo rádio as instruções de uma criança. A cada ajuste, ela avisava se a cortina ainda brilhava. Na terceira tentativa, a faixa de luz se acomodou toda no chão da entrada. Price marcou a posição no mapa para o próximo turno encontrar tudo como estava.
 
 **Deadpool:**
 
@@ -194169,11 +194161,11 @@ Deadpool ficou do lado de fora com o rádio. A cada ajuste, a criança avisava s
 
 — Uma pequena.
 
-Ele desenhou uma estrela de fita removível. A família aprovou a luz e a estrela, cada uma por um motivo diferente.
+Com fita removível, Wade desenhou uma estrelinha. Os adultos aprovaram o resultado pelo que já não viam na janela. A criança, pelo que agora via lá embaixo.
 
 ### A proposta de Deadpool
 
-Deadpool levou a ideia de um evento comunitário ao grupo: exposição de veículos, música, comida e visita guiada pelos setores. Dessa vez, entregou orçamento, horários, plano de limpeza e uma lista de pessoas responsáveis.
+Quando apresentou ao grupo a ideia de expor veículos, oferecer comida, fazer música e levar os vizinhos para conhecer os setores, Deadpool levou outra coisa junto. Um orçamento. E, anexos a ele, os horários, o plano de limpeza e uma lista com os nomes de quem cuidaria de cada tarefa.
 
 **Rias:**
 
@@ -194191,18 +194183,15 @@ Deadpool levou a ideia de um evento comunitário ao grupo: exposição de veícu
 
 — A profundidade é grande.
 
-O Slayer leu o documento inteiro. Pediu para retirar uma atividade que bloquearia a passagem da clínica e aprovou a proposta para a assembleia. Deadpool aceitou a mudança sem protestar; o grupo percebeu que ele realmente queria fazer aquilo com os vizinhos, não apenas para eles.
-
-
-
+Slayer leu até a última página. Pediu a retirada de uma atividade que bloquearia a passagem da clínica e liberou o texto para a assembleia. A facilidade com que Wade aceitou o corte convenceu até os colegas. Ele queria mesmo que os vizinhos dessem palpite na festa.
 
 ### O manifesto corrigido
 
-Depois da primeira inspeção, Shockwave mostrou a Deadpool o campo vazio no registro de carga. A caixa já tinha sido aberta, mas a origem ainda não podia permanecer como “surpresa”. O responsável pelo galpão e o transportador aguardavam a correção antes de liberar as estruturas.
+Faltava resolver um assunto que Shockwave apontara logo depois da inspeção. O campo em branco no registro da carga continuava lá. O responsável pelo galpão e o transportador precisavam saber de onde viera a encomenda para liberar as estruturas. “Surpresa” servia muito mal de resposta.
 
 **Deadpool:**
 
-— Fui eu que pedi a entrega. A ideia era esconder a cenografia até o anúncio.
+— Fui eu que encomendei. Queria guardar a cenografia pro dia do anúncio.
 
 **Shockwave:**
 
@@ -194212,7 +194201,7 @@ Depois da primeira inspeção, Shockwave mostrou a Deadpool o campo vazio no reg
 
 — Assina com teu nome. E apresenta o tamanho real da montagem na assembleia.
 
-Deadpool assinou. Depois pediu uma cópia do manifesto para não repetir a omissão com os carros que ainda chegariam. Price ergueu as sobrancelhas.
+Assinou. Pediu até uma cópia do manifesto para preencher direito os registros dos carros que ainda viriam. Price ergueu as sobrancelhas.
 
 **Price:**
 
@@ -194222,11 +194211,11 @@ Deadpool assinou. Depois pediu uma cópia do manifesto para não repetir a omiss
 
 — Estou guardando provas de que vocês me deixaram aprender.
 
-A estrutura continuou no galpão até que os moradores vissem a planta completa. Ninguém tratou o pedido de desculpas como uma autorização para montar.
+A papelada estava em ordem. As treliças ficariam no galpão até que os moradores tivessem visto a planta inteira.
 
 ### A surpresa de Deadpool
 
-O Slayer pediu a lista de quem havia autorizado o transporte. Deadpool admitiu que submetera uma ideia, mas a assembleia ainda não tinha votado.
+Quando Slayer pediu os nomes de quem autorizara o transporte, ficou clara a distância entre o pedido de Wade e a decisão dos moradores. A ideia chegara à assembleia. O voto, ainda não.
 
 **Deadpool:**
 
@@ -194242,13 +194231,13 @@ O Slayer pediu a lista de quem havia autorizado o transporte. Deadpool admitiu q
 
 **Slayer:**
 
-— Guarda no depósito. Nada é montado sem decisão.
+— Tudo no depósito até eles decidirem.
 
-Deadpool assentiu. A equipe não confiscou a ideia; pediu que a apresentasse com planta, horários e impacto no bairro.
+Wade concordou. Podia guardar a surpresa para a apresentação, desde que mostrasse na planta quanto espaço e tempo a montagem tomaria dos vizinhos.
 
 ### O pedido dos vizinhos
 
-Uma representante dos alojamentos chegou à assembleia com uma preocupação: as luzes do evento poderiam apontar para os quartos de descanso dos turnos. A equipe técnica verificou o ângulo dos refletores e propôs coberturas que direcionavam a iluminação para a praça. Os moradores testaram à noite e aprovaram o ajuste.
+Uma representante dos alojamentos levou à assembleia a preocupação de quem precisava dormir entre turnos. Dos quartos se via a praça toda. E se a luz fizesse o caminho de volta? Os técnicos conferiram os ângulos e propuseram coberturas para concentrar a iluminação na praça. Ao anoitecer, coube aos moradores testar o resultado.
 
 **Moradora:**
 
@@ -194258,11 +194247,11 @@ Uma representante dos alojamentos chegou à assembleia com uma preocupação: as
 
 — Se ainda incomodar, chama a gente.
 
-O Slayer anotou o contato e pediu que o plantão verificasse as luzes diariamente.
+Slayer anotou o contato e deixou com o plantão a tarefa de conferir os refletores todos os dias.
 
 ### Um evento possível
 
-Com os ajustes, a proposta parecia mais viável. Deadpool trouxe orçamento, horários, plano de limpeza e responsáveis por cada área. A assembleia ainda teria de votar, mas agora todos entendiam o que ele queria fazer.
+Com as correções, finalmente dava para enxergar no papel o que Wade imaginara. Cada despesa tinha destino, as tarefas de limpeza cabiam nos horários previstos e havia alguém para responder por cada área. Faltava o voto.
 
 **Deadpool:**
 
@@ -194284,7 +194273,7 @@ Com os ajustes, a proposta parecia mais viável. Deadpool trouxe orçamento, hor
 
 — E sem ocupar as casas.
 
-Rias olhou para o projeto.
+Rias tornou a olhar a planta.
 
 **Rias:**
 
@@ -194294,19 +194283,19 @@ Rias olhou para o projeto.
 
 — Então esperamos a votação.
 
-Deadpool guardou as treliças no depósito e saiu para revisar o plano. Pela primeira vez, a surpresa tinha virado proposta.
+Wade deixou as treliças bem guardadas e saiu para dar os últimos retoques na proposta.
 
 ### A reunião com cadeiras extras
 
-A assembleia se reuniu no sábado. A proposta revisada ocupava seis páginas. Deadpool começou a apresentação com um desenho colorido de carros, churrasqueiras e um palco; Price o interrompeu antes que ele chegasse ao portal.
+No sábado, a assembleia precisou de cadeiras extras. A nova versão tinha seis páginas. Deadpool começou pelo desenho colorido dos carros, das churrasqueiras e do palco. Antes que pudesse mostrar o portal, Price o interrompeu.
 
 **Price:**
 
 — Primeiro, o que acontece com quem não quer participar?
 
-Deadpool respirou, consultou o papel e respondeu sem piada: as ruas residenciais ficariam livres, a praça teria uma área silenciosa e as casas poderiam solicitar proteção contra luz e som. Rias completou que nenhum convidado atravessaria para a área habitacional sem autorização.
+Wade tomou fôlego, correu os olhos pelo papel e respondeu a sério. As ruas das casas ficariam livres. Haveria um canto sossegado na praça e, para quem pedisse, proteção contra a luz e o som nas residências. Rias acrescentou que visitante algum passaria aos alojamentos sem licença.
 
-Uma moradora perguntou sobre limpeza. Outra queria saber quem pagaria a conta de água. O responsável pela cozinha mostrou o orçamento; a equipe de manutenção se comprometeu a deixar a praça como a encontrara.
+Uma moradora cobrou providências para a limpeza. Outra quis saber no bolso de quem pesaria a água. Enquanto o responsável pela cozinha mostrava as contas, o pessoal da manutenção se comprometeu a devolver a praça no estado em que a recebesse.
 
 **Morador:**
 
@@ -194314,15 +194303,15 @@ Uma moradora perguntou sobre limpeza. Outra queria saber quem pagaria a conta de
 
 **Deadpool:**
 
-— Não haverá racha em rua aberta. Só demonstração em circuito fechado, com barreiras, vistoria, equipe médica e interrupção imediata se algo sair do combinado.
+— Racha em rua aberta, nem pensar. As demonstrações ficam no circuito fechado, com vistoria, barreiras e equipe médica. Saiu do combinado, para tudo.
 
 **Slayer:**
 
 — E se a vistoria reprovar o circuito, não tem corrida.
 
-Deadpool assentiu. Um jovem do bairro perguntou se poderia participar da oficina sem entrar na pista. A mecânica confirmou que sim. A ideia deixou de ser uma festa para pilotos e passou a incluir exibição, aula, música e comida para quem preferisse ficar longe dos motores.
+Deadpool confirmou com a cabeça. Um rapaz queria participar da oficina sem pisar na pista. Podia? A mecânica garantiu que sim. Entre exposição, aula, música e comida, até quem preferia distância dos motores começava a achar o que fazer ali.
 
-A votação foi adiada por uma semana para que cada setor pudesse avaliar o plano. Deadpool guardou o desenho sem reclamar.
+A votação ficou para dali a uma semana. Cada setor teria tempo de examinar o plano. Issei viu Wade recolher o desenho sem reclamar.
 
 **Issei:**
 
@@ -194330,16 +194319,15 @@ A votação foi adiada por uma semana para que cada setor pudesse avaliar o plan
 
 **Deadpool:**
 
-— Eu quero que a festa aconteça. Se fizerem sem querer, deixa de ser uma festa.
+— Quero que tenha festa. Se o pessoal vier obrigado, pra mim acabou a festa.
 
-O Slayer ouviu a resposta e fez um gesto breve de aprovação. Era a primeira frase de Deadpool naquela reunião que não precisava de revisão.
-
+Slayer ouviu e fez um breve aceno de aprovação. Da apresentação inteira, aquela frase de Wade ele deixaria como estava.
 
 ### As respostas que voltaram dos setores
 
-Uma semana depois, os representantes voltaram à biblioteca com as cópias da proposta rabiscadas pelos moradores. O Setor 2 aceitava emprestar a oficina, desde que os mecânicos tivessem um turno de descanso. O Setor 4 queria uma rota livre para a clínica. O Setor 6 pediu que ninguém usasse a rua das casas para alinhar carros.
+Uma semana depois, as cópias voltaram à biblioteca cobertas de rabiscos dos moradores. O Setor 2 emprestava a oficina se os mecânicos ganhassem um turno de descanso. O 4 insistia no caminho livre para a clínica. O 6 queria os carros alinhados bem longe da rua das casas.
 
-Deadpool espalhou as folhas sobre a mesa e percebeu que sua planta colorida perderia duas entradas e uma área de som. Pela primeira vez naquela semana, não tentou negociar cada corte como se fosse um ataque pessoal.
+Espalhadas as folhas na mesa, a conta veio em cores. Wade perderia duas entradas e uma área de som. Depois de passar a semana defendendo cada centímetro da planta, dessa vez ele mesmo propôs o corte.
 
 **Deadpool:**
 
@@ -194353,17 +194341,17 @@ Deadpool espalhou as folhas sobre a mesa e percebeu que sua planta colorida perd
 
 — O que os moradores que trabalham à noite disseram?
 
-A representante mostrou três bilhetes pedindo um aviso individual quando houvesse teste de motor. Slayer leu os nomes e pediu que a equipe respondesse a cada um, sem publicar endereços no quadro.
+Três bilhetes chegaram às mãos de Slayer. Os três pediam aviso individual antes dos testes de motor. Ele leu os nomes e pediu à equipe que respondesse em particular. Os endereços ficariam fora do quadro.
 
 **Slayer:**
 
 — Só votamos quando essas respostas chegarem. Não vamos chamar silêncio de aprovação.
 
-Price escreveu as pendências na ata. Deadpool desenhou o novo traçado, agora com menos espaço para carros e mais espaço para gente. O projeto continuava grande; pela primeira vez, parecia caber no bairro.
+Price passou as pendências para a ata. No novo traçado de Deadpool, os carros tinham cedido um bom pedaço do terreno às pessoas. A festa enfim parecia caber no bairro.
 
 ### O orçamento da baderna
 
-Durante a semana de revisão, a proposta voltou à mesa com uma planilha própria. A churrasqueira, o palco e as barreiras tinham fornecedores diferentes. A parte mais cara era a equipe médica e o fechamento seguro do circuito. Deadpool cortou decoração e pediu que a oficina emprestasse os semáforos de treinamento.
+Durante aquela semana já surgira uma planilha só para a proposta. Churrasqueira, palco e barreiras vinham de fornecedores diferentes. Ao ver quanto a equipe médica e o fechamento do circuito custariam, Deadpool cortou parte da decoração e foi à oficina pedir emprestados os semáforos de treino.
 
 **Hajime:**
 
@@ -194377,7 +194365,7 @@ Durante a semana de revisão, a proposta voltou à mesa com uma planilha própri
 
 — Essa frase não me tranquiliza.
 
-A assembleia discutiu se o orçamento deveria usar fundos comuns. Os moradores concordaram em pagar apenas as estruturas que também serviriam depois do evento: iluminação, bancos e pontos de água. O restante sairia do orçamento da Baluarte e das inscrições voluntárias dos boxes. Quem não quisesse contribuir não perderia acesso à praça.
+Na assembleia, os moradores concordaram em dividir os custos do que ficaria depois da festa, como os bancos, a iluminação e os pontos de água. A Baluarte cobriria o restante com a ajuda das inscrições voluntárias nos boxes. A praça continuaria aberta inclusive a quem não desse um centavo.
 
 **Moradora:**
 
@@ -194387,7 +194375,7 @@ A assembleia discutiu se o orçamento deveria usar fundos comuns. Os moradores c
 
 — Vai estar.
 
-O Slayer leu a cláusula em voz alta e perguntou se todos entenderam. Uma pessoa pediu uma mudança; outra sugeriu que o relatório final mostrasse os gastos reais. O conselho aprovou com as alterações.
+Slayer leu a cláusula para todos e abriu espaço para dúvidas. Uma pessoa pediu uma emenda, outra quis ver no relatório final quanto de fato se gastara. Com os dois ajustes, o conselho aprovou as contas.
 
 **Deadpool:**
 
@@ -194403,9 +194391,9 @@ O Slayer leu a cláusula em voz alta e perguntou se todos entenderam. Uma pessoa
 
 ### A autorização condicional
 
-O conselho não deu uma aprovação irrestrita. Liberou a montagem por etapas: primeiro as áreas de alimentação e convivência, depois a vistoria da rota e, só então, o circuito de carros. Se a equipe médica ou os moradores apontassem um risco sem solução, a pista não seria aberta.
+A primeira autorização valia para as áreas de alimentação e convivência. Depois viria a vistoria do percurso. Só então o conselho liberaria a pista, e bastava a equipe médica ou um morador apontar um risco sem solução para que ela ficasse fechada.
 
-Deadpool leu a decisão até o fim e assinou como responsável pela produção. Não pediu exceção.
+Deadpool leu até o fim e assinou no espaço reservado ao responsável pela produção. Passou sem pedir uma única exceção.
 
 **Rias:**
 
@@ -194423,19 +194411,19 @@ Deadpool leu a decisão até o fim e assinou como responsável pela produção. 
 
 — Prefiro quando se chamava caos.
 
-O Slayer apertou sua mão, um gesto breve e sem ironia.
+Slayer lhe deu um aperto de mão breve e sincero.
 
 **Slayer:**
 
 — Você pode fazer dar certo.
 
-Deadpool guardou a autorização no bolso interno do casaco. Pela primeira vez, o evento deixou de ser apenas uma conversa divertida. A cidade tinha permitido que começasse, e agora cabia à equipe cumprir cada condição.
+A autorização foi para o bolso interno do casaco. Deadpool tinha nas mãos o que viera buscar. E, junto com o direito de começar, todas aquelas condições a cumprir.
 
 ### A proposta percorre as casas
 
-Durante a semana, os representantes levaram o plano revisado a cada setor. Não foi uma votação rápida numa sala; moradores que trabalhavam em turnos diferentes puderam ler a planta e deixar comentários. A equipe anotou as respostas e voltou às casas que tinham pedido conversa.
+Nos dias seguintes, a nova planta passou de casa em casa. Até quem dormia à hora das reuniões pôde deixar comentários para os representantes dos setores. A equipe voltou aos endereços de quem preferiu conversar pessoalmente.
 
-No Setor 4, o problema era o som. No Setor 6, a rota de acesso. No Setor 2, a possibilidade de usar o circuito para demonstrações sem participar de corrida. A cada visita, Deadpool precisava explicar a mesma coisa de modo diferente.
+No Setor 4, Deadpool precisou se fazer entender sobre o som. No 6, sobre a entrada. No 2, sobre o uso da pista por quem só queria fazer uma demonstração. Quanto mais casas visitava, menos lhe servia a explicação que preparara.
 
 **Deadpool:**
 
@@ -194453,11 +194441,11 @@ No Setor 4, o problema era o som. No Setor 6, a rota de acesso. No Setor 2, a po
 
 — E a equipe médica pode interromper por segurança.
 
-Deadpool assentiu. Ao final do dia, tinha perdido a voz e ganhado anotações suficientes para redesenhar o percurso.
+Ao fim das visitas, Wade tinha perdido a voz. Em compensação, trazia anotações suficientes para redesenhar o percurso.
 
 ### O encontro com quem era contra
 
-Um dos soldados alojados se opunha à ideia desde o início. Gostava dos motores, mas não queria visitantes bloqueando a rua por onde sua unidade sairia numa emergência. Rias sugeriu que o conselho interno o ouvisse sem tentar convencê-lo.
+Havia um soldado contrário ao projeto desde o começo. Até gostava de motores. O que o incomodava era a ideia de encontrar a rua de saída da unidade tomada por visitantes numa emergência. A pedido de Rias, o conselho interno se dispôs a ouvi-lo sem tentar ganhar seu voto.
 
 **Morador:**
 
@@ -194471,7 +194459,7 @@ Um dos soldados alojados se opunha à ideia desde o início. Gostava dos motores
 
 — Mas preciso conseguir sair se o rádio chamar.
 
-O Slayer concordou que a música e os motores não podiam encobrir um alerta real. Mostrou os horários, o mapa dos boxes e o canal de interrupção imediata. O soldado continuou contra a posição da entrada, mas apontou uma saída alternativa para o Setor 5.
+Slayer concordou. Entre música e ronco de motor, era preciso ouvir um chamado de verdade. Mostrou ao soldado os horários, o mapa dos boxes e o canal para pedir uma interrupção imediata. O homem manteve a objeção à entrada e apontou uma alternativa para sair pelo Setor 5.
 
 **Morador:**
 
@@ -194481,11 +194469,11 @@ O Slayer concordou que a música e os motores não podiam encobrir um alerta rea
 
 — Vamos marcar no plano.
 
-O conselho registrou a objeção e a condição. O morador não retirou sua discordância; aceitou que a equipe voltasse a conversar depois do teste de som. A votação não exigia que todos gostassem, mas precisava responder às preocupações reais.
+A ata registrou a objeção e a condição do soldado. Ele concordou em voltar à conversa depois do teste de som. Por enquanto, seu voto continuava sendo contra.
 
 ### O teste de som
 
-Na noite de sexta, a equipe montou um alto-falante perto dos alojamentos. Em três pontos, os soldados testaram se conseguiam ouvir o rádio sobre a música e distinguir o grave dos sinais de alarme. Um deles pediu que a caixa mudasse de direção.
+Na sexta à noite, os técnicos levaram um alto-falante para perto dos alojamentos. De três pontos diferentes, os soldados tentaram ouvir o rádio por cima da música e distinguir o grave de um alarme. De um dos postos veio o pedido para virar a caixa.
 
 **Técnico:**
 
@@ -194495,7 +194483,7 @@ Na noite de sexta, a equipe montou um alto-falante perto dos alojamentos. Em tr�
 
 — Vamos testar.
 
-Após o ajuste, o soldado ouviu o chamado de teste sem dificuldade. O Slayer pediu repetição com a praça cheia: corpos, motores e estruturas podiam alterar a comunicação. A autorização continuou condicionada à clareza do alerta.
+Dessa vez, o chamado chegou limpo ao rádio do soldado. Slayer lembrou que, com os motores ligados, as estruturas de pé e a praça cheia de gente, o resultado podia mudar. A autorização ainda dependia de ouvir o alerta em meio a tudo aquilo.
 
 **Slayer:**
 
@@ -194505,11 +194493,11 @@ Após o ajuste, o soldado ouviu o chamado de teste sem dificuldade. O Slayer ped
 
 — E que alguém pode chamar vocês se mudar.
 
-O conselho anotou o número do plantão no quadro. A ideia de Deadpool seguia grande, mas cada decisão estava ficando mais específica.
+No quadro do conselho, ao lado dos avisos, ficou à vista de todos o número do plantão.
 
 ### A primeira montagem no pátio
 
-Com a autorização condicional, os moradores permitiram montar apenas a área de convivência. Deadpool trouxe as bancadas desmontadas, mas aguardou o conselho antes de abrir as caixas. Os setores escolheram o lugar das mesas; a equipe médica definiu os corredores livres.
+A primeira área liberada para a montagem foi a de convivência. Deadpool chegou com as bancadas em peças e esperou o sinal do conselho para abrir as caixas. Os setores escolheram onde pôr as mesas. O pessoal da saúde reservou os corredores de passagem.
 
 **Deadpool:**
 
@@ -194519,7 +194507,7 @@ Com a autorização condicional, os moradores permitiram montar apenas a área d
 
 — Pode, depois de mover essa mesa.
 
-Ele moveu. Soap conferiu a distância entre a grelha e a passagem. Uma das churrasqueiras não cabia no ponto planejado e foi devolvida ao depósito. Deadpool olhou para o espaço vazio como se tivesse perdido um amigo.
+Wade arrastou a mesa. Soap foi conferir a distância entre a grelha e a passagem. Uma churrasqueira teve de voltar ao depósito por falta de espaço. Deadpool contemplou o vazio que ela deixara com a tristeza de quem perde um amigo.
 
 **Slayer:**
 
@@ -194529,11 +194517,11 @@ Ele moveu. Soap conferiu a distância entre a grelha e a passagem. Uma das churr
 
 — Eu sei. Só estava me despedindo.
 
-A montagem parcial serviu para testar fluxo, sombra e acesso. Os moradores caminharam pelo pátio e pediram mais bancos. O conselho aprovou alugar quatro, em vez de comprar estruturas que talvez não voltassem a usar.
+Ao percorrer o pátio para conferir as passagens e ver onde batia sombra, os moradores sentiram falta de lugar para sentar. O conselho autorizou o aluguel de quatro bancos extras. Comprar mais para usar uma vez só sairia caro.
 
 ### O som visto da janela
 
-O técnico repetiu o teste de som durante a montagem. Um soldado se posicionou no posto junto ao alojamento e usou o contato do plantão para informar quando a música encobria uma chamada de rádio. O ajuste demorou três tentativas.
+Com a montagem em andamento, repetiram o teste de som. No posto junto ao alojamento, um soldado usou o número do quadro para avisar que a música engolia a voz no rádio. Foram três tentativas de acertar o volume.
 
 **Técnico:**
 
@@ -194543,7 +194531,7 @@ O técnico repetiu o teste de som durante a montagem. Um soldado se posicionou n
 
 — Se apontar para dentro da praça, talvez resolva.
 
-O alto-falante mudou de posição. O nível na janela caiu; na praça, continuou audível.
+Viraram a caixa para dentro. Na janela, o som baixou. Na praça, ninguém perdeu uma nota.
 
 **Rias:**
 
@@ -194553,17 +194541,17 @@ O alto-falante mudou de posição. O nível na janela caiu; na praça, continuou
 
 — A gente precisava medir de onde as pessoas estão.
 
-O morador confirmou o teste, mas pediu que fosse repetido com a praça cheia. A equipe marcou a checagem para o primeiro dia, antes da abertura pública.
+O soldado confirmou que ouvia bem e reforçou o pedido de ensaio com a praça cheia. Ficou marcado para o primeiro dia, antes de receber o público.
 
 ### O primeiro cancelamento
 
-Um voluntário da cozinha precisou desistir por causa do trabalho. A escala ficou descoberta. Deadpool perguntou se poderia convocar alguém da equipe sem avisar; Price disse que não. O conselho ofereceu uma lista de substitutos que já haviam se voluntariado.
+Na cozinha, o trabalho tirou um dos voluntários da escala. Para cobrir a vaga, Deadpool quis puxar alguém da equipe de surpresa. Price vetou a ideia e o conselho arranjou uma lista de quem já se oferecera para substituir os colegas.
 
 **Slayer:**
 
 — Ninguém perde o emprego ou o descanso por causa da nossa festa.
 
-O substituto aceitou o turno, e a cozinha reduziu o cardápio para dar conta. Deadpool queria acrescentar uma estação de sobremesa; Soap cortou a ideia até haver equipe suficiente.
+Um dos substitutos aceitou o turno. Ainda assim, a cozinha enxugou o cardápio. Quanto à estação de sobremesas que Wade queria montar, Soap adiou a discussão até terem gente para cuidar dela.
 
 **Deadpool:**
 
@@ -194579,23 +194567,23 @@ O substituto aceitou o turno, e a cozinha reduziu o cardápio para dar conta. De
 
 ### A revisão da autorização
 
-Na noite de sexta, o conselho revisou as condições. A área de convivência estava aprovada. O som passara no teste parcial. A pista permanecia pendente, por causa da curva e do acesso de emergência.
+Na revisão daquela sexta à noite, o conselho deu por aprovada a área de convivência. O som passara no teste parcial. A curva e o acesso de emergência ainda impediam a liberação da pista.
 
 **Slayer:**
 
 — Se não passar, fazemos a festa sem corrida.
 
-Deadpool olhou para os desenhos dos semáforos, depois assentiu.
+Deadpool se demorou nos desenhos dos semáforos antes de concordar.
 
 **Deadpool:**
 
 — A oficina, a comida e a música continuam. Não vou insistir numa pista que não serve.
 
-O conselho marcou a última inspeção para a manhã seguinte. A decisão podia reduzir os espaços disponíveis, mas não reduziria o respeito ao bairro. A confraternização ainda era uma possibilidade, não uma certeza.
+A última inspeção ficou para a manhã seguinte. Até lá ainda podiam perder espaço e até a pista inteira. Ninguém tinha a festa garantida.
 
 ### O teste com a praça cheia
 
-Na noite de ensaio, os soldados alojados ocuparam a praça como se a festa já tivesse começado. A banda tocou por cinco minutos; os técnicos testaram os avisos de rádio em cada setor. O grave ainda escondia uma chamada no Setor 4.
+Na noite do ensaio, os próprios soldados encheram a praça. A banda tocou cinco minutos para eles enquanto os técnicos conferiam o rádio setor por setor. No 4, uma chamada desapareceu debaixo do grave.
 
 **Técnico:**
 
@@ -194605,7 +194593,7 @@ Na noite de ensaio, os soldados alojados ocuparam a praça como se a festa já t
 
 — Faz isso e vamos ouvir de novo.
 
-A banda recomeçou. A praça continuou barulhenta, como todos esperavam, mas o rádio ficou nítido no Setor 4. A soldado que se opusera à posição da entrada acompanhou o teste.
+A banda atacou de novo. Continuava uma barulheira de festa, mas agora cada palavra chegava ao Setor 4. Entre os que ouviam estava uma das soldados que tinham questionado a posição da entrada.
 
 **Moradora:**
 
@@ -194615,11 +194603,11 @@ A banda recomeçou. A praça continuou barulhenta, como todos esperavam, mas o r
 
 — E alguém vai atender.
 
-O conselho confirmou o limite e designou uma pessoa para acompanhar cada bloco de som. O evento não prometia agradar a todos; prometia responder quando a realidade não correspondesse ao plano.
+O conselho registrou o limite de som e deixou cada período de música aos cuidados de uma pessoa de plantão.
 
 ### A mesa de inscrições
 
-As inscrições para boxes abriram na biblioteca. Cada equipe descreveu o veículo, o número de pessoas e a atividade desejada. Um morador se inscreveu apenas para expor uma bicicleta antiga; outro pediu uma oficina de troca de pneus.
+Na biblioteca, abriram as inscrições para os boxes. Cada equipe informou quantas pessoas viriam, com que veículo e para fazer o quê. Um morador só queria expor sua bicicleta antiga. Outro pediu uma oficina de troca de pneus.
 
 **Deadpool:**
 
@@ -194629,7 +194617,7 @@ As inscrições para boxes abriram na biblioteca. Cada equipe descreveu o veícu
 
 — Ainda tem carros. Agora também sabemos quem está vindo.
 
-O Slayer ajudou a organizar os formulários. Um piloto não tinha seguro adequado para a demonstração; foi encaminhado para a exposição estática. Ele ficou decepcionado, mas preferiu manter o veículo no evento.
+Ao ajudar com os formulários, Slayer encontrou um piloto cujo seguro não cobria a demonstração. O rapaz ficou desapontado, mas aceitou manter o veículo na exposição estática.
 
 **Piloto:**
 
@@ -194639,7 +194627,7 @@ O Slayer ajudou a organizar os formulários. Um piloto não tinha seguro adequad
 
 — E pode voltar para a pista quando estiver regularizado.
 
-A mesa fechou no horário. A lista final cabia na capacidade do pátio, e cada inscrição tinha responsável identificado.
+A mesa fechou na hora prevista. A lista coube no pátio, da primeira à última inscrição, com um nome para responder por cada uma.
 
 <!-- fim do capítulo 68 -->
 
@@ -194647,9 +194635,9 @@ A mesa fechou no horário. A lista final cabia na capacidade do pátio, e cada i
 
 ### O mapa completo
 
-Na manhã seguinte, Shockwave projetou o mapa atualizado dos nove setores no salão da assembleia. A reunião precisou ser transferida para o pátio, porque não havia cadeiras suficientes.
+Na manhã seguinte, as cadeiras acabaram antes que Shockwave terminasse de projetar no salão da assembleia o mapa atualizado dos nove setores. A reunião teve de mudar para o pátio.
 
-O Setor 1 reunia as casas residenciais. O 2 era a oficina. O 3 tinha o refeitório e as churrasqueiras de teste. O 4 era a clínica. O 5, uma praça. O 6 guardava veículos de apoio. O 7 receberia alojamentos. O 8 tinha quadras e uma área coberta. O 9 abrigava a plataforma de portais e os galpões de evento.
+A partir das casas do Setor 1, o dedo podia correr pelo mapa até a oficina, no 2, e dali ao refeitório e às churrasqueiras de teste, no 3. Passava pela clínica do 4 e pela praça do 5. No 6 ficavam os veículos de apoio, no 7 se preparavam novos alojamentos. Depois das quadras e da área coberta do 8, chegava-se ao 9, com seus galpões de eventos e a plataforma de portais.
 
 **Moradora:**
 
@@ -194665,7 +194653,7 @@ O Setor 1 reunia as casas residenciais. O 2 era a oficina. O 3 tinha o refeitór
 
 **Rias:**
 
-— Os prédios foram reformados aos poucos. As placas só apareceram agora.
+— Você viu os prédios em reforma. O que apareceu de uma vez foram as placas.
 
 **Deadpool:**
 
@@ -194677,13 +194665,13 @@ O Setor 1 reunia as casas residenciais. O 2 era a oficina. O 3 tinha o refeitór
 
 **Deadpool:**
 
-— Quando você fala assim, parece ruim.
+— Ia ser uma surpresa e tanto, vai dizer que não?
 
 ### A votação do espaço comum
 
-Rias e Sona apresentaram três opções para a praça do Setor 5: manter como parque, construir um palco fixo ou deixar a área flexível, com equipamentos móveis. Os moradores escolheram a terceira. A Baluarte não teria domínio exclusivo do lugar.
+Para a praça do Setor 5, Rias e Sona trouxeram três alternativas. Conservar o parque, erguer um palco fixo ou deixar que o lugar mudasse de uso conforme a ocasião. Os moradores preferiram a terceira. Os equipamentos seriam móveis e a Baluarte teria de dividir o espaço.
 
-O Slayer assinou a decisão como representante da equipe.
+Slayer assinou em nome da equipe.
 
 **Slayer:**
 
@@ -194699,15 +194687,15 @@ O Slayer assinou a decisão como representante da equipe.
 
 ### O convite de Issei
 
-Issei olhou o mapa por mais tempo que os outros. Encontrou a própria rua e viu a casa dos Hyoudou, onde Rias e o grupo estavam hospedados, marcada como ponto de apoio, sem qualquer indicação de propriedade da Baluarte.
+Quando os outros já se afastavam, Issei ainda procurava a própria rua no mapa. Achou a casa dos Hyoudou, onde Rias e o grupo estavam hospedados. Ao lado do endereço constava apenas uma indicação de apoio. A linha que delimitava as propriedades da Baluarte passava por fora.
 
 **Issei:**
 
-— Vocês deixaram a nossa casa fora do mapa.
+— Então a nossa casa ficou fora da área de vocês.
 
 **Hajime:**
 
-— São propriedades privadas. Só marcamos pontos de referência com autorização.
+— É propriedade particular. Até pra marcar como referência a gente pede autorização.
 
 **Slayer:**
 
@@ -194717,7 +194705,7 @@ Issei olhou o mapa por mais tempo que os outros. Encontrou a própria rua e viu 
 
 — Ainda bem.
 
-Issei sorriu.
+Issei abriu um sorriso.
 
 **Issei:**
 
@@ -194729,7 +194717,7 @@ Issei sorriu.
 
 ### Uma caixa a mais
 
-No fim da assembleia, um caminhão trouxe as estruturas de volta, desta vez com a papelada completa. Os representantes dos soldados alojados aprovaram a apresentação de carros, música, rota médica livre e refeição comunitária. Qualquer efeito que lembrasse explosão precisava de aviso e identificação. Deadpool recebeu uma cópia das condições.
+Ao fim da assembleia, o caminhão voltou com as estruturas e, dessa vez, com a documentação em dia. Os representantes dos alojamentos tinham aceitado a apresentação de carros, a música e a refeição comunitária, preservado o acesso à clínica. Para qualquer efeito que lembrasse uma explosão, exigiam aviso prévio e identificação. Wade recebeu sua cópia das condições.
 
 **Deadpool:**
 
@@ -194743,7 +194731,7 @@ No fim da assembleia, um caminhão trouxe as estruturas de volta, desta vez com 
 
 — Claro.
 
-Price viu a segunda folha escondida sob a primeira. Nela havia uma escala de montagem muito maior.
+Por baixo dela, Price vislumbrou uma segunda folha. A julgar pela escala de montagem ali, Wade tinha planos para bem mais gente.
 
 **Price:**
 
@@ -194755,29 +194743,27 @@ Price viu a segunda folha escondida sob a primeira. Nela havia uma escala de mon
 
 **Price:**
 
-— De quantas pessoas?
+— Vai servir quantas pessoas?
 
 **Deadpool:**
 
 — Ainda estou calculando.
 
-O Slayer tomou a folha e guardou junto ao mapa. O sorriso de Deadpool diminuiu, mas não desapareceu.
-
-
+Slayer recolheu a folha e a guardou com o mapa. O sorriso de Wade encolheu um pouco. Ainda sobrou um bocado.
 
 ### As nove visitas
 
-Rias e Sona organizaram um passeio pelos nove setores para os moradores. Cada equipe local apresentou sua área e explicou o que era público, o que era compartilhado e o que continuava restrito. O trajeto levou a manhã inteira.
+No passeio organizado por Rias e Sona, os moradores gastaram o resto da manhã para fazer a pé o que um dedo percorria em segundos. A cada parada, alguém da equipe local mostrava até onde ia o espaço público, o que era de uso comum e a partir de que ponto o acesso era restrito.
 
-No Setor 4, a equipe médica mostrou a clínica e os contatos de emergência. No Setor 6, os pilotos apresentaram os veículos sem ligar os motores. No Setor 7, os alojamentos ainda estavam vazios, mas cada quarto tinha uma placa de uso e um regulamento simples.
+Na clínica do Setor 4, conheceram os contatos de emergência. No 6, os pilotos mostraram os veículos de motores desligados. As placas à porta de cada quarto do 7 já traziam regras simples de uso, embora ainda não houvesse ninguém nos novos alojamentos.
 
 **Morador:**
 
-— Então esse espaço não é para guardar soldados?
+— Vocês guardam soldados aqui?
 
 **Price:**
 
-— É para quem estiver em trânsito. Pode ser uma equipe, um convidado ou alguém que precise ficar alguns dias.
+— Reservamos esses quartos pra quem está de passagem. Uma equipe, uma visita, alguém que precise de uns dias.
 
 **Rias:**
 
@@ -194785,7 +194771,7 @@ No Setor 4, a equipe médica mostrou a clínica e os contatos de emergência. No
 
 ### O setor que ninguém conhecia
 
-O Setor 8 surpreendeu os visitantes. Tinha quadras, um salão multiuso e uma área silenciosa para estudo. Issei perguntou quem usava aquilo.
+A escala do Setor 8 pegou os visitantes de surpresa. Das quadras se passava a um salão multiuso e, logo ali, havia um canto de estudo no mais completo sossego. Issei quis saber quem frequentava tudo aquilo.
 
 **Hajime:**
 
@@ -194813,7 +194799,7 @@ O Setor 8 surpreendeu os visitantes. Tinha quadras, um salão multiuso e uma ár
 
 ### O passeio termina
 
-Quando chegaram ao Setor 9, Shockwave explicou o sistema de portais. O grupo já conhecia o procedimento, mas ver a plataforma no fim do passeio ajudou a entender o conjunto: moradia, trabalho, lazer e transporte. Não eram nove bairros secretos; eram nove setores conectados.
+No 9, Shockwave explicou o funcionamento dos portais. Todos já conheciam os procedimentos. A novidade, depois daquela caminhada, era ver que a mesma vizinhança em que se morava, trabalhava e descansava acabava numa plataforma de onde se podia partir para outro mundo.
 
 **Rias:**
 
@@ -194823,14 +194809,11 @@ Quando chegaram ao Setor 9, Shockwave explicou o sistema de portais. O grupo já
 
 — E o que não encaixa, a gente corrige.
 
-O passeio terminou com almoço na praça. A equipe recebeu perguntas até o fim da tarde. O mapa deixou de ser um segredo e virou uma ferramenta comunitária.
-
-
-
+O grupo voltou à praça para o almoço. Pelo resto da tarde, o mapa passou de mão em mão entre os moradores e a equipe que respondia às perguntas.
 
 ### A rota dos carros ainda não estava completa
 
-Depois da caminhada, a mecânica pediu o mapa dos carros. Nele a pista provisória terminava antes do portão de manutenção, mas o caminho de retorno passava pela área onde os moradores atravessavam para a clínica. Uma linha colorida na planta fazia parecer que as duas rotas nunca se tocavam.
+A mecânica pediu para ver o percurso dos carros. A pista provisória acabava pouco antes do portão da manutenção. Na volta, uma linha colorida passava rente à travessia para a clínica, sem nunca encostar nela. A mecânica se inclinou sobre o desenho.
 
 **Mecânica:**
 
@@ -194840,7 +194823,7 @@ Depois da caminhada, a mecânica pediu o mapa dos carros. Nele a pista provisór
 
 — Então ninguém liga motor até resolvermos o retorno.
 
-Deadpool propôs usar uma entrada de serviço. A representante pediu que verificassem o horário da feira e a saída dos estudantes antes de chamá-la de solução. Price marcou três janelas de teste. Issei, que conhecia o caminho a pé, apontou onde uma criança tentaria cortar caminho por trás das barreiras.
+Deadpool sugeriu a entrada de serviço. Antes de aceitar, a representante queria conferir os horários da feira e da saída dos alunos. Price reservou três horários para testes. Issei, que fazia o caminho a pé, achou em meio às barreiras o atalho que qualquer criança tentaria pegar.
 
 **Issei:**
 
@@ -194850,41 +194833,41 @@ Deadpool propôs usar uma entrada de serviço. A representante pediu que verific
 
 — Ótimo argumento para não deixar uma abertura ali.
 
-Shockwave levou o mapa para uma simulação com cones, sem veículos. A mudança custou uma manhã de trabalho e evitou que a festa transformasse a clínica em ilha.
+Na simulação de Shockwave, os cones fariam as vezes dos carros. Iam gastar uma manhã nisso, mas pelo menos a clínica não ficaria ilhada no meio da festa.
 
 ### O setor de estudo
 
-O Setor 8 surpreendeu os visitantes. Havia quadras, um salão multiuso e uma sala silenciosa para estudo. Issei perguntou quem usava aquilo.
+Algumas perguntas da tarde levaram Issei de volta, em pensamento, ao salão do Setor 8. Quem quisesse ir estudar lá precisaria esperar a equipe terminar de treinar?
 
 **Hajime:**
 
-— Qualquer morador pode reservar. A equipe tem horários fixos para treinamento leve.
+— O treino leve tem hora marcada. Fora desses horários, vale a reserva de cada morador.
 
 **Issei:**
 
-— Tem biblioteca?
+— E a biblioteca pequena, já dá pra usar?
 
 **Sona:**
 
-— Uma pequena. Ainda estamos catalogando.
+— Ainda estamos catalogando os livros.
 
-Deadpool apareceu com uma caixa de quadrinhos.
+Foi a deixa para Wade exibir a contribuição dele ao acervo. Uma caixa inteira de quadrinhos.
 
 **Deadpool:**
 
-— Agora tem uma seção excelente.
+— Agora dá pra abrir uma seção. A melhor de todas.
 
 **Sona:**
 
-— Isso não é catálogo.
+— E no catálogo, Wade, o que eu escrevo?
 
 **Deadpool:**
 
-— Toda biblioteca começa com uma caixa.
+— Começa pelo primeiro volume. A caixa já arranjei.
 
 ### O setor dos portais
 
-No Setor 9, Shockwave mostrou a plataforma. A representante dos moradores quis saber o que acontecia se alguém ativasse o portal sem autorização. O sistema exigia duas confirmações e registrava cada abertura. O Slayer explicou que, em emergência, o comandante poderia fechar a passagem, mas não reabri-la sem outra pessoa autorizada.
+A representante voltou ao que Shockwave mostrara na plataforma do 9. E se alguém quisesse abrir uma passagem por conta própria? Cada abertura ficava registrada e dependia de duas confirmações. O comandante, explicou Slayer, podia fechar a passagem sozinho numa emergência. Para reabri-la, precisava de uma segunda pessoa autorizada.
 
 **Rias:**
 
@@ -194894,11 +194877,11 @@ No Setor 9, Shockwave mostrou a plataforma. A representante dos moradores quis s
 
 — Também impede que uma pessoa controle tudo.
 
-Sona anotou a regra para a assembleia.
+Sona reservou uma linha nas notas da assembleia para essa distinção.
 
 ### O passeio termina no churrasco
 
-Ao final do trajeto, o grupo almoçou na praça. Deadpool tentou apresentar cada setor como uma atração de parque. Price corrigiu os nomes; Rias pediu que ele falasse dos serviços.
+A tentativa de Deadpool de transformar o passeio numa visita a um parque de diversões já vinha do almoço na praça. A cada atração que anunciava, Price corrigia o nome do lugar. Rias lhe pediu que, ao menos uma vez, listasse os serviços.
 
 **Deadpool:**
 
@@ -194912,11 +194895,11 @@ Ao final do trajeto, o grupo almoçou na praça. Deadpool tentou apresentar cada
 
 — É uma porta muito popular.
 
-A equipe riu. O passeio tinha transformado o mapa: não eram instalações soltas; eram espaços ligados por pessoas que se conheciam.
+A equipe caiu na risada. Bastara uma manhã para que, à menção de cada lugar, já se lembrassem de um rosto conhecido no caminho.
 
 ### Os lugares de cada pessoa
 
-Antes de voltar à praça, Sona pediu que cada pessoa marcasse no mapa o lugar que mais usava. Os moradores escolheram a feira, a clínica, a biblioteca e o caminho entre os jardins. As equipes escolheram oficina, refeitório, alojamento e hangar. Issei marcou a esquina entre sua casa e o portão da Baluarte.
+Antes mesmo de voltarem para o churrasco, Sona tinha passado um marcador de mão em mão. Cada um devia assinalar o lugar que mais frequentava. A feira, a clínica, a biblioteca e o caminho entre os jardins ganharam marcas dos moradores. O pessoal das equipes encheu de tinta a oficina, o refeitório, o alojamento e o hangar. Issei escolheu a esquina entre sua casa e o portão da Baluarte.
 
 **Rias:**
 
@@ -194926,7 +194909,7 @@ Antes de voltar à praça, Sona pediu que cada pessoa marcasse no mapa o lugar q
 
 — Porque é onde todo mundo acaba se encontrando.
 
-O Slayer pegou o marcador. Em vez de colocar o símbolo da Baluarte no centro, marcou a praça onde os setores se cruzavam. O mapa mostrou que a vizinhança não tinha um único coração: os caminhos se encontravam em vários pontos.
+Quando o marcador chegou a Slayer, o símbolo da Baluarte ficou de fora. Ele escolheu a praça onde os setores se cruzavam. A julgar pela quantidade de tinta em outros cruzamentos, cada morador tinha a sua versão da esquina de Issei.
 
 **Moradora:**
 
@@ -194940,11 +194923,11 @@ O Slayer pegou o marcador. Em vez de colocar o símbolo da Baluarte no centro, m
 
 — E vocês podem testar antes da montagem.
 
-A equipe organizou uma caminhada de teste para a manhã seguinte. Uma cadeira de rodas passou pelo trajeto sem precisar entrar na rua. Um carrinho de feira também conseguiu cruzar. O percurso evitava a praça, mas não os serviços.
+Na caminhada marcada para a manhã seguinte, uma cadeira de rodas faria todo o desvio pela calçada, seguida de um carrinho de feira. Ambos chegariam aos serviços do bairro sem precisar atravessar a praça nem descer à rua.
 
 ### A proposta volta menor
 
-Naquela noite, Deadpool refez a apresentação. Tirou três estruturas decorativas, reduziu o palco e separou o circuito do caminho para a clínica. O cartaz ainda tinha cores demais, mas a proposta ocupava menos espaço e explicava melhor os horários.
+Naquela noite, Deadpool apresentou um palco menor, cortou três estruturas decorativas e afastou o circuito do caminho da clínica. O cartaz continuava um exagero de cores. Pelo menos agora dava para achar os horários.
 
 **Price:**
 
@@ -194962,28 +194945,27 @@ Naquela noite, Deadpool refez a apresentação. Tirou três estruturas decorativ
 
 — Todo mundo aparecer por vontade própria e ter algo para fazer. Até quem não gosta de carro.
 
-O Slayer devolveu a folha. A versão final seria discutida no dia seguinte, depois do teste de circulação. O evento ainda podia mudar de tamanho; a vontade de fazê-lo, porém, já tinha passado do grupo da oficina para os nove setores.
-
+Slayer lhe devolveu a folha. Acertariam os últimos detalhes depois do teste de circulação, no dia seguinte. Ainda podiam encolher o palco, o circuito, o que fosse. A essa altura já havia gente nos nove setores tão empenhada quanto o pessoal da oficina em fazer a festa acontecer.
 
 ### O mapa de quem não vai correr
 
-Na biblioteca, Sona pediu uma segunda versão do mapa, desta vez para quem não participaria do circuito. A primeira era boa para pilotos e técnicos, mas escondia a feira atrás de símbolos de box e não mostrava o caminho mais curto até a clínica.
+Na biblioteca, Sona procurou o caminho mais curto até a clínica e não encontrou. Onde devia aparecer a feira, só havia símbolos de box. A planta dos pilotos e técnicos servia muito bem a eles. Para os demais, pediu outro mapa.
 
 **Sona:**
 
 — Uma festa não deve obrigar o morador a aprender o mapa da corrida para chegar em casa.
 
-Deadpool ofereceu desenhar os carros como setas. A representante recusou e entregou a ele uma pilha de folhas para distribuir na rua. Rias marcou em letras grandes as entradas, a área silenciosa e os horários de fechamento.
+Wade se dispôs a desenhar carrinhos em forma de seta. A representante preferiu lhe entregar um maço de folhas para distribuir na rua. Rias destacou em letras grandes os acessos, o canto sossegado e os horários de fechamento.
 
 **Slayer:**
 
 — Quero testar com alguém que ainda não viu nenhuma versão.
 
-Uma visitante encontrou a clínica sem ajuda, mas se perdeu ao procurar a praça. Issei moveu a seta do portão principal. No segundo teste, ela percorreu os dois caminhos. O mapa saiu em duas versões: uma para a operação e outra para quem só queria viver no bairro naquela semana.
+A visitante escolhida achou a clínica por conta própria, mas errou o rumo da praça. Issei mudou de lugar a seta do portão principal. Na segunda tentativa, a moça acertou os dois caminhos. Assim nasceram os mapas que circulariam naquela semana, um para quem estava de serviço, outro para quem só queria chegar em casa.
 
 ### A noite dos mapas
 
-Os representantes dos nove setores se reuniram na biblioteca para comparar os mapas. As versões não coincidiam: algumas marcavam atalhos que outros julgavam privados; uma registrava uma passagem que estava fechada havia anos. Sona pediu que ninguém apagasse nada antes de confirmar com quem usava cada caminho.
+Na mesa da biblioteca, os representantes dos nove setores encontraram divergências até sobre atalhos que metade deles julgava particulares. Uma planta indicava uma passagem fechada havia anos. Sona segurou a borracha. Antes de apagar qualquer coisa, queria ouvir quem passava por lá.
 
 **Moradora do Setor 2:**
 
@@ -194993,7 +194975,7 @@ Os representantes dos nove setores se reuniram na biblioteca para comparar os ma
 
 — Mas dá para abrir pelo lado do jardim.
 
-O Slayer foi até lá com os dois. A passagem estava coberta por trepadeiras; o portão abria, mas raspava no chão. A manutenção removeu os galhos e lubrificou a dobradiça. As duas famílias decidiram mantê-lo aberto durante o dia e fechado à noite.
+Os dois levaram Slayer até um portão tomado de trepadeiras. Pelo jardim, a folha abria raspando o chão. A manutenção cortou os galhos e lubrificou a dobradiça. As duas famílias combinaram deixar a passagem livre de dia e trancá-la à noite.
 
 **Price:**
 
@@ -195003,17 +194985,17 @@ O Slayer foi até lá com os dois. A passagem estava coberta por trepadeiras; o 
 
 — Agora temos a regra junto do caminho.
 
-Issei ajudou a digitalizar a versão corrigida. Deadpool propôs transformar o mapa em um jogo de caça ao tesouro durante o evento. O conselho aceitou discutir, com a condição de não levar visitantes às ruas privadas.
+Enquanto Issei ajudava a digitalizar as correções, Wade enxergou ali um belo jogo de caça ao tesouro. O conselho aceitou discutir o assunto se ele conseguisse manter os caçadores longe das ruas privadas.
 
 ### O caminho da ambulância
 
-No dia seguinte, a equipe médica trouxe uma viatura para testar a rota até a clínica. A curva junto ao Setor 3 era apertada demais. Shockwave sugeriu retirar um canteiro móvel; uma moradora disse que o canteiro protegia a entrada de sua casa.
+No dia seguinte, a ambulância chegou à curva do Setor 3 e faltou espaço. Shockwave propôs retirar o canteiro móvel. Para a moradora da casa junto à curva, aquele canteiro era a proteção da porta de entrada.
 
 **Slayer:**
 
 — Não vamos decidir sem testar outra rota.
 
-Rias acompanhou o veículo pelo caminho do jardim. A ambulância passou, mas precisou fazer uma manobra extra. A equipe marcou a curva e pediu ao conselho que avaliasse um recuo de meio metro no canteiro.
+Rias fez o caminho do jardim junto com a viatura. Deu para passar, ao custo de uma manobra a mais. A equipe marcou a curva e pediu ao conselho que estudasse um recuo de meio metro no canteiro.
 
 **Moradora:**
 
@@ -195023,7 +195005,7 @@ Rias acompanhou o veículo pelo caminho do jardim. A ambulância passou, mas pre
 
 — Dá para fazer sem tocar em nenhum dos dois.
 
-O novo desenho foi aprovado, e o teste repetido confirmou a passagem. A clínica ficou acessível sem apagar o jardim de ninguém. O Slayer agradeceu à moradora por ter insistido no limite.
+Com o novo desenho aprovado, a ambulância refez o percurso e passou. A árvore continuou onde sempre estivera. Slayer agradeceu à moradora por ter defendido o jardim.
 
 **Slayer:**
 
@@ -195031,7 +195013,7 @@ O novo desenho foi aprovado, e o teste repetido confirmou a passagem. A clínica
 
 ### A noite de fechar o mapa
 
-Os nove representantes assinaram a versão final. Não era um mapa tático: mostrava torneiras, bancos, caminhos, horários, serviços e contatos. O hangar aparecia apenas como área restrita, sem detalhes internos.
+Ao cair da noite, os nove representantes assinaram a versão final. Torneiras, bancos, caminhos, horários, contatos e serviços, tudo à vista. Do hangar, só o aviso de acesso restrito.
 
 **Issei:**
 
@@ -195041,19 +195023,19 @@ Os nove representantes assinaram a versão final. Não era um mapa tático: most
 
 — Era uma cidade antes. Só faltava vocês olharem para ela.
 
-O Slayer aceitou a observação sem discutir. Pendurar o mapa levou mais tempo do que escolher o lugar: cada representante queria que pudesse ser lido de sua entrada. Decidiram manter cópias na praça, na clínica e na biblioteca.
+Slayer deu razão a Rias. Difícil mesmo foi pendurar o mapa de modo que se pudesse ler de todas as entradas, como queriam os representantes. No fim, fizeram cópias para a praça, a clínica e a biblioteca.
 
-Deadpool segurou a última cópia e perguntou se podia desenhar um carrinho no canto. Sona autorizou um desenho pequeno. Ele acrescentou um semáforo sorridente, e pela primeira vez ninguém pediu para removê-lo.
+Com a última cópia nas mãos, Deadpool pediu licença para desenhar um carrinho no canto. Sona concedeu um desenho pequeno. Saiu um semáforo sorridente. Ninguém mandou apagar.
 
 ### A caminhada de acessibilidade
 
-Antes da abertura, a representante convidou uma moradora que usava cadeira de rodas para percorrer as nove rotas. A equipe a acompanhou, mas ela escolheu o caminho e anotou onde precisava de mais espaço.
+Antes da abertura, a representante convidou uma moradora que usava cadeira de rodas a percorrer as nove rotas. A equipe seguiu o trajeto escolhido por ela, parando onde a própria moradora anotava que precisava de mais espaço.
 
 **Moradora:**
 
 — Aqui eu consigo passar. O problema é o retorno, quando tem gente vindo ao contrário.
 
-Shockwave marcou o trecho e mudou a posição de duas mesas no plano. Na rampa da clínica, a roda dianteira tocou o corrimão. A manutenção ajustou a curva sem reduzir a largura da passagem.
+Shockwave assinalou o ponto e reposicionou duas mesas na planta. Na rampa da clínica a roda da frente esbarrou no corrimão. A manutenção acertou a curva sem tirar um centímetro da largura da passagem.
 
 **Slayer:**
 
@@ -195063,11 +195045,11 @@ Shockwave marcou o trecho e mudou a posição de duas mesas no plano. Na rampa d
 
 — Quero testar com pessoas, não com a rua vazia.
 
-O Slayer aceitou. A assembleia marcou outra caminhada com voluntários para simular o movimento do evento.
+A pedido dela e com a concordância de Slayer, a assembleia convocou voluntários para reproduzir o movimento esperado na festa.
 
 ### Um mapa feito pelas crianças
 
-As crianças que visitavam os soldados do Setor 6 desenharam um mapa da praça com a rota da comida, as mesas, a música e os lugares onde podiam pedir ajuda. Os adultos acharam que algumas setas estavam invertidas; as próprias crianças mostraram que elas indicavam o caminho visto da entrada delas.
+De visita aos soldados do Setor 6, as crianças desenharam um mapa da praça com os caminhos da comida, das mesas, da música e dos lugares onde pedir ajuda. Os adultos quiseram corrigir umas setas que julgavam invertidas. As crianças os levaram até a entrada por onde tinham vindo. Dali, as setas estavam certinhas.
 
 **Issei:**
 
@@ -195077,7 +195059,7 @@ As crianças que visitavam os soldados do Setor 6 desenharam um mapa da praça c
 
 — Então precisamos de mais de uma placa de orientação.
 
-Deadpool ofereceu imprimir o desenho em tamanho grande. A representante pediu que as crianças autorizassem a cópia. Elas concordaram, desde que pudessem colorir a versão final.
+Deadpool se ofereceu para imprimir o desenho em ponto grande. A representante lembrou que precisavam da licença dos autores. As crianças só toparam se a pintura da versão final ficasse com elas.
 
 **Deadpool:**
 
@@ -195087,11 +195069,11 @@ Deadpool ofereceu imprimir o desenho em tamanho grande. A representante pediu qu
 
 — Sem contrato. É um convite.
 
-As crianças pintaram as placas na biblioteca. O mapa incluía o posto médico e a área silenciosa. A equipe o colocou junto do mapa oficial, na altura em que elas conseguiam ler.
+Na biblioteca, os pequenos deram cor às placas, sem esquecer o posto médico e a área silenciosa. A equipe pôs o desenho junto ao mapa oficial, à altura dos olhos de quem o fizera.
 
 ### O último setor
 
-O Setor 9 ainda parecia vazio no mapa, embora tivesse a plataforma de portal. A equipe organizou uma visita sem abrir a passagem. Os moradores viram o espaço e apontaram que faltava um banco para quem aguardava autorização.
+Tirando a plataforma, o 9 ainda parecia um vazio no papel. Numa visita com a passagem fechada, os moradores descobriram a falta que fazia um banco para quem esperava autorização.
 
 **Representante:**
 
@@ -195105,7 +195087,7 @@ O Setor 9 ainda parecia vazio no mapa, embora tivesse a plataforma de portal. A 
 
 — Faz isso antes da primeira visita pública.
 
-Issei perguntou se o portal seria a entrada principal do evento. Rias explicou que era opcional; visitantes locais entrariam pelo portão normal. O portal era uma conexão, não um atalho para ignorar o bairro.
+Issei quis saber se o portal seria a entrada principal da festa. Rias lembrou que os visitantes de Kuoh tinham o portão de sempre. Podiam até escolher a passagem, mas continuavam entrando num bairro.
 
 **Issei:**
 
@@ -195115,17 +195097,17 @@ Issei perguntou se o portal seria a entrada principal do evento. Rias explicou q
 
 — E as duas seguem as mesmas regras.
 
-O Setor 9 deixou de ser uma plataforma cercada. Tornou-se uma das partes do mapa que os moradores compreendiam e podiam acompanhar.
+Para os moradores já ficava mais fácil entender o que acontecia do outro lado da cerca da plataforma e acompanhar as mudanças ali.
 
 ### A caminhada com gente de verdade
 
-No ensaio de circulação, mais de trinta voluntários caminharam ao mesmo tempo. Famílias com crianças, idosos, visitantes e moradores simularam as filas. O corredor acessível funcionou, mas a área da comida ficou congestionada quando três grupos chegaram juntos.
+Mais de trinta voluntários apareceram para o ensaio. Nas filas, idosos e famílias com crianças faziam companhia aos moradores e visitantes. Pelo corredor acessível, todos circularam bem. Na comida, três grupos chegaram de uma vez e empacaram.
 
 **Moradora:**
 
 — A gente não consegue passar até a água.
 
-Soap moveu a estação para o lado aberto. O grupo repetiu o percurso; desta vez, os carrinhos passaram sem tocar nas mesas.
+Soap levou a estação de água para o lado aberto. Refeita a caminhada, até os carrinhos passaram sem esbarrar nas mesas.
 
 **Slayer:**
 
@@ -195139,11 +195121,11 @@ Soap moveu a estação para o lado aberto. O grupo repetiu o percurso; desta vez
 
 — Se a rota só funciona num sentido, não funciona.
 
-O teste contrário encontrou um gargalo junto à biblioteca. Os mapas infantis receberam uma seta alternativa. A equipe guardou os nomes dos voluntários para agradecer, mas não publicou fotos sem autorização.
+Na volta, a fila engasgou junto à biblioteca. Mais uma seta, dessa vez para um percurso alternativo, entrou no mapa das crianças. A equipe guardou os nomes dos voluntários para agradecer depois. Fotos, só com autorização para publicar.
 
 ### A última placa
 
-Uma placa de “área silenciosa” foi colocada perto do jardim. No teste, as pessoas continuavam falando alto ao passar porque não percebiam a entrada. As crianças sugeriram desenhar uma lua e colocar a placa antes da curva.
+Mesmo com a placa de “área silenciosa” no jardim, as pessoas continuavam a falar alto. Só percebiam que tinham entrado ali quando já era tarde. As crianças sugeriram antecipar a placa para antes da curva e desenhar uma lua.
 
 **Rias:**
 
@@ -195153,11 +195135,11 @@ Uma placa de “área silenciosa” foi colocada perto do jardim. No teste, as p
 
 — E a palavra continua lá para quem precisar.
 
-Deadpool desenhou a lua, pequeno e discreto. A área silenciosa ganhou bancos, água e um caminho afastado do palco. Um morador que não gostava de motores visitou o lugar e confirmou que ficava suficientemente distante.
+Deadpool desenhou uma lua pequena, discreta. Num caminho afastado do palco, a área ganhou bancos e água. Quem deu o veredito sobre a distância foi um morador avesso a motores. Ali dava para ficar.
 
 ### O circuito é liberado
 
-Na última inspeção, a equipe médica percorreu a rota e a mecânica verificou os bloqueios. A curva do Setor 8 recebeu uma barreira extra e uma zona de desaceleração. O morador contrário observou o teste e conferiu se a rua de saída permanecia livre.
+Enquanto a equipe médica percorria a rota na última inspeção, a mecânica conferiu os bloqueios. Na curva do Setor 8 havia agora uma barreira extra e uma zona de desaceleração. O soldado contrário à corrida veio ver com os próprios olhos como ficara a rua de saída.
 
 **Morador:**
 
@@ -195171,17 +195153,17 @@ Na última inspeção, a equipe médica percorreu a rota e a mecânica verificou
 
 — Mas a saída está livre. Isso eu conferi.
 
-A equipe médica assinou a liberação condicional: uma volta de demonstração, avaliação, depois abertura por baterias. Qualquer falha suspendia o circuito.
+A assinatura da equipe médica valia para uma volta de demonstração. Depois viriam a avaliação e, se desse tudo certo, as baterias. Uma falha bastava para suspender o circuito.
 
 **Slayer:**
 
 — A primeira volta é para testar, não para competir.
 
-Os pilotos concordaram. No quadro do Setor 9, Sona atualizou o mapa. O bairro estava pronto para receber um evento, desde que a realidade confirmasse o que os papéis prometiam.
+Os pilotos assentiram. Sona atualizou o mapa no quadro do Setor 9. Agora a primeira volta diria se o bairro estava tão pronto quanto parecia no papel.
 
 ### A placa vista da rua
 
-No caminho para casa, Issei parou diante do cartaz oficial. As regras estavam em letras pequenas, enquanto o título ocupava quase toda a placa. Ele sugeriu aumentar a fonte do mapa e do horário.
+Na volta para casa, Issei experimentou ler o cartaz da rua. De longe só se via o título. Sugeriu aumentar as letras do mapa e dos horários até que quem passasse conseguisse ler também as regras.
 
 **Issei:**
 
@@ -195195,11 +195177,11 @@ No caminho para casa, Issei parou diante do cartaz oficial. As regras estavam em
 
 — Então troca a ordem.
 
-O cartaz foi refeito. “Horários, rotas e responsáveis” ficou na parte superior; o nome do evento, logo abaixo. Deadpool achou menos dramático, mas admitiu que as informações estavam mais fáceis de encontrar.
+No alto do novo cartaz lia-se “Horários, rotas e responsáveis”. O nome da festa vinha logo abaixo. Perdera em dramaticidade, lamentou Wade, mas até ele teve de admitir que se achava tudo mais depressa.
 
 ### O portão do Setor 9
 
-O último teste foi uma entrada simultânea pelo portão e pela plataforma. Os dois grupos chegaram ao mesmo tempo, e a recepção quase misturou os cartões. A representante pediu que uma mesa ficasse em cada acesso.
+Faltava experimentar os dois acessos de uma vez. Os grupos do portão e da plataforma chegaram juntos à recepção. Por pouco não trocaram os cartões. A representante pediu uma mesa em cada entrada.
 
 **Shockwave:**
 
@@ -195209,7 +195191,7 @@ O último teste foi uma entrada simultânea pelo portão e pela plataforma. Os d
 
 — As pessoas também precisam saber para onde ir.
 
-As mesas foram divididas e os sinais ajustados. Na repetição, cada grupo encontrou seu responsável sem parar a circulação.
+Separadas as mesas, ajustaram as placas e repetiram a entrada. Cada grupo encontrou quem o recebesse sem segurar os demais.
 
 **Slayer:**
 
@@ -195223,11 +195205,11 @@ As mesas foram divididas e os sinais ajustados. Na repetição, cada grupo encon
 
 — E encontramos outra coisa para corrigir.
 
-O Setor 9 ficou pronto. A vizinhança podia receber gente de longe sem que os moradores fossem surpreendidos por uma multidão na porta.
+O receio de que uma multidão aparecesse de repente à porta de casa já parecia distante. Faltava saber como receberiam tanta gente no balcão.
 
 ### O último teste do portão
 
-Na simulação final, os moradores atravessaram pelo portão principal enquanto os visitantes se aproximavam do portal. Os dois grupos chegaram ao balcão de recepção ao mesmo tempo. Sona separou as filas por cor e colocou o mapa do bairro antes dos formulários.
+Na última simulação, moradores passaram pelo portão principal e visitantes seguiram pela plataforma até chegarem juntos ao balcão da recepção. Para que as filas continuassem separadas até ali, Sona deu uma cor a cada uma e adiantou o mapa do bairro para antes dos formulários.
 
 **Issei:**
 
@@ -195237,7 +195219,7 @@ Na simulação final, os moradores atravessaram pelo portão principal enquanto 
 
 — Boa observação.
 
-O segundo teste terminou sem bloquear a passagem. A representante assinou o relatório e levou uma cópia para o quadro de avisos. O portão do Setor 9 ficou pronto para a chegada dos convidados.
+Na segunda passagem, nenhum dos dois grupos precisou parar. A representante assinou o relatório e levou uma cópia para o quadro de avisos. Podiam vir os convidados.
 
 <!-- fim do capítulo 69 -->
 

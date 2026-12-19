@@ -9,8 +9,8 @@ Referências: [#239](https://github.com/Lucas-Belucci-Bellini/Cronicas-da-Baluar
 - Branch: `codex/issue-239-fase-3`.
 - Fase 1 concluída com 30/30 capítulos reescritos e conferidos contra `dea9908`. As revisões de 19–21 mantêm a reescrita do PR #241 e corrigem detalhes de continuidade.
 - Fase 2 concluída: 30/30 (31–60).
-- Fase 3: 6/30 (61–90).
-- Acumulado de 66/90 capítulos reescritos e conferidos.
+- Fase 3: 9/30 (61–90).
+- Acumulado de 69/90 capítulos reescritos e conferidos.
 - Comentários da issue #239 estabelecem ainda fases 3 (61–90), 4 (91–120) e 5 (121–150), a executar em sequência após conclusão das anteriores.
 
 ## Contagens e commits
@@ -85,6 +85,9 @@ Contagem por tokens separados por espaços em branco, incluindo cabeçalhos e id
 | Capítulo 64 — A rua da oficina | 3212 | 3353 | Reescrito e conferido | `686b17e` |
 | Capítulo 65 — Um portal com endereço | 3244 | 3265 | Reescrito e conferido | `2253948` |
 | Capítulo 66 — A rotina da Baluarte | 3418 | 3482 | Reescrito e conferido | `2253948` |
+| Capítulo 67 — A casa de Issei | 3195 | 3282 | Reescrito e conferido | `94cee0d` |
+| Capítulo 68 — O barulho atrás do muro | 3290 | 3316 | Reescrito e conferido | `94cee0d` |
+| Capítulo 69 — A cidade que estava escondida | 3282 | 3422 | Reescrito e conferido | `94cee0d` |
 
 ## Comparação editorial dos capítulos 1–4
 
@@ -226,6 +229,12 @@ Cada original foi lido integralmente antes da substituição. Os nove capítulos
 - **65** — A visita breve de Sirzechs e Grayfia é retomada pelo registro, sem duplicar a chegada. Preservados os destinos, as responsabilidades, as escolhas do mensageiro e da curandeira, a visita médica, a mensageira, os cartões e a privacidade. O mal-entendido com a luz motiva a revisão dos avisos e o teste sem painéis.
 - **66** — Preservados os turnos, o arroz de Kratos, o relatório, o trabalho de manutenção, os jogos, o treino e as propostas de Wade. O quadro ganha funções em vez de ser inaugurado duas vezes. O papel que Slayer guarda estava preso ao verso. A programação proposta dá lugar a limites de uso e descanso sem impor atrações.
 
+## Comparação editorial dos capítulos 67–69
+
+- **67** — O jantar, o videogame, a caminhada, a goteira, os almoços, a filha da moradora, a receita e as pequenas rivalidades mostram o vínculo entre as casas. A lembrança da volta pelos setores situa a conversa no muro antes do reparo e retoma a questão do telhado depois dele. A mesa é ocupada no dia seguinte e a receita preparada na semana combinada.
+- **68** — Da entrega noturna ao fechamento da mesa de inscrições, mantidos o manifesto, a estrela na janela, os nove setores, custos, objeções, descanso e cancelamentos. Os testes agora distinguem luz, direção do som e grave na praça cheia. A autorização por etapas deixa a pista pendente para a inspeção.
+- **69** — Preservados os nove setores, a casa dos Hyoudou fora da propriedade, a feira, a clínica, o canteiro e os testes com cadeira de rodas. A segunda passagem pela biblioteca detalha a dúvida sobre os horários. O desenho das crianças muda a sinalização e o último ensaio separa as filas do acesso até o balcão.
+
 ## Pendências de continuidade
 
 - O arquivo temporário antigo 22–24 não foi adotado automaticamente: tinha compressões e mudanças factuais em relação ao original.
@@ -233,7 +242,7 @@ Cada original foi lido integralmente antes da substituição. Os nove capítulos
 ## Validação
 
 - Numeração 1–150 íntegra e ordenada.
-- Capítulos 1–60 e 67–150 idênticos byte a byte à base da fase 3 `e6802ad`.
+- Capítulos 1–60 e 70–150 idênticos byte a byte à base da fase 3 `e6802ad`.
 - Nenhum outro arco ou arquivo narrativo de equipes alterado neste lote.
 - `git diff --check` passou nos commits narrativos.
 - `npm test --prefix site`: 14/14 após normalizar apenas as quebras de linha da cópia local para o formato LF do Git. A primeira execução com CRLF falhou no extrator do arsenal; o teste da base com LF passou. Não houve correção de código fora do escopo.
@@ -250,4 +259,4 @@ A revisão segue as issues #237 e #239 e o [mapa da #216](PLANO_ISSUE_216_EVENTO
 
 ## Próximo capítulo da fase 3
 
-Retomar pelo Capítulo 67 — A casa de Issei. Conferir a transição do 90 ao 91 sem alterar o 91.
+Retomar pelo Capítulo 70 — A frente da casa. Conferir a transição do 90 ao 91 sem alterar o 91.
