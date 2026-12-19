@@ -8,8 +8,8 @@ Referências: [#239](https://github.com/Lucas-Belucci-Bellini/Cronicas-da-Baluar
 - Fase 1 integrada no PR #253. Fase 2 em revisão no PR #263.
 - Branch: `codex/issue-239-reescrita`.
 - Fase 1 concluída com 30/30 capítulos reescritos e conferidos contra `dea9908`. As revisões de 19–21 mantêm a reescrita do PR #241 e corrigem detalhes de continuidade.
-- Fase 2: 24/30 (31–60).
-- Acumulado de 54/60 capítulos reescritos e conferidos.
+- Fase 2: 26/30 (31–60).
+- Acumulado de 56/60 capítulos reescritos e conferidos.
 - Comentários da issue #239 estabelecem ainda fases 3 (61–90), 4 (91–120) e 5 (121–150), a executar em sequência após conclusão das anteriores.
 
 ## Contagens e commits
@@ -72,6 +72,8 @@ Contagem por tokens separados por espaços em branco, incluindo cabeçalhos e id
 | Capítulo 52 — A Baluarte se enturma | 3461 | 3356 | Reescrito e conferido | `ddda761` |
 | Capítulo 53 — A área dos deuses | 3286 | 3110 | Reescrito e conferido | `a3abe2c` |
 | Capítulo 54 — Os jovens e as equipes | 3452 | 3229 | Reescrito e conferido | `a3abe2c` |
+| Capítulo 55 — Contagem zero | 3505 | 3471 | Reescrito e conferido | `d97cd5a` |
+| Capítulo 56 — O que o Shockwave sente | 3329 | 3233 | Reescrito e conferido | `d97cd5a` |
 
 ## Comparação editorial dos capítulos 1–4
 
@@ -183,6 +185,11 @@ Cada original foi lido integralmente antes da substituição. Os nove capítulos
 - **53** — Preservados Arthur, Sylvie, a resposta conjunta de Issei e Ddraig, os 22 segundos, o chá na varanda, as fotos, os dois irmãos e o teste de Loki. Separado o fim dos exercícios de duração da prática de dispensar a armadura. Slayer já estava no pátio ao buscar as toalhas.
 - **54** — Mantidas as mesas e respectivas equipes, a autonomia de Asia, a antena de Sona, a conversa sobre paternidade, o treino discreto de Issei e o registro. Sairaorg fica na terceira noite e combina o treino na quarta, véspera do 55. Identificado Kratos como quem volta à mesa da Baluarte enquanto Zeus fica no bufê.
 
+## Comparação editorial dos capítulos 55–56
+
+- **55** — Preservados o direito de interromper o exercício, os treinos simultâneos, a respiração de Ddraig, a espada quebrada, a contagem zero, a conversa com Kiba, o ensaio e a torta. O capacete sai uma única vez. A conversa no pátio é retomada em lembrança. O treino ficou na madrugada após a quarta festa, antes das horas de sono e da reunião matinal.
+- **56** — Mantidos praça, crianças, valsa, dança, chá para Baraqiel, escolha e privacidade de Akeno, taça de Sirzechs, horários, distâncias, equipes e suspeita de Kratos. A vigília e a leitura das 3h04 retomam a quarta noite, como exigem a taça e o conhecimento do lobo na manhã do 57. A xícara permanece com o pai.
+
 ## Pendências de continuidade
 
 - O arquivo temporário antigo 22–24 não foi adotado automaticamente: tinha compressões e mudanças factuais em relação ao original.
@@ -190,7 +197,7 @@ Cada original foi lido integralmente antes da substituição. Os nove capítulos
 ## Validação
 
 - Numeração 1–150 íntegra e ordenada.
-- Capítulos 55–150 idênticos byte a byte, nos blobs Git, à base `a9e85e3`.
+- Capítulos 57–150 idênticos byte a byte, nos blobs Git, à base `a9e85e3`.
 - Nenhum outro arco ou arquivo narrativo de equipes alterado neste lote.
 - `git diff --check` passou nos commits narrativos.
 - `npm test --prefix site`: 14/14 após normalizar apenas as quebras de linha da cópia local para o formato LF do Git. A primeira execução com CRLF falhou no extrator do arsenal; o teste da base com LF passou. Não houve correção de código fora do escopo.
@@ -199,4 +206,4 @@ Cada original foi lido integralmente antes da substituição. Os nove capítulos
 
 ## Retomada exata
 
-Continuar pelo capítulo 55, Contagem zero, e conferir até a passagem ao 61.
+Continuar pelo 57, retomando o quinto dia antes do uivo, e conferir a passagem ao 61.
