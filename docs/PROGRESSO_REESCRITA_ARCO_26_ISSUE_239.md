@@ -4,12 +4,13 @@ Referências: [#239](https://github.com/Lucas-Belucci-Bellini/Cronicas-da-Baluar
 
 ## Estado da reescrita
 
-- Base deste lote: `a9e85e3`, após os PRs #238 e #241.
-- Fase 1 integrada no PR #253. Fase 2 em revisão no PR #263.
-- Branch: `codex/issue-239-reescrita`.
+- Base da fase 1: `a9e85e3`, após os PRs #238 e #241.
+- Fases 1 e 2 incorporadas à main pelos PRs #253 e #263. A fase 3 parte de `e6802ad`.
+- Branch: `codex/issue-239-fase-3`.
 - Fase 1 concluída com 30/30 capítulos reescritos e conferidos contra `dea9908`. As revisões de 19–21 mantêm a reescrita do PR #241 e corrigem detalhes de continuidade.
 - Fase 2 concluída: 30/30 (31–60).
-- Acumulado de 60/60 capítulos reescritos e conferidos.
+- Fase 3: 2/30 (61–90).
+- Acumulado de 62/90 capítulos reescritos e conferidos.
 - Comentários da issue #239 estabelecem ainda fases 3 (61–90), 4 (91–120) e 5 (121–150), a executar em sequência após conclusão das anteriores.
 
 ## Contagens e commits
@@ -78,6 +79,8 @@ Contagem por tokens separados por espaços em branco, incluindo cabeçalhos e id
 | Capítulo 58 — O Loki e o Fenrir | 3506 | 3216 | Reescrito e conferido | `9b07997` |
 | Capítulo 59 — Uma cerveja | 3260 | 3153 | Reescrito e conferido | `f142da6` |
 | Capítulo 60 — Todo mundo fica sabendo | 3163 | 3174 | Reescrito e conferido | `f142da6` |
+| Capítulo 61 — De volta ao bairro | 3657 | 3681 | Reescrito e conferido | `1db77ce` |
+| Capítulo 62 — Vinte e sete quarteirões e uma planilha | 3484 | 3602 | Reescrito e conferido | `1db77ce` |
 
 ## Comparação editorial dos capítulos 1–4
 
@@ -204,6 +207,11 @@ Cada original foi lido integralmente antes da substituição. Os nove capítulos
 - **59** — Preservadas a mesa de Kratos, as duas conversas de Odin, a ordem das assinaturas, o bar, a manta, a companhia de Asia, o bilhete e a caixa de frutas. Marcado o recuo à decisão anterior à cerimônia para evitar uma segunda assinatura. Harmonizados o volume de cerveja no copo e o lugar de Issei no bar.
 - **60** — Mantidos os rumores, os visitantes e o desafio de Sairaorg, as perguntas e o aceno, a revisão da evacuação, o treino, o convite, o embarque, a carta e a condição para simular o risco de Fenrir. Esclarecido que Slayer traz a manta para devolvê-la a Issei. A referência ao meio segundo remete ao treino de madrugada.
 
+## Comparação editorial dos capítulos 61–62
+
+- **61** — A chegada discreta liga a partida do 60 à descoberta dos 27 quarteirões. Preservados a realocação, a intervenção de Jin-Woo, o almoço, os reparos, a visita de Sirzechs ainda por marcar e o mapa do ruído. A pergunta de Rias sobre as memórias ocorre depois de ela e Issei saírem de casa. O caminhão anuncia a equipe na rua, pois os dois também viajaram. A cozinha é da casa Hyoudou.
+- **62** — Preservadas as compras em onze meses, as visitas, a rota de Issei, os custos, os cartões e a revisão do contrato. A oficina passa a ser situada no Setor 2, conforme o mapa. As falas de Wade ligam a surpresa ao orçamento. A autorização de uso comum não resolve a intervenção nas memórias, e a festa ainda depende de votação.
+
 ## Pendências de continuidade
 
 - O arquivo temporário antigo 22–24 não foi adotado automaticamente: tinha compressões e mudanças factuais em relação ao original.
@@ -211,7 +219,7 @@ Cada original foi lido integralmente antes da substituição. Os nove capítulos
 ## Validação
 
 - Numeração 1–150 íntegra e ordenada.
-- Capítulos 61–150 idênticos byte a byte, nos blobs Git, à base `a9e85e3`.
+- Capítulos 1–60 e 63–150 idênticos byte a byte à base da fase 3 `e6802ad`.
 - Nenhum outro arco ou arquivo narrativo de equipes alterado neste lote.
 - `git diff --check` passou nos commits narrativos.
 - `npm test --prefix site`: 14/14 após normalizar apenas as quebras de linha da cópia local para o formato LF do Git. A primeira execução com CRLF falhou no extrator do arsenal; o teste da base com LF passou. Não houve correção de código fora do escopo.
@@ -221,3 +229,11 @@ Cada original foi lido integralmente antes da substituição. Os nove capítulos
 ## Fechamento da fase 2
 
 Concluídos os capítulos 31–60. A fase passou de 114.709 para 108.571 palavras pela convenção da tabela. A Infinity deixa o Submundo com os convidados a bordo e rota para a Terra confirmada. O 61 retoma a viagem acima das nuvens e faz o desembarque em transporte menor. Os capítulos 61–150 foram preservados.
+
+## Continuidade da fase 3
+
+A revisão segue as issues #237 e #239 e o [mapa da #216](PLANO_ISSUE_216_EVENTO_ARCO_26.md). O grupo de Rias e os Hyoudou ficam na mesma casa, fora das 27 quadras. A festa nasce dos encontros entre as equipes. As regras de convivência e as tarefas de manutenção continuam valendo durante o evento.
+
+## Próximo capítulo da fase 3
+
+Retomar pelo Capítulo 63 — A assembleia dos vizinhos. Conferir a transição do 90 ao 91 sem alterar o 91.

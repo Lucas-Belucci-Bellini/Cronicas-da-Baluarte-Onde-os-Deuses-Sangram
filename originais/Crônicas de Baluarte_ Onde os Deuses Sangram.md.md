@@ -189327,9 +189327,9 @@ Deixavam o Submundo para trás. As amizades, as promessas e os problemas iam com
 
 ### A chegada
 
-A Infinity reapareceu acima das nuvens pouco antes do amanhecer. Não desceu sobre a cidade. Seguiu o protocolo discreto de sempre: altura segura, camuflagem ativa e transporte pequeno para levar os convidados até o ponto de desembarque.
+Quando a Infinity reapareceu acima das nuvens, ainda faltava um pouco para amanhecer em Kuoh. Quem olhasse para o céu não veria nada. A nave se manteve camuflada, à distância segura de sempre, e coube a um transporte pequeno levar os convidados até o ponto de desembarque.
 
-O Slayer ficou na ponte enquanto o Price conferia a lista da equipe. O Submundo tinha ficado para trás, mas a viagem não apagava o que acontecera lá. O capacete do comandante ainda trazia riscos das garras do Fenrir.
+Na ponte, Price chegou ao fim da lista e levantou os olhos para o comandante. As garras de Fenrir tinham deixado riscos no capacete. Do Submundo, pelo menos aquelas marcas tinham vindo junto.
 
 **Price:**
 
@@ -189347,7 +189347,7 @@ O Slayer ficou na ponte enquanto o Price conferia a lista da equipe. O Submundo 
 
 — Agora a gente descansa.
 
-O Soap surgiu na ponte carregando uma caixa de ferramentas e uma sacola de pão de queijo.
+Soap apareceu na ponte com uma caixa de ferramentas numa mão e uma sacola de pão de queijo na outra.
 
 **Soap:**
 
@@ -189361,7 +189361,7 @@ O Soap surgiu na ponte carregando uma caixa de ferramentas e uma sacola de pão 
 
 — Eu trouxe a caixa errada.
 
-O Slayer olhou para a sacola.
+O visor de Slayer se inclinou na direção da sacola.
 
 **Slayer:**
 
@@ -189371,15 +189371,15 @@ O Slayer olhou para a sacola.
 
 — Finalmente alguém reconhece meu trabalho.
 
-O transporte desceu até o terreno próximo à casa do Slayer. A equipe esperava uma recepção normal: alguns moradores acordados, a garagem aberta e talvez Deadpool já procurando comida. Em vez disso, encontraram placas novas nas esquinas, cones de trânsito que não pertenciam à prefeitura e uma rua inteira bloqueada por caminhões de manutenção.
+Já na descida, sobre o terreno próximo à casa de Slayer, procuraram a garagem aberta, um ou outro vizinho madrugador e, com sorte, Deadpool às voltas com o café da manhã. O que viram foram placas novas nas esquinas e fileiras de cones que não levavam a marca da prefeitura. Numa das ruas os caminhões da manutenção tomavam a pista de ponta a ponta.
 
 ### Um bairro muito grande
 
-O Price conferiu o mapa no comunicador.
+Price abriu o mapa no comunicador e conferiu o endereço duas vezes.
 
 **Price:**
 
-— A rua está certa. O número está certo. O mapa diz que estas quadras também são nossas.
+— A rua confere. O número também. Já essas quadras aqui... segundo o mapa, são nossas.
 
 **Slayer:**
 
@@ -189387,7 +189387,7 @@ O Price conferiu o mapa no comunicador.
 
 **Hajime:**
 
-— Compra registrada, imóveis vinculados à holding da Baluarte e três terrenos que foram doados para expansão logística. O registro foi atualizado durante a nossa ausência.
+— A compra está registrada em nome da holding da Baluarte. Tem mais três terrenos doados para a expansão da logística. Atualizaram o registro enquanto a gente estava fora.
 
 **Soap:**
 
@@ -189397,21 +189397,23 @@ O Price conferiu o mapa no comunicador.
 
 — Eu estava ocupado mantendo a nave no ar.
 
-O Slayer olhou para as casas. Algumas tinham fachadas familiares; outras estavam sendo reformadas. Um portão novo ligava dois terrenos. Mais adiante, uma oficina ocupava a esquina onde antes havia um galpão vazio.
+De perto, Slayer reconheceu algumas fachadas por entre as reformas. Dois terrenos agora se comunicavam por um portão novo. Na esquina onde se lembrava de um galpão vazio, funcionava uma oficina.
 
 **Price:**
 
 — Quantas quadras?
 
-Shockwave conferiu o mapa e ampliou a área.
+Shockwave ampliou o mapa até caber nele a última das ruas assinaladas.
 
 **Shockwave:**
 
-— Vinte e sete quarteirões, organizados em nove setores de três quarteirões cada, usando esta residência como referência. A propriedade principal fica a uma quadra da casa de Issei Hyoudou.
+— Vinte e sete quarteirões. Nove setores de três quadras, tomando esta residência como referência. Daqui à casa de Issei Hyoudou há uma quadra.
 
-O mapa marcava também os alojamentos: todas as casas adquiridas eram ocupadas por soldados da Baluarte, inclusive mecânicos, cozinheiros, técnicos e equipe médica em serviço. Os antigos moradores tinham sido realocados para outras ruas de Kuoh e cidades próximas antes da ocupação; os imóveis passaram formalmente à Baluarte. A residência Hyoudou ficava fora do limite comprado; Issei, sua família e o grupo de Rias que morava com eles eram vizinhos e convidados, não moradores da Baluarte. Crianças e familiares vistos nas praças vinham visitar os militares, não residiam nos vinte e sete quarteirões. Nas reuniões, "moradores" significava soldados alojados; "equipe" indicava quem estava de serviço. Mecânicos, cozinheiros e médicos também eram da Baluarte.
+A linha da compra parava antes da casa dos Hyoudou, onde Rias e o grupo moravam com Issei e os pais dele. Continuavam vizinhos, convidados a entrar quando quisessem. Do lado de dentro, cada casa adquirida abrigava soldados da Baluarte. Até os mecânicos, os cozinheiros, o pessoal técnico e o da clínica eram militares. Nas reuniões do bairro, um mesmo soldado podia falar como morador ou, se estivesse de serviço, em nome da equipe. Quem visse crianças na praça veria famílias de visita.
 
-O Slayer virou o capacete.
+Antes de a primeira equipe se instalar, os antigos moradores tinham sido realocados em outras ruas de Kuoh e em cidades próximas. No mapa, a transferência de propriedade parecia tão simples quanto mudar a cor de uma quadra.
+
+Slayer virou o capacete para a imagem de Shockwave.
 
 **Slayer:**
 
@@ -189419,7 +189421,7 @@ O Slayer virou o capacete.
 
 **Shockwave:**
 
-— O conselho administrativo, há onze meses. O senhor assinou a autorização geral para expansão residencial e suporte a equipes.
+— O conselho administrativo. Há onze meses, o senhor assinou a autorização geral para ampliar as residências e dar suporte às equipes.
 
 **Slayer:**
 
@@ -189429,37 +189431,7 @@ O Slayer virou o capacete.
 
 — No papel, ainda é suporte.
 
-Rias observou as datas. Tantas famílias tinham mudado de endereço ao longo de onze meses, mas ninguém na escola comentara a transformação de vinte e sete quarteirões. A mãe de Issei falava dos soldados da esquina como se sempre tivessem morado ali.
-
-**Rias:**
-
-— Onde estão as pessoas que viviam nessas casas? E por que ninguém notou que saíram?
-
-Uma sombra se ergueu junto ao mapa antes de Jin-Woo aparecer na sala. Ele não pediu que Shockwave respondesse por ele.
-
-**Jin-Woo:**
-
-— Elas foram realocadas. Têm endereços reais. Eu alterei as lembranças dos civis sobre a mudança: antigos moradores, vizinhos e quem acompanhava a rotina das ruas. Para eles, a transferência foi comum e o distrito da Baluarte parece fazer parte da paisagem há mais tempo. Ninguém percebeu a substituição.
-
-Issei olhou outra vez para a casa da própria família, fora da linha comprada. Entendeu por que seus pais nunca tinham estranhado o novo tamanho do bairro. Rias não desviou os olhos de Jin-Woo.
-
-**Rias:**
-
-— Vocês mudaram as memórias da minha vizinhança para montar uma base e preparar uma festa?
-
-**Jin-Woo:**
-
-— A base veio primeiro. A festa veio depois. Fui eu que fiz. Não vou fingir que uma assinatura de compra explica a parte que falta.
-
-O Slayer virou o capacete para ele.
-
-**Slayer:**
-
-— Você devia ter me contado antes de eu assinar qualquer expansão. Mais ninguém toca nessas lembranças. Quero saber quem foi realocado, para onde e quem responde por cada pessoa se algo faltar na vida nova.
-
-Jin-Woo confirmou. Não prometeu que a revelação tornaria a escolha menor. Shockwave separou os contratos do registro da intervenção nas memórias. Os documentos de propriedade eram reais; a lembrança que os civis tinham da transição, não. Rias percebeu que a rua aparentemente normal escondia uma decisão muito mais invasiva do que as churrasqueiras ainda apagadas.
-
-Do outro lado da rua, Deadpool saiu de uma casa com uma tigela de cereal, vestindo um robe que tinha “síndico honorário” bordado nas costas.
+Do outro lado da rua, Deadpool saiu de casa de tigela de cereal na mão. Nas costas do robe lia-se, em letras bordadas, “síndico honorário”.
 
 **Deadpool:**
 
@@ -189471,7 +189443,7 @@ Do outro lado da rua, Deadpool saiu de uma casa com uma tigela de cereal, vestin
 
 **Deadpool:**
 
-— Correto. Eu negociei com o funcionário do cartório, que é diferente e muito mais fácil de subornar com pão de queijo.
+— Correto. Negociei com o funcionário do cartório. É diferente. E muito mais fácil de subornar com pão de queijo.
 
 **Slayer:**
 
@@ -189493,7 +189465,7 @@ Do outro lado da rua, Deadpool saiu de uma casa com uma tigela de cereal, vestin
 
 — Ainda não existem semáforos.
 
-Deadpool abriu um sorriso por baixo da máscara.
+Por baixo da máscara, a boca de Wade se abriu num sorriso.
 
 **Deadpool:**
 
@@ -189501,9 +189473,9 @@ Deadpool abriu um sorriso por baixo da máscara.
 
 ### A casa não estava vazia
 
-Quando o transporte pousou, a equipe esperava que a propriedade estivesse escura. Em vez disso, havia luz na cozinha, uma bicicleta encostada no muro e o som de alguém varrendo o pátio. A Baluarte tinha mantido o bairro funcionando durante a ausência.
+Desde o pouso, a equipe vinha ouvindo o roçar de uma vassoura no pátio. Esperavam encontrar a casa às escuras àquela hora. Havia uma bicicleta encostada no muro e, na cozinha, luz acesa.
 
-A cozinheira do turno da manhã apareceu à porta com um pano no ombro.
+À porta surgiu a cozinheira do primeiro turno, um pano de prato no ombro.
 
 **Cozinheira:**
 
@@ -189517,7 +189489,7 @@ A cozinheira do turno da manhã apareceu à porta com um pano no ombro.
 
 — Bom dia. Vocês voltaram.
 
-O Slayer parou no portão e olhou a casa. O corredor estava limpo, as plantas tinham sido regadas e alguém deixara uma pilha de correspondência sobre a mesa. Não era uma base esperando o comandante; era uma casa que seguia viva.
+Do portão, Slayer viu o corredor limpo, a terra molhada nos vasos e a correspondência empilhada sobre a mesa. Podia passar o tempo que fosse fora. A casa acordava cedo com ou sem ele.
 
 **Slayer:**
 
@@ -189531,7 +189503,7 @@ O Slayer parou no portão e olhou a casa. O corredor estava limpo, as plantas ti
 
 — Quem?
 
-Hajime abriu a lista. A cozinheira, duas pessoas da manutenção, um representante de cada equipe de plantão e a sargento da Baluarte eleita para representar os alojamentos.
+Hajime consultou a lista. Começava pela mulher que acabava de oferecer café. Vinham em seguida duas pessoas da manutenção, um representante de cada equipe de plantão e a sargento que os alojamentos tinham escolhido para falar por eles.
 
 **Slayer:**
 
@@ -189541,7 +189513,7 @@ Hajime abriu a lista. A cozinheira, duas pessoas da manutenção, um representan
 
 — Depois do café.
 
-O Slayer olhou para a caneca que lhe ofereceram.
+Slayer baixou os olhos para a caneca que acabavam de lhe oferecer.
 
 **Slayer:**
 
@@ -189549,7 +189521,7 @@ O Slayer olhou para a caneca que lhe ofereceram.
 
 ### A casa ao lado
 
-Issei descobriu que a nave tinha voltado pelo barulho do caminhão estacionando perto da casa. Saiu de casa com o cabelo amassado e uma camiseta do time da escola. A Rias veio logo atrás, ainda com uma mala da viagem.
+Um caminhão manobrando junto à casa dos Hyoudou avisou a Issei que o pessoal da nave já estava na rua. Ele mal tivera tempo de entrar e trocar de camiseta. Saiu com a do time da escola e o cabelo amassado da viagem. Rias veio atrás, ainda com uma mala na mão.
 
 **Issei:**
 
@@ -189571,7 +189543,7 @@ Issei descobriu que a nave tinha voltado pelo barulho do caminhão estacionando 
 
 — Isso é uma resposta preocupante.
 
-O Slayer aproximou-se de Issei. Não houve continência, nem cerimônia. Só um aperto de mão firme.
+Slayer se aproximou. Issei o recebeu com um aperto de mão firme, dispensadas as continências.
 
 **Slayer:**
 
@@ -189593,13 +189565,13 @@ O Slayer aproximou-se de Issei. Não houve continência, nem cerimônia. Só um 
 
 — Amanhã também, se o Deadpool não tiver transformado a rua numa pista.
 
-Deadpool ergueu a colher.
+Do outro lado da tigela, Wade levantou a colher.
 
 **Deadpool:**
 
 — Nenhuma promessa.
 
-Do outro lado, um funcionário pregou uma placa nova numa esquina. A Rias leu o nome e franziu a testa: “Distrito Residencial Baluarte — Setor 4”.
+Na esquina, um funcionário acabava de pregar a placa. Rias franziu a testa ao ler “Distrito Residencial Baluarte — Setor 4”.
 
 **Rias:**
 
@@ -189607,7 +189579,7 @@ Do outro lado, um funcionário pregou uma placa nova numa esquina. A Rias leu o 
 
 **Hajime:**
 
-— São nove setores: quatro deste lado da avenida, cinco do outro. Três quarteirões em cada um.
+— Quatro deste lado da avenida e cinco do outro. Nove ao todo. Três quadras por setor.
 
 **Issei:**
 
@@ -189617,11 +189589,41 @@ Do outro lado, um funcionário pregou uma placa nova numa esquina. A Rias leu o 
 
 — O acaso tem um senso de humor excelente.
 
-O Slayer olhou a placa, a oficina, os caminhões e os moradores começando a sair para ver a movimentação.
+À vista da placa, Rias pediu para ver as datas no mapa de Price. Onze meses. Tanta gente mudando de endereço e ela nunca ouvira na escola uma palavra sobre a transformação de vinte e sete quarteirões. A mãe de Issei falava dos soldados da esquina como de vizinhos de toda a vida.
+
+**Rias:**
+
+— Onde estão as pessoas que viviam nessas casas? E por que ninguém notou que saíram?
+
+A sombra ao lado do mapa se ergueu. Jin-Woo apareceu antes que Shockwave pudesse responder.
+
+**Jin-Woo:**
+
+— As famílias se mudaram de verdade. Posso mostrar os endereços. Eu mudei a lembrança que os civis têm disso. Quem foi embora, os vizinhos, as pessoas que conheciam a rotina destas ruas. Lembram de uma mudança comum. Para eles, o distrito está aqui faz tanto tempo que ninguém percebeu a troca.
+
+Fora da linha que demarcava a compra, Issei encontrou a casa dos pais. Agora entendia por que, entre os dois, nunca se ouvira sequer um comentário sobre o tamanho do bairro. Rias continuava de olhos em Jin-Woo.
+
+**Rias:**
+
+— Vocês mudaram as memórias da minha vizinhança para montar uma base e preparar uma festa?
+
+**Jin-Woo:**
+
+— A base veio primeiro. A festa, depois. Fui eu, Rias. Uma escritura explica como as casas passaram pra Baluarte. O resto eu tenho que explicar.
+
+O visor se voltou para Jin-Woo.
 
 **Slayer:**
 
-— Reunião no pátio. Hoje. Todo mundo que autorizou isso vai explicar o plano.
+— Devia ter me contado antes de eu assinar a expansão. Ninguém mais mexe nessas lembranças. Quero os nomes de quem saiu, os endereços novos e o nome de quem vai responder por cada família se faltar alguma coisa.
+
+Jin-Woo assentiu. Shockwave separou na tela os contratos de compra e o registro da intervenção. Rias olhou de uma coluna para a outra. Os documentos eram autênticos. O que sua vizinhança lembrava daqueles meses tinha sido escolhido por um homem só. As churrasqueiras nem tinham sido acesas e ela já não conseguia olhar para a rua do mesmo jeito.
+
+Àquela altura os moradores já saíam para ver o que se passava entre os caminhões. Slayer passou os olhos pela oficina, depois pela placa.
+
+**Slayer:**
+
+— Quero no pátio ainda hoje todo mundo que autorizou isso. Vão me explicar o plano.
 
 **Deadpool:**
 
@@ -189637,7 +189639,7 @@ O Slayer olhou a placa, a oficina, os caminhões e os moradores começando a sai
 
 ### A rua muda de nome
 
-No passeio pelo bairro, Rias reparou que algumas placas tinham mudado. Não eram mais nomes de operações ou códigos das equipes. A rua da oficina agora se chamava Rua do Pátio. A praça do Setor 5 tinha recebido o nome de uma moradora antiga. O campo de nomes ainda estava sendo atualizado.
+Durante o passeio, Rias percebeu que os nomes de operações e os códigos de equipe iam sumindo das esquinas. A rua da oficina virara Rua do Pátio. A praça do Setor 5 levava o nome de uma antiga moradora. Aqui e ali, o espaço reservado ao nome ainda esperava preenchimento.
 
 **Rias:**
 
@@ -189659,11 +189661,11 @@ No passeio pelo bairro, Rias reparou que algumas placas tinham mudado. Não eram
 
 — Dois votos e uma abstenção dramática.
 
-O Slayer leu as placas. A rua da oficina tinha sido nomeada por alguém que morava ali havia quarenta anos. O nome não tinha relação com a Baluarte. Ele aprovou a mudança sem pedir que colocassem o emblema da equipe.
+Slayer parou para ler a placa da Rua do Pátio. A sugestão viera de alguém que passara quarenta anos ali, muito antes de se ouvir falar em Baluarte. Aprovou o nome do jeito que estava, sem pedir que acrescentassem o emblema.
 
 ### O inventário que não terminava
 
-Hajime e Shockwave levaram o Slayer à sala administrativa. Havia contratos de manutenção, pedidos de reparo, cronogramas de transporte, orçamento da clínica e a documentação de compra dos imóveis. A pasta de uma página, que ele esperava encontrar, era na verdade uma pilha.
+Na sala administrativa, Slayer esperava que Hajime e Shockwave lhe mostrassem uma pasta com uma folha dentro. Deram-lhe uma pilha. Só para chegar às escrituras teve de passar pelos contratos de manutenção, pedidos de reparo, horários de transporte e orçamento da clínica.
 
 **Slayer:**
 
@@ -189679,23 +189681,23 @@ Hajime e Shockwave levaram o Slayer à sala administrativa. Havia contratos de m
 
 **Price:**
 
-— Você estava em cinco dias de reuniões, treinos e uma ameaça de deus.
+— Em cinco dias você teve reuniões, treinos e um deus ameaçando a festa.
 
 **Slayer:**
 
 — Ainda devia ter lido.
 
-A Rias puxou uma cadeira.
+Rias puxou uma cadeira para junto da mesa.
 
 **Rias:**
 
 — Então lê agora. Mas alguém vai te explicar o que mudou.
 
-Durante quase duas horas, Hajime apresentou os documentos. O Slayer fez perguntas e anotou os nomes dos responsáveis. Deadpool tentou colocar um marcador de página em cada seção. Price retirou os marcadores que diziam “emergência divertida”.
+Durante quase duas horas, Hajime foi abrindo as pastas e Slayer, entre uma pergunta e outra, anotou os nomes de quem respondia por cada serviço. Deadpool tentou pôr um marcador em cada seção. Price retirou todos os que diziam “emergência divertida”.
 
 ### O almoço dos que ficaram
 
-Ao meio-dia, a equipe que manteve o bairro durante a viagem recebeu um almoço no pátio. Não foi uma cerimônia. Foram mesas juntas, comida simples e histórias do período em que a Infinity estivera fora. A equipe da manutenção contou que uma bomba d'água falhou na segunda semana. A clínica precisou atender um morador que machucara a mão na oficina. A administração local resolveu ambos sem abrir um portal.
+Ao meio-dia juntaram as mesas no pátio para oferecer um almoço a quem segurara as pontas durante a viagem. Comida simples, tempo para contar as histórias da ausência da Infinity. Na segunda semana, contou a manutenção, uma bomba d’água parara. A clínica atendera um vizinho que machucara a mão na oficina. A administração local resolvera os dois casos sem abrir um só portal.
 
 **Slayer:**
 
@@ -189705,7 +189707,7 @@ Ao meio-dia, a equipe que manteve o bairro durante a viagem recebeu um almoço n
 
 — A gente mora aqui.
 
-A resposta foi curta e mudou a conversa. O Slayer ergueu o copo.
+Com quatro palavras ela mudou o rumo do almoço. Slayer ergueu o copo.
 
 **Slayer:**
 
@@ -189713,13 +189715,13 @@ A resposta foi curta e mudou a conversa. O Slayer ergueu o copo.
 
 **Moradora:**
 
-— E obrigado por não achar que ela é só de vocês.
+— E obrigada por lembrar que ela também é nossa.
 
-Price olhou para Slayer. O comandante não respondeu com uma promessa; assentiu, como quem guardaria aquela frase junto dos relatórios.
+Price viu o comandante assentir. Conhecia aquele jeito de guardar uma frase com o mesmo cuidado que dedicava aos relatórios.
 
 ### A reunião que podia esperar
 
-Depois do almoço, Price separou os relatórios por urgência. A maior parte podia esperar; uma bomba de água precisava de peça, e a clínica queria confirmar o horário de atendimento noturno. O Slayer pediu para ver os dois casos.
+Depois do almoço, da pilha que Price separou por urgência, Slayer pediu os dois assuntos que não podiam esperar. Faltava uma peça para a bomba d’água e a clínica precisava acertar o atendimento da noite.
 
 **Price:**
 
@@ -189733,17 +189735,17 @@ Depois do almoço, Price separou os relatórios por urgência. A maior parte pod
 
 — O plantão funciona, mas falta uma pessoa no turno da noite.
 
-O Slayer olhou para a escala. A equipe médica podia cobrir por alguns dias, mas isso tiraria alguém de outro posto. A moradora representante ofereceu ajuda para chamar voluntários do bairro.
+Pela escala, dava para cobrir uns dias com a equipe médica, à custa de deixar outro posto desfalcado. A representante dos moradores se ofereceu para chamar voluntários no bairro.
 
 **Slayer:**
 
 — Faz isso. A gente não precisa mandar a equipe inteira para tudo.
 
-Price concordou. O Slayer não tentou resolver sozinho; pediu que a moradora e a clínica montassem uma solução conjunta.
+Com a concordância de Price, Slayer deixou a representante e o pessoal da clínica acertarem juntos a solução.
 
 ### O passeio com Issei
 
-No fim da tarde, Issei levou o Slayer até a casa dele e mostrou a rua desde o outro lado. O trajeto era curto. A janela da cozinha de Rias dava para a praça; do portão da Baluarte, Issei conseguia ver a entrada da oficina.
+No fim da tarde, Issei levou Slayer até sua casa para lhe mostrar a vista do outro lado da rua. Foi uma caminhada curta. Do portão da Baluarte dava para ver a entrada da oficina. Da janela da cozinha dos Hyoudou, onde Rias também tomava o café da manhã, via-se a praça.
 
 **Issei:**
 
@@ -189761,7 +189763,7 @@ No fim da tarde, Issei levou o Slayer até a casa dele e mostrou a rua desde o o
 
 — Se estiver incomodando.
 
-Rias saiu à varanda e confirmou que o som chegava até a casa. Deadpool, no pátio, testava um megafone desligado. Mesmo assim, gesticulava como se estivesse anunciando alguma coisa.
+Da varanda, Rias confirmou que o som chegava à casa. Naquele instante, Wade ensaiava no pátio com o megafone desligado. A julgar pelos gestos, tinha um anúncio importante a fazer.
 
 **Rias:**
 
@@ -189773,7 +189775,7 @@ Rias saiu à varanda e confirmou que o som chegava até a casa. Deadpool, no pá
 
 ### A rua ao entardecer
 
-No fim do dia, o Slayer caminhou sozinho até a esquina. Issei saiu de casa e o encontrou perto da placa da Rua do Pátio.
+Mais tarde, Slayer caminhou sozinho até a esquina. Issei voltou a sair de casa e o alcançou junto à placa da Rua do Pátio.
 
 **Issei:**
 
@@ -189795,7 +189797,7 @@ No fim do dia, o Slayer caminhou sozinho até a esquina. Issei saiu de casa e o 
 
 — Isso é melhor do que ficar bravo.
 
-O Slayer olhou para a oficina, para o pátio e para as casas acesas.
+Da esquina, Slayer via a oficina, o pátio e as luzes acesas nas casas.
 
 **Slayer:**
 
@@ -189809,16 +189811,13 @@ O Slayer olhou para a oficina, para o pátio e para as casas acesas.
 
 — Pode.
 
-Naquele momento, o bairro ainda não parecia um evento. Parecia um lugar onde as pessoas precisavam trabalhar, descansar e resolver problemas. A próxima ideia de Deadpool esperaria até que todos soubessem o que tinham nas mãos.
-
-
-
+Àquela hora, seria difícil imaginar ali uma festa. Havia gente saindo do trabalho, gente precisando dormir e problemas à espera de uma solução. A próxima ideia de Deadpool podia esperar até entenderem o que tinham em mãos.
 
 ### O portão
 
-Naquela noite, Rias e Issei voltaram para casa. A equipe não os seguiu, mas o Slayer ficou junto ao portão, acompanhando a rua quieta. A propriedade da Baluarte ficava quase ao lado da casa de Issei; as janelas ainda estavam apagadas.
+À noite, quando Rias e Issei voltaram para casa, Slayer ficou no portão. Da propriedade da Baluarte, quase vizinha de porta, ainda se viam escuras as janelas dos Hyoudou.
 
-O Price parou perto dele.
+Price parou ao lado dele.
 
 **Price:**
 
@@ -189840,17 +189839,17 @@ O Price parou perto dele.
 
 — Vai cancelar?
 
-O Slayer olhou para a rua. Um morador cumprimentou Soap. Duas crianças que visitavam parentes da equipe passaram de bicicleta perto da oficina. Na casa de Issei, a luz da cozinha acendeu.
+Na rua, um morador cumprimentou Soap. Duas crianças de visita a parentes da equipe passaram de bicicleta diante da oficina. Acendeu-se a luz da cozinha na casa de Issei.
 
 **Slayer:**
 
 — Não. Vou descobrir o que construíram antes de decidir o que fazer.
 
-Price assentiu. Ao longe, um motor acelerou por um segundo e morreu.
+Price assentiu. De longe veio um ronco breve de motor, logo cortado.
 
 **Slayer:**
 
-— Deadpool.
+— Deadpool?
 
 **Price:**
 
@@ -189860,15 +189859,13 @@ Price assentiu. Ao longe, um motor acelerou por um segundo e morreu.
 
 — Foi por isso que eu perguntei.
 
-O portão da oficina fechou. Atrás dele, alguém riu. O bairro dormiu sem saber que a Baluarte já começava a preparar mais uma ideia histórica.
-
-
+Atrás do portão da oficina, que acabava de se fechar, alguém riu. Enquanto o bairro se preparava para dormir, na Baluarte já tomava forma outra ideia daquelas que entravam para a história.
 
 ### A mensagem do Submundo
 
-À noite, Sirzechs enviou uma mensagem perguntando se a equipe tinha chegado bem. Rias respondeu que sim e comentou os nove setores. Sirzechs ficou surpreso com o tamanho da área, mas não tentou reivindicar acesso ao portal. Perguntou quando poderia visitar.
+Naquela noite, Sirzechs mandou perguntar se tinham chegado bem. Rias confirmou e aproveitou para contar ao irmão sobre os nove setores. Admirado com o tamanho da área, ele poderia ter reivindicado acesso ao portal. Só quis saber quando podia fazer uma visita.
 
-O Slayer viu a mensagem e ditou uma resposta curta para a Rias: “Quando quiser, desde que avise antes”.
+Ao ler a mensagem, Slayer ditou a resposta para Rias. “Quando quiser, desde que avise antes.”
 
 **Rias:**
 
@@ -189878,11 +189875,11 @@ O Slayer viu a mensagem e ditou uma resposta curta para a Rias: “Quando quiser
 
 — Ele é vizinho por convite. Não precisa de cerimônia.
 
-Rias enviou. Sirzechs respondeu com um agradecimento e perguntou se podia trazer a família. A equipe incluiu a visita na agenda comum, sem abrir o portal ainda.
+Rias enviou o recado. Sirzechs agradeceu e perguntou se podia trazer a família. A visita entrou na agenda comum da equipe. O portal continuou fechado.
 
 ### O primeiro dia de volta termina
 
-Perto da meia-noite, a oficina fechou. As equipes de plantão atualizaram o quadro. O Slayer passou pela cozinha, onde ainda havia café. Price estava sentado com Soap, Ghost e Hajime, discutindo quem tinha dormido menos no Submundo.
+Perto da meia-noite, a oficina encerrou o expediente e os plantões atualizaram o quadro. Ainda havia café na cozinha quando Slayer passou. À mesa, Price, Soap, Ghost e Hajime disputavam quem dormira menos no Submundo.
 
 **Soap:**
 
@@ -189896,14 +189893,13 @@ Perto da meia-noite, a oficina fechou. As equipes de plantão atualizaram o quad
 
 — Continua sendo seis.
 
-O Slayer sentou com eles. Não ficou na porta, não pediu um relatório. Apenas ouviu as provocações. Quando o Price perguntou se ele queria café, respondeu que sim.
+Slayer entrou e se sentou sem pedir relatório a ninguém. Ficou ouvindo as provocações. Quando Price lhe ofereceu café, aceitou.
 
-A nave estava acima das nuvens. A casa, cheia de vozes. O primeiro dia de volta terminou sem alarmes. Para a Baluarte, isso já era uma forma de comemoração.
-
+Acima das nuvens, a Infinity. Na casa cheia de vozes, um dia inteiro sem alarmes. Para a Baluarte, já era uma bela comemoração.
 
 ### O portão sem sentinela
 
-Na terceira manhã, o Slayer encontrou uma moradora esperando do lado de fora do portão. Ela carregava duas sacolas e não sabia se podia entrar no pátio para entregar uma encomenda à cozinha. A sentinela de serviço não estava ali; tinha ido ajudar a clínica.
+Na terceira manhã, uma moradora com duas sacolas esperava do lado de fora do portão. Quando Slayer chegou, ela explicou que tinha uma entrega para a cozinha e não sabia se podia entrar. A sentinela de serviço fora dar uma mão na clínica.
 
 **Moradora:**
 
@@ -189913,7 +189909,7 @@ Na terceira manhã, o Slayer encontrou uma moradora esperando do lado de fora do
 
 — Fez certo. O alarme é para emergência.
 
-Ele abriu o portão e pediu desculpas por não haver uma campainha de uso comum. A moradora deixou a encomenda e apontou para o painel, que só tinha um botão de comunicação interna.
+Slayer abriu o portão para ela e pediu desculpas pela falta de uma campainha comum. Ao deixar as sacolas, a mulher indicou o único botão do painel, o da comunicação interna.
 
 **Slayer:**
 
@@ -189931,7 +189927,7 @@ Ele abriu o portão e pediu desculpas por não haver uma campainha de uso comum.
 
 — É assim que a gente descobre o que falta.
 
-Deadpool apareceu com uma campainha portátil decorada com olhos de plástico. Price tomou o objeto da mão dele antes que a moradora o visse de perto.
+Deadpool surgiu com uma campainha portátil enfeitada com olhos de plástico. Antes que a mulher a visse de perto, Price a tirou das mãos dele.
 
 **Deadpool:**
 
@@ -189941,11 +189937,11 @@ Deadpool apareceu com uma campainha portátil decorada com olhos de plástico. P
 
 — Você estava tentando assustar o carteiro.
 
-Uma campainha simples foi instalada na semana seguinte. O portão continuou protegido, mas agora os vizinhos podiam chamar sem parecer que estavam invadindo uma base.
+Na semana seguinte instalariam uma campainha simples. Os vizinhos enfim poderiam chamar alguém sem se sentir invasores, e o portão continuaria protegido.
 
 ### O primeiro café da rua
 
-No domingo, Soap colocou uma mesa do lado de fora da cozinha e anunciou café para quem passasse. A iniciativa não estava no calendário. O Slayer perguntou se havia autorização para usar o pátio; Soap apontou para a representante do conselho, que estava servindo bolo.
+No domingo, sem consultar calendário nenhum, Soap pôs uma mesa do lado de fora da cozinha e ofereceu café a quem passava. Indagado por Slayer sobre a autorização para usar o pátio, apontou para a representante do conselho, ocupada em servir bolo.
 
 **Soap:**
 
@@ -189955,7 +189951,7 @@ No domingo, Soap colocou uma mesa do lado de fora da cozinha e anunciou café pa
 
 — A autorização está dizendo que tem café para todos.
 
-Issei chegou ainda sonolento e acabou ajudando a levar cadeiras para a calçada. Rias apareceu depois, com uma jarra de suco. O Slayer ficou no portão, cumprimentando quem passava e, quando a conversa parou, contou que o Soap quase incendiara a cozinha da nave tentando preparar pão.
+Issei chegou bocejando e acabou carregando cadeiras para a calçada. Rias trouxe uma jarra de suco. Do portão, Slayer cumprimentava os passantes. Na primeira pausa da conversa, contou como Soap quase incendiara a cozinha da nave tentando fazer pão.
 
 **Soap:**
 
@@ -189969,11 +189965,11 @@ Issei chegou ainda sonolento e acabou ajudando a levar cadeiras para a calçada.
 
 — Foi uma falha do padeiro.
 
-A mesa durou duas horas. Não houve anúncio nem bandeira. No final, um morador deixou um pote de geleia para a cozinha e pediu a receita do bolo. A casa da Baluarte parecia um pouco menos estranha para quem vivia ao lado.
+O café durou duas horas, sem bandeira nem anúncio. Na hora de ir embora, um dos moradores deixou um pote de geleia para a cozinha e quis saber a receita do bolo. Para quem morava ao lado, a casa da Baluarte começava a perder o ar de lugar estranho.
 
 ### A janela do quarto ao lado
 
-Naquela semana, Rias chamou o Slayer até a janela do quarto de Issei. A luz da oficina piscava sempre que o compressor ligava. Não era perigoso, mas atravessava a cortina e acordava quem tentava dormir.
+Naquela semana, Rias chamou Slayer à janela do quarto de Issei. Toda vez que o compressor da oficina ligava, uma luz piscava. Inofensiva lá fora, atravessava a cortina e acordava quem dormia ali.
 
 **Rias:**
 
@@ -189983,7 +189979,7 @@ Naquela semana, Rias chamou o Slayer até a janela do quarto de Issei. A luz da 
 
 — Fez bem.
 
-O Slayer levou o pedido à mecânica. Ela desligou o compressor e testou a luz de outro ângulo. O problema vinha de um refletor instalado para iluminar a entrada, não a bancada. A equipe pôs uma cobertura simples e repetiu o teste depois do anoitecer.
+Avisada por Slayer, a mecânica desligou o compressor e mudou de ângulo para examinar a luz. O culpado era um refletor voltado para a entrada, longe da bancada. A equipe improvisou uma cobertura e repetiu o teste depois de escurecer.
 
 **Issei:**
 
@@ -189997,11 +189993,11 @@ O Slayer levou o pedido à mecânica. Ela desligou o compressor e testou a luz d
 
 — E não precisa esperar a próxima reunião.
 
-Issei riu e disse que começaria a fazer uma lista de pequenos problemas do bairro. Rias respondeu que a lista já existia; ficava ao lado da geladeira. O Slayer leu o primeiro item: uma torneira pingando no jardim.
+Issei riu e anunciou que começaria uma lista dos pequenos problemas da vizinhança. Rias o poupou do trabalho. A lista já estava ao lado da geladeira. No alto dela, Slayer leu “Torneira pingando no jardim”.
 
 ### O caminho de volta da escola
 
-Na tarde seguinte, o Slayer e Price acompanharam a rota dos estudantes até o Setor 6. O desvio de equipamentos tinha liberado a passagem principal, mas um caminhão de entrega ainda bloqueava a esquina.
+Na tarde seguinte, Price e Slayer fizeram o caminho dos estudantes até o Setor 6. O desvio dos equipamentos liberara a passagem principal. Na esquina, porém, um caminhão de entregas fechava o caminho.
 
 **Price:**
 
@@ -190011,7 +190007,7 @@ Na tarde seguinte, o Slayer e Price acompanharam a rota dos estudantes até o Se
 
 — A rua é compartilhada. A gente pode ajudar a resolver.
 
-O motorista entregava caixas para o mercado e não conhecia a rota nova. Uma moradora mostrou o acesso pela rua de serviço. O caminhão saiu em poucos minutos. Price atualizou o mapa com o horário de carga e descarga.
+O motorista vinha deixar caixas no mercado e desconhecia a rota nova. Uma moradora mostrou a entrada pela rua de serviço. Em poucos minutos a esquina estava livre e o horário de carga e descarga constava do mapa de Price.
 
 **Motorista:**
 
@@ -190021,11 +190017,11 @@ O motorista entregava caixas para o mercado e não conhecia a rota nova. Uma mor
 
 — Você tem razão. Vamos pôr a placa na esquina.
 
-A observação entrou na lista de manutenção. O bairro não era feito só das áreas que a Baluarte comprara; incluía também quem trabalhava nas ruas ao redor.
+A placa entrou na lista da manutenção. O mapa da Baluarte terminava na divisa das propriedades. O dia de trabalho do motorista, como o de tantos outros, passava por ela.
 
 ### A placa da feira
 
-Na manhã da feira, a placa do desvio ainda não tinha sido instalada. O Slayer voltou à esquina com Shockwave, que colocou um suporte provisório. A senhora do mercado examinou a seta e sugeriu girá-la alguns graus.
+Chegou a manhã da feira e a placa ainda não tinha vindo. Slayer voltou com Shockwave à esquina para colocar um suporte provisório. A senhora do mercado mediu a seta com os olhos e sugeriu a Shockwave um pequeno giro.
 
 **Senhora:**
 
@@ -190039,11 +190035,11 @@ Na manhã da feira, a placa do desvio ainda não tinha sido instalada. O Slayer 
 
 — E depois perguntamos se funcionou.
 
-No fim da manhã, o fluxo de carrinhos passou sem bloquear a clínica. A senhora fez um sinal positivo ao atravessar. O Slayer não registrou aquilo como vitória; só riscou uma tarefa do quadro.
+Até o fim da manhã, os carrinhos passaram sem fechar o acesso à clínica. Ao atravessar a rua, a senhora levantou o polegar para os dois. Slayer riscou um item no quadro.
 
 ### O mapa dos barulhos
 
-Na reunião semanal, a representante sugeriu registrar também os horários mais barulhentos do bairro. Não para proibir toda atividade, mas para que a equipe soubesse quais casas eram afetadas. Issei ajudou a marcar a oficina, a feira, a escola e o pátio.
+Na reunião semanal, a representante dos moradores propôs anotar os horários de maior barulho e descobrir a que casas o som chegava antes de pensar em proibir qualquer coisa. Issei ajudou a localizar no mapa a oficina, a feira, a escola e o pátio.
 
 **Slayer:**
 
@@ -190053,9 +190049,9 @@ Na reunião semanal, a representante sugeriu registrar também os horários mais
 
 — E escutar quando o aviso não bastar.
 
-Deadpool tentou desenhar ondas sonoras no mapa. Sona pediu que ele usasse uma legenda. Os soldados alojados distinguiram música e motores, que ninguém ali estranhava, de estampidos que poderiam parecer bombas caindo. Para estes, exigiram aviso claro no rádio e interrupção imediata se não fossem parte do evento.
+Deadpool começou a desenhar ondas sonoras. Sona pediu uma legenda. Os soldados alojados conheciam bem o som de motores e música. Outra coisa eram os estampidos que faziam pensar em bombas caindo. Para esses, exigiram aviso claro pelo rádio e interrupção imediata se fossem alheios ao evento.
 
-O mapa não era uma lista de reclamações. Mostrava em quais horários a escola precisava de calma, quando a feira ocupava a rua e onde um motor de teste podia ser ouvido. Price levou uma cópia para a oficina. A equipe passou a planejar os turnos levando em conta a rotina do bairro.
+Agora se podia ver no mapa a hora em que a escola precisava de sossego, quando a feira tomava a rua e até onde chegava o ronco de um motor em teste. Price levou uma cópia à oficina. Na montagem dos turnos, a equipe passou a consultar os horários do bairro.
 
 <!-- fim do capítulo 61 -->
 
@@ -190063,7 +190059,7 @@ O mapa não era uma lista de reclamações. Mostrava em quais horários a escola
 
 ### A reunião de emergência
 
-Às nove da manhã, o pátio central ficou cheio. Price colocou uma mesa dobrável no meio e espalhou mapas, contratos e plantas. Slayer chegou com uma caneca de café. Deadpool chegou com um microfone e uma faixa improvisada: “Bem-vindos ao condomínio mais armado do multiverso”.
+Às nove da manhã, mal cabia mais gente no pátio central. Price abriu uma mesa dobrável no meio da roda e cobriu o tampo com mapas, contratos e plantas. Slayer trouxe café. Deadpool, um microfone e uma faixa de última hora. “Bem-vindos ao condomínio mais armado do multiverso.”
 
 **Price:**
 
@@ -190077,27 +190073,27 @@ O mapa não era uma lista de reclamações. Mostrava em quais horários a escola
 
 — Tira.
 
-Deadpool enrolou a faixa no pescoço. O Slayer puxou uma cadeira e sentou. A equipe fez o mesmo. A reunião semanal já tinha tratado dos barulhos e dos caminhos; agora precisavam encarar a escala da expansão sem se esconder atrás de um mapa. O problema era uma vizinhança que cresceu sem que seu comandante visse.
+Wade enrolou a faixa no pescoço. Slayer puxou uma cadeira e a equipe seguiu o exemplo. Na reunião semanal tinham conseguido pôr no mapa até o barulho das ruas. Agora cabia a quem assinara as compras explicar como um bairro inteiro crescera sem que o comandante desse pela falta de uma só quadra.
 
 **Hajime:**
 
-— A expansão foi aprovada para moradia, oficina, depósito, refeitório, clínica e alojamento temporário. A administração comprou os imóveis ao longo de onze meses.
+— Ao longo de onze meses, a administração foi comprando os imóveis. A autorização cobria moradia, oficina, depósito, refeitório, clínica e alojamentos temporários.
 
 **Rias:**
 
 — Por que perto da casa do Issei?
 
-Deadpool levantou a mão.
+Uma luva vermelha se ergueu no meio da roda.
 
 **Deadpool:**
 
-— Porque alguém queria que a equipe ficasse perto dos aliados locais, tivesse acesso rápido à escola e pudesse abrir um portal sem atravessar a cidade. E porque o preço era bom.
+— Porque alguém achou que seria bom ficar perto dos aliados, ter a escola a um pulo e poder abrir um portal sem atravessar a cidade. E o preço estava uma beleza.
 
 **Slayer:**
 
 — Quem foi esse alguém?
 
-Deadpool baixou a mão.
+A luva sumiu.
 
 **Deadpool:**
 
@@ -190105,25 +190101,25 @@ Deadpool baixou a mão.
 
 **Price:**
 
-— Foi o setor de logística. O conselho da Baluarte aprovou as compras depois da primeira visita ao mundo humano. A Rias e o Sirzechs só tinham visto o projeto de uma base de apoio.
+— A logística. O conselho aprovou as compras depois da primeira visita ao mundo humano. O projeto que chegou à Rias e ao Sirzechs era de uma base de apoio.
 
 **Rias:**
 
-— Eu tinha visto alojamentos e uma base de apoio. Ninguém me disse que mudariam um bairro inteiro — nem as lembranças dos meus vizinhos.
+— Com alojamentos. Até aí eu vi, capitão. Onde dizia que iam mudar um bairro inteiro? E as lembranças dos meus vizinhos?
 
 **Hajime:**
 
-— No documento, são nove setores da Baluarte. Cada setor cobre três quarteirões: vinte e sete ao todo.
+— Na documentação interna, a Baluarte dividiu as vinte e sete quadras em nove setores de três.
 
 **Deadpool:**
 
-— No mapa da prefeitura, aparecem os vinte e sete quarteirões. Os setores são o jeito da equipe se organizar.
+— Se procurar os setores na prefeitura, só vai achar as vinte e sete quadras. A divisão é coisa nossa.
 
 **Slayer:**
 
 — Próximo ponto. O que já está construído?
 
-Shockwave abriu o mapa. A oficina de tunagem ocupava o Setor 2. O Setor 3 tinha um refeitório e um pátio coberto. O Setor 5 era uma área verde com churrasqueiras autorizadas. O Setor 7 receberia alojamentos para equipes em trânsito. O Setor 9, ainda vazio, tinha uma plataforma de transporte com espaço para abrir portais.
+No mapa que Shockwave abriu, dava para seguir da oficina de tunagem do Setor 2 ao pátio coberto do refeitório, no 3. Mais adiante, na área verde do 5, uma anotação chamou a atenção de Rias. Ainda esperou Shockwave mostrar onde ficariam os alojamentos de trânsito, no 7, e a plataforma de transporte do 9, com toda aquela área livre para abrir portais, antes de voltar ao que lera.
 
 **Rias:**
 
@@ -190135,13 +190131,13 @@ Shockwave abriu o mapa. A oficina de tunagem ocupava o Setor 2. O Setor 3 tinha 
 
 **Price:**
 
-— Quer dizer que a licença está numa pasta. Não que alguém possa cozinhar em qualquer lugar.
+— Quer dizer que existe uma licença numa pasta, Soap. Ainda não dá pra sair assando carne em qualquer esquina.
 
-Deadpool apontou para uma área no mapa.
+Wade correu o dedo por uma área do mapa.
 
 **Deadpool:**
 
-— Aqui vai o mercado. Aqui o palco. Aqui o setor de manutenção. Aqui a pista—
+— Aqui vai o mercado. Aqui, o palco. Aqui fica a manutenção. E por aqui passa a pista...
 
 **Price:**
 
@@ -190151,11 +190147,11 @@ Deadpool apontou para uma área no mapa.
 
 — Ainda não.
 
-O Slayer fechou a caneca na mão.
+Os dedos de Slayer apertaram a caneca.
 
 **Slayer:**
 
-— Sem corrida na rua. Sem bebida para menores. Sem explosivo. Sem portal aberto para lugar sem autorização. Nenhum evento sem plano de evacuação e sem aprovação dos moradores.
+— Corrida na rua, não. Nada de explosivos ou bebida pra menores. Só se abre portal com o destino autorizado. E, antes de qualquer evento, quero um plano de evacuação e o aval dos moradores.
 
 **Deadpool:**
 
@@ -190167,9 +190163,9 @@ O Slayer fechou a caneca na mão.
 
 ### Visita guiada, mais ou menos
 
-Rias propôs conhecer os setores antes de discutir o que podia ser usado. Issei, Sona, Kiba e Akeno acompanharam a equipe. O Slayer foi com Price. Deadpool assumiu o papel de guia até Price tomar o mapa da mão dele.
+Antes de decidir o que usar, Rias quis andar por ali. Issei, Sona, Kiba e Akeno acompanharam o grupo. Slayer saiu com Price, que permitiu a Wade exercer a função de guia pelo tempo que levou para lhe tomar o mapa.
 
-O primeiro setor era uma rua residencial simples. As casas tinham fachadas diferentes e pequenos jardins. Os alojamentos estavam ocupados por soldados da equipe. Os familiares vinham em visita, mas não moravam nos quarteirões comprados. A segunda quadra tinha uma oficina limpa, com elevadores automotivos, ferramentas presas às paredes e carros cobertos por lona.
+No Setor 1, uma rua de jardins pequenos, cada fachada de um jeito. Ali moravam os soldados. Aos parentes cabia a visita. Foi na passagem ao Setor 2 que Issei parou para olhar. Sob as lonas, adivinhavam-se as linhas dos carros. Tudo na oficina estava em ordem, dos elevadores automotivos às ferramentas penduradas na parede.
 
 **Issei:**
 
@@ -190195,7 +190191,7 @@ O primeiro setor era uma rua residencial simples. As casas tinham fachadas difer
 
 — Retirei a sugestão.
 
-No Setor 3, Soap testava uma churrasqueira nova. A fumaça subia por um exaustor. O cheiro de carne trouxe metade da equipe para o pátio.
+O exaustor da churrasqueira nova, no Setor 3, dava conta da fumaça. Do cheiro de carne, nem tanto. Quando chegaram, Soap já tinha atraído metade da equipe para o pátio.
 
 **Soap:**
 
@@ -190209,7 +190205,7 @@ No Setor 3, Soap testava uma churrasqueira nova. A fumaça subia por um exaustor
 
 — A segurança da marinada.
 
-O Slayer pegou um pedaço, provou e olhou para Soap.
+Slayer provou um pedaço e encarou o cozinheiro.
 
 **Slayer:**
 
@@ -190219,7 +190215,7 @@ O Slayer pegou um pedaço, provou e olhou para Soap.
 
 — Sabia que você vinha pela comida.
 
-Mais adiante, Rias encontrou uma casa vazia em frente à propriedade principal. A placa dizia “apoio a convidados”. Ela olhou de uma casa à outra, calculando a distância até sua própria residência.
+Em frente à propriedade principal, uma placa identificava a casa vazia como “apoio a convidados”. Rias refez de cabeça o caminho curto entre aquela porta e a dos Hyoudou.
 
 **Rias:**
 
@@ -190237,7 +190233,7 @@ Mais adiante, Rias encontrou uma casa vazia em frente à propriedade principal. 
 
 — Também dá para atravessar a rua.
 
-Issei abriu um sorriso.
+Abriu-se um sorriso no rosto de Issei.
 
 **Issei:**
 
@@ -190261,7 +190257,7 @@ Issei abriu um sorriso.
 
 ### Uma placa grande demais
 
-No fim do passeio, descobriram que Deadpool tinha mandado instalar uma placa luminosa na entrada do Setor 1. Ela dizia: “BAIRRO DA BALUARTE — ENTRE POR SUA CONTA E RISCO”.
+A última parada do passeio foi uma surpresa de Wade. Na entrada do Setor 1, brilhava em letras enormes a placa que mandara instalar. “BAIRRO DA BALUARTE — ENTRE POR SUA CONTA E RISCO”.
 
 **Slayer:**
 
@@ -190277,17 +190273,17 @@ No fim do passeio, descobriram que Deadpool tinha mandado instalar uma placa lum
 
 **Deadpool:**
 
-— Então: “Bairro da Baluarte — vizinhos, tragam sobremesa”.
+— Que tal “Bairro da Baluarte — vizinhos, tragam sobremesa”?
 
 **Rias:**
 
 — Essa é melhor.
 
-O Slayer olhou para ela.
+O visor de Slayer se voltou para Rias.
 
 **Rias:**
 
-— O aviso podia ser simpático. Os moradores não têm culpa de vocês serem discretos como uma invasão.
+— O aviso bem que podia ser simpático. Os moradores não têm culpa de vocês serem discretos como uma invasão.
 
 **Slayer:**
 
@@ -190301,15 +190297,13 @@ O Slayer olhou para ela.
 
 — Pergunta aos moradores primeiro.
 
-Deadpool apontou para o mapa, fingindo anotar. Rias e Sona ficaram encarregadas de reunir os moradores e revisar as regras locais. Issei se ofereceu para ajudar a distribuir avisos. Slayer aprovou, desde que ele não transformasse isso em treino.
+Wade fingiu tomar nota no mapa. Coube a Rias e Sona reunir os moradores para rever as regras locais. Issei se ofereceu para distribuir os avisos. Slayer concordou, contanto que o rapaz resistisse à tentação de fazer da entrega mais um treino.
 
-Naquela noite, a equipe comeu no pátio. Nada de festa. Só uma refeição longa, histórias da viagem e o primeiro encontro de vizinhos. O bairro ainda não parecia uma cidade, mas já tinha o som de uma: portas abrindo, gente chamando de uma janela para outra, crianças correndo até a quadra e Price pedindo que Soap apagasse a churrasqueira antes de sair.
-
-
+À noite, entre histórias da viagem, o jantar no pátio se estendeu até virar o primeiro encontro da vizinhança. De olhos fechados já se podia ouvir uma cidade inteira ali. Portas abrindo, gente se chamando de janela a janela, crianças a caminho da quadra e, acima de tudo, a voz de Price pedindo a Soap que apagasse a churrasqueira antes de ir embora.
 
 ### A planilha tem mais páginas
 
-A reunião do segundo dia começou com uma planilha projetada na parede. O Slayer chegou com café e ficou de pé. Price puxou uma cadeira para ele. Deadpool tentou sentar na ponta da mesa, mas Sona mostrou que aquela cadeira estava reservada para a representante dos moradores.
+No segundo dia de reuniões, uma planilha cobria a parede. Price puxou uma cadeira para Slayer, que continuava de pé com o café na mão. Wade ia ocupar a cabeceira quando Sona lhe mostrou o lugar reservado à representante dos moradores. Era justamente aquele.
 
 **Deadpool:**
 
@@ -190327,7 +190321,7 @@ A reunião do segundo dia começou com uma planilha projetada na parede. O Slaye
 
 — Não.
 
-Hajime explicou o histórico das compras. A primeira propriedade tinha sido adquirida para uma clínica. O segundo terreno virou oficina. Os demais foram comprados gradualmente para alojamento, depósitos e áreas comuns. A compra de cada quadra passou por aprovação legal, mas ninguém atualizara o mapa público até a equipe retornar.
+Hajime recuou à primeira compra, uma propriedade para instalar a clínica. No terreno seguinte surgiu a oficina. Depois vieram, um a um, alojamentos, depósitos e áreas comuns. Cada aquisição passara pelos trâmites legais. Já o mapa público esperara a volta da equipe para ficar em dia.
 
 **Rias:**
 
@@ -190335,7 +190329,7 @@ Hajime explicou o histórico das compras. A primeira propriedade tinha sido adqu
 
 **Hajime:**
 
-— Porque a expansão era tratada como projeto logístico. Não como bairro.
+— Pra logística, a gente estava ampliando a capacidade de apoio. Ninguém ali se deu conta de que já estava administrando um bairro.
 
 **Slayer:**
 
@@ -190343,7 +190337,7 @@ Hajime explicou o histórico das compras. A primeira propriedade tinha sido adqu
 
 ### Quem decide o quê
 
-Sona desenhou três colunas na tela: comando, soldados alojados, decisão conjunta. A oficina e os alojamentos ficavam sob gestão da Baluarte. A praça e as churrasqueiras eram espaços da guarnição, abertos aos convidados quando houvesse evento. Os representantes dos nove setores discutiriam trânsito, horários, rotas de emergência e sinais que pudessem ser confundidos com um ataque. Rias e Issei participavam como vizinhos de fora, sem votar sobre a propriedade militar.
+Na tela, Sona abriu três colunas. À do comando couberam a oficina e os alojamentos. Na dos soldados que moravam ali entraram a praça e as churrasqueiras da guarnição, abertas a convidados em dias de evento. Na terceira, das decisões conjuntas, a conversa se estendeu. Os representantes dos nove setores teriam de acertar o trânsito, os horários, as rotas de emergência e até os sinais que se podiam confundir com um ataque. Rias e Issei tinham voz como vizinhos de fora, sem voto sobre a propriedade militar.
 
 **Rias:**
 
@@ -190365,11 +190359,11 @@ Sona desenhou três colunas na tela: comando, soldados alojados, decisão conjun
 
 — Avisamos assim que for possível. Depois explicamos o que aconteceu.
 
-A representante dos moradores pediu que a promessa fosse escrita. Sona registrou a regra e enviou para todos os responsáveis. O Slayer assinou primeiro, seguido por Rias, Sona, Price e pela representante.
+A representante quis a promessa por escrito. Sona redigiu a regra e a fez chegar a todos os responsáveis. A primeira assinatura foi de Slayer. Seguiram-se as de Rias, Sona, Price e da própria representante.
 
 ### Os números do evento
 
-Deadpool finalmente mostrou sua lista. Não era só comida. Havia mesas, combustível para geradores, música, exposição de carros, peças de reposição, água, material médico, faixas e transporte. A lista tinha três versões: mínima, provável e “se a equipe se empolgar”.
+Quando enfim abriu a lista de Wade, Price encontrou bem mais que comida. Havia mesas, música e exposição de carros. A cada página aparecia uma despesa que puxava outra, do combustível dos geradores às peças de reposição, da água ao material médico, das faixas ao transporte. E cada item tinha três previsões de gasto. Mínima, provável e “se a equipe se empolgar”.
 
 **Price:**
 
@@ -190395,7 +190389,7 @@ Deadpool finalmente mostrou sua lista. Não era só comida. Havia mesas, combust
 
 — É uma visão.
 
-Sona revisou os valores. A proposta inicial cabia na área da praça; a versão provável ocupava os nove setores. A terceira precisava de mais espaço, mais pessoal e mais autorização. A Rias pediu para ver as atividades antes de decidir.
+Pelas contas de Sona, a primeira versão cabia na praça. A provável já se estendia pelos nove setores. Para a terceira faltavam espaço, gente e autorização. Rias quis conhecer as atividades antes de se decidir.
 
 **Rias:**
 
@@ -190403,7 +190397,7 @@ Sona revisou os valores. A proposta inicial cabia na área da praça; a versão 
 
 **Deadpool:**
 
-— A cozinha pode servir churrasco, a oficina pode receber visitas, e talvez alguém traga um carro. O resto só existe na minha cabeça por enquanto.
+— A cozinha serve o churrasco, a oficina abre pra visita e quem sabe alguém traz um carro. De resto, só tenho umas ideias na cabeça. E uma surpresa.
 
 **Price:**
 
@@ -190417,13 +190411,13 @@ Sona revisou os valores. A proposta inicial cabia na área da praça; a versão 
 
 — Então não está aprovada.
 
-Deadpool anotou “surpresa sob análise” e fechou a pasta. Sona deixou claro que a planilha autorizaria estrutura, responsáveis e limites de uso; não seria uma programação capaz de obrigar as equipes a se divertir por horário.
+Wade anotou “surpresa sob análise” e fechou a pasta. Sona tratou de esclarecer o alcance da planilha. Podiam reservar espaços, apontar responsáveis e acertar limites. Ninguém ali ia marcar hora para os soldados se divertirem.
 
 ### A visita pelos setores
 
-Depois da reunião, a equipe fez o trajeto completo. No Setor 1, algumas casas estavam ocupadas por moradores da Baluarte. No 2, a oficina. No 3, o refeitório e as churrasqueiras. No 4, a clínica. O Setor 5 tinha a praça. No 6, veículos de apoio. O 7 era de alojamentos; o 8, quadras e área de estudo; o 9, portais e galpões.
+Depois da reunião, fizeram a volta completa. Já conheciam o caminho das casas do Setor 1 à oficina do 2 e às churrasqueiras do refeitório do 3. Dessa vez foram até a clínica, no 4, cruzaram a praça do 5 e passaram pelos veículos de apoio do 6. Depois dos alojamentos do 7, entre as quadras e a área de estudo do 8, já se avistavam os galpões junto à plataforma de portais do 9.
 
-Issei carregava o mapa. A Rias fazia perguntas sobre os espaços. Slayer anotava o que ainda precisava ser explicado.
+A cada pergunta de Rias, Issei consultava o mapa. O que ficava sem resposta ia para as anotações de Slayer.
 
 **Issei:**
 
@@ -190451,7 +190445,7 @@ Issei carregava o mapa. A Rias fazia perguntas sobre os espaços. Slayer anotava
 
 ### O primeiro morador novo
 
-No Setor 7, uma soldado da Baluarte acabara de receber as chaves de uma casa que havia ficado pronta durante a viagem. A sobrinha, que a visitava naquele dia, reconheceu o Slayer pela armadura e perguntou se ele era o chefe do bairro.
+Na passagem pelo Setor 7, conheceram uma soldado que acabava de receber as chaves. A casa ficara pronta durante a viagem. A sobrinha, de visita naquele dia, reconheceu a armadura de Slayer e quis saber se ele era o chefe do bairro.
 
 **Slayer:**
 
@@ -190461,17 +190455,17 @@ No Setor 7, uma soldado da Baluarte acabara de receber as chaves de uma casa que
 
 — Quem é?
 
-A representante dos moradores se apresentou. O Slayer apontou para ela.
+A representante dos moradores se apresentou. Slayer a indicou à menina.
 
 **Slayer:**
 
 — Ela conhece melhor este lugar.
 
-A mulher pareceu surpresa. A soldado agradeceu pelo alojamento e convidou a equipe para conhecer o jardim. O Slayer aceitou a visita, mas deixou que a soldado mostrasse o espaço no próprio ritmo.
+A indicação pegou a representante de surpresa. A nova moradora agradeceu pelo alojamento e convidou a equipe a conhecer o jardim. Slayer aceitou e deixou que ela conduzisse a visita sem apressá-la.
 
 ### A reunião termina
 
-No fim da tarde, a planilha foi atualizada. A oficina teria horário de silêncio, a praça teria calendário aberto e os portais seriam registrados. O evento ainda não tinha data oficial; primeiro, a assembleia receberia a proposta completa.
+No fim da tarde, a planilha já previa horas de silêncio na oficina, calendário aberto na praça e registro dos portais. Uma célula continuava vazia. A data do evento dependia de a assembleia receber a proposta completa.
 
 **Deadpool:**
 
@@ -190489,14 +190483,13 @@ No fim da tarde, a planilha foi atualizada. A oficina teria horário de silênci
 
 — Então vai ser bom treino.
 
-Rias e Issei voltaram para casa atravessando a rua. No outro lado, a Baluarte continuou a reunião, agora com os moradores falando e a equipe ouvindo.
-
-
-
+Issei e Rias atravessaram a rua de volta para casa. Do lado de cá, a reunião continuou. Agora os moradores tinham a palavra e a equipe escutava.
 
 ### O arquivo das propriedades
 
-Na reunião seguinte, Hajime trouxe os contratos originais e os registros das realocações. Cada aquisição tinha uma história: uma oficina falida, um galpão vazio, famílias transferidas para novas casas antes de entregarem as antigas, terrenos comprados para ampliar a clínica e ruas internas que já pertenciam à administração local. O mapa de nove setores não tinha surgido numa semana; tinha sido desenhado ao longo de quase um ano. Em outra pasta estavam as alterações de memória feitas por Jin-Woo para que os civis recordassem as mudanças como parte comum da vida de Kuoh. As duas pastas precisavam ser lidas juntas.
+Para a reunião seguinte, Hajime trouxe os contratos originais e os comprovantes das mudanças. Espalhados sobre a mesa, contavam quase um ano de história. Uma oficina falida, um galpão sem uso, terrenos comprados para ampliar a clínica. As ruas internas que já eram da administração local. Famílias que tinham recebido as chaves de outra casa antes de devolver as antigas.
+
+Ao lado dessa pasta havia outra, com as intervenções de Jin-Woo para que, aos olhos dos civis, tudo aquilo parecesse uma mudança corriqueira em Kuoh. Para entender o mapa era preciso ler as duas.
 
 **Issei:**
 
@@ -190512,11 +190505,15 @@ Na reunião seguinte, Hajime trouxe os contratos originais e os registros das re
 
 **Hajime:**
 
-— Muitos projetos eram operacionais.
+— Muita coisa não saiu das reuniões de serviço.
 
-O Slayer leu as datas e percebeu que alguns contratos tinham sido assinados durante missões. Não se lembrava da reunião que aprovou o pacote final.
+Slayer encontrou datas de assinatura que coincidiam com missões. Da reunião em que aprovaram o último conjunto de compras, não guardava lembrança.
 
-Rias pediu o registro das famílias realocadas, sem nomes expostos à assembleia. Jin-Woo mostrou que as mudanças tinham acontecido e que cada novo endereço existia. Ela não confundiu isso com consentimento para alterar memórias. Issei pensou nos pais: quando perguntasse há quanto tempo o soldado da esquina morava ali, ouviria uma lembrança colocada por outra pessoa. O Slayer separou a questão do uso da praça. A festa ainda podia ser discutida; a intervenção nas lembranças exigia uma conversa própria que não terminaria com um voto sobre churrasqueiras.
+Rias pediu para consultar as transferências sem expor os nomes das famílias à assembleia. Jin-Woo pôde mostrar cada endereço novo. Em nenhum daqueles comprovantes Rias encontrou consentimento para mexer nas lembranças de alguém.
+
+Issei pensou no que ouviria dos pais se perguntasse desde quando o soldado da esquina morava ali. A resposta viria na voz deles, mas a lembrança seria de outra pessoa.
+
+Slayer separou o assunto da pauta da praça. Podiam continuar discutindo a festa. A questão das memórias merecia uma conversa própria e continuaria em aberto depois de votarem o uso das churrasqueiras.
 
 **Slayer:**
 
@@ -190536,7 +190533,7 @@ Rias pediu o registro das famílias realocadas, sem nomes expostos à assembleia
 
 ### A diferença entre comprar e pertencer
 
-A representante dos moradores pediu que os contratos fossem explicados sem termos jurídicos. Sona resumiu o que era propriedade da Baluarte, o que era área pública e o que era compartilhado. A casa dos Hyoudou, onde Rias e seu grupo residiam, e as demais casas civis da cidade não haviam sido incluídas nas compras. Dentro dos vinte e sete quarteirões, as casas eram alojamentos da Baluarte; o uso comum seguia as regras internas discutidas pelos soldados que moravam ali.
+A pedido da representante, Sona deixou de lado o vocabulário dos contratos e mostrou no mapa o que era público, o que se dividia e o que pertencia à Baluarte. A casa dos Hyoudou, com Rias e seu grupo, ficava fora da compra, como as demais residências civis. Dentro das vinte e sete quadras, as casas serviam de alojamento. Aos soldados que moravam nelas cabia discutir as regras dos espaços comuns.
 
 **Moradora:**
 
@@ -190554,11 +190551,11 @@ A representante dos moradores pediu que os contratos fossem explicados sem termo
 
 — Então vamos decidir junto antes de alguém precisar ir embora.
 
-Rias propôs registrar os compromissos num acordo comunitário, revisado uma vez por ano. A representante aceitou a proposta, desde que os moradores pudessem sugerir mudanças.
+Rias sugeriu reunir os compromissos num acordo comunitário com revisão anual. A representante aceitou sob uma condição. Os moradores também poderiam propor mudanças.
 
 ### A rota de Issei
 
-Issei apontou para o mapa. O caminho entre a casa dele e o Setor 5 passava pela praça, mas uma rua residencial ficava mais próxima. A equipe tinha marcado a rua como rota de transporte. Os moradores pediram que veículos pesados não passassem ali.
+Issei mostrou no mapa o trajeto de casa à praça do Setor 5. Pela rua residencial, chegaria mais depressa. Só que a equipe reservara aquela rua ao transporte, justamente onde os moradores pediam que não circulassem veículos pesados.
 
 **Issei:**
 
@@ -190572,11 +190569,11 @@ Issei apontou para o mapa. O caminho entre a casa dele e o Setor 5 passava pela 
 
 — Atualiza o mapa.
 
-A mudança parecia pequena, mas Rias gostou de ver Issei contribuindo para o planejamento sem que a conversa virasse uma questão de guerra ou diplomacia.
+Rias gostou de ver a linha mudar de lugar por iniciativa de Issei. Pela primeira vez em muito tempo, ele pudera ajudar só porque conhecia um atalho a pé, sem se meter em guerra ou diplomacia.
 
 ### A casa do comandante
 
-Durante a inspeção, Rias perguntou onde ficava a casa do Slayer no mapa. Hajime mostrou uma casa simples entre a propriedade principal e o setor residencial. Não era a maior construção nem a mais protegida. Tinha uma garagem pequena e uma varanda virada para a rua.
+Durante a inspeção, Rias quis localizar a casa de Slayer. Hajime indicou uma construção discreta entre a propriedade principal e a área residencial. Outras eram maiores, mais protegidas. Aquela tinha uma garagem pequena e uma varanda de frente para a rua.
 
 **Rias:**
 
@@ -190592,9 +190589,9 @@ Durante a inspeção, Rias perguntou onde ficava a casa do Slayer no mapa. Hajim
 
 **Slayer:**
 
-— Eu não sabia que você morava naquela casa.
+— Quando me instalei, eu não sabia que aquela era a sua casa.
 
-Issei riu.
+Issei caiu na risada.
 
 **Issei:**
 
@@ -190604,11 +190601,11 @@ Issei riu.
 
 — Acontece.
 
-Rias viu que o assunto ainda parecia estranho para ele. Em vez de pressionar, perguntou se podia visitar a varanda algum dia. O Slayer respondeu que sim.
+Era evidente que Slayer ainda estranhava a coincidência. Rias preferiu perguntar se um dia podia fazer uma visita àquela varanda. Podia.
 
 ### A ata provisória
 
-Ao fechar a reunião, Sona leu as decisões provisórias: nove setores reconhecidos, caminhos residenciais protegidos, portais registrados, plantão comunitário e revisão anual. O evento dependia de outra votação.
+Na leitura da ata, Sona recapitulou o que tinham acertado até ali. Reconheciam os nove setores, protegiam os caminhos residenciais e assumiam o compromisso de registrar os portais, manter o plantão comunitário e rever o acordo todo ano. A festa ainda iria a voto.
 
 **Deadpool:**
 
@@ -190626,16 +190623,15 @@ Ao fechar a reunião, Sona leu as decisões provisórias: nove setores reconheci
 
 — Não.
 
-Deadpool escreveu “sem compras” no topo da lista. Depois acrescentou um ponto de interrogação. Sona tirou o ponto.
-
+Bem no alto da lista, Wade escreveu “sem compras”. Pensou melhor e acrescentou uma interrogação. Sona apagou a interrogação.
 
 ### As despesas que ninguém tinha visto
 
-Na reunião seguinte, Sona mostrou o orçamento dos nove setores. A área era grande, mas boa parte dos custos vinha de contratos de manutenção e serviços compartilhados. Os soldados alojados queriam saber se a expansão mudaria o orçamento de manutenção de suas casas; Issei perguntou se haveria algum custo para os vizinhos fora da área comprada.
+Na reunião seguinte, Sona abriu as despesas dos nove setores. Mesmo com tanta terra, o que mais pesava nas contas eram a manutenção e os serviços compartilhados. Os soldados queriam saber quanto sobraria para os consertos em casa. Issei quis saber se alguma conta atravessaria a rua.
 
 **Hajime:**
 
-— Não. Os alojamentos são mantidos pela Baluarte. Nenhum custo da expansão será repassado à casa dos Hyoudou, onde Rias e seu grupo estão, nem a outros vizinhos fora dos vinte e sete quarteirões.
+— A Baluarte paga a manutenção dos alojamentos. Nem os Hyoudou, nem a Rias e o grupo dela, nem qualquer vizinho de fora das vinte e sete quadras vai receber conta da expansão.
 
 **Moradora:**
 
@@ -190653,7 +190649,7 @@ Na reunião seguinte, Sona mostrou o orçamento dos nove setores. A área era gr
 
 — Principalmente se for organizada por você.
 
-Sona publicou os valores no quadro, com uma explicação curta para cada linha. Uma moradora apontou que o orçamento da oficina previa mais água do que o refeitório. A mecânica explicou que parte era reservada à limpeza de peças; a previsão foi revista para separar consumo de serviço e consumo comum.
+Sona afixou os valores no quadro, cada linha com uma explicação breve. Foi assim que uma moradora percebeu que na oficina iam usar mais água que no refeitório. A mecânica explicou quanto ia para a limpeza das peças. Na nova versão, água de serviço e de uso comum passaram a ter linhas separadas.
 
 **Rias:**
 
@@ -190667,17 +190663,17 @@ Sona publicou os valores no quadro, com uma explicação curta para cada linha. 
 
 — A planilha é o verdadeiro herói deste arco.
 
-O Slayer fechou a pasta.
+Slayer fechou a pasta.
 
 **Slayer:**
 
 — O herói é quem confere os números.
 
-Sona acrescentou que os representantes poderiam pedir uma revisão trimestral. Os moradores aceitaram. A expansão deixava de ser apenas uma conta da logística e passava a prestar contas aos soldados alojados que a mantinham funcionando.
+Os moradores aprovaram a sugestão de Sona de dar aos representantes o direito de pedir revisão a cada trimestre. Agora a logística teria de explicar as contas diretamente aos soldados que mantinham o bairro em pé.
 
 ### O teste do caminho de feira
 
-No sábado, a equipe fechou por vinte minutos o acesso principal à praça para testar o desvio da feira. As placas estavam na altura certa, mas uma banca móvel cobriu a seta do Setor 3. Issei percebeu primeiro; Rias foi conferir a rota com uma senhora que levava compras.
+No sábado, bastaram vinte minutos de teste com a entrada principal da praça fechada para Issei descobrir um problema no desvio da feira. As placas estavam na altura certa, mas uma banca móvel cobria a seta do Setor 3. Rias refez o trajeto com uma senhora que voltava das compras.
 
 **Senhora:**
 
@@ -190691,7 +190687,7 @@ No sábado, a equipe fechou por vinte minutos o acesso principal à praça para 
 
 — Pergunta antes onde ela ajuda mais.
 
-Shockwave pediu que a senhora mostrasse o ponto. A placa foi movida e presa a um suporte com base pesada. O carrinho de feira passou sem desviar para a rua.
+A senhora mostrou a Shockwave o lugar exato. Ele fixou a placa num suporte de base pesada e, dessa vez, o carrinho de compras passou sem que ela precisasse descer à rua.
 
 **Issei:**
 
@@ -190701,17 +190697,17 @@ Shockwave pediu que a senhora mostrasse o ponto. A placa foi movida e presa a um
 
 — Agora funcionou para mim. Vamos ver com o resto.
 
-O conselho anotou o teste e pediu uma nova caminhada na semana seguinte. O Slayer gostou de ouvir que o trabalho ainda não estava concluído. Um bairro não se tornava conhecido por uma única visita guiada.
+O conselho registrou o resultado e pediu outra caminhada na semana seguinte. Slayer gostou de ouvir a ressalva da senhora. Nem ele, depois da volta pelos nove setores, teria pensado em testar a esquina com um carrinho de feira.
 
 ### A pergunta sobre a propriedade
 
-Depois da revisão do orçamento, um morador perguntou se a Baluarte poderia vender uma casa sem consultar os atuais ocupantes. Hajime explicou os contratos, mas a resposta legal não resolveu a preocupação.
+Depois da revisão dos gastos, um morador quis saber se a Baluarte podia vender uma casa sem ouvir quem morava nela. Hajime explicou o que permitiam os contratos. O homem insistiu.
 
 **Morador:**
 
 — Eu quero saber se vocês vão decidir sobre a minha rua sem nos ouvir.
 
-O Slayer puxou uma cadeira para perto da mesa.
+Slayer trouxe a cadeira para mais perto da mesa.
 
 **Slayer:**
 
@@ -190725,7 +190721,7 @@ O Slayer puxou uma cadeira para perto da mesa.
 
 — Então vamos escrever os limites que podemos garantir.
 
-Sona redigiu uma regra: qualquer mudança que alterasse o uso residencial seria apresentada primeiro aos moradores afetados, com prazo para resposta. A representante pediu que a regra valesse também para uma venda futura. Hajime acrescentou essa condição ao acordo de gestão.
+Sona pôs no papel o compromisso de apresentar qualquer mudança de uso residencial aos moradores afetados e lhes dar prazo para responder. A representante quis incluir expressamente a possibilidade de venda. Hajime acrescentou a condição ao acordo de gestão.
 
 **Hajime:**
 
@@ -190735,11 +190731,11 @@ Sona redigiu uma regra: qualquer mudança que alterasse o uso residencial seria 
 
 — E a próxima administração vai receber a mesma regra.
 
-O conselho aprovou o texto e pediu cópias. Não apagava a diferença entre comando e soldados alojados, mas tornava visível como as decisões seriam tomadas.
+O conselho aprovou o texto e pediu cópias. Por mais que o comando e os soldados ocupassem lugares diferentes à mesa, dali em diante todos poderiam conferir o que se prometera ali.
 
 ### A chave que não abria tudo
 
-Uma representante testou seu cartão de acesso e descobriu que a porta do salão ainda não estava liberada. Shockwave verificou o sistema: a chave fora registrada, mas a permissão não havia sincronizado.
+Foi só uma representante encostar o cartão na porta do salão para descobrirem que ainda havia trabalho. A porta ficou fechada. Shockwave encontrou a chave no registro, mas a permissão de entrada não tinha sido sincronizada.
 
 **Representante:**
 
@@ -190747,9 +190743,9 @@ Uma representante testou seu cartão de acesso e descobriu que a porta do salão
 
 **Shockwave:**
 
-— O registro falhou. Vou corrigir.
+— Falhou a atualização do acesso. Vou corrigir.
 
-O Slayer pediu que ninguém dissesse “acesso concedido” até a porta abrir. A equipe testou os nove cartões e encontrou outros dois com o mesmo problema. Os moradores ficaram para conferir cada um.
+Slayer pediu que guardassem o “acesso concedido” para quando a porta abrisse. Dos nove cartões que a equipe testou, outros dois falharam. Os moradores ficaram para ver o que acontecia com cada um.
 
 **Deadpool:**
 
@@ -190763,11 +190759,11 @@ O Slayer pediu que ninguém dissesse “acesso concedido” até a porta abrir. 
 
 — Não vou responder sem advogado.
 
-Depois da correção, cada cartão foi testado por seu responsável. A reunião terminou mais tarde, mas ninguém voltou para casa acreditando num acesso que não existia.
+Feita a correção, cada responsável abriu a porta com o próprio cartão. A reunião avançou pela noite, mas ninguém voltou para casa com um enfeite caro no bolso.
 
 ### O contrato em linguagem simples
 
-Hajime trouxe um resumo dos contratos, escrito sem termos técnicos. Os moradores leram em conjunto e encontraram uma frase vaga sobre “uso temporário de áreas comuns”. Pediram que a cláusula especificasse quais áreas e por quanto tempo.
+Na leitura em conjunto do resumo que Hajime escrevera em linguagem simples, os moradores pararam em “uso temporário de áreas comuns”. Que áreas, exatamente? E quanto tempo podia durar o tal uso temporário?
 
 **Hajime:**
 
@@ -190777,7 +190773,7 @@ Hajime trouxe um resumo dos contratos, escrito sem termos técnicos. Os moradore
 
 — Então corrigimos antes de assinar.
 
-O texto passou a exigir autorização do conselho e aviso prévio. A representante levou uma cópia para cada setor. Deadpool ofereceu encadernar os documentos com uma capa de carros; Sona escolheu uma capa simples, e ele aceitou sem reclamar.
+Acrescentaram a exigência de aviso prévio e autorização do conselho. A representante levou uma cópia por setor. Wade ainda se ofereceu para encadernar os documentos com uma capa de carros. Sona escolheu uma lisa. Pela primeira vez na discussão do orçamento, Wade aceitou um corte sem reclamar.
 
 <!-- fim do capítulo 62 -->
 
