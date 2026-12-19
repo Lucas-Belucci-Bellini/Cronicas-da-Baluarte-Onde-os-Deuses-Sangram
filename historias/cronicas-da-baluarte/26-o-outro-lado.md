@@ -49920,9 +49920,13 @@ Rias lembrou a última vez que uma visita curta dele durara uma tarde inteira na
 
 ### A fila que não era única
 
-Na Praça dos Portais, duas molduras de luz ficavam em lados opostos. A da Infinity recebia grupos pequenos para visitas a áreas autorizadas da nave. A da Terra Oca abria para um pátio preparado para delegações e demonstrações. Um homem com uma caixa de lembranças entrou na fila errada e descobriu que seu bilhete o enviaria para a Infinity. Não ficou contrariado. Perguntou apenas se havia uma cozinha a bordo. A atendente explicou que sim, mas que o passeio não incluía a cozinha de serviço. Ele voltou à linha da Terra Oca, onde sua irmã o esperava.
+Duas molduras de luz, uma de cada lado da Praça dos Portais. Pela da Infinity, pequenos grupos podiam conhecer as áreas da nave abertas à visitação. A da Terra Oca dava para um pátio que recebia delegações e demonstrações. Um homem de braços ocupados com uma caixa de lembranças errou de fila e descobriu, ao mostrar o bilhete, que ia embarcar na Infinity.
 
-Rias achou graça da troca até ver quantas pessoas seguravam bilhetes parecidos. Jin-Woo havia oferecido sombras para transportar bagagens; Shockwave conseguia identificar cada portal e cada visitante; ainda assim, uma placa na altura errada confundia quem chegava com as mãos ocupadas. Sona mudou as setas de posição. Uma sombra manteve a placa no lugar enquanto a equipe a fixava. VEGA atualizou os mapas. A fila passou a se dividir antes do ponto de inspeção, sem que os visitantes precisassem voltar contra o fluxo.
+Até que não achou ruim. Tinha cozinha a bordo? Tinha, disse a atendente, só que a cozinha de serviço ficava fora do passeio. Ele voltou à fila da Terra Oca, onde o esperava a irmã.
+
+Rias riu até reparar em quantas mãos havia bilhetes quase iguais. Jin-Woo oferecera as sombras para carregar bagagens. Shockwave distinguia um a um os visitantes e os portais. E ali ia gente para o mundo errado porque uma caixa na altura do peito escondia a placa.
+
+Sona mudou as setas de posição. Uma sombra sustentou a placa no alto enquanto a equipe a prendia. VEGA acertou o desenho nos mapas e, antes mesmo da inspeção, a fila passou a se abrir em duas. Ninguém mais precisou voltar contra a corrente.
 
 **Jin-Woo:**
 
@@ -49932,15 +49936,23 @@ Rias achou graça da troca até ver quantas pessoas seguravam bilhetes parecidos
 
 — E pode deixar cada uma na porta correta?
 
-Ele examinou os bilhetes. Um lote fora impresso com duas cores quase idênticas. Pediu que alguém as identificasse pelo nome, não pela cor. No fim, sombras capazes de enfrentar exércitos passaram a transportar caixas conforme uma estudante lia destinos em voz alta. Issei disse que a cena parecia uma vitória de Sona sobre a física. Ela respondeu que era só uma fila organizada.
+Jin-Woo pediu para ver os bilhetes. Um lote inteiro saíra em dois tons quase idênticos. Melhor chamar pelo nome de cada destino. E assim um exército de sombras capaz de enfrentar outros tantos levou as caixas à medida que uma estudante lia em voz alta.
+
+Para Issei, era uma vitória de Sona sobre a física. Para Sona, era uma fila em ordem.
 
 ### A nave vista por quem mora nela
 
-Uma visitante perguntou a Milo se alguém nascido na Infinity preferia morar em terra. Ele disse que algumas famílias dividiam o tempo, outras não. A nave tinha ruas internas, rotina e vizinhos; o distrito de Kuoh oferecia céu aberto e outra forma de vizinhança. A pergunta não tinha uma resposta universal. Rias pensou no cuidado com que os dois portais registravam quem atravessava. Não estavam distribuindo turistas entre atrações. Ligavam casas que podiam pertencer às mesmas pessoas.
+Rias já conhecia a Infinity. A novidade naquela visita autorizada era atravessar o portal entre famílias, soldados de folga e curiosos pela exposição de tecnologia. No corredor de fotografias das equipes, um morador pediu que deixassem espaço ao tirar as próprias fotos. As crianças tinham atividade na sala seguinte e passavam ali todos os dias.
 
-No retorno, ela viu uma soldado acenar para alguém no convés e receber resposta de uma janela. A mulher levava um pacote pequeno para a mãe, que ficara a bordo durante a festa. Jin-Woo ofereceu uma sombra para carregá-lo. Ela agradeceu e disse que queria entregar pessoalmente. Ele aceitou, sem tratar a recusa como desperdício de poder.
+Rias se lembrou da soldado que corrigira o mapa do distrito. Mesmo na imensidão da Infinity, o problema cabia inteirinho num corredor estreito.
 
-O residente que guiava Rias chamava-se Milo. Não usava um posto de combate naquela semana; cuidava de uma pequena biblioteca de bordo. Perguntou se os visitantes preferiam ver uma maquete do convés ou o corredor de leitura. Metade escolheu a maquete, metade o corredor. Shockwave abriu uma segunda rota com outro guia. Milo levou Rias, Issei e duas famílias para uma sala onde livros de papel ficavam ao lado de terminais. Issei esperava encontrar manuais de armas. Viu receitas, histórias infantis e um volume sobre manutenção de jardins em espaços fechados.
+De um visor, Shockwave explicou o que os esperava. Uma maquete do convés de comando, uma oficina de equipamentos desligados e uma janela de observação. Nas áreas fechadas à visita, gente trabalhando. Conhecer o comandante ou ter um amigo dele do outro lado da porta não dava direito de passar.
+
+Issei perguntou se valia para o próprio Slayer. O comandante tinha outras autorizações, respondeu Shockwave. Ainda assim, quando necessário, ouvia um não. Pelo canal, Slayer confirmou. Com uma frequência irritante, acrescentou.
+
+Milo, o morador que guiava o grupo, passava aquela semana longe dos postos de combate, cuidando de uma pequena biblioteca de bordo. Preferiam a maquete do convés ou o corredor de leitura? Metade para cada lado. Shockwave conseguiu outro guia e abriu uma segunda rota.
+
+Rias, Issei e duas famílias seguiram Milo até uma sala onde livros de papel dividiam o espaço com os terminais. Issei esperava encontrar manuais de armas. Achou receitas, histórias de criança e um livro sobre como cuidar de jardins em ambientes fechados.
 
 **Issei:**
 
@@ -49948,63 +49960,89 @@ O residente que guiava Rias chamava-se Milo. Não usava um posto de combate naqu
 
 **Milo:**
 
-— Temos gente que quer lembrar como uma planta cresce. Alguns jardins são pequenos. O livro serve também para quem mora no distrito em Kuoh.
+— Temos gente com saudade de ver uma planta crescer. Tem jardim aqui que é uma coisinha de nada. Esse livro até serve para os moradores do distrito de Kuoh.
 
-Uma menina pediu emprestado um livro para levar à festa. Milo explicou que o empréstimo entre a nave e o bairro precisava de um registro diferente, porque o portal fecharia à noite. Ela achou a regra pouco romântica. O Slayer, que chegara para acompanhar a troca de grupos, respondeu que perder um livro emprestado não era o fim do mundo, mas alguém teria de saber onde procurá-lo se a menina quisesse a continuação. Milo registrou o nome dela e prometeu separar o próximo volume. A menina saiu satisfeita. Rias percebeu que a Infinity não era só a base de uma frota; era uma casa suficientemente grande para esquecer livros entre mundos.
+Uma menina quis levar um livro emprestado para a festa. Como o portal fecharia à noite, explicou Milo, o empréstimo entre a nave e o bairro tinha um registro próprio. Ela achou a regra pouco romântica.
 
-No corredor seguinte, uma funcionária de manutenção pediu passagem com um carrinho. Os visitantes se encostaram à parede. Ela agradeceu e explicou que precisava chegar a uma sala onde o ar estava mais quente que o previsto. Não era emergência; era trabalho que não podia ser adiado porque havia turistas. Rias perguntou se a visita atrapalhava. A mulher disse que atrapalharia se fingissem que todo corredor pertencia à exposição. Do modo como Milo organizara os grupos, ainda havia espaço para ambos. O Slayer fez uma anotação no programa do dia: reduzir o intervalo entre visitas naquele trecho durante a troca de filtros.
+Slayer chegou para acompanhar a troca de grupos e tomou o partido do bibliotecário. Perder um livro emprestado não era o fim do mundo. Mas, quando ela quisesse a continuação, era bom que alguém soubesse onde procurá-la. Milo tomou o nome da menina e prometeu reservar o volume seguinte. Ela saiu satisfeita.
 
-Rias acompanhou o grupo autorizado à Infinity. Não era sua primeira visita, mas agora a nave recebia famílias, soldados em folga e pessoas que só queriam ver a exposição de tecnologias. Um residente mostrou o corredor onde fotografias de equipes estavam presas à parede. Pediu aos visitantes que não bloqueassem a passagem para tirar imagens. Havia crianças indo para uma atividade na sala seguinte, e aquela rota também era casa. Rias se lembrou da soldado que corrigira o mapa do bairro: a Infinity era colossal, mas o mesmo problema cabia num corredor estreito.
+Rias pensou na base daquela frota toda. Uma casa tão grande que dava para esquecer um livro em outro mundo.
 
-Shockwave apareceu num visor para explicar os limites da visita. Não eram segredos apresentados como espetáculo; eram áreas de trabalho. O grupo poderia ver uma maquete do convés de comando, uma oficina com equipamentos desligados e uma janela de observação. Não poderia atravessar uma porta apenas porque o Slayer conhecia alguém do outro lado. Issei perguntou se o comandante seguiria as mesmas restrições. Shockwave respondeu que ele tinha autorização diferente e ainda assim recebia uma recusa quando a situação exigia. O Slayer, pelo canal, confirmou com um comentário sobre a frequência irritante da última parte.
+Ao pedido de uma funcionária da manutenção, o grupo se apertou contra a parede do corredor seguinte para dar passagem ao carrinho. A mulher agradeceu. Tinha de ir ver por que uma das salas estava mais quente que de costume. Sem urgência, mas também sem poder esperar que os turistas fossem embora.
+
+Rias quis saber se atrapalhavam. Só se resolvessem tomar cada corredor por uma sala de exposição, respondeu ela. Do jeito que Milo dividira o grupo, dava para todos. Para a hora da troca dos filtros, Slayer anotou no programa uma redução no intervalo das visitas àquele trecho.
+
+Uma das visitantes perguntou a Milo se quem nascia na Infinity preferia morar em terra. Dependia da família. Algumas passavam um tempo em cada lugar. A bordo tinham ruas, vizinhos, uma rotina. Em Kuoh havia o céu aberto e outra forma de viver perto uns dos outros.
+
+Rias se lembrou do cuidado com que registravam as travessias. Podia acontecer que, nas duas pontas do passeio, a mesma pessoa dissesse que estava em casa.
+
+No caminho de volta, viu uma soldado acenar no convés e uma mão responder da janela. A mulher trazia de presente um pacote pequeno para a mãe, que ficara a bordo durante a festa. Jin-Woo ofereceu uma sombra para fazer a entrega. A soldado agradeceu, mas fazia questão de entregar em mãos. Jin-Woo deixou o pacote com ela.
 
 ### O som que subiu à Infinity
 
-Issei cumpriu a promessa feita à oficina. Levou à nave um arquivo com os sons dos carros de demonstração e avisou a Rias pelo telefone quando entrou no portal. Ela não precisou procurá-lo depois de duas horas de silêncio: recebeu também o horário em que ele pretendia voltar. Milo, morador da Infinity, ofereceu-se para guiá-los até a área de recepção. Issei perguntou se poderia mostrar o áudio à filha da visitante que perdera as voltas. Ela estava no fim do turno e aceitou ouvir alguns minutos.
+A visita naquela mesma tarde permitiu a Issei adiantar a entrega prometida à oficina para o dia seguinte. No telefone de Rias, o aviso que ele mandara ao entrar no portal vinha até com a hora da volta. Dessa vez ela não precisaria esperar duas horas em silêncio até resolver ir atrás dele.
 
-O primeiro som era o carro azul da CHARLIE. A soldado reconheceu o motor antes de ver a fotografia, porque ajudara a enviar uma peça à oficina meses antes. O segundo vinha da caminhonete de faróis diferentes. Ela riu quando o pai explicou a disputa improvisada da rua. Tinha trabalhado no lado da Infinity que fornecera o primeiro farol e defendia, sem qualquer argumento técnico, que aquele era o mais bonito. Issei mostrou a ela a foto da plateia discutindo as duas cores. A discussão recomeçou num corredor de nave sem que nenhum carro precisasse atravessar o portal.
+Milo se ofereceu para acompanhá-los à recepção. Podiam mostrar os sons dos carros à filha do visitante da Infinity? A moça, que perdera as voltas por estar de serviço, chegava ao fim do turno. Concordou em ouvir uns minutos.
 
-Milo pediu para ouvir também. Disse que a Infinity guardava registros de batalhas, consertos e viagens, mas quase nunca alguém trazia o som de uma rua em festa para o acervo comum. Não queria transformá-lo em material militar. Perguntou aos donos dos veículos se podia guardar uma cópia numa coleção de histórias dos moradores. Issei prometeu levar a pergunta à oficina, sem conceder autorização em nome deles.
+O primeiro motor, ela reconheceu antes de ver a foto. O azul da CHARLIE. Meses atrás, ajudara a mandar uma peça para a oficina. Depois veio a caminhonete dos faróis diferentes. A soldado riu quando o pai lhe contou a divisão da torcida lá embaixo. Trabalhara no setor da Infinity de onde viera o primeiro farol. Era o mais bonito, sem a menor sombra de argumento técnico.
 
-Rias olhou pelas janelas da nave. Havia gente seguindo para turnos, crianças voltando de uma atividade e uma mãe que esperava a filha sair do trabalho para comer. A Infinity precisava estar pronta para uma guerra; naquele momento também precisava de um banco livre para uma conversa sobre faróis. O Slayer encontrou o grupo na saída. Issei lhe perguntou se a nave tinha alguma gravação parecida de antes da Baluarte. O comandante disse que havia lembranças de outros lugares, nem todas fáceis de ouvir. Quando pudessem conversar com calma, escolheria o que contar. Rias percebeu que ele não fugia da pergunta; estava escolhendo a hora e o público para uma história que não caberia num corredor.
+Issei mostrou a foto da discussão em torno das duas cores. E a discussão recomeçou no corredor de uma nave, sem que um carro sequer precisasse passar pelo portal.
 
-Issei enviou a mensagem de retorno antes de atravessar. A mãe dele respondeu com um pedido simples: se ainda estivesse perto da cozinha da nave, trouxesse um pão que ela gostara na última visita. Milo indicou o balcão de visitantes, sem abrir a cozinha de serviço. O rapaz voltou a Kuoh com o pão, o arquivo original e a certeza de que perdera a disputa dos faróis para alguém que nem estivera na rua.
+Milo pediu para ouvir. No acervo comum da Infinity sobravam registros de batalhas, consertos, viagens. Quantas vezes alguém se lembrara de trazer o som de uma rua em festa? Com a licença dos donos dos carros, queria guardar uma cópia na coleção de histórias dos moradores, fora do arquivo militar. Issei só podia falar por si. Prometeu levar a pergunta à oficina.
+
+Pelas janelas, Rias acompanhou os que iam para o turno, as crianças de volta da atividade e uma mãe à espera da filha para comer quando ela saísse do serviço. A Infinity precisava estar pronta para uma guerra. Naquela hora também precisava de um banco livre para se discutir faróis.
+
+Na saída do grupo, Issei encontrou Slayer. A nave guardava alguma gravação daquelas de antes da Baluarte? O comandante conhecia lembranças de outros lugares. Nem todas eram fáceis de ouvir. Quando pudessem conversar com calma, escolheria o que contar. Rias entendeu que, para uma história dessas, importava tanto escolher a hora quanto escolher quem ia ouvi-la. No corredor, mal cabiam eles.
+
+Do lado da Infinity, Milo já aplicava ao grupo seguinte a mudança de orientação. Mostrou a saída primeiro, as fotografias depois. Issei achou o passeio organizado demais para uma festa da Baluarte. Milo preferia deixar o caos para os carros de Wade e os livros nas prateleiras.
+
+Issei comprou um marcador com a silhueta da nave e ofereceu-se para devolver o livro da menina caso ela esquecesse. Foi a primeira vez, segundo Milo, que alguém se ofereceu de fiador sem ter pegado o livro.
+
+Antes de atravessar, Issei mandou a mensagem de volta. A mãe respondeu depressa. Já que estava por ali, será que podia passar perto da cozinha da nave e trazer um pão de que ela gostara na última visita? Milo o encaminhou ao balcão dos visitantes, sem precisar abrir a cozinha de serviço. Issei voltou a Kuoh com o pão, o arquivo original e a certeza de ter perdido a disputa dos faróis para alguém que nem sequer estivera na rua.
 
 ### Terra Oca sem virar cenário
 
-No pátio da Terra Oca, Arthur encontrou uma jovem que queria mostrar a Kezess um projeto de iluminação para a praça de Kuoh. Tinha desenhado linhas de magia capazes de acompanhar música sem gastar energia do portal. Kezess analisou o diagrama e começou a questionar a origem da fonte. A jovem respondeu duas perguntas e travou na terceira. Arthur interveio apenas para lembrar que o projeto era de demonstração, não uma proposta de alimentar a cidade inteira. Kezess reformulou a pergunta: como ela saberia que a luz parou quando a música acabou? A jovem mostrou o interruptor manual e o limite de tempo. Ele assentiu, sem elogio. Para ela, foi o bastante para voltar ao ensaio com mais confiança.
+Na entrada do outro portal, Arthur explicava a uma delegação que a Terra Oca estava longe de ser um salão alugado para a festa. Nas imediações do pátio havia gente morando e trabalhando. Fariam um trajeto curto e voltariam a Kuoh sem entrar nas áreas de pesquisa.
 
-Rias acompanhou a conversa e depois perguntou a Arthur se ele achara a exigência justa. Ele disse que Kezess podia soar duro, mas a pergunta sobre desligar era boa. Também sabia que uma apresentação de festival não era exame de uma vida inteira. Foi dizer isso à jovem antes que ela interpretasse o silêncio do visitante como reprovação total. A Baluarte recebia gente poderosa de muitos mundos; precisava impedir que a presença deles transformasse cada trabalho pequeno numa prova impossível.
+Pelo ar com que Kezess o ouvia, esperara alguma solenidade. O que recebeu foi a aparição de Deadpool com um crachá de “guia honorário” de sua própria autoria. Arthur tirou o crachá, devolveu-o do avesso e pediu que o visitante escolhesse entre acompanhar o grupo e continuar fazendo placas. Kezess preferiu ficar observando as chegadas.
 
-Uma sombra de Jin-Woo levou para o pátio uma caixa destinada à praça de Kuoh. Arthur percebeu o erro pela etiqueta. Não culpou a sombra. O comando de transporte usara uma abreviação que valia para dois pontos. Jin-Woo mudou a ordem e pediu que a equipe escrevesse os destinos completos. Kezess observou que até um exército disciplinado podia errar por causa de uma palavra curta. Arthur perguntou se ele desejava registrar a frase para usar numa reunião. Kezess disse que preferia vê-la corrigida na próxima caixa.
+Uma menina segurou o boné e perguntou se a gravidade ia mudar na travessia. Naquele caminho, disse Arthur, o portal mantinha a passagem estável. Do outro lado, ela pareceu desapontada por ainda ter o boné na mão.
 
-No outro portal, Arthur explicava a uma delegação por que a Terra Oca não era um salão alugado para a festa. Havia gente vivendo e trabalhando perto do pátio; as visitas seguiriam uma rota curta e voltariam ao distrito sem invadir locais de pesquisa. Kezess ouviu a explicação com a expressão de quem esperava encontrar uma cerimônia formal. Deadpool apareceu com um crachá escrito “guia honorário”, desenhado por ele mesmo. Arthur tirou o crachá, devolveu-o virado e pediu que o visitante escolhesse entre acompanhar o grupo ou ficar fazendo placas. Kezess escolheu observar as pessoas que entravam.
+Slayer, de passagem para conferir a troca de turno, comentou que atravessar sem surpresa era fazer um elogio aos técnicos. Pensando bem, a menina preferia chegar com o boné.
 
-Uma criança perguntou se a gravidade mudaria ao atravessar. Arthur respondeu que não naquele caminho; o portal mantinha uma transição estável. Ela atravessou, olhou em volta e pareceu decepcionada por ainda conseguir segurar o próprio boné. O Slayer, que chegara para verificar a troca de turno, disse que uma passagem sem surpresa era um elogio ao trabalho dos técnicos. A menina decidiu que preferia chegar com o boné mesmo.
+Já no pátio, Arthur encontrou uma moça às voltas com um projeto de iluminação que queria mostrar a Kezess. As linhas de magia que desenhara para a praça de Kuoh acompanhavam a música sem consumir energia do portal. Kezess examinou o desenho e começou a fazer perguntas sobre a fonte de energia. Na terceira, ela emperrou.
+
+Arthur lembrou que se tratava de uma demonstração. Alimentar uma cidade inteira ficava para outra ocasião. Kezess tentou de novo. Como ela saberia que a luz tinha parado quando acabasse a música? A moça mostrou o interruptor manual e o limite de tempo. Um aceno de Kezess, sem uma palavra de elogio, bastou para que voltasse mais confiante ao ensaio.
+
+Rias acompanhou a conversa e depois perguntou a Arthur se achava justa a exigência. Kezess podia ser duro, mas a pergunta sobre desligar era boa. Uma apresentação de festa, por outro lado, não valia como prova de uma vida inteira. Arthur foi dizer isso à moça antes que ela tomasse o silêncio de Kezess por reprovação. A julgar pelo peso que ganhava uma pergunta de certos convidados, era bom ter alguém por perto que fizesse essa distinção.
+
+Na etiqueta de uma caixa trazida ao pátio por uma sombra, Arthur reconheceu o endereço da praça de Kuoh. Quem dera a ordem abreviara o nome de um jeito que também servia para onde estavam. Jin-Woo mudou o pedido e mandou escrever os destinos por extenso.
+
+Bastava uma palavra curta para desviar até o mais disciplinado dos exércitos, observou Kezess. Queria a frase registrada para usar numa reunião, perguntou Arthur. Kezess preferia ver a correção na caixa seguinte.
 
 ### Uma compra que não era lembrança
 
-Depois de ver o projeto de luz, Rias acompanhou Arthur por um corredor que levava ao mercado próximo ao pátio. Não fazia parte da visita guiada comum; ele pedira autorização aos moradores para mostrar onde a própria equipe comprava materiais. Um vendedor reconheceu Arthur, perguntou pela máquina cristalina que aparecera na festa e reclamou que três visitantes de Kuoh tinham tentado comprar uma peça de reparo como se fosse recordação. Eles não levaram nada: o objeto estava reservado para quem trabalhava ali.
+Depois de ver as linhas de luz, Rias seguiu Arthur por um corredor até o mercado vizinho ao pátio. Para sair do caminho habitual e lhe mostrar onde a equipe comprava material, ele pedira licença aos moradores.
 
-Rias encontrou os três diante de uma banca de comida. Tinham pedido desculpas e agora queriam saber o que podiam comprar sem atrapalhar a rotina do mercado. O vendedor mostrou peças pequenas feitas para visitantes e explicou quais materiais não saíam daquela região sem acordo. Wade, que viera com outro grupo, tentou chamar a conversa de “leilão diplomático de parafusos”. Arthur respondeu que era uma venda comum e que nem tudo precisava virar troféu. Wade comprou uma pequena ferramenta permitida e recebeu um recibo que não sabia onde guardar no uniforme. Rias indicou o bolso certo antes que ele o perdesse.
+Um vendedor reconheceu Arthur, quis notícias do veículo cristalino que fora à festa e se queixou de três visitantes de Kuoh. Tinham tentado comprar uma peça de reparo como lembrança da viagem. Ficaram sem ela. Já havia quem contasse com a peça para trabalhar.
 
-Kezess observou a negociação. A jovem do projeto de luz perguntou se ele achava que devia mostrar a invenção em Kuoh. Ele disse que o lugar de onde vinha não era depósito de efeitos para a festa; se quisesse ir, levaria o próprio trabalho, explicaria os limites e voltaria quando decidisse. Arthur achou a resposta mais generosa que o tom sugeria. A jovem riu e disse que ainda não sabia se viajaria. Preferia terminar um teste em casa antes de receber aplausos num mundo que não conhecia.
+Rias encontrou os três diante de uma banca de comida. Já tinham pedido desculpas. Agora, o que podiam comprar sem desfalcar o mercado? O vendedor mostrou os objetos pequenos feitos para visitantes e indicou os materiais que só saíam da região mediante acordo.
 
-A visita custou tempo ao grupo de Rias, mas devolveu uma distinção que as filas de portais escondiam. Uma pessoa podia atravessar para admirar uma máquina, comprar uma lembrança ou encontrar um amigo; quem morava do outro lado continuaria vivendo quando ela fosse embora. Ao retornar à praça de Kuoh, Rias viu o vendedor do bairro externo entregar pão à cozinha da Baluarte. Pensou que dois mercados separados por mundos diferentes tinham pedido a mesma coisa aos visitantes: respeitar o trabalho antes de transformar cada objeto em atração.
+Wade, vindo com outro grupo, quis batizar o encontro de “Leilão Diplomático de Parafusos”. Era uma venda comum, corrigiu Arthur. Nem tudo merecia troféu. Deadpool comprou uma das ferramentas permitidas. Antes que ele perdesse o recibo, Rias lhe mostrou onde ficava, no próprio uniforme, o bolso que procurava.
+
+Kezess acompanhava a negociação quando a jovem da iluminação veio saber se ele achava que devia mostrar o projeto em Kuoh. O lugar de onde ela vinha, disse ele, não era um depósito de efeitos para a festa. Se quisesse ir, levaria o próprio trabalho, fixaria os limites da apresentação e voltaria quando bem entendesse.
+
+Para Arthur, a resposta tinha mais generosidade do que o tom deixava transparecer. A moça riu. Ainda não sabia se ia viajar. Preferia acabar um teste em casa a receber aplausos num mundo que nunca vira.
+
+A ida ao mercado tomara tempo. Na fila dos portais era fácil esquecer o que ficava para trás depois de admirar uma máquina, comprar uma lembrança ou rever um amigo. Quando Rias voltou à praça, viu o vendedor da rua externa entregar os pães na cozinha da Baluarte. Ali também o trabalho ia continuar depois que a visita acabasse. Dois mercados, em mundos distantes, pediam aos visitantes o mesmo respeito pelo trabalho de quem vivia ali.
 
 ### O destino que não estava no bilhete
 
-A atendente passou a escrever o nome do destino em voz alta antes de entregar cada autorização. Uma visitante corrigiu a pronúncia de Terra Oca; outra perguntou se “Infinity” era a nave ou o corredor de embarque. O posto respondeu às duas sem impaciência. Rias pensou que uma fila de portais parecia impressionante à distância, mas de perto funcionava como qualquer estação: alguém precisava perguntar se o bilhete era para o lugar certo.
+A atendente agora escrevia o destino e lia o nome em voz alta antes de dar o bilhete. Uma visitante corrigiu a pronúncia de Terra Oca. Outra quis saber se “Infinity” era o nome da nave ou do corredor de embarque. Houve tempo de responder a ambas. De perto, pensou Rias, aquele par extraordinário de portais funcionava como qualquer estação. Era sempre bom perguntar se o bilhete levava mesmo aonde se queria ir.
 
-O incidente do registro tinha outra consequência. Um visitante mais velho, ao ouvir que os portais haviam parado, pensou que não conseguiria voltar à Terra Oca antes de precisar de medicação. A atendente verificou o horário com ele e chamou a equipe de saúde do setor. O medicamento estava na bolsa do grupo, não do outro lado da passagem; ninguém precisava abrir uma exceção às pressas. Mesmo assim, descobriram que o aviso de parada aparecera apenas em texto num painel alto. Pessoas sentadas na praça não o viam. VEGA acrescentou uma mensagem sonora calma e um funcionário passou a repetir a informação na altura das mesas.
+Ao fim daquela mesma tarde, a fila da Infinity parou por três minutos. Um sensor acusou diferença entre entradas e saídas. Chief suspendeu a passagem de novos grupos. Jin-Woo recolheu as sombras de transporte, caso alguma tivesse entrado na conta. A diferença persistiu.
 
-Rias ficou ao lado do homem enquanto a fila voltava a andar. Ele disse que se sentira tolo por se assustar com três minutos. Ela respondeu que um portal fechado por três minutos não significava a mesma coisa para quem tinha atravessado mundos a vida inteira e para quem dependia daquela rota para voltar a uma pessoa ou a um remédio. O Slayer ouviu a conversa e pediu que a equipe não chamasse a parada de “atraso insignificante” no relatório. Fora curta e resolvida; a reação dos visitantes também era parte do que tinham de aprender.
-
-Do lado da Infinity, Milo recebeu o grupo seguinte com a nova instrução. Mostrou primeiro a saída, depois as fotografias. Issei brincou que era um passeio muito organizado para uma festa da Baluarte. Milo respondeu que o caos estava nos carros de Wade e que ele preferia que os livros continuassem nas prateleiras. No fim, Issei comprou um marcador com a silhueta da nave e prometeu devolver o livro que a menina emprestara caso ela esquecesse. Milo disse que essa era a primeira oferta de garantia feita por alguém que não havia pegado o livro.
-
-O Slayer atravessou de volta para Kuoh antes do encerramento das visitas. Shockwave confirmou que as áreas técnicas voltariam à rotina. Jin-Woo recolheu as sombras de transporte, mas deixou duas ajudando a desmontar as placas provisórias. Sona pediu que a placa corrigida permanecesse para o último grupo da noite. O setor tinha recebido milhares de perguntas e uma falha de registro; terminava com uma direção mais clara para quem viesse amanhã. Rias achou que essa era uma escala adequada para medir o sucesso de dois portais: não quantas pessoas podiam atravessar de uma vez, mas quantas sabiam voltar.
-
-Ao fim da tarde, a fila da Infinity parou por três minutos. Um sensor havia mostrado diferença entre a contagem de entradas e saídas. Chief bloqueou novos grupos. Jin-Woo recolheu as sombras usadas no transporte para que não fossem contadas como visitantes. O número continuou errado. Uma atendente encontrou um bilhete amassado preso sob a mesa: uma pessoa retornara pela Terra Oca depois de visitar a nave, usando uma autorização de ligação entre os pátios. A travessia fora permitida, mas a saída não fora registrada. Corrigiram o registro com a pessoa presente, sem tratar o caso como desaparecimento.
+Foi uma atendente que deu com um bilhete amassado debaixo da mesa. Depois de visitar a nave, alguém voltara pela Terra Oca, com autorização de passar de um pátio ao outro. Faltava registrar a saída. A própria pessoa estava ali para acompanhar o acerto. Não houve necessidade de dar ninguém por desaparecido.
 
 **Rias:**
 
@@ -50014,9 +50052,25 @@ Ao fim da tarde, a fila da Infinity parou por três minutos. Um sensor havia mos
 
 — Por uma pessoa que podia ter ficado do lado errado de uma porta. O papel nos ajudou a encontrá-la.
 
-O portal reabriu. Rias viu que a festa não ignorava o peso de uma viagem entre mundos. Também não a transformava numa ameaça constante. Quando o fluxo voltou, a atendente pediu ao próximo visitante que guardasse o bilhete até chegar à praça. Era uma instrução simples, nascida de uma nave enorme e de um pedaço de papel no chão.
+Assim que o portal reabriu, a atendente fez um pedido ao próximo da fila. Que guardasse o bilhete até chegar à praça. Viajar entre mundos exigia lá seus cuidados, pensou Rias. Alguns só se aprendiam juntando a contagem de uma nave imensa e um pedaço de papel achado no chão.
 
-Do outro lado da praça, um grupo recém-chegado perguntava se o Jaeger do Pátio dos Gigantes caminharia entre as casas. A atendente respondeu que não: a máquina permaneceria inerte, e quem quisesse conhecer sua história poderia conversar com os técnicos. Issei mostrou a rota no mapa, mas um visitante perguntou por que alguém montaria uma máquina tão grande apenas para deixá-la parada. O Slayer, que passava para conferir a saída do portal, disse que o tamanho não desaparecia quando o motor desligava. Também não era preciso acordar uma máquina de guerra para provar que a Baluarte sabia fazê-lo. Rias guardou a resposta. Depois de um dia vendo as pessoas atrás de cada passagem, queria ouvir quem conhecia aquela máquina por dentro.
+Quando soubera da parada, um senhor temera não chegar à Terra Oca a tempo de tomar o remédio. A atendente conferiu o horário com ele e chamou a equipe de saúde do setor. O remédio estava na bolsa do grupo, daquele lado da passagem. Podiam dispensar a exceção às pressas. Mas e o aviso?
+
+Havia uma mensagem no alto do painel, fora da vista de quem estivesse sentado na praça. VEGA acrescentou um aviso de voz, em tom calmo. Um funcionário passou também a dar a notícia de mesa em mesa.
+
+Rias ficou com o homem enquanto a fila voltava a andar. Ele se sentia tolo por se assustar com três minutos. Três minutos, disse ela, eram uma coisa para quem atravessara mundos a vida toda. Para quem dependesse de uma porta daquelas para chegar a um remédio ou a uma pessoa, eram outra.
+
+Slayer ouviu e pediu à equipe que riscasse “atraso insignificante” do relatório. Podiam dizer que a parada fora breve e o caso estava resolvido. Convinha lembrar também, acrescentou, o que significara para os visitantes.
+
+Antes de encerrarem as visitas, Slayer atravessou de volta a Kuoh e Shockwave confirmou a retomada da rotina nas áreas técnicas. Jin-Woo dispensou as sombras de transporte, com exceção de duas que ajudavam na retirada das placas provisórias. A pedido de Sona, a placa corrigida ficou até o último grupo da noite.
+
+Depois de milhares de perguntas e de um erro de registro, quem viesse amanhã encontraria o caminho um pouco mais claro. Se perguntassem a Rias quantos podiam atravessar de uma vez, ela preferia contar quantos saberiam voltar.
+
+Na outra ponta da praça, um grupo recém-chegado queria saber se o Jaeger do Pátio dos Gigantes andaria entre as casas. A atendente explicou que ele ficaria inerte. Para conhecer a história da máquina, podiam conversar com os técnicos.
+
+Issei mostrou o caminho no mapa. Mas para que montar uma coisa tão grande só para deixá-la parada? Slayer, de volta para conferir a saída do portal, respondeu ao visitante que desligar o motor não diminuía a máquina. Também não fazia falta acordar uma máquina de guerra só para provar que a Baluarte sabia como fazê-lo.
+
+Rias guardou a resposta. Depois de passar o dia ouvindo as pessoas que davam vida àquelas passagens, queria ouvir quem conhecia o gigante por dentro.
 
 <!-- fim do capítulo 82 -->
 
@@ -50024,35 +50078,61 @@ Do outro lado da praça, um grupo recém-chegado perguntava se o Jaeger do Páti
 
 ### Máquinas que não precisavam provar nada
 
-O Pátio dos Gigantes fora anunciado como exposição. Ainda assim, quando um Jaeger apareceu atrás da estrutura de contenção, a plateia se calou por um instante. Havia visto imagens de máquinas enormes em telões. Ver o metal acima das casas, sem que ele desse um passo, era diferente. Mako apareceu diante da maquete de um joelho articulado e disse que o Jaeger verdadeiro permaneceria desligado. Não precisava andar pelo bairro para mostrar o que custara construir e manter uma máquina daquela escala.
+No Pátio dos Gigantes, naquela mesma tarde, todos sabiam que vinham ver uma exposição. Mesmo assim, quando viram o Jaeger por trás da estrutura de contenção, ficaram mudos. Já tinham visto máquinas enormes nos telões. Para olhar aquela, precisaram erguer a vista acima dos telhados.
 
-A declaração durou até Bumblebee perguntar se *ele* também precisava ficar parado. Optimus respondeu que não, desde que o pátio fosse liberado para movimento. Mako chamou os visitantes para a arquibancada. Três Autobots entraram em modo veículo, deram uma volta curta entre marcas luminosas e se transformaram no mesmo instante. Não houve disparos nem combate encenado. Ainda assim, o som de metal se abrindo fez a cozinha interromper uma canção no meio da frase. O Jaeger imóvel, atrás deles, pareceu de repente ainda maior.
+Diante da maquete de um joelho articulado, Mako avisou que o verdadeiro ficaria desligado. Para mostrar o que custava pôr de pé e conservar uma máquina daquelas, podiam muito bem deixar em paz as ruas do bairro.
 
-Deadpool decidiu que os três precisavam de um adversário. Empurrou para o pátio o próprio carro rosa com uma placa: **EU TAMBÉM ME TRANSFORMO, MAS PRECISO DE OFICINA E QUATRO HORAS**. Dante apareceu para dizer que quatro horas eram otimistas. A mecânica da CHARLIE abriu o capô do rosa e afirmou que levaria duas semanas se Wade insistisse em chamar cada mudança de transformação. Kratos, vindo da cozinha, leu a placa e perguntou por que o carro era o único ali que precisava gritar sobre si mesmo. Bumblebee respondeu com uma sequência de buzinas que a plateia interpretou como concordância. Wade exigiu tradução oficial; Shockwave recusou assinar uma.
+Bumblebee quis saber se *ele* também precisava ficar parado. Para Optimus, bastava esperar que liberassem o pátio para movimento. Mako chamou o público à arquibancada.
 
-Rias viu visitantes de três mundos disputarem espaço para fotografar uma máquina de guerra parada, três gigantes vivos, um carro rosa e um homem que discutia com o próprio capô. O Slayer chegou depois do primeiro estrondo metálico e perguntou a Mako se o Jaeger tinha despertado. Ela apontou os sistemas ainda desligados. Ele olhou para Optimus, depois para Wade e para a placa. Disse que tinha vindo verificar uma emergência e encontrara uma competição que ninguém anunciara. Ficou para ver quem ganharia; Mako respondeu que, se Wade escolhesse o juiz, todos perderiam.
+Três Autobots entraram em forma de veículos. Completaram uma volta curta entre marcas luminosas e se transformaram no mesmo instante. Sem um disparo, sem encenar luta alguma, fizeram o pessoal da cozinha parar de cantar no meio de uma frase. Foi só o estrondo do metal se abrindo. Atrás dos três, o Jaeger imóvel pareceu crescer.
 
-Um piloto da PPDC abriu o painel da maquete. Crianças esperavam ver uma arma; encontraram cabos, amortecedores e anotações de reparo. Raleigh contou que certa missão quase fora perdida por uma peça pequena que ninguém fotografaria num pôster. O mecânico que o acompanhava corrigiu o nome da peça. Raleigh aceitou a correção e convidou o homem a explicar o resto. A plateia riu quando a explicação virou uma discussão amigável sobre quem havia esquecido uma chave na oficina anos antes.
+Na falta de adversário à altura, Deadpool empurrou para o pátio o próprio carro rosa, de placa nova. **EU TAMBÉM ME TRANSFORMO, MAS PRECISO DE OFICINA E QUATRO HORAS**.
 
-Do outro lado, Optimus Prime acompanhava visitantes entre veículos Autobots, todos em posições e modos autorizados para a exposição. Uma menina quis saber se podia tocar na roda de um deles. O Autobot perguntou antes ao responsável pelo espaço, que conferiu se a área estava desligada e liberou uma aproximação. Ela encostou a mão no metal e disse que esperava que fosse mais quente. Optimus respondeu que uma máquina também podia preferir a sombra num dia de festa.
+Dante achou quatro horas uma previsão otimista. A mecânica da CHARLIE abriu o capô. Duas semanas, se Wade insistisse em chamar cada mudança de transformação.
+
+Vindo da cozinha, Kratos leu a placa e quis saber por que, de todos ali, só aquele carro precisava gritar a respeito de si mesmo. A plateia ouviu na série de buzinadas de Bumblebee uma concordância entusiasmada. Wade exigiu tradução oficial. Shockwave se recusou a assinar.
+
+Rias viu visitantes de três mundos acotovelando-se pela chance de pôr numa só foto a máquina de guerra parada, três gigantes vivos, um carro rosa e um homem discutindo com o próprio capô.
+
+Atraído pelo primeiro estrondo, Slayer veio perguntar a Mako se o Jaeger tinha despertado. Ela mostrou que os sistemas continuavam desligados. O comandante olhou Optimus, Wade e a placa. Viera ver o que podia ser uma emergência e dera com uma competição que ninguém anunciara. Resolveu ficar para ver quem ganhava. Se Wade escolhesse o juiz, disse Mako, todo mundo ia perder.
+
+Quando um piloto da PPDC abriu o painel da maquete, as crianças se espicharam à espera de uma arma. Viram cabos, amortecedores e anotações de reparo. Raleigh contou a história de uma missão que quase perderam por causa de uma pecinha que ninguém ia querer num pôster.
+
+O mecânico a seu lado corrigiu o nome da peça. Raleigh aceitou a correção e lhe passou a palavra. Em pouco tempo, para deleite da plateia, os dois tentavam acertar num debate amigável quem esquecera uma chave na oficina anos atrás.
+
+Do outro lado do pátio, Optimus Prime acompanhava um grupo entre os Autobots dispostos nos lugares e nas formas combinadas para a exposição. Uma menina pediu licença para tocar na roda de um deles. O Autobot consultou o encarregado, que conferiu se estava tudo desligado antes de deixá-la se aproximar.
+
+A menina encostou a palma no metal. Achava que ia estar mais quente. Até uma máquina, disse Optimus, podia preferir a sombra em dia de festa.
 
 ### A sombra atravessa o bairro
 
-A posição do Jaeger inerte tinha sido calculada para não fechar a rua. Ninguém calculara como sua sombra cairia sobre a praça quando o sol mudasse. Por alguns minutos, o banco azul ficou escuro no horário em que famílias costumavam sentar ali. Uma soldada residente observou que aquilo seria ótimo numa tarde quente e péssimo para a pequena horta que os colegas mantinham perto do banco. Mako foi ouvir antes que alguém propusesse mover a máquina por uma questão de fotografia.
+Ao escolher o lugar do Jaeger, calcularam exatamente quanto espaço sobraria para a rua. Com a mudança do sol, descobriram a parte do gigante que não cabia nos cálculos. A sombra avançou pela praça e cobriu o banco azul bem na hora em que as famílias costumavam se sentar ali.
 
-Optimus e um técnico da PPDC caminharam com ela até a horta. A sombra se deslocaria em menos de uma hora; naquele dia não prejudicaria as plantas. O técnico marcou o período para as próximas visitas. Wade anunciou que o Jaeger ganhara o prêmio de “maior guarda-sol com instruções de manutenção”. A soldada respondeu que a horta ainda tinha prioridade sobre troféus. Ele desenhou uma pequena planta ao lado da categoria e deixou a placa longe da terra.
+Uma soldado que morava perto achou a sombra excelente para uma tarde de calor. Já a hortinha que os colegas cultivavam ao lado do banco ia detestar. Mako foi ouvi-la antes que alguém resolvesse mudar a máquina de lugar por causa de uma foto.
 
-O Slayer acompanhou a conversa e disse a Mako que, no mundo da PPDC, lembrava de ver máquinas enormes alterarem a percepção de bairros inteiros. Ali, o pátio fora preparado para a festa, mas continuava cercado por casas de soldados. Mako respondeu que o tamanho de um Jaeger sempre alcançava pessoas que não estavam no cockpit. Era uma das razões para deixar a exposição imóvel. Rias ouviu e perguntou se o DEUS IRAE, quando apareceu diante da PPDC, fizera a mesma sombra. O Slayer disse que a máquina modificada projetara uma sombra maior e respostas muito menos simples. Não era a hora de contar aquela história inteira entre visitantes; prometeu voltar ao assunto quando pudessem falar também de onde viera o Atlan original.
+Optimus e um técnico da PPDC a acompanharam até a horta. Em menos de uma hora a sombra seguiria caminho. Pelo menos naquele dia, as plantas não sofreriam com a visita. O técnico anotou o período para as próximas exposições.
 
-A menina que antes se assustara com o Jaeger chegou com o pai. Viu a sombra sobre o banco e perguntou se a máquina estava andando. A soldada mostrou as marcas no chão: o sol se movia, o Jaeger não. A menina repetiu o teste alguns minutos depois e ficou satisfeita. A exposição lhe dera um modo de perceber uma coisa gigante sem precisar que ela se mexesse para impressioná-la.
+O Jaeger acabava de ganhar, anunciou Wade, o prêmio de maior guarda-sol com instruções de manutenção. A soldado lembrou que a horta tinha preferência sobre os troféus. Wade desenhou uma plantinha ao lado da categoria e deixou a placa bem longe da terra.
+
+Slayer, que ouvira a conversa, comentou com Mako que, no mundo da PPDC, se lembrava de ver bairros inteiros mudarem aos olhos de quem via chegar uma máquina daquelas. Por mais que preparassem o pátio para receber a festa, ainda estavam no meio das casas dos soldados. Mako sabia bem até onde o tamanho de um Jaeger alcançava gente de fora do cockpit. Um dos motivos para manter o gigante parado.
+
+Rias quis saber se, na primeira vez diante da PPDC, o DEUS IRAE fizera a mesma sombra. A da máquina modificada, disse Slayer, fora bem maior. E deixara respostas bem menos simples. Prometeu voltar ao assunto longe da multidão, quando também pudessem conversar sobre a origem do Atlan.
+
+Uma menina que se assustara com o Jaeger voltou com o pai. Ao ver o banco coberto de sombra, perguntou se a máquina andava. A soldado mostrou as marcas no chão. Quem mudara de lugar era o sol. A menina voltou a conferir dali a alguns minutos. Saiu satisfeita por ter descoberto como acompanhar o movimento de uma coisa tão grande sem que ela desse um passo.
 
 ### A vitrine de armaduras
 
-Perto da Praetor antiga havia uma peça de um Jaeger que Mako escolhera pessoalmente: um painel externo deformado durante uma operação em Hong Kong. A placa não dizia que a máquina vencera sozinha. Descrevia como pilotos, equipe de reparo e moradores de uma área costeira ajudaram a abrir espaço para o retorno. Um visitante perguntou por que expor um objeto quebrado num festival. Mako respondeu que as máquinas novas chegavam acompanhadas de desenhos brilhantes; as usadas mostravam o trabalho que continuava depois da primeira fotografia.
+Na vitrine, junto à velha Praetor, estava a peça que Mako escolhera a dedo. Um painel externo de Jaeger, todo deformado numa operação em Hong Kong. Em vez de atribuir a vitória à máquina, a placa contava como pilotos, pessoal dos reparos e moradores da costa tinham aberto espaço para a volta.
 
-O Slayer comparou o painel com a placa de sua armadura. Na época em que chegara ao mundo da PPDC, o DEUS IRAE dominara as imagens do primeiro combate. Ele sabia que muita gente interpretara a chegada como solução automática para a guerra inteira. Mako apontou para os nomes dos técnicos: sem eles, um Jaeger que sobrevivesse a uma luta talvez não se levantasse na seguinte. Rias perguntou se a exposição não corria o risco de transformar o dano em espetáculo. Mako disse que por isso as placas incluíam quem o reparara, o que fora aprendido e o que continuava incerto. O metal não estava ali como troféu de dor.
+Por que trazer coisa quebrada a uma festa, perguntou um visitante. As máquinas novas, explicou Mako, já vinham acompanhadas de desenhos brilhantes. Para mostrar o trabalho que continuava depois da primeira fotografia, preferia as usadas.
 
-Uma piloto jovem contou que vira o painel numa oficina quando ainda era estudante. O que a atraíra não fora o tamanho do estrago, mas o bilhete preso no verso: “não ligue antes de conferir a junta”. Ela encontrara a pessoa que escrevera o aviso e aprendera por que a frase era tão específica. Agora ajudava visitantes a ver o mesmo lugar sem que precisassem entrar numa máquina ativa. O Slayer pediu que o nome dela fosse acrescentado ao programa de apresentação. Não como convidada especial por ter uma história triste, mas como guia que sabia explicar a peça melhor que qualquer comandante.
+Slayer comparou o painel à placa de sua armadura. Na chegada ao mundo da PPDC, o DEUS IRAE tomara conta das imagens do primeiro combate. Sabia de muita gente que, ao ver o gigante, julgara resolvida a guerra inteira. Mako mostrou os nomes dos técnicos. Sem eles, até o Jaeger que voltasse de uma luta podia não se erguer para a seguinte.
+
+Rias quis saber se não corriam o risco de fazer espetáculo do estrago. Justamente por isso, disse Mako, cada placa contava quem fizera os reparos, o que tinham aprendido e o que ainda estava por esclarecer. A dor não valia troféu.
+
+Uma jovem piloto contou que vira aquele painel numa oficina nos tempos de estudante. De tudo que acontecera ao metal, o que lhe chamara a atenção fora um bilhete no verso. “Não ligue antes de conferir a junta.” Ela descobrira quem o escrevera e por que o aviso era tão específico. Agora podia mostrar o mesmo lugar aos visitantes sem pôr ninguém dentro de uma máquina em funcionamento.
+
+Slayer pediu que incluíssem o nome dela no programa, no lugar dos guias. Havia muito comandante que não saberia explicar a peça tão bem quanto aquela piloto.
 
 **Rias:**
 
@@ -50062,59 +50142,93 @@ Uma piloto jovem contou que vira o painel numa oficina quando ainda era estudant
 
 — Quem esquece o bilhete passa a conhecer a arma de um jeito pior.
 
-O Slayer encontrou Rias diante de uma versão antiga de sua armadura. Não a Praetor que vestia, mas uma peça remendada, semelhante às que usara antes dos Sentinelas. A placa descrevia o dano, o reparo e o nome dos técnicos que haviam permitido conservá-la. Rias perguntou por que aquela parte da exposição estava entre Jaegers e naves. Ele respondeu que não queria que as pessoas vissem apenas máquinas completas. Algumas haviam sobrevivido porque alguém soube dizer que uma junta precisava ser refeita.
+Mais adiante na vitrine, Slayer encontrou Rias diante de uma versão antiga de sua armadura. Bem diferente da Praetor que ele vestia, a peça remendada lembrava as que usara antes dos Sentinelas. A legenda descrevia a avaria e o reparo, com os nomes de quem conseguira conservá-la.
 
-Deadpool ofereceu uma visita guiada à vitrine. Começou a inventar um nome pomposo para cada arranhão. O Slayer o interrompeu no segundo: um risco vinha de uma queda, não de uma batalha lendária. Wade alegou que “queda lendária” ainda era uma categoria. Rias pediu a versão verdadeira. O Slayer contou que escorregara ao carregar um equipamento que não cabia na passagem. A pessoa que o viu, em vez de rir, pediu que deixasse a carga no chão e medisse a porta. Wade apontou para Rias e disse que ela acabara de descobrir o segredo de metade dos relatórios da Baluarte: até os guerreiros mais fortes precisam olhar para a largura da porta.
+Entre Jaegers e naves, o que aquela peça fazia ali? Slayer queria que vissem as máquinas antes de ficarem inteiras. Algumas só tinham sobrevivido porque, no momento certo, alguém dissera que era preciso refazer uma junta.
+
+Deadpool ofereceu uma visita guiada à vitrine e pôs-se a dar um nome pomposo a cada arranhão. No segundo, Slayer o interrompeu. Aquele risco era de uma queda. Wade defendeu a categoria “queda lendária”. Rias pediu a história de verdade.
+
+Slayer escorregara tentando carregar um equipamento grande demais para a passagem. Quem vira a cena, em vez de rir, mandara que ele largasse a carga e medisse a porta. Wade apontou para Rias. Acabara de descobrir o segredo de metade dos relatórios da Baluarte. Até os guerreiros mais fortes precisavam saber a largura de uma porta.
 
 ### O problema da fotografia
 
-O fotógrafo entregou a cada grupo uma cópia digital com os nomes conferidos pelos próprios participantes. A mulher da manutenção preferiu que seu nome aparecesse ao lado da oficina, não sob a silhueta do Jaeger; era ali que trabalhava. Mako pediu a correção sem hesitar. A exposição tinha sido montada para mostrar relações entre pessoas e máquinas, e a legenda fazia parte dessa relação.
+O fotógrafo entregava uma cópia digital a cada grupo, com os nomes conferidos pelos próprios participantes. A mulher da manutenção preferia ver o dela ao lado da oficina, onde trabalhava, em vez de sob a silhueta do Jaeger. Mako pediu a correção na hora. Se a exposição mostrava o que ligava cada pessoa à máquina, isso também valia para a legenda.
 
-Rias viu a imagem atualizada e reconheceu um padrão dos setores que visitara: um mapa, uma ficha ou uma legenda errada podiam diminuir alguém sem produzir uma explosão. Corrigir esses detalhes era menos vistoso que erguer um titã; tornava a festa mais fiel a quem a fizera.
+A nova imagem lembrou a Rias o mapa das casas e as fichas da oficina. Para deixar o trabalho de alguém de fora bastava errar uma linha. E corrigir uma legenda, embora rendesse muito menos fotos que erguer um titã, fazia justiça a quem montara a festa.
 
-Optimus recebeu uma pergunta diferente das das crianças. Um antigo piloto queria saber se os Autobots tinham dificuldade em ser vistos como pessoas quando apareciam na forma de veículos. Optimus respondeu que a dificuldade mudava conforme quem olhava. Em combate, ser tratado como equipamento podia fazer aliados esquecerem que ele escolheria por si. Numa festa de carros, o risco era mais leve, mas ainda existia. Por isso aceitara a exposição apenas com a equipe ciente de que cada Autobot poderia interromper a apresentação se não se sentisse confortável.
+Um antigo piloto se aproximou de Optimus com uma pergunta diferente das que faziam as crianças. Quando assumiam a forma de veículos, os Autobots ainda conseguiam ser vistos como pessoas?
 
-O piloto assentiu e contou que conhecera sensação parecida quando alguém falava de um Jaeger como se os pilotos dentro fossem peças. Os dois ficaram conversando enquanto crianças esperavam outra fotografia. A fila não parou: um guia chamou o próximo grupo para a maquete. Rias viu uma conversa importante acontecer sem exigir que todo o festival escutasse. A grandeza do pátio não impedia um encontro discreto.
+Dependia de quem olhava, respondeu Optimus. Em combate, um aliado que o tomasse por equipamento podia esquecer que cabia a ele decidir por si. Numa festa de carros, guardadas as proporções, acontecia coisa parecida. Só aceitara participar depois de garantir, com a equipe inteira, que qualquer Autobot podia encerrar a própria apresentação se não estivesse à vontade.
 
-Deadpool, ao saber que Optimus tinha direito de interromper a exposição, perguntou se o mesmo valia para ele. Price disse que ele tinha direito de interromper o próprio microfone a qualquer momento. Wade respondeu que precisava pensar seriamente sobre a oferta. Optimus inclinou a cabeça, sem saber se aquilo era uma ameaça ou uma piada. O Slayer disse que, com Wade, a diferença dependia da hora.
+O piloto conhecia a sensação. Já ouvira falar de um Jaeger como se os pilotos lá dentro fossem mais duas peças. Os dois continuaram a conversar enquanto as crianças esperavam outra foto. Um guia encaminhou o próximo grupo para a maquete. Rias gostou de ver que, num pátio daquelas dimensões, sobrara para os dois um canto onde podiam falar daquilo sem a festa inteira escutar.
 
-Ao fim da tarde, a fila da fotografia voltou a crescer. Um fotógrafo mais novo percebeu que a silhueta de Optimus escondia o nome dos mecânicos na parede atrás dele. Pediu autorização para mudar o ângulo e trazer a placa para o quadro. Optimus se moveu um passo, cuidadoso com a área marcada no chão. A fotografia final mostrou máquina, Autobot e nomes legíveis. O mecânico que escrevera a placa pediu uma cópia para a oficina. O fotógrafo ficou orgulhoso de ter resolvido um problema que não dependia da lente mais cara, mas de prestar atenção no que a imagem dizia.
+Deadpool quis saber se tinha o mesmo direito de Optimus de interromper a exposição. Price lhe deu plena liberdade de interromper o próprio microfone quando quisesse. Wade ia pensar seriamente na proposta. Optimus inclinou a cabeça, sem saber se ouvira uma ameaça ou uma piada. Com Wade, disse Slayer, a diferença dependia da hora.
 
-O pátio tinha um ponto de observação alto, de onde os visitantes podiam enquadrar o Jaeger, a silhueta da Infinity projetada ao longe e Optimus no mesmo quadro. Em dez minutos a fila travou porque todos queriam ficar exatamente no centro. Chief propôs distribuir horários. O fotógrafo responsável sugeriu três pontos diferentes, cada um com uma perspectiva melhor de uma parte da exposição. A plateia se dividiu. Uma senhora escolheu o ponto da maquete, dizendo que a máquina inteira era grande demais para caber na foto que enviaria à família. O mecânico sorriu; seu trabalho cabia.
+No fim da tarde, a fila voltou a crescer. Um fotógrafo mais novo percebeu que, atrás da silhueta de Optimus, sumiam da parede os nomes dos mecânicos. Pediu licença para mudar de ângulo e incluir a placa. Optimus deu um passo, de olho na marcação do chão. Agora se viam a máquina, o Autobot e cada um dos nomes com toda a clareza.
 
-Jin-Woo passou com sombras transportando peças cenográficas. Uma delas parou no ponto de fotografia e ergueu uma caixa como se quisesse aparecer. Wade declarou que a sombra exigia crédito. Jin-Woo disse que ela aguardava autorização para cruzar a fila. Rias percebeu que toda figura grandiosa do pátio tinha, naquele momento, um problema comum: espaço, paciência e uma foto que não saía como se imaginara.
+O mecânico que escrevera a placa pediu uma cópia para a oficina. O rapaz se encheu de orgulho. Para tirar aquela foto, mais que a lente cara, valera prestar atenção ao que ficava de fora.
+
+Do ponto mais alto do pátio dava para enquadrar o Jaeger, a silhueta da Infinity projetada ao longe e Optimus na mesma fotografia. Em dez minutos a fila empacou. Todo mundo queria o lugar bem no meio.
+
+Chief propôs distribuir horários. O fotógrafo responsável sugeriu três pontos de observação, cada qual favorecendo uma parte da exposição. A fila se dividiu. Uma senhora preferiu o da maquete. A máquina inteira era grande demais para caber na foto que mandaria à família. O mecânico sorriu. O trabalho dele cabia.
+
+Jin-Woo atravessou o pátio com as sombras encarregadas das peças de cenário. Uma delas parou no melhor lugar para a foto e ergueu a caixa como quem queria sair no retrato. Wade reclamou uma menção para a sombra nos créditos. Jin-Woo explicou que ela estava esperando licença para cruzar a fila.
+
+Rias reparou que, naquela hora, até as figuras mais extraordinárias do pátio andavam às voltas com os mesmos problemas de espaço, paciência e fotografias que saíam bem diferentes do que se imaginara.
 
 ### O caminhão que queria um crachá de gigante
 
-A equipe da PPDC precisava levar um painel de demonstração do depósito ao pátio. O reboque oficial estava ocupado em outra entrega. A soldada da BRAVO ofereceu seu veículo de porta colorida; a peça cabia na carroceria com proteção adequada. Dante apareceu com o vermelho e o suporte de carga aprovado. A mecânica da CHARLIE mediu a peça e disse que o vermelho poderia carregar apenas as partes menores. Dante aceitou a tarefa menos vistosa porque ajudaria a montar o painel completo.
+Faltava trazer do depósito um painel de demonstração da PPDC e o reboque oficial ainda estava em outra entrega. A soldado da BRAVO ofereceu o carro de porta colorida. Com a proteção adequada, a peça cabia na carroceria. Dante chegou com o vermelho, de suporte de carga aprovado. A mecânica da CHARLIE tirou as medidas e reservou para ele só as partes menores. Era o serviço menos vistoso, mas sem ele iam montar o painel pela metade. Dante aceitou.
 
-Deadpool escreveu “competição de transporte de braço de gigante” num cartão. O técnico da PPDC corrigiu que a peça não era um braço. Wade trocou por “competição de peça que parece braço de longe”. Mako pediu que deixasse os motoristas trabalhar. Ele guardou o cartão e foi segurar uma das caixas menores. Sirzechs, presente no pátio, perguntou se aquela era a disputa de carros que Rias comentara. Ela respondeu que, naquele momento, os veículos estavam fazendo o que justificara a compra dos quarteirões: transportar coisas para que outras pessoas pudessem se encontrar.
+“Competição de transporte de braço de gigante”, escreveu Deadpool num cartão. O técnico da PPDC esclareceu que aquilo não era um braço. Wade corrigiu para “Competição de peça que parece braço de longe”. A pedido de Mako, guardou o cartão, deixou os motoristas trabalhar e foi segurar uma das caixas menores.
 
-No trajeto, uma roda do carrinho de apoio emperrou. A soldada da BRAVO preferiu parar a avançar com o painel mal apoiado. Dante, que seguia atrás, desceu e ofereceu uma ferramenta. O técnico da PPDC tinha a peça certa; precisava de alguém para erguer a lateral do carrinho enquanto a trocava. O Slayer e Dante ajudaram. Optimus observou, grande demais para entrar naquela passagem estreita sem atrapalhar. Quando o carrinho voltou a andar, Wade declarou que Optimus tinha vencido a categoria “melhor decisão de não ajudar com as próprias mãos”. O Autobot respondeu que às vezes observar era a melhor ajuda que podia oferecer.
+Sirzechs, de visita ao pátio, quis saber de Rias se era aquela a tal disputa de carros. Naquele instante, respondeu ela, faziam o que justificara comprar os quarteirões. Levavam coisas de cá para lá para que as pessoas pudessem se encontrar.
 
-A peça chegou ao pátio sem uma volta de circuito ou foto triunfal. Mako conferiu as conexões antes de abrir a demonstração. A soldada da BRAVO voltou a transportar suprimentos; Dante levou o suporte vermelho para a oficina, onde queria ajustar uma borda que o técnico tocara ao descarregar. Os visitantes que esperavam viram parte do trabalho. Quando a maquete acendeu, alguns sabiam que a luz dependia também de um carrinho consertado no meio da rua.
+No caminho, emperrou uma roda do carrinho de apoio. Com o painel mal apoiado, a soldado da BRAVO parou. Dante vinha atrás. Desceu para oferecer uma ferramenta. O técnico da PPDC tinha a peça certa. Precisava era de ajuda para erguer a lateral do carrinho durante a troca. Slayer e Dante deram uma mão. Optimus ficou olhando. Para caber na passagem estreita, teria de tirar dali justamente quem estava ajudando.
+
+Assim que a roda voltou a andar, Wade proclamou Optimus o vencedor na categoria “melhor decisão de não ajudar com as próprias mãos”. Às vezes, disse o Autobot, observar era toda a ajuda que podia oferecer.
+
+A peça chegou ao pátio sem volta de circuito nem foto triunfal. Mako conferiu as conexões e abriu a demonstração. A motorista da BRAVO voltou à entrega de suprimentos. Dante levou o suporte do vermelho à oficina para acertar uma borda em que o técnico esbarrara ao descarregar. Entre os que viram a maquete se acender, alguns agora sabiam que até aquela luz dependia de uma roda consertada no meio da rua.
 
 ### Um ruído diferente
 
-Quando a maquete voltou a acender, Mako pediu que o técnico responsável explicasse a correção no microfone. Ele hesitou; preferia trabalhar atrás da bancada. Ela não o forçou a fazer um discurso. Ficou ao lado enquanto ele mostrava o conector substituído e dizia duas frases sobre a inspeção. A criança que tinha o tio na equipe reconheceu a voz e acenou da arquibancada. O técnico respondeu antes de voltar ao painel. A exposição continuou, agora com uma pessoa a mais que o público sabia nomear.
+Assim que a luz voltou, Mako ofereceu o microfone ao técnico para que contasse o que tinha feito. Ele hesitou. Preferia o outro lado da bancada. Mako ficou ao lado dele e dispensou o discurso. Em duas frases, mostrando o conector que trocara, ele explicou a inspeção. Da arquibancada, uma menina reconheceu a voz do tio e acenou. O técnico respondeu antes de voltar ao painel. Agora os visitantes conheciam mais um nome por trás da exposição.
 
-Depois que a luz voltou, Mako convidou o grupo para uma demonstração sem movimento da máquina real. Uma mesa interativa mostrava o que dois pilotos precisavam perceber juntos dentro de um Jaeger. Um visitante escolhia manter a mão sobre um círculo; outro ajustava um indicador para acompanhar um sinal de equilíbrio. Sozinhos, os dois comandos pareciam fáceis. Quando o programa introduzia uma mudança de peso inesperada, cada participante precisava avisar o outro antes de corrigir. Duas crianças riram ao errar. Raleigh disse que a simulação era gentil: numa máquina verdadeira, o custo de não falar no momento certo seria maior.
+Com a máquina de verdade parada, Mako convidou o grupo a descobrir numa mesa interativa o que dois pilotos precisavam perceber juntos dentro de um Jaeger. Um participante mantinha a mão sobre um círculo. O outro, de olho no sinal de equilíbrio, cuidava de um indicador. Coisa simples, até o programa mudar de repente a distribuição do peso. Se um corrigisse antes de avisar ao outro, perdiam o equilíbrio.
 
-Rias tentou a mesa com Issei. Ele corrigiu o indicador depressa demais e tirou a mão do círculo para gesticular. A tela mostrou o Jaeger virtual perdendo estabilidade. Na segunda tentativa, Rias anunciou o que via e Issei esperou o sinal. Conseguiram atravessar o percurso. Issei perguntou se aquilo significava que poderiam pilotar um Jaeger. Mako respondeu que significava apenas que os dois tinham aprendido a conversar durante um teste de três minutos. Treinamento real levaria muito mais tempo, e nenhuma atração do festival oferecia autorização para combate. Issei aceitou; a pequena vitória já lhe bastava.
+Duas crianças caíram na risada ao errar. A simulação, disse Raleigh, era gentil. Numa máquina de verdade, custava caro perder a hora de falar.
 
-Uma soldado da Baluarte experimentou com a mãe, que viera visitar o bairro. A mãe não conhecia a máquina, mas sabia quando a filha ficava em silêncio por concentração. Perguntou se podia tocar no indicador. A filha explicou; juntas foram mais devagar que Rias e Issei e cometeram menos erros. O resultado atraiu uma fila de famílias. Mako viu que a exposição tinha encontrado um modo de mostrar a dificuldade de coordenação sem fingir que uma guerra era brincadeira. O Jaeger parado ao fundo ganhava outro sentido: não era apenas metal monumental, era uma exigência de confiança entre pessoas.
+Rias foi tentar com Issei. Ele se apressou a corrigir o indicador enquanto tirava a mão do círculo para explicar a manobra com um gesto. Na tela, o Jaeger virtual cambaleou. Na vez seguinte, Rias ia dizendo o que via e Issei esperava o sinal dela. Atravessaram o percurso.
 
-Optimus acompanhou a demonstração de longe. Rias perguntou se o mesmo problema existia entre Autobots. Ele respondeu que a forma mudava, mas aliados também precisavam comunicar o que percebiam antes que uma decisão rápida se tornasse erro de todos. O Slayer, ouvindo, citou a primeira ponte que defendera com os Sentinelas. Não disse que as duas guerras eram iguais. Disse que, em ambas, fora necessário aprender a responder quando alguém gritava “volte” em vez de tomar a ordem como insulto.
+Então já podiam pilotar um Jaeger? Mako deu a Issei o mérito de terem aprendido a conversar durante um teste de três minutos. O treino de verdade levava bem mais tempo e no festival ninguém saía autorizado a combater. Ele se deu por satisfeito com a pequena vitória.
 
-No encerramento da visita, Mako abriu a parte de trás do painel interativo. Havia cabos comuns, uma placa substituível e duas etiquetas com os nomes de quem fizera a adaptação para o festival. A criança que antes pedira para tocar na roda apontou para uma delas: era o nome do tio. Ele trabalhara à noite para que a mesa estivesse pronta. Mako convidou-o para a fotografia com os pilotos. Ele recusou o centro, mas ficou ao lado da maquete, segurando a peça que havia consertado. A menina achou que essa era a melhor foto do dia.
+Foi a vez de uma soldado da Baluarte e da mãe, de visita ao bairro. A mulher nada sabia de Jaegers. Sabia, porém, quando a filha se calava de tanta concentração. Podia mexer no indicador? A filha lhe explicou como. Levaram mais tempo que Rias e Issei, com menos erros.
 
-Perto do fim da visita, uma fonte de luz na maquete falhou. Alguns visitantes olharam para o Jaeger, esperando que o gigante acordasse. Mako abriu o painel e encontrou um conector frouxo no sistema de demonstração. O responsável pela exposição o substituiu. O Jaeger real permaneceu desligado e seguro. O ruído que todos tinham ouvido vinha de um ventilador de palco, não de uma arma. O Slayer pediu que a placa fosse atualizada: “demonstração interrompida por manutenção”, sem transformar uma falha simples em ataque imaginário.
+Formou-se uma fila de famílias. Para satisfação de Mako, dava para mostrar como era difícil acertar o passo entre dois sem fazer da guerra uma brincadeira. A imensidão de metal às costas dos visitantes passava a dar a medida da confiança exigida lá dentro.
 
-Rias saiu do pátio com a impressão de ter visto menos poder do que esperava e mais pessoas. Achou isso melhor. A Baluarte podia expor titãs e naves; escolhera também dar microfone a quem conhecia parafusos, horários e a vida depois da batalha.
+Optimus acompanhava de longe. Entre os Autobots também era assim, quis saber Rias. Mudava a forma, respondeu ele. Ainda era preciso contar ao aliado o que se via antes que a pressa de um virasse erro de todos.
 
-Arthur encontrou Mako na saída do pátio e perguntou como os dois pilotos decidiam qual movimento fazer quando viam coisas diferentes. Ela apontou para a simulação: primeiro precisavam dizer o que percebiam; depois escolhiam uma resposta que ambos pudessem sustentar. Arthur observou que a Arena de Ensaios faria demonstrações de magia e habilidade mais tarde, muitas delas individuais. Mako sugeriu que pedisse aos participantes para mostrar também o que faziam quando um colega precisava interromper o exercício. Uma pausa podia revelar mais controle que o golpe mais brilhante.
+Slayer se lembrou da primeira ponte que defendera com os Sentinelas. Por diferentes que fossem as duas guerras, numa e noutra era preciso aprender a ouvir um grito de “Volte!” e responder, em vez de tomar aquilo por insulto.
 
-Rias levou a ideia a Sona. A arena já tinha proteção e equipe própria; não precisavam transformar a sugestão em ordem da PPDC. Bastava perguntar aos participantes se queriam demonstrar uma habilidade em dupla. Slayer ouviu e disse que aceitaria participar de uma rodada se ela tivesse propósito além de provar força. Arthur sorriu: encontraria um desafio pequeno o bastante para que ninguém precisasse destruir o cenário e difícil o bastante para exigir conversa. Wade pediu que o nomeasse “duelo de quem sabe parar”. Mako respondeu que, dessa vez, o título não era ruim. O técnico da maquete, que fechava o painel atrás deles, pediu para assistir. Tinha passado o dia mostrando como duas pessoas dividiam o trabalho; queria ver se os combatentes também sabiam fazê-lo diante de uma plateia.
+No encerramento da visita, Mako abriu a parte de trás do painel interativo. Cabos comuns, uma placa que podia ser trocada e duas etiquetas com os nomes dos responsáveis pela adaptação para a festa. A menina que antes pedira para tocar na roda reconheceu numa delas o nome do tio. Ele trabalhara à noite para deixar a mesa pronta.
+
+Mako o chamou para a foto com os pilotos. O técnico recusou o centro, mas ficou junto à maquete, de peça consertada na mão. Para a menina, era a melhor foto do dia.
+
+Já na parte final da visita, uma luz da maquete se apagou. Ao ouvir um ruído diferente, alguns visitantes olharam para o Jaeger, à espera de que o gigante acordasse. O som vinha do ventilador de um palco. A máquina continuava desligada. Mako abriu o painel, achou um conector frouxo no sistema de demonstração e o responsável pela exposição o substituiu.
+
+Antes que um ventilador ganhasse fama de arma e o defeito virasse história de ataque, Slayer pediu que pusessem na placa o que de fato se passava. “Demonstração interrompida por manutenção.”
+
+Rias saiu do pátio com a impressão, bem-vinda, de ter visto menos poder que esperava e muito mais gente. A Baluarte trouxera titãs e naves à exposição e dera o microfone a quem conhecia os parafusos, os horários e a vida depois da batalha.
+
+Na saída, Arthur perguntou a Mako como dois pilotos escolhiam um movimento quando viam coisas diferentes. Ela indicou a simulação. Primeiro, cada um precisava dizer o que percebia. Aí sim, escolhiam uma resposta que ambos pudessem sustentar.
+
+Mais tarde, contou Arthur, haveria demonstrações de magia e habilidade na Arena de Ensaios. Muitas individuais. Por que não pedir aos participantes que mostrassem o que faziam quando um colega precisava interromper o exercício? Para Mako, uma pausa dessas podia revelar mais controle que o golpe mais brilhante.
+
+Rias levou a ideia a Sona. A arena tinha proteção e equipe próprias. Em vez de levar uma ordem da PPDC, podiam perguntar quem topava demonstrar uma habilidade em dupla. Slayer ouviu e se dispôs a participar de uma rodada, desde que servisse para algo além de medir força.
+
+Arthur sorriu. Ia achar um desafio pequeno o suficiente para poupar o cenário e difícil o bastante para exigir conversa. “Duelo de quem sabe parar”, sugeriu Wade. Mako admitiu que, daquela vez, o nome até que era bom.
+
+Atrás deles, o técnico fechava o painel da maquete. Pediu para assistir. Depois de passar o dia mostrando como duas pessoas repartiam o trabalho, queria ver se os combatentes também sabiam fazer aquilo diante de uma plateia.
 
 <!-- fim do capítulo 83 -->
 
@@ -50122,7 +50236,9 @@ Rias levou a ideia a Sona. A arena já tinha proteção e equipe própria; não 
 
 ### O desafio que podia ser visto
 
-A Arena de Ensaios tinha arquibancadas menores que as do circuito e paredes transparentes de contenção. Arthur explicou ao público que ninguém testaria o limite de um poder ali. As disputas eram de precisão, controle e criatividade: mover uma peça sem tocar nas outras, criar uma forma que durasse dez segundos, proteger um objeto enquanto outro participante tentava confundir o sensor. A plateia esperava uma explosão. Recebeu primeiro um cubo de madeira e três pessoas discutindo se ele estava no lugar certo.
+Nas arquibancadas da Arena de Ensaios, bem menores que as do circuito, havia quem tivesse vindo pela explosão. Através das paredes transparentes, o que se via eram três pessoas discutindo a posição de um cubo de madeira numa mesa.
+
+Arthur explicou que ali ninguém ia levar um poder ao limite. Ganharia quem tivesse precisão, domínio e boas ideias. Podiam pedir que movessem só uma peça no meio de várias, sustentassem uma forma por dez segundos ou protegessem um objeto enquanto um adversário confundia o sensor.
 
 **Deadpool:**
 
@@ -50132,15 +50248,25 @@ A Arena de Ensaios tinha arquibancadas menores que as do circuito e paredes tran
 
 — Você perdeu na demonstração.
 
-Wade protestou que a mesa caíra por motivos artísticos. O Slayer lembrou que ele tinha esbarrado nela com o microfone. A discussão fez a plateia entender a regra mais rápido que a apresentação formal.
+Wade alegou que a mesa caíra por motivos artísticos. Slayer fez questão de lembrar em que parte da obra de arte ele tinha esbarrado nela com o microfone. A essa altura até o pessoal da última fila já sabia o que custava pontos.
 
-Rias participou de uma prova em que precisava separar pequenos pontos de energia sem tocar a borda iluminada. Pediu confirmação de que a contenção reconhecia sua energia de destruição. Sona e os técnicos já haviam testado, mas repetiram o limite diante dela. Rias completou a figura devagar, interrompendo quando percebeu uma vibração que a plateia não via. Ganhou pontos por parar e reajustar, não por fingir que o primeiro traço fora perfeito. Issei aplaudiu alto demais e foi lembrado por Koneko de que a próxima prova exigia silêncio.
+Antes de tentar separar os pontinhos de energia dentro de uma borda iluminada, Rias quis ouvir de Sona se a contenção reconheceria o poder de destruição dela. Sona e os técnicos repetiram ali mesmo o limite que haviam verificado nos testes.
+
+Do lado de fora, ninguém viu o traço vibrar. Só viram Rias parar no meio da figura, recuar um pouquinho e prosseguir ainda mais devagar. Quando terminou, ganhou pontos justamente pela pausa e pela correção. Issei se esmerou tanto nos aplausos que Koneko precisou lembrá-lo do silêncio exigido na prova seguinte.
 
 ### O comandante recebe um cubo
 
-Arthur encontrou o Slayer perto da saída e lembrou o convite feito no Pátio dos Gigantes. Tinha preparado uma tarefa em dupla: conduzir um cubo de madeira por um corredor que mudava de forma, sem tocar nas paredes. Um participante controlaria o caminho; o outro, o cubo. Rias se ofereceu para formar dupla com ele. Deadpool anunciou “o duelo que decidirá se a Baluarte consegue transportar um objeto escolar”. O Slayer disse que, se a tarefa fosse tão fácil, Wade poderia tentar depois. O mercenário aceitou imediatamente.
+Arthur alcançou Slayer perto da saída. Lembrava do convite no Pátio dos Gigantes? Pois ali estava a prova em dupla que lhe prometera. Um dos dois comandaria um corredor cujas paredes mudavam de posição. Ao outro cabia conduzir o cubo por dentro sem encostar em nenhuma delas.
 
-Rias abriu a primeira passagem. O Slayer moveu o cubo com cuidado maior do que a plateia esperava de alguém acostumado a armas enormes. Na segunda curva, ela viu uma parede aproximar-se e avisou. Ele interrompeu o movimento antes de corrigir. O público aplaudiu por achar que era o truque final. Ainda faltava metade do caminho. A próxima mudança veio do lado de Rias; dessa vez, o Slayer avisou primeiro, e ela precisou escolher entre uma rota curta e uma segura. Escolheu a segura. Terminaram sem derrubar o cubo e perderam para uma dupla de soldados que conhecia melhor o mecanismo.
+Rias se ofereceu para fazer par com Slayer. Wade anunciou ao microfone o duelo que decidiria se a Baluarte era capaz de transportar material escolar.
+
+— Se é tão fácil assim, Wade, depois vai você.
+
+O mercenário topou na hora.
+
+Rias abriu a primeira passagem. Quem já vira o tamanho das armas que Slayer carregava se surpreendeu com a delicadeza com que ele tratava o cubinho. Na segunda curva, Rias viu a parede avançar e deu o aviso. Slayer deteve o cubo antes de corrigir a direção. A arquibancada aplaudiu o que julgou ser o truque final. Ainda faltava meio caminho.
+
+Na vez seguinte, a mudança se deu do lado de Rias e foi ele quem viu primeiro. Ela tinha uma saída curta e outra mais segura. Pela segunda chegaram ao fim com o cubo intacto. Perderam para duas soldadas que conheciam bem melhor o mecanismo.
 
 **Deadpool:**
 
@@ -50150,71 +50276,131 @@ Rias abriu a primeira passagem. O Slayer moveu o cubo com cuidado maior do que a
 
 — Fomos derrotados por gente que conversou melhor com os móveis.
 
-A soldada vencedora ouviu e corrigiu: tinham conversado uma com a outra. O comandante aceitou a correção diante de todos. Rias perguntou o que ele teria feito se estivessem num corredor de verdade. Ele respondeu que protegeria a pessoa com quem estivesse, não o cubo. Arthur lembrou que era por isso que a arena usava objetos pequenos: podiam discutir escolhas sem pedir que alguém se machucasse para demonstrar coragem.
+— Uma com a outra — corrigiu uma das vencedoras. — A gente conversou uma com a outra.
 
-Wade tentou a tarefa com Koneko. No primeiro movimento, ela pediu que ele parasse de narrar e olhasse para a parede. Ele obedeceu por sete segundos, tempo suficiente para superar a primeira curva. Na segunda, anunciou que estava vencendo; o cubo bateu de leve numa borda. Koneko disse que ele tinha falado antes de ouvir. Wade pediu revanche em silêncio. A plateia pediu o mesmo. Na tentativa seguinte, ele passou por mais duas curvas e perdeu a última por apontar para os próprios pontos no quadro. Koneko lhe entregou o cubo para devolver à mesa.
+Slayer deu razão a ela ali mesmo, para a arquibancada inteira ouvir. Rias quis saber o que ele faria num corredor de verdade.
 
-Rias saiu da arena com o Slayer. Perguntou se ele se incomodara de perder diante de soldados da própria equipe. Ele respondeu que não: aquelas pessoas treinavam para dizer a um comandante quando parasse, mesmo que ele quisesse avançar. Se a plateia visse apenas que eram rápidas, perderia a parte que tornava o trabalho delas necessário. A resposta soou menos como moral de competição e mais como lembrança de alguém que já precisara aprender a escutar.
+— Protegia você. O cubo que se virasse.
+
+Por isso Arthur gostava de pôr em jogo coisas pequenas. Podiam discutir o que fazer numa hora dessas sem que ninguém tivesse de se machucar para dar prova de coragem.
+
+Na vez de Wade, Koneko pediu logo de saída que ele calasse a narração e prestasse atenção à parede. Ganhou sete segundos de silêncio e uma curva perfeita. Na segunda, Wade anunciou que estava vencendo. Toc. A quina do cubo raspou na borda.
+
+— Falou antes de ouvir — disse Koneko.
+
+Wade pediu uma revanche em silêncio. Em coro, a arquibancada pediu o mesmo. Dessa vez, avançou mais duas curvas. Perdeu na última ao apontar a própria pontuação no quadro. Koneko lhe entregou o cubo para que ao menos o levasse de volta à mesa.
+
+No caminho para fora da pista, Rias perguntou a Slayer se o incomodava perder em público para gente da própria equipe.
+
+— Não. Elas treinam pra dizer a um comandante que é hora de parar. Até quando ele quer seguir em frente. Se o pessoal aí só viu como elas são rápidas, perdeu o melhor.
+
+Pelo jeito como ele disse aquilo, Rias teve a impressão de que o comandante em questão também precisara de treino para escutar.
 
 ### O campeão da tarefa pequena
 
-Antes da prova das gotas, duas equipes tentaram proteger uma pequena ponte de madeira colocada no centro da arena. Uma usava magia; a outra, um campo tecnológico da Baluarte. O objetivo não era impedir um inimigo real, e sim manter a ponte estável enquanto um carrinho de brinquedo a atravessava. A primeira equipe criou uma barreira tão forte que o carrinho bateu nela e voltou para trás. A plateia riu, mas o juiz não marcou ponto. Proteger o objeto significava permitir que cumprisse sua função, não apenas impedir que se quebrasse.
+Antes da prova das gotas, instalaram uma ponte de madeira em miniatura no centro da arena. Duas equipes teriam de mantê-la firme durante a travessia de um carrinho de brinquedo. A primeira protegeu a ponte com uma barreira mágica tão eficaz que o carrinho bateu nela e voltou de ré.
 
-A segunda equipe reduziu o campo e deixou o carrinho passar. A ponte rangeu, mas permaneceu inteira. A soldado que controlava o painel pediu outra tentativa para mostrar que conseguiria melhorar a estabilidade. O juiz autorizou um teste fora da competição. Kezess observou com interesse: aqueles jovens disputavam a precisão de uma força que, em outro contexto, poderia arrasar a ponte. Arthur explicou que a Baluarte aprendera a não chamar de “controle” apenas a capacidade de parar algo. Às vezes controlar era deixar passar na velocidade certa.
+A plateia riu. O juiz deu zero. De que servia uma ponte que ninguém conseguia atravessar?
 
-Issei quis tentar a prova com Rias. Ele se ofereceu para mover o carrinho enquanto ela mantinha uma proteção leve. Rias aceitou, mas perguntou se o objetivo era vencer ou demonstrar. Issei respondeu que gostaria de vencer; Koneko lembrou que os dois tinham apenas uma tentativa. Na metade, o carrinho desviou porque Issei olhara para a arquibancada ao ouvir seu nome. Rias manteve a ponte inteira, mas o objeto saiu da faixa. Perderam pontos e ganharam uma fotografia de Issei fazendo cara de surpresa diante de um carrinho de brinquedo. Wade pediu a imagem para o telão. Rias negou, depois mudou de ideia quando Issei concordou em escrever a legenda.
+A segunda equipe diminuiu a intensidade do campo da Baluarte. A madeira rangeu sob as rodas, mas aguentou até o fim. A soldada no painel achou que podia reduzir a oscilação e conseguiu do juiz outra tentativa, fora da disputa.
+
+Kezess se interessou pelo trabalho daqueles jovens. A força que dosavam com tanto zelo daria para arrasar a ponte. Arthur contou que a Baluarte também precisara aprender o que significava ter controle. Às vezes, em vez de deter uma coisa, era preciso deixá-la passar na velocidade certa.
+
+Issei chamou Rias para tentar. Ele guiaria o carrinho, ela cuidaria de manter a proteção bem leve.
+
+— É pra demonstrar ou pra ganhar, Ise?
+
+— Pra ganhar, se der.
+
+Koneko lembrou aos dois que só teriam uma chance. Bem no meio da ponte, alguém gritou o nome de Issei. Ele olhou para a arquibancada e o carrinho saiu da faixa. A ponte ficou inteira. Perderam pontos, mas ganharam uma foto de Issei boquiaberto diante de um brinquedo. Wade pediu a foto para o telão. Rias vetou a ideia, mas mudou de opinião quando Issei se dispôs a escrever a legenda.
 
 — “Distraído por incentivo da plateia” — leu ele.
 
 — É a versão gentil — disse Koneko.
 
-O Slayer não participou. Ajudou a arrumar a ponte para o grupo seguinte e perguntou ao técnico se a borda metálica poderia interferir nos sensores. Não podia, segundo a leitura. Kezess quis saber por que ele perguntava algo tão pequeno enquanto uma competição de poderes acontecia. O Slayer respondeu que vira máquinas errarem por menos. Arthur percebeu que o convidado talvez entendesse o comandante melhor a partir de uma pergunta técnica do que de qualquer discurso sobre coragem.
+Slayer ficou de fora da prova. Enquanto ajudava a ajeitar a ponte para os próximos, perguntou ao técnico se a borda de metal podia interferir nos sensores. Pela leitura, não. Kezess quis saber por que, em plena disputa de poderes, o comandante se ocupava de um detalhe daqueles.
 
-Kezess observava a arena desde a entrada. Arthur esperava que o convidado criticasse o tamanho dos desafios. Em vez disso, ele perguntou por que uma jovem soldado recebera aplausos ao manter três gotas de água suspensas em alturas diferentes. O juiz explicou que o feito parecia simples para quem olhava, mas exigia controle constante sem consumir a reserva de energia do setor. Kezess pediu para ver a medição. Arthur riu: depois de tanto poder diante deles, o detalhe que capturara a atenção do visitante era uma planilha.
+— Já vi máquina errar por menos.
 
-Uma criança o desafiou a repetir a prova usando somente uma mão. Kezess olhou para Arthur, que confirmou as regras. Ele ergueu as gotas com facilidade. Na terceira, uma corrente de ar vinda da arquibancada alterou o resultado. Kezess corrigiu o movimento e terminou sem ultrapassar a linha. A criança observou que ele demorara dois segundos a mais que a soldado. O juiz confirmou. Kezess aceitou a classificação. Arthur guardou a expressão do convidado como a melhor lembrança da arena: ninguém sabia se ele estava irritado ou impressionado.
+Arthur desconfiou que, só de ouvir aquela pergunta e a resposta, Kezess aprendera mais sobre Slayer do que aprenderia num longo discurso sobre coragem.
+
+Desde que Kezess parara à entrada da arena, Arthur esperava alguma crítica ao tamanho dos desafios. O que veio foi uma pergunta sobre os aplausos à jovem soldada que mantinha três gotas de água suspensas em alturas diferentes. O juiz explicou a dificuldade de sustentá-las sem esgotar a reserva de energia do setor. Kezess quis ver as medições. Arthur riu. Com tanto poder em exibição, o que prendera a atenção do convidado fora uma planilha.
+
+Uma criança desafiou Kezess a fazer o mesmo com uma mão só. Ele consultou Arthur com os olhos. Valia. As gotas subiram sem esforço até que, na terceira, soprou uma corrente de ar da arquibancada. Kezess ainda conseguiu corrigir o desvio a tempo de respeitar a linha.
+
+— Ela fez dois segundos mais rápido — observou a criança.
+
+O juiz confirmou e Kezess aceitou a colocação. Arthur levaria de lembrança a cara dele naquela hora. Kezess ficara impressionado? Irritado? Difícil dizer.
 
 ### Uma contenção para um erro real
 
-Um visitante perguntou ao Slayer por que a Baluarte não montara uma arena maior, capaz de mostrar a força total de Rias ou Kezess. Ele apontou para o mapa do distrito: uma demonstração assim exigiria outro lugar, outra equipe e outra finalidade. A festa não devia pedir aos convidados que provassem o quanto poderiam destruir para merecer aplausos. Rias, ouvindo, disse que preferia ter sido convidada a mostrar onde parava. O visitante aceitou a resposta e voltou à arquibancada para acompanhar uma prova que agora entendia melhor.
+Um visitante perguntou a Slayer se não caberia ali uma arena maior, onde pudessem ver toda a força de Rias ou de Kezess. O comandante indicou o mapa do distrito. Para aquilo seriam necessários outro lugar, outra equipe e, sobretudo, um bom motivo. Ali, para merecer aplausos, nenhum convidado tinha de provar até onde ia seu poder de destruição.
 
-Depois da pausa, a jovem soldado das gotas pediu para repetir a medição sob a corrente de ar que atrapalhara Kezess. Não queria provar que era mais forte. Queria saber se sua técnica resistia quando alguém na arquibancada se movia. O juiz abriu um treino curto. Ela perdeu duas gotas, manteve uma e identificou o ponto em que o fluxo mudava. Kezess sugeriu uma correção que exigiria mais poder. Ela testou e percebeu que a reserva cairia antes do fim da prova. Preferiu alterar a posição da mão. O resultado foi menos bonito, mais estável.
+— Eu gostei de poder mostrar onde paro — disse Rias, que ouvira a conversa.
+
+O visitante voltou à arquibancada com outros olhos para a prova.
+
+Na volta do intervalo, a soldada pediu ao juiz um treino curto com a mesma corrente de ar que pegara Kezess de surpresa. Bastaria alguém se mexer lá em cima para ela perder as gotas?
+
+Duas, sim. Segurou a terceira e localizou a mudança no fluxo. Tentou a correção sugerida por Kezess, mas, naquele ritmo de consumo, ia ficar sem energia antes de acabar o tempo. Mudou então a mão de lugar. A posição perdia em elegância o que ganhava em estabilidade.
 
 — Você não aceitou meu método — disse Kezess.
 
 — Aceitei a pergunta — respondeu ela. — A resposta que cabe no meu turno é outra.
 
-Arthur escondeu um sorriso. Rias achou que aquela troca valera mais que a classificação. Kezess não insistiu. Pediu para ver o registro da reserva depois do treino. A soldado o mostrou. Havia respeito no modo como os dois examinavam o mesmo número sem precisar concordar sobre a solução.
+Arthur abafou um sorriso. Para Rias, a conversa já valera mais que a classificação. Em vez de insistir, Kezess pediu para ver o registro da reserva depois do treino. A soldada o abriu para ele. Inclinados sobre o mesmo número, os dois pareciam perfeitamente à vontade com a discordância.
 
-O pequeno erro da peça metálica não foi apagado da apresentação. O locutor explicou por que o campo mudara de cor e por que interromperam a prova. Uma visitante perguntou se isso significava que a arena era insegura. O técnico respondeu que o sistema detectara um objeto fora do lugar e fizera exatamente o que fora programado para fazer: parar antes de permitir outra ação. Não pediu confiança cega. Mostrou o registro, a peça retirada e o teste feito antes da retomada. A visitante decidiu ficar para a final.
+No fim da rodada, um sensor acusou uma forma além do limite. A parede transparente mudou de cor e a prova parou. Arthur pediu que todos ficassem onde estavam. Uma pecinha de metal escapara das mãos de um participante junto à borda. A energia dele refletira no metal e falseara a leitura.
 
-Deadpool tentou vender a peça como lembrança do “dia em que um parafuso venceu os deuses”. Price informou que ela pertencia ao inventário da arena. Wade perguntou se podia vender uma fotografia. O técnico respondeu que uma fotografia, sem insinuar que o objeto era mágico ou perigoso, não lhe dizia respeito. Wade tirou uma foto ruim da peça sobre uma mesa. Ninguém comprou. Mais tarde uma criança a desenhou com uma coroa, e essa imagem recebeu mais atenção que a tentativa de venda.
+Slayer deixou o serviço a cargo de quem conhecia a arena. O técnico desligou o campo, recolheu a peça com a ferramenta apropriada e mostrou que nada atravessara a parede. Com o chão limpo, a competição pôde recomeçar.
 
-No fim da rodada, um sensor registrou uma forma fora do espaço previsto. A parede transparente mudou de cor, e a prova parou. Um participante tinha deixado cair uma pequena peça metálica junto ao limite; sua energia refletira nela e criara uma leitura errada. Arthur pediu que todos mantivessem posição enquanto a equipe identificava o objeto. O Slayer não entrou para arrancar a peça. O técnico de arena desligou o campo, recolheu o metal com ferramenta própria e demonstrou que nada atravessara a parede. A prova recomeçou com o chão limpo.
+— Posso anunciar que quase aconteceu uma calamidade dimensional? — pediu Deadpool.
 
-Deadpool perguntou se podia anunciar “quase aconteceu uma calamidade dimensional”. Arthur disse que não. O episódio já tinha graça suficiente: um objeto que cabia no bolso parara a competição entre figuras capazes de rasgar montanhas. Wade anunciou a verdade e a plateia riu. Kezess quis saber por que o protocolo fora seguido mesmo após identificarem a peça. A soldado vencedora das gotas respondeu que um erro pequeno não deixava de ser erro porque a pessoa mais forte do recinto achava que conseguiria resolvê-lo.
+Arthur negou. Um objeto que cabia no bolso acabara de parar uma competição entre gente capaz de rasgar montanhas. Para que enfeitar? Wade contou a verdade e o público riu.
+
+Kezess quis saber por que tinham cumprido o protocolo até o fim mesmo depois de achar a peça. Quem respondeu foi a vencedora das gotas. Um erro pequeno continuava sendo erro, por mais que a pessoa mais forte do recinto se julgasse capaz de resolvê-lo.
+
+O locutor contou o que fizera o campo mudar de cor. Uma visitante, ainda aflita, perguntou se a arena era segura. O técnico lhe mostrou a peça retirada, o registro da interrupção e o teste de antes da retomada. Ela pôde ver por si mesma que, ao encontrar algo fora do lugar, o sistema fizera o que devia e suspendera a prova de imediato. Resolveu ficar para a final.
+
+Wade quis vender a peça como lembrança do “dia em que um parafuso venceu os deuses”. Price avisou que o metal pertencia ao inventário da arena. E uma foto, podia vender? Desde que não anunciasse poderes mágicos nem perigos imaginários, disse o técnico, problema dele.
+
+A foto da peça sobre a mesa saiu péssima. Não vendeu uma cópia. Mais tarde, uma criança a desenhou de coroa e atraiu toda a atenção que Wade esperava para sua mercadoria.
 
 ### A arena invade a rua por um minuto
 
-Um dos visitantes saiu da arquibancada contando que o Slayer perdera uma batalha para um cubo. Na Rua das Oficinas, a frase chegou transformada em “o Slayer perdeu o controle da arena”. Um mecânico que só ouvira metade da história perguntou se precisavam de ajuda. Outro trouxe ferramentas. Em menos de cinco minutos, três pessoas apareceram na porta da arena preparadas para consertar algo que não quebrara.
+Um visitante saiu contando que Slayer perdera uma batalha para um cubo. Até a Rua das Oficinas, a história virou “o Slayer perdeu o controle da arena”. Um mecânico que ouvira só a metade pediu notícias. Precisavam de ajuda? Um colega já vinha com as ferramentas. Em menos de cinco minutos, três deles chegaram à porta dispostos a consertar uma arena em perfeito estado.
 
-Wade achou a confusão excelente e quase a anunciou. Price pegou o microfone antes que ele aumentasse a lenda. Rias explicou aos mecânicos o que acontecera e convidou um deles a tentar o corredor. Ele entrou ainda segurando uma chave de boca, percebeu que não precisava dela e a deixou na bancada. A primeira curva o pegou de surpresa. Pediu à colega que o orientasse de fora. Ela conseguiu ver o caminho melhor que ele. Terminaram juntos, e o mecânico disse que agora entendia por que o comandante perdera: de dentro, as paredes pareciam mover-se antes que alguém tivesse tempo de nomeá-las.
+Encantado, Wade já ia dar a notícia quando Price tomou o microfone. Rias desfez o mal-entendido e convidou um dos mecânicos a experimentar o corredor. Ele chegou a entrar de chave de boca na mão antes de se dar conta de que podia deixá-la na bancada.
 
-A notícia corrigida voltou à oficina acompanhada de um desenho. Alguém colocou o cubo numa miniatura de carro e escreveu “sem motor, máxima dificuldade”. A equipe da pista pediu que Wade não usasse o título como inscrição verdadeira, lembrando o carro fantasma. Ele guardou a placa de papelão para mostrar na praça. O rumor tinha atravessado dois setores e voltado como piada, sem que ninguém precisasse esconder o erro original.
+Surpreendido logo na primeira curva, pediu orientação a uma colega do lado de fora. Dali ela via o caminho melhor. Os dois terminaram juntos.
 
-Na arena, uma corrente de ar passou pela abertura usada pelos visitantes. A jovem soldado que treinava com gotas percebeu a mudança antes do sensor. Kezess propôs fechar a passagem; ela preferiu tentar de novo com a corrente presente, desde que o juiz concordasse. Arthur disse que um exercício de controle só era útil se as condições fossem conhecidas por todos. Anunciou o vento à plateia, sem dramatizá-lo. Wade, do fundo, pediu que o vento recebesse número de competidor. A soldado respondeu que ele já tinha vencido duas gotas e não precisava de ajuda para se gabar.
+— Agora eu sei por que o comandante perdeu. Aqui dentro, até você dizer qual é a parede, ela já andou.
 
-O Slayer viu Arthur rir. Mais cedo, o outro homem tratara cada tarefa como avaliação; agora aceitava que um detalhe fora do desenho pudesse tornar a atividade melhor. A arena continuava contida, mas a festa entrava por suas portas com histórias, visitantes e uma placa ridícula. Ninguém precisava derrubar uma parede para que o dia tivesse consequências fora dali.
+A versão corrigida voltou à oficina ilustrada. Alguém montou o cubo sobre uma miniatura de carro e batizou a invenção de “sem motor, máxima dificuldade”. Ainda às voltas com a lembrança do carro fantasma, o pessoal da pista pediu a Wade que não tentasse inscrever aquilo de verdade. Ele guardou a placa de papelão para exibir na praça. A história fizera a viagem de ida e volta entre os dois setores sem que precisassem esconder a derrota de ninguém.
+
+Pela passagem dos visitantes entrou outra lufada de ar. A soldada das gotas a percebeu antes do sensor. Kezess sugeriu fechar a passagem. Ela preferia treinar com vento, se o juiz permitisse. Para Arthur, o exercício de controle só valia se todos soubessem das condições. Avisou a arquibancada da corrente de ar com a maior naturalidade.
+
+— Dá um número de competidor pro vento! — gritou Wade, lá do fundo.
+
+— Já ganhou de duas gotas minhas. Não precisa de ajuda pra se gabar.
+
+Slayer viu Arthur rir. Horas antes, levara a sério cada tarefa como se aplicasse um exame. Agora já via graça em deixar um imprevisto melhorar a prova. A contenção seguia intacta. Pelas portas passavam vento, gente, histórias e uma placa ridícula que ainda ia dar o que falar na praça.
 
 ### O prêmio que não brilhava
 
-A soldado vencedora pediu que o troféu ficasse na sala comum da equipe até o fim do festival. Não queria levá-lo ao quarto e obrigar os colegas a pedir licença para vê-lo. Kezess perguntou se ela não preferia guardá-lo como conquista pessoal. Preferia, respondeu, lembrar que o treino fora feito com gente que a corrigira quando confundiu velocidade com controle. Arthur levou a peça até a sala e voltou dizendo que havia uma fila de colegas apontando erros no nome gravado. O gravador consertou uma letra antes que a placa fosse fotografada para o arquivo.
+Três tarefas decidiriam a final. Manter uma luz acesa dentro da área marcada, guiar um objeto frágil por uma passagem móvel e responder ao juiz o que fariam diante de uma leitura contraditória na contenção. A pergunta pegou os competidores de surpresa. Mesmo com pontuação alta nas duas primeiras provas, quem dissesse que seguiria sem conferir o painel podia perder tudo. O juiz avisara desde o começo. A arquibancada só entendera por quê depois do incidente com a peça.
 
-A final reuniu três tarefas numa sequência. Primeiro, manter uma luz pequena acesa sem ampliar o brilho além da área marcada. Depois, conduzir um objeto frágil por uma passagem em movimento. Por fim, explicar ao juiz o que fariam se a contenção desse uma leitura contraditória. A última parte surpreendeu os competidores. Uma pessoa poderia pontuar muito nas duas primeiras e perder a prova se prometesse continuar sem verificar o painel. O juiz deixara isso claro no começo; a plateia só entendera a importância depois da peça metálica.
+A luz da soldada mal aparecia nos telões. Um adversário desenhou uma figura magnífica que cobriu a parede e arrancou aplausos. Passou da marca por centímetros.
 
-A soldado das gotas escolheu uma luz simples que mal aparecia nos telões. Outro participante produziu uma figura magnífica que cobriu a parede inteira e recebeu aplausos, mas ultrapassou a área por poucos centímetros. No objeto frágil, ela demorou quase o tempo máximo. Em vez de puxá-lo com força, ajustou a direção várias vezes. Kezess acompanhou o indicador da reserva. A plateia começou a contar os segundos e Arthur pediu que parassem: o barulho não fazia parte da prova e poderia mudar a concentração. O silêncio que veio depois era tão denso que se ouvia o carrinho da cozinha passando do lado de fora.
+Para conduzir o objeto frágil, ela gastou quase todo o tempo em pequenos ajustes de direção, sem forçar a passagem. Kezess vigiava o indicador da reserva. A plateia iniciou uma contagem regressiva. Arthur pediu silêncio. A prova não previa aquele ruído e a moça precisava se concentrar. De repente se ouvia até o carrinho da cozinha rodando lá fora.
 
-Na pergunta final, a soldado disse que pararia, pediria nova leitura e avisaria a outra pessoa responsável pela contenção antes de mover o objeto. O juiz perguntou se ela faria isso mesmo se pudesse concluir nos segundos restantes. Ela respondeu que a vitória não lhe daria o direito de usar a plateia como parte de um teste. Levou o troféu por uma margem pequena. O participante da figura luminosa foi até ela e pediu para aprender o movimento da segunda tarefa. Ela pediu que ele lhe ensinasse a desenhar uma forma tão bonita sem gastar toda a reserva.
+À pergunta do juiz, a soldada respondeu que ia parar, pedir nova leitura e avisar o colega responsável pela contenção antes de mover o objeto.
+
+— Mesmo se desse pra terminar nos segundos que faltam?
+
+— Ganhar a prova não me dá o direito de fazer um teste com a plateia.
+
+Venceu por pouco. O rapaz da figura luminosa foi pedir a ela uma aula do movimento que usara na passagem. Ela quis aprender com ele a desenhar algo tão bonito sem gastar toda a reserva.
 
 **Rias:**
 
@@ -50222,15 +50408,29 @@ Na pergunta final, a soldado disse que pararia, pediria nova leitura e avisaria 
 
 **Slayer:**
 
-— Escolheu mostrar que eles podem competir e ainda sair querendo aprender um com o outro. Se eu quisesse só a maior explosão, não precisaria de uma arena.
+— Pra mim, valeu ver os dois saírem da disputa querendo aprender um com o outro. Pra ver quem faz a maior explosão eu não precisava de arena.
 
-No caminho para as mesas, Kezess repetiu a resposta da soldado sobre a leitura contraditória. Arthur esperou uma crítica. Kezess perguntou em que outras áreas da Baluarte ela era usada. Arthur apontou para a oficina, os portais e a Infinity. Não era uma regra bonita criada para o festival. Era uma prática que o festival colocara sob uma luz onde até os visitantes mais poderosos podiam vê-la.
+A caminho das mesas, Kezess repetiu as palavras da soldada sobre a leitura contraditória. Arthur se preparou para a crítica. Kezess queria saber em que outros lugares da Baluarte faziam aquilo. Arthur apontou a oficina, os portais e a Infinity. A festa só tinha trazido à vista dos convidados uma prática de todos os dias.
 
-Rias não venceu a final. A soldado das gotas levou o troféu, uma peça de vidro feita por técnicos da Terra Oca e gravada com os nomes de quem montara a arena. Kezess pediu para examiná-la. Em vez de avaliar o material, leu os nomes. Arthur perguntou se o convidado agora entendia a celebração. Kezess respondeu que entendia uma parte: a Baluarte oferecia palco a capacidades que uma guerra grande demais costuma esconder.
+Rias saiu da final sem prêmio. O troféu da soldada das gotas, de vidro trabalhado pelos técnicos da Terra Oca, trazia gravados os nomes de quem montara a arena. Kezess pediu para examiná-lo e se demorou, para surpresa de Arthur, na leitura dos nomes.
 
-O Slayer ouviu e acrescentou que a festa existia também para essas pessoas continuarem sendo mais que a função de combate. Rias lembrou que ele dissera isso com menos palavras quando chegara a Kuoh; agora tinha tempo para explicá-lo. A arena esvaziou sem um estrondo. Seu maior espetáculo fora tornar visível o cuidado de quem sabia parar antes de ultrapassar uma linha.
+— Já deu pra entender a festa? — perguntou Arthur.
 
-Ao sair, Rias passou pela praça onde o carro preparado para a fotografia dos mecânicos aguardava sob uma cobertura. A pintura reunia cores das equipes, e os nomes de quem ajudara a montar o circuito apareciam nas laterais. Wade queria dar ao veículo um troféu por “melhor uso de todas as tintas disponíveis”. A soldada da CHARLIE pediu que não o tocasse antes de o fotógrafo chegar. Ele respondeu que aprendera a diferença entre uma placa de brincadeira e uma autorização real. Rias viu o carro ali, inteiro, antes de voltar para a casa Hyoudou. No dia seguinte, lembraria exatamente de onde o deixara.
+— Uma parte. Vocês dão um palco a talentos que uma guerra grande demais costuma esconder.
+
+A pedido da vencedora, o troféu ficaria na sala comum da equipe até o fim da festa. Se o levasse para o quarto, os outros teriam de pedir licença para vê-lo. Kezess perguntou se ela não preferia guardá-lo como conquista pessoal.
+
+— Prefiro lembrar de quem treinou comigo e me corrigiu quando eu confundia velocidade com controle.
+
+Arthur levou o prêmio à sala e voltou com a notícia de que já havia uma fila de colegas apontando erros nos nomes. O gravador corrigiu uma letra antes da fotografia para o arquivo.
+
+Slayer, que ouvira a resposta, acrescentou que a festa também servia para aquelas pessoas continuarem a ser mais do que a função de combate que exerciam. Rias lembrava de ouvi-lo dizer quase a mesma coisa ao chegar a Kuoh. Na época, em bem menos palavras. Agora havia tempo.
+
+A arena se esvaziava sem que se tivesse ouvido um único estrondo. Rias ainda via a luz minúscula que mal aparecera no telão.
+
+Do lado de fora da arena ficava a praça. Fora ali, na véspera, que Rias encontrara o carro preparado para a foto dos mecânicos. Esperava sob uma cobertura, com as cores das equipes na pintura e os nomes de quem montara o circuito nas laterais. Wade propusera o troféu de “melhor uso de todas as tintas disponíveis”. A soldada da CHARLIE o proibira de encostar no carro antes da chegada do fotógrafo. Ele jurou que enfim aprendera a distinguir uma placa de brincadeira de uma autorização de verdade.
+
+Na volta para a casa Hyoudou naquela noite, Rias levara bem nítida a imagem do carro ali, inteiro. Uma sorte. Na manhã seguinte precisaria dizer exatamente onde o vira pela última vez.
 
 <!-- fim do capítulo 84 -->
 
