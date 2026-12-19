@@ -9,8 +9,8 @@ Referências: [#239](https://github.com/Lucas-Belucci-Bellini/Cronicas-da-Baluar
 - Branch: `codex/issue-239-fase-3`.
 - Fase 1 concluída com 30/30 capítulos reescritos e conferidos contra `dea9908`. As revisões de 19–21 mantêm a reescrita do PR #241 e corrigem detalhes de continuidade.
 - Fase 2 concluída: 30/30 (31–60).
-- Fase 3: 4/30 (61–90).
-- Acumulado de 64/90 capítulos reescritos e conferidos.
+- Fase 3: 6/30 (61–90).
+- Acumulado de 66/90 capítulos reescritos e conferidos.
 - Comentários da issue #239 estabelecem ainda fases 3 (61–90), 4 (91–120) e 5 (121–150), a executar em sequência após conclusão das anteriores.
 
 ## Contagens e commits
@@ -83,6 +83,8 @@ Contagem por tokens separados por espaços em branco, incluindo cabeçalhos e id
 | Capítulo 62 — Vinte e sete quarteirões e uma planilha | 3484 | 3602 | Reescrito e conferido | `1db77ce` |
 | Capítulo 63 — A assembleia dos vizinhos | 3389 | 3442 | Reescrito e conferido | `686b17e` |
 | Capítulo 64 — A rua da oficina | 3212 | 3353 | Reescrito e conferido | `686b17e` |
+| Capítulo 65 — Um portal com endereço | 3244 | 3265 | Reescrito e conferido | `2253948` |
+| Capítulo 66 — A rotina da Baluarte | 3418 | 3482 | Reescrito e conferido | `2253948` |
 
 ## Comparação editorial dos capítulos 1–4
 
@@ -219,6 +221,11 @@ Cada original foi lido integralmente antes da substituição. Os nove capítulos
 - **63** — Preservados a escolha da placa, a fiscalização do comando, a rampa, as atas, a ronda, a faixa na chuva, o voto contrário e os uniformes. Os testes substituem recapitulações. O irmão de Marina passa de observador a participante. A referência ao Setor 6 indica o caminho conhecido pela família, sem criar um alojamento civil no distrito militar.
 - **64** — Mantidos o carro azul, o convite sem data, as aulas, a bucha do Vai e Volta, o limite de 40 quilos, as bicicletas, a perua e a recusa de exceções. As repetições sobre segurança dão lugar à diferença entre a primeira volta e o teste com peso. A oficina ganha usos que sobreviverão à exposição.
 
+## Comparação editorial dos capítulos 65–66
+
+- **65** — A visita breve de Sirzechs e Grayfia é retomada pelo registro, sem duplicar a chegada. Preservados os destinos, as responsabilidades, as escolhas do mensageiro e da curandeira, a visita médica, a mensageira, os cartões e a privacidade. O mal-entendido com a luz motiva a revisão dos avisos e o teste sem painéis.
+- **66** — Preservados os turnos, o arroz de Kratos, o relatório, o trabalho de manutenção, os jogos, o treino e as propostas de Wade. O quadro ganha funções em vez de ser inaugurado duas vezes. O papel que Slayer guarda estava preso ao verso. A programação proposta dá lugar a limites de uso e descanso sem impor atrações.
+
 ## Pendências de continuidade
 
 - O arquivo temporário antigo 22–24 não foi adotado automaticamente: tinha compressões e mudanças factuais em relação ao original.
@@ -226,7 +233,7 @@ Cada original foi lido integralmente antes da substituição. Os nove capítulos
 ## Validação
 
 - Numeração 1–150 íntegra e ordenada.
-- Capítulos 1–60 e 65–150 idênticos byte a byte à base da fase 3 `e6802ad`.
+- Capítulos 1–60 e 67–150 idênticos byte a byte à base da fase 3 `e6802ad`.
 - Nenhum outro arco ou arquivo narrativo de equipes alterado neste lote.
 - `git diff --check` passou nos commits narrativos.
 - `npm test --prefix site`: 14/14 após normalizar apenas as quebras de linha da cópia local para o formato LF do Git. A primeira execução com CRLF falhou no extrator do arsenal; o teste da base com LF passou. Não houve correção de código fora do escopo.
@@ -243,4 +250,4 @@ A revisão segue as issues #237 e #239 e o [mapa da #216](PLANO_ISSUE_216_EVENTO
 
 ## Próximo capítulo da fase 3
 
-Retomar pelo Capítulo 65 — Um portal com endereço. Conferir a transição do 90 ao 91 sem alterar o 91.
+Retomar pelo Capítulo 67 — A casa de Issei. Conferir a transição do 90 ao 91 sem alterar o 91.

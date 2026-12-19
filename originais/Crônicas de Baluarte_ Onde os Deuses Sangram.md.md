@@ -192095,13 +192095,13 @@ Na entrada, Wade pendurou o aviso “Nenhuma exceção por carisma”. Slayer de
 
 ### A plataforma do Setor 9
 
-O Setor 9 ficava no limite da área residencial, atrás de um muro baixo e de uma fileira de árvores. Ali, a Baluarte tinha instalado uma plataforma circular para abrir portais. Não era grande o bastante para transportar a Infinity; servia para equipes, suprimentos e visitas autorizadas.
+Filas de árvores e um muro baixo separavam as últimas casas da plataforma circular do Setor 9. Por ali passariam equipes, suprimentos e visitas autorizadas. Quem quisesse ver a Infinity teria de atravessar o portal. A nave, pelo tamanho, ficava do outro lado.
 
-Rias e Sona chegaram com o Slayer e o Shockwave. Issei veio porque queria ver como a passagem funcionava. Price ficou com a equipe de segurança, conferindo o perímetro.
+Rias e Sona acompanharam Slayer e Shockwave até a plataforma. Issei veio matar a curiosidade de ver uma passagem daquelas em funcionamento. Price se juntou ao pessoal da segurança na volta pelo perímetro.
 
 **Shockwave:**
 
-— O portal tem lista de destinos aprovados. Cada abertura é registrada. A entrada não pode ser acionada do outro lado sem autorização daqui.
+— Cada vez que abrimos o portal, fica um registro. Os destinos possíveis constam de uma lista. Mesmo quem está num desses lugares precisa da autorização daqui para abrir a passagem.
 
 **Sona:**
 
@@ -192109,9 +192109,9 @@ Rias e Sona chegaram com o Slayer e o Shockwave. Issei veio porque queria ver co
 
 **Shockwave:**
 
-— Comando, logística e representantes locais. Nenhuma pessoa controla sozinha.
+— O comando divide a responsabilidade com a logística e os representantes locais.
 
-O Slayer confirmou com a cabeça. A Rias examinou o círculo de marcas no chão.
+Slayer confirmou com um aceno. Rias seguiu com os olhos a volta inteira das marcas no piso.
 
 **Rias:**
 
@@ -192139,7 +192139,7 @@ O Slayer confirmou com a cabeça. A Rias examinou o círculo de marcas no chão.
 
 ### Uma demonstração controlada
 
-Shockwave selecionou um destino de teste: um depósito vazio da Baluarte, a algumas centenas de metros. O portal abriu como uma superfície azul, estável e silenciosa. O Price enviou primeiro um drone, esperou confirmação visual e só então autorizou a passagem de uma caixa de suprimentos.
+Para o teste, Shockwave escolheu um depósito vazio da Baluarte a algumas centenas de metros dali. Sobre as marcas surgiu uma superfície azul, tão lisa e silenciosa que parecia sólida. Primeiro passou o drone de Price. Só depois de ver a imagem do depósito o capitão liberou a travessia de uma caixa de suprimentos.
 
 **Issei:**
 
@@ -192151,17 +192151,17 @@ Shockwave selecionou um destino de teste: um depósito vazio da Baluarte, a algu
 
 **Deadpool:**
 
-— Tradução: não pule dentro.
+— Em bom português, nada de pular aí dentro.
 
 **Slayer:**
 
 — Tradução correta.
 
-Deadpool olhou para a plataforma, depois para os outros. Não pulou.
+Wade mediu com os olhos a distância até o azul. Depois contou quantas pessoas o observavam e ficou onde estava.
 
 ### O mapa incompleto
 
-Quando o portal fechou, o Slayer pediu para ver os registros de todas as aberturas planejadas. Havia destinos para a Infinity, a Terra Oca, a base da Baluarte e o Submundo. Um espaço estava marcado como “Infinity — acesso de serviço”, mas as coordenadas ainda não tinham sido autorizadas.
+Assim que o azul se desfez, Slayer pediu a relação completa das passagens previstas. Infinity, Terra Oca, base da Baluarte e Submundo. A nave aparecia de novo, mais abaixo, como “Infinity — acesso de serviço”. Faltava a autorização das coordenadas.
 
 **Sona:**
 
@@ -192175,7 +192175,7 @@ Quando o portal fechou, o Slayer pediu para ver os registros de todas as abertur
 
 — Emergência definida por quem?
 
-Shockwave abriu o registro. O sistema exigia duas confirmações, mas o responsável ainda não tinha sido designado.
+Na ficha que Shockwave abriu havia lugar para duas confirmações e, no campo dos responsáveis, nem um nome.
 
 **Slayer:**
 
@@ -192185,7 +192185,7 @@ Shockwave abriu o registro. O sistema exigia duas confirmações, mas o respons�
 
 — Executando.
 
-A Rias percebeu que o problema dos nove setores não era apenas o tamanho. Era decidir quem tinha direito de usar cada espaço.
+Pela primeira vez, diante daquele espaço em branco, Rias entendeu quanto trabalho ainda teriam com o mapa. Em cada um dos nove setores, alguém precisava decidir quem podia usar o quê.
 
 **Rias:**
 
@@ -192195,7 +192195,7 @@ A Rias percebeu que o problema dos nove setores não era apenas o tamanho. Era d
 
 — Na próxima assembleia.
 
-Deadpool apontou para o círculo agora apagado.
+Deadpool indicou a plataforma apagada.
 
 **Deadpool:**
 
@@ -192209,13 +192209,11 @@ Deadpool apontou para o círculo agora apagado.
 
 — Então vou propor uma churrasqueira maior.
 
-
-
 ### A primeira autorização
 
-Naquela noite, Rias enviou ao Sirzechs um pedido formal de visita pelo portal. Não era urgente. Queria testar o processo completo com alguém conhecido, para que os moradores entendessem as etapas antes de uma chegada maior.
+À noite, Rias decidiu começar por alguém que conheciam bem. Sirzechs já pedira uma visita. Ela mandou ao irmão o convite formal para vir pelo portal. Sem a pressa de uma emergência, os moradores poderiam acompanhar do começo ao fim a chegada de um grupo pequeno.
 
-Shockwave mostrou o pedido no painel. Havia horário, destino, número de visitantes, responsável local e rota de saída. Sirzechs respondeu em poucos minutos, aprovando a janela e enviando a lista de nomes.
+Shockwave pôs o pedido no painel. Conferiram o horário e o destino, quantos viriam, quem os receberia e por onde sairiam. Em poucos minutos, Sirzechs confirmou a hora proposta e mandou os nomes.
 
 **Sona:**
 
@@ -192233,7 +192231,7 @@ Shockwave mostrou o pedido no painel. Havia horário, destino, número de visita
 
 — Autorizado.
 
-O portal abriu apenas quando a plataforma estava vazia e o perímetro confirmado. Sirzechs e Grayfia atravessaram, receberam cartões temporários e seguiram com Rias até o pátio.
+A equipe deu o perímetro por livre e o círculo se iluminou no piso desocupado. Do outro lado apareceram Sirzechs e Grayfia. Receberam cartões temporários e seguiram com Rias para o pátio.
 
 **Sirzechs:**
 
@@ -192245,7 +192243,7 @@ O portal abriu apenas quando a plataforma estava vazia e o perímetro confirmado
 
 ### O visitante pergunta
 
-Grayfia quis saber se a rota podia ser fechada de imediato. Shockwave mostrou o botão manual e o desligamento automático. Sirzechs perguntou quem podia acioná-lo.
+Grayfia quis saber se podiam fechar a passagem de uma hora para outra. Diante da demonstração de Shockwave, que mostrou o botão manual e a opção de desligamento automático, Sirzechs perguntou a quem cabia decidir.
 
 **Shockwave:**
 
@@ -192259,7 +192257,7 @@ Grayfia quis saber se a rota podia ser fechada de imediato. Shockwave mostrou o 
 
 — Não podem abrir nem reabrir. Podem avisar se houver problema.
 
-Sirzechs aprovou a regra. A visita durou pouco, mas serviu para testar cada etapa: abrir, receber, registrar, conduzir e fechar. Quando o portal se apagou, não houve faísca nem susto.
+Sirzechs aprovou a regra. Embora breve, a visita deu aos moradores tempo de acompanhar a abertura, a recepção, o registro e o trajeto dos dois. No fim, a luz se apagou sem uma faísca sequer.
 
 **Issei:**
 
@@ -192273,14 +192271,11 @@ Sirzechs aprovou a regra. A visita durou pouco, mas serviu para testar cada etap
 
 — É esse o objetivo.
 
-Na plataforma, Sona colou o procedimento aprovado na parede. Ao lado, alguém escreveu: “Não entrar sem autorização”. A letra era de Deadpool, mas o aviso estava correto.
-
-
-
+Na parede da plataforma, Sona afixou o texto aprovado. Alguém acrescentou à mão “Não entrar sem autorização”. Issei reconheceu a letra de Wade. Por incrível que parecesse, não havia o que corrigir.
 
 ### A lista de destinos
 
-Sona pediu que os moradores revisassem a lista de destinos do portal. Shockwave explicou cada rota e o nível de autorização necessário. A maioria das pessoas nunca usaria a plataforma, mas queria saber o que acontecia quando alguém chegasse sem aviso.
+Na assembleia, Sona passou a lista de destinos aos moradores. Shockwave explicou que permissão se exigia em cada caso. Mesmo quem não tinha intenção de pôr os pés na plataforma queria saber o que aconteceria se uma pessoa chegasse de surpresa.
 
 **Morador:**
 
@@ -192294,11 +192289,11 @@ Sona pediu que os moradores revisassem a lista de destinos do portal. Shockwave 
 
 — E ninguém entra na casa de vocês sem convite. O portal não abre dentro de residência.
 
-A moradora que havia perguntado sobre privacidade assentiu. Sona adicionou a regra ao procedimento.
+A senhora que trouxera a questão da privacidade fez que sim. Sona acrescentou a garantia ao texto da parede.
 
 ### A visita de teste
 
-Rias organizou uma visita curta do Sirzechs e da Grayfia. O portal abriu para a plataforma vazia, os dois atravessaram e receberam cartões temporários. A equipe conduziu os visitantes ao pátio e anotou a saída quando voltaram ao Submundo.
+Para mostrar como aquilo funcionava, recorreram à visita que Rias organizara para o irmão e Grayfia. Da plataforma livre ao pátio, passando pela entrega dos cartões, tudo constava do registro. A última anotação era da saída dos dois de volta ao Submundo. Rias se lembrou do comentário de Sirzechs durante a visita.
 
 **Sirzechs:**
 
@@ -192312,11 +192307,11 @@ Rias organizou uma visita curta do Sirzechs e da Grayfia. O portal abriu para a 
 
 — E não interrompe uma reunião no meio.
 
-Deadpool sugeriu que a plataforma tivesse tapete vermelho. Shockwave disse que o piso precisava permanecer livre para leitura dos sensores. A proposta foi rejeitada.
+Por pouco a ocasião não ganhara também um tapete vermelho. Shockwave explicara a Wade que os sensores precisavam ler o piso desimpedido. Foi o fim do tapete.
 
 ### Um visitante hesita
 
-Na chegada, um mensageiro do Submundo ficou parado diante do portal. Não tinha atravessado para a Terra antes e não queria continuar. A equipe desligou a abertura e ofereceu uma rota de retorno. Rias conversou com ele até o homem decidir voltar para casa.
+Nem todo visitante chegava a passar. Um mensageiro do Submundo parou à entrada do portal. Seria sua primeira vez na Terra. Ali, diante da travessia, perdeu a vontade de continuar. A equipe suspendeu a passagem e lhe ofereceu um caminho de volta. Rias conversou com ele até que decidiu ir para casa.
 
 **Mensageiro:**
 
@@ -192330,11 +192325,11 @@ Na chegada, um mensageiro do Submundo ficou parado diante do portal. Não tinha 
 
 — Não precisa provar nada para ninguém.
 
-O mensageiro agradeceu. O portal fechou sem que a equipe o pressionasse. A plataforma ficou quieta por alguns minutos.
+O mensageiro agradeceu. A passagem se fechou sem que tentassem fazê-lo mudar de ideia. Por alguns minutos, a plataforma descansou em silêncio.
 
 ### O primeiro registro completo
 
-Shockwave mostrou o relatório aos moradores: horário, destino, nomes, responsável e confirmação do fechamento. A representante assinou ao lado de Sona. O sistema estava pronto para receber visitantes quando o evento começasse.
+Shockwave mostrou aos moradores como ficara o primeiro registro completo. Do horário e destino aos nomes e ao responsável, tudo conferido, inclusive o fechamento. A representante assinou junto de Sona. Quando começasse o evento, já teriam como receber as visitas.
 
 **Deadpool:**
 
@@ -192348,11 +192343,11 @@ Shockwave mostrou o relatório aos moradores: horário, destino, nomes, respons�
 
 — E a música não pode cobrir as instruções.
 
-Deadpool anotou. Pela primeira vez, a lista de ideias dele continha mais regras que exclamações.
+Wade anotou mais essa. Pela primeira vez, o número de regras na lista dele ultrapassou o de pontos de exclamação.
 
 ### Uma falha de comunicação
 
-Na primeira simulação completa, um aviso apareceu no painel de chegada antes que a equipe terminasse de verificar o destino. O portal não abriu, mas dois moradores já tinham visto a mensagem e se aproximaram da plataforma. Shockwave desligou o sistema e pediu que todos aguardassem.
+Na primeira simulação completa para o evento, a equipe ainda conferia o destino e o painel já anunciava uma chegada. Dois moradores se aproximaram do círculo apagado. Shockwave desligou o sistema e pediu um momento.
 
 **Morador:**
 
@@ -192366,7 +192361,7 @@ Na primeira simulação completa, um aviso apareceu no painel de chegada antes q
 
 — Então o aviso está errado.
 
-Em vez de culpar o operador, Sona reuniu a equipe que havia feito o teste. Descobriram que duas etapas diferentes usavam o mesmo sinal luminoso. O painel precisava distinguir “pedido recebido” de “portal aberto”.
+Sona chamou todos que tinham participado do teste para descobrir o que o operador vira. Era a mesma luz para duas coisas tão distintas quanto “pedido recebido” e “portal aberto”.
 
 **Issei:**
 
@@ -192376,23 +192371,23 @@ Em vez de culpar o operador, Sona reuniu a equipe que havia feito o teste. Desco
 
 — Sim. Isso também ajuda quem não reconhece o código de luzes.
 
-Ele reprogramou o painel. No teste seguinte, uma linha informou: “Solicitação em análise”. Só depois da autorização apareceu: “Destino confirmado”. Os moradores acompanharam cada etapa e aprovaram a mudança.
+Shockwave alterou o painel. No teste seguinte, leram “Solicitação em análise”. Só depois do aval apareceu “Destino confirmado”. Os moradores acompanharam a mudança de uma mensagem para outra e aprovaram o resultado.
 
 **Rias:**
 
-— A gente quase recebeu alguém por causa de uma luz.
+— A gente quase saiu pra dar boas-vindas a uma luz.
 
 **Slayer:**
 
-— Ainda bem que o teste aconteceu antes da visita.
+— Melhor descobrir no ensaio que na próxima visita.
 
-O protocolo ganhou uma regra adicional: qualquer mensagem visível ao público precisava explicar com clareza se o portal estava aberto, fechado ou apenas em preparação. Deadpool quis sugerir uma versão com narração dramática. Sona recusou. Ele aceitou a recusa e ofereceu ajuda para traduzir os avisos para os idiomas dos convidados.
+Ficou acertado que qualquer um, ao ler o aviso, deveria saber se o portal estava aberto, fechado ou em preparação. Wade perdeu para Sona a discussão sobre os méritos de uma narração dramática. Ofereceu em troca ajuda para traduzir os avisos para os idiomas dos convidados.
 
 ### A plataforma em horário comum
 
-Durante alguns dias, a plataforma ficou fechada. A equipe convidou os moradores para conhecer o espaço sem a expectativa de uma chegada. Uma criança perguntou se podia desenhar no quadro de avisos. Shockwave verificou que o painel estava desligado e liberou o canto indicado.
+Nos dias seguintes, a equipe aproveitou uma pausa nas travessias para abrir o espaço aos moradores. Uma criança pediu licença para desenhar no quadro de avisos. Shockwave conferiu se o painel estava desligado e cedeu o canto que ela queria.
 
-O desenho mostrava uma casa, um portal e várias pessoas segurando placas com nomes de lugares. Issei reconheceu a própria rua no canto da folha.
+No papel apareceram uma casa, um portal e gente carregando placas com nomes de lugares. No cantinho, Issei descobriu a própria rua.
 
 **Criança:**
 
@@ -192402,11 +192397,11 @@ O desenho mostrava uma casa, um portal e várias pessoas segurando placas com no
 
 — Boa ideia. As setas ficam.
 
-Sona mandou plastificar o desenho e pô-lo ao lado do mapa oficial. A plataforma deixou de parecer apenas um equipamento protegido. Pela primeira vez, os moradores a tratavam como parte do bairro, com instruções que qualquer pessoa podia entender.
+Sona mandou plastificar a folha. Ao lado do mapa oficial, as setas da criança mostravam como chegar em casa a quem jamais tivesse visto um portal.
 
 ### O primeiro convite dos vizinhos
 
-Quando o conselho aprovou a visita de uma equipe médica do Submundo, a representante dos moradores pediu para participar da recepção. Ela queria mostrar a clínica humana e explicar quais espaços eram residenciais.
+Quando o conselho aprovou a visita de uma equipe médica do Submundo, a representante se candidatou a recebê-la. Queria apresentar a clínica humana e mostrar aos visitantes onde começavam as casas de família.
 
 **Rias:**
 
@@ -192416,7 +192411,7 @@ Quando o conselho aprovou a visita de uma equipe médica do Submundo, a represen
 
 — Eu sei. Mas se eles vão ser convidados, quero que conheçam quem mora aqui.
 
-O Slayer assinou o registro ao lado dela. A visita recebeu horário, responsáveis e limite de circulação. Deadpool ficou encarregado da mesa de água, depois que Price retirou de suas mãos a ideia de um arco de fumaça colorida.
+Slayer assinou o registro ao lado dela. Definiram os horários, os acompanhantes e até onde poderiam circular. Price vetou o arco de fumaça colorida que Wade propusera para a recepção e lhe confiou a mesa de água.
 
 **Deadpool:**
 
@@ -192426,14 +192421,13 @@ O Slayer assinou o registro ao lado dela. A visita recebeu horário, responsáve
 
 — A diplomacia está ficando segura.
 
-O portal continuava fechado enquanto preparavam a chegada. Desta vez, ninguém confundiu uma mensagem com uma autorização. O bairro sabia quando a porta entre mundos abriria e quem estaria do outro lado para receber.
-
+Enquanto arrumavam tudo, o círculo permaneceu apagado. Dessa vez, quem consultava o painel sabia exatamente quando a passagem se abriria e quem daria as boas-vindas.
 
 ### A visita de quem nunca cruzou
 
-Alguns dias depois, um grupo pequeno do Submundo recebeu convite para conhecer a clínica humana. Uma das visitantes, uma jovem curandeira, ficou parada diante da plataforma. Não tinha medo do portal, mas sim de não saber como agir entre pessoas que nunca vira.
+Dias depois, na hora da visita à clínica, uma jovem curandeira se deteve à frente do pequeno grupo do Submundo. Do portal ela não tinha medo. Difícil era saber como se comportar no meio de tanta gente desconhecida.
 
-Rias foi até ela sem a pressa dos acompanhantes.
+Rias se aproximou com mais calma que os acompanhantes.
 
 **Rias:**
 
@@ -192451,11 +192445,11 @@ Rias foi até ela sem a pressa dos acompanhantes.
 
 — A gente explica o que puder. Se quiser parar, paramos.
 
-Ela escolheu atravessar. A moradora representante a recebeu do outro lado e mostrou a clínica, traduzindo nomes de instrumentos que não tinham equivalente no Submundo. A visita levou mais tempo que o previsto, mas ninguém tentou apressá-la.
+A curandeira decidiu atravessar. Lá a esperava a representante, que a levou à clínica. Para explicar os nomes de instrumentos sem equivalente no Submundo, as duas precisaram de bem mais tempo que o previsto. Ninguém as apressou.
 
 ### Uma conversa depois da travessia
 
-Na volta, a curandeira pediu para conhecer a oficina também. A mecânica mostrou o carrinho de carga, as ferramentas emprestadas e o carro antigo. A visitante não se interessou pelos motores; quis saber como a comunidade organizava os reparos.
+No caminho de volta, a curandeira pediu para visitar também a oficina. A mecânica lhe apresentou o carrinho de carga, a prateleira de empréstimos e o carro antigo. De motor a moça não perguntou nada. Queria saber como os vizinhos dividiam o trabalho de fazer os consertos.
 
 **Curandeira:**
 
@@ -192465,7 +192459,7 @@ Na volta, a curandeira pediu para conhecer a oficina também. A mecânica mostro
 
 — Compartilhar não significa que ninguém cuida. É por isso que anotamos quem pega.
 
-O Slayer ouviu enquanto guardava o registro da visita. O portal tinha aproximado duas equipes, mas a conversa acontecera ao redor de uma prateleira e um carrinho. Issei brincou que a primeira troca diplomática oficial da plataforma tinha sido sobre bombas de ar.
+Enquanto guardava o registro, Slayer ficou ouvindo as duas. Tanto trabalho para aproximar duas equipes médicas e lá estavam elas, entretidas com uma prateleira e um carrinho. Issei anunciou que a primeira troca diplomática oficial da plataforma fora a respeito de bombas de ar.
 
 **Rias:**
 
@@ -192473,13 +192467,13 @@ O Slayer ouviu enquanto guardava o registro da visita. O portal tinha aproximado
 
 **Deadpool:**
 
-— Vou colocar no relatório: “A paz entre mundos avançou quatro quilos por polegada quadrada.”
+— Já tenho a frase pro relatório. “A paz entre mundos avançou quatro quilos por polegada quadrada.”
 
-Sona pediu a ele uma versão sem unidades inventadas. Deadpool prometeu revisar.
+Sona encomendou uma versão sem unidades inventadas. Wade prometeu rever as contas.
 
 ### O selo de autorização
 
-Shockwave instalou no quadro um selo que indicava se o portal estava disponível para visita, em preparação ou fechado. O sistema mostrava também quem era o responsável e o horário previsto de retorno. Os moradores podiam consultar sem entrar na plataforma.
+No quadro, Shockwave instalou um selo que indicava se a plataforma estava fechada, em preparação ou disponível para visitas. Junto dele, a indicação do responsável e a previsão de retorno. Dava para ler tudo do lado de fora.
 
 **Issei:**
 
@@ -192489,7 +192483,7 @@ Shockwave instalou no quadro um selo que indicava se o portal estava disponível
 
 — Dá para saber quando uma visita foi autorizada. Se houver emergência, ainda vão avisar diretamente.
 
-Uma moradora sugeriu que o quadro tivesse espaço para avisos de visitas públicas, como a da clínica. Sona acrescentou uma coluna, com a condição de que nomes e horários privados não fossem divulgados.
+Uma moradora quis um lugar no quadro para anunciar visitas públicas como a da clínica. Sona abriu mais uma coluna, tomando o cuidado de deixar de fora nomes e horários particulares.
 
 **Rias:**
 
@@ -192499,11 +192493,11 @@ Uma moradora sugeriu que o quadro tivesse espaço para avisos de visitas públic
 
 — Exatamente.
 
-O primeiro aviso público foi sobre uma conversa entre a equipe médica da Terra e a do Submundo. A plataforma continuava controlada, mas o bairro começava a entender as portas que se abriam dentro dele.
+Estreou a nova coluna um convite para uma conversa entre as equipes médicas da Terra e do Submundo. Quem passasse pelo quadro saberia o motivo da próxima abertura.
 
 ### A visita começa pelo lado de fora
 
-Antes de abrir o portal para uma reunião maior, Rias pediu que os convidados do Submundo conhecessem a entrada humana pela rua. Alguns acharam estranho começar longe do portal, mas Sona explicou que os visitantes veriam primeiro onde estavam chegando e quais espaços eram residenciais.
+Para a reunião maior, Rias quis que os convidados do Submundo conhecessem a entrada humana pela rua, antes da abertura do portal. Os que já estavam com ela estranharam começar a visita tão longe da plataforma. Sona explicou que, vindo daquele lado, dava para se situar e ver onde as pessoas moravam.
 
 **Sirzechs:**
 
@@ -192513,7 +192507,7 @@ Antes de abrir o portal para uma reunião maior, Rias pediu que os convidados do
 
 — Assim sabemos quem atravessa a praça.
 
-O Slayer acompanhou o grupo até a plataforma. No caminho, Issei explicou onde ficavam a clínica e o mercado. Um visitante se confundiu e entrou no corredor da oficina; a representante o redirecionou antes que chegasse aos carros.
+A caminho da plataforma, Slayer acompanhou o grupo enquanto Issei indicava a clínica e o mercado. Um dos visitantes pegou por engano o corredor da oficina. Antes que chegasse aos carros, a representante já o trazia de volta.
 
 **Slayer:**
 
@@ -192523,11 +192517,11 @@ O Slayer acompanhou o grupo até a plataforma. No caminho, Issei explicou onde f
 
 — Para isso estou aqui.
 
-Ela conduziu o grupo sem pedir ajuda ao comandante. O Slayer ficou atrás, observando, e percebeu que o protocolo estava virando conhecimento compartilhado.
+Ela seguiu à frente, sem precisar recorrer ao comandante. Ficando para trás, Slayer pôde ver que as instruções já saíam de cor na fala de quem vivia ali.
 
 ### O teste com a reunião
 
-O portal abriu para um grupo de seis pessoas. Cada uma recebeu cartão e foi conduzida à biblioteca, onde a conversa sobre cooperação entre clínicas aconteceu. A sala não tinha vista direta para as casas; o trajeto não cruzava áreas de descanso.
+Pela passagem chegaram seis pessoas. Distribuídos os cartões, seguiram para a conversa sobre a cooperação entre clínicas na biblioteca. O caminho contornava as áreas de descanso. Das janelas da sala tampouco se via o interior das casas.
 
 **Visitante:**
 
@@ -192541,11 +192535,11 @@ O portal abriu para um grupo de seis pessoas. Cada uma recebeu cartão e foi con
 
 — Isso dá segurança sem transformar os convidados numa procissão.
 
-Rias apresentou os representantes locais. A reunião começou com perguntas simples sobre atendimento, tradução e horários. Nenhuma decisão política foi tomada; trocaram contatos e combinaram uma próxima conversa.
+Depois que Rias apresentou os representantes locais, vieram as primeiras perguntas sobre como atender, em que horários, quem traduziria. Deixaram a política de lado. Trocaram contatos e combinaram a próxima conversa.
 
 ### A casa continua sendo casa
 
-Ao final, os visitantes pediram para conhecer a propriedade do Slayer. A representante explicou que a casa era privada, embora o pátio pudesse receber convidados. O Slayer confirmou e ofereceu o espaço comum, sem abrir os quartos ou as salas internas.
+No fim da reunião, pediram para conhecer a propriedade de Slayer. A representante distinguiu a casa particular do pátio aberto a convidados. Slayer os convidou para o pátio. Quartos e salas internas continuaram de portas fechadas.
 
 **Sirzechs:**
 
@@ -192559,11 +192553,11 @@ Ao final, os visitantes pediram para conhecer a propriedade do Slayer. A represe
 
 — Aprendi com a porta fechada.
 
-Todos riram. A visita terminou no pátio, com café e pão. O portal fechou no horário previsto. O bairro tinha recebido pessoas de outro mundo sem deixar de ser um lugar onde alguém podia proteger a própria privacidade.
+A resposta fez o grupo rir. A visita terminou ali mesmo, no pátio, com pão e café. Fecharam a passagem na hora prevista sem que uma só porta particular tivesse de se abrir para os convidados.
 
 ### A primeira pergunta depois da visita
 
-No dia seguinte, uma jovem da clínica perguntou se poderia consultar o registro de chegadas para confirmar o horário em que a equipe médica do Submundo cruzara. Shockwave explicou que os detalhes pessoais ficavam restritos, mas os horários públicos podiam ser consultados.
+No dia seguinte, uma jovem da clínica quis conferir a que horas a equipe do Submundo tinha atravessado. Shockwave lhe explicou a diferença entre os dados pessoais do registro, de consulta restrita, e os horários públicos.
 
 **Jovem:**
 
@@ -192573,11 +192567,11 @@ No dia seguinte, uma jovem da clínica perguntou se poderia consultar o registro
 
 — Isso pode ser compartilhado.
 
-O relatório público mostrava abertura, chegada, fechamento e responsável, sem divulgar nomes. A jovem anotou o tempo e comparou com a duração das reuniões locais. O portal permitia colaboração entre clínicas, mas o registro também precisava respeitar a privacidade.
+A jovem encontrou no relatório público as horas de abertura, chegada e fechamento, além da indicação de quem respondia pelo turno. Sem precisar consultar um nome sequer, pôde comparar a duração do encontro com a das reuniões locais.
 
 ### Uma visita fora do horário
 
-Na mesma semana, uma mensageira chegou sem aviso. O portal permaneceu fechado. Shockwave a recebeu pelo comunicador e perguntou se havia emergência. Ela trazia documentos diplomáticos, mas nenhum risco imediato.
+Naquela mesma semana, uma mensageira se apresentou do outro lado sem avisar. Shockwave a atendeu pelo comunicador, com a passagem fechada. Havia alguma emergência? A mulher trazia documentos diplomáticos. Nada que envolvesse risco imediato.
 
 **Mensageira:**
 
@@ -192587,7 +192581,7 @@ Na mesma semana, uma mensageira chegou sem aviso. O portal permaneceu fechado. S
 
 — Ela só abre com horário e responsáveis confirmados.
 
-Rias pediu que os documentos fossem entregues por um canal seguro. A mensageira aceitou e recebeu a próxima janela de visita. Ninguém abriu a passagem apenas porque a pessoa estava esperando.
+A pedido de Rias, a mensageira aceitou enviar os documentos por um canal seguro. Para a visita, ficou com o primeiro horário disponível. Nem vê-la ali à espera valeu uma abertura fora de hora.
 
 **Slayer:**
 
@@ -192597,11 +192591,11 @@ Rias pediu que os documentos fossem entregues por um canal seguro. A mensageira 
 
 — Principalmente quando é inconveniente.
 
-A ocorrência entrou no registro, sem tratar a visitante como ameaça. O protocolo protegia os dois lados: os moradores e quem precisava atravessar.
+No registro ficou uma visita fora de hora. Seria injusto pôr a mensageira na conta das ameaças por desconhecer os horários.
 
 ### O visitante chega pelo portão
 
-Na data marcada, a mensageira voltou e entrou pelo portão principal, não pelo portal. Queria conhecer a praça antes de conversar. A representante dos moradores mostrou o mapa e a área silenciosa; depois, levou-a até a sala de reunião.
+No dia combinado, a mensageira preferiu a entrada pelo portão principal. Antes de conversar, queria conhecer a praça. A representante lhe mostrou o mapa e a área de silêncio no caminho para a sala de reuniões.
 
 **Mensageira:**
 
@@ -192611,7 +192605,7 @@ Na data marcada, a mensageira voltou e entrou pelo portão principal, não pelo 
 
 — Aqui as pessoas vivem ao redor da sala.
 
-O encontro durou pouco. Antes de sair, a visitante perguntou sobre o carrinho de carga e a bicicleta encostada na biblioteca. Issei explicou que a oficina era comunitária e a convidou para a próxima demonstração.
+Resolveram o assunto depressa. À saída, a visitante reparou no carrinho de carga e na bicicleta junto à biblioteca. Ao saber do interesse pelos dois, Issei explicou como funcionava a oficina comunitária e a convidou para a próxima demonstração.
 
 **Slayer:**
 
@@ -192621,11 +192615,11 @@ O encontro durou pouco. Antes de sair, a visitante perguntou sobre o carrinho de
 
 — Vou pensar.
 
-O portal continuou fechado naquele dia. A conexão entre mundos não precisava ser usada toda vez que alguém queria atravessar uma fronteira.
+Daquela visita, a plataforma não guardou lembrança. Passou o dia fechada.
 
 ### O protocolo ganha uma exceção bem definida
 
-Os moradores perguntaram o que aconteceria se uma emergência realmente exigisse a abertura imediata. Shockwave descreveu o procedimento: duas pessoas autorizadas confirmariam o destino; o comandante poderia interromper ou fechar; uma terceira pessoa registraria a ocorrência depois. A exceção nunca permitiria deixar o portal aberto sem supervisão.
+Faltava esclarecer aos moradores o caso de uma emergência que exigisse abrir a passagem de imediato. Segundo Shockwave, duas pessoas autorizadas confirmariam o destino. O comandante poderia interromper a travessia ou fechar o portal e uma terceira pessoa faria o registro depois. Mesmo com pressa, alguém ficaria de guarda até o fim.
 
 **Moradora:**
 
@@ -192643,11 +192637,11 @@ Os moradores perguntaram o que aconteceria se uma emergência realmente exigisse
 
 — A pessoa pode recusar a própria autorização. A gente procura outra equipe.
 
-Sona colocou o procedimento em linguagem simples no quadro. A plataforma era menos misteriosa agora; todos sabiam quais decisões podiam tomar e quais não podiam.
+Sona afixou a explicação no quadro em palavras que deixavam claro até onde ia o poder de decisão de cada um.
 
 ### A reunião sobre quem entra
 
-Na biblioteca, Sona conduziu uma conversa sobre os acessos ao portal. Havia moradores que queriam que os familiares pudessem visitar sem cadastro e outros que preferiam limitar toda entrada. A equipe explicou que o portão comum e o portal tinham regras distintas.
+Na biblioteca, Sona ouviu tanto quem queria receber a família sem cadastro quanto quem defendia limites para qualquer entrada. A equipe precisou lembrar aos dois lados a diferença entre atravessar o portão e atravessar o portal.
 
 **Moradora:**
 
@@ -192665,7 +192659,7 @@ Na biblioteca, Sona conduziu uma conversa sobre os acessos ao portal. Havia mora
 
 — A rota precisa ser autorizada e acompanhada.
 
-Rias sugeriu um cartão de visita temporário, com acesso às áreas comuns e prazo de validade. A representante pediu que o visitante pudesse devolver o cartão sem passar por uma sala restrita. O sistema foi ajustado.
+Rias sugeriu estender o uso dos cartões temporários às visitas às áreas comuns, com prazo de validade. A pedido da representante, adaptaram o sistema para que a devolução dispensasse a entrada em sala restrita.
 
 **Issei:**
 
@@ -192675,11 +192669,11 @@ Rias sugeriu um cartão de visita temporário, com acesso às áreas comuns e pr
 
 — Complicado é quando cada um entende uma coisa diferente.
 
-O conselho testou a emissão e a devolução dos cartões. O procedimento funcionou. Os moradores sabiam como convidar família e amigos, e a equipe mantinha o controle das áreas que não eram públicas.
+O conselho experimentou emitir e devolver os cartões. Deu certo. Podiam explicar a amigos e parentes como fazer a visita inteira sem cruzar uma área de acesso restrito.
 
 ### A plataforma sem luzes
 
-Para testar se o espaço ainda era compreensível sem os painéis acesos, Shockwave desligou os sinais e pediu que um grupo voluntário encontrasse o ponto de reunião. As placas refletivas foram suficientes, mas uma porta lateral não tinha identificação.
+Shockwave apagou os painéis. Será que, só com o que restava, os voluntários chegariam ao ponto de reunião? As placas refletivas bastaram para guiá-los. No caminho, descobriram uma porta lateral sem identificação.
 
 **Representante:**
 
@@ -192689,7 +192683,7 @@ Para testar se o espaço ainda era compreensível sem os painéis acesos, Shockw
 
 — Coloca a informação dos dois lados.
 
-O grupo caminhou de volta e simulou uma chegada com uma pessoa que nunca estivera na plataforma. Ela encontrou a saída, o ponto de espera e o comunicador de emergência. A plataforma não dependia apenas de tecnologia para ser entendida.
+Na volta, refizeram o percurso com uma pessoa que nunca pusera os pés na plataforma. Mesmo de painéis apagados, ela localizou a saída, o ponto de espera e o comunicador de emergência.
 
 **Shockwave:**
 
@@ -192705,9 +192699,9 @@ O grupo caminhou de volta e simulou uma chegada com uma pessoa que nunca estiver
 
 ### O começo do dia
 
-Rias acordou cedo e ouviu passos no pátio. Não eram soldados correndo para uma missão. Eram pessoas indo trabalhar: a mecânica abrindo a oficina, o pessoal da cozinha recebendo caixas, os pilotos conferindo veículos e os moradores varrendo as calçadas.
+Rias acordou cedo com o som de passos no pátio. Já sabia reconhecer a correria de uma missão. Aqueles passos vinham acompanhados pelo raspar das vassouras na calçada, pelo abrir da oficina e pelas caixas que chegavam à cozinha. Até os pilotos já estavam de pé, conferindo os veículos.
 
-Ela saiu para caminhar. O Slayer já estava no pátio, de armadura e com o visor erguido, tomando café com Price. O equipamento permanecia preso ao corpo, mesmo durante a pausa.
+Quando saiu para caminhar, encontrou Slayer e Price tomando café no pátio. Para beber, o comandante só erguera o visor. O resto da armadura e todo o equipamento continuavam no lugar.
 
 **Rias:**
 
@@ -192735,7 +192729,7 @@ Ela saiu para caminhar. O Slayer já estava no pátio, de armadura e com o visor
 
 ### O quadro comunitário
 
-No refeitório, Sona instalou um quadro com avisos do bairro: horário da clínica, escala das churrasqueiras, manutenção dos portais, reuniões e atividades para as crianças. Deadpool tentou acrescentar uma coluna de “fofocas confirmadas”, que foi apagada por Koneko antes de alguém ler.
+Sona instalou no refeitório um quadro para os avisos do bairro. Entre os horários da clínica, os dias de churrasco e de manutenção dos portais, as reuniões e as atividades das crianças, Wade conseguiu espremer uma coluna de “fofocas confirmadas”. Koneko apagou tudo antes que a primeira fofoca ganhasse um leitor.
 
 **Deadpool:**
 
@@ -192745,7 +192739,7 @@ No refeitório, Sona instalou um quadro com avisos do bairro: horário da clíni
 
 — Organização.
 
-O Issei ajudava a distribuir os cartões de acesso aos moradores. Cada cartão só abria os espaços autorizados para aquela pessoa. O Slayer acompanhou o processo e explicou que ninguém teria acesso automático à nave ou às áreas de treinamento.
+Issei ajudou a distribuir os cartões aos moradores. Enquanto ele explicava o que cada um podia abrir, Slayer tratou de desfazer uma esperança comum. Nenhum daqueles cartões, por si só, dava acesso à nave ou às áreas de treino.
 
 **Issei:**
 
@@ -192761,7 +192755,7 @@ O Issei ajudava a distribuir os cartões de acesso aos moradores. Cada cartão s
 
 ### O almoço de todo mundo
 
-Ao meio-dia, as equipes se juntaram no refeitório. O Soap serviu comida, o Dante contou uma história exagerada da viagem, e o Ghost escutou sem corrigir os detalhes. Kratos sentou perto da saída, como sempre, mas aceitou a cadeira que Asia deixou livre ao lado.
+Ao meio-dia, o refeitório se encheu. Soap servia o almoço, Dante aumentava uma história da viagem e Ghost fazia a gentileza de deixar passar os exageros. Perto da saída, no lugar que Kratos preferia, Asia deixou livre a cadeira ao lado dela. Ele aceitou.
 
 **Asia:**
 
@@ -192771,7 +192765,7 @@ Ao meio-dia, as equipes se juntaram no refeitório. O Soap serviu comida, o Dant
 
 — Sim.
 
-Ela serviu. Issei observou a cena e sorriu para Rias.
+Asia serviu o arroz. Issei trocou um sorriso com Rias.
 
 **Issei:**
 
@@ -192781,19 +192775,19 @@ Ela serviu. Issei observou a cena e sorriu para Rias.
 
 — Não conta para ele que você percebeu.
 
-O Slayer ouviu do outro lado da mesa.
+Do outro lado da mesa, Slayer ouviu o comentário.
 
 **Slayer:**
 
 — Ele sabe.
 
-Kratos olhou para o Slayer.
+Kratos voltou para ele os olhos.
 
 **Kratos:**
 
 — Come.
 
-O Slayer olhou para o prato vazio à sua frente. Soap colocou uma porção na mesa sem perguntar.
+Slayer examinou o prato vazio. Antes que dissesse qualquer coisa, Soap depositou uma porção diante dele.
 
 **Soap:**
 
@@ -192805,11 +192799,11 @@ O Slayer olhou para o prato vazio à sua frente. Soap colocou uma porção na me
 
 ### O sinal de Deadpool
 
-Depois do almoço, Deadpool convocou uma “reunião criativa” na garagem. Price foi junto para garantir que a reunião não incluísse fogos de artifício.
+Depois do almoço, Wade chamou o pessoal para uma “reunião criativa” na garagem. Price compareceu por via das dúvidas. Conhecia a criatividade de Wade quando havia fogos de artifício por perto.
 
 **Deadpool:**
 
-— A proposta é simples: abrir áreas comuns do bairro para receber convidados. Se os mecânicos quiserem mostrar carros e a cozinha quiser acender as churrasqueiras, já temos onde fazer isso.
+— A gente abre os espaços comuns pra receber visitas. Se os mecânicos quiserem mostrar os carros e a cozinha quiser pôr carne na grelha, pronto. Já temos onde fazer as duas coisas.
 
 **Slayer:**
 
@@ -192823,7 +192817,7 @@ Depois do almoço, Deadpool convocou uma “reunião criativa” na garagem. Pri
 
 — Então termina quando a tarde acabar.
 
-Deadpool anotou “não estender a tarde” no quadro. O Slayer olhou por cima do ombro dele.
+Wade anotou no quadro “não estender a tarde”. Por cima do ombro dele, Slayer se inclinou para ler.
 
 **Slayer:**
 
@@ -192833,7 +192827,7 @@ Deadpool anotou “não estender a tarde” no quadro. O Slayer olhou por cima d
 
 — Eu? Nunca.
 
-O Price puxou o quadro. No verso, havia uma lista longa de nomes, fornecedores, palco, cozinha móvel, oficinas e “surpresa final”. Era o inventário de possibilidades de Wade, não uma agenda aprovada.
+Price puxou o quadro para si. Presa atrás, uma folha comprida trazia nomes de convidados, fornecedores, um palco, uma cozinha móvel, oficinas e, no pé da página, “surpresa final”. Tudo o que Wade imaginava fazer se tivesse licença para tanto.
 
 **Price:**
 
@@ -192843,19 +192837,17 @@ O Price puxou o quadro. No verso, havia uma lista longa de nomes, fornecedores, 
 
 — É uma tarde ambiciosa.
 
-O Slayer dobrou o papel e guardou no bolso.
+Slayer soltou a folha do quadro, dobrou e guardou no bolso.
 
 **Slayer:**
 
 — A assembleia vai ver isso.
 
-Deadpool suspirou teatralmente. A preparação tinha começado. Ainda ninguém sabia o tamanho que ela tomaria.
-
-
+O suspiro de Wade foi digno de palco. A primeira tarde de preparativos chegava ao fim e ainda era impossível dizer até onde ia a ambição dele.
 
 ### O turno de Price
 
-Price abriu o refeitório antes do amanhecer. Tinha combinado de revisar a escala do bairro, mas encontrou o Slayer sentado sozinho, com o café e um relatório de manutenção aberto.
+Quando abriu o refeitório, antes de o sol nascer no dia seguinte, Price ia rever a escala do bairro. Encontrou Slayer já sentado, a sós com um café e o relatório de manutenção.
 
 **Price:**
 
@@ -192873,7 +192865,7 @@ Price abriu o refeitório antes do amanhecer. Tinha combinado de revisar a escal
 
 — Já é manhã.
 
-Price puxou uma cadeira. Leu as anotações. A peça precisava vir de um depósito fora do bairro; o transporte estava marcado para depois do almoço.
+Da cadeira ao lado, Price leu as anotações. A peça viria de um depósito fora do bairro. O transporte já estava marcado para depois do almoço.
 
 **Price:**
 
@@ -192887,7 +192879,7 @@ Price puxou uma cadeira. Leu as anotações. A peça precisava vir de um depósi
 
 — Agora. É uma ordem de quem está no turno.
 
-O Slayer ergueu o visor, avaliando se Price estava brincando. Price empurrou um prato até ele. O comandante pegou um pedaço de pão.
+Slayer levantou o visor para ver se Price falava sério. Em resposta, veio um prato deslizando pela mesa. O comandante pegou um pedaço de pão.
 
 **Slayer:**
 
@@ -192899,7 +192891,7 @@ O Slayer ergueu o visor, avaliando se Price estava brincando. Price empurrou um 
 
 ### O quadro de tarefas
 
-No corredor, Rias ajudou Sona a organizar o quadro comunitário. Havia tarefas pequenas, como trocar lâmpadas e recolher materiais, e outras maiores, como verificar o sistema de água. Cada equipe podia se voluntariar sem deixar seus postos descobertos.
+No corredor, Rias ajudava Sona a arrumar no quadro os serviços do dia. Da coleta de material e troca de lâmpadas até a vistoria do sistema de água, as equipes podiam escolher onde ajudar, desde que deixassem os postos cobertos.
 
 **Rias:**
 
@@ -192909,7 +192901,7 @@ No corredor, Rias ajudou Sona a organizar o quadro comunitário. Havia tarefas p
 
 — Fazem porque alguém mora aqui. Se ninguém assumisse, o bairro seria só fachada.
 
-Deadpool apareceu com um cartão: “Responsável por testar sobremesas”. Sona o colocou na lista de tarefas domésticas e marcou três turnos de limpeza para ele.
+“Responsável por testar sobremesas”, dizia o cartão que Wade trouxe. Sona inscreveu o candidato nas tarefas domésticas e reservou para ele três turnos de limpeza.
 
 **Deadpool:**
 
@@ -192919,7 +192911,7 @@ Deadpool apareceu com um cartão: “Responsável por testar sobremesas”. Sona
 
 — É uma escala.
 
-O Slayer passou pelo quadro, viu o próprio nome marcado na manutenção da iluminação e não apagou. Rias percebeu.
+Ao passar, Slayer leu o próprio nome na manutenção da iluminação e deixou a inscrição onde estava. Rias viu.
 
 **Rias:**
 
@@ -192929,14 +192921,11 @@ O Slayer passou pelo quadro, viu o próprio nome marcado na manutenção da ilum
 
 — A equipe também mora aqui.
 
-Naquela noite, ele ajudou a trocar a luminária do pátio. O Soap segurou a escada, e o Ghost conferiu a fiação. Quando a luz acendeu, Deadpool declarou a tarefa concluída e tentou assinar o quadro. Sona o impediu.
-
-
-
+À noite, coube a ele trocar a luminária do pátio, com Soap segurando a escada e Ghost de olho na fiação. A luz mal acendera e Wade já dava o serviço por concluído. Ainda tentou assinar no quadro. Sona o impediu.
 
 ### O café que virou escala
 
-Depois que Rias saiu para caminhar, Price tentou confiscar o relatório de manutenção da mão do Slayer. O comandante segurou a folha com dois dedos, sem força, só para prolongar a discussão.
+A disputa pelo café, naquela manhã, se estendera até depois de Rias sair para a caminhada. Price tentara confiscar o relatório. Com dois dedos na ponta da folha, Slayer o segurava de leve, só pelo gosto de prolongar a discussão.
 
 **Price:**
 
@@ -192950,7 +192939,7 @@ Depois que Rias saiu para caminhar, Price tentou confiscar o relatório de manut
 
 — Bela tentativa.
 
-A mecânica da CHARLIE passou com a lista de veículos que seriam apresentados. Um tinha rodas de outra dimensão; outro era a velha perua de um morador. Ela precisava saber quem falaria com os donos antes de anunciar qualquer demonstração.
+A mecânica da CHARLIE os encontrou às voltas com o papel. Trazia a lista dos veículos para a exposição, desde um carro com rodas de outra dimensão até a velha perua de um dos moradores. Precisava saber quem conversaria com os donos antes de anunciarem qualquer demonstração.
 
 **Slayer:**
 
@@ -192964,7 +192953,7 @@ A mecânica da CHARLIE passou com a lista de veículos que seriam apresentados. 
 
 — O carro fica parado. Posso explicar pessoalmente.
 
-Rias pegou o relatório de Price e escreveu, ao lado do nome de Slayer: “conversar, não dirigir nem inspecionar”. O comandante leu e olhou para ela.
+Na volta da caminhada, Rias tirou o relatório das mãos de Price e anotou junto ao nome de Slayer “conversar, sem dirigir nem inspecionar”. Ao terminar de ler, ele a encarou.
 
 **Rias:**
 
@@ -192978,11 +192967,11 @@ Rias pegou o relatório de Price e escreveu, ao lado do nome de Slayer: “conve
 
 — Eu disse. Mas ela aprendeu rápido.
 
-O Slayer devolveu a folha. Pela primeira vez naquela manhã, tomou o café sem acompanhar um rádio.
+Slayer devolveu a folha. Pelo menos o resto do café ele conseguiu tomar sem escutar o rádio ao mesmo tempo.
 
 ### A garagem escolhe um centro
 
-Na garagem, Deadpool voltou ao desenho depois que a assembleia exigiu a proposta inteira. Ele havia posto uma churrasqueira no centro da planta; a mecânica a afastou das peças e das saídas de emergência. Issei sugeriu que o circuito de carros passasse diante do palco. Rias mostrou a janela de uma família no mesmo lado.
+Na garagem, a exigência da assembleia de ver a proposta inteira devolveu Wade à prancheta. Bem no meio da planta ele desenhara uma churrasqueira. A mecânica a afastou das peças e das saídas de emergência. Quando Issei propôs que o circuito passasse diante do palco, Rias mostrou a janela de uma casa bem daquele lado.
 
 **Deadpool:**
 
@@ -192992,7 +192981,7 @@ Na garagem, Deadpool voltou ao desenho depois que a assembleia exigiu a proposta
 
 — Estamos descobrindo onde ela cabe.
 
-A frase o fez parar. Deadpool virou o papel e desenhou nove setores como um tabuleiro: comida num canto, oficinas noutro, música perto da praça e uma pista provisória que usaria só os espaços internos após vistoria. Os soldados alojados não reclamariam de motores; queriam saídas livres e aviso se algum efeito soasse como bombas. O resto da cidade poderia visitar sem entrar na pista.
+Wade parou com o lápis no ar. Virou a folha e dividiu o verso num tabuleiro de nove setores. Comida num canto, oficinas no outro, música junto à praça. A pista provisória ficava toda na área interna, à espera de vistoria. Para os soldados alojados, o ronco de motores era velho conhecido. Queriam as saídas livres e um aviso se algum efeito fosse soar como bomba. Para os visitantes do resto da cidade, havia como chegar sem entrar na pista.
 
 **Issei:**
 
@@ -193014,13 +193003,13 @@ A frase o fez parar. Deadpool virou o papel e desenhou nove setores como um tabu
 
 — E você escreve a parte do meio antes de saber quem vem.
 
-Rias guardou o segundo desenho para mostrar aos moradores. O primeiro ficou na parede da garagem, com a churrasqueira gigante riscada e a anotação de Deadpool: “versão com fome”.
+Rias levou o segundo desenho para a consulta aos moradores. O primeiro, com a churrasqueira gigante riscada, ficou na parede da garagem. Wade escreveu embaixo “versão com fome”.
 
 ### Um quadro para as pequenas coisas
 
-Na manhã seguinte, o conselho colocou um quadro comunitário perto do refeitório. Nele cabiam avisos de serviço, pedidos de ajuda, horários da clínica e atividades abertas. Ninguém queria que a Baluarte transformasse tudo em ordem militar; por isso, Sona deixou uma coluna em branco para sugestões dos moradores.
+Na manhã seguinte, o conselho arrumou espaço junto ao refeitório para os avisos de serviço, pedidos de ajuda, horários da clínica e atividades abertas. No quadro que já dividia as tarefas, Sona reservou uma coluna em branco. Qualquer morador podia escrever ali sem esperar uma ordem de cima.
 
-O primeiro pedido foi trocar uma lâmpada na rua do Setor 4. O segundo, encontrar uma bicicleta perdida. O terceiro, reservar a oficina para uma aula de freio. Deadpool apareceu com um marcador.
+Pediram primeiro uma lâmpada nova numa rua do Setor 4. Depois, ajuda para achar uma bicicleta. Em seguida, um horário na oficina para uma aula de freios. Wade apareceu de marcador em punho.
 
 **Deadpool:**
 
@@ -193030,9 +193019,9 @@ O primeiro pedido foi trocar uma lâmpada na rua do Setor 4. O segundo, encontra
 
 — Pode adicionar uma coluna de ideias. O conselho decide o tamanho delas.
 
-Ele escreveu “Ideias que talvez precisem de capacete”. A representante dos moradores leu e permitiu que ficasse, desde que a coluna não ocupasse o espaço dos avisos reais.
+“Ideias que talvez precisem de capacete”, escreveu Wade. A representante leu e consentiu que o título ficasse, desde que sobrasse espaço para os recados de verdade.
 
-O Slayer colocou a lâmpada na lista de manutenção. Depois, pegou o telefone interno e perguntou quem podia acompanhar a troca. Dois moradores se ofereceram. A bicicleta apareceu no fim da tarde, encostada atrás da biblioteca.
+Slayer passou a lâmpada para a manutenção e, pelo telefone interno, conseguiu dois moradores para acompanhar a troca. Perto do fim da tarde encontraram a bicicleta atrás da biblioteca.
 
 **Price:**
 
@@ -193052,7 +193041,7 @@ O Slayer colocou a lâmpada na lista de manutenção. Depois, pegou o telefone i
 
 ### A caixa de Deadpool
 
-Quando a equipe voltou à garagem, Deadpool esperava com uma caixa grande demais para ser apenas material de escritório. Price pediu que abrisse. Dentro havia amostras de placas, pequenos modelos de semáforo e desenhos de uma pista fechada.
+Na volta à garagem, Price desconfiou do tamanho da caixa de material de escritório que Wade segurava. Pediu para ver o conteúdo. Lá dentro havia amostras de placas, semáforos em miniatura e desenhos de um circuito fechado.
 
 **Price:**
 
@@ -193066,7 +193055,7 @@ Quando a equipe voltou à garagem, Deadpool esperava com uma caixa grande demais
 
 — A cabeça não conta como autorização.
 
-Deadpool espalhou os desenhos. A ideia era criar, algum dia, um espaço de exibição de carros com instrução de mecânica e voltas controladas. Não era para atravessar as casas; o trajeto usaria o pátio de serviço e terminaria no Setor 9.
+Sobre a mesa, os desenhos compunham uma área para expor carros, dar aulas de mecânica e fazer voltas controladas. A linha da pista evitava as casas, cortava o pátio de serviço e ia terminar no Setor 9.
 
 **Rias:**
 
@@ -193076,7 +193065,7 @@ Deadpool espalhou os desenhos. A ideia era criar, algum dia, um espaço de exibi
 
 — Eu sei. Por isso trouxe o papel antes de construir.
 
-O Slayer examinou o mapa e encontrou uma passagem estreita perto da clínica.
+Na planta, o dedo de Slayer parou num trecho em que o caminho se estreitava junto à clínica.
 
 **Slayer:**
 
@@ -193090,12 +193079,11 @@ O Slayer examinou o mapa e encontrou uma passagem estreita perto da clínica.
 
 — É para redesenhar, não para prometer.
 
-Deadpool guardou o modelo. Price esperava uma piada, mas ele apenas pediu uma cópia do mapa. Aquela foi a primeira vez que a equipe viu a dimensão do que ele imaginava; ainda não era um plano aprovado, só uma folha que teria de sobreviver à conversa com o bairro.
-
+Wade recolheu a maquete. Price se preparou para a piada, mas ouviu um pedido de cópia do mapa. Pela primeira vez a equipe podia medir, de uma ponta à outra da mesa, o tamanho da ideia de Wade. Faltava ver quanto dela passaria pela aprovação dos vizinhos.
 
 ### A primeira resposta pelo quadro
 
-Dois dias depois, uma moradora usou a coluna de sugestões para avisar que o carrinho de compras não cabia na rampa do salão quando a porta ficava aberta. Sona não criou outro quadro. Chamou a mecânica, Price e a própria moradora para testar a passagem.
+Dois dias depois, na coluna de sugestões, uma moradora avisou que, de porta aberta, a rampa do salão ficava estreita demais para o carrinho de compras. Sona chamou a mulher, Price e a mecânica para uma experiência ali mesmo.
 
 **Moradora:**
 
@@ -193105,7 +193093,7 @@ Dois dias depois, uma moradora usou a coluna de sugestões para avisar que o car
 
 — A gente mede com o carrinho que você usa, não com o que está no desenho.
 
-Deadpool apareceu com uma régua de brinquedo enorme. Koneko tomou a régua da mão dele e entregou a trena da oficina. A mecânica deslocou o batente; Price marcou no quadro a hora do teste seguinte. A moradora passou sem inclinar o carrinho.
+Koneko trocou a enorme régua de brinquedo que Wade trouxe pela trena da oficina. A mecânica mudou o batente de lugar. Price anotou no quadro a hora de repetir o teste e, quando a vizinha voltou, o carrinho passou sem que ela tivesse de incliná-lo.
 
 **Deadpool:**
 
@@ -193115,11 +193103,11 @@ Deadpool apareceu com uma régua de brinquedo enorme. Koneko tomou a régua da m
 
 — A passagem funcionando é o resultado.
 
-O quadro ganhou uma marca simples: pedido recebido, responsável, teste feito. Não precisou de outra inauguração.
+Ao lado do pedido apareceram o nome da responsável e a confirmação do teste. Tudo coube na mesma linha.
 
 ### O relatório de vizinhança
 
-Naquela noite, Price pediu a cada chefe de setor um relatório curto: o que funcionava, o que incomodava os moradores e o que precisava de decisão. As respostas não chegaram em formato militar. Uma delas dizia que a torneira do pátio pingava; outra, que o portão batia com o vento; a oficina reclamou que alguém deixava copos perto das ferramentas.
+À noite, Price pediu aos chefes de setor algumas linhas sobre o que ia bem, o que incomodava e o que faltava decidir. De militar, as respostas tinham pouco. A torneira do pátio pingava. O portão batia com o vento. Na oficina, alguém tinha o hábito de largar copos no meio das ferramentas.
 
 **Price:**
 
@@ -193129,7 +193117,7 @@ Naquela noite, Price pediu a cada chefe de setor um relatório curto: o que func
 
 — É o que está acontecendo.
 
-O Slayer distribuiu as tarefas. A manutenção cuidaria da torneira e da fechadura. O conselho decidiria onde pôr uma mesa para os copos. Deadpool recebeu a missão de não colocar uma placa de “zona de perigo” ao redor da bancada.
+Slayer passou a torneira e a fechadura à manutenção. Deixou a cargo do conselho arranjar lugar para uma mesa onde pousar os copos. A Wade deu a missão de resistir à ideia de cercar a bancada com avisos de “zona de perigo”.
 
 **Deadpool:**
 
@@ -193147,11 +193135,11 @@ O Slayer distribuiu as tarefas. A manutenção cuidaria da torneira e da fechadu
 
 — Então põe a placa na oficina.
 
-Ele a mudou de lugar. Ninguém tratou os pequenos problemas como indignos de atenção. A equipe estava aprendendo a manter uma vizinhança, não só uma base.
+Wade transferiu o aviso. No fim, até o copo esquecido entre as ferramentas tinha rendido serviço ao comando da Baluarte.
 
 ### A lista aberta
 
-Hajime publicou a agenda semanal. Qualquer morador podia sugerir atividade ou solicitar um espaço, desde que dissesse o número de participantes, o horário e a necessidade de equipamento. Issei propôs uma tarde de jogos no salão. Rias sugeriu uma conversa para quem quisesse conhecer a história dos visitantes do Submundo.
+Quando Hajime publicou a agenda da semana, bastava ao morador indicar quantas pessoas esperava, a hora e o equipamento necessário para pedir um espaço ou sugerir uma atividade. Issei pediu o salão para uma tarde de jogos. Rias propôs uma conversa sobre a história das visitas do Submundo.
 
 **Deadpool:**
 
@@ -193169,7 +193157,7 @@ Hajime publicou a agenda semanal. Qualquer morador podia sugerir atividade ou so
 
 — Você conhece a si mesmo.
 
-A primeira atividade aprovada foi a tarde de jogos. O salão lotou, mas ninguém precisou de uniforme. O Slayer jogou uma rodada de cartas com Issei, perdeu por uma regra que não conhecia e pediu que explicassem antes da revanche.
+Os jogos de Issei foram os primeiros a receber aprovação. Lotaram o salão. Para entrar na partida, ninguém precisava estar de uniforme. Slayer perdeu uma rodada de cartas por desconhecer uma regra e exigiu uma explicação antes da revanche.
 
 **Issei:**
 
@@ -193187,11 +193175,11 @@ A primeira atividade aprovada foi a tarde de jogos. O salão lotou, mas ninguém
 
 — Porque agora conheço a regra.
 
-Deadpool anotou o resultado como uma vitória histórica de Issei. Rias corrigiu o placar e incluiu a partida na lista de atividades abertas. A agenda semanal já não era um plano da equipe; era algo que os moradores podiam preencher.
+No placar de Wade entrou uma vitória histórica de Issei. Rias corrigiu o placar e acrescentou a partida à relação das atividades abertas. Os próprios moradores já começavam a preencher a agenda.
 
 ### Uma casa que precisa de reparos
 
-Depois da tarde de jogos, a representante do Setor 1 pediu ajuda para consertar a fechadura do salão comum. O setor tinha recebido as chaves, mas a porta prendia no batente. Hajime ofereceu uma equipe; a moradora preferiu aprender a fazer o ajuste.
+Ao fim dos jogos, a representante do Setor 1 foi atrás de ajuda. Já tinham as chaves do salão comum, mas a porta emperrava no batente. Hajime ofereceu uma equipe. Ela preferiu aprender a ajeitar a fechadura.
 
 **Moradora:**
 
@@ -193201,7 +193189,7 @@ Depois da tarde de jogos, a representante do Setor 1 pediu ajuda para consertar 
 
 — Então a gente mostra como fazer. Se for algo maior, vocês chamam.
 
-A mecânica trouxe uma chave de ajuste e explicou como identificar o ponto de atrito. Issei segurou a porta; a moradora fez o primeiro giro e parou para testar. A fechadura voltou a funcionar.
+A mecânica veio com a chave de ajuste e mostrou onde a porta raspava. Issei a segurou enquanto a moradora fazia o primeiro giro. A mulher parou para experimentar. A fechadura voltou a correr livre.
 
 **Issei:**
 
@@ -193219,11 +193207,11 @@ A mecânica trouxe uma chave de ajuste e explicou como identificar o ponto de at
 
 — E eu mandei você não fazer isso.
 
-O Slayer colocou a ferramenta no armário comunitário e anotou quem podia usá-la. O quadro de tarefas recebeu uma nova coluna: manutenção simples que os próprios moradores queriam aprender.
+Slayer guardou a chave no armário comunitário e anotou quem podia usá-la. No quadro, abriram uma coluna para os pequenos consertos que os moradores queriam aprender.
 
 ### O primeiro treino aberto
 
-Na tarde seguinte, Price organizou um treino aberto de defesa pessoal. A equipe manteve os uniformes e as armas nos coldres, mas não usou armamento na demonstração. A proposta veio de uma moradora que trabalhava tarde e queria saber como pedir ajuda se alguém a seguisse. O Slayer pediu que a aula começasse por prevenção e rotas seguras.
+À tarde, no dia seguinte, Price abriu a primeira aula de defesa pessoal a pedido de uma moradora que saía tarde do trabalho. Queria saber a quem pedir ajuda se alguém a seguisse. A equipe veio de uniforme, com as armas nos coldres, onde ficaram a aula inteira. Slayer pediu que começassem pela prevenção e pelos caminhos seguros.
 
 **Price:**
 
@@ -193233,7 +193221,7 @@ Na tarde seguinte, Price organizou um treino aberto de defesa pessoal. A equipe 
 
 — E avisar alguém de confiança por onde vai.
 
-Os participantes praticaram como manter distância, chamar atenção e sair de uma situação. Deadpool tentou demonstrar uma cambalhota e caiu sentado no tatame.
+Entre os exercícios de manter distância, chamar atenção e conseguir sair dali, Wade inventou de demonstrar uma cambalhota. Caiu sentado no tatame.
 
 **Deadpool:**
 
@@ -193243,11 +193231,11 @@ Os participantes praticaram como manter distância, chamar atenção e sair de u
 
 — Foi uma demonstração de por que aquecer primeiro.
 
-O Slayer respondeu perguntas sem transformar a aula em briefing. No final, entregou o contato do plantão comunitário e explicou quais chamadas eram apropriadas. A moradora que pedira a atividade ajudou a planejar a próxima.
+Slayer deixou as perguntas conduzirem o restante da aula. No fim, distribuiu o contato do plantão comunitário e explicou em que situações chamar. A mulher que sugerira o encontro ficou para ajudar a preparar o próximo.
 
 ### A proposta ganha um horário
 
-À noite, Deadpool apresentou sua proposta de evento à lista aberta. Ainda não pediu autorização para montar nada. Mostrou os horários possíveis, o espaço para música e uma primeira versão do circuito.
+Naquela noite, Wade pôs a proposta na lista aberta. Por enquanto só queria mostrar onde cabia a música, a primeira versão do circuito e os horários em que poderiam usar cada lugar.
 
 **Deadpool:**
 
@@ -193261,7 +193249,7 @@ O Slayer respondeu perguntas sem transformar a aula em briefing. No final, entre
 
 — É por isso que estou chamando de evento.
 
-Uma moradora perguntou se os quatro dias seriam seguidos. Outra disse que trabalhava de noite e precisava dormir durante o dia. A assembleia sugeriu distribuir as atividades ao longo de uma semana, com horários de silêncio e dias de descanso.
+Quatro dias seguidos? Uma das moradoras fazia o turno da noite. Em que horas dormiria? Da conversa saiu a sugestão de espalhar as atividades pela semana, reservando intervalos de silêncio e dias inteiros de descanso.
 
 **Slayer:**
 
@@ -193271,11 +193259,11 @@ Uma moradora perguntou se os quatro dias seriam seguidos. Outra disse que trabal
 
 — Certo. Vou refazer.
 
-Ele não teve a resposta grandiosa que esperava, mas saiu com três pessoas dispostas a revisar o plano. O evento começava a ganhar forma a partir dos horários dos moradores, não apenas do entusiasmo da equipe.
+Wade saiu dali sem o aplauso que esperava, mas com três pessoas dispostas a rever a proposta. Agora precisava fazer a festa caber também nas horas de sono de quem trabalhava à noite.
 
 ### A agenda dos quatro dias
 
-Deadpool voltou com uma lista de possibilidades distribuídas pela semana: exposição, churrasco, aulas, música, visitantes pelo portal e, quando o circuito estivesse liberado, demonstrações de carros. Não eram atrações prometidas para dias específicos. O quadro fixava horários de abertura dos espaços, descanso das equipes e limites de som. Cada responsável ainda teria de decidir se queria propor uma atividade dentro deles.
+A lista voltou distribuída pela semana. Exposição, churrasco, aulas, música, visitas pelo portal e, se liberassem o circuito, demonstrações de carros. Eram possibilidades. As únicas horas marcadas no quadro eram as de abrir os espaços, baixar o volume e deixar as equipes descansarem. Dentro desses limites, cada grupo escolheria o que fazer, se tivesse vontade.
 
 **Issei:**
 
@@ -193289,17 +193277,17 @@ Deadpool voltou com uma lista de possibilidades distribuídas pela semana: expos
 
 — E quem trabalha nos turnos?
 
-Ele mostrou escalas de voluntários e equipes remuneradas. Ninguém seria chamado durante o descanso sem aceitar. Price pediu que as funções críticas tivessem substitutos.
+Wade mostrou as escalas dos voluntários e das equipes remuneradas. Ninguém seria chamado durante a folga sem concordar. Price pediu substitutos para as funções que não podiam ficar descobertas.
 
 **Slayer:**
 
 — A festa não pode depender de uma pessoa só.
 
-Deadpool anotou no canto da folha: “Nada de herói indispensável”. O conselho aceitou analisar os limites de uso, ainda sem aprovar qualquer atração.
+“Nada de herói indispensável”, escreveu Wade no cantinho da folha. O conselho concordou em examinar os limites de uso. Nenhuma atração recebera sinal verde ainda.
 
 ### A lista de convidados
 
-Rias ajudou a separar quem já tinha sido convidado e quem ainda precisava de confirmação. O portal teria limite de visitantes por horário. Os moradores locais não precisariam se cadastrar, mas saberiam quais ruas seriam temporariamente fechadas.
+Com a ajuda de Rias, separaram os convites feitos das presenças por confirmar. A cada horário o portal só poderia receber um número limitado de pessoas. Os moradores ficavam livres de cadastro, com aviso sobre as ruas que fechariam por algum tempo.
 
 **Deadpool:**
 
@@ -193313,11 +193301,11 @@ Rias ajudou a separar quem já tinha sido convidado e quem ainda precisava de co
 
 — Começa com quem conseguimos receber.
 
-Deadpool reduziu a lista e pediu que os convidados respondessem. Alguns não poderiam vir; outros perguntaram se podiam trazer crianças. A equipe médica preparou orientações e a cozinha contou os lugares.
+Wade encurtou a lista e pediu respostas. Chegaram as primeiras ausências e as perguntas sobre levar crianças. A equipe médica preparou as orientações e a cozinha começou a contar lugares.
 
 ### O bairro experimenta a estrutura
 
-O conselho decidiu fazer um ensaio sem público. As equipes montaram uma mesa de exposição, uma estação de água e as placas de circulação. Os moradores caminharam pelas rotas como se fossem visitantes. Uma placa apontava para a oficina, mas escondia a entrada da clínica; outra direcionava todos para o corredor dos boxes.
+A primeira plateia foi de faz de conta. A pedido do conselho, as equipes montaram uma mesa de exposição, um ponto de água e as placas. Os moradores fizeram o papel de visitantes. Seguindo uma das setas, achavam a oficina e perdiam de vista a entrada da clínica. Pela outra, todos iam parar no corredor dos boxes.
 
 **Moradora:**
 
@@ -193327,7 +193315,7 @@ O conselho decidiu fazer um ensaio sem público. As equipes montaram uma mesa de
 
 — Então a seta vai mudar.
 
-Ele reposicionou os sinais junto com Shockwave. A equipe repetiu o percurso e descobriu que uma mesa de bebidas estreitava a saída. Soap aceitou movê-la para o pátio.
+Com Shockwave, Wade mudou as placas de lugar. Na segunda volta, o grupo esbarrou no aperto da saída junto à mesa de bebidas. Soap concordou em transferi-la para o pátio.
 
 **Slayer:**
 
@@ -193341,11 +193329,11 @@ Ele reposicionou os sinais junto com Shockwave. A equipe repetiu o percurso e de
 
 — Até ninguém precisar adivinhar por onde passar.
 
-A terceira caminhada funcionou. O ensaio levou mais tempo do que o esperado, mas as rotas e os horários de serviço ficaram legíveis para quem nunca estivera na base. Ninguém precisava saber de antemão que música tocaria para encontrar a clínica.
+Na terceira volta, até quem nunca entrara na base conseguia ler os horários de serviço e seguir o caminho certo. Tinham gasto mais tempo que o previsto. E ainda podiam deixar para depois a escolha da música sem que ninguém se perdesse a caminho da clínica.
 
 ### A lista de voluntários
 
-Depois do ensaio de circulação, os moradores preencheram a lista de voluntários. Alguns queriam trabalhar na cozinha; outros preferiam orientar visitantes ou cuidar da área silenciosa. Uma pessoa se ofereceu para nada além de estar disponível caso alguém precisasse de ajuda.
+Na lista de voluntários que circulou depois do ensaio, houve quem escolhesse a cozinha, quem preferisse orientar visitas ou cuidar da área de silêncio. Uma pessoa se ofereceu simplesmente para ficar por perto caso alguém precisasse de ajuda.
 
 **Sona:**
 
@@ -193363,17 +193351,17 @@ Depois do ensaio de circulação, os moradores preencheram a lista de voluntári
 
 — Emergências com vassoura. Aceito.
 
-O Slayer conferiu a escala e encontrou o mesmo morador inscrito em três turnos. Pediu que escolhesse apenas um. O homem explicou que queria ajudar em todos; a representante lembrou que ele também precisava descansar.
+O mesmo nome apareceu três vezes na escala que Slayer conferia. Chamado a escolher um turno só, o morador explicou que queria ajudar em todos. A representante lembrou a ele que entre as tarefas também estava descansar.
 
 **Slayer:**
 
 — A gente não mede compromisso por quantas horas alguém se sobrecarrega.
 
-O voluntário ficou com um turno e ofereceu os outros a dois vizinhos. A escala de apoio ganhou substitutos e pausas. A infraestrutura começava a depender de uma comunidade, não de sacrifícios individuais.
+Ele ficou com um turno e ofereceu os outros a dois vizinhos. Na folha de apoio, entre os nomes dos titulares e dos substitutos, enfim cabiam as pausas.
 
 ### A rodada dos jogos
 
-No fim da tarde, a segunda rodada de jogos começou. O Slayer perdeu outra vez para Issei, mas dessa vez não pediu revanche; ficou discutindo a estratégia com Price enquanto os moradores montavam o tabuleiro seguinte.
+No fim da tarde veio a segunda rodada de jogos. Mesmo de posse da regra, Slayer perdeu de novo para Issei. Enquanto os moradores arrumavam o tabuleiro da próxima partida, o comandante ficou discutindo estratégia com Price.
 
 **Price:**
 
@@ -193391,7 +193379,7 @@ No fim da tarde, a segunda rodada de jogos começou. O Slayer perdeu outra vez p
 
 — Estou ajudando.
 
-Ele carregou duas cadeiras e voltou para acompanhar a partida. O salão ficou aberto até o horário combinado. No quadro, alguém escreveu: “O comandante perdeu sem pedir revisão das regras”. Deadpool assinou embaixo.
+Carregou duas cadeiras e voltou para assistir à partida. Até a hora de fechar o salão, no horário combinado, já se lia no quadro “O comandante perdeu sem pedir revisão das regras”. Embaixo, a assinatura de Deadpool.
 
 <!-- fim do capítulo 66 -->
 
