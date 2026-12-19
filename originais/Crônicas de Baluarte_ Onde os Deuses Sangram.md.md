@@ -196899,11 +196899,13 @@ Ao fim da canção, a avó da soldado do Setor 5 já tinha ido embora. Na mesa �
 
 ### A primeira porta não trouxe uma delegação
 
-No sexto dia, a primeira pessoa a atravessar o portal da Infinity não trazia convite oficial. Era uma soldado da MIKE, ainda de uniforme, carregando uma caixa enorme de placas para os setores. Havia prometido entregar o material na noite anterior e encontrara a nave inteira discutindo se as palavras “entrada” e “saída” bastavam para visitantes de mundos diferentes. Chegara com vinte versões e uma expressão de quem já não queria ouvir nenhuma outra.
+A primeira pessoa a desembarcar da Infinity no sexto dia de festa veio de uniforme, sem convite oficial, com uma caixa de placas tão grande que Issei precisou ajudar a pôr no chão. A soldado da MIKE prometera a entrega para a noite anterior. Só não contava com a nave inteira querendo opinar se, para receber gente de outros mundos, bastava escrever “entrada” e “saída”. Trazia vinte versões. Pela cara dela, ai de quem sugerisse a vigésima primeira.
 
-Issei ajudou a baixar a caixa. A soldado apontou uma placa que tinha setas para três direções. Deadpool disse que parecia um campeonato de fuga. Ela respondeu que ele próprio pedira aquela versão. Wade examinou a assinatura no canto do projeto e admitiu que parecia a sua. O Slayer escolheu duas placas simples, pediu a Sona que conferisse os nomes dos destinos e deixou as outras para uma mesa onde visitantes pudessem sugerir palavras melhores. A primeira abertura do dia terminara em ortografia, não em fanfarra.
+De dentro da caixa, a soldado tirou uma placa com setas em três direções. Deadpool achou que dava um belo campeonato de fuga. Ela pediu que olhasse bem a assinatura no canto do projeto. Wade admitiu que parecia a dele.
 
-Sirzechs voltou do Submundo pouco depois, acompanhado por Grayfia. Tinha passado parte dos dias anteriores em Kuoh, ido resolver compromissos e retornado antes que a irmã percebesse sua ausência. Grayfia não trazia traje de cerimônia para a Baluarte nem esperava que a recebessem com um. A primeira coisa que perguntou foi onde ficava a área de descanso dos visitantes que chegavam cansados. A soldado da MIKE indicou a praça sombreada, orgulhosa de uma das placas que sobrevivera à revisão.
+Slayer escolheu duas das mais simples, encarregou Sona de conferir os destinos e deixou as demais numa mesa, à disposição de quem soubesse dizer aquilo melhor. A primeira abertura do dia teve direito a uma revisão de texto em lugar de fanfarra.
+
+Sirzechs e Grayfia vieram em seguida, do Submundo. Entre um dia e outro em Kuoh, ele conseguira resolver compromissos lá e voltar antes que a irmã desse por sua falta. Grayfia dispensava trajes de cerimônia, tanto para a visita quanto para a recepção. Queria saber, antes de tudo, onde um viajante cansado podia descansar. A soldado da MIKE teve o prazer de lhe indicar a praça sombreada com uma das duas placas aprovadas.
 
 **Grayfia:**
 
@@ -196913,13 +196915,15 @@ Sirzechs voltou do Submundo pouco depois, acompanhado por Grayfia. Tinha passado
 
 — Cada destino confirma a própria janela. Ninguém fica preso numa festa porque outro mundo perdeu a hora.
 
-Wade abriu a boca para dar nome à regra. Sirzechs lhe entregou uma caixa menor de cartões de identificação para carregar. Wade aceitou a missão e declarou que o Submundo acabara de reconhecer sua importância logística. Grayfia respondeu que reconhecera duas mãos livres.
+Antes que Wade conseguisse batizar a regra, Sirzechs lhe confiou uma caixa menor, cheia de cartões de identificação. Deadpool aceitou a missão em nome da sua importância logística, enfim reconhecida pelo Submundo. Grayfia esclareceu que reconhecera duas mãos livres.
 
 ### O veículo que não cabia no nome
 
-A segunda passagem trouxe Arthur e uma equipe da Terra Oca. Vinham conhecer os quarteirões e entregar peças prometidas à oficina. Entre as caixas havia um veículo baixo, de estrutura cristalina, feito para atravessar terreno irregular. Não tinha rodas como os carros de Kuoh; movia-se por apoios que pareciam aparecer apenas quando tocavam o solo. Um pesquisador que o acompanhava explicou que não era um brinquedo de exposição. Precisava voltar antes do fim da noite.
+Pela segunda passagem vieram Arthur e uma equipe da Terra Oca, curiosos para conhecer os quarteirões. Trouxeram as peças prometidas à oficina e, entre as caixas, um veículo baixo de estrutura cristalina. No lugar das rodas a que Issei estava acostumado, tinha apoios que só pareciam existir no instante em que tocavam o chão. Um dos pesquisadores explicou que a máquina trabalhava em terreno irregular. Precisavam dela de volta naquela noite. Que ninguém a tomasse por um brinquedo de exposição.
 
-Dante se aproximou como quem encontrara um rival. A mecânica da CHARLIE apareceu atrás dele e pediu que ninguém tentasse conduzir a máquina sem perguntar ao dono. O pesquisador aceitou mostrar como ela se movia num espaço reservado do pátio. Bastou um metro. A estrutura atravessou a própria sombra sem ruído, e Wade anunciou que o veículo perdera a categoria “melhor motor” por não ter um motor que ele pudesse ouvir.
+Dante já olhava para a novidade com o respeito que dedicava a um bom rival quando ouviu, atrás de si, a mecânica da CHARLIE lembrar que convinha pedir licença ao dono antes de dirigir qualquer coisa. O pesquisador se dispôs a fazer uma demonstração num canto reservado do pátio.
+
+Em um metro de percurso, a máquina atravessou a própria sombra sem fazer ruído. Wade a desclassificou de imediato da disputa de melhor motor. Como premiar um motor que não conseguia ouvir?
 
 **Arthur:**
 
@@ -196933,37 +196937,45 @@ Dante se aproximou como quem encontrara um rival. A mecânica da CHARLIE aparece
 
 — O dono disse que volta hoje. Se gastar a noite inventando pontos, você vai ser o primeiro a ajudar a embarcar as caixas.
 
-Wade escreveu “retorno pontual” como categoria nova. O pesquisador riu pela primeira vez desde que chegara. Aceitou uma volta curta no circuito fechado depois que a própria equipe verificasse o piso. Não seria corrida contra um carro terrestre: a comparação não dizia nada sobre máquinas construídas para lugares diferentes. Dante insistiu que uma volta lado a lado ainda poderia ser bonita. Arthur disse que beleza não era motivo suficiente para mudar a finalidade de um veículo emprestado.
+Wade acrescentou “retorno pontual” ao placar. Pela primeira vez desde a chegada, o pesquisador riu. Estava disposto até a dar uma volta curta no circuito fechado, depois que sua equipe examinasse o piso. Cronometrar aquilo contra um carro da Terra seria comparar o incomparável.
 
-Rias observou a conversa. O Slayer não silenciara Dante; deixara o dono decidir. Isso não impediu que os pilotos continuassem desenhando uma corrida impossível no guardanapo da mesa. Wade chamou o desenho de “Grande Prêmio das Regras que Ainda Não Existem”. A mecânica da CHARLIE acrescentou: “e que talvez nunca existam”.
+Dante argumentou que as duas máquinas lado a lado fariam uma vista e tanto. Arthur achava uma vista e tanto muito pouco para justificar a mudança de uso de um veículo emprestado.
+
+Rias reparou que, embora Slayer tivesse deixado Dante defender sua ideia até o fim, a decisão continuava nas mãos do dono. No guardanapo dos pilotos, a corrida impossível já tinha até traçado. Wade escreveu em cima “Grande Prêmio das Regras que Ainda Não Existem”. A mecânica da CHARLIE completou embaixo, “e que talvez nunca existam”.
 
 ### O pátio inventa outra escala
 
-Perto do veículo cristalino, um pequeno grupo da Terra Oca tentou comparar a máquina com o carro vermelho de Dante. Ele não conhecia a unidade de medida que usavam para a inclinação do solo; eles não entendiam por que a lataria terrestre precisava brilhar tanto. Bumblebee entrou na conversa oferecendo a própria história de transformações. Optimus, que observava de longe, perguntou se todos tinham considerado a largura da passagem antes de convidar mais veículos ao pátio.
+Os visitantes da Terra Oca tentaram comparar o veículo cristalino com o carro vermelho de Dante. Esbarraram logo na inclinação do terreno, que mediam numa unidade desconhecida de Dante. Em compensação, ninguém ali entendia para que servia tanto brilho na lataria. Bumblebee entrou na conversa com histórias das próprias transformações. De longe, Optimus quis saber se alguém medira a largura da passagem antes de convidar mais veículos.
 
-A pergunta chegou tarde para uma das motos da Baluarte. O piloto vinha do Setor 6 com ferramentas para a oficina e encontrou a fila de curiosos diante do galpão. Desligou o motor, desceu e empurrou a moto pela rota de serviço. Arthur pediu aos visitantes que abrissem espaço. Não houve irritação: vários se ofereceram para levar a caixa, mas ninguém sabia onde ela precisava chegar. O piloto explicou. Uma visitante da Terra Oca a carregou até o setor certo e voltou com uma pergunta sobre a pintura da moto. Descobriram que duas marcas eram de reparos, a terceira uma escolha pessoal do piloto.
+Tarde demais para o piloto que vinha do Setor 6 com ferramentas para a oficina. Deu de cara com uma fila de curiosos na entrada do galpão, desligou a moto e foi empurrando pela passagem de serviço. Ao pedido de Arthur, todos deram espaço. Apareceram mais braços dispostos a carregar a caixa do que gente que soubesse aonde levá-la.
 
-Deadpool acrescentou ao placar “melhor pintura com explicação incompleta”. O piloto respondeu que não devia explicação por toda marca da própria máquina. Wade riscou a categoria sem fazer discurso. Em vez disso, inventou “melhor trajeto a pé com moto desligada” e deu o prêmio a quem acabara de atravessar a multidão. O piloto aceitou um copo de água, não a medalha de papel. Era difícil competir com alguém que queria apenas entregar ferramentas antes de escurecer.
+Assim que o piloto explicou o caminho, uma visitante da Terra Oca se encarregou da entrega. Voltou com uma dúvida sobre a pintura da moto. Das três marcas que a tinham intrigado, duas eram vestígios de reparos. A terceira, o piloto pusera lá porque quis.
 
-Rias encontrou a visitante que ajudara no transporte. Ela imaginava que a Baluarte possuía veículos capazes de mover qualquer carga por qualquer portal. Rias mostrou o corredor estreito entre dois boxes. A tecnologia criava caminhos improváveis; as pessoas ainda precisavam passar umas pelas outras. Arthur ouviu e disse que a Terra Oca tinha o mesmo problema em locais onde os mapas mostravam espaço vazio, mas o trabalho do dia já o ocupava. Optaram por limitar a exposição a uma máquina de cada vez. O pátio continuou impressionante sem virar depósito de todos os mundos.
+“Melhor pintura com explicação incompleta”, escreveu Wade. O piloto observou que não devia explicação por toda marca na própria moto. Wade riscou a linha e, sem cerimônia, concedeu ao recém-chegado o prêmio de melhor trajeto a pé com moto desligada. Para quem só queria entregar as ferramentas antes que escurecesse, a medalha de papel era um exagero. O piloto a dispensou. O copo de água, aceitou.
+
+A visitante contou a Rias que sempre imaginara a Baluarte capaz de transportar qualquer carga por qualquer portal. Rias lhe mostrou o espaço entre dois boxes. Ali mal cabiam duas pessoas passando uma pela outra. Na Terra Oca acontecia o mesmo, disse Arthur. O mapa mostrava uma área livre e o trabalho do dia enchia tudo antes de se pensar em usá-la. Combinaram expor uma máquina por vez. Assim dava até para vê-la.
 
 ### Uma palavra atravessa melhor que uma máquina
 
-Na mesa de placas, uma curandeira do Submundo leu “retorno” e perguntou se indicava a volta para casa ou a saída da praça. A soldado da MIKE percebeu que usara a mesma palavra para duas coisas distintas. Sona separou as setas: uma para o portão da cidade, outra para os portais. A curandeira escreveu os termos que sua equipe usaria e pediu a Rias que lesse em voz alta. Issei tentou repetir. Errou, e ela o corrigiu sem constrangimento.
+“Retorno” levava a curandeira do Submundo para casa ou para fora da praça? A soldado da MIKE viu que tinha usado a palavra nos dois sentidos. Sona pôs as setas em separado, uma para o portão da cidade, outra para os portais. A curandeira anotou como sua equipe diria cada coisa e pediu a Rias que lesse em voz alta. Quando Issei se arriscou a repetir, ela corrigiu a pronúncia com toda a naturalidade.
 
-Logo chegaram visitantes da Terra Oca com outra pergunta. No mundo deles, uma palavra que a placa traduzia como “guarda” também podia significar “acompanha”. Um soldado da Baluarte apontou para o posto e explicou a diferença com gestos. Os visitantes entenderam o trajeto e deixaram uma sugestão para a placa seguinte. A mesa começou a parecer menos um depósito de sinalização e mais uma conversa entre mundos.
+Para os visitantes da Terra Oca, “guarda” também podia querer dizer “acompanha”. Um soldado da Baluarte precisou apontar o posto e explicar a diferença por gestos. Agora que sabiam por onde ir, eles tinham uma sugestão para a próxima placa. A mesa onde se empilhavam as sobras da caixa virou ponto de encontro.
 
-Wade quis transformar as traduções num jogo. A curandeira aceitou uma rodada, desde que ninguém usasse uma palavra desconhecida como senha de entrada. Ela ensinou a ele uma despedida simples. Ele pronunciou errado e acabou desejando a alguém “boa manutenção”. A mecânica da CHARLIE disse que era um voto útil para sua equipe. Rias anotou a expressão correta antes que Wade a colocasse num cartaz.
+Wade propôs um jogo de tradução. A curandeira topou uma rodada, sob a condição de ninguém fazer de uma palavra desconhecida a senha para entrar na festa. Ensinou-lhe uma despedida simples. Wade se despediu de alguém desejando “boa manutenção”. A mecânica da CHARLIE achou o voto de grande utilidade para sua equipe. Rias tratou de anotar a expressão correta antes que a de Wade fosse parar num cartaz.
 
-O Slayer passou e ouviu os dois nomes para “casa” que os visitantes tinham escrito. Perguntou qual deles servia para o lugar de onde se sai e para onde se espera voltar. Arthur respondeu que nem sempre era o mesmo. O comandante guardou a distinção. Quando Issei lhe perguntou se conhecia uma palavra equivalente de onde viera, ele disse que conhecera várias, e que algumas tinham deixado de apontar para o lugar que ele imaginava. Não desviou do assunto; apenas prometeu responder melhor quando a noite não exigisse que contassem quantas pessoas atravessavam cada porta.
+De passagem, Slayer ouviu a leitura de duas palavras que os visitantes tinham escrito para “casa”. Quis saber qual servia para o lugar de onde se parte e para onde se espera voltar. Arthur respondeu que às vezes se tratava de dois lugares diferentes.
+
+A distinção ficou com Slayer. À pergunta de Issei sobre como se dizia aquilo no mundo dele, respondeu que conhecera várias palavras e que algumas já não apontavam para o lugar que ele imaginava. Prometeu uma resposta melhor numa noite em que pudessem conversar sem contar quanta gente passava por cada porta.
 
 ### A tela que todo mundo viu
 
-À tarde, Deadpool conseguiu projetar o próprio placar improvisado num painel de orientação. Pensava que o painel mostraria apenas a praça. Shockwave descobriu a transmissão quando a Infinity perguntou por que o veículo cristalino liderava uma categoria chamada “silêncio ofensivo” e Optimus aparecia em segundo na categoria “melhor caminhão que não se inscreveu”. O sinal também chegara ao pátio da Terra Oca, onde ninguém sabia quem era Dante ou por que o nome dele aparecia cercado de chamas desenhadas à mão.
+À tarde, Deadpool descobriu como projetar o placar num painel de orientação. Na cabeça dele, a transmissão acabava na praça. Shockwave ficou sabendo dela por uma consulta da Infinity. Por que a máquina cristalina liderava em “silêncio ofensivo”? E como Optimus conseguira o segundo lugar em “melhor caminhão que não se inscreveu”?
 
-O problema não era vazamento de dados: Wade só transmitira piadas, nomes autorizados dos participantes e desenhos ruins. Mas as telas de orientação tinham virado anúncio de algo que não existia. Uma equipe da Infinity desceu ao portal perguntando a que horas começaria a corrida interdimensional. Três visitantes da Terra Oca vieram junto, querendo ver a máquina cristalina antes que ela voltasse. Em poucos minutos, a fila ocupou metade da praça e bloqueou a passagem para a cozinha.
+No pátio da Terra Oca, as perguntas eram outras. Quem era Dante e por que o nome dele estava pegando fogo num desenho feito à mão?
 
-Shockwave cortou a transmissão. Wade protestou que o público a adorara. Price perguntou quem carregaria as mesas para abrir o caminho. Wade levantou a mão antes que alguém o obrigasse. Tony apareceu com uma solução tecnológica para separar as imagens por destino. A cozinheira apontou para a fila diante da própria porta e perguntou se ele conseguiria separar pessoas tão depressa quanto imagens. Tony guardou a proposta e ajudou a mover uma mesa.
+Do placar só saíram piadas, nomes que os participantes tinham autorizado e desenhos de qualidade duvidosa. Mas, exibidos nas telas de viagem, ganharam a força de um anúncio. Desceu uma equipe inteira da Infinity à procura do horário da corrida interdimensional. Vieram três visitantes da Terra Oca para ver a máquina antes que ela voltasse. Em minutos, a fila tomava metade da praça e fechava a passagem da cozinha.
+
+Shockwave tirou o placar do ar sob protestos de Wade, que alegava sucesso de público. Quando Price perguntou quem ia carregar as mesas para liberar o caminho, Wade se ofereceu antes que o escalassem. Tony chegou com uma ideia para separar as imagens por destino. A cozinheira apontou a fila à sua porta e quis saber se ele separava pessoas com a mesma rapidez. Tony guardou a ideia e pegou na ponta de uma mesa.
 
 **Slayer:**
 
@@ -196977,19 +196989,23 @@ Shockwave cortou a transmissão. Wade protestou que o público a adorara. Price 
 
 — Pode. Depois ajuda o pesquisador a embarcar a máquina na hora que ele combinou.
 
-Wade pegou o microfone e contou que não haveria competição oficial. Haveria uma volta de demonstração, se o dono do veículo mantivesse a autorização. A multidão resmungou e, aos poucos, deixou a passagem livre. O pesquisador aceitou a volta porque ainda queria mostrar a máquina, não para justificar o placar. Arthur pediu que Wade corrigisse também as telas da Terra Oca. Shockwave enviou uma mensagem clara, sem desenhos.
+Ao microfone, Wade desfez a promessa de competição oficial. Se o dono ainda consentisse, haveria uma volta de demonstração. Entre resmungos, o público foi liberando a passagem. O pesquisador manteve a palavra pelo gosto de mostrar a máquina, sem compromisso algum com o placar. A pedido de Arthur, a correção alcançou também as telas da Terra Oca, numa mensagem de Shockwave sem um desenho sequer.
 
 ### Uma volta que não tinha vencedor
 
-No circuito fechado, o veículo cristalino avançou quase sem som. O carro azul da CHARLIE percorreu a mesma curva depois, não ao lado. As duas máquinas não disputavam tempo. O público aplaudiu a primeira pelo movimento que parecia impossível e a segunda pela precisão numa pista feita para rodas. Dante ficou com o vermelho nos boxes, observando. Disse ao pesquisador que gostaria de conhecer a máquina em seu próprio terreno algum dia. O pesquisador respondeu que talvez pudesse mostrar uma rota segura, se Arthur aprovasse a visita. Não prometeu emprestar o veículo.
+Quase sem som, a máquina cristalina tomou a curva do circuito fechado. Só depois veio o carro azul da CHARLIE. Sem um tempo a bater, o público pôde aplaudir duas coisas bem distintas, primeiro o movimento que parecia impossível, depois a precisão das rodas naquela pista feita para elas.
 
-Wade desenhou uma taça com duas alças e anunciou empate. A mecânica da CHARLIE tirou o giz de sua mão e escreveu no centro: “duas demonstrações diferentes”. A plateia aplaudiu a correção. Issei perguntou se aquilo significava que ninguém vencera. O Slayer respondeu que não tinha visto ninguém perder. Era raro que ele falasse assim de um circuito; Rias lhe lançou um olhar. Ele acrescentou que Dante ainda tentaria transformar a lembrança numa competição por mais uma semana.
+Nos boxes, ao lado do vermelho, Dante confessou ao pesquisador que gostaria de ver a máquina em seu terreno de origem. Com a aprovação de Arthur, talvez fosse possível mostrar a ele uma rota segura. De empréstimo, nem palavra.
 
-O pesquisador verificou os apoios da máquina antes de voltar ao portal. Uma peça trazida na caixa da Terra Oca ficou na oficina, destinada ao suporte de carga de Dante; não era tecnologia milagrosa, mas um material que a equipe concordara em testar sem pressa. A máquina cristalina embarcou no horário. Wade carregou uma das caixas e acompanhou o grupo até a saída. Seu placar finalmente registrou um resultado verificável: “retorno pontual, uma vez”.
+Wade desenhou uma taça de duas alças e proclamou o empate. A mecânica da CHARLIE tomou o giz e escreveu no meio da taça “duas demonstrações diferentes”, sob aplausos. Issei quis saber se, nesse caso, ninguém tinha ganhado. Slayer disse que não tinha visto ninguém perder.
+
+Rias o encarou. Era tão raro ouvi-lo falar assim de um circuito que o comandante se viu obrigado a acrescentar que Dante ainda passaria uma semana tentando fazer daquela lembrança uma competição.
+
+O pesquisador conferiu os apoios antes de levar a máquina de volta ao portal. Ficou na oficina uma das peças vindas na caixa da Terra Oca, destinada ao suporte de carga de Dante. A equipe combinara testar o material com calma, sem esperar milagres dele. A máquina embarcou no horário. Wade carregou uma caixa até a saída e enfim pôde lançar no placar um resultado comprovado. “Retorno pontual, uma vez.”
 
 ### A notícia que chegou sem contexto
 
-Grayfia recebeu uma mensagem do Submundo com a imagem do placar de Wade. Alguém perguntava se Sirzechs representava oficialmente o governo numa disputa de veículos da Baluarte. Ele aparecia no canto da fotografia, segurando duas caixas, sob a legenda “categoria mobiliário, vice-campeão”. Grayfia mostrou a tela a Rias. A irmã levou alguns segundos para conseguir responder sem rir.
+No telefone de Grayfia chegou do Submundo uma fotografia do placar. O remetente queria saber se Sirzechs representava oficialmente o governo numa disputa de veículos da Baluarte. Num canto da foto, debaixo de “categoria mobiliário, vice-campeão”, o próprio Sirzechs carregava duas caixas. Grayfia mostrou a tela a Rias. A irmã dele levou alguns segundos até poder falar sem rir.
 
 **Sirzechs:**
 
@@ -196999,13 +197015,17 @@ Grayfia recebeu uma mensagem do Submundo com a imagem do placar de Wade. Alguém
 
 — A pergunta é séria. Quem recebeu a imagem não viu as caixas, só a palavra “campeão”.
 
-Rias contou que Wade tinha inventado os pontos na noite da abertura. Sirzechs propôs enviar uma explicação breve antes que alguém transformasse uma piada em anúncio diplomático. Grayfia escreveu que ele participava como convidado e ajudava a equipe a mover bancos, sem competição reconhecida. Wade se ofereceu para assinar a mensagem como árbitro do torneio. Ela recusou. Ele pediu então que ao menos corrigisse a posição no placar. Grayfia respondeu que não alimentaria o placar com uma resposta oficial.
+Rias explicou que Wade inventara a pontuação na abertura da festa. Por sugestão de Sirzechs, Grayfia se adiantou a um possível anúncio diplomático. Escreveu uma mensagem curta explicando que ele era convidado, ajudara a equipe a mover bancos e não disputava nenhuma competição reconhecida.
 
-O Slayer ouviu a troca e perguntou se a imagem tinha exposto alguma informação privada. Não tinha: o problema era a história que as pessoas inventavam com uma fotografia incompleta. Ele pediu a Shockwave que mantivesse o quadro de orientação fora das brincadeiras futuras. Rias pensou na ironia: a Baluarte guardara segredos capazes de alterar mundos, mas agora precisava explicar por que um rei carregara cadeiras. Sirzechs disse que, entre as duas tarefas, preferia a segunda. Grayfia guardou o telefone e foi ajudá-lo na fila da cozinha.
+Wade ofereceu a assinatura de árbitro do torneio. Diante da recusa, pediu ao menos uma correção da classificação. Grayfia se negou a alimentar aquele placar com qualquer pronunciamento oficial.
+
+Slayer ouviu o caso e conferiu se a imagem revelara algo privado. Toda a complicação vinha do que a foto deixava de mostrar. Pediu a Shockwave que, dali em diante, mantivesse os painéis de orientação fora das brincadeiras.
+
+Rias achou graça na ironia de a Baluarte, capaz de guardar segredos que mudariam mundos, ter de explicar por que um rei carregava cadeiras. Das duas tarefas, Sirzechs preferia a segunda. Grayfia guardou o telefone e foi ajudá-lo na fila da cozinha.
 
 ### A cozinha recebe a notícia tarde demais
 
-Os visitantes extras atraídos pelo placar chegaram à praça antes que a cozinha soubesse quantos eram. Não faltava comida; faltavam lugares, pratos limpos e uma pessoa que explicasse que o grupo da Terra Oca não tinha confirmado refeição. A cozinheira da ALFA viu a fila formar-se junto à porta que precisara ser liberada para carga e chamou Wade, ainda com o microfone na mão.
+O problema na cozinha começara bem antes da volta no circuito. Quando souberam quantos visitantes o placar atraíra, já havia gente de bandeja à porta recém-liberada para as entregas. Comida havia. Faltavam assentos, pratos limpos e alguém que explicasse a ausência de reservas da Terra Oca. Do meio da fila, a cozinheira da ALFA chamou Wade, ainda de microfone na mão.
 
 **Cozinheira:**
 
@@ -197019,23 +197039,27 @@ Os visitantes extras atraídos pelo placar chegaram à praça antes que a cozinh
 
 — O público está segurando bandejas na minha entrada.
 
-Ele desceu do carro de som e levou mesas vazias de outro setor para a lateral da praça. Sirzechs e Grayfia ajudaram a separar quem queria comer de quem só esperava a demonstração. A curandeira traduziu as etiquetas para os visitantes que não reconheciam os pratos. Uma soldado da cozinha avisou que a comida da própria equipe não seria retirada para servir pessoas que entraram sem reserva. Os visitantes da Terra Oca aceitaram esperar a próxima leva e compartilharam frutas que tinham trazido para a viagem.
+Wade desceu do carro de som e buscou mesas vazias em outro setor para pôr na lateral da praça. Sirzechs e Grayfia separaram quem queria comer de quem esperava a demonstração. A curandeira traduziu as etiquetas dos pratos desconhecidos.
 
-O arranjo virou uma mesa inesperada. Dante levou pão, a curandeira explicou uma especiaria do Submundo e Optimus respondeu à pergunta de uma criança sobre se Autobots precisavam jantar. Ele disse que não daquela forma, mas que ficar à mesa também servia para ouvir. Wade tentou dar pontos à resposta. A cozinheira lhe entregou uma pilha de pratos para lavar antes que pudesse criar outra categoria.
+Uma soldado da cozinha avisou que as refeições de quem estava de serviço continuavam reservadas. Os visitantes da Terra Oca aceitaram esperar a próxima leva. Enquanto isso, repartiram as frutas que tinham trazido para a viagem.
 
-Depois da volta do veículo cristalino, parte do público foi embora sem comer. A cozinha ficou com comida pronta a mais e uma entrega marcada para o dia seguinte. A soldada da ALFA pediu que nenhuma sobra fosse enviada a outro mundo sem saber quem a receberia; combinou com os residentes uma refeição no setor médico e com quem trabalharia de madrugada. O erro de expectativa do placar virara deslocamento de mesas, atraso de serviço e horas de limpeza. Ainda assim, a cozinheira admitiu que a mesa improvisada rendia boas conversas. Pediu apenas que Wade avisasse na próxima vez antes de convidar três mundos de uma vez.
+Na mesa que se formou por acaso, Dante apareceu com pão e a curandeira apresentou uma especiaria do Submundo. Uma criança quis saber se os Autobots precisavam jantar. Daquele jeito, explicou Optimus, não precisavam. Mas sentar à mesa também servia para ouvir. Wade ia dar pontos à resposta quando recebeu da cozinheira uma pilha de pratos para lavar.
 
-Wade respondeu que não os convidara. A cozinheira apontou para o próprio nome dele nas telas desligadas. Ele aceitou que, mesmo quando a intenção era uma piada, alguém precisava lidar com quem aparecia para vê-la.
+Depois da demonstração, parte do público foi embora sem comer. Sobrou comida pronta e já havia uma entrega marcada para o dia seguinte. A soldado da ALFA não quis mandar nada por um portal sem saber quem ia receber. Combinou com os moradores uma refeição para o setor médico e para quem pegava o turno da madrugada.
+
+Entre carregar mesas, atrasar o serviço e perder horas na limpeza, a cozinha pagara caro pelo sucesso do placar. Ainda assim, a cozinheira admitiu que saíra boa conversa daquela mesa. Só pedia que, da próxima vez que Wade convidasse três mundos de uma vez, avisasse antes.
+
+Wade alegou que não convidara ninguém. Ela apontou para as telas apagadas onde o nome dele aparecera a tarde toda. Ele se deu por vencido. Alguém tinha de receber o público da piada.
 
 ### A outra margem da festa
 
-Ao cair da noite, Rias atravessou a praça com Grayfia. A visitante tinha ouvido música, visto uma tela mal utilizada e encontrado uma mesa onde alguém ensinava palavras de despedida. Disse que não sabia se o Evento Histórico era uma festa, uma obra pública ou uma operação de transporte. Rias respondeu que, naquele dia, as três coisas disputaram o mesmo espaço. Grayfia concordou que isso explicava por que a Baluarte precisava de vinte e sete quarteirões e ainda assim faltavam bancos.
+Ao cair da noite, atravessando a praça com Rias, Grayfia fez as contas. Ouvira música, vira uma tela mal utilizada e encontrara uma mesa onde ensinavam despedidas. O Evento Histórico era uma festa, uma obra pública ou uma operação de transporte? Segundo Rias, naquele dia as três coisas tinham disputado o mesmo espaço. Grayfia finalmente entendia como podiam faltar bancos em vinte e sete quarteirões.
 
-Uma curandeira do Submundo pediu para sair mais cedo. Tinha pacientes esperando. Shockwave confirmou a passagem sem perguntar por que ela não ficaria até a última música. Issei a acompanhou à mesa de palavras e repetiu a despedida com menos erros. Ela lhe ensinou outra, mais curta. O portal fechou depois que atravessou, deixando uma praça um pouco menos cheia e uma cadeira disponível para quem acabara de chegar.
+Uma curandeira do Submundo precisava sair cedo. Tinha pacientes à espera. Shockwave confirmou a passagem sem exigir que justificasse perder a última música. Issei a acompanhou à mesa de palavras e acertou quase toda a despedida. Aprendeu com ela outra, mais curta. Depois que a curandeira atravessou, o portal se fechou e a cadeira dela ficou livre para quem acabava de chegar.
 
-Wade tentou recuperar o microfone. Price perguntou se tinha outra competição para anunciar. Ele disse que não; queria agradecer ao pesquisador por ter deixado as pessoas verem a máquina sem entregar sua propriedade à curiosidade delas. Price permitiu uma frase. Wade usou três, mas nenhuma prometeu corrida para o dia seguinte.
+Price quis saber que competição vinha aí quando Wade pediu o microfone de volta. Nenhuma. Queria agradecer ao pesquisador, que lhes mostrara a máquina sem abrir mão dela em favor da curiosidade alheia. Price concedeu uma frase. Wade gastou três. Em nenhuma prometeu corrida para o dia seguinte.
 
-O Slayer ficou junto ao portão com Rias. A Infinity aparecia em uma das telas, de volta às informações de viagem. O pátio da Terra Oca já não recebia pontuação inventada. A soldado da MIKE recolhia as placas que sobraram para revisar com quem as leria amanhã.
+Junto ao portão, ao lado de Slayer, Rias via a Infinity nas telas, outra vez com os dados de viagem. Também no pátio da Terra Oca cessara a transmissão dos pontos de Wade. A soldado da MIKE recolhia as placas que ainda ia rever com os leitores do dia seguinte.
 
 **Rias:**
 
@@ -197045,7 +197069,7 @@ O Slayer ficou junto ao portão com Rias. A Infinity aparecia em uma das telas, 
 
 — Quatro. O Submundo compartilhou a imagem num grupo de família.
 
-Sirzechs, ao lado de Grayfia, confirmou com um gesto que não queria explicar. O Slayer olhou para Wade, para as mesas deslocadas e para a fila que enfim desaparecera.
+Ao lado de Grayfia, Sirzechs confirmou com um gesto que dispensava explicações. O visor de Slayer passou de Wade às mesas fora do lugar e ao trecho da praça onde enfim já não havia fila.
 
 **Slayer:**
 
@@ -197059,7 +197083,9 @@ Sirzechs, ao lado de Grayfia, confirmou com um gesto que não queria explicar. O
 
 — Pergunta ao Shockwave se ela está falando sério.
 
-A praça inteira riu. Não era uma conclusão limpa. A cozinha perdera horas de serviço, o quadro de orientação precisava ser refeito e haveria gente em outros mundos repetindo a história da corrida que nunca existira. Era exatamente o tipo de problema que a Baluarte produziria ao tentar relaxar junta. Rias guardou uma das placas com a palavra “retorno” escrita dos dois lados. Antes de colocá-la, teria de decidir a qual casa cada seta apontava.
+A risada correu a praça. Ainda iam levar horas para recuperar o serviço da cozinha, refazer o quadro de orientação e desmentir, mundo afora, a corrida que nunca existira. Tinha de ser a Baluarte tentando descansar em conjunto.
+
+Rias guardou uma placa com “retorno” escrito dos dois lados. Antes de pendurá-la, precisaria decidir para qual casa apontava cada seta.
 
 <!-- fim do capítulo 76 -->
 
@@ -197067,9 +197093,9 @@ A praça inteira riu. Não era uma conclusão limpa. A cozinha perdera horas de 
 
 ### Um nome no lugar errado
 
-No sétimo dia, a responsável pela pista encontrou um veículo inscrito para uma bateria que ninguém reconhecia. O registro dizia “Campeão do Silêncio Ofensivo” e indicava uma volta de demonstração antes do almoço. Não havia dono, número de box nem máquina esperando no portão. Havia apenas a fotografia torta do veículo cristalino da Terra Oca, que voltara ao próprio mundo na noite anterior.
+Na manhã do sétimo dia, faltava um carro na entrada da pista. A responsável foi atrás do box, do nome do dono, de algum piloto que conhecesse a bateria de demonstração marcada para antes do almoço. Nada. Na ficha do “Campeão do Silêncio Ofensivo” só havia uma fotografia torta. E o veículo cristalino que aparecia nela passara pelo portal de volta à Terra Oca na noite anterior.
 
-A mecânica da CHARLIE chamou Shockwave. Deadpool apareceu antes dele, achou o nome excelente e perguntou se a inscrição contava como vitória antecipada. A responsável pela pista mostrou a tela: o problema não era um título absurdo, mas uma vaga real ocupada no controle de entrada. A bateria seguinte não abriria enquanto o sistema esperasse o carro inexistente.
+A mecânica da CHARLIE chamou Shockwave. Quem chegou primeiro foi Deadpool, encantado com o nome e curioso para saber se aquilo valia como vitória antecipada. A mulher da pista mostrou a ele a vaga que o campeão ocupava de verdade no controle de entrada. Podiam ficar até amanhã ali. Enquanto ele não aparecesse, a bateria seguinte não ia abrir.
 
 **Deadpool:**
 
@@ -197081,15 +197107,17 @@ A mecânica da CHARLIE chamou Shockwave. Deadpool apareceu antes dele, achou o n
 
 **Price:**
 
-— Sabemos que começou a circular ontem. Primeiro descobrimos como chegou aqui. Ninguém troca o quadro enquanto a pista estiver ativa.
+— Ontem isso já corria a festa. Vamos descobrir como veio parar aqui. Ninguém mexe no quadro com a pista funcionando.
 
-A pista foi pausada. Wade pegou o megafone e anunciou que os carros deveriam permanecer nos boxes, não migrar para a rua. Um soldado da BRAVO, que morava perto da oficina, já ajudava os visitantes a encontrar sombra. A cozinha continuava servindo, mas uma fila nova se formou diante da barreira: gente que queria ver o carro misterioso, mais atraída pelo nome que por qualquer máquina real.
+Assim que suspenderam as voltas, Wade avisou pelo megafone que lugar de carro à espera era nos boxes. Nada de ir para a rua. Um soldado da BRAVO que morava perto da oficina encaminhou os visitantes para a sombra. A cozinha continuou servindo. E, diante da barreira, começou uma fila nova. Pelo visto, nenhum dos carros ali presentes tinha o poder de atração daquele nome.
 
-Rias chegou com Issei. Ele reconheceu a fotografia do veículo da Terra Oca e contou que ajudara a carregá-lo até o portal. A máquina não estava escondida em Kuoh. Shockwave confirmou o retorno registrado pelo pesquisador. Alguém ou alguma coisa transformara o placar informal de Wade numa inscrição da pista depois da partida.
+Rias chegou com Issei, que reconheceu a foto de longe. Ele mesmo ajudara a levar a máquina ao portal. Podiam desistir de procurá-la em algum esconderijo de Kuoh. Shockwave encontrou o registro da volta, feito pelo pesquisador. Depois daquela hora, de algum modo, uma linha do placar de Wade virara inscrição na pista.
 
 ### O papelão presta depoimento
 
-Wade trouxe o papelão da praça para provar que escrevera apenas “retorno pontual”. O nome “Campeão do Silêncio Ofensivo” aparecia mais acima, na lista de categorias inventadas. Tony comparou a fotografia projetada com o arquivo do painel de orientação usado no dia anterior. O quadro da pista e a tela pública tinham recebido a mesma cópia de uma lista. Uma interface de festa tratara o título como nome de veículo.
+Wade foi buscar na praça a prova de sua inocência. Lá no pé do papelão se lia, de seu próprio punho, “retorno pontual”. Mais acima, porém, entre as categorias inventadas, lá estava o “Campeão do Silêncio Ofensivo”.
+
+Tony pôs lado a lado a fotografia projetada e o arquivo do painel de orientação da véspera. Reconheceu no quadro da pista a mesma lista copiada para a tela da praça. E, no lugar reservado ao nome do veículo, o título de campeão.
 
 **Tony:**
 
@@ -197097,87 +197125,111 @@ Wade trouxe o papelão da praça para provar que escrevera apenas “retorno pon
 
 **Shockwave:**
 
-— Não discutiram. Uma importou texto de outra sem saber que era texto informal.
+— Uma delas importou o texto da outra. Faltou a indicação de que era uma piada.
 
 **Deadpool:**
 
 — Eu voto na versão em que as telas discutiram. Tem mais personalidade.
 
-O Slayer pediu que os três falassem com a responsável pela pista, não com a multidão. Precisava saber o que aquela vaga alterara além do horário. Ela mostrou a linha reservada no portão e uma segunda linha: o circuito de luzes esperava o veículo fantasma para liberar o próximo. Nenhum carro entrara indevidamente. A falha havia parado a operação como deveria, mas não permitia que prosseguisse.
+Slayer mandou os três se explicarem com a responsável pela pista. Os curiosos podiam esperar. Quanto custara a vaga, além do atraso? Ela mostrou o espaço reservado na entrada e, mais abaixo, uma segunda linha. Até o semáforo estava esperando o carro fantasma para dar passagem ao próximo. Ninguém entrara por engano. Agora, nem por acerto.
 
-A mecânica da CHARLIE perguntou se poderiam apagar a inscrição. Shockwave respondeu que sim, depois de preservar o registro do erro. Sem isso, no dia seguinte alguém veria uma bateria atrasada e acreditaria que fora culpa do piloto seguinte. O Slayer concordou. A equipe tinha o direito de saber por que esperara e de impedir a repetição. Wade ofereceu-se para escrever uma explicação legível. Price aceitou, desde que o primeiro rascunho não tivesse categorias de pontos.
+A mecânica da CHARLIE quis saber se já dava para apagar o nome. Primeiro, disse Shockwave, precisava guardar uma cópia do erro. Amanhã, quem consultasse os horários poderia muito bem pôr o atraso na conta do piloto seguinte. Slayer concordou. Os que tinham esperado mereciam saber por quê, até para não passar por aquilo outra vez. Wade se ofereceu para escrever uma versão que todos entendessem. Price aceitou. Queria ver um rascunho sem pontuações de campeonato.
 
-Rias ficou com Issei para orientar quem esperava. Alguns insistiam que “carro fantasma” era atração surpresa. Ela disse a verdade: um nome incorreto bloqueou a pista, e o veículo da fotografia já tinha voltado para casa. Uma criança quis saber se podia chamá-lo de fantasma mesmo assim. Issei respondeu que apelidos eram livres; horários de largada, não.
+Rias e Issei assumiram a tarefa de explicar a demora à fila. Por mais que Rias falasse no erro de inscrição e repetisse que o veículo já tinha voltado para casa, havia quem ouvisse “carro fantasma” e entendesse “atração surpresa”. Uma criança perguntou se, pelo menos, podia continuar chamando o carro de fantasma. Apelido, disse Issei, cada um inventava o seu. Hora de largada já era outra história.
 
 ### A notícia corre mais depressa que o carro
 
-A fotografia do “Campeão do Silêncio Ofensivo” reapareceu no telefone de Rias com uma legenda nova: “veículo desaparece antes da largada”. Alguém a compartilhara desde a Terra Oca, onde o pesquisador dono da máquina perguntava se ela havia sido devolvida por inteiro. Shockwave confirmou a chegada no pátio de origem, mas o homem queria saber por que ainda a viam numa tela de Kuoh. Grayfia ofereceu-se para traduzir a mensagem de esclarecimento a quem a recebera no Submundo. Três lugares contavam três versões de uma ausência.
+A essa altura, o campeão já tinha voltado ao telefone de Rias com a legenda “Veículo desaparece antes da largada”. A foto vinha da Terra Oca. O próprio pesquisador, dono da máquina, perguntava se tinham devolvido o veículo inteiro. O que o intrigava, apesar da confirmação de chegada que Shockwave obtivera do pátio de origem, era que em Kuoh ainda o vissem na tela. No Submundo corria uma terceira versão, para a qual Grayfia se dispôs a traduzir o esclarecimento.
 
-Wade sugeriu mandar uma fotografia da praça vazia com a frase “o fantasma está bem”. Arthur recusou. O pesquisador não conhecia o suficiente da piada para achar graça. Arthur falou com ele pelo portal de comunicação e deixou que o próprio dono descrevesse o estado do veículo. A máquina estava no galpão de casa, com uma peça de proteção removida para revisão. Nenhuma corrida ocorreria sem seu consentimento. Depois de ouvir isso, Wade pediu desculpas pelo título ter viajado além da brincadeira. O pesquisador respondeu que o título era engraçado; a parte estranha fora descobrir que sua máquina tinha sido inscrita em uma prova depois de voltar.
+Wade achou que uma foto da praça vazia com a frase “O fantasma está bem” resolveria o caso. Arthur vetou a ideia. Até ali, o dono conhecia muito pouco da história para achar graça.
 
-Issei observou que o carro da BRAVO talvez tivesse uma categoria mais segura: “veículo que sabe onde dorme”. A soldada da BRAVO riu, mas disse que naquela semana até ele passara duas noites em garagens diferentes por causa de entregas. Wade escreveu a categoria no papelão e a riscou imediatamente. Não resolveria a inscrição fantasma criando outra.
+Pelo portal de comunicação, Arthur deixou que o homem dissesse em que estado estava a máquina. Guardada no galpão de casa, sem uma peça de proteção que tirara para revisão. Ficou entendido entre eles que, para correr em qualquer lugar, dependeriam da palavra do dono.
 
-Rias levou a notícia correta à fila. Uma visitante disse que tinha atravessado o portal só para ver o veículo ausente. Rias pediu desculpas pelo anúncio, mostrou o horário das demonstrações reais e perguntou se ela queria permanecer por escolha própria. A visitante aceitou conhecer a oficina, onde encontrou o suporte de carga de Dante ainda sem liberação. Saiu com uma pergunta sobre materiais, não com a fotografia que planejara tirar. A falsa expectativa continuava sendo um problema; também podia abrir uma conversa nova quando alguém contava a verdade cedo.
+Wade pediu desculpas pelo alcance inesperado da brincadeira. O pesquisador até gostara do título. Só achava estranho descobrir, depois de guardar a máquina, que ela ia correr.
+
+Issei sugeriu algo mais seguro para o carro da BRAVO. “Veículo que sabe onde dorme.” A soldado da BRAVO riu. Até aquele, por causa das entregas, já passara duas noites em garagens diferentes naquela semana. Wade ainda chegou a anotar a categoria no papelão. Riscou antes de arranjar outro concorrente fantasma.
+
+Quando Rias voltou à fila com a notícia, uma visitante contou que atravessara o portal só por causa daquele carro. Rias se desculpou pelo anúncio, mostrou os horários das demonstrações confirmadas e deixou a escolha com ela. A moça resolveu ficar e espiar a oficina. Deu com o suporte de carga de Dante, ainda à espera de liberação. Saiu de lá sem a fotografia que viera buscar, mas com uma pergunta sobre o material do suporte. Ao menos essa, a tempo de fazê-la a quem entendia do assunto.
 
 ### O bairro procura outro caminho
 
-A pausa trouxe problemas fora dos boxes. Uma equipe que entregaria comida pelo corredor ao lado da pista encontrou a fila parada na passagem. Sona levou dois soldados residentes para abrir uma rota pela praça. A cozinha perguntou se o caminho novo teria espaço para carrinhos; não bastava desenhar uma linha num mapa. Testaram com um carrinho vazio antes de transportar as bandejas.
+Os primeiros a sentir o atraso fora dos boxes foram os encarregados de levar comida pelo corredor da pista. No meio do caminho tinham agora uma fila inteira. Sona e dois soldados residentes buscaram outra passagem pela praça. Da cozinha veio uma dúvida que o traço no mapa não esclarecia. Cabiam carrinhos ali? Fizeram a primeira viagem com um vazio, antes de arriscar as bandejas.
 
-No meio da mudança, um grupo de músicos começou a tocar sob a cobertura onde os pilotos esperavam. Não tinham recebido convite; queriam fazer o tempo passar. Price pediu que mantivessem livre a entrada da clínica. Eles se deslocaram alguns metros. Deadpool transformou a espera num “festival do carro que não veio” e anunciou que o prêmio seria oferecido ao primeiro que encontrasse uma maneira de divertir pessoas sem inventar uma largada.
+Sob a cobertura dos pilotos, uns músicos começaram a tocar por conta própria, para passar o tempo. A pedido de Price, mudaram-se uns metros para lá da entrada da clínica. Já era o bastante para Deadpool declarar aberto o Festival do Carro que Não Veio. Ganhava o primeiro que descobrisse como divertir aquela gente sem inventar uma largada.
 
-A soldada que morava perto da oficina trouxe dois bancos do salão comum. Disse que poderiam ficar ali até a pista reabrir, mas precisaria deles para a reunião dos residentes à noite. Wade escreveu o prazo no próprio papelão. Era a primeira regra daquela brincadeira que não inventara e a mais importante para quem teria de devolver os bancos.
+A soldado que morava perto da oficina foi ao salão comum buscar dois bancos. Podiam usá-los até reabrirem a pista, desde que estivessem de volta a tempo da reunião dos moradores, à noite. Wade anotou o prazo no papelão. A única regra do festival que viera de outra pessoa era justamente a que ele, encarregado da devolução, menos podia esquecer.
 
-O Slayer viu os músicos, a cozinha e os bancos improvisados. Não mandou apagar a festa porque a pista parara. Também não fingiu que o atraso não custava trabalho. A soldada da CHARLIE estava revisando o sistema em seu dia de folga; ele pediu que outra pessoa assumisse quando a revisão terminasse, mesmo que a pista ainda não abrisse. Ela respondeu que queria concluir o diagnóstico. Ele aceitou esse limite e marcou um substituto para o turno seguinte.
+Slayer deixou os músicos tocando para a pequena plateia nos bancos, enquanto o pessoal da cozinha abria caminho. Já sabia a quem uma parte daquela espera ia custar mais caro. A soldado da CHARLIE passava o dia de folga revendo o sistema. Assim que terminasse a revisão, queria alguém no lugar dela, ainda que a pista continuasse fechada. Ela insistiu em ficar até descobrir o defeito. Acordo feito, Slayer escalou outra pessoa para o turno seguinte.
 
 ### A hora em que o verde não veio
 
-Quando Shockwave removeu a inscrição fantasma do quadro ativo, o semáforo continuou vermelho. A plateia fez um som de decepção que chegou à praça. Tony verificou o painel e encontrou um segundo efeito da mesma confusão: o horário público ainda anunciava a demonstração inexistente. Os dois sistemas não se corrigiriam apenas porque o nome fora apagado de um deles.
+Shockwave tirou a inscrição do quadro. O sinal permaneceu vermelho. Até na praça se ouviu o gemido da arquibancada.
 
-Wade levantou a mão. Tinha pedido que o placar aparecesse nas telas de orientação, mas não sabia que uma cópia iria para a pista. Não alegou que ninguém o avisara. Disse que tinha feito uma brincadeira numa tela grande e que agora precisavam desfazê-la em mais de um lugar. Shockwave respondeu que a falha de separação também era responsabilidade de quem montara as telas. Nenhum dos dois ganhou o direito de culpar só o outro.
+Tony achou a demonstração do campeão num segundo lugar. Bem à vista de todos, no painel de horários. Ali, a falsa promessa de uma volta ainda valia.
 
-O Slayer ouviu e perguntou à responsável pela pista o que precisaria ver para voltar a operar. Ela listou três coisas: quadro sem vaga fantasma, semáforo respondendo a um teste vazio e confirmação independente de um técnico que não participara da correção. Tony quis acelerar a última etapa. Price disse que alguém descansado a faria melhor. Chamaram uma técnica da MIKE que acabara de chegar da Infinity; ela recebera apenas a informação de que havia uma pausa, não a explicação inteira. Encontrou uma linha duplicada no painel secundário que os outros tinham deixado passar.
+Wade ergueu a mão. Tinha pedido as telas de orientação e nem desconfiava que a pista receberia uma cópia. Podia alegar que ninguém o avisara. Preferiu admitir que escolhera uma tela bem grande para fazer graça e agora precisava desfazer a graça em vários lugares. Shockwave, por sua vez, lembrou que montar as telas e deixar as funções misturadas também tinha sido escolha de alguém. Tinham trabalho os dois.
+
+Slayer ouviu ambos e foi saber da responsável o que faltava para a pista reabrir. Ela queria o quadro sem a vaga, um teste de luzes com a pista vazia e o parecer de alguém de fora do conserto. Tony quis apressar essa última parte. Price preferia um par de olhos descansados.
+
+Chamaram uma técnica da MIKE recém-chegada da Infinity. Tudo que lhe disseram foi que a pista estava parada. No painel secundário ela apontou uma linha em dobro que até ali ninguém vira.
 
 **Técnica da MIKE:**
 
-— Se eu soubesse qual resposta vocês queriam, talvez tivesse concordado com ela. Prefiro ter visto isto primeiro.
+— Se tivessem me contado o que esperavam encontrar, eu era capaz de concordar com vocês. Ainda bem que vi isto primeiro.
 
 **Slayer:**
 
 — É por isso que pedi outra pessoa.
 
-Corrigiram a linha. O teste vazio acendeu vermelho, amarelo e verde na ordem esperada. Ninguém aplaudiu ainda. A responsável repetiu com a iluminação da praça ligada, porque era assim que os carros voltariam a enxergar o percurso. Só então autorizou uma volta lenta.
+Acertada a linha, acenderam-se na ordem o vermelho, o amarelo e o verde. Ainda sem aplausos. A responsável pediu que repetissem tudo com as luzes da praça acesas, para ver o que os pilotos veriam na volta. Só então liberou uma passagem em baixa velocidade.
 
 ### A pista vazia ganha público
 
-Durante o teste, a arquibancada permaneceu ocupada. Os pilotos estavam nos boxes e a pista, vazia. Uma criança perguntou ao pai por que todos olhavam para luzes que não deixavam ninguém correr. Ele disse que era assim que saberiam se poderiam confiar nelas quando um carro entrasse. O Slayer ouviu e respondeu que a criança tinha entendido a parte importante. Ela perguntou se ele sempre assistia a semáforos com tanta atenção. Ele disse que às vezes uma luz errada custava mais que uma máquina grande.
+Durante toda a prova das luzes, com os pilotos nos boxes, a arquibancada acompanhou uma pista vazia. Uma criança quis saber do pai que graça havia em olhar para um sinal que não deixava ninguém correr. Assim, explicou ele, iam saber se podiam confiar nas cores quando um carro entrasse. Slayer ouviu e disse que ela tinha percebido a parte mais importante. Sempre prestava tanta atenção a semáforos, quis saber a menina. Às vezes, respondeu ele, uma luz errada saía mais cara que uma máquina enorme.
 
-Deadpool, sem microfone, montou uma “corrida de sombras” com pequenos carros de papel sobre a mureta da arquibancada. Não havia pneus nem pista em uso. A criança escolheu o azul. Koneko escolheu um recorte sem cor e perguntou se ele podia vencer sem ter sido pintado. Wade deu a ela um lápis; ela recusou. A corrida imaginária terminou em empate porque um vento levou metade dos papéis. A soldada residente que limparia o setor pediu que recolhessem todos antes de o teste começar de novo. Wade e as crianças desceram para buscar os recortes.
+No intervalo dos testes, Deadpool fez uma “corrida de sombras” sobre a mureta da arquibancada. Dispensou microfone, pista e pneus. A menina escolheu um carrinho de papel azul. Koneko pegou um recorte em branco e perguntou se podia ganhar sem pintura. Recusou o lápis que Wade lhe estendeu.
 
-No caminho, encontraram a placa da rota médica caída atrás de um banco. Não fora o vento da brincadeira; a fita já se soltava desde a noite anterior. A soldada chamou Sona. A pista estava parada por um erro de painel, mas a pausa permitiu corrigir um problema que nenhum monitor indicaria. Quando a placa ficou firme, a soldada perguntou a Wade se ele ainda tinha todos os carros de papel. Ele contou um por um. Faltava o sem cor de Koneko. Ela o encontrou preso sob o próprio sapato e entregou à criança que o escolhera. A menina decidiu guardá-lo como lembrança de uma corrida que tinha acontecido apenas enquanto a verdadeira esperava.
+Uma rajada levou metade dos competidores e a corrida acabou em empate. A moradora escalada para a limpeza pediu que recolhessem todos os carros antes do próximo teste. Wade e as crianças desceram à procura dos papéis.
 
-A técnica da MIKE chegou nesse momento. Viu a arquibancada olhando para o semáforo e perguntou se a multidão sabia que ainda não havia liberação. Price respondeu que sim; tinham informado de modo claro. Ela confessou que esperava encontrar gritos. Havia conversa, música baixa e uma plateia interessada no conserto. Isso não tornava o trabalho menos sério. Tornava visível para quem ele era feito.
+Atrás de um banco deram com a placa da rota médica. A fita já vinha descolando desde a véspera, muito antes daquele vento. A soldado chamou Sona. Enquanto todos vigiavam as luzes, um pedaço de fita andava dando trabalho longe do alcance de qualquer monitor.
+
+Depois de prenderem a placa, a soldado quis conferir a frota de Wade. Ele contou os recortes. Faltava o de Koneko. Ela levantou o pé e lá estava, preso à sola do sapato. A menina do carrinho azul quis ficar com aquele também. Koneko lhe entregou a lembrança da única corrida que tinha acontecido até ali.
+
+A técnica da MIKE apareceu durante a contagem. Vendo toda aquela gente de olho no sinal, perguntou se tinham entendido que a volta ainda dependia de liberação. Price garantiu que a mensagem fora clara. Ela confessou que se preparara para ouvir gritos. O que se ouvia eram vozes de conversa, música baixa e uma plateia curiosa pelo conserto. Dali, a técnica podia ver para quem tinha passado a manhã trabalhando.
 
 ### A primeira volta de verdade
 
-O carro azul da CHARLIE saiu primeiro. Não era o mais rápido da fila; era o que tinha passado pela vistoria antes da pausa. A mecânica não pediu que a plateia fingisse que o dia recomeçara do zero. O piloto completou a volta e parou diante da linha, esperando o sinal de entrada nos boxes. Veio correto. A arquibancada aplaudiu um carro que apenas voltara inteiro.
+O azul da CHARLIE tinha concluído a vistoria antes da pausa. Foi isso que lhe valeu a primeira volta, embora houvesse carros mais rápidos na fila. A mecânica poupou a plateia de fingir que o dia começava ali. Ao terminar o percurso, o piloto parou diante da linha à espera do sinal de volta aos boxes. A luz certa veio na hora certa. O público aplaudiu um carro pelo simples feito de voltar inteiro.
 
-Dante entrou depois com o vermelho. Tinha usado a espera para arredondar um canto do suporte de carga. Ainda não o instalara. Quando viu a placa “Campeão do Silêncio Ofensivo” escrita por Wade no muro dos espectadores, pediu que não apagassem. Serviria para lembrar que uma máquina emprestada ganhara uma disputa sem estar presente. A mecânica respondeu que a placa poderia ficar na praça, não no painel de largada. Wade concordou tão rápido que Price desconfiou de outra piada. Não havia. O mercenário parecia satisfeito por poder rir do erro agora que ele estava explicado.
+Dante veio a seguir no vermelho. Durante a espera, arredondara um canto do suporte de carga, que continuava fora do carro. Ao ler “Campeão do Silêncio Ofensivo” na placa que Wade fizera para o muro da arquibancada, pediu que a conservassem. Quantas vezes uma máquina emprestada ganhava uma disputa sem se dar ao trabalho de comparecer?
 
-Rias encontrou Sirzechs perto do portão. Ele tinha recebido uma mensagem perguntando se a competição fantasma também o envolvia. Disse que sua classificação em mobiliário não mudara. Ela respondeu que talvez fosse melhor nunca permitir que Wade tivesse acesso a uma tela de novo. O Slayer, ouvindo, discordou: o acesso podia existir, mas o conteúdo de brincadeira não voltaria a alimentar a operação. Rias disse que parecia uma distinção óbvia. Tony respondeu que muitas falhas começam assim, com algo óbvio até que duas pessoas usam a mesma palavra para coisas diferentes.
+Podiam guardar a placa na praça, disse a mecânica. Longe do painel de largada. Wade concordou tão depressa que Price esperou pela segunda intenção. Aparentemente, bastava a Wade poder rir do erro agora que todos entendiam o que acontecera.
+
+Perto do portão, Sirzechs contou a Rias que alguém lhe perguntara se também participava da corrida fantasma. Sua classificação em mobiliário, fez questão de frisar, continuava a mesma.
+
+Rias cogitou proibir Wade de chegar perto de outra tela pelo resto da vida. Slayer, que ouvira a sugestão, preferia separar as brincadeiras do que valia na pista. Wade podia usar uma tela. Para Rias a distinção era óbvia. E era assim, disse Tony, que começava muito problema. Duas pessoas usavam a mesma palavra para coisas diferentes, cada qual achando óbvio o sentido.
 
 ### O custo que não aparecia no painel
 
-Quando a pista voltou, a cozinha ainda lidava com a mudança de horário. Os pilotos que almoçariam cedo chegaram junto com visitantes do portal e ocuparam a mesa destinada a uma equipe de limpeza. A cozinheira da ALFA não os expulsou. Pediu que levassem os pratos para a área aberta e ajudassem a montar outra mesa para quem trabalhara durante a pausa. Dante carregou bancos; o piloto do carro rosa trouxe água; Wade, que já devia desculpas à cozinha pelo dia anterior, lavou mais uma pilha de travessas.
+A pista recuperou o sinal antes de a cozinha recuperar o almoço. Os pilotos do primeiro horário chegaram junto com os visitantes do portal. Quando a equipe da limpeza foi comer, encontrou a mesa tomada. A cozinheira da ALFA pediu aos ocupantes que levassem os pratos para fora e ajudassem a montar outra mesa para quem passara a pausa trabalhando. Dante carregou bancos. O piloto do carro rosa trouxe água. Wade, ainda em dívida com a cozinha desde a véspera, lavou outra pilha de travessas.
 
-Uma soldada residente mostrou a Rias seu registro de turno. Teria de ficar uma hora a mais para orientar visitantes que ainda perguntavam pelo carro da Terra Oca. O Slayer ofereceu uma troca. Ela aceitou depois de confirmar que o substituto conhecia a rota e que a própria folga não seria empurrada para outro dia. Não queria gratidão em público. Queria chegar em casa a tempo de falar com a família. Rias anotou a hora da troca, não o nome da soldada num cartaz de homenagem.
+Uma soldado residente abriu a escala para mostrar a Rias a hora a mais que ia perder dando informações a quem ainda procurava o carro da Terra Oca. Slayer ofereceu uma troca. Ela conferiu se o substituto conhecia o caminho e se a folga continuava no dia combinado antes de aceitar. Podiam guardar os agradecimentos em público. Queria chegar em casa a tempo de falar com a família. Em vez de pôr o nome da soldado num cartaz de homenagem, Rias anotou a hora da rendição.
 
-Sona recebeu outra consequência: a rua externa tinha sido usada por gente que buscava a entrada da pista e encontrara a placa antiga, ainda legível de uma direção. Ela saiu com dois soldados para virar o aviso. O problema não aparecia na tela que Shockwave corrigira. Existia porque pessoas reais andavam por caminhos diferentes do previsto. Um vizinho civil perguntou se a pista ficaria fechada pelo resto da semana. Sona respondeu que a operação voltara, mas não prometeu que outra pausa seria impossível. Ele agradeceu a sinceridade; precisava planejar o trajeto de manhã, não ganhar garantia sobre uma festa.
+Na rua externa, Sona descobriu por que tanta gente procurava por ali a entrada da pista. De um dos lados ainda dava para ler a placa antiga. Saiu com dois soldados para virar o aviso. Precisara fazer o caminho de quem vinha de fora para descobrir o que o painel de Shockwave não mostrava.
 
-O Slayer voltou aos boxes e encontrou Wade sentado junto ao papelão, sem piada pronta. Perguntou se ele achava que tinha estragado o dia. Wade disse que sim para algumas pessoas. O comandante respondeu que a piada tinha iniciado a confusão, mas a falha existia porque a Baluarte misturara duas funções que deveriam ficar separadas. Wade poderia corrigir sua parte sem carregar sozinho o erro da equipe inteira. O mercenário pensou um pouco, levantou e foi perguntar à cozinha o que ainda precisava ser lavado.
+Um vizinho civil perguntou se a pista ficaria fechada o resto da semana. Sona disse que tinha reaberto, embora pudesse parar outra vez. Ele agradeceu a franqueza. Com aquilo já dava para planejar o caminho de manhã.
+
+De volta aos boxes, Slayer encontrou Wade sentado ao lado do papelão, sem uma piada à mão. Achava que tinha estragado o dia? Para algumas pessoas, disse Wade, sim.
+
+Slayer lembrou que, se o placar dera início à confusão, fora a Baluarte que deixara as duas funções misturadas. Wade tinha a parte dele para reparar. Podia deixar o resto com quem também errara.
+
+Depois de pensar um pouco, Wade se levantou e foi à cozinha perguntar o que ainda faltava lavar.
 
 ### O relatório mais engraçado do dia
 
-No fim da tarde, Wade entregou a Price uma folha com quatro linhas. A primeira dizia que um veículo havia sido inscrito sem estar presente. A segunda, que a pista pausara antes de receber qualquer carro. A terceira, que a cozinha e os soldados residentes reorganizaram o espaço enquanto a equipe corrigia o quadro. A quarta, que ninguém deveria usar um placar inventado como fonte de autorização. Não havia troféus, piadas ou desenhos. Price leu duas vezes.
+No fim da tarde, Price recebeu de Wade uma folha de quatro linhas e precisou ler duas vezes. Um veículo ausente fora inscrito na pista. A pausa ocorrera antes de entrar qualquer carro. Enquanto corrigiam o quadro, moradores e cozinha reorganizaram o espaço. Em hipótese alguma um placar de brincadeira valia como autorização de entrada.
+
+Nem um troféu na margem. Nem um desenho. Nem um trocadilho.
 
 **Price:**
 
@@ -197187,15 +197239,17 @@ No fim da tarde, Wade entregou a Price uma folha com quatro linhas. A primeira d
 
 — A mecânica da CHARLIE corrigiu a palavra “inscrito”. Eu tinha escrito “convocado pelo destino”.
 
-Ela assinou ao lado dele. Shockwave anexou o registro técnico. A soldada dos bancos deixou uma nota: os bancos tinham sido devolvidos, embora Wade os chamasse agora de “arquibancada reserva do fantasma”. O Slayer pediu que guardassem os dois textos, o técnico e o humano. Um explicava como o erro acontecera; o outro mostrava o trabalho que custara corrigir.
+A mecânica assinou com ele. Shockwave anexou o registro técnico e a soldado dos bancos atestou a devolução dos dois, a despeito de Wade agora chamá-los de “arquibancada reserva do fantasma”. Slayer quis guardar as duas versões, a técnica e a de Wade. Uma dizia como o erro fora possível. Para saber quanto custara o conserto era preciso ler a outra.
 
-A festa seguia no bairro. A cozinha servia tarde para quem perdera o horário, os músicos tinham descoberto uma canção nova durante a espera, e a pista terminaria o dia com menos voltas do que prometera. Rias percebeu que a pausa não era apenas um intervalo entre atrações. Tinha feito pessoas de setores diferentes trabalhar juntas e dado aos visitantes uma história que contariam de modo cada vez menos exato. A versão escrita precisava permanecer por perto.
+A cozinha ainda servia quem perdera o horário. Os músicos tinham descoberto uma canção nova durante a espera. Ia faltar volta na pista no fim do dia. A pausa pusera gente de vários setores para trabalhar lado a lado e, pensou Rias, dera aos visitantes uma história que ia melhorar muito a cada vez que fosse contada. Por via das dúvidas, convinha mesmo guardar a versão escrita.
 
-Wade guardou o papelão do placar, desta vez longe das telas. No verso, escreveu uma última pontuação: “carro fantasma, zero voltas; equipe, todos os turnos”. A mecânica da CHARLIE viu e deixou. Aquele resultado não serviria de autorização para nada. Serviria para lembrar que nenhum campeão inventado valia mais que quem abrira a pista de novo.
+Longe das telas, no verso do papelão, Wade lançou o último resultado do dia. “Carro fantasma, zero voltas. Equipe, todos os turnos.” A mecânica da CHARLIE viu e deixou. Ali, sem dar passagem a carro nenhum, aquela conta fazia justiça a quem reabrira a pista.
 
-Rias passou pelo quadro de pedidos antes de voltar à casa Hyoudou. Havia mais folhas do que no início do dia: a cozinha queria mesas sobressalentes, a oficina pedia identificação separada para projetos e veículos liberados, os residentes queriam uma rota externa que não mudasse sempre que alguém inventasse uma atração. No meio, uma criança sugerira uma placa para o carro de papel sem cor. Rias colocou esse pedido numa coluna de ideias, não de urgências. Era a primeira vez que via o bairro escrever uma lista tão longa sem esperar que o Slayer respondesse a tudo sozinho.
+Antes de voltar à casa Hyoudou, Rias passou pelo quadro de pedidos. Naquela manhã havia bem menos folhas ali. A cozinha queria mesas de sobra. A oficina, um jeito de distinguir projetos de veículos liberados. Os moradores pediam uma rota externa que não mudasse a cada nova atração. Uma criança queria uma placa para o carrinho sem cor. Essa Rias pôs na coluna das ideias, longe das urgências. Nunca vira o bairro fazer uma lista tão comprida sem esperar que Slayer desse conta dela sozinho.
 
-Ele veio atrás dela e leu os papéis. Disse que amanhã escolheriam o que precisava ser feito, o que podia esperar e o que nunca deveria ter sido prometido. Rias perguntou se a festa acabaria antes da lista. Ele respondeu que talvez, mas o bairro continuaria ali. Ela deixou uma caneta presa ao quadro para o próximo morador acrescentar o que faltasse. No alto da folha, Wade desenhara um pequeno carro fantasma; embaixo, a soldada da CHARLIE escrevera a hora real em que a pista voltou. As duas informações cabiam na mesma página, contanto que ninguém confundisse uma com a outra.
+Ele vinha atrás. Leu os pedidos e deixou para o dia seguinte a escolha do que era urgente, do que podia esperar e do que nem deviam ter prometido. Rias quis saber se a festa ia acabar antes da lista. Talvez. O bairro, disse ele, ainda estaria ali.
+
+Rias prendeu uma caneta ao quadro para o próximo morador. No alto da folha, Wade desenhara um carrinho fantasma. Logo abaixo, na letra da soldado da CHARLIE, lia-se a hora exata da reabertura da pista. Cabiam bem na mesma página, desde que ninguém confundisse uma coisa com a outra.
 
 <!-- fim do capítulo 77 -->
 
@@ -197203,7 +197257,7 @@ Ele veio atrás dela e leu os papéis. Disse que amanhã escolheriam o que preci
 
 ### Três pranchetas e uma caixa surpresa
 
-Price encontrou o quadro de pedidos no oitavo dia com mais folhas do que deixara na noite anterior. A cozinha pedia mesas que suportassem panelas maiores. A oficina precisava identificar melhor os veículos autorizados. Os soldados residentes queriam uma entrada livre para voltar dos turnos sem atravessar a fila do circuito. Entre os pedidos, Wade anexara uma folha que dizia apenas “surpresa, talvez confete”.
+Na manhã do oitavo dia, Price descobriu que o quadro de pedidos engordava à noite. Havia novas exigências para as mesas da cozinha. Tinham de aguentar panelas maiores. A oficina queria que se reconhecessem de longe os veículos autorizados. Os soldados que voltavam do turno queriam chegar em casa sem enfrentar a fila do circuito. E Wade anexara uma folha com três palavras a respeito de uma caixa. “Surpresa, talvez confete.”
 
 **Price:**
 
@@ -197217,11 +197271,15 @@ Price encontrou o quadro de pedidos no oitavo dia com mais folhas do que deixara
 
 — Abre a caixa.
 
-Dentro havia pequenos papéis coloridos, um troféu de cozinha e uma placa com o nome “Grande Corrida do Churrasco”. Wade tinha imaginado que nove mesas de comida poderiam competir pelo voto do bairro. Não avisara a nenhuma delas. A cozinheira da ALFA pegou a placa, leu e perguntou por que a comida precisava correr. Wade explicou que a corrida seria simbólica. Ela respondeu que sua equipe acabara de passar a manhã contando pratos e que um símbolo não os lavaria.
+Era confete. E, debaixo dos papéis coloridos, um troféu de cozinha e uma placa onde se lia “Grande Corrida do Churrasco”. Wade contava pôr nove mesas de comida em disputa pelo voto do bairro. Faltava avisar às nove.
 
-Kratos chegou à porta da cozinha procurando um lugar tranquilo para comer. Wade viu a oportunidade e anunciou que ele seria juiz da disputa. Kratos continuou andando. A cozinheira não o chamou de volta para julgar; perguntou se queria ajudar a cortar uma peça grande demais para as facas pequenas. Ele aceitou. Wade escreveu no papelão “juiz recusou, cozinheiro em observação”.
+A cozinheira da ALFA leu a placa com atenção. Por que a comida precisava correr? Seria uma corrida simbólica, explicou Wade. A mulher, que acabara de passar a manhã com a equipe contando pratos, quis saber se um símbolo lavava louça.
 
-Rias recebeu o inventário real. Havia comida suficiente para os turnos previstos, mas a transmissão do placar no sexto dia trouxera visitantes extras. Nem todos tinham reservado refeição. Algumas famílias viriam buscar soldados no fim do expediente; outras decidiriam ficar depois de ver os carros. O problema não era fome imediata. Era a diferença entre servir quem contara com aquela mesa e prometer pratos a quem aparecesse por causa de uma piada.
+Nesse momento, Kratos passou à porta da cozinha à procura de sossego para comer. Wade anunciou a chegada do juiz. Kratos seguiu andando.
+
+O que o fez parar foi a cozinheira pedindo ajuda com uma peça de carne grande demais para as facas pequenas que tinha à mão. Kratos aceitou o serviço. Wade fez a primeira anotação no papelão. “Juiz recusou, cozinheiro em observação.”
+
+Rias recebeu o inventário de verdade. Quem contava com uma refeição no turno podia ficar tranquilo. Difícil era calcular quantos dos visitantes a mais, atraídos no sexto dia pela transmissão do placar, tinham vindo sem reserva. Havia ainda as famílias que viriam buscar os soldados na saída do trabalho. Quantas resolveriam ficar depois de uma olhada nos carros? Rias pensou na facilidade com que uma brincadeira virava promessa de almoço.
 
 **Rias:**
 
@@ -197229,13 +197287,13 @@ Rias recebeu o inventário real. Havia comida suficiente para os turnos previsto
 
 **Price:**
 
-— Quem quiser oferecer, com turno e descanso escolhidos. Nada de tirar gente da própria folga porque o cartaz ficou bonito.
+— Quem se oferecer escolhe o turno e a hora de descansar. Quero ver se alguém vai mexer na folga dos outros só porque o cartaz ficou bonito.
 
-O Slayer pediu que os soldados moradores fossem ouvidos antes de ocupar outras ruas. A praça podia receber uma mesa extra; o corredor da clínica, não. A representante local sugeriu o pátio onde os mecânicos costumavam almoçar. A oficina concordou se a área fosse devolvida depois da última refeição. Wade ajudou a levar bancos e não chamou aquilo de classificação.
+Antes de tomar mais uma rua, Slayer quis ouvir quem morava ali. Na praça ainda cabia uma mesa. No corredor da clínica, nem pensar. A representante dos soldados lembrou o pátio onde os mecânicos almoçavam. A oficina cedeu o espaço até o fim da última refeição. Wade já carregava bancos para lá, sem dar pontos a ninguém.
 
 ### A grelha que chegou de carro
 
-A soldada da BRAVO trouxe o veículo de porta colorida para transportar uma grelha dobrável do depósito. O carro tinha trabalhado a semana inteira e continuava com a placa de “veterano” guardada no painel. Dante vinha atrás com o vermelho, agora equipado com o suporte de carga aprovado na manhã anterior. A peça levava mesas desmontadas; ele precisara esperar a inspeção antes de usá-la. Ao estacionar, declarou que finalmente ganhara a discussão com a BRAVO: seu carro podia transportar coisas também.
+A primeira grelha veio dobrada do depósito no carro de porta colorida da BRAVO. Depois de uma semana de serviço, a placa de “veterano” ainda enfeitava o painel. Logo atrás estacionou Dante no vermelho, com o suporte de carga enfim aprovado. A espera pela inspeção valera a pena. Trazia peças de mesas desmontadas e, segundo ele, a prova definitiva de que também sabia transportar coisas.
 
 **Soldada da BRAVO:**
 
@@ -197247,19 +197305,25 @@ A soldada da BRAVO trouxe o veículo de porta colorida para transportar uma grel
 
 **Deadpool:**
 
-— Pontuação provisória: BRAVO vence por cheiro, Dante vence por geometria.
+— Resultado provisório! A BRAVO ganha no cheiro. Dante ganha na geometria.
 
-A cozinheira da ALFA lembrou que a grelha ainda estava apagada. Wade apagou “cheiro”. Os dois veículos não entraram na pista para provar nada. Tinham levado equipamentos de um setor a outro e precisavam sair do caminho antes de a praça encher. Dante ofereceu ajuda para montar a mesa. A soldada aceitou, contanto que ele não transformasse cada parafuso em uma revanche.
+Ao saber pela cozinheira da ALFA que a grelha ainda não fora acesa, Wade riscou “cheiro”. Nenhum dos dois carros precisaria entrar na pista para resolver a questão. Tinham feito o serviço de um setor ao outro. Agora era tirá-los do caminho antes que a praça enchesse. A soldado aceitou a ajuda de Dante na montagem, desde que ele não pedisse uma revanche a cada parafuso.
 
-Kratos passou com a peça de carne e pediu um lugar onde a fumaça não fosse à janela de quem morava no setor. A representante indicou a frente do pátio, de onde o ar seguia para a praça. O Slayer ajudou a mover a grelha antes de acendê-la. Wade perguntou se aquele era o início oficial do desafio. Kratos respondeu que era o início do trabalho de alimentar pessoas. Não acrescentou nada, e a resposta perdeu a aparência de sermão quando ele pediu a Wade que trouxesse água para os cozinheiros.
+Kratos chegou com a carne e quis saber de que lado a fumaça passaria longe das janelas. A representante indicou a frente do pátio, onde o vento soprava para a praça. Slayer foi ajudar a mudar a grelha de lugar antes que a acendessem.
 
-A placa “Grande Corrida do Churrasco” ficou encostada atrás das mesas. Uma criança perguntou se os cozinheiros não queriam competir. A soldada da ALFA respondeu que podia haver brincadeira depois que todos estivessem servidos. A criança ofereceu uma ideia melhor para o prêmio: a equipe que terminasse primeiro ajudaria a lavar os pratos da outra. Wade disse que essa competição tinha a pior recompensa já inventada. A cozinheira respondeu que, por isso mesmo, era justa.
+Wade quis confirmar se o desafio começava oficialmente ali. O que começava ali, disse Kratos, era o trabalho de dar de comer àquela gente. Se Wade esperava um sermão, recebeu em vez disso um pedido. Que trouxesse água para os cozinheiros.
+
+A placa da Grande Corrida do Churrasco foi parar atrás das mesas. Uma criança leu o nome e quis saber se os cozinheiros não tinham vontade de competir. Quem sabe depois de todo mundo comer, disse a soldado da ALFA. A criança até sugeriu o prêmio. Quem acabasse primeiro ia ajudar a outra equipe com a louça. Wade declarou que era a pior recompensa já inventada. E, por isso mesmo, respondeu a cozinheira, a mais justa.
 
 ### A churrasqueira que perdeu para uma porta
 
-A Infinity enviou uma segunda grelha no começo da tarde. Era dobrável no catálogo e grande demais na prática. Dois soldados da TANGO a trouxeram até o portal, onde descobriram que o módulo passava pela abertura, mas não fazia a curva entre o galpão e a praça sem ocupar a passagem inteira. Um dos soldados sugeriu desmontá-la. O outro tinha certeza de que podia girá-la. Optimus observou o trajeto e perguntou onde pretendiam montá-la depois. Ninguém soube responder sem apontar para uma mesa já ocupada.
+No começo da tarde, dois soldados da TANGO trouxeram da Infinity outra grelha. No catálogo ela vinha descrita como dobrável. Até passava pelo portal. A dificuldade era dobrar a esquina do galpão rumo à praça sem fechar de vez a passagem.
 
-Wade se ofereceu para anunciar “a maior churrasqueira já vista em Kuoh”. A cozinheira da ALFA quis saber quantas pessoas a operariam e quantas horas levaria para esfriar. O manual tinha números. A equipe do turno não tinha pessoal para cumprir todos. Kratos, que ainda ajudava na grelha comum, pediu que trouxessem apenas a parte menor do módulo, se fosse útil. Descobriram que não era: a cozinha já tinha fogo suficiente; o gargalo eram pratos, sombra e braços para carregar comida.
+Um queria desmontar o módulo. O outro jurava que, com um giro, dava. Optimus acompanhou com os olhos o trajeto que propunham e quis saber onde, depois de tudo isso, pretendiam armar a churrasqueira. Toda vez que alguém apontava para um espaço livre, descobria ali uma mesa ocupada.
+
+Wade já se oferecia para anunciar a maior churrasqueira de Kuoh. A cozinheira da ALFA tinha duas perguntas. Quantas pessoas o serviço exigia? E quantas horas para a coisa esfriar? O manual dava os números exatos. A escala do turno ficava bem aquém deles.
+
+Da grelha comum, Kratos sugeriu que trouxessem só a parte menor, se servisse para alguma coisa. Fogo, concluíram, já tinham de sobra. Estavam era precisando de pratos, sombra e braços para levar a comida.
 
 **Deadpool:**
 
@@ -197269,17 +197333,23 @@ Wade se ofereceu para anunciar “a maior churrasqueira já vista em Kuoh”. A 
 
 — Perdemos para a curva do galpão. O banco é nosso aliado.
 
-O Slayer pediu que devolvessem o módulo à Infinity antes que alguém o instalasse por orgulho. Os soldados da TANGO aceitaram, embora um deles confessasse que tinha passado a manhã imaginando a fotografia. Tony propôs projetar a churrasqueira em tamanho real sobre a parede, só para que vissem como ficaria. A cozinheira permitiu dez segundos. A projeção cobriu a saída da cozinha. Todos riram, e Tony desligou antes que a sombra confundisse os visitantes.
+Slayer mandou devolver o módulo à Infinity antes que alguém resolvesse montá-lo por orgulho. Um dos homens da TANGO admitiu, a caminho do portal, que já passara a manhã imaginando a fotografia.
 
-Em vez da máquina, a Infinity mandou bandejas, recipientes e uma cobertura leve. O carro da BRAVO trouxe as peças pequenas até a praça. Optimus ajudou a orientar a entrega sem bloquear o acesso dos moradores. Wade desenhou a grande grelha rejeitada no papelão e escreveu abaixo: “perdeu para uma esquina”. O desenho virou uma das lembranças preferidas dos soldados, justamente porque ninguém precisou limpar a máquina no fim da noite.
+Para matar a curiosidade, Tony propôs projetar a churrasqueira na parede em tamanho natural. A cozinheira deu dez segundos. Nem precisou de tanto. Assim que a imagem cobriu a saída da cozinha, Tony a desligou entre risadas, antes que algum visitante tomasse a sombra por um obstáculo de verdade.
+
+Na viagem seguinte vieram da Infinity bandejas, recipientes e uma cobertura leve. O carro da BRAVO levou as peças menores até a praça, com Optimus orientando a entrega para deixar os acessos livres aos moradores. Wade desenhou a churrasqueira no papelão. “Perdeu para uma esquina.” Entre os soldados, o desenho virou uma das melhores lembranças do dia. Principalmente entre os que teriam de limpar aquela coisa no fim da noite.
 
 ### Nove mesas, nenhuma chefia única
 
-A comida veio de vários mundos, mas não de uma lista fechada de atrações. Uma equipe da Terra Oca trouxe uma receita que podia ser servida fria. Uma curandeira do Submundo apareceu com um tempero que precisava ficar longe de um prato destinado a visitantes sensíveis a ele. Soldados da Baluarte cuidaram das carnes e de opções sem carne; familiares que visitavam os alojamentos ofereceram pães, frutas e sobremesas. Ninguém foi obrigado a cozinhar para pertencer à festa.
+Das nove mesas de Wade, nenhuma tinha cardápio combinado com as demais. Uma equipe da Terra Oca se ofereceu para fazer uma receita que podia ser servida fria. Do Submundo veio uma curandeira com um tempero que precisava manter longe do prato de alguns visitantes sensíveis à especiaria. Os soldados da Baluarte se dividiram entre as carnes e as opções para quem não comia carne. Parentes em visita aos alojamentos contribuíram com pães, frutas e sobremesas. Para quem só quisesse vir comer também havia lugar.
 
-Sona fez etiquetas claras para os ingredientes. Rias percorreu as mesas com Asia e descobriu que uma palavra traduzida do Submundo parecia indicar pimenta, mas designava outra especiaria. A curandeira corrigiu a placa. Issei tentou repetir o nome e recebeu outra lição de pronúncia. Wade escreveu a palavra errada no papelão como se fosse o nome de um chef lendário. A curandeira o fez apagar antes que alguém confundisse a piada com informação sobre o prato.
+Sona escreveu os ingredientes em etiquetas bem legíveis. Numa volta pelas mesas com Asia, Rias estranhou uma das traduções do Submundo. Parecia pimenta e era outra especiaria. A curandeira acertou o nome na placa e, depois de ouvir Issei, acertou a pronúncia dele também.
 
-No meio do almoço, dois soldados residentes perceberam que as mesas extras fechavam a passagem usada para levar roupas à lavanderia comum. Não era emergência, mas era a rota deles. A representante local pediu a Dante que movesse o vermelho, estacionado perto da esquina, e aos visitantes que levantassem os bancos por um minuto. Dante obedeceu sem transformar o pedido em um duelo. A fila abriu, o carrinho passou, e os bancos voltaram numa posição melhor.
+A versão de Issei rendeu a Wade o nome de um chef lendário no papelão. A curandeira o fez apagar a lenda antes que algum convidado fosse se orientar por ela na hora de escolher o prato.
+
+No meio do almoço, dois soldados voltaram da rua com o carrinho de roupa. As mesas a mais tinham fechado o caminho da lavanderia comum. Podia não haver pressa, mas era por ali que os dois passavam.
+
+A pedido da representante, os visitantes ergueram por um minuto os bancos e Dante tirou o vermelho de perto da esquina sem desafiar ninguém. Abriu-se a fila, passou o carrinho e, na hora de baixar os bancos, já sabiam onde ficavam melhor.
 
 **Rias:**
 
@@ -197289,33 +197359,49 @@ No meio do almoço, dois soldados residentes perceberam que as mesas extras fech
 
 — No papel ninguém leva roupa, pratos e uma grelha pela mesma rua.
 
-Ele não estava irritado com a mesa; ajudou a mover a última. Rias observou que a organização mais bem equipada que conhecia continuava precisando perguntar ao vizinho por onde ele passava para lavar a roupa. O Slayer respondeu que equipamentos eram bons para carregar, registrar e proteger; ainda não tinham aprendido a morar no lugar de ninguém.
+Slayer pegou na ponta da última mesa para ajudar. Rias achou curioso que a organização mais bem equipada que conhecia ainda tivesse de perguntar ao vizinho que caminho ele fazia para lavar roupa. Segundo Slayer, a função dos equipamentos era carregar, registrar, proteger. Até hoje nenhum deles aprendera a morar no lugar dos outros.
 
 ### Kratos encontra a mesa errada
 
-Quando a cozinha finalmente liberou as pessoas de folga, Kratos procurou a mesa sombreada do quarto dia. Estava ocupada por uma avó, duas crianças e um soldado da Baluarte que tentava explicar por que seu turno começara tarde. A avó o convidou a sentar. Kratos disse que pretendia comer em silêncio. Ela respondeu que todos naquela mesa pretendiam a mesma coisa, até Wade encontrá-los. Ele sentou.
+Liberado enfim pela cozinha, Kratos foi atrás da sombra onde comera no quarto dia. Ali já estavam uma avó, duas crianças e um soldado da Baluarte às voltas com a explicação de por que começara o turno tarde.
 
-A criança do desenho da porta tinha feito outro. Desta vez, uma grelha com rodas gigantes corria contra um carro pequeno. Kratos perguntou quem ganhava. A criança disse que a grelha, porque o carro parava para comer. Ele levou um momento para entender a lógica, depois aceitou. A avó perguntou se a receita que ele ajudara a preparar era de sua terra. Ele disse que lembrava algumas técnicas de lá, mas a mistura fora feita pela equipe daquela cozinha. Não queria receber crédito por uma mesa que muitas mãos sustentavam.
+A avó ofereceu lugar a Kratos. Ele avisou que vinha comer em silêncio. Era exatamente a intenção de todos naquela mesa, respondeu ela, até Wade encontrá-los. Kratos sentou.
 
-Deadpool apareceu com o troféu de cozinha. A avó apontou para a grelha no desenho e disse que Wade podia premiá-la, desde que não trouxesse o microfone à mesa. Ele deixou a peça no banco e perguntou a Kratos se podia registrar “cozinheiro em observação” como categoria permanente. Kratos respondeu que, se registrasse, também teria de escrever o nome de quem lavara cada panela. Wade olhou para a montanha de pratos e desistiu de um título que exigiria uma lista maior que a de Price.
+A criança que desenhara a porta tinha uma obra nova. Uma grelha de rodas imensas corria ao lado de um carro pequeno. Kratos perguntou quem ganhava. A grelha, claro. O carro parava para comer. Ele precisou de um instante para acompanhar o raciocínio. Acabou concordando.
 
-O Slayer encontrou Rias perto da mesa. Ela perguntou se ele também procurava silêncio. Respondeu que procurava o soldado que receberia a entrega da cozinha no turno da noite. O homem estava ali, terminando o prato antes de voltar ao trabalho. O comandante esperou. Rias percebeu que, meses antes, talvez interpretasse a espera como vigilância. Agora via alguém que queria dar a uma pessoa dez minutos para comer.
+A avó quis saber se aquilo que ele ajudara a preparar era receita de sua terra. Kratos reconhecia um jeito ou outro de preparar a carne, mas a mistura era da equipe dali. Tinha gente demais trabalhando naquela mesa para a receita levar o nome dele.
+
+Quando Deadpool apareceu com o troféu, a avó indicou o desenho. Podia premiar a grelha, contanto que o microfone ficasse longe da mesa. Wade pousou o prêmio no banco e consultou Kratos sobre tornar permanente a categoria “cozinheiro em observação”. Só se escrevesse também o nome de quem lavara cada panela. Uma olhada na montanha de louça bastou para Wade desistir. Aquilo ia dar uma lista maior que a de Price.
+
+Slayer encontrou Rias perto dali. Procurava sossego também, ela perguntou. Procurava o soldado encarregado de receber a entrega da cozinha para o turno da noite. Era o próprio homem à mesa, nas últimas garfadas antes de voltar ao trabalho. Slayer esperou.
+
+Uns meses antes, Rias teria jurado que ele estava de guarda. Agora via alguém disposto a dar a um homem dez minutos para almoçar.
 
 ### A disputa que enfim aconteceu
 
-Wade ainda queria usar o troféu da caixa. A cozinheira da ALFA propôs uma disputa que não atrapalhasse as filas: cada mesa escreveria a história de uma receita, sem revelar quem a preparara. Os visitantes escolheriam aquela que mais gostariam de levar para casa. O prêmio seria contar a história ao lado da grelha, sem tocar no trabalho de quem ainda servia. Deadpool aceitou porque podia ler os textos com vozes dramáticas. Kratos aceitou participar só depois que a cozinheira confirmou que ninguém julgaria seu prato como se tivesse sido feito sozinho.
+Wade ainda tinha esperança de entregar o troféu. A cozinheira da ALFA arranjou uma disputa que cabia entre as filas. Cada mesa escreveria a história de uma receita e deixaria de fora o nome de quem cozinhou. Os visitantes escolheriam a lembrança que gostariam de levar para casa. O vencedor podia contar a história junto à grelha, sem interromper quem ainda servia.
 
-A primeira história vinha da Terra Oca e falava de uma viagem interrompida por chuva, em que um alimento simples foi dividido entre desconhecidos. A segunda era de uma soldada da Baluarte que aprendera a cozinhar com o pai por telefone durante um turno distante. A terceira descrevia uma sobremesa do Submundo que Grayfia associava a uma visita de infância. Dante tentou escrever a quarta como se fosse um duelo entre duas panelas. Wade leu com entusiasmo, mas a criança do banco azul perguntou quem tinha comido no fim. Dante percebeu que esquecera de incluir pessoas na própria história. Acrescentou uma mesa, quatro cadeiras e um pai que chegara atrasado.
+Wade topou assim que soube que podia ler os textos em vozes dramáticas. Kratos só aceitou quando a cozinheira garantiu que ninguém ia julgar a comida como se ele a tivesse feito sozinho.
 
-Os votos não foram contados por mundo. Uma visitante colocou dois cartões na mesma caixa porque gostara de ambas as lembranças. Sona sugeriu que escolhesse uma; a cozinheira disse que a disputa já tinha cumprido o propósito. A mesa passou a conversar sobre receitas que cada um sabia fazer e sobre quem lhes ensinara. Wade declarou empate geral, erguendo o troféu sem entregá-lo a ninguém. Kratos pediu que o deixasse na cozinha para servir de peso aos papéis que o vento tentava levar. O prêmio mais ambicioso do dia acabou segurando histórias escritas à mão.
+Da Terra Oca chegou o relato de uma viagem interrompida pela chuva e de uma refeição simples repartida entre desconhecidos. Uma soldado da Baluarte escreveu sobre aprender a cozinhar pelo telefone com o pai, de serviço longe de casa. Na terceira história, Grayfia reconheceu uma sobremesa do Submundo que lhe lembrava uma visita de infância.
 
-Rias ouviu o pai da soldada reconhecer a receita no texto antes que a filha lhe contasse que era dela. Não havia Jaeger, portal ou carro na lembrança. Ainda assim, ele tinha atravessado a praça para ouvi-la e ficaria para lavar pratos. Wade viu e não inventou pontos. Pela primeira vez, a ausência de placar pareceu parte da brincadeira.
+Dante pôs duas panelas em duelo. Wade caprichou na leitura. Ao fim, a criança do banco azul quis saber quem tinha comido. Dante releu o texto e descobriu que se esquecera das pessoas. Acrescentou uma mesa, quatro cadeiras e um pai que chegara atrasado.
+
+Ninguém separou votos por mundo. Uma visitante pôs na mesma caixa dois cartões, um para cada lembrança de que gostara. Sona ia pedir que escolhesse uma só quando a cozinheira lhe mostrou a mesa. Todos trocavam receitas e falavam de quem lhes ensinara a cozinhar. A disputa já tinha cumprido seu propósito.
+
+Wade ergueu a taça e proclamou empate geral. Kratos sugeriu deixá-la na cozinha, onde o vento andava levando os papéis. O prêmio mais disputado do dia ficou de peso sobre uma pilha de histórias escritas à mão.
+
+Rias ouviu o pai da soldado reconhecer a receita antes que a filha revelasse de quem era a história. Naquela lembrança não entrava carro, portal nem Jaeger. O homem atravessara a praça para ouvi-la e ia ficar para lavar os pratos. Wade viu. Pela primeira vez, pareceu fazer parte da brincadeira que ele não desse ponto nenhum.
 
 ### O cheiro chega onde a música não chega
 
-Ao longo do dia, o isolamento dimensional manteve a música da festa distante das ruas externas. Não segurou o cheiro das grelhas. Uma comerciante que vendia pão fora dos vinte e sete quarteirões apareceu no portão querendo saber por que seus clientes tinham desaparecido antes do almoço e voltado perguntando por uma receita de outro mundo. Não pedia indenização nem convite; queria informação para decidir quanto pão faria no dia seguinte.
+O isolamento dimensional segurava a música dentro dos limites da festa. Já o cheiro de carne assada...
 
-Rias a levou até a cozinha. A cozinheira da ALFA não queria substituir o comércio do bairro externo. Comprara parte dos ingredientes ali na semana anterior e agora precisava de mais pão para quem chegaria tarde. A comerciante propôs entregar uma fornada se soubesse a hora e o acesso de carga. Price conferiu a rota com um soldado residente. O acordo foi simples, pago como compra comum, sem tornar a padaria parceira oficial de um evento que ninguém lhe perguntara se queria integrar.
+Uma comerciante que vendia pão fora dos vinte e sete quarteirões veio ao portão pedir explicações. Antes do almoço, os fregueses tinham sumido. Voltavam agora pedindo uma receita de outro mundo. Podiam dispensar o convite e a indenização. O que ela precisava saber era quanto pão fazer no dia seguinte.
+
+Rias a levou à cozinha. A última coisa que a cozinheira da ALFA queria era tomar o lugar do comércio vizinho. Comprara ali parte dos ingredientes na semana passada e agora precisava de mais pão para os que chegariam tarde. A comerciante podia entregar uma fornada se lhe dessem a hora e o caminho para a descarga.
+
+Price acertou a rota com um dos soldados residentes. Combinaram pagar pela compra como em qualquer outro dia. A padeira não precisou virar parceira oficial de um evento do qual nem lhe tinham perguntado se queria participar.
 
 **Comerciante:**
 
@@ -197325,25 +197411,33 @@ Rias a levou até a cozinha. A cozinheira da ALFA não queria substituir o comé
 
 — Se o seu pão chega quente e você quer vender, não há motivo para procurar outro mundo.
 
-Wade perguntou se poderia anunciar a fornada como “pão interdimensional”. Ela disse que não. Era pão do bairro. Ele anotou o nome correto e ofereceu uma placa menor, sem pontos nem taça. A comerciante aceitou depois de conferir que indicava a própria loja, não a cozinha da Baluarte.
+Wade quis anunciar a fornada de “pão interdimensional”. A dona cortou a ideia pela raiz. Era pão do bairro. Ele anotou o nome certo e ofereceu uma placa menor, sem pontos nem taça. Só depois de conferir se a placa levava à loja dela, e não à cozinha da Baluarte, a comerciante aceitou.
 
-A conversa expôs outra consequência da festa. Alguns estabelecimentos externos tinham mais movimento; outros perdiam clientes nos horários em que o distrito oferecia comida. Sona pediu aos comerciantes interessados que registrassem observações, sem prometer resolver a economia de Kuoh numa noite. Sirzechs, ouvindo, comentou que alterar vinte e sete quarteirões tinha alcance muito além dos contratos de compra. Rias respondeu que o tamanho de uma festa também se media pelo que mudava nas ruas onde ela não acontecia.
+Vieram à tona outras histórias do lado de fora. Havia quem vendesse mais e quem perdesse a clientela na hora em que o distrito servia comida. Sona pediu que os interessados anotassem o que viam acontecer no balcão. Resolver a economia de Kuoh numa noite, não prometeu.
 
-A fornada chegou quando a cozinha preparava o jantar. Uma soldada da BRAVO ajudou a descarregar e voltou ao próprio turno. A comerciante observou os uniformes, os carros e uma grelha vinda de outro mundo. Depois reconheceu o próprio pão numa mesa e pareceu menos deslocada. Não precisava compreender toda a Baluarte para negociar com as pessoas que agora moravam perto dela.
+Sirzechs comentou que mexer em vinte e sete quarteirões tinha alcance bem maior do que diziam os contratos de compra. Rias achava até que, para medir o tamanho da festa, valia ver o que mudara nas ruas onde ela não acontecia.
+
+Na hora de preparar o jantar, a fornada chegou. Uma soldado da BRAVO ajudou a descarregar e voltou ao turno. Entre os uniformes, os carros e uma grelha vinda de outro mundo, a comerciante enfim reconheceu alguma coisa. O pão dela sobre a mesa. Para negociar com os novos vizinhos, podia deixar o resto da Baluarte para entender depois.
 
 ### A fila muda de lugar
 
-À tarde, a mesa de sobremesas atraiu quem saía da pista. Dante tinha acabado uma volta no vermelho e trouxe o piloto do rosa para provar um doce da Terra Oca. Os dois começaram a discutir qual dos carros apareceria melhor numa fotografia diante do portal. Wade aproveitou para criar “prêmio de sobremesa mais fotogênica”, sem perguntar aos cozinheiros. A fila virou uma curva longa, fechando a saída de um carrinho de alimentos.
+Mais cedo, naquela mesma tarde, o pessoal da pista descobrira a mesa de sobremesas. Mal terminara uma volta no vermelho, Dante puxou o piloto do rosa para provar um doce da Terra Oca. Os dois discutiram qual dos carros sairia melhor numa foto diante do portal. Sem consultar os cozinheiros, Wade abriu a disputa de sobremesa mais fotogênica. A fila fez uma curva tão comprida que prendeu um carrinho de comida.
 
-A curandeira do Submundo tentou passar e foi impedida por pessoas que achavam que esperavam o mesmo doce. Explicou que precisava levar uma porção a alguém que saía pelo portal antes do fim do dia. Rias a acompanhou pela lateral. Sona pediu que a fila fosse dividida: quem queria fotografar pratos não precisava ocupar o mesmo caminho de quem queria comer. Wade pegou seu papelão e escreveu “foto” de um lado, “comida” do outro. Era uma solução simples para uma confusão que ele ajudara a criar.
+A curandeira do Submundo bem tentou passar. Achavam que ia pegar o mesmo doce que todos os outros. Quando explicou que precisava levar uma porção a alguém que cruzaria o portal antes do fim do dia, Rias a acompanhou pela lateral.
 
-O soldado responsável pelo turno da noite apareceu para retirar as caixas prometidas. O Slayer o viu antes que começasse a chamar. A cozinha tinha separado comida para quem trabalharia até tarde. Dante ofereceu o suporte de carga do vermelho para levá-la; o soldado preferiu o carro da BRAVO, porque conhecia a rota e sabia onde descarregar. Dante protestou por meio segundo e ajudou a empilhar as caixas no veículo da rival. A soldada da BRAVO disse que as pernas de mesa do vermelho tinham sido úteis mais cedo. Ele aceitou o elogio como vitória parcial.
+Sona propôs separar quem estava de câmera na mão de quem esperava de colher. Wade virou o papelão de um lado e do outro e escreveu “foto” numa face e “comida” na outra. Pelo menos para desfazer aquela confusão que ajudara a criar, o placar tinha serventia.
+
+Mais tarde, Slayer avistou o encarregado do turno da noite antes que ele precisasse chamar. As caixas de quem trabalharia até tarde já estavam separadas. Dante ofereceu o suporte de carga do vermelho. O soldado preferiu o carro da BRAVO, de rota conhecida e lugar certo para descarregar.
+
+O protesto de Dante durou meio segundo. Logo estava ajudando a empilhar caixas no carro da rival. Quando a soldado admitiu que as pernas de mesa do vermelho tinham sido úteis de manhã, ele tomou o elogio por vitória parcial.
 
 ### A última porção
 
-Quando as grelhas baixaram, ainda havia comida, mas nem tudo poderia ser guardado da mesma forma. A cozinheira da ALFA decidiu o que seguiria para os turnos de madrugada, o que seria dividido na praça e o que precisaria ser consumido antes de perder qualidade. Nenhuma caixa seria enviada a outro mundo só porque havia um portal aberto. A curandeira confirmou que seu grupo já tinha recebido a porção pedida e voltou para casa no horário combinado.
+Com o fogo baixo, a cozinheira da ALFA separou o que seguiria para o pessoal da madrugada e o que ainda dava para dividir na praça. Havia comida que só estaria boa se consumida ali mesmo. Podiam deixar o portal aberto à vontade, que nenhuma caixa ia atravessá-lo sem destino. A curandeira confirmou que seu grupo recebera a porção pedida e voltou para casa na hora combinada.
 
-Rias ajudou a contar pratos. Issei lavou parte deles com Saji; Deadpool lavou os que sobraram depois que a criança cobrou a própria regra. Kratos apagou a grelha e levou a última porção de pão à mesa onde a avó ainda conversava. Ela tinha comida suficiente. Pediu que entregasse a alguém que chegara tarde da oficina. Ele obedeceu e voltou sem cerimônia.
+Rias fez a conta dos pratos. Issei e Saji lavaram uma parte. Quando a criança apareceu para cobrar a regra que inventara de manhã, o resto coube a Deadpool.
+
+Kratos apagou a grelha e levou a última porção de pão à mesa onde a avó ainda conversava. Ela já tinha o bastante. Pediu que levasse o pão a alguém que chegara tarde da oficina. Kratos fez a entrega e voltou sem alarde.
 
 **Price:**
 
@@ -197357,7 +197451,9 @@ Rias ajudou a contar pratos. Issei lavou parte deles com Saji; Deadpool lavou os
 
 — Então registra os pratos. O troféu pode esperar.
 
-Oito dias depois de terem começado a abrir o bairro, a lista ainda crescia. Havia pedidos novos de sombra, água, bancos e rotas que não terminassem numa fila. A representante dos soldados residentes não chamou isso de fracasso. O espaço estava sendo usado de modos que nenhum desenho antecipara. Pediu ao Slayer que guardasse as propostas até a reunião do dia seguinte, quando decidiriam quais melhorias ficariam depois da festa. Ele concordou. A placa da corrida do churrasco continuou atrás das mesas, sem largada nem vencedor. Era uma piada que o bairro entenderia melhor do que qualquer troféu entregue em palco.
+No oitavo dia de portas abertas, a lista ainda crescia. Mais sombra, mais água, mais bancos, caminhos que não acabassem numa fila. Para a representante dos soldados, aquilo dizia mais sobre a imaginação de quem usava a praça do que sobre qualquer defeito do desenho original. Pediu a Slayer que guardasse os pedidos para a reunião do dia seguinte. Iam decidir o que valia a pena conservar depois da festa. Ele concordou.
+
+Atrás das mesas, a placa da Grande Corrida do Churrasco continuava à espera da largada. O bairro entenderia aquela piada muito melhor que qualquer troféu entregue num palco.
 
 <!-- fim do capítulo 78 -->
 
