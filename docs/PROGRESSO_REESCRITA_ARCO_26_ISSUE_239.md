@@ -4,13 +4,14 @@ Referências: [#239](https://github.com/Lucas-Belucci-Bellini/Cronicas-da-Baluar
 
 ## Estado da reescrita
 
-- Base deste lote: `a9e85e3`, após os PRs #238 e #241.
-- Fase 1 integrada no PR #253. Fase 2 em revisão no PR #263.
-- Branch: `codex/issue-239-reescrita`.
+- Base da fase 1: `a9e85e3`, após os PRs #238 e #241.
+- Fases 1 e 2 incorporadas à main pelos PRs #253 e #263. A fase 3 parte de `e6802ad`.
+- Branch: `codex/issue-239-fase-3`.
 - Fase 1 concluída com 30/30 capítulos reescritos e conferidos contra `dea9908`. As revisões de 19–21 mantêm a reescrita do PR #241 e corrigem detalhes de continuidade.
 - Fase 2 concluída: 30/30 (31–60).
-- Acumulado de 60/60 capítulos reescritos e conferidos.
-- Comentários da issue #239 estabelecem ainda fases 3 (61–90), 4 (91–120) e 5 (121–150), a executar em sequência após conclusão das anteriores.
+- Fase 3 concluída com 30/30 capítulos (61–90) no [PR #288](https://github.com/Lucas-Belucci-Bellini/Cronicas-da-Baluarte-Onde-os-Deuses-Sangram/pull/288).
+- Acumulado de 90/90 capítulos reescritos e conferidos.
+- A issue #239 reserva os capítulos 91–120 para a fase 4 e os capítulos 121–150 para a fase 5.
 
 ## Contagens e commits
 
@@ -78,6 +79,36 @@ Contagem por tokens separados por espaços em branco, incluindo cabeçalhos e id
 | Capítulo 58 — O Loki e o Fenrir | 3506 | 3216 | Reescrito e conferido | `9b07997` |
 | Capítulo 59 — Uma cerveja | 3260 | 3153 | Reescrito e conferido | `f142da6` |
 | Capítulo 60 — Todo mundo fica sabendo | 3163 | 3174 | Reescrito e conferido | `f142da6` |
+| Capítulo 61 — De volta ao bairro | 3657 | 3681 | Reescrito e conferido | `1db77ce` |
+| Capítulo 62 — Vinte e sete quarteirões e uma planilha | 3484 | 3602 | Reescrito e conferido | `1db77ce` |
+| Capítulo 63 — A assembleia dos vizinhos | 3389 | 3442 | Reescrito e conferido | `686b17e` |
+| Capítulo 64 — A rua da oficina | 3212 | 3353 | Reescrito e conferido | `686b17e` |
+| Capítulo 65 — Um portal com endereço | 3244 | 3265 | Reescrito e conferido | `2253948` |
+| Capítulo 66 — A rotina da Baluarte | 3418 | 3482 | Reescrito e conferido | `2253948` |
+| Capítulo 67 — A casa de Issei | 3195 | 3282 | Reescrito e conferido | `94cee0d` |
+| Capítulo 68 — O barulho atrás do muro | 3290 | 3316 | Reescrito e conferido | `94cee0d` |
+| Capítulo 69 — A cidade que estava escondida | 3282 | 3422 | Reescrito e conferido | `94cee0d` |
+| Capítulo 70 — A frente da casa | 3532 | 3744 | Reescrito e conferido | `41fb2c5` |
+| Capítulo 71 — Duas horas sem barulho | 3731 | 3683 | Reescrito e conferido | `7ab44de` |
+| Capítulo 72 — A rua começa a dançar | 3025 | 2939 | Reescrito e conferido | `41fb2c5` |
+| Capítulo 73 — A oficina ganha plateia | 3042 | 2968 | Reescrito e conferido | `2a4fecf` |
+| Capítulo 74 — O bairro acorda | 3053 | 3016 | Reescrito e conferido | `2a4fecf` |
+| Capítulo 75 — O palco e a oficina | 3004 | 3014 | Reescrito e conferido | `2a4fecf` |
+| Capítulo 76 — A noite dos portais | 3000 | 2859 | Reescrito e conferido | `467da40` |
+| Capítulo 77 — O carro que não entrou | 3045 | 2941 | Reescrito e conferido | `467da40` |
+| Capítulo 78 — A lista que não terminava | 3024 | 3016 | Reescrito e conferido | `467da40` |
+| Capítulo 79 — O distrito acorda | 3346 | 3207 | Reescrito e conferido | `7ab44de` |
+| Capítulo 80 — Três palcos, uma cidade | 3371 | 3155 | Reescrito e conferido | `9461888` |
+| Capítulo 81 — A rua dos motores | 3014 | 2864 | Reescrito e conferido | `7ab44de` |
+| Capítulo 82 — Dois portais, mil caminhos | 3008 | 2890 | Reescrito e conferido | `3248336` |
+| Capítulo 83 — O pátio dos gigantes | 3294 | 3234 | Reescrito e conferido | `7ab44de` |
+| Capítulo 84 — A arena das impossibilidades | 3008 | 2892 | Reescrito e conferido | `7ab44de` |
+| Capítulo 85 — O caso do carro desaparecido | 3306 | 3096 | Reescrito e conferido | `7ab44de` |
+| Capítulo 86 — Uma mesa para Kratos | 3000 | 2984 | Reescrito e conferido | `7ab44de` |
+| Capítulo 87 — O céu cabe no mirante | 3354 | 3044 | Reescrito e conferido | `7ab44de` |
+| Capítulo 88 — Antes da noite mais alta | 2521 | 2400 | Reescrito e conferido | `7ab44de` |
+| Capítulo 89 — A noite antes da última volta | 2712 | 2651 | Reescrito e conferido | `7ab44de` |
+| Capítulo 90 — Quer conhecer? | 3220 | 3248 | Reescrito e conferido | `43b2de3` |
 
 ## Comparação editorial dos capítulos 1–4
 
@@ -204,6 +235,69 @@ Cada original foi lido integralmente antes da substituição. Os nove capítulos
 - **59** — Preservadas a mesa de Kratos, as duas conversas de Odin, a ordem das assinaturas, o bar, a manta, a companhia de Asia, o bilhete e a caixa de frutas. Marcado o recuo à decisão anterior à cerimônia para evitar uma segunda assinatura. Harmonizados o volume de cerveja no copo e o lugar de Issei no bar.
 - **60** — Mantidos os rumores, os visitantes e o desafio de Sairaorg, as perguntas e o aceno, a revisão da evacuação, o treino, o convite, o embarque, a carta e a condição para simular o risco de Fenrir. Esclarecido que Slayer traz a manta para devolvê-la a Issei. A referência ao meio segundo remete ao treino de madrugada.
 
+## Comparação editorial dos capítulos 61–62
+
+- **61** — A chegada discreta liga a partida do 60 à descoberta dos 27 quarteirões. Preservados a realocação, a intervenção de Jin-Woo, o almoço, os reparos, a visita de Sirzechs ainda por marcar e o mapa do ruído. A pergunta de Rias sobre as memórias ocorre depois de ela e Issei saírem de casa. O caminhão anuncia a equipe na rua, pois os dois também viajaram. A cozinha é da casa Hyoudou.
+- **62** — Preservadas as compras em onze meses, as visitas, a rota de Issei, os custos, os cartões e a revisão do contrato. A oficina passa a ser situada no Setor 2, conforme o mapa. As falas de Wade ligam a surpresa ao orçamento. A autorização de uso comum não resolve a intervenção nas memórias, e a festa ainda depende de votação.
+
+## Comparação editorial dos capítulos 63–64
+
+- **63** — Preservados a escolha da placa, a fiscalização do comando, a rampa, as atas, a ronda, a faixa na chuva, o voto contrário e os uniformes. Os testes substituem recapitulações. O irmão de Marina passa de observador a participante. A referência ao Setor 6 indica o caminho conhecido pela família, sem criar um alojamento civil no distrito militar.
+- **64** — Mantidos o carro azul, o convite sem data, as aulas, a bucha do Vai e Volta, o limite de 40 quilos, as bicicletas, a perua e a recusa de exceções. As repetições sobre segurança dão lugar à diferença entre a primeira volta e o teste com peso. A oficina ganha usos que sobreviverão à exposição.
+
+## Comparação editorial dos capítulos 65–66
+
+- **65** — A visita breve de Sirzechs e Grayfia é retomada pelo registro, sem duplicar a chegada. Preservados os destinos, as responsabilidades, as escolhas do mensageiro e da curandeira, a visita médica, a mensageira, os cartões e a privacidade. O mal-entendido com a luz motiva a revisão dos avisos e o teste sem painéis.
+- **66** — Preservados os turnos, o arroz de Kratos, o relatório, o trabalho de manutenção, os jogos, o treino e as propostas de Wade. O quadro ganha funções em vez de ser inaugurado duas vezes. O papel que Slayer guarda estava preso ao verso. A programação proposta dá lugar a limites de uso e descanso sem impor atrações.
+
+## Comparação editorial dos capítulos 67–69
+
+- **67** — O jantar, o videogame, a caminhada, a goteira, os almoços, a filha da moradora, a receita e as pequenas rivalidades mostram o vínculo entre as casas. A lembrança da volta pelos setores situa a conversa no muro antes do reparo e retoma a questão do telhado depois dele. A mesa é ocupada no dia seguinte e a receita preparada na semana combinada.
+- **68** — Da entrega noturna ao fechamento da mesa de inscrições, mantidos o manifesto, a estrela na janela, os nove setores, custos, objeções, descanso e cancelamentos. Os testes agora distinguem luz, direção do som e grave na praça cheia. A autorização por etapas deixa a pista pendente para a inspeção.
+- **69** — Preservados os nove setores, a casa dos Hyoudou fora da propriedade, a feira, a clínica, o canteiro e os testes com cadeira de rodas. A segunda passagem pela biblioteca detalha a dúvida sobre os horários. O desenho das crianças muda a sinalização e o último ensaio separa as filas do acesso até o balcão.
+
+## Comparação editorial dos capítulos 70–72
+
+- **70** — Preservadas a revelação diurna, a lista, a placa de “Rasshas”, a chave, a votação, as vistorias, a visita de Sirzechs e o pão. A licença do espaço ficou distinta da programação. As cenas da véspera retomam a tarde já passada e deixam a revelação da festa para o capítulo 71.
+- **71** — O silêncio na casa dos Hyoudou contrasta com a festa vista de dentro. Mantidos os horários, a provocação, os molhos, a roleta sem álcool, o portal, o Jaeger desligado e a projeção, o placar, Sirzechs e a calçada. Dante entrega as chaves e providencia a mudança sem voltar a dirigir. A mesma placa segue na esquina até a manhã do 72.
+- **72** — Da placa solta à aula da oficina, mantidos os efeitos da primeira noite, o mapa datado, as visitas, a improvisação entre bandas, a dança de Slayer, a bateria, a bancada e a mensagem de Grayfia. A lembrança da moradora a caminho de casa evita uma segunda chegada depois de fechar a janela. O prêmio prepara o terceiro dia.
+
+## Comparação editorial dos capítulos 73–75
+
+- **73** — Preservados os 23 alunos, a disputa das ferramentas, o veterano da BRAVO, a moto dos remédios, o trinco, a volta e o desenho. O soldado do conserto da placa participa da aula como aluno e depois traz a arruela. A escolha de horários pela mecânica e as perguntas dos visitantes preparam o dia das famílias.
+- **74** — As famílias ganham motivações distintas, do banco azul ao almoço. Preservados o desenho do menino e a história de Kratos, as fotos, o desfile, a mesa da avó, o projeto de Dante e as queixas sobre a árvore e a varanda. A pausa na pista mantém o caminho de casa livre. A peça deslocada leva ao ensaio do dia seguinte.
+- **75** — Mantidos o novo ensaio, o suporte de carga, a volta do rosa, o agradecimento, a caixa extraviada, a lembrança de Itogami e a inspeção pendente. O volume é negociado com as moradoras. O desenho de Wade prepara a orientação sobre quem vive dos dois lados dos portais no 76.
+
+## Comparação editorial dos capítulos 76–78
+
+- **76** — A caixa de placas costura a chegada da MIKE à escolha de Rias entre dois sentidos de casa. Preservados a visita de Sirzechs, as traduções, a moto, a máquina cristalina e as duas demonstrações. O recuo à fila da cozinha distingue a expectativa da corrida do embarque já encerrado, sem repetir a explicação do placar e mantendo os efeitos diplomáticos e o trabalho extra.
+- **77** — Mantidos a inscrição indevida após a partida da máquina, a revisão da MIKE, o turno extra, os músicos, o carrinho sem pintura e os pedidos que levam ao oitavo dia. A perspectiva da arquibancada recupera a espera durante o teste. Ajustada a entrega do recorte de Koneko à menina que havia escolhido o azul. As falhas do painel e as consequências na cozinha têm vozes distintas.
+- **78** — A disputa de receitas nasce do serviço das nove mesas e do troféu de Wade. Mantidos a rivalidade dos carros, o suporte vistoriado, a grelha que não vence a curva, Kratos, a padeira e os turnos. O recuo à tarde situa a fila da sobremesa antes da entrega do jantar. A lista passa da louça aos efeitos comerciais na vizinhança e à reunião do nono dia.
+
+## Comparação editorial dos capítulos 79–81
+
+- **79** — O pão dos Hyoudou e o desfile ligam a oitava noite à chegada dos convidados na virada para o nono dia. Identificada como recuo a chegada da caminhonete de dois faróis. As atrações aparecem sobre o mapa dos nove setores, sem mudar a numeração. Preservadas as delegações, a PPDC, os artistas, as sombras e as decisões de acesso, com destaque para a bicicleta e para o descanso de Slayer.
+- **80** — O engarrafamento musical e a pausa da MIKE dão lugar às leituras da canção, à ressonância e aos bastidores. A preparação do instrumento vem antes do ensaio, a descoberta do emblema antes da revisão dos fechos e a chegada do vocalista antes do registro de horário. Distintas a rouquidão da cantora e a espera pela avó. O som do motor leva à exposição.
+- **81** — A caminhonete dos dois faróis une os reparos da Infinity e de Kuoh à torcida. Mantidos a disputa dos irmãos, a passageira Rias, os alunos, a escolha da maquete por Optimus e o aviso de Issei. A revelação do azul precede o parafuso e a retomada da volta. Os prêmios vêm antes da pergunta sobre a maquete. Substituída a remissão ao capítulo 64 pela referência à oficina do Setor 2.
+
+## Comparação editorial dos capítulos 82–84
+
+- **82** — Reordenadas a chegada de Rias, a apresentação de Milo, a travessia à Terra Oca e a pausa de três minutos antes dos efeitos na fila. O visitante que pediu os áudios é o pai da soldado. A visita da tarde adianta a entrega prometida para o dia seguinte. Preservados os jardins, o livro, os faróis, a jovem, o mercado, o remédio e as sombras. A experiência dos moradores conduz ao Jaeger.
+- **83** — O Jaeger parado ganha escala pelo barulho dos Autobots e pela sombra na horta. Mantidas a memória da PPDC, a distinção entre Atlan e DEUS IRAE, a escolha de Optimus, os créditos, a entrega, as duplas e o convite à arena. A fila agora se forma antes da distribuição de fotos, e a falha da maquete vem antes do reparo e da identificação do tio.
+- **84** — A proposta de Mako se concretiza na dupla de Rias e Slayer. Preservados o cubo, a ponte, as gotas, o rumor, o troféu e o carro da homenagem. A falha de leitura agora precede sua explicação, e a destinação do prêmio vem depois do resultado. A soldada ganha voz sem repetir a lição de cada prova. A imagem do carro sob a cobertura é uma lembrança da véspera.
+
+## Comparação editorial dos capítulos 85–87
+
+- **85** — As três pistas chegam antes da foto datada e da ficha de iluminação. Mantidos os sósias, o boato, as trocas de turno, a homenagem, o chapéu, a correção para o Submundo e o novo horário na ficha. A menina chega ao palco à tarde, e a volta ao box antecede a cerimônia. A conclusão do caso já não se repete fora de ordem. O caso volta à manhã do nono dia, e a placa da noite seguinte aparece em antecipação.
+- **86** — Reordenadas a busca de Kratos por sossego, a identificação do molho e a abertura da mesa extra. Preservadas as três derrotas, a pergunta de Sirzechs, as lembranças do piloto, o baralho, a receita e a votação dos residentes. A ajuda com as bandejas prepara o mirante sem repetir a despedida. A pergunta sobre o Inferno cabe a Rias, como mostram o 89 e o 90.
+- **87** — Mantidos a janela do morador, o teste remoto, os nove setores, as constelações de faróis, a luneta, a buzina e o aplauso entre mãe e filha. O aviso escrito antecede a pausa. O salto de Wade na contagem e a partida formam uma única sequência. A avaliação técnica segue em aberto pela manhã.
+
+## Comparação editorial dos capítulos 88–90
+
+- **88** — Preservados a volta de observação, o semáforo, o jogo de motores, a correção do aviso, os retratos, a banca de bicicletas, a conversa dos irmãos e a troca de turnos. As fotos agora vêm antes da escolha de quem aparece no painel. O bilhete da banca remete ao 79 sem citar capítulos. A abertura dourada ocorre depois da reunião. A inspeção ao amanhecer será outra, distinta da volta ao entardecer retomada no 89.
+- **89** — A classificação retoma em lembrança a manhã do nono dia, véspera da final. Preservadas as baterias, a desistência, a volta com Issei, a placa do Setor 4, as lanternas e o bilhete com o quarto assento. Ajustada a migalha que confirma o lanche. A pergunta sobre o Inferno parte da conversa de Rias e Sirzechs e conduz à churrasqueira do 90.
+- **90** — Preservados o humor da churrasqueira, o convite na ponte, a escolha de Rias, o cuidado dos amigos e de Price, as proteções e a travessia. Recuperada a frase “Para os demônios” e unificadas as duas descrições da abertura. A pedra, o tempo da nave e os olhos fechados de Rias preparam a chegada do 91.
+
 ## Pendências de continuidade
 
 - O arquivo temporário antigo 22–24 não foi adotado automaticamente: tinha compressões e mudanças factuais em relação ao original.
@@ -211,7 +305,7 @@ Cada original foi lido integralmente antes da substituição. Os nove capítulos
 ## Validação
 
 - Numeração 1–150 íntegra e ordenada.
-- Capítulos 61–150 idênticos byte a byte, nos blobs Git, à base `a9e85e3`.
+- Capítulos 1–60 e 91–150 idênticos byte a byte à base da fase 3 `e6802ad`.
 - Nenhum outro arco ou arquivo narrativo de equipes alterado neste lote.
 - `git diff --check` passou nos commits narrativos.
 - `npm test --prefix site`: 14/14 após normalizar apenas as quebras de linha da cópia local para o formato LF do Git. A primeira execução com CRLF falhou no extrator do arsenal; o teste da base com LF passou. Não houve correção de código fora do escopo.
@@ -220,4 +314,16 @@ Cada original foi lido integralmente antes da substituição. Os nove capítulos
 
 ## Fechamento da fase 2
 
-Concluídos os capítulos 31–60. A fase passou de 114.709 para 108.571 palavras pela convenção da tabela. A Infinity deixa o Submundo com os convidados a bordo e rota para a Terra confirmada. O 61 retoma a viagem acima das nuvens e faz o desembarque em transporte menor. Os capítulos 61–150 foram preservados.
+Concluídos os capítulos 31–60. A fase passou de 114.709 para 108.571 palavras pela convenção da tabela. A Infinity deixa o Submundo com os convidados a bordo e rota para a Terra confirmada. O 61 retoma a viagem acima das nuvens e faz o desembarque em transporte menor. Naquela etapa, os capítulos 61–150 permaneceram intactos.
+
+## Continuidade da fase 3
+
+A revisão segue as issues #237 e #239 e o [mapa da #216](PLANO_ISSUE_216_EVENTO_ARCO_26.md). O grupo de Rias e os Hyoudou ficam na mesma casa, fora das 27 quadras. A festa nasce dos encontros entre as equipes. As regras de convivência e as tarefas de manutenção continuam valendo durante o evento.
+
+## Fechamento da fase 3
+
+Os capítulos 61–90 passaram de 95.781 para 94.690 palavras conforme a tabela. A contagem inclui a identificação de quem fala. Na revisão final, o commit `7ab44de` padronizou essas indicações nos capítulos 71, 79, 81 e 84–89 e acertou a ordem das fotografias e do reparo da maquete no capítulo 83. As 1.641 falas diretas da fase têm identificação.
+
+A chegada a Kuoh no 61 retoma o voo de volta do 60. No nono dia, a investigação do carro e a classificação da corrida retomam a manhã, enquanto outras atrações avançam até a noite. A conversa de Rias com Sirzechs leva à pergunta que ela faz a Slayer na churrasqueira. O 90 termina quando Rias fecha os olhos ao cruzar a passagem. O 91 começa quando ela os abre e percebe o calor através do campo de proteção.
+
+A integração da revisão do Arco 27 que chegou à `main` pelo PR #289 exigiu recalcular o manifesto. O conteúdo do Arco 27 foi conferido contra `9a1b3d4`. A única mudança no texto consolidado em relação a essa base está nos capítulos 61–90 do Arco 26.
