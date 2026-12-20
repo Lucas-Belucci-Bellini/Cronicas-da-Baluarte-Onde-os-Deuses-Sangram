@@ -240,3 +240,24 @@ Checkpoint: 34/114 completos (29,82%); capítulo 35 parcial; próxima linha 5401
 | AUD-161 | 37 | Verificar cronologia e preservar agência da Aogiri | Alta |
 
 Checkpoint: 36/114 completos (31,58%); capítulo 37 parcial; próxima linha 5651. Notas subjetivas de adequação editorial. Nenhuma alteração narrativa. Pendência anterior: consolidar AUD-117–142.
+
+
+## Etapa 21 — linhas 5651–6150
+
+- Cap. 37 — O convidado — 7,5/10 de adequação. Preservar contraste entre Naki, Ayato, Tatara e Eto, humor inquietante do Coringa e autonomia da Aogiri. Rever a aposta de três dias e sua compatibilidade com a estreia pública no dia da crise da Cochlea. Priorizar tensão dramática e consequências, sem detalhamento operacional.
+- Cap. 38 — Sexta cedo — 9,0/10. Preservar corrida de Amon e Annette, dilema sobre Akira e Mado, convite à Terra Oca e observação de Akira. Reposicionar o reconhecimento do Coringa para não contradizer a descoberta pública prevista.
+- Cap. 39 — Primeiro dia — 7,5/10. Preservar percepção de Hide, cotidiano do Anteiku, comportamento de Roma e inteligência investigativa de Batman/JARVIS. Rever a cronologia das manifestações públicas e o conhecimento antecipado de Kaneki. Manter Charada como personagem independente, sem exposição técnica dos incidentes.
+- Cap. 40 — Segundo dia (parcial). A confissão de Slayer sobre a delegação autorizada contradiz a premissa atual. Preservar a decisão de Yoshimura de manter o café aberto e a preocupação de Batman com as pessoas afetadas. Nota pendente.
+
+| ID | Cap. | Orientação | Prioridade |
+|---|---|---|---|
+| AUD-162 | 37 | Rever cronologia da aposta e preservar autonomia da Aogiri | Crítica |
+| AUD-163 | 37 | Preservar vozes distintas e tensão psicológica | Alta |
+| AUD-164 | 38 | Preservar vínculo Amon/Annette e dilema de Akira | Alta |
+| AUD-165 | 38 | Corrigir reconhecimento antecipado do Coringa | Crítica |
+| AUD-166 | 39 | Preservar Hide, Roma e investigação de Batman | Alta |
+| AUD-167 | 39 | Corrigir conhecimento antecipado de Kaneki e cronologia pública | Crítica |
+| AUD-168 | 40 | Remover premissa da delegação autorizada | Crítica |
+| AUD-169 | 40 | Preservar autonomia de Yoshimura e humanidade de Batman | Alta |
+
+Checkpoint: 39/114 completos (34,21%); capítulo 40 parcial; próxima linha 6151. Notas subjetivas de adequação editorial. Nenhuma alteração narrativa. Consolidação AUD-117–142 ainda pendente.
