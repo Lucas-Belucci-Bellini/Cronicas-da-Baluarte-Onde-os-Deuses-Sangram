@@ -36,7 +36,7 @@ As Crônicas acompanham as batalhas e o que acontece depois delas. Há cidades p
 | Ver veículos e equipamentos | [Arsenal](https://cronicas-da-baluarte-onde-os-deuses.vercel.app/#/arsenal) |
 | Conferir os textos publicados | [Integridade da biblioteca](https://cronicas-da-baluarte-onde-os-deuses.vercel.app/#/integridade) |
 
-A leitura principal segue os arquivos numerados em [`historias/cronicas-da-baluarte/`](historias/cronicas-da-baluarte/). O [arco 26 — O Outro Lado](historias/cronicas-da-baluarte/26-o-outro-lado.md) revela acontecimentos anteriores; comece por ele apenas se aceitar spoilers. A obra está em desenvolvimento e revisão. A biblioteca calcula capítulos, palavras e integridade a partir dos arquivos publicados, evitando uma contagem fixa aqui.
+A leitura principal segue os arquivos numerados em [`historias/cronicas-da-baluarte/`](historias/cronicas-da-baluarte/). O [arco 26 — O Outro Lado](historias/cronicas-da-baluarte/26-o-outro-lado.md) revela acontecimentos anteriores; comece por ele apenas se aceitar spoilers. O [arco 27 — Entre Humanos e Monstros](historias/cronicas-da-baluarte/27-entre-humanos-e-monstros.md) abre a saga de Tokyo Ghoul. A obra está em desenvolvimento e revisão. A biblioteca calcula capítulos, palavras e integridade a partir dos arquivos publicados, evitando uma contagem fixa aqui.
 
 ## O que há na biblioteca
 
