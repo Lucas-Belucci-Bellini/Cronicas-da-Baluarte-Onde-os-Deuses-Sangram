@@ -180,3 +180,27 @@ As catorze decisões abaixo foram aprovadas, com a correção do parentesco do Y
 - Saldo da operação: quatro investigadores mortos, seis da Aogiri, nenhum civil.
 - Células de Rize reagindo à amostra do Kaneki (observação preliminar).
 - Akira como cliente do Anteiku e o carro de vigilância na rua.
+
+## Revisão complementar do Coringa (20/12, PR separada, aguardando avaliação)
+
+Pedido do Lucas: aproximar o Coringa das versões mais sombrias dos quadrinhos (frieza, imprevisibilidade, obsessão pelo Batman, ausência de remorso), separar a teatralidade dele do humor do Wade, aumentar o horror psicológico sem descrever métodos, manter o Batman como contraponto moral e dar reações a todos que estavam no Anteiku durante a transmissão. Nenhum evento aprovado mudou; o arco continua fechado no cap. 88.
+
+| Cap. | O que mudou |
+|---|---|
+| 31 | Batman acrescenta que o Coringa vai montar a festa para obrigá-lo a assistir. |
+| 32 | Contagem dos 43 dias sem visita do Batman (pelas bandejas); "trabalho" em vez da piada da panqueca; fala "todo mundo tem a ver, é só esperar a hora"; a risada para de repente e o silêncio assusta o Jin-Woo. |
+| 36 | Eto presente no canto, lendo num caixote (corrige a contradição com o cap. 77, em que o Coringa lembra dela ali); o sorriso some e ele encara o Ayato até o Ayato desviar ("Ganhei"); Noro reage ao "vocês me comem". |
+| 39 | Wade compara o Coringa consigo mesmo e o Batman separa os dois: "Você ri pra aguentar o que fizeram com você. Ele ri pra ver o que ele faz com os outros." |
+| 40 | Recado à câmera para "você que está aí longe" (o Batman, sem nome); caderninho com nomes de compradores ("esse ainda está vivo?"); um minuto inteiro só olhando, sem fala; Eto percebe que a transmissão é para uma pessoa só; ele sai sem olhar para a cadeira. Aviso de conteúdo mantido. |
+| 41 | Presentes às 21h conferidos um a um: Kaneki, Touka, Koma, Irimi, Yoshimura, Slayer, Ghost, Dante, V, holograma do Shockwave e Hetare. Ausentes: Roma (dispensada às 20h30), Batman (no 23º) e Wade (de plantão na Infinity, no rádio do Price). Reações novas: Hetare se esconde; Dante quer desligar e o Slayer manda deixar; Irimi olha só para o Slayer; Touka vê as capas vermelhas no fundo do quadro; Kaneki reconhece o tipo de voz (eco do Yamori, sem detalhe); V cita Blake; Ghost lembra que foi contra; Dante separa o Coringa do Wade; Shockwave dá os números da audiência; Yoshimura serve café e manda o Kaneki soltar o balcão. |
+| 43 | Consequência no trem (passageiros em silêncio, a mãe tapando os ouvidos do filho, o homem que não levanta do banco); no telhado, "ele vai acordar toda noite com a minha cara", o Coringa esquece o nome do Shiina e o Batman diz que vai lembrar. |
+| 48 | As três palavras da ligação ao Naki: "Gostou do show?"; cena nova "Sozinho": refaz a pirâmide de cartas, "Boa noite, Batsy", dorme sem nada na consciência. |
+| 77 | O livro da família ("escritor covarde"); a primeira festa do Batman sem ele ("é quase a mesma coisa que eu ir"). |
+
+### Pendentes de aprovação (revisão do Coringa)
+- Wade de plantão na Infinity no sábado da Cochlea (antes não havia local definido para ele).
+- Os 43 dias sem visita e a contagem pelas bandejas.
+- O caderninho vermelho com nomes de compradores do Shiina.
+- Citação de William Blake ("A Divine Image", em tradução livre) na boca do V.
+- Número de aparelhos conectados (mais de 400 mil) dado pelo Shockwave.
+- Eto presente na reunião do cap. 36 (correção de continuidade com o cap. 77).
