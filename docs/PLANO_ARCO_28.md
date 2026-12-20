@@ -4,7 +4,7 @@ Arquivo: `historias/cronicas-da-baluarte/28-a-ruptura.md`. Numeração própria 
 
 ## Estado
 
-Capítulos 1 a 30 aprovados pelo Lucas e incorporados à main pela PR #296 (20/12, `3756c70`). Capítulos 31 a 60 aprovados (nota 9,3) e incorporados à main pela PR #298 (20/12). Capítulos 61 a 90 em produção.
+Capítulos 1 a 30 aprovados pelo Lucas e incorporados à main pela PR #296 (20/12, `3756c70`). Capítulos 31 a 60 aprovados (nota 9,3) e incorporados à main pela PR #298 (20/12). Capítulos 61 a 88 aprovados (nota 9,4) e incorporados à main pela PR #299 (20/12), com a correção do parentesco do Yomo no cap. 63. **Arco encerrado oficialmente com 88 capítulos** (fechamento no 88 autorizado; os caps. 89 e 90 não existem). Continuação no Arco 29 (Tokyo Ghoul:re).
 
 ## Capítulos
 
@@ -70,6 +70,34 @@ Capítulos 1 a 30 aprovados pelo Lucas e incorporados à main pela PR #296 (20/1
 | 58 | Corte | Vergil treina precisão com folhas secas (40 tentativas). Kratos treina a parada no tempo certo. Dante assiste de pijama. |
 | 59 | O escritório do Price | Conselho: Akira, Yomo, a cliente da mesa quatro, a pasta da Coruja. "O Anteiku é nosso." A Baluarte oferece saída e abrigo; o Yoshimura e os outros escolhem. Sem nome e sem símbolo. |
 | 60 | Ordem de operação | A sede autoriza a operação no vigésimo contra a Coruja, com o Arima. Annette avisa o Slayer. Slayer visita o Yoshimura sozinho numa quinta; Roma vê a luz acesa. Gancho, sem resolver. |
+| 61 | A conversa longa | Yoshimura conta ao Slayer que os registros antigos da Coruja são dele e que a Coruja de um olho só é a filha. Pede para contar aos outros pessoalmente e que ninguém da Baluarte a mate. O Slayer oferece abrigo, sem impor. |
+| 62 | Uma história velha, parte dois | Às seis da manhã, Yoshimura conta à casa (Touka, Kaneki, Koma, Irimi, Yomo) a mulher humana, a filha deixada no 24º e as duas Corujas. Touka fica brava por ele ter escondido. O marcador preto era da filha. |
+| 63 | Pergunta de frente | Ghost pergunta de frente ao Yomo: os amigos do Uta são os Palhaços; Yomo desconfia da Roma sem prova. Yomo conta que a mãe da Touka e do Ayato (Hikari, mulher do Arata) era irmã dele: é tio dos dois. Ghost não registra isso. |
+| 64 | A rua | Amon e Annette fazem a rua e entram no Anteiku como investigadores. A senhora Tanabe defende o café. Amon nota que a Roma pegou vidro quebrado sem se cortar. |
+| 65 | O que o Amon contou | Amon conta à Akira o que viu na ponte (a quinque mostrada à menina, a menina que parou, o homem de fora que terminou), sem dizer quem nem onde. Akira passa a odiar o assassino e um pouco o pai. |
+| 66 | A coruja quer ser vista | Eto propõe ao Tatara e ao Noro entregar o "ninho" à CCG para forçar o pai a aparecer e recrutar. Ayato descobre que o alvo é o café da irmã. |
+| 67 | Três hipóteses | Terceira sessão: três temperaturas de torra passam igual; a hipótese da torra não ganha nem cai. As células de Rize se acumulam do lado da amostra de sangue do Kaneki (observação preliminar, repetindo). |
+| 68 | O galpão vazio | Kanou leva o tanque para um laboratório sob o 24º; Ezio perde o rastro, a sombra do Jin-Woo acha a porta. Kaneki questiona a escolha de esperar. O Slayer decide oferecer o endereço à CCG pela Annette. |
+| 69 | Eu sei | Hide diz ao Kaneki que sabe desde o hospital, que foi para a CCG para ficar perto, e estabelece as regras dele: não quer nomes, avisa do jeito dele. |
+| 70 | Carta sem remetente | Carta anônima com o marcador preto aponta o Anteiku como ninho da Coruja. Akira confirma pelo mapa. Amon diz só o que é verdade. Hide avisa o Yoshimura pela senhora Tanabe. |
+| 71 | O que o Amon não fez | Amon decide não avisar ninguém e não impedir a Annette de avisar. Annette passa tudo ao Slayer, que a manda oferecer uma conversa à CCG. |
+| 72 | Oferta | Annette, de rosto, oferece ao Shinohara o endereço do laboratório do Kanou em troca de uma conversa com quem decide. Shinohara reconhece a letra do bilhete do Shiina. |
+| 73 | A sede | Marude recusa a conversa ("a CCG não conversa com quem não existe no papel"), usa o endereço e põe a Annette sob observação. Operação marcada. Arima pede a Annette perto. |
+| 74 | A escolha da casa | Yoshimura decide: café fechado "para reforma", a casa no complexo, ele vai encontrar a filha longe do café. Koma, Irimi e Kaneki escolhem ir com ele; Touka fica com a Hinami. A Baluarte cobre sem nome nem símbolo. |
+| 75 | Fechado para reforma | Mudança para o prédio quatro. O Hetare só aceita a mão do Yoshimura. A Roma lê a placa e ri sozinha. |
+| 76 | Os palhaços querem ingresso | Roma conta aos Palhaços a data e que vão assistir de perto. |
+| 77 | Visita na cela | O Coringa deduz que vai haver "festa" e avisa ao Batman que a moça enfaixada quer plateia, o pai na primeira fila. |
+| 78 | A véspera da véspera | Touka e Kaneki no telhado: "Volta. É uma ordem." Amon promete ficar do lado da Annette por escolha própria. |
+| 79 | Vinte e duas horas | A CCG arromba um Anteiku vazio e limpo. A Aogiri e os Palhaços atacam o cordão; a Coruja aparece longe do café. Amon vê o Hetare na janela do complexo e se cala. |
+| 80 | Gente na rua | Amon e Annette na saída leste. Batman e a 141 tiram civis dos prédios sem uniforme nem símbolo. Ayato proíbe a Aogiri de atravessar a rua do café. |
+| 81 | A garçonete | Roma revela ao grupo do Anteiku (Yoshimura, Koma, Irimi e Kaneki) que é dos Palhaços. Deixa passar: veio assistir. Koma: "O Hetare gostava de você de verdade." |
+| 82 | Pai e filha | No telhado da fábrica, Eto conta que mandou a carta. Yoshimura vira coruja e não revida. Kaneki fecha o golpe com a kagune. "Eto." Arima chega. |
+| 83 | Achei | Eto fica entre o Arima e o pai. Tony apaga o quarteirão e a casa sai com o Yoshimura. Arima para diante do Kaneki: "Não hoje. Ela primeiro." As duas Corujas fogem feridas. |
+| 84 | O laboratório | A equipe da sede acha o laboratório do Kanou vazio de gente, a Rize viva no tanque e "Obrigado pela visita". Saldo: quatro investigadores mortos, nenhum civil morto, "voluntários não identificados". |
+| 85 | Os papéis do Kanou | Relatório do Arima livra a Annette em parte. Shinohara lê a pasta "H" de transplante de tecido Rc em humanos (semente dos Quinx). Akira decide tomar café no Anteiku como cliente. |
+| 86 | Ele disse o meu nome | Eto volta ferida: o pai veio, não revidou e disse o nome dela. Recrutamento em alta. Ayato faz da rua do café uma área fora dos alvos da Aogiri. Naki teme a ligação que não vem. |
+| 87 | Voltei | Ratchet trata o Yoshimura. Touka: "Eu mandei." Ghost consola o Koma sobre a Roma. O Slayer devolve ao Yoshimura a decisão de reabrir. |
+| 88 | Voltamos | O Anteiku reabre. A senhora Tanabe agradece o recado do Hide. Akira toma café na mesa quatro e um carro cinza vigia a rua. A Roma deixa um avental e um coração torto. Noite reservada normal; Kaneki pensa no "outro dia" do Arima. Fim do arco. |
 
 ## Cronologia
 
@@ -82,6 +110,10 @@ Capítulos 1 a 30 aprovados pelo Lucas e incorporados à main pela PR #296 (20/1
 - Semana 5: segunda (cap. 38), sexta (cap. 39), sábado da Cochlea (caps. 40 a 45 e o retorno do cap. 48, das 21h à meia-noite).
 - Domingo seguinte: caps. 46, 47 e 49. Segunda: cap. 50. Quinta: cap. 51. Sexta: caps. 52 e 53. Sábado: cap. 54.
 - Semana 7: domingo (cap. 55), terça (cap. 56), sexta (cap. 57). Semana 8: segunda (cap. 58), quarta (cap. 59), quinta (cap. 60).
+- Semana 8, continuação: quinta à noite (cap. 61), sábado (caps. 62 e 68), domingo (cap. 69).
+- Semana 9: segunda (caps. 63, 70 e 71), terça (caps. 64, 72 e 73), quarta (cap. 65), quinta (cap. 66), sexta (caps. 67 e 74).
+- Semana 10: terça (cap. 77), quinta (caps. 75 e 76), sexta (cap. 78), sábado da operação (caps. 79 a 84), domingo (caps. 86 e 87), segunda (cap. 85).
+- Doze dias depois: quinta e sexta (cap. 88).
 
 ## Decisões aplicadas
 
@@ -92,10 +124,16 @@ Capítulos 1 a 30 aprovados pelo Lucas e incorporados à main pela PR #296 (20/1
 - Coringa nos caps. 31 a 48, conforme a #256: estreia pública na invasão da Cochlea, classificado SSS pela CCG, relação circunstancial com a Aogiri por decisão do Slayer, nunca diz o nome nem mostra símbolo da Baluarte. Frio, sem empatia, risada teatral. Interrogatório transmitido sem descrição gráfica, com reações de Naki, Ayato, Tatara e Eto, aviso "Se estiver comendo, pare antes de continuar a leitura" e nenhuma informação nova obtida. Volta à cela na mesma noite.
 - Batman investigador e protetor: desfaz o trem, salva o Shiina, impõe regras. A responsabilidade pelo nome do Shiina fica com o Slayer, sem arrependimento inventado.
 - Kaneki protagoniza a Cochlea pela própria escolha (vai com a Touka, liga antes, segura o poço sem ferir). Arima só de relance, sem confronto.
-- Identidade da Roma não revelada; ela segue espionando e ligando para os Palhaços.
+- Caps. 1 a 80: identidade da Roma não revelada; ela espiona e liga para os Palhaços.
 - Yoshimura conta só o início do passado (uma humana, uma filha). Eto não é nomeada como filha nem como Takatsuki.
+- Caps. 61 a 88: a crise do Anteiku é reestruturada. A Eto entrega o "ninho" à CCG; a casa fecha o café, que a CCG encontra vazio e intacto. Yoshimura encontra a filha longe do café, não revida, sobrevive. Kaneki protege os dois e cruza com o Arima sem lutar ("Não hoje"). Eto, Hide, Koma e Irimi vivos.
+- A Baluarte tenta cooperar com a CCG (oferta de conversa e endereço do Kanou); a sede recusa a conversa e usa o endereço. Prepara o conflito institucional sem revelar nome, símbolo ou local.
+- Cap. 81: a Roma revela ao grupo do Anteiku (Yoshimura, Koma, Irimi e Kaneki) que é dos Palhaços, deixa a casa passar e some. A identidade dela passa a ser conhecida pelo grupo do Anteiku; a CCG não sabe. A consequência fica no Koma e no café (avental no cap. 88).
+- Pesquisa do Shockwave: hipóteses preliminares, nenhuma cura. Comprimido temporário mantido.
+- Rize vai viva para a CCG; os papéis do Kanou com humanos preparam a transição para os Quinx, sem antecipar o :re.
+- Takatsuki não é revelada (a cena do telhado não liga a Eto aos livros).
 - Formas originais no Anteiku reservado: o costume é estabelecido no cap. 9 e depois tratado com naturalidade; na rua, a luva volta. Roma é dispensada antes de o café ficar reservado.
-- Roma mantém ligação secreta com os Palhaços (cap. 25), sem revelação aos demais.
+- Roma mantém ligação secreta com os Palhaços desde o cap. 25, revelada ao grupo do Anteiku só no cap. 81.
 - Efetivo da Infinity não foi fixado em número. Jaegers são da ECHO, sem modelos fixados.
 
 ## Decisões aprovadas pelo Lucas (20/12)
@@ -123,3 +161,22 @@ As doze decisões abaixo foram aprovadas, com as duas correções pedidas: o Shi
 - A pergunta do Uta sobre a Roma e a do Yomo sobre a porta dos fundos.
 - A pasta da Coruja com três registros antigos no vigésimo e a ordem de operação sem data, com o Arima.
 - A contingência do cap. 59 (rotas de saída, abrigo no complexo, conversa do Slayer com o Yoshimura).
+
+## Decisões aprovadas pelo Lucas (caps. 61 a 88, 20/12)
+
+As catorze decisões abaixo foram aprovadas, com a correção do parentesco do Yomo (irmão da Hikari, tio da Touka e do Ayato; não é irmão da Ukina nem tio da Eto). Ukina é a humana amada pelo Yoshimura e mãe da Eto.
+
+- Fechamento do arco no cap. 88; os caps. 89 e 90 não serão escritos.
+- Desenho da crise: carta da Eto, café fechado "para reforma", operação encontra o café vazio, encontro pai e filha longe do café.
+- Yomo como irmão da Hikari e tio da Touka e do Ayato (cânone; corrigido em 20/12), revelado só ao Ghost.
+- A conversa do Amon com a Akira sobre a ponte, sem nomear o Kratos.
+- Hide revelando que sabe ao Kaneki e o recado pela senhora Tanabe (detalhes novos da senhora Tanabe: onze anos de cliente, a sopa).
+- Oferta de conversa da Baluarte pela Annette, a recusa do Marude e a observação da Annette.
+- Arima pedindo a Annette perto e o relatório que a favorece.
+- Ayato tirando a rua do café dos alvos da Aogiri.
+- Revelação da Roma no cap. 81 e o avental com o coração torto no 88.
+- Apagão do quarteirão feito pelo Tony e as sombras do Jin-Woo na retirada.
+- Rize viva sob custódia da CCG; Kanou foragido com o disco rígido; a pasta "H" como semente dos Quinx.
+- Saldo da operação: quatro investigadores mortos, seis da Aogiri, nenhum civil.
+- Células de Rize reagindo à amostra do Kaneki (observação preliminar).
+- Akira como cliente do Anteiku e o carro de vigilância na rua.
