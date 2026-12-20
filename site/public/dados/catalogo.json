@@ -10581,7 +10581,7 @@
     }
   ],
   "verificacao": {
-    "quando": "2026-12-20T02:43:31.703Z",
+    "quando": "2026-12-20T02:45:23.298Z",
     "por": "site/scripts/preparar.ts",
     "historias": [
       {
