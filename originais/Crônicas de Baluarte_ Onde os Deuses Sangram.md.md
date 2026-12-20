@@ -245172,3 +245172,1045 @@ Ficou ali mais um tempo, olhando o balanço quebrado. Depois levantou, foi até 
 E foi para casa sem tropeçar no meio-fio, porque não tinha ninguém olhando.
 
 <!-- fim do capítulo 97 -->
+
+## Capítulo 98 — Visita
+
+### A pizza
+
+Na quarta à noite, às onze e vinte, um entregador de pizza subiu os nove andares do prédio da Aogiri pela escada, porque o elevador estava desligado, assobiando.
+
+Usava boné vermelho de uma pizzaria do décimo primeiro, jaqueta grande demais e luva branca. Carregava três caixas empilhadas. No sexto andar, dois ghouls de máscara de ferro bloquearam a escada.
+
+**Ghoul da Aogiri:**
+
+— Ninguém pediu pizza.
+
+**Entregador:**
+
+— Alguém sempre pede pizza. — Ele levantou a aba do boné com um dedo. O rosto embaixo era branco, a boca era vermelha, e o sorriso ia mais longe do que um sorriso devia ir. — Às vezes a pessoa só não sabe ainda.
+
+Os dois ghouls conheciam aquele rosto. A cidade inteira conhecia. O da esquerda soltou a kagune. O da direita segurou o braço do parceiro.
+
+**Ghoul da Aogiri:**
+
+— Ela disse que ele podia vir.
+
+O Coringa passou entre os dois, assobiando, e piscou para o da esquerda.
+
+**Coringa:**
+
+— Guarda a cauda, docinho. Ninguém gosta de quem mostra tudo no primeiro encontro.
+
+### O nono andar
+
+Eto estava sentada na mesa comprida, de pernas cruzadas, como sempre. Tatara de pé na janela. Noro no canto, imenso e calado. Ninguém mais. Ela tinha mandado todo mundo descer.
+
+O Coringa pôs as três caixas na mesa, na frente dela, e abriu a de cima com um floreio.
+
+Dentro, não havia pizza. Havia um bolo pequeno, redondo, de glacê branco, com uma corujinha de açúcar em cima e uma vela apagada espetada no meio.
+
+**Coringa:**
+
+— Feliz aniversário.
+
+**Eto:**
+
+— Não é meu aniversário.
+
+**Coringa:**
+
+— Ainda não. Sábado você nasce de novo. — Ele sentou na ponta da mesa, do lado dela, sem pedir. — É assim que funciona com gente como a gente. A gente nasce cada vez que alguém olha.
+
+Tatara deu um passo. Eto levantou a mão enfaixada, e ele parou.
+
+**Eto:**
+
+— Você leu a minha carta.
+
+**Coringa:**
+
+— Eu li a sua carta pra CCG. Uma linha. Um marcador com furo. — Ele levou as mãos ao peito. — Que elegância. Que *economia*. Eu teria mandado um caminhão de palhaços cantando. Você mandou um furo num papel preto. Eu quase chorei.
+
+**Eto:**
+
+— Como você leu uma carta que está na mesa do Shinohara?
+
+**Coringa:**
+
+— Eu não li. Um passarinho me contou. — Ele sorriu. — Um passarinho de avental, que tropeça muito e não se corta com vidro.
+
+### Concorrência
+
+Eto desceu da mesa e foi até a janela. Ficou do lado do Tatara, de costas para o Coringa.
+
+**Eto:**
+
+— O que você quer?
+
+**Coringa:**
+
+— Eu? Nada. Eu nunca quero nada. — Ele pegou a corujinha de açúcar do bolo e examinou contra a luz. — Eu vim te olhar. Na árvore, quando eu estava comendo a minha laranja naquela sua caixa, você ficou me olhando o tempo todo. Não com medo. Não com nojo. Como quem olha a concorrência.
+
+Eto não respondeu.
+
+**Coringa:**
+
+— Eu conheço essa cara. Eu faço essa cara no espelho. — Ele pôs a corujinha de volta no bolo, de cabeça para baixo. — Mas você tem um defeito, coruja. Você quer uma coisa. De uma pessoa só. — Ele balançou o dedo. — Você não quer ganhar no sábado. Você quer plateia. Uma plateia de um. Você quer o papai na primeira fila.
+
+A sala ficou tão quieta que se ouvia o vento nas frestas da janela.
+
+Tatara virou para o Coringa. O Noro saiu do canto.
+
+Eto riu.
+
+Não foi alto. Foi uma risada curta, por trás das faixas, de quem foi pega e achou graça de ter sido pega.
+
+**Eto:**
+
+— E você? Quer o quê, no sábado?
+
+**Coringa:**
+
+— Eu quero que todo mundo esteja lá. — Ele abriu os braços. — A CCG inteira. A sua árvore inteira. O homem de cabelo branco que não tem cheiro. O velho do café. O menino de cabelo branco que serve o café e nunca come o bolo. O morcego, de bengala. — Ele sorriu mais. — Todo mundo no mesmo quarteirão, com medo, com raiva, com fome. E eu quero ver quem vira monstro primeiro. Só isso. É uma pesquisa.
+
+**Eto:**
+
+— Eu não divido o palco.
+
+**Coringa:**
+
+— Ninguém pediu pra dividir. — Ele desceu da mesa. — Eu levo o meu.
+
+### O presente
+
+Ele foi até a porta. Parou. Voltou dois passos e apontou para a segunda caixa de pizza, ainda fechada.
+
+**Coringa:**
+
+— Essa é pro velho. Se ele aparecer. — Ele piscou. — E a terceira é pra você comer sozinha, depois, quando tudo acabar e ninguém estiver olhando. É de calabresa. Ninguém merece passar por um final sem calabresa.
+
+**Tatara:**
+
+— Você acha que vai sair daqui andando?
+
+**Coringa:**
+
+— Eu acho. — Ele pôs o boné vermelho de volta. — Porque ela quer saber o que tem na segunda caixa. E vocês dois fazem tudo o que ela quer.
+
+Saiu. Desceu os nove andares assobiando a mesma música da subida. Ninguém o parou.
+
+### A segunda caixa
+
+Eto abriu a segunda caixa quando ficaram só os três.
+
+Dentro, enrolado num guardanapo de papel de lanchonete, um marcador de livro preto com um furo no meio. Igual ao dela. Igual ao que estava na mesa do Shinohara.
+
+Do lado, um cartão escrito a batom:
+
+*Pro papai. Primeira fila. Eu guardei o lugar.*
+
+Eto ficou olhando para o cartão até o Tatara falar.
+
+**Tatara:**
+
+— Ele vai estragar tudo.
+
+**Eto:**
+
+— Vai. — Ela fechou a caixa. — É isso que ele é. — Ela olhou para a terceira caixa, a fechada, de calabresa, e não abriu. — Mas ele está certo numa coisa.
+
+**Tatara:**
+
+— Em quê?
+
+Eto não respondeu. Pegou o bolo com a corujinha de cabeça para baixo e jogou inteiro no lixo, com a vela junto. Depois ficou na janela, olhando para o lado do vigésimo distrito, onde as luzes eram mais baixas e mais amarelas.
+
+No canto, o Noro abriu a terceira caixa, olhou para a pizza de calabresa e fechou de novo.
+
+<!-- fim do capítulo 98 -->
+
+## Capítulo 99 — A véspera da véspera
+
+### O telhado do prédio quatro
+
+Na quinta à noite, véspera da véspera, Kaneki subiu ao telhado do prédio quatro e encontrou a Touka sentada na beirada, de casaco azul, olhando para o Anteiku do outro lado da rua.
+
+Ele sentou do lado. Não muito perto. Não muito longe.
+
+**Touka:**
+
+— Você vai mesmo.
+
+**Kaneki:**
+
+— Vou.
+
+**Touka:**
+
+— Por quê?
+
+Ele pensou. Ela merecia uma resposta pensada.
+
+**Kaneki:**
+
+— Porque ele me deu um lugar, quando eu era só um idiota com fome que não sabia o que comer. — Ele puxou os joelhos para perto. — E porque, se a filha dele aparecer, eu quero que tenha alguém lá que não está com raiva de nenhum dos dois.
+
+**Touka:**
+
+— Você não está com raiva dela? Ela mandou a CCG pra cima do café.
+
+**Kaneki:**
+
+— Estou. Um pouco. — Ele olhou para as mãos. — Mas eu sei como é querer que alguém te veja e não saber pedir.
+
+Touka ficou calada.
+
+### O que a Touka disse
+
+**Touka:**
+
+— Eu queria ir.
+
+**Kaneki:**
+
+— Eu sei.
+
+**Touka:**
+
+— Eu não vou porque a Hinami precisa de alguém. E porque o Ayato vai estar lá, eu sei que vai, e se eu vir ele no meio daquilo eu vou fazer uma burrice. — Ela apertou os joelhos contra o peito. — E porque eu não aguentaria ver você correr na frente daquele homem de novo.
+
+Kaneki virou a cabeça. Ela não virou a dela.
+
+**Touka:**
+
+— Não olha pra mim.
+
+**Kaneki:**
+
+— Tá.
+
+Ele olhou para o Anteiku. A placa de reforma brilhava um pouco com a luz do poste.
+
+**Touka:**
+
+— Volta.
+
+**Kaneki:**
+
+— Eu volto.
+
+**Touka:**
+
+— Não é *eu volto*. — Ela finalmente olhou para ele. — É *volta*. É uma ordem. Não é você que decide.
+
+**Kaneki:**
+
+— Sim, senhora.
+
+Ela deu um soco no ombro dele. Não forte. Depois deixou a mão ali, no ombro, mais tempo do que precisava, e tirou, e não falou mais nada, e ele também não, e ficaram os dois sentados na beirada do telhado olhando para o café fechado até a Hinami chamar da escada que o jantar estava esfriando.
+
+### O parque
+
+No mesmo horário, do outro lado do distrito, Amon e Annette estavam no banco do parque onde corriam aos domingos. Não estavam correndo. Estavam sentados com duas garrafas de água fechadas.
+
+**Amon:**
+
+— Sábado eu vou estar na linha do Marude. Na rua do café.
+
+**Annette:**
+
+— Eu também.
+
+**Amon:**
+
+— Disseram que o Arima pediu você perto.
+
+Annette não respondeu de imediato.
+
+**Annette:**
+
+— Eu tenho uma ordem de não chegar perto dele.
+
+**Amon:**
+
+— E se ele chegar perto de você?
+
+**Annette:**
+
+— Aí a ordem não diz nada.
+
+Amon abriu a garrafa. Fechou de novo.
+
+**Amon:**
+
+— Então eu fico do seu lado. — Ele falou sem olhar para ela. — Não por ordem de ninguém.
+
+Annette olhou para ele. Depois abriu a própria garrafa e bebeu metade de uma vez.
+
+**Annette:**
+
+— Combinado.
+
+### A caverna
+
+Embaixo do prédio seis, às onze, Ratchet tirou a cinta das costelas do Batman e passou a luz azul uma última vez pela coluna dele.
+
+**Ratchet:**
+
+— Não está bom. Está suficiente. — Ele apagou a luz. — Se ele te levantar de novo como na sexta, eu não garanto nada.
+
+**Batman:**
+
+— Ele não vai me levantar.
+
+Na tela grande, o JARVIS mostrava em câmera lenta o vídeo do Portão Sete que a imprensa tinha conseguido de um celular: o Arima e o Bane frente a frente, a lâmina passando duas vezes pelas costas do homem grande, o tubo verde estourando. Na bancada, num frasco lacrado, um pouco do líquido verde que um drone do JARVIS tinha recolhido da beira do rio, no sábado, enquanto os esquadrões dragavam a margem do outro lado.
+
+**Batman:**
+
+— A bomba esquenta quando ele força. Depois de noventa segundos no máximo, ela precisa de dez para resfriar. — Ele parou o vídeo no instante exato em que o Bane hesitava. — Ali. Ele não é invencível. Ele é um homem grande com um relógio nas costas.
+
+**Ratchet:**
+
+— E você é um homem com três costelas coladas.
+
+**Batman:**
+
+— Por isso eu não vou brigar com ele. — O Batman vestiu a capa. — Eu vou fazer ele brigar com o relógio.
+
+<!-- fim do capítulo 99 -->
+
+## Capítulo 100 — Vinte e duas horas
+
+### O posto de comando
+
+Às nove e meia da noite de sábado, o posto de comando da operação ocupava o térreo inteiro de um banco fechado, a três quadras do Anteiku. Mapas nas paredes. Rádios em fila. Marude de pé no meio, de colete por cima do terno, sem tirar os olhos do relógio.
+
+Akira estava na mesa da coordenação de campo, com o mapa do pai aberto do lado dos mapas oficiais. Ninguém pediu para ela guardar.
+
+**Marude:**
+
+— Cordão completo?
+
+**Akira:**
+
+— Completo. Doze quadras. Os esquadrões da sede nos telhados. O vigésimo na rua do café. O vigésimo terceiro nas saídas leste e sul. Os moradores de dentro do cordão foram levados para o ginásio da escola municipal, com a polícia na porta. — Ela riscou uma linha no papel. — A equipe do vigésimo quarto confirmou posição na entrada dos túneis.
+
+**Marude:**
+
+— E o Arima?
+
+**Akira:**
+
+— Sem posição fixa. Como sempre.
+
+### A porta
+
+Às dez em ponto, Shinohara e Juuzou arrombaram a porta do Anteiku.
+
+O sino tocou. Foi a única coisa que se mexeu.
+
+As lanternas varreram o salão. Mesas. Cadeiras viradas em cima das mesas. O balcão de madeira, com uma marca lixada no tampo. A máquina de café desligada e limpa. Os potes de grão, cheios, em fila, com etiquetas escritas à mão.
+
+**Juuzou:**
+
+— Ninguém em casa.
+
+Eles entraram com cuidado. Cozinha: limpa. Depósito: sacos de café, caixas de guardanapo. O andar de cima: um quarto com uma cama feita, uma estante de livros, uma xícara lavada de boca para baixo no parapeito. Nada que cheirasse a ghoul. Nada que não cheirasse a café.
+
+Juuzou parou do lado do caixa. Tinha uma caixa de sapato ali, vazia, forrada de jornal. Ele se agachou e olhou para dentro.
+
+**Juuzou:**
+
+— Tinha um bicho aqui. — Ele pegou uma pena amarela do jornal. — Eles levaram o bicho.
+
+**Shinohara:**
+
+— Gente que leva o passarinho antes de a CCG chegar sabia que a CCG ia chegar.
+
+**Juuzou:**
+
+— Ou só gosta do passarinho.
+
+Shinohara apertou o rádio.
+
+**Shinohara:**
+
+— Posto, aqui é Shinohara. Café vazio. Limpo. Sem sinais. — Ele olhou para a pena amarela na mão do Juuzou. — Repito. Vazio.
+
+### O rádio
+
+No posto de comando, Marude apertou o rádio com força.
+
+**Marude:**
+
+— Então eles sabiam.
+
+**Akira:**
+
+— Ou a carta queria que a gente viesse até aqui. — Ela olhou para o mapa. — Não para o café. Para o distrito.
+
+O rádio estalou antes de alguém responder.
+
+*Posto, saída leste! Contato! Muitos! Máscaras brancas, capas, eles vêm por fora do cordão!*
+
+*Posto, saída sul, contato! Não são da Aogiri! Máscaras de palhaço! Eles não atacam, eles... eles estão rindo e passando!*
+
+*Posto, telhado nove, avistamento classe SSS, repito, SSS, kagune grande, um olho só, se movendo para o norte, para longe do café!*
+
+Marude pegou o próprio rádio.
+
+**Marude:**
+
+— Todas as unidades. Plano dois. A Coruja não está no ninho. A Coruja está no distrito. — Ele olhou para o canto vazio onde o Arima não estava. — Arima. Norte.
+
+Ninguém respondeu no rádio. Ninguém precisava.
+
+### A rua do café
+
+Na rua do café, Amon estava na calçada oposta, do lado da Annette, com a maleta na mão. Ouviu o rádio inteiro sem se mexer.
+
+Do outro lado da rua, no sexto andar do prédio quatro do complexo, a janela de um apartamento estava com a luz apagada. Tinha uma caixa de transporte pendurada nela, com um passarinho amarelo dentro, olhando para a rua.
+
+Amon viu o passarinho. Não disse nada.
+
+Annette viu o Amon ver.
+
+**Annette:**
+
+— Amon.
+
+**Amon:**
+
+— Eu não vi nada. — Ele virou para a saída leste, para onde o rádio gritava. — Vamos. Tem gente nossa lá.
+
+Foram correndo, do lado um do outro, na direção do barulho.
+
+Atrás deles, na esquina, um homem de casaco claro e óculos estava parado debaixo de um poste, olhando para onde eles tinham ido. Depois olhou para o norte. Depois foi para o norte, andando, como quem vai até a esquina comprar cigarro.
+
+<!-- fim do capítulo 100 -->
+
+## Capítulo 101 — Gente na rua
+
+### Saída leste
+
+A Aogiri chegou à saída leste do cordão como uma onda. Não muitos. O suficiente. Máscaras brancas e capas, correndo pelos telhados baixos, descendo nas ruas laterais, atacando a linha dos investigadores pelas costas e sumindo antes da resposta.
+
+Na frente, um rapaz de máscara rachada e um casaco azul amarrado na cintura.
+
+Amon chegou a tempo de ver um investigador do vigésimo terceiro no chão, segurando a perna, e dois de capa vindo na direção dele. Abriu a maleta. A quinque saiu longa e escura, e o primeiro de capa recuou com o golpe no ombro.
+
+Annette passou do lado dele sem sacar a katana. Pegou o investigador ferido pelo colete e arrastou para trás de um carro.
+
+**Annette:**
+
+— Fica aqui. Pressiona. Não levanta.
+
+**Investigador:**
+
+— Quem...
+
+**Annette:**
+
+— Koenig. Vigésimo. Pressiona.
+
+### Os que não eram de ninguém
+
+Na rua de baixo, os palhaços.
+
+Eles não atacavam a linha. Passavam por ela. Uns dez, vinte, de máscaras pintadas com sorrisos enormes, rindo alto, correndo entre os investigadores e os de capa, derrubando lixeiras, quebrando vitrines, soltando fogos de artifício pequenos que estouravam no meio da rua e deixavam todo mundo virando a cabeça para o lado errado.
+
+Uma das vitrines era de uma loja de conveniência. Tinha gente dentro. Uma mulher e duas crianças, encolhidas atrás do balcão, que não tinham conseguido sair antes do cordão fechar.
+
+Um palhaço parou na porta da loja. Olhou para dentro. Inclinou a cabeça, curioso.
+
+Uma mão de luva preta segurou o ombro dele por trás.
+
+O palhaço virou e viu uma capa, uma máscara com orelhas pontudas e dois olhos que não piscavam. Ele riu, uma vez, nervoso, e depois não riu mais, porque estava no chão, desacordado, do outro lado da rua.
+
+Batman entrou na loja.
+
+**Batman:**
+
+— Pela porta dos fundos. Agora. Tem um homem de chapéu lá atrás. Ele leva vocês.
+
+A mulher não perguntou nada. Pegou as crianças e correu.
+
+### A 141
+
+O homem de chapéu era o Price. Atrás da loja, no beco, ele recebeu a mulher e as crianças, pôs as três numa van branca sem identificação, bateu duas vezes no teto, e a van saiu dirigida pelo Gaz, sem farol, pela única rua que o Jin-Woo tinha marcado como vazia.
+
+**Price (no comunicador):**
+
+*Soap, quantos ainda no prédio da farmácia?*
+
+**Soap (no comunicador):**
+
+*Seis. Um velho que não quer sair sem o gato.*
+
+**Price (no comunicador):**
+
+*Leva o gato.*
+
+**Soap (no comunicador):**
+
+*O gato não quer sair sem o velho.*
+
+**Price (no comunicador):**
+
+*Leva os dois, Soap.*
+
+Ninguém da 141 usava uniforme. Ninguém usava símbolo. Para quem olhasse de longe, eram homens de jaqueta escura tirando gente de prédios, como faz qualquer bombeiro, só que mais rápido e sem sirene.
+
+### Ayato
+
+Na saída leste, Ayato viu a ruiva arrastando o investigador ferido para trás do carro.
+
+Viu o grandão de quinque, o mesmo do poço da Cochlea, protegendo os dois.
+
+E viu, do outro lado da rua, no alto, a janela do sexto andar de um prédio residencial grande demais, com uma caixa de transporte pendurada e uma silhueta de cabelo escuro de pé atrás do vidro, com os braços cruzados.
+
+Ele parou. No meio da rua. No meio da luta.
+
+**Ghoul de capa:**
+
+— Ayato! Que é isso?
+
+**Ayato:**
+
+— Ninguém vai pra lá. — Ele apontou para o complexo sem olhar para o ghoul. — Ninguém atravessa essa rua. Ouviu? Ninguém.
+
+**Ghoul de capa:**
+
+— Por quê?
+
+**Ayato:**
+
+— Porque eu tô mandando!
+
+Ele virou para a linha da CCG de novo. E, pelo resto da noite, nenhum de capa atravessou a rua do café.
+
+No sexto andar, atrás do vidro, Touka viu o irmão apontar para o prédio dela e gritar alguma coisa que ela não ouviu. Pôs a mão no vidro. Não tirou mais.
+
+### Saída sul
+
+Às dez e trinta e um, o rádio da saída sul parou de gritar sobre palhaços e começou a gritar outra coisa.
+
+*Posto! Saída sul! O blindado... ele virou o blindado! Um homem só! Sem kagune! Ele virou o blindado com as mãos!*
+
+Na rua de baixo, o Batman ouviu pelo comunicador do JARVIS, que escutava a frequência da CCG desde a primeira noite.
+
+**JARVIS (no comunicador):**
+
+*Senhor. É ele. Bomba nova nas costas, maior. Ele está andando para o norte, pela avenida, na direção do ginásio da escola.*
+
+**Batman:**
+
+— Onde estão os moradores do cordão.
+
+**JARVIS (no comunicador):**
+
+*Trezentas e doze pessoas. Polícia comum na porta.*
+
+O Batman já estava correndo. Na beira do telhado, a capa abriu, e pela primeira vez em três semanas ele planou, baixo, torto, com a costela gritando a cada metro.
+
+<!-- fim do capítulo 101 -->
+
+## Capítulo 102 — O relógio
+
+### A avenida
+
+O Bane andava pelo meio da avenida como quem é dono dela, com o blindado tombado atrás dele e as luzes da CCG piscando nas vitrines.
+
+A bomba nova nas costas era maior que a antiga, de metal escovado, com dois tubos em vez de um, que entravam pela nuca e pelos ombros. Na frente dele, a três quadras, o ginásio da escola municipal tinha todas as luzes acesas e dois policiais comuns na porta, de colete, olhando para a avenida com a cara de quem acabou de entender que o colete não serve para aquilo.
+
+O Batman pousou no asfalto entre o Bane e o ginásio.
+
+Pousou mal. O joelho esquerdo bateu no chão antes do pé. Ele levantou assim mesmo.
+
+**Bane:**
+
+— Você veio. — A voz continuava educada. — De pé. Eu não esperava. — Ele inclinou a cabeça. — Eu estava indo buscar a sua plateia. Trezentas pessoas num ginásio. Pensei que, se elas estivessem com medo o bastante, a luz ia acender sozinha.
+
+**Batman:**
+
+— Ela acendeu sete noites.
+
+**Bane:**
+
+— Eu vi. O homem de cabelo branco. — Bane flexionou os dedos. — Ele não está aqui hoje. Ele foi atrás de outra coisa.
+
+**Batman:**
+
+— Eu sei.
+
+### O primeiro minuto
+
+O Batman não bateu primeiro.
+
+Recuou. Deixou o Bane vir. O primeiro soco passou a um palmo do rosto dele e arrancou o retrovisor de um carro estacionado. O segundo passou mais perto. O terceiro, ele desviou só com o ombro, girando o corpo do lado bom.
+
+**JARVIS (no comunicador):**
+
+*Temperatura da bomba subindo. Quarenta segundos de esforço contínuo.*
+
+O Bane acelerou. O líquido verde correu mais rápido nos tubos. O Batman recuou mais, de costas, para o lado da avenida onde havia uma banca de jornal fechada, depois um ponto de ônibus, depois a grade de uma obra. Cada vez que o Bane chegava perto, alguma coisa ficava entre os dois. O banco do ponto. A banca. A grade.
+
+**Bane:**
+
+— Você está fugindo.
+
+**Batman:**
+
+— Estou.
+
+**JARVIS (no comunicador):**
+
+*Setenta segundos.*
+
+O Bane arrancou a grade da obra do chão, com o cimento junto, e jogou. O Batman se jogou no asfalto, rolou, sentiu a costela abrir de novo, levantou.
+
+**JARVIS (no comunicador):**
+
+*Oitenta e cinco. Ela vai precisar resfriar.*
+
+### Dez segundos
+
+No nonagésimo segundo, o Bane parou.
+
+Não quis parar. O corpo parou por ele. A bomba nas costas deu um estalo metálico, um chiado de válvula, e o líquido verde nos tubos ficou parado, como um rio que represaram. O Bane ficou de pé no meio da avenida, ofegante, com as mãos abertas, e por um instante foi só um homem muito grande e muito cansado.
+
+O Batman não perdeu o instante.
+
+Não atacou o peito, nem o rosto, nem o joelho. Atacou a bomba. Dois batarangues serrilhados, um em cada tubo, no ponto exato onde a mangueira entrava na nuca, onde o Arima tinha cortado da outra vez e onde a solda nova era mais fina que o metal. O primeiro tubo rompeu. O segundo, quase. O Batman chegou por trás antes que a válvula voltasse e terminou com as mãos, torcendo a mangueira até ouvir o plástico ceder.
+
+O líquido verde espirrou no asfalto e na capa dele.
+
+O Bane gritou. Pela primeira vez, não foi uma voz educada.
+
+### Sem o relógio
+
+Sem a bomba, o Bane continuava enorme. Continuava mais forte que o Batman. Mas agora cansava.
+
+Ele girou o braço, e o Batman abaixou. Ele agarrou a capa, e o Batman soltou o fecho do pescoço e deixou a capa na mão dele. Ele avançou de ombro, como um caminhão, e o Batman estava do outro lado de um poste, e o Bane bateu no poste.
+
+**Bane:**
+
+— Luta comigo!
+
+**Batman:**
+
+— Eu estou lutando. — O Batman respirava curto, com uma mão no lado do corpo. — Do jeito que eu sei.
+
+Não houve golpe bonito no fim. O Bane levantou o punho para um último soco, lento, pesado, e o Batman entrou por baixo do braço e acertou três vezes no mesmo lugar, o plexo, com a mão aberta, com o que sobrava. O Bane dobrou. Caiu de joelhos no líquido verde. O Batman pôs o cabo de aço em volta dos pulsos dele e dos dois tornozelos e prendeu a ponta no para-choque do blindado tombado.
+
+Depois ficou de pé ali, apoiado no blindado, sem conseguir dar mais um passo.
+
+### Quem passa
+
+Na esquina da avenida, debaixo de um poste, um homem de casaco claro e óculos tinha parado para olhar.
+
+Ninguém soube quanto tempo ele estava ali. Não tinha a maleta aberta. Estava indo para o norte, e parou.
+
+O Arima olhou para o Bane amarrado no blindado. Olhou para o líquido verde no asfalto. Olhou para o Batman, sem capa, com uma mão no lado do corpo.
+
+**Arima:**
+
+— Precisa?
+
+**Batman:**
+
+— Não.
+
+O Arima assentiu uma vez. Ajeitou os óculos. E continuou andando para o norte, para o lado de onde vinha um barulho que não era de luta de homem, um barulho grande, de vento e metal, de coisa que voa com asas de kagune.
+
+### O ginásio
+
+Os dois policiais de colete saíram da porta do ginásio e chegaram perto, com a mão na arma, que não ia adiantar nada contra nenhum dos dois.
+
+**Policial:**
+
+— Ele... ele está preso?
+
+**Batman:**
+
+— Avisa a CCG. Cochlea. — Ele pegou a capa do chão. — E não sai da porta do ginásio. Não deixa ninguém entrar.
+
+**Policial:**
+
+— Ninguém mais vai vir, vai?
+
+O Batman olhou para o ginásio, para as janelas altas com as luzes acesas, onde trezentas e doze pessoas esperavam a noite acabar.
+
+Foi aí que as luzes do ginásio se apagaram.
+
+Não o quarteirão. Não a avenida. Só o ginásio. E, um segundo depois, pelos alto-falantes da escola, os que tocavam o sinal do recreio, veio uma risada que metade de Tóquio conhecia da televisão.
+
+**Coringa (nos alto-falantes):**
+
+*Boa noite, vigésimo distrito! Boa noite, ginásio! Desculpem a demora. Eu estava esperando o grandão terminar de fazer barulho. A gente tem que respeitar a vez dos outros.*
+
+O Batman já estava andando para a porta, mancando.
+
+<!-- fim do capítulo 102 -->
+
+## Capítulo 103 — A garçonete
+
+### O caminho para o norte
+
+Yoshimura andava na frente. Não corria. Andava pelas ruas do norte do vigésimo com o casaco comprido e o chapéu, como andava todo dia até a feira, e ninguém que o visse de uma janela pensaria em nada além de um senhor saindo tarde.
+
+Koma e Irimi andavam meio passo atrás, um de cada lado. Kaneki e Ghost vinham mais atrás, pelo alto, de telhado em telhado, Ghost na frente, contando esquinas no visor.
+
+**Ghost (no comunicador):**
+
+*Três quadras. O prédio da fábrica de tecido. Ela está no telhado. Esperando.*
+
+**Kaneki:**
+
+— Ela sabe que a gente está vindo?
+
+**Ghost (no comunicador):**
+
+*Ela mandou uma carta pra isso.*
+
+### A esquina
+
+Na esquina da segunda quadra, debaixo de um poste quebrado, tinha uma moça sentada no meio-fio.
+
+Pequena. Saia de garçonete. Avental do Anteiku dobrado no colo. E, na mão, uma máscara de palhaço branca, com um sorriso pintado de orelha a orelha, girando nos dedos.
+
+Koma parou.
+
+**Koma:**
+
+— Roma-chan?
+
+**Roma:**
+
+— Boa noite, Koma-san! — Ela levantou num pulo, sorrindo, e fez a reverência funda. Para o Yoshimura. Para o Koma. Para o Irimi. Depois, olhando para o alto, para o telhado onde Kaneki e Ghost tinham parado, fez outra, menor. — Boa noite, Kaneki-kun. E boa noite pro senhor da caveira também.
+
+Ninguém respondeu.
+
+### Quem ela era
+
+**Irimi:**
+
+— Você é deles.
+
+**Roma:**
+
+— Dos palhaços? — Ela pôs a máscara no rosto, por um segundo, e tirou. — Sou. Faz muito tempo. Mais tempo do que vocês acham. — O sorriso continuou o mesmo, mas a voz mudou: mais lenta, mais velha, sem nenhum tropeço. — Eu não sou garçonete, Irimi-san. Nunca fui. Eu só gosto muito de café.
+
+**Koma:**
+
+— Você... você derrubava xícara.
+
+**Roma:**
+
+— Derrubava. — Ela riu, uma risada curta e verdadeira. — É a parte mais difícil. Derrubar xícara sem quebrar a xícara.
+
+Koma ficou olhando para ela com a cara de alguém que levou um tapa de uma pessoa de quem gostava. Irimi pôs a mão no braço dele.
+
+### O que ela queria
+
+**Yoshimura:**
+
+— Você veio nos impedir, Roma-chan?
+
+**Roma:**
+
+— Não! — Ela pareceu ofendida. — Que coisa chata. Eu vim *assistir*. — Ela apontou com a máscara para o norte, para o telhado da fábrica de tecido. — A sua filha preparou um espetáculo tão bonito. Eu queria uma cadeira na primeira fila. — Ela olhou para o sul, de onde vinha um barulho de metal, e franziu o nariz. — O meu amigo de cara branca queria a mesma cadeira, mas ele foi brincar em outro lugar. Ele nunca fica no lugar que a gente guarda. — Ela voltou a sorrir. — E queria me despedir do Hetare, mas vocês levaram ele. Então me despeço de vocês.
+
+**Yoshimura:**
+
+— E depois?
+
+**Roma:**
+
+— Depois a festa acaba, e eu vou embora, e vocês nunca mais me veem. — Ela inclinou a cabeça. — Ou veem. Eu não planejo muito. Planejar estraga a graça.
+
+### Kaneki
+
+Lá do alto, Kaneki falou pela primeira vez.
+
+**Kaneki:**
+
+— Você contou pra alguém? Sobre as sextas?
+
+Roma olhou para cima.
+
+**Roma:**
+
+— Contei que tinha humanos que não têm medo. — Ela sorriu. — Mais nada. Eu não sei quem vocês são, Kaneki-kun. E isso me deixa feliz. Faz muito tempo que eu não fico sem saber alguma coisa.
+
+Ela deu um passo para o lado, saindo do caminho. Abriu o braço, como uma recepcionista de teatro.
+
+**Roma:**
+
+— Podem passar. Ninguém dos meus vai encostar em vocês. Hoje.
+
+Yoshimura olhou para ela, para a máscara, para o avental dobrado no colo. Depois tirou o chapéu e fez uma reverência pequena, educada, de dono de café para cliente.
+
+**Yoshimura:**
+
+— Obrigado pelos serviços, Roma-chan.
+
+**Roma:**
+
+— Obrigada pelo café, tenchou.
+
+Eles passaram. Koma foi o último. Parou do lado dela.
+
+**Koma:**
+
+— O Hetare gostava de você de verdade.
+
+Roma ficou séria pela primeira vez. Durou um segundo.
+
+**Roma:**
+
+— Eu sei. Passarinho sabe das coisas.
+
+Pôs a máscara. E sumiu na rua escura, rindo, tropeçando de leve no meio-fio, para ninguém.
+
+<!-- fim do capítulo 103 -->
+
+## Capítulo 104 — Pai e filha
+
+### O telhado da fábrica
+
+O telhado da fábrica de tecido era largo, plano, cheio de dutos de ventilação velhos e de poças de chuva antiga. No meio, de pé, uma silhueta enorme.
+
+Não era mais a moça pequena da mesa quatro. Era a Coruja de um olho só: uma forma grande demais para um corpo, coberta de kagune como de penas e de armadura ao mesmo tempo, com um único olho vermelho no alto do que devia ser o rosto, brilhando no escuro.
+
+Ela não atacou quando eles chegaram. Esperou.
+
+Yoshimura subiu a última escada sozinho. Koma e Irimi ficaram na beirada do telhado, onde ele tinha pedido. Kaneki e Ghost ficaram no telhado vizinho, a vinte metros, onde Price tinha mandado.
+
+**Eto:**
+
+— Você demorou.
+
+A voz saiu da coisa enorme, mas era a mesma voz da mesa quatro. Pequena. Educada.
+
+**Yoshimura:**
+
+— Vinte anos.
+
+**Eto:**
+
+— Vinte e poucos. — O olho vermelho não piscou. — Eu contei.
+
+### O que ela disse
+
+**Eto:**
+
+— Eu te vi pela janela do café, uma vez. Faz muitos anos. Eu era magra e tinha fome e ainda não sabia de quem eu era filha. Você estava servindo café pra uma criança humana que tinha perdido o ônibus. — Ela riu, sem graça nenhuma. — E eu pensei: que homem bom. Eu queria um pai assim.
+
+Yoshimura não se mexeu.
+
+**Eto:**
+
+— Depois eu descobri. — A forma enorme deu um passo. O telhado rangeu. — A carta pra CCG fui eu que mandei. Eu queria ver se você aparecia. Se você deixava o ninho queimar pra não me ver, ou se vinha.
+
+**Yoshimura:**
+
+— Eu vim.
+
+**Eto:**
+
+— Tinha um palhaço que queria sentar na primeira fila. Ele mandou um cartão. — A forma enorme inclinou a cabeça. — Eu não deixei. Essa fila é minha. — A voz baixou. — Você veio. — A voz falhou, uma vez, e voltou. — E trouxe gente. Um macaco, um cachorro, uma caveira. E o meu personagem favorito. — O olho virou para o telhado vizinho, para o Kaneki. — Oi, Kaneki-kun. Obrigada pelo café.
+
+Kaneki ficou gelado. A cliente da mesa quatro. Os óculos grandes. Três cafés e nada para comer.
+
+**Kaneki:**
+
+— ...Era você.
+
+**Eto:**
+
+— Era. — Ela pareceu quase contente. — Você foi gentil comigo sem saber quem eu era. Quase ninguém é.
+
+### O pai
+
+Yoshimura tirou o chapéu. Tirou o casaco. Dobrou os dois com cuidado e pôs no chão, do lado de uma poça.
+
+Depois a kagune dele saiu, sem nenhuma fúria, e se fechou em volta dele, e ele também ficou enorme, também ficou outra coisa, uma coruja mais velha, mais escura, sem a ferocidade dela, com os dois olhos abertos.
+
+Os dois ficaram frente a frente no telhado. Duas corujas.
+
+**Eto:**
+
+— Finalmente.
+
+Ela atacou.
+
+Não foi uma luta. Kaneki entendeu isso no primeiro segundo. Ela atacava, e o pai dela aparava. Ela atacava de novo, mais forte, e ele aparava de novo, e recuava um passo. Ela gritava alguma coisa que o vento levava, e atacava, e ele não devolvia nada. Nenhum golpe. Nenhum.
+
+**Koma:**
+
+— Tenchou, revida!
+
+Yoshimura não revidou.
+
+Um golpe dela passou pela guarda. Abriu a kagune do lado dele, fundo. Ele caiu de joelhos na poça de chuva. Não levantou a guarda de novo.
+
+Eto parou em cima dele, com o braço de kagune erguido.
+
+### A porta
+
+Kaneki não pensou. Pulou os vinte metros entre os telhados com a kagune aberta e, quando o braço dela desceu, quatro tentáculos vermelhos se cruzaram entre ela e o pai, entrelaçados, como uma tampa.
+
+O golpe bateu na kagune dele. Doeu como nada tinha doído antes. Não passou.
+
+**Eto:**
+
+— Sai.
+
+**Kaneki:**
+
+— Não.
+
+**Eto:**
+
+— Isso não é seu.
+
+**Kaneki:**
+
+— Ele não está brigando com você. — A voz do Kaneki tremia de dor. — Ele veio. Você queria que ele viesse. Ele veio. Olha pra ele.
+
+O olho único da Coruja ficou parado em cima do Kaneki. Depois desceu para o homem ajoelhado na poça, que não tinha levantado as mãos.
+
+**Yoshimura:**
+
+— Eto.
+
+Era a primeira vez que alguém dizia o nome dela naquele telhado.
+
+O braço de kagune dela ficou no ar. Não desceu. Não subiu.
+
+E, do outro lado do telhado, uma voz sem cor nenhuma falou:
+
+**Arima:**
+
+— Achei.
+
+<!-- fim do capítulo 104 -->
+
+## Capítulo 105 — Achei
+
+### O homem de casaco claro
+
+Arima estava na beirada do telhado, do lado oposto ao do Koma e do Irimi. Ninguém tinha visto ele subir. De casaco claro, com uma maleta na mão e os óculos refletindo a luz vermelha do olho da Coruja.
+
+Kaneki sentiu o vazio antes de entender o que estava sentindo. A página em branco no meio do livro. Do lado dele, a kagune tremeu.
+
+**Price (no comunicador):**
+
+*Kaneki. Ghost. Arima no telhado. Vocês saem agora.*
+
+**Kaneki:**
+
+— O Yoshimura-san não consegue andar.
+
+**Price (no comunicador):**
+
+*O Koma e o Irimi pegam ele. Vocês cobrem. E saem. Agora.*
+
+### A filha
+
+A Coruja virou o olho para o Arima. O braço de kagune, que estava parado no ar em cima do pai, baixou.
+
+**Eto:**
+
+— Você.
+
+**Arima:**
+
+— Eu.
+
+**Eto:**
+
+— Sempre chegando na hora errada. — Ela riu. A risada não era a do Coringa. Era cansada. — Eu estava quase conseguindo uma coisa aqui.
+
+**Arima:**
+
+— Eu sei.
+
+Ele abriu a maleta.
+
+Eto se afastou do pai. Um passo. Dois. Ficou entre o Arima e o homem ajoelhado na poça, sem que ninguém pedisse, sem que ela mesma parecesse perceber.
+
+**Eto:**
+
+— Ele é meu. — Ela abriu a kagune inteira, enorme, contra o céu. — Se você quer a Coruja, a Coruja sou eu.
+
+### O escuro
+
+Koma e Irimi chegaram até Yoshimura no mesmo segundo em que a Eto avançou contra o Arima.
+
+O barulho foi de metal e de vento. Kaneki não viu o primeiro golpe. Viu o segundo: a quinque do Arima abrindo a kagune da Coruja de cima a baixo como quem abre uma cortina, e a Coruja não recuando.
+
+**Tony (no comunicador):**
+
+*Cortando a luz. Três, dois...*
+
+O quarteirão inteiro apagou.
+
+Postes, janelas, letreiros, o sinal da esquina. Tudo ao mesmo tempo. E, no escuro, as sombras dos dutos de ventilação do telhado ficaram mais escuras do que deviam, mais fundas, e se mexeram sozinhas por um instante, cobrindo o Koma, o Irimi e o homem que eles carregavam, enquanto eles corriam para a escada de incêndio.
+
+Ghost puxou o Kaneki pelo braço.
+
+**Ghost:**
+
+— Agora.
+
+### Um segundo
+
+Kaneki virou para ir.
+
+E, no escuro, o vazio ficou na frente dele.
+
+Arima estava a três metros. Não tinha vindo correndo. Estava simplesmente ali, entre o Kaneki e a escada, com a quinque na mão e a Coruja ferida atrás dele, ajoelhada numa poça, ofegando.
+
+Os dois ficaram parados. A kagune do Kaneki se abriu sozinha, quatro tentáculos, como uma porta fechada.
+
+Arima olhou para os tentáculos. Depois olhou para o rosto do Kaneki, metade máscara, metade não.
+
+**Arima:**
+
+— O do poço.
+
+Kaneki não respondeu. Não conseguia.
+
+**Arima:**
+
+— Não hoje. — Ele virou meio corpo, de volta para a Coruja. — Ela primeiro.
+
+E deu as costas.
+
+Ghost não esperou ele mudar de ideia. Puxou o Kaneki para a escada, e os dois desceram três andares em dois saltos, e correram pela rua apagada atrás do Koma e do Irimi, e só pararam quatro quadras depois, num beco onde uma van branca esperava com as portas abertas e o motor ligado.
+
+### O telhado, depois
+
+Quando a luz voltou, onze minutos depois, os esquadrões da sede chegaram ao telhado da fábrica de tecido.
+
+Encontraram poças de chuva. Dutos de ventilação amassados. Um chapéu e um casaco dobrados com cuidado do lado de uma poça. Muito sangue de ghoul, de dois tipos diferentes, segundo o laboratório, dias depois.
+
+E o Arima, sozinho, de pé na beirada, olhando para o norte, com a quinque fechada na mão.
+
+**Investigador da sede:**
+
+— Senhor. A Coruja?
+
+**Arima:**
+
+— Fugiu. Ferida. — Ele fechou a maleta. — As duas.
+
+**Investigador da sede:**
+
+— Duas?
+
+Arima não explicou. Desceu do telhado. O chapéu e o casaco ficaram no chão. Ninguém soube dizer, depois, por que ele mandou que fossem guardados como evidência e não como lixo.
+
+<!-- fim do capítulo 105 -->
