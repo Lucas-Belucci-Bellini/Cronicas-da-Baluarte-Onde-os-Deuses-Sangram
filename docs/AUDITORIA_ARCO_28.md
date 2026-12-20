@@ -26,7 +26,10 @@ Fonte narrativa: historias/cronicas-da-baluarte/28-a-ruptura.md, main, blob d29b
 | 5 | 9,4 | Ajustar continuidade | Naki, Tatara, Eto e Ayato; autonomia da Aogiri. |
 | 6 | 9,7 | Preservar | Autoridade de Ryoko, educação de Hinami, dimensão familiar de Kratos. |
 | 7 | 9,3 | Ajustes pontuais | Pesquisa do café, limites científicos, descoberta de A. Kanou e humor de V. |
-| 8 | 9,0 (provisória) | Ajustes pontuais | Leitura parcial; investigação documental e interação V/Tanabe. |
+| 8 | 9,2 | Ajustes pontuais | Investigação documental, Tanabe e Juuzou. |
+| 9 | 9,5 | Preservar | Humor, confiança e revelação sobre Kanou. |
+| 10 | 9,4 | Ajustes pontuais | Infinity, Terra Oca e vínculo familiar. |
+| 11 | — | Em leitura | Abertura sobre a percepção dos ghouls. |
 
 ## Etapa 8 — linhas 1001–1250
 
@@ -64,8 +67,36 @@ Batman demonstra capacidade investigativa antes do conflito central. O humor de 
 
 ## Checkpoint
 
-- 7/114 capítulos concluídos; capítulo 8 parcial.
-- Próxima leitura: linha 1251.
+- 10/114 capítulos concluídos; capítulo 11 parcial.
+- Próxima leitura: linha 1751.
 - AUD-001–054: consolidação histórica ainda incompleta; recuperar registros anteriores antes de declarar auditoria completa.
 - Notas são avaliações editoriais subjetivas, não métricas automatizadas.
 - Nenhuma alteração narrativa realizada.
+
+## Etapa 9 — linhas 1251–1750
+
+### Capítulo 8 — O estagiário do arquivo (conclusão) — 9,2
+A interação de Juuzou com V e o pão doce humaniza o investigador sem apagar sua estranheza. O encerramento com Batman e Shockwave estabelece que Kanou pesquisava transplantes muito antes do incidente de Kaneki. Preservar a revelação e condensar detalhes administrativos redundantes.
+
+### Capítulo 9 — A abordagem discreta — 9,5
+A retirada das projeções no Anteiku fechado reforça confiança e a natureza exclusivamente visual da camuflagem. O café pago, a moeda de Wade e as respostas secas de Ghost sustentam o humor. A revelação sobre Kanou desloca a cena para a identidade de Kaneki sem discurso excessivo. Preservar o silêncio de Yoshimura e a preocupação final de Touka. Verificar a referência a uma segunda visita à CCG e a continuidade da informação sobre Juuzou.
+
+### Capítulo 10 — Uma curiosidade — 9,4
+A apresentação da Infinity e o convite à Terra Oca são importantes para a escala do crossover. Preservar a reação de Touka, a curiosidade de Kaneki e Yoshimura e a promessa de não abandonar os seus. Evitar que a superioridade da Baluarte elimine a tensão futura; a promessa não precisa ser uma solução imediata para todos os conflitos. Conferir escala e efetivo com o cânone interno, sem inventar números. A transição entre roupa projetada e equipamento real deve permanecer exclusivamente visual.
+
+### Capítulo 11 — Onde estão os monstros (abertura)
+O noticiário contrasta a percepção pública dos ghouls com a convivência no Anteiku. Avaliação definitiva pendente.
+
+| ID | Cap. | Orientação | Prioridade |
+|---|---|---|---|
+| AUD-072 | 8 | Preservar encontro V/Juuzou e pão doce | Alta |
+| AUD-073 | 8 | Preservar revelação histórica sobre Kanou | Alta |
+| AUD-074 | 9 | Manter camuflagem exclusivamente visual | Crítica |
+| AUD-075 | 9 | Preservar humor de Wade/Ghost e cotidiano do café | Alta |
+| AUD-076 | 9 | Conferir continuidade das visitas à CCG e informação sobre Juuzou | Média |
+| AUD-077 | 9 | Preservar agência de Kaneki e preocupação de Touka | Alta |
+| AUD-078 | 10 | Preservar apresentação da Infinity e convite à Terra Oca | Alta |
+| AUD-079 | 10 | Conferir escala e efetivo com cânone interno | Alta |
+| AUD-080 | 10 | Manter tensão narrativa apesar da superioridade da Baluarte | Alta |
+
+Checkpoint atualizado: 10/114 completos; capítulo 11 parcial; próxima linha 1751. Nenhuma alteração narrativa.
