@@ -582,3 +582,22 @@ AUD-305 a 315: preservar Yoshimura, Batman/Kaneki, Hide/Touka, confiança Batman
 - AUD-325: preservar abertura cotidiana do café após revelação; manter Yoshimura, Eto e Anteiku conforme diretrizes finais.
 
 Checkpoint: 81/114 capítulos completos (71,05%); próxima linha 12401. Notas editoriais provisórias, sem alteração narrativa.
+
+## Etapa 39 — linhas 12401–12800
+
+| Capítulo | Nota | Decisão |
+|---|---|---|
+| 82 — Pergunta de frente | 9,7 | Preservar |
+| 83 — A rua | 9,8 | Preservar |
+| 84 — O que o Amon contou | 9,7 provisória | Leitura parcial |
+
+- AUD-326: preservar a suspeita de Yomo sobre Roma sem convertê-la em certeza; distinguir Palhaços de Gotham e de Tokyo Ghoul.
+- AUD-327: preservar a revelação de Hikari como irmã de Yomo e a confidencialidade respeitada por Ghost.
+- AUD-328: preservar a investigação cotidiana de Amon e Annette, demonstrando competência da CCG sem revelar a Baluarte.
+- AUD-329: preservar a senhora Tanabe e a reputação comunitária do Anteiku; conferir cronologia das consequências públicas do Coringa.
+- AUD-330: preservar a observação de Amon sobre Roma sem antecipar sua revelação.
+- AUD-331: preservar a conversa privada Amon/Akira sobre Mado, sem transformar a revelação em perdão imediato ou conhecimento institucional da Baluarte.
+- AUD-332: conferir relato da ponte com o arco anterior, incluindo sobrevivência de Hinami e Ryoko, identidade de Katros e informações efetivamente conhecidas por Akira.
+- AUD-333: preservar o conflito emocional de Akira e sua autonomia investigativa; não resolver artificialmente a tensão com Amon.
+
+Checkpoint: 83/114 capítulos completos (72,81%); capítulo 84 parcial; próxima linha 12801. Avaliações editoriais provisórias. Nenhuma alteração narrativa.
