@@ -4,9 +4,9 @@
       "id": "cronicas-da-baluarte",
       "titulo": "Crônicas da Baluarte: Onde os Deuses Sangram",
       "original": "originais/Crônicas de Baluarte_ Onde os Deuses Sangram.md.md",
-      "bytes": 11853559,
-      "linhas": 230621,
-      "sha256": "705dbd21487b2deee96f776c8c60444f5f8f65ac28ae9ca9f0ef6b0642f8feb0",
+      "bytes": 12002770,
+      "linhas": 235426,
+      "sha256": "bfb98c4cab54fb1b8bdb14a19ac647f166f698efa5072c84f68be0f253224c30",
       "partes": [
         {
           "arquivo": "01-a-chegada-do-caos.md",
@@ -9268,6 +9268,197 @@
               "x": false
             }
           ]
+        },
+        {
+          "arquivo": "28-a-ruptura.md",
+          "titulo": "A Ruptura",
+          "bytes": 149211,
+          "linhas": 4805,
+          "linha_inicial": 230622,
+          "sha256": "eab4a13264cdc44c9b03a139ee556b084a91e3ad99283f1f9f57f961cc1eec05",
+          "extra": false,
+          "capitulos": [
+            {
+              "t": "Capítulo 1 — A conversa",
+              "n": "1",
+              "p": 1067,
+              "x": false
+            },
+            {
+              "t": "Capítulo 2 — O dono do café",
+              "n": "2",
+              "p": 722,
+              "x": false
+            },
+            {
+              "t": "Capítulo 3 — A primeira manhã",
+              "n": "3",
+              "p": 842,
+              "x": false
+            },
+            {
+              "t": "Capítulo 4 — Depois do Jason",
+              "n": "4",
+              "p": 777,
+              "x": false
+            },
+            {
+              "t": "Capítulo 5 — A árvore sem o Jason",
+              "n": "5",
+              "p": 738,
+              "x": false
+            },
+            {
+              "t": "Capítulo 6 — O que a Hinami quer aprender",
+              "n": "6",
+              "p": 684,
+              "x": false
+            },
+            {
+              "t": "Capítulo 7 — O porquê",
+              "n": "7",
+              "p": 934,
+              "x": false
+            },
+            {
+              "t": "Capítulo 8 — O estagiário do arquivo",
+              "n": "8",
+              "p": 912,
+              "x": false
+            },
+            {
+              "t": "Capítulo 9 — A abordagem discreta",
+              "n": "9",
+              "p": 993,
+              "x": false
+            },
+            {
+              "t": "Capítulo 10 — Uma curiosidade",
+              "n": "10",
+              "p": 1084,
+              "x": false
+            },
+            {
+              "t": "Capítulo 11 — Onde estão os monstros",
+              "n": "11",
+              "p": 769,
+              "x": false
+            },
+            {
+              "t": "Capítulo 12 — Os quatro",
+              "n": "12",
+              "p": 924,
+              "x": false
+            },
+            {
+              "t": "Capítulo 13 — Filha dele",
+              "n": "13",
+              "p": 871,
+              "x": false
+            },
+            {
+              "t": "Capítulo 14 — Sangue azul",
+              "n": "14",
+              "p": 767,
+              "x": false
+            },
+            {
+              "t": "Capítulo 15 — Duas baixas",
+              "n": "15",
+              "p": 854,
+              "x": false
+            },
+            {
+              "t": "Capítulo 16 — Vai dar namoro",
+              "n": "16",
+              "p": 666,
+              "x": false
+            },
+            {
+              "t": "Capítulo 17 — Os antigos",
+              "n": "17",
+              "p": 837,
+              "x": false
+            },
+            {
+              "t": "Capítulo 18 — Os cinco",
+              "n": "18",
+              "p": 655,
+              "x": false
+            },
+            {
+              "t": "Capítulo 19 — O irmão do Jason",
+              "n": "19",
+              "p": 900,
+              "x": false
+            },
+            {
+              "t": "Capítulo 20 — Sábado",
+              "n": "20",
+              "p": 899,
+              "x": false
+            },
+            {
+              "t": "Capítulo 21 — A certidão",
+              "n": "21",
+              "p": 773,
+              "x": false
+            },
+            {
+              "t": "Capítulo 22 — Hetare",
+              "n": "22",
+              "p": 884,
+              "x": false
+            },
+            {
+              "t": "Capítulo 23 — Alfinetes verdes",
+              "n": "23",
+              "p": 845,
+              "x": false
+            },
+            {
+              "t": "Capítulo 24 — A clínica",
+              "n": "24",
+              "p": 893,
+              "x": false
+            },
+            {
+              "t": "Capítulo 25 — A moça nova",
+              "n": "25",
+              "p": 818,
+              "x": false
+            },
+            {
+              "t": "Capítulo 26 — O gourmet",
+              "n": "26",
+              "p": 859,
+              "x": false
+            },
+            {
+              "t": "Capítulo 27 — O bico do Hide",
+              "n": "27",
+              "p": 662,
+              "x": false
+            },
+            {
+              "t": "Capítulo 28 — Varredura",
+              "n": "28",
+              "p": 860,
+              "x": false
+            },
+            {
+              "t": "Capítulo 29 — Sem a árvore",
+              "n": "29",
+              "p": 780,
+              "x": false
+            },
+            {
+              "t": "Capítulo 30 — Cochlea",
+              "n": "30",
+              "p": 980,
+              "x": false
+            }
+          ]
         }
       ],
       "partesOcultas": []
@@ -10581,15 +10772,15 @@
     }
   ],
   "verificacao": {
-    "quando": "2026-12-20T02:45:23.298Z",
+    "quando": "2026-12-20T03:35:40.352Z",
     "por": "site/scripts/preparar.ts",
     "historias": [
       {
         "id": "cronicas-da-baluarte",
         "ok": true,
-        "bytes": 11853559,
-        "sha256": "705dbd21487b2deee96f776c8c60444f5f8f65ac28ae9ca9f0ef6b0642f8feb0",
-        "partes": 27
+        "bytes": 12002770,
+        "sha256": "bfb98c4cab54fb1b8bdb14a19ac647f166f698efa5072c84f68be0f253224c30",
+        "partes": 28
       },
       {
         "id": "equipes-da-baluarte",
