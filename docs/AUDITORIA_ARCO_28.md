@@ -789,3 +789,27 @@ Checkpoint: 107/114 completos (93,86%); 108 parcial; próxima linha 16001. Nenhu
 - AUD-413: preservar independência de Batman reconhecida por Arima e Marude, custódia final coerente com fuga não autorizada e Pinguim ainda foragido; conferir situação dos demais antagonistas sem resolução artificial.
 
 Checkpoint: 110/114 completos (96,49%); 111 parcial; próxima linha 16401. Nenhuma alteração narrativa.
+
+## Etapa 49 — encerramento da leitura (linha 16401 até o fim)
+
+| Capítulo | Nota | Decisão |
+|---|---|---|
+| 111 — Sob o sinal | 9,8 | Preservar diálogo Arima/Batman |
+| 112 — Voltamos | 9,8 | Preservar reabertura e cotidiano |
+| 113 — A proposta | 9,7 | Ajustar termos institucionais |
+| 114 — Quatro condições | 9,7 | Ajustar acordo, preservar encerramento |
+
+- AUD-414: preservar compromisso de Arima com escolha livre de Kaneki e manutenção das memórias.
+- AUD-415: preservar Bat-sinal como símbolo de esperança, humor da cadeira e independência de Batman.
+- AUD-416: preservar reabertura por Yoshimura, Tanabe, visita de Akira como cliente e Hetare; conferir datas.
+- AUD-417: preservar avental de Roma e coração torto, sem absolvição automática.
+- AUD-418: preservar sexta-feira privada e humor Kratos/Hetare, sem exposição da Baluarte.
+- AUD-419: preservar licença dada pelo próprio Kaneki e proposta voluntária de Arima; inserir explicitamente a troca de confidencialidade da identidade por colaboração no treinamento, conforme decisão mais recente do autor, sem ameaça.
+- AUD-420: justificar autoridade institucional de Arima e condicionar não intervenção no Anteiku à não agressão; evitar imunidade irrestrita ou encerramento de investigações legítimas por simples promessa.
+- AUD-421: preservar conversas com Yoshimura, Touka, Hide e Baluarte, sem antecipar beijo; reduzir repetição temática entre 111, 113 e 114 sem perder vozes.
+- AUD-422: preservar transparência com os Quinx, sigilo da Baluarte, sextas livres e terças reservadas ao grupo de apoio; esclarecer alcance de cada condição.
+- AUD-423: preservar Haise Sasaki como identidade voluntária, memória intacta, chave do Anteiku e vaga vazia como imagem final.
+- AUD-424: conferir sequência temporal da segunda terça, segunda-feira de início e menção antecipada às terças seguintes; harmonizar com nova cronologia da Cochlea e crise dos vilões.
+
+### Resultado da leitura
+114/114 capítulos da versão de referência (blob d29ba03206b6b2f76a64871b98dd91b2563ad049), 100%. Último identificador AUD-424; a numeração não equivale a uma contagem verificada de registros únicos no arquivo. Ainda falta conferir lacunas de documentação histórica e consolidar matriz de reescrita. Nenhuma alteração narrativa ou merge. Não iniciar arco 29 antes da aprovação. Priorizar fuga não autorizada, cronologia da Cochlea, protagonismo independente dos antagonistas, competência da CCG e acordo voluntário final. Não impor teto de capítulos.
