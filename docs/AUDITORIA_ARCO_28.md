@@ -555,3 +555,30 @@ Checkpoint: 73/114 completos (64,04%); cap. 74 parcial; próxima linha 11201. No
 | AUD-304 | 77 | Conferir continuidade de Hide e consequências psicológicas |
 
 Checkpoint: 76/114 completos (66,67%); cap. 77 parcial; próxima linha 11601. Notas editoriais subjetivas. Lacunas documentais anteriores pendentes. Nenhuma alteração narrativa.
+
+## Etapa 37 — consolidação
+Cap. 77: 9,6; cap. 78 parcial: 9,5.
+AUD-305 a 315: preservar Yoshimura, Batman/Kaneki, Hide/Touka, confiança Batman/Arima, conferir capturas, independência do Pinguim, rivalidade dos antagonistas, objetividade de Price, corrigir referência à liberação autorizada, reduzir discursos do Slayer e preservar autonomia de Yoshimura.
+
+## Etapa 38 — linhas 12001–12400
+
+| Capítulo | Nota | Decisão |
+|---|---|---|
+| 78 — O escritório do Price | 9,4 | Ajustar continuidade e repetição |
+| 79 — Ordem de operação | 9,3 | Preservar com revisão institucional |
+| 80 — A conversa longa | 9,5 | Preservar revelação; corrigir causalidade |
+| 81 — Uma história velha, parte dois | 9,8 | Preservar |
+| 82 — Pergunta de frente | Pendente | Leitura parcial |
+
+- AUD-316: preservar direito de Kaneki à informação; reduzir repetição literal entre Slayer, Ghost e Kratos.
+- AUD-317: justificar a operação Coruja sem reduzir a CCG a uma busca por prestígio; manter pressão dos criminosos humanos.
+- AUD-318: preservar competência de Akira e Shinohara e conflito de lealdade de Hide.
+- AUD-319: manter autonomia de Annette e Amon.
+- AUD-320: preservar revelação privada de Yoshimura sobre Eto e pedido de confidencialidade.
+- AUD-321: preservar oferta voluntária de abrigo e autonomia sobre o café.
+- AUD-322: substituir referência explícita à decisão anterior de Slayer, incompatível com fuga não autorizada.
+- AUD-323: preservar reações distintas de Touka, Koma, Irimi e Yomo.
+- AUD-324: conferir continuidade da visita de Eto e do marcador de livro.
+- AUD-325: preservar abertura cotidiana do café após revelação; manter Yoshimura, Eto e Anteiku conforme diretrizes finais.
+
+Checkpoint: 81/114 capítulos completos (71,05%); próxima linha 12401. Notas editoriais provisórias, sem alteração narrativa.
