@@ -241477,6 +241477,54 @@ Kaneki olhou para a rua lá embaixo. O Anteiku, fechado. A placa. A janela da co
 
 — Ele olha pra mim desde Gotham. — O Batman subiu na mureta. — Eu me acostumei a escolher assim mesmo.
 
+### A última resposta
+
+O notebook do Charada tinha passado a noite de quinta ligado a um cabo dentro do concreto. Um cabo vai para algum lugar. O JARVIS levou quatro dias para seguir o sinal por onze roteadores emprestados e um servidor alugado em nome de *E. Nigma*, pago à vista, e chegou a uma cabine de karaokê no terceiro andar de um prédio de Akihabara, alugada por trinta dias.
+
+O Batman entrou pela janela às duas e dez da madrugada de terça.
+
+O Charada estava sentado no sofá de vinil, de pijama verde, com três monitores no colo e um microfone desligado na mesa. Não se assustou. Ajeitou os óculos.
+
+**Charada:**
+
+— Você demorou. Eu deixei o meu nome no servidor. Em inglês, ainda por cima.
+
+**Batman:**
+
+— Você deixou porque queria que eu viesse.
+
+**Charada:**
+
+— Eu deixei porque eu queria ver se você lia. — Ele sorriu. — Você ainda não respondeu a última. Quem são os amigos do morcego entre os monstros?
+
+**Batman:**
+
+— Não.
+
+**Charada:**
+
+— Não é resposta.
+
+**Batman:**
+
+— É a única que você vai ter.
+
+O Charada tentou alcançar um botão no teclado. O Batman chegou antes. Foi curto e sem barulho: um pulso torcido para trás, um cabo de microfone em volta dos dois braços, um homem de pijama sentado de novo no sofá, ofendido.
+
+Os três monitores, o Batman abriu um por um. A foto do terminal estava em dois. Num servidor, mais uma cópia. O JARVIS apagou as três e depois escreveu por cima de cada disco até não sobrar nem o nome dos arquivos.
+
+**Charada:**
+
+— Eu lembro da foto. Você não apaga a minha cabeça.
+
+**Batman:**
+
+— Na sua cabeça tem uma capa, um meio-fio e uma máscara. Nenhum nome. Nenhuma rua. — Ele levantou o Charada pelo braço. — Pode contar pra quem quiser na Cochlea. Lá dentro, todo mundo tem uma história de máscara.
+
+O Charada foi entregue às quatro da manhã de terça na porta do Portão Sete da Cochlea, amarrado com o próprio cabo de microfone, reclamando da falta de criatividade da CCG na escolha das senhas. Com ele, num envelope, o código completo da atualização das travas, para a equipe do Arima trocar o que ainda não tinha trocado.
+
+Era o segundo dos sete atrás das grades. O primeiro tinha sido o da moeda.
+
 ### O vigésimo quarto
 
 O Yomo veio ao Anteiku na terça, depois de fechar, na hora da mesa do fundo.
@@ -246937,6 +246985,32 @@ O Batman sentou na mureta. Demorou para sentar. O Arima não ofereceu ajuda dest
 
 — Então hoje ele vendeu pra nós.
 
+O Batman ficou olhando para a tampa da garrafa na mão do Arima.
+
+**Batman:**
+
+— Eu disse que pegava os seis. Peguei cinco.
+
+**Arima:**
+
+— Você estava com uma costela quebrada e um palhaço num ginásio.
+
+**Batman:**
+
+— Eu escolhi a ordem. — A voz não pedia desculpa, mas também não se defendia. — O Coringa e o Bane estavam matando gente. O do guarda-chuva estava vendendo. Eu fui atrás de quem matava primeiro. Ele sabia disso. Por isso fugiu agora, na semana em que eu não consigo subir uma escada sem parar no meio.
+
+**Arima:**
+
+— E o envelope?
+
+**Batman:**
+
+— É um recibo. Ele está comprando tempo com você porque não consegue comprar comigo. — Ele levantou os olhos. — O sexto eu ainda devo. A você e à cidade. Não está esquecido.
+
+**Arima:**
+
+— Eu anoto.
+
 Estendeu a tampa da garrafa. O Batman olhou para ela um segundo. Pegou. Bebeu. Era café bom, de grão moído à mão. O Batman não perguntou de onde vinha.
 
 ### A pasta
@@ -247257,6 +247331,8 @@ Yoshimura veio do fundo, enxugando as mãos. Olhou para o homem do outro lado do
 
 — Sempre dá tempo de um café.
 
+Atrás dele, sem ninguém precisar dizer nada, a Irimi tirou o avental e saiu pela porta da cozinha. Era terça. Às sete e meia, a mesa do fundo esperava gente que tinha perdido alguém no terminal e que não podia cruzar, na calçada, com aquele casaco claro. A Irimi ia até a esquina onde o Yomo esperava com o carro, avisar que naquela terça a mesa era às nove.
+
 ### O café da casa
 
 Yoshimura fez ele mesmo. Moeu, aqueceu a água, passou. Pôs a xícara na frente do Arima com a alça virada para a mão direita.
@@ -247413,6 +247489,8 @@ Ninguém se mexeu por um tempo. Depois o Hetare, na caixa de sapato, abriu a asa
 
 E a Touka, pela primeira vez naquela noite, riu. Riu e chorou ao mesmo tempo, encostada no caixa, e foi catar as moedas embaixo das mesas para ninguém ver.
 
+Às nove, a mesa do fundo recebeu oito pessoas. Ninguém contou a elas quem tinha sentado na ponta do balcão.
+
 <!-- fim do capítulo 113 -->
 
 ## Capítulo 114 — Quatro condições
@@ -247477,7 +247555,7 @@ Ele sentou do lado dela no degrau. Não muito perto. Não muito longe.
 
 **Kaneki:**
 
-— Eles vão fazer gente igual a mim. Na marra, num laboratório, com pedaço de outra pessoa costurado. Eu sei como é acordar assim. — Ele olhou para as mãos. — Se ninguém ensinar, eles vão achar que são monstros. E vão virar.
+— Eles vão fazer gente igual a mim. Voluntários, eles dizem. Menino de dezoito anos que assina um papel sem saber o que está assinando. Num laboratório, com pedaço de outra pessoa costurado. Eu sei como é acordar assim. — Ele olhou para as mãos. — Se ninguém ensinar, eles vão achar que são monstros. E vão virar.
 
 Touka ficou olhando para o muro da frente.
 
@@ -247621,7 +247699,19 @@ Hide largou o hambúrguer.
 
 Na terça seguinte, às seis e cinquenta, o Arima entrou no Anteiku, sentou na ponta do balcão e pediu o café da casa.
 
-Kaneki levou. Sentou do outro lado. Disse as quatro condições, na mesma ordem, contando nos dedos.
+Kaneki levou. Sentou do outro lado. Antes das condições, disse outra coisa.
+
+**Kaneki:**
+
+— Às terças, a gente fecha às sete em ponto. Depois das sete, o café é de quem perdeu alguém. Ninguém de fora entra. Nem o senhor.
+
+**Arima:**
+
+— Às sete eu estou na calçada.
+
+Não perguntou quem. Tirou o relógio do pulso e deixou em cima do balcão, virado para o Kaneki.
+
+Então Kaneki disse as quatro condições, na mesma ordem, contando nos dedos.
 
 O Arima ouviu as quatro sem interromper. No fim, bebeu um gole.
 
@@ -247672,6 +247762,8 @@ Disse em voz alta. Uma vez. Soou como um casaco emprestado: grande nos ombros, m
 **Arima:**
 
 — É só um nome. — O Arima levantou e deixou a nota no balcão. Yoshimura deu o troco certo. — Quem usa é você.
+
+Pegou o relógio do balcão. Eram seis e cinquenta e oito. Às sete, estava na calçada, a pé, sem carro, indo para o metrô. Às sete e meia, a mesa do fundo se encheu, e ninguém que sentou nela cruzou com um casaco claro na rua. Nas terças seguintes foi igual: seis e meia, um café na ponta do balcão, a calçada às sete.
 
 ### Segunda-feira, sete da manhã
 

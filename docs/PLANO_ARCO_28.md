@@ -4,9 +4,9 @@ Arquivo: `historias/cronicas-da-baluarte/28-a-ruptura.md`. Numeração própria 
 
 ## Estado
 
-Capítulos 1 a 30 aprovados pelo Lucas e incorporados à main pela PR #296 (20/12, `3756c70`). Capítulos 31 a 60 aprovados (nota 9,3) e incorporados à main pela PR #298 (20/12). Capítulos 61 a 88 aprovados (nota 9,4) e incorporados à main pela PR #299 (20/12), com a correção do parentesco do Yomo no cap. 63. **Arco encerrado oficialmente com 88 capítulos** (fechamento no 88 autorizado; os caps. 89 e 90 não existem). Continuação no Arco 29 (Tokyo Ghoul:re).
+**Versão vigente: reescrita integral, 114 capítulos, aprovada pelo Lucas com nota 9,6 (20/12, 18h28).** Caps. 1 a 30 preservados da versão anterior; caps. 31 a 114 reescritos na branch `claude/arco-28-reescrita` (PR #305) com o Coringa como antagonista principal e sete vilões de Batman. Merge autorizado depois das correções finais e da validação. Continuação no Arco 29 (Tokyo Ghoul:re), cujo planejamento será revisado depois do merge.
 
-**Reescrita integral em andamento (20/12, branch `claude/arco-28-reescrita`).** O Lucas aprovou replanejar o arco com o Coringa como antagonista principal e sete vilões de Batman (planejamento na #256, comentários 7883108537 e 7890387747). Caps. 1 a 30 preservados; caps. 31 a 60 reescritos no primeiro lote (nota 9,5 do Lucas, 20/12 17h31); caps. 61 a 114 escritos na mesma branch (PR #305, rascunho). A estimativa de 95 capítulos foi superada sem limite artificial, como autorizado. Nada vai para a main sem o Lucas, e o Arco 29 só é reescrito depois da aprovação final do 28.
+**Versão anterior (substituída):** 88 capítulos publicados pelas PRs #296, #298 e #299 (main `9ced626`). As seções sob "Histórico" descrevem essa versão ou etapas intermediárias da reescrita e não valem mais onde contradizem as seções vigentes.
 
 ## Capítulos
 
@@ -80,7 +80,7 @@ Capítulos 1 a 30 aprovados pelo Lucas e incorporados à main pela PR #296 (20/1
 | 66–69 | Publicados 53–56 | Uma história velha (1), A cliente da mesa quatro, Prancheta, Coruja, adaptados à nova cronologia. |
 | 70–71 | Charada / Respostas | Charada ameaça abrir a Cochlea; Batman e Arima resolvem juntos ("nota nove por terem precisado um do outro"). Tema: cooperação. |
 | 72 | Sexta-feira, vista de cima | Publicado 57 adaptado. |
-| 73–74 | Debaixo da cidade / Monstro | Crocodilo guarda uma criança ghoul nos túneis; caixotes do Pinguim para o Kanou. Kaneki conversa em vez de bater. Tema: preconceito pela aparência. |
+| 73–74 | Debaixo da cidade / Monstro | Batman encontra o Charada pelo cabo do notebook, apaga as cópias da foto e o entrega no Portão Sete (segundo preso). Crocodilo guarda uma criança ghoul nos túneis; caixotes do Pinguim para o Kanou. Kaneki conversa em vez de bater. Tema: preconceito pela aparência. |
 | 75 | Corte | Publicado 58 (Vergil e Kratos), com referência ao túnel. |
 | 76–77 | Medo / Antídoto | Velas do Espantalho na inauguração do muro; Kaneki vê o medo de virar monstro e carrega uma menina para fora. Batman faz o antídoto (Shockwave só dá os dados), entrega duas formulações ao Arima ("para quem respirou"), prende o Espantalho. Coringa escondido no porão do Pinguim. Tema: conflito psicológico do Kaneki. |
 | 78–85 | Publicados 59–66 | Escritório do Price (Batman: "ninguém decide sozinho"), ordem de operação (pressão pública sobre a CCG), conversa longa, história velha (2), pergunta de frente, a rua (luto no bairro), o que o Amon contou (conhecimento pessoal, não institucional), a coruja quer ser vista (Pinguim vende o efetivo à Aogiri; carta do Coringa à Eto). |
@@ -95,14 +95,65 @@ Capítulos 1 a 30 aprovados pelo Lucas e incorporados à main pela PR #296 (20/1
 | 103–105 | Publicados 81–83 | A garçonete, Pai e filha, Achei ("Não hoje. Ela primeiro."). |
 | 106 | O último ato | Coringa pede aos humanos que entreguem os ghouls; a senhora Tanabe e sessenta pessoas protegem o peixeiro. Kaneki corta a mangueira do gás e evacua; Batman vence o Coringa longe das câmeras; Kaneki: "Eu não sinto nada por você." Coringa de volta à cela de duas mãos. |
 | 107–110 | Publicados 84, 87, 86, 85 | Saldo (sem "pessoas não identificadas"; Bane na Cochlea; Coringa com paradeiro desconhecido), Voltei, Ele disse o meu nome, Os papéis do Kanou (pasta H). |
-| 111 | Sob o sinal | Arima e Batman: o refletor fica; pasta H; "Ele escolhe sozinho". |
+| 111 | Sob o sinal | Arima e Batman: o refletor fica; o Pinguim foge e o Batman assume que escolheu a ordem ("O sexto eu ainda devo"); pasta H; "Ele escolhe sozinho". |
 | 112 | Voltamos | Publicado 88 adaptado: reabertura, Akira na mesa quatro, Batman volta às sextas. |
-| 113 | A proposta | Arima vai pessoalmente ao Anteiku numa terça e propõe o papel de instrutor; o que a CCG sabe e o que ele sabe são coisas diferentes. |
-| 114 | Quatro condições | Yoshimura ("Não é a espécie que determina quem é o monstro. São as escolhas."), Touka, a casa, Hide. Quatro condições aceitas. Arima escolhe o nome: Haise Sasaki. Kaneki sai para a CCG numa segunda, lembrando de tudo. |
+| 113 | A proposta | Arima vai pessoalmente ao Anteiku numa terça e propõe o papel de instrutor (a Irimi adia a mesa do fundo para as nove); o que a CCG sabe e o que ele sabe são coisas diferentes. |
+| 114 | Quatro condições | Yoshimura ("Não é a espécie que determina quem é o monstro. São as escolhas."), Touka, a casa, Hide. Regra das terças (o Arima sai às sete, antes das famílias). Quatro condições aceitas. Arima escolhe o nome: Haise Sasaki. Kaneki sai para a CCG numa segunda, lembrando de tudo. |
 
-## Cronologia
+## Decisões vigentes (aprovação final, 20/12 18h28)
 
-*Os itens abaixo descrevem a versão publicada (main `9ced626`). A cronologia da reescrita está na seção "Cronologia da reescrita (caps. 57 a 114)".*
+Aprovadas definitivamente pelo Lucas:
+
+- Arco com 114 capítulos; caps. 1 a 30 preservados.
+- Chegada dos vilões pela Fenda de Arkham (delegação supervisionada do Coringa pelo Slayer; a fenda ancora em Gotham e traz seis internos).
+- Fundação anônima do Tony para ajudar as famílias (cap. 61).
+- Hide ajudando o Batman sem nunca entrar na Batcaverna nem saber da Baluarte.
+- Relação entre Batman e Arima: cooperação sem subordinação; o Batman nunca responde à CCG.
+- Bat-sinal aceso pelo Arima durante sete noites sem resposta (caps. 87 a 93).
+- Derrota temporária do Batman diante do Bane (cap. 86) e revanche (cap. 102).
+- Coringa de volta à custódia da Baluarte, em cela que só abre com as mãos do Batman e do Slayer juntas (cap. 106).
+- Senhora Tanabe reconhece o Kaneki e não diz (caps. 106 e 112).
+- Arima frequenta o Anteiku às terças, das seis e meia às sete.
+- Kaneki entra na CCG por vontade própria como Haise Sasaki, identidade só institucional, com as quatro condições.
+- Memórias do Kaneki preservadas integralmente.
+- Primeiro beijo do Kaneki e da Touka reservado para o Arco 29.
+- Baluarte em sigilo: a CCG, a Aogiri, a imprensa e a população não sabem da existência, da origem, dos recursos nem da ligação com o Batman. O Amon sabe como pessoa; a CCG como instituição, não.
+- Vivos no fim: Yoshimura, Hide, Eto, Koma, Irimi. Anteiku intacto. Amon e Annette próximos. Quinx, futuro confronto com o Arima e o Dragão preservados.
+
+## Correções finais (20/12, depois da aprovação)
+
+- **Charada:** a captura passa a aparecer no cap. 73. O JARVIS segue o cabo do notebook até uma cabine de karaokê em Akihabara alugada em nome de *E. Nigma*; o Batman apaga as três cópias da foto do terminal e entrega o Charada no Portão Sete na madrugada de terça, com o código das travas. Ele é o segundo preso (depois do Duas-Caras), o que bate com os caps. 77 e 94.
+- **Pinguim:** no cap. 111 o Batman admite que prometeu os seis e pegou cinco, que escolheu ir atrás de quem matava (Coringa, Bane) antes de quem vendia, e que o envelope dos três compradores é um recibo para ganhar tempo. "O sexto eu ainda devo." O Pinguim segue foragido, como gancho para o Arco 29.
+- **Quinx:** no cap. 114 o Kaneki não diz mais "na marra"; fala de voluntários, "menino de dezoito anos que assina um papel sem saber o que está assinando", coerente com o Arima no cap. 113.
+- **Terças no Anteiku:** no cap. 113, quando o Arima entra às seis e cinquenta, a Irimi avisa o Yomo e a mesa do fundo das famílias passa para as nove. No cap. 114, o Kaneki fixa a regra (às terças, o café fecha às sete em ponto e depois é das famílias) e o Arima sai sempre às sete, a pé, sem perguntar quem vem.
+
+## Cronologia vigente (caps. 57 a 114)
+
+Contagem a partir do sábado da Cochlea (S).
+
+- S+1 domingo: 57. Terça/quarta: 58. Quinta: 59. Sexta: 60.
+- S+8 domingo: 61 (vigília e tribunal). Segunda: 62 e 63. Quarta: 64 e 65. Sexta: 66. Sábado S+14: 67. Domingo: 68. Terça: 69. Quinta: 70 e 71. Sexta: 72.
+- Segunda e terça seguintes: 73 (captura do Charada na madrugada de terça) e 74. Quinta: 75. Sábado S+21: 76 (muro do terminal). Sábado a segunda: 77.
+- Quarta S+25: 78. Quinta: 79 e 80. Sábado: 81. Segunda: 82. Terça: 83. Quarta: 84. Quinta: 85.
+- Sexta S+34: 86 (Bane). Sábado e domingo: 87. Segunda: 88. Terça: 89. Quarta: 90. Quinta: 91 e 92. Sexta S+41: 93 (sétima noite).
+- Segunda S+44: 94 (data: sábado da semana seguinte). Sexta: 95. Quinta S+54: 96 a 99. Sábado S+56: operação (100 a 106). Madrugada e domingo: 107 a 109. Segunda: 110 e 111.
+- Quinta S+68: 112 (reabertura, doze dias depois). Terça S+73: 113. Sexta e sábado: 114. Terça S+80: condições aceitas. Segunda S+86: primeiro dia como Haise Sasaki.
+
+## Avaliação do Lucas (20/12, 17h31) e como foi aplicada
+
+- Responsabilidade do Slayer: caps. 61, 78, 80, 87 e 106 (assume a conta da fenda, protege em segredo, aceita "ninguém decide sozinho", porta de duas mãos).
+- Sigilo: Amon conta à Akira só como pessoa (cap. 84); a oferta à CCG saiu da Annette e foi para o Batman (caps. 89, 92 a 94); o saldo da operação não fala em "pessoas não identificadas" (cap. 107); Hide nunca entra na Batcaverna nem vê a Baluarte (cap. 77); o Kaneki se recusa a falar da Baluarte até para o Arima (cap. 114).
+- Estilo: "pausa", "devagar", "sem pressa", "um tempo comprido" e "ficou calado" reduzidos também nos capítulos reaproveitados.
+- Luto e reconstrução: muro dos nomes (61, 76), mesa do fundo (63), protestos (64), cartazes de saudade (83), pressão pública sobre a CCG (79, 94).
+- Temas dos vilões: Duas-Caras 62, Charada 70–71, Crocodilo 73–74, Espantalho 76–77, Bane 86–87 e 102, Pinguim 58, 77, 85 e 111, Coringa 98, 102 e 106.
+
+# Histórico (versões anteriores, não vigentes)
+
+*As seções abaixo registram a versão de 88 capítulos e as etapas intermediárias da reescrita. As pendências listadas nelas foram resolvidas pela aprovação final de 20/12, 18h28.*
+
+## Cronologia da versão de 88 capítulos
+
+*Versão publicada na main `9ced626`, substituída. A cronologia vigente está em "Cronologia vigente (caps. 57 a 114)".*
 
 - Semana 1: quarta (cap. 1, conversa com o Slayer) a quarta seguinte (cap. 8, V no arquivo da CCG).
 - Quinta à noite: caps. 9 a 16, uma única noite no Anteiku reservado, com as oito cenas da #256.
@@ -118,7 +169,7 @@ Capítulos 1 a 30 aprovados pelo Lucas e incorporados à main pela PR #296 (20/1
 - Semana 10: terça (cap. 77), quinta (caps. 75 e 76), sexta (cap. 78), sábado da operação (caps. 79 a 84), domingo (caps. 86 e 87), segunda (cap. 85).
 - Doze dias depois: quinta e sexta (cap. 88).
 
-## Decisões aplicadas
+## Decisões aplicadas (versão de 88 capítulos)
 
 - Kaneki fica no Anteiku, mantém as memórias, recusa a Aogiri e treina com a Baluarte sem uniforme e sem cadeia de comando. Escolhas são dele (poupa Naki; decide ir à clínica).
 - Yoshimura, Eto, Hide, Koma e Irimi vivos; Anteiku intacto; Quinx, Arima e Dragão preservados (Arima só aparece de relance).
@@ -165,7 +216,7 @@ As doze decisões abaixo foram aprovadas, com as duas correções pedidas: o Shi
 - A pasta da Coruja com três registros antigos no vigésimo e a ordem de operação sem data, com o Arima.
 - A contingência do cap. 59 (rotas de saída, abrigo no complexo, conversa do Slayer com o Yoshimura).
 
-## Decisões aprovadas pelo Lucas (caps. 61 a 88, 20/12)
+## Decisões aprovadas pelo Lucas (caps. 61 a 88 da versão anterior, 20/12)
 
 As catorze decisões abaixo foram aprovadas, com a correção do parentesco do Yomo (irmão da Hikari, tio da Touka e do Ayato; não é irmão da Ukina nem tio da Eto). Ukina é a humana amada pelo Yoshimura e mãe da Eto.
 
@@ -184,7 +235,7 @@ As catorze decisões abaixo foram aprovadas, com a correção do parentesco do Y
 - Células de Rize reagindo à amostra do Kaneki (observação preliminar).
 - Akira como cliente do Anteiku e o carro de vigilância na rua.
 
-## Reescrita integral — pendências para o Lucas (caps. 31 a 60)
+## Pendências da reescrita, caps. 31 a 60 (aprovadas)
 
 - Contagem de "quarenta e três dias" do Coringa no cap. 32 (tempo de cela).
 - Batcaverna sob o prédio seis, com túnel até a despensa do Anteiku ligado pelo Tony.
@@ -196,27 +247,7 @@ As catorze decisões abaixo foram aprovadas, com a correção do parentesco do Y
 - Arima com o caso do vigilante (cap. 57).
 - Personagens de uma cena sem nome: balconista do Shiina, bombeiro do terminal, entregador ghoul do palco.
 
-## Cronologia da reescrita (caps. 57 a 114)
-
-Contagem a partir do sábado da Cochlea (S).
-
-- S+1 domingo: 57. Terça/quarta: 58. Quinta: 59. Sexta: 60.
-- S+8 domingo: 61 (vigília e tribunal). Segunda: 62 e 63. Quarta: 64 e 65. Sexta: 66. Sábado S+14: 67. Domingo: 68. Terça: 69. Quinta: 70 e 71. Sexta: 72.
-- Segunda e terça seguintes: 73 e 74. Quinta: 75. Sábado S+21: 76 (muro do terminal). Sábado a segunda: 77.
-- Quarta S+25: 78. Quinta: 79 e 80. Sábado: 81. Segunda: 82. Terça: 83. Quarta: 84. Quinta: 85.
-- Sexta S+34: 86 (Bane). Sábado e domingo: 87. Segunda: 88. Terça: 89. Quarta: 90. Quinta: 91 e 92. Sexta S+41: 93 (sétima noite).
-- Segunda S+44: 94 (data: sábado da semana seguinte). Sexta: 95. Quinta S+54: 96 a 99. Sábado S+56: operação (100 a 106). Madrugada e domingo: 107 a 109. Segunda: 110 e 111.
-- Quinta S+68: 112 (reabertura, doze dias depois). Terça S+73: 113. Sexta e sábado: 114. Terça S+80: condições aceitas. Segunda S+86: primeiro dia como Haise Sasaki.
-
-## Avaliação do Lucas (20/12, 17h31) e como foi aplicada
-
-- Responsabilidade do Slayer: caps. 61, 78, 80, 87 e 106 (assume a conta da fenda, protege em segredo, aceita "ninguém decide sozinho", porta de duas mãos).
-- Sigilo: Amon conta à Akira só como pessoa (cap. 84); a oferta à CCG saiu da Annette e foi para o Batman (caps. 89, 92 a 94); o saldo da operação não fala em "pessoas não identificadas" (cap. 107); Hide nunca entra na Batcaverna nem vê a Baluarte (cap. 77); o Kaneki se recusa a falar da Baluarte até para o Arima (cap. 114).
-- Estilo: "pausa", "devagar", "sem pressa", "um tempo comprido" e "ficou calado" reduzidos também nos capítulos reaproveitados.
-- Luto e reconstrução: muro dos nomes (61, 76), mesa do fundo (63), protestos (64), cartazes de saudade (83), pressão pública sobre a CCG (79, 94).
-- Temas dos vilões: Duas-Caras 62, Charada 70–71, Crocodilo 73–74, Espantalho 76–77, Bane 86–87 e 102, Pinguim 58, 77, 85 e 111, Coringa 98, 102 e 106.
-
-## Reescrita integral — pendências para o Lucas (caps. 61 a 114)
+## Pendências da reescrita, caps. 61 a 114 (aprovadas)
 
 - Total de 114 capítulos (estimativa era 95).
 - Fundação anônima do Tony pagando aluguel de 42 famílias (cap. 61); trinta e duas doses âmbar (cap. 77).
