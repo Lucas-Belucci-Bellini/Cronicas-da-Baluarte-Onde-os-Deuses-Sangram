@@ -642,3 +642,24 @@ Checkpoint: 86/114 capítulos completos (75,44%); capítulo 87 parcial; próxima
 - AUD-350: preservar iniciativa de Hide e acomodação alimentar na abertura do capítulo 90.
 
 Checkpoint: 89/114 capítulos completos (78,07%); capítulo 90 parcial; próxima linha 13601. Notas subjetivas; nenhuma alteração narrativa.
+
+## Etapa 42 — linhas 13601–14000
+
+| Capítulo | Nota | Decisão |
+|---|---|---|
+| 90 — Eu sei | 9,8 | Preservar integralmente o núcleo emocional |
+| 91 — Carta sem remetente | 9,4 | Preservar com ajustes de continuidade |
+| 92 — O que o Amon não fez | 9,8 | Preservar diálogo e conflito de lealdades |
+| 93 — Sete noites | — | Leitura parcial |
+
+- AUD-351: preservar revelação de Hide de que conhece a condição de Kaneki e aceita o amigo; não transformar amizade em discurso moralista.
+- AUD-352: preservar escolha de Hide de não conhecer segredos da Baluarte ou identidade de Batman.
+- AUD-353: corrigir repetição consecutiva do marcador de fala Kaneki no capítulo 90.
+- AUD-354: preservar competência investigativa de Akira, Shinohara e Juuzou; distinguir suspeita de confirmação sobre Anteiku.
+- AUD-355: conferir continuidade da carta, marcador preto e suspeita sobre Roma; não tratar hipótese de Slayer como prova.
+- AUD-356: manter tensão institucional e consequências para Anteiku sem detalhar procedimentos operacionais; revisar cronologia relativa à Cochlea e aos sete criminosos.
+- AUD-357: preservar limites de Amon: não denunciar amigos nem abandonar dever institucional; Annette mantém autonomia e vínculo com ele.
+- AUD-358: preservar diálogo familiar Slayer/Annette, evitando transformar Batman em subordinado da Baluarte.
+- AUD-359: preservar Bat-sinal durante sete noites, solidariedade dos funcionários e retorno de Batman ainda debilitado; conferir contagem de noites e recuperação física.
+
+Checkpoint: 92/114 capítulos completos (80,70%); capítulo 93 parcial; próxima linha 14001. Notas subjetivas; nenhuma alteração narrativa.
