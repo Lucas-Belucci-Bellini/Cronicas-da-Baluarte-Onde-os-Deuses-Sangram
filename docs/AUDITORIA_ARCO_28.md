@@ -426,3 +426,23 @@ Checkpoint: 58/114 completos (50,88%); cap. 59 parcial; próxima linha 8951. Not
 | AUD-248 | 61 | Revisar referências temporais e condições de Batman após leitura integral |
 
 Checkpoint: 60/114 completos (52,63%); cap. 61 parcial; próxima linha 9301. Notas editoriais subjetivas; lacunas documentais anteriores pendentes. Nenhuma alteração narrativa.
+
+
+## Etapa 31 — linhas 9301–9650
+
+- Cap. 61 — Os nomes: 9,2/10 de adequação definitiva. Preservar a independência pública de Batman, sua preocupação com o Anteiku e o humor discreto com Slayer. Reformular o acordo de custódia como resposta à fuga não autorizada, sem pressupor consentimento anterior.
+- Cap. 62 — Cara ou coroa: 9,6/10. Preservar Harvey Dent como antagonista independente, sua relação anterior com Batman e o contraste entre justiça institucional e arbitrariedade. Preservar a solidariedade entre as vítimas, a decisão de Shinohara e o relatório de Amon. Evitar transformar a CCG em mera espectadora; mostrar a repercussão institucional sem repetir a mesma discussão.
+- Cap. 63 — Metade: parcial, 9,7/10. Preservar o paralelo psicológico entre Kaneki e Harvey sem equipará-los moralmente, o humor de Touka, a informação trazida por Hide sobre a mulher hospitalizada e o diálogo com Yoshimura. Conferir a cronologia da Cochlea e a continuidade dessa personagem.
+
+| ID | Cap. | Orientação |
+|---|---|---|
+| AUD-249 | 61 | Reformular acordo de custódia sem autorização anterior |
+| AUD-250 | 61 | Preservar independência de Batman e proteção da identidade do Anteiku |
+| AUD-251 | 62 | Preservar identidade própria de Harvey e vínculo com Batman |
+| AUD-252 | 62 | Preservar solidariedade entre vítimas e decisão de Shinohara |
+| AUD-253 | 62 | Manter Amon e CCG institucionalmente competentes |
+| AUD-254 | 63 | Preservar conflito identitário de Kaneki sem equivalência moral com Harvey |
+| AUD-255 | 63 | Preservar humor de Touka e orientação de Yoshimura |
+| AUD-256 | 63 | Conferir continuidade da mulher hospitalizada e cronologia da Cochlea |
+
+Checkpoint: 62/114 completos (54,39%); cap. 63 parcial; próxima linha 9651. Notas subjetivas de adequação editorial. Lacunas documentais anteriores ainda pendentes. Nenhuma alteração narrativa.
