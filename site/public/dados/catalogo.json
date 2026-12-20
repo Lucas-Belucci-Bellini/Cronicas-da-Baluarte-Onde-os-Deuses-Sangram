@@ -4,9 +4,9 @@
       "id": "cronicas-da-baluarte",
       "titulo": "Crônicas da Baluarte: Onde os Deuses Sangram",
       "original": "originais/Crônicas de Baluarte_ Onde os Deuses Sangram.md.md",
-      "bytes": 11447083,
-      "linhas": 217761,
-      "sha256": "3c8f4257bf933c8af43ec2bd6b9cef3c1d426de9004b09520341e8fdb65af019",
+      "bytes": 11714496,
+      "linhas": 226311,
+      "sha256": "40dd822ffbce114b90e0a2c2d5a8a33a99bb956ef200b11f5c90ba99e428123b",
       "partes": [
         {
           "arquivo": "01-a-chegada-do-caos.md",
@@ -8751,10 +8751,10 @@
         {
           "arquivo": "27-entre-humanos-e-monstros.md",
           "titulo": "Entre Humanos e Monstros",
-          "bytes": 272218,
-          "linhas": 7661,
+          "bytes": 539631,
+          "linhas": 16211,
           "linha_inicial": 210101,
-          "sha256": "bc28119d9973dbb03a9768cf1dd39b5b96466442737414496a1d1515e5e77a3a",
+          "sha256": "896159974ddcf04b57bcd784952050d5b7e911f6053e161cebf0b2c0f004854c",
           "extra": false,
           "capitulos": [
             {
@@ -8886,7 +8886,7 @@
             {
               "t": "Capítulo 22 — Hinami",
               "n": "22",
-              "p": 1617,
+              "p": 1618,
               "x": false
             },
             {
@@ -8910,7 +8910,7 @@
             {
               "t": "Capítulo 26 — O convite",
               "n": "26",
-              "p": 1438,
+              "p": 1456,
               "x": false
             },
             {
@@ -8935,6 +8935,186 @@
               "t": "Capítulo 30 — Uma humanidade diferente",
               "n": "30",
               "p": 1492,
+              "x": false
+            },
+            {
+              "t": "Capítulo 31 — A pergunta de Kaneki",
+              "n": "31",
+              "p": 1598,
+              "x": false
+            },
+            {
+              "t": "Capítulo 32 — A autorização",
+              "n": "32",
+              "p": 1427,
+              "x": false
+            },
+            {
+              "t": "Capítulo 33 — Uma questão de confiança",
+              "n": "33",
+              "p": 1590,
+              "x": false
+            },
+            {
+              "t": "Capítulo 34 — Células RC",
+              "n": "34",
+              "p": 3947,
+              "x": false
+            },
+            {
+              "t": "Capítulo 35 — O caso de Rize",
+              "n": "35",
+              "p": 1418,
+              "x": false
+            },
+            {
+              "t": "Capítulo 36 — O gourmet",
+              "n": "36",
+              "p": 1390,
+              "x": false
+            },
+            {
+              "t": "Capítulo 37 — Um convite suspeito",
+              "n": "37",
+              "p": 1339,
+              "x": false
+            },
+            {
+              "t": "Capítulo 38 — Nishiki e Kimi",
+              "n": "38",
+              "p": 1483,
+              "x": false
+            },
+            {
+              "t": "Capítulo 39 — O preço das escolhas",
+              "n": "39",
+              "p": 1544,
+              "x": false
+            },
+            {
+              "t": "Capítulo 40 — A primeira tentativa",
+              "n": "40",
+              "p": 1338,
+              "x": false
+            },
+            {
+              "t": "Capítulo 41 — A família Fueguchi",
+              "n": "41",
+              "p": 1315,
+              "x": false
+            },
+            {
+              "t": "Capítulo 42 — Os investigadores",
+              "n": "42",
+              "p": 1312,
+              "x": false
+            },
+            {
+              "t": "Capítulo 43 — O medo de Hinami",
+              "n": "43",
+              "p": 1299,
+              "x": false
+            },
+            {
+              "t": "Capítulo 44 — A posição da Baluarte",
+              "n": "44",
+              "p": 1351,
+              "x": false
+            },
+            {
+              "t": "Capítulo 45 — Ryoko",
+              "n": "45",
+              "p": 1197,
+              "x": false
+            },
+            {
+              "t": "Capítulo 46 — Kratos",
+              "n": "46",
+              "p": 1401,
+              "x": false
+            },
+            {
+              "t": "Capítulo 47 — O fim de Kureo Mado",
+              "n": "47",
+              "p": 1680,
+              "x": false
+            },
+            {
+              "t": "Capítulo 48 — O investigador solitário",
+              "n": "48",
+              "p": 1308,
+              "x": false
+            },
+            {
+              "t": "Capítulo 49 — Uma conversa com Slayer",
+              "n": "49",
+              "p": 1646,
+              "x": false
+            },
+            {
+              "t": "Capítulo 50 — Annette",
+              "n": "50",
+              "p": 1755,
+              "x": false
+            },
+            {
+              "t": "Capítulo 51 — A família mais louca",
+              "n": "51",
+              "p": 1722,
+              "x": false
+            },
+            {
+              "t": "Capítulo 52 — A admiradora de Vergil",
+              "n": "52",
+              "p": 1640,
+              "x": false
+            },
+            {
+              "t": "Capítulo 53 — Minha nova parceira",
+              "n": "53",
+              "p": 1290,
+              "x": false
+            },
+            {
+              "t": "Capítulo 54 — A arma não importa",
+              "n": "54",
+              "p": 1334,
+              "x": false
+            },
+            {
+              "t": "Capítulo 55 — Depois da demonstração",
+              "n": "55",
+              "p": 1198,
+              "x": false
+            },
+            {
+              "t": "Capítulo 56 — A filha de Mado",
+              "n": "56",
+              "p": 1275,
+              "x": false
+            },
+            {
+              "t": "Capítulo 57 — Entre o dever e a confiança",
+              "n": "57",
+              "p": 1357,
+              "x": false
+            },
+            {
+              "t": "Capítulo 58 — A opinião de Touka",
+              "n": "58",
+              "p": 1455,
+              "x": false
+            },
+            {
+              "t": "Capítulo 59 — Uma esperança temporária",
+              "n": "59",
+              "p": 1518,
+              "x": false
+            },
+            {
+              "t": "Capítulo 60 — Aquilo que permanece",
+              "n": "60",
+              "p": 1444,
               "x": false
             }
           ]
@@ -10251,14 +10431,14 @@
     }
   ],
   "verificacao": {
-    "quando": "2026-12-19T20:36:58.383Z",
+    "quando": "2026-12-20T00:28:01.621Z",
     "por": "site/scripts/preparar.ts",
     "historias": [
       {
         "id": "cronicas-da-baluarte",
         "ok": true,
-        "bytes": 11447083,
-        "sha256": "3c8f4257bf933c8af43ec2bd6b9cef3c1d426de9004b09520341e8fdb65af019",
+        "bytes": 11714496,
+        "sha256": "40dd822ffbce114b90e0a2c2d5a8a33a99bb956ef200b11f5c90ba99e428123b",
         "partes": 27
       },
       {
