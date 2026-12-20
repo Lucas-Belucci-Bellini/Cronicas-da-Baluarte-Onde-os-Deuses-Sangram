@@ -282,3 +282,41 @@ Checkpoint: 39/114 completos (34,21%); capítulo 40 parcial; próxima linha 6151
 | AUD-177 | 41–43 | Reduzir repetição e exposição prolongada da crueldade | Alta |
 
 Checkpoint: 42/114 completos (36,84%); capítulo 43 parcial; próxima linha 6501. Notas subjetivas de adequação ao novo planejamento. Consolidação AUD-117–142 ainda pendente. Nenhuma alteração narrativa.
+
+
+## Consolidação da etapa 24 (linhas 6851–7200)
+
+Cap. 44: 9,7, preservar bombeiros e diálogo Batman/Kaneki. Cap. 45: 8,2, reestruturar cronologia e preservar autonomia da Aogiri. Cap. 46: 7,5, reescrita parcial; eliminar autorização de Slayer, manter conflito com Batman e diálogo Yoshimura/Kaneki.
+
+| ID | Orientação |
+|---|---|
+| AUD-187 | Preservar encerramento do cap. 44 |
+| AUD-188 | Corrigir cronologia do cap. 45 |
+| AUD-189 | Preservar autonomia da Aogiri |
+| AUD-190 | Preservar caracterização de Eto |
+| AUD-191 | Remover autorização de Slayer |
+| AUD-192 | Reconstruir diálogo Batman/Slayer |
+| AUD-193 | Preservar independência de Batman |
+| AUD-194 | Manter investigação da família Shiina |
+| AUD-195 | Preservar diálogo Yoshimura/Kaneki |
+| AUD-196 | Desenvolver transição psicológica de Kaneki |
+
+## Etapa 25 — linhas 7201–7550
+
+- Cap. 46 concluído: 7,5/10 de adequação ao planejamento.
+- Cap. 47 — SSS: 9,6/10. Preservar Shinohara, Amon, Akira e Hide; classificação excepcional do criminoso humano exige justificativa institucional consistente. Conferir cronologia e números internos; não reduzir a CCG a espectadores.
+- Cap. 48 — A família: 9,8/10. Preservar a reunião familiar, a compaixão de Batman e a distinção entre responsabilidade individual e inocência dos familiares. Ajustar referências temporais conforme a nova cronologia. Privilegiar recuperação emocional, sem detalhamento operacional da violência.
+- Cap. 49 — O galpão (parcial): preservar autonomia de Kaneki, investigação de Kanou e diferença entre conselho e ordem. Rever dependência da cronologia antiga. Nota pendente.
+
+| ID | Cap. | Orientação | Prioridade |
+|---|---|---|---|
+| AUD-197 | 47 | Preservar competência de Shinohara e da CCG | Alta |
+| AUD-198 | 47 | Justificar classificação excepcional SSS | Alta |
+| AUD-199 | 47 | Preservar testemunho de Amon e evolução de Akira | Alta |
+| AUD-200 | 47 | Conferir coerência dos números internos e cronologia | Alta |
+| AUD-201 | 48 | Preservar reunião familiar e compaixão de Batman | Alta |
+| AUD-202 | 48 | Ajustar referências temporais | Crítica |
+| AUD-203 | 49 | Preservar autonomia de Kaneki | Alta |
+| AUD-204 | 49 | Rever dependência da cronologia anterior | Crítica |
+
+Checkpoint: 48/114 completos (42,11%); cap. 49 parcial; próxima linha 7551. Notas subjetivas. Lacunas documentais anteriores AUD-117–142 e AUD-178–186 ainda precisam de reconciliação; demais lacunas históricas também devem ser verificadas. Nenhuma alteração narrativa.
