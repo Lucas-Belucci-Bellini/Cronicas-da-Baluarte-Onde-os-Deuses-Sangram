@@ -683,3 +683,25 @@ Checkpoint: 92/114 capítulos completos (80,70%); capítulo 93 parcial; próxima
 - AUD-368: conferir coerência entre segredo da Baluarte, independência de Batman e proteção do Anteiku; resumir exposição operacional e preservar as consequências humanas.
 
 Checkpoint: 94/114 capítulos completos (82,46%); capítulo 95 parcial; próxima linha 14401. Notas subjetivas; nenhuma alteração narrativa.
+
+## Etapa 44 — linhas 14401–14800
+
+| Capítulo | Nota | Decisão |
+|---|---|---|
+| 95 — A escolha da casa | 9,3 | Preservar, corrigir referência à custódia |
+| 96 — Fechado para reforma | 9,8 | Preservar |
+| 97 — Os palhaços querem ingresso | 9,1 | Ajustar continuidade |
+| 98 — Visita | 9,7 | Preservar confronto psicológico |
+| 99 — A véspera da véspera | — | Leitura parcial |
+
+- AUD-369: corrigir diálogo sobre a cela do Coringa para não pressupor soltura autorizada anterior; preservar independência de Batman e humor Dante/Vergil.
+- AUD-370: preservar fechamento temporário do Anteiku, placa de Koma, humor de Hetare e paciência de Yoshimura.
+- AUD-371: preservar acolhimento no complexo, Steve/Tony e café oferecido por Hinami a Touka; conferir continuidade dos moradores.
+- AUD-372: preservar dupla personalidade de Roma, distinguir os Palhaços do Coringa e manter seus interesses independentes; condensar exposição sobre a crise.
+- AUD-373: conferir como Roma conhece a carta de Eto e o que efetivamente sabe sobre a Baluarte; não antecipar revelações.
+- AUD-374: preservar rivalidade psicológica entre Eto e Coringa, simbolismo do bolo e marcador, e motivação familiar de Eto.
+- AUD-375: ajustar referências do Coringa ao encontro anterior na Aogiri conforme nova cronologia; conferir conhecimento sobre personagens e recuperação de Batman.
+- AUD-376: preservar autonomia de Eto e reações distintas de Tatara e Noro; evitar transformar Aogiri em subordinada do Coringa.
+- AUD-377: preservar motivação pessoal de Kaneki para acompanhar Yoshimura e conversa íntima com Touka, sem antecipar beijo do arco 29.
+
+Checkpoint: 98/114 capítulos completos (85,96%); capítulo 99 parcial; próxima linha 14801. Notas subjetivas; nenhuma alteração narrativa.
