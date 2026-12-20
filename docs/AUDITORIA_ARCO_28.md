@@ -663,3 +663,23 @@ Checkpoint: 89/114 capítulos completos (78,07%); capítulo 90 parcial; próxima
 - AUD-359: preservar Bat-sinal durante sete noites, solidariedade dos funcionários e retorno de Batman ainda debilitado; conferir contagem de noites e recuperação física.
 
 Checkpoint: 92/114 capítulos completos (80,70%); capítulo 93 parcial; próxima linha 14001. Notas subjetivas; nenhuma alteração narrativa.
+
+## Etapa 43 — linhas 14001–14400
+
+| Capítulo | Nota | Decisão |
+|---|---|---|
+| 93 — Sete noites | 9,8 | Preservar núcleo emocional |
+| 94 — A sede | 9,2 | Ajustar continuidade institucional |
+| 95 — A escolha da casa | — | Leitura parcial |
+
+- AUD-360: preservar retorno de Batman e confiança silenciosa de Arima, inclusive o auxílio físico e a anotação “Ele veio”.
+- AUD-361: preservar independência de Batman e prioridade à proteção de civis humanos e ghouls; manter diálogo sobre o símbolo improvisado.
+- AUD-362: conferir cronologia da recuperação de Batman e da reunião com Arima; reduzir pormenores operacionais sem perder tensão.
+- AUD-363: preservar divergência institucional entre Marude, Shinohara e Arima; não reduzir Marude a incompetente.
+- AUD-364: conferir situação dos criminosos de Gotham citados por Arima e continuidade da investigação Kanou.
+- AUD-365: esclarecer a referência à investigadora ruiva e sua relação com o comportamento observado por Arima, sem antecipar revelações.
+- AUD-366: preservar autonomia de Yoshimura na decisão sobre Anteiku, bem como a escolha voluntária de Koma e Irimi.
+- AUD-367: manter agência de Kaneki, preocupação de Touka e vínculo familiar com Hinami; evitar que Price pareça decidir toda a vida de Kaneki.
+- AUD-368: conferir coerência entre segredo da Baluarte, independência de Batman e proteção do Anteiku; resumir exposição operacional e preservar as consequências humanas.
+
+Checkpoint: 94/114 capítulos completos (82,46%); capítulo 95 parcial; próxima linha 14401. Notas subjetivas; nenhuma alteração narrativa.
