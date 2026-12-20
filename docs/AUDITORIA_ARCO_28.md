@@ -747,3 +747,23 @@ Checkpoint: 101/114 capítulos completos (88,60%); capítulo 102 parcial; próxi
 - AUD-395: preservar motivo da página em branco associado a Arima e reação protetora de Eto no capítulo 105; conferir continuidade do conhecimento de Arima e segredo da Baluarte.
 
 Checkpoint: 104/114 capítulos completos (91,23%); capítulo 105 parcial; próxima linha 15601. Notas subjetivas; nenhuma alteração narrativa.
+
+## Etapa 47 — linhas 15601–16000
+
+| Capítulo | Nota | Decisão |
+|---|---|---|
+| 105 — Achei | 9,5 | Preservar tensão e mistério de Arima |
+| 106 — O último ato | 9,6 | Preservar núcleo temático; ajustar custódia |
+| 107 — O laboratório | 9,3 | Preservar investigação e conferir cronologia |
+| 108 — Voltei | — | Leitura parcial |
+
+- AUD-396: preservar reconhecimento de Kaneki por Arima e adiamento do confronto definitivo; conferir referência ao poço.
+- AUD-397: preservar solidariedade espontânea dos moradores e protagonismo civil de Tanabe.
+- AUD-398: preservar Kaneki e Batman como protetores, sem reduzir o conflito a espécies; condensar detalhes técnicos da ameaça e do resgate.
+- AUD-399: preservar resposta de Kaneki ao Coringa e recusa de Batman em matá-lo.
+- AUD-400: reescrever diálogo de custódia final para refletir fuga dimensional não autorizada, sem atribuir soltura deliberada ao Slayer.
+- AUD-401: preservar descoberta de Rize e fuga de Kanou, mantendo investigação futura aberta.
+- AUD-402: preservar competência e independência da CCG e ambivalência de Marude; conferir saldo e cronologia das crises simultâneas.
+- AUD-403: preservar tratamento de Yoshimura por Ratchet, humor de Koma e reencontro Touka/Kaneki sem antecipar beijo.
+
+Checkpoint: 107/114 completos (93,86%); 108 parcial; próxima linha 16001. Nenhuma alteração narrativa.
