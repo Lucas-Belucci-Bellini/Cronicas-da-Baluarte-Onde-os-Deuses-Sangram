@@ -2,7 +2,7 @@
 
 ## História principal
 
-Leia os arquivos numerados de [`historias/cronicas-da-baluarte/`](../historias/cronicas-da-baluarte/) em ordem. O [arco 1](../historias/cronicas-da-baluarte/01-a-chegada-do-caos.md) apresenta a chegada da Baluarte a Hong Kong. O [arco 26](../historias/cronicas-da-baluarte/26-o-outro-lado.md) depende das relações e dos acontecimentos anteriores.
+Leia os arquivos numerados de [`historias/cronicas-da-baluarte/`](../historias/cronicas-da-baluarte/) em ordem. O [arco 1](../historias/cronicas-da-baluarte/01-a-chegada-do-caos.md) apresenta a chegada da Baluarte a Hong Kong. O [arco 26](../historias/cronicas-da-baluarte/26-o-outro-lado.md) depende das relações e dos acontecimentos anteriores. O [arco 27](../historias/cronicas-da-baluarte/27-entre-humanos-e-monstros.md) abre a saga de Tokyo Ghoul, com numeração própria a partir do capítulo 1.
 
 Na [Biblioteca Baluarte](https://cronicas-da-baluarte-onde-os-deuses.vercel.app/), o sumário permite escolher arco e capítulo, continuar a leitura e baixar histórias para acesso offline. A contagem exibida ali vem dos arquivos publicados; os textos seguem em revisão.
 

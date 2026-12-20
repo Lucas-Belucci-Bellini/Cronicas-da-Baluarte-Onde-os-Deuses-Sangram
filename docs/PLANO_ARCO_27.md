@@ -111,7 +111,7 @@ Anteiku intacto; Kaneki com memórias e amizade com Hide; Yoshimura vivo e mante
 - Os pendentes anteriores continuam: Tanner (criado sem fonte anterior), compra dos 50 prédios, aluguel dos membros, momento do Rei do Cataclismo, idade e histórico do Milo, alcance das revelações.
 
 ## Caps 61–85
-Escritos na branch `claude/arco-27-caps-61-85` (autorização do autor de 20/12). Encerram o Arco I.
+Escritos na branch `claude/arco-27-caps-61-85` (autorização do autor de 20/12). Encerram o Arco I. Merge na main pela PR #294 (20/12, `7a91198`), com aprovação narrativa do autor. Arco 27 concluído.
 
 61 Rumores de Aogiri · 62 Ayato · 63 A perspectiva de Yoshimura · 64 O nome Yamori · 65 Escolhas de Kaneki · 66 A cidade em tensão · 67 Amon e Annette · 68 O desaparecimento · 69 A ausência · 70 O limite da força · 71 A crise interior · 72 A lembrança de Rize · 73 O direito de existir · 74 Uma decisão própria · 75 Cabelos brancos · 76 O reencontro · 77 Ghost · 78 Soap · 79 O cuidado · 80 De volta ao café · 81 O que mudou · 82 O próximo passo · 83 Pesquisa em andamento · 84 A casa permanece · 85 Entre humanos e monstros.
 
