@@ -767,3 +767,25 @@ Checkpoint: 104/114 capítulos completos (91,23%); capítulo 105 parcial; próxi
 - AUD-403: preservar tratamento de Yoshimura por Ratchet, humor de Koma e reencontro Touka/Kaneki sem antecipar beijo.
 
 Checkpoint: 107/114 completos (93,86%); 108 parcial; próxima linha 16001. Nenhuma alteração narrativa.
+
+## Etapa 48 — linhas 16001–16400
+
+| Capítulo | Nota | Decisão |
+|---|---|---|
+| 108 — Voltei | 9,8 | Preservar, conferir cronologia |
+| 109 — Ele disse o meu nome | 9,6 | Preservar relações familiares e autonomia da Aogiri |
+| 110 — Os papéis do Kanou | 9,7 | Preservar preparação dos Quinx |
+| 111 — Sob o sinal | — | Leitura parcial |
+
+- AUD-404: preservar reencontro Touka/Kaneki sem beijo e humor discreto de Koma e Irimi.
+- AUD-405: preservar conversa Ghost/Koma sobre a traição de Roma e o coração torto; não transformar em discurso moralista.
+- AUD-406: preservar autonomia de Yoshimura para reabrir Anteiku e preocupação com Eto; conferir referências temporais.
+- AUD-407: preservar reação de Eto ao reconhecimento pelo pai, sobrevivência e complexidade emocional sem reconciliação instantânea.
+- AUD-408: preservar decisão de Ayato de proteger a rua do café e autonomia de Tatara; conferir balanço ficcional e cronologia da Aogiri.
+- AUD-409: preservar consequências psicológicas em Naki e solidariedade de Ayato, ajustando referências à Cochlea à nova sequência.
+- AUD-410: preservar relatório de Arima sobre Annette, competência da CCG, segredo da Baluarte e humor de Juuzou.
+- AUD-411: preservar pasta H como prenúncio dos Quinx, preocupação ética de Shinohara e investigação independente de Akira; evitar tratar hipótese científica como resultado comprovado.
+- AUD-412: preservar Hide ouvindo a conversa e Akira decidindo visitar Anteiku como cliente.
+- AUD-413: preservar independência de Batman reconhecida por Arima e Marude, custódia final coerente com fuga não autorizada e Pinguim ainda foragido; conferir situação dos demais antagonistas sem resolução artificial.
+
+Checkpoint: 110/114 completos (96,49%); 111 parcial; próxima linha 16401. Nenhuma alteração narrativa.
