@@ -601,3 +601,23 @@ Checkpoint: 81/114 capítulos completos (71,05%); próxima linha 12401. Notas ed
 - AUD-333: preservar o conflito emocional de Akira e sua autonomia investigativa; não resolver artificialmente a tensão com Amon.
 
 Checkpoint: 83/114 capítulos completos (72,81%); capítulo 84 parcial; próxima linha 12801. Avaliações editoriais provisórias. Nenhuma alteração narrativa.
+
+## Etapa 40 — linhas 12801–13200
+
+| Capítulo | Nota | Decisão |
+|---|---|---|
+| 84 — O que o Amon contou | 9,7 | Preservar |
+| 85 — A coruja quer ser vista | 9,5 | Preservar com ajustes de continuidade |
+| 86 — Bane | 9,6 | Preservar núcleo dramático |
+| 87 — O morcego caído | 9,4 provisória | Leitura parcial |
+
+- AUD-334: preservar o encerramento silencioso de Amon, sem resolução emocional imediata.
+- AUD-335: preservar a motivação pessoal de Eto em relação a Yoshimura e a autonomia da Aogiri.
+- AUD-336: preservar a preocupação de Ayato com Touka e a independência dos interesses de Eto, Pinguim e Coringa; conferir cronologia.
+- AUD-337: preservar Bane como antagonista próprio e a vulnerabilidade humana do Batman, evitando detalhamento excessivo da violência.
+- AUD-338: preservar Hide como responsável pelo auxílio ao Batman e o simbolismo do Bat-sinal danificado.
+- AUD-339: preservar Ratchet como médico competente e manter consequências físicas consistentes nos capítulos seguintes.
+- AUD-340: revisar a fala de Slayer sobre responsabilidade pela fenda conforme a fuga não autorizada; distinguir responsabilidade institucional de autorização.
+- AUD-341: preservar a independência do Batman, a proteção dos civis pela Baluarte e a competência de Arima; conferir continuidade do sigilo e da recuperação.
+
+Checkpoint: 86/114 capítulos completos (75,44%); capítulo 87 parcial; próxima linha 13201. Notas editoriais subjetivas. Nenhuma alteração narrativa.
