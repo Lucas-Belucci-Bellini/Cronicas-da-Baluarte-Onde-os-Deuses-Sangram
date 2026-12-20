@@ -489,3 +489,26 @@ Checkpoint: 65/114 completos (57,02%); cap. 66 parcial; próxima linha 10001. No
 | AUD-273 | 69 | Preservar continuidade do mapa de Mado e iniciativa de Hide |
 
 Checkpoint: 68/114 completos (59,65%); cap. 69 parcial; próxima linha 10401. Notas editoriais subjetivas; lacunas documentais anteriores ainda pendentes. Nenhuma alteração narrativa.
+
+## Etapa 34 — linhas 10401–10800
+
+- Cap. 69 — Coruja: 9,6/10. Preservar o encerramento com Hide disfarçando suas preocupações e Kaneki percebendo mudanças sutis no amigo.
+- Cap. 70 — Charada: 9,3/10. Preservar a identidade distinta do antagonista, a contribuição intelectual de Hide e a cooperação voluntária entre Arima e Batman. Simplificar a exposição da ameaça à Cochlea, privilegiando suspense e consequências.
+- Cap. 71 — Respostas: 9,4/10. Preservar o diálogo sobre nomes e identidades, o respeito mútuo e o reconhecimento de Hide. Revisar a duração da crise, a plausibilidade da resolução e as referências à cronologia anterior. Preservar a preocupação de Batman com a privacidade de Kaneki.
+- Cap. 72 — Sexta-feira, vista de cima: parcial. Preservar a dupla personalidade de Roma, o humor com Hetare, a curiosidade sobre os visitantes e a distinção entre Palhaços e Coringa. Condensar a descrição repetitiva da observação; manter o sigilo da Baluarte.
+
+| ID | Cap. | Orientação |
+|---|---|---|
+| AUD-274 | 69 | Preservar sutileza emocional de Hide e Kaneki |
+| AUD-275 | 70 | Diferenciar Charada de Coringa |
+| AUD-276 | 70 | Preservar contribuição intelectual de Hide |
+| AUD-277 | 70–71 | Preservar parceria independente Arima–Batman |
+| AUD-278 | 70–71 | Simplificar exposição da ameaça e revisar plausibilidade narrativa |
+| AUD-279 | 71 | Preservar diálogo sobre identidade e reconhecimento de Hide |
+| AUD-280 | 71 | Harmonizar horários e referências à cronologia anterior |
+| AUD-281 | 71 | Preservar privacidade e autonomia de Kaneki |
+| AUD-282 | 72 | Preservar personalidade de Roma e humor com Hetare |
+| AUD-283 | 72 | Distinguir Palhaços de Coringa e manter sigilo da Baluarte |
+| AUD-284 | 72 | Condensar observações repetitivas sem eliminar suspense |
+
+Checkpoint: 71/114 completos (62,28%); cap. 72 parcial; próxima linha 10801. Notas subjetivas. Lacunas documentais anteriores ainda pendentes. Nenhuma alteração narrativa.
