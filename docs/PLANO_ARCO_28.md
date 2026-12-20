@@ -6,6 +6,8 @@ Arquivo: `historias/cronicas-da-baluarte/28-a-ruptura.md`. Numeração própria 
 
 Capítulos 1 a 30 aprovados pelo Lucas e incorporados à main pela PR #296 (20/12, `3756c70`). Capítulos 31 a 60 aprovados (nota 9,3) e incorporados à main pela PR #298 (20/12). Capítulos 61 a 88 aprovados (nota 9,4) e incorporados à main pela PR #299 (20/12), com a correção do parentesco do Yomo no cap. 63. **Arco encerrado oficialmente com 88 capítulos** (fechamento no 88 autorizado; os caps. 89 e 90 não existem). Continuação no Arco 29 (Tokyo Ghoul:re).
 
+**Reescrita integral em andamento (20/12, branch `claude/arco-28-reescrita`).** O Lucas aprovou replanejar o arco com o Coringa como antagonista principal e sete vilões de Batman (planejamento na #256, comentários 7883108537 e 7890387747). Caps. 1 a 30 preservados; caps. 31 a 60 reescritos no primeiro lote; caps. 61 em diante serão reescritos na mesma branch. Nada vai para a main sem o Lucas.
+
 ## Capítulos
 
 | Cap. | Título | Resumo |
@@ -40,64 +42,37 @@ Capítulos 1 a 30 aprovados pelo Lucas e incorporados à main pela PR #296 (20/1
 | 28 | Varredura | Shinohara anuncia varredura ampliada. Annette cruza com Arima ("ele não tem cheiro"). Steve, Tony e JARVIS atendem o cadastro da CCG no prédio três sem confronto. |
 | 29 | Sem a árvore | Aogiri: Naki admite ter mandado os cinco; Tatara revela a planta da Cochlea como recrutamento. Eto se interessa por Kaneki como "personagem". |
 | 30 | Cochlea | Sombra do Jin-Woo confirma o plano. Amostra: células de Rize vivas há menos de uma semana. Slayer: a guerra deles não é nossa; o Distrito 20 é. Kratos: "Melhor." |
-| 31 | A lacuna | A sombra do Jin-Woo confirma a invasão da Cochlea em duas semanas, num sábado, com os cinco de Kanou. Sem o Kaneki, a Aogiri precisa de outro trunfo. Slayer propõe o Coringa; Batman aceita com condições (sombra presa nele, Batman na superfície, volta à cela na mesma noite). |
-| 32 | A cela | O Coringa na sala de interrogatório da Infinity, com a pirâmide de cartas. Regras do Batman. "Então é uma dança." Jin-Woo: "Ele não está feliz." |
-| 33 | Kamii | Touka estuda para a Kamii com as apostilas da Yoriko; Koma ("X é cinco") e Irimi ajudam. Touka quer almoçar com a Yoriko sem fingir. |
-| 34 | Amargo | Primeira sessão voluntária: chocolate, chá, casca de laranja e cerveja escura rejeitados; café passa. "Não é o amargor." Touka se oferece para a próxima. |
-| 35 | Domingo de folga | Corrida de Amon e Annette. Amon não sabe como contar à Akira; "Papel não tem cara" (Price). Convite para a Terra Oca, aceito para depois que ele contar. |
-| 36 | O convidado | O Coringa aparece no nono andar da Aogiri descascando uma laranja. Oferece uma distração humana na superfície e entrega o vendedor de armas Shiina. Reações de Naki, Ayato, Tatara e Eto. A sombra dele se atrasa. |
-| 37 | O galpão | Ezio acha o tanque de Kanou num galpão do 24º distrito, vigiado pela Aogiri. Kaneki decide esperar ("Não tem certo." / "Tem escolha.") e pede para estar presente se ela sair do tanque. |
-| 38 | Alerta | A informação do Shiina chega à CCG; Cochlea em alerta. Hide anota tudo debaixo do colchão. Annette avisa o Slayer, que a manda ficar longe do Arima e pergunta se o vendedor se chama Shiina. |
-| 39 | A véspera | Noite reservada: aviso sobre o Coringa ("Ele é de vocês?" / "Está sob a nossa responsabilidade."). Kaneki conta à Touka que o Ayato vai descer. |
-| 40 | Aperitivo | Com aviso de conteúdo. O Coringa transmite o interrogatório do Shiina para a cidade; os onze minutos não são descritos. Reações da Aogiri. Shiina fica vivo, em choque; a tortura não revela nada novo. |
-| 41 | A plateia | Anteiku reservado assiste à transmissão (Dante pede, Slayer permite). Ghost e Shockwave distinguem fome, método e escolha. Touka vai atrás do Ayato; Kaneki liga antes para o Price e vai junto, com Ghost. |
-| 42 | Portão Sete | Visão da CCG: Amon e Annette no Portão Sete. Annette calibra a força para parecer só investigadora. Os de capa amarram os guardas; os costurados matam. Juuzou encontra as gêmeas. |
-| 43 | A dança | Batman leva o Shiina vivo ao hospital com um bilhete para a CCG. Desfaz o trem parado com trezentos passageiros, que era a isca para esvaziar as saídas. Telhado com o Coringa; o carro do Arima passa. |
-| 44 | Irmãos | No poço leste, Kaneki fecha a saída com a kagune sem ferir ninguém. Touka e Ayato conversam dois minutos; ele recusa o Anteiku e foge com o casaco dela. |
-| 45 | Corredor vazio | Arima examina as marcas da kagune e olha para o telhado. Kaneki sente o "vazio" e recua por ordem do Price. Annette admite ao Amon que obedece a alguém de fora da CCG. Saldo da Cochlea sem números exatos de mortos. |
-| 46 | SSS | A sede classifica o Coringa como SSS e recusa o caso à polícia. No hospital, o Shiina fala com dois investigadores, mas não acrescenta nada: a tortura não trouxe informação nova. Amon: "a coisa mais monstruosa que eu vi essa semana tinha cara de gente." O bilhete do Shiina intriga a força-tarefa. |
-| 47 | Os que voltaram | Aogiri depois da Cochlea: Naki com medo do telefonema do Coringa, Ayato com o casaco que cheira a café, Tatara manda ninguém ficar sozinho com ele, Eto percebe que a sombra não era dele. |
-| 48 | De volta à cela | O Coringa volta antes da meia-noite; Batman confisca o telefone. Slayer assume que deu o nome do Shiina, sem pedir desculpas; Batman estará na sala da próxima vez. O Coringa avisa sobre o Arima. |
-| 49 | Relatório | Ghost e Kaneki no telhado do prédio um. "Você abriu uma coisa que mata e usou pra fechar uma porta." Relatório de três linhas mais uma do Kaneki. |
-| 50 | Segunda-feira | O Anteiku reabre. Roma sonda o Kaneki sobre a transmissão. Hetare repete "X é cinco!". Kaneki acompanha Touka e Hinami; ela aceita que ele vá à sessão dela. |
-| 51 | Torra | Sessão da Touka: descafeinado passa, grão verde e cevada torrada não. Hipótese preliminar do Shockwave: algo que surge na torra do grão de café (três amostras, uma voluntária, não confirmada). Comprimido continua temporário; células de Rize seguem se dividindo fora de um corpo. |
-| 52 | Máscaras | Uta conserta a tira da máscara e compara o Coringa a "tudo pintado por cima de nada". Pergunta, de passagem, pela Roma. Yomo pergunta quem tranca os fundos às sextas. |
-| 53 | Uma história velha, parte um | Yoshimura conta ao Kaneki que serviu gente poderosa, amou uma humana e que ela teve uma filha. Para aí. |
-| 54 | A cliente da mesa quatro | Uma cliente de óculos grandes lê o novo livro da Takatsuki e conversa com o Kaneki. Pergunta ao Yoshimura sobre o café. Ele reconta o caixa. Fica um marcador preto com um furo. |
-| 55 | Prancheta | Akira visita o prédio três fingindo pesquisa da prefeitura; Steve oferece café. Ela vê "Koenig" no escaninho do prédio sete e põe um alfinete vermelho no mapa do pai. |
-| 56 | Coruja | A CCG reabre a pasta da Coruja; três registros antigos no vigésimo. Akira liga os alfinetes do pai à pasta. Hide passa no Anteiku e olha para o Yoshimura três vezes. |
-| 57 | Sexta-feira, vista de cima | Roma vigia a noite reservada de um telhado: humanos que não têm medo, cheiro de metal quente e ozônio. Diz aos Palhaços que o homem da televisão "não é nosso". |
-| 58 | Corte | Vergil treina precisão com folhas secas (40 tentativas). Kratos treina a parada no tempo certo. Dante assiste de pijama. |
-| 59 | O escritório do Price | Conselho: Akira, Yomo, a cliente da mesa quatro, a pasta da Coruja. "O Anteiku é nosso." A Baluarte oferece saída e abrigo; o Yoshimura e os outros escolhem. Sem nome e sem símbolo. |
-| 60 | Ordem de operação | A sede autoriza a operação no vigésimo contra a Coruja, com o Arima. Annette avisa o Slayer. Slayer visita o Yoshimura sozinho numa quinta; Roma vê a luz acesa. Gancho, sem resolver. |
-| 61 | A conversa longa | Yoshimura conta ao Slayer que os registros antigos da Coruja são dele e que a Coruja de um olho só é a filha. Pede para contar aos outros pessoalmente e que ninguém da Baluarte a mate. O Slayer oferece abrigo, sem impor. |
-| 62 | Uma história velha, parte dois | Às seis da manhã, Yoshimura conta à casa (Touka, Kaneki, Koma, Irimi, Yomo) a mulher humana, a filha deixada no 24º e as duas Corujas. Touka fica brava por ele ter escondido. O marcador preto era da filha. |
-| 63 | Pergunta de frente | Ghost pergunta de frente ao Yomo: os amigos do Uta são os Palhaços; Yomo desconfia da Roma sem prova. Yomo conta que a mãe da Touka e do Ayato (Hikari, mulher do Arata) era irmã dele: é tio dos dois. Ghost não registra isso. |
-| 64 | A rua | Amon e Annette fazem a rua e entram no Anteiku como investigadores. A senhora Tanabe defende o café. Amon nota que a Roma pegou vidro quebrado sem se cortar. |
-| 65 | O que o Amon contou | Amon conta à Akira o que viu na ponte (a quinque mostrada à menina, a menina que parou, o homem de fora que terminou), sem dizer quem nem onde. Akira passa a odiar o assassino e um pouco o pai. |
-| 66 | A coruja quer ser vista | Eto propõe ao Tatara e ao Noro entregar o "ninho" à CCG para forçar o pai a aparecer e recrutar. Ayato descobre que o alvo é o café da irmã. |
-| 67 | Três hipóteses | Terceira sessão: três temperaturas de torra passam igual; a hipótese da torra não ganha nem cai. As células de Rize se acumulam do lado da amostra de sangue do Kaneki (observação preliminar, repetindo). |
-| 68 | O galpão vazio | Kanou leva o tanque para um laboratório sob o 24º; Ezio perde o rastro, a sombra do Jin-Woo acha a porta. Kaneki questiona a escolha de esperar. O Slayer decide oferecer o endereço à CCG pela Annette. |
-| 69 | Eu sei | Hide diz ao Kaneki que sabe desde o hospital, que foi para a CCG para ficar perto, e estabelece as regras dele: não quer nomes, avisa do jeito dele. |
-| 70 | Carta sem remetente | Carta anônima com o marcador preto aponta o Anteiku como ninho da Coruja. Akira confirma pelo mapa. Amon diz só o que é verdade. Hide avisa o Yoshimura pela senhora Tanabe. |
-| 71 | O que o Amon não fez | Amon decide não avisar ninguém e não impedir a Annette de avisar. Annette passa tudo ao Slayer, que a manda oferecer uma conversa à CCG. |
-| 72 | Oferta | Annette, de rosto, oferece ao Shinohara o endereço do laboratório do Kanou em troca de uma conversa com quem decide. Shinohara reconhece a letra do bilhete do Shiina. |
-| 73 | A sede | Marude recusa a conversa ("a CCG não conversa com quem não existe no papel"), usa o endereço e põe a Annette sob observação. Operação marcada. Arima pede a Annette perto. |
-| 74 | A escolha da casa | Yoshimura decide: café fechado "para reforma", a casa no complexo, ele vai encontrar a filha longe do café. Koma, Irimi e Kaneki escolhem ir com ele; Touka fica com a Hinami. A Baluarte cobre sem nome nem símbolo. |
-| 75 | Fechado para reforma | Mudança para o prédio quatro. O Hetare só aceita a mão do Yoshimura. A Roma lê a placa e ri sozinha. |
-| 76 | Os palhaços querem ingresso | Roma conta aos Palhaços a data e que vão assistir de perto. |
-| 77 | Visita na cela | O Coringa deduz que vai haver "festa" e avisa ao Batman que a moça enfaixada quer plateia, o pai na primeira fila. |
-| 78 | A véspera da véspera | Touka e Kaneki no telhado: "Volta. É uma ordem." Amon promete ficar do lado da Annette por escolha própria. |
-| 79 | Vinte e duas horas | A CCG arromba um Anteiku vazio e limpo. A Aogiri e os Palhaços atacam o cordão; a Coruja aparece longe do café. Amon vê o Hetare na janela do complexo e se cala. |
-| 80 | Gente na rua | Amon e Annette na saída leste. Batman e a 141 tiram civis dos prédios sem uniforme nem símbolo. Ayato proíbe a Aogiri de atravessar a rua do café. |
-| 81 | A garçonete | Roma revela ao grupo do Anteiku (Yoshimura, Koma, Irimi e Kaneki) que é dos Palhaços. Deixa passar: veio assistir. Koma: "O Hetare gostava de você de verdade." |
-| 82 | Pai e filha | No telhado da fábrica, Eto conta que mandou a carta. Yoshimura vira coruja e não revida. Kaneki fecha o golpe com a kagune. "Eto." Arima chega. |
-| 83 | Achei | Eto fica entre o Arima e o pai. Tony apaga o quarteirão e a casa sai com o Yoshimura. Arima para diante do Kaneki: "Não hoje. Ela primeiro." As duas Corujas fogem feridas. |
-| 84 | O laboratório | A equipe da sede acha o laboratório do Kanou vazio de gente, a Rize viva no tanque e "Obrigado pela visita". Saldo: quatro investigadores mortos, nenhum civil morto, "voluntários não identificados". |
-| 85 | Os papéis do Kanou | Relatório do Arima livra a Annette em parte. Shinohara lê a pasta "H" de transplante de tecido Rc em humanos (semente dos Quinx). Akira decide tomar café no Anteiku como cliente. |
-| 86 | Ele disse o meu nome | Eto volta ferida: o pai veio, não revidou e disse o nome dela. Recrutamento em alta. Ayato faz da rua do café uma área fora dos alvos da Aogiri. Naki teme a ligação que não vem. |
-| 87 | Voltei | Ratchet trata o Yoshimura. Touka: "Eu mandei." Ghost consola o Koma sobre a Roma. O Slayer devolve ao Yoshimura a decisão de reabrir. |
-| 88 | Voltamos | O Anteiku reabre. A senhora Tanabe agradece o recado do Hide. Akira toma café na mesa quatro e um carro cinza vigia a rua. A Roma deixa um avental e um coração torto. Noite reservada normal; Kaneki pensa no "outro dia" do Arima. Fim do arco. |
+| 31 | A lacuna | Slayer delega o Coringa sob supervisão: sombra do Jin-Woo presa nele, Batman responsável, sobe só à noite e volta à cela antes de amanhecer. JARVIS e a 141 em prontidão para civil. Batman se opõe e aceita com condições. "A decisão é minha. O que vier dela também." |
+| 32 | A cela | O Coringa na cela; o papel: chegar perto da árvore à noite, ouvir, voltar. "Então é uma dança." |
+| 33 | Kamii | Inalterado (publicado). |
+| 34 | Amargo | Inalterado (publicado). |
+| 35 | A fenda | Terceira noite, 3h10, baía de Tóquio: a instabilidade da Fenda dos Precursores se ancora nas duas assinaturas de Gotham e abre para Arkham. Seis internos atravessam; a ligação da sombra se rompe e o Coringa foge. Fenda fechada em 4min11s. Batman: "São meus." Slayer: "A caçada é sua. A proteção é nossa." |
+| 36 | A caverna | Ghost conta ao Kaneki. Batcaverna sob o prédio seis (rampa nova, portão preto), Tony e JARVIS, Batmóvel e Batpod. Batman: "Se eu precisar de você, eu peço. Pro Price, primeiro." |
+| 37 | O convidado | O Coringa chega sozinho ao nono andar da Aogiri (Eto presente). A aposta com o Ayato: em três dias a cidade terá mais medo dele que da Aogiri; se ganhar, na noite da Cochlea a Aogiri monta um palco para atrair "um velho amigo". Informação comprada de "um homem de casaco e guarda-chuva". |
+| 38 | Sexta cedo | Folga na sexta, com a Akira olhando. Às 8h, a tela da estação: sorriso vermelho e "FALTAM DOIS DIAS". Annette: "Sei quem é." |
+| 39 | Primeiro dia | Caixa de surpresa no saguão da CCG ("Um a zero"); risada de um minuto nos rádios. Batman acha o ponto de interrogação verde: o Charada fez as invasões e assinou. |
+| 40 | Segundo dia | Slayer conta à casa sobre a fenda; Yoshimura: "Abrimos às oito." Sábado: o Coringa leva o Shiina da loja de ferragens; semáforos invadidos atrasam o Batman 14 minutos; morcego de batom na vitrine ("DOIS A ZERO"). Um homem de guarda-chuva compra o caderno de clientes do Shiina. |
+| 41 | Terceiro dia | Domingo, Anteiku aberto, Hide no balcão, Baluarte camuflada. Alerta em todos os celulares; Dante liga a TV com permissão do Slayer. Estúdio de auditório, manequins, Shiina amarrado. Programa de cinquenta perguntas. |
+| 42 | Cinquenta perguntas | Cada erro acende um ponto real no mapa. Arthur reconhece o preso da ala de baixo. Aogiri (Ayato, Naki, Tatara, Eto: "A risada é parte da atuação"). Sede: Marude e Arima ("O que está acontecendo?"). Explosão ao longe; Slayer manda o JARVIS priorizar resgate, 141 à paisana. |
+| 43 | A sopa | O Coringa lamenta a ausência do Batman: "Bom, Tóquio! Humanos, ghouls, CCG! Eu estou aqui! E Tóquio será um parque de diversões!" A sopa e a mentira sobre a família (só a reação e a risada). Explosões. Touka: "E ainda dizem que nós somos os monstros..." Hide sai. Shockwave e Ghost: escolha versus método. Batman chega ao estúdio: a sopa é de frango. |
+| 44 | A noite inteira | Resgate no terminal do décimo quarto: Kaneki e Touka mascarados, 141 à paisana, sombras invisíveis. O bombeiro que hesita um segundo diante de uma ghoul ferida e ajuda. Amon vê o Olho Único segurar uma viga. |
+| 45 | O que se aposta | Segunda: "Três dias... Ele sozinho já causa mais problemas que toda a Aogiri junta." "Eu desafiei um demônio sem saber que era um." Tatara questiona; Eto: "A gente paga." O Coringa cobra a aposta; Eto pergunta pelo homem do batom; ele não revela nada. |
+| 46 | Dois mil | Batman questiona o Slayer na caverna; o Slayer assume a delegação, sem frase de consolo, e põe a caverna, o JARVIS e as sombras à disposição. JARVIS acha uma pista da família Shiina. Kaneki e Yoshimura: "O que você vai escolher?" |
+| 47 | SSS | Classificação SSS do Coringa. 2.183 mortos, 297 ghouls entre eles. Amon põe o Olho Único no relatório "do jeito que eu vi". O bilhete do Shiina. |
+| 48 | A família | Bruce acha a família do Shiina viva em Chiba (o Coringa os afastou por telefone). Batman liga para os filhos do quarto do hospital. O Shiina conta as compras da Aogiri e aceita avisar a CCG. |
+| 49 | O galpão | Publicado 37 adaptado (quarta): o tanque do Kanou; Kaneki espera. |
+| 50 | Alerta | Publicado 38 adaptado: o próprio Shiina liga do hospital; a Cochlea entra em alerta. Caderno do Hide. Annette avisa o Slayer. |
+| 51 | A véspera | Publicado 39 adaptado: Batman sobe pelo túnel da despensa. Batman sobre Wade e Coringa: "Ele ri pra aguentar o que fizeram com ele. O Coringa ri pra ver o que ele faz com os outros." Kaneki e Touka sobre o Ayato. |
+| 52 | Portão Sete | Publicado 42 adaptado: Amon e Annette no Portão Sete; os costurados. |
+| 53 | O palco | O trem com música de circo (etiqueta verde no painel). O palco na praça da estação; um entregador ghoul amarrado e a pergunta "quem vai salvar?". Estreia do Batmóvel; Batman corta a fita na frente da quinque. "O que você quer, Coringa?" / "Que noite maravilhosa, eu podendo dançar com você de novo, morcegão!" |
+| 54 | Tóquio, prepare-se! | A dança. O Charada invade o telão e apresenta Pinguim, Duas-Caras, a silhueta do Bane e o Espantalho. O Crocodilo sai do bueiro e leva o Coringa. O carro do Arima passa ("Esse aí é interessante"). "Tóquio, prepare-se!" Batman abre a avenida. |
+| 55 | Irmãos | Publicado 44 adaptado: Touka e Ayato no poço leste; Ayato admite a aposta. |
+| 56 | Corredor vazio | Publicado 45 adaptado + Arima examina as marcas do Batmóvel: "Ele parou entre os dois." |
+| 57 | Vigilante | A cidade dá nome ao Morcego. Reunião na sede: Amon e Akira defendem os fatos; Arima viu os 312 vídeos e pede o caso para si. Morcego pintado no muro do terminal com "Obrigado". |
+| 58 | Guarda-chuva | O Pinguim propõe negócio ao Tsukiyama e vende à Aogiri só "um lado de cada vez". Sobre o Batman: "O palhaço quer que a cidade ria. O morcego quer que a cidade funcione." |
+| 59 | Torra | Publicado 51 (sem mudança de texto). |
+| 60 | Máscaras | Publicado 52 adaptado: Uta sobre a máscara do Coringa e a do "do carro preto". |
+| 61+ | Em reescrita | Os caps. 61 a 88 publicados saem desta versão e serão reescritos na mesma branch, seguindo a escaleta do planejamento integral (Bat-sinal, os vilões, Kaneki entrando na CCG como Haise Sasaki). A versão antiga continua no histórico do Git (main `9ced626`). |
 
 ## Cronologia
 
@@ -180,3 +155,15 @@ As catorze decisões abaixo foram aprovadas, com a correção do parentesco do Y
 - Saldo da operação: quatro investigadores mortos, seis da Aogiri, nenhum civil.
 - Células de Rize reagindo à amostra do Kaneki (observação preliminar).
 - Akira como cliente do Anteiku e o carro de vigilância na rua.
+
+## Reescrita integral — pendências para o Lucas (caps. 31 a 60)
+
+- Contagem de "quarenta e três dias" do Coringa no cap. 32 (tempo de cela).
+- Batcaverna sob o prédio seis, com túnel até a despensa do Anteiku ligado pelo Tony.
+- Termos da aposta (cap. 37): três dias a partir de sexta; palco na superfície na noite da Cochlea.
+- Assinatura do Charada (ponto de interrogação verde) e as charadas deixadas para o Batman.
+- Número de mortos dos dezenove ataques (2.183 no cap. 47, 297 ghouls) e as 400 e poucas pessoas tiradas vivas com ajuda da Baluarte (cap. 46).
+- Família Shiina em Chiba, na casa da irmã da esposa (cap. 48).
+- Apresentação pública do Pinguim (Oswald Cobblepot), Duas-Caras (Harvey), Crocodilo (Waylon); Bane e Espantalho só vistos.
+- Arima com o caso do vigilante (cap. 57).
+- Personagens de uma cena sem nome: balconista do Shiina, bombeiro do terminal, entregador ghoul do palco.
