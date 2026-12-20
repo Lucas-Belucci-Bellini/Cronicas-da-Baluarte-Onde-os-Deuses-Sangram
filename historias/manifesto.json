@@ -8,7 +8,7 @@
       "pasta": "historias/cronicas-da-baluarte",
       "bytes": 12438844,
       "linhas": 247718,
-      "sha256": "94213eb73479faf672a0d2cfda6acf5fcb7b49e8e3912ad93eb7afbad8a94d7d",
+      "sha256": "7a1132a8260066f487c92400890bfced938e01f7195fc34a8f2051c13563c230",
       "partes": [
         {
           "ordem": 0,
@@ -288,7 +288,7 @@
           "linha_inicial": 230622,
           "linhas": 17097,
           "bytes": 585285,
-          "sha256": "c0da6cea6b8da231cfda7fffb4a2c43a3057c22a24578a6f48369f1717eb66ee"
+          "sha256": "0d12084a9b9dfdf353a21ab8ae116f0aafbacdcbd2e7f5c2ff6b84ae446480d7"
         }
       ]
     },

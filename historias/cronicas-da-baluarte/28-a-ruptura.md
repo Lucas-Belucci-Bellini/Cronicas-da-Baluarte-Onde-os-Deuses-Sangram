@@ -14556,7 +14556,7 @@ E foi para casa sem tropeçar no meio-fio, porque não tinha ninguém olhando.
 
 ### A pizza
 
-Na quarta à noite, às onze e vinte, um entregador de pizza subiu os nove andares do prédio da Aogiri pela escada, porque o elevador estava desligado, assobiando.
+Na quinta à noite, às onze e vinte, um entregador de pizza subiu os nove andares do prédio da Aogiri pela escada, porque o elevador estava desligado, assobiando.
 
 Usava boné vermelho de uma pizzaria do décimo primeiro, jaqueta grande demais e luva branca. Carregava três caixas empilhadas. No sexto andar, dois ghouls de máscara de ferro bloquearam a escada.
 
