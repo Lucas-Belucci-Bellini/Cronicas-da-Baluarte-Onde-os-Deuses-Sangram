@@ -383,3 +383,25 @@ Checkpoint: 53/114 completos (46,49%); cap. 54 parcial; próxima linha 8251. Not
 | AUD-230 | 56 | Construir respeito de Arima por Batman a partir de evidências e resgates |
 
 Checkpoint: 55/114 completos (48,25%); cap. 56 parcial; próxima linha 8601. Notas editoriais subjetivas. Lacunas documentais anteriores pendentes. Nenhuma alteração narrativa.
+
+
+## Etapa 29 — linhas 8601–8950
+
+- Cap. 56 — Corredor vazio: 9,5/10 definitivo. Preservar encerramento discreto de Arima solicitando os vídeos.
+- Cap. 57 — Vigilante: 9,6/10. Preservar debate institucional, divergências fundamentadas entre Marude, Amon e Akira, Arima assumindo o caso e o agradecimento anônimo no muro. Ajustar referências à cronologia anterior do Coringa.
+- Cap. 58 — Guarda-chuva: 9,3/10. Preservar personalidade mercantil de Cobblepot, diálogo com Tsukiyama e independência em relação ao Coringa. Manter a autonomia de Tatara e Eto; resumir detalhes de negócios criminosos e corrigir referências à cronologia antiga.
+- Cap. 59 — Torra: parcial, 9,4/10. Preservar iniciativa de Touka, humor de Ratchet e Kaneki e investigação científica sem solução instantânea. Corrigir a afirmação inicial de que todas as amostras são café, pois uma é cevada; ou deixar explícito que a contradição é deliberada.
+
+| ID | Cap. | Orientação |
+|---|---|---|
+| AUD-231 | 56 | Preservar encerramento investigativo de Arima |
+| AUD-232 | 57 | Preservar debate institucional sem tornar a CCG incompetente |
+| AUD-233 | 57 | Manter Arima assumindo voluntariamente o caso Batman |
+| AUD-234 | 57 | Preservar agradecimento no muro e reação civil |
+| AUD-235 | 57–58 | Harmonizar referências aos acontecimentos anteriores com a nova cronologia |
+| AUD-236 | 58 | Diferenciar Cobblepot do Coringa e preservar voz de Tsukiyama |
+| AUD-237 | 58 | Preservar autonomia de Tatara e Eto, condensar detalhes comerciais criminosos |
+| AUD-238 | 59 | Preservar agência de Touka e limites da pesquisa |
+| AUD-239 | 59 | Revisar contradição café/cevada e manter humor de Ratchet |
+
+Checkpoint: 58/114 completos (50,88%); cap. 59 parcial; próxima linha 8951. Notas subjetivas; lacunas documentais anteriores pendentes. Nenhuma alteração narrativa.
