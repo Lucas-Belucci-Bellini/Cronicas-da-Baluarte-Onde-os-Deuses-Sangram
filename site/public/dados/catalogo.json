@@ -4,9 +4,9 @@
       "id": "cronicas-da-baluarte",
       "titulo": "Crônicas da Baluarte: Onde os Deuses Sangram",
       "original": "originais/Crônicas de Baluarte_ Onde os Deuses Sangram.md.md",
-      "bytes": 12002770,
-      "linhas": 235426,
-      "sha256": "bfb98c4cab54fb1b8bdb14a19ac647f166f698efa5072c84f68be0f253224c30",
+      "bytes": 12124907,
+      "linhas": 239266,
+      "sha256": "1379e811d6d763d444319d2612d579b9e0d6109e6ffeda5a5ca2cfc72d31b5e6",
       "partes": [
         {
           "arquivo": "01-a-chegada-do-caos.md",
@@ -9272,10 +9272,10 @@
         {
           "arquivo": "28-a-ruptura.md",
           "titulo": "A Ruptura",
-          "bytes": 149211,
-          "linhas": 4805,
+          "bytes": 271348,
+          "linhas": 8645,
           "linha_inicial": 230622,
-          "sha256": "eab4a13264cdc44c9b03a139ee556b084a91e3ad99283f1f9f57f961cc1eec05",
+          "sha256": "6c76e70847cb591f7c10cd867a02a09eebb9a92e0902807fdd5fb57c425cef0e",
           "extra": false,
           "capitulos": [
             {
@@ -9456,6 +9456,186 @@
               "t": "Capítulo 30 — Cochlea",
               "n": "30",
               "p": 980,
+              "x": false
+            },
+            {
+              "t": "Capítulo 31 — A lacuna",
+              "n": "31",
+              "p": 739,
+              "x": false
+            },
+            {
+              "t": "Capítulo 32 — A cela",
+              "n": "32",
+              "p": 768,
+              "x": false
+            },
+            {
+              "t": "Capítulo 33 — Kamii",
+              "n": "33",
+              "p": 714,
+              "x": false
+            },
+            {
+              "t": "Capítulo 34 — Amargo",
+              "n": "34",
+              "p": 696,
+              "x": false
+            },
+            {
+              "t": "Capítulo 35 — Domingo de folga",
+              "n": "35",
+              "p": 637,
+              "x": false
+            },
+            {
+              "t": "Capítulo 36 — O convidado",
+              "n": "36",
+              "p": 810,
+              "x": false
+            },
+            {
+              "t": "Capítulo 37 — O galpão",
+              "n": "37",
+              "p": 615,
+              "x": false
+            },
+            {
+              "t": "Capítulo 38 — Alerta",
+              "n": "38",
+              "p": 576,
+              "x": false
+            },
+            {
+              "t": "Capítulo 39 — A véspera",
+              "n": "39",
+              "p": 691,
+              "x": false
+            },
+            {
+              "t": "Capítulo 40 — Aperitivo",
+              "n": "40",
+              "p": 970,
+              "x": false
+            },
+            {
+              "t": "Capítulo 41 — A plateia",
+              "n": "41",
+              "p": 905,
+              "x": false
+            },
+            {
+              "t": "Capítulo 42 — Portão Sete",
+              "n": "42",
+              "p": 845,
+              "x": false
+            },
+            {
+              "t": "Capítulo 43 — A dança",
+              "n": "43",
+              "p": 779,
+              "x": false
+            },
+            {
+              "t": "Capítulo 44 — Irmãos",
+              "n": "44",
+              "p": 761,
+              "x": false
+            },
+            {
+              "t": "Capítulo 45 — Corredor vazio",
+              "n": "45",
+              "p": 713,
+              "x": false
+            },
+            {
+              "t": "Capítulo 46 — SSS",
+              "n": "46",
+              "p": 653,
+              "x": false
+            },
+            {
+              "t": "Capítulo 47 — Os que voltaram",
+              "n": "47",
+              "p": 653,
+              "x": false
+            },
+            {
+              "t": "Capítulo 48 — De volta à cela",
+              "n": "48",
+              "p": 659,
+              "x": false
+            },
+            {
+              "t": "Capítulo 49 — Relatório",
+              "n": "49",
+              "p": 589,
+              "x": false
+            },
+            {
+              "t": "Capítulo 50 — Segunda-feira",
+              "n": "50",
+              "p": 629,
+              "x": false
+            },
+            {
+              "t": "Capítulo 51 — Torra",
+              "n": "51",
+              "p": 683,
+              "x": false
+            },
+            {
+              "t": "Capítulo 52 — Máscaras",
+              "n": "52",
+              "p": 618,
+              "x": false
+            },
+            {
+              "t": "Capítulo 53 — Uma história velha, parte um",
+              "n": "53",
+              "p": 716,
+              "x": false
+            },
+            {
+              "t": "Capítulo 54 — A cliente da mesa quatro",
+              "n": "54",
+              "p": 625,
+              "x": false
+            },
+            {
+              "t": "Capítulo 55 — Prancheta",
+              "n": "55",
+              "p": 609,
+              "x": false
+            },
+            {
+              "t": "Capítulo 56 — Coruja",
+              "n": "56",
+              "p": 598,
+              "x": false
+            },
+            {
+              "t": "Capítulo 57 — Sexta-feira, vista de cima",
+              "n": "57",
+              "p": 690,
+              "x": false
+            },
+            {
+              "t": "Capítulo 58 — Corte",
+              "n": "58",
+              "p": 633,
+              "x": false
+            },
+            {
+              "t": "Capítulo 59 — O escritório do Price",
+              "n": "59",
+              "p": 695,
+              "x": false
+            },
+            {
+              "t": "Capítulo 60 — Ordem de operação",
+              "n": "60",
+              "p": 769,
               "x": false
             }
           ]
@@ -10772,14 +10952,14 @@
     }
   ],
   "verificacao": {
-    "quando": "2026-12-20T03:35:40.352Z",
+    "quando": "2026-12-20T04:27:46.407Z",
     "por": "site/scripts/preparar.ts",
     "historias": [
       {
         "id": "cronicas-da-baluarte",
         "ok": true,
-        "bytes": 12002770,
-        "sha256": "bfb98c4cab54fb1b8bdb14a19ac647f166f698efa5072c84f68be0f253224c30",
+        "bytes": 12124907,
+        "sha256": "1379e811d6d763d444319d2612d579b9e0d6109e6ffeda5a5ca2cfc72d31b5e6",
         "partes": 28
       },
       {
