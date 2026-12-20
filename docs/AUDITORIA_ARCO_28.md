@@ -261,3 +261,24 @@ Checkpoint: 36/114 completos (31,58%); capítulo 37 parcial; próxima linha 5651
 | AUD-169 | 40 | Preservar autonomia de Yoshimura e humanidade de Batman | Alta |
 
 Checkpoint: 39/114 completos (34,21%); capítulo 40 parcial; próxima linha 6151. Notas subjetivas de adequação editorial. Nenhuma alteração narrativa. Consolidação AUD-117–142 ainda pendente.
+
+
+## Etapa 22 — linhas 6151–6500
+
+- Cap. 40 — Segundo dia — 7,0/10 de adequação. Preservar a introdução independente do Pinguim e a caracterização investigativa de Batman. Corrigir a premissa de autorização de Slayer e a cronologia anterior à descoberta pública.
+- Cap. 41 — Terceiro dia — 7,5/10. Preservar o cotidiano do Anteiku, Hide e a presença de clientes comuns. Reestruturar a abertura para a nova cronologia da Cochlea; conferir elenco e presença de Batman. Tratar o sofrimento de Shiina com sobriedade, sem prolongar a exposição da crueldade.
+- Cap. 42 — Cinquenta perguntas — 7,0/10. Preservar o reconhecimento de Arthur, as reações distintas de Naki, Tatara e Eto, a preocupação de Kaneki e a prioridade de socorro da Baluarte. Corrigir conhecimento prévio do Coringa e preservar a competência institucional da CCG, sem transformar Arima em espectador passivo. Reduzir repetições e detalhes técnicos da violência, privilegiando consequências humanas.
+- Cap. 43 — A sopa (parcial). Avaliação pendente; conferir continuidade emocional e evitar repetição da exposição do sofrimento.
+
+| ID | Cap. | Orientação | Prioridade |
+|---|---|---|---|
+| AUD-170 | 40 | Preservar introdução independente do Pinguim | Alta |
+| AUD-171 | 41 | Reestruturar cronologia e conferir elenco do Anteiku | Crítica |
+| AUD-172 | 41 | Preservar cotidiano e perspectiva dos clientes | Alta |
+| AUD-173 | 42 | Corrigir conhecimento prévio do Coringa | Crítica |
+| AUD-174 | 42 | Preservar autonomia e reações distintas da Aogiri | Alta |
+| AUD-175 | 42 | Preservar competência da CCG e caracterização de Arima | Alta |
+| AUD-176 | 42 | Priorizar consequências humanas e socorro | Alta |
+| AUD-177 | 41–43 | Reduzir repetição e exposição prolongada da crueldade | Alta |
+
+Checkpoint: 42/114 completos (36,84%); capítulo 43 parcial; próxima linha 6501. Notas subjetivas de adequação ao novo planejamento. Consolidação AUD-117–142 ainda pendente. Nenhuma alteração narrativa.
