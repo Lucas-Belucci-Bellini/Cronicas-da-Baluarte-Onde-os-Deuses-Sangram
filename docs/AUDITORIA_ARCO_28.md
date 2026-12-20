@@ -467,3 +467,25 @@ Checkpoint: 62/114 completos (54,39%); cap. 63 parcial; próxima linha 9651. Not
 | AUD-264 | 66 | Preservar abertura íntima de Yoshimura e Kaneki |
 
 Checkpoint: 65/114 completos (57,02%); cap. 66 parcial; próxima linha 10001. Notas editoriais subjetivas. Lacunas documentais anteriores ainda pendentes. Nenhuma alteração narrativa.
+
+
+## Etapa 33 — linhas 10001–10400
+
+- Cap. 66 — Uma história velha, parte um: 9,8/10. Preservar a revelação gradual do passado de Yoshimura, o chá oferecido pela mulher humana e o encerramento silencioso. Evitar explicações morais adicionais; o diálogo já transmite a transformação do personagem.
+- Cap. 67 — A cliente da mesa quatro: 9,8/10. Preservar a conversa literária de Kaneki com a cliente, a sutileza da provável identidade de Eto, a observação de Touka, a interação discreta com Roma e a reação contida de Yoshimura. Conferir a referência temporal de duas semanas após Cochlea na nova cronologia.
+- Cap. 68 — Prancheta: 9,6/10. Preservar a iniciativa investigativa de Akira, a caracterização de Steve e a descoberta da ligação residencial de Annette com o complexo. Manter a tensão entre confiança e omissão de Amon, sem revelar a identidade da Baluarte à CCG. Ajustar referências aos acontecimentos públicos conforme a nova cronologia.
+- Cap. 69 — Coruja: parcial. Preservar a investigação paralela da CCG sobre a Coruja, a conexão com o mapa de Mado e a reação discreta de Hide. A crise dos sete não deve apagar a competência da instituição nem a trama original dos ghouls.
+
+| ID | Cap. | Orientação |
+|---|---|---|
+| AUD-265 | 66 | Preservar revelação gradual e intimidade de Yoshimura |
+| AUD-266 | 66 | Evitar moralismo redundante |
+| AUD-267 | 67 | Preservar diálogo literário e identidade sugerida da cliente |
+| AUD-268 | 67 | Preservar sutileza de Roma, Touka e Yoshimura |
+| AUD-269 | 67–68 | Harmonizar referências temporais e acontecimentos públicos |
+| AUD-270 | 68 | Preservar competência de Akira e caracterização de Steve |
+| AUD-271 | 68 | Manter tensão Amon–Akira e sigilo da Baluarte |
+| AUD-272 | 69 | Preservar investigação da Coruja paralela à crise dos sete |
+| AUD-273 | 69 | Preservar continuidade do mapa de Mado e iniciativa de Hide |
+
+Checkpoint: 68/114 completos (59,65%); cap. 69 parcial; próxima linha 10401. Notas editoriais subjetivas; lacunas documentais anteriores ainda pendentes. Nenhuma alteração narrativa.
