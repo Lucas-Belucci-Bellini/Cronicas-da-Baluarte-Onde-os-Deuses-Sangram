@@ -1,5 +1,13 @@
 # Handoff editorial — Arco 28
 
+## Coordenação após a etapa 49
+
+Branch `codex/arco-28-auditoria-e-coordenacao`, derivada de `docs/auditoria-arco-28` em `d12f23e`. [Reserva de trabalho na #256](https://github.com/Lucas-Belucci-Bellini/Cronicas-da-Baluarte-Onde-os-Deuses-Sangram/issues/256#issuecomment-7894929114). Codex cuida da análise e da conferência. Claude redige em branch separada. A base narrativa é a #305. A nova rodada ainda depende de avaliação de Lucas.
+
+**Etapa documental 1.** [Registro de 424 posições](arco-28/REGISTRO_AUD.md) conferido. Recuperados 136–142. Dos 93 sem texto individual, 21 têm cobertura coletiva. Para completar a transcrição é necessário localizar os enunciados originais da conversa anterior. Isso não impede tratar os trechos por nova leitura. O inventário de ausências mais abaixo é histórico.
+
+## Documento de partida preservado
+
 ## Estado de retomada (20/12/2026)
 Leitura de 114/114 capítulos concluída. Auditoria em docs/AUDITORIA_ARCO_28.md nesta branch. Commit de conclusão 46f60322f37f318f5f71b2e81f587eedb60cf4c2. Referência narrativa: PR #305, merge f8acaef65594f4696080d407512476dbe3ca4aab; conferir main antes de editar. Nenhuma reescrita ou merge realizado por esta auditoria.
 

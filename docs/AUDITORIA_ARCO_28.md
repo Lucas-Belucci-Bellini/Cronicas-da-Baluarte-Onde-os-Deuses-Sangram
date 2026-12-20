@@ -813,3 +813,7 @@ Checkpoint: 110/114 completos (96,49%); 111 parcial; próxima linha 16401. Nenhu
 
 ### Resultado da leitura
 114/114 capítulos da versão de referência (blob d29ba03206b6b2f76a64871b98dd91b2563ad049), 100%. Último identificador AUD-424; a numeração não equivale a uma contagem verificada de registros únicos no arquivo. Ainda falta conferir lacunas de documentação histórica e consolidar matriz de reescrita. Nenhuma alteração narrativa ou merge. Não iniciar arco 29 antes da aprovação. Priorizar fuga não autorizada, cronologia da Cochlea, protagonismo independente dos antagonistas, competência da CCG e acordo voluntário final. Não impor teto de capítulos.
+
+## Conferência após a etapa 49
+
+O [índice de proveniência](arco-28/REGISTRO_AUD.md) reconcilia a numeração até 424 com as fontes. Há 324 enunciados individuais nestas etapas e sete recuperados na [#256](https://github.com/Lucas-Belucci-Bellini/Cronicas-da-Baluarte-Onde-os-Deuses-Sangram/issues/256#issuecomment-7894397946). Outros 21 têm apenas síntese coletiva e 72 seguem sem enunciado localizado. As análises REC da matriz são novas. A contagem e as avaliações históricas acima permanecem como estavam. Consultar o [handoff](HANDOFF_ARCO_28.md) antes de iniciar uma nova rodada.
