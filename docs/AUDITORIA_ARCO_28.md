@@ -446,3 +446,24 @@ Checkpoint: 60/114 completos (52,63%); cap. 61 parcial; próxima linha 9301. Not
 | AUD-256 | 63 | Conferir continuidade da mulher hospitalizada e cronologia da Cochlea |
 
 Checkpoint: 62/114 completos (54,39%); cap. 63 parcial; próxima linha 9651. Notas subjetivas de adequação editorial. Lacunas documentais anteriores ainda pendentes. Nenhuma alteração narrativa.
+
+
+## Etapa 32 — linhas 9651–10000
+
+- Cap. 63 — Metade: 9,8/10 definitivo. Preservar a iniciativa de Kaneki de acolher famílias enlutadas às terças no Anteiku, com apoio de Yomo e Yoshimura. É uma ponte orgânica para o acordo do arco 29.
+- Cap. 64 — O projetor: 9,7/10. Preservar a criação do Bat-sinal por Arima, a pressão pública sobre a CCG e a participação espontânea de Hide. Mostrar também respostas institucionais competentes e a crescente dedicação de investigadores aos criminosos de Gotham.
+- Cap. 65 — Você me chamou?: 9,8/10. Preservar o diálogo conciso, a independência de Batman, a troca voluntária de informações e a resposta final de Hide a Kaneki. Acrescentar a interrupção da conversa por uma emergência distante, conforme planejamento mais recente, privilegiando a proteção dos civis e a reação institucional. Manter o sinal aceso. Conferir cronologia e direção geográfica da luz.
+- Cap. 66 — Uma história velha, parte um: parcial. Preservar a abertura íntima entre Yoshimura e Kaneki, sem antecipar avaliação do restante.
+
+| ID | Cap. | Orientação |
+|---|---|---|
+| AUD-257 | 63 | Preservar iniciativa voluntária de Kaneki e acolhimento às terças |
+| AUD-258 | 64 | Preservar autoria do Bat-sinal por Arima e participação de Hide |
+| AUD-259 | 64 | Equilibrar pressão pública com competência e adaptação da CCG |
+| AUD-260 | 65 | Preservar independência e respeito mútuo entre Batman e Arima |
+| AUD-261 | 65 | Incorporar emergência distante conforme planejamento atualizado, com foco no socorro |
+| AUD-262 | 65 | Preservar sinal aceso e diálogo final de Hide |
+| AUD-263 | 64–65 | Conferir cronologia e coerência geográfica |
+| AUD-264 | 66 | Preservar abertura íntima de Yoshimura e Kaneki |
+
+Checkpoint: 65/114 completos (57,02%); cap. 66 parcial; próxima linha 10001. Notas editoriais subjetivas. Lacunas documentais anteriores ainda pendentes. Nenhuma alteração narrativa.
