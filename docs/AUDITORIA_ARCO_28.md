@@ -621,3 +621,24 @@ Checkpoint: 83/114 capítulos completos (72,81%); capítulo 84 parcial; próxima
 - AUD-341: preservar a independência do Batman, a proteção dos civis pela Baluarte e a competência de Arima; conferir continuidade do sigilo e da recuperação.
 
 Checkpoint: 86/114 capítulos completos (75,44%); capítulo 87 parcial; próxima linha 13201. Notas editoriais subjetivas. Nenhuma alteração narrativa.
+
+## Etapa 41 — linhas 13201–13600
+
+| Capítulo | Nota | Decisão |
+|---|---|---|
+| 87 — O morcego caído | 9,8 | Preservar desfecho; corrigir responsabilidade pela fuga |
+| 88 — Três hipóteses | 9,5 | Preservar com ajustes de consistência |
+| 89 — O galpão vazio | 9,3 | Preservar com ajustes de continuidade |
+| 90 — Eu sei | — | Leitura parcial |
+
+- AUD-342: preservar Arima e Hide restaurando o Bat-sinal e mantendo-o aceso mesmo sem resposta; destaque simbólico do arco.
+- AUD-343: preservar diálogo Batman/Kaneki sobre responsabilidade coletiva e continuidade da máscara.
+- AUD-344: preservar incerteza científica de Shockwave, consentimento dos voluntários e autoridade de Ryoko sobre Hinami.
+- AUD-345: corrigir inconsistência entre dois copinhos por pessoa, três amostras e controle; não confundir ausência de efeito observável com prova conclusiva.
+- AUD-346: preservar limites do comprimido e compromisso de informar Kaneki sobre as culturas.
+- AUD-347: preservar falibilidade de Ezio e autonomia de Kaneki; não transformar a decisão anterior de esperar em erro moral.
+- AUD-348: preservar apoio de Touka e distinguir autonomia de Kaneki da autonomia de Rize.
+- AUD-349: manter Batman independente na interlocução com CCG, conferir recuperação física e evitar exposição da Baluarte e Annette.
+- AUD-350: preservar iniciativa de Hide e acomodação alimentar na abertura do capítulo 90.
+
+Checkpoint: 89/114 capítulos completos (78,07%); capítulo 90 parcial; próxima linha 13601. Notas subjetivas; nenhuma alteração narrativa.
