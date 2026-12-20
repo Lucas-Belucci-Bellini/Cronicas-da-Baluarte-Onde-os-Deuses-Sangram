@@ -110,4 +110,40 @@ Anteiku intacto; Kaneki com memórias e amizade com Hide; Yoshimura vivo e mante
 - Sargento Mara (cap 32): veio da primeira versão do arco; identidade não definida (a Mara do arco 26 é outra).
 - Os pendentes anteriores continuam: Tanner (criado sem fonte anterior), compra dos 50 prédios, aluguel dos membros, momento do Rei do Cataclismo, idade e histórico do Milo, alcance das revelações.
 
+## Caps 61–85
+Escritos na branch `claude/arco-27-caps-61-85` (autorização do autor de 20/12). Encerram o Arco I.
+
+61 Rumores de Aogiri · 62 Ayato · 63 A perspectiva de Yoshimura · 64 O nome Yamori · 65 Escolhas de Kaneki · 66 A cidade em tensão · 67 Amon e Annette · 68 O desaparecimento · 69 A ausência · 70 O limite da força · 71 A crise interior · 72 A lembrança de Rize · 73 O direito de existir · 74 Uma decisão própria · 75 Cabelos brancos · 76 O reencontro · 77 Ghost · 78 Soap · 79 O cuidado · 80 De volta ao café · 81 O que mudou · 82 O próximo passo · 83 Pesquisa em andamento · 84 A casa permanece · 85 Entre humanos e monstros.
+
+## Cronologia dos caps 61–85
+- 61–67: semanas de tensão. Aogiri recruta no 11º; Ayato procura a Touka; Yoshimura visita o escritório; nome do Yamori; treino do Kaneki com o Ghost às 6h (pátio do prédio 11); ataque da Aogiri ao escritório da CCG do 11º; Amon e Annette entram na força-tarefa conjunta.
+- 68: quinta à noite. Bilhete com o prendedor da Touka; Kaneki vai sozinho à galeria da ponte às 23h, deixa bilhete e telefone; Yamori leva o Kaneki. Rastro com sangue espalhado de propósito.
+- 69–70: busca de 48 h; a CCG acha o complexo (7 blocos, norte do 11º) no dia 5 e marca a operação para 3 dias depois, às 5h. Plano: o grupo do Anteiku resgata; a Baluarte segura saídas e prisioneiros e mantém a CCG longe.
+- 71–74: cativeiro (sem detalhe gráfico), oito dias no total. Dia 5: alucinação da Rize. Dia 7: ameaça à Hinami.
+- 75–77: dia 8, 5h. Cabelo branco; Yamori morre no confronto com o Kaneki; Ayato contido sem morte e mandado embora; porta do pátio (Amon dá um passo para o lado); 6h10 Ghost entrega o casaco. 23 presos soltos no bloco 6 (14 humanos, 9 ghouls).
+- 78–79: hospital da Baluarte. 80: segunda-feira, volta ao Anteiku. 81: Hide. 82: dia seguinte à operação, relatório do Amon. 83: terceira formulação. 84: sexta. 85: terça.
+
+## Decisões aplicadas nos caps 61–85
+- Kaneki mantém todas as memórias, volta ao Anteiku e recusa a Aogiri (bilhete do Ayato no cap 85, entregue ao Price como prometido).
+- Yamori morre no confronto com o Kaneki (cap 76), sem descrição gráfica. A CCG registra "confronto com outro ghoul".
+- Hide, Yoshimura, Hinami e Ryoko vivos. Anteiku intacto e funcionando o tempo todo.
+- Amon e Annette: parceria e confiança, sem romance. Os dois omitem do relatório o passo para o lado; combinam contar um ao outro "quando souber". Catraca Rc continua verde para a Annette.
+- Cap 83: terceira formulação reproduzível (nove sessões, três por voluntário, nenhuma falha), início previsível, fim gradual. Continua temporária, não é cura; primeira porta (células Rc) intocada; kagune, olhos e regeneração conferidos pelo Ratchet. Duração, frequência e composição não fixadas.
+- Cabelo e unhas do Kaneki sem explicação (Ratchet e Shockwave dizem que não sabem).
+- Superior da Aogiri aparece só como "figura enfaixada", sem nome. Yoshimura continua sem dizer quem conhece na Aogiri ("na hora").
+- Gancho do Arco II: Kaneki pede treinamento de verdade (Ghost, Kratos, Soap; Slayer: "Começa amanhã"); CCG com reclassificação pendente do Olho Único e pasta aberta sobre o "grupo sem insígnia"; Aogiri recuada para o oeste do 11º.
+
+## Estado ao fim do cap 85
+Kaneki de cabelo branco, com memórias, morando e trabalhando no Anteiku, treinando com a Baluarte; Touka treina junto. Hinami (13) e Ryoko no apartamento do pátio; aulas de sexta continuam. Amon e Annette na força-tarefa contra a Aogiri, no 20º. Pesquisa do Shockwave na etapa "entender por quê". Nada de √A, Quinx, Dragão ou Marvel antecipado.
+
+## Pendentes de aprovação do autor (caps 61–85)
+- Como o Kaneki é levado (cap 68): bilhete falso com o prendedor da Touka, ele vai sozinho e não liga para o Price; sangue de nove ghouls espalhado para despistar. A #255 deixava a justificativa em aberto.
+- Estrutura da operação (caps 70–77): a CCG acha o complexo; a Baluarte segura saídas e solta 23 presos; o grupo do Anteiku (com Nishiki, mandado pela Kimi) faz o resgate.
+- Cena da porta do pátio (cap 76) e a omissão no relatório do Amon (cap 82).
+- Aparência do Yamori (grande, cabelo claro, terno branco, máscara de hóquei) e o investigador de classe especial de cabelo grisalho sem nome.
+- Ayato sabe do comprimido (cap 62): implica vazamento de informação, sem fonte definida.
+- Máscara reserva dada pelo Uta (cap 76); segunda folha da Hinami com "Volta" (cap 79); kanji 家 escolhido por ela (cap 84).
+- Kaneki se alimenta do Yamori só de forma implícita (cap 75).
+- Agenda de treino do cap 85 (Ghost às 6h, 22h e sábados; Kratos aos domingos; Soap às quartas).
+
 > Este arquivo substitui o plano anterior (issue #227, versão de 14 caps) e o antigo PLANO_ARCO_27_INICIO_1_20.md.
