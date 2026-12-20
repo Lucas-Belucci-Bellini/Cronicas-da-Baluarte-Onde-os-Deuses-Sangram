@@ -320,3 +320,25 @@ Cap. 44: 9,7, preservar bombeiros e diálogo Batman/Kaneki. Cap. 45: 8,2, reestr
 | AUD-204 | 49 | Rever dependência da cronologia anterior | Crítica |
 
 Checkpoint: 48/114 completos (42,11%); cap. 49 parcial; próxima linha 7551. Notas subjetivas. Lacunas documentais anteriores AUD-117–142 e AUD-178–186 ainda precisam de reconciliação; demais lacunas históricas também devem ser verificadas. Nenhuma alteração narrativa.
+
+
+## Etapa 26 — linhas 7551–7900
+
+- Cap. 49 — O galpão: 9,6/10. Preservar a escolha de Kaneki, a resposta concisa de Price e o respeito silencioso de Batman. Ajustar referências à cronologia anterior.
+- Cap. 50 — Alerta: 8,5/10. Preservar a competência investigativa de Shinohara, a discrição de Hide e a relação familiar Annette/Slayer. Reestruturar referências temporais incompatíveis com a estreia pública do Coringa no dia da crise de Cochlea.
+- Cap. 51 — A véspera: 9,1/10. Preservar humor de Wade e Koma, distinção de personalidade entre Wade e Coringa, preocupação de Touka com Ayato e apoio de Kaneki. Adaptar ou realocar diálogos que pressupõem conhecimento público anterior do Coringa. Manter privacidade das formas originais e identidade de Batman.
+- Cap. 52 — Portão Sete: parcial, sem nota definitiva. Revisar cronologia; preservar perspectiva de Amon e Annette e consequências humanas, sem ampliar detalhes operacionais.
+
+| ID | Cap. | Orientação |
+|---|---|---|
+| AUD-205 | 49 | Preservar escolha autônoma de Kaneki e concisão de Price |
+| AUD-206 | 49 | Preservar respeito silencioso de Batman |
+| AUD-207 | 50 | Preservar competência investigativa da CCG |
+| AUD-208 | 50 | Preservar discrição de Hide e vínculo Annette/Slayer |
+| AUD-209 | 50–52 | Corrigir incompatibilidade com estreia pública no dia de Cochlea |
+| AUD-210 | 51 | Preservar humor cotidiano e contraste Wade/Coringa |
+| AUD-211 | 51 | Preservar preocupação de Touka com Ayato e apoio de Kaneki |
+| AUD-212 | 51 | Manter sigilo da identidade de Batman e formas originais |
+| AUD-213 | 52 | Priorizar perspectiva dos personagens e consequências humanas |
+
+Checkpoint: 51/114 completos (44,74%); cap. 52 parcial; próxima linha 7901. Notas editoriais subjetivas. Lacunas documentais anteriores permanecem pendentes. Nenhuma alteração narrativa.
