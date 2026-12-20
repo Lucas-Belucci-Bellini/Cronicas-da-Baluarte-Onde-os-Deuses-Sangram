@@ -405,3 +405,24 @@ Checkpoint: 55/114 completos (48,25%); cap. 56 parcial; próxima linha 8601. Not
 | AUD-239 | 59 | Revisar contradição café/cevada e manter humor de Ratchet |
 
 Checkpoint: 58/114 completos (50,88%); cap. 59 parcial; próxima linha 8951. Notas subjetivas; lacunas documentais anteriores pendentes. Nenhuma alteração narrativa.
+
+
+## Etapa 30 — linhas 8951–9300
+
+- Cap. 59 — Torra: 9,5/10 definitivo. Preservar hipótese preliminar, limites do comprimido e promessa de informar Kaneki sobre as culturas celulares.
+- Cap. 60 — Máscaras: 9,6/10. Preservar Uta, Yomo, contraste simbólico entre Batman e Coringa e suspeitas discretas sobre Roma. Revisar referências à cronologia antiga e a concordância em "O Irimi-san".
+- Cap. 61 — Os nomes: parcial, 9,4/10. Preservar memorial, solidariedade entre humanos e ghouls, participação do Anteiku e Hide. Reescrever a admissão de Slayer de ter deliberadamente autorizado o Coringa: na nova continuidade, sua responsabilidade decorre da custódia e da resposta à fuga, não de uma negociação autorizada. Verificar condições de Batman após leitura do restante.
+
+| ID | Cap. | Orientação |
+|---|---|---|
+| AUD-240 | 59 | Preservar incerteza científica e limites do comprimido |
+| AUD-241 | 59 | Manter Kaneki informado sobre pesquisa que o afeta |
+| AUD-242 | 60 | Preservar voz de Uta e simbolismo das máscaras |
+| AUD-243 | 60 | Manter suspeitas graduais sobre Roma e autonomia de Yomo |
+| AUD-244 | 60 | Corrigir cronologia e concordância referente a Irimi |
+| AUD-245 | 61 | Preservar memorial e solidariedade sem distinção de espécie |
+| AUD-246 | 61 | Preservar participação civil do Anteiku e perspectiva de Hide |
+| AUD-247 | 61 | Harmonizar responsabilidade de Slayer com fuga não autorizada |
+| AUD-248 | 61 | Revisar referências temporais e condições de Batman após leitura integral |
+
+Checkpoint: 60/114 completos (52,63%); cap. 61 parcial; próxima linha 9301. Notas editoriais subjetivas; lacunas documentais anteriores pendentes. Nenhuma alteração narrativa.
