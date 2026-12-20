@@ -191,3 +191,14 @@ Checkpoint: 17/114 completos; capítulo 18 parcial; próxima linha 3001. Notas e
 | AUD-116 | 22 | Preservar Hetare, Hinami e humor cotidiano | Alta |
 
 Checkpoint: 21/114 completos; capítulo 22 parcial; próxima linha 3651. Notas editoriais subjetivas. Nenhuma alteração narrativa.
+
+
+## Etapa 18 — linhas 4901–5150
+
+- AUD-143 (crítica): cap. 31, eliminar acordo de emprego do Coringa e consentimento de Batman; manter sua oposição moral e a autonomia de Kaneki.
+- AUD-144 (alta): preservar a advertência de Ghost sobre o Coringa, reposicionando-a após a descoberta pública.
+- AUD-145 (crítica): cap. 32, substituir a proposta de trabalho por uma cena de custódia anterior à ruptura dimensional, sem revelar antecipadamente o desaparecimento aos protagonistas.
+- AUD-146 (alta): preservar a pirâmide de cartas, o contraste Batman/Coringa e a economia verbal de Jin-Woo, sem manter a negociação obsoleta.
+- AUD-147 (alta): cap. 33, preservar os estudos de Touka para Kamii, Yoriko e a aproximação espontânea com Kaneki; não acelerar o romance.
+
+Notas editoriais: cap. 31 — 5,5/10; cap. 32 — 6,0/10 (boa caracterização, premissa incompatível); cap. 33 — 9,5 provisória. 32/114 completos (28,07%). Próxima linha: 5151. Sem alterações narrativas.
