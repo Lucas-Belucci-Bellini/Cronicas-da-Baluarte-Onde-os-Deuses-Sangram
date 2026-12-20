@@ -1,7 +1,7 @@
 # Arco 27 — Entre Humanos e Monstros (Saga Tokyo Ghoul, Arco I) — plano do arco
 
 Fontes: issue #255 (roteiro do arco), #254 (mestre), #260/#261 (frota e helipontos), #290 (identidade da Baluarte) e #291 (revisão dos caps 1–30 e decisões autorais).
-Lucas escolheu (19/12) reescrever do 1 ao 30, substituindo a versão inicial de 14 caps (18/12, baseada na #227). Os caps 1–30 estão escritos; os caps 31–60 só começam com autorização do Lucas.
+Lucas escolheu (19/12) reescrever do 1 ao 30, substituindo a versão inicial de 14 caps (18/12, baseada na #227). Os caps 1–30 foram para a main na PR #289 (merge 9a1b3d4). Os caps 31–60 foram escritos em 19/12 com autorização do Lucas, na branch claude/arco-27-caps-31-60. Os caps 61–85 só começam com nova autorização.
 
 ## Decisões em vigor
 - 50 prédios e 600 apartamentos no Distrito 20, comprados antes da travessia, de uma incorporadora falida. 388 com inquilinos (contratos mantidos), 212 vagos. Dupla finalidade: moradia por cima; alojamentos, depósitos, oficinas e enfermaria nos vagos; seis helipontos.
@@ -13,7 +13,7 @@ Lucas escolheu (19/12) reescrever do 1 ao 30, substituindo a versão inicial de 
 - Camuflagem: projetor de luz na luva sobre a manopla (cap 6). É só visual: não muda peso, cheiro nem temperatura, e não traduz nada. O japonês da 141 foi aprendido nos meses de Kuoh; leitura de textos difíceis passa pelo JARVIS (câmera do telefone).
 - Aluguel dos integrantes: não decidido. Ninguém cobra nem fixa valor até o Lucas aprovar (cap 3: "ainda não decidido").
 - Cap 7: Rokuro Enmado e Benio Adashino (PAPA, casados) chegam ao Anteiku antes da 141; depois que os clientes saem, os seis (Price, Ghost, Soap, Gaz, Rokuro, Benio) desligam a camuflagem e se apresentam. Sem demonstração de poderes; o Rei do Cataclismo não aparece.
-- Caps 26–28: segunda conversa, institucional e parcial (origem de outros mundos, tamanho por alto, intenção, família). Autoridade do Price dada pelo Slayer no cap 26: pode dizer de onde vieram, o tamanho por alto, o que querem e o que a Baluarte é para quem é dela; se perguntarem o que acontece se contarem, dizer a verdade; se a conversa terminar bem, convidar o gerente para conhecer o Slayer. Nada da nave, do complexo nem de números. Na sala: Price, Ghost, Tony, Steve, Thor (sem o machado, por ordem do Slayer) e Kratos.
+- Caps 26–28: segunda conversa, institucional e parcial (origem de outros mundos, tamanho por alto, intenção, família). Autoridade do Price dada pelo Slayer no cap 26: pode dizer de onde vieram, o tamanho por alto, o que querem e o que a Baluarte é para quem é dela; se perguntarem o que acontece se contarem, dizer a verdade; se a conversa terminar bem, convidar o gerente para conhecer o Slayer. Nada da nave, do complexo nem de número de efetivo (gente e armas). Os 50 prédios e os 388 apartamentos ocupados a rua já conhece, por isso o Stark fala deles no cap 28; o ajuste do cap 26 deixa isso explícito. Na sala: Price, Ghost, Tony, Steve, Thor (sem o machado, por ordem do Slayer) e Kratos.
 - Cap 29: Slayer com a armadura Praetor verde-oliva, com marcas de garras e queimaduras (cânone dos arcos 3, 24 e 26). Rosto real com muitas cicatrizes e olhos de um azul gélido e cansado.
 - Cap 30: células Rc existem em todos os organismos; baixas nos humanos, muito altas nos ghouls. Hipótese "variação humana" não confirmada. A menção do Shockwave a mais tempo de amostra não fixa prazo para o comprimido (a #255 manda o comprimido alimentar ainda no primeiro arco, como solução temporária).
 - Demônios do DOOM ≠ demônios de Kuoh (DxD) ≠ ghouls.
@@ -53,14 +53,61 @@ Infinity camuflada; Baluarte no Distrito 20 com o complexo embaixo; Anteiku inta
 - Sargento Tanner (único personagem sem origem anterior).
 - Mecanismo da compra dos prédios descrito no cap 3.
 - Aluguel dos integrantes.
-- Destino da Ryoko (a #255 deixa a sobrevivência como proposta pendente).
 - Alcance da revelação institucional e eventual demonstração do Rei do Cataclismo.
 
-## Pendências dos próximos capítulos do Arco 27 (31–60)
-- Kaneki decidir se participa da pesquisa; comprimido alimentar do Shockwave ainda no primeiro arco (#255).
-- Família Fueguchi no centro da investigação (caps 41–42); Mado e Amon chegando perto de Ryoko e Hinami (cap 45, destino da Ryoko pendente).
-- Kratos (cap 46) e a morte do Mado pelas mãos do Kratos (cap 47).
-- Nishiki sumido desde o cap 16.
-- Annette entra como parceira do Amon só depois da morte do Mado.
+## Caps 31–60
+31 A pergunta de Kaneki · 32 A autorização · 33 Uma questão de confiança · 34 Células RC · 35 O caso de Rize · 36 O gourmet · 37 Um convite suspeito · 38 Nishiki e Kimi · 39 O preço das escolhas · 40 A primeira tentativa · 41 A família Fueguchi · 42 Os investigadores · 43 O medo de Hinami · 44 A posição da Baluarte · 45 Ryoko · 46 Kratos · 47 O fim de Kureo Mado · 48 O investigador solitário · 49 Uma conversa com Slayer · 50 Annette · 51 A família mais louca · 52 A admiradora de Vergil · 53 Minha nova parceira · 54 A arma não importa · 55 Depois da demonstração · 56 A filha de Mado · 57 Entre o dever e a confiança · 58 A opinião de Touka · 59 Uma esperança temporária · 60 Aquilo que permanece
+
+## Cronologia dos caps 31–60
+- Caps 31–33: poucos dias depois do cap 30. Kaneki pede a pesquisa (ensopado de batata da mãe); reunião no bloco científico; reunião no Anteiku, Kaneki voluntário.
+- Cap 34 (segunda-feira): de manhã, operação do V e do Shockwave na sede central da CCG (pergunta do gato); às 16h, primeiro exame no consultório do prédio 3; às 21h, cena no Anteiku com o Shockwave em holograma ("VOCÊS FIZERAM O QUÊ?!"). Decisão autoral da #255 (complemento de 19/12).
+- Cap 35: cerca de uma semana depois (Hide no refeitório; Kanou some dos registros).
+- Caps 36–39: Tsukiyama, Nishiki e Kimi, igreja.
+- Cap 40: primeira tentativa do comprimido (falha útil).
+- Caps 41–48: Fueguchi, Mado e Amon, Kratos salva a Ryoko (45–46), ponte (47), funeral numa quinta (48). Ryoko e Hinami vão para um apartamento da Baluarte a duas quadras do sebo no dia seguinte ao cap 48.
+- Caps 49–51: dois dias seguidos no parque do 19º distrito, às 5h30. Cap 50 de madrugada na Infinity.
+- Caps 52–55: noite antes e primeiro dia da Annette no escritório do 20º distrito; Akira no dia seguinte (56); caso do entregador em dois dias (57).
+- Caps 58–60: semanas depois da primeira tentativa (59 não fixa data exata); cap 60 em dois dias seguidos.
+
+## Decisões aplicadas nos caps 31–60
+- Kaneki mantém as memórias; Hide, Yoshimura, Hinami e Ryoko vivos; Anteiku preservado.
+- Comprimido do Shockwave: temporário, não é cura, não alimenta as células Rc, preserva kagune, olhos e regeneração. Cap 40 falha; cap 59 funciona por algum tempo no Kaneki e na Touka e parcialmente no Nishiki. Duração e frequência não fixadas (o Shockwave anota e não lê os números).
+- Mado morto pelo Kratos no cap 47 (sem detalhe gráfico). Amon sobrevive, poupado pelo Kaneki.
+- Annette: filha do Slayer, continua na ALFA, parceira do Amon a partir do cap 51/53. Katana própria forjada na Infinity (onze tentativas), sem poderes da Yamato; a God Arc continua sendo dela. Falas do cap 54 conforme a #255; investigador da demonstração sem nome e tempo em aberto ("cada um contou um tempo diferente").
+- Fala preservada no cap 51: "Bem-vindo à Baluarte. A família mais louca que você vai ter na sua vida."
+- Slayer não exige que o Amon saia da CCG; revelação ao Amon só de que o Kratos é da Baluarte e de que são "de longe".
+
+## Estado ao fim do cap 60
+Anteiku intacto; Kaneki com memórias e amizade com Hide; Yoshimura vivo e mantendo o café como refúgio; Mado morto; Akira sabe que o Amon esconde algo; Amon e Annette parceiros; Ryoko e Hinami num apartamento da Baluarte, com a quinque do pai guardada e a decisão em aberto; pesquisa do Shockwave com avanço temporário; Aogiri aparece como nome (Yomo, rádio da CCG, força-tarefa para o 11º distrito). Nada de √A antecipado.
+
+## Revisão final dos caps 31–60 (PR #293)
+- Entrada da Annette na CCG: procedimento institucional. Quando um investigador perde o parceiro, o escritório central designa outro, em geral recém-formado pela academia. A ficha dela chega por esse caminho (JARVIS cuida, sem detalhe técnico). Investigadora de segunda classe, recém-formada (caps 51, 53, 54, 55, 56).
+- Exame de admissão da CCG (sangue e medição de células Rc) dá resultado humano normal: as células da Annette não são Rc, e o equipamento da CCG só mede Rc (cap 54).
+- Ala clínica: a "doutora" sem nome saiu. As funções dela passaram para o Ratchet, que já chefia o hospital (cap 5). Caps 32, 34, 35, 40 e 59.
+- Holoforma do Ratchet sem traços fixados (homem mais velho, de jaleco). Holoforma = presença com corpo; holograma do Shockwave no cap 34 = só imagem, mandada pela luva do V (a mão da Touka atravessa).
+- Cap 34: o JARVIS já lia de fora a rede administrativa e os relatórios de campo; o que o Shockwave trouxe de novo foram as medições da rede de pesquisa, que não sai do prédio. Registros com nomes lacrados.
+- Hinami: 13 anos nos caps 42, 45 e 49 (decisão do autor).
+- Akira: estudante da academia (como no cap 23); a fala sobre pedir o 20º distrito ao se formar saiu do cap 56.
+- Falas repetidas de "julgar pelo que faz, não pelo que é" reduzidas (cap 37 encurtado; cap 49 cortado; cap 57 mantido como opinião da Annette).
+
+## Correções após a avaliação do ChatGPT (20/12)
+- Decisão do autor: Annette tem 22 anos; Hinami tem 13. Progressão de idade nos próximos arcos.
+- Aparência da Annette (referência do autor): cabelo vermelho-escuro muito comprido, com franja, olhos vermelhos. Altura oficial de Annette Koenig: 1,65 m. Referência visual: `docs/imagens/annette-koenig-referencia.webp` (na main). Caps 50, 53, 54, 56 e 58 corrigidos (antes: cabelo branco curto, vindo do arco 26).
+- Assassino do Mado classificado pela CCG como classe A (caps 48 e 56).
+- Cap 34: fala da Touka sobre invadir o órgão que caça a espécie; Shockwave diz que é projeção remota.
+- Caps 34 e 40: três partes do problema, sempre iguais: o gosto, a rejeição do estômago (as duas são a "recusa") e a necessidade das células Rc. O comprimido mexe só na recusa.
+- Caps 46 e 48: a mudança da Ryoko e da Hinami para o apartamento é no dia seguinte ao cap 48, depois do enterro.
+
+- Ajustes finais (nota 9,5): cap 22 com a Hinami "aparentava ter uns treze anos"; cap 40 com a alteração do paladar na segunda porta (a da recusa), e a primeira porta (células Rc) intocada.
+
+## Pendentes de aprovação do autor (caps 31–60)
+- Idade da Hinami no cap 22 ("talvez doze anos, talvez menos"): caps 1–30 só com autorização.
+- Emprego da Ryoko numa loja de tecidos (costura bainhas): acréscimo da fanfic.
+- Se a ala clínica deve ter um médico humano nomeado (opção já existente: Alice Leywin, curandeira, arcos 25–26) ou se fica com o Ratchet.
+- Aparência da holoforma do Ratchet.
+- Akira trabalhar no 20º distrito no futuro (no cânone ela vira parceira do Amon; aqui a Annette ocupa esse lugar).
+- Uso dos dados de laboratório copiados da CCG (cap 34).
+- Sargento Mara (cap 32): veio da primeira versão do arco; identidade não definida (a Mara do arco 26 é outra).
+- Os pendentes anteriores continuam: Tanner (criado sem fonte anterior), compra dos 50 prédios, aluguel dos membros, momento do Rei do Cataclismo, idade e histórico do Milo, alcance das revelações.
 
 > Este arquivo substitui o plano anterior (issue #227, versão de 14 caps) e o antigo PLANO_ARCO_27_INICIO_1_20.md.
