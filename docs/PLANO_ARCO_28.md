@@ -4,7 +4,7 @@ Arquivo: `historias/cronicas-da-baluarte/28-a-ruptura.md`. Numeração própria 
 
 ## Estado
 
-Capítulos 1 a 30 aprovados pelo Lucas e incorporados à main pela PR #296 (20/12, `3756c70`). Capítulos 31 a 60 escritos e em revisão numa PR em Draft, sem merge e sem capítulo 61 antes da autorização do Lucas.
+Capítulos 1 a 30 aprovados pelo Lucas e incorporados à main pela PR #296 (20/12, `3756c70`). Capítulos 31 a 60 aprovados (nota 9,3) e incorporados à main pela PR #298 (20/12). Capítulos 61 a 90 em produção.
 
 ## Capítulos
 
@@ -49,18 +49,18 @@ Capítulos 1 a 30 aprovados pelo Lucas e incorporados à main pela PR #296 (20/1
 | 37 | O galpão | Ezio acha o tanque de Kanou num galpão do 24º distrito, vigiado pela Aogiri. Kaneki decide esperar ("Não tem certo." / "Tem escolha.") e pede para estar presente se ela sair do tanque. |
 | 38 | Alerta | A informação do Shiina chega à CCG; Cochlea em alerta. Hide anota tudo debaixo do colchão. Annette avisa o Slayer, que a manda ficar longe do Arima e pergunta se o vendedor se chama Shiina. |
 | 39 | A véspera | Noite reservada: aviso sobre o Coringa ("Ele é de vocês?" / "Está sob a nossa responsabilidade."). Kaneki conta à Touka que o Ayato vai descer. |
-| 40 | Aperitivo | Com aviso de conteúdo. O Coringa transmite o interrogatório do Shiina para a cidade; os onze minutos não são descritos. Reações da Aogiri. Shiina fica vivo e calado; a tortura não revela nada novo. |
+| 40 | Aperitivo | Com aviso de conteúdo. O Coringa transmite o interrogatório do Shiina para a cidade; os onze minutos não são descritos. Reações da Aogiri. Shiina fica vivo, em choque; a tortura não revela nada novo. |
 | 41 | A plateia | Anteiku reservado assiste à transmissão (Dante pede, Slayer permite). Ghost e Shockwave distinguem fome, método e escolha. Touka vai atrás do Ayato; Kaneki liga antes para o Price e vai junto, com Ghost. |
 | 42 | Portão Sete | Visão da CCG: Amon e Annette no Portão Sete. Annette calibra a força para parecer só investigadora. Os de capa amarram os guardas; os costurados matam. Juuzou encontra as gêmeas. |
 | 43 | A dança | Batman leva o Shiina vivo ao hospital com um bilhete para a CCG. Desfaz o trem parado com trezentos passageiros, que era a isca para esvaziar as saídas. Telhado com o Coringa; o carro do Arima passa. |
 | 44 | Irmãos | No poço leste, Kaneki fecha a saída com a kagune sem ferir ninguém. Touka e Ayato conversam dois minutos; ele recusa o Anteiku e foge com o casaco dela. |
 | 45 | Corredor vazio | Arima examina as marcas da kagune e olha para o telhado. Kaneki sente o "vazio" e recua por ordem do Price. Annette admite ao Amon que obedece a alguém de fora da CCG. Saldo da Cochlea sem números exatos de mortos. |
-| 46 | SSS | A sede classifica o Coringa como SSS e recusa o caso à polícia. A tortura não trouxe informação nova. Amon: "a coisa mais monstruosa que eu vi essa semana tinha cara de gente." O bilhete do Shiina intriga a força-tarefa. |
+| 46 | SSS | A sede classifica o Coringa como SSS e recusa o caso à polícia. No hospital, o Shiina fala com dois investigadores, mas não acrescenta nada: a tortura não trouxe informação nova. Amon: "a coisa mais monstruosa que eu vi essa semana tinha cara de gente." O bilhete do Shiina intriga a força-tarefa. |
 | 47 | Os que voltaram | Aogiri depois da Cochlea: Naki com medo do telefonema do Coringa, Ayato com o casaco que cheira a café, Tatara manda ninguém ficar sozinho com ele, Eto percebe que a sombra não era dele. |
 | 48 | De volta à cela | O Coringa volta antes da meia-noite; Batman confisca o telefone. Slayer assume que deu o nome do Shiina, sem pedir desculpas; Batman estará na sala da próxima vez. O Coringa avisa sobre o Arima. |
 | 49 | Relatório | Ghost e Kaneki no telhado do prédio um. "Você abriu uma coisa que mata e usou pra fechar uma porta." Relatório de três linhas mais uma do Kaneki. |
 | 50 | Segunda-feira | O Anteiku reabre. Roma sonda o Kaneki sobre a transmissão. Hetare repete "X é cinco!". Kaneki acompanha Touka e Hinami; ela aceita que ele vá à sessão dela. |
-| 51 | Torra | Sessão da Touka: descafeinado passa, grão verde e cevada torrada não. "É alguma coisa que só aparece quando o grão do café é torrado." Comprimido continua temporário; células de Rize seguem se dividindo fora de um corpo. |
+| 51 | Torra | Sessão da Touka: descafeinado passa, grão verde e cevada torrada não. Hipótese preliminar do Shockwave: algo que surge na torra do grão de café (três amostras, uma voluntária, não confirmada). Comprimido continua temporário; células de Rize seguem se dividindo fora de um corpo. |
 | 52 | Máscaras | Uta conserta a tira da máscara e compara o Coringa a "tudo pintado por cima de nada". Pergunta, de passagem, pela Roma. Yomo pergunta quem tranca os fundos às sextas. |
 | 53 | Uma história velha, parte um | Yoshimura conta ao Kaneki que serviu gente poderosa, amou uma humana e que ela teve uma filha. Para aí. |
 | 54 | A cliente da mesa quatro | Uma cliente de óculos grandes lê o novo livro da Takatsuki e conversa com o Kaneki. Pergunta ao Yoshimura sobre o café. Ele reconta o caixa. Fica um marcador preto com um furo. |
@@ -106,15 +106,18 @@ Capítulos 1 a 30 aprovados pelo Lucas e incorporados à main pela PR #296 (20/1
 - Arima sem cheiro como percepção da Annette, sem explicação biológica definitiva.
 - O Coringa passa a estar autorizado no Arco 28, com estreia na invasão da Cochlea pela Aogiri, conforme a #256.
 
-## Pendentes de aprovação (caps. 31 a 60)
+## Decisões aprovadas pelo Lucas (caps. 31 a 60, 20/12)
 
-- Shiina, vendedor de armas e informante da CCG (personagem menor novo), e o destino dele: vivo, hospitalizado, sem falar.
+As doze decisões abaixo foram aprovadas, com as duas correções pedidas: o Shiina fala no hospital sem acrescentar nada, e a torra é só uma hipótese preliminar do Shockwave.
+
+
+- Shiina, vendedor de armas e informante da CCG (personagem menor novo), e o destino dele: vivo e hospitalizado; falou com dois investigadores, mas não acrescentou nada ao que já tinha dito por telefone.
 - Os dois homens contratados pelo Coringa no trem e o mecanismo do trem parado (descrito sem procedimento).
 - A CCG classificar um humano como SSS e recusar o caso à polícia.
 - A Annette usar katana em campo pela CCG e o sobrenome Koenig no escaninho do prédio sete.
 - Ezio como quem rastreou o Shiina pelo dinheiro da Aogiri.
 - O telefonema do Coringa ao Naki e a suspeita da Eto sobre a sombra.
-- Resultado científico da sessão da Touka (descafeinado passa; grão verde e cevada torrada não) e as células de Rize se dividindo fora de um corpo.
+- Resultado da sessão da Touka (descafeinado passa; grão verde e cevada torrada não), registrado como hipótese preliminar, e as células de Rize se dividindo fora de um corpo.
 - Detalhes do passado do Yoshimura no cap. 53 (o chá oferecido pela mulher).
 - A cliente da mesa quatro (Eto em disfarce, sem identificação) e o marcador preto com furo.
 - A pergunta do Uta sobre a Roma e a do Yomo sobre a porta dos fundos.

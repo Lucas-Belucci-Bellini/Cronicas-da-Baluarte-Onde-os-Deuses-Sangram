@@ -236677,7 +236677,7 @@ Lá embaixo, um dos cinco do Kanou, encostado na parede, se dobrou ao meio e vom
 
 ### Fim do aperitivo
 
-Aos onze minutos, o Coringa se levantou. O senhor Shiina estava vivo. Respirava. Não falava mais.
+Aos onze minutos, o Coringa se levantou. O senhor Shiina estava vivo. Respirava. Naquele momento, não falava.
 
 **Coringa:**
 
@@ -238099,11 +238099,13 @@ A cevada torrada durou quatro segundos. Cheirava a café de longe. Tinha cor de 
 
 Shockwave ficou olhando para o quadro. Depois escreveu, devagar, com a letra torta de quem nunca aprendeu caneta.
 
-*Não é o amargor. Não é a cafeína. Não é a torra em geral. É alguma coisa que só aparece quando o grão do café é torrado.*
+*Não é o amargor. Não é a cafeína. Não é a torra em geral.*
+
+*Hipótese (preliminar): alguma coisa que só aparece quando o grão do café é torrado. Três amostras. Uma voluntária. Insuficiente.*
 
 **Shockwave:**
 
-— Ainda não sei o que é. Mas agora eu sei onde procurar. — Ele se virou. — Isso é muito mais do que eu sabia na quarta passada.
+— Ainda não sei o que é. Nem sei se é isso. Três copinhos e uma pessoa não provam nada; só dizem onde vale a pena procurar primeiro. — Ele se virou. — Se a hipótese estiver errada, os próximos testes vão mostrar. Isso também é resultado.
 
 **Touka:**
 
@@ -238118,6 +238120,10 @@ Touka ficou olhando o quadro. Depois olhou para Kaneki.
 **Touka:**
 
 — O café do Yoshimura-san é o melhor da cidade por um motivo científico, então.
+
+**Shockwave:**
+
+— Hipótese não confirmada.
 
 **Kaneki:**
 
