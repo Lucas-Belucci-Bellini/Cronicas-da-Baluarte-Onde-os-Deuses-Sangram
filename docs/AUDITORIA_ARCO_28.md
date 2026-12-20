@@ -363,3 +363,23 @@ Checkpoint: 51/114 completos (44,74%); cap. 52 parcial; próxima linha 7901. Not
 | AUD-222 | 54 | Verificar contagem de Batman e preservar contraste com Arima |
 
 Checkpoint: 53/114 completos (46,49%); cap. 54 parcial; próxima linha 8251. Notas subjetivas; lacunas documentais anteriores pendentes. Nenhuma alteração narrativa.
+
+
+## Etapa 28 — linhas 8251–8600
+
+- Cap. 54 — Tóquio, prepare-se!: 8,8/10. Preservar Batman escolhendo salvar a multidão em vez de perseguir o Coringa, sem buscar reconhecimento. Readequar a cronologia da estreia pública.
+- Cap. 55 — Irmãos: 9,1/10. Preservar o reencontro de Touka e Ayato, a recusa dele em voltar e o casaco como símbolo do vínculo familiar. Kaneki protege sem buscar confronto. Reescrever referências à aposta e à transmissão anterior, incompatíveis com a nova cronologia.
+- Cap. 56 — Corredor vazio: parcial, 9,5/10. Preservar a percepção sensorial de Kaneki sobre Arima, a confiança entre Ghost e Kaneki, a discrição de Annette diante de Amon e a investigação de Arima sobre Batman. Não antecipar explicações sobre Arima nem revelar a Baluarte à CCG.
+
+| ID | Cap. | Orientação |
+|---|---|---|
+| AUD-223 | 54 | Preservar prioridade de Batman ao resgate e anonimato |
+| AUD-224 | 55 | Preservar vínculo Touka–Ayato e simbolismo do casaco |
+| AUD-225 | 55 | Manter autonomia de Kaneki e recusa de Ayato |
+| AUD-226 | 55 | Corrigir referências à aposta e à transmissão anterior |
+| AUD-227 | 56 | Preservar metáfora da página em branco para Arima |
+| AUD-228 | 56 | Manter confiança Ghost–Kaneki e mistério de Arima |
+| AUD-229 | 56 | Preservar confiança gradual Amon–Annette sem revelar Baluarte |
+| AUD-230 | 56 | Construir respeito de Arima por Batman a partir de evidências e resgates |
+
+Checkpoint: 55/114 completos (48,25%); cap. 56 parcial; próxima linha 8601. Notas editoriais subjetivas. Lacunas documentais anteriores pendentes. Nenhuma alteração narrativa.
