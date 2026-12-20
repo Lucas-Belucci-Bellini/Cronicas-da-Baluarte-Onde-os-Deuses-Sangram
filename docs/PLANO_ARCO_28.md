@@ -2,9 +2,9 @@
 
 Arquivo: `historias/cronicas-da-baluarte/28-a-ruptura.md`. Numeração própria a partir do capítulo 1. Fontes: issue #256 (roteiro, oito cenas no Anteiku, diretriz de formas originais), #254 (mestre), #260/#261 (frota), #290 (bíblia da Baluarte) e o fechamento do Arco 27.
 
-## Estado: capítulos 1 a 30 (PR em rascunho, aguardando avaliação)
+## Estado
 
-Nenhum capítulo do 31 em diante foi escrito.
+Capítulos 1 a 30 aprovados pelo Lucas e incorporados à main pela PR #296 (20/12, `3756c70`). Capítulos 31 a 60 em produção.
 
 ## Capítulos
 
@@ -54,19 +54,15 @@ Nenhum capítulo do 31 em diante foi escrito.
 - Kaneki fica no Anteiku, mantém as memórias, recusa a Aogiri e treina com a Baluarte sem uniforme e sem cadeia de comando. Escolhas são dele (poupa Naki; decide ir à clínica).
 - Yoshimura, Eto, Hide, Koma e Irimi vivos; Anteiku intacto; Quinx, Arima e Dragão preservados (Arima só aparece de relance).
 - Comprimido do Shockwave continua temporário; nenhum mecanismo novo foi fixado.
-- Coringa não aparece (ordem do Lucas de 20/12). A Cochlea fica como alvo da Aogiri para depois do cap. 30.
+- Coringa ausente dos caps. 1 a 30 (instrução de 20/12, depois revogada). A Cochlea fica como alvo da Aogiri para depois do cap. 30.
 - Formas originais no Anteiku reservado: o costume é estabelecido no cap. 9 e depois tratado com naturalidade; na rua, a luva volta. Roma é dispensada antes de o café ficar reservado.
 - Roma mantém ligação secreta com os Palhaços (cap. 25), sem revelação aos demais.
 - Efetivo da Infinity não foi fixado em número. Jaegers são da ECHO, sem modelos fixados.
 
-## Pendentes de aprovação do Lucas
+## Decisões aprovadas pelo Lucas (20/12)
 
-- Altaïr: aparece porque está na cena 4 da #256, mas é a primeira aparição dele no repositório.
-- Shinohara Yukinori como nome do investigador grisalho; Akira na força-tarefa.
-- Senhora Tanabe (arquivista do subsolo da CCG, personagem menor).
-- Motivo da volta de Koma e Irimi (carta do Yoshimura depois da Aogiri).
-- Rize: células vivas no tanque da clínica de Kanou (não confirma se está viva).
-- Eto nomeada diante da Aogiri; manuscrito com dedos de tinta (sem revelar identidade).
-- Arima "sem cheiro" segundo a Annette (hipótese, não regra).
-- Hide em meio período na CCG a partir deste lote.
-- Revelação da Infinity e do efetivo ao Anteiku (cena do próprio Lucas, inverte o sigilo do cap. 26 do Arco 27).
+- Altaïr, Shinohara como investigador grisalho, Akira na força-tarefa e a senhora Tanabe.
+- Volta de Koma e Irimi por carta do Yoshimura.
+- Células vivas de Rize no tanque da clínica.
+- Arima sem cheiro como percepção da Annette, sem explicação biológica definitiva.
+- O Coringa passa a estar autorizado no Arco 28, com estreia na invasão da Cochlea pela Aogiri, conforme a #256.
