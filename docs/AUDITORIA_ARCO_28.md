@@ -533,3 +533,25 @@ Checkpoint: 71/114 completos (62,28%); cap. 72 parcial; próxima linha 10801. No
 | AUD-294 | 74 | Manter Batman protetor e evitar repetição de explicações sobre monstros |
 
 Checkpoint: 73/114 completos (64,04%); cap. 74 parcial; próxima linha 11201. Notas editoriais subjetivas. Lacunas documentais anteriores pendentes. Nenhuma alteração narrativa.
+
+## Etapa 36 — linhas 11201–11600
+
+- Cap. 74 — Monstro: 9,7/10 definitivo. Preservar reencontro familiar e diálogo Ghost–Kaneki; conferir continuidade da custódia do Crocodilo.
+- Cap. 75 — Corte: 9,5/10. Preservar contraste entre Vergil, Dante e Kratos, evolução emocional de Kaneki e preparação narrativa para Arima. Condensar repetições do treinamento.
+- Cap. 76 — Medo: 9,6/10. Preservar memorial, solidariedade entre humanos e ghouls, protagonismo de Touka, Hide e Kaneki, competência da CCG e Bat-sinal. Concentrar a ameaça do Espantalho no horror psicológico e nas consequências, retirando detalhes técnicos de disseminação. Conferir cronologia do memorial.
+- Cap. 77 — Antídoto: parcial, 9,3/10 provisório. Preservar cooperação Batman, JARVIS e Shockwave, sigilo da caverna e consequências psicológicas persistentes. Simplificar exposição química fictícia; verificar continuidade do conhecimento de Hide.
+
+| ID | Cap. | Orientação |
+|---|---|---|
+| AUD-295 | 74 | Preservar reencontro familiar e diálogo com Ghost |
+| AUD-296 | 74 | Conferir custódia do Crocodilo |
+| AUD-297 | 75 | Preservar personalidades de Vergil, Dante e Kratos |
+| AUD-298 | 75 | Condensar repetição do treinamento e manter evolução emocional |
+| AUD-299 | 76 | Preservar memorial e solidariedade entre espécies |
+| AUD-300 | 76 | Preservar protagonismo de Kaneki, Touka e Hide |
+| AUD-301 | 76 | Manter competência da CCG e função do Bat-sinal |
+| AUD-302 | 76 | Priorizar consequências psicológicas e reduzir exposição técnica |
+| AUD-303 | 77 | Preservar cooperação científica e sigilo da caverna |
+| AUD-304 | 77 | Conferir continuidade de Hide e consequências psicológicas |
+
+Checkpoint: 76/114 completos (66,67%); cap. 77 parcial; próxima linha 11601. Notas editoriais subjetivas. Lacunas documentais anteriores pendentes. Nenhuma alteração narrativa.
