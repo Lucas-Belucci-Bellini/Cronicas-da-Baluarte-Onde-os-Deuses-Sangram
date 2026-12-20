@@ -512,3 +512,24 @@ Checkpoint: 68/114 completos (59,65%); cap. 69 parcial; próxima linha 10401. No
 | AUD-284 | 72 | Condensar observações repetitivas sem eliminar suspense |
 
 Checkpoint: 71/114 completos (62,28%); cap. 72 parcial; próxima linha 10801. Notas subjetivas. Lacunas documentais anteriores ainda pendentes. Nenhuma alteração narrativa.
+
+## Etapa 35 — linhas 10801–11200
+
+- Cap. 72 — Sexta-feira, vista de cima: 9,4/10. Preservar encerramento de Roma e contraste entre os Palhaços e o Coringa.
+- Cap. 73 — Debaixo da cidade: 9,5/10. Preservar conversa Batman–Kaneki sobre autonomia e identidade, captura do Charada, acolhimento das vítimas no Anteiku e participação de Yomo. Conferir contagem dos vilões presos e cronologia. Condensar exposição técnica, mantendo a presença do Bat-submarino.
+- Cap. 74 — Monstro: parcial, 9,7/10 provisório. Preservar a complexidade de Waylon, a criança resgatada e a conexão narrativa entre Pinguim e Kanou. Kaneki reconhece o preconceito sem absolver as escolhas do Crocodilo. Batman mantém sua postura protetora. Verificar se a ligação com Kanou está suficientemente demonstrada, distinguindo suspeita de prova.
+
+| ID | Cap. | Orientação |
+|---|---|---|
+| AUD-285 | 72 | Preservar encerramento de Roma e distinção entre antagonistas |
+| AUD-286 | 73 | Preservar autonomia de Kaneki e diálogo com Batman |
+| AUD-287 | 73 | Preservar captura do Charada e sigilo das identidades |
+| AUD-288 | 73 | Conferir cronologia e contagem dos vilões detidos |
+| AUD-289 | 73 | Preservar acolhimento das vítimas no Anteiku e participação de Yomo |
+| AUD-290 | 73 | Condensar exposição técnica sem eliminar o Bat-submarino |
+| AUD-291 | 74 | Preservar complexidade moral de Waylon sem absolvição automática |
+| AUD-292 | 74 | Distinguir suspeita de prova na ligação Pinguim–Kanou |
+| AUD-293 | 74 | Preservar protagonismo de Kaneki e proteção da criança |
+| AUD-294 | 74 | Manter Batman protetor e evitar repetição de explicações sobre monstros |
+
+Checkpoint: 73/114 completos (64,04%); cap. 74 parcial; próxima linha 11201. Notas editoriais subjetivas. Lacunas documentais anteriores pendentes. Nenhuma alteração narrativa.
