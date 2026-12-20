@@ -726,3 +726,24 @@ Checkpoint: 98/114 capítulos completos (85,96%); capítulo 99 parcial; próxima
 - AUD-386: preservar motivação protetora de Batman diante de Bane e continuidade do Bat-sinal; conferir recuperação física e condensar detalhes mecânicos do confronto.
 
 Checkpoint: 101/114 capítulos completos (88,60%); capítulo 102 parcial; próxima linha 15201. Notas subjetivas; nenhuma alteração narrativa.
+
+## Etapa 46 — linhas 15201–15600
+
+| Capítulo | Nota | Decisão |
+|---|---|---|
+| 102 — O relógio | 9,2 | Preservar desfecho e condensar confronto |
+| 103 — A garçonete | 9,8 | Preservar revelação de Roma |
+| 104 — Pai e filha | 9,9 | Preservar núcleo emocional |
+| 105 — Achei | — | Leitura parcial |
+
+- AUD-387: preservar respeito mútuo de Arima e Batman, sem subordinação; condensar descrição mecânica do confronto com Bane.
+- AUD-388: preservar transição para o retorno do Coringa e prioridade de proteção civil de Batman; conferir continuidade física.
+- AUD-389: preservar revelação de Roma e reação de Koma e Irimi; manter distinção entre Palhaços e Coringa.
+- AUD-390: preservar despedida de Yoshimura e referência a Hetare; não transformar Roma em antagonista genérica.
+- AUD-391: manter segredo da Baluarte e conferir compatibilidade das declarações de Roma com seus relatos anteriores.
+- AUD-392: preservar revelação de Eto como cliente da mesa quatro e continuidade do motivo do café.
+- AUD-393: preservar escolha de Yoshimura de não revidar e autonomia de Kaneki ao protegê-lo; evitar discursos adicionais.
+- AUD-394: manter sobrevivência de Eto e Yoshimura e complexidade da relação familiar, sem reconciliação instantânea.
+- AUD-395: preservar motivo da página em branco associado a Arima e reação protetora de Eto no capítulo 105; conferir continuidade do conhecimento de Arima e segredo da Baluarte.
+
+Checkpoint: 104/114 capítulos completos (91,23%); capítulo 105 parcial; próxima linha 15601. Notas subjetivas; nenhuma alteração narrativa.
