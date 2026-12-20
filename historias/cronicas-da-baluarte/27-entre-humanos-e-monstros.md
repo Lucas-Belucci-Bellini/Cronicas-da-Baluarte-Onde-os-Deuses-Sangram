@@ -8832,7 +8832,7 @@ Shockwave tocou na tela, na região do estômago de Kaneki.
 
 **Ratchet:**
 
-— Duas portas fechadas. Uma é o que o corpo precisa. A outra é o que o corpo recusa. Não sabemos se a chave é a mesma.
+— Duas portas fechadas. Uma é o que o corpo precisa: o que as células Rc consomem. A outra é o que o corpo recusa, e essa tem duas partes, o gosto ruim e o estômago devolvendo. Não sabemos se a chave é a mesma.
 
 **Yoshimura:**
 
@@ -8930,7 +8930,7 @@ Kaneki deu um passo para trás e quase derrubou a vassoura.
 
 **Shockwave:**
 
-— Estou no laboratório. Isto é uma projeção. O tamanho não tem importância.
+— Estou no laboratório. Isto é uma projeção remota. Eu não estou nesta sala. O tamanho não tem importância.
 
 **Touka:**
 
@@ -9026,7 +9026,7 @@ O grito bateu no vidro da vitrine e voltou. Kaneki se encolheu. Yoshimura não s
 
 **Touka:**
 
-— Vocês moram do outro lado da rua! *A gente* mora do outro lado da rua! Se eles descobrirem, se eles puxarem uma câmera, um nome, um *gato*, de onde vocês acham que eles vão começar a procurar?
+— Eu entendo que vocês estão atrás de uma solução para nós, mas invadir o órgão que caça a nossa espécie é loucura! Vocês moram do outro lado da rua! *A gente* mora do outro lado da rua! Se eles descobrirem, se eles puxarem uma câmera, um nome, um *gato*, de onde vocês acham que eles vão começar a procurar?
 
 **V:**
 
@@ -10532,7 +10532,7 @@ Pegou o comprimido entre dois dedos, com o mesmo cuidado com que o comandante pe
 
 **Shockwave:**
 
-— Não é cura. Não é um nutriente. Não substitui nada. É uma tentativa de interferir, por algumas horas, no mecanismo que faz o seu corpo rejeitar comida comum. Baseia-se no que aprendi com o seu sangue, com o tecido da CCG e com dez dias de simulação. A formulação é minha e não vou descrevê-la, porque descrevê-la não ajuda ninguém nesta sala.
+— Não é cura. Não é um nutriente. Não alimenta as células Rc; elas continuam precisando do que precisam. É uma tentativa de mexer na outra porta, a da recusa: no gosto que o seu corpo dá à comida comum e na rejeição do estômago, por algum tempo. Baseia-se no que aprendi com o seu sangue, com o tecido da CCG e com dez dias de simulação. A formulação é minha e não vou descrevê-la, porque descrevê-la não ajuda ninguém nesta sala.
 
 **Shockwave:**
 
@@ -12176,7 +12176,7 @@ Ryoko voltou ao Anteiku pela porta dos fundos às duas da tarde. Subiu a escada.
 
 Kratos voltou para o degrau do sebo. A mão já tinha sido enfaixada por Ratchet, que reclamou durante quinze minutos sobre deuses que seguravam armas com a mão como se fosse um esporte. Sentou e ficou olhando para a janela do andar de cima do Anteiku.
 
-O apartamento novo, da Baluarte, ficou para o dia seguinte. Ryoko estava cansada demais. Hinami não queria largar o caderno.
+O apartamento novo, da Baluarte, ficou para depois, quando a rua esfriasse. Ryoko estava cansada demais. Hinami não queria largar o caderno.
 
 Às onze e meia da noite, Hinami acordou.
 
@@ -12524,7 +12524,7 @@ O chefe ficou olhando para ele por cima dos óculos.
 
 A segunda versão tinha seis páginas. Amon tirou as frases que o chefe tinha sublinhado em vermelho, mas não mudou nenhum fato. O chefe devolveu de novo.
 
-A terceira versão foi aceita. Classificava o assassino de Mado como "indivíduo de grande porte, não identificado, possível ghoul de classe S com controle avançado de sinais externos". Classificava o rapaz da máscara de couro como "ghoul juvenil, kagune do tipo rinkaku, codinome provisório Olho Único". A menina e a moça das asas entravam como "fêmea juvenil do caso Fueguchi" e "ghoul do tipo ukaku, máscara de coelho". Não havia nada sobre o apartamento. Não havia nada sobre a frase do homem enorme.
+A terceira versão foi aceita. Classificava o assassino de Mado como "indivíduo de grande porte, não identificado, possível ghoul de classe A com controle avançado de sinais externos". Classificava o rapaz da máscara de couro como "ghoul juvenil, kagune do tipo rinkaku, codinome provisório Olho Único". A menina e a moça das asas entravam como "fêmea juvenil do caso Fueguchi" e "ghoul do tipo ukaku, máscara de coelho". Não havia nada sobre o apartamento. Não havia nada sobre a frase do homem enorme.
 
 Amon assinou. Depois foi ao banheiro do escritório e ficou cinco minutos com as mãos apoiadas na pia, olhando para a água escorrendo.
 
@@ -12656,7 +12656,7 @@ No escritório do andar de cima do sebo, o comandante leu o relatório da 141 da
 
 **Tony:**
 
-— A CCG agora está procurando um ghoul de classe S muito grande e muito educado. Pode ser útil. Ninguém vai procurar um humano.
+— A CCG agora está procurando um ghoul de classe A muito grande e muito educado. Pode ser útil. Ninguém vai procurar um humano.
 
 **Slayer:**
 
@@ -12676,7 +12676,7 @@ Pôs o relatório na mesa.
 
 — Eu sei. Estou dizendo pra ficar dito.
 
-Olhou pela janela. Do outro lado da rua, o Anteiku estava fechado, com a luz do andar de cima acesa. Ryoko e Hinami ainda estavam lá. Iam para o apartamento novo no dia seguinte.
+Olhou pela janela. Do outro lado da rua, o Anteiku estava fechado, com a luz do andar de cima acesa. Ryoko e Hinami ainda estavam lá. Com o Mado enterrado e a rua mais calma, iam para o apartamento novo no dia seguinte.
 
 **Slayer:**
 
@@ -13386,7 +13386,7 @@ Na manhã seguinte, às cinco e trinta e um, Kotaro Amon passou pela curva da pi
 
 Desta vez, havia duas pessoas sentadas nele.
 
-Uma era o homem do dia anterior, de casaco escuro, mãos nos bolsos. A outra era uma moça de cabelo branco muito curto, de terno escuro e sobretudo, com uma gravata que claramente tinha sido amarrada por outra pessoa. Estava sentada com as costas retas demais e tinha uma bolsa comprida, de pano, apoiada no ombro, do tamanho exato de uma espada.
+Uma era o homem do dia anterior, de casaco escuro, mãos nos bolsos. A outra era uma moça de cabelo vermelho-escuro muito comprido, com franja, olhos vermelhos, de terno escuro e sobretudo, com uma gravata que claramente tinha sido amarrada por outra pessoa. Estava sentada com as costas retas demais e tinha uma bolsa comprida, de pano, apoiada no ombro, do tamanho exato de uma espada.
 
 Amon parou. Não deu mais nenhuma volta.
 
@@ -14138,7 +14138,7 @@ Ele tirou do bolso interno um envelope fino e mostrou. Papel timbrado da CCG.
 
 **Amon:**
 
-— Isso chegou ontem à noite. Às onze e quarenta. Pelo sistema interno. Uma investigadora de segunda classe, recém-formada pela academia, designada pelo escritório central como minha parceira a partir de hoje, como manda o procedimento quando alguém perde o parceiro. Com uma ficha de treinamento que eu nunca vi igual e um histórico que ninguém no escritório vai conseguir conferir antes de semana que vem.
+— Isso chegou ontem à noite. Às onze e quarenta. Pelo sistema interno. Uma investigadora de segunda classe, vinte e dois anos, recém-formada pela academia, designada pelo escritório central como minha parceira a partir de hoje, como manda o procedimento quando alguém perde o parceiro. Com uma ficha de treinamento que eu nunca vi igual e um histórico que ninguém no escritório vai conseguir conferir antes de semana que vem.
 
 **Annette:**
 
@@ -14378,7 +14378,7 @@ Pensou que nunca tinha atravessado aquela porta com alguém que não sabia menti
 
 — Vamos.
 
-Atravessaram a rua juntos. Na porta de vidro, o porteiro cumprimentou Amon, olhou para a moça de cabelo branco ao lado dele, olhou para a bolsa comprida no ombro dela, e não perguntou nada, porque não era pago para perguntar.
+Atravessaram a rua juntos. Na porta de vidro, o porteiro cumprimentou Amon, olhou para a moça de cabelo vermelho ao lado dele, olhou para a bolsa comprida no ombro dela, e não perguntou nada, porque não era pago para perguntar.
 
 **Annette:**
 
@@ -14546,7 +14546,7 @@ O investigador avançou.
 
 Depois, ninguém conseguiu descrever direito o que aconteceu.
 
-Kusaba disse que viu o investigador avançar, viu a quinque descer num arco longo, e que a moça de cabelo branco não estava mais onde a quinque desceu. Um investigador de segunda classe, que tinha descido atrasado, disse que ouviu um estalo seco antes de ver qualquer coisa. Outro disse que não ouviu nada. O chefe disse "bem" quatro vezes seguidas e depois não disse mais nada pelo resto da manhã.
+Kusaba disse que viu o investigador avançar, viu a quinque descer num arco longo, e que a moça de cabelo vermelho não estava mais onde a quinque desceu. Um investigador de segunda classe, que tinha descido atrasado, disse que ouviu um estalo seco antes de ver qualquer coisa. Outro disse que não ouviu nada. O chefe disse "bem" quatro vezes seguidas e depois não disse mais nada pelo resto da manhã.
 
 Amon viu um pouco mais que os outros, porque estava olhando para ela e não para a quinque. Viu que ela não se mexeu até o último instante possível. Viu que, quando se mexeu, não houve nenhum movimento a mais do que o necessário. Viu que a lâmina saiu da bainha e que ele não conseguiu ver o caminho dela.
 
@@ -14930,7 +14930,7 @@ Akira levantou os olhos. Pela primeira vez, olhou para Annette.
 
 ### A substituta
 
-O olhar de Akira passou por Annette inteira em dois segundos. O cabelo branco. O terno novo. A gravata com um nó que, naquele dia, Annette tinha feito sozinha e que estava um pouco torto. A bolsa comprida apoiada na mesa.
+O olhar de Akira passou por Annette inteira em dois segundos. O cabelo vermelho, comprido demais para o regulamento. Os olhos vermelhos. O terno novo. A gravata com um nó que, naquele dia, Annette tinha feito sozinha e que estava um pouco torto. A bolsa comprida apoiada na mesa.
 
 **Akira:**
 
@@ -15004,7 +15004,7 @@ Akira olhou para ela mais um segundo e voltou a olhar para a caixa. Annette, que
 
 A sala ficou em silêncio. Kusaba, três mesas adiante, abaixou a cabeça sobre um relatório que não estava lendo.
 
-Amon tinha ensaiado aquela resposta. Tinha ensaiado no chuveiro, no parque, no ônibus, na frente da mesa vazia. Tinha uma versão pronta, a mesma do relatório: uma operação noturna, um ghoul de classificação alta, possivelmente classe S, um segundo ghoul com máscara de um olho só, a ponte, o rio. Tudo verdade. Tudo incompleto.
+Amon tinha ensaiado aquela resposta. Tinha ensaiado no chuveiro, no parque, no ônibus, na frente da mesa vazia. Tinha uma versão pronta, a mesma do relatório: uma operação noturna, um ghoul de classificação alta, possivelmente classe A, um segundo ghoul com máscara de um olho só, a ponte, o rio. Tudo verdade. Tudo incompleto.
 
 Abriu a boca.
 
@@ -15446,7 +15446,7 @@ Ele entrou, sentou no balcão, pediu um café que não ia pagar e esperou Touka 
 
 **Nishiki:**
 
-— No escritório do vigésimo. Parceira do grandão, o Amon. Cabelo branco, curtinho. Anda com uma espada numa bolsa. Uma espada mesmo, de samurai. Dizem que pôs um veterano no chão no primeiro dia sem encostar nele.
+— No escritório do vigésimo. Parceira do grandão, o Amon. Cabelo vermelho, comprido até a cintura. Anda com uma espada numa bolsa. Uma espada mesmo, de samurai. Dizem que pôs um veterano no chão no primeiro dia sem encostar nele.
 
 Touka parou de limpar o balcão.
 

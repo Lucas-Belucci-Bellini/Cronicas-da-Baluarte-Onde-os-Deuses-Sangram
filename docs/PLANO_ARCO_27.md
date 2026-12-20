@@ -86,12 +86,19 @@ Anteiku intacto; Kaneki com memórias e amizade com Hide; Yoshimura vivo e mante
 - Ala clínica: a "doutora" sem nome saiu. As funções dela passaram para o Ratchet, que já chefia o hospital (cap 5). Caps 32, 34, 35, 40 e 59.
 - Holoforma do Ratchet sem traços fixados (homem mais velho, de jaleco). Holoforma = presença com corpo; holograma do Shockwave no cap 34 = só imagem, mandada pela luva do V (a mão da Touka atravessa).
 - Cap 34: o JARVIS já lia de fora a rede administrativa e os relatórios de campo; o que o Shockwave trouxe de novo foram as medições da rede de pesquisa, que não sai do prédio. Registros com nomes lacrados.
-- Hinami: 13 anos nos caps 42, 45 e 49 (cânone: 13–14 no início de TG).
+- Hinami: 13 anos nos caps 42, 45 e 49 (decisão do autor).
 - Akira: estudante da academia (como no cap 23); a fala sobre pedir o 20º distrito ao se formar saiu do cap 56.
 - Falas repetidas de "julgar pelo que faz, não pelo que é" reduzidas (cap 37 encurtado; cap 49 cortado; cap 57 mantido como opinião da Annette).
 
+## Correções após a avaliação do ChatGPT (20/12)
+- Decisão do autor: Annette tem 22 anos; Hinami tem 13. Progressão de idade nos próximos arcos.
+- Aparência da Annette (referência do autor): cabelo vermelho-escuro muito comprido, com franja, olhos vermelhos, 1,65 m. Caps 50, 53, 54, 56 e 58 corrigidos (antes: cabelo branco curto, vindo do arco 26).
+- Assassino do Mado classificado pela CCG como classe A (caps 48 e 56).
+- Cap 34: fala da Touka sobre invadir o órgão que caça a espécie; Shockwave diz que é projeção remota.
+- Caps 34 e 40: três partes do problema, sempre iguais: o gosto, a rejeição do estômago (as duas são a "recusa") e a necessidade das células Rc. O comprimido mexe só na recusa.
+- Caps 46 e 48: a mudança da Ryoko e da Hinami para o apartamento é no dia seguinte ao cap 48, depois do enterro.
+
 ## Pendentes de aprovação do autor (caps 31–60)
-- Idade da Annette (nunca fixada nos arcos 20–26; o texto não fixa número).
 - Idade da Hinami no cap 22 ("talvez doze anos, talvez menos"): caps 1–30 só com autorização.
 - Emprego da Ryoko numa loja de tecidos (costura bainhas): acréscimo da fanfic.
 - Se a ala clínica deve ter um médico humano nomeado (opção já existente: Alice Leywin, curandeira, arcos 25–26) ou se fica com o Ratchet.
