@@ -29,7 +29,11 @@ Fonte narrativa: historias/cronicas-da-baluarte/28-a-ruptura.md, main, blob d29b
 | 8 | 9,2 | Ajustes pontuais | Investigação documental, Tanabe e Juuzou. |
 | 9 | 9,5 | Preservar | Humor, confiança e revelação sobre Kanou. |
 | 10 | 9,4 | Ajustes pontuais | Infinity, Terra Oca e vínculo familiar. |
-| 11 | — | Em leitura | Abertura sobre a percepção dos ghouls. |
+| 11 | 9,3 | Ajustes pontuais | Ghost e limites científicos. |
+| 12 | 9,5 | Preservar | Assassinos e Hinami. |
+| 13 | 9,6 | Ajustes pontuais | Amon e Annette. |
+| 14 | 9,3 | Ajustes pontuais | Precursores e Jaegers. |
+| 15 | — | Em leitura | Cotidiano no Anteiku. |
 
 ## Etapa 8 — linhas 1001–1250
 
@@ -100,3 +104,41 @@ O noticiário contrasta a percepção pública dos ghouls com a convivência no 
 | AUD-080 | 10 | Manter tensão narrativa apesar da superioridade da Baluarte | Alta |
 
 Checkpoint atualizado: 10/114 completos; capítulo 11 parcial; próxima linha 1751. Nenhuma alteração narrativa.
+
+## Etapas 10–11 — linhas 1751–2500
+
+### Capítulo 11 — Onde estão os monstros — 9,3
+Preservar Ghost, a distinção entre biologia e moral, os limites do comprimido e o café pago. Condensar a fala de Shockwave sem perder a incerteza científica.
+
+### Capítulo 12 — Os quatro — 9,5
+Preservar o encontro dos assassinos com Kaneki, o humor de Edward e a curiosidade histórica. O encerramento respeita a autoridade de Ryoko e a segurança de Hinami. Conferir datas e reduzir maiúsculas.
+
+### Capítulo 13 — Filha dele — 9,6
+A revelação familiar de Annette funciona pelo contraste entre o Slayer e a naturalidade da filha. Amon mantém princípios próprios, mas a promessa de nunca denunciar parece absoluta demais diante da condição que ele estabelece depois. Ajustar a formulação para tornar explícita a confiança condicionada à não agressão. Preservar a conversa com Kaneki e o pão doce.
+
+### Capítulo 14 — Sangue azul — 9,3
+Preservar a interrupção pelos Precursores, a autoridade de Chief e o contraste entre a surpresa dos moradores e a rotina da Baluarte. Evitar repetir a comparação de poder com a CCG. Conferir a transição da transmissão e a cronologia dos Jaegers.
+
+### Capítulo 15 — Duas baixas (parcial)
+Preservar Tessia falando da Terra Oca como destino cotidiano, o humor de Rokuro e Benio e a interação familiar. Conferir a capacidade física do café e a continuidade da camuflagem exclusivamente visual. Nota pendente.
+
+| ID | Cap. | Orientação | Prioridade |
+|---|---|---|---|
+| AUD-081 | 11 | Preservar diálogo de Ghost | Alta |
+| AUD-082 | 11 | Tornar Shockwave menos filosófico | Média |
+| AUD-083 | 11 | Preservar limites do comprimido | Alta |
+| AUD-084 | 11 | Manter humor Wade/Ghost | Alta |
+| AUD-085 | 12 | Preservar os quatro assassinos | Alta |
+| AUD-086 | 12 | Conferir datas históricas | Média |
+| AUD-087 | 12 | Reduzir maiúsculas | Baixa |
+| AUD-088 | 12 | Preservar curiosidade de Kaneki | Alta |
+| AUD-089 | 12 | Preservar autoridade de Ryoko e proteção de Hinami | Alta |
+| AUD-090 | 13 | Ajustar promessa absoluta de Amon à condição de não agressão | Alta |
+| AUD-091 | 13 | Preservar revelação familiar e diálogo com Kaneki | Alta |
+| AUD-092 | 14 | Preservar interrupção dos Precursores e autoridade de Chief | Alta |
+| AUD-093 | 14 | Condensar comparações repetidas de poder | Média |
+| AUD-094 | 14 | Conferir continuidade da transmissão e dos Jaegers | Média |
+| AUD-095 | 15 | Preservar cotidiano e humor dos casais | Alta |
+| AUD-096 | 15 | Conferir espaço do café e camuflagem visual | Média |
+
+Checkpoint: 14/114 completos; capítulo 15 parcial; próxima linha 2501. Nenhuma alteração narrativa. Notas editoriais subjetivas.
