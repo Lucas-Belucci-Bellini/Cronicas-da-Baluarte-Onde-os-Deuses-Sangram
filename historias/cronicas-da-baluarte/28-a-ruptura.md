@@ -5936,7 +5936,7 @@ Na página das ferramentas, as iniciais do cliente eram sempre as mesmas, e o Ba
 
 **JARVIS** (no capuz):
 
-*As viagens de ferramenta saem de um depósito alugado no décimo terceiro distrito, senhor, em nome de uma loja de ferragens. Ferragens Shiina. O proprietário se chama Shiina. Cinquenta e quatro anos, casado, dois filhos. Sem antecedentes.*
+*As viagens de ferramenta saem de um depósito alugado no décimo terceiro distrito, senhor, em nome de uma loja de ferragens. Ferragens Shiina. O proprietário se chama Shiina. Cinquenta e quatro anos, casado, uma filha. Sem antecedentes.*
 
 **Batman:**
 
@@ -6516,7 +6516,7 @@ O Batman estava num telhado do outro lado da avenida, com o binóculo.
 
 **JARVIS** (no capuz):
 
-*A porta foi abaixada às duas e cinquenta da tarde, senhor. Pelo próprio senhor Shiina. Às duas e trinta e um, a esposa dele saiu de casa com as duas crianças, três malas e uma sacola de supermercado, num táxi. As crianças ainda estavam de uniforme. Às duas e quarenta e seis, o celular dela foi desligado. Não voltou a ligar.*
+*A porta foi abaixada às duas e cinquenta da tarde, senhor. Pelo próprio senhor Shiina. Às duas e trinta e um, a esposa dele saiu de casa com a filha, duas malas e uma sacola de supermercado, num táxi. A menina ainda estava de uniforme. Às duas e quarenta e seis, o celular dela foi desligado. Não voltou a ligar.*
 
 **Batman:**
 
@@ -6528,7 +6528,7 @@ O Batman estava num telhado do outro lado da avenida, com o binóculo.
 
 O Batman abaixou o binóculo.
 
-Uma mulher que sai correndo com as crianças, as malas e uma sacola de supermercado, sem avisar o marido. Um homem que vende arma para quem come gente e vende a lista para quem caça quem come gente. Ele conhecia aquela história. Em Gotham, ela terminava de dois jeitos, e nenhum era bom.
+Uma mulher que sai correndo com a filha, as malas e uma sacola de supermercado, sem avisar o marido. Um homem que vende arma para quem come gente e vende a lista para quem caça quem come gente. Ele conhecia aquela história. Em Gotham, ela terminava de dois jeitos, e nenhum era bom.
 
 **Batman:**
 
@@ -6824,7 +6824,7 @@ O Batman olhou para o saco de pão no banco do carona. Pão de forma, do tipo qu
 
 ## Capítulo 44 — Reunião da casa
 
-> **Aviso:** Os próximos capítulos acompanham uma transmissão de crueldade psicológica contra um refém e ataques contra a cidade, sem descrição de violência física.
+> **Aviso:** Se estiver comendo, pare antes de continuar a leitura. Os capítulos 44 a 47 acompanham uma transmissão em que um refém é torturado ao vivo, fora de quadro, e um atentado contra a cidade que deixa milhares de mortos. Não há descrição dos ferimentos.
 
 ### Oito e vinte
 
@@ -6942,47 +6942,39 @@ Ele bebeu o primeiro gole. Na televisão, o repórter do vigésimo terceiro fala
 
 Às nove em ponto, a imagem do noticiário mudou.
 
-Não houve vinheta. Não houve apresentador dizendo *interrompemos a programação*. O repórter do vigésimo terceiro estava no meio de uma frase, e no quadro seguinte não estava mais.
+Não houve vinheta. Não houve apresentador dizendo *interrompemos a programação*. O repórter do vigésimo terceiro estava no meio de uma frase, e no quadro seguinte não estava mais. Primeiro veio o som: uma gargalhada, alta demais para a televisão pequena em cima da porta da cozinha, que encheu o café inteiro e fez o Koma derrubar uma colher.
 
-No lugar dele, um estúdio de televisão antigo, desses de programa de auditório de trinta anos atrás, com cortina de lantejoula vermelha e piso quadriculado. Na plateia, três fileiras de cadeiras, e em cada cadeira um manequim de vitrine de roupa social, com um chapéu de festa na cabeça. No meio do palco, uma mesa de apresentador com uma campainha em cima. Atrás da mesa, de costas para a câmera, um homem de terno roxo, com um maço de cartões na mão.
+Depois veio a imagem.
 
-O homem bateu na campainha. *Ding.*
-
-**Apresentador (na TV):**
-
-— Pergunta número um, valendo um ponto: qual é a capital do Japão?
-
-Os manequins não responderam.
-
-O homem esperou. Pôs a mão na orelha, inclinado para a plateia, como quem não ouviu direito. Esperou mais. Bateu o pé no piso quadriculado, no ritmo de uma música que ninguém estava tocando.
-
-**Wade:**
-
-— É *Tóquio*, gente. Até eu sei.
-
-Ninguém riu. Na mesa, o Arthur tinha parado com a xícara a meio caminho da boca.
-
-**Apresentador (na TV):**
-
-— Ninguém? Ninguém? — Ele suspirou para os manequins. — Plateia difícil. Eu *adoro* plateia difícil.
-
-Então ele se virou para a câmera.
+Um estúdio de televisão antigo, desses de programa de auditório de trinta anos atrás, com cortina de lantejoula vermelha e piso quadriculado. Na plateia, três fileiras de manequins de vitrine, de roupa social e chapéu de festa. No meio do palco, uma poltrona. Na poltrona, de pernas cruzadas, um homem de terno roxo.
 
 Pele branca como cal. Cabelo verde, penteado para trás. Um sorriso vermelho largo demais para o rosto.
+
+Atrás dele, um pouco fora de foco, numa cadeira de escritório, um homem de avental verde amarrado com fita prateada.
+
+A mesma imagem estava, naquele segundo, em todos os aparelhos de Tóquio. No telão da estação de Shibuya, nas vitrines das lojas de eletrônicos, nos celulares de quem esperava o metrô, na televisão do posto de gasolina, na sala de operações da CCG.
 
 **Coringa (na TV):**
 
 — Boa noite, Tóquio!
 
-### Quem é
+Ele abriu os braços.
+
+**Coringa (na TV):**
+
+— Que cidade maravilhosa! Cafeterias excelentes, pessoas educadas, monstros com problemas alimentares e uma organização governamental que aparentemente resolveu transformar tudo isso numa profissão!
+
+Ele aproximou o rosto da câmera, até o sorriso ocupar a tela inteira.
+
+**Coringa (na TV):**
+
+— Gotham ficaria com inveja.
+
+### A cela
 
 No balcão, a xícara do Batman não fez barulho nenhum. Ele simplesmente parou de levantá-la. Ficou com ela no ar, a um palmo do pires, e não se mexeu mais.
 
-O Arthur pôs a dele na mesa. A voz saiu tão baixa que só a mesa ouviu.
-
-**Arthur:**
-
-— Eu passei por ele. Na ala de baixo da Infinity. Duas vezes, quando eu desci com a ronda da guarda. Ele estava cantando. — Ele engoliu. — Ele me deu bom-dia pelo vidro.
+O Slayer já estava com dois dedos na orelha.
 
 **Slayer:**
 
@@ -6994,125 +6986,77 @@ O JARVIS levou mais tempo para responder do que levava para qualquer coisa.
 
 *Senhor... a cela está vazia.*
 
-Ninguém na mesa disse nada. O JARVIS continuou, mais baixo, como quem lê uma coisa que não entende.
+O silêncio tomou conta do Anteiku. O JARVIS continuou, mais baixo, como quem lê em voz alta uma coisa que não entende.
 
 *Há um segundo, todos os sensores davam a cela ocupada. Temperatura, massa, batimento. Agora não dão. Não houve abertura de porta, senhor. Não houve nada.*
 
-**Slayer:**
+**Ghost:**
 
-— Desde quando?
+— Ah, merda.
 
-**JARVIS (no fone):**
+**Dante:**
 
-*Eu não sei, senhor. É a primeira vez que eu digo isso ao senhor.*
+— Você só pode estar brincando.
 
-Kaneki olhou do Slayer para a televisão e da televisão para o Batman, que ainda não tinha baixado a xícara.
+O Arthur tinha posto a xícara na mesa. A voz saiu tão baixa que só a mesa ouviu.
+
+**Arthur:**
+
+— Eu passei por ele. Na ala de baixo da Infinity. Duas vezes, com a ronda da guarda. Ele estava cantando. — Ele engoliu. — Ele me deu bom-dia pelo vidro.
 
 **Kaneki:**
 
-— Quem é ele?
-
-O Batman não respondeu. Quem respondeu foi o Ghost, sentado com as costas na parede, sem tirar os olhos da tela.
-
-**Ghost:**
-
-— A pior pessoa que eu já conheci. — Pausa. — E eu conheci muita gente ruim.
-
-O Batman pôs a xícara no pires. Agora, sim, fez barulho.
-
-**Batman:**
-
-— Ele se chama Coringa. — Ele falou para o Kaneki, não para a sala. — É humano. Não tem poder nenhum. Não precisa.
-
-### O convidado
-
-**Coringa (na TV):**
-
-— Pra quem chegou agora: este é o primeiro programa de perguntas de Tóquio em que o prêmio é a cidade! — Ele abriu os braços para a plateia de manequins. — E todo programa de perguntas precisa de um convidado.
-
-A câmera abriu.
-
-Do lado da mesa, numa cadeira de escritório, amarrado com fita prateada, estava o senhor Shiina. Com um chapéu de festa também. Acordado. Ainda de avental verde. Olhando para a câmera como quem olha para uma coisa que não consegue entender.
-
-O Batman fechou os olhos por um segundo. Só um.
-
-**Coringa (na TV):**
-
-— As regras são simples! Eu faço perguntas pro nosso convidado. Cinquenta perguntas. Se ele acertar, ganha um ponto. Se ele errar... — Ele fez uma careta exagerada de pena. — Bom. Aí a cidade perde um.
-
-Ele bateu as bordas dos cartões na madeira para alinhar, como um apresentador de verdade.
-
-**Coringa (na TV):**
-
-— Pergunta número dois! Senhor Shiina, valendo um ponto: qual é a cor preferida do senhor?
-
-<!-- fim do capítulo 44 -->
-
-## Capítulo 45 — Cinquenta perguntas
-
-### O mapa
-
-O senhor Shiina não respondeu a pergunta número dois.
-
-**Coringa (na TV):**
-
-— Ah, não. Que pena. — Ele virou um cartão. — Zero a um, pra casa.
-
-Bateu na campainha. Na parede atrás dele, uma tela acendeu: um mapa de Tóquio, cinza, com os distritos numerados. Num ponto do mapa, longe do centro, uma luzinha vermelha começou a piscar.
-
-**Coringa (na TV):**
-
-— O que é aquilo? Surpresa! — Ele piscou para a câmera. — Vocês vão descobrir no fim do programa.
-
-No Anteiku, o mostrador da luva do V acendeu embaixo da mesa. O JARVIS já falava baixo, para todos.
-
-**JARVIS (no fone):**
-
-*O mapa é real. O ponto corresponde a um terminal de ônibus no décimo quarto distrito.*
+— Quem é esse homem?
 
 **Slayer:**
 
-— Tem gente lá?
+— Alguém que jamais deveria estar nesta cidade.
 
-**JARVIS (no fone):**
+A luva do V acendeu em cima da mesa, sem ninguém chamar. Não era o Shockwave. Era uma figura alta, azul e vermelha, de pé no tampo, do tamanho de uma garrafa, com os olhos azuis fixos na televisão. O Optimus olhou para a tela por um segundo inteiro.
 
-*Sábado à noite, senhor. Muita. E o sinal da transmissão muda de lugar a cada quarenta segundos.*
+**Optimus (no holograma):**
 
-O Batman já estava de pé.
+— Coringa.
 
-**Batman:**
+Touka descruzou os braços.
 
-— Me dá o sinal.
+**Touka:**
 
-**JARVIS (no fone):**
+— Vocês conhecem esse maluco?
 
-*Repetidor no décimo primeiro. Agora no segundo. Agora num servidor fora do país.*
+**Arthur:**
 
-O Batman não foi embora. Ainda não. Ficou de pé na ponta do balcão, com uma mão na xícara e a outra no cinto, olhando para o mapa na tela como quem lê um mapa de verdade.
+— Infelizmente.
 
-**Coringa (na TV):**
+**Kaneki:**
 
-— Pergunta número três! Senhor Shiina, quantos filhos o senhor tem?
+— Ele é algum tipo de ghoul?
 
-**Shiina (na TV):**
+**Arthur:**
 
-— ...Dois.
+— Não.
 
-**Coringa (na TV):**
+**Kaneki:**
 
-— *Correto!* — Ding. Confete caiu do teto do estúdio. — Um ponto! E qual dos dois o senhor ama mais?
+— Então qual é o problema?
 
-O homem na cadeira não respondeu. Fechou os olhos.
+O Slayer pôs a xícara no pires.
 
-**Coringa (na TV):**
+**Slayer:**
 
-— Ninguém nunca responde essa. — Ding. Outra luz vermelha no mapa. — Um a dois.
+— Ele é o problema.
 
 ### A sede
 
 No décimo andar da sede da CCG, a sala de operações tinha doze telas na parede. Às nove da noite, onze mostravam o vigésimo terceiro e uma mostrava o noticiário. Às nove e um, as doze mostravam o mesmo estúdio de lantejoula.
 
-Marude estava de pé no meio da sala, com o telefone numa orelha e um rádio na outra. O rádio falava da Cochlea; o telefone falava de um estúdio que não existia em nenhum canal.
+Hide estava no fundo da sala, com uma bandeja de copinhos de café na mão, porque a chamada geral tinha chamado até o menino do café. Parou no meio do caminho entre a porta e a mesa.
+
+**Hide:**
+
+— Quem é esse cara?
+
+Ninguém respondeu. O Marude estava de pé no meio da sala, com o telefone numa orelha e um rádio na outra. O rádio falava da Cochlea. O telefone falava de um estúdio que não existia em nenhum canal.
 
 **Marude:**
 
@@ -7126,135 +7070,365 @@ Marude estava de pé no meio da sala, com o telefone numa orelha e um rádio na 
 
 — Então rastreia em trinta e nove!
 
-**Técnico:**
+Hide pôs a bandeja na beirada de uma mesa, devagar, sem tirar os olhos da tela, e ficou ali.
 
-— Senhor, quem montou isso não é ghoul. Ghoul não faz isso. Isso é... — Ele procurou a palavra. — Isso é bonito.
-
-Na ponta da sala, encostado na parede, de casaco claro e óculos, Arima Kishou olhava para as telas sem expressão nenhuma. Estava ali porque a sede o queria perto do vigésimo terceiro, e o vigésimo terceiro ainda não tinha precisado dele. Não tinha dito nada desde que chegou.
-
-Na tela, o Coringa bateu a campainha de novo. Mais uma luz no mapa.
-
-**Arima:**
-
-— O que está acontecendo?
-
-Ele não perguntou a ninguém em especial. Marude parou de gritar com o telefone, por um segundo, e olhou para ele. Era a primeira vez em anos que alguém naquela sala ouvia o Arima fazer uma pergunta de verdade.
-
-**Marude:**
-
-— Um humano. — Marude soltou o rádio na mesa. — Um humano está fazendo isso, na noite em que a Aogiri vai descer na Cochlea. E a gente não tem nem um formulário pra ele.
-
-### Nove e catorze
-
-Às nove e catorze, quando o mapa da parede do estúdio tinha nove luzes vermelhas, o Anteiku inteiro ouviu um som que não vinha da televisão.
-
-Um baque surdo, longe, para o sul. Os vidros da janela tremeram de leve.
-
-Na mesa grande, o Slayer já estava de pé, sem nenhuma urgência que alguém de fora pudesse ver. Encostou dois dedos na orelha.
-
-**Slayer:**
-
-— JARVIS. Prioridade de resgate. Todos os pontos do mapa, os acesos e os que acenderem. Ambulância, bombeiro, rota livre. A 141 sai à paisana, sem armadura, sem arma à vista. Jin-Woo, as sombras em cada ponto que o JARVIS confirmar. Ninguém nosso aparece como nosso.
-
-**JARVIS (no fone):**
-
-*Entendido, senhor. Abrindo os semáforos para os bombeiros do décimo quarto. É o terminal.*
-
-**Price:**
-
-— Soap e Gaz já estão no carro.
-
-O Jin-Woo não respondeu. Fechou os olhos onde estava sentado, e no chão do café, embaixo da mesa, a sombra dele ficou mais funda e depois ficou rasa de novo, como água quando alguém tira a mão.
-
-Na televisão, o Coringa pôs a mão na orelha, como se tivesse ouvido o baque também.
+### O convidado
 
 **Coringa (na TV):**
 
-— Ih. Acho que uma das surpresas escapou antes da hora. — Ele riu. — Crianças.
+— Antes de começarmos, eu gostaria de apresentar o nosso convidado especial. — Ele fez um gesto largo para trás, sem olhar, como quem apresenta a geladeira nova. — Ele não está particularmente feliz por estar aqui. Mas, convenhamos, ninguém aprecia mais uma surpresa hoje em dia.
 
-### Quarenta e uma
+A câmera abriu.
 
-As perguntas continuaram. O senhor Shiina acertou a do nome da mulher, errou a do aniversário do filho mais novo, não respondeu a de quanto custava um parafuso de três polegadas. A cada erro, uma luz no mapa. A cada acerto, confete.
+O homem na cadeira de escritório estava acordado. Usava ainda o avental verde da loja. Tinha um chapéu de festa torto na cabeça, que alguém tinha posto ali, e uma marca roxa no canto da boca. Olhava para a câmera como quem olha para uma coisa que não consegue entender.
 
-Às nove e vinte e oito, o placar no canto da tela dizia sete acertos e trinta e quatro erros.
-
-**JARVIS (no fone):**
-
-*Senhor, a maior parte das luzes não corresponde a nada. Ruas vazias, um parque, um estacionamento fechado. São marcações do programa. Ele acende para a cidade olhar.* — Pausa. — *Mas algumas correspondem. Estou contando os chamados dos bombeiros. Até agora, nove locais de verdade.*
-
-**Slayer:**
-
-— Quais?
-
-**JARVIS (no fone):**
-
-*O terminal. Duas estações. E prédios residenciais, senhor. Os alarmes de incêndio de seis prédios residenciais no décimo, no décimo primeiro e no décimo quarto dispararam nos últimos dez minutos.*
-
-A Touka descruzou os braços.
-
-**Coringa (na TV):**
-
-— Pergunta número quarenta e um! — Ele virou o cartão para a câmera, como se a cidade pudesse ler. — Senhor Shiina, valendo a casa de muita gente: o senhor lembra o endereço de onde mora?
-
-O homem na cadeira levantou a cabeça. Abriu a boca. Não saiu nada.
-
-**Coringa (na TV):**
-
-— Também não lembra? — Ding. — Tudo bem. Muita gente vai esquecer o dela hoje.
-
-O mapa inteiro piscou. Dez luzes ficaram fixas ao mesmo tempo, espalhadas por quatro distritos.
-
-**JARVIS (no fone):**
-
-*Dez prédios residenciais, senhor. Todos com fogo no térreo e nas escadas. Moradores dentro.*
-
-### O símbolo
-
-A câmera do estúdio cortou para fora.
-
-Era uma imagem de helicóptero, ou de drone, tremida, da noite de Tóquio. No meio dela, um prédio de apartamentos de doze andares no décimo distrito, com o térreo em chamas. Na fachada lateral, a que dava para a avenida, alguém tinha pintado alguma coisa durante a tarde, alguma coisa que ninguém tinha notado porque era só uma mancha escura numa parede.
-
-O fogo subiu por ela.
-
-Em dez segundos, a mancha virou uma forma. Duas asas abertas, pontudas, grandes demais para o corpo. Uma cabeça com duas orelhas. Um morcego de fogo do tamanho de seis andares, aceso na lateral de um prédio cheio de gente, contra o céu limpo de sábado.
-
-**Coringa (na TV):**
-
-— Isso é pra um velho amigo. — A voz dele veio por cima da imagem, carinhosa. — Ele sabe quem é. Ele sempre chega atrasado nas festas que eu dou pra ele.
-
-No Anteiku, ninguém olhou para o Batman. Todo mundo sentiu onde ele estava.
-
-### A conta
-
-O Batman pôs a mão no cinto, tirou uma nota dobrada e deixou embaixo do pires.
-
-**Yoshimura:**
-
-— Não precisa.
+No balcão do Anteiku, o Batman fechou os olhos por um segundo. Só um.
 
 **Batman:**
 
-— Precisa.
+— Shiina.
 
-Ele não disse mais nada. Foi para a despensa sem correr, e a parede fechou atrás dele, e só então a Touka percebeu que tinha prendido a respiração.
+**Shiina (na TV):**
+
+— Por favor...
+
+**Coringa (na TV):**
+
+— Por favor? Ora, você tem boas maneiras! Isso está ficando cada vez mais raro. — Ele girou a poltrona para o convidado. — Eu tinha pensado em chamar a sua família também. Um programa de família, sabe? Domingo à noite, todo mundo no sofá...
+
+**Shiina (na TV):**
+
+— Não coloque minha família nisso!
+
+O Coringa parou de rir. Parou de uma vez, como quem desliga uma luz.
+
+**Coringa (na TV):**
+
+— Olha só quem decidiu falar.
+
+O sorriso saiu do rosto dele por um instante. Ficou uma cara vazia e educada, de quem espera o ônibus.
+
+**Coringa (na TV):**
+
+— Família. — Ele disse a palavra devagar, provando. — Uma palavrinha tão pequena, capaz de deixar pessoas tão grandes completamente desesperadas.
+
+A imagem falhou. Dois segundos de chiado e listras. Quando voltou, o senhor Shiina estava chorando, e o Coringa estava ajeitando a gravata, com o sorriso de volta no lugar, do mesmo tamanho de antes.
+
+**Coringa (na TV):**
+
+— Ah, sim! Aos nossos queridos amigos da CCG, que eu sei que estão assistindo, porque vocês assistem tudo: não mudem de canal. Vocês estão prestes a descobrir que nem todos os monstros desta cidade possuem kagunes.
+
+Ele bateu palmas.
+
+**Coringa (na TV):**
+
+— Surpresa! Sou humano!
+
+E riu de novo, com a mão no peito.
+
+**Coringa (na TV):**
+
+— Decepcionante, não é? Imaginem toda aquela papelada!
+
+### Para um velho amigo
+
+**Coringa (na TV):**
+
+— E para aquele meu velho amigo que talvez esteja assistindo... — Ele piscou. — Você sabe quem é!
+
+Mandou um beijo para a câmera.
+
+**Coringa (na TV):**
+
+— Sentiu minha falta?
+
+No Anteiku, ninguém olhou para a ponta do balcão. Todo mundo sentiu onde ela estava. O Batman pôs a xícara no pires. Agora, sim, fez barulho.
+
+O Arthur fechou os olhos.
+
+**Arthur:**
+
+— Ele quer o Batman.
+
+**Batman:**
+
+— JARVIS. O sinal.
+
+**JARVIS (no fone):**
+
+*Estou atrás dele, senhor. Ele muda de lugar a cada quarenta segundos. Eu chego em cada repetidor com trinta de atraso.*
+
+O Batman não se levantou. Kaneki esperou que ele fosse para a despensa, como sempre ia, sem barulho, e ele não foi. Ficou de pé na ponta do balcão, com uma mão em volta da xícara e a outra no cinto, olhando para a tela como quem lê um mapa.
+
+**Kaneki:**
+
+— O senhor não vai?
+
+**Batman:**
+
+— Pra onde? — Ele não tirou os olhos da tela. — Se eu sair agora sem endereço, eu corro pela cidade atrás de um sinal que pula. É o que ele quer. Ele quer que eu corra. — Pausa. — Enquanto ele estiver falando, ele está me contando coisas. Eu fico até ele errar.
+
+Na televisão, o Coringa arrastou uma cadeira para perto do senhor Shiina, sentou de frente para ele, de pernas abertas, com os cotovelos nos joelhos, como um tio numa festa de aniversário.
+
+**Coringa (na TV):**
+
+— Muito bem! Já que a sua família está fora de questão... — Ele sorriu para o homem, e o sorriso tinha alguma coisa que o homem ainda não sabia. — ...vamos brincar de perguntas e respostas!
+
+<!-- fim do capítulo 44 -->
+
+## Capítulo 45 — Cinquenta perguntas
+
+### As regras
+
+**Shiina (na TV):**
+
+— O quê?
+
+**Coringa (na TV):**
+
+— Cinquenta perguntas! — Ele abriu os dedos das duas mãos, cinco vezes, contando no ar. — Parece divertido, não acha?
+
+O homem na cadeira não respondeu. Olhou para o Coringa, para a câmera, para o Coringa de novo. Era um homem de cinquenta e quatro anos que vendia parafusos de dia e outras coisas de noite, e que tinha passado a vida inteira sabendo que um dia alguém ia cobrar. Só nunca tinha imaginado quem.
+
+**Shiina (na TV):**
+
+— Qual é a pegadinha?
+
+O Coringa abriu um sorriso enorme.
+
+**Coringa (na TV):**
+
+— Ah! Você está aprendendo!
+
+Ele se levantou, foi até a parede do fundo do estúdio e puxou uma cortina de lantejoula. Atrás dela havia um mapa de Tóquio, grande, de papel, colado com fita, com os vinte e três distritos desenhados à mão. Espetados no mapa, alfinetes de cabeça vermelha. Muitos. Ele passou a mão por cima deles como quem acaricia o pelo de um gato.
+
+**Coringa (na TV):**
+
+— Cinquenta alfinetes. Cinquenta prédios. Cinquenta perguntas. — Ele contou nos dedos, devagar, para a câmera. — Eu pergunto. O senhor responde. Cada pergunta que ficar sem resposta... — Ele soprou um dos alfinetes, de brincadeira, como quem apaga uma vela de aniversário. — Pum. Um prédio a menos em Tóquio. Com tudo o que tiver dentro.
+
+O senhor Shiina arregalou os olhos.
+
+**Shiina (na TV):**
+
+— Isso é impossível!
+
+O Coringa olhou para o relógio de pulso. Um relógio de ouro, enorme, de criança brincando de rico.
+
+**Coringa (na TV):**
+
+— Nossa... — Ele fez uma cara de pena tão grande que quase era sincera. — Que pena. Quarenta e nove.
+
+### Quarenta e nove
+
+No Anteiku, o som veio antes da notícia.
+
+Um baque surdo, longe, para o sul. Os vidros da janela tremeram. As xícaras penduradas atrás do balcão bateram umas nas outras, todas ao mesmo tempo, um tilintar fino que durou mais do que devia. Lá fora, na rua, um alarme de carro disparou sozinho.
+
+A imagem da televisão falhou por alguns segundos. Quando voltou, o Coringa estava de pé ao lado do mapa, com o mesmo sorriso de antes, e um dos alfinetes vermelhos tinha sido trocado por um preto.
+
+Na parte de baixo da tela, alguém, de algum lugar, tinha começado a passar imagens de um helicóptero de notícias. Um prédio de apartamentos de doze andares, no décimo distrito, com o térreo em chamas. Na fachada lateral, a que dava para a avenida, alguém tinha pintado com alguma coisa escura uma forma grande demais para ser vista da rua. O fogo subiu por ela, e em dez segundos a mancha virou um desenho: duas asas abertas, pontudas. Uma cabeça com duas orelhas.
+
+Um morcego de fogo do tamanho de seis andares, aceso na lateral de um prédio cheio de gente.
+
+Ninguém no café olhou para a ponta do balcão.
+
+### A fábrica
+
+Num galpão de papel fechado a duzentos metros do poço da ala leste, sessenta ghouls de capa estavam olhando para três celulares juntos, de cabeça baixa.
+
+Ayato se levantou de uma vez.
+
+**Ayato:**
+
+— Mas que porra é essa?!
+
+Tatara não se mexeu. Continuou de pé diante das telas, com os braços cruzados, e só os olhos dele se estreitaram. A Eto, sentada num carretel de cabo, parou de balançar as pernas. O sorriso dela, embaixo das faixas, sumiu por um momento.
+
+**Ayato:**
+
+— Aquele desgraçado estava falando sério...
+
+### O que ele é
+
+No Anteiku, o silêncio era de um tipo que o café nunca tinha tido.
+
+**Kaneki:**
+
+— Ele não pode estar falando sério...
+
+O Arthur pôs a xícara na mesa.
+
+**Arthur:**
+
+— Vocês ainda não entenderam quem ele é.
+
+**Touka:**
+
+— Então explica!
+
+**Arthur:**
+
+— O Coringa é um criminoso que passou anos atormentando uma cidade inteira. — A voz dele não subiu. — Ele não quer dinheiro. Não quer território. Não quer nada que vocês consigam dar pra ele. E agora ele está aqui.
+
+O Slayer se levantou.
 
 **Slayer:**
 
-— JARVIS. Os dez prédios na frente de tudo. Escadas, janelas, telhados. Jin-Woo, uma sombra em cada escada. Dante, Wade, o do décimo. Price, a 141 divide os outros. Bombeiro e morador na frente; nós atrás, sem nome.
+— JARVIS, priorize o resgate dos civis.
 
-**Dante:**
+**JARVIS (no fone):**
 
-— Saindo.
+*Abrindo os semáforos para os bombeiros do décimo, senhor.*
 
-**Wade:**
+**Slayer:**
 
-— Prédio em chamas, morcego de fogo, palhaço na TV. — Ele pôs a máscara. — Eu juro que tenho um sonho assim toda terça.
+— Price, a 141 à paisana, sem armadura, sem arma à vista. Jin-Woo, uma sombra em cada escada que pegar fogo. Dante, Wade, o do décimo. Bombeiro e morador na frente. Nós atrás, sem nome. — Ele olhou para o mapa na televisão, para os quarenta e nove alfinetes vermelhos. — E alguém me diga onde estão os outros quarenta e nove.
 
-Ninguém respondeu. Ele saiu atrás do Dante, sem mais nenhuma piada.
+**JARVIS (no fone):**
 
-O V ficou sentado, com o livro fechado no colo, olhando para a televisão. O Arthur ficou do lado dele. O Koma segurava a bandeja contra o peito. Na tela, o drone ainda filmava o morcego de fogo, e embaixo dele, pequenas, as primeiras luzes vermelhas e azuis dos bombeiros chegando à esquina.
+*Eu não sei, senhor. O mapa é de papel. Ele não usou um único computador para fazer isso.*
 
-Uma família de quatro estava na calçada da frente, de pijama, olhando para cima. A mulher segurava uma chave de casa na mão, apertada, como quem ainda não tinha entendido que não ia mais usar.
+O Price já estava na porta, com o celular na orelha. O Dante e o Wade saíram atrás dele. O Wade pôs a máscara na calçada e, pela primeira vez desde que tinha chegado a Tóquio, não disse nada.
+
+O Jin-Woo não se levantou. Fechou os olhos onde estava, e no chão do café, embaixo da mesa, a sombra dele ficou mais funda e depois ficou rasa de novo, como água quando alguém tira a mão.
+
+### Que curioso
+
+**Coringa (na TV):**
+
+— Senhoras e senhores, peço desculpas pela breve interrupção! — Ele ajeitou o paletó. — Parece que tivemos alguns problemas técnicos durante a estreia do nosso programa.
+
+Ele olhou diretamente para a câmera.
+
+**Coringa (na TV):**
+
+— Sabe, eu tinha ouvido dizer que os humanos daqui tinham medo dos ghouls.
+
+O sorriso voltou, devagar, como uma maré.
+
+**Coringa (na TV):**
+
+— Que curioso.
+
+E riu. Uma risada comprida, alta, que cortou para chiado no meio e voltou, ainda rindo, como se a risada tivesse continuado do outro lado sem esperar a câmera.
+
+### Com quem
+
+O Coringa voltou a se sentar diante do prisioneiro, cruzando as pernas.
+
+**Coringa (na TV):**
+
+— Então, meu amigo! Agora que tivemos a nossa pequena demonstração... — Ele apoiou o queixo na mão. — O que acha de me contar com quem você faz negócios?
+
+O senhor Shiina olhou para a câmera. Para a cidade inteira olhando para ele. Para alguém, em algum lugar, que ia ouvir o que ele dissesse.
+
+**Shiina (na TV):**
+
+— Nunca!
+
+**Coringa (na TV):**
+
+— Nossa. Que sujeito mal-educado.
+
+Ele se levantou, foi até o mapa e trocou mais um alfinete vermelho por um preto.
+
+Desta vez o Anteiku não ouviu nada. Foi longe demais. Mas, no canto da tela, o helicóptero cortou para outro prédio, no décimo primeiro, com fumaça saindo pelas janelas do terceiro andar, e o letreiro embaixo dizia *segunda explosão confirmada*.
+
+**Coringa (na TV):**
+
+— Com quem você faz negócios?
+
+**Shiina (na TV):**
+
+— Não.
+
+Outro alfinete. Outro prédio, no décimo quarto.
+
+**Coringa (na TV):**
+
+— Com quem?
+
+O homem fechou os olhos. Não respondeu. Outro alfinete.
+
+A partir dali, a transmissão virou um ritmo. A pergunta, sempre a mesma, em tons diferentes: cantada, sussurrada, gritada, perguntada com doçura de avô. O silêncio. O alfinete. O letreiro no canto da tela, mudando de número. *Quarta explosão. Quinta. Sexta.* O helicóptero não sabia mais para onde ir.
+
+**Coringa (na TV):**
+
+— Sabe qual é o problema desta cidade? — Ele falou entre um alfinete e outro, como quem conversa enquanto lava a louça. — Todo mundo parece esconder alguma coisa. Os humanos, os ghouls, os investigadores... É praticamente uma convenção de mentirosos!
+
+Ele olhou para a câmera.
+
+**Coringa (na TV):**
+
+— Estou começando a gostar daqui!
+
+### Dez
+
+Às nove e vinte e oito, o letreiro do canto da tela dizia *dez prédios atingidos*.
+
+**JARVIS (no fone):**
+
+*Senhor. Os dez estão confirmados pelos bombeiros. Residenciais e comerciais, em quatro distritos. Todos com fogo no térreo e nas escadas. Moradores dentro. A 141 e as sombras estão em sete. Os bombeiros, em todos.*
+
+**Slayer:**
+
+— Os outros quarenta?
+
+**JARVIS (no fone):**
+
+*Nenhum sinal, senhor. Nenhum alarme, nenhuma chamada. Se existem, ainda estão quietos.*
+
+Kaneki estava de pé atrás do balcão, com as duas mãos apoiadas na madeira, olhando para a televisão como quem olha para um animal que pode pular a qualquer momento.
+
+**Kaneki:**
+
+— E ele é apenas um humano?
+
+**Arthur:**
+
+— Sim.
+
+**Kaneki:**
+
+— Sem kagune? Sem poderes?
+
+**Arthur:**
+
+— Nenhum.
+
+Touka se virou para os que tinham ficado na mesa grande. O V, com o livro fechado no colo e os nós dos dedos brancos em cima da capa. O Arthur. O Ghost, de costas para a parede.
+
+**Touka:**
+
+— Como vocês lidavam com ele no outro universo?
+
+O Arthur não respondeu.
+
+O Batman, que até então não tinha dito uma única palavra desde o nome do senhor Shiina, se virou para ela.
+
+**Batman:**
+
+— Eu lidava com ele.
+
+Todo mundo olhou para ele.
+
+**Touka:**
+
+— Então você conhece esse lunático?
+
+**Batman:**
+
+— Há muito tempo.
+
+**Touka:**
+
+— O que ele quer?
+
+O Batman olhou para a imagem do Coringa na tela. O Coringa, naquele momento, estava olhando para a câmera também, com a cabeça inclinada, como se estivesse olhando de volta.
+
+**Batman:**
+
+— Minha atenção.
 
 <!-- fim do capítulo 45 -->
 
@@ -7264,27 +7438,35 @@ Uma família de quatro estava na calçada da frente, de pijama, olhando para cim
 
 Às nove da noite, no segundo andar de uma fábrica de papel fechada, a duzentos metros do poço da ala leste, a Aogiri esperava.
 
-Eram mais de sessenta. Sentados no chão de concreto, encostados nas máquinas paradas, com as cordas e as polias em sacos de lona aos pés. Ninguém falava. Tatara tinha proibido rádio e celular a partir das oito e meia, e quase todos tinham obedecido. Quase.
+Eram mais de sessenta. Sentados no chão de concreto, encostados nas máquinas paradas, com as cordas e as polias em sacos de lona aos pés. Tatara tinha proibido rádio e celular a partir das oito e meia, e quase todos tinham obedecido. Quase. Um dos de capa, no fundo, estava com o celular escondido na manga, assistindo ao noticiário do vigésimo terceiro para ver se a CCG tinha mudado alguma coisa na avenida. Às nove em ponto, ele disse um palavrão baixo, e o de capa do lado olhou, e o do lado do lado, e em trinta segundos metade do andar estava olhando para três telas pequenas, juntas, de cabeça baixa.
 
-Um dos de capa, no fundo, estava com o celular escondido na manga, assistindo ao noticiário do vigésimo terceiro para ver se a CCG tinha mudado alguma coisa na avenida. Às nove em ponto, ele disse um palavrão baixo, e o de capa do lado olhou, e o do lado do lado, e em trinta segundos metade do andar estava olhando para três telas pequenas, juntas, de cabeça baixa.
+Ayato estava na janela. Ouviu a gargalhada sair de três celulares ao mesmo tempo e se virou.
 
-Ayato estava na janela. Ouviu a campainha de programa de auditório sair de três celulares ao mesmo tempo e se virou.
+Viu o homem de terno roxo na poltrona. E a expressão dele mudou. Não era a cara de três dias antes, na mesa de ferro. Era a de alguém que reconhece um rosto e não gosta do que lembra.
 
-Viu o estúdio. Viu os manequins. Viu o homem de terno roxo de costas, com os cartões na mão.
+O Coringa não falou da Aogiri. Não falou de Cochlea, de capas, de coelhos. Não falou de ninguém que eles conhecessem.
 
-Viu o homem se virar.
+Em cima do carretel de cabo, a Eto começou a rir, baixinho.
+
+**Eto:**
+
+— Que humano interessante.
 
 **Ayato:**
 
-— Mas que porra é essa?!
+— Ele é um lunático.
 
-Tatara levantou a cabeça da planta. Naki, sentado num caixote do lado da escada, ficou branco de uma vez, como papel.
+**Eto:**
+
+— Isso não significa que seja um idiota.
+
+Tatara ficou em silêncio, olhando a tela. Naki, sentado num caixote do lado da escada, estava branco como o terno.
 
 ### Quarta-feira
 
 Ninguém tinha visto ele subir.
 
-Na quarta-feira à noite, três dias antes, a Aogiri tinha se reunido onde o Jason fazia as reuniões dele antes do nono andar existir: o andar de cima de uma fábrica de conservas fechada no décimo primeiro distrito, com uma mesa comprida de ferro e uma cadeira de espaldar alto na cabeceira que ninguém usava desde que o Jason tinha morrido. Tatara na outra ponta. Noro atrás. Naki numa cadeira do meio, de terno branco novo, que ainda tinha o vinco da loja. Ayato na janela. Eto num caixote no canto, com um livro aberto no colo, e quem não olhasse direito diria que ela não estava.
+Na quarta-feira à noite, três dias antes, a Aogiri tinha se reunido onde o Jason fazia as reuniões dele antes do nono andar existir: o andar de cima de uma fábrica de conservas fechada no décimo primeiro distrito, com uma mesa comprida de ferro e uma cadeira de espaldar alto na cabeceira que ninguém usava desde que o Jason tinha morrido. Tatara na outra ponta. Noro atrás. Naki numa cadeira do meio, de terno branco novo, que ainda tinha o vinco da loja. Ayato na janela. Eto num caixote no canto, com um livro aberto no colo.
 
 E, na cadeira do Jason, um homem.
 
@@ -7300,7 +7482,7 @@ Naki foi o primeiro a sentir o cheiro. Levantou tão rápido que a cadeira caiu.
 
 — Culpado. — Ele não levantou os olhos da laranja. — Desde que nasci. Os médicos tentaram de tudo.
 
-Ayato já estava de olhos pretos e vermelhos. Só Tatara continuou sentado.
+Ayato já estava de olhos pretos e vermelhos. Só o Tatara continuou sentado.
 
 **Tatara:**
 
@@ -7312,59 +7494,25 @@ Ayato já estava de olhos pretos e vermelhos. Só Tatara continuou sentado.
 
 Naki recuou dois passos.
 
-### O desafio
+### A chave
+
+Ayato desceu da janela e parou do lado da mesa, perto o bastante para arrancar a cabeça daquele homem antes que ele terminasse de mastigar. O homem não se mexeu. Não suava. Não cheirava a medo. Ayato nunca tinha chegado tão perto de um humano que não cheirasse a medo.
 
 **Ayato:**
 
-— Dá um motivo pra eu não arrancar a sua cabeça agora.
+— Você está dizendo que pode nos ajudar?
 
 **Coringa:**
 
-— Só um? — Ele comeu o gomo. — Vocês comem gente e se acham monstros. É adorável. Vocês têm *fome*, garoto. Fome é a coisa mais honesta do mundo. Eu não como ninguém. E ninguém nessa cidade sabe o que eu sou.
-
-**Ayato:**
-
-— Você é comida que fala demais. — Ayato desceu da janela. — Um humano. Sozinho. O que um humano faz contra ghoul? Corre? Chama a CCG?
-
-**Coringa:**
-
-— Viu? É isso. — Ele apontou o dedo para o Ayato como quem acerta a resposta de um programa de auditório. — Pra vocês, humano é presa ou é caçador de jaleco branco. Não tem um terceiro tipo. — O sorriso cresceu. — Eu sou o terceiro tipo.
-
-Então, sem aviso, o sorriso saiu do rosto dele. Não diminuiu: saiu inteiro, como uma luz que alguém apaga. Ele ficou olhando para o Ayato com uma cara vazia e educada, de quem espera o ônibus. Cinco segundos. Dez. Ninguém na sala se mexeu. Ayato, que já tinha encarado investigador de classe especial sem piscar, foi o primeiro a desviar.
-
-O sorriso voltou. Do mesmo tamanho de antes.
-
-**Coringa:**
-
-— Ganhei. Quer apostar num de verdade? — Ele se recostou na cadeira do Jason. — Três dias. Quinta, sexta, sábado. No sábado à noite, essa cidade inteira, humano, ghoul, a CCG, a velhinha da padaria, vai ter mais medo de mim do que de vocês. Sozinho. Sem uma capa vermelha, sem uma árvore, sem um dente.
-
-**Ayato:**
-
-— E se você perder?
-
-**Coringa:**
-
-— Eu vou embora. Ou vocês me comem. O que vocês acharem mais divertido.
-
-### O preço
+— Ajudar? — Ele pôs a mão no peito. — Que palavra adorável! Eu prefiro chamar de colaboração artística.
 
 **Tatara:**
 
-— E se você ganhar?
-
-O Coringa virou para o Tatara. Pela primeira vez, falou com ele de igual para igual, sem gracinha.
+— Fala.
 
 **Coringa:**
 
-— Vocês vão descer na Cochlea no sábado. Pelo vigésimo terceiro. — O silêncio na fábrica de conservas mudou de qualidade. — Eu não quero nada lá dentro. Quero a superfície. Na praça da estação tem um palco montado para o festival de inverno do distrito, que abre no domingo. Luz, telão, som. Está lá, prontinho, esperando. Eu quero aquele palco no sábado à noite, com a avenida fechada na frente, e nenhum de vocês em cima dele.
-
-**Tatara:**
-
-— Pra quê?
-
-**Coringa:**
-
-— Tem um velho amigo meu na cidade. Ele ainda não sabe que foi convidado. — Ele lambeu o suco de laranja do polegar. — Eu quero que ele venha.
+— Vocês querem descer na Cochlea. Sábado. Pelo vigésimo terceiro. — O silêncio na fábrica mudou de qualidade. — Vocês têm a corda, têm o poço, têm sessenta capas. O que vocês não têm é a CCG olhando pra outro lugar na hora em que vocês descerem. — Ele comeu um gomo. — Eu sou a chave. No sábado à noite, eu tiro os olhos da cidade de cima de vocês. Todos os olhos. Até os do homem de óculos.
 
 **Tatara:**
 
@@ -7374,15 +7522,93 @@ O Coringa virou para o Tatara. Pela primeira vez, falou com ele de igual para ig
 
 — Eu passei três noites olhando o prédio de vocês. Vocês falam alto. — Ele sorriu. — E um homem de casaco e guarda-chuva, que entende muito de quem vende o quê, me vendeu o resto. Me cobrou caro. Ele cobra caro de todo mundo.
 
-Tatara ficou em silêncio muito tempo. Olhou para a Eto, no caixote. Ela não disse nada. Virou uma página.
+**Ayato:**
 
-**Tatara:**
+— E por que precisaríamos de um humano?
 
-— Nenhum dos meus anda com você. Você não sabe onde a gente dorme, quem a gente é, o que a gente quer lá embaixo. Se você ganhar, você tem a praça e os caminhões pra fechar a avenida. Mais nada.
+O Coringa pôs a mão sobre o peito, fingindo estar ofendido.
 
 **Coringa:**
 
-— Eu adoro um contrato claro. — Ele bateu palmas, uma vez, e se levantou, deixando o prato com a casca enrolada no meio da mesa, como enfeite. — Liguem a televisão no sábado.
+— Nossa! Racismo logo na primeira reunião? E eu que pensei que seríamos amigos.
+
+### O desafio
+
+**Ayato:**
+
+— Você é comida que fala demais. — Ele se inclinou sobre a mesa. — Me diz uma coisa. Como um humano poderia causar mais problemas do que um ghoul?
+
+O Coringa ficou imóvel.
+
+Alguns segundos. A laranja parada na mão. O olho no Ayato.
+
+Então começou a rir.
+
+Não foi a risada de quem achou graça. Começou baixa, no fundo da garganta, e foi subindo, e foi crescendo, e encheu o andar de cima da fábrica de conservas, batendo nas máquinas paradas e voltando, até o Naki tapar os ouvidos e a Eto levantar os olhos do livro pela primeira vez. Uma risada doentia, sem fôlego, de alguém que não precisava respirar para rir.
+
+E parou. De uma vez. Como uma luz que alguém apaga.
+
+O Coringa ficou olhando para o Ayato com uma cara vazia e educada, de quem espera o ônibus.
+
+**Coringa:**
+
+— Quer apostar?
+
+**Ayato:**
+
+— Apostar o quê?
+
+**Coringa:**
+
+— Três dias, coelhinho. Três dias inteiros. Quinta, sexta, sábado. — Ele levantou três dedos sujos de laranja. — Quero que você encontre uma única pessoa nesta cidade que não tenha ouvido falar de mim. Uma. Um velho num asilo, uma criança de colo, um ghoul num bueiro. No domingo de manhã.
+
+**Ayato:**
+
+— E se você perder?
+
+**Coringa:**
+
+— Você me mata.
+
+Ele disse aquilo como quem diz o preço do café. O Ayato estreitou os olhos.
+
+**Ayato:**
+
+— E se você ganhar?
+
+**Coringa:**
+
+— Vocês vão me ajudar a trazer uma pessoa muito especial pra cá.
+
+**Ayato:**
+
+— Quem?
+
+O sorriso do Coringa voltou, e se alargou, e continuou se alargando, além do ponto em que um rosto devia parar.
+
+**Coringa:**
+
+— Um velho amigo. Um sujeito que leva a vida a sério demais. — Ele limpou os dedos no guardanapo, um de cada vez. — Mas não se preocupem com ele. Ele é meu. Só meu.
+
+**Ayato:**
+
+— Você é completamente louco.
+
+**Coringa:**
+
+— Finalmente! — Ele bateu na mesa de ferro com as duas mãos, encantado. — Alguém qualificado para avaliar meu currículo!
+
+### O contrato
+
+Foi o Tatara quem fechou. Ficou em silêncio muito tempo, olhou para a Eto no caixote, e ela não disse nada. Virou uma página.
+
+**Tatara:**
+
+— Nenhum dos meus anda com você. Você não sabe onde a gente dorme, quem a gente é, o que a gente quer lá embaixo. Se você ganhar, a ajuda é uma só. A praça da estação do vigésimo terceiro tem um palco montado pro festival de inverno. Você disse que quer o palco no sábado à noite, com a avenida fechada na frente. Você tem a praça e os caminhões pra fechar a avenida. Mais nada.
+
+**Coringa:**
+
+— Eu adoro um contrato claro. — Ele se levantou, deixando o prato com a casca enrolada no meio da mesa, como enfeite. — Liguem a televisão no sábado.
 
 Fez uma reverência longa, que ninguém retribuiu, e saiu pela mesma porta por onde tinha entrado.
 
@@ -7394,177 +7620,477 @@ Quando a porta fechou, o Naki ainda estava encostado na parede.
 
 No caixote, Eto fechou o livro. Ficou olhando para a casca de laranja como quem olha para a primeira página de uma história que ainda não sabe se vai gostar.
 
-### Nove e trinta e três
+### Três dias
 
-Agora, no chão da fábrica de papel, as três telas mostravam um prédio com um morcego de fogo na lateral.
+Agora, no chão da fábrica de papel, as três telas mostravam o letreiro de um noticiário: *dez prédios atingidos*.
 
-Ninguém falava. Os de capa olhavam para as telas e depois para o chão, e depois para as telas de novo, como quem não consegue decidir se quer ver. Dois deles, que tinham feito coisas que nunca contariam a ninguém, levantaram e foram para a escada sem pedir licença.
-
-Ayato estava sentado no parapeito da janela, com os punhos fechados em cima dos joelhos.
-
-Na quinta, ninguém tinha visto nada, porque não havia nada para ver. Sexta, uma família tinha saído de casa às pressas. Sábado de manhã, um homem tinha sumido de dentro do próprio carro. Sábado à noite, a cidade inteira estava olhando para uma tela, e ninguém em Tóquio, naquele momento, estava pensando na Aogiri.
+Ayato andava de um lado para o outro na frente da janela.
 
 **Ayato:**
 
-— Três dias... Ele falou três dias. — A voz saiu baixa e rouca. — Eu já vejo que ele sozinho causa mais problemas que toda a Aogiri junta.
+— Três dias... Ele falou três dias!
 
 **Tatara:**
 
-— Você apostou.
+— Eu ouvi.
 
 **Ayato:**
 
-— Eu sei que eu apostei!
+— Esse filho da puta, sozinho, já causou mais problemas do que a Aogiri inteira!
 
-Ninguém olhou para ele. Era pior do que se tivessem olhado.
-
-**Tatara:**
-
-— Isso não estava no acordo. Prédio de morador. — A voz dele não subiu. Os dedos, na borda da planta, apertaram o papel até ele rasgar. — Ele matou gente nossa também. Lá dentro tem ghoul de bairro, que nunca ouviu falar de nós.
+A Eto inclinou a cabeça.
 
 **Eto:**
 
-— Ele não fez acordo nenhum sobre como ia ganhar a aposta, Tatara-san. — Ela estava sentada num carretel de cabo, com a cabeça enfaixada inclinada, as pernas balançando. A voz não tinha a doçura de sempre. — Só sobre o que a gente dava se ele ganhasse. E a gente dá. É o que separa a gente dele.
-
-**Tatara:**
-
-— A praça é dele. Os caminhões já estão lá. — Ele dobrou a planta rasgada. — E depois desta noite, ele não chega perto de nenhum de nós de novo.
-
-**Eto:**
-
-— Ele não quer chegar perto da gente. — Ela olhou para a tela pequena, para o homem de terno roxo, como quem estuda um personagem de outro livro. — Ele quer o velho amigo. A gente é a cadeira onde ele senta para esperar.
-
-### Pergunta cinquenta
-
-Às nove e quarenta e oito, nas três telas, o Coringa trouxe uma tigela de sopa.
-
-Ayato assistiu inteiro. Viu o homem da cadeira comer uma colherada. Viu o Coringa se abaixar e dizer uma coisa no ouvido dele. Viu o rosto do homem cair. E viu o Coringa se levantar, ajeitar a gravata e rir: uma risada comprida, alta, sem fôlego, que não era de apresentador e não era de nada, e que continuou por cima do barulho do homem na cadeira, e continuou, e continuou.
-
-Não era a risada de alguém que precisava ganhar uma aposta. Era a de alguém que estava se divertindo.
-
-Ayato desviou os olhos da tela. Do lado da escada, o Naki tinha tapado os ouvidos com as duas mãos.
+— Você não perguntou como um humano poderia causar mais problemas do que um ghoul?
 
 **Ayato:**
 
-— Eu desafiei um demônio sem saber que era um.
+— Cala a boca.
 
-Ninguém respondeu. Às dez em ponto, Tatara levantou a mão, e a Aogiri desceu para o poço.
+**Eto:**
+
+— Parece que ele respondeu à sua pergunta.
+
+Ayato olhou de novo para a tela.
+
+**Ayato:**
+
+— Quem diabos é a pessoa que esse maluco quer encontrar?
+
+**Tatara:**
+
+— Prédio de morador. — A voz dele não subiu. Os dedos, na borda da planta, apertaram o papel até ele rasgar. — Isso não estava no acordo. Lá dentro tem ghoul de bairro, que nunca ouviu falar de nós.
+
+**Eto:**
+
+— Ele não fez acordo nenhum sobre como ia ganhar a aposta, Tatara-san. — A voz dela não tinha a doçura de sempre. — Só sobre o que a gente dava se ele ganhasse.
+
+### Incentivo
+
+Na tela, o Coringa soltou um suspiro exagerado.
+
+**Coringa (na TV):**
+
+— Nossa... Sabe o que eu estou percebendo? — Ele olhou para o senhor Shiina como um professor olha para um aluno que não fez a lição. — Falta incentivo ao nosso querido convidado!
+
+Ele bateu palmas, duas vezes.
+
+**Coringa (na TV):**
+
+— Preciso de dois ajudantes! Alguém se voluntaria?
+
+Dois homens entraram em quadro pela esquerda. Macacões cinza, máscaras de palhaço de borracha, dessas de loja de festa, com o sorriso pintado e os olhos vazios.
+
+**Coringa (na TV):**
+
+— Ah! Maravilhoso! Finalmente uma equipe de produção competente!
+
+Os dois seguraram o senhor Shiina pelos ombros, um de cada lado. O Coringa foi até uma mesinha de rodas no canto do palco, dessas de garçom, e pegou duas coisas, e mostrou as duas para a câmera, uma em cada mão, como quem mostra os prêmios do programa: uma barra de ferro fina, do comprimento de um antebraço, e um maçarico pequeno, de cozinha. Acendeu o maçarico. A chama azul fez um chiado no microfone. Ele encostou a ponta da barra na chama e ficou olhando a ponta mudar de cor, cantarolando.
+
+**Coringa (na TV):**
+
+— Abre a boca dele.
+
+O senhor Shiina entendeu. O rosto dele perdeu toda a cor de uma vez e ele começou a implorar, alto, sem palavra, só som.
+
+No chão da fábrica, Ayato parou de andar.
+
+**Ayato:**
+
+— Não...
+
+A câmera do estúdio girou para os manequins da plateia. Ficou neles. Nas três fileiras de chapéus de festa e caras de plástico sorrindo, imóveis, de frente para o palco, enquanto o som continuava.
+
+**Ayato:**
+
+— Não, não, não...
+
+A imagem não mostrou nada. Não precisava. O som mostrou. Os gritos do senhor Shiina saíram dos três celulares ao mesmo tempo, e encheram o andar de cima da fábrica de papel, e não paravam, e embaixo deles, baixinho, o Coringa continuava cantarolando a mesma música.
+
+Dois dos de capa levantaram e foram para a escada sem pedir licença. Naki tapou os ouvidos com as duas mãos e virou o rosto para a parede. Ayato desviou os olhos da tela, e não conseguiu deixar de ouvir.
+
+**Ayato:**
+
+— Que porra de humano é esse?!
+
+Tatara não respondeu. Ficou de pé, com a planta rasgada na mão.
+
+A Eto tinha descido do carretel. Estava séria. Ninguém naquele andar se lembrava de já ter visto a Eto séria.
+
+**Eto:**
+
+— Ayato. — Ela disse o nome dele baixo, sem nenhum *kun*. — Você tem certeza de que sabe com quem fez um acordo?
+
+**Ayato:**
+
+— Como diabos eu iria saber?!
 
 <!-- fim do capítulo 46 -->
 
 ## Capítulo 47 — A sopa
 
-### Pergunta quarenta e nove
+### A sede
 
-Às nove e quarenta e cinco, o senhor Shiina tinha acertado sete perguntas e errado quarenta e uma.
+Arima Kishou entrou na sala de operações às nove e trinta e quatro, de casaco claro, com a maleta na mão. Vinha do carro, a caminho do vigésimo terceiro, e alguém tinha mandado o carro voltar.
 
-Ele já não tentava. Olhava para um ponto do piso quadriculado e respondia, quando respondia, com uma palavra só. O mapa atrás dele tinha quarenta e uma luzes vermelhas. Dezenove delas tinham parado de piscar e ficado acesas, fixas. Ninguém no estúdio precisava explicar o que aquilo queria dizer. Ninguém na cidade precisava mais.
+Encontrou a sala inteira de pé diante das doze telas. Ninguém falava. Do fundo, de doze alto-falantes ao mesmo tempo, vinha um som que nenhum investigador naquela sala, em anos de serviço, tinha ouvido sair de uma televisão.
 
-O Coringa sentou na beirada da mesa de apresentador, balançando um pé.
+**Arima:**
 
-**Coringa:**
+— O que está acontecendo?
 
-— Sabe o que falta nesse programa, Tóquio? — Ele olhou para os manequins da plateia, para o teto, para a câmera. — Um convidado especial. Eu chamei. Eu pintei até um retratinho dele, com fogo, num prédio inteiro. — Suspirou. — Ele ainda não veio.
+O Marude se virou para ele. Tinha o rosto cinza.
 
-Ele se inclinou para a lente, com o rosto de quem conta um segredo.
+**Marude:**
 
-**Coringa:**
+— Estamos acompanhando uma transmissão criminosa. Dez prédios em quatro distritos. A cidade está em estado de emergência.
 
-— Lá em Gotham, ele sempre vinha. Sempre. Atrasado, de mau humor, mas vinha. — O sorriso ficou um pouco mais largo. — Acho que a comida daqui fez mal pra ele.
+**Arima:**
 
-No Anteiku, Kaneki olhou para a ponta do balcão, onde a xícara do Batman tinha ficado, com a nota dobrada embaixo do pires.
+— Aogiri?
 
-**Coringa:**
+**Marude:**
 
-— Tudo bem. Tudo bem! A gente faz sem ele. — Ele pulou da mesa e abriu os braços para a câmera, para a cidade inteira. — Bom, Tóquio! Humanos, ghouls, CCG! Eu estou aqui! E Tóquio será um parque de diversões!
+— Não. — Ele soltou o rádio em cima da mesa. — Pelo que sabemos, é um humano.
 
-### O prêmio
+O Arima olhou para a tela. Para os manequins da plateia, que a câmera ainda mostrava, e para o som por cima deles.
 
-**Coringa:**
+**Arima:**
 
-— Pergunta número cinquenta! A última! Valendo o prêmio especial! — Ding. — Senhor Shiina... o senhor está com fome?
+— Identificação?
 
-O homem na cadeira levantou a cabeça. Pela primeira vez em uma hora, olhou para o Coringa.
+**Marude:**
 
-**Coringa:**
+— Desconhecida. Ele se apresenta como Coringa.
 
-— Eu estou. Eu fiz uma sopa.
+Lá no fundo da sala, encostado na parede, o rapaz do café estava com as duas mãos em volta de um copinho que já tinha esfriado. Ninguém tinha mandado o Hide embora. Ninguém tinha lembrado que ele estava ali.
 
-Ele trouxe de trás da cortina uma tigela branca, fumegando, numa bandeja de prata, como garçom de hotel. Pôs na mesa, na frente da cadeira. Soltou o braço direito do homem da fita prateada, com cuidado. Pôs uma colher na mão dele.
+### Portão Sete
 
-O senhor Shiina olhou para a sopa. O vapor subia e se desfazia na luz dos holofotes. Estava com fome; estava amarrado ali desde a manhã. A mão tremeu. Ele comeu uma colherada.
+No Portão Sete da Cochlea, a duzentos metros dali, o Amon e a Annette assistiam na tela rachada do celular de um guarda, com o rádio chiando na outra orelha.
 
-O Coringa esperou ele engolir.
+O guarda tinha virado de costas. Não conseguia mais olhar. O Amon segurava o celular dele com a mão inteira, e a mão estava tremendo, e ele não sabia se era de raiva ou de outra coisa.
 
-Depois se abaixou do lado da cadeira, com o rosto pertinho do rosto do homem, e disse uma frase curta, sem microfone, que a câmera não pegou inteira.
+Na tela, a câmera voltou para o Coringa. Ele estava enxugando os olhos com um lenço de bolinhas, de tanto rir.
 
-A cidade não ouviu a frase. A cidade viu o que ela fez.
+**Amon:**
 
-Viu o senhor Shiina largar a colher. Viu o rosto dele mudar, de uma vez, como uma casa quando cai a parede da frente. Viu a boca abrir sem som. Viu ele olhar para a tigela, para o Coringa, para a tigela de novo, e tentar levantar com a cadeira presa no corpo, e não conseguir, e ficar ali, curvado em cima de si mesmo, fazendo um barulho que não era choro e não era grito e não era nada que tivesse nome.
+— E ainda tem coragem de rir.
 
-E viu o Coringa se levantar, ajeitar a gravata e rir.
+A Annette não estava olhando para o celular. Estava olhando para o Amon.
 
-Não uma risada de apresentador. Uma risada comprida, alta, sem fôlego, de quem achou a melhor piada da vida. A risada continuou por cima do barulho do homem na cadeira. Continuou quando ele apertou a campainha uma última vez. Continuou quando todas as luzes do mapa ficaram vermelhas ao mesmo tempo.
+**Annette:**
 
-**Coringa:**
+— Coringa. — Ela disse o nome como quem cospe uma coisa. — Ele não ri porque acha graça, Amon. Ele ri porque a gente não acha.
 
-— A família do senhor Shiina, Tóquio! — Ele enxugou uma lágrima de riso. — Mandou lembranças!
+### O balcão
 
-A transmissão caiu.
+No Anteiku, a Touka tinha virado o rosto para a parede. O Koma segurava a bandeja contra o peito. O Yoshimura não tinha se mexido de trás do balcão, mas os olhos dele, que quase nunca mostravam nada, estavam abertos demais.
 
-### O Anteiku
+Kaneki não conseguia parar de olhar. Lembrava de uma cadeira, de um quarto branco, de uma voz contando de mil para trás. Lembrava de pensar, numa noite que parecia ter sido de outra pessoa, que aquilo só podia vir de um monstro com fome.
 
-Durante alguns segundos, ninguém no café se mexeu.
+**Kaneki:**
 
-O V estava com o livro fechado no colo e os nós dos dedos brancos em cima da capa. O Arthur tinha se levantado e não sabia para onde ir. O Koma segurava a bandeja contra o peito, com as duas mãos. O Jin-Woo, de olhos fechados na cadeira, não tinha visto nada da tela; estava em dez escadas ao mesmo tempo. Mas a mão dele, apoiada na mesa, tinha se fechado.
+— Ele sempre foi assim?
 
-Ao longe, para o sul e para o leste, as sirenes subiam de todos os lados da cidade, umas por cima das outras.
+**Batman:**
 
-Touka foi a primeira a falar. Não alto. Estava de pé atrás do caixa, branca, de braços cruzados com força, e falou para a tela preta como se alguém do outro lado pudesse ouvir.
+— Sim.
+
+**Kaneki:**
+
+— Como alguém pode fazer isso?
+
+O Batman se virou para ele. Pela primeira vez desde o *boa noite, Tóquio*, tirou os olhos da tela.
+
+**Batman:**
+
+— Não procure uma justificativa para a crueldade dele. — Ele não falou alto. — Você vai passar a vida procurando. Ele vai passar a vida rindo de você.
+
+Na televisão, o Coringa voltou a ocupar o centro da imagem. Os dois de máscara de borracha tinham sumido. O senhor Shiina estava curvado na cadeira, de cabeça baixa, respirando por um som que não parecia mais respiração.
+
+**Coringa (na TV):**
+
+— Ainda estão assistindo? Que público maravilhoso! — Ele abriu os braços. — Normalmente, nessa altura do programa, alguém vestido de morcego já teria estragado a diversão!
+
+O Batman não disse nada.
+
+O Arthur olhou para ele, do outro lado do café.
+
+**Arthur:**
+
+— Bruce...
+
+**Batman:**
+
+— Eu sei.
+
+### Saudades
+
+O Coringa deixou escapar um suspiro longo.
+
+**Coringa (na TV):**
+
+— Sabem de uma coisa? Eu estou triste.
+
+Ele olhou direto para a câmera. O sorriso tinha ido embora outra vez, e o que ficou no lugar dele parecia, pela primeira vez, quase sincero.
+
+**Coringa (na TV):**
+
+— Em Gotham, a gente teria pessoas corajosas. Pessoas que estragariam as minhas festas, que interromperiam os meus discursos, que entrariam pela claraboia bem na hora da melhor piada... Ah, que saudade!
+
+Ele abriu os braços para os manequins.
+
+**Coringa (na TV):**
+
+— Mas eu me sinto tão sozinho aqui! Eu esperava encontrar o meu morceguinho pra gente dançar de novo.
+
+Ele se virou para o senhor Shiina. Pôs a mão no ombro dele, com carinho.
+
+**Coringa (na TV):**
+
+— E como você não vai me dizer mesmo... — Ele deu dois tapinhas. — Suas chances acabaram.
+
+Do bolso do paletó, tirou um controle pequeno, de plástico amarelo, desses de portão de garagem, com um único botão vermelho. Mostrou para a câmera.
+
+**JARVIS (no fone):**
+
+*Senhor...*
+
+O Coringa apertou o botão.
+
+### Quarenta
+
+O Anteiku não ouviu uma explosão. Ouviu várias, longe, em todas as direções, chegando umas por cima das outras como um trovão que não acabava. Os vidros da janela tremeram, pararam, tremeram de novo. Lá fora, todos os alarmes de carro da rua dispararam de uma vez. Um cachorro começou a latir e não parou mais.
+
+Na televisão, o Coringa não fez nada. Ficou sentado ao lado do senhor Shiina, de pernas cruzadas, com o controle na mão, escutando, de olhos fechados, com a cabeça um pouco inclinada, como quem ouve uma música bonita no rádio.
+
+Depois se levantou e foi até o mapa.
+
+Não trocou alfinete nenhum. Arrancou o mapa inteiro da parede, de uma vez, e por baixo dele havia outro, igual, mas de papel preto, com cinquenta furos feitos na mesma posição dos cinquenta alfinetes. Uma luz forte se acendeu atrás do papel. Os cinquenta pontos brilharam na escuridão do estúdio.
+
+Brilhando juntos, espalhados por vinte e três distritos, os cinquenta pontos desenhavam uma coisa. Duas asas abertas. Uma cabeça. Duas orelhas.
+
+Um morcego do tamanho de Tóquio.
+
+**JARVIS (no fone):**
+
+*Quarenta novos alarmes de incêndio, senhor. Ao mesmo tempo. Em dezenove distritos. Um terminal de ônibus no décimo quarto. Dois prédios de estação. Prédios de apartamentos. Escritórios. Uma escola noturna.* — A voz dele, pela primeira vez, falhou. — *Todos ocupados.*
+
+### O parque de diversões
+
+O Coringa se virou para a câmera e abriu os braços, com o morcego de luz brilhando atrás dele.
+
+**Coringa (na TV):**
+
+— Bom, Tóquio! Humanos, ghouls, investigadores da CCG! Espero que tenham gostado da nossa apresentação!
+
+Fez uma reverência exagerada, até o chão.
+
+**Coringa (na TV):**
+
+— Eu estou aqui! E Tóquio será o meu novo parque de diversões!
+
+Depois foi até a mesinha de rodas do canto e voltou com uma tigela branca, fumegando, numa bandeja de prata, como garçom de hotel. Pôs a tigela no colo do senhor Shiina. Soltou o braço direito dele da fita prateada, com cuidado. Pôs uma colher na mão dele.
+
+**Coringa (na TV):**
+
+— Mas, antes de ir... você deve estar com fome. — Ele se agachou do lado da cadeira. — O dia foi longo. Come.
+
+O senhor Shiina olhou para a sopa. A mão tremia. Ele não tinha comido nada desde a manhã, e a boca era uma ferida, e mesmo assim, porque um homem amarrado faz o que mandam, ele levou a colher até os lábios. Engoliu uma vez. Engoliu outra.
+
+O Coringa esperou ele engolir a terceira.
+
+Depois pegou o microfone de lapela, aproximou da boca, e falou devagar, para a cidade inteira ouvir cada palavra.
+
+**Coringa (na TV):**
+
+— Eu fiz essa sopa com a sua mulher e a sua filha.
+
+Uma pausa. O sorriso.
+
+**Coringa (na TV):**
+
+— Gostou?
+
+O senhor Shiina largou a colher. O corpo dele entendeu antes da cabeça: dobrou-se para a frente na cadeira e devolveu tudo, de uma vez, no piso quadriculado, e continuou dobrado, e continuou, fazendo um barulho que não era choro e não era grito e não era nada que tivesse nome.
+
+E o Coringa riu.
+
+Não a risada de apresentador. Uma risada comprida, alta, sem fôlego, de quem tinha achado a melhor piada da vida. Riu de joelhos, com a mão na barriga. Riu deitado no chão do palco, olhando para o teto. Riu por cima do barulho do homem na cadeira, e o riso continuou, e continuou, e a câmera não cortou, e por um minuto inteiro Tóquio inteira ficou olhando para um homem de terno roxo que não conseguia parar de rir.
+
+A transmissão caiu no meio da risada.
+
+### A sede, depois
+
+Os telefones da sala de operações não paravam de tocar. Todos. Ao mesmo tempo. Os técnicos atendiam um e o outro já estava tocando. Nas doze telas, doze imagens de helicóptero de lugares diferentes, todas com a mesma coisa no meio.
+
+O Marude estava olhando para os monitores com a boca aberta.
+
+**Marude:**
+
+— Meu Deus...
+
+O Arima se levantou. Não tinha se sentado em nenhum momento, mas, de algum modo, se levantou.
+
+**Arima:**
+
+— Qual é a situação dos civis?
+
+**Técnico:**
+
+— Ainda estamos recebendo informações, senhor. Os serviços de emergência estão sobrecarregados. Bombeiros de três províncias pedindo rota. Os hospitais do centro já fecharam a porta.
+
+**Arima:**
+
+— Precisamos encontrar esse homem.
+
+O Marude concordou com a cabeça, devagar, como se não soubesse que estava concordando.
+
+**Marude:**
+
+— Isso deixou de ser uma investigação convencional.
+
+No Portão Sete, o Amon ainda estava com o celular do guarda na mão, olhando para a tela apagada.
+
+**Amon:**
+
+— Tudo isso... causado por um humano?
+
+### Nem o primeiro
+
+No chão da fábrica de papel, ninguém se mexia.
+
+Ayato estava sentado no parapeito da janela, com os punhos fechados em cima dos joelhos. Lá fora, longe, para todos os lados, o céu de Tóquio estava ficando laranja em lugares onde não devia.
+
+**Ayato:**
+
+— Três dias...
+
+**Tatara:**
+
+— O quê?
+
+**Ayato:**
+
+— Ele pediu três dias. — A voz saiu baixa e rouca. — Nem sequer terminou o primeiro.
+
+**Tatara:**
+
+— Está arrependido da aposta?
+
+Ayato passou as duas mãos pelo rosto.
+
+**Ayato:**
+
+— Eu desafiei um demônio sem saber que era um.
+
+Ninguém respondeu.
+
+**Ayato:**
+
+— Eu perguntei como um humano poderia causar mais problemas do que um ghoul... — Ele olhou para as mãos. — Que merda eu fiz?
+
+A Eto fechou o livro que segurava.
+
+**Eto:**
+
+— A questão agora é outra, Ayato.
+
+**Ayato:**
+
+— Qual?
+
+**Eto:**
+
+— Quem é esse morcego que ele tanto deseja encontrar?
+
+Ayato voltou a olhar para a tela preta do celular.
+
+**Ayato:**
+
+— E por que diabos ele ainda não apareceu?
+
+Ele desligou o celular e jogou no chão.
+
+**Ayato:**
+
+— Chega dessa merda.
+
+**Tatara:**
+
+— E quanto ao acordo?
+
+**Ayato:**
+
+— Eu nem sei mais com o que eu fiz um acordo.
+
+O Tatara ficou olhando para ele um tempo. Depois dobrou a planta rasgada e guardou no bolso.
+
+**Tatara:**
+
+— A praça é dele. Os caminhões já estão lá. A gente paga o que deve. — Ele virou para os sessenta. — E depois desta noite, ele não chega perto de nenhum de nós de novo.
+
+Às dez em ponto, o Tatara levantou a mão, e a Aogiri desceu para o poço.
+
+### Os monstros
+
+No Anteiku, o Yoshimura pegou o controle e desligou a televisão, e o silêncio que ficou foi pior do que a risada.
+
+A Touka estava de pé atrás do caixa, branca, de braços cruzados com força. Falou para a tela preta como se alguém do outro lado pudesse ouvir.
 
 **Touka:**
 
 — E ainda dizem que nós somos os monstros...
 
-Ninguém respondeu. A Irimi, que estava do lado dela, pôs a mão no ombro da Touka e deixou ali, sem apertar, do jeito que se segura uma xícara quente demais.
+Ninguém respondeu. O Yoshimura ficou em silêncio. Kaneki não conseguiu dizer nada. Tinha a mão na boca e não lembrava de ter posto ela ali.
 
-**Irimi:**
+O Batman estava com os punhos fechados em cima do balcão.
 
-— Monstro é palavra de quem precisa de um. — Ela não tirou os olhos da tela. — Ele precisa de todos nós.
+**Batman:**
 
-O Yoshimura pegou o controle e desligou a televisão, e o silêncio que ficou foi pior do que a risada.
+— Coringa...
 
-### Dez horas
+O JARVIS falou no fone de todos ao mesmo tempo.
 
-Às dez, o holograma do Shockwave saiu da luva do V e ficou de pé no tampo da mesa grande. Ninguém tinha chamado. Ele veio.
+**JARVIS (no fone):**
 
-**Shockwave (no holograma):**
+*Senhor, estamos recebendo múltiplos pedidos de socorro. Cinquenta pontos ativos. As estimativas preliminares indicam mais de dois mil mortos.*
 
-— Primeira estimativa dos serviços de emergência: dezenove locais. O terminal, duas estações, dez prédios residenciais e seis pontos menores. Centenas de mortos. O número vai subir durante a noite. Nos prédios, as escadas estão sendo abertas. A contagem de quem saiu ainda não fecha.
+Kaneki empalideceu. A Touka levou a mão à boca.
+
+O Slayer se levantou.
+
+**Slayer:**
+
+— Mobilize as equipes de resgate. Todas. Prioridade absoluta aos sobreviventes. — Ele já estava pondo o capacete. — Ratchet abre o hospital de baixo para quem a cidade não der conta. Jin-Woo, todas as sombras que você tiver. Ninguém nosso aparece. Ninguém nosso tem nome. Mas ninguém fica embaixo de escada se a gente puder tirar.
 
 **Koma:**
 
-— Por quê? — Koma limpou a boca com as costas da mão. — Os macacos faziam coisa ruim. Mas a gente fazia porque tinha fome. Ou porque era burro. Ou porque tinha medo de outro maior. Ele não tem nada disso.
+— Por quê? — O Koma limpou a boca com as costas da mão. — Os macacos faziam coisa ruim. Mas a gente fazia porque tinha fome. Ou porque era burro. Ou porque tinha medo de outro maior. Ele não tem nada disso.
 
 **Ghost:**
 
-— Não.
+— Não. Vocês comem gente porque o corpo de vocês manda. Ninguém escolheu isso. — Ele falou sem enfeite. — Ele escolheu. Toda vez. Não tem fome nenhuma ali. Tem vontade.
 
-Todos olharam para ele.
+O Batman pôs uma nota dobrada embaixo do pires e caminhou para a despensa.
 
-**Ghost:**
+**Arthur:**
 
-— Vocês comem gente porque o corpo de vocês manda. Ninguém escolheu isso. — Ele falou sem enfeite. — Ele escolheu. Toda vez. Não tem fome nenhuma ali. Tem vontade.
+— Bruce.
 
-Touka se virou para o holograma.
+O Batman parou. Não se virou.
 
-**Touka:**
+**Arthur:**
 
-— E você? Você também fala de gente como se fosse número.
+— Não carregue isso sozinho.
 
-**Shockwave (no holograma):**
+O Batman ficou parado um segundo. Depois a parede da despensa abriu, e fechou atrás dele.
 
-— Sim. — Ele não se ofendeu. Parecia considerar a pergunta justa. — Eu meço. Mas eu meço para entender, para que alguém, depois, viva melhor. Ele não quer entender nada. Ele faz para ver o efeito no rosto de quem assiste. A minha frieza é um método. A dele é uma escolha.
+**JARVIS (no fone):**
+
+*Senhor Wayne. Nos últimos quarenta segundos da transmissão o sinal parou de pular. Ficou num lugar só. Subsolo de um prédio de escritórios no décimo primeiro.* — Pausa. — *Ele deixou o endereço aberto, senhor. De propósito.*
 
 ### A escolha
 
@@ -7578,7 +8104,7 @@ O Slayer tinha ouvido. Não se levantou.
 
 **Slayer:**
 
-— Kaneki. Os prédios precisam de mãos, e a 141 está dividida em dez escadas. O poço da ala leste vai ter a CCG inteira em cima daqui a meia hora, e o Arima em algum lugar da avenida. — Ele não disse qual era a certa. — As duas coisas são de verdade.
+— Kaneki. Os prédios precisam de mãos, e a 141 está dividida em cinquenta escadas. O poço da ala leste vai ter a CCG inteira em cima daqui a meia hora, e o Arima em algum lugar da avenida. — Ele não disse qual era a certa. — As duas coisas são de verdade.
 
 Kaneki olhou para a Touka, de casaco já na mão. Lembrou da pia, na sexta, das três xícaras lavadas duas vezes.
 
@@ -7610,35 +8136,33 @@ O Ghost já estava de pé, com a caveira na mão.
 
 ### O estúdio
 
-Às nove e cinquenta e oito, o Batman entrou no estúdio de lantejoula pela porta de carga. Era um estúdio de verdade, abandonado havia anos, no subsolo de um prédio de escritórios do décimo primeiro, e alguém tinha limpado só o palco.
+Às nove e cinquenta e oito, o Batman entrou no estúdio de lantejoula pela porta de carga. Era um estúdio de verdade, abandonado havia anos, no subsolo do prédio de escritórios, e alguém tinha limpado só o palco.
 
-O sinal tinha pulado de lugar cento e doze vezes em uma hora. Ele tinha chegado a cada um dos repetidores com quarenta segundos de atraso, e no último, numa antena em cima de um prédio de escritórios do décimo primeiro, alguém tinha deixado, colado na caixa de metal, um bilhete verde.
+Colado na porta de carga, um bilhete verde.
 
 *O QUE É QUE SEMPRE CHEGA, MAS NUNCA A TEMPO?*
 
-O estúdio estava vazio. Os manequins na plateia, de chapéu de festa. O confete no chão. O mapa apagado na parede. E, na cadeira, o senhor Shiina, sozinho, curvado em cima de si mesmo, sem responder a nada.
+O estúdio estava vazio. Os manequins na plateia, de chapéu de festa. O mapa preto no chão, com os cinquenta furos. A mesinha de rodas, com o maçarico desligado em cima. E, na cadeira, o senhor Shiina, sozinho, curvado em cima de si mesmo, sem responder a nada.
 
-Batman soltou a fita prateada uma volta de cada vez, porque cada vez que tocava no homem o homem tremia. Depois olhou para a tigela de sopa, ainda em cima da mesa, já fria.
+O Batman soltou a fita prateada uma volta de cada vez, porque cada vez que tocava no homem o homem tremia. Depois olhou para a tigela, ainda no chão, virada, já fria.
 
-Pegou uma amostra com a ponta da luva. O visor do capuz levou quatro segundos.
+Pegou uma amostra com a ponta da luva. O visor do capuz levou quatro segundos. Depois levou mais quatro.
 
 **JARVIS (no capuz):**
 
-*Caldo de frango. Industrial. Nenhum vestígio humano, senhor.*
+*Senhor...*
 
-Batman não respondeu. Olhou para o homem na cadeira, que ainda acreditava em cada palavra que tinha ouvido. A sopa era mentira. Mas a casa dos Shiina estava vazia desde sexta, e ninguém atendia o telefone da mulher dele, e uma mentira do Coringa nunca vinha sozinha.
+O JARVIS não terminou. Não precisou. O Batman fechou os olhos atrás da máscara e ficou com eles fechados um tempo que ninguém mediu.
 
-**Batman:**
-
-— Senhor Shiina. — Ele se agachou na frente da cadeira. — Olha pra mim.
-
-O homem não olhou.
+Quando abriu, estava agachado na frente da cadeira.
 
 **Batman:**
 
-— Eu vou encontrar a sua família.
+— Senhor Shiina. Olha pra mim.
 
-Ele chamou a ambulância pelo JARVIS, e não esperou ninguém da CCG. Quando os paramédicos desceram a rampa de carga, quatro minutos depois, encontraram o senhor Shiina sentado no chão do estúdio, embrulhado numa capa de chuva que não era de ninguém, e um bilhete preso no casaco dele, em letra de forma:
+O homem não olhou. Não ia olhar para ninguém durante muito tempo.
+
+O Batman não prometeu nada. Chamou a ambulância pelo JARVIS e não esperou ninguém da CCG. Quando os paramédicos desceram a rampa de carga, quatro minutos depois, encontraram o senhor Shiina sentado no chão do estúdio, embrulhado numa capa de chuva que não era de ninguém, e um bilhete preso no casaco dele, em letra de forma:
 
 *Shiina. Vendedor de armas. Testemunha. Mantenham vivo.*
 
@@ -7884,11 +8408,9 @@ O investigador ficou com a quinque no ar, apontada para as costas de quem fugia,
 
 ### O que você quer
 
-Lá em cima, no palco, o Coringa estava de pé na cadeira de diretor, aplaudindo. Sozinho. Alto.
+Lá em cima, no palco, o Coringa tinha parado de falar.
 
-**Coringa (no microfone):**
-
-— *Ele veio!* Ele veio, Tóquio! Eu disse que ele vinha!
+Estava de pé, na frente da cadeira de diretor, com o microfone esquecido na mão, olhando para baixo. Para o carro preto que ainda soltava fumaça dos pneus. Para a figura de capa ao lado dele. Não se mexia. Na avenida inteira, era a primeira vez naquela noite que ele ficava quieto.
 
 Batman subiu a escada do palco. Cada degrau, um som de bota em metal. Na plateia, alguém começou a filmar. Depois outro. Depois mil telas acesas apontadas para o palco.
 
@@ -7898,15 +8420,93 @@ Parou a três metros do Coringa. O vento da avenida levantava a capa.
 
 — O que você quer, Coringa?
 
-O Coringa desceu da cadeira. Ajeitou a gravata. Olhou para ele de cima a baixo, com os olhos brilhando, como quem reencontra alguém na estação depois de uma guerra.
+Por alguns segundos, o palhaço continuou completamente imóvel.
+
+Então abriu um sorriso enorme.
+
+**Coringa (no microfone):**
+
+— BATS!
+
+Abriu os braços, e o microfone guinchou nas caixas de som da praça inteira.
+
+**Coringa (no microfone):**
+
+— Você veio! Eu estava começando a achar que tinha encontrado outro palhaço!
+
+**Batman:**
+
+— Acabou, Coringa.
+
+**Coringa (no microfone):**
+
+— Acabou?! Mas nós mal começamos! Cidade nova, público novo, monstros novos... — Ele girou na ponta dos sapatos, apontando para a avenida, para os investigadores, para o céu laranja. — E agora o meu velho amigo!
+
+Batman não respondeu.
+
+**Coringa (no microfone):**
+
+— Sentiu minha falta?
+
+**Batman:**
+
+— Não.
+
+**Coringa (no microfone):**
+
+— Ah, você continua tão romântico quanto antes!
+
+Ele desceu o microfone. Olhou para o Batman de cima a baixo, com os olhos brilhando, como quem reencontra alguém na estação depois de uma guerra.
 
 **Coringa:**
 
-— Que noite maravilhosa, eu podendo dançar com você de novo, morcegão!
+— Que noite maravilhosa! Eu podendo dançar com você de novo, morcegão!
 
 <!-- fim do capítulo 49 -->
 
 ## Capítulo 50 — Tóquio, prepare-se!
+
+### A estreia
+
+**Batman:**
+
+— Você já causou sofrimento suficiente.
+
+**Coringa:**
+
+— Ah, não comece com os discursos! Acabamos de nos reencontrar!
+
+Ele estalou os dedos. Das duas laterais do palco, de trás das caixas de som, saíram seis homens de macacão cinza e máscara de palhaço de borracha, com bastões de beisebol e correntes. Os mesmos macacões do estúdio. Os mesmos sorrisos pintados.
+
+O Batman não esperou que chegassem. O primeiro caiu antes de levantar o bastão. O segundo voou para fora do palco e caiu em cima de uma barreira de metal, que dobrou. O terceiro conseguiu acertar uma vez, nas costas, e foi a última coisa que conseguiu fazer naquela noite.
+
+O Coringa assistia sentado na cadeira de diretor, de pernas cruzadas, aplaudindo exageradamente.
+
+**Coringa:**
+
+— Maravilhoso! Absolutamente maravilhoso! Eu estava com saudades disso!
+
+Ele se levantou de um pulo e se virou para as mil telas acesas na avenida. Levantou o microfone.
+
+**Coringa (no microfone):**
+
+— Senhoras e senhores! Humanos e ghouls! É com imenso prazer que eu oficializo a nossa estreia!
+
+Fez uma reverência teatral, até o chão.
+
+**Coringa (no microfone):**
+
+— De um lado, o seu querido e adorável Coringa! Do outro, o homem mais mal-humorado que eu já conheci!
+
+O Batman derrubou o último capanga em cima dos outros cinco e se virou.
+
+**Batman:**
+
+— Coringa!
+
+**Coringa (no microfone):**
+
+— Viu? Ele nem consegue ficar cinco minutos sem chamar o meu nome!
 
 ### A dança
 
@@ -7920,7 +8520,7 @@ Batman avançou. O Coringa recuou dançando, girando na ponta dos sapatos, e na 
 
 **Batman:**
 
-— Dez prédios.
+— Cinquenta prédios. E uma família.
 
 **Coringa:**
 
@@ -7930,7 +8530,17 @@ Batman apertou mais. O Coringa parou de rir, só um pouco.
 
 **Coringa:**
 
-— Você não perguntou dos meus amigos.
+— Ah, quase me esqueci! — Ele piscou, ainda preso contra a coluna. — Você não acha que eu vim sozinho pra nossa querida Tóquio, não é, morcegão?
+
+O Batman estreitou os olhos.
+
+**Batman:**
+
+— O que você fez?
+
+**Coringa:**
+
+— Nossa! Nem uma palavrinha de agradecimento? Eu organizei uma reunião de velhos amigos!
 
 ### Os amigos
 
@@ -7946,11 +8556,19 @@ A palavra *BEM-VINDO* sumiu. No lugar, apareceu um ponto de interrogação verde
 
 A imagem mudou. Um salão de restaurante caro, toalha branca, lustre. Numa mesa de canto, um homem baixo e largo, de fraque, monóculo e cartola, ergueu uma taça de vinho para a câmera e sorriu com dentes pequenos e pontudos. Encostado na cadeira, um guarda-chuva fechado.
 
+**Pinguim (no telão):**
+
+— Espero que essa cidade seja mais lucrativa que Gotham.
+
 **Coringa:**
 
 — O Oswald! — Ele acenou para o telão, com o braço que estava livre. — Ele adora restaurante. Ele vai *adorar* os restaurantes daqui.
 
 A imagem mudou. Um telhado, ali perto; Batman conhecia a antena no canto da tela. Um homem de terno de corte perfeito, de costas para a câmera, jogava uma moeda para cima e pegava, jogava e pegava. Quando ele virou a cabeça, só um lado do rosto apareceu na luz. O outro ficou no escuro. A câmera não mostrou o outro.
+
+**Duas-Caras (no telão):**
+
+— Vamos descobrir se tivemos sorte vindo pra cá.
 
 **Coringa:**
 
@@ -7973,6 +8591,42 @@ E, por fim, o telão mostrou a própria avenida. Filmada de cima. A multidão at
 O telão apagou.
 
 Batman olhou para o prédio. A beirada estava vazia.
+
+**Batman:**
+
+— Você trouxe todos eles pra cá?
+
+O Coringa não tinha trazido ninguém. O Batman sabia disso tão bem quanto ele: uma fenda não obedece a palhaço nenhum. Mas o Coringa nunca deixava a verdade estragar uma boa entrada.
+
+**Coringa:**
+
+— Claro! Você achou que eu ia organizar uma festa sem convidar os nossos amigos?
+
+**Batman:**
+
+— Esta cidade não é Gotham.
+
+O Coringa olhou em volta, fingindo surpresa.
+
+**Coringa:**
+
+— Não me diga! Eu estava me perguntando por que ninguém conhecia as minhas piadas!
+
+**Batman:**
+
+— Essas pessoas não têm nada a ver com a gente.
+
+**Coringa:**
+
+— Ah, morcegão! Você sempre foi péssimo em aproveitar as férias!
+
+**Batman:**
+
+— Você vai responder pelo que fez.
+
+**Coringa:**
+
+— É exatamente por isso que eu senti tanto a sua falta!
 
 ### Por baixo
 
@@ -8022,7 +8676,13 @@ Ele piscou para a plateia.
 
 **Coringa:**
 
-— Tóquio, prepare-se!
+— E eu queria agradecer ao meu querido morcegão pela hospitalidade! — Ele mandou um beijo para o Batman. — De agora em diante, Tóquio vai ser um show ao vivo!
+
+Abriu os braços para a avenida inteira.
+
+**Coringa:**
+
+— Tóquio, prepare-se! O Morcego e o Palhaço chegaram à cidade!
 
 O Crocodilo pulou para a avenida, enfiou-se no bueiro com o Coringa no ombro e sumiu. A risada ainda subiu pela tampa aberta por uns segundos. Depois só ficou o cheiro.
 
@@ -8049,6 +8709,84 @@ Quando a avenida estava aberta, os dois investigadores dos caminhões se aproxim
 Batman olhou para eles. Depois entrou no Batmóvel, e a cúpula fechou, e o carro foi embora pela rua lateral com o mesmo ronco grave com que tinha chegado.
 
 Na avenida, mil celulares ainda gravavam. Nenhuma das imagens mostrava o rosto dele. Todas mostravam a capa na frente do rapaz amarrado, e a quinque apontada, e a mão que cortou a fita.
+
+### Quem é
+
+Na sala de operações da CCG, doze telas mostravam a mesma avenida, filmada por doze celulares diferentes.
+
+O Hide estava de pé, com o copinho frio ainda na mão.
+
+**Hide:**
+
+— O morcego!
+
+O Marude chegou perto do monitor, tão perto que o nariz quase encostava na tela.
+
+**Marude:**
+
+— Então era esse sujeito que ele estava procurando?
+
+O telefone em cima da mesa estava no viva-voz. Do outro lado, um carro em movimento, sem sirene, e uma voz calma.
+
+**Arima (no telefone):**
+
+— Pela conversa, eles se conhecem há bastante tempo.
+
+**Marude:**
+
+— Quem diabos é esse homem?
+
+Ninguém tinha uma resposta.
+
+No telhado de um prédio a três quadras da praça, a Eto estava sentada na beirada, de pernas balançando, assistindo à avenida de verdade e não à tela. Desceria na Cochlea mais tarde, ou não desceria. Ainda não tinha decidido.
+
+**Eto:**
+
+— Interessante.
+
+**Eto:**
+
+— Depois de tudo que aconteceu esta noite, aquele homem apareceu e ficou na frente dele sem demonstrar medo. — Ela inclinou a cabeça enfaixada. — Nenhum de nós fez isso.
+
+Num terreno baldio atrás de uma fábrica de papel, agachado atrás de uma pilha de paletes, o Kaneki olhava a avenida no visor que o Ghost tinha virado para ele. A Touka olhava por cima do ombro dele.
+
+**Kaneki:**
+
+— Então ele é o Batman...
+
+**Slayer (no comunicador):**
+
+*Finalmente se encontraram.*
+
+### A esperança
+
+No corredor do pronto-socorro do hospital do décimo segundo distrito, onde não havia mais cadeira, nem maca, nem parede livre, um rapaz de jaleco levantou o celular para quem estava sentado no chão ver.
+
+Uma jornalista falava por cima das imagens.
+
+**Jornalista (no celular):**
+
+— Ainda não sabemos a identidade do homem vestido de morcego. Não sabemos de onde veio, quais são as suas intenções ou a quem responde. Mas, pela primeira vez desde o início desta noite, alguém parece disposto a enfrentar diretamente o Coringa.
+
+No chão, encostada na parede, uma mulher com um curativo na testa segurava uma menina de uns seis anos no colo.
+
+**Menina:**
+
+— Quem é aquele homem?
+
+**Mulher:**
+
+— Não sei.
+
+**Menina:**
+
+— Ele vai prender o palhaço?
+
+A mulher olhou para o celular, para a capa preta na frente de um rapaz amarrado.
+
+**Mulher:**
+
+— Espero que sim.
 
 <!-- fim do capítulo 50 -->
 
@@ -8568,7 +9306,7 @@ Amon olhou para a fumaça, depois para as próprias mãos na alça.
 
 ### Uma e meia
 
-Às uma e meia da madrugada, o Batpod parou no estacionamento do terminal, sem farol. Depois da avenida, o Batman tinha passado por seis dos dezenove pontos. Três prédios do décimo, uma estação, as duas escadas do décimo primeiro que ainda tinham gente. Este era o sétimo.
+Às uma e meia da madrugada, o Batpod parou no estacionamento do terminal, sem farol. Depois da avenida, o Batman tinha passado por seis dos cinquenta prédios. Três do décimo, uma estação, as duas escadas do décimo primeiro que ainda tinham gente. Este era o sétimo.
 
 Achou o Kaneki sentado no meio-fio do estacionamento, de máscara levantada até a testa, com as mãos cinzas de poeira. Touka estava do lado, com a cabeça encostada no ombro dele, dormindo sentada.
 
@@ -8780,11 +9518,11 @@ O Batman ficou um tempo calado.
 
 **Batman:**
 
-— As sombras não cobrem dezenove pontos.
+— As sombras não cobrem cinquenta prédios.
 
 **Slayer:**
 
-— Não. Cobriram as escadas dos dez prédios, o café, a escola da Hinami e o hospital onde está o Shiina. E tiraram, junto com a 141 e com quem estava na rua, quatrocentas e poucas pessoas vivas de lugares de onde não iam sair. — Ele não disse aquilo como quem se defende. Disse como quem lê uma tela. — Não é o bastante. Eu não estou dizendo que é.
+— Não. Cobriram as escadas dos dez primeiros, metade dos quarenta que vieram depois, o café, a escola da Hinami e o hospital onde está o Shiina. E tiraram, junto com a 141 e com quem estava na rua, quatrocentas e poucas pessoas vivas de lugares de onde não iam sair. — Ele não disse aquilo como quem se defende. Disse como quem lê uma tela. — Não é o bastante. Eu não estou dizendo que é.
 
 **Batman:**
 
@@ -8818,7 +9556,7 @@ Quando o Slayer subiu, o Batman tirou a máscara pela primeira vez desde sexta. 
 
 **JARVIS:**
 
-*Senhor. Nada novo sobre a família Shiina. O táxi, a estação do décimo sexto, três trens possíveis. Estou cruzando cartões, celulares e câmeras de plataforma. Vai demorar.*
+*Senhor. Sobre a família Shiina. A tigela do estúdio é compatível com duas pessoas: uma adulta e uma criança. Eu ainda não sei onde ele as manteve. O táxi, a estação do décimo sexto, três trens possíveis. Estou cruzando câmeras de plataforma. Vai demorar.*
 
 **Bruce:**
 
@@ -8890,7 +9628,7 @@ Metade dos que tinham descido não tinha subido. Uns estavam presos de novo lá 
 
 Ayato estava sentado no parapeito da janela quebrada, de costas para a sala, com um jornal dobrado no joelho. Não lia. Já tinha lido. A manchete ocupava metade da página.
 
-*DEZENOVE ATAQUES EM UMA NOITE. MAIS DE MIL MORTOS CONFIRMADOS. NÚMERO DEVE PASSAR DE DOIS MIL.*
+*CINQUENTA PRÉDIOS EM UMA NOITE. MAIS DE MIL MORTOS CONFIRMADOS. NÚMERO DEVE PASSAR DE DOIS MIL.*
 
 Embaixo, uma foto do prédio do décimo, com a mancha preta de um morcego queimado na lateral. Embaixo da foto, uma frase menor, que ele leu umas vinte vezes.
 
@@ -9064,7 +9802,7 @@ A sala de reunião tinha virado dormitório: casacos nas cadeiras, copos de caf�
 
 **Shinohara:**
 
-— Colaboração com a Aogiri: o palco da praça, os caminhões da avenida, a mesma noite da Cochlea. Ataques simultâneos em dezenove pontos. Vítimas humanas e ghouls. — Ele leu da folha. — Classificação provisória de ameaça: SSS. Nenhum de nós se lembra de outro humano classificado pela CCG.
+— Colaboração com a Aogiri: o palco da praça, os caminhões da avenida, a mesma noite da Cochlea. Explosões em cinquenta prédios, quarenta delas simultâneas. Tortura transmitida ao vivo. Vítimas humanas e ghouls. — Ele leu da folha. — Classificação provisória de ameaça: SSS. Nenhum de nós se lembra de outro humano classificado pela CCG.
 
 Ninguém falou.
 
@@ -9164,7 +9902,7 @@ Shinohara leu em voz alta.
 
 **Juuzou:**
 
-— Ele acha que comeu a família. — Juuzou disse aquilo sem malícia, como quem lê uma placa. — Eu também ia olhar pra parede.
+— Ele comeu a família. Ou acha que comeu. — Juuzou disse aquilo sem malícia, como quem lê uma placa. — Eu também ia olhar pra parede.
 
 **Akira:**
 
@@ -9284,7 +10022,7 @@ Marude tirou os óculos de leitura e ficou com eles na mão. Arima nunca pedia c
 
 **JARVIS:**
 
-*Senhor. A esposa do senhor Shiina tem uma irmã em Chiba. O celular dela está desligado desde sexta. Mas um cartão de crédito em nome da irmã foi usado ontem às dez da manhã numa farmácia a duas quadras da casa. Remédio para febre infantil e duas caixas de giz de cera.*
+*Senhor. A esposa do senhor Shiina tem uma irmã em Chiba. Na sexta, às duas e vinte e oito, três minutos antes de sair de casa, a senhora Shiina ligou para ela. A ligação durou quarenta segundos. Depois disso, o celular dela não ligou para mais ninguém.*
 
 Bruce não respondeu. Pegou o terno cinza.
 
@@ -9298,53 +10036,79 @@ No muro lateral, o único que tinha ficado inteiro, alguém tinha pintado durant
 
 O funcionário tirou uma foto. Depois anotou, no formulário da demolição, que aquele muro podia esperar.
 
-### Chiba, terça à tarde
+### Chiba, terça de manhã
 
 A casa da irmã da senhora Shiina ficava numa rua de casas iguais em Chiba, com bicicleta encostada no muro e roupa no varal.
 
-Bruce Wayne tocou a campainha às três e dez da tarde, de terno cinza e gravata azul, com uma pasta de couro na mão e um crachá de uma seguradora que não existia preso no bolso. Uma mulher de avental abriu a porta só o bastante para olhar.
+Bruce Wayne tocou a campainha às nove e dez da manhã, de terno cinza e gravata azul, com uma pasta de couro na mão e um crachá de uma seguradora que não existia preso no bolso. Uma mulher de olheiras fundas abriu a porta inteira de uma vez, como quem esperava outra pessoa, e o rosto dela caiu quando viu quem era.
 
-**Bruce:**
+**Irmã:**
 
-— Boa tarde. Eu procuro a senhora Shiina. É sobre o marido dela.
+— Ah. — Ela segurou o batente. — Eu achei que era a polícia de novo.
 
-Lá de dentro, do fundo da casa, uma voz de criança perguntou quem era. Outra voz, de criança também, mandou a primeira calar a boca. As duas vozes estavam vivas, irritadas uma com a outra, perfeitamente comuns.
-
-Bruce ficou parado na porta um segundo inteiro antes de conseguir falar de novo.
+Pela porta aberta, Bruce viu a sala. A televisão estava desligada, com um pano em cima. No sofá, dobrados com cuidado, um cobertor de adulto e um cobertor pequeno, cor-de-rosa, com um coelho bordado no canto. Ninguém tinha usado.
 
 ### O que aconteceu na sexta
 
-A senhora Shiina tinha olheiras e um celular desligado em cima da mesa da cozinha da irmã, virado para baixo, como uma coisa perigosa.
+**Irmã:**
 
-**Senhora Shiina:**
-
-— Um policial ligou. Na sexta à tarde. Ele sabia o nome das crianças. Sabia a escola. Sabia onde o meu marido trabalha... de verdade. Os dois trabalhos. — Ela apertou as mãos. — Disse que tinha gente atrás do meu marido. Gente perigosa. Que a gente tinha que sair de casa naquela hora, sem avisar ninguém, nem ele. Que era pra desligar o celular e não ligar a televisão até alguém da polícia vir buscar.
+— Ela me ligou na sexta. Duas e meia. — Ela falou na cozinha, com as duas mãos em volta de uma xícara de chá que não bebia. — Disse que um policial tinha ligado. Que sabia o nome da Mio, sabia a escola, sabia onde o marido trabalhava... de verdade. Os dois trabalhos. Que tinha gente perigosa atrás dele. Que ela tinha que sair de casa naquela hora, sem avisar ninguém, nem ele, e pegar um táxi até a estação do décimo sexto, que um carro da polícia ia buscar as duas lá e trazer pra cá.
 
 **Bruce:**
 
-— A senhora não ligou a televisão.
+— E não trouxe.
 
-**Senhora Shiina:**
+**Irmã:**
 
-— Ele disse que se a gente ligasse, eles iam saber onde a gente estava. — Ela olhou para a televisão da sala, desligada, com um pano em cima. — As crianças estão me deixando louca. Faz quatro dias que elas não veem desenho.
+— Eu arrumei o sofá. — Ela olhou para os cobertores dobrados. — Eu arrumei o sofá na sexta à noite e ele ainda está arrumado.
 
-Bruce olhou para o pano em cima da televisão. Pensou no sábado. Na cidade inteira olhando. Na única casa de Tóquio onde ninguém tinha visto.
+Ela não chorou. Já tinha chorado o que dava para chorar entre sábado e segunda. O que sobrava era uma coisa seca, parada, que segurava a xícara com força.
 
-Não tinha sido um favor. O Coringa nunca fazia favor. Ele tinha guardado a família longe da tela pela mesma razão que um mágico guarda a pomba no bolso: para que a mentira do palco funcionasse inteira. Uma família desaparecida, um telefone que não atende. Uma tigela de sopa. O resto, o senhor Shiina fez sozinho, dentro da cabeça, com o que o Coringa deu a ele.
+**Irmã:**
 
-**Senhora Shiina:**
+— Eu vi o programa. No sábado. — Ela não olhou para ele. — O senhor vai me dizer que era mentira?
 
-— O senhor é da polícia?
+Bruce Wayne tinha passado a vida inteira sabendo quando mentir para uma pessoa e quando não mentir. Ficou em silêncio tempo demais, e a mulher entendeu, e pôs a xícara na mesa com muito cuidado, como quem põe no chão uma coisa que vai quebrar.
 
 **Bruce:**
 
-— Não. — Ele tirou o crachá da seguradora do bolso e pôs em cima da mesa, virado para baixo também. — Mas o seu marido está no hospital do décimo segundo distrito. Vivo. E ele precisa muito ouvir a voz de vocês.
+— Eu ainda não sei.
+
+Era verdade. Era a última vez que ia ser.
+
+### A lavanderia
+
+**JARVIS (no capuz):**
+
+*A câmera da saída norte da estação, senhor, sexta, às três e catorze. Uma van branca de lavanderia industrial. Um homem de uniforme de polícia abre a porta de trás. A senhora Shiina e a menina entram sozinhas. Ninguém obrigou. Ele até ajudou com a mala.* — Pausa. — *A van está registrada em nome de uma lavanderia do décimo terceiro distrito, fechada há dois anos. A quatro quarteirões da Ferragens Shiina.*
+
+O Batman entrou pela claraboia às quatro da tarde.
+
+Era um galpão comprido, com máquinas de lavar do tamanho de carros, todas paradas, e um cheiro de sabão velho e de umidade. No fundo, um escritório de vidro. Dentro do escritório, alguém tinha posto dois colchões no chão, com lençóis limpos. Uma mala aberta. Uma mochila de escola cor-de-rosa, com um chaveiro de coelho e um nome escrito em letra caprichada na etiqueta: *Shiina Mio, 2º ano*. Um pacote de biscoitos pela metade. Uma caixa de giz de cera.
+
+Em cima de um dos colchões, uma folha de caderno com um desenho de giz. Um homem de gravata, um sol e três pessoas de mão dada.
+
+O Batman não tocou em nada por um tempo.
+
+Depois foi até a cozinha dos fundos.
+
+Não descreveu para o JARVIS o que encontrou lá. O JARVIS não perguntou. O visor do capuz registrou, em silêncio, e cruzou, em silêncio, e no fim de onze minutos disse uma única palavra, muito baixo.
+
+**JARVIS (no capuz):**
+
+*Confirmado.*
+
+Na porta da cozinha, colado com fita, um bilhete verde, em letra de forma.
+
+*RECEITA DE FAMÍLIA.*
+
+O Batman arrancou o bilhete e ficou com ele na mão fechada. Ficou ali, de pé, no meio das máquinas paradas, até a luz da claraboia mudar de cor. Depois chamou a polícia comum pelo JARVIS, com o endereço e mais nada, e levou com ele uma única coisa: a folha de caderno com o desenho de giz.
 
 ### O hospital
 
 O senhor Shiina estava no quarto quatrocentos e doze, de frente para a parede.
 
-Batman entrou pela janela às onze e meia da noite, depois da última ronda da enfermagem. O homem não se virou. Batman não chegou perto da cama. Ficou de pé no canto escuro, onde o homem podia ver sem precisar olhar.
+O Batman entrou pela janela às onze e meia da noite, depois da última ronda da enfermagem. O homem não se virou. O Batman não chegou perto da cama. Ficou de pé no canto escuro, onde o homem podia ver sem precisar olhar.
 
 **Batman:**
 
@@ -9354,25 +10118,25 @@ Nada.
 
 **Batman:**
 
-— A sopa era de frango. Industrial. Eu testei. A sua mulher está em Chiba, na casa da irmã dela. As crianças estão com ela. As crianças estão bravas porque faz quatro dias que não veem desenho.
+— Eu encontrei onde ele levou as duas.
 
-O homem na cama não se mexeu. Mas a respiração dele mudou.
+O homem na cama não se mexeu. A respiração dele parou, e voltou, e parou.
 
-Batman tirou do cinto um celular simples, de flip, sem nome, e pôs em cima da mesa de cabeceira. Abriu. Apertou um número.
+**Shiina:**
 
-Chamou três vezes.
+— Era mentira. — A voz saiu rouca, raspada, de uma boca que ainda não tinha sarado. — Fala que era mentira.
 
-**Voz de criança (no telefone):**
+O Batman não falou.
 
-— Alô? Pai? É o pai? Mãe, é o pai!
+Tirou do cinto a folha de caderno, dobrada em quatro, e pôs em cima da mesa de cabeceira, aberta. Um homem de gravata, um sol e três pessoas de mão dada.
 
-O senhor Shiina se virou na cama tão rápido que o soro balançou no suporte.
+O senhor Shiina se virou na cama. Viu o desenho. E fez um barulho que o Batman já tinha ouvido uma vez, na televisão, no sábado, e que não ia esquecer.
 
-Batman foi para a janela. Não ficou para ver. Ouviu só o começo: um homem de meia-idade, que vendia armas para ghouls e informação para a CCG, chorando no telefone, dizendo o nome dos filhos um de cada vez, como quem conta para ter certeza.
+O Batman ficou. Não foi para a janela. Ficou no canto escuro, sem dizer nada, até o barulho virar choro, e o choro virar outra coisa, mais baixa, que durou até as duas da manhã.
 
 ### O que o Shiina disse depois
 
-Quando a ligação acabou, o senhor Shiina falou para o canto escuro do quarto, sem saber se ainda tinha alguém lá.
+Às duas da manhã, o senhor Shiina falou para o canto escuro do quarto, sem saber se ainda tinha alguém lá.
 
 **Shiina:**
 
@@ -9384,15 +10148,25 @@ Quando a ligação acabou, o senhor Shiina falou para o canto escuro do quarto, 
 
 **Shiina:**
 
-— Ele me perguntou umas coisas. No sábado. Antes do programa. — A voz estava rouca, de quem não falava havia três dias. — Não as perguntas da televisão. Outras. O que a Aogiri comprou de mim. Quanto. Pra quando.
+— Ele me perguntou com quem eu fazia negócios. Na televisão. Cinquenta vezes. — Ele olhou para as próprias mãos. — E eu disse nunca.
 
 **Batman:**
 
-— E o senhor contou.
+— Por quê?
 
 **Shiina:**
 
-— Contei. Ele não precisava saber. Ele já sabia. Sabia da lista, do carro da CCG de terça, do depósito. Ele só queria ver eu contar. — O homem olhou para as próprias mãos. — Ele riu quando eu disse pra quem eu vendia a lista. Disse que eu era o único homem honesto da cidade, porque traía todo mundo igual.
+— Porque eu achei que, se eu falasse, ele matava as duas. — A voz falhou. — Ele já tinha matado. Desde sexta. Eu fiquei calado pra salvar quem já estava morto, e cinquenta prédios caíram por isso.
+
+**Batman:**
+
+— Cinquenta prédios caíram porque ele quis. O senhor podia ter dito qualquer nome. Ele ia apertar o botão do mesmo jeito.
+
+O homem ficou olhando para o desenho.
+
+**Shiina:**
+
+— Ele já sabia. Tudo. A Aogiri, as cordas, a lista, o carro da CCG de terça, o depósito. Ele não precisava que eu contasse. Ele só queria ver eu não contar.
 
 **Batman:**
 
@@ -9422,15 +10196,15 @@ O senhor Shiina puxou o lençol até o peito, como quem procura onde pôr as mã
 
 **Batman:**
 
-— A sua família não vende nada.
+— A sua família não vendia nada.
 
-Quando o homem olhou para o canto de novo, a janela estava aberta e o canto estava vazio. Em cima da mesa de cabeceira, do lado do celular de flip, tinha um desenho de criança, feito de canetinha num guardanapo da casa da tia: um homem de gravata, um sol e três pessoas de mão dada.
+Quando o homem olhou para o canto de novo, a janela estava aberta e o canto estava vazio. Em cima da mesa de cabeceira tinha ficado só a folha de caderno, aberta, com o homem de gravata, o sol e as três pessoas de mão dada.
 
 ### Quarta de manhã
 
 Na quarta-feira de manhã, o telefone da mesa do Shinohara tocou com um número de hospital.
 
-Ele atendeu de pé. Ouviu quase sem falar. Do outro lado, uma voz rouca de homem de meia-idade, que ele conhecia de quinze em quinze dias e nunca tinha ouvido assim, disse quatro coisas, devagar, como quem lê de um papel. Que a família estava viva. Que alguém tinha ido buscar, e que ele não ia dizer quem, porque não sabia. Que o homem da televisão sabia da lista e do carro de terça antes de perguntar. E que ele, Shiina, não ia mais vender nada para ninguém, de nenhum dos dois lados.
+Ele atendeu de pé. Ouviu quase sem falar. Do outro lado, uma voz rouca de homem de meia-idade, que ele conhecia de quinze em quinze dias e nunca tinha ouvido assim, disse quatro coisas, devagar, como quem lê de um papel. Que a mulher e a filha estavam mortas desde sexta, e que a polícia comum já tinha o endereço. Que alguém tinha encontrado, e que ele não ia dizer quem, porque não sabia. Que o homem da televisão sabia da lista e do carro de terça antes de perguntar. E que ele, Shiina, não ia mais vender nada para ninguém, de nenhum dos dois lados.
 
 **Shinohara:**
 
@@ -9440,9 +10214,9 @@ Um silêncio comprido.
 
 **Shiina (no telefone):**
 
-— Porque me disseram que a minha família não vende nada. — A voz falhou. — E eu queria que pelo menos uma pessoa do lado de vocês soubesse disso também.
+— Porque me disseram que a minha família não vendia nada. — A voz falhou. — E eu queria que pelo menos uma pessoa do lado de vocês soubesse disso também.
 
-A ligação caiu. Shinohara pôs o fone no gancho, pegou a folha da lista de terça, a de quarenta conjuntos de descida vertical, e grampeou na frente dela um papel novo, onde escreveu à mão: *Informante encerrado. Família viva. Ele sabia.*
+A ligação caiu. Shinohara pôs o fone no gancho, pegou a folha da lista de terça, a de quarenta conjuntos de descida vertical, e grampeou na frente dela um papel novo, onde escreveu à mão: *Informante encerrado. Família morta. Ele sabia.*
 
 <!-- fim do capítulo 58 -->
 
@@ -9458,7 +10232,7 @@ Um homem baixo e largo, de casaco escuro comprido, desceu de um táxi na esquina
 
 O caderno de clientes do senhor Shiina. Os de noite.
 
-Ninguém viu. O homem de capa preta que podia ter visto estava, naquela hora, num telhado do décimo sexto distrito, revendo plataformas de trem à procura de uma mulher e duas crianças.
+Ninguém viu. O homem de capa preta que podia ter visto estava, naquela hora, num telhado do décimo sexto distrito, revendo plataformas de trem à procura de uma mulher e uma menina.
 
 ### O restaurante
 
@@ -10756,7 +11530,7 @@ A funcionária não soube responder. Atrás dela, na fila, outras onze pessoas s
 
 ### A sala
 
-A reunião estava marcada para as nove. Às nove e dez, a sala do décimo andar tinha mais gente em pé do que sentada, e o formulário da mulher da chave estava no meio da mesa, em cima de um mapa da cidade com dezenove alfinetes vermelhos e três novos, pretos, no décimo nono.
+A reunião estava marcada para as nove. Às nove e dez, a sala do décimo andar tinha mais gente em pé do que sentada, e o formulário da mulher da chave estava no meio da mesa, em cima de um mapa da cidade com cinquenta alfinetes vermelhos, que de longe desenhavam um morcego, e três novos, pretos, no décimo nono.
 
 Marude na cabeceira. Shinohara e Juuzou de um lado. Akira, Amon e Annette do outro. Dois chefes de divisão. Uma investigadora de classe especial da sede, Ui Koori, com uma pasta de folhas verdes que ninguém sabia o que eram. E, encostado na parede, como sempre, o Arima.
 
@@ -10814,7 +11588,7 @@ Ninguém respirou. Aquilo queria dizer tirar gente das ruas.
 
 **Marude:**
 
-— O Coringa. Shinohara, você e o Suzuya. Vocês já estavam na avenida. Sobreviventes primeiro: os dez prédios, os três de ontem, o terminal. E descobrir como ele soube que ia ter um sinal no céu antes de o sinal acender.
+— O Coringa. Shinohara, você e o Suzuya. Vocês já estavam na avenida. Sobreviventes primeiro: os cinquenta prédios, os três de ontem, o terminal. E descobrir como ele soube que ia ter um sinal no céu antes de o sinal acender.
 
 **Shinohara:**
 
@@ -17997,6 +18771,30 @@ Kaneki não respondeu. Não precisava.
 **Kaneki:**
 
 — E o que o homem quer?
+
+**Arima:**
+
+— Primeiro, o que ele não quer. — Ele não tirou os olhos do Kaneki. — Eu não vim aqui pra te matar.
+
+**Kaneki:**
+
+— Três meses atrás, o senhor teria vindo.
+
+**Arima:**
+
+— Três meses atrás, eu achava que sabia o que era um monstro. Passei catorze anos aprendendo a reconhecer um. Pelo cheiro, pelo olho, pelo jeito de andar na rua à noite. — Ele girou a xícara no pires, um quarto de volta. — Num sábado, eu fiquei de pé numa sala com doze telas e vi um homem sem kagune e sem fome torturar outro na frente da cidade inteira. Vi ele dar uma sopa pro homem. Vi ele rir. E eu não tinha nenhum formulário pra ele.
+
+Kaneki não se mexeu.
+
+**Arima:**
+
+— Na mesma noite, um ghoul de olho só passou a madrugada tirando gente de baixo de um terminal de ônibus com as mãos. Sem ninguém pagar. Sem ninguém ver. — Ele olhou para as mãos do Kaneki em cima da mesa. — A CCG existe pra proteger as pessoas dos ghouls. Naquela noite, um ghoul foi mais humano que o homem de quem a gente devia ter protegido a cidade. Mais humano que muita gente que eu juro proteger.
+
+Ele bebeu um gole.
+
+**Arima:**
+
+— Eu não mato o que eu ainda não entendi. E eu ainda não entendi você.
 
 ### O que o homem queria
 

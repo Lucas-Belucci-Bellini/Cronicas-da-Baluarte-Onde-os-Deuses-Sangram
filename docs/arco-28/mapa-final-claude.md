@@ -162,6 +162,19 @@ O arco passou de 114 para **117 capítulos**. Os capítulos 1–30 e 33–34 est
 - **Coringa:** na cela da Baluarte, que só abre e fecha com as mãos do Batman e do Slayer. A CCG não sabe onde ele está.
 - **Pinguim:** foragido. Deixou na mesa do Arima um envelope com três compradores de quinque ilegal. "O sexto eu ainda devo."
 
+## Correção pedida pelo Lucas (20/12, 22:48)
+
+Fonte: os comentários colados do TXT na issue #256, não os resumos nem os documentos de roteiro.
+
+- Caps 44 a 47 seguem o texto do Lucas: "Boa noite, Tóquio!", "Surpresa! Sou humano!", as cinquenta perguntas valendo cinquenta prédios ("Quarenta e nove"), "Com quem você faz negócios?" / "Nunca!" até o décimo prédio, o botão que derruba os outros quarenta de uma vez, o mapa em forma de morcego e a sopa dita em voz alta.
+- Cap 46: aposta com os termos do Lucas (achar quem nunca ouviu falar dele; se perder, "Você me mata"; se ganhar, trazer "Ele é meu") e a tortura com dois capangas, ferro e maçarico, fora de quadro, só som.
+- Batman assiste até o fim no Anteiku, porque o sinal pula e ele não tem endereço.
+- Caps 49 e 50: estreia do Batman com as falas do Lucas ("BATS!", "Acabou, Coringa.", "Sentiu minha falta?" / "Não.", "O Morcego e o Palhaço chegaram à cidade!").
+- Escolha do Lucas: a família do Shiina (mulher e a filha Mio) morreu de verdade. Cap 58 reescrito: o Batman acha a lavanderia no 13º e conta ao Shiina.
+- "19 locais" virou "50 prédios" no resto do arco. Mortos continuam 2.183.
+- Cap 113: o Arima diz por que não veio matar o Kaneki ("um ghoul foi mais humano que o homem de quem a gente devia ter protegido a cidade").
+- Adaptações: o Hide fala na sede da CCG (não conhece a Baluarte); o Optimus aparece por holograma; o Amon fala no Portão Sete.
+
 ## Decisões provisórias (precisam do Lucas)
 
 - Carcereiro e diretor-adjunto da Cochlea sem nome. Hayama. Fábrica de conservas no 11º. Palco do festival de inverno.
