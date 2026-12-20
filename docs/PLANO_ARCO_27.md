@@ -131,19 +131,27 @@ Escritos na branch `claude/arco-27-caps-61-85` (autorização do autor de 20/12)
 - Cap 83: terceira formulação reproduzível (nove sessões, três por voluntário, nenhuma falha), início previsível, fim gradual. Continua temporária, não é cura; primeira porta (células Rc) intocada; kagune, olhos e regeneração conferidos pelo Ratchet. Duração, frequência e composição não fixadas.
 - Cabelo e unhas do Kaneki sem explicação (Ratchet e Shockwave dizem que não sabem).
 - Superior da Aogiri aparece só como "figura enfaixada", sem nome. Yoshimura continua sem dizer quem conhece na Aogiri ("na hora").
-- Gancho do Arco II: Kaneki pede treinamento de verdade (Ghost, Kratos, Soap; Slayer: "Começa amanhã"); CCG com reclassificação pendente do Olho Único e pasta aberta sobre o "grupo sem insígnia"; Aogiri recuada para o oeste do 11º.
+- Gancho do Arco II: Kaneki diz ao Price que quer ficar mais forte, sem decisão definitiva; o Price manda ele falar com o comandante. A conversa com o Slayer ("Se você quer ficar mais forte, pode esquecer. A Aogiri nunca vai conseguir te oferecer isso.") fica reservada para o início do Arco 28. CCG com reclassificação pendente do Olho Único e pasta aberta sobre o "grupo sem insígnia"; Aogiri recuada para o oeste do 11º.
 
 ## Estado ao fim do cap 85
-Kaneki de cabelo branco, com memórias, morando e trabalhando no Anteiku, treinando com a Baluarte; Touka treina junto. Hinami (13) e Ryoko no apartamento do pátio; aulas de sexta continuam. Amon e Annette na força-tarefa contra a Aogiri, no 20º. Pesquisa do Shockwave na etapa "entender por quê". Nada de √A, Quinx, Dragão ou Marvel antecipado.
+Kaneki de cabelo branco, com memórias, no Anteiku (abre às oito); continua nas manhãs de pátio com o Ghost, e a Touka vai junto. O treinamento da Baluarte no Arco II depende da conversa com o Slayer. Hinami (13) e Ryoko no apartamento do pátio; aulas de sexta continuam. Amon e Annette na força-tarefa contra a Aogiri, no 20º. Pesquisa do Shockwave na etapa "entender por quê". Nada de √A, Quinx, Dragão ou Marvel antecipado.
 
 ## Pendentes de aprovação do autor (caps 61–85)
 - Como o Kaneki é levado (cap 68): bilhete falso com o prendedor da Touka, ele vai sozinho e não liga para o Price; sangue de nove ghouls espalhado para despistar. A #255 deixava a justificativa em aberto.
 - Estrutura da operação (caps 70–77): a CCG acha o complexo; a Baluarte segura saídas e solta 23 presos; o grupo do Anteiku (com Nishiki, mandado pela Kimi) faz o resgate.
 - Cena da porta do pátio (cap 76) e a omissão no relatório do Amon (cap 82).
 - Aparência do Yamori (grande, cabelo claro, terno branco, máscara de hóquei) e o investigador de classe especial de cabelo grisalho sem nome.
-- Ayato sabe do comprimido (cap 62): implica vazamento de informação, sem fonte definida.
 - Máscara reserva dada pelo Uta (cap 76); segunda folha da Hinami com "Volta" (cap 79); kanji 家 escolhido por ela (cap 84).
 - Kaneki se alimenta do Yamori só de forma implícita (cap 75).
-- Agenda de treino do cap 85 (Ghost às 6h, 22h e sábados; Kratos aos domingos; Soap às quartas).
+
+## Ajustes após a avaliação do ChatGPT (9,3, 20/12)
+- Cap 85: retirado o pedido formal e o "Começa amanhã"; Kaneki só manifesta a vontade ao Price. Anteiku abre às oito (caps 28–29). Cena da chave preservada.
+- Cap 70: justificativa da espera. O Yamori ou dois guardas ficam sempre a um braço do Kaneki, com ordem de matar se alguém tentar levá-lo; a sombra do Jin-Woo fica na sala com ordem de agir no mesmo segundo se a vida dele correr risco; a operação da CCG é o único momento em que todos saem. Retirada a fala de culpa do Slayer. Cap 71 ganha um indício da sombra no canto; cap 75: os dois guardas ficavam dentro da sala.
+- Cap 68: encontro às dez (antes estava às onze, o que conflitava com o Ghost chegando às 23h04); a galeria já estava vazia quando o Yoshimura achou o bilhete; ligações: duas do Kaneki, nove do Yoshimura. Motivo explícito: medo pela Touka. O erro é reconhecido nos caps 74 e 77.
+- Caps 64/67: Yamori classe S, sem "classificação mais alta" (existem SS e SSS).
+- Cap 69: "O Kaneki não viaja pra ver tia." (antes dizia que não tinha tia).
+- Cap 83: mesma linguagem dos caps 34 e 40; a formulação abre a segunda porta por algum tempo, não alimenta as células Rc, não é cura.
+- Caps 77/82: os 14 humanos são achados pela polícia na rua leste; os 9 ghouls saem com a Baluarte/Anteiku; o relatório da CCG registra 23 pelo relato dos humanos e celas vazias. Cap 82 situado na manhã seguinte à operação.
+- Cap 61: cliente renomeado para senhor Hatano (evita confusão com Enji Koma). Cap 82: Annette com a bolsa comprida da katana (padrão dos caps 53–74). Cap 62: Ayato soube do comprimido seguindo a Touka uma semana (viu o comprimido na escola e ouviu de cima do muro dos fundos do café).
 
 > Este arquivo substitui o plano anterior (issue #227, versão de 14 caps) e o antigo PLANO_ARCO_27_INICIO_1_20.md.

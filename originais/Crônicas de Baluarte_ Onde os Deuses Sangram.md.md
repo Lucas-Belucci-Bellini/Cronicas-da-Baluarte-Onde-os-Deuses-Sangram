@@ -226318,11 +226318,11 @@ Na segunda semana depois da palavra, o Anteiku começou a perder clientes.
 
 Não os humanos. Os humanos continuavam vindo: o casal de aposentados das terças, os estudantes que faziam um café durar a tarde inteira, o homem do escritório de contabilidade que pedia sempre o mesmo e nunca deixava gorjeta. Quem sumia eram os outros. Os que sentavam no canto, pediam café puro, tomavam devagar e olhavam para a porta de vez em quando. Os que, às vezes, desciam para conversar com Yoshimura no porão e subiam com um pacote embrulhado em papel pardo.
 
-Kaneki contou. Na segunda-feira, faltaram três. Na quarta, cinco. Na sexta, o senhor Koma, que ia todo dia havia doze anos e falava alto demais sobre beisebol, não apareceu, e não apareceu no sábado.
+Kaneki contou. Na segunda-feira, faltaram três. Na quarta, cinco. Na sexta, o senhor Hatano, que ia todo dia havia doze anos e falava alto demais sobre beisebol, não apareceu, e não apareceu no sábado.
 
 **Kaneki:**
 
-— O senhor Koma está doente?
+— O senhor Hatano está doente?
 
 **Touka:**
 
@@ -226626,9 +226626,9 @@ Touka sentiu a frase entrar como uma farpa.
 
 **Ayato:**
 
-— Ah, é. O remédio. — Ele riu. — Eu ouvi falar. O robô dos vizinhos dá um comprimido e você come pão por uma tarde. Que bonito. E depois? Depois você volta a ser o que é, só que com saudade.
+— Ah, é. O remédio. — Ele riu. — Uma semana atrás de você, mana. Eu vi você engolir um comprimido branco no portão da escola e depois comer o bolinho da sua amiga inteiro, sem correr pro banheiro. E ouvi o resto de cima do muro dos fundos do café, enquanto você e o garoto do tapa-olho falavam disso. O robô dos vizinhos dá um comprimido e você come pão por uma tarde. Que bonito. E depois? Depois você volta a ser o que é, só que com saudade.
 
-Ela não sabia como ele sabia. Mas sabia que ele sabia, e isso queria dizer que alguém da árvore estava perto, perto demais, ouvindo.
+Ela lembrou da conversa nos fundos do café, de noite, com a porta aberta para a viela. Uma semana. Ele tinha estado ali, em cima do muro, e ela não tinha sentido o cheiro dele nenhuma vez.
 
 **Touka:**
 
@@ -227050,7 +227050,7 @@ Kaneki sentou na cadeira em frente, devagar, com a bandeja ainda na mão.
 
 No complexo, o JARVIS tinha a ficha.
 
-Estava na rede administrativa da CCG, a que ele lia de fora desde o primeiro mês. Não tinha foto do rosto. Tinha a descrição de uma máscara de hóquei, a classificação mais alta que a CCG usava para um único ghoul, uma lista de lugares do décimo terceiro e uma palavra que se repetia nos relatórios: *recuperado*. Investigadores desaparecidos e depois recuperados. Em estado que os relatórios descreviam com frases curtas e sem adjetivo.
+Estava na rede administrativa da CCG, a que ele lia de fora desde o primeiro mês. Não tinha foto do rosto. Tinha a descrição de uma máscara de hóquei, a classificação S, uma lista de lugares do décimo terceiro e uma palavra que se repetia nos relatórios: *recuperado*. Investigadores desaparecidos e depois recuperados. Em estado que os relatórios descreviam com frases curtas e sem adjetivo.
 
 Price leu de pé. Leu de novo. Fechou o tablet.
 
@@ -227722,7 +227722,7 @@ Não era o barulho de alguém entrando. Era o barulho de alguma coisa sendo deix
 
 No degrau da porta dos fundos havia um envelope pardo, sem nome. Dentro, um bilhete escrito à mão, em letra grande e torta, e um prendedor de cabelo de plástico roxo, com uma florzinha. Kaneki conhecia aquele prendedor. Touka usava todo dia, desde sempre, para segurar a franja na hora de lavar a louça.
 
-*Ela está com a gente. Galeria embaixo da ponte da avenida, onze horas. Venha sozinho. Os vizinhos da frente estão sendo olhados. Se algum deles se mexer, ela não volta. Ela fala que você é covarde. Prova que não é.*
+*Ela está com a gente. Galeria embaixo da ponte da avenida, dez horas. Venha sozinho. Os vizinhos da frente estão sendo olhados. Se algum deles se mexer, ela não volta. Ela fala que você é covarde. Prova que não é.*
 
 Kaneki leu duas vezes. Na segunda, as mãos estavam tremendo.
 
@@ -227734,7 +227734,9 @@ Ficou parado no meio do salão, com o telefone do JARVIS na mão, o polegar em c
 
 *Os vizinhos da frente estão sendo olhados.*
 
-Ayato tinha seguido Touka uma semana inteira sem que ela percebesse. Alguém da árvore sabia do comprimido. Alguém da árvore sabia de tudo. Se ele ligasse, Price ia mandar gente. Se alguém lá embaixo visse a gente do Price se mexer...
+Ayato tinha seguido Touka uma semana inteira sem que ela percebesse. Tinha visto até o comprimido. Se eles conseguiam chegar tão perto dela, conseguiam ver a porta do sebo. Se ele ligasse, Price ia mandar gente. Se alguém lá embaixo visse a gente do Price se mexer...
+
+Era a Touka. Ele não conseguia pensar nela como um risco calculado, como uma coisa que o Price ia pesar numa mesa. Pensava nela de avental, enxugando xícara, dizendo "idiota" sem levantar os olhos. Não ia ser ele a pessoa que fez um telefonema e mataram a Touka por causa disso.
 
 O polegar ficou em cima do número tanto tempo que a tela apagou.
 
@@ -227742,7 +227744,7 @@ O polegar ficou em cima do número tanto tempo que a tela apagou.
 
 Pegou uma folha do bloco de pedidos, no balcão. Escreveu rápido.
 
-*Capitão Price. Levaram a Touka. Galeria embaixo da ponte da avenida, às onze. Disseram que se vocês se mexerem ela morre. Eu fui. Desculpa por não ter ligado. Kaneki.*
+*Capitão Price. Levaram a Touka. Galeria embaixo da ponte da avenida, às dez. Disseram que se vocês se mexerem ela morre. Eu fui. Desculpa por não ter ligado. Kaneki.*
 
 Dobrou. Pôs em cima do telefone, no balcão, ao lado da caixa registradora, onde a primeira pessoa que entrasse ia ver. Pôs a folha da Hinami, a da coragem, no bolso esquerdo da camisa. Pegou a máscara do Uta, que ficava na gaveta debaixo do balcão desde a ponte. Saiu pelos fundos.
 
@@ -227822,7 +227824,7 @@ A última coisa que Kaneki sentiu, antes de apagar, foi a folha dobrada no bolso
 
 ### Onze e dezesseis
 
-Yoshimura voltou do décimo quarto às dez e cinquenta. Viu o salão com metade das cadeiras viradas, o telefone no balcão, o bilhete em cima. Leu. Às dez e cinquenta e um, estava falando com Price.
+Yoshimura voltou do décimo quarto às dez e cinquenta. Viu o salão com metade das cadeiras viradas, o telefone no balcão, o bilhete em cima. Leu. Às dez e cinquenta e um, estava falando com Price. A essa hora, a galeria já estava vazia havia meia hora.
 
 Às onze e quatro, Ghost entrou na galeria embaixo da ponte. Às onze e seis, Soap e Gaz. Às onze e nove, dez sombras do Jin-Woo, que se espalharam pelas bifurcações do túnel como água preta.
 
@@ -227846,7 +227848,7 @@ Ghost ficou parado no meio da água, de lanterna na mão, olhando para a rachadu
 
 — Pra todo lado.
 
-Às onze e dezesseis, o telefone de Touka tocou no bolso dela, no meio do parabéns da mãe da Yoriko. Ela tinha deixado no silencioso. Viu onze chamadas perdidas. Três do Kaneki. Oito do Yoshimura.
+Às onze e dezesseis, o telefone de Touka tocou no bolso dela, no meio do parabéns da mãe da Yoriko. Ela tinha deixado no silencioso. Viu onze chamadas perdidas. Duas do Kaneki. Nove do Yoshimura.
 
 <!-- fim do capítulo 68 -->
 
@@ -227954,7 +227956,7 @@ Hide apareceu no sábado. Tinha mandado onze mensagens para Kaneki e nenhuma tin
 
 **Hide:**
 
-— O Kaneki não tem tia.
+— O Kaneki não viaja pra ver tia.
 
 Touka parou com a jarra de leite na mão.
 
@@ -228076,7 +228078,7 @@ Touka segurou a borda da mesa.
 
 **Jin-Woo:**
 
-— Subsolo do bloco quatro. Uma sala sem janela. Ele está preso numa cadeira. Está consciente, a maior parte do tempo. — Ele abriu os olhos. — O Yamori fica com ele. Sai pouco. Quando sai, deixa dois na porta.
+— Subsolo do bloco quatro. Uma sala sem janela. Ele está preso numa cadeira. Está consciente, a maior parte do tempo. — Ele abriu os olhos. — O Yamori fica com ele. Quase não sai. Quando sai, deixa dois dentro da sala, um de cada lado da cadeira. Ouvi a ordem que ele deu: ninguém leva o garoto vivo dali.
 
 **Touka:**
 
@@ -228097,6 +228099,14 @@ Ninguém respondeu de imediato. Foi Price quem falou, e falou devagar, como quem
 **Price:**
 
 — E um homem como aquele, quando ouve que vai perder o brinquedo, não entrega o brinquedo.
+
+**Touka:**
+
+— E você? — Ela virou para o Jin-Woo. — Você não precisa de corredor. Você entra pela sombra.
+
+**Jin-Woo:**
+
+— Entro. Chego naquela sala num instante. — Ele não abriu os olhos. — O Yamori, ou os dois dele, ficam a um braço de distância, o tempo todo. Um instante para mim é um instante para ele. Se eu errar por meio segundo, eu trago o Kaneki morto.
 
 Touka olhou para ele com raiva. Não discutiu. Tinha entendido.
 
@@ -228166,7 +228176,15 @@ O comandante olhou para ela. Não desviou.
 
 **Slayer:**
 
-— Então eu escolhi errado. E vou carregar isso. Mas se a gente entrar agora e ele morrer no corredor, eu também escolhi errado. Eu prefiro errar com mais chance de ele sair andando.
+— A sombra do Jin-Woo não sai daquela sala. Fica no canto, no escuro, olhando, de agora até a hora de vocês entrarem. Se em qualquer momento o Yamori for matar o garoto, ou o corpo dele parar de fechar as feridas, a sombra age no mesmo segundo e o plano acabou: a gente entra com tudo, por todos os lados, e paga o preço que tiver que pagar. — Ele apoiou as duas mãos na mesa. — Até lá, a gente espera a única hora em que o Yamori vai tirar a mão de cima dele. Não é falta de força. É escolher o segundo certo.
+
+**Jin-Woo:**
+
+— Ele regenera. O Yamori sabe disso e conta com isso. Eu também conto.
+
+**Price:**
+
+— E daqui a três dias a árvore inteira vai estar olhando para quarenta investigadores, não para nós. Ninguém da Aogiri vê o nosso rosto. Ninguém da CCG vê o de vocês.
 
 Touka não respondeu. Saiu da sala. Ninguém foi atrás. Yoshimura pediu desculpas por ela com um gesto de cabeça, e Slayer devolveu o gesto.
 
@@ -228237,6 +228255,8 @@ A sala não tinha janela. Tinha uma lâmpada só, pendurada por um fio, que às 
 Tinha uma cadeira de metal, presa ao chão. Ele estava nela. Os braços e as pernas estavam presos com correias grossas, de um material que não cedia nem quando o kagune tentava sair, e o kagune quase não tentava, porque ele não comia desde quinta-feira e o corpo tinha aprendido a economizar.
 
 Tinha um ralo no chão. Tinha uma mesa pequena, encostada na parede, com coisas em cima que Kaneki aprendeu a não olhar.
+
+No canto mais longe da lâmpada, às vezes, o escuro parecia mais fundo do que devia. Kaneki achou que era a fome.
 
 E tinha Yamori.
 
@@ -228768,7 +228788,7 @@ O barulho começou pelo sul.
 
 Kaneki ouviu primeiro como um trovão longe, depois como muitos trovões, depois como um prédio inteiro acordando ao mesmo tempo. Passos correndo no corredor. Gritos. Uma explosão abafada, em algum lugar acima. A lâmpada balançou no fio.
 
-Os dois ghouls que ficavam na porta discutiram em voz baixa. Um deles disse que tinham ordem de ficar. O outro disse que a ordem era do Yamori e que o Yamori estava lá em cima. Saíram os dois, correndo.
+Os dois ghouls que ficavam na sala discutiram em voz baixa. Um deles disse que tinham ordem de ficar. O outro disse que a ordem era do Yamori e que o Yamori estava lá em cima. Saíram os dois, correndo.
 
 A sala ficou em silêncio. Pela primeira vez em oito dias, Kaneki estava sozinho com a porta sem ninguém do outro lado.
 
@@ -229876,7 +229896,7 @@ Na pia, Touka enxugou a mesma xícara por três minutos seguidos, de costas para
 
 ### O relatório
 
-A sala de relatórios do escritório do 20º distrito tinha cheiro de papel velho e de café requentado. Amon Koutarou escrevia à mão, porque escrevia mais devagar à mão, e escrever devagar ajudava a pensar.
+Na manhã seguinte à operação, a sala de relatórios do escritório do 20º distrito tinha cheiro de papel velho e de café requentado. Amon Koutarou escrevia à mão, porque escrevia mais devagar à mão, e escrever devagar ajudava a pensar.
 
 Annette estava na mesa ao lado, de frente para o computador, com o cabelo vermelho-escuro preso num coque frouxo que já tinha desmanchado duas vezes desde as oito da manhã. Ela também escrevia o relatório dela. Parava a cada três linhas para olhar para ele.
 
@@ -229928,11 +229948,11 @@ Ela voltou para o computador. Amon ficou olhando a nuca dela por um segundo a ma
 
 O resumo da operação chegou às onze, numa pasta grossa com o carimbo da força-tarefa conjunta. O investigador de classe especial de cabelo grisalho leu em voz alta para a sala, sem levantar os olhos do papel.
 
-Jason, classificação S, encontrado morto no subsolo do bloco 4. Causa: confronto com outro ghoul. Sem testemunhas. Vinte e três pessoas encontradas no bloco 6, todas vivas, catorze humanos e nove ghouls, já fora das celas quando as equipes chegaram. Ninguém da CCG tinha aberto aquelas portas.
+Jason, classificação S, encontrado morto no subsolo do bloco 4. Causa: confronto com outro ghoul. Sem testemunhas. Catorze humanos encontrados pela polícia na rua leste do complexo, todos vivos. Segundo eles, estavam presos no bloco 6 com mais nove pessoas que não eram humanas. Vinte e três no total. Quando as equipes chegaram ao bloco 6, as celas estavam abertas e vazias. Ninguém da CCG tinha aberto aquelas portas.
 
 **Investigador de classe especial:**
 
-— Os humanos dizem que foram soltos por homens armados, de uniforme escuro, sem insígnia. Disseram "esperem aqui, vai chegar ajuda" e saíram. Os ghouls não disseram nada. — Ele fechou a pasta. — Três equipes viram movimento nos telhados durante a operação. Nenhuma conseguiu identificar. Não atiraram em nós. Nós não atiramos neles.
+— Os humanos dizem que foram soltos por homens armados, de uniforme escuro, sem insígnia. Foram levados até a rua leste, ouviram "esperem aqui, vai chegar ajuda", e os homens foram embora. Os nove ghouls, ninguém sabe para onde foram. — Ele fechou a pasta. — Três equipes viram movimento nos telhados durante a operação. Nenhuma conseguiu identificar. Não atiraram em nós. Nós não atiramos neles.
 
 **Investigador (do fundo da sala):**
 
@@ -230026,7 +230046,7 @@ Ele ficou parado.
 
 **Annette:**
 
-— Eu não vou escrever isso em lugar nenhum. — Ela ajeitou a alça da maleta no ombro. — Só queria que você soubesse que eu vi. Para você não ter que carregar sozinho.
+— Eu não vou escrever isso em lugar nenhum. — Ela ajeitou no ombro a alça da bolsa comprida da katana. — Só queria que você soubesse que eu vi. Para você não ter que carregar sozinho.
 
 E foi para a mesa dela.
 
@@ -230058,7 +230078,7 @@ Kaneki estava sentado na cadeira da ponta, com o cabelo branco ainda estranho no
 
 **Shockwave:**
 
-— Quer dizer que é reproduzível. Funcionar é uma palavra maior. — Ele bateu o lápis no caderninho. — O que faz é o mesmo que fazia, só que agora faz sempre. Fecha a segunda porta. O gosto da comida comum deixa de ser rejeitado, o estômago deixa de devolver. Começa num tempo que eu já consigo prever. Termina devagar, sem susto. E depois termina.
+— Quer dizer que é reproduzível. Funcionar é uma palavra maior. — Ele bateu o lápis no caderninho. — O que faz é o mesmo que fazia, só que agora faz sempre, nos testes que fizemos. Mexe só na segunda porta, a da recusa: abre por algum tempo. As duas partes dela, o gosto que o corpo de vocês dá à comida comum e a rejeição do estômago, param de recusar. Começa num tempo que eu já consigo prever. Termina devagar, sem susto. E depois a porta fecha de novo.
 
 **Touka:**
 
@@ -230066,7 +230086,7 @@ Kaneki estava sentado na cadeira da ponta, com o cabelo branco ainda estranho no
 
 **Shockwave:**
 
-— Termina. É temporário. Continua temporário. A primeira porta, a das células Rc, está exatamente onde estava. Vocês continuam precisando do que precisam. Nenhum de vocês ficou menos ghoul. Ratchet conferiu kagune, olhos e regeneração depois de cada sessão.
+— Termina. É temporário. Continua temporário. Não é cura. Não alimenta as células Rc: a primeira porta, a do que o corpo precisa, está fechada exatamente como estava, e ninguém tocou nela. Comer pão não substitui o que vocês precisam. Vocês continuam precisando do que precisam. Nenhum de vocês ficou menos ghoul. Ratchet conferiu kagune, olhos e regeneração depois de cada sessão.
 
 **Ratchet:**
 
@@ -230426,7 +230446,7 @@ Kaneki pegou o bilhete de volta. Olhou para ele mais um pouco. Depois dobrou de 
 
 **Kaneki:**
 
-— Aí que eu vou mostrar pro Price, porque eu prometi que ia contar quando alguém me chamasse. — Ele abriu a porta dos fundos. — E depois eu vou abrir o café. Abre às sete.
+— Aí que eu vou mostrar pro Price, porque eu prometi que ia contar quando alguém me chamasse. — Ele abriu a porta dos fundos. — E depois eu vou abrir o café. Abre às oito.
 
 Touka ficou olhando para as costas dele enquanto ele ia para o balcão.
 
@@ -230512,69 +230532,59 @@ Annette leu por cima do ombro dele, de novo sem pedir.
 
 Ela não respondeu. Mas puxou a cadeira dela para o lado da mesa dele, e ficou.
 
-### O pedido
+### O degrau do sebo
 
-Naquela noite, Slayer reuniu as equipes no terraço do prédio um.
+Kaneki atravessou a rua no intervalo da tarde, com o bilhete no bolso do avental. Price estava no degrau do sebo, como quase sempre, com a caneca na mão e um charuto apagado entre os dedos.
 
-Não todas. As que cabiam. ALFA, o 141, Kratos, Jin-Woo encostado na caixa d'água, Ratchet em holoforma, Shockwave no canal com a imagem do consultório atrás dele, o quadro branco do Soap ainda com a frase do "por quê". Price trouxe Kaneki. Kaneki trouxe o bilhete.
-
-Ele entregou o bilhete a Price na frente de todo mundo. Price leu e passou para Slayer.
+Kaneki entregou o bilhete sem dizer nada. Price leu. Leu de novo.
 
 **Price:**
 
-— Ele contou. Como prometeu.
-
-Slayer leu. Devolveu o bilhete para Kaneki, não para Price.
-
-**Slayer:**
-
-— É seu. Faz o que quiser com ele.
-
-Kaneki dobrou o papel e guardou de novo no bolso do avental. Depois respirou fundo, do jeito que Ghost tinha ensinado a respirar antes de um golpe.
+— Chegou quando?
 
 **Kaneki:**
 
-— Eu queria pedir uma coisa.
-
-Ninguém falou. Esperaram.
-
-**Kaneki:**
-
-— Eu quero continuar treinando. Não só às seis da manhã. De verdade. — Ele olhou para Ghost, depois para Kratos, depois para Slayer. — Não pra lutar por vocês. Nem pra virar um de vocês. Pra que, na próxima vez que alguém mandar um bilhete, eu não precise que ninguém venha me buscar. E pra eu poder ir buscar alguém, se precisar.
-
-Silêncio no terraço. O vento trazia o barulho da avenida e o cheiro do café do Anteiku, que ainda estava aberto, com a luz acesa.
-
-Ghost foi o primeiro a falar.
-
-**Ghost:**
-
-— Seis horas. Pátio do onze. Como sempre. — Ele cruzou os braços. — E às dez da noite. E aos sábados.
-
-**Kratos:**
-
-— Aos domingos, comigo.
-
-**Soap:**
-
-— E às quartas, comigo, que eu ensino a parte divertida.
+— Antes das seis. Debaixo da porta dos fundos.
 
 **Price:**
 
-— Não tem parte divertida.
+— Hm. — Ele dobrou o papel e devolveu. — Você contou. Como prometeu. O comandante vai saber hoje.
 
-**Soap:**
+Kaneki guardou o bilhete. Não voltou para o café. Ficou ali, de pé, na frente do degrau.
 
-— Tem, se fizer direito.
+**Kaneki:**
 
-Slayer não fez discurso. Fez que sim com a cabeça, uma vez.
+— Price-san.
 
-**Slayer:**
+**Price:**
 
-— Começa amanhã.
+— Diga, rapaz.
+
+**Kaneki:**
+
+— Lá embaixo, no bloco quatro... o que me tirou de lá foram seis manhãs no pátio. Seis. — Ele olhou para as próprias mãos. As unhas continuavam escuras. — Eu fiquei pensando em quanto eu teria aguentado com sessenta.
+
+Price não respondeu logo. Bebeu um gole de café.
+
+**Price:**
+
+— Você está me pedindo alguma coisa?
+
+**Kaneki:**
+
+— Ainda não sei. — Ele respirou fundo, do jeito que Ghost tinha ensinado a respirar antes de um golpe. — Eu sei que eu quero ficar mais forte. Não sei ainda o que isso quer dizer. Nem com quem.
+
+**Price:**
+
+— Então pensa direito. — Price apontou com o charuto para o Anteiku, do outro lado da rua. — E quando souber, não é comigo que você fala. É com ele. — O charuto subiu, para a janela do escritório, onde a luz nunca apagava. — E ele vai querer ouvir isso da sua boca.
+
+Kaneki olhou para a janela. Depois fez que sim com a cabeça e voltou para o café.
+
+Das seis da manhã no pátio do onze, ninguém falou. Elas continuavam. Isso não precisava ser pedido.
 
 ### O que fica
 
-Kaneki desceu a escada do prédio um, atravessou o pátio, atravessou a rua e entrou no Anteiku pela porta da frente.
+Perto do fechamento, o Anteiku tinha o movimento de sempre.
 
 Yoshimura estava atrás do balcão, enxugando xícaras. Touka fechava o caixa. Nishiki, que não trabalhava às terças, estava numa mesa do canto, fingindo ler, esperando a hora de buscar a namorada. Uma senhora pediu mais um café antes de ir embora. Ninguém naquela sala sabia, olhando de fora, quem era humano e quem não era. E não fazia diferença para o café.
 
@@ -230584,7 +230594,15 @@ Yoshimura estava atrás do balcão, enxugando xícaras. Touka fechava o caixa. N
 
 **Kaneki:**
 
-— Começo amanhã. Às seis.
+— O Price leu. O comandante vai saber hoje.
+
+**Yoshimura:**
+
+— E você?
+
+**Kaneki:**
+
+— Eu fico. — Ele ajeitou o avental. — Amanhã, às seis, tem pátio. Às oito, tem café.
 
 **Touka:**
 
@@ -230594,9 +230612,9 @@ Yoshimura estava atrás do balcão, enxugando xícaras. Touka fechava o caixa. N
 
 — Eu sei.
 
-Ele pôs o avental. Pegou a bandeja. Levou o café da senhora.
+Pegou a bandeja. Levou o café da senhora.
 
-Do outro lado da rua, no terraço do prédio um, as luzes da Baluarte foram apagando uma por uma, menos a do escritório em cima do sebo, que nunca apagava. No consultório do prédio três, Shockwave ainda escrevia. No oeste do 11º, numa sala sem janelas, uma figura enfaixada olhava um mapa da cidade com alfinetes que ninguém da Baluarte tinha visto ainda.
+Do outro lado da rua, as luzes da Baluarte foram apagando uma por uma, menos a do escritório em cima do sebo, que nunca apagava. Lá em cima, o comandante lia um bilhete que alguém tinha mandado subir. No consultório do prédio três, Shockwave ainda escrevia. No oeste do 11º, numa sala sem janelas, uma figura enfaixada olhava um mapa da cidade com alfinetes que ninguém da Baluarte tinha visto ainda.
 
 E no Anteiku, às dez e quinze de uma terça-feira, o garoto de cabelo branco virou a placa da porta de *Aberto* para *Fechado*, olhou a rua dos dois lados, e trancou a porta por dentro, com a chave que era dele.
 
