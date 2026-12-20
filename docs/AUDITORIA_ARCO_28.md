@@ -202,3 +202,22 @@ Checkpoint: 21/114 completos; capítulo 22 parcial; próxima linha 3651. Notas e
 - AUD-147 (alta): cap. 33, preservar os estudos de Touka para Kamii, Yoriko e a aproximação espontânea com Kaneki; não acelerar o romance.
 
 Notas editoriais: cap. 31 — 5,5/10; cap. 32 — 6,0/10 (boa caracterização, premissa incompatível); cap. 33 — 9,5 provisória. 32/114 completos (28,07%). Próxima linha: 5151. Sem alterações narrativas.
+
+
+## Etapa 19 — linhas 5151–5400
+
+- Cap. 33 — Kamii — 9,7/10. Preservar integralmente a amizade com Yoriko, o desejo de almoçar sem fingir, o humor de Koma e Irimi e o desenho na apostila. A pesquisa de Shockwave ganha consequência humana concreta.
+- Cap. 34 — Amargo — 9,6/10. Preservar participação voluntária, hipótese refutada, honestidade científica de Shockwave, humor de Ratchet e curiosidade crescente de Touka. Condensar repetições apenas se necessário; não transformar o resultado preliminar em cura definitiva.
+- Cap. 35 — A fenda (parcial). Reescrita estrutural necessária: a abertura depende da saída autorizada do Coringa, incompatível com a diretriz vigente. Preservar a atmosfera da anomalia e a ligação com Arkham, sem antecipar aos protagonistas a descoberta do desaparecimento. Nota pendente.
+
+| ID | Cap. | Orientação | Prioridade |
+|---|---|---|---|
+| AUD-148 | 33 | Preservar Yoriko e o objetivo cotidiano de Touka | Alta |
+| AUD-149 | 33 | Preservar humor e encerramento da apostila | Alta |
+| AUD-150 | 34 | Preservar consentimento e incerteza científica | Alta |
+| AUD-151 | 34 | Manter vozes distintas de Shockwave e Ratchet | Alta |
+| AUD-152 | 34 | Preservar iniciativa de Touka e limites do comprimido | Alta |
+| AUD-153 | 35 | Remover premissa de saída autorizada | Crítica |
+| AUD-154 | 35 | Preservar conexão dimensional com Arkham e descoberta posterior | Crítica |
+
+Checkpoint: 34/114 completos (29,82%); capítulo 35 parcial; próxima linha 5401. Notas editoriais subjetivas. Nenhuma alteração narrativa. Pendência anterior: consolidar AUD-117–142.
