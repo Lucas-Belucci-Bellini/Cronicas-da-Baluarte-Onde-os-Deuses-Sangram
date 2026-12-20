@@ -215708,7 +215708,7 @@ Chovia desde o meio da tarde. Não era chuva forte, era a chuva fina de Tóquio 
 
 Kaneki secava xícaras atrás do balcão quando a sineta da porta tocou.
 
-Entraram duas pessoas. Uma mulher de uns trinta e poucos anos, cabelo preso, casaco de lã cinza já escuro nos ombros por causa da água. E uma menina pequena, talvez doze anos, talvez menos, segurando um guarda-chuva amarelo fechado com as duas mãos, como quem segura uma coisa que pode fugir.
+Entraram duas pessoas. Uma mulher de uns trinta e poucos anos, cabelo preso, casaco de lã cinza já escuro nos ombros por causa da água. E uma menina pequena, que aparentava ter uns treze anos, segurando um guarda-chuva amarelo fechado com as duas mãos, como quem segura uma coisa que pode fugir.
 
 O cheiro chegou antes de Kaneki pensar em qualquer coisa. Não era o cheiro dos clientes. Era o outro. O cheiro que ele tinha aprendido a reconhecer em Touka, em Yoshimura, em si mesmo quando acordava de manhã.
 
@@ -220632,7 +220632,7 @@ Pegou o comprimido entre dois dedos, com o mesmo cuidado com que o comandante pe
 
 **Shockwave:**
 
-— Não é cura. Não é um nutriente. Não alimenta as células Rc; elas continuam precisando do que precisam. É uma tentativa de mexer na outra porta, a da recusa: no gosto que o seu corpo dá à comida comum e na rejeição do estômago, por algum tempo. Baseia-se no que aprendi com o seu sangue, com o tecido da CCG e com dez dias de simulação. A formulação é minha e não vou descrevê-la, porque descrevê-la não ajuda ninguém nesta sala.
+— Não é cura. Não é um nutriente. Não alimenta as células Rc; elas continuam precisando do que precisam. É uma tentativa de mexer na segunda porta, a da recusa: no gosto que o seu corpo dá à comida comum e na rejeição do estômago, por algum tempo. Baseia-se no que aprendi com o seu sangue, com o tecido da CCG e com dez dias de simulação. A formulação é minha e não vou descrevê-la, porque descrevê-la não ajuda ninguém nesta sala.
 
 **Shockwave:**
 
@@ -220736,7 +220736,7 @@ Disse assim, sem amortecer. Kaneki fez que sim.
 
 **Shockwave:**
 
-— Mas a primeira porta se mexeu. A cebolinha é um dado. A diferença entre o papelão e o estragado é um dado. Se a percepção pode ser alterada, o mecanismo é acessível. A segunda porta é mais funda. Preciso de mais tempo.
+— Mas a segunda porta se mexeu. A cebolinha é um dado. A diferença entre o papelão e o estragado é um dado. Se a percepção pode ser alterada, o mecanismo é acessível. O estômago, na mesma porta, fica mais fundo. A primeira, a das células Rc, ninguém tocou. Preciso de mais tempo.
 
 **Kaneki:**
 

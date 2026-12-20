@@ -6,9 +6,9 @@
       "titulo": "Crônicas da Baluarte: Onde os Deuses Sangram",
       "original": "originais/Crônicas de Baluarte_ Onde os Deuses Sangram.md.md",
       "pasta": "historias/cronicas-da-baluarte",
-      "bytes": 11714430,
+      "bytes": 11714496,
       "linhas": 226311,
-      "sha256": "cb6dbf167257b96cb3248df52996736d8bbd1ebc9ca25cfa7260d98a4bb22a8a",
+      "sha256": "40dd822ffbce114b90e0a2c2d5a8a33a99bb956ef200b11f5c90ba99e428123b",
       "partes": [
         {
           "ordem": 0,
@@ -277,8 +277,8 @@
           "tipo": "texto",
           "linha_inicial": 210101,
           "linhas": 16211,
-          "bytes": 539565,
-          "sha256": "039e44375438822b6adff60798606cd48c21facd4a7d2dcec61be86e2e5b29ae"
+          "bytes": 539631,
+          "sha256": "896159974ddcf04b57bcd784952050d5b7e911f6053e161cebf0b2c0f004854c"
         }
       ]
     },

@@ -92,11 +92,13 @@ Anteiku intacto; Kaneki com memórias e amizade com Hide; Yoshimura vivo e mante
 
 ## Correções após a avaliação do ChatGPT (20/12)
 - Decisão do autor: Annette tem 22 anos; Hinami tem 13. Progressão de idade nos próximos arcos.
-- Aparência da Annette (referência do autor): cabelo vermelho-escuro muito comprido, com franja, olhos vermelhos, 1,65 m. Caps 50, 53, 54, 56 e 58 corrigidos (antes: cabelo branco curto, vindo do arco 26).
+- Aparência da Annette (referência do autor): cabelo vermelho-escuro muito comprido, com franja, olhos vermelhos. Altura oficial de Annette Koenig: 1,65 m. Referência visual: `docs/imagens/annette-koenig-referencia.webp` (na main). Caps 50, 53, 54, 56 e 58 corrigidos (antes: cabelo branco curto, vindo do arco 26).
 - Assassino do Mado classificado pela CCG como classe A (caps 48 e 56).
 - Cap 34: fala da Touka sobre invadir o órgão que caça a espécie; Shockwave diz que é projeção remota.
 - Caps 34 e 40: três partes do problema, sempre iguais: o gosto, a rejeição do estômago (as duas são a "recusa") e a necessidade das células Rc. O comprimido mexe só na recusa.
 - Caps 46 e 48: a mudança da Ryoko e da Hinami para o apartamento é no dia seguinte ao cap 48, depois do enterro.
+
+- Ajustes finais (nota 9,5): cap 22 com a Hinami "aparentava ter uns treze anos"; cap 40 com a alteração do paladar na segunda porta (a da recusa), e a primeira porta (células Rc) intocada.
 
 ## Pendentes de aprovação do autor (caps 31–60)
 - Idade da Hinami no cap 22 ("talvez doze anos, talvez menos"): caps 1–30 só com autorização.
