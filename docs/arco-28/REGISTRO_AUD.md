@@ -1,91 +1,82 @@
-# Arco 28 · registro documental dos 424 números
+# Arco 28 · registro dos 424 apontamentos
 
-A leitura chegou ao fim dos 114 capítulos. A transcrição histórica continua parcial. Este registro separa o texto preservado, o resumo de um intervalo e a lacuna. [Documento de origem](https://github.com/Lucas-Belucci-Bellini/Cronicas-da-Baluarte-Onde-os-Deuses-Sangram/blob/d12f23ed4c68f4aec0fdee78ca5af105e6b44454/docs/AUDITORIA_ARCO_28.md) · [Complemento da #256](https://github.com/Lucas-Belucci-Bellini/Cronicas-da-Baluarte-Onde-os-Deuses-Sangram/issues/256#issuecomment-7894397946) · [Aviso de retomada](https://github.com/Lucas-Belucci-Bellini/Cronicas-da-Baluarte-Onde-os-Deuses-Sangram/issues/256#issuecomment-7894779710).
+**424 enunciados identificados, em ordem, sem lacunas.** A recuperação documental está concluída. A revisão narrativa tem acompanhamento próprio no [handoff](../HANDOFF_ARCO_28.md). Prioridades e pendências expressam a situação na época de cada análise.
 
-## Resultado da conferência
+## Como a conferência fechou
 
-| Estado | Quantidade | Evidência |
-|---|---:|---|
-| Individual no arquivo | 324 | 055–116, 143–177, 187–304 e 316–424 |
-| Individual recuperado | 7 | 136–142 na #256 |
-| Resumo coletivo | 21 | 126–135 na #256 e 305–315 na etapa 37 |
-| Sem enunciado localizado | 72 | 001–054, 117–125, 178–186 |
-| Total de números | 424 | 331 individualizados. Faltam enunciados individuais de 93. |
+A [auditoria original](https://github.com/Lucas-Belucci-Bellini/Cronicas-da-Baluarte-Onde-os-Deuses-Sangram/blob/d12f23ed4c68f4aec0fdee78ca5af105e6b44454/docs/AUDITORIA_ARCO_28.md) mencionava 328 números distintos. Quatro deles (001, 117, 178, 305) só abriam intervalos. As demais 96 posições não apareciam literalmente. Foi preciso localizar **100** enunciados individuais. A busca nas 34 revisões Git, no histórico Markdown e nos comentários do repositório primeiro recuperou sete pela [#256](https://github.com/Lucas-Belucci-Bellini/Cronicas-da-Baluarte-Onde-os-Deuses-Sangram/issues/256#issuecomment-7894397946). A [primeira conferência](https://github.com/Lucas-Belucci-Bellini/Cronicas-da-Baluarte-Onde-os-Deuses-Sangram/blob/534a101/docs/arco-28/REGISTRO_AUD.md) preserva o resultado intermediário.
 
-A busca literal encontrou 328 números distintos em `d12f23e`. Quatro deles (001, 117, 178 e 305) só abriam faixas. Das 96 lacunas literais, sete ganharam enunciado, vinte pertencem a resumos e 69 continuam sem enunciado. Somar as quatro aberturas no grupo correspondente explica por que 93 registros ainda pedem fonte individual.
+A conversa de Lucas **Reescrita do Arco 28**, nas respostas intituladas **Auditoria do Arco 28**, contém as tabelas originais. As etapas 3 e 4 também aparecem no material que Lucas compartilhou com o Claude. Transcrição abaixo com separadores padronizados e prioridades em texto. Em 136–142, consultar também a explicação mais longa do comentário da #256.
 
-Foram examinadas as 34 revisões acessíveis do arquivo desde `e2cf338`, o histórico Markdown de todas as referências Git locais e os comentários disponíveis no GitHub (544 em issues e conversas de PR no momento da busca, incluindo a retomada, nenhum em linhas de revisão). O histórico só acrescentou a lista de ausências no handoff. O [balanço de 24 capítulos](https://github.com/Lucas-Belucci-Bellini/Cronicas-da-Baluarte-Onde-os-Deuses-Sangram/issues/256#issuecomment-7894390708) atesta 125 observações. O próprio complemento declara 117–125 pendentes de transcrição.
+| Etapa da conversa | Intervalo recuperado | Linhas | Referência |
+|---|---|---:|---|
+| 1 e 2 | 001–009 e 010–017 | 17 | Premissa, conflitos entre versões e consequências |
+| 3 e 4 | 018–025 e 026–035 | 18 | Issues, comparação das PRs e critérios |
+| 5 e 6 | 036–045 e 046–054 | 19 | Cronologia, base e capítulos 1–4 |
+| 15, 16 e 17 | 117–125, 126–135 e 136–142 | 26 | Capítulos 22–30 e abertura de 31 |
+| 23 | 178–186 | 9 | Sopa e resgate no terminal, linhas 6501–6850 |
+| 37 | 305–315 | 11 | Fim do 77 e abertura do 78 |
 
-## Leitura dos intervalos
+As 324 linhas do arquivo têm link para sua posição em `d12f23e`. As 100 linhas da conversa indicam a etapa de origem. Os números correspondem à auditoria da #305. As verificações independentes REC estão na matriz e ficam fora desta soma.
 
-- **001–054**. Há notas acumuladas, além de registros individualizados a partir de 055 no capítulo 4. Conservar essas avaliações sem deduzir 54 frases nem uma distribuição por capítulo.
-- **117–125**. O arquivo interrompe a etapa 14 no trecho do 22 e volta no 31. O balanço delimita o fim deste primeiro grupo no 24. Verificação editorial independente em 22–25.
-- **126–135**. O comentário reúne Roma, Tsukiyama, humor de Ghost, investigação de Kanou, iniciativa de Hide e preservação integral do 27, apresentação de Arima, Annette, Steve/Tony/JARVIS e competência da CCG. Nenhuma ordem individual confirmada.
-- **178–186**. A etapa 22 para na linha 6500, no 43. A seguinte documentada começa em 6851, no fim do 44. A revisão da sopa e do terminal cobre a transição sem atribuir nota ao 43.
-- **305–315**. O [resumo da etapa 37](https://github.com/Lucas-Belucci-Bellini/Cronicas-da-Baluarte-Onde-os-Deuses-Sangram/blob/d12f23ed4c68f4aec0fdee78ca5af105e6b44454/docs/AUDITORIA_ARCO_28.md#L559-L561) cobre o fim do 77 e o início do 78. Preservar Yoshimura, Batman/Kaneki, Hide/Touka, confiança Batman/Arima, independência do Pinguim, rivalidade, objetividade de Price e autonomia de Yoshimura. Conferir capturas, retirar a autorização e condensar os discursos de Slayer. A ordem dos temas não prova correspondência numérica.
+## Índice individual
 
-Se aparecer a transcrição da conversa original, confrontar cada item com a fonte, anexar o vínculo e atualizar as contagens. Os controles REC são leituras novas e permanecem separados. Para a reescrita prevalecem as últimas decisões de Lucas, inclusive sobre a surpresa do leitor.
-
-## Índice com proveniência
-
-A coluna de texto preserva a informação da linha original. Em linhas de tabela, pontos médios separam suas células. Cada número leva à evidência disponível ou à fronteira documentada da lacuna.
-
-| Número | Estado | Enunciado ou intervalo documentado |
+| Número | Fonte | Enunciado e dados registrados |
 |---|---|---|
-| [AUD-001](https://github.com/Lucas-Belucci-Bellini/Cronicas-da-Baluarte-Onde-os-Deuses-Sangram/blob/d12f23ed4c68f4aec0fdee78ca5af105e6b44454/docs/AUDITORIA_ARCO_28.md#L18-L40) | Pendente | 001–054 · apenas avaliações acumuladas |
-| [AUD-002](https://github.com/Lucas-Belucci-Bellini/Cronicas-da-Baluarte-Onde-os-Deuses-Sangram/blob/d12f23ed4c68f4aec0fdee78ca5af105e6b44454/docs/AUDITORIA_ARCO_28.md#L18-L40) | Pendente | 001–054 · apenas avaliações acumuladas |
-| [AUD-003](https://github.com/Lucas-Belucci-Bellini/Cronicas-da-Baluarte-Onde-os-Deuses-Sangram/blob/d12f23ed4c68f4aec0fdee78ca5af105e6b44454/docs/AUDITORIA_ARCO_28.md#L18-L40) | Pendente | 001–054 · apenas avaliações acumuladas |
-| [AUD-004](https://github.com/Lucas-Belucci-Bellini/Cronicas-da-Baluarte-Onde-os-Deuses-Sangram/blob/d12f23ed4c68f4aec0fdee78ca5af105e6b44454/docs/AUDITORIA_ARCO_28.md#L18-L40) | Pendente | 001–054 · apenas avaliações acumuladas |
-| [AUD-005](https://github.com/Lucas-Belucci-Bellini/Cronicas-da-Baluarte-Onde-os-Deuses-Sangram/blob/d12f23ed4c68f4aec0fdee78ca5af105e6b44454/docs/AUDITORIA_ARCO_28.md#L18-L40) | Pendente | 001–054 · apenas avaliações acumuladas |
-| [AUD-006](https://github.com/Lucas-Belucci-Bellini/Cronicas-da-Baluarte-Onde-os-Deuses-Sangram/blob/d12f23ed4c68f4aec0fdee78ca5af105e6b44454/docs/AUDITORIA_ARCO_28.md#L18-L40) | Pendente | 001–054 · apenas avaliações acumuladas |
-| [AUD-007](https://github.com/Lucas-Belucci-Bellini/Cronicas-da-Baluarte-Onde-os-Deuses-Sangram/blob/d12f23ed4c68f4aec0fdee78ca5af105e6b44454/docs/AUDITORIA_ARCO_28.md#L18-L40) | Pendente | 001–054 · apenas avaliações acumuladas |
-| [AUD-008](https://github.com/Lucas-Belucci-Bellini/Cronicas-da-Baluarte-Onde-os-Deuses-Sangram/blob/d12f23ed4c68f4aec0fdee78ca5af105e6b44454/docs/AUDITORIA_ARCO_28.md#L18-L40) | Pendente | 001–054 · apenas avaliações acumuladas |
-| [AUD-009](https://github.com/Lucas-Belucci-Bellini/Cronicas-da-Baluarte-Onde-os-Deuses-Sangram/blob/d12f23ed4c68f4aec0fdee78ca5af105e6b44454/docs/AUDITORIA_ARCO_28.md#L18-L40) | Pendente | 001–054 · apenas avaliações acumuladas |
-| [AUD-010](https://github.com/Lucas-Belucci-Bellini/Cronicas-da-Baluarte-Onde-os-Deuses-Sangram/blob/d12f23ed4c68f4aec0fdee78ca5af105e6b44454/docs/AUDITORIA_ARCO_28.md#L18-L40) | Pendente | 001–054 · apenas avaliações acumuladas |
-| [AUD-011](https://github.com/Lucas-Belucci-Bellini/Cronicas-da-Baluarte-Onde-os-Deuses-Sangram/blob/d12f23ed4c68f4aec0fdee78ca5af105e6b44454/docs/AUDITORIA_ARCO_28.md#L18-L40) | Pendente | 001–054 · apenas avaliações acumuladas |
-| [AUD-012](https://github.com/Lucas-Belucci-Bellini/Cronicas-da-Baluarte-Onde-os-Deuses-Sangram/blob/d12f23ed4c68f4aec0fdee78ca5af105e6b44454/docs/AUDITORIA_ARCO_28.md#L18-L40) | Pendente | 001–054 · apenas avaliações acumuladas |
-| [AUD-013](https://github.com/Lucas-Belucci-Bellini/Cronicas-da-Baluarte-Onde-os-Deuses-Sangram/blob/d12f23ed4c68f4aec0fdee78ca5af105e6b44454/docs/AUDITORIA_ARCO_28.md#L18-L40) | Pendente | 001–054 · apenas avaliações acumuladas |
-| [AUD-014](https://github.com/Lucas-Belucci-Bellini/Cronicas-da-Baluarte-Onde-os-Deuses-Sangram/blob/d12f23ed4c68f4aec0fdee78ca5af105e6b44454/docs/AUDITORIA_ARCO_28.md#L18-L40) | Pendente | 001–054 · apenas avaliações acumuladas |
-| [AUD-015](https://github.com/Lucas-Belucci-Bellini/Cronicas-da-Baluarte-Onde-os-Deuses-Sangram/blob/d12f23ed4c68f4aec0fdee78ca5af105e6b44454/docs/AUDITORIA_ARCO_28.md#L18-L40) | Pendente | 001–054 · apenas avaliações acumuladas |
-| [AUD-016](https://github.com/Lucas-Belucci-Bellini/Cronicas-da-Baluarte-Onde-os-Deuses-Sangram/blob/d12f23ed4c68f4aec0fdee78ca5af105e6b44454/docs/AUDITORIA_ARCO_28.md#L18-L40) | Pendente | 001–054 · apenas avaliações acumuladas |
-| [AUD-017](https://github.com/Lucas-Belucci-Bellini/Cronicas-da-Baluarte-Onde-os-Deuses-Sangram/blob/d12f23ed4c68f4aec0fdee78ca5af105e6b44454/docs/AUDITORIA_ARCO_28.md#L18-L40) | Pendente | 001–054 · apenas avaliações acumuladas |
-| [AUD-018](https://github.com/Lucas-Belucci-Bellini/Cronicas-da-Baluarte-Onde-os-Deuses-Sangram/blob/d12f23ed4c68f4aec0fdee78ca5af105e6b44454/docs/AUDITORIA_ARCO_28.md#L18-L40) | Pendente | 001–054 · apenas avaliações acumuladas |
-| [AUD-019](https://github.com/Lucas-Belucci-Bellini/Cronicas-da-Baluarte-Onde-os-Deuses-Sangram/blob/d12f23ed4c68f4aec0fdee78ca5af105e6b44454/docs/AUDITORIA_ARCO_28.md#L18-L40) | Pendente | 001–054 · apenas avaliações acumuladas |
-| [AUD-020](https://github.com/Lucas-Belucci-Bellini/Cronicas-da-Baluarte-Onde-os-Deuses-Sangram/blob/d12f23ed4c68f4aec0fdee78ca5af105e6b44454/docs/AUDITORIA_ARCO_28.md#L18-L40) | Pendente | 001–054 · apenas avaliações acumuladas |
-| [AUD-021](https://github.com/Lucas-Belucci-Bellini/Cronicas-da-Baluarte-Onde-os-Deuses-Sangram/blob/d12f23ed4c68f4aec0fdee78ca5af105e6b44454/docs/AUDITORIA_ARCO_28.md#L18-L40) | Pendente | 001–054 · apenas avaliações acumuladas |
-| [AUD-022](https://github.com/Lucas-Belucci-Bellini/Cronicas-da-Baluarte-Onde-os-Deuses-Sangram/blob/d12f23ed4c68f4aec0fdee78ca5af105e6b44454/docs/AUDITORIA_ARCO_28.md#L18-L40) | Pendente | 001–054 · apenas avaliações acumuladas |
-| [AUD-023](https://github.com/Lucas-Belucci-Bellini/Cronicas-da-Baluarte-Onde-os-Deuses-Sangram/blob/d12f23ed4c68f4aec0fdee78ca5af105e6b44454/docs/AUDITORIA_ARCO_28.md#L18-L40) | Pendente | 001–054 · apenas avaliações acumuladas |
-| [AUD-024](https://github.com/Lucas-Belucci-Bellini/Cronicas-da-Baluarte-Onde-os-Deuses-Sangram/blob/d12f23ed4c68f4aec0fdee78ca5af105e6b44454/docs/AUDITORIA_ARCO_28.md#L18-L40) | Pendente | 001–054 · apenas avaliações acumuladas |
-| [AUD-025](https://github.com/Lucas-Belucci-Bellini/Cronicas-da-Baluarte-Onde-os-Deuses-Sangram/blob/d12f23ed4c68f4aec0fdee78ca5af105e6b44454/docs/AUDITORIA_ARCO_28.md#L18-L40) | Pendente | 001–054 · apenas avaliações acumuladas |
-| [AUD-026](https://github.com/Lucas-Belucci-Bellini/Cronicas-da-Baluarte-Onde-os-Deuses-Sangram/blob/d12f23ed4c68f4aec0fdee78ca5af105e6b44454/docs/AUDITORIA_ARCO_28.md#L18-L40) | Pendente | 001–054 · apenas avaliações acumuladas |
-| [AUD-027](https://github.com/Lucas-Belucci-Bellini/Cronicas-da-Baluarte-Onde-os-Deuses-Sangram/blob/d12f23ed4c68f4aec0fdee78ca5af105e6b44454/docs/AUDITORIA_ARCO_28.md#L18-L40) | Pendente | 001–054 · apenas avaliações acumuladas |
-| [AUD-028](https://github.com/Lucas-Belucci-Bellini/Cronicas-da-Baluarte-Onde-os-Deuses-Sangram/blob/d12f23ed4c68f4aec0fdee78ca5af105e6b44454/docs/AUDITORIA_ARCO_28.md#L18-L40) | Pendente | 001–054 · apenas avaliações acumuladas |
-| [AUD-029](https://github.com/Lucas-Belucci-Bellini/Cronicas-da-Baluarte-Onde-os-Deuses-Sangram/blob/d12f23ed4c68f4aec0fdee78ca5af105e6b44454/docs/AUDITORIA_ARCO_28.md#L18-L40) | Pendente | 001–054 · apenas avaliações acumuladas |
-| [AUD-030](https://github.com/Lucas-Belucci-Bellini/Cronicas-da-Baluarte-Onde-os-Deuses-Sangram/blob/d12f23ed4c68f4aec0fdee78ca5af105e6b44454/docs/AUDITORIA_ARCO_28.md#L18-L40) | Pendente | 001–054 · apenas avaliações acumuladas |
-| [AUD-031](https://github.com/Lucas-Belucci-Bellini/Cronicas-da-Baluarte-Onde-os-Deuses-Sangram/blob/d12f23ed4c68f4aec0fdee78ca5af105e6b44454/docs/AUDITORIA_ARCO_28.md#L18-L40) | Pendente | 001–054 · apenas avaliações acumuladas |
-| [AUD-032](https://github.com/Lucas-Belucci-Bellini/Cronicas-da-Baluarte-Onde-os-Deuses-Sangram/blob/d12f23ed4c68f4aec0fdee78ca5af105e6b44454/docs/AUDITORIA_ARCO_28.md#L18-L40) | Pendente | 001–054 · apenas avaliações acumuladas |
-| [AUD-033](https://github.com/Lucas-Belucci-Bellini/Cronicas-da-Baluarte-Onde-os-Deuses-Sangram/blob/d12f23ed4c68f4aec0fdee78ca5af105e6b44454/docs/AUDITORIA_ARCO_28.md#L18-L40) | Pendente | 001–054 · apenas avaliações acumuladas |
-| [AUD-034](https://github.com/Lucas-Belucci-Bellini/Cronicas-da-Baluarte-Onde-os-Deuses-Sangram/blob/d12f23ed4c68f4aec0fdee78ca5af105e6b44454/docs/AUDITORIA_ARCO_28.md#L18-L40) | Pendente | 001–054 · apenas avaliações acumuladas |
-| [AUD-035](https://github.com/Lucas-Belucci-Bellini/Cronicas-da-Baluarte-Onde-os-Deuses-Sangram/blob/d12f23ed4c68f4aec0fdee78ca5af105e6b44454/docs/AUDITORIA_ARCO_28.md#L18-L40) | Pendente | 001–054 · apenas avaliações acumuladas |
-| [AUD-036](https://github.com/Lucas-Belucci-Bellini/Cronicas-da-Baluarte-Onde-os-Deuses-Sangram/blob/d12f23ed4c68f4aec0fdee78ca5af105e6b44454/docs/AUDITORIA_ARCO_28.md#L18-L40) | Pendente | 001–054 · apenas avaliações acumuladas |
-| [AUD-037](https://github.com/Lucas-Belucci-Bellini/Cronicas-da-Baluarte-Onde-os-Deuses-Sangram/blob/d12f23ed4c68f4aec0fdee78ca5af105e6b44454/docs/AUDITORIA_ARCO_28.md#L18-L40) | Pendente | 001–054 · apenas avaliações acumuladas |
-| [AUD-038](https://github.com/Lucas-Belucci-Bellini/Cronicas-da-Baluarte-Onde-os-Deuses-Sangram/blob/d12f23ed4c68f4aec0fdee78ca5af105e6b44454/docs/AUDITORIA_ARCO_28.md#L18-L40) | Pendente | 001–054 · apenas avaliações acumuladas |
-| [AUD-039](https://github.com/Lucas-Belucci-Bellini/Cronicas-da-Baluarte-Onde-os-Deuses-Sangram/blob/d12f23ed4c68f4aec0fdee78ca5af105e6b44454/docs/AUDITORIA_ARCO_28.md#L18-L40) | Pendente | 001–054 · apenas avaliações acumuladas |
-| [AUD-040](https://github.com/Lucas-Belucci-Bellini/Cronicas-da-Baluarte-Onde-os-Deuses-Sangram/blob/d12f23ed4c68f4aec0fdee78ca5af105e6b44454/docs/AUDITORIA_ARCO_28.md#L18-L40) | Pendente | 001–054 · apenas avaliações acumuladas |
-| [AUD-041](https://github.com/Lucas-Belucci-Bellini/Cronicas-da-Baluarte-Onde-os-Deuses-Sangram/blob/d12f23ed4c68f4aec0fdee78ca5af105e6b44454/docs/AUDITORIA_ARCO_28.md#L18-L40) | Pendente | 001–054 · apenas avaliações acumuladas |
-| [AUD-042](https://github.com/Lucas-Belucci-Bellini/Cronicas-da-Baluarte-Onde-os-Deuses-Sangram/blob/d12f23ed4c68f4aec0fdee78ca5af105e6b44454/docs/AUDITORIA_ARCO_28.md#L18-L40) | Pendente | 001–054 · apenas avaliações acumuladas |
-| [AUD-043](https://github.com/Lucas-Belucci-Bellini/Cronicas-da-Baluarte-Onde-os-Deuses-Sangram/blob/d12f23ed4c68f4aec0fdee78ca5af105e6b44454/docs/AUDITORIA_ARCO_28.md#L18-L40) | Pendente | 001–054 · apenas avaliações acumuladas |
-| [AUD-044](https://github.com/Lucas-Belucci-Bellini/Cronicas-da-Baluarte-Onde-os-Deuses-Sangram/blob/d12f23ed4c68f4aec0fdee78ca5af105e6b44454/docs/AUDITORIA_ARCO_28.md#L18-L40) | Pendente | 001–054 · apenas avaliações acumuladas |
-| [AUD-045](https://github.com/Lucas-Belucci-Bellini/Cronicas-da-Baluarte-Onde-os-Deuses-Sangram/blob/d12f23ed4c68f4aec0fdee78ca5af105e6b44454/docs/AUDITORIA_ARCO_28.md#L18-L40) | Pendente | 001–054 · apenas avaliações acumuladas |
-| [AUD-046](https://github.com/Lucas-Belucci-Bellini/Cronicas-da-Baluarte-Onde-os-Deuses-Sangram/blob/d12f23ed4c68f4aec0fdee78ca5af105e6b44454/docs/AUDITORIA_ARCO_28.md#L18-L40) | Pendente | 001–054 · apenas avaliações acumuladas |
-| [AUD-047](https://github.com/Lucas-Belucci-Bellini/Cronicas-da-Baluarte-Onde-os-Deuses-Sangram/blob/d12f23ed4c68f4aec0fdee78ca5af105e6b44454/docs/AUDITORIA_ARCO_28.md#L18-L40) | Pendente | 001–054 · apenas avaliações acumuladas |
-| [AUD-048](https://github.com/Lucas-Belucci-Bellini/Cronicas-da-Baluarte-Onde-os-Deuses-Sangram/blob/d12f23ed4c68f4aec0fdee78ca5af105e6b44454/docs/AUDITORIA_ARCO_28.md#L18-L40) | Pendente | 001–054 · apenas avaliações acumuladas |
-| [AUD-049](https://github.com/Lucas-Belucci-Bellini/Cronicas-da-Baluarte-Onde-os-Deuses-Sangram/blob/d12f23ed4c68f4aec0fdee78ca5af105e6b44454/docs/AUDITORIA_ARCO_28.md#L18-L40) | Pendente | 001–054 · apenas avaliações acumuladas |
-| [AUD-050](https://github.com/Lucas-Belucci-Bellini/Cronicas-da-Baluarte-Onde-os-Deuses-Sangram/blob/d12f23ed4c68f4aec0fdee78ca5af105e6b44454/docs/AUDITORIA_ARCO_28.md#L18-L40) | Pendente | 001–054 · apenas avaliações acumuladas |
-| [AUD-051](https://github.com/Lucas-Belucci-Bellini/Cronicas-da-Baluarte-Onde-os-Deuses-Sangram/blob/d12f23ed4c68f4aec0fdee78ca5af105e6b44454/docs/AUDITORIA_ARCO_28.md#L18-L40) | Pendente | 001–054 · apenas avaliações acumuladas |
-| [AUD-052](https://github.com/Lucas-Belucci-Bellini/Cronicas-da-Baluarte-Onde-os-Deuses-Sangram/blob/d12f23ed4c68f4aec0fdee78ca5af105e6b44454/docs/AUDITORIA_ARCO_28.md#L18-L40) | Pendente | 001–054 · apenas avaliações acumuladas |
-| [AUD-053](https://github.com/Lucas-Belucci-Bellini/Cronicas-da-Baluarte-Onde-os-Deuses-Sangram/blob/d12f23ed4c68f4aec0fdee78ca5af105e6b44454/docs/AUDITORIA_ARCO_28.md#L18-L40) | Pendente | 001–054 · apenas avaliações acumuladas |
-| [AUD-054](https://github.com/Lucas-Belucci-Bellini/Cronicas-da-Baluarte-Onde-os-Deuses-Sangram/blob/d12f23ed4c68f4aec0fdee78ca5af105e6b44454/docs/AUDITORIA_ARCO_28.md#L18-L40) | Pendente | 001–054 · apenas avaliações acumuladas |
+| AUD-001 | Etapa 1 | Slayer determina a colaboração do Coringa com a Aogiri. · Coringa foge e age independentemente. · Crítica |
+| AUD-002 | Etapa 1 | Encerramento no capítulo 88. · Quantidade livre de capítulos. · Crítica |
+| AUD-003 | Etapa 1 | Cochlea e a estreia pública do Coringa aparecem em momentos distintos em partes do planejamento. · Ambos acontecem no mesmo dia. · Crítica |
+| AUD-004 | Etapa 1 | Alguns vilões de Gotham aguardavam confirmação. · Os sete estão confirmados. · Resolvida |
+| AUD-005 | Etapa 1 | CCG enfrenta duas ameaças paralelas. · Os criminosos de Gotham passam a representar seu maior problema. · Crítica |
+| AUD-006 | Etapa 1 | Ingresso voluntário de Kaneki na CCG, sem acordo suficientemente definido. · Arima oferece proteção ao Anteiku em troca do treinamento dos Quinx. · Crítica |
+| AUD-007 | Etapa 1 | Presença de Batman no Anteiku pendente de aprovação. · Batman está presente e pede café. · Resolvida |
+| AUD-008 | Etapa 1 | Localização de Ayato durante a transmissão indefinida. · Conferir sua posição na cronologia existente. · Pendente |
+| AUD-009 | Etapa 1 | Planejamento baseado em 50 ou 88 capítulos. · Versão de 114 capítulos sujeita à expansão. · Crítica |
+| AUD-010 | Etapa 2 | Slayer autoriza a utilização do Coringa. · Eliminar essa autorização da cadeia narrativa. |
+| AUD-011 | Etapa 2 | Batman aceita a decisão de Slayer sob condições. · Reconstruir o diálogo e a origem do conflito. |
+| AUD-012 | Etapa 2 | Slayer assume responsabilidade por uma decisão que deixou de existir. · Diferenciar falha de custódia de libertação intencional. |
+| AUD-013 | Etapa 2 | Primeira transmissão separada da invasão de Cochlea. · Unificar os acontecimentos no mesmo dia. |
+| AUD-014 | Etapa 2 | Primeiro encontro sob o Bat-sinal incompleto diante do novo planejamento. · Incorporar a interrupção pela emergência e suas consequências. |
+| AUD-015 | Etapa 2 | Mudança institucional da CCG insuficientemente demonstrada. · Desenvolver investigadores dedicados aos criminosos de Gotham. |
+| AUD-016 | Etapa 2 | Acordo com Kaneki necessita de garantias institucionais. · Estabelecer formalmente os termos de proteção ao Anteiku. |
+| AUD-017 | Etapa 2 | Situação final do Pinguim. · Verificar compatibilidade com o Arco 29. |
+| AUD-018 | Etapa 3 | Limite de 88 capítulos nas issues #301 e #302. · Aplicar a extensão livre definida pelo autor. · Alta |
+| AUD-019 | Etapa 3 | Responsabilidade de Slayer pela utilização do Coringa. · Substituir pela responsabilidade decorrente da falha de custódia. · Alta |
+| AUD-020 | Etapa 3 | Motivação de Kaneki para ingressar na CCG ainda pendente na #257. · Consolidar a proposta de Arima e o treinamento dos Quinx. · Alta |
+| AUD-021 | Etapa 3 | Presença dos personagens no Anteiku sem confirmação cronológica. · Reconstruir a lista de presentes a partir dos capítulos. · Alta |
+| AUD-022 | Etapa 3 | Risco de revelar a ligação entre Batman e Baluarte à CCG. · Preservar o sigilo. · Alta |
+| AUD-023 | Etapa 3 | Possível repetição das reações dos personagens. · Individualizar as reações sem transformar a cena em chamada nominal. · Média |
+| AUD-024 | Etapa 3 | Restrições antigas de planejamento contradizem autorizações posteriores. · Consolidar as instruções vigentes. · Média |
+| AUD-025 | Etapa 3 | Distribuição provisória de 50 capítulos por arco. · Tratar a quantidade exclusivamente como referência histórica. · Resolvida |
+| AUD-026 | Etapa 4 | Verificar se os capítulos 1–30, preservados na PR #305, precisam de adaptações ao novo planejamento. · Alta |
+| AUD-027 | Etapa 4 | Recuperar os melhores diálogos da versão de 88 capítulos. · Média |
+| AUD-028 | Etapa 4 | Avaliar se a captura dos vilões acontece prematuramente. · Alta |
+| AUD-029 | Etapa 4 | Desenvolver as consequências institucionais para a CCG. · Alta |
+| AUD-030 | Etapa 4 | Verificar se os sete vilões possuem autonomia narrativa suficiente. · Alta |
+| AUD-031 | Etapa 4 | Avaliar a evolução da relação entre Batman e Kaneki. · Alta |
+| AUD-032 | Etapa 4 | Preservar a personalidade original de Arima. · Alta |
+| AUD-033 | Etapa 4 | Garantir que a proposta de Arima seja consequência natural dos acontecimentos anteriores. · Alta |
+| AUD-034 | Etapa 4 | Verificar se o encerramento do Coringa permite a continuidade dos demais criminosos. · Alta |
+| AUD-035 | Etapa 4 | Avaliar o cotidiano do Anteiku durante a crise. · Alta |
+| AUD-036 | Etapa 5 | Reestruturar a premissa dos capítulos 31–35. · Crítica |
+| AUD-037 | Etapa 5 | Remover a autorização prévia do Slayer para a atuação do Coringa. · Crítica |
+| AUD-038 | Etapa 5 | Reorganizar a cronologia dos capítulos 37–56. · Crítica |
+| AUD-039 | Etapa 5 | Integrar a descoberta da fuga à cena do Anteiku. · Crítica |
+| AUD-040 | Etapa 5 | Preservar a competência da CCG antes e durante a crise. · Alta |
+| AUD-041 | Etapa 5 | Desenvolver as consequências sociais dos acontecimentos. · Alta |
+| AUD-042 | Etapa 5 | Preservar a fundação anônima do Tony. · Alta |
+| AUD-043 | Etapa 5 | Preservar o sigilo da Baluarte. · Alta |
+| AUD-044 | Etapa 5 | Atualizar as decisões vigentes sem apagar o histórico autoral. · Alta |
+| AUD-045 | Etapa 5 | Reconstruir a cronologia completa antes da reescrita. · Crítica |
+| AUD-046 | Etapa 6 | 1 · Reduzir os discursos excessivamente filosóficos do Slayer. · Média |
+| AUD-047 | Etapa 6 | 1 · Preservar a independência de Kaneki. · Alta |
+| AUD-048 | Etapa 6 | 2 · Preservar Yoshimura como referência familiar. · Alta |
+| AUD-049 | Etapa 6 | 2 · Manter a evolução natural de Touka e Kaneki. · Alta |
+| AUD-050 | Etapa 6 | 3 · Preservar o humor e as personalidades individuais. · Alta |
+| AUD-051 | Etapa 6 | 3 · Manter a evolução gradual de Kaneki. · Alta |
+| AUD-052 | Etapa 6 | 4 · Estabelecer a competência institucional da CCG. · Alta |
+| AUD-053 | Etapa 6 | 4 · Preservar as interações entre Annette, Amon e Juuzou. · Alta |
+| AUD-054 | Etapa 6 | Geral · Utilizar a versão integrada da PR #305 como base da reescrita. · Crítica |
 | [AUD-055](https://github.com/Lucas-Belucci-Bellini/Cronicas-da-Baluarte-Onde-os-Deuses-Sangram/blob/d12f23ed4c68f4aec0fdee78ca5af105e6b44454/docs/AUDITORIA_ARCO_28.md#L57) | Arquivo | 4 · Preservar humanidade e competência de Shinohara · Alta |
 | [AUD-056](https://github.com/Lucas-Belucci-Bellini/Cronicas-da-Baluarte-Onde-os-Deuses-Sangram/blob/d12f23ed4c68f4aec0fdee78ca5af105e6b44454/docs/AUDITORIA_ARCO_28.md#L58) | Arquivo | 4 · Preservar dinâmica Juuzou/Annette · Média |
 | [AUD-057](https://github.com/Lucas-Belucci-Bellini/Cronicas-da-Baluarte-Onde-os-Deuses-Sangram/blob/d12f23ed4c68f4aec0fdee78ca5af105e6b44454/docs/AUDITORIA_ARCO_28.md#L59) | Arquivo | 5 · Manter motivações independentes da Aogiri · Crítica |
@@ -148,32 +139,32 @@ A coluna de texto preserva a informação da linha original. Em linhas de tabela
 | [AUD-114](https://github.com/Lucas-Belucci-Bellini/Cronicas-da-Baluarte-Onde-os-Deuses-Sangram/blob/d12f23ed4c68f4aec0fdee78ca5af105e6b44454/docs/AUDITORIA_ARCO_28.md#L189) | Arquivo | 21 · Manter consentimento de Kaneki e continuidade com Touka · Alta |
 | [AUD-115](https://github.com/Lucas-Belucci-Bellini/Cronicas-da-Baluarte-Onde-os-Deuses-Sangram/blob/d12f23ed4c68f4aec0fdee78ca5af105e6b44454/docs/AUDITORIA_ARCO_28.md#L190) | Arquivo | 21 · Condensar exposição apenas se redundante · Média |
 | [AUD-116](https://github.com/Lucas-Belucci-Bellini/Cronicas-da-Baluarte-Onde-os-Deuses-Sangram/blob/d12f23ed4c68f4aec0fdee78ca5af105e6b44454/docs/AUDITORIA_ARCO_28.md#L191) | Arquivo | 22 · Preservar Hetare, Hinami e humor cotidiano · Alta |
-| [AUD-117](https://github.com/Lucas-Belucci-Bellini/Cronicas-da-Baluarte-Onde-os-Deuses-Sangram/issues/256#issuecomment-7894397946) | Pendente | 117–125 · transcrição pendente na #256 |
-| [AUD-118](https://github.com/Lucas-Belucci-Bellini/Cronicas-da-Baluarte-Onde-os-Deuses-Sangram/issues/256#issuecomment-7894397946) | Pendente | 117–125 · transcrição pendente na #256 |
-| [AUD-119](https://github.com/Lucas-Belucci-Bellini/Cronicas-da-Baluarte-Onde-os-Deuses-Sangram/issues/256#issuecomment-7894397946) | Pendente | 117–125 · transcrição pendente na #256 |
-| [AUD-120](https://github.com/Lucas-Belucci-Bellini/Cronicas-da-Baluarte-Onde-os-Deuses-Sangram/issues/256#issuecomment-7894397946) | Pendente | 117–125 · transcrição pendente na #256 |
-| [AUD-121](https://github.com/Lucas-Belucci-Bellini/Cronicas-da-Baluarte-Onde-os-Deuses-Sangram/issues/256#issuecomment-7894397946) | Pendente | 117–125 · transcrição pendente na #256 |
-| [AUD-122](https://github.com/Lucas-Belucci-Bellini/Cronicas-da-Baluarte-Onde-os-Deuses-Sangram/issues/256#issuecomment-7894397946) | Pendente | 117–125 · transcrição pendente na #256 |
-| [AUD-123](https://github.com/Lucas-Belucci-Bellini/Cronicas-da-Baluarte-Onde-os-Deuses-Sangram/issues/256#issuecomment-7894397946) | Pendente | 117–125 · transcrição pendente na #256 |
-| [AUD-124](https://github.com/Lucas-Belucci-Bellini/Cronicas-da-Baluarte-Onde-os-Deuses-Sangram/issues/256#issuecomment-7894397946) | Pendente | 117–125 · transcrição pendente na #256 |
-| [AUD-125](https://github.com/Lucas-Belucci-Bellini/Cronicas-da-Baluarte-Onde-os-Deuses-Sangram/issues/256#issuecomment-7894397946) | Pendente | 117–125 · transcrição pendente na #256 |
-| [AUD-126](https://github.com/Lucas-Belucci-Bellini/Cronicas-da-Baluarte-Onde-os-Deuses-Sangram/issues/256#issuecomment-7894397946) | Coletivo | 126–135 · ver síntese do grupo |
-| [AUD-127](https://github.com/Lucas-Belucci-Bellini/Cronicas-da-Baluarte-Onde-os-Deuses-Sangram/issues/256#issuecomment-7894397946) | Coletivo | 126–135 · ver síntese do grupo |
-| [AUD-128](https://github.com/Lucas-Belucci-Bellini/Cronicas-da-Baluarte-Onde-os-Deuses-Sangram/issues/256#issuecomment-7894397946) | Coletivo | 126–135 · ver síntese do grupo |
-| [AUD-129](https://github.com/Lucas-Belucci-Bellini/Cronicas-da-Baluarte-Onde-os-Deuses-Sangram/issues/256#issuecomment-7894397946) | Coletivo | 126–135 · ver síntese do grupo |
-| [AUD-130](https://github.com/Lucas-Belucci-Bellini/Cronicas-da-Baluarte-Onde-os-Deuses-Sangram/issues/256#issuecomment-7894397946) | Coletivo | 126–135 · ver síntese do grupo |
-| [AUD-131](https://github.com/Lucas-Belucci-Bellini/Cronicas-da-Baluarte-Onde-os-Deuses-Sangram/issues/256#issuecomment-7894397946) | Coletivo | 126–135 · ver síntese do grupo |
-| [AUD-132](https://github.com/Lucas-Belucci-Bellini/Cronicas-da-Baluarte-Onde-os-Deuses-Sangram/issues/256#issuecomment-7894397946) | Coletivo | 126–135 · ver síntese do grupo |
-| [AUD-133](https://github.com/Lucas-Belucci-Bellini/Cronicas-da-Baluarte-Onde-os-Deuses-Sangram/issues/256#issuecomment-7894397946) | Coletivo | 126–135 · ver síntese do grupo |
-| [AUD-134](https://github.com/Lucas-Belucci-Bellini/Cronicas-da-Baluarte-Onde-os-Deuses-Sangram/issues/256#issuecomment-7894397946) | Coletivo | 126–135 · ver síntese do grupo |
-| [AUD-135](https://github.com/Lucas-Belucci-Bellini/Cronicas-da-Baluarte-Onde-os-Deuses-Sangram/issues/256#issuecomment-7894397946) | Coletivo | 126–135 · ver síntese do grupo |
-| [AUD-136](https://github.com/Lucas-Belucci-Bellini/Cronicas-da-Baluarte-Onde-os-Deuses-Sangram/issues/256#issuecomment-7894397946) | Recuperado | concluir cap. 28 mantendo a fiscalização e a normalidade do café. |
-| [AUD-137](https://github.com/Lucas-Belucci-Bellini/Cronicas-da-Baluarte-Onde-os-Deuses-Sangram/issues/256#issuecomment-7894397946) | Recuperado | cap. 29, preservar autonomia da Aogiri e conflito Tatara/Naki/Eto. |
-| [AUD-138](https://github.com/Lucas-Belucci-Bellini/Cronicas-da-Baluarte-Onde-os-Deuses-Sangram/issues/256#issuecomment-7894397946) | Recuperado | manter preocupação de Ayato com Touka. |
-| [AUD-139](https://github.com/Lucas-Belucci-Bellini/Cronicas-da-Baluarte-Onde-os-Deuses-Sangram/issues/256#issuecomment-7894397946) | Recuperado | cap. 30, preservar incerteza científica sobre Rize. |
-| [AUD-140](https://github.com/Lucas-Belucci-Bellini/Cronicas-da-Baluarte-Onde-os-Deuses-Sangram/issues/256#issuecomment-7894397946) | Recuperado | manter escolha de Kaneki e rotina do Anteiku. |
-| [AUD-141](https://github.com/Lucas-Belucci-Bellini/Cronicas-da-Baluarte-Onde-os-Deuses-Sangram/issues/256#issuecomment-7894397946) | Recuperado | cap. 31 exige reescrita estrutural: remover proposta de soltura autorizada do Coringa; sua ausência só é descoberta na aparição pública, conforme decisão mais recente do Lucas. |
-| [AUD-142](https://github.com/Lucas-Belucci-Bellini/Cronicas-da-Baluarte-Onde-os-Deuses-Sangram/issues/256#issuecomment-7894397946) | Recuperado | evitar que Slayer trate a escolha de Kaneki como erro a compensar; preservar sua autonomia. |
+| AUD-117 | Etapa 15 | Preservar Hetare e o humor cotidiano · Alta |
+| AUD-118 | Etapa 15 | Preservar a autoridade de Ryoko · Alta |
+| AUD-119 | Etapa 15 | Preservar a competência investigativa de Akira · Alta |
+| AUD-120 | Etapa 15 | Manter o conflito de lealdade de Amon · Alta |
+| AUD-121 | Etapa 15 | Preservar Batman como detetive · Alta |
+| AUD-122 | Etapa 15 | Manter a autonomia de Kaneki · Alta |
+| AUD-123 | Etapa 15 | Preservar o desenvolvimento gradual de Touka · Alta |
+| AUD-124 | Etapa 15 | Manter a introdução de Roma · Alta |
+| AUD-125 | Etapa 15 | Diferenciar os Palhaços do Coringa · Alta |
+| AUD-126 | Etapa 16 | Preservar as intenções ocultas de Roma · Alta |
+| AUD-127 | Etapa 16 | Preservar a personalidade de Tsukiyama · Alta |
+| AUD-128 | Etapa 16 | Manter o humor natural de Ghost · Alta |
+| AUD-129 | Etapa 16 | Preservar a investigação de Kanou · Alta |
+| AUD-130 | Etapa 16 | Manter a iniciativa independente de Hide · Crítica |
+| AUD-131 | Etapa 16 | Preservar integralmente o capítulo 27 · Crítica |
+| AUD-132 | Etapa 16 | Manter a introdução de Arima · Alta |
+| AUD-133 | Etapa 16 | Preservar a personalidade de Annette · Alta |
+| AUD-134 | Etapa 16 | Manter as interações entre Steve, Tony e JARVIS · Alta |
+| AUD-135 | Etapa 16 | Preservar a competência institucional da CCG · Crítica |
+| AUD-136 | Etapa 17 | Preservar a normalidade do Anteiku · Alta |
+| AUD-137 | Etapa 17 | Preservar a autonomia da Aogiri · Crítica |
+| AUD-138 | Etapa 17 | Manter a preocupação de Ayato com Touka · Alta |
+| AUD-139 | Etapa 17 | Preservar a incerteza científica sobre Rize · Alta |
+| AUD-140 | Etapa 17 | Manter a autonomia de Kaneki · Crítica |
+| AUD-141 | Etapa 17 | Remover a libertação autorizada do Coringa · Crítica |
+| AUD-142 | Etapa 17 | Reestruturar a justificativa narrativa do capítulo 31 · Crítica |
 | [AUD-143](https://github.com/Lucas-Belucci-Bellini/Cronicas-da-Baluarte-Onde-os-Deuses-Sangram/blob/d12f23ed4c68f4aec0fdee78ca5af105e6b44454/docs/AUDITORIA_ARCO_28.md#L198) | Arquivo | (crítica): cap. 31, eliminar acordo de emprego do Coringa e consentimento de Batman; manter sua oposição moral e a autonomia de Kaneki. |
 | [AUD-144](https://github.com/Lucas-Belucci-Bellini/Cronicas-da-Baluarte-Onde-os-Deuses-Sangram/blob/d12f23ed4c68f4aec0fdee78ca5af105e6b44454/docs/AUDITORIA_ARCO_28.md#L199) | Arquivo | (alta): preservar a advertência de Ghost sobre o Coringa, reposicionando-a após a descoberta pública. |
 | [AUD-145](https://github.com/Lucas-Belucci-Bellini/Cronicas-da-Baluarte-Onde-os-Deuses-Sangram/blob/d12f23ed4c68f4aec0fdee78ca5af105e6b44454/docs/AUDITORIA_ARCO_28.md#L200) | Arquivo | (crítica): cap. 32, substituir a proposta de trabalho por uma cena de custódia anterior à ruptura dimensional, sem revelar antecipadamente o desaparecimento aos protagonistas. |
@@ -209,15 +200,15 @@ A coluna de texto preserva a informação da linha original. Em linhas de tabela
 | [AUD-175](https://github.com/Lucas-Belucci-Bellini/Cronicas-da-Baluarte-Onde-os-Deuses-Sangram/blob/d12f23ed4c68f4aec0fdee78ca5af105e6b44454/docs/AUDITORIA_ARCO_28.md#L280) | Arquivo | 42 · Preservar competência da CCG e caracterização de Arima · Alta |
 | [AUD-176](https://github.com/Lucas-Belucci-Bellini/Cronicas-da-Baluarte-Onde-os-Deuses-Sangram/blob/d12f23ed4c68f4aec0fdee78ca5af105e6b44454/docs/AUDITORIA_ARCO_28.md#L281) | Arquivo | 42 · Priorizar consequências humanas e socorro · Alta |
 | [AUD-177](https://github.com/Lucas-Belucci-Bellini/Cronicas-da-Baluarte-Onde-os-Deuses-Sangram/blob/d12f23ed4c68f4aec0fdee78ca5af105e6b44454/docs/AUDITORIA_ARCO_28.md#L282) | Arquivo | 41–43 · Reduzir repetição e exposição prolongada da crueldade · Alta |
-| [AUD-178](https://github.com/Lucas-Belucci-Bellini/Cronicas-da-Baluarte-Onde-os-Deuses-Sangram/blob/d12f23ed4c68f4aec0fdee78ca5af105e6b44454/docs/AUDITORIA_ARCO_28.md#L284-L289) | Pendente | 178–186 · intervalo entre as etapas 22 e 24 |
-| [AUD-179](https://github.com/Lucas-Belucci-Bellini/Cronicas-da-Baluarte-Onde-os-Deuses-Sangram/blob/d12f23ed4c68f4aec0fdee78ca5af105e6b44454/docs/AUDITORIA_ARCO_28.md#L284-L289) | Pendente | 178–186 · intervalo entre as etapas 22 e 24 |
-| [AUD-180](https://github.com/Lucas-Belucci-Bellini/Cronicas-da-Baluarte-Onde-os-Deuses-Sangram/blob/d12f23ed4c68f4aec0fdee78ca5af105e6b44454/docs/AUDITORIA_ARCO_28.md#L284-L289) | Pendente | 178–186 · intervalo entre as etapas 22 e 24 |
-| [AUD-181](https://github.com/Lucas-Belucci-Bellini/Cronicas-da-Baluarte-Onde-os-Deuses-Sangram/blob/d12f23ed4c68f4aec0fdee78ca5af105e6b44454/docs/AUDITORIA_ARCO_28.md#L284-L289) | Pendente | 178–186 · intervalo entre as etapas 22 e 24 |
-| [AUD-182](https://github.com/Lucas-Belucci-Bellini/Cronicas-da-Baluarte-Onde-os-Deuses-Sangram/blob/d12f23ed4c68f4aec0fdee78ca5af105e6b44454/docs/AUDITORIA_ARCO_28.md#L284-L289) | Pendente | 178–186 · intervalo entre as etapas 22 e 24 |
-| [AUD-183](https://github.com/Lucas-Belucci-Bellini/Cronicas-da-Baluarte-Onde-os-Deuses-Sangram/blob/d12f23ed4c68f4aec0fdee78ca5af105e6b44454/docs/AUDITORIA_ARCO_28.md#L284-L289) | Pendente | 178–186 · intervalo entre as etapas 22 e 24 |
-| [AUD-184](https://github.com/Lucas-Belucci-Bellini/Cronicas-da-Baluarte-Onde-os-Deuses-Sangram/blob/d12f23ed4c68f4aec0fdee78ca5af105e6b44454/docs/AUDITORIA_ARCO_28.md#L284-L289) | Pendente | 178–186 · intervalo entre as etapas 22 e 24 |
-| [AUD-185](https://github.com/Lucas-Belucci-Bellini/Cronicas-da-Baluarte-Onde-os-Deuses-Sangram/blob/d12f23ed4c68f4aec0fdee78ca5af105e6b44454/docs/AUDITORIA_ARCO_28.md#L284-L289) | Pendente | 178–186 · intervalo entre as etapas 22 e 24 |
-| [AUD-186](https://github.com/Lucas-Belucci-Bellini/Cronicas-da-Baluarte-Onde-os-Deuses-Sangram/blob/d12f23ed4c68f4aec0fdee78ca5af105e6b44454/docs/AUDITORIA_ARCO_28.md#L284-L289) | Pendente | 178–186 · intervalo entre as etapas 22 e 24 |
+| AUD-178 | Etapa 23 | Corrigir cronologia do capítulo 43 · Crítica |
+| AUD-179 | Etapa 23 | Preservar a investigação e humanidade do Batman · Alta |
+| AUD-180 | Etapa 23 | Reduzir o excesso filosófico de Shockwave · Média |
+| AUD-181 | Etapa 23 | Evitar repetir discussões do capítulo 11 · Média |
+| AUD-182 | Etapa 23 | Preservar a participação de Kaneki e Touka nos resgates · Alta |
+| AUD-183 | Etapa 23 | Preservar a autonomia dos serviços de emergência · Alta |
+| AUD-184 | Etapa 23 | Preservar a evolução gradual de Amon · Alta |
+| AUD-185 | Etapa 23 | Manter a distribuição do protagonismo coletivo · Alta |
+| AUD-186 | Etapa 23 | Conectar a mudança de percepção da CCG ao arco 29 · Alta |
 | [AUD-187](https://github.com/Lucas-Belucci-Bellini/Cronicas-da-Baluarte-Onde-os-Deuses-Sangram/blob/d12f23ed4c68f4aec0fdee78ca5af105e6b44454/docs/AUDITORIA_ARCO_28.md#L293) | Arquivo | Preservar encerramento do cap. 44 |
 | [AUD-188](https://github.com/Lucas-Belucci-Bellini/Cronicas-da-Baluarte-Onde-os-Deuses-Sangram/blob/d12f23ed4c68f4aec0fdee78ca5af105e6b44454/docs/AUDITORIA_ARCO_28.md#L294) | Arquivo | Corrigir cronologia do cap. 45 |
 | [AUD-189](https://github.com/Lucas-Belucci-Bellini/Cronicas-da-Baluarte-Onde-os-Deuses-Sangram/blob/d12f23ed4c68f4aec0fdee78ca5af105e6b44454/docs/AUDITORIA_ARCO_28.md#L295) | Arquivo | Preservar autonomia da Aogiri |
@@ -336,17 +327,17 @@ A coluna de texto preserva a informação da linha original. Em linhas de tabela
 | [AUD-302](https://github.com/Lucas-Belucci-Bellini/Cronicas-da-Baluarte-Onde-os-Deuses-Sangram/blob/d12f23ed4c68f4aec0fdee78ca5af105e6b44454/docs/AUDITORIA_ARCO_28.md#L553) | Arquivo | 76 · Priorizar consequências psicológicas e reduzir exposição técnica |
 | [AUD-303](https://github.com/Lucas-Belucci-Bellini/Cronicas-da-Baluarte-Onde-os-Deuses-Sangram/blob/d12f23ed4c68f4aec0fdee78ca5af105e6b44454/docs/AUDITORIA_ARCO_28.md#L554) | Arquivo | 77 · Preservar cooperação científica e sigilo da caverna |
 | [AUD-304](https://github.com/Lucas-Belucci-Bellini/Cronicas-da-Baluarte-Onde-os-Deuses-Sangram/blob/d12f23ed4c68f4aec0fdee78ca5af105e6b44454/docs/AUDITORIA_ARCO_28.md#L555) | Arquivo | 77 · Conferir continuidade de Hide e consequências psicológicas |
-| [AUD-305](https://github.com/Lucas-Belucci-Bellini/Cronicas-da-Baluarte-Onde-os-Deuses-Sangram/blob/d12f23ed4c68f4aec0fdee78ca5af105e6b44454/docs/AUDITORIA_ARCO_28.md#L561) | Coletivo | 305–315 · ver síntese do grupo |
-| [AUD-306](https://github.com/Lucas-Belucci-Bellini/Cronicas-da-Baluarte-Onde-os-Deuses-Sangram/blob/d12f23ed4c68f4aec0fdee78ca5af105e6b44454/docs/AUDITORIA_ARCO_28.md#L561) | Coletivo | 305–315 · ver síntese do grupo |
-| [AUD-307](https://github.com/Lucas-Belucci-Bellini/Cronicas-da-Baluarte-Onde-os-Deuses-Sangram/blob/d12f23ed4c68f4aec0fdee78ca5af105e6b44454/docs/AUDITORIA_ARCO_28.md#L561) | Coletivo | 305–315 · ver síntese do grupo |
-| [AUD-308](https://github.com/Lucas-Belucci-Bellini/Cronicas-da-Baluarte-Onde-os-Deuses-Sangram/blob/d12f23ed4c68f4aec0fdee78ca5af105e6b44454/docs/AUDITORIA_ARCO_28.md#L561) | Coletivo | 305–315 · ver síntese do grupo |
-| [AUD-309](https://github.com/Lucas-Belucci-Bellini/Cronicas-da-Baluarte-Onde-os-Deuses-Sangram/blob/d12f23ed4c68f4aec0fdee78ca5af105e6b44454/docs/AUDITORIA_ARCO_28.md#L561) | Coletivo | 305–315 · ver síntese do grupo |
-| [AUD-310](https://github.com/Lucas-Belucci-Bellini/Cronicas-da-Baluarte-Onde-os-Deuses-Sangram/blob/d12f23ed4c68f4aec0fdee78ca5af105e6b44454/docs/AUDITORIA_ARCO_28.md#L561) | Coletivo | 305–315 · ver síntese do grupo |
-| [AUD-311](https://github.com/Lucas-Belucci-Bellini/Cronicas-da-Baluarte-Onde-os-Deuses-Sangram/blob/d12f23ed4c68f4aec0fdee78ca5af105e6b44454/docs/AUDITORIA_ARCO_28.md#L561) | Coletivo | 305–315 · ver síntese do grupo |
-| [AUD-312](https://github.com/Lucas-Belucci-Bellini/Cronicas-da-Baluarte-Onde-os-Deuses-Sangram/blob/d12f23ed4c68f4aec0fdee78ca5af105e6b44454/docs/AUDITORIA_ARCO_28.md#L561) | Coletivo | 305–315 · ver síntese do grupo |
-| [AUD-313](https://github.com/Lucas-Belucci-Bellini/Cronicas-da-Baluarte-Onde-os-Deuses-Sangram/blob/d12f23ed4c68f4aec0fdee78ca5af105e6b44454/docs/AUDITORIA_ARCO_28.md#L561) | Coletivo | 305–315 · ver síntese do grupo |
-| [AUD-314](https://github.com/Lucas-Belucci-Bellini/Cronicas-da-Baluarte-Onde-os-Deuses-Sangram/blob/d12f23ed4c68f4aec0fdee78ca5af105e6b44454/docs/AUDITORIA_ARCO_28.md#L561) | Coletivo | 305–315 · ver síntese do grupo |
-| [AUD-315](https://github.com/Lucas-Belucci-Bellini/Cronicas-da-Baluarte-Onde-os-Deuses-Sangram/blob/d12f23ed4c68f4aec0fdee78ca5af105e6b44454/docs/AUDITORIA_ARCO_28.md#L561) | Coletivo | 305–315 · ver síntese do grupo |
+| AUD-305 | Etapa 37 | Preservar participação emocional de Yoshimura · Alta |
+| AUD-306 | Etapa 37 | Preservar interação Batman–Kaneki · Alta |
+| AUD-307 | Etapa 37 | Manter Hide e Touka próximos de Kaneki · Alta |
+| AUD-308 | Etapa 37 | Preservar relação de confiança Batman–Arima · Crítica |
+| AUD-309 | Etapa 37 | Conferir ordem de captura dos sete criminosos · Alta |
+| AUD-310 | Etapa 37 | Preservar independência do Pinguim · Alta |
+| AUD-311 | Etapa 37 | Preservar rivalidade narrativa entre os antagonistas · Alta |
+| AUD-312 | Etapa 37 | Manter Price objetivo durante reuniões · Alta |
+| AUD-313 | Etapa 37 | Corrigir referências à liberação autorizada do Coringa · Crítica |
+| AUD-314 | Etapa 37 | Reduzir discursos repetitivos do Slayer · Alta |
+| AUD-315 | Etapa 37 | Preservar autonomia de Yoshimura sobre o Anteiku · Alta |
 | [AUD-316](https://github.com/Lucas-Belucci-Bellini/Cronicas-da-Baluarte-Onde-os-Deuses-Sangram/blob/d12f23ed4c68f4aec0fdee78ca5af105e6b44454/docs/AUDITORIA_ARCO_28.md#L573) | Arquivo | preservar direito de Kaneki à informação; reduzir repetição literal entre Slayer, Ghost e Kratos. |
 | [AUD-317](https://github.com/Lucas-Belucci-Bellini/Cronicas-da-Baluarte-Onde-os-Deuses-Sangram/blob/d12f23ed4c68f4aec0fdee78ca5af105e6b44454/docs/AUDITORIA_ARCO_28.md#L574) | Arquivo | justificar a operação Coruja sem reduzir a CCG a uma busca por prestígio; manter pressão dos criminosos humanos. |
 | [AUD-318](https://github.com/Lucas-Belucci-Bellini/Cronicas-da-Baluarte-Onde-os-Deuses-Sangram/blob/d12f23ed4c68f4aec0fdee78ca5af105e6b44454/docs/AUDITORIA_ARCO_28.md#L575) | Arquivo | preservar competência de Akira e Shinohara e conflito de lealdade de Hide. |

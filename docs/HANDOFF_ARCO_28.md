@@ -4,7 +4,9 @@
 
 Branch `codex/arco-28-auditoria-e-coordenacao`, derivada de `docs/auditoria-arco-28` em `d12f23e`. [Reserva de trabalho na #256](https://github.com/Lucas-Belucci-Bellini/Cronicas-da-Baluarte-Onde-os-Deuses-Sangram/issues/256#issuecomment-7894929114). Codex cuida da análise e da conferência. Claude redige em branch separada. A base narrativa é a #305. A nova rodada ainda depende de avaliação de Lucas.
 
-**Etapa documental 1.** [Registro de 424 posições](arco-28/REGISTRO_AUD.md) conferido. Recuperados 136–142. Dos 93 sem texto individual, 21 têm cobertura coletiva. Para completar a transcrição é necessário localizar os enunciados originais da conversa anterior. Isso não impede tratar os trechos por nova leitura. O inventário de ausências mais abaixo é histórico.
+**Etapa documental 2.** A busca inicial em `534a101` encontrou 331 enunciados. Lucas havia mantido as tabelas originais na conversa *Reescrita do Arco 28*. Concluído o [registro individual dos 424](arco-28/REGISTRO_AUD.md), inclusive os 93 que ainda faltavam depois da busca no GitHub. O inventário no fim deste arquivo descreve a situação anterior. A matriz [1–30](arco-28/BASE.md) inclui as notas recuperadas.
+
+**Primeira solicitação enviada diretamente ao Claude** na conversa de replanejamento. [Reserva por Claude](https://github.com/Lucas-Belucci-Bellini/Cronicas-da-Baluarte-Onde-os-Deuses-Sangram/issues/256#issuecomment-7895041607) em `claude/project-thread-yka8gb` sobre `f8acaef`, origens 31–39, exceto 33 e 34. Conferir a devolução antes de liberar o lote seguinte.
 
 ## Documento de partida preservado
 
