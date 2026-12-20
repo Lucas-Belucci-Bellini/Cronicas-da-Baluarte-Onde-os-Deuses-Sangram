@@ -705,3 +705,24 @@ Checkpoint: 94/114 capítulos completos (82,46%); capítulo 95 parcial; próxima
 - AUD-377: preservar motivação pessoal de Kaneki para acompanhar Yoshimura e conversa íntima com Touka, sem antecipar beijo do arco 29.
 
 Checkpoint: 98/114 capítulos completos (85,96%); capítulo 99 parcial; próxima linha 14801. Notas subjetivas; nenhuma alteração narrativa.
+
+## Etapa 45 — linhas 14801–15200
+
+| Capítulo | Nota | Decisão |
+|---|---|---|
+| 99 — A véspera da véspera | 9,6 | Preservar relações e ajustar recuperação de Batman |
+| 100 — Vinte e duas horas | 9,3 | Ajustar continuidade e preservar investigação |
+| 101 — Gente na rua | 9,5 | Preservar resgates e relações familiares |
+| 102 — O relógio | — | Leitura parcial |
+
+- AUD-378: preservar diálogo Touka/Kaneki e preocupação com Hinami e Ayato, sem antecipar beijo.
+- AUD-379: preservar escolha voluntária de Amon de permanecer ao lado de Annette; esclarecer compatibilidade com suas responsabilidades na CCG.
+- AUD-380: preservar limites físicos de Batman e preocupação de Ratchet; conferir cronologia da recuperação e reduzir exposição técnica repetida.
+- AUD-381: preservar competência de Marude, Akira e Shinohara e a observação de Juuzou sobre Hetare; conferir consequências da entrada da CCG no Anteiku, mantendo o café intacto ao final.
+- AUD-382: esclarecer o que Amon sabe e omite, sem revelar a Baluarte à CCG; conferir continuidade da caixa de Hetare.
+- AUD-383: preservar distinção entre Aogiri, Palhaços e demais antagonistas, evitando repetição de descrições de conflito.
+- AUD-384: preservar prioridade de Batman e da 141 à proteção civil e o humor de Price e Soap com o gato.
+- AUD-385: preservar preocupação de Ayato com Touka e a reação silenciosa dela, sem reconciliação precipitada.
+- AUD-386: preservar motivação protetora de Batman diante de Bane e continuidade do Bat-sinal; conferir recuperação física e condensar detalhes mecânicos do confronto.
+
+Checkpoint: 101/114 capítulos completos (88,60%); capítulo 102 parcial; próxima linha 15201. Notas subjetivas; nenhuma alteração narrativa.
