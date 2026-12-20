@@ -236549,7 +236549,7 @@ E, intercaladas com as de ferramenta, outras viagens. Menos frequentes. Mais car
 
 *Os endereços de coleta não constam. Os de entrega também não. O despachante só anota o que vai cobrar.*
 
-O Batman virou a página. A última viagem *frágil* tinha sido na quarta-feira da semana anterior, de madrugada. O dia seguinte ao dia em que o Kanou tinha largado a casa. A próxima não estava escrita. Mas, na margem, a lápis, quase apagado, havia uma anotação do despachante para ele mesmo: *A. K. — avisar o Hayama: semana que vem, duas viagens, refrigerado.*
+O Batman virou a página. A última viagem *frágil* tinha sido numa quarta-feira de madrugada, mais de duas semanas antes: o dia seguinte à terça em que o Kanou tinha largado a casa. A próxima não estava escrita. Mas, na margem, a lápis, quase apagado, havia uma anotação do despachante para ele mesmo: *A. K. — avisar o Hayama: semana que vem, duas viagens, refrigerado.*
 
 ### Ferragens
 
@@ -236655,11 +236655,257 @@ Ainda.
 
 <!-- fim do capítulo 37 -->
 
-## Capítulo 38 — Sexta cedo
+## Capítulo 38 — O galpão
+
+### A rota
+
+Ezio seguiu o Hayama por três madrugadas.
+
+Não o mesmo caminhão. O médico trocava de veículo a cada viagem, de placa a cada duas, e o motorista nunca fazia o mesmo caminho. Na segunda, Ezio o tinha perdido em Ota, numa rotatória com seis saídas. Na terça, voltou à rotatória antes das quatro e esperou na quinta saída, porque era a única que ainda não tinha visto. Um homem que troca tudo para não ser seguido segue, sem perceber, um único padrão: sempre sai antes do amanhecer, porque acha que de madrugada ninguém olha. Ezio olhava.
+
+Na quarta de manhã, três dias antes do sábado, ele desceu do telhado de um prédio no vigésimo quarto distrito, entrou no escritório em cima do sebo pela janela, porque achava escada uma perda de tempo, e pôs uma fotografia na mesa.
+
+Um galpão comprido, de telhado curvo, em Ota, encostado numa linha de trem desativada. Na porta lateral, dois homens de capa vermelha fumando. Na carroceria de um caminhão parado, coberto com uma lona, alguma coisa cilíndrica, da altura de duas pessoas.
+
+**Ezio:**
+
+— Ela está ali. Ou o que fizeram dela.
+
+### Agora
+
+Kaneki estava no escritório porque tinha pedido para estar. Olhou para a foto até as cores começarem a parecer outras.
+
+**Kaneki:**
+
+— A gente vai buscar?
+
+Price, na janela, não respondeu de imediato. Slayer, na cabeceira, também não. Quem respondeu foi o Batman, de pé, com a voz cansada de quem não tinha dormido.
+
+**Batman:**
+
+— Hoje, não.
+
+**Kaneki:**
+
+— Por quê?
+
+**Batman:**
+
+— Porque, se a gente entrar naquele galpão hoje, a Aogiri descobre que alguém sabe onde ela guarda as coisas. Muda tudo. Muda a data, muda o lugar. — Ele apontou a planta que a sombra tinha copiado do nono andar, presa na parede com um alfinete. — Eles estão se preparando para alguma coisa grande. As caixas do sétimo andar, a pasta do Tatara. Se a gente mexer agora, eles mudam o que vão fazer e a gente perde a única janela em que sabe alguma coisa. — Pausa. — E porque o Kanou não está lá. Só o tanque. Se a gente pegar o tanque e perder o Kanou, ele faz outro.
+
+**Kaneki:**
+
+— E se ela acordar?
+
+**Shockwave (no holograma):**
+
+— Os parâmetros do líquido que colhemos indicam sedação contínua e controlada. Ela não está em condição de acordar sem que alguém decida acordá-la.
+
+**Kaneki:**
+
+— Alguém vai decidir.
+
+**Batman:**
+
+— O Hayama tem duas viagens refrigeradas marcadas para esta semana. Uma já foi, segunda. A outra ainda não. — Ele não tirou os olhos da foto. — Quando ela sair, eu vou atrás. Pra ver onde termina. Sem entrar.
+
+**Shockwave (no holograma):**
+
+— Provavelmente.
+
+### A escolha
+
+Kaneki levantou e andou até a janela, do lado do Price. Do outro lado da rua, o Anteiku estava aberto. Koma levava uma bandeja para a mesa da janela. Roma vinha atrás com o açucareiro e quase tropeçou no tapete.
+
+Ninguém disse a ele o que fazer. Ele percebeu isso devagar: que o Slayer não estava mandando, que o Batman tinha dado um motivo e não uma ordem, que o Price estava esperando do lado dele como esperava no pátio, de caneca na mão.
+
+Ele podia ir sozinho. Sabia onde era. Sabia o que havia na porta. Quatro tentáculos, dois de capa vermelha, um tanque.
+
+E depois?
+
+**Kaneki:**
+
+— Eu não sei o que eu faria com ela.
+
+**Price:**
+
+— Ninguém sabe.
+
+**Kaneki:**
+
+— Se eu tirar ela de lá agora, eu estrago o que vocês estão fazendo. Se eu não tirar, alguém decide por ela. — Ele apoiou a testa no vidro. — Não tem certo.
+
+**Price:**
+
+— Não. Tem escolha.
+
+Kaneki ficou ali mais um tempo. O vidro estava frio.
+
+**Kaneki:**
+
+— Eu espero. — Ele se virou para a sala. — Mas quero uma coisa. Se ela sair daquele tanque, por qualquer motivo, eu quero estar lá. Não pra lutar. Pra estar.
+
+Slayer olhou para ele.
+
+**Slayer:**
+
+— Ezio fica de olho no galpão. Se mexerem no tanque, você é o primeiro a saber.
+
+**Ezio:**
+
+— Depois de mim.
+
+**Slayer:**
+
+— Depois do Ezio.
+
+Kaneki assentiu e voltou para a cadeira. Batman, que tinha ficado em silêncio, olhou para ele de um jeito que Kaneki não soube ler. Parecia, de longe, respeito. Parecia, de perto, outra coisa: alguém reconhecendo um peso que conhecia bem.
+
+<!-- fim do capítulo 38 -->
+
+## Capítulo 39 — Alerta
+
+### A lista de terça
+
+Na terça-feira, quatro dias antes do sábado, um carro da CCG sem identificação parou, como em toda terça de quinze em quinze dias, no fundo do depósito das Ferragens Shiina. Ficou nove minutos. Saiu com um envelope pardo no banco do carona.
+
+O envelope chegou à mesa do Shinohara às três da tarde. Dentro, a lista de sempre, numa letra miúda e caprichada de quem fazia contas de parafuso o dia inteiro: o que o senhor Shiina tinha vendido nas duas últimas semanas, para quem, em que quantidade. Uma folha de informante, igual a cinquenta outras que o vigésimo distrito tinha numa gaveta.
+
+Shinohara leu de pé, com o paletó ainda no braço. A Aogiri tinha triplicado as compras desde o começo do mês. Explosivo de demolição. Equipamento de corte de metal. E uma linha que ele leu duas vezes, porque nunca tinha visto naquela lista.
+
+*Equipamento de descida vertical. Cordas, polias, freios. Quarenta conjuntos.*
+
+Ele pôs a folha na pasta de informantes e a pasta em cima da pilha. Tinha três casos abertos, um relatório para a sede e uma reunião às quatro. A folha ficou ali.
+
+### Quinta
+
+Ficou até quinta de manhã, quando o Shinohara foi procurar outra coisa na pilha e achou, embaixo da pasta de informantes, a cópia do pedido que ele mesmo tinha feito, uma semana e meia antes, na saída da Cochlea.
+
+*Solicito revisão da grade do poço de ventilação da ala leste, nível três. Prioridade média.*
+
+O carimbo de recebimento da sede estava lá. A resposta, não.
+
+Shinohara pôs as duas folhas lado a lado na mesa. Quarenta conjuntos de descida vertical. Um poço de ventilação que descia três níveis com uma grade que a cal tinha comido. Ficou olhando para as duas coisas até a secretária perguntar se ele estava bem.
+
+Às nove e meia, chamou a força-tarefa inteira para a sala de reunião. Hide, que estava levando a bandeja de café para lá, chegou na porta no mesmo instante e entrou junto, porque ninguém mandou ele sair.
+
+**Shinohara:**
+
+— Lista do Shiina, de terça. — Ele pôs a folha no quadro. — A Aogiri triplicou as compras. Explosivo. Corte de metal. Equipamento de descida vertical. — Pausa. — Equipamento de descida vertical.
+
+**Akira:**
+
+— Eles vão descer em algum lugar.
+
+**Shinohara:**
+
+— Em algum lugar fundo. — Ele pôs a segunda folha do lado da primeira. — Semana passada eu levei uma transferência na Cochlea. O diretor-adjunto me mostrou um poço de ventilação na ala leste. Grade velha. Eu pedi revisão. Não responderam.
+
+Juuzou, sentado na mesa, parou de girar a caneta.
+
+**Juuzou:**
+
+— Cochlea.
+
+Ninguém riu.
+
+**Juuzou:**
+
+— Eu disse que dava pra descer por ele. — Ele não disse aquilo com orgulho. Disse olhando para o quadro. — Eu falei de brincadeira.
+
+### A rotação
+
+Shinohara passou o resto da manhã no décimo andar da sede. Voltou às duas da tarde com a cara de quem tinha sido ouvido, o que naquele prédio era mais cansativo do que ser ignorado.
+
+**Shinohara:**
+
+— A sede aceitou. A Cochlea entra em alerta reforçado a partir de amanhã à noite e o fim de semana inteiro. Turnos dobrados nos portões. Esquadrões de reação na superfície do vigésimo terceiro. A grade da ala leste vai ser soldada segunda, porque antes disso não tem equipe. — Ele olhou para a lista. — Nós vamos estar lá. Eu, Juuzou, Amon, Koenig. A Mado fica na coordenação daqui.
+
+Akira não protestou. Anotou.
+
+**Shinohara:**
+
+— Ninguém fala disso fora desta sala. Nem em casa. Se a Aogiri souber que a gente sabe, ela muda a data, e a gente não vai saber a próxima.
+
+**Juuzou:**
+
+— E se ela não descer?
+
+**Shinohara:**
+
+— Aí a gente passa um fim de semana olhando pra um buraco. — Ele fechou a pasta. — E, se a coisa ficar grande, a sede manda o Arima.
+
+O nome fez a sala ficar mais quieta. Hide, servindo café no fundo, viu o investigador Amon e a parceira ruiva trocarem um olhar rápido. Viu a ruiva apertar, sem querer, a alça da bolsa comprida.
+
+Hide pôs uma xícara na frente dela. Ela agradeceu sem olhar para ele. Ele percebeu que as mãos dela estavam frias.
+
+### O que Hide fez com isso
+
+Nada.
+
+Saiu do escritório às seis, como sempre. Passou pelo Anteiku, como sempre. Viu o Kaneki atrás do balcão, como sempre.
+
+Não entrou.
+
+Foi para casa, sentou no chão do quarto, abriu o caderno da faculdade numa página do meio e escreveu, numa letra que ninguém além dele entenderia:
+
+*Fim de semana. 23º. Alerta. Arima se crescer.*
+
+Ficou olhando para aquilo. Não sabia para quem era. Não sabia por que tinha escrito. Sabia só que o amigo dele chegava de manhã com o cabelo molhado e a cara de quem apanhou feliz, e que tinha gente no telhado do prédio da frente que não era de nenhum lugar que Hide conhecesse, e que todo mundo naquela história estava andando na direção de um sábado.
+
+Fechou o caderno. Guardou debaixo do colchão.
+
+### A ligação da Annette
+
+Às dez da noite, no beco atrás do prédio dela, Annette tocou o ponto atrás da orelha.
+
+**Annette:**
+
+— Pai.
+
+**Slayer (no fone):**
+
+*Fala.*
+
+**Annette:**
+
+— A CCG acha que a Aogiri vai descer na Cochlea neste fim de semana. Pelo poço da ala leste. Veio da lista do vendedor de armas, cruzada com um pedido do Shinohara. A partir de amanhã à noite, alerta reforçado. Eu e o Amon vamos estar na superfície do vigésimo terceiro. — Ela engoliu. — E o Arima, se crescer.
+
+Do outro lado, um silêncio curto. O Slayer sabia da planta do nono andar havia mais de uma semana. Não sabia da data. Agora sabia.
+
+**Slayer (no fone):**
+
+*Você faz o seu trabalho. O da CCG. Do lado do Amon. Ninguém nosso vai estar na sua frente.*
+
+**Annette:**
+
+— E se o Arima aparecer?
+
+**Slayer (no fone):**
+
+*Você não chega perto dele. Isso é ordem.*
+
+**Annette:**
+
+— Entendido.
+
+**Annette:**
+
+— Pai. O vendedor. O Shiina. Se alguém da Aogiri souber que a lista dele vem pra nós...
+
+**Slayer (no fone):**
+
+*O Bruce está em cima dele desde o fim de semana passado. Vai pra casa, Annette. Dorme você.*
+
+A ligação caiu. Annette ficou um tempo no beco, olhando para cima. Num telhado três prédios adiante, por um segundo, ela achou ter visto uma capa preta contra o céu. Quando olhou de novo, era só uma antena.
+
+<!-- fim do capítulo 39 -->
+
+## Capítulo 40 — Sexta cedo
 
 ### A pista
 
-Naquela semana a corrida de domingo foi para sexta, porque a força-tarefa estava de plantão no fim de semana inteiro, e ninguém na sala de reunião tinha explicado direito por quê. Amon chegou ao parque às cinco e trinta e um, como sempre, e Annette já estava no banco, como sempre, de agasalho emprestado do pai, grande demais, com as mangas dobradas três vezes.
+Naquela semana a corrida de domingo foi para sexta, porque a força-tarefa estava de plantão no fim de semana inteiro na superfície do vigésimo terceiro, por causa de uma lista de compras e de uma grade velha, e ninguém fora da sala de reunião podia saber disso. Amon chegou ao parque às cinco e trinta e um, como sempre, e Annette já estava no banco, como sempre, de agasalho emprestado do pai, grande demais, com as mangas dobradas três vezes.
 
 Correram oito voltas. Na quinta, Amon acelerou para ver se ela acompanhava, por hábito, sem esperança nenhuma. Ela acompanhou sem esforço, por hábito também. Na oitava, ela diminuiu o passo sem dizer nada, até ficar exatamente no ritmo dele.
 
@@ -236813,9 +237059,9 @@ Annette ficou um momento parada diante do armário fechado, com a mão ainda na 
 
 Ela pegou a bolsa comprida e foi.
 
-<!-- fim do capítulo 38 -->
+<!-- fim do capítulo 40 -->
 
-## Capítulo 39 — Ninguém atende
+## Capítulo 41 — Ninguém atende
 
 ### O plantão
 
@@ -236919,1811 +237165,17 @@ Uma mulher que sai correndo com as crianças, as malas e uma sacola de supermerc
 
 Não terminou a frase. Não precisava.
 
-### A casa
-
-Às nove da noite, a casa dos Shiina tinha todas as luzes acesas e um homem sozinho dentro dela.
-
-O Batman olhou pela janela da cozinha, do muro dos fundos. A mesa estava posta para quatro desde a hora do almoço, com o arroz endurecendo nas tigelas. Uma mochila de escola caída perto da porta. Na sala, o senhor Shiina, ainda de avental verde, estava sentado no chão, de costas para o sofá, com o celular na mão, olhando para a tela apagada.
-
-Ligou de novo. Ninguém atendeu.
-
-Não ligou para a polícia. Não podia. O Batman entendia isso melhor do que ninguém naquele bairro: um homem que vive de dois segredos não pode pedir socorro a nenhum dos dois lados.
-
-**JARVIS** (no capuz):
-
-*O senhor quer que eu localize o táxi?*
-
-**Batman:**
-
-— Quero.
-
-**JARVIS** (no capuz):
-
-*A corrida foi paga em dinheiro. O táxi deixou a família numa estação de trem do décimo sexto distrito. Depois disso, não há câmera que eu alcance sem acessar sistemas que deixariam registro. O senhor Stark me pediu para não fazer isso em sistemas japoneses sem a autorização do senhor Slayer.*
-
-**Batman:**
-
-— Pede a autorização.
-
-**JARVIS** (no capuz):
-
-*Já pedi, senhor. Ele está numa reunião com a equipe da Terra Oca. Volta de madrugada.*
-
-O Batman ficou no muro até as duas da manhã. O senhor Shiina dormiu sentado no chão, com o celular no peito. Às duas e dez, o Batman desceu e foi seguir o único fio que tinha: o motorista Hayama, que segundo o Ezio sairia de novo às quatro, carregando alguma coisa *frágil* para algum lugar que ninguém sabia.
-
-Foi a escolha certa com o que ele sabia. Ele pensaria nisso muitas vezes depois.
-
-### O nono andar
-
-Na mesma sexta, às onze da noite, no nono andar, a mesa comprida estava cheia pela primeira vez desde o Jason.
-
-Tatara na cabeceira, com a planta aberta e a outra pasta, a de elástico, fechada embaixo da mão. Noro atrás. Naki de terno branco novo, ainda com o vinco da loja. Gente de capa nas cadeiras e no chão, dezenas, alguns que a sombra no forro nunca tinha visto. E o Ayato na janela, de costas, como sempre.
-
-**Tatara:**
-
-— Amanhã. — Ele não precisou levantar a voz. — Quem desce, desce. Quem fica em cima, segura a superfície até a gente subir. Ninguém fala com ninguém. Ninguém para pra comer.
-
-**Naki:**
-
-— Ayato.
-
-Ayato não se virou.
-
-**Naki:**
-
-— Você tá cheirando a laranja de novo.
-
-Alguém riu, no chão. Ayato virou a cabeça só um pouco.
-
-**Ayato:**
-
-— Eu comi uma laranja.
-
-**Naki:**
-
-— Ghoul não come laranja.
-
-**Ayato:**
-
-— Então eu cheirei uma laranja, Naki. Tem algum problema?
-
-Naki pensou. Não achou o problema. Ficou quieto.
-
-Tatara olhou para o Ayato por cima da planta. Dois segundos. Três.
-
-**Tatara:**
-
-— Segunda e quarta você saiu sozinho.
-
-**Ayato:**
-
-— Eu ando.
-
-**Tatara:**
-
-— Anda amanhã do meu lado.
-
-**Ayato:**
-
-— Eu sei onde eu ando amanhã.
-
-Tatara voltou para a planta. Não perguntou mais nada. Não era homem de perguntar duas vezes; era homem de lembrar da primeira.
-
-No caixote do canto, perto da janela, com um livro aberto no colo e os dedos manchados de tinta, a Eto não estava lendo. Estava olhando para as costas do Ayato com a atenção de quem acha, no meio de um capítulo que já conhecia, uma frase que não lembrava de ter escrito.
-
-No forro do teto, a sombra do Jin-Woo ouviu tudo: o *amanhã*, a superfície, os nomes. Ouviu também a laranja, e não guardou, porque uma sombra que escuta reunião de guerra não tem por que guardar uma briga besta sobre fruta.
-
-### Sábado, oito horas
-
-Às sete e cinquenta e dois da manhã de sábado, a câmera de trânsito da avenida da Ferragens Shiina parou de gravar.
-
-Voltou às sete e cinquenta e cinco.
-
-Quando o JARVIS percebeu o buraco de três minutos na gravação, às oito e vinte, o carro do senhor Shiina estava estacionado na frente da loja, com a porta do motorista aberta, a chave no contato e um saco de pão no banco do passageiro. A porta de aço da loja estava levantada até a metade. Lá dentro, as luzes estavam acesas e não tinha ninguém.
-
-O Batman chegou às oito e quarenta, de uma madrugada inteira atrás de um caminhão que tinha trocado de placa duas vezes e entregado uma caixa refrigerada num galpão de Ota que ele ainda não tinha visto por dentro.
-
-Ficou parado na calçada vazia, de capa, sem se esconder, olhando o carro. Ninguém na rua para ver. Era sábado cedo, e o décimo terceiro distrito dormia.
-
-Não havia recado. Não havia sangue, nem vidro quebrado, nem sinal de luta. Havia um saco de pão e uma porta de carro aberta, e um homem que não estava mais em lugar nenhum.
-
-**JARVIS** (no capuz):
-
-*O senhor Slayer autorizou o acesso às câmeras da cidade, senhor. Às cinco da manhã.*
-
-**Batman:**
-
-— Tarde demais.
-
-**JARVIS** (no capuz):
-
-*Sim, senhor. Começo pela estação do décimo sexto?*
-
-O Batman olhou para o saco de pão no banco do carona. Pão de forma, do tipo que criança gosta.
-
-**Batman:**
-
-— Começa por ele. Depois pela família. Depois pela Aogiri.
-
-Do outro lado da cidade, no vigésimo distrito, às oito em ponto, o Yoshimura virou a placa do Anteiku. Era sábado. A Koma reclamou do jeito de dobrar guardanapo, a Roma chegou às oito e dois pedindo desculpa, o Hetare chamou todo mundo de frouxo e o Kaneki moeu o café em círculos, devagar, pensando no guardanapo dobrado do Hide.
-
-**Yoshimura:**
-
-— Hoje fechamos às oito e meia. — Ele disse isso para a equipe, sem tirar os olhos do bule. — O Slayer pediu a casa para depois.
-
-**Touka:**
-
-— Pra quê?
-
-**Yoshimura:**
-
-— Para ver juntos o que a noite vai trazer. — Ele pôs a primeira xícara do dia no balcão. — Só isso.
-
-Na televisão pequena presa na parede, em cima da porta da cozinha, que o Yoshimura só ligava em dia de jogo, alguém tinha esquecido o noticiário ligado sem som. Falava do tempo. Sábado de céu limpo. Noite fria.
-
-<!-- fim do capítulo 39 -->
-
-## Capítulo 40 — Segundo dia
-
-### Sexta, oito e meia
-
-Naquela sexta, o Anteiku fechou meia hora mais cedo. Roma saiu dando tchau para todo mundo e para o Hetare, nessa ordem. Irimi esperou os dez segundos de sempre e virou a placa.
-
-Vieram o Slayer, o Price e o Ghost. Na soleira, as luvas desligadas, sem cerimônia. O Batman não veio. Estava na caverna desde as seis, olhando para um ponto de interrogação verde.
-
-Slayer não sentou. Ficou de pé perto do balcão, com o capacete debaixo do braço, e contou. Sem rodeio e sem enfeite: a delegação do Coringa, a sombra do Jin-Woo, o telhado da baía, o buraco que abriu no ar às três e dez da madrugada, os seis que atravessaram junto, a sombra que se rompeu, o Coringa solto. Quatro minutos e onze segundos para fechar. Nenhum dos sete capturado.
-
-Ninguém interrompeu. Quando ele acabou, Koma estava com a bandeja parada no ar.
-
-**Koma:**
-
-— O homem do sorriso vermelho. O da televisão da estação.
-
-**Slayer:**
-
-— É ele.
-
-**Touka:**
-
-— E os outros seis?
-
-**Price:**
-
-— Não sabemos tudo ainda. Sabemos que um deles é bom com computador e gosta de assinar o que faz. O resto vai aparecer. Gente assim não consegue ficar quieta.
-
-**Irimi:**
-
-— A decisão de tirar ele da cela foi sua.
-
-**Slayer:**
-
-— Foi.
-
-Irimi não acrescentou nada. Pôs a xícara dele no balcão, do lado da mão dele, e esperou.
-
-**Slayer:**
-
-— A caçada é do Batman. Ele pediu e é dele. O que é nosso é isto aqui. — Ele olhou para a sala inteira: o balcão, a janela, a caixa de sapato do Hetare. — O Jin-Woo está com sombra neste café desde ontem de madrugada. No prédio da Touka. No prédio da senhora Tanabe. Na escola da Hinami. Ninguém aqui precisa fazer nada diferente.
-
-Yoshimura secou as mãos no pano, um dedo de cada vez.
-
-**Yoshimura:**
-
-— Então nós fazemos o que sempre fazemos. — Ele dobrou o pano. — Abrimos às oito.
-
-### Sábado, onze e vinte
-
-O senhor Shiina tinha uma loja de ferragens no décimo terceiro distrito. De dia, vendia parafusos, cadeados e mangueiras. O resto ele vendia à noite, em outro endereço, para quem soubesse pedir.
-
-Às onze e vinte da manhã de sábado, um homem de terno roxo entrou na loja de ferragens com um buquê de flores amarelas na mão.
-
-O balconista, um rapaz de vinte anos que trabalhava ali havia três meses, levantou a cabeça.
-
-**Coringa:**
-
-— Bom dia! Eu vim buscar o senhor Shiina. — Ele pôs o buquê em cima do balcão. — Pode dizer que é uma surpresa.
-
-O rapaz chamou o patrão. O patrão desceu a escada do escritório. Dois minutos depois, os dois homens saíram juntos pela porta da frente, o Coringa com o braço por cima do ombro do senhor Shiina como um primo que não se via havia anos, e entraram numa van branca de entrega de flores.
-
-O rapaz ficou olhando o buquê. Depois reparou que, embaixo do papel celofane, presa no laço, havia uma carta de baralho. Coringa, de sorriso vermelho.
-
-### Onze e trinta e quatro
-
-O Batman chegou catorze minutos depois.
-
-Não foi por descuido. Às onze e vinte e dois, todos os semáforos da avenida principal do décimo terceiro ficaram verdes ao mesmo tempo, nas quatro direções, e ficaram assim por oito minutos. Ninguém morreu. Muita gente bateu. A avenida virou um nó de metal amassado e buzina, e o Batpod teve de atravessar por dentro de um estacionamento, de uma galeria coberta e de um pátio de escola vazio.
-
-**JARVIS (no capuz):**
-
-*A rede de semáforos foi invadida com o mesmo padrão de quinta-feira, senhor. O mesmo invasor.*
-
-**Batman:**
-
-— Ele está trabalhando pro Coringa?
-
-**JARVIS (no capuz):**
-
-*Ele está trabalhando ao lado do Coringa. Não consigo afirmar que é para ele.*
-
-Na loja de ferragens, o balconista estava sentado no chão atrás do balcão, abraçado aos joelhos. Quando viu a figura de capa preta na porta, achou que era a segunda parte da surpresa e começou a chorar.
-
-**Batman:**
-
-— Eu não vim te machucar. — Ele se agachou à altura do rapaz, longe o bastante para não assustar mais. — Pra onde ele levou o seu patrão?
-
-**Balconista:**
-
-— Eu não sei. Uma van. Branca. De flor. — O rapaz apontou para o vidro da vitrine com o queixo. — Ele... ele deixou aquilo pra você. Ele disse que era pra você. *Pro homem que vai chegar atrasado.*
-
-No vidro da vitrine, pelo lado de dentro, alguém tinha desenhado um morcego com batom vermelho. Torto, com as asas grandes demais. Embaixo do morcego, na mesma letra redonda:
-
-*DOIS A ZERO. VOCÊ DEMOROU.*
-
-Batman ficou olhando o desenho alguns segundos. Depois fotografou, mandou para o JARVIS e pediu as câmeras de trânsito de todo o décimo terceiro, das onze e vinte até agora.
-
-**JARVIS (no capuz):**
-
-*A van entrou num túnel de serviço às onze e vinte e seis. Não saiu do outro lado.*
-
-**Batman:**
-
-— Saiu. Só não foi vista.
-
-### O homem do guarda-chuva
-
-Às quatro da tarde, a loja de ferragens ainda estava fechada com fita da polícia comum. A CCG não tinha sido chamada; ninguém achava, ainda, que aquilo era assunto de ghoul.
-
-Batman voltou ao terraço do prédio da frente para ver quem aparecia. A experiência de vinte anos dizia que alguém sempre aparecia.
-
-Às quatro e dez, apareceu.
-
-Um homem baixo e largo, de casaco escuro comprido, desceu de um táxi na esquina. Carregava um guarda-chuva fechado, embora não houvesse uma nuvem no céu. Andava com um balanço esquisito, pesado, de um lado para o outro. Não foi até a loja. Foi até o rapaz do balcão, que fumava sozinho na calçada do outro lado da rua, sem coragem de ir para casa.
-
-Batman não ouviu a conversa. Viu. O homem do guarda-chuva falou pouco, sorriu muito, pôs um envelope grosso no bolso da camisa do rapaz. O rapaz hesitou. Depois tirou da mochila um caderno de capa preta, de espiral, e entregou.
-
-O caderno de clientes do senhor Shiina. Os de noite.
-
-O homem do guarda-chuva guardou o caderno no casaco, tocou a aba do chapéu com dois dedos e voltou para o táxi.
-
-**JARVIS (no capuz):**
-
-*Devo seguir o táxi, senhor?*
-
-Batman não respondeu logo. Estava olhando para o andar balançado do homem, para o guarda-chuva, para o nariz comprido de perfil, quando ele entrou no carro.
-
-**Batman:**
-
-— Segue. — Ele guardou o binóculo. — E abre uma ficha nova.
-
-**JARVIS (no capuz):**
-
-*Com que nome?*
-
-**Batman:**
-
-— Por enquanto, nenhum. — Ele se levantou. — Ele vai fazer questão de dizer.
-
-<!-- fim do capítulo 40 -->
-
-## Capítulo 41 — Terceiro dia
-
-> **Aviso:** Se estiver comendo, pare antes de continuar a leitura. Os capítulos 41 a 43 acompanham uma transmissão de crueldade psicológica contra um refém, sem descrição de violência física.
-
-### Domingo, quatro da tarde
-
-No domingo, o Anteiku abria às dez e fechava às nove, e às quatro da tarde estava cheio do jeito que só ficava em domingo de céu limpo.
-
-A senhora Tanabe na mesa da janela, com o neto. Dois estudantes no balcão. Um casal de velhinhos que dividia uma fatia de bolo em garfadas pequenas. E, na mesa do canto, perto do cabideiro, cinco homens que qualquer pessoa da rua teria chamado de comuns: um de jaqueta militar e boné, um de casaco cinza e cara de pouco sono, um ruivo de camisa aberta que tinha pedido a sobremesa antes do café, um rapaz magro com um livro de poesia e uma bengala encostada na cadeira, e um rapaz loiro, de olhos claros, que agradecia toda vez que alguém enchia a xícara.
-
-Slayer, Ghost, Dante, V e Arthur. Camuflados. Sentados ali desde o meio-dia, como quem não tem para onde ir.
-
-Atrás do balcão, Touka e Kaneki. Koma e Irimi nas mesas. Roma com o açucareiro, sorrindo para todo mundo. Yoshimura no bule, como sempre.
-
-E, no balcão, de mochila nos pés, Hide.
-
-**Hide:**
-
-— Kaneki. Kaneki. Kaneki.
-
-**Kaneki:**
-
-— Eu estou ouvindo.
-
-**Hide:**
-
-— Eu sei. Eu só gosto de falar seu nome três vezes. — Ele girou a xícara no pires. — Você viu a estação na sexta?
-
-**Kaneki:**
-
-— Vi.
-
-**Hide:**
-
-— E a caixa no escritório? *Um a zero*? — Hide não estava rindo. — Lá em cima ninguém fala de outra coisa. O Shinohara-san passou a noite de sexta no escritório. A Mado-san também. E ontem um homem de ferragens sumiu no décimo terceiro, e a polícia achou uma carta de baralho com a mesma cara.
-
-Kaneki secou a mesma xícara pela segunda vez.
-
-**Kaneki:**
-
-— A CCG vai cuidar disso?
-
-**Hide:**
-
-— A CCG cuida de ghoul. — Hide deu de ombros. — Ninguém sabe se isso é ghoul. Ninguém sabe o que é.
-
-Na mesa do canto, o rapaz loiro de olhos claros abaixou a xícara sem fazer barulho. O de jaqueta militar não se mexeu.
-
-### Quatro e cinquenta e oito
-
-O primeiro celular vibrou às quatro e cinquenta e oito. Foi o de um dos estudantes. Depois o do outro. Depois o do neto da senhora Tanabe. Depois o do Hide.
-
-Depois todos.
-
-Não era mensagem. Era um alerta, desses que o governo manda quando tem terremoto, e que ninguém consegue silenciar. A tela de cada celular ficou branca, e no branco apareceu uma frase em letras vermelhas:
-
-*ÚLTIMO DIA! LIGUEM A TV!*
-
-**Estudante:**
-
-— Que porra é essa?
-
-**Senhora Tanabe:**
-
-— Olha a boca, menino.
-
-Ninguém riu. Os celulares continuavam vibrando juntos, todos no mesmo ritmo, como um coração grande demais.
-
-Na mesa do canto, Dante olhou para a televisão pequena presa na parede, em cima da porta da cozinha, que o Yoshimura só ligava em dia de jogo. Depois olhou para o Slayer.
-
-Slayer pensou um instante. O café estava cheio. Tinha uma criança na mesa da janela. Tinha um velho com a mão tremendo na mão da mulher.
-
-Mas tinha também um rapaz no balcão que trabalhava na CCG, e uma cidade inteira que ia ver aquilo de qualquer jeito, em qualquer tela, e que precisaria, depois, de alguém que soubesse o que tinha visto.
-
-Ele fez um sinal curto com a cabeça.
-
-Dante levantou, foi até a parede, apertou o botão da televisão.
-
-### Cinco horas
-
-A imagem do noticiário tremeu e virou outra.
-
-Um estúdio de televisão antigo, desses de programa de auditório de trinta anos atrás, com cortina de lantejoula vermelha e um piso quadriculado. Na plateia, três fileiras de cadeiras, e em cada cadeira um manequim de vitrine de roupa social, com um chapéu de festa na cabeça. No meio do palco, uma mesa de apresentador com uma campainha em cima.
-
-E, do lado da mesa, numa cadeira de escritório, amarrado com fita prateada, o senhor Shiina. Com um chapéu de festa também. Acordado. Olhando para a câmera como quem olha para uma coisa que não consegue entender.
-
-A cortina abriu. Música de orquestra, alta e velha. E o Coringa entrou dançando.
-
-**Coringa:**
-
-— Boa tarde, Tóquio!
-
-Ele abriu os braços para a plateia de manequins. Ninguém aplaudiu. Ele pôs a mão na orelha, esperou, deu de ombros.
-
-**Coringa:**
-
-— Plateia difícil. Eu adoro plateia difícil. — Ele se virou para a câmera, chegou perto, até o sorriso vermelho ocupar a tela inteira. — Bem-vindos ao último dia da nossa aposta! Pra quem chegou agora: eu disse pra uns amigos novos que em três dias vocês iam ter mais medo de mim do que deles. Na sexta, eu falei com vocês na estação. Ontem, eu peguei um senhor muito simpático numa loja de ferragens. E hoje... — Ele bateu na campainha. *Ding.* — Hoje é dia de programa de perguntas!
-
-No Anteiku, a xícara do Hide parou a meio caminho da boca.
-
-**Coringa:**
-
-— As regras são simples! Eu faço perguntas pro nosso convidado. Cinquenta perguntas. Se ele acertar, ganha um prêmio. Se ele errar... — Ele fez uma careta exagerada de pena. — Bom. Aí a gente vê.
-
-Ele pegou um maço de cartões coloridos de cima da mesa, bateu as bordas na madeira para alinhar, como um apresentador de verdade.
-
-**Coringa:**
-
-— Pergunta número um! Senhor Shiina, valendo um ponto: qual é a cor preferida do senhor?
-
 <!-- fim do capítulo 41 -->
 
-## Capítulo 42 — Cinquenta perguntas
-
-### O Anteiku
-
-O senhor Shiina não respondeu a primeira pergunta.
-
-**Coringa:**
-
-— Ah, não. Que pena. — Ele virou um cartão. — Zero a um, pra casa.
-
-Bateu na campainha. Na parede atrás dele, uma tela acendeu: um mapa de Tóquio, cinza, com os distritos numerados. Num ponto do mapa, longe do centro, uma luzinha vermelha começou a piscar.
-
-**Coringa:**
-
-— O que é aquilo? Surpresa! — Ele piscou para a câmera. — Vocês vão descobrir no fim do programa.
-
-No Anteiku, o neto da senhora Tanabe perguntou o que era a luzinha. A avó tapou os olhos dele com a mão e não respondeu.
-
-Na mesa do canto, V abriu o livro de poesia no colo, como quem lê. Embaixo da página, no mostrador da luva, o JARVIS já estava falando baixo, só para os cinco.
-
-**JARVIS (no fone):**
-
-*O mapa é real. O ponto corresponde a um terminal de ônibus no décimo quarto distrito.*
-
-**Slayer:**
-
-— Tem gente lá?
-
-**JARVIS (no fone):**
-
-*Domingo à tarde, senhor. Muita.*
-
-**Coringa (na TV):**
-
-— Pergunta número dois! Senhor Shiina, quantos filhos o senhor tem?
-
-**Shiina (na TV):**
-
-— ...Dois.
-
-**Coringa (na TV):**
-
-— *Correto!* — Ding. Confete caiu do teto do estúdio. — Um ponto! E qual dos dois o senhor ama mais?
-
-O homem na cadeira não respondeu. Fechou os olhos.
-
-**Coringa (na TV):**
-
-— Ninguém nunca responde essa. — Ding. Outra luz vermelha no mapa. — Zero a dois.
-
-Arthur, do lado do Slayer, tinha ficado branco. Não de medo. De reconhecimento.
-
-**Arthur:**
-
-— Eu passei por ele. — A voz saiu tão baixa que só a mesa ouviu. — Na ala de baixo. Duas vezes. Ele estava cantando. Ele me deu bom-dia pelo vidro.
-
-**Slayer:**
-
-— É ele.
-
-**Arthur:**
-
-— Eu achei que era só um preso esquisito.
-
-**Ghost:**
-
-— Todo mundo acha. É assim que ele trabalha.
-
-### O nono andar
-
-No nono andar do prédio abandonado, a televisão era uma tela de projeção velha apontada para a parede de concreto, e meia Aogiri estava sentada no chão olhando para ela.
-
-**Ayato:**
-
-— Mas que porra é essa?!
-
-Ninguém respondeu. No mapa projetado na parede, já eram cinco luzes.
-
-Ayato estava de pé, de punhos fechados. Na quinta-feira, ele tinha apostado com aquele homem. Tinha rido. Tinha achado que um humano de terno roxo, sozinho, numa cidade cheia de ghoul e investigador, ia durar uma noite.
-
-**Naki:**
-
-— Ele está rindo. — Naki tinha se encolhido contra a parede, com os joelhos no peito. A voz saiu fina. — Mas olha pros olhos dele. Olha pros olhos dele... Não tem nada ali.
-
-Tatara, de pé perto da janela, não olhava para a parede. Olhava para os seus, um por um, contando quem desviava o rosto. Quase todos desviavam. Dois de capa vermelha, que tinham feito coisas que nunca contariam a ninguém, já tinham saído pela escada.
-
-**Tatara:**
-
-— Isso não estava no acordo.
-
-**Eto:**
-
-— Ele não fez acordo nenhum sobre como ia ganhar a aposta, Tatara-san. — Ela estava sentada na beira de um engradado, com a cabeça enfaixada inclinada, as pernas balançando. A voz não tinha a doçura de sempre. — Só sobre o que a gente dava se ele ganhasse.
-
-**Tatara:**
-
-— Por que ele faz isso? Pergunta besta. Confete. Campainha.
-
-**Eto:**
-
-— Porque ele é ator. — Ela olhou para o homem de terno roxo na parede como quem estuda um personagem de outro livro. — A risada é parte da atuação. O que tem por baixo da atuação, eu não sei.
-
-Ela fez uma pausa curta, quase divertida, quase não.
-
-**Eto:**
-
-— E eu sei quase tudo de quase todo mundo.
-
-### A sede
-
-No décimo andar da sede da CCG, a sala de operações tinha doze telas na parede, e as doze mostravam o mesmo estúdio de lantejoula.
-
-Marude estava de pé no meio da sala, com o telefone numa orelha e um rádio na outra, gritando com os dois. Amon tinha subido da vigésima para entregar um relatório em papel que ninguém ia ler naquele dia, e ficou parado na porta com a pasta na mão.
-
-**Marude:**
-
-— Rastreamento!
-
-**Técnico:**
-
-— O sinal está pulando, senhor. Passa por um repetidor no décimo primeiro, depois no segundo, depois num servidor fora do país, depois volta. Muda a cada quarenta segundos.
-
-**Marude:**
-
-— Então rastreia em trinta e nove!
-
-**Técnico:**
-
-— Senhor, quem montou isso não é ghoul. Ghoul não faz isso. Isso é... — Ele procurou a palavra. — Isso é bonito.
-
-Na ponta da sala, encostado na parede, de casaco claro e óculos, Arima Kishou olhava para as telas sem expressão nenhuma. Não tinha dito nada desde que chegou.
-
-Na tela, o Coringa bateu a campainha de novo. Mais uma luz no mapa.
-
-**Arima:**
-
-— O que está acontecendo?
-
-Ele não perguntou a ninguém em especial. Marude parou de gritar com o telefone, por um segundo, e olhou para ele. Era a primeira vez em anos que alguém naquela sala ouvia o Arima fazer uma pergunta de verdade.
-
-**Marude:**
-
-— Um humano. — Marude soltou o rádio na mesa. — Um humano está fazendo isso. E a gente não tem nem um formulário pra ele.
-
-Amon olhou para a tela, para o homem amarrado na cadeira, para o chapéu de festa na cabeça dele. Pensou na Annette, que na sexta tinha visto o sorriso vermelho na estação e dito *sei quem é*, e que depois não tinha dito mais nada.
-
-### Ao longe
-
-Às cinco e trinta e um, quando o mapa da parede do estúdio tinha dezenove luzes vermelhas, o Anteiku inteiro ouviu um som que não vinha da televisão.
-
-Um baque surdo, longe, para o sul. Os vidros da janela tremeram de leve. A senhora Tanabe agarrou o neto.
-
-**Estudante:**
-
-— Isso foi trovão?
-
-Não tinha nuvem no céu.
-
-Na mesa do canto, Slayer já estava de pé, sem nenhuma urgência que alguém de fora pudesse ver. Encostou dois dedos na orelha.
-
-**Slayer:**
-
-— JARVIS. Prioridade de resgate. Todos os pontos do mapa, os acesos e os que acenderem. Ambulância, bombeiro, rota livre. A 141 sai à paisana, sem armadura, sem arma à vista. Ninguém nosso aparece como nosso.
-
-**JARVIS (no fone):**
-
-*Entendido, senhor. Abrindo os semáforos para os bombeiros do décimo quarto.*
-
-**Slayer:**
-
-— E o Bruce?
-
-**JARVIS (no fone):**
-
-*Atrás do sinal desde o primeiro minuto. O sinal muda de lugar a cada quarenta segundos. Ele está a trinta e oito.*
-
-Na televisão, o Coringa pôs a mão na orelha, como se tivesse ouvido o baque também.
-
-**Coringa (na TV):**
-
-— Ih. Acho que uma das surpresas escapou antes da hora. — Ele riu. — Crianças.
-
-Atrás do balcão, Kaneki percebeu que estava segurando a borda da madeira com tanta força que tinha começado a rachar. Soltou. Não sabia quando tinha segurado.
-
-<!-- fim do capítulo 42 -->
-
-## Capítulo 43 — A sopa
-
-### Pergunta quarenta e nove
-
-Às cinco e cinquenta, o senhor Shiina tinha acertado sete perguntas e errado quarenta e uma.
-
-Ele já não tentava. Olhava para um ponto do piso quadriculado e respondia, quando respondia, com uma palavra só. O mapa atrás dele tinha quarenta e uma luzes vermelhas. Três delas tinham parado de piscar e ficado acesas, fixas. Ninguém no estúdio precisava explicar o que aquilo queria dizer. Ninguém na cidade precisava mais.
-
-O Coringa sentou na beirada da mesa de apresentador, balançando um pé.
-
-**Coringa:**
-
-— Sabe o que falta nesse programa, Tóquio? — Ele olhou para os manequins da plateia, para o teto, para a câmera. — Um convidado especial. Eu chamei. Eu mandei convite na sexta, no sábado, hoje. Eu desenhei até um retratinho pra ele, com batom. — Suspirou. — Ele não veio.
-
-Ele se inclinou para a lente, com o rosto de quem conta um segredo.
-
-**Coringa:**
-
-— Lá em Gotham, ele sempre vinha. Sempre. Atrasado, de mau humor, mas vinha. — O sorriso ficou um pouco mais largo. — Acho que a comida daqui fez mal pra ele.
-
-No Anteiku, Kaneki olhou para a mesa do canto. Slayer não tirou os olhos da tela.
-
-**Coringa:**
-
-— Tudo bem. Tudo bem! A gente faz sem ele. — Ele pulou da mesa e abriu os braços para a câmera, para a cidade inteira. — Bom, Tóquio! Humanos, ghouls, CCG! Eu estou aqui! E Tóquio será um parque de diversões!
-
-### O prêmio
-
-**Coringa:**
-
-— Pergunta número cinquenta! A última! Valendo o prêmio especial! — Ding. — Senhor Shiina... o senhor está com fome?
-
-O homem na cadeira levantou a cabeça. Pela primeira vez em uma hora, olhou para o Coringa.
-
-**Coringa:**
-
-— Eu estou. Eu fiz uma sopa.
-
-Ele trouxe de trás da cortina uma tigela branca, fumegando, numa bandeja de prata, como garçom de hotel. Pôs na mesa, na frente da cadeira. Soltou o braço direito do homem da fita prateada, com cuidado. Pôs uma colher na mão dele.
-
-O senhor Shiina olhou para a sopa. O vapor subia e se desfazia na luz dos holofotes. Estava com fome; estava amarrado ali desde a manhã de sábado. A mão tremeu. Ele comeu uma colherada.
-
-O Coringa esperou ele engolir.
-
-Depois se abaixou do lado da cadeira, com o rosto pertinho do rosto do homem, e disse uma frase curta, sem microfone, que a câmera não pegou inteira.
-
-A cidade não ouviu a frase. A cidade viu o que ela fez.
-
-Viu o senhor Shiina largar a colher. Viu o rosto dele mudar, de uma vez, como uma casa quando cai a parede da frente. Viu a boca abrir sem som. Viu ele olhar para a tigela, para o Coringa, para a tigela de novo, e tentar levantar com a cadeira presa no corpo, e não conseguir, e ficar ali, curvado em cima de si mesmo, fazendo um barulho que não era choro e não era grito e não era nada que tivesse nome.
-
-E viu o Coringa se levantar, ajeitar a gravata e rir.
-
-Não uma risada de apresentador. Uma risada comprida, alta, sem fôlego, de quem achou a melhor piada da vida. A risada continuou por cima do barulho do homem na cadeira. Continuou quando ele apertou a campainha uma última vez. Continuou quando todas as luzes do mapa ficaram vermelhas ao mesmo tempo.
-
-**Coringa:**
-
-— A família do senhor Shiina, Tóquio! — Ele enxugou uma lágrima de riso. — Mandou lembranças!
-
-A transmissão caiu.
-
-### O Anteiku
-
-Durante alguns segundos, ninguém no café se mexeu.
-
-O neto da senhora Tanabe estava com o rosto enfiado no casaco da avó. Um dos estudantes tinha se levantado e não sabia para onde ir. O casal de velhinhos estava de mãos dadas em cima da mesa, e a mão dele não tremia mais; estava parada, apertando a dela.
-
-Roma, perto do cabideiro, segurava o açucareiro com as duas mãos contra o peito. Olhava para a tela preta com os olhos muito abertos. Quem olhasse rápido diria que era susto.
-
-Ao longe, para o sul e para o leste, outros baques. Um, dois, quatro. Os vidros tremeram de novo. Sirenes começaram a subir de todos os lados da cidade, umas por cima das outras.
-
-Touka foi a primeira a falar. Não alto. Estava de pé atrás do caixa, branca, de braços cruzados com força, e falou para a tela preta como se alguém do outro lado pudesse ouvir.
-
-**Touka:**
-
-— E ainda dizem que nós somos os monstros...
-
-Ninguém no café ouviu o *nós* a não ser quem precisava ouvir. Os clientes estavam olhando para os celulares, onde o noticiário já tinha voltado com imagens de fumaça.
-
-O celular do Hide tocou. Ele atendeu, ouviu cinco segundos e desligou.
-
-**Hide:**
-
-— Chamada geral. Todo mundo da CCG. Até o menino do café. — Ele pegou a mochila. Olhou para o Kaneki por cima do balcão um segundo a mais do que precisava. — Fica aqui. Tá? Fica com eles.
-
-**Kaneki:**
-
-— Hide...
-
-**Hide:**
-
-— Fica com eles.
-
-E saiu, correndo, com a mochila batendo nas costas.
-
-### Seis e meia
-
-O Anteiku fechou mais cedo do que nunca, às seis e vinte. Yoshimura pôs cada cliente na porta com uma palavra e um café para levar, e ninguém pagou.
-
-Às seis e meia, com a placa virada e as luvas desligadas, o holograma do Shockwave saiu da luva do V e ficou de pé no tampo da mesa do canto. Ninguém tinha chamado. Ele veio.
-
-**Shockwave (no holograma):**
-
-— Primeira estimativa dos serviços de emergência: dezenove locais. Centenas de mortos. O número vai subir durante a noite.
-
-**Koma:**
-
-— Por quê? — Koma limpou a boca com as costas da mão. — Os macacos faziam coisa ruim. Mas a gente fazia porque tinha fome. Ou porque era burro. Ou porque tinha medo de outro maior. Ele não tem nada disso.
-
-**Ghost:**
-
-— Não.
-
-Todos olharam para ele.
-
-**Ghost:**
-
-— Vocês comem gente porque o corpo de vocês manda. Ninguém escolheu isso. — Ele falou sem enfeite. — Ele escolheu. Toda vez. Não tem fome nenhuma ali. Tem vontade.
-
-Touka se virou para o holograma.
-
-**Touka:**
-
-— E você? Você também fala de gente como se fosse número.
-
-**Shockwave (no holograma):**
-
-— Sim. — Ele não se ofendeu. Parecia considerar a pergunta justa. — Eu meço. Mas eu meço para entender, para que alguém, depois, viva melhor. Ele não quer entender nada. Ele faz para ver o efeito no rosto de quem assiste. A minha frieza é um método. A dele é uma escolha.
-
-Ninguém disse mais nada. Kaneki já estava tirando o avental.
-
-### O estúdio
-
-Às seis e quarenta, o Batman entrou no estúdio de lantejoula pela porta de carga.
-
-O sinal tinha pulado de lugar cento e doze vezes em uma hora. Ele tinha chegado a cada um dos repetidores com quarenta segundos de atraso, e no último, numa antena em cima de um prédio de escritórios do décimo primeiro, alguém tinha deixado, colado na caixa de metal, um bilhete verde.
-
-*O QUE É QUE SEMPRE CHEGA, MAS NUNCA A TEMPO?*
-
-O estúdio estava vazio. Os manequins na plateia, de chapéu de festa. O confete no chão. O mapa apagado na parede. E, na cadeira, o senhor Shiina, sozinho, curvado em cima de si mesmo, sem responder a nada.
-
-Batman soltou a fita prateada uma volta de cada vez, porque cada vez que tocava no homem o homem tremia. Depois olhou para a tigela de sopa, ainda em cima da mesa, já fria.
-
-Pegou uma amostra com a ponta da luva. O visor do capuz levou quatro segundos.
-
-**JARVIS (no capuz):**
-
-*Caldo de frango. Industrial. Nenhum vestígio humano, senhor.*
-
-Batman não respondeu. Olhou para o homem na cadeira, que ainda acreditava em cada palavra que tinha ouvido. A sopa era mentira. Mas a casa dos Shiina estava vazia desde sexta, e ninguém atendia o telefone da mulher dele, e uma mentira do Coringa nunca vinha sozinha.
-
-**Batman:**
-
-— Senhor Shiina. — Ele se agachou na frente da cadeira. — Olha pra mim.
-
-O homem não olhou.
-
-**Batman:**
-
-— Eu vou encontrar a sua família.
-
-Lá fora, a cidade inteira tinha virado sirene.
-
-<!-- fim do capítulo 43 -->
-
-## Capítulo 44 — A noite inteira
-
-### O telefone
-
-Kaneki ligou para o Price da calçada, com a mochila nas costas e a máscara de um olho só dentro dela.
-
-**Price (no telefone):**
-
-— Fala.
-
-**Kaneki:**
-
-— O terminal do décimo quarto. Eu quero ajudar a tirar gente.
-
-**Price (no telefone):**
-
-— Com que cara?
-
-**Kaneki:**
-
-— Com a de um olho só. Ninguém vai olhar pra máscara hoje. Vão olhar pra quem está embaixo do concreto.
-
-Do outro lado, barulho de motor, rádio, alguém gritando um endereço.
-
-**Price (no telefone):**
-
-— Você não briga com ninguém. Não fala com ninguém de uniforme. Se aparecer investigador, você some. Você carrega e vai embora.
-
-**Kaneki:**
-
-— Carrega e vai embora.
-
-**Touka:**
-
-— *Carrega e vai embora* — repetiu Touka, já do lado dele, amarrando o cabelo, com a máscara de coelho na mão. — Eu vou também. Nem começa.
-
-Kaneki não começou.
-
-### O terminal
-
-O terminal de ônibus do décimo quarto tinha três andares às cinco da tarde. Às sete e meia, tinha um e meio.
-
-A explosão tinha sido no térreo, perto das plataformas. O segundo andar tinha descido em cima do primeiro num canto inteiro, e o resto estava em pé por teimosia. Fumaça cinza saía pelas janelas quebradas e se misturava com a luz vermelha e azul das viaturas. Bombeiros, polícia, ambulância, gente de pijama que tinha vindo dos prédios vizinhos ajudar com as mãos.
-
-Ninguém olhou para dois mascarados que entraram pela lateral, pelo estacionamento. Naquela noite, metade da cidade estava de máscara contra a fumaça.
-
-Kaneki ouviu primeiro. Debaixo de tudo, embaixo do barulho, havia vozes. Fracas. Muitas. Ele foi na direção da mais perto.
-
-Uma laje inclinada. Embaixo dela, um homem de uniforme de motorista, preso da cintura para baixo, consciente.
-
-Kaneki soltou dois tentáculos. Não atacou. Escorou.
-
-A laje subiu quarenta centímetros e parou ali, apoiada em dois braços vermelhos. Touka já estava embaixo, puxando o homem pelos ombros.
-
-**Motorista:**
-
-— Vocês... vocês são...
-
-**Touka:**
-
-— Somos quem tá segurando o teto. Fica quieto e empurra com o pé bom.
-
-O homem empurrou com o pé bom.
-
-### A 141
-
-No outro canto do terminal, três homens de casaco de chuva e boné, que podiam ser voluntários de qualquer bairro, carregavam uma maca improvisada com uma porta de banheiro.
-
-**Soap:**
-
-— Mais um aqui, capitão! Duas crianças embaixo do balcão da bilheteria. Vivas. Chorando. Boa coisa, chorando.
-
-**Price:**
-
-— Gaz, contorna pela esquerda. Não mexe naquela viga.
-
-**Gaz:**
-
-— Por quê?
-
-**Price:**
-
-— Porque ela está segurando aquela outra.
-
-Gaz olhou para a viga. Olhou para a outra. Deu a volta pela esquerda.
-
-Atrás deles, na fumaça, coisas se moviam sem que ninguém visse. Pedaços de concreto que estavam em cima de alguém e de repente não estavam mais. Uma porta de aço emperrada que se abriu sozinha. Um bombeiro que tropeçou e foi segurado por um braço que ele nunca soube de quem era. Na sombra do terminal, a sombra das sombras: soldados de um homem que estava a três quilômetros dali, de pé num telhado, de olhos fechados, ouvindo.
-
-**JARVIS (no fone):**
-
-*Quarenta e uma ambulâncias em rota. Abri a avenida norte inteira. O hospital do décimo quarto está cheio; estou mandando para o décimo terceiro e para o sétimo.*
-
-**Price:**
-
-— E os outros pontos?
-
-**JARVIS (no fone):**
-
-*Dezoito. O senhor Wade está num deles com o senhor Dante. Pediram para eu registrar que estão sendo extremamente sérios.*
-
-**Price:**
-
-— Registra.
-
-### A mulher da plataforma
-
-Às nove e dez, embaixo de uma escada rolante tombada, Kaneki achou uma mulher.
-
-Trinta e poucos anos, casaco de escritório, uma perna presa. Sangrando. Quando ele levantou a escada, ela abriu os olhos, e os olhos dela estavam pretos e vermelhos.
-
-O cheiro chegou depois. Ghoul. Com fome e com dor, as duas coisas que deixam os olhos de um ghoul assim sem que ele queira.
-
-Ela viu a máscara dele e entendeu na hora. Viu também, atrás dele, a uns dez metros, um bombeiro com uma lanterna vindo na direção deles.
-
-**Mulher:**
-
-— Não. — Ela tentou cobrir o rosto com o braço. — Não, por favor. Se ele vir...
-
-O bombeiro chegou. A lanterna bateu no rosto dela. Ele parou.
-
-Kaneki viu acontecer no rosto do homem. Primeiro a pressa, a vontade de tirar alguém dali. Depois os olhos vermelhos. Depois a dúvida, que era pior do que o medo: o homem olhou para a mulher presa, para a escada, para a saída, e por um segundo não soube se devia ajudar ou chamar alguém.
-
-Um segundo. Foi o que durou.
-
-Depois o bombeiro se ajoelhou, enfiou o ombro embaixo da escada, do lado dos tentáculos de Kaneki, e empurrou.
-
-**Bombeiro:**
-
-— A perna está quebrada. Não mexe. — Ele falou para a mulher, não para os olhos dela. — Você está sangrando. É isso que importa agora.
-
-Saíram os três juntos. O bombeiro carregando, Kaneki na frente abrindo caminho. Na porta lateral, o bombeiro parou e olhou para o mascarado de um olho só.
-
-**Bombeiro:**
-
-— Eu não vou pôr no relatório que vi você.
-
-**Kaneki:**
-
-— Obrigado.
-
-**Bombeiro:**
-
-— Não agradece. — Ele ajeitou a mulher no colo. — Eu nem sei se estou fazendo certo.
-
-E foi para a ambulância. Kaneki ficou parado na porta, com o cheiro de fumaça e de sangue de todo mundo misturado, e pensou que naquela noite ninguém na cidade sabia mais o que estava fazendo certo.
-
-### Amon
-
-Às onze, chegou a CCG.
-
-Não para caçar. Tinha chegado um aviso de que havia ghouls entre as vítimas, e a sede mandou quem estava mais perto. Amon e Annette desceram de uma viatura com as maletas na mão e ficaram parados na frente do terminal, olhando.
-
-**Amon:**
-
-— Isso não foi ghoul.
-
-**Annette:**
-
-— Não.
-
-Ele viu, lá no alto, no que sobrava do segundo andar, uma figura de máscara de um olho só segurando uma viga com quatro tentáculos vermelhos, enquanto um bombeiro passava embaixo com uma criança no colo. A figura esperou o bombeiro passar. Depois pousou a viga no chão, sem barulho. E sumiu.
-
-Amon apertou a alça da maleta. Não abriu.
-
-**Annette:**
-
-— Amon.
-
-**Amon:**
-
-— Eu vi.
-
-**Annette:**
-
-— Vai pôr no relatório?
-
-Amon olhou para a fumaça, depois para as próprias mãos na alça.
-
-**Amon:**
-
-— Vou. — Ele soltou a alça. — Do jeito que eu vi.
-
-### Uma e meia
-
-Às uma e meia da madrugada, o Batpod parou no estacionamento do terminal, sem farol. Batman tinha deixado o senhor Shiina na porta de um hospital do décimo segundo, com um bilhete para a CCG preso no casaco. Tinha passado por seis dos dezenove pontos. Este era o sétimo.
-
-Achou o Kaneki sentado no meio-fio do estacionamento, de máscara levantada até a testa, com as mãos cinzas de poeira. Touka estava do lado, com a cabeça encostada no ombro dele, dormindo sentada.
-
-Batman não falou nada. Sentou na ponta do meio-fio, a um metro.
-
-**Kaneki:**
-
-— Quantos?
-
-**Batman:**
-
-— Ainda não sabem.
-
-**Kaneki:**
-
-— Ele estava com a gente na televisão. — Kaneki olhou para as mãos. — E você estava atrás dele. E mesmo assim.
-
-**Batman:**
-
-— E mesmo assim.
-
-Ficaram os três ali um tempo, olhando a fumaça subir contra o céu. Do outro lado do estacionamento, o bombeiro da escada rolante passou carregando mais alguém, e não olhou para eles, e Kaneki achou que aquilo era um jeito de olhar.
-
-<!-- fim do capítulo 44 -->
-
-## Capítulo 45 — O que se aposta
-
-### Segunda, nove da manhã
-
-Na segunda de manhã, o nono andar do prédio abandonado cheirava a concreto molhado e a laranja.
-
-A laranja era a pior parte. Ninguém ali comia laranja. Mas a casca continuava em cima da mesa comprida desde quinta-feira, no lugar onde o homem de terno roxo tinha descascado a fruta numa espiral só, e ninguém tinha coragem de jogar fora.
-
-Ayato estava sentado no parapeito da janela quebrada, de costas para a sala, com um jornal dobrado no joelho. Não lia. Já tinha lido. A manchete ocupava metade da página.
-
-*DEZENOVE ATAQUES. MAIS DE MIL MORTOS CONFIRMADOS. NÚMERO DEVE PASSAR DE DOIS MIL.*
-
-Embaixo, uma foto do terminal do décimo quarto. Embaixo da foto, uma frase menor, que ele leu umas vinte vezes.
-
-*Entre as vítimas identificadas, há humanos e ghouls.*
-
-**Ayato:**
-
-— Três dias.
-
-Ninguém respondeu. Tatara estava de pé perto da mesa. Naki, no chão, encostado na parede, abraçado aos joelhos. Noro, no canto, imóvel como sempre. Eto, num engradado perto da escada, com um livro fechado no colo.
-
-**Ayato:**
-
-— Três dias... Ele falou três dias. — Ayato amassou o jornal na mão. — Ele sozinho já causa mais problemas que toda a Aogiri junta.
-
-**Tatara:**
-
-— Você apostou.
-
-**Ayato:**
-
-— Eu sei que eu apostei!
-
-Ele jogou o jornal no chão. A bola de papel rolou até o pé da mesa e parou ali, do lado da casca de laranja.
-
-**Ayato:**
-
-— Eu achei que era um humano maluco. Um palhaço. — A voz baixou. — Eu desafiei um demônio sem saber que era um.
-
-### Naki
-
-**Naki:**
-
-— Ele ligou pra mim.
-
-Todos olharam.
-
-**Naki:**
-
-— Ontem, às onze da noite. Do número que ele deu na quinta. — Naki olhou para o celular na mão, depois pôs o celular no chão, longe dele, com a tela para baixo. — Ele disse *gostaram do programa?*. E riu. E desligou.
-
-**Tatara:**
-
-— Você atendeu.
-
-**Naki:**
-
-— Eu achei que era o Ayato.
-
-Ninguém falou por um tempo.
-
-**Naki:**
-
-— O Yamori-aniki machucava gente porque gostava. Eu sei. Eu não sou burro. — A voz falhou. — Mas o aniki machucava gente que ele odiava. Esse aí não odeia ninguém. Esse aí não tem nada dentro.
-
-### O acordo
-
-**Tatara:**
-
-— A gente não precisa dele.
-
-Tatara falou para a sala inteira, mas olhando para a Eto.
-
-**Tatara:**
-
-— A Cochlea estava planejada antes de ele aparecer. As rotas, os poços, os horários, o Kanou. Ele não trouxe nada que a gente não tivesse. Ele trouxe a cidade inteira olhando pra nós no pior momento possível.
-
-**Eto:**
-
-— Ele trouxe a cidade inteira olhando *pra ele*. — Ela abriu o livro, sem ler. — Não pra nós. Leia o jornal de novo, Tatara-san. A palavra *Aogiri* aparece uma vez, na página quatro.
-
-**Tatara:**
-
-— E isso é bom?
-
-**Eto:**
-
-— Isso é interessante.
-
-**Tatara:**
-
-— Ele matou ghouls. No terminal. Nas estações. Gente nossa, de bairro, que nunca ouviu falar de nós.
-
-**Eto:**
-
-— Ele matou gente. — Eto virou uma página. — Ele não separa. É a única coisa nele que eu acho honesta.
-
-Tatara não respondeu. Os dedos dele, na beirada da mesa, apertavam a madeira até ela ranger.
-
-**Ayato:**
-
-— E agora? A gente dá o que ele pediu? Um palco? Na noite da Cochlea?
-
-**Eto:**
-
-— Ele ganhou. — Ela fechou o livro. — A gente paga. Isso é o que separa a gente dele, Ayato-kun. A gente ainda paga o que deve.
-
-### A visita
-
-Ele chegou às nove da noite, pela escada, assobiando.
-
-Ninguém tinha ouvido os passos até o assobio. O Coringa apareceu no alto da escada com um saco de papel na mão, de terno roxo limpo, cabelo penteado, como quem vem de um jantar.
-
-**Coringa:**
-
-— Bom dia! Boa noite! Eu nunca sei a hora aqui. — Ele pôs o saco na mesa comprida, do lado da casca. — Trouxe laranja. Pra repor.
-
-Ninguém se mexeu. Ele não pareceu se importar.
-
-**Coringa:**
-
-— Então. — Ele sentou na cabeceira, onde ninguém sentava. — Ganhei?
-
-Ayato abriu a boca. Tatara falou primeiro.
-
-**Tatara:**
-
-— Ganhou.
-
-**Coringa:**
-
-— Que bom que a gente concorda! Eu odeio discutir resultado. — Ele tirou uma laranja do saco e começou a descascar, a casca saindo inteira. — Sábado. A noite do buraco. Vocês descem; eu fico em cima. Preciso de um lugar grande, com muita luz e uma avenida na frente. E preciso que ninguém de vocês entre no meu palco. É uma festa particular.
-
-**Eto:**
-
-— Pra quem é a festa?
-
-O Coringa parou de descascar. Olhou para ela, sentada no engradado, de rosto enfaixado.
-
-**Coringa:**
-
-— Pra um velho amigo.
-
-**Eto:**
-
-— O do batom?
-
-O sorriso dele se abriu aos poucos, como quem é pego numa coisa de que tem orgulho.
-
-**Coringa:**
-
-— Você viu a vitrine.
-
-**Eto:**
-
-— Eu vejo tudo que alguém desenha pra outra pessoa ver. — Ela inclinou a cabeça. — Quem é ele?
-
-**Coringa:**
-
-— Ah. — Ele voltou à laranja. — Ele é um homem que se veste de bicho pra ser mais sincero do que seria sem roupa nenhuma. Você vai gostar dele. Ele não tem graça nenhuma.
-
-**Eto:**
-
-— E de onde ele é?
-
-**Coringa:**
-
-— Do mesmo lugar que eu. — A casca saiu inteira, numa espiral comprida. Ele a pôs em cima da outra, a velha, já seca. — E isso é tudo que eu vou dizer, docinho. Um mágico não conta o truque. E um palhaço não conta quem é o mágico.
-
-Eto inclinou a cabeça e não disse mais nada. Por baixo das faixas, ninguém viu a expressão. Mas Tatara, que conhecia aquela inclinação da cabeça, viu que ela estava sorrindo.
-
-<!-- fim do capítulo 45 -->
-
-## Capítulo 46 — Dois mil
-
-### A caverna, segunda à noite
-
-A caverna embaixo do prédio seis tinha uma parede de telas que o Tony montou em três dias, e na segunda à noite todas as telas mostravam números.
-
-Nomes, quando havia. Idades. Hospital. Situação. Uma coluna estreita na direita, com uma marca que os serviços de emergência tinham começado a usar no domingo à noite e que ninguém sabia se era certo usar: *H* ou *G*.
-
-Dois mil cento e quarenta.
-
-O Batman estava de pé na frente das telas desde as seis. Não tinha tirado a máscara. Ouviu o portão preto abrir lá em cima, ouviu os passos descendo a rampa nova, e não se virou.
-
-**Slayer:**
-
-— Bruce.
-
-**Batman:**
-
-— Dois mil cento e quarenta.
-
-Slayer parou do lado dele. Ficou olhando as mesmas telas.
-
-**Batman:**
-
-— Mil oitocentos e poucos humanos. Duzentos e noventa ghouls, pelo que os hospitais conseguiram identificar. O resto ninguém sabe. — Ele falou sem levantar a voz. — Eu estava a quarenta segundos dele o tempo inteiro. Quarenta segundos.
-
-**Slayer:**
-
-— Eu sei.
-
-**Batman:**
-
-— Ele não estaria aqui se você não tivesse tirado ele da cela.
-
-Não era pergunta. Slayer também não tratou como pergunta.
-
-**Slayer:**
-
-— Não estaria.
-
-### O que cada um disse
-
-**Batman:**
-
-— Eu falei na primeira noite. No seu escritório. Ele não é ferramenta. Ele não obedece coleira. Ele obedece a piada. — Agora ele se virou. — Eu falei de novo no telhado da baía, com o buraco ainda aberto. E você me disse *vai trabalhar, Bruce*.
-
-**Slayer:**
-
-— Disse.
-
-**Batman:**
-
-— E agora?
-
-Slayer não desviou o olhar. Não pediu desculpa. Não ofereceu explicação maior do que a que já tinha dado.
-
-**Slayer:**
-
-— A decisão de tirar ele da cela foi minha. O que veio da fenda, ninguém aqui pôs lá, mas o Coringa estava em cima daquele telhado porque eu pus. Eu assino as duas coisas. Não vou dizer que me arrependo, porque não vou te dar uma frase pra você se sentir melhor e eu também. O que eu vou dizer é que o que eu tenho é seu. A caverna, os carros, o Tony, o JARVIS, o Shockwave lendo cada pedaço do que ele deixar pra trás. E as sombras do Jin-Woo em cima de cada pessoa que eu consigo cobrir.
-
-**Batman:**
-
-— As sombras não cobrem dezenove pontos.
-
-**Slayer:**
-
-— Não. Cobriram o café, a escola da Hinami, três prédios do vigésimo e o hospital onde está o Shiina. E tiraram, junto com a 141 e com quem estava na rua, quatrocentas e poucas pessoas vivas de lugares de onde não iam sair. — Ele não disse aquilo como quem se defende. Disse como quem lê uma tela. — Não é o bastante. Eu não estou dizendo que é.
-
-Batman ficou um tempo calado.
-
-**Batman:**
-
-— Eu não quero um exército atrás de mim. Se eu chegar num lugar e tiver soldado seu, ele foge, e a cidade vê. E a cidade pergunta.
-
-**Slayer:**
-
-— A caçada é sua. Eu disse isso no telhado e digo de novo. A gente não entra na frente.
-
-**Batman:**
-
-— E se eu precisar?
-
-**Slayer:**
-
-— Aí você pede. Pro Price, primeiro.
-
-Batman quase sorriu. Não chegou lá.
-
-**Batman:**
-
-— Foi o que eu disse pro garoto.
-
-**Slayer:**
-
-— Eu sei. Ele me contou.
-
-### O que o Batman não disse
-
-Quando o Slayer subiu, o Batman tirou a máscara pela primeira vez desde sexta. Sentou na cadeira na frente das telas. Bruce Wayne tinha olheiras de três dias e uma ferida no supercílio que nem lembrava de onde era.
-
-**JARVIS:**
-
-*Senhor. Encontrei uma linha nova sobre a família Shiina.*
-
-Bruce levantou a cabeça.
-
-**JARVIS:**
-
-*A esposa tem uma irmã em Chiba. O celular dela foi desligado na sexta, mas um cartão de crédito em nome da irmã foi usado ontem às dez da manhã numa farmácia a duas quadras da casa.*
-
-Bruce não respondeu. Pegou a máscara de novo.
-
-### O café, onze da noite
-
-Quando o Kaneki voltou ao Anteiku, a placa estava virada e só havia uma luz acesa, em cima do balcão. Yoshimura estava lá, secando xícaras que já estavam secas.
-
-**Yoshimura:**
-
-— Café?
-
-**Kaneki:**
-
-— Por favor.
-
-Yoshimura passou o café no coador de pano, com a mesma calma com que fazia de manhã para o primeiro cliente. Pôs a xícara na frente dele e não perguntou nada. Kaneki ficou com as duas mãos em volta da xícara um tempo antes de falar.
-
-**Kaneki:**
-
-— Teve um bombeiro. No terminal. Ele viu os olhos de uma mulher. Ghoul. Ele parou. — Kaneki olhou para o café. — Parou um segundo. Depois ajudou.
-
-**Yoshimura:**
-
-— Um segundo é pouco.
-
-**Kaneki:**
-
-— É muito. Pra quem está embaixo da escada.
-
-Yoshimura inclinou a cabeça, aceitando a correção.
-
-**Kaneki:**
-
-— O homem da televisão é humano. — Ele levantou os olhos. — O Batman também é. Os dois viram coisa horrível. Os dois... eu acho que os dois perderam muita coisa. E um escolheu fazer aquilo. E o outro escolheu passar a noite inteira atrás dele, chegando quarenta segundos atrasado em cada lugar, e ir pro terminal de madrugada mesmo assim.
-
-**Yoshimura:**
-
-— E você? — Ele não falou como professor. Falou como quem quer saber. — O que você vai escolher, Kaneki-kun?
-
-**Kaneki:**
-
-— Eu não sei. — Kaneki girou a xícara no pires. — Eu sei o que eu não quero. Eu não quero ser o tipo de coisa que faz uma pessoa parar um segundo antes de ajudar outra.
-
-Yoshimura pôs o pano no ombro.
-
-**Yoshimura:**
-
-— Então você já sabe bastante. — Ele pegou a outra xícara, a dele, e se serviu também. — O resto se aprende devagar. Atrás de um balcão, por exemplo.
-
-Ficaram os dois bebendo café na luz única do Anteiku. Lá fora, a cidade ainda tinha sirene, mais longe agora, mais espaçada. Como uma respiração que começava a voltar.
-
-<!-- fim do capítulo 46 -->
-
-## Capítulo 47 — SSS
-
-### Terça
-
-Ninguém do vigésimo distrito tinha ido para casa desde domingo.
-
-A sala de reunião tinha virado dormitório: casacos nas cadeiras, copos de café vazios em fila no parapeito, Juuzou dormindo em cima de duas mesas juntas com uma pilha de pastas de travesseiro. Hide chegou às sete com sacolas de pão e não perguntou nada. Ninguém mandou ele embora. Ele estava começando a entender que ser invisível era uma forma de estar presente.
-
-Às nove, Shinohara ligou a televisão da sala.
-
-### A classificação
-
-**Shinohara:**
-
-— A sede decidiu às seis da manhã. — Ele não olhou para a tela. — O homem da transmissão é humano. Pela lei, é caso de polícia. A polícia pediu o caso. A sede não deu.
-
-**Akira:**
-
-— Com que justificativa?
-
-**Shinohara:**
-
-— Colaboração com a Aogiri, declarada por ele mesmo na sexta, na tela da estação. Ataques simultâneos em dezenove pontos. Vítimas humanas e ghouls. — Ele leu da folha. — Classificação provisória de ameaça: SSS. Nenhum de nós se lembra de outro humano classificado pela CCG.
-
-Ninguém falou.
-
-**Juuzou:**
-
-— Ele vai gostar disso. — Tinha acordado. Estava deitado de barriga para cima, olhando o teto. — Ele vai pôr na parede.
-
-### Os números
-
-Akira pôs uma folha no quadro. Duas colunas.
-
-**Akira:**
-
-— Dois mil cento e oitenta e três, até agora. Mil oitocentos e oitenta humanos. Duzentos e noventa e sete ghouls identificados pelo teste de RC nos hospitais. O resto sem identificação ainda. — Ela bateu a caneta na segunda coluna. — Duzentos e noventa e sete ghouls que estavam pegando ônibus, comprando sapato, esperando trem. No meio dos outros.
-
-**Investigador:**
-
-— Melhor pra nós, então. Menos trabalho.
-
-A sala inteira olhou para ele. Ele percebeu tarde.
-
-**Shinohara:**
-
-— Sai.
-
-**Investigador:**
-
-— Senhor, eu só...
-
-**Shinohara:**
-
-— Sai da sala. Volta amanhã.
-
-O investigador saiu. Ninguém olhou ele sair. Hide, no fundo, com a garrafa térmica na mão, percebeu que o Juuzou tinha parado de girar a caneta.
-
-### O que Amon disse
-
-Amon tinha ficado calado a manhã inteira. Annette, do lado dele, também.
-
-**Amon:**
-
-— No terminal do décimo quarto, às onze da noite, eu vi um ghoul de máscara segurando uma viga em cima de um bombeiro que carregava uma criança. — Ele escolhia cada palavra. — O ghoul esperou o bombeiro passar. Depois pôs a viga no chão e foi embora. Não atacou ninguém. Não comeu ninguém. A máscara tinha um olho só.
-
-**Akira:**
-
-— O Olho Único.
-
-**Amon:**
-
-— Está no relatório. Do jeito que eu vi.
-
-**Akira:**
-
-— Você está defendendo um ghoul?
-
-**Amon:**
-
-— Não. Estou dizendo o que eu vi. — Ele fechou as mãos em cima da mesa. — E estou dizendo que a coisa mais monstruosa que eu vi essa semana tinha cara de gente.
-
-O silêncio durou mais do que devia.
-
-**Shinohara:**
-
-— Anota isso também, Amon.
-
-**Amon:**
-
-— Sim, senhor.
-
-**Shinohara:**
-
-— Do jeito que você disse.
-
-Akira olhou para o Shinohara, depois para o Amon. Não disse nada. Mas Hide viu que ela também anotou.
-
-### O bilhete
-
-No fim da reunião, um investigador da sede entrou com um saco plástico de evidência. Dentro, um papel dobrado.
-
-**Investigador da sede:**
-
-— Estava preso no casaco do Shiina quando ele chegou no hospital do décimo segundo. Domingo, quase meia-noite. Ninguém viu quem deixou.
-
-Shinohara leu em voz alta.
-
-**Shinohara:**
-
-— *Shiina. Vendedor de armas. Testemunha. Mantenham vivo.* — Ele virou o papel. Não tinha mais nada. — Letra de forma. Caneta comum.
-
-**Akira:**
-
-— E o Shiina?
-
-**Investigador da sede:**
-
-— Não fala. Não come. Olha pra parede. Os médicos dizem que é choque.
-
-**Juuzou:**
-
-— Ele acha que comeu a família. — Juuzou disse aquilo sem malícia, como quem lê uma placa. — Eu também ia olhar pra parede.
-
-**Akira:**
-
-— E quem deixou o bilhete?
-
-**Juuzou:**
-
-— Alguém do lado de cá.
-
-**Akira:**
-
-— Ou alguém do lado dele que quer que a gente pense isso.
-
-**Shinohara:**
-
-— Ou alguém que não está de lado nenhum.
-
-Annette não levantou os olhos da mesa. Amon percebeu. Desta vez, guardou sem perguntar nem a si mesmo.
-
-<!-- fim do capítulo 47 -->
-
-## Capítulo 48 — A família
-
-### Chiba, terça à tarde
-
-A casa da irmã da senhora Shiina ficava numa rua de casas iguais em Chiba, com bicicleta encostada no muro e roupa no varal.
-
-Bruce Wayne tocou a campainha às três e dez da tarde, de terno cinza e gravata azul, com uma pasta de couro na mão e um crachá de uma seguradora que não existia preso no bolso. Uma mulher de avental abriu a porta só o bastante para olhar.
-
-**Bruce:**
-
-— Boa tarde. Eu procuro a senhora Shiina. É sobre o marido dela.
-
-Lá de dentro, do fundo da casa, uma voz de criança perguntou quem era. Outra voz, de criança também, mandou a primeira calar a boca. As duas vozes estavam vivas, irritadas uma com a outra, perfeitamente comuns.
-
-Bruce ficou parado na porta um segundo inteiro antes de conseguir falar de novo.
-
-### O que aconteceu na sexta
-
-A senhora Shiina tinha olheiras e um celular desligado em cima da mesa da cozinha da irmã, virado para baixo, como uma coisa perigosa.
-
-**Senhora Shiina:**
-
-— Um policial ligou. Na sexta à tarde. Ele sabia o nome das crianças. Sabia a escola. Sabia onde o meu marido trabalha... de verdade. Os dois trabalhos. — Ela apertou as mãos. — Disse que tinha gente atrás do meu marido. Gente perigosa. Que a gente tinha que sair de casa naquela hora, sem avisar ninguém, nem ele. Que era pra desligar o celular e não ligar a televisão até alguém da polícia vir buscar.
-
-**Bruce:**
-
-— A senhora não ligou a televisão.
-
-**Senhora Shiina:**
-
-— Ele disse que se a gente ligasse, eles iam saber onde a gente estava. — Ela olhou para a televisão da sala, desligada, com um pano em cima. — As crianças estão me deixando louca. Faz quatro dias que elas não veem desenho.
-
-Bruce olhou para o pano em cima da televisão. Pensou no domingo. Na cidade inteira olhando. Na única casa de Tóquio onde ninguém tinha visto.
-
-Não tinha sido um favor. O Coringa nunca fazia favor. Ele tinha guardado a família longe da tela pela mesma razão que um mágico guarda a pomba no bolso: para que a mentira do palco funcionasse inteira. Uma família desaparecida, um telefone que não atende. Uma tigela de sopa. O resto, o senhor Shiina fez sozinho, dentro da cabeça, com o que o Coringa deu a ele.
-
-**Senhora Shiina:**
-
-— O senhor é da polícia?
-
-**Bruce:**
-
-— Não. — Ele tirou o crachá da seguradora do bolso e pôs em cima da mesa, virado para baixo também. — Mas o seu marido está no hospital do décimo segundo distrito. Vivo. E ele precisa muito ouvir a voz de vocês.
-
-### O hospital
-
-O senhor Shiina estava no quarto quatrocentos e doze, de frente para a parede.
-
-Batman entrou pela janela às onze e meia da noite, depois da última ronda da enfermagem. O homem não se virou. Batman não chegou perto da cama. Ficou de pé no canto escuro, onde o homem podia ver sem precisar olhar.
-
-**Batman:**
-
-— Senhor Shiina.
-
-Nada.
-
-**Batman:**
-
-— A sopa era de frango. Industrial. Eu testei. A sua mulher está em Chiba, na casa da irmã dela. As crianças estão com ela. As crianças estão bravas porque faz quatro dias que não veem desenho.
-
-O homem na cama não se mexeu. Mas a respiração dele mudou.
-
-Batman tirou do cinto um celular simples, de flip, sem nome, e pôs em cima da mesa de cabeceira. Abriu. Apertou um número.
-
-Chamou três vezes.
-
-**Voz de criança (no telefone):**
-
-— Alô? Pai? É o pai? Mãe, é o pai!
-
-O senhor Shiina se virou na cama tão rápido que o soro balançou no suporte.
-
-Batman foi para a janela. Não ficou para ver. Ouviu só o começo: um homem de meia-idade, que vendia armas para ghouls e informação para a CCG, chorando no telefone, dizendo o nome dos filhos um de cada vez, como quem conta para ter certeza.
-
-### O que o Shiina disse depois
-
-Quando a ligação acabou, o senhor Shiina falou para o canto escuro do quarto, sem saber se ainda tinha alguém lá.
-
-**Shiina:**
-
-— Você que deixou o bilhete.
-
-**Batman:**
-
-— Sim.
-
-**Shiina:**
-
-— Ele me perguntou umas coisas. No sábado. Antes do programa. — A voz estava rouca, de quem não falava havia três dias. — Não as perguntas da televisão. Outras. O que a Aogiri comprou de mim. Quanto. Pra quando.
-
-**Batman:**
-
-— E o senhor contou.
-
-**Shiina:**
-
-— Contei. Ele não precisava saber. Ele já sabia. Ele só queria ver eu contar. — O homem olhou para as próprias mãos. — Explosivo. Corte de metal. Equipamento de descida vertical. Muito. Pra sábado que vem.
-
-**Batman:**
-
-— Conte pra eles também.
-
-**Shiina:**
-
-— Pra quem?
-
-**Batman:**
-
-— Pra CCG. O número que o senhor sempre ligou. Amanhã de manhã.
-
-O senhor Shiina puxou o lençol até o peito, como quem procura onde pôr as mãos.
-
-**Shiina:**
-
-— Eu vendo coisas pra quem mata gente. Você sabe disso.
-
-**Batman:**
-
-— Sei.
-
-**Shiina:**
-
-— E mesmo assim você foi atrás da minha família.
-
-**Batman:**
-
-— A sua família não vende nada.
-
-Quando o homem olhou para o canto de novo, a janela estava aberta e o canto estava vazio. Em cima da mesa de cabeceira, do lado do celular de flip, tinha um desenho de criança, feito de canetinha num guardanapo da casa da tia: um homem de gravata, um sol e três pessoas de mão dada.
-
-<!-- fim do capítulo 48 -->
-
-## Capítulo 49 — O galpão
-
-### A rota
-
-Ezio seguiu o caminhão por três dias.
-
-Não o mesmo caminhão. Kanou trocava de veículo a cada viagem, de placa a cada duas, e nunca fazia o mesmo caminho. Mas um homem que troca tudo para não ser seguido segue, sem perceber, um único padrão: sempre sai antes do amanhecer, porque acha que de madrugada ninguém olha. Ezio olhava.
-
-Na quarta de manhã, ele desceu do telhado de um prédio no vigésimo quarto distrito, entrou no escritório em cima do sebo pela janela, porque achava escada uma perda de tempo, e pôs uma fotografia na mesa.
-
-Um galpão comprido, de telhado curvo, perto de uma linha de trem desativada. Na porta lateral, dois homens de capa vermelha fumando. Na carroceria de um caminhão parado, coberto com uma lona, alguma coisa cilíndrica, da altura de duas pessoas.
-
-**Ezio:**
-
-— Ela está ali. Ou o que fizeram dela.
-
-### Agora
-
-Kaneki estava no escritório porque tinha pedido para estar. Olhou para a foto até as cores começarem a parecer outras.
-
-**Kaneki:**
-
-— A gente vai buscar?
-
-Price, na janela, não respondeu de imediato. Slayer, na cabeceira, também não. Quem respondeu foi o Batman, de pé, com a voz cansada de quem não tinha dormido.
-
-**Batman:**
-
-— Hoje, não.
-
-**Kaneki:**
-
-— Por quê?
-
-**Batman:**
-
-— Porque, se a gente entrar naquele galpão hoje, a Aogiri descobre que alguém sabe onde ela guarda as coisas. Muda tudo. Muda a data, muda o lugar. — Ele não precisou dizer de quem estava falando. — E sábado é a única noite desta cidade em que eu sei onde ele vai estar. — Pausa. — E porque o Kanou não está lá. Só o tanque. Se a gente pegar o tanque e perder o Kanou, ele faz outro.
-
-**Kaneki:**
-
-— E se ela acordar?
-
-**Shockwave (no holograma):**
-
-— Os parâmetros do líquido que colhemos indicam sedação contínua e controlada. Ela não está em condição de acordar sem que alguém decida acordá-la.
-
-**Kaneki:**
-
-— Alguém vai decidir.
-
-**Shockwave (no holograma):**
-
-— Provavelmente.
-
-### A escolha
-
-Kaneki levantou e andou até a janela, do lado do Price. Do outro lado da rua, o Anteiku estava aberto. Koma levava uma bandeja para a mesa da janela. Roma vinha atrás com o açucareiro e quase tropeçou no tapete.
-
-Ninguém disse a ele o que fazer. Ele percebeu isso devagar: que o Slayer não estava mandando, que o Batman tinha dado um motivo e não uma ordem, que o Price estava esperando do lado dele como esperava no pátio, de caneca na mão.
-
-Ele podia ir sozinho. Sabia onde era. Sabia o que havia na porta. Quatro tentáculos, dois de capa vermelha, um tanque.
-
-E depois?
-
-**Kaneki:**
-
-— Eu não sei o que eu faria com ela.
-
-**Price:**
-
-— Ninguém sabe.
-
-**Kaneki:**
-
-— Se eu tirar ela de lá agora, eu estrago o que vocês estão fazendo. Se eu não tirar, alguém decide por ela. — Ele apoiou a testa no vidro. — Não tem certo.
-
-**Price:**
-
-— Não. Tem escolha.
-
-Kaneki ficou ali mais um tempo. O vidro estava frio.
-
-**Kaneki:**
-
-— Eu espero. — Ele se virou para a sala. — Mas quero uma coisa. Se ela sair daquele tanque, por qualquer motivo, eu quero estar lá. Não pra lutar. Pra estar.
-
-Slayer olhou para ele.
-
-**Slayer:**
-
-— Ezio fica de olho no galpão. Se mexerem no tanque, você é o primeiro a saber.
-
-**Ezio:**
-
-— Depois de mim.
-
-**Slayer:**
-
-— Depois do Ezio.
-
-Kaneki assentiu e voltou para a cadeira. Batman, que tinha ficado em silêncio, olhou para ele de um jeito que Kaneki não soube ler. Parecia, de longe, respeito. Parecia, de perto, outra coisa: alguém reconhecendo um peso que conhecia bem.
-
-<!-- fim do capítulo 49 -->
-
-## Capítulo 50 — Alerta
-
-### O informante
-
-Na quarta-feira de manhã, o escritório do vigésimo distrito recebeu uma ligação de um número de hospital.
-
-Shinohara atendeu na sala dele, com a porta fechada. Saiu vinte minutos depois com uma folha na mão e chamou a força-tarefa inteira para a sala de reunião. Hide, que estava levando a bandeja de café para lá, chegou na porta no mesmo instante e entrou junto, porque ninguém mandou ele sair.
-
-**Shinohara:**
-
-— O Shiina falou. — A sala ficou quieta. — Ligou ele mesmo, do quarto do hospital. Disse que a família está viva, em Chiba, que alguém foi buscar. Não disse quem. — Ele pôs a folha no quadro. — E disse o que sempre dizia antes de domingo: o que vende, e pra quem. A Aogiri triplicou as compras nas últimas três semanas. Explosivo. Corte de metal. Equipamento de descida vertical. — Pausa. — Equipamento de descida vertical.
-
-**Akira:**
-
-— Eles vão descer em algum lugar.
-
-**Shinohara:**
-
-— Em algum lugar fundo.
-
-Juuzou, sentado na mesa, parou de girar a caneta.
-
-**Juuzou:**
-
-— Cochlea.
-
-Ninguém riu.
-
-### A rotação
-
-**Shinohara:**
-
-— A sede já foi avisada. A Cochlea vai entrar em alerta reforçado a partir de hoje. Turnos dobrados nos portões, esquadrões de reação na superfície do vigésimo terceiro. — Ele olhou para a lista. — Nós vamos estar lá. Eu, Juuzou, Amon, Koenig. Mado fica na coordenação daqui.
-
-Akira não protestou. Anotou.
-
-**Juuzou:**
-
-— E o palhaço?
-
-**Shinohara:**
-
-— Se a Aogiri desce, ele está em algum lugar em cima. — Shinohara não olhou para ninguém. — A sede vai pôr o dobro de gente na superfície por causa dele.
-
-**Shinohara:**
-
-— E, se a coisa ficar grande, a sede manda o Arima.
-
-O nome fez a sala ficar mais quieta. Hide, servindo café no fundo, viu o investigador Amon e a parceira ruiva trocarem um olhar rápido. Viu a ruiva apertar, sem querer, a alça da bolsa comprida.
-
-Hide pôs uma xícara na frente dela. Ela agradeceu sem olhar para ele. Ele percebeu que as mãos dela estavam frias.
-
-### O que Hide fez com isso
-
-Nada.
-
-Saiu do escritório às seis, como sempre. Passou pelo Anteiku, como sempre. Viu o Kaneki atrás do balcão, como sempre.
-
-Não entrou.
-
-Foi para casa, sentou no chão do quarto, abriu o caderno da faculdade numa página do meio e escreveu, numa letra que ninguém além dele entenderia:
-
-*Sábado. 23º. Alerta. Arima se crescer.*
-
-Ficou olhando para aquilo. Não sabia para quem era. Não sabia por que tinha escrito. Sabia só que o amigo dele chegava de manhã com o cabelo molhado e a cara de quem apanhou feliz, e que tinha gente no telhado do prédio da frente que não era de nenhum lugar que Hide conhecesse, e que todo mundo naquela história estava andando na direção de um sábado.
-
-Fechou o caderno. Guardou debaixo do colchão.
-
-### A ligação da Annette
-
-Às dez da noite, no beco atrás do prédio dela, Annette tocou o ponto atrás da orelha.
-
-**Annette:**
-
-— Pai.
-
-**Slayer (no fone):**
-
-*Fala.*
-
-**Annette:**
-
-— A CCG sabe. O Shiina contou, do hospital. A Cochlea entra em alerta hoje. Eu e o Amon vamos estar na superfície do vigésimo terceiro no sábado. — Ela engoliu. — E o Arima, se crescer.
-
-Do outro lado, um silêncio curto.
-
-**Slayer (no fone):**
-
-*Você faz o seu trabalho. O da CCG. Do lado do Amon. Ninguém nosso vai estar na sua frente.*
-
-**Annette:**
-
-— E se o Arima aparecer?
-
-**Slayer (no fone):**
-
-*Você não chega perto dele. Isso é ordem.*
-
-**Annette:**
-
-— Entendido.
-
-**Annette:**
-
-— Pai. A família do Shiina. Alguém achou eles vivos em Chiba antes de qualquer um de nós.
-
-**Slayer (no fone):**
-
-*Eu sei quem achou.*
-
-**Annette:**
-
-— Ele não dorme?
-
-**Slayer (no fone):**
-
-*Não desde quinta. Vai pra casa, Annette. Dorme você.*
-
-A ligação caiu. Annette ficou um tempo no beco, olhando para cima. Num telhado três prédios adiante, por um segundo, ela achou ter visto uma capa preta contra o céu. Quando olhou de novo, era só uma antena.
-
-<!-- fim do capítulo 50 -->
-
-## Capítulo 51 — A véspera
+## Capítulo 42 — A véspera
 
 ### Sexta à noite
 
 Na sexta, às oito e meia, Yoshimura dispensou a Roma, que saiu dando tchau para todo mundo e para o Hetare, nessa ordem. Irimi esperou os dez segundos de sempre e virou a placa.
 
-Naquela noite vieram poucos. Slayer, Ghost, Dante, Wade. Na soleira, as luvas desligadas, uma de cada vez, sem cerimônia: a armadura verde, a caveira, o casaco vermelho, o uniforme vermelho e preto.
+Naquela noite vieram poucos. Slayer, Price, Ghost, Dante, Wade. Na soleira, as luvas desligadas, uma de cada vez, sem cerimônia: a armadura verde, o boné, a caveira, o casaco vermelho, o uniforme vermelho e preto.
 
-O Batman chegou dez minutos depois, por baixo. A porta dos fundos da despensa dava para o túnel que o Tony tinha ligado à caverna na segunda, e foi por ali que ele subiu, de capa e máscara, sem barulho, e sentou na ponta do balcão, longe da janela. Batman não tinha luva para desligar. Também não tinha dormido.
+O Batman não veio. A parede da despensa ficou fechada a noite inteira. Ele estava num muro do décimo terceiro distrito, atrás de uma casa com todas as luzes acesas, e tinha mandado pelo JARVIS uma linha só: *Hoje não. Guardem café.*
 
 Koma ainda olhava para a armadura do Slayer toda vez. Mas agora olhava enquanto servia, e já não derrubava nada.
 
@@ -238753,61 +237205,49 @@ Slayer esperou todo mundo ter xícara. Depois falou, sem levantar a voz.
 
 **Slayer:**
 
-— Amanhã à noite a Aogiri desce na Cochlea. A CCG sabe. O vigésimo terceiro vai estar cheio de investigador. — Ele olhou para o Batman. — E o Coringa vai estar em cima, em algum lugar com luz, esperando.
+— Amanhã à noite, ou no domingo, a Aogiri desce na Cochlea. Pelo vigésimo terceiro. — Ele não disse como sabia. Metade da sala sabia da sombra no forro do nono andar; a outra metade sabia que era melhor não perguntar. — A CCG também sabe. O vigésimo terceiro vai estar cheio de investigador, e a Annette vai estar no meio deles.
 
-**Batman:**
+**Touka:**
 
-— Esperando por mim.
-
-**Kaneki:**
-
-— Você vai?
-
-**Batman:**
-
-— É pra isso que ele fez tudo. — Batman não tirou os olhos da xícara. — Se eu não for, ele faz outro domingo pra me chamar.
-
-Touka, atrás do balcão, parou de enxugar.
+— E a gente?
 
 **Slayer:**
 
-— Isso não é com vocês. Ninguém aqui é chamado pra amanhã. O Jin-Woo continua neste café, no prédio da Touka, na escola. Se vocês encontrarem aquele homem, não fiquem perto dele. Não falem com ele. Não aceitem nada dele.
+— A gente não desce. Isso não é guerra nossa. Ninguém aqui é chamado pra amanhã. O Jin-Woo continua neste café, no prédio da Touka, na escola. Amanhã, depois de fechar, a casa fica pra nós. Quem quiser vem. A gente vê junto o que a noite trouxer e decide junto o que fizer falta.
+
+**Wade:**
+
+— Tipo uma festa.
+
+**Ghost:**
+
+— Tipo uma vigília.
+
+**Wade:**
+
+— Uma vigília com bolo é uma festa, Simon.
+
+**Ghost:**
+
+— Duas.
+
+**Wade:**
+
+— Eu não falei de café.
+
+**Ghost:**
+
+— Eu sei.
 
 Koma pôs a bandeja no balcão com cuidado de quem segura vidro.
 
 **Koma:**
 
-— Ele ri o tempo todo. — Koma olhou de lado para o Wade, que estava fazendo uma pirâmide de cubos de açúcar. — O Wade também ri o tempo todo.
+— E o morcego? Ele não vem?
 
-**Wade:**
+**Slayer:**
 
-— Eu tenho uma risada muito melhor. Mais aguda. Mais afinada.
-
-Ninguém riu. Wade percebeu, e a pirâmide de açúcar ficou parada no meio.
-
-**Touka:**
-
-— É sério. Qual a diferença?
-
-Quem respondeu foi o Batman. Sem se virar.
-
-**Batman:**
-
-— Ele ri pra aguentar o que fizeram com ele. — Ele indicou o Wade com o queixo, sem olhar. — O Coringa ri pra ver o que ele faz com os outros.
-
-Wade ficou quieto um tempo. Depois tirou o cubo de cima da pirâmide e pôs no café do Batman, sem pedir.
-
-**Wade:**
-
-— Isso foi quase um elogio, Morcego. Vou mandar emoldurar.
-
-**Batman:**
-
-— Não foi elogio.
-
-**Wade:**
-
-— Vou mandar emoldurar mesmo assim.
+— Ele está atrás de um homem que não atende o telefone. — O Slayer olhou para a parede da despensa, fechada. — Quando ele está atrás de alguém, ele não vem pra nada.
 
 ### Ayato
 
@@ -238879,17 +237319,967 @@ Touka ficou parada um tempo. Depois secou as mãos no avental, devagar, uma de c
 
 Ela voltou a lavar as xícaras. Ele pegou o pano e começou a secar. Do outro lado do café, Wade declarou vitória na discussão do coração e Koma declarou vitória na do pulmão, e Yoshimura disse que os dois tinham feito um rim.
 
-Batman, na ponta do balcão, não riu. Estava olhando para a janela, para a rua escura, como se já estivesse em outro distrito.
+Price, na ponta do balcão, no lugar onde o Batman costumava sentar, não riu. Estava olhando para a janela, para a rua escura, como quem conta as horas até amanhã.
 
-<!-- fim do capítulo 51 -->
+<!-- fim do capítulo 42 -->
 
-## Capítulo 52 — Portão Sete
+## Capítulo 43 — Mesa posta
+
+### A casa
+
+Às nove da noite, a casa dos Shiina tinha todas as luzes acesas e um homem sozinho dentro dela.
+
+O Batman olhou pela janela da cozinha, do muro dos fundos. A mesa estava posta para quatro desde a hora do almoço, com o arroz endurecendo nas tigelas. Uma mochila de escola caída perto da porta. Na sala, o senhor Shiina, ainda de avental verde, estava sentado no chão, de costas para o sofá, com o celular na mão, olhando para a tela apagada.
+
+Ligou de novo. Ninguém atendeu.
+
+Não ligou para a polícia. Não podia. O Batman entendia isso melhor do que ninguém naquele bairro: um homem que vive de dois segredos não pode pedir socorro a nenhum dos dois lados.
+
+**JARVIS** (no capuz):
+
+*O senhor quer que eu localize o táxi?*
+
+**Batman:**
+
+— Quero.
+
+**JARVIS** (no capuz):
+
+*A corrida foi paga em dinheiro. O táxi deixou a família numa estação de trem do décimo sexto distrito. Depois disso, não há câmera que eu alcance sem acessar sistemas que deixariam registro. O senhor Stark me pediu para não fazer isso em sistemas japoneses sem a autorização do senhor Slayer.*
+
+**Batman:**
+
+— Pede a autorização.
+
+**JARVIS** (no capuz):
+
+*Já pedi, senhor. Ele saiu do café às nove e foi direto para uma reunião com a equipe da Terra Oca. Volta de madrugada.*
+
+O Batman ficou no muro até as duas da manhã. O senhor Shiina dormiu sentado no chão, com o celular no peito. Às duas e dez, o Batman desceu e foi seguir o único fio que tinha: o motorista Hayama, que segundo o Ezio sairia de novo antes das quatro, na segunda viagem refrigerada da semana.
+
+Foi a escolha certa com o que ele sabia. Ele pensaria nisso muitas vezes depois.
+
+### O nono andar
+
+Na mesma sexta, às onze da noite, no nono andar, a mesa comprida estava cheia pela primeira vez desde o Jason.
+
+Tatara na cabeceira, com a planta aberta e a outra pasta, a de elástico, fechada embaixo da mão. Noro atrás. Naki de terno branco novo, ainda com o vinco da loja. Gente de capa nas cadeiras e no chão, dezenas, alguns que a sombra no forro nunca tinha visto. E o Ayato na janela, de costas, como sempre.
+
+**Tatara:**
+
+— Amanhã. — Ele não precisou levantar a voz. — Quem desce, desce. Quem fica em cima, segura a superfície até a gente subir. Ninguém fala com ninguém. Ninguém para pra comer.
+
+Naki estava sentado do lado da janela. Quando o Ayato se mexeu para cruzar os braços, o ar da janela trouxe para o Naki um cheiro que não era de nenhum ghoul daquela sala. Casca de fruta. Doce e amargo ao mesmo tempo, preso na gola da jaqueta.
+
+Naki parou de respirar um segundo.
+
+Ele conhecia aquele cheiro de três noites antes, de outro prédio, de outra mesa, de uma espiral de casca comprida num prato que ninguém tinha tido coragem de tocar. Abriu a boca. Ayato virou a cabeça só um pouco e olhou para ele, e no olhar não havia ameaça nenhuma, só um pedido que o Ayato nunca ia dizer em voz alta.
+
+Naki fechou a boca. Olhou para os próprios sapatos brancos. Ficou quieto.
+
+Tatara não olhou para nenhum dos dois. Já sabia de tudo que havia para saber sobre aquela quarta-feira; tinha estado lá. Bateu o dedo na planta, no ponto do poço da ala leste.
+
+**Tatara:**
+
+— Ayato. Você desce comigo.
+
+**Ayato:**
+
+— Eu sei onde eu ando amanhã.
+
+No caixote do canto, perto da janela, com um livro aberto no colo e os dedos manchados de tinta, a Eto não estava lendo. Estava olhando para as costas do Ayato com a atenção de quem acha, no meio de um capítulo que já conhecia, uma frase que não lembrava de ter escrito.
+
+No forro do teto, a sombra do Jin-Woo ouviu tudo: o *amanhã*, a superfície, os nomes. Não ouviu cheiro nenhum, porque sombra não tem nariz, e não viu nada no silêncio do Naki, porque um silêncio não é uma palavra.
+
+### Sábado, oito horas
+
+No vigésimo distrito, às oito em ponto, o Yoshimura virou a placa do Anteiku. Era sábado. O Koma reclamou do jeito de dobrar guardanapo, a Roma chegou às oito e dois pedindo desculpa, o Hetare chamou todo mundo de frouxo e o Kaneki moeu o café em círculos, devagar, pensando no guardanapo dobrado do Hide.
+
+**Yoshimura:**
+
+— Hoje fechamos às oito e meia. — Ele disse isso para a equipe, sem tirar os olhos do bule. — O Slayer pediu a casa para depois.
+
+**Touka:**
+
+— Pra quê?
+
+**Yoshimura:**
+
+— Para ver juntos o que a noite vai trazer. — Ele pôs a primeira xícara do dia no balcão. — Só isso.
+
+Na televisão pequena presa na parede, em cima da porta da cozinha, que o Yoshimura só ligava em dia de jogo, alguém tinha esquecido o noticiário ligado sem som. Falava do tempo. Sábado de céu limpo. Noite fria.
+
+### Oito e quarenta
+
+Do outro lado da cidade, às sete e cinquenta e dois da manhã, a câmera de trânsito da avenida da Ferragens Shiina tinha parado de gravar.
+
+Voltou às sete e cinquenta e cinco.
+
+Quando o JARVIS percebeu o buraco de três minutos na gravação, às oito e vinte, o carro do senhor Shiina estava estacionado na frente da loja, com a porta do motorista aberta, a chave no contato e um saco de pão no banco do passageiro. A porta de aço da loja estava levantada até a metade. Lá dentro, as luzes estavam acesas e não tinha ninguém.
+
+O Batman chegou às oito e quarenta. Vinha de uma madrugada inteira atrás do Hayama: um caminhão que tinha trocado de placa duas vezes e entregado, às cinco e dez, uma caixa refrigerada no galpão de Ota que o Ezio tinha fotografado na quarta. Ele tinha visto a porta lateral abrir, a caixa entrar e a porta fechar. Não tinha entrado. Era o combinado.
+
+Ficou parado na calçada vazia, de capa, sem se esconder, olhando o carro. Ninguém na rua para ver. Era sábado cedo, e o décimo terceiro distrito dormia.
+
+Não havia recado. Não havia sangue, nem vidro quebrado, nem sinal de luta. Havia um saco de pão e uma porta de carro aberta, e um homem que não estava mais em lugar nenhum.
+
+**JARVIS** (no capuz):
+
+*O senhor Slayer autorizou o acesso às câmeras da cidade, senhor. Às cinco da manhã. Desde então eu estou procurando a família. O táxi, a estação do décimo sexto, as plataformas. Ainda nada.*
+
+**Batman:**
+
+— E agora ele.
+
+**JARVIS** (no capuz):
+
+*Sim, senhor. Por onde começo?*
+
+O Batman olhou para o saco de pão no banco do carona. Pão de forma, do tipo que criança gosta.
+
+**Batman:**
+
+— Começa por ele. Depois pela família. Depois pela Aogiri.
+
+<!-- fim do capítulo 43 -->
+
+## Capítulo 44 — Reunião da casa
+
+> **Aviso:** Os próximos capítulos acompanham uma transmissão de crueldade psicológica contra um refém e ataques contra a cidade, sem descrição de violência física.
+
+### Oito e vinte
+
+No sábado, às oito e vinte da noite, o Anteiku ainda tinha três mesas ocupadas.
+
+A senhora Tanabe na mesa da janela, com o neto, que tinha pedido para ficar até o fim do bolo e estava fazendo o bolo durar. Dois estudantes no balcão, com os cadernos abertos e o café frio. E o Hide, que tinha passado para pegar um café para levar e ficado vinte minutos sentado com o copo na mão, olhando a televisão pequena em cima da porta da cozinha.
+
+O noticiário estava com som baixo. Imagens aéreas do vigésimo terceiro distrito: duas estações de metrô fechadas, viaturas brancas da CCG em fila na avenida principal, uma faixa embaixo da tela dizendo *operação de segurança, sem detalhes oficiais*.
+
+**Hide:**
+
+— Fim de semana de plantão. — Ele disse para o copo. — Eu falei.
+
+**Kaneki:**
+
+— Falou.
+
+O celular do Hide vibrou. Ele leu, levantou, pôs a mochila nas costas.
+
+**Hide:**
+
+— Chamada geral da sede. Todo mundo que tem crachá, até o menino do café. — Ele olhou para o Kaneki por cima do balcão um segundo a mais do que precisava. — Fica aqui. Tá? Fica com eles.
+
+**Kaneki:**
+
+— Hide...
+
+**Hide:**
+
+— Fica com eles.
+
+E saiu, com o copo na mão e a mochila batendo nas costas.
+
+Às oito e meia, a senhora Tanabe pagou, deu um tapinha na mão do Yoshimura e levou o neto, que se despediu do Kaneki com a boca cheia de bolo. Os estudantes saíram logo depois. Roma foi a última. Deu tchau para todo mundo e para o Hetare, nessa ordem, parou na calçada para olhar a rua, de um lado e do outro, como quem decora um caminho, e foi embora. Da calçada, ela viu só o que havia para ver: um café fechando, uma rua vazia, um gato em cima de um muro.
+
+Irimi esperou os dez segundos de sempre e virou a placa.
+
+### A casa
+
+Vieram depois das oito e quarenta, em dois e três, pela porta da frente e pela de trás.
+
+Slayer, Price, Ghost, Dante, V, Arthur, Wade. O Jin-Woo, que entrou sem que ninguém ouvisse a porta. Na soleira, uma a uma, as luvas desligadas: a armadura verde, o boné, a caveira, o casaco vermelho, a bengala de prata, o uniforme vermelho e preto. O rapaz loiro de olhos claros continuou loiro de olhos claros; o Arthur nunca precisou de luva para parecer com ninguém.
+
+Koma juntou duas mesas. Irimi trouxe xícaras. Touka ficou atrás do balcão, de braços cruzados, porque atrás do balcão era o lugar dela. Kaneki ficou do lado.
+
+Yoshimura deixou a televisão ligada.
+
+**Slayer:**
+
+— A Annette está no Portão Sete com o Amon. — Ele falou sentado, com o capacete na mesa. — A Aogiri está reunida numa fábrica fechada perto do poço da ala leste desde as sete. Dezenas. O Tatara, o Noro, o Ayato. A sombra está com eles. Eles descem às dez.
+
+Touka não descruzou os braços. Kaneki viu os dedos dela apertarem a manga.
+
+**Price:**
+
+— Ninguém nosso desce. Isso continua valendo.
+
+**Wade:**
+
+— E se alguém nosso estiver por acaso perto de um buraco, passeando...
+
+**Ghost:**
+
+— Não.
+
+**Wade:**
+
+— Eu nem terminei.
+
+**Ghost:**
+
+— Não precisava.
+
+### O café do morcego
+
+Às oito e cinquenta, a parede da despensa abriu.
+
+O Batman subiu do túnel de capa e máscara, sem barulho, com a poeira de um dia inteiro nos ombros. Não sentou à mesa grande. Foi até a ponta do balcão, longe da janela, e ficou de pé.
+
+**Batman:**
+
+— Senhor Yoshimura. Um café, por favor.
+
+Yoshimura já estava com o bule na mão.
+
+**Yoshimura:**
+
+— Forte?
+
+**Batman:**
+
+— O que o senhor tiver.
+
+Yoshimura passou o café no coador de pano, devagar, como fazia para o primeiro cliente da manhã. Pôs a xícara na frente dele. O Batman ficou com as duas mãos em volta dela, sem beber, olhando para a televisão.
+
+**Kaneki:**
+
+— O senhor Shiina?
+
+**Batman:**
+
+— Saiu de casa às sete e meia para abrir a loja. Parou o carro na porta. Não entrou. — Ele falou baixo, só para o balcão. — Três minutos de câmera apagada. Nenhum pedido de resgate. Nenhum recado. A família continua sem aparecer. O dia inteiro.
+
+**Kaneki:**
+
+— A Aogiri?
+
+**Batman:**
+
+— A Aogiri passou o dia carregando corda. Se tivesse levado um homem, a sombra tinha visto.
+
+Ele bebeu o primeiro gole. Na televisão, o repórter do vigésimo terceiro falava de ligações de ameaça de bomba num shopping e num hospital, e de uma estação fechada por precaução.
+
+### Nove horas
+
+Às nove em ponto, a imagem do noticiário mudou.
+
+Não houve vinheta. Não houve apresentador dizendo *interrompemos a programação*. O repórter do vigésimo terceiro estava no meio de uma frase, e no quadro seguinte não estava mais.
+
+No lugar dele, um estúdio de televisão antigo, desses de programa de auditório de trinta anos atrás, com cortina de lantejoula vermelha e piso quadriculado. Na plateia, três fileiras de cadeiras, e em cada cadeira um manequim de vitrine de roupa social, com um chapéu de festa na cabeça. No meio do palco, uma mesa de apresentador com uma campainha em cima. Atrás da mesa, de costas para a câmera, um homem de terno roxo, com um maço de cartões na mão.
+
+O homem bateu na campainha. *Ding.*
+
+**Apresentador (na TV):**
+
+— Pergunta número um, valendo um ponto: qual é a capital do Japão?
+
+Os manequins não responderam.
+
+O homem esperou. Pôs a mão na orelha, inclinado para a plateia, como quem não ouviu direito. Esperou mais. Bateu o pé no piso quadriculado, no ritmo de uma música que ninguém estava tocando.
+
+**Wade:**
+
+— É *Tóquio*, gente. Até eu sei.
+
+Ninguém riu. Na mesa, o Arthur tinha parado com a xícara a meio caminho da boca.
+
+**Apresentador (na TV):**
+
+— Ninguém? Ninguém? — Ele suspirou para os manequins. — Plateia difícil. Eu *adoro* plateia difícil.
+
+Então ele se virou para a câmera.
+
+Pele branca como cal. Cabelo verde, penteado para trás. Um sorriso vermelho largo demais para o rosto.
+
+**Coringa (na TV):**
+
+— Boa noite, Tóquio!
+
+### Quem é
+
+No balcão, a xícara do Batman não fez barulho nenhum. Ele simplesmente parou de levantá-la. Ficou com ela no ar, a um palmo do pires, e não se mexeu mais.
+
+O Arthur pôs a dele na mesa. A voz saiu tão baixa que só a mesa ouviu.
+
+**Arthur:**
+
+— Eu passei por ele. Na ala de baixo da Infinity. Duas vezes, quando eu desci com a ronda da guarda. Ele estava cantando. — Ele engoliu. — Ele me deu bom-dia pelo vidro.
+
+**Slayer:**
+
+— JARVIS, verifica se o Coringa ainda está preso.
+
+O JARVIS levou mais tempo para responder do que levava para qualquer coisa.
+
+**JARVIS (no fone):**
+
+*Senhor... a cela está vazia.*
+
+Ninguém na mesa disse nada. O JARVIS continuou, mais baixo, como quem lê uma coisa que não entende.
+
+*Há um segundo, todos os sensores davam a cela ocupada. Temperatura, massa, batimento. Agora não dão. Não houve abertura de porta, senhor. Não houve nada.*
+
+**Slayer:**
+
+— Desde quando?
+
+**JARVIS (no fone):**
+
+*Eu não sei, senhor. É a primeira vez que eu digo isso ao senhor.*
+
+Kaneki olhou do Slayer para a televisão e da televisão para o Batman, que ainda não tinha baixado a xícara.
+
+**Kaneki:**
+
+— Quem é ele?
+
+O Batman não respondeu. Quem respondeu foi o Ghost, sentado com as costas na parede, sem tirar os olhos da tela.
+
+**Ghost:**
+
+— A pior pessoa que eu já conheci. — Pausa. — E eu conheci muita gente ruim.
+
+O Batman pôs a xícara no pires. Agora, sim, fez barulho.
+
+**Batman:**
+
+— Ele se chama Coringa. — Ele falou para o Kaneki, não para a sala. — É humano. Não tem poder nenhum. Não precisa.
+
+### O convidado
+
+**Coringa (na TV):**
+
+— Pra quem chegou agora: este é o primeiro programa de perguntas de Tóquio em que o prêmio é a cidade! — Ele abriu os braços para a plateia de manequins. — E todo programa de perguntas precisa de um convidado.
+
+A câmera abriu.
+
+Do lado da mesa, numa cadeira de escritório, amarrado com fita prateada, estava o senhor Shiina. Com um chapéu de festa também. Acordado. Ainda de avental verde. Olhando para a câmera como quem olha para uma coisa que não consegue entender.
+
+O Batman fechou os olhos por um segundo. Só um.
+
+**Coringa (na TV):**
+
+— As regras são simples! Eu faço perguntas pro nosso convidado. Cinquenta perguntas. Se ele acertar, ganha um ponto. Se ele errar... — Ele fez uma careta exagerada de pena. — Bom. Aí a cidade perde um.
+
+Ele bateu as bordas dos cartões na madeira para alinhar, como um apresentador de verdade.
+
+**Coringa (na TV):**
+
+— Pergunta número dois! Senhor Shiina, valendo um ponto: qual é a cor preferida do senhor?
+
+<!-- fim do capítulo 44 -->
+
+## Capítulo 45 — Cinquenta perguntas
+
+### O mapa
+
+O senhor Shiina não respondeu a pergunta número dois.
+
+**Coringa (na TV):**
+
+— Ah, não. Que pena. — Ele virou um cartão. — Zero a um, pra casa.
+
+Bateu na campainha. Na parede atrás dele, uma tela acendeu: um mapa de Tóquio, cinza, com os distritos numerados. Num ponto do mapa, longe do centro, uma luzinha vermelha começou a piscar.
+
+**Coringa (na TV):**
+
+— O que é aquilo? Surpresa! — Ele piscou para a câmera. — Vocês vão descobrir no fim do programa.
+
+No Anteiku, o mostrador da luva do V acendeu embaixo da mesa. O JARVIS já falava baixo, para todos.
+
+**JARVIS (no fone):**
+
+*O mapa é real. O ponto corresponde a um terminal de ônibus no décimo quarto distrito.*
+
+**Slayer:**
+
+— Tem gente lá?
+
+**JARVIS (no fone):**
+
+*Sábado à noite, senhor. Muita. E o sinal da transmissão muda de lugar a cada quarenta segundos.*
+
+O Batman já estava de pé.
+
+**Batman:**
+
+— Me dá o sinal.
+
+**JARVIS (no fone):**
+
+*Repetidor no décimo primeiro. Agora no segundo. Agora num servidor fora do país.*
+
+O Batman não foi embora. Ainda não. Ficou de pé na ponta do balcão, com uma mão na xícara e a outra no cinto, olhando para o mapa na tela como quem lê um mapa de verdade.
+
+**Coringa (na TV):**
+
+— Pergunta número três! Senhor Shiina, quantos filhos o senhor tem?
+
+**Shiina (na TV):**
+
+— ...Dois.
+
+**Coringa (na TV):**
+
+— *Correto!* — Ding. Confete caiu do teto do estúdio. — Um ponto! E qual dos dois o senhor ama mais?
+
+O homem na cadeira não respondeu. Fechou os olhos.
+
+**Coringa (na TV):**
+
+— Ninguém nunca responde essa. — Ding. Outra luz vermelha no mapa. — Um a dois.
+
+### A sede
+
+No décimo andar da sede da CCG, a sala de operações tinha doze telas na parede. Às nove da noite, onze mostravam o vigésimo terceiro e uma mostrava o noticiário. Às nove e um, as doze mostravam o mesmo estúdio de lantejoula.
+
+Marude estava de pé no meio da sala, com o telefone numa orelha e um rádio na outra. O rádio falava da Cochlea; o telefone falava de um estúdio que não existia em nenhum canal.
+
+**Marude:**
+
+— Rastreamento!
+
+**Técnico:**
+
+— O sinal está pulando, senhor. Passa por um repetidor no décimo primeiro, depois no segundo, depois num servidor fora do país, depois volta. Muda a cada quarenta segundos.
+
+**Marude:**
+
+— Então rastreia em trinta e nove!
+
+**Técnico:**
+
+— Senhor, quem montou isso não é ghoul. Ghoul não faz isso. Isso é... — Ele procurou a palavra. — Isso é bonito.
+
+Na ponta da sala, encostado na parede, de casaco claro e óculos, Arima Kishou olhava para as telas sem expressão nenhuma. Estava ali porque a sede o queria perto do vigésimo terceiro, e o vigésimo terceiro ainda não tinha precisado dele. Não tinha dito nada desde que chegou.
+
+Na tela, o Coringa bateu a campainha de novo. Mais uma luz no mapa.
+
+**Arima:**
+
+— O que está acontecendo?
+
+Ele não perguntou a ninguém em especial. Marude parou de gritar com o telefone, por um segundo, e olhou para ele. Era a primeira vez em anos que alguém naquela sala ouvia o Arima fazer uma pergunta de verdade.
+
+**Marude:**
+
+— Um humano. — Marude soltou o rádio na mesa. — Um humano está fazendo isso, na noite em que a Aogiri vai descer na Cochlea. E a gente não tem nem um formulário pra ele.
+
+### Nove e catorze
+
+Às nove e catorze, quando o mapa da parede do estúdio tinha nove luzes vermelhas, o Anteiku inteiro ouviu um som que não vinha da televisão.
+
+Um baque surdo, longe, para o sul. Os vidros da janela tremeram de leve.
+
+Na mesa grande, o Slayer já estava de pé, sem nenhuma urgência que alguém de fora pudesse ver. Encostou dois dedos na orelha.
+
+**Slayer:**
+
+— JARVIS. Prioridade de resgate. Todos os pontos do mapa, os acesos e os que acenderem. Ambulância, bombeiro, rota livre. A 141 sai à paisana, sem armadura, sem arma à vista. Jin-Woo, as sombras em cada ponto que o JARVIS confirmar. Ninguém nosso aparece como nosso.
+
+**JARVIS (no fone):**
+
+*Entendido, senhor. Abrindo os semáforos para os bombeiros do décimo quarto. É o terminal.*
+
+**Price:**
+
+— Soap e Gaz já estão no carro.
+
+O Jin-Woo não respondeu. Fechou os olhos onde estava sentado, e no chão do café, embaixo da mesa, a sombra dele ficou mais funda e depois ficou rasa de novo, como água quando alguém tira a mão.
+
+Na televisão, o Coringa pôs a mão na orelha, como se tivesse ouvido o baque também.
+
+**Coringa (na TV):**
+
+— Ih. Acho que uma das surpresas escapou antes da hora. — Ele riu. — Crianças.
+
+### Quarenta e uma
+
+As perguntas continuaram. O senhor Shiina acertou a do nome da mulher, errou a do aniversário do filho mais novo, não respondeu a de quanto custava um parafuso de três polegadas. A cada erro, uma luz no mapa. A cada acerto, confete.
+
+Às nove e vinte e oito, o placar no canto da tela dizia sete acertos e trinta e quatro erros.
+
+**JARVIS (no fone):**
+
+*Senhor, a maior parte das luzes não corresponde a nada. Ruas vazias, um parque, um estacionamento fechado. São marcações do programa. Ele acende para a cidade olhar.* — Pausa. — *Mas algumas correspondem. Estou contando os chamados dos bombeiros. Até agora, nove locais de verdade.*
+
+**Slayer:**
+
+— Quais?
+
+**JARVIS (no fone):**
+
+*O terminal. Duas estações. E prédios residenciais, senhor. Os alarmes de incêndio de seis prédios residenciais no décimo, no décimo primeiro e no décimo quarto dispararam nos últimos dez minutos.*
+
+A Touka descruzou os braços.
+
+**Coringa (na TV):**
+
+— Pergunta número quarenta e um! — Ele virou o cartão para a câmera, como se a cidade pudesse ler. — Senhor Shiina, valendo a casa de muita gente: o senhor lembra o endereço de onde mora?
+
+O homem na cadeira levantou a cabeça. Abriu a boca. Não saiu nada.
+
+**Coringa (na TV):**
+
+— Também não lembra? — Ding. — Tudo bem. Muita gente vai esquecer o dela hoje.
+
+O mapa inteiro piscou. Dez luzes ficaram fixas ao mesmo tempo, espalhadas por quatro distritos.
+
+**JARVIS (no fone):**
+
+*Dez prédios residenciais, senhor. Todos com fogo no térreo e nas escadas. Moradores dentro.*
+
+### O símbolo
+
+A câmera do estúdio cortou para fora.
+
+Era uma imagem de helicóptero, ou de drone, tremida, da noite de Tóquio. No meio dela, um prédio de apartamentos de doze andares no décimo distrito, com o térreo em chamas. Na fachada lateral, a que dava para a avenida, alguém tinha pintado alguma coisa durante a tarde, alguma coisa que ninguém tinha notado porque era só uma mancha escura numa parede.
+
+O fogo subiu por ela.
+
+Em dez segundos, a mancha virou uma forma. Duas asas abertas, pontudas, grandes demais para o corpo. Uma cabeça com duas orelhas. Um morcego de fogo do tamanho de seis andares, aceso na lateral de um prédio cheio de gente, contra o céu limpo de sábado.
+
+**Coringa (na TV):**
+
+— Isso é pra um velho amigo. — A voz dele veio por cima da imagem, carinhosa. — Ele sabe quem é. Ele sempre chega atrasado nas festas que eu dou pra ele.
+
+No Anteiku, ninguém olhou para o Batman. Todo mundo sentiu onde ele estava.
+
+### A conta
+
+O Batman pôs a mão no cinto, tirou uma nota dobrada e deixou embaixo do pires.
+
+**Yoshimura:**
+
+— Não precisa.
+
+**Batman:**
+
+— Precisa.
+
+Ele não disse mais nada. Foi para a despensa sem correr, e a parede fechou atrás dele, e só então a Touka percebeu que tinha prendido a respiração.
+
+**Slayer:**
+
+— JARVIS. Os dez prédios na frente de tudo. Escadas, janelas, telhados. Jin-Woo, uma sombra em cada escada. Dante, Wade, o do décimo. Price, a 141 divide os outros. Bombeiro e morador na frente; nós atrás, sem nome.
+
+**Dante:**
+
+— Saindo.
+
+**Wade:**
+
+— Prédio em chamas, morcego de fogo, palhaço na TV. — Ele pôs a máscara. — Eu juro que tenho um sonho assim toda terça.
+
+Ninguém respondeu. Ele saiu atrás do Dante, sem mais nenhuma piada.
+
+O V ficou sentado, com o livro fechado no colo, olhando para a televisão. O Arthur ficou do lado dele. O Koma segurava a bandeja contra o peito. Na tela, o drone ainda filmava o morcego de fogo, e embaixo dele, pequenas, as primeiras luzes vermelhas e azuis dos bombeiros chegando à esquina.
+
+Uma família de quatro estava na calçada da frente, de pijama, olhando para cima. A mulher segurava uma chave de casa na mão, apertada, como quem ainda não tinha entendido que não ia mais usar.
+
+<!-- fim do capítulo 45 -->
+
+## Capítulo 46 — O que se aposta
+
+### A fábrica
+
+Às nove da noite, no segundo andar de uma fábrica de papel fechada, a duzentos metros do poço da ala leste, a Aogiri esperava.
+
+Eram mais de sessenta. Sentados no chão de concreto, encostados nas máquinas paradas, com as cordas e as polias em sacos de lona aos pés. Ninguém falava. Tatara tinha proibido rádio e celular a partir das oito e meia, e quase todos tinham obedecido. Quase.
+
+Um dos de capa, no fundo, estava com o celular escondido na manga, assistindo ao noticiário do vigésimo terceiro para ver se a CCG tinha mudado alguma coisa na avenida. Às nove em ponto, ele disse um palavrão baixo, e o de capa do lado olhou, e o do lado do lado, e em trinta segundos metade do andar estava olhando para três telas pequenas, juntas, de cabeça baixa.
+
+Ayato estava na janela. Ouviu a campainha de programa de auditório sair de três celulares ao mesmo tempo e se virou.
+
+Viu o estúdio. Viu os manequins. Viu o homem de terno roxo de costas, com os cartões na mão.
+
+Viu o homem se virar.
+
+**Ayato:**
+
+— Mas que porra é essa?!
+
+Tatara levantou a cabeça da planta. Naki, sentado num caixote do lado da escada, ficou branco de uma vez, como papel.
+
+### Quarta-feira
+
+Ninguém tinha visto ele subir.
+
+Na quarta-feira à noite, três dias antes, a Aogiri tinha se reunido onde o Jason fazia as reuniões dele antes do nono andar existir: o andar de cima de uma fábrica de conservas fechada no décimo primeiro distrito, com uma mesa comprida de ferro e uma cadeira de espaldar alto na cabeceira que ninguém usava desde que o Jason tinha morrido. Tatara na outra ponta. Noro atrás. Naki numa cadeira do meio, de terno branco novo, que ainda tinha o vinco da loja. Ayato na janela. Eto num caixote no canto, com um livro aberto no colo, e quem não olhasse direito diria que ela não estava.
+
+E, na cadeira do Jason, um homem.
+
+Terno roxo que não servia direito. Pele branca como cal. Cabelo verde. Um sorriso vermelho largo demais para o rosto. Descascava uma laranja com a calma de quem está em casa, e a casca saía numa tira só, comprida, enrolada no prato.
+
+Naki foi o primeiro a sentir o cheiro. Levantou tão rápido que a cadeira caiu.
+
+**Naki:**
+
+— Ele é *humano*!
+
+**Coringa:**
+
+— Culpado. — Ele não levantou os olhos da laranja. — Desde que nasci. Os médicos tentaram de tudo.
+
+Ayato já estava de olhos pretos e vermelhos. Só Tatara continuou sentado.
+
+**Tatara:**
+
+— Como você entrou?
+
+**Coringa:**
+
+— Pela porta. Vocês deixam ela aberta. Acham que ninguém é burro o bastante pra entrar aqui. — Ele separou um gomo e ofereceu ao Naki, por cima da mesa. — Laranja?
+
+Naki recuou dois passos.
+
+### O desafio
+
+**Ayato:**
+
+— Dá um motivo pra eu não arrancar a sua cabeça agora.
+
+**Coringa:**
+
+— Só um? — Ele comeu o gomo. — Vocês comem gente e se acham monstros. É adorável. Vocês têm *fome*, garoto. Fome é a coisa mais honesta do mundo. Eu não como ninguém. E ninguém nessa cidade sabe o que eu sou.
+
+**Ayato:**
+
+— Você é comida que fala demais. — Ayato desceu da janela. — Um humano. Sozinho. O que um humano faz contra ghoul? Corre? Chama a CCG?
+
+**Coringa:**
+
+— Viu? É isso. — Ele apontou o dedo para o Ayato como quem acerta a resposta de um programa de auditório. — Pra vocês, humano é presa ou é caçador de jaleco branco. Não tem um terceiro tipo. — O sorriso cresceu. — Eu sou o terceiro tipo.
+
+Então, sem aviso, o sorriso saiu do rosto dele. Não diminuiu: saiu inteiro, como uma luz que alguém apaga. Ele ficou olhando para o Ayato com uma cara vazia e educada, de quem espera o ônibus. Cinco segundos. Dez. Ninguém na sala se mexeu. Ayato, que já tinha encarado investigador de classe especial sem piscar, foi o primeiro a desviar.
+
+O sorriso voltou. Do mesmo tamanho de antes.
+
+**Coringa:**
+
+— Ganhei. Quer apostar num de verdade? — Ele se recostou na cadeira do Jason. — Três dias. Quinta, sexta, sábado. No sábado à noite, essa cidade inteira, humano, ghoul, a CCG, a velhinha da padaria, vai ter mais medo de mim do que de vocês. Sozinho. Sem uma capa vermelha, sem uma árvore, sem um dente.
+
+**Ayato:**
+
+— E se você perder?
+
+**Coringa:**
+
+— Eu vou embora. Ou vocês me comem. O que vocês acharem mais divertido.
+
+### O preço
+
+**Tatara:**
+
+— E se você ganhar?
+
+O Coringa virou para o Tatara. Pela primeira vez, falou com ele de igual para igual, sem gracinha.
+
+**Coringa:**
+
+— Vocês vão descer na Cochlea no sábado. Pelo vigésimo terceiro. — O silêncio na fábrica de conservas mudou de qualidade. — Eu não quero nada lá dentro. Quero a superfície. Na praça da estação tem um palco montado para o festival de inverno do distrito, que abre no domingo. Luz, telão, som. Está lá, prontinho, esperando. Eu quero aquele palco no sábado à noite, com a avenida fechada na frente, e nenhum de vocês em cima dele.
+
+**Tatara:**
+
+— Pra quê?
+
+**Coringa:**
+
+— Tem um velho amigo meu na cidade. Ele ainda não sabe que foi convidado. — Ele lambeu o suco de laranja do polegar. — Eu quero que ele venha.
+
+**Tatara:**
+
+— Como você sabe da Cochlea?
+
+**Coringa:**
+
+— Eu passei três noites olhando o prédio de vocês. Vocês falam alto. — Ele sorriu. — E um homem de casaco e guarda-chuva, que entende muito de quem vende o quê, me vendeu o resto. Me cobrou caro. Ele cobra caro de todo mundo.
+
+Tatara ficou em silêncio muito tempo. Olhou para a Eto, no caixote. Ela não disse nada. Virou uma página.
+
+**Tatara:**
+
+— Nenhum dos meus anda com você. Você não sabe onde a gente dorme, quem a gente é, o que a gente quer lá embaixo. Se você ganhar, você tem a praça e os caminhões pra fechar a avenida. Mais nada.
+
+**Coringa:**
+
+— Eu adoro um contrato claro. — Ele bateu palmas, uma vez, e se levantou, deixando o prato com a casca enrolada no meio da mesa, como enfeite. — Liguem a televisão no sábado.
+
+Fez uma reverência longa, que ninguém retribuiu, e saiu pela mesma porta por onde tinha entrado.
+
+Quando a porta fechou, o Naki ainda estava encostado na parede.
+
+**Naki:**
+
+— Ele não cheira a medo. Todo humano cheira a medo perto da gente. Ele não cheira a nada.
+
+No caixote, Eto fechou o livro. Ficou olhando para a casca de laranja como quem olha para a primeira página de uma história que ainda não sabe se vai gostar.
+
+### Nove e trinta e três
+
+Agora, no chão da fábrica de papel, as três telas mostravam um prédio com um morcego de fogo na lateral.
+
+Ninguém falava. Os de capa olhavam para as telas e depois para o chão, e depois para as telas de novo, como quem não consegue decidir se quer ver. Dois deles, que tinham feito coisas que nunca contariam a ninguém, levantaram e foram para a escada sem pedir licença.
+
+Ayato estava sentado no parapeito da janela, com os punhos fechados em cima dos joelhos.
+
+Na quinta, ninguém tinha visto nada, porque não havia nada para ver. Sexta, uma família tinha saído de casa às pressas. Sábado de manhã, um homem tinha sumido de dentro do próprio carro. Sábado à noite, a cidade inteira estava olhando para uma tela, e ninguém em Tóquio, naquele momento, estava pensando na Aogiri.
+
+**Ayato:**
+
+— Três dias... Ele falou três dias. — A voz saiu baixa e rouca. — Eu já vejo que ele sozinho causa mais problemas que toda a Aogiri junta.
+
+**Tatara:**
+
+— Você apostou.
+
+**Ayato:**
+
+— Eu sei que eu apostei!
+
+Ninguém olhou para ele. Era pior do que se tivessem olhado.
+
+**Tatara:**
+
+— Isso não estava no acordo. Prédio de morador. — A voz dele não subiu. Os dedos, na borda da planta, apertaram o papel até ele rasgar. — Ele matou gente nossa também. Lá dentro tem ghoul de bairro, que nunca ouviu falar de nós.
+
+**Eto:**
+
+— Ele não fez acordo nenhum sobre como ia ganhar a aposta, Tatara-san. — Ela estava sentada num carretel de cabo, com a cabeça enfaixada inclinada, as pernas balançando. A voz não tinha a doçura de sempre. — Só sobre o que a gente dava se ele ganhasse. E a gente dá. É o que separa a gente dele.
+
+**Tatara:**
+
+— A praça é dele. Os caminhões já estão lá. — Ele dobrou a planta rasgada. — E depois desta noite, ele não chega perto de nenhum de nós de novo.
+
+**Eto:**
+
+— Ele não quer chegar perto da gente. — Ela olhou para a tela pequena, para o homem de terno roxo, como quem estuda um personagem de outro livro. — Ele quer o velho amigo. A gente é a cadeira onde ele senta para esperar.
+
+### Pergunta cinquenta
+
+Às nove e quarenta e oito, nas três telas, o Coringa trouxe uma tigela de sopa.
+
+Ayato assistiu inteiro. Viu o homem da cadeira comer uma colherada. Viu o Coringa se abaixar e dizer uma coisa no ouvido dele. Viu o rosto do homem cair. E viu o Coringa se levantar, ajeitar a gravata e rir: uma risada comprida, alta, sem fôlego, que não era de apresentador e não era de nada, e que continuou por cima do barulho do homem na cadeira, e continuou, e continuou.
+
+Não era a risada de alguém que precisava ganhar uma aposta. Era a de alguém que estava se divertindo.
+
+Ayato desviou os olhos da tela. Do lado da escada, o Naki tinha tapado os ouvidos com as duas mãos.
+
+**Ayato:**
+
+— Eu desafiei um demônio sem saber que era um.
+
+Ninguém respondeu. Às dez em ponto, Tatara levantou a mão, e a Aogiri desceu para o poço.
+
+<!-- fim do capítulo 46 -->
+
+## Capítulo 47 — A sopa
+
+### Pergunta quarenta e nove
+
+Às nove e quarenta e cinco, o senhor Shiina tinha acertado sete perguntas e errado quarenta e uma.
+
+Ele já não tentava. Olhava para um ponto do piso quadriculado e respondia, quando respondia, com uma palavra só. O mapa atrás dele tinha quarenta e uma luzes vermelhas. Dezenove delas tinham parado de piscar e ficado acesas, fixas. Ninguém no estúdio precisava explicar o que aquilo queria dizer. Ninguém na cidade precisava mais.
+
+O Coringa sentou na beirada da mesa de apresentador, balançando um pé.
+
+**Coringa:**
+
+— Sabe o que falta nesse programa, Tóquio? — Ele olhou para os manequins da plateia, para o teto, para a câmera. — Um convidado especial. Eu chamei. Eu pintei até um retratinho dele, com fogo, num prédio inteiro. — Suspirou. — Ele ainda não veio.
+
+Ele se inclinou para a lente, com o rosto de quem conta um segredo.
+
+**Coringa:**
+
+— Lá em Gotham, ele sempre vinha. Sempre. Atrasado, de mau humor, mas vinha. — O sorriso ficou um pouco mais largo. — Acho que a comida daqui fez mal pra ele.
+
+No Anteiku, Kaneki olhou para a ponta do balcão, onde a xícara do Batman tinha ficado, com a nota dobrada embaixo do pires.
+
+**Coringa:**
+
+— Tudo bem. Tudo bem! A gente faz sem ele. — Ele pulou da mesa e abriu os braços para a câmera, para a cidade inteira. — Bom, Tóquio! Humanos, ghouls, CCG! Eu estou aqui! E Tóquio será um parque de diversões!
+
+### O prêmio
+
+**Coringa:**
+
+— Pergunta número cinquenta! A última! Valendo o prêmio especial! — Ding. — Senhor Shiina... o senhor está com fome?
+
+O homem na cadeira levantou a cabeça. Pela primeira vez em uma hora, olhou para o Coringa.
+
+**Coringa:**
+
+— Eu estou. Eu fiz uma sopa.
+
+Ele trouxe de trás da cortina uma tigela branca, fumegando, numa bandeja de prata, como garçom de hotel. Pôs na mesa, na frente da cadeira. Soltou o braço direito do homem da fita prateada, com cuidado. Pôs uma colher na mão dele.
+
+O senhor Shiina olhou para a sopa. O vapor subia e se desfazia na luz dos holofotes. Estava com fome; estava amarrado ali desde a manhã. A mão tremeu. Ele comeu uma colherada.
+
+O Coringa esperou ele engolir.
+
+Depois se abaixou do lado da cadeira, com o rosto pertinho do rosto do homem, e disse uma frase curta, sem microfone, que a câmera não pegou inteira.
+
+A cidade não ouviu a frase. A cidade viu o que ela fez.
+
+Viu o senhor Shiina largar a colher. Viu o rosto dele mudar, de uma vez, como uma casa quando cai a parede da frente. Viu a boca abrir sem som. Viu ele olhar para a tigela, para o Coringa, para a tigela de novo, e tentar levantar com a cadeira presa no corpo, e não conseguir, e ficar ali, curvado em cima de si mesmo, fazendo um barulho que não era choro e não era grito e não era nada que tivesse nome.
+
+E viu o Coringa se levantar, ajeitar a gravata e rir.
+
+Não uma risada de apresentador. Uma risada comprida, alta, sem fôlego, de quem achou a melhor piada da vida. A risada continuou por cima do barulho do homem na cadeira. Continuou quando ele apertou a campainha uma última vez. Continuou quando todas as luzes do mapa ficaram vermelhas ao mesmo tempo.
+
+**Coringa:**
+
+— A família do senhor Shiina, Tóquio! — Ele enxugou uma lágrima de riso. — Mandou lembranças!
+
+A transmissão caiu.
+
+### O Anteiku
+
+Durante alguns segundos, ninguém no café se mexeu.
+
+O V estava com o livro fechado no colo e os nós dos dedos brancos em cima da capa. O Arthur tinha se levantado e não sabia para onde ir. O Koma segurava a bandeja contra o peito, com as duas mãos. O Jin-Woo, de olhos fechados na cadeira, não tinha visto nada da tela; estava em dez escadas ao mesmo tempo. Mas a mão dele, apoiada na mesa, tinha se fechado.
+
+Ao longe, para o sul e para o leste, as sirenes subiam de todos os lados da cidade, umas por cima das outras.
+
+Touka foi a primeira a falar. Não alto. Estava de pé atrás do caixa, branca, de braços cruzados com força, e falou para a tela preta como se alguém do outro lado pudesse ouvir.
+
+**Touka:**
+
+— E ainda dizem que nós somos os monstros...
+
+Ninguém respondeu. A Irimi, que estava do lado dela, pôs a mão no ombro da Touka e deixou ali, sem apertar, do jeito que se segura uma xícara quente demais.
+
+**Irimi:**
+
+— Monstro é palavra de quem precisa de um. — Ela não tirou os olhos da tela. — Ele precisa de todos nós.
+
+O Yoshimura pegou o controle e desligou a televisão, e o silêncio que ficou foi pior do que a risada.
+
+### Dez horas
+
+Às dez, o holograma do Shockwave saiu da luva do V e ficou de pé no tampo da mesa grande. Ninguém tinha chamado. Ele veio.
+
+**Shockwave (no holograma):**
+
+— Primeira estimativa dos serviços de emergência: dezenove locais. O terminal, duas estações, dez prédios residenciais e seis pontos menores. Centenas de mortos. O número vai subir durante a noite. Nos prédios, as escadas estão sendo abertas. A contagem de quem saiu ainda não fecha.
+
+**Koma:**
+
+— Por quê? — Koma limpou a boca com as costas da mão. — Os macacos faziam coisa ruim. Mas a gente fazia porque tinha fome. Ou porque era burro. Ou porque tinha medo de outro maior. Ele não tem nada disso.
+
+**Ghost:**
+
+— Não.
+
+Todos olharam para ele.
+
+**Ghost:**
+
+— Vocês comem gente porque o corpo de vocês manda. Ninguém escolheu isso. — Ele falou sem enfeite. — Ele escolheu. Toda vez. Não tem fome nenhuma ali. Tem vontade.
+
+Touka se virou para o holograma.
+
+**Touka:**
+
+— E você? Você também fala de gente como se fosse número.
+
+**Shockwave (no holograma):**
+
+— Sim. — Ele não se ofendeu. Parecia considerar a pergunta justa. — Eu meço. Mas eu meço para entender, para que alguém, depois, viva melhor. Ele não quer entender nada. Ele faz para ver o efeito no rosto de quem assiste. A minha frieza é um método. A dele é uma escolha.
+
+### A escolha
+
+Touka tirou o avental. Dobrou em quatro, pôs em cima do balcão e falou para o Kaneki, só para ele.
+
+**Touka:**
+
+— O Ayato está naquela fábrica. Ele viu isso. Eles descem agora. — Ela não pediu nada. — Eu vou.
+
+O Slayer tinha ouvido. Não se levantou.
+
+**Slayer:**
+
+— Kaneki. Os prédios precisam de mãos, e a 141 está dividida em dez escadas. O poço da ala leste vai ter a CCG inteira em cima daqui a meia hora, e o Arima em algum lugar da avenida. — Ele não disse qual era a certa. — As duas coisas são de verdade.
+
+Kaneki olhou para a Touka, de casaco já na mão. Lembrou da pia, na sexta, das três xícaras lavadas duas vezes.
+
+**Kaneki:**
+
+— Eu prometi que, se ela fosse, eu ligava pro Price antes. E ia junto.
+
+Ele pegou o celular e ligou.
+
+**Price (no telefone):**
+
+— Fala.
+
+**Kaneki:**
+
+— A Touka vai pro poço da ala leste. Eu vou com ela.
+
+Do outro lado, barulho de motor, rádio, alguém gritando um endereço. O Price não perdeu tempo perguntando se tinha certeza.
+
+**Price (no telefone):**
+
+— Ghost vai com vocês. Vocês não entram na Cochlea. Vocês ficam na superfície. Se eu disser volta, vocês voltam. Os dois. E depois, se ainda tiver noite, você vem ajudar a carregar.
+
+**Kaneki:**
+
+— Os dois. E depois, carregar.
+
+O Ghost já estava de pé, com a caveira na mão.
+
+### O estúdio
+
+Às nove e cinquenta e oito, o Batman entrou no estúdio de lantejoula pela porta de carga. Era um estúdio de verdade, abandonado havia anos, no subsolo de um prédio de escritórios do décimo primeiro, e alguém tinha limpado só o palco.
+
+O sinal tinha pulado de lugar cento e doze vezes em uma hora. Ele tinha chegado a cada um dos repetidores com quarenta segundos de atraso, e no último, numa antena em cima de um prédio de escritórios do décimo primeiro, alguém tinha deixado, colado na caixa de metal, um bilhete verde.
+
+*O QUE É QUE SEMPRE CHEGA, MAS NUNCA A TEMPO?*
+
+O estúdio estava vazio. Os manequins na plateia, de chapéu de festa. O confete no chão. O mapa apagado na parede. E, na cadeira, o senhor Shiina, sozinho, curvado em cima de si mesmo, sem responder a nada.
+
+Batman soltou a fita prateada uma volta de cada vez, porque cada vez que tocava no homem o homem tremia. Depois olhou para a tigela de sopa, ainda em cima da mesa, já fria.
+
+Pegou uma amostra com a ponta da luva. O visor do capuz levou quatro segundos.
+
+**JARVIS (no capuz):**
+
+*Caldo de frango. Industrial. Nenhum vestígio humano, senhor.*
+
+Batman não respondeu. Olhou para o homem na cadeira, que ainda acreditava em cada palavra que tinha ouvido. A sopa era mentira. Mas a casa dos Shiina estava vazia desde sexta, e ninguém atendia o telefone da mulher dele, e uma mentira do Coringa nunca vinha sozinha.
+
+**Batman:**
+
+— Senhor Shiina. — Ele se agachou na frente da cadeira. — Olha pra mim.
+
+O homem não olhou.
+
+**Batman:**
+
+— Eu vou encontrar a sua família.
+
+Ele chamou a ambulância pelo JARVIS, e não esperou ninguém da CCG. Quando os paramédicos desceram a rampa de carga, quatro minutos depois, encontraram o senhor Shiina sentado no chão do estúdio, embrulhado numa capa de chuva que não era de ninguém, e um bilhete preso no casaco dele, em letra de forma:
+
+*Shiina. Vendedor de armas. Testemunha. Mantenham vivo.*
+
+Ninguém viu quem tinha escrito. A ambulância seguiu para o hospital do décimo segundo distrito, que o JARVIS tinha escolhido por ser o único com quarto livre e sem nenhum ghoul conhecido no corpo de enfermagem.
+
+**JARVIS (no capuz):**
+
+*Senhor. Um trem da linha que passa sob o vigésimo terceiro acabou de parar entre duas estações. Luzes apagadas. Portas travadas. Música nos alto-falantes.*
+
+Lá fora, a cidade inteira tinha virado sirene. O Batman subiu a rampa correndo.
+
+<!-- fim do capítulo 47 -->
+
+## Capítulo 48 — Portão Sete
 
 ### A superfície
 
-Às nove e cinquenta, o vigésimo terceiro distrito parecia uma cidade normal com polícia demais.
+Às nove e cinquenta, o vigésimo terceiro distrito tinha polícia demais e cidade de menos.
 
-Seis dias depois do domingo, a cidade ainda não tinha voltado. As vitrines do vigésimo terceiro tinham fita preta nos cantos. Nas estações, cartazes com fotos de desaparecidos. Às nove e quinze, a sede mandou triplicar os esquadrões de superfície. Às nove e meia, a prefeitura fechou duas estações de metrô por precaução. Às nove e quarenta, alguém ligou dizendo que tinha uma bomba no shopping da avenida principal, e outro alguém ligou dizendo que tinha uma bomba no hospital, e as duas ligações vinham do mesmo telefone público e riam do mesmo jeito.
+Uma hora antes, aquilo era só um plantão. Às nove, todos os celulares do pátio tinham começado a mostrar o mesmo estúdio de lantejoula, e ninguém de uniforme sabia mais se estava olhando para a Cochlea ou para a cidade. Às nove e quinze, a sede mandou triplicar os esquadrões de superfície. Às nove e meia, metade deles foi desviada para os prédios em chamas. Às nove e quarenta, alguém ligou dizendo que tinha uma bomba no shopping da avenida principal, e outro alguém ligou dizendo que tinha uma bomba no hospital, e as duas ligações vinham do mesmo telefone público e riam do mesmo jeito.
 
 Amon estava no Portão Sete, a entrada de serviço da Cochlea que dava para um pátio de caminhões. Annette estava do lado dele, de casaco cinza e a bolsa comprida no ombro, olhando para os telhados.
 
@@ -238903,19 +238293,17 @@ Amon estava no Portão Sete, a entrada de serviço da Cochlea que dava para um p
 
 **Amon:**
 
-— Na estação, na sexta passada, você disse que sabia quem ele era.
+— Às nove, quando ele virou pra câmera, você ficou branca. — Amon não olhou para ela. — Você sabe quem ele é.
 
 Annette demorou a responder.
 
 **Annette:**
 
-— Eu disse que sabia o que ele era. — Ela não tirou os olhos dos telhados. — Ele não quer nada da Cochlea. Ele quer plateia. E hoje ele vai ter a cidade inteira.
+— Eu sei o que ele é. — Ela não tirou os olhos dos telhados. — Ele não quer nada da Cochlea. Ele quer plateia. E hoje ele tem a cidade inteira.
 
-Amon apertou a alça da maleta. Tinha visto a transmissão de domingo na sede, com o Marude gritando e o Arima calado, e a coisa de que mais se lembrava não era a sopa. Era o Juuzou, na terça, na sala de reunião. Juuzou, que achava graça em quase tudo, tinha assistido à gravação em silêncio e, no fim, tinha dito uma única frase.
+Amon apertou a alça da maleta. Tinha assistido ao programa inteiro na tela pequena do celular de um guarda, com o rádio da Cochlea chiando na outra orelha, e a coisa de que mais se lembrava não era a sopa. Era o Juuzou, no rádio, às nove e cinquenta, quando a transmissão caiu. Juuzou, que achava graça em quase tudo, tinha ficado em silêncio no canal aberto por quase um minuto e, no fim, tinha dito uma única frase.
 
 *Esse aí não é ghoul.*
-
-E tinha voltado a girar a caneta, mais devagar.
 
 ### Dez horas
 
@@ -239019,9 +238407,9 @@ Amon olhou para a porta de serviço aberta, para a escuridão do poço, para o g
 
 Ele achou que ela pareceu aliviada. Não entendeu por quê. Ela tinha ouvido, pelo fone atrás da orelha, uma única palavra, na voz do pai, e a palavra era *Arima*, e Arima estava chegando pela avenida principal.
 
-<!-- fim do capítulo 52 -->
+<!-- fim do capítulo 48 -->
 
-## Capítulo 53 — O palco
+## Capítulo 49 — O palco
 
 ### O trem
 
@@ -239061,7 +238449,7 @@ Saiu pela mesma porta, carregando os dois contratados, e os deixou algemados no 
 
 A Aogiri tinha pago a aposta.
 
-Na praça de ônibus em frente à estação do vigésimo terceiro, onde de dia paravam vinte linhas, alguém tinha montado em quatro dias um palco de show. Estrutura de andaime, telão de dez metros, duas torres de holofote. Na frente do palco, a avenida de seis pistas, fechada com três caminhões atravessados de cada lado. Nas calçadas, atrás de barreiras de metal, gente. Gente que tinha saído do metrô fechado, gente que tinha vindo ver, gente que não conseguia ir embora porque os caminhões fechavam as duas pontas.
+Na praça de ônibus em frente à estação do vigésimo terceiro, onde de dia paravam vinte linhas, a prefeitura tinha montado durante a semana o palco do festival de inverno do distrito, que devia abrir no domingo de manhã com coral de escola. Estrutura de andaime, telão de dez metros, duas torres de holofote. A Aogiri não tinha montado nada. Tinha só fechado a avenida. Na frente do palco, a avenida de seis pistas, fechada com três caminhões atravessados de cada lado. Nas calçadas, atrás de barreiras de metal, gente. Gente que tinha saído do metrô fechado, gente que tinha vindo ver, gente que não conseguia ir embora porque os caminhões fechavam as duas pontas.
 
 No telão, em letras vermelhas que piscavam:
 
@@ -239137,9 +238525,9 @@ O Coringa desceu da cadeira. Ajeitou a gravata. Olhou para ele de cima a baixo, 
 
 — Que noite maravilhosa, eu podendo dançar com você de novo, morcegão!
 
-<!-- fim do capítulo 53 -->
+<!-- fim do capítulo 49 -->
 
-## Capítulo 54 — Tóquio, prepare-se!
+## Capítulo 50 — Tóquio, prepare-se!
 
 ### A dança
 
@@ -239149,11 +238537,11 @@ Batman avançou. O Coringa recuou dançando, girando na ponta dos sapatos, e na 
 
 **Coringa:**
 
-— Assim! — Ele estava sem fôlego. — Assim, morcegão! Faz quanto tempo? Uma semana? Pareceu um ano!
+— Assim! — Ele estava sem fôlego. — Assim, morcegão! Faz quanto tempo? Lá embaixo, naquela cela, eu contava os dias. Pareceu um ano!
 
 **Batman:**
 
-— Dois mil cento e oitenta e três.
+— Dez prédios.
 
 **Coringa:**
 
@@ -239249,7 +238637,7 @@ Depois se virou para a avenida. Para as mil telas acesas apontadas para ele. Abr
 
 **Coringa:**
 
-— Vocês acharam que domingo era o show? Domingo foi o ensaio! Eu trouxe uns amigos pra brincar com vocês. Eles têm gosto diferente do meu. Uns gostam de dinheiro, uns gostam de moeda, uns gostam de medo, uns gostam de quebrar coisas. — Ele bateu na cabeça escamosa do Crocodilo. — E uns só gostam de comer. Que nem uns conhecidos de vocês.
+— Vocês acharam que o programa era o show? O programa foi o ensaio! Eu trouxe uns amigos pra brincar com vocês. Eles têm gosto diferente do meu. Uns gostam de dinheiro, uns gostam de moeda, uns gostam de medo, uns gostam de quebrar coisas. — Ele bateu na cabeça escamosa do Crocodilo. — E uns só gostam de comer. Que nem uns conhecidos de vocês.
 
 Ele piscou para a plateia.
 
@@ -239283,29 +238671,19 @@ Batman olhou para eles. Depois entrou no Batmóvel, e a cúpula fechou, e o carr
 
 Na avenida, mil celulares ainda gravavam. Nenhuma das imagens mostrava o rosto dele. Todas mostravam a capa na frente do rapaz amarrado, e a quinque apontada, e a mão que cortou a fita.
 
-<!-- fim do capítulo 54 -->
+<!-- fim do capítulo 50 -->
 
-## Capítulo 55 — Irmãos
+## Capítulo 51 — Irmãos
 
 ### Antes
 
-Às nove e vinte da noite de sábado, Touka mandou uma mensagem de duas palavras.
+Eles saíram do Anteiku às dez e dez pela porta dos fundos e pegaram o caminho dos telhados, que o Ghost conhecia melhor do que qualquer mapa.
 
-*Eu vou.*
-
-Kaneki ligou para o Price antes de responder.
-
-**Price (no telefone):**
-
-— Ghost vai com vocês. Vocês não entram na Cochlea. Vocês ficam na superfície. Se eu disser volta, vocês voltam. Os dois.
-
-**Kaneki:**
-
-— Os dois.
+Touka não falou no caminho. Kaneki também não. O Ghost só falou duas vezes, as duas para dizer *abaixa*.
 
 ### O poço leste
 
-O poço de ventilação da ala leste saía num terreno baldio atrás de uma fábrica de papel, cercado de tela. Ghost escolheu o lugar às nove e cinquenta, olhando o mapa no visor da máscara, e ninguém discutiu.
+O poço de ventilação da ala leste saía num terreno baldio atrás de uma fábrica de papel, cercado de tela. Ghost escolheu o lugar às dez e vinte, olhando o mapa no visor da máscara, e ninguém discutiu.
 
 **Ghost:**
 
@@ -239333,7 +238711,7 @@ Touka não disse nada. Estava olhando para a grade do poço como se pudesse abri
 
 ### Quem subiu
 
-Às dez e vinte e cinco, a grade voou.
+Às dez e quarenta, a grade voou.
 
 Subiram três de capa e máscara branca, rápido, sem olhar para trás, e sumiram pela cerca na direção do rio. Depois, um quarto. Mais devagar. Segurando o lado do corpo com uma mão e a borda do poço com a outra, e na segunda tentativa conseguindo sair.
 
@@ -239415,7 +238793,7 @@ Ele ficou quieto. Respirava mal. Touka tirou o casaco, enrolou do lado do corpo 
 
 **Ayato:**
 
-— Eu não vou virar garçom num café de velho, Touka. — Ele afastou a mão dela, mas não com força. — Vocês dois ficam lá brincando de humano. Eu não. — Pausa. A voz dele baixou. — Você viu a televisão? No domingo?
+— Eu não vou virar garçom num café de velho, Touka. — Ele afastou a mão dela, mas não com força. — Vocês dois ficam lá brincando de humano. Eu não. — Pausa. A voz dele baixou. — Você viu a televisão? Hoje?
 
 **Touka:**
 
@@ -239423,7 +238801,7 @@ Ele ficou quieto. Respirava mal. Touka tirou o casaco, enrolou do lado do corpo 
 
 **Ayato:**
 
-— Fui eu que apostei com ele. — Ele riu, sem graça nenhuma. — Hoje a gente deu um palco pra ele, lá na avenida. Porque ele ganhou. — A voz falhou. — Ele nem estava com fome, Touka.
+— Fui eu que apostei com ele. Quarta-feira. Que um humano sozinho não ia fazer nada contra a gente em três dias. — Ele riu, sem graça nenhuma. — Hoje a gente deu um palco pra ele, lá na avenida. Porque ele ganhou. — A voz falhou. — Ele nem estava com fome, Touka.
 
 Touka não respondeu. Ele também não esperou resposta.
 
@@ -239453,9 +238831,9 @@ Touka não foi atrás. Ficou parada no terreno baldio, com as mãos vazias, olha
 
 Ela quase riu. Não conseguiu.
 
-<!-- fim do capítulo 55 -->
+<!-- fim do capítulo 51 -->
 
-## Capítulo 56 — Corredor vazio
+## Capítulo 52 — Corredor vazio
 
 ### O vazio
 
@@ -239521,7 +238899,7 @@ Os dois olharam para ele.
 
 **Price (no comunicador):**
 
-*Bom trabalho. Os três. Vão pra casa pelo caminho longo.*
+*Bom trabalho. Os três. A Touka decide se vai pra casa. Vocês dois, o terminal do décimo quarto. Pelo caminho longo.*
 
 Kaneki apertou o botão do comunicador.
 
@@ -239568,6 +238946,24 @@ Ela pensou na resposta mais tempo do que ele esperava.
 — De alguém que eu obedeço.
 
 Amon não perguntou mais. Pensou que era a primeira vez que ela dizia, em voz alta, que obedecia alguém que não era a CCG. Pensou também que ela tinha dito isso para ele, e não para outro.
+
+### Onze horas
+
+Às onze da noite, num depósito à beira do rio, onde os que tinham subido pelo leste se escondiam do lado de quem ainda estava lá embaixo, o celular do Naki tocou.
+
+Ele atendeu sem olhar. Achou que era o Ayato.
+
+**Coringa (no telefone):**
+
+— Gostaram do programa?
+
+Naki não respondeu. Do outro lado, uma risada curta, satisfeita, e o barulho de alguém mastigando alguma coisa.
+
+**Coringa (no telefone):**
+
+— Diz pro Tatara que eu agradeço o palco. Foi lindo. Ele veio, sabe? Ele *sempre* vem.
+
+A ligação caiu. Naki ficou olhando para a tela apagada. Depois pôs o celular no chão de concreto, longe dele, com a tela para baixo, e não pegou mais naquela noite.
 
 ### O saldo
 
@@ -239619,19 +239015,219 @@ Arima ficou agachado mais um tempo, olhando para a marca de pneu. Depois se leva
 
 Debaixo do palco torto, só tinha ficado uma flor de lapela amassada.
 
-<!-- fim do capítulo 56 -->
+<!-- fim do capítulo 52 -->
 
-## Capítulo 57 — Vigilante
+## Capítulo 53 — A noite inteira
+
+### O caminho longo
+
+Touka não foi para casa.
+
+**Touka:**
+
+— Eu fiquei sem casaco. — Ela levantou do meio-fio do estacionamento. — Tanto faz onde eu fico com frio.
+
+O Ghost os deixou na esquina do terminal, às onze e meia, e voltou para os prédios do décimo, onde a 141 ainda estava abrindo escadas. Antes de ir, deu ao Kaneki uma ordem curta, do jeito que o Price daria.
+
+**Ghost:**
+
+— Você não briga com ninguém. Não fala com ninguém de uniforme. Se aparecer investigador, você some. Você carrega e vai embora.
+
+**Kaneki:**
+
+— Carrega e vai embora.
+
+**Touka:**
+
+— *Carrega e vai embora* — repetiu Touka, amarrando o cabelo, com a máscara de coelho na mão. — Nem começa.
+
+Kaneki não começou.
+
+### O terminal
+
+O terminal de ônibus do décimo quarto tinha três andares às nove da noite. Às onze e meia, tinha um e meio.
+
+A explosão tinha sido no térreo, perto das plataformas. O segundo andar tinha descido em cima do primeiro num canto inteiro, e o resto estava em pé por teimosia. Fumaça cinza saía pelas janelas quebradas e se misturava com a luz vermelha e azul das viaturas. Bombeiros, polícia, ambulância, gente de pijama que tinha vindo dos prédios vizinhos ajudar com as mãos.
+
+Ninguém olhou para dois mascarados que entraram pela lateral, pelo estacionamento. Naquela noite, metade da cidade estava de máscara contra a fumaça.
+
+Kaneki ouviu primeiro. Debaixo de tudo, embaixo do barulho, havia vozes. Fracas. Muitas. Ele foi na direção da mais perto.
+
+Uma laje inclinada. Embaixo dela, um homem de uniforme de motorista, preso da cintura para baixo, consciente.
+
+Kaneki soltou dois tentáculos. Não atacou. Escorou.
+
+A laje subiu quarenta centímetros e parou ali, apoiada em dois braços vermelhos. Touka já estava embaixo, puxando o homem pelos ombros.
+
+**Motorista:**
+
+— Vocês... vocês são...
+
+**Touka:**
+
+— Somos quem tá segurando o teto. Fica quieto e empurra com o pé bom.
+
+O homem empurrou com o pé bom.
+
+### A 141
+
+No outro canto do terminal, três homens de casaco de chuva e boné, que podiam ser voluntários de qualquer bairro, carregavam uma maca improvisada com uma porta de banheiro.
+
+**Soap:**
+
+— Mais um aqui, capitão! Duas crianças embaixo do balcão da bilheteria. Vivas. Chorando. Boa coisa, chorando.
+
+**Price:**
+
+— Gaz, contorna pela esquerda. Não mexe naquela viga.
+
+**Gaz:**
+
+— Por quê?
+
+**Price:**
+
+— Porque ela está segurando aquela outra.
+
+Gaz olhou para a viga. Olhou para a outra. Deu a volta pela esquerda.
+
+Atrás deles, na fumaça, coisas se moviam sem que ninguém visse. Pedaços de concreto que estavam em cima de alguém e de repente não estavam mais. Uma porta de aço emperrada que se abriu sozinha. Um bombeiro que tropeçou e foi segurado por um braço que ele nunca soube de quem era. Na sombra do terminal, a sombra das sombras: soldados de um homem que estava a três quilômetros dali, de pé num telhado, de olhos fechados, ouvindo.
+
+**JARVIS (no fone):**
+
+*Quarenta e uma ambulâncias em rota. Abri a avenida norte inteira. O hospital do décimo quarto está cheio; estou mandando para o décimo terceiro e para o sétimo.*
+
+**Price:**
+
+— E os outros pontos?
+
+**JARVIS (no fone):**
+
+*Dezoito. O senhor Wade está num deles com o senhor Dante. Pediram para eu registrar que estão sendo extremamente sérios.*
+
+**Price:**
+
+— Registra.
+
+### A mulher da plataforma
+
+À meia-noite e dez, embaixo de uma escada rolante tombada, Kaneki achou uma mulher.
+
+Trinta e poucos anos, casaco de escritório, uma perna presa. Sangrando. Quando ele levantou a escada, ela abriu os olhos, e os olhos dela estavam pretos e vermelhos.
+
+O cheiro chegou depois. Ghoul. Com fome e com dor, as duas coisas que deixam os olhos de um ghoul assim sem que ele queira.
+
+Ela viu a máscara dele e entendeu na hora. Viu também, atrás dele, a uns dez metros, um bombeiro com uma lanterna vindo na direção deles.
+
+**Mulher:**
+
+— Não. — Ela tentou cobrir o rosto com o braço. — Não, por favor. Se ele vir...
+
+O bombeiro chegou. A lanterna bateu no rosto dela. Ele parou.
+
+Kaneki viu acontecer no rosto do homem. Primeiro a pressa, a vontade de tirar alguém dali. Depois os olhos vermelhos. Depois a dúvida, que era pior do que o medo: o homem olhou para a mulher presa, para a escada, para a saída, e por um segundo não soube se devia ajudar ou chamar alguém.
+
+Um segundo. Foi o que durou.
+
+Depois o bombeiro se ajoelhou, enfiou o ombro embaixo da escada, do lado dos tentáculos de Kaneki, e empurrou.
+
+**Bombeiro:**
+
+— A perna está quebrada. Não mexe. — Ele falou para a mulher, não para os olhos dela. — Você está sangrando. É isso que importa agora.
+
+Saíram os três juntos. O bombeiro carregando, Kaneki na frente abrindo caminho. Na porta lateral, o bombeiro parou e olhou para o mascarado de um olho só.
+
+**Bombeiro:**
+
+— Eu não vou pôr no relatório que vi você.
+
+**Kaneki:**
+
+— Obrigado.
+
+**Bombeiro:**
+
+— Não agradece. — Ele ajeitou a mulher no colo. — Eu nem sei se estou fazendo certo.
+
+E foi para a ambulância. Kaneki ficou parado na porta, com o cheiro de fumaça e de sangue de todo mundo misturado, e pensou que naquela noite ninguém na cidade sabia mais o que estava fazendo certo.
+
+### Amon
+
+À meia-noite e meia, chegou a CCG.
+
+Não para caçar. Tinha chegado um aviso de que havia ghouls entre as vítimas, e a sede mandou quem estava mais perto. Amon e Annette, mandados do Portão Sete quando a Cochlea já estava quieta, desceram de uma viatura com as maletas na mão e ficaram parados na frente do terminal, olhando.
+
+**Amon:**
+
+— Isso não foi ghoul.
+
+**Annette:**
+
+— Não.
+
+Ele viu, lá no alto, no que sobrava do segundo andar, uma figura de máscara de um olho só segurando uma viga com quatro tentáculos vermelhos, enquanto um bombeiro passava embaixo com uma criança no colo. A figura esperou o bombeiro passar. Depois pousou a viga no chão, sem barulho. E sumiu.
+
+Amon apertou a alça da maleta. Não abriu.
+
+**Annette:**
+
+— Amon.
+
+**Amon:**
+
+— Eu vi.
+
+**Annette:**
+
+— Vai pôr no relatório?
+
+Amon olhou para a fumaça, depois para as próprias mãos na alça.
+
+**Amon:**
+
+— Vou. — Ele soltou a alça. — Do jeito que eu vi.
+
+### Uma e meia
+
+Às uma e meia da madrugada, o Batpod parou no estacionamento do terminal, sem farol. Depois da avenida, o Batman tinha passado por seis dos dezenove pontos. Três prédios do décimo, uma estação, as duas escadas do décimo primeiro que ainda tinham gente. Este era o sétimo.
+
+Achou o Kaneki sentado no meio-fio do estacionamento, de máscara levantada até a testa, com as mãos cinzas de poeira. Touka estava do lado, com a cabeça encostada no ombro dele, dormindo sentada.
+
+Batman não falou nada. Sentou na ponta do meio-fio, a um metro.
+
+**Kaneki:**
+
+— Quantos?
+
+**Batman:**
+
+— Ainda não sabem.
+
+**Kaneki:**
+
+— Ele estava com a gente na televisão. — Kaneki olhou para as mãos. — E você estava atrás dele. E mesmo assim.
+
+**Batman:**
+
+— E mesmo assim.
+
+Ficaram os três ali um tempo, olhando a fumaça subir contra o céu.
+
+Às uma e trinta e oito, do outro lado do estacionamento, um flash de celular piscou uma vez. Alguém, atrás de uma ambulância, tinha tirado uma foto de um homem de capa e orelhas pontudas sentado num meio-fio ao lado de um mascarado de um olho só e de uma moça dormindo. O Batman virou a cabeça. Quem tinha tirado já não estava lá. Do outro lado do estacionamento, o bombeiro da escada rolante passou carregando mais alguém, e não olhou para eles, e Kaneki achou que aquilo era um jeito de olhar.
+
+<!-- fim do capítulo 53 -->
+
+## Capítulo 54 — Vigilante
 
 ### Domingo
 
 No domingo de manhã, a cidade acordou com dois vídeos.
 
-O primeiro era o da semana anterior, o da sopa, que ninguém conseguia mais tirar da internet por mais que a polícia pedisse. O segundo era novo. Tinha mil versões, de mil celulares, de mil ângulos, e em todas acontecia a mesma coisa: um carro preto atravessando um caminhão, uma figura de capa descendo, uma quinque levantada, uma fita prateada cortada, um rapaz de olhos vermelhos correndo para a estação.
+O primeiro era o do programa, o da sopa, que ninguém conseguia mais tirar da internet por mais que a polícia pedisse. O segundo era novo. Tinha mil versões, de mil celulares, de mil ângulos, e em todas acontecia a mesma coisa: um carro preto atravessando um caminhão, uma figura de capa descendo, uma quinque levantada, uma fita prateada cortada, um rapaz de olhos vermelhos correndo para a estação.
 
 Às oito, os programas de manhã já tinham dado nome. Uns diziam *o Homem-Morcego*. Outros, *o Morcego do Vigésimo Terceiro*. Uma apresentadora disse *o vigilante* e, logo depois, com cara de quem tinha errado, *o protetor*, e o vídeo dela com a palavra errada teve mais visualizações que o do carro.
 
-No Anteiku, a televisão em cima da porta da cozinha ficou ligada a manhã inteira, sem som. Ninguém pediu para desligar.
+O Anteiku abriu às oito, duas horas antes do horário de domingo. O Yoshimura tinha decidido isso às três da manhã, sozinho, secando xícaras: uma cidade que acorda assim precisa de pelo menos uma porta que abra na hora de sempre. A televisão em cima da porta da cozinha ficou ligada a manhã inteira, sem som. Ninguém pediu para desligar.
 
 **Senhora Tanabe:**
 
@@ -239657,9 +239253,561 @@ Atrás do balcão, Kaneki parou de secar o pires. Roma, do lado dele, sorriu par
 
 Ele voltou a secar. Na tela, sem som, a capa preta parava na frente da quinque pela vigésima vez. Kaneki pensou no bombeiro da escada rolante. No segundo que o bombeiro tinha levado. O Batman não tinha levado segundo nenhum.
 
-### A sede, segunda
+### Domingo, nove da noite
 
-Na segunda, às dez, a sala de reunião do décimo andar da sede tinha mais gente do que cadeira.
+Na noite de domingo, depois de virar a placa, o Yoshimura deixou uma xícara vazia na ponta do balcão, longe da janela, e não disse para quem era.
+
+Às nove e dez, a parede da despensa abriu.
+
+O Batman subiu do túnel de capa e máscara, com a capa rasgada num canto e um corte novo no queixo. Parou na boca da despensa ao ver a sala cheia: o Slayer, o Price, o Ghost, o Wade, o Koma passando pano numa mesa limpa, a Touka atrás do caixa, o Kaneki com a cafeteira na mão. Ninguém se levantou. Ninguém fez discurso. O Yoshimura só encheu a xícara da ponta do balcão.
+
+**Yoshimura:**
+
+— A nota de ontem pagou a semana inteira. — Ele empurrou a xícara um centímetro na direção do Batman. — Senta.
+
+O Batman sentou.
+
+Wade estava fazendo uma pirâmide de cubos de açúcar na mesa do meio, porque o Ghost tinha proibido o terceiro café e ele precisava fazer alguma coisa com as mãos. Koma olhou para a pirâmide, depois para a televisão desligada, depois para o Wade de novo.
+
+**Koma:**
+
+— Ele ri o tempo todo. — Koma não disse quem. Não precisava. — O Wade também ri o tempo todo.
+
+**Wade:**
+
+— Eu tenho uma risada muito melhor. Mais aguda. Mais afinada.
+
+Ninguém riu. Wade percebeu, e a pirâmide de açúcar ficou parada no meio.
+
+**Touka:**
+
+— É sério. Qual a diferença?
+
+Quem respondeu foi o Batman. Sem se virar.
+
+**Batman:**
+
+— Ele ri pra aguentar o que fizeram com ele. — Ele indicou o Wade com o queixo, sem olhar. — O Coringa ri pra ver o que ele faz com os outros.
+
+Wade ficou quieto um tempo. Depois tirou o cubo de cima da pirâmide e pôs no café do Batman, sem pedir.
+
+**Wade:**
+
+— Isso foi quase um elogio, Morcego. Vou mandar emoldurar.
+
+**Batman:**
+
+— Não foi elogio.
+
+**Wade:**
+
+— Vou mandar emoldurar mesmo assim.
+
+O Batman bebeu o café com o açúcar dentro, até o fim. Depois se levantou, olhou para o Slayer, e os dois desceram juntos pela despensa.
+
+<!-- fim do capítulo 54 -->
+
+## Capítulo 55 — Dois mil
+
+### A caverna, domingo à noite
+
+A caverna embaixo do prédio seis tinha uma parede de telas, e na noite de domingo todas as telas mostravam números.
+
+Nomes, quando havia. Idades. Hospital. Situação. Uma coluna estreita na direita, com uma marca que os serviços de emergência tinham começado a usar no sábado à noite e que ninguém sabia se era certo usar: *H* ou *G*.
+
+Dois mil cento e quarenta.
+
+O Batman parou na frente das telas e ficou de pé. Não tirou a máscara. O Slayer parou do lado dele.
+
+**Batman:**
+
+— Dois mil cento e quarenta. Por enquanto.
+
+**Slayer:**
+
+— Eu sei.
+
+**Batman:**
+
+— Mil oitocentos e poucos humanos. Quase trezentos ghouls, pelo que os hospitais conseguiram identificar. O resto ninguém sabe. — Ele falou sem levantar a voz. — Eu estava a uma xícara de café dele quando o programa começou.
+
+### A cela
+
+**Batman:**
+
+— Ele estava na sua cela.
+
+Não era pergunta. O Slayer também não tratou como pergunta.
+
+**Slayer:**
+
+— Estava. Na ala de baixo da Infinity, numa cela que a minha gente construiu, vigiada pela minha gente, com sensores que o Tony e o Shockwave desenharam. — Ele não desviou o olhar das telas. — Ninguém aqui abriu aquela porta. Ninguém autorizou nada. E ele saiu. A cela era minha, a guarda era minha, a falha é minha.
+
+**Batman:**
+
+— Como?
+
+O holograma do Shockwave acendeu em cima da mesa de trabalho, sem ninguém chamar. Desta vez, parecia ter esperado ser chamado.
+
+**Shockwave (no holograma):**
+
+— Eu tenho uma hipótese. Não tenho prova. — Ele projetou no ar uma linha do tempo, fina, verde. — Quinta-feira, nove dias antes de sábado, às três e dez da madrugada, a oscilação residual da Fenda dos Precursores. Quatro minutos e onze segundos. Os sensores disseram que nada atravessou e que nenhuma cela mudou de ocupação. Eu registrei como a quarta oscilação desde que a Fenda foi selada e arquivei.
+
+**Batman:**
+
+— E estava errado.
+
+**Shockwave (no holograma):**
+
+— Estava incompleto. — Ele não se defendeu. — Os sensores leram a cela certo. Leram a cela *como ela estava* às três e nove. A minha hipótese é que a oscilação não tirou o Coringa de lá. Tirou o instante. Uma dobra pequena, do tamanho de uma cela, que ficou presa no segundo anterior. Temperatura, massa, batimento, tudo continuou sendo o daquele segundo, enquanto o homem de verdade já estava em Tóquio. A dobra se desfez às nove da noite de sábado, quando o JARVIS foi verificar com os olhos e não com os sensores.
+
+**Slayer:**
+
+— Nove dias.
+
+**Shockwave (no holograma):**
+
+— Nove dias de uma cela que mentia sem saber que mentia. — Ele fez uma pausa curta. — E, na mesma noite, a mesma oscilação abriu uma passagem para fora. Os outros seis não estavam em nenhuma cela nossa. Vieram de outro lugar. De um hospital, pelo que o senhor Wayne me descreveu. A fenda os puxou de lá para cá, para perto dele.
+
+**Batman:**
+
+— Arkham.
+
+**Shockwave (no holograma):**
+
+— Eu não sei por que eles, nem por que aqui. Sei que a Fenda dos Precursores não escolhe como nós escolhemos. E sei que eu vou ler cada oscilação de agora em diante com olho, e não só com sensor.
+
+### O que cada um disse
+
+O holograma apagou. Ficaram os dois na frente das telas.
+
+**Batman:**
+
+— Eu falei na primeira noite, quando você me mostrou a cela. Ele não é preso como os outros. Ele não espera a porta abrir. Ele espera a piada.
+
+**Slayer:**
+
+— Falou. E eu achei que paredes bastavam. — Ele não pediu desculpa. Não ofereceu uma explicação maior do que a que tinha. — Não vou dizer que me arrependo, porque não vou te dar uma frase pra você se sentir melhor e eu também. O que eu vou dizer é isto: a guarda era minha e falhou, então daqui pra frente ela não é só minha. Quando ele voltar pra uma cela, a porta não abre com a mão de um de nós. Abre com a das duas. A minha e a sua.
+
+O Batman ficou um tempo calado.
+
+**Batman:**
+
+— E até lá?
+
+**Slayer:**
+
+— Até lá, o que eu tenho é seu. A caverna, os carros, o Tony, o JARVIS, o Shockwave lendo cada pedaço do que ele deixar pra trás. E as sombras do Jin-Woo em cima de cada pessoa que eu consigo cobrir.
+
+**Batman:**
+
+— As sombras não cobrem dezenove pontos.
+
+**Slayer:**
+
+— Não. Cobriram as escadas dos dez prédios, o café, a escola da Hinami e o hospital onde está o Shiina. E tiraram, junto com a 141 e com quem estava na rua, quatrocentas e poucas pessoas vivas de lugares de onde não iam sair. — Ele não disse aquilo como quem se defende. Disse como quem lê uma tela. — Não é o bastante. Eu não estou dizendo que é.
+
+**Batman:**
+
+— Eu não quero um exército atrás de mim. Se eu chegar num lugar e tiver soldado seu, ele foge, e a cidade vê. E a cidade pergunta.
+
+**Slayer:**
+
+— A caçada é sua. A gente não entra na frente.
+
+**Batman:**
+
+— E se eu precisar?
+
+**Slayer:**
+
+— Aí você pede. Pro Price, primeiro.
+
+Batman quase sorriu. Não chegou lá.
+
+**Batman:**
+
+— Foi o que eu disse pro garoto.
+
+**Slayer:**
+
+— Eu sei. Ele me contou.
+
+### O que o Batman não disse
+
+Quando o Slayer subiu, o Batman tirou a máscara pela primeira vez desde sexta. Sentou na cadeira na frente das telas. Bruce Wayne tinha olheiras de três dias e uma ferida no supercílio que nem lembrava de onde era.
+
+**JARVIS:**
+
+*Senhor. Nada novo sobre a família Shiina. O táxi, a estação do décimo sexto, três trens possíveis. Estou cruzando cartões, celulares e câmeras de plataforma. Vai demorar.*
+
+**Bruce:**
+
+— Continua.
+
+**JARVIS:**
+
+*E o senhor?*
+
+Bruce não respondeu. Ficou olhando o número na tela até ele mudar. Dois mil cento e quarenta e um.
+
+### O café, onze da noite
+
+Às onze, quando o Kaneki voltou ao Anteiku depois de levar a Touka até a porta do prédio dela, a placa estava virada e só havia uma luz acesa, em cima do balcão. Yoshimura estava lá, secando xícaras que já estavam secas.
+
+**Yoshimura:**
+
+— Café?
+
+**Kaneki:**
+
+— Por favor.
+
+Yoshimura passou o café no coador de pano, com a mesma calma com que fazia de manhã para o primeiro cliente. Pôs a xícara na frente dele e não perguntou nada. Kaneki ficou com as duas mãos em volta da xícara um tempo antes de falar.
+
+**Kaneki:**
+
+— Teve um bombeiro. No terminal. Ele viu os olhos de uma mulher. Ghoul. Ele parou. — Kaneki olhou para o café. — Parou um segundo. Depois ajudou.
+
+**Yoshimura:**
+
+— Um segundo é pouco.
+
+**Kaneki:**
+
+— É muito. Pra quem está embaixo da escada.
+
+Yoshimura inclinou a cabeça, aceitando a correção.
+
+**Kaneki:**
+
+— O homem da televisão é humano. — Ele levantou os olhos. — O Batman também é. Os dois viram coisa horrível. Os dois... eu acho que os dois perderam muita coisa. E um escolheu fazer aquilo. E o outro escolheu passar a noite inteira atrás dele, chegando quarenta segundos atrasado em cada lugar, e ir pro terminal de madrugada mesmo assim.
+
+**Yoshimura:**
+
+— E você? — Ele não falou como professor. Falou como quem quer saber. — O que você vai escolher, Kaneki-kun?
+
+**Kaneki:**
+
+— Eu não sei. — Kaneki girou a xícara no pires. — Eu sei o que eu não quero. Eu não quero ser o tipo de coisa que faz uma pessoa parar um segundo antes de ajudar outra.
+
+Yoshimura pôs o pano no ombro.
+
+**Yoshimura:**
+
+— Então você já sabe bastante. — Ele pegou a outra xícara, a dele, e se serviu também. — O resto se aprende devagar. Atrás de um balcão, por exemplo.
+
+Ficaram os dois bebendo café na luz única do Anteiku. Lá fora, a cidade ainda tinha sirene, mais longe agora, mais espaçada. Como uma respiração que começava a voltar.
+
+<!-- fim do capítulo 55 -->
+
+## Capítulo 56 — O que se paga
+
+### Domingo, nove da manhã
+
+No domingo de manhã, o nono andar do prédio abandonado cheirava a concreto molhado e a curativo.
+
+Metade dos que tinham descido não tinha subido. Uns estavam presos de novo lá embaixo, outros espalhados pela cidade, outros em lugar nenhum. Os que tinham voltado dormiam no chão, encostados nas paredes, e ninguém acordava ninguém.
+
+Ayato estava sentado no parapeito da janela quebrada, de costas para a sala, com um jornal dobrado no joelho. Não lia. Já tinha lido. A manchete ocupava metade da página.
+
+*DEZENOVE ATAQUES EM UMA NOITE. MAIS DE MIL MORTOS CONFIRMADOS. NÚMERO DEVE PASSAR DE DOIS MIL.*
+
+Embaixo, uma foto do prédio do décimo, com a mancha preta de um morcego queimado na lateral. Embaixo da foto, uma frase menor, que ele leu umas vinte vezes.
+
+*Entre as vítimas identificadas, há humanos e ghouls.*
+
+A notícia da Cochlea estava na página quatro. A palavra *Aogiri* aparecia uma vez.
+
+Ninguém falou. Tatara estava de pé perto da mesa. Naki, no chão, encostado na parede, abraçado aos joelhos. Noro, no canto, imóvel como sempre. Eto, num engradado perto da escada, com um livro fechado no colo.
+
+Ayato amassou o jornal na mão e jogou no chão. A bola de papel rolou até o pé da mesa e parou ali. Ele estava sem casaco. Ninguém perguntou onde estava o casaco.
+
+### Naki
+
+**Naki:**
+
+— Ele ligou pra mim.
+
+Todos olharam.
+
+**Naki:**
+
+— Ontem, às onze da noite. De um número que eu não conhecia. — Naki olhou para o celular na mão, depois pôs o celular no chão, longe dele, com a tela para baixo. — Ele disse *gostaram do programa?*. E riu. E desligou.
+
+**Tatara:**
+
+— Você atendeu.
+
+**Naki:**
+
+— Eu achei que era o Ayato.
+
+Ninguém falou por um tempo.
+
+**Naki:**
+
+— O Yamori-aniki machucava gente porque gostava. Eu sei. Eu não sou burro. — A voz falhou. — Mas o aniki machucava gente que ele odiava. Esse aí não odeia ninguém. Esse aí não tem nada dentro.
+
+### O acordo
+
+**Tatara:**
+
+— A gente não precisa dele.
+
+Tatara falou para a sala inteira, mas olhando para a Eto.
+
+**Tatara:**
+
+— A Cochlea estava planejada antes de ele aparecer. As rotas, os poços, os horários, o Kanou. Ele não trouxe nada que a gente não tivesse. Ele trouxe a cidade inteira olhando pra nós no pior momento possível.
+
+**Eto:**
+
+— Ele trouxe a cidade inteira olhando *pra ele*. — Ela abriu o livro, sem ler. — Não pra nós. Leia o jornal de novo, Tatara-san. A palavra *Aogiri* aparece uma vez, na página quatro.
+
+**Tatara:**
+
+— E isso é bom?
+
+**Eto:**
+
+— Isso é interessante.
+
+**Tatara:**
+
+— Ele matou ghouls. No terminal. Nas estações. Gente nossa, de bairro, que nunca ouviu falar de nós.
+
+**Eto:**
+
+— Ele matou gente. — Eto virou uma página. — Ele não separa. É a única coisa nele que eu acho honesta.
+
+Tatara não respondeu. Os dedos dele, na beirada da mesa, apertavam a madeira até ela ranger.
+
+**Ayato:**
+
+— E agora?
+
+**Eto:**
+
+— Agora a gente já pagou. — Ela fechou o livro. — Isso é o que separa a gente dele, Ayato-kun. A gente paga o que deve. E depois não deve mais nada.
+
+### A visita
+
+Ele chegou às nove da noite de domingo, pela escada, assobiando.
+
+Ninguém tinha dito a ele onde a Aogiri dormia.
+
+Ninguém tinha ouvido os passos até o assobio. O Coringa apareceu no alto da escada com um saco de papel na mão, de terno roxo limpo, cabelo penteado, como quem vem de um jantar.
+
+**Coringa:**
+
+— Bom dia! Boa noite! Eu nunca sei a hora aqui. — Ele pôs o saco na mesa comprida, do lado da casca. — Trouxe laranja. A outra ficou lá na fábrica de conservas, coitada.
+
+Ninguém se mexeu. Ele não pareceu se importar.
+
+**Coringa:**
+
+— Vim agradecer. — Ele sentou na cabeceira, onde ninguém sentava. — O palco foi lindo. Os caminhões, perfeitos. O coral de escola vai ter que cantar em outro lugar, mas o coral de escola sempre canta em outro lugar.
+
+Ayato abriu a boca. Tatara falou primeiro.
+
+**Tatara:**
+
+— A aposta acabou. A praça foi sua. Você não volta aqui.
+
+**Coringa:**
+
+— Claro, claro. — Ele tirou uma laranja do saco e começou a descascar, a casca saindo inteira. — Eu só vim trazer fruta. E responder uma pergunta, se alguém tiver.
+
+**Eto:**
+
+— Pra quem era a festa?
+
+O Coringa parou de descascar. Olhou para ela, sentada no engradado, de rosto enfaixado.
+
+**Coringa:**
+
+— Pra um velho amigo.
+
+**Eto:**
+
+— O do morcego de fogo?
+
+O sorriso dele se abriu aos poucos, como quem é pego numa coisa de que tem orgulho.
+
+**Coringa:**
+
+— Você viu o prédio.
+
+**Eto:**
+
+— Eu vejo tudo que alguém desenha pra outra pessoa ver. Um morcego de seis andares é difícil de não ver. — Ela inclinou a cabeça. — Quem é ele?
+
+**Coringa:**
+
+— Ah. — Ele voltou à laranja. — Ele é um homem que se veste de bicho pra ser mais sincero do que seria sem roupa nenhuma. Você vai gostar dele. Ele não tem graça nenhuma.
+
+**Eto:**
+
+— E de onde ele é?
+
+**Coringa:**
+
+— Do mesmo lugar que eu. — A casca saiu inteira, numa espiral comprida. Ele a pôs em cima da outra, a velha, já seca. — E isso é tudo que eu vou dizer, docinho. Um mágico não conta o truque. E um palhaço não conta quem é o mágico.
+
+Ele se levantou, fez uma reverência para a sala inteira e desceu a escada assobiando a mesma música. Ninguém foi atrás.
+
+Na mesa comprida, a casca nova ficou em cima do jornal amassado, numa espiral só. Ninguém jogou fora. Era a segunda.
+
+Eto inclinou a cabeça e não disse mais nada. Por baixo das faixas, ninguém viu a expressão. Mas Tatara, que conhecia aquela inclinação da cabeça, viu que ela estava sorrindo.
+
+<!-- fim do capítulo 56 -->
+
+## Capítulo 57 — SSS
+
+### Segunda
+
+Ninguém do vigésimo distrito tinha ido para casa desde sábado.
+
+A sala de reunião tinha virado dormitório: casacos nas cadeiras, copos de café vazios em fila no parapeito, Juuzou dormindo em cima de duas mesas juntas com uma pilha de pastas de travesseiro. Hide chegou às sete com sacolas de pão e não perguntou nada. Ninguém mandou ele embora. Ele estava começando a entender que ser invisível era uma forma de estar presente.
+
+Às nove, Shinohara ligou a televisão da sala.
+
+### A classificação
+
+**Shinohara:**
+
+— A sede decidiu às seis da manhã. — Ele não olhou para a tela. — O homem da transmissão é humano. Pela lei, é caso de polícia. A polícia pediu o caso. A sede não deu.
+
+**Akira:**
+
+— Com que justificativa?
+
+**Shinohara:**
+
+— Colaboração com a Aogiri: o palco da praça, os caminhões da avenida, a mesma noite da Cochlea. Ataques simultâneos em dezenove pontos. Vítimas humanas e ghouls. — Ele leu da folha. — Classificação provisória de ameaça: SSS. Nenhum de nós se lembra de outro humano classificado pela CCG.
+
+Ninguém falou.
+
+**Juuzou:**
+
+— Ele vai gostar disso. — Tinha acordado. Estava deitado de barriga para cima, olhando o teto. — Ele vai pôr na parede.
+
+### Os números
+
+Akira pôs uma folha no quadro. Duas colunas.
+
+**Akira:**
+
+— Dois mil cento e oitenta e três, até agora. Mil oitocentos e oitenta e seis humanos. Duzentos e noventa e sete ghouls identificados pelo teste de RC nos hospitais. O resto sem identificação ainda. — Ela bateu a caneta na segunda coluna. — Duzentos e noventa e sete ghouls que estavam pegando ônibus, comprando sapato, esperando trem. No meio dos outros.
+
+**Investigador:**
+
+— Melhor pra nós, então. Menos trabalho.
+
+A sala inteira olhou para ele. Ele percebeu tarde.
+
+**Shinohara:**
+
+— Sai.
+
+**Investigador:**
+
+— Senhor, eu só...
+
+**Shinohara:**
+
+— Sai da sala. Volta amanhã.
+
+O investigador saiu. Ninguém olhou ele sair. Hide, no fundo, com a garrafa térmica na mão, percebeu que o Juuzou tinha parado de girar a caneta.
+
+### O que Amon disse
+
+Amon tinha ficado calado a manhã inteira. Annette, do lado dele, também.
+
+**Amon:**
+
+— No terminal do décimo quarto, à meia-noite e meia, eu vi um ghoul de máscara segurando uma viga em cima de um bombeiro que carregava uma criança. — Ele escolhia cada palavra. — O ghoul esperou o bombeiro passar. Depois pôs a viga no chão e foi embora. Não atacou ninguém. Não comeu ninguém. A máscara tinha um olho só.
+
+**Akira:**
+
+— O Olho Único.
+
+**Amon:**
+
+— Está no relatório. Do jeito que eu vi.
+
+**Akira:**
+
+— Você está defendendo um ghoul?
+
+**Amon:**
+
+— Não. Estou dizendo o que eu vi. — Ele fechou as mãos em cima da mesa. — E estou dizendo que a coisa mais monstruosa que eu vi essa semana tinha cara de gente.
+
+O silêncio durou mais do que devia.
+
+**Shinohara:**
+
+— Anota isso também, Amon.
+
+**Amon:**
+
+— Sim, senhor.
+
+**Shinohara:**
+
+— Do jeito que você disse.
+
+Akira olhou para o Shinohara, depois para o Amon. Não disse nada. Mas Hide viu que ela também anotou.
+
+### O bilhete
+
+No fim da reunião, um investigador da sede entrou com um saco plástico de evidência. Dentro, um papel dobrado.
+
+**Investigador da sede:**
+
+— Estava preso no casaco do Shiina quando ele chegou no hospital do décimo segundo. Sábado, pouco depois das dez. Os paramédicos acharam ele sozinho num estúdio abandonado. Ninguém viu quem deixou.
+
+Shinohara leu em voz alta.
+
+**Shinohara:**
+
+— *Shiina. Vendedor de armas. Testemunha. Mantenham vivo.* — Ele virou o papel. Não tinha mais nada. — Letra de forma. Caneta comum.
+
+**Akira:**
+
+— E o Shiina?
+
+**Investigador da sede:**
+
+— Não fala. Não come. Olha pra parede. Os médicos dizem que é choque.
+
+**Juuzou:**
+
+— Ele acha que comeu a família. — Juuzou disse aquilo sem malícia, como quem lê uma placa. — Eu também ia olhar pra parede.
+
+**Akira:**
+
+— E quem deixou o bilhete?
+
+**Juuzou:**
+
+— Alguém do lado de cá.
+
+**Akira:**
+
+— Ou alguém do lado dele que quer que a gente pense isso.
+
+**Shinohara:**
+
+— Ou alguém que não está de lado nenhum.
+
+Annette não levantou os olhos da mesa. Amon percebeu. Desta vez, guardou sem perguntar nem a si mesmo.
+
+### A sede, quatro da tarde
+
+Na segunda, às quatro da tarde, a sala de reunião do décimo andar da sede tinha mais gente do que cadeira.
 
 Marude na cabeceira. Shinohara, Akira, Amon e Annette de um lado. Dois chefes de divisão da sede do outro. E, na ponta, encostado na parede, como sempre, Arima.
 
@@ -239691,7 +239839,7 @@ Todos olharam para ela. Ela não pareceu arrependida de ter dito.
 
 **Akira:**
 
-— Eu não estou dizendo que o investigador errou. O protocolo é aquele. Eu estou dizendo que a cidade inteira viu o protocolo, ao vivo, do lado do homem que matou duas mil pessoas num domingo. — Ela fechou a pasta. — E viu quem ficou no meio.
+— Eu não estou dizendo que o investigador errou. O protocolo é aquele. Eu estou dizendo que a cidade inteira viu o protocolo, ao vivo, do lado do homem que matou duas mil pessoas num sábado. — Ela fechou a pasta. — E viu quem ficou no meio.
 
 ### O que o Arima disse
 
@@ -239747,9 +239895,23 @@ Marude tirou os óculos de leitura e ficou com eles na mão. Arima nunca pedia c
 
 — ...Fica com você.
 
+<!-- fim do capítulo 57 -->
+
+## Capítulo 58 — A família
+
+### Uma farmácia
+
+Às seis da manhã de terça, o JARVIS falou numa caverna em que ninguém tinha dormido.
+
+**JARVIS:**
+
+*Senhor. A esposa do senhor Shiina tem uma irmã em Chiba. O celular dela está desligado desde sexta. Mas um cartão de crédito em nome da irmã foi usado ontem às dez da manhã numa farmácia a duas quadras da casa. Remédio para febre infantil e duas caixas de giz de cera.*
+
+Bruce não respondeu. Pegou o terno cinza.
+
 ### No muro
 
-Na terça de manhã, um funcionário da prefeitura passou pelo que sobrou do terminal de ônibus do décimo quarto distrito para avaliar a demolição.
+Na terça de manhã, cedo, um funcionário da prefeitura passou pelo que sobrou do terminal de ônibus do décimo quarto distrito para avaliar a demolição.
 
 No muro lateral, o único que tinha ficado inteiro, alguém tinha pintado durante a noite, com spray preto, um morcego de asas abertas. Torto. As asas grandes demais. Embaixo, numa letra de criança, alguém tinha escrito com giz:
 
@@ -239757,9 +239919,155 @@ No muro lateral, o único que tinha ficado inteiro, alguém tinha pintado durant
 
 O funcionário tirou uma foto. Depois anotou, no formulário da demolição, que aquele muro podia esperar.
 
-<!-- fim do capítulo 57 -->
+### Chiba, terça à tarde
 
-## Capítulo 58 — Guarda-chuva
+A casa da irmã da senhora Shiina ficava numa rua de casas iguais em Chiba, com bicicleta encostada no muro e roupa no varal.
+
+Bruce Wayne tocou a campainha às três e dez da tarde, de terno cinza e gravata azul, com uma pasta de couro na mão e um crachá de uma seguradora que não existia preso no bolso. Uma mulher de avental abriu a porta só o bastante para olhar.
+
+**Bruce:**
+
+— Boa tarde. Eu procuro a senhora Shiina. É sobre o marido dela.
+
+Lá de dentro, do fundo da casa, uma voz de criança perguntou quem era. Outra voz, de criança também, mandou a primeira calar a boca. As duas vozes estavam vivas, irritadas uma com a outra, perfeitamente comuns.
+
+Bruce ficou parado na porta um segundo inteiro antes de conseguir falar de novo.
+
+### O que aconteceu na sexta
+
+A senhora Shiina tinha olheiras e um celular desligado em cima da mesa da cozinha da irmã, virado para baixo, como uma coisa perigosa.
+
+**Senhora Shiina:**
+
+— Um policial ligou. Na sexta à tarde. Ele sabia o nome das crianças. Sabia a escola. Sabia onde o meu marido trabalha... de verdade. Os dois trabalhos. — Ela apertou as mãos. — Disse que tinha gente atrás do meu marido. Gente perigosa. Que a gente tinha que sair de casa naquela hora, sem avisar ninguém, nem ele. Que era pra desligar o celular e não ligar a televisão até alguém da polícia vir buscar.
+
+**Bruce:**
+
+— A senhora não ligou a televisão.
+
+**Senhora Shiina:**
+
+— Ele disse que se a gente ligasse, eles iam saber onde a gente estava. — Ela olhou para a televisão da sala, desligada, com um pano em cima. — As crianças estão me deixando louca. Faz quatro dias que elas não veem desenho.
+
+Bruce olhou para o pano em cima da televisão. Pensou no sábado. Na cidade inteira olhando. Na única casa de Tóquio onde ninguém tinha visto.
+
+Não tinha sido um favor. O Coringa nunca fazia favor. Ele tinha guardado a família longe da tela pela mesma razão que um mágico guarda a pomba no bolso: para que a mentira do palco funcionasse inteira. Uma família desaparecida, um telefone que não atende. Uma tigela de sopa. O resto, o senhor Shiina fez sozinho, dentro da cabeça, com o que o Coringa deu a ele.
+
+**Senhora Shiina:**
+
+— O senhor é da polícia?
+
+**Bruce:**
+
+— Não. — Ele tirou o crachá da seguradora do bolso e pôs em cima da mesa, virado para baixo também. — Mas o seu marido está no hospital do décimo segundo distrito. Vivo. E ele precisa muito ouvir a voz de vocês.
+
+### O hospital
+
+O senhor Shiina estava no quarto quatrocentos e doze, de frente para a parede.
+
+Batman entrou pela janela às onze e meia da noite, depois da última ronda da enfermagem. O homem não se virou. Batman não chegou perto da cama. Ficou de pé no canto escuro, onde o homem podia ver sem precisar olhar.
+
+**Batman:**
+
+— Senhor Shiina.
+
+Nada.
+
+**Batman:**
+
+— A sopa era de frango. Industrial. Eu testei. A sua mulher está em Chiba, na casa da irmã dela. As crianças estão com ela. As crianças estão bravas porque faz quatro dias que não veem desenho.
+
+O homem na cama não se mexeu. Mas a respiração dele mudou.
+
+Batman tirou do cinto um celular simples, de flip, sem nome, e pôs em cima da mesa de cabeceira. Abriu. Apertou um número.
+
+Chamou três vezes.
+
+**Voz de criança (no telefone):**
+
+— Alô? Pai? É o pai? Mãe, é o pai!
+
+O senhor Shiina se virou na cama tão rápido que o soro balançou no suporte.
+
+Batman foi para a janela. Não ficou para ver. Ouviu só o começo: um homem de meia-idade, que vendia armas para ghouls e informação para a CCG, chorando no telefone, dizendo o nome dos filhos um de cada vez, como quem conta para ter certeza.
+
+### O que o Shiina disse depois
+
+Quando a ligação acabou, o senhor Shiina falou para o canto escuro do quarto, sem saber se ainda tinha alguém lá.
+
+**Shiina:**
+
+— Você que deixou o bilhete.
+
+**Batman:**
+
+— Sim.
+
+**Shiina:**
+
+— Ele me perguntou umas coisas. No sábado. Antes do programa. — A voz estava rouca, de quem não falava havia três dias. — Não as perguntas da televisão. Outras. O que a Aogiri comprou de mim. Quanto. Pra quando.
+
+**Batman:**
+
+— E o senhor contou.
+
+**Shiina:**
+
+— Contei. Ele não precisava saber. Ele já sabia. Sabia da lista, do carro da CCG de terça, do depósito. Ele só queria ver eu contar. — O homem olhou para as próprias mãos. — Ele riu quando eu disse pra quem eu vendia a lista. Disse que eu era o único homem honesto da cidade, porque traía todo mundo igual.
+
+**Batman:**
+
+— Conte pra eles que ele sabia.
+
+**Shiina:**
+
+— Pra quem?
+
+**Batman:**
+
+— Pra CCG. O número que o senhor sempre ligou. Amanhã de manhã.
+
+O senhor Shiina puxou o lençol até o peito, como quem procura onde pôr as mãos.
+
+**Shiina:**
+
+— Eu vendo coisas pra quem mata gente. Você sabe disso.
+
+**Batman:**
+
+— Sei.
+
+**Shiina:**
+
+— E mesmo assim você foi atrás da minha família.
+
+**Batman:**
+
+— A sua família não vende nada.
+
+Quando o homem olhou para o canto de novo, a janela estava aberta e o canto estava vazio. Em cima da mesa de cabeceira, do lado do celular de flip, tinha um desenho de criança, feito de canetinha num guardanapo da casa da tia: um homem de gravata, um sol e três pessoas de mão dada.
+
+### Quarta de manhã
+
+Na quarta-feira de manhã, o telefone da mesa do Shinohara tocou com um número de hospital.
+
+Ele atendeu de pé. Ouviu quase sem falar. Do outro lado, uma voz rouca de homem de meia-idade, que ele conhecia de quinze em quinze dias e nunca tinha ouvido assim, disse quatro coisas, devagar, como quem lê de um papel. Que a família estava viva. Que alguém tinha ido buscar, e que ele não ia dizer quem, porque não sabia. Que o homem da televisão sabia da lista e do carro de terça antes de perguntar. E que ele, Shiina, não ia mais vender nada para ninguém, de nenhum dos dois lados.
+
+**Shinohara:**
+
+— Por que o senhor está ligando?
+
+Um silêncio comprido.
+
+**Shiina (no telefone):**
+
+— Porque me disseram que a minha família não vende nada. — A voz falhou. — E eu queria que pelo menos uma pessoa do lado de vocês soubesse disso também.
+
+A ligação caiu. Shinohara pôs o fone no gancho, pegou a folha da lista de terça, a de quarenta conjuntos de descida vertical, e grampeou na frente dela um papel novo, onde escreveu à mão: *Informante encerrado. Família viva. Ele sabia.*
+
+<!-- fim do capítulo 58 -->
+
+## Capítulo 59 — Guarda-chuva
 
 ### O restaurante
 
@@ -239897,9 +240205,9 @@ Tatara apertou a mão dele. O Pinguim levantou, pôs a cartola e desceu a escada
 
 Ninguém jogou.
 
-<!-- fim do capítulo 58 -->
+<!-- fim do capítulo 59 -->
 
-## Capítulo 59 — Torra
+## Capítulo 60 — Torra
 
 ### A segunda sessão
 
@@ -240039,9 +240347,9 @@ Kaneki ficou olhando para a luz vermelha um tempo. Dentro dele, alguma coisa que
 
 — Você vai ser o primeiro.
 
-<!-- fim do capítulo 59 -->
+<!-- fim do capítulo 60 -->
 
-## Capítulo 60 — Máscaras
+## Capítulo 61 — Máscaras
 
 ### O ateliê
 
@@ -240177,9 +240485,9 @@ Yomo pensou.
 
 Passou a catraca. Kaneki ficou olhando ele ir, com a sensação esquisita de ter respondido uma pergunta que não sabia que era importante.
 
-<!-- fim do capítulo 60 -->
+<!-- fim do capítulo 61 -->
 
-## Capítulo 61 — Os nomes
+## Capítulo 62 — Os nomes
 
 ### O muro
 
@@ -240361,9 +240669,9 @@ Hide leu primeiro, porque Hide lia tudo primeiro. Ficou branco.
 
 No telhado, o Batman já não estava.
 
-<!-- fim do capítulo 61 -->
+<!-- fim do capítulo 62 -->
 
-## Capítulo 62 — Cara ou coroa
+## Capítulo 63 — Cara ou coroa
 
 ### O convite
 
@@ -240547,9 +240855,9 @@ Amon não respondeu. Pôs no relatório, mais tarde, que o promotor tinha pedido
 
 Na sede, no dia seguinte, a assinatura do Shinohara foi questionada em duas reuniões. Ele não retirou.
 
-<!-- fim do capítulo 62 -->
+<!-- fim do capítulo 63 -->
 
-## Capítulo 63 — Metade
+## Capítulo 64 — Metade
 
 ### O jornal das sete
 
@@ -240703,9 +241011,9 @@ Kaneki levantou tão depressa que bateu o joelho no balcão. Saiu pela porta dos
 
 Yoshimura lavou as duas xícaras. Sorria. Não para ninguém.
 
-<!-- fim do capítulo 63 -->
+<!-- fim do capítulo 64 -->
 
-## Capítulo 64 — O projetor
+## Capítulo 65 — O projetor
 
 ### A escadaria
 
@@ -240843,9 +241151,9 @@ Hide olhou para o projetor, para o céu, para o homem de cabelo branco e óculos
 
 Hide desceu de elevador de serviço. Só no térreo percebeu que o Arima sabia o nome dele.
 
-<!-- fim do capítulo 64 -->
+<!-- fim do capítulo 65 -->
 
-## Capítulo 65 — Você me chamou?
+## Capítulo 66 — Você me chamou?
 
 ### Onze da noite
 
@@ -240973,9 +241281,9 @@ A resposta veio em seguida. O Hide também não estava dormindo.
 
 *Eu carreguei.*
 
-<!-- fim do capítulo 65 -->
+<!-- fim do capítulo 66 -->
 
-## Capítulo 66 — Uma história velha, parte um
+## Capítulo 67 — Uma história velha, parte um
 
 ### Depois da reunião
 
@@ -241073,9 +241381,9 @@ Ele pegou a xícara de novo. Estava fria. Bebeu mesmo assim.
 
 Kaneki foi. Na porta, olhou para trás. Yoshimura estava lavando as duas xícaras, de costas, e lavava devagar, como quem tem medo de terminar.
 
-<!-- fim do capítulo 66 -->
+<!-- fim do capítulo 67 -->
 
-## Capítulo 67 — A cliente da mesa quatro
+## Capítulo 68 — A cliente da mesa quatro
 
 ### Sábado de manhã
 
@@ -241201,9 +241509,9 @@ Na mesa quatro, debaixo do pires, tinha ficado um marcador de livro de papel pre
 
 Kaneki guardou o marcador no bolso do avental. Não sabia por quê.
 
-<!-- fim do capítulo 67 -->
+<!-- fim do capítulo 68 -->
 
-## Capítulo 68 — Prancheta
+## Capítulo 69 — Prancheta
 
 ### Domingo, sem o Amon
 
@@ -241327,9 +241635,9 @@ Ficou olhando aquilo um tempo. Depois escreveu mais uma linha, menor:
 
 *O café é bom demais para um síndico.*
 
-<!-- fim do capítulo 68 -->
+<!-- fim do capítulo 69 -->
 
-## Capítulo 69 — Coruja
+## Capítulo 70 — Coruja
 
 ### A pasta velha
 
@@ -241429,9 +241737,9 @@ Hide olhou em volta. Para a Touka no caixa. Para a Roma levando bandeja. Para o 
 
 Kaneki contou. Hide escutou tudo, comentou, riu nos lugares certos, tomou o café inteiro. Quando foi embora, Kaneki percebeu que o amigo não tinha olhado para o celular nenhuma vez, o que nunca acontecia, e que tinha olhado para o Yoshimura três vezes, o que também nunca acontecia.
 
-<!-- fim do capítulo 69 -->
+<!-- fim do capítulo 70 -->
 
-## Capítulo 70 — Charada
+## Capítulo 71 — Charada
 
 ### Quinta, dez da noite
 
@@ -241565,9 +241873,9 @@ Mesma mensagem. Os dois aparelhos. Ninguém tinha dado ao Charada o número de n
 
 *SEGUNDA: QUANTO MAIS SE TIRA DE MIM, MAIOR EU FICO. E VOCÊS DOIS JÁ PASSARAM PERTO DE MIM NUMA NOITE DE SÁBADO.*
 
-<!-- fim do capítulo 70 -->
+<!-- fim do capítulo 71 -->
 
-## Capítulo 71 — Respostas
+## Capítulo 72 — Respostas
 
 ### O buraco
 
@@ -241733,9 +242041,9 @@ O Batman fechou o notebook.
 
 — Avisa. — Ele olhou para o leste, para o vigésimo distrito, onde um café ia abrir às oito. — E avisa o garoto. Eu mesmo conto o resto.
 
-<!-- fim do capítulo 71 -->
+<!-- fim do capítulo 72 -->
 
-## Capítulo 72 — Sexta-feira, vista de cima
+## Capítulo 73 — Sexta-feira, vista de cima
 
 ### Oito e meia
 
@@ -241817,9 +242125,9 @@ Desligou. Ficou olhando o celular de flip, com o chaveiro de palhaço girando de
 
 Depois guardou, levantou, e foi para casa tropeçando no meio-fio, para ninguém que estivesse olhando.
 
-<!-- fim do capítulo 72 -->
+<!-- fim do capítulo 73 -->
 
-## Capítulo 73 — Debaixo da cidade
+## Capítulo 74 — Debaixo da cidade
 
 ### O telhado do sebo
 
@@ -242057,9 +242365,9 @@ O Batman ficou com a mão parada no controle.
 
 — Não anda mais. Eu estou chegando por baixo.
 
-<!-- fim do capítulo 73 -->
+<!-- fim do capítulo 74 -->
 
-## Capítulo 74 — Monstro
+## Capítulo 75 — Monstro
 
 ### Os caixotes
 
@@ -242241,9 +242549,9 @@ No caminho de volta, já na rua, com o céu clareando, o Ghost falou sem olhar p
 
 — Ele estava segurando uma criança. — Kaneki enfiou as mãos nos bolsos. Sem casaco, estava com frio. — E eu acho que ninguém nunca tinha falado com ele antes de bater.
 
-<!-- fim do capítulo 74 -->
+<!-- fim do capítulo 75 -->
 
-## Capítulo 75 — Corte
+## Capítulo 76 — Corte
 
 ### O pátio do prédio onze
 
@@ -242383,9 +242691,9 @@ Kaneki atacou. Kratos segurou. Kratos disse *para*. Kaneki parou meio segundo ta
 
 Dante abriu outra caixa de pizza. Ia ser uma manhã longa.
 
-<!-- fim do capítulo 75 -->
+<!-- fim do capítulo 76 -->
 
-## Capítulo 76 — Medo
+## Capítulo 77 — Medo
 
 > Aviso: este capítulo tem cenas de pânico coletivo e alucinação. Nada gráfico, mas pesado.
 
@@ -242567,9 +242875,9 @@ E, por cima do ombro, ouviu a voz mansa de novo, bem perto, mais baixa:
 
 Ele fechou os olhos. A voz continuou ali.
 
-<!-- fim do capítulo 76 -->
+<!-- fim do capítulo 77 -->
 
-## Capítulo 77 — Antídoto
+## Capítulo 78 — Antídoto
 
 ### A caverna, onze da noite
 
@@ -242881,9 +243189,9 @@ Do alto da escada, um homem baixo de cartola tossiu.
 
 — Eu pago com uma coisa melhor que dinheiro, Ozzie. — Ele sorriu para o jornal. — Eu pago com um *final*.
 
-<!-- fim do capítulo 77 -->
+<!-- fim do capítulo 78 -->
 
-## Capítulo 78 — O escritório do Price
+## Capítulo 79 — O escritório do Price
 
 ### A mesa que não combinava
 
@@ -243039,9 +243347,9 @@ Price pôs a tampa na caneta.
 
 Ninguém quis. Ele fez assim mesmo.
 
-<!-- fim do capítulo 78 -->
+<!-- fim do capítulo 79 -->
 
-## Capítulo 79 — Ordem de operação
+## Capítulo 80 — Ordem de operação
 
 ### Quinta-feira, nove da manhã
 
@@ -243169,9 +243477,9 @@ Slayer sentou.
 
 Lá fora, do outro lado da rua, no prédio residencial do alfinete vermelho, a luz da portaria apagou. E a uma quadra dali, no telhado de um prédio de escritórios, um celular de flip com chaveiro de palhaço vibrou no bolso de uma garçonete que não atendeu, porque estava ocupada olhando para uma luz acesa atrás de um balcão numa quinta-feira, onde não devia haver luz nenhuma.
 
-<!-- fim do capítulo 79 -->
+<!-- fim do capítulo 80 -->
 
-## Capítulo 80 — A conversa longa
+## Capítulo 81 — A conversa longa
 
 ### A xícara
 
@@ -243279,9 +243587,9 @@ Ele se levantou. Parou com a mão no balcão.
 
 Tocou a luva. A camuflagem voltou. Na porta, segurou o sino com dois dedos de novo, para não acordar o passarinho.
 
-<!-- fim do capítulo 80 -->
+<!-- fim do capítulo 81 -->
 
-## Capítulo 81 — Uma história velha, parte dois
+## Capítulo 82 — Uma história velha, parte dois
 
 ### Seis da manhã
 
@@ -243387,9 +243695,9 @@ Yoshimura pegou o marcador. Ficou olhando para o furo.
 
 Touka voltou dez minutos depois, com os olhos vermelhos e a cara de quem não ia falar sobre aquilo. Pôs o avental. Às oito em ponto, virou a placa ela mesma.
 
-<!-- fim do capítulo 81 -->
+<!-- fim do capítulo 82 -->
 
-## Capítulo 82 — Pergunta de frente
+## Capítulo 83 — Pergunta de frente
 
 ### O telhado do sebo
 
@@ -243511,9 +243819,9 @@ Desceu. No relatório para o Price, naquela noite, escreveu duas linhas.
 
 A terceira ele não escreveu.
 
-<!-- fim do capítulo 82 -->
+<!-- fim do capítulo 83 -->
 
-## Capítulo 83 — A rua
+## Capítulo 84 — A rua
 
 ### Terça-feira, dez da manhã
 
@@ -243649,9 +243957,9 @@ Saíram. Andaram em silêncio meio quarteirão.
 
 Annette olhou para trás. A janela do Anteiku refletia a rua. Não dava para ver ninguém dentro.
 
-<!-- fim do capítulo 83 -->
+<!-- fim do capítulo 84 -->
 
-## Capítulo 84 — O que o Amon contou
+## Capítulo 85 — O que o Amon contou
 
 ### O arquivo, depois do expediente
 
@@ -243813,9 +244121,9 @@ Akira espetou o alfinete vermelho de volta no prédio sete. Dobrou o mapa. Guard
 
 Ela saiu. Amon ficou na sala do arquivo até a luz automática apagar, e não se levantou para acender de novo.
 
-<!-- fim do capítulo 84 -->
+<!-- fim do capítulo 85 -->
 
-## Capítulo 85 — A coruja quer ser vista
+## Capítulo 86 — A coruja quer ser vista
 
 ### O nono andar
 
@@ -243935,9 +244243,9 @@ Eto sorriu.
 
 Ela pôs o envelope pardo dentro do casaco. Dentro dele, um marcador de livro preto com um furo no meio e uma folha datilografada que tinha custado caro: o efetivo previsto da operação, os escritórios envolvidos, os nomes dos esquadrões. Tinha chegado no domingo, num envelope cor de creme com um guarda-chuva em relevo, junto com uma nota de preço e uma frase escrita a caneta-tinteiro: *Eu também vendo para o outro lado. Nada pessoal.*
 
-<!-- fim do capítulo 85 -->
+<!-- fim do capítulo 86 -->
 
-## Capítulo 86 — Bane
+## Capítulo 87 — Bane
 
 ### A ordem permanente
 
@@ -244101,9 +244409,9 @@ Hide ficou sozinho no terraço, de joelhos no vidro, com o mapa do Mado rolando 
 
 Pegou o papelão. Dobrou. Guardou no bolso.
 
-<!-- fim do capítulo 86 -->
+<!-- fim do capítulo 87 -->
 
-## Capítulo 87 — O morcego caído
+## Capítulo 88 — O morcego caído
 
 ### A maca, de novo
 
@@ -244319,9 +244627,9 @@ O Batman demorou a responder. Na tela, Arima ajeitou o sobretudo em cima do Hide
 
 Kaneki ficou olhando a luz até a garrafa térmica esfriar. Em algum momento, sem perceber, tinha pegado a máscara do Batman da bancada e estava segurando no colo, como o Batman tinha posto na mão dele uma semana antes. Não devolveu. O Batman não pediu.
 
-<!-- fim do capítulo 87 -->
+<!-- fim do capítulo 88 -->
 
-## Capítulo 88 — Três hipóteses
+## Capítulo 89 — Três hipóteses
 
 ### O quadro, de novo
 
@@ -244433,9 +244741,9 @@ Kaneki ficou olhando para a luz vermelha.
 
 — Já estou repetindo.
 
-<!-- fim do capítulo 88 -->
+<!-- fim do capítulo 89 -->
 
-## Capítulo 89 — O galpão vazio
+## Capítulo 90 — O galpão vazio
 
 ### Ezio
 
@@ -244579,9 +244887,9 @@ Kaneki demorou para responder. Olhou para as próprias mãos, que tinham voltado
 
 — Tem. Mas não decide sozinho o que é dela. Do mesmo jeito que ninguém decide sozinho o que é seu.
 
-<!-- fim do capítulo 89 -->
+<!-- fim do capítulo 90 -->
 
-## Capítulo 90 — Eu sei
+## Capítulo 91 — Eu sei
 
 ### Quarta à tarde
 
@@ -244731,9 +245039,9 @@ Kaneki pegou a xícara de novo. Desta vez, as mãos não tremeram. Bebeu o café
 
 — Eu sei! Não é o do seu velho. — Hide pegou a conta. — Mas é o primeiro que eu te pago sabendo.
 
-<!-- fim do capítulo 90 -->
+<!-- fim do capítulo 91 -->
 
-## Capítulo 91 — Carta sem remetente
+## Capítulo 92 — Carta sem remetente
 
 ### Quinta-feira
 
@@ -244835,9 +245143,9 @@ A senhora Tanabe leu duas vezes, achou aquilo muito estranho, e na manhã seguin
 
 Yoshimura agradeceu. Serviu o café dela. Depois foi para o fundo da loja e ficou lá dez minutos, sozinho.
 
-<!-- fim do capítulo 91 -->
+<!-- fim do capítulo 92 -->
 
-## Capítulo 92 — O que o Amon não fez
+## Capítulo 93 — O que o Amon não fez
 
 ### A escada
 
@@ -244973,9 +245281,9 @@ Silêncio do outro lado.
 
 *Eu sei. Ele disse que sobe. E o homem de cabelo branco está deixando a luz acesa faz seis noites.*
 
-<!-- fim do capítulo 92 -->
+<!-- fim do capítulo 93 -->
 
-## Capítulo 93 — Sete noites
+## Capítulo 94 — Sete noites
 
 ### A sétima
 
@@ -245163,9 +245471,9 @@ Na sala de controle, o papel com a letra miúda continuava colado na parede. Alg
 
 *Ele veio.*
 
-<!-- fim do capítulo 93 -->
+<!-- fim do capítulo 94 -->
 
-## Capítulo 94 — A sede
+## Capítulo 95 — A sede
 
 ### O décimo andar
 
@@ -245293,9 +245601,9 @@ Shinohara ficou sentado mais um minuto na cadeira de couro, olhando para a mesa 
 
 Depois pegou o elevador para baixo, com menos do que tinha entrado. Como sempre.
 
-<!-- fim do capítulo 94 -->
+<!-- fim do capítulo 95 -->
 
-## Capítulo 95 — A escolha da casa
+## Capítulo 96 — A escolha da casa
 
 ### Sexta-feira, reservado
 
@@ -245443,9 +245751,9 @@ Mas não insistiu. Olhou para o Kaneki. Ele olhou de volta. Nenhum dos dois diss
 
 Foi a primeira risada da noite. Pequena. Mas foi.
 
-<!-- fim do capítulo 95 -->
+<!-- fim do capítulo 96 -->
 
-## Capítulo 96 — Fechado para reforma
+## Capítulo 97 — Fechado para reforma
 
 ### Quinta-feira, sete da manhã
 
@@ -245561,9 +245869,9 @@ Touka ficou na janela muito tempo, olhando para lá, com os braços cruzados.
 
 Não foi. Hinami trouxe um café para ela na janela. Ela aceitou.
 
-<!-- fim do capítulo 96 -->
+<!-- fim do capítulo 97 -->
 
-## Capítulo 97 — Os palhaços querem ingresso
+## Capítulo 98 — Os palhaços querem ingresso
 
 ### A praça
 
@@ -245611,9 +245919,9 @@ Ficou ali mais um tempo, olhando o balanço quebrado. Depois levantou, foi até 
 
 E foi para casa sem tropeçar no meio-fio, porque não tinha ninguém olhando.
 
-<!-- fim do capítulo 97 -->
+<!-- fim do capítulo 98 -->
 
-## Capítulo 98 — Visita
+## Capítulo 99 — Visita
 
 ### A pizza
 
@@ -245767,9 +246075,9 @@ Eto não respondeu. Pegou o bolo com a corujinha de cabeça para baixo e jogou i
 
 No canto, o Noro abriu a terceira caixa, olhou para a pizza de calabresa e fechou de novo.
 
-<!-- fim do capítulo 98 -->
+<!-- fim do capítulo 99 -->
 
-## Capítulo 99 — A véspera da véspera
+## Capítulo 100 — A véspera da véspera
 
 ### O telhado do prédio quatro
 
@@ -245917,9 +246225,9 @@ Na tela grande, o JARVIS mostrava em câmera lenta o vídeo do Portão Sete que 
 
 — Por isso eu não vou brigar com ele. — O Batman vestiu a capa. — Eu vou fazer ele brigar com o relógio.
 
-<!-- fim do capítulo 99 -->
+<!-- fim do capítulo 100 -->
 
-## Capítulo 100 — Vinte e duas horas
+## Capítulo 101 — Vinte e duas horas
 
 ### O posto de comando
 
@@ -246027,9 +246335,9 @@ Foram correndo, do lado um do outro, na direção do barulho.
 
 Atrás deles, na esquina, um homem de casaco claro e óculos estava parado debaixo de um poste, olhando para onde eles tinham ido. Depois olhou para o norte. Depois foi para o norte, andando, como quem vai até a esquina comprar cigarro.
 
-<!-- fim do capítulo 100 -->
+<!-- fim do capítulo 101 -->
 
-## Capítulo 101 — Gente na rua
+## Capítulo 102 — Gente na rua
 
 ### Saída leste
 
@@ -246153,9 +246461,9 @@ Na rua de baixo, o Batman ouviu pelo comunicador do JARVIS, que escutava a frequ
 
 O Batman já estava correndo. Na beira do telhado, a capa abriu, e pela primeira vez em três semanas ele planou, baixo, torto, com a costela gritando a cada metro.
 
-<!-- fim do capítulo 101 -->
+<!-- fim do capítulo 102 -->
 
-## Capítulo 102 — O relógio
+## Capítulo 103 — O relógio
 
 ### A avenida
 
@@ -246291,9 +246599,9 @@ Não o quarteirão. Não a avenida. Só o ginásio. E, um segundo depois, pelos 
 
 O Batman já estava andando para a porta, mancando.
 
-<!-- fim do capítulo 102 -->
+<!-- fim do capítulo 103 -->
 
-## Capítulo 103 — A garçonete
+## Capítulo 104 — A garçonete
 
 ### O caminho para o norte
 
@@ -246413,9 +246721,9 @@ Roma ficou séria pela primeira vez. Durou um segundo.
 
 Pôs a máscara. E sumiu na rua escura, rindo, tropeçando de leve no meio-fio, para ninguém.
 
-<!-- fim do capítulo 103 -->
+<!-- fim do capítulo 104 -->
 
-## Capítulo 104 — Pai e filha
+## Capítulo 105 — Pai e filha
 
 ### O telhado da fábrica
 
@@ -246535,9 +246843,9 @@ E, do outro lado do telhado, uma voz sem cor nenhuma falou:
 
 — Achei.
 
-<!-- fim do capítulo 104 -->
+<!-- fim do capítulo 105 -->
 
-## Capítulo 105 — Achei
+## Capítulo 106 — Achei
 
 ### O homem de casaco claro
 
@@ -246653,9 +246961,9 @@ E o Arima, sozinho, de pé na beirada, olhando para o norte, com a quinque fecha
 
 Arima não explicou. Desceu do telhado. O chapéu e o casaco ficaram no chão. Ninguém soube dizer, depois, por que ele mandou que fossem guardados como evidência e não como lixo.
 
-<!-- fim do capítulo 105 -->
+<!-- fim do capítulo 106 -->
 
-## Capítulo 106 — O último ato
+## Capítulo 107 — O último ato
 
 ### O ginásio no escuro
 
@@ -246883,9 +247191,9 @@ No corredor, o Batman tirou a mão do painel e ficou olhando para ela.
 
 — Para sempre. Ninguém decide sozinho sobre ele. Nunca mais.
 
-<!-- fim do capítulo 106 -->
+<!-- fim do capítulo 107 -->
 
-## Capítulo 107 — O laboratório
+## Capítulo 108 — O laboratório
 
 ### Vigésimo quarto distrito, vinte e duas e dez
 
@@ -246975,9 +247283,9 @@ Marude olhou para o mapa da parede, para as doze quadras riscadas a caneta verme
 
 — Eu continuo não conversando com homem de máscara. — Ele pôs o copo vazio na mesa. — Mas ele me deu o laboratório, o grandão e o ginásio na mesma noite. E levou o palhaço sem pedir licença. — Ele vestiu o paletó. — Eu quero saber pra onde.
 
-<!-- fim do capítulo 107 -->
+<!-- fim do capítulo 108 -->
 
-## Capítulo 108 — Voltei
+## Capítulo 109 — Voltei
 
 ### O consultório do prédio três
 
@@ -247109,9 +247417,9 @@ Yoshimura não respondeu logo. Lá fora, pela janela do consultório, dava para 
 
 Pela primeira vez em duas semanas, Yoshimura riu.
 
-<!-- fim do capítulo 108 -->
+<!-- fim do capítulo 109 -->
 
-## Capítulo 109 — Ele disse o meu nome
+## Capítulo 110 — Ele disse o meu nome
 
 ### O nono andar, domingo
 
@@ -247229,9 +247537,9 @@ Ayato ficou parado no corredor.
 
 Ayato não teve resposta para isso. Estendeu a mão. Naki pegou. Levantou.
 
-<!-- fim do capítulo 109 -->
+<!-- fim do capítulo 110 -->
 
-## Capítulo 110 — Os papéis do Kanou
+## Capítulo 111 — Os papéis do Kanou
 
 ### Segunda-feira, vigésimo distrito
 
@@ -247317,9 +247625,9 @@ Akira passou pela sala dele às seis, a caminho de casa.
 
 Na copa, ao lado, Hide lavava as xícaras do dia. Ouviu tudo. Enxugou uma por uma. Não derramou nada.
 
-<!-- fim do capítulo 110 -->
+<!-- fim do capítulo 111 -->
 
-## Capítulo 111 — Sob o sinal
+## Capítulo 112 — Sob o sinal
 
 ### Segunda-feira, onze da noite
 
@@ -247523,9 +247831,9 @@ Não desligou. Pegou o livro, a garrafa e a cadeira de praia, dobrou a cadeira, 
 
 O Batman ficou sozinho no terraço, embaixo da luz, olhando para o morcego torto no céu. Depois foi embora pela borda, e a luz ficou acesa até o sol nascer.
 
-<!-- fim do capítulo 111 -->
+<!-- fim do capítulo 112 -->
 
-## Capítulo 112 — Voltamos
+## Capítulo 113 — Voltamos
 
 ### Doze dias depois
 
@@ -247697,9 +248005,9 @@ Touka deu um empurrão no ombro dele com o ombro dela.
 
 Ele enxugou. Lá fora, do outro lado da rua, o carro cinza continuava estacionado. Dentro do café, a luz ficou acesa até tarde.
 
-<!-- fim do capítulo 112 -->
+<!-- fim do capítulo 113 -->
 
-## Capítulo 113 — A proposta
+## Capítulo 114 — A proposta
 
 ### Terça-feira, seis e cinquenta
 
@@ -247883,9 +248191,9 @@ E a Touka, pela primeira vez naquela noite, riu. Riu e chorou ao mesmo tempo, en
 
 Às nove, a mesa do fundo recebeu oito pessoas. Ninguém contou a elas quem tinha sentado na ponta do balcão.
 
-<!-- fim do capítulo 113 -->
+<!-- fim do capítulo 114 -->
 
-## Capítulo 114 — Quatro condições
+## Capítulo 115 — Quatro condições
 
 ### O velho
 
@@ -248199,4 +248507,4 @@ O Hetare gritou o próprio nome para o primeiro cliente. A senhora Tanabe sentou
 
 E, do outro lado da rua, onde por três semanas tinha ficado estacionado um carro cinza, havia só uma vaga vazia, com uma poça de chuva refletindo o céu.
 
-<!-- fim do capítulo 114 -->
+<!-- fim do capítulo 115 -->
