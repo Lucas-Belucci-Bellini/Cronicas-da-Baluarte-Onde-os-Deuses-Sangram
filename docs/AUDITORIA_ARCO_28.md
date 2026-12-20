@@ -221,3 +221,22 @@ Notas editoriais: cap. 31 — 5,5/10; cap. 32 — 6,0/10 (boa caracterização, 
 | AUD-154 | 35 | Preservar conexão dimensional com Arkham e descoberta posterior | Crítica |
 
 Checkpoint: 34/114 completos (29,82%); capítulo 35 parcial; próxima linha 5401. Notas editoriais subjetivas. Nenhuma alteração narrativa. Pendência anterior: consolidar AUD-117–142.
+
+
+## Etapa 20 — linhas 5401–5650
+
+- Cap. 35 — A fenda — 7,0/10 de adequação ao novo plano. Reescrever a causalidade: a delegação autorizada e a descoberta imediata contradizem a versão vigente. Preservar a ligação com Arkham, os seis personagens, a explicação dimensional de Shockwave e o humor de Tony. Reaproveitar posteriormente o diálogo sobre autonomia de Batman e proteção da população, sem atribuir ao Slayer uma autorização inexistente.
+- Cap. 36 — A caverna — 8,0/10 de adequação. Preservar a apresentação da Batcaverna, Tony/JARVIS, identidade secreta e respeito de Batman pelo acordo de Kaneki com Price. Reposicionar a revelação de Ghost e o cancelamento do treino após a descoberta pública; rever a cronologia da construção. Não antecipar a informação a Kaneki.
+- Cap. 37 — O convidado (parcial). Preservar a individualidade da Aogiri e a atmosfera da entrada do Coringa; verificar a posição da cena na cronologia revisada. Nota pendente.
+
+| ID | Cap. | Orientação | Prioridade |
+|---|---|---|---|
+| AUD-155 | 35 | Eliminar a delegação autorizada e a descoberta prematura | Crítica |
+| AUD-156 | 35 | Preservar a explicação dimensional e as vozes de Tony e Shockwave | Alta |
+| AUD-157 | 35 | Reposicionar o acordo Batman/Baluarte e preservar autonomia | Alta |
+| AUD-158 | 36 | Reordenar a revelação a Kaneki e o cancelamento do treino | Crítica |
+| AUD-159 | 36 | Preservar identidade secreta e respeito ao acordo com Price | Alta |
+| AUD-160 | 36 | Rever cronologia da Batcaverna e preservar humor Tony/JARVIS | Alta |
+| AUD-161 | 37 | Verificar cronologia e preservar agência da Aogiri | Alta |
+
+Checkpoint: 36/114 completos (31,58%); capítulo 37 parcial; próxima linha 5651. Notas subjetivas de adequação editorial. Nenhuma alteração narrativa. Pendência anterior: consolidar AUD-117–142.
