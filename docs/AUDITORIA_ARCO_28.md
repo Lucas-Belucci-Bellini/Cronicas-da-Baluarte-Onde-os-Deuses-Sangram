@@ -342,3 +342,24 @@ Checkpoint: 48/114 completos (42,11%); cap. 49 parcial; próxima linha 7551. Not
 | AUD-213 | 52 | Priorizar perspectiva dos personagens e consequências humanas |
 
 Checkpoint: 51/114 completos (44,74%); cap. 52 parcial; próxima linha 7901. Notas editoriais subjetivas. Lacunas documentais anteriores permanecem pendentes. Nenhuma alteração narrativa.
+
+
+## Etapa 27 — linhas 7901–8250
+
+- Cap. 52 — Portão Sete: 8,7/10. Preservar Amon priorizando o guarda ferido, Annette discreta, Juuzou incomodado e a distinção entre Aogiri e os experimentos associados a Kanou. Corrigir referências à transmissão anterior e manter a hipótese científica como hipótese.
+- Cap. 53 — O palco: 8,8/10. Reestruturar a cronologia e a dependência da Aogiri em relação ao Coringa. Preservar Batman protegendo o jovem ghoul independentemente da espécie, a reação pública e o contraste com o investigador individual. Resumir mecanismos da crise e privilegiar resgate e consequências.
+- Cap. 54 — Tóquio, prepare-se!: parcial. Preservar apresentação visual e personalidades distintas dos seis criminosos, reconhecimento de Batman e contraste com Arima. Evitar que todos pareçam subordinados ao Coringa. Remover referências à estreia pública anterior; verificar o significado da contagem de Batman antes de reaproveitar o diálogo.
+
+| ID | Cap. | Orientação |
+|---|---|---|
+| AUD-214 | 52 | Preservar prioridade de Amon à vida do guarda |
+| AUD-215 | 52 | Preservar discrição de Annette e reação incomum de Juuzou |
+| AUD-216 | 52 | Diferenciar Aogiri dos experimentos e manter incerteza sobre Kanou |
+| AUD-217 | 52–54 | Corrigir referências à transmissão anterior |
+| AUD-218 | 53 | Preservar Batman protegendo o jovem ghoul e repercussão pública |
+| AUD-219 | 53 | Manter autonomia da Aogiri e evitar generalizar a conduta de um investigador para toda a CCG |
+| AUD-220 | 53 | Priorizar resgate e consequências, condensando detalhes operacionais |
+| AUD-221 | 54 | Preservar identidade individual dos seis criminosos e sua autonomia |
+| AUD-222 | 54 | Verificar contagem de Batman e preservar contraste com Arima |
+
+Checkpoint: 53/114 completos (46,49%); cap. 54 parcial; próxima linha 8251. Notas subjetivas; lacunas documentais anteriores pendentes. Nenhuma alteração narrativa.
