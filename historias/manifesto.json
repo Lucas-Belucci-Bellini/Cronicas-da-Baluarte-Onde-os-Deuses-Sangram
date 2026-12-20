@@ -6,9 +6,9 @@
       "titulo": "Crônicas da Baluarte: Onde os Deuses Sangram",
       "original": "originais/Crônicas de Baluarte_ Onde os Deuses Sangram.md.md",
       "pasta": "historias/cronicas-da-baluarte",
-      "bytes": 11853559,
-      "linhas": 230621,
-      "sha256": "705dbd21487b2deee96f776c8c60444f5f8f65ac28ae9ca9f0ef6b0642f8feb0",
+      "bytes": 12002770,
+      "linhas": 235426,
+      "sha256": "bfb98c4cab54fb1b8bdb14a19ac647f166f698efa5072c84f68be0f253224c30",
       "partes": [
         {
           "ordem": 0,
@@ -279,6 +279,16 @@
           "linhas": 20521,
           "bytes": 678694,
           "sha256": "5c471fb134405c3e4a3365149a8642377ce57e3e528baa0812af94d25b701714"
+        },
+        {
+          "ordem": 27,
+          "arquivo": "28-a-ruptura.md",
+          "titulo": "A Ruptura",
+          "tipo": "texto",
+          "linha_inicial": 230622,
+          "linhas": 4805,
+          "bytes": 149211,
+          "sha256": "eab4a13264cdc44c9b03a139ee556b084a91e3ad99283f1f9f57f961cc1eec05"
         }
       ]
     },
