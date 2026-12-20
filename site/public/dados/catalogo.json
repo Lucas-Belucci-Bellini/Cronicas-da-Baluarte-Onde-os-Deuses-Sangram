@@ -4,9 +4,9 @@
       "id": "cronicas-da-baluarte",
       "titulo": "Crônicas da Baluarte: Onde os Deuses Sangram",
       "original": "originais/Crônicas de Baluarte_ Onde os Deuses Sangram.md.md",
-      "bytes": 12124907,
-      "linhas": 239266,
-      "sha256": "1379e811d6d763d444319d2612d579b9e0d6109e6ffeda5a5ca2cfc72d31b5e6",
+      "bytes": 12223640,
+      "linhas": 242590,
+      "sha256": "e8da77e95e46e239ce93de279d1252f6c5011ec4d334dd9cf3dc8f0a392d850b",
       "partes": [
         {
           "arquivo": "01-a-chegada-do-caos.md",
@@ -9272,10 +9272,10 @@
         {
           "arquivo": "28-a-ruptura.md",
           "titulo": "A Ruptura",
-          "bytes": 271348,
-          "linhas": 8645,
+          "bytes": 370081,
+          "linhas": 11969,
           "linha_inicial": 230622,
-          "sha256": "6c76e70847cb591f7c10cd867a02a09eebb9a92e0902807fdd5fb57c425cef0e",
+          "sha256": "c50ee1f185e3293aac2119a169f0d1f9b9015c401a327c58e73aea11b8678d99",
           "extra": false,
           "capitulos": [
             {
@@ -9636,6 +9636,174 @@
               "t": "Capítulo 60 — Ordem de operação",
               "n": "60",
               "p": 769,
+              "x": false
+            },
+            {
+              "t": "Capítulo 61 — A conversa longa",
+              "n": "61",
+              "p": 601,
+              "x": false
+            },
+            {
+              "t": "Capítulo 62 — Uma história velha, parte dois",
+              "n": "62",
+              "p": 648,
+              "x": false
+            },
+            {
+              "t": "Capítulo 63 — Pergunta de frente",
+              "n": "63",
+              "p": 513,
+              "x": false
+            },
+            {
+              "t": "Capítulo 64 — A rua",
+              "n": "64",
+              "p": 643,
+              "x": false
+            },
+            {
+              "t": "Capítulo 65 — O que o Amon contou",
+              "n": "65",
+              "p": 614,
+              "x": false
+            },
+            {
+              "t": "Capítulo 66 — A coruja quer ser vista",
+              "n": "66",
+              "p": 587,
+              "x": false
+            },
+            {
+              "t": "Capítulo 67 — Três hipóteses",
+              "n": "67",
+              "p": 560,
+              "x": false
+            },
+            {
+              "t": "Capítulo 68 — O galpão vazio",
+              "n": "68",
+              "p": 606,
+              "x": false
+            },
+            {
+              "t": "Capítulo 69 — Eu sei",
+              "n": "69",
+              "p": 672,
+              "x": false
+            },
+            {
+              "t": "Capítulo 70 — Carta sem remetente",
+              "n": "70",
+              "p": 653,
+              "x": false
+            },
+            {
+              "t": "Capítulo 71 — O que o Amon não fez",
+              "n": "71",
+              "p": 543,
+              "x": false
+            },
+            {
+              "t": "Capítulo 72 — Oferta",
+              "n": "72",
+              "p": 520,
+              "x": false
+            },
+            {
+              "t": "Capítulo 73 — A sede",
+              "n": "73",
+              "p": 647,
+              "x": false
+            },
+            {
+              "t": "Capítulo 74 — A escolha da casa",
+              "n": "74",
+              "p": 630,
+              "x": false
+            },
+            {
+              "t": "Capítulo 75 — Fechado para reforma",
+              "n": "75",
+              "p": 630,
+              "x": false
+            },
+            {
+              "t": "Capítulo 76 — Os palhaços querem ingresso",
+              "n": "76",
+              "p": 315,
+              "x": false
+            },
+            {
+              "t": "Capítulo 77 — Visita na cela",
+              "n": "77",
+              "p": 526,
+              "x": false
+            },
+            {
+              "t": "Capítulo 78 — A véspera da véspera",
+              "n": "78",
+              "p": 528,
+              "x": false
+            },
+            {
+              "t": "Capítulo 79 — Vinte e duas horas",
+              "n": "79",
+              "p": 659,
+              "x": false
+            },
+            {
+              "t": "Capítulo 80 — Gente na rua",
+              "n": "80",
+              "p": 653,
+              "x": false
+            },
+            {
+              "t": "Capítulo 81 — A garçonete",
+              "n": "81",
+              "p": 650,
+              "x": false
+            },
+            {
+              "t": "Capítulo 82 — Pai e filha",
+              "n": "82",
+              "p": 702,
+              "x": false
+            },
+            {
+              "t": "Capítulo 83 — Achei",
+              "n": "83",
+              "p": 664,
+              "x": false
+            },
+            {
+              "t": "Capítulo 84 — O laboratório",
+              "n": "84",
+              "p": 594,
+              "x": false
+            },
+            {
+              "t": "Capítulo 85 — Os papéis do Kanou",
+              "n": "85",
+              "p": 556,
+              "x": false
+            },
+            {
+              "t": "Capítulo 86 — Ele disse o meu nome",
+              "n": "86",
+              "p": 573,
+              "x": false
+            },
+            {
+              "t": "Capítulo 87 — Voltei",
+              "n": "87",
+              "p": 688,
+              "x": false
+            },
+            {
+              "t": "Capítulo 88 — Voltamos",
+              "n": "88",
+              "p": 897,
               "x": false
             }
           ]
@@ -10952,14 +11120,14 @@
     }
   ],
   "verificacao": {
-    "quando": "2026-12-20T04:27:46.407Z",
+    "quando": "2026-12-20T05:05:45.557Z",
     "por": "site/scripts/preparar.ts",
     "historias": [
       {
         "id": "cronicas-da-baluarte",
         "ok": true,
-        "bytes": 12124907,
-        "sha256": "1379e811d6d763d444319d2612d579b9e0d6109e6ffeda5a5ca2cfc72d31b5e6",
+        "bytes": 12223640,
+        "sha256": "e8da77e95e46e239ce93de279d1252f6c5011ec4d334dd9cf3dc8f0a392d850b",
         "partes": 28
       },
       {
