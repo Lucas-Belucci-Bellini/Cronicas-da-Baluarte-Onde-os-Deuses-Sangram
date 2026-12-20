@@ -1,5 +1,15 @@
 # Handoff editorial — Arco 28
 
+## Passagem de execução para Claude · após a primeira entrega
+
+**Orientação vigente de Lucas.** Toda a redação restante e a conferência de cada lote foram encaminhadas diretamente ao Claude na conversa de replanejamento. Seguir até o encerramento na [PR Draft #307](https://github.com/Lucas-Belucci-Bellini/Cronicas-da-Baluarte-Onde-os-Deuses-Sangram/pull/307), branch `claude/project-thread-yka8gb`, sem esperar liberação intermediária do Codex. Esta orientação substitui as pausas nos prompts e no histórico abaixo. Lucas avalia e autoriza eventual merge. Nenhuma autorização para alterar #300 ou começar o 29.
+
+- **Codex, #306** · `534a101` primeira busca, `02d71fc` registro de 424 enunciados conferido e `fe98b12` matriz integral, cronologia, primeira devolução e prompts. [Plano de revisão](PLANO_ARCO_28.md). Os arquivos da #306 são de roteiro e documentação.
+- **Claude, #307** · [primeiro retorno](https://github.com/Lucas-Belucci-Bellini/Cronicas-da-Baluarte-Onde-os-Deuses-Sangram/issues/256#issuecomment-7895141897), `3041f8c`. Comparação com `f8acaef` confirmou 31, 32 e 35–39 modificados, 107 capítulos preservados. Relato do Claude registra 69 falhas preexistentes no verificador geral, nenhuma da Baluarte. A sequência seguinte ainda usa a premissa anterior nesse commit.
+- **Correções e prompts enviados** · aplicar primeiro a [devolução da #307](arco-28/CRONOLOGIA.md), usar a solução de Shinohara proposta pelo Claude, executar [segundo lote](arco-28/ESTREIA.md), [terceiro](arco-28/REACAO.md) e [quarto](arco-28/FINAL.md). Registrar cada intervalo, SHA, correções e testes na #256. Conferir a integridade dos capítulos preservados, títulos, encerramentos, aviso, original, manifesto, partes e índices aplicáveis. Entregar Markdown consolidado e mapa final na #307.
+- **Retomada** · ler a última atualização da #256 e o último SHA da #307 antes de trabalhar. Comparar a nova versão com a matriz e verificar os retornos sem sobrescrever a branch do Claude. Avaliar primeiro a surpresa, o acesso de cada personagem às informações e o calendário. Em seguida conferir o acordo e as quatro condições. Registrar divergências por capítulo e enviar correções específicas. Novos coadjuvantes, horários e expansões seguem sujeitos a Lucas. Nenhuma aprovação individual da nova versão foi presumida.
+- **Outras branches** · #299 integrada com 88 capítulos, #303 Draft e #304 fechada sem merge são referências da versão anterior. A #305 integrada substitui essa numeração. A proposta de conciliação na #257 permanece separada. Não transportar automaticamente capítulos da #300 para esta rodada.
+
 ## Coordenação após a etapa 49
 
 Branch `codex/arco-28-auditoria-e-coordenacao`, derivada de `docs/auditoria-arco-28` em `d12f23e`. [Reserva de trabalho na #256](https://github.com/Lucas-Belucci-Bellini/Cronicas-da-Baluarte-Onde-os-Deuses-Sangram/issues/256#issuecomment-7894929114). Codex cuida da análise e da conferência. Claude redige em branch separada. A base narrativa é a #305. A nova rodada ainda depende de avaliação de Lucas.
