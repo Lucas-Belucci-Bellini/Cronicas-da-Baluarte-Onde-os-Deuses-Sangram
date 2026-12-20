@@ -165,3 +165,29 @@ Checkpoint: 14/114 completos; capítulo 15 parcial; próxima linha 2501. Nenhuma
 | AUD-104 | 18 | Manter incerteza científica e vozes distintas | Alta |
 
 Checkpoint: 17/114 completos; capítulo 18 parcial; próxima linha 3001. Notas editoriais subjetivas. Nenhuma alteração narrativa.
+
+
+## Etapas 13–14 — linhas 3001–3650
+
+- Cap. 18 — Os cinco — 9,3. Preservar a hipótese científica sobre Kanou e a promessa de Price de informar Kaneki.
+- Cap. 19 — O irmão do Jason — 9,6. Preservar a decisão autônoma de poupar Naki e o contraste com Yamori. Enxugar explicações do confronto.
+- Cap. 20 — Sábado — 9,5. Preservar a consequência emocional do encontro anterior, a preocupação de Touka, o humor de Koma e Kratos e a revelação privada das formas originais. Conferir consistência da projeção visual.
+- Cap. 21 — A certidão — 9,6. Preservar Batman investigador, a participação voluntária de Kaneki e a incerteza sobre Rize. A fala final sobre avisar Touka dá continuidade ao capítulo anterior. Evitar transformar a investigação em exposição excessiva.
+- Cap. 22 — Hetare (parcial). Preservar o humor de Touka, a iniciativa de Hinami e o cuidado de Ratchet. Nota pendente.
+
+| ID | Cap. | Orientação | Prioridade |
+|---|---|---|---|
+| AUD-105 | 18 | Preservar incerteza sobre Kanou | Alta |
+| AUD-106 | 18 | Preservar confiança Price/Kaneki | Alta |
+| AUD-107 | 19 | Preservar decisão de poupar Naki | Alta |
+| AUD-108 | 19 | Manter autonomia moral de Kaneki | Alta |
+| AUD-109 | 19 | Enxugar explicações do confronto | Média |
+| AUD-110 | 20 | Preservar continuidade psicológica | Alta |
+| AUD-111 | 20 | Preservar preocupação de Touka e humor Koma/Kratos | Alta |
+| AUD-112 | 20 | Conferir revelação privada e projeção exclusivamente visual | Alta |
+| AUD-113 | 21 | Preservar investigação de Batman e incerteza sobre Rize | Alta |
+| AUD-114 | 21 | Manter consentimento de Kaneki e continuidade com Touka | Alta |
+| AUD-115 | 21 | Condensar exposição apenas se redundante | Média |
+| AUD-116 | 22 | Preservar Hetare, Hinami e humor cotidiano | Alta |
+
+Checkpoint: 21/114 completos; capítulo 22 parcial; próxima linha 3651. Notas editoriais subjetivas. Nenhuma alteração narrativa.
