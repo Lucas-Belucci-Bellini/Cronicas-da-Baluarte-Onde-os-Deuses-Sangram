@@ -239571,23 +239571,23 @@ Ghost já estava na escada quando Yomo falou de novo.
 
 **Yomo:**
 
-— A mulher que o Yoshimura amou.
+— A Touka e o Ayato.
 
 Ghost parou.
 
 **Yomo:**
 
-— Era minha irmã.
+— A mãe deles era minha irmã. Hikari.
 
 Ghost ficou na escada um tempo. Depois voltou dois degraus, até a cabeça ficar na altura da mureta.
 
 **Ghost:**
 
-— Você sabe da filha.
+— Eles sabem.
 
 **Yomo:**
 
-— Sempre soube. — Yomo voltou a olhar para o distrito. — Eu cuido do Anteiku por ela também. Não conta isso pra ninguém. Nem pro Yoshimura.
+— Não. — Yomo voltou a olhar para o distrito. — Desde que o Arata não voltou, eu olho os dois de longe. A Touka, eu consigo. O Ayato, eu tento. Não conta isso pra ninguém. Nem pra ela.
 
 **Ghost:**
 
