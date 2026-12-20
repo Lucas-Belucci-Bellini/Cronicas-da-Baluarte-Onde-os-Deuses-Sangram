@@ -1,5 +1,28 @@
 # Plano do Arco 28 — A Ruptura (Tokyo Ghoul, Arco II)
 
+## Roteiro da revisão posterior à #305
+
+A **referência publicada** é a versão de 114 capítulos de `f8acaef`. As seções anteriores da obra, transcritas mais abaixo, descrevem essa versão e suas etapas históricas. Para redigir a partir da [#307](https://github.com/Lucas-Belucci-Bellini/Cronicas-da-Baluarte-Onde-os-Deuses-Sangram/pull/307), aplicar as decisões posteriores de Lucas na [#256](https://github.com/Lucas-Belucci-Bellini/Cronicas-da-Baluarte-Onde-os-Deuses-Sangram/issues/256) e a [cronologia da revisão](arco-28/CRONOLOGIA.md), incluindo a devolução de `3041f8c`. A aprovação de 9,6 vale para a publicação anterior. A revisão ainda depende de Lucas.
+
+| Matriz por origem | Preservar | Corrigir | Reestruturar | Reescrever | Resultado esperado |
+|---|---:|---:|---:|---:|---|
+| [1–30](arco-28/BASE.md) | 30 | 0 | 0 | 0 | Aogiri no centro da expectativa. Texto integral. |
+| [31–57](arco-28/ESTREIA.md) | 2 | 6 | 14 | 5 | A surpresa e os resgates alteram a percepção de Kaneki e Amon. |
+| [58–87](arco-28/REACAO.md) | 3 | 20 | 7 | 0 | Os sete e seus cúmplices mudam as prioridades da CCG. |
+| [88–114](arco-28/FINAL.md) | 2 | 19 | 6 | 0 | Da cooperação ao acordo voluntário e à chave do café. |
+| **114 origens** | **37** | **45** | **27** | **5** | Sem teto para a montagem final. |
+
+Preservar mantém o texto. Corrigir modifica referências ou falas pontuais. Reestruturar move ou combina cenas existentes. Reescrever substitui uma premissa incompatível, preservando os momentos ainda válidos. A tabela orienta o trabalho e não constitui uma lista de capítulos já aprovados.
+
+1. **Expectativa.** A Fenda dos Precursores alcança o Coringa na Infinity e outros seis em Arkham. Sem soltura, supervisão, ordem a ele ou autorização. A explicação sobrenatural vem depois da revelação. Manter a caverna preexistente e Batman independente.
+2. **Descoberta.** A invasão de Cochlea já é notícia quando Batman pede café no Anteiku reservado. A transmissão surpreende também o leitor. Slayer consulta JARVIS. A aposta com Ayato é anterior e fica para retrospecto. Os dez prédios residenciais, o morcego em chamas e o resgate de Shiina deixam efeitos duradouros.
+3. **Consequência.** Arima vê Batman interromper o primeiro encontro sob o sinal da CCG por outros três edifícios. Inserir o atendimento e a redistribuição do plantão após o 65. A sobrecarga supera a dos casos de ghouls sem paralisar a investigação de Kanou ou reduzir a Aogiri a figurante.
+4. **Escolha.** Mostrar o alcance institucional da palavra de Arima entre 111 e 112. A colaboração no treinamento dos Quinx tem como contrapartida o sigilo de Kaneki e a não interferência no Anteiku condicionada à não agressão. Kaneki pode recusar. Preservar as quatro condições, a memória, os vínculos e a identidade profissional consciente. Nenhum beijo antes do 29.
+
+Consultar o [registro completo](arco-28/REGISTRO_AUD.md) e o [acompanhamento das entregas](HANDOFF_ARCO_28.md). Os nomes provisórios e a correspondência final entre cenas e números serão avaliados na PR de redação.
+
+## Referência histórica · texto e planejamento da #305
+
 Arquivo: `historias/cronicas-da-baluarte/28-a-ruptura.md`. Numeração própria a partir do capítulo 1. Fontes: issue #256 (roteiro, oito cenas no Anteiku, diretriz de formas originais), #254 (mestre), #260/#261 (frota), #290 (bíblia da Baluarte) e o fechamento do Arco 27.
 
 ## Estado
