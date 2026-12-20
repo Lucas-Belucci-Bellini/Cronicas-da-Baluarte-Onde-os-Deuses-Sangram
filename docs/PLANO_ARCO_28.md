@@ -6,6 +6,8 @@ Arquivo: `historias/cronicas-da-baluarte/28-a-ruptura.md`. Numeração própria 
 
 Capítulos 1 a 30 aprovados pelo Lucas e incorporados à main pela PR #296 (20/12, `3756c70`). Capítulos 31 a 60 aprovados (nota 9,3) e incorporados à main pela PR #298 (20/12). Capítulos 61 a 88 aprovados (nota 9,4) e incorporados à main pela PR #299 (20/12), com a correção do parentesco do Yomo no cap. 63. **Arco encerrado oficialmente com 88 capítulos** (fechamento no 88 autorizado; os caps. 89 e 90 não existem). Continuação no Arco 29 (Tokyo Ghoul:re).
 
+O [relatório de revisão do Coringa e do Anteiku](REVISAO_ARCO_28_CORINGA.md) compara esta proposta com o texto aprovado na PR #299 e registra a presença dos personagens nas duas transmissões.
+
 ## Capítulos
 
 | Cap. | Título | Resumo |
@@ -45,12 +47,12 @@ Capítulos 1 a 30 aprovados pelo Lucas e incorporados à main pela PR #296 (20/1
 | 33 | Kamii | Touka estuda para a Kamii com as apostilas da Yoriko; Koma ("X é cinco") e Irimi ajudam. Touka quer almoçar com a Yoriko sem fingir. |
 | 34 | Amargo | Primeira sessão voluntária: chocolate, chá, casca de laranja e cerveja escura rejeitados; café passa. "Não é o amargor." Touka se oferece para a próxima. |
 | 35 | Domingo de folga | Corrida de Amon e Annette. Amon não sabe como contar à Akira; "Papel não tem cara" (Price). Convite para a Terra Oca, aceito para depois que ele contar. |
-| 36 | O convidado | O Coringa aparece no nono andar da Aogiri descascando uma laranja. Oferece uma distração humana na superfície e entrega o vendedor de armas Shiina. Reações de Naki, Ayato, Tatara e Eto. A sombra dele se atrasa. |
+| 36 | O convidado | O Coringa aparece no nono andar da Aogiri descascando uma laranja. Oferece uma distração humana na superfície e entrega a foto de Shiina. Estão presentes Naki, Ayato, Tatara e Noro. Eto está ausente. A sombra dele se atrasa. |
 | 37 | O galpão | Ezio acha o tanque de Kanou num galpão do 24º distrito, vigiado pela Aogiri. Kaneki decide esperar ("Não tem certo." / "Tem escolha.") e pede para estar presente se ela sair do tanque. |
 | 38 | Alerta | A informação do Shiina chega à CCG; Cochlea em alerta. Hide anota tudo debaixo do colchão. Annette avisa o Slayer, que a manda ficar longe do Arima e pergunta se o vendedor se chama Shiina. |
 | 39 | A véspera | Noite reservada: aviso sobre o Coringa ("Ele é de vocês?" / "Está sob a nossa responsabilidade."). Kaneki conta à Touka que o Ayato vai descer. |
-| 40 | Aperitivo | Com aviso de conteúdo. O Coringa transmite o interrogatório do Shiina para a cidade; os onze minutos não são descritos. Reações da Aogiri. Shiina fica vivo, em choque; a tortura não revela nada novo. |
-| 41 | A plateia | Anteiku reservado assiste à transmissão (Dante pede, Slayer permite). Ghost e Shockwave distinguem fome, método e escolha. Touka vai atrás do Ayato; Kaneki liga antes para o Price e vai junto, com Ghost. |
+| 40 | Aperitivo | Com aviso de conteúdo. Acompanhamos os onze minutos da transmissão pelo sofrimento de Shiina, pelo pedido para que desliguem a televisão e pelas reações da Aogiri no galpão. Shiina sobrevive em choque. A tortura não revela nada novo. |
+| 41 | A plateia | Wade volta antes da transmissão. Dante pede para ligar a TV e Slayer permite. Kaneki volta a contar nomes. Ghost e Shockwave distinguem fome, método e escolha. Irimi cobra uma resposta de Slayer. Touka decide procurar Ayato. Kaneki liga para Price e vai com ela e Ghost. |
 | 42 | Portão Sete | Visão da CCG: Amon e Annette no Portão Sete. Annette calibra a força para parecer só investigadora. Os de capa amarram os guardas; os costurados matam. Juuzou encontra as gêmeas. |
 | 43 | A dança | Batman leva o Shiina vivo ao hospital com um bilhete para a CCG. Desfaz o trem parado com trezentos passageiros, que era a isca para esvaziar as saídas. Telhado com o Coringa; o carro do Arima passa. |
 | 44 | Irmãos | No poço leste, Kaneki fecha a saída com a kagune sem ferir ninguém. Touka e Ayato conversam dois minutos; ele recusa o Anteiku e foge com o casaco dela. |
@@ -86,7 +88,7 @@ Capítulos 1 a 30 aprovados pelo Lucas e incorporados à main pela PR #296 (20/1
 | 74 | A escolha da casa | Yoshimura decide: café fechado "para reforma", a casa no complexo, ele vai encontrar a filha longe do café. Koma, Irimi e Kaneki escolhem ir com ele; Touka fica com a Hinami. A Baluarte cobre sem nome nem símbolo. |
 | 75 | Fechado para reforma | Mudança para o prédio quatro. O Hetare só aceita a mão do Yoshimura. A Roma lê a placa e ri sozinha. |
 | 76 | Os palhaços querem ingresso | Roma conta aos Palhaços a data e que vão assistir de perto. |
-| 77 | Visita na cela | O Coringa deduz que vai haver "festa" e avisa ao Batman que a moça enfaixada quer plateia, o pai na primeira fila. |
+| 77 | Visita na cela | Na terça anterior ao fechamento, o Coringa estranha a visita adiantada. Lembra da moça enfaixada no mezanino do galpão e sugere que ela quer o pai na primeira fila. Batman se lembra de Shiina. |
 | 78 | A véspera da véspera | Touka e Kaneki no telhado: "Volta. É uma ordem." Amon promete ficar do lado da Annette por escolha própria. |
 | 79 | Vinte e duas horas | A CCG arromba um Anteiku vazio e limpo. A Aogiri e os Palhaços atacam o cordão; a Coruja aparece longe do café. Amon vê o Hetare na janela do complexo e se cala. |
 | 80 | Gente na rua | Amon e Annette na saída leste. Batman e a 141 tiram civis dos prédios sem uniforme nem símbolo. Ayato proíbe a Aogiri de atravessar a rua do café. |
@@ -106,7 +108,7 @@ Capítulos 1 a 30 aprovados pelo Lucas e incorporados à main pela PR #296 (20/1
 - Sexta: caps. 17 a 19 (Koma e Irimi, os cinco corpos, Naki). Sábado: cap. 20. Domingo e segunda: caps. 21 e 22.
 - Terça: caps. 23 e 24 (Akira; clínica). Quarta: cap. 25 (Roma). Quinta: cap. 26. Sexta: cap. 27 (Hide começa na terça seguinte).
 - Semana seguinte: cap. 28 (quarta e quinta), cap. 29 (reunião da Aogiri na quarta), cap. 30 (sexta e sábado).
-- Semana 4: segunda (cap. 31), quarta (cap. 34), quinta (cap. 36), sexta (cap. 37). Caps. 32, 33 e 35 nos mesmos dias.
+- Na semana 4, a proposta e a visita à cela acontecem na segunda (31 e 32). Seguem-se a terça de estudos (33), a quarta do teste (34), a quinta da laranja (36), a sexta do galpão do 24º distrito (37) e o domingo de folga (35).
 - Semana 5: segunda (cap. 38), sexta (cap. 39), sábado da Cochlea (caps. 40 a 45 e o retorno do cap. 48, das 21h à meia-noite).
 - Domingo seguinte: caps. 46, 47 e 49. Segunda: cap. 50. Quinta: cap. 51. Sexta: caps. 52 e 53. Sábado: cap. 54.
 - Semana 7: domingo (cap. 55), terça (cap. 56), sexta (cap. 57). Semana 8: segunda (cap. 58), quarta (cap. 59), quinta (cap. 60).
