@@ -4,9 +4,9 @@
       "id": "cronicas-da-baluarte",
       "titulo": "Crônicas da Baluarte: Onde os Deuses Sangram",
       "original": "originais/Crônicas de Baluarte_ Onde os Deuses Sangram.md.md",
-      "bytes": 11714496,
-      "linhas": 226311,
-      "sha256": "40dd822ffbce114b90e0a2c2d5a8a33a99bb956ef200b11f5c90ba99e428123b",
+      "bytes": 11853559,
+      "linhas": 230621,
+      "sha256": "705dbd21487b2deee96f776c8c60444f5f8f65ac28ae9ca9f0ef6b0642f8feb0",
       "partes": [
         {
           "arquivo": "01-a-chegada-do-caos.md",
@@ -8751,10 +8751,10 @@
         {
           "arquivo": "27-entre-humanos-e-monstros.md",
           "titulo": "Entre Humanos e Monstros",
-          "bytes": 539631,
-          "linhas": 16211,
+          "bytes": 678694,
+          "linhas": 20521,
           "linha_inicial": 210101,
-          "sha256": "896159974ddcf04b57bcd784952050d5b7e911f6053e161cebf0b2c0f004854c",
+          "sha256": "5c471fb134405c3e4a3365149a8642377ce57e3e528baa0812af94d25b701714",
           "extra": false,
           "capitulos": [
             {
@@ -9115,6 +9115,156 @@
               "t": "Capítulo 60 — Aquilo que permanece",
               "n": "60",
               "p": 1444,
+              "x": false
+            },
+            {
+              "t": "Capítulo 61 — Rumores de Aogiri",
+              "n": "61",
+              "p": 1124,
+              "x": false
+            },
+            {
+              "t": "Capítulo 62 — Ayato",
+              "n": "62",
+              "p": 1203,
+              "x": false
+            },
+            {
+              "t": "Capítulo 63 — A perspectiva de Yoshimura",
+              "n": "63",
+              "p": 943,
+              "x": false
+            },
+            {
+              "t": "Capítulo 64 — O nome Yamori",
+              "n": "64",
+              "p": 848,
+              "x": false
+            },
+            {
+              "t": "Capítulo 65 — Escolhas de Kaneki",
+              "n": "65",
+              "p": 856,
+              "x": false
+            },
+            {
+              "t": "Capítulo 66 — A cidade em tensão",
+              "n": "66",
+              "p": 991,
+              "x": false
+            },
+            {
+              "t": "Capítulo 67 — Amon e Annette",
+              "n": "67",
+              "p": 932,
+              "x": false
+            },
+            {
+              "t": "Capítulo 68 — O desaparecimento",
+              "n": "68",
+              "p": 1304,
+              "x": false
+            },
+            {
+              "t": "Capítulo 69 — A ausência",
+              "n": "69",
+              "p": 891,
+              "x": false
+            },
+            {
+              "t": "Capítulo 70 — O limite da força",
+              "n": "70",
+              "p": 1287,
+              "x": false
+            },
+            {
+              "t": "Capítulo 71 — A crise interior",
+              "n": "71",
+              "p": 925,
+              "x": false
+            },
+            {
+              "t": "Capítulo 72 — A lembrança de Rize",
+              "n": "72",
+              "p": 765,
+              "x": false
+            },
+            {
+              "t": "Capítulo 73 — O direito de existir",
+              "n": "73",
+              "p": 838,
+              "x": false
+            },
+            {
+              "t": "Capítulo 74 — Uma decisão própria",
+              "n": "74",
+              "p": 898,
+              "x": false
+            },
+            {
+              "t": "Capítulo 75 — Cabelos brancos",
+              "n": "75",
+              "p": 946,
+              "x": false
+            },
+            {
+              "t": "Capítulo 76 — O reencontro",
+              "n": "76",
+              "p": 1122,
+              "x": false
+            },
+            {
+              "t": "Capítulo 77 — Ghost",
+              "n": "77",
+              "p": 751,
+              "x": false
+            },
+            {
+              "t": "Capítulo 78 — Soap",
+              "n": "78",
+              "p": 707,
+              "x": false
+            },
+            {
+              "t": "Capítulo 79 — O cuidado",
+              "n": "79",
+              "p": 812,
+              "x": false
+            },
+            {
+              "t": "Capítulo 80 — De volta ao café",
+              "n": "80",
+              "p": 873,
+              "x": false
+            },
+            {
+              "t": "Capítulo 81 — O que mudou",
+              "n": "81",
+              "p": 782,
+              "x": false
+            },
+            {
+              "t": "Capítulo 82 — O próximo passo",
+              "n": "82",
+              "p": 965,
+              "x": false
+            },
+            {
+              "t": "Capítulo 83 — Pesquisa em andamento",
+              "n": "83",
+              "p": 1020,
+              "x": false
+            },
+            {
+              "t": "Capítulo 84 — A casa permanece",
+              "n": "84",
+              "p": 1002,
+              "x": false
+            },
+            {
+              "t": "Capítulo 85 — Entre humanos e monstros",
+              "n": "85",
+              "p": 1178,
               "x": false
             }
           ]
@@ -10431,14 +10581,14 @@
     }
   ],
   "verificacao": {
-    "quando": "2026-12-20T00:28:01.621Z",
+    "quando": "2026-12-20T02:43:31.703Z",
     "por": "site/scripts/preparar.ts",
     "historias": [
       {
         "id": "cronicas-da-baluarte",
         "ok": true,
-        "bytes": 11714496,
-        "sha256": "40dd822ffbce114b90e0a2c2d5a8a33a99bb956ef200b11f5c90ba99e428123b",
+        "bytes": 11853559,
+        "sha256": "705dbd21487b2deee96f776c8c60444f5f8f65ac28ae9ca9f0ef6b0642f8feb0",
         "partes": 27
       },
       {
