@@ -33,7 +33,10 @@ Fonte narrativa: historias/cronicas-da-baluarte/28-a-ruptura.md, main, blob d29b
 | 12 | 9,5 | Preservar | Assassinos e Hinami. |
 | 13 | 9,6 | Ajustes pontuais | Amon e Annette. |
 | 14 | 9,3 | Ajustes pontuais | Precursores e Jaegers. |
-| 15 | — | Em leitura | Cotidiano no Anteiku. |
+| 15 | 9,5 | Preservar | Contraste doméstico e Jaegers. |
+| 16 | 9,7 | Preservar | Romance gradual e humor. |
+| 17 | 9,4 | Ajustes pontuais | Retorno de Koma e Irimi. |
+| 18 | — | Em leitura | Investigação científica. |
 
 ## Etapa 8 — linhas 1001–1250
 
@@ -142,3 +145,23 @@ Preservar Tessia falando da Terra Oca como destino cotidiano, o humor de Rokuro 
 | AUD-096 | 15 | Conferir espaço do café e camuflagem visual | Média |
 
 Checkpoint: 14/114 completos; capítulo 15 parcial; próxima linha 2501. Nenhuma alteração narrativa. Notas editoriais subjetivas.
+
+## Etapa 12 — linhas 2501–3000
+
+- Cap. 15 — Duas baixas — 9,5. Preservar o contraste entre os Jaegers e as discussões conjugais, a piada de Shockwave e Dante e o retorno à previsão do tempo.
+- Cap. 16 — Vai dar namoro — 9,7. Preservar a biblioteca, os precedentes dos casais, as recusas de Ghost e Kratos e o encerramento íntimo entre Touka e Kaneki. Não antecipar o beijo. Reduzir maiúsculas sem apagar o humor. Manter camuflagem exclusivamente visual.
+- Cap. 17 — Os antigos — 9,4. Preservar a chegada de Koma e Irimi, as cartas de Yoshimura e a reintegração familiar. Conferir cronologia da ausência dos dois e a referência ao resgate anterior. A fala de Ghost sobre o riso de Kaneki é um bom sinal de recuperação emocional.
+- Cap. 18 — Os cinco (parcial). Preservar a investigação de Shockwave, Ratchet, Price e Batman, diferenciando as vozes e mantendo a incerteza sobre os experimentos. Nota pendente.
+
+| ID | Cap. | Orientação | Prioridade |
+|---|---|---|---|
+| AUD-097 | 15 | Preservar contraste doméstico e encerramento cotidiano | Alta |
+| AUD-098 | 16 | Preservar humor dos casais e biblioteca | Alta |
+| AUD-099 | 16 | Manter romance gradual sem antecipar beijo | Alta |
+| AUD-100 | 16 | Reduzir maiúsculas e conferir camuflagem visual | Média |
+| AUD-101 | 17 | Preservar retorno de Koma e Irimi | Alta |
+| AUD-102 | 17 | Conferir cronologia da ausência e resgate anterior | Média |
+| AUD-103 | 17 | Preservar recuperação emocional de Kaneki | Alta |
+| AUD-104 | 18 | Manter incerteza científica e vozes distintas | Alta |
+
+Checkpoint: 17/114 completos; capítulo 18 parcial; próxima linha 3001. Notas editoriais subjetivas. Nenhuma alteração narrativa.
