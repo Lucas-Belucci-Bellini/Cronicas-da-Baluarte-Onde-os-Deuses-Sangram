@@ -19756,6 +19756,158 @@ Disse em voz alta. Uma vez. Soou como um casaco emprestado: grande nos ombros, m
 
 Pegou o relógio do balcão. Eram seis e cinquenta e oito. Às sete, estava na calçada, a pé, sem carro, indo para o metrô. Às sete e meia, a mesa do fundo se encheu, e ninguém que sentou nela cruzou com um casaco claro na rua. Antes de sair, ele e o Kaneki tinham combinado o resto: dali em diante, nas terças, das seis e meia às sete, um café na ponta do balcão, e a calçada às sete.
 
+### Domingo, a entrega
+
+No domingo, Arima apareceu na porta dos fundos com o crachá provisório. Kaneki abriu, viu a própria foto em cima do nome de outra pessoa e passou o polegar numa das pontas do plástico.
+
+**Arima:**
+
+— Se a foto ficou ruim, a culpa é sua. Foi você que escolheu.
+
+**Kaneki:**
+
+— Eu estava pensando que o Hide vai querer saber por que o meu tem uma faixa dourada.
+
+Guardou o crachá.
+
+**Kaneki:**
+
+— Te vejo lá na CCG amanhã, então. Só tenho que me despedir dos meus amigos. Ah, e pra nossa amiga de cabelo vermelho... — Tirou do bolso um estojo branco, do tamanho de uma caixa de óculos. — Entrega isso pra ela?
+
+**Arima:**
+
+— Pra Koenig?
+
+Kaneki assentiu. Arima abriu o estojo. Dentro, numa dobra de feltro, havia um bracelete branco com um risco violeta.
+
+**Arima:**
+
+— Ela vai me perguntar o que isso faz.
+
+Kaneki olhou para as duas pontas do beco. Puxou a manga esquerda e apertou o fecho de um bracelete preto.
+
+Na sexta, depois do treino, o Slayer tinha esperado o último homem sair do vestiário pra entregar aquilo a ele. Junto veio o estojo branco.
+
+**Slayer:**
+
+— O branco é da Annette. Entrega do teu jeito. E guarda pra você quem te deu o preto.
+
+**Kaneki:**
+
+— Nem pra ela?
+
+**Slayer:**
+
+— Principalmente pra ela. Eu disse que o dela ia ficar pronto primeiro.
+
+O traje tinha dois modos. Kaneki ativou o de patrulha.
+
+O tecido preto correu pelos braços até cobrir os dedos. Placas foscas se assentaram nos ombros e nos antebraços. Uma linha vermelha desceu pela lateral do casaco comprido. A gola ficou alta, aberta o suficiente pra ele virar a cabeça. Arima ainda via o rosto dele.
+
+**Kaneki:**
+
+— Assim eu consigo conversar com alguém na rua. Agora, se eu precisar da kagune...
+
+Ativou o modo de combate.
+
+O capacete se fechou sobre o rosto. Duas fendas vermelhas acenderam no visor. As placas das costas se separaram em quatro pontos e as abas do casaco se abriram. Uma das pontas da kagune saiu, passou pelo ombro de Kaneki e segurou a porta da cozinha antes que o vento batesse com ela.
+
+Lá dentro, o Koma continuou cantando enquanto lavava a louça.
+
+**Arima:**
+
+— E o dela?
+
+**Kaneki:**
+
+— Também tem dois modos. A parte das costas é diferente.
+
+**Arima:**
+
+— Espero que sim.
+
+Kaneki recolheu a kagune e desativou o traje. Ficou segurando a porta com a mão.
+
+**Kaneki:**
+
+— Ah, e fala pra ela não usar terno quando for fazer patrulha aqui. Aliás, em lugar nenhum. É estranho.
+
+Arima olhou para o próprio paletó.
+
+**Kaneki:**
+
+— O senhor também, mas eu ia esperar passar o primeiro dia pra falar.
+
+### O recado
+
+Annette recebeu o estojo na porta do vestiário do vigésimo, pouco antes de sair com o Amon. Arima entregou o recado inteiro, inclusive a parte do primeiro dia.
+
+Na tampa, por dentro, Kaneki tinha prendido um bilhete.
+
+*O bolso da esquerda é maior. Agora o pão doce cabe inteiro.*
+
+Ela abriu o armário. No fundo, pendurado num cabide de arame, estava o paletó com o forro que ela mesma tinha costurado duas vezes.
+
+Experimentou o bracelete.
+
+No espelho, viu a jaqueta branca curta, de gola alta, por cima do traje preto. Pequenas luzes violetas acompanhavam os fechos e as juntas das luvas. Ela soltou o cabelo vermelho que tinha ficado preso na gola e testou o segundo modo.
+
+A jaqueta se estendeu até abaixo dos joelhos, dividida em abas brancas sobre as pernas. O capuz subiu por cima de uma máscara lisa, de visor preto. Annette passou a bolsa comprida da katana pelo ombro, puxou a alça até onde gostava e voltou ao modo de patrulha.
+
+Amon esperava no corredor. Quando ela saiu, ele tirou os olhos do relógio.
+
+**Amon:**
+
+— Que foi?
+
+**Annette:**
+
+— Nada. Tô tentando decidir se te dou um recado agora ou se espero passar o primeiro dia do Sasaki.
+
+**Amon:**
+
+— Pode dar agora.
+
+**Annette:**
+
+— Você tem outra coisa pra vestir?
+
+### A despedida
+
+Naquela noite, depois de fechar o café, Kaneki encontrou os amigos em volta da mesa quatro. Tinha uma fatia de bolo pro Hide, café pra todo mundo e, no lugar dele, uma garrafa térmica.
+
+**Hide:**
+
+— Eu ia levar o da máquina até a sua sala, mas a Touka disse que, se eu fizesse isso, eu podia levar a máquina junto e enfiar...
+
+**Touka:**
+
+— Ele entendeu.
+
+Hinami tinha escrito *Haise Sasaki* numa tira de papel e prendido na garrafa com fita transparente. Virou a garrafa pra mostrar o outro lado.
+
+*Se esquecer no trabalho, devolver ao meu irmão.*
+
+**Kaneki:**
+
+— E como é que eles vão saber quem é seu irmão?
+
+**Hinami:**
+
+— Você vai saber. — Ela sorriu. — E é pra você que eu escrevi.
+
+Ele ficou um tempo alisando a fita com o polegar. Tinha ensaiado uma despedida inteira no caminho do vestiário até o café, dois dias antes. Só conseguiu dizer a última frase.
+
+**Kaneki:**
+
+— Guarda meu lugar amanhã à noite?
+
+Koma puxou a cadeira vazia pra ele sentar.
+
+**Koma:**
+
+— Se você continuar demorando desse jeito, eu vou cobrar reserva.
+
 ### Segunda-feira, sete da manhã
 
 Na segunda, às sete da manhã, uma hora antes de o Anteiku abrir, Kaneki entrou pela porta dos fundos do Anteiku de camisa branca, gravata emprestada do Koma e um sobretudo que o Steve tinha ajustado nos ombros na véspera.
@@ -19766,7 +19918,7 @@ Lembrava de tudo. Da clínica. Do primeiro café que tinha conseguido beber. Da 
 
 Yoshimura estava atrás do balcão, moendo grão. Pôs uma xícara na frente dele sem perguntar.
 
-Kaneki bebeu de pé.
+Kaneki bebeu de pé. Yoshimura encheu a garrafa da Hinami e apertou bem a tampa antes de entregar pra ele.
 
 Na porta, a Touka estava esperando, de avental, com a placa ainda virada para *Fechado*.
 
