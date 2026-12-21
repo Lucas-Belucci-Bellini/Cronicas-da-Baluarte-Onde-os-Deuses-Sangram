@@ -1,0 +1,83 @@
+# Tokyo Ghoul:re | Do fim de Rose ao último café
+
+Guia de continuidade do arco 30, Um Novo Mundo. A numeração do anime é contínua. O 12 fecha a primeira parte, o 13 abre a segunda. As faixas de capítulos são da fanfic. A ordem se cruza em Cochlea e Rushima. As fontes são sinopses e guias de episódios, sem transcrição de diálogos.
+
+## [12 · Beautiful Dream — Amanhecer](https://www.crunchyroll.com/pt-br/watch/G31UX34PK/beautiful-dream-daybreak)
+
+No fim da operação contra os Tsukiyama, Eto confronta Haise com o nome Ken Kaneki. Karren o agride e as lembranças que ele tentava manter à distância voltam, inclusive as da mãe e do confronto com Arima. Ele assume a identidade de Kaneki, enfrenta Eto e preserva o disfarce ao lançar Shuu do prédio. Karren o salva ao custo da própria vida. A vitória sobre Noro custa a vida de Shirazu aos Quinx. Urie ainda está de luto quando ouve de Haise uma cobrança cruel. Aogiri rouba o corpo. Furuta consegue se apresentar como sobrevivente de outra matança.
+
+**Passagem do 29 para o 30.** O capítulo 50 já fechou essa operação. Ken sempre se lembrou de quem era. Sua escolha pública foi depor e se recusar a entregar a equipe de resgate. Karren e Shirazu sobreviveram. Usar a reabilitação e o risco de uso indevido dos prontuários. Abrir na mesa da Hinami, às 19h de terça. O campo do executor está vazio.
+
+## [13 · Place — E Então, Mais Uma Vez](https://www.crunchyroll.com/pt-br/watch/GPWUK5VQJ/and-once-more) · 1–12
+
+A CCG abre a frente de Rushima contra a Aogiri. Furuta e Haise pressionam o editor de Sen Takatsuki. A própria escritora revela ao público que é ghoul. Presa, Eto orienta Kaneki a ler seu último livro como denúncia dos Washuu e da organização V. A investigação sobre Rize alcança Shachi, seu pai adotivo, morto por Arima ao se recusar a entregá-la. Furuta interroga Eto sobre o Rei de Um Olho e ela expõe sua posição na família. A execução iminente de Hinami aproxima os planos de Kaneki e de Ayato com Banjou.
+
+**Adaptação.** A prisão acontece agora. Ryoko, Koma e Irimi também são levados. Amon segue a ligação de Senda com Kanou antes de desaparecer. Dar a Shachi uma decisão sobre Rize e mostrar o custo da obediência de Arima. Antecipar a manobra de Furuta sem revelar aos personagens o que o leitor já sabe.
+
+## [14 · VOLT — Escuridão Branca](https://www.crunchyroll.com/pt-br/watch/G6MEX7QVR/white-darkness) · 11–25
+
+Kaneki abre a cela de Hinami, disposto a ficar para trás. Yomo protege os sobrinhos. A lembrança de Hikari explica o que ele perdeu para Arima. Hinami intervém contra Furuta. Kaneki assume a luta, que desce ao jardim subterrâneo. A lembrança de Hide devolve a Ken a vontade de viver. Ele destrói a arma do adversário e se recusa a matá-lo. Arima fere a si próprio mortalmente. Na rota de fuga, Eto intervém contra o mecanismo de descarte e enfrenta Furuta, que revela o poder obtido de Rize.
+
+**Adaptação.** A descida orbital preserva a iniciativa de Ayato e a decisão de Ken. A maleta da Coruja permanece fechada. Arima escolhe viver, entrega Narukami a Touka e abre a cela de Eto com IXA. Shockwave inutiliza o compactador. Furuta vê o último salto.
+
+## [15 · Union — Jogo Equilibrado](https://www.crunchyroll.com/pt-br/watch/GD9UVW3N7/cross-game) · 13–20
+
+Em Rushima, Torso isola Mutsuki. Kurona confronta Juuzou e Hanbee por Nashiro, acreditando que Kanou ainda pode recuperá-la. Tatara enfrenta Houji. Takizawa se volta contra Tatara e espera que seus antigos colegas reconheçam o que fez. A tentativa de prendê-lo termina com a morte de Houji. Amon, também transformado por Kanou, reaparece para proteger Akira. Kurona descobre que perdeu a irmã. Nishiki alcança o laboratório. Shuu intervém pelos Ternos Brancos.
+
+**Adaptação.** Annette está na Cochlea. A ligação com a ilha passa pelo rádio de Akira. A transformação de Amon é posterior à investigação do arco 29. Não reescrever seu encontro anterior com Annette como se já fosse ghoul.
+
+## [16 · Vive — Deixados para Trás](https://www.crunchyroll.com/pt-br/watch/GN7UD713V/vive-those-left-behind) · 18–30
+
+Os Palhaços intervêm e Kanou escapa. Akira protege Takizawa de Urie e é ferida. Amon segura os Quinx enquanto Takizawa a leva. Saiko reconhece quem a salvou e hesita em matá-lo. Marude põe à prova a denúncia do livro e confirma a natureza ghoul dos Washuu. O comando da CCG desmorona. Donato escapa com Uta. Arima revela a origem dos meio-humanos do Jardim, o envelhecimento precoce e seu pacto com Eto. A morte do antigo Rei deveria dar legitimidade ao sucessor.
+
+**Adaptação.** Arima precisa explicar o pacto vivo e renunciar ao título sem obrigar Ken a mentir. O resgate de Arata devolve aos filhos alguém que julgavam perdido. A UNIFORM é anunciada no esconderijo.
+
+## [17 · Move — Convergência, Confusão](https://www.crunchyroll.com/pt-br/watch/GRZJ08WZ6/move-confluence-confusion) · 31–35
+
+Kaneki reúne adversários antigos, dissidentes e antigos subordinados de Arima. Naki resiste por lealdade a Yamori. A Goat nasce com o objetivo de permitir a convivência. Nico indica o médico Ogura para Akira. Amon volta a vê-la. Touka leva Akira até as crianças e Hinami se aproxima dela. A conversa sobre os pais mostra o que ambas herdaram do conflito.
+
+**Adaptação.** A Goat mantém autonomia. No arco 27, Kratos matou Kureo ao proteger Hinami. Ryoko sobreviveu. Touka não pode confessar um ato que não cometeu. Deixar Akira ouvir as três versões.
+
+## [18 · Face — Resplendor](https://www.crunchyroll.com/pt-br/watch/GZ7UVXED0/face-effulgence) · 36–50
+
+A saída de Haise pesa sobre o Château. Furuta põe Suzuya no papel antes ocupado por Arima. Incidentes em vários distritos precedem o ataque à sede. Entre as máscaras há humanos forçados a lutar. Donato provoca Urie até ele perder o controle. Saiko consegue alcançá-lo. Furuta se aproxima de Mutsuki e apresenta os Oggai como resposta à crise.
+
+**Adaptação.** A ordem de eliminar os pesquisadores surge quando Furuta entende o efeito político do comprimido semanal. Ele ignora o nome da força militar. O confronto no Distrito 20 retoma a preparação do arco 28. Os Palhaços agem independentemente do Coringa.
+
+## [19 · Proof — Laços](https://www.crunchyroll.com/pt-br/watch/GD9UVW317/proof-bonds) · 51–60
+
+A perseguição empurra os sobreviventes para o subsolo. Touka confronta o hábito de Ken de decidir tudo sozinho. Mutsuki invade o café e tenta recuperar o professor à força. O casal se refugia e aprofunda a relação. O casamento de Yoriko e Takeomi é seguido pela perseguição a Yoriko por sua amizade com Touka. Nishiki percebe a gravidez. Touka e Kaneki escolhem formar uma família.
+
+**Adaptação.** Arata abriu o :re com Touka. O anel de família vai na corrente antes da cerimônia. Concluir os votos e a refeição. O ataque alcança a festa ainda cheia.
+
+## [20 · Incarnation — Criança Desperta](https://www.crunchyroll.com/pt-br/watch/GEVUZGDWD/the-awakened-child) · 61–70
+
+Mutsuki conduz os Oggai até a Goat. Urie e Kuroiwa contestam Furuta na sede e enfrentam Roma e Shikorae. Marude e Hide intervêm. No subsolo, Touka luta com Mutsuki. O esquadrão de Suzuya separa os defensores. Kaneki tenta voltar para Touka. Gravemente ferido, consome os Oggai. A origem comum do material de Rize permite que o plano de Furuta se cumpra. O Dragão irrompe na cidade.
+
+**Adaptação.** Todos estão presentes. Dar uma razão espacial e temporal para a separação. O alerta registra perda de sinais. Conservar uma única fala de Deadpool ao ver o crescimento.
+
+## [21 · Morse — Lembranças](https://www.crunchyroll.com/pt-br/watch/GN7UD71ZV/morse-remembrances) · 71–85
+
+Furuta explora a culpa de Mutsuki. Kurona confronta Kanou no cemitério. Após a morte dele, Kimi Nishino explica o que pode acontecer se retirarem o corpo de origem. Itori oferece uma leitura vingativa do desastre e Shuu a contesta. Hide mobiliza Akira e Amon para convencer a CCG a aceitar os ghouls. Juuzou apoia a cooperação. Uma pergunta de Hide faz Touka lembrar do anel. Kimi entende por que a busca por metal contorna a confusão dos sinais vitais. Shuu e Mirumo conseguem mais detectores. Investigadores protegem as buscas das criaturas. Saiko e Urie alcançam Mutsuki.
+
+**Adaptação.** Infinity visível, base em terra e laboratório. Preservar a descoberta de Touka e a conversa com Shockwave. A caça pessoal a Furuta começa somente depois de existir um plano de resgate e prova de responsabilidade.
+
+## [22 · Call — O Outro Lado da Tragédia](https://www.crunchyroll.com/pt-br/watch/G6XJWP50R/the-end-of-tragedy) · 86–94
+
+No mundo interior, Rize confronta Ken com as consequências das escolhas dele. Do lado de fora, Touka o encontra. Ele acorda sob cuidados da CCG. As criaturas continuam ativas e uma exposição atinge Saiko. A ameaça de transformação de humanos muda a escala da emergência. Ken vê o dano que causou ao rosto de Hide no anime e aceita depender dos amigos.
+
+**Adaptação.** Respeitar o passado diferente de Hide. O reencontro trata da culpa que ambos guardam. Preservar a diferença entre a Rize da consciência de Ken e a pessoa que falou com Annette no arco 29.
+
+## [23 · ACT — Encontros](https://www.crunchyroll.com/watch/GVWU0Z7VM/encounter) · 95–104
+
+O segundo núcleo explica por que a retirada de Ken não encerrou o desastre. Kaneki e Ayato descem. Kaiko e V atacam a aliança na superfície. Hinami identifica o controle de Donato sobre a figura da Coruja. Amon precisa enfrentar quem o criou. Yomo confronta Uta e recusa o desfecho que o amigo procura. Ayato segura as criaturas enquanto Ken alcança Furuta.
+
+**Adaptação.** Eto está viva e livre. Distinguir a forma controlada de uma segunda prisão de Eto. Slayer precisa escolher entre continuar perseguindo Furuta e manter o caminho de volta para seus soldados.
+
+## [24 · Episódio final](https://www.crunchyroll.com/pt-br/watch/GN7UD718V/episode-24) · 105–120
+
+Kaneki e Furuta discutem as vidas que poderiam ter levado enquanto duelam. Na superfície, Takizawa, Kurona, Matsuri e os Ternos Brancos alteram o combate contra V. Furuta perde. Ken encontra Rize ligada ao núcleo e encerra a fonte do desastre, ao custo da vida dela no anime. A passagem de seis anos mostra a convivência, a filha de Ken e Touka e o reencontro dos amigos.
+
+**Adaptação.** A recusa de Rize no arco 29 continua válida. Mostrar como o material que Kanou reteve clandestinamente liga os Oggai e o núcleo. Preservar a vontade de Rize, o protagonismo de Kaneki, a volta de Ayato, a recuperação de Saiko e os destinos do elenco. Encerrar as obrigações da Baluarte antes do salto de seis anos. A Terra Oca assume a manutenção das propriedades, com os moradores informados. Boku no Hero fica para outro arco.
+
+Referência complementar para cruzar as duas frentes e a ordem dos acontecimentos — [guia de episódios da série](https://en.wikipedia.org/wiki/Tokyo_Ghoul:re_(TV_series)).
