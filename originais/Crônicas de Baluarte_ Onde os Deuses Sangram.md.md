@@ -247565,9 +247565,79 @@ Annette passou do lado dele sem sacar a katana. Pegou o investigador ferido pelo
 
 — Koenig. Vigésimo. Pressiona.
 
+### A ordem de Shinohara
+
+Quando Shinohara chegou à saída leste, o homem que tinha ferido o investigador já estava de joelhos. Um soldado de armadura cinza segurava a kagune dele contra o asfalto com a sola da bota.
+
+A uns dez metros dali, mais dois soldados faziam uma fila de moradores passar pela entrada da galeria. Entre eles ia uma menina de olho vermelho, sem máscara, carregando o pai nas costas.
+
+**Shinohara:**
+
+— Suzuya, pega o de capa. Eu vou atrás daqueles dois.
+
+Juuzou deu um passo. O soldado puxou o prisioneiro pra longe da lâmina de Juuzou.
+
+**Juuzou:**
+
+— Ah. Vocês querem ficar com ele?
+
+**Soldado:**
+
+— Quero. E tira o teu pessoal da porta.
+
+Na outra ponta da galeria, os investigadores do vigésimo terceiro tinham fechado a saída. A menina parou com o pai nos braços. Atrás dela a fila inteira parou junto.
+
+**Shinohara:**
+
+— Todo ghoul que passar por aqui fica sob custódia da CCG. Inclusive ela.
+
+O soldado ouviu alguma coisa dentro do capacete. Na mesma hora, os dois da galeria baixaram as viseiras.
+
+No complexo, Steve mantinha o dedo no comunicador.
+
+**Steve:**
+
+— Abre essa porta.
+
+O primeiro investigador atravessou a vitrine da sapataria de costas. O segundo acertou a quinque na junta do ombro de um dos soldados e fez o braço dele cair, frouxo. A menina passou correndo pelos dois.
+
+Juuzou já estava por baixo da guarda do homem de cinza. A lâmina pegou a junta do joelho esquerdo e riscou a placa do peito de baixo pra cima. O soldado perdeu o equilíbrio e o ghoul aproveitou pra soltar a kagune debaixo da bota.
+
+Os de capa desceram pra buscar o companheiro.
+
+Um acertou Shinohara nas costas. Outro pegou o soldado pelo pescoço e levou os dois contra a lateral de um ônibus. A chapa afundou até o corredor. Juuzou saltou pelo buraco atrás deles.
+
+Do lado de dentro, o ghoul puxou o amigo pela gola. O soldado agarrou os dois. Juuzou fechou a porta da frente na cara dos três.
+
+**Juuzou:**
+
+— Agora eu quero ver vocês saírem.
+
+A lateral inteira do ônibus caiu na rua.
+
+**Juuzou:**
+
+— Ah.
+
+No banco, Akira ouviu três chefes de equipe pedirem reforço ao mesmo tempo. Um tinha perdido a galeria pros soldados. Outro ainda brigava com a Aogiri na estação. O terceiro queria autorização pra avançar sobre os blindados que acabavam de aparecer na avenida.
+
+**Marude:**
+
+— Os mesmos que levaram o rapaz do nove?
+
+**Akira:**
+
+— O colega dele reconheceu a armadura. Tá enfrentando um deles agora.
+
+Marude olhou pra cadeira vazia do lado dele. Tinha reservado aquele lugar pro Shinohara.
+
+**Marude:**
+
+— Recuperem a galeria. Quero um desses soldados aqui, em condições de conversar.
+
 ### Os que não eram de ninguém
 
-Na rua de baixo, os palhaços.
+Na rua de baixo, os Palhaços da Roma tinham conseguido o ingresso que queriam.
 
 Eles não atacavam a linha. Passavam por ela. Uns dez, vinte, de máscaras pintadas com sorrisos enormes, rindo alto, correndo entre os investigadores e os de capa, derrubando lixeiras, quebrando vitrines, soltando fogos de artifício pequenos que estouravam no meio da rua e deixavam todo mundo virando a cabeça para o lado errado.
 
@@ -247611,7 +247681,7 @@ O homem de chapéu era o Price. Atrás da loja, no beco, ele recebeu a mulher e 
 
 *Leva os dois, Soap.*
 
-Ninguém da 141 usava uniforme. Ninguém usava símbolo. Para quem olhasse de longe, eram homens de jaqueta escura tirando gente de prédios, como faz qualquer bombeiro, só que mais rápido e sem sirene.
+Mesmo depois que a tropa de armadura entrou na briga, a 141 continuou de jaqueta e sem insígnia. Para quem olhasse de longe, eram homens tirando gente de prédios, como faz qualquer bombeiro, só que mais rápido e sem sirene.
 
 Na esquina da oficina, Gaz precisou parar. Um investigador atravessou a rua de costas, abrindo caminho pra uma maca. O homem na frente, de capacete e viseira escura, era o mesmo que, minutos antes, tinha perguntado pelo ferido na porta do helicóptero.
 
@@ -248329,9 +248399,65 @@ Apertou todos os botões ao mesmo tempo. Não aconteceu nada.
 
 — ...Hm.
 
-O Batman bateu nele.
+O Batman acertou o primeiro soco. O Coringa caiu sentado, cuspiu no telhado e, lá embaixo, alguém gritou o nome dele.
 
-Não foi bonito. Não foi longo. Foi um homem cansado, com três costelas coladas e o joelho inchado, contra um homem que ria a cada golpe que levava, que mordia, que arranhava, que tentou duas vezes empurrar os dois da beirada, de propósito, rindo. O Batman não deixou. Na terceira vez, ele segurou o Coringa pela gola com as duas mãos e o prendeu contra o tubo de ventilação, e o Coringa parou de rir para recuperar o ar.
+### A gravata
+
+Juuzou tinha passado quase uma hora tentando prender o mesmo soldado. A essa altura conhecia o barulho que a perna esquerda da armadura fazia quando dobrava. Conhecia tão bem que, quando ouviu o estalo atrás dele, abaixou a cabeça.
+
+O punho de aço passou raspando pelo cabelo dele e acertou um sujeito de terno barato e gravata roxa que vinha correndo com uma barra de ferro.
+
+O homem caiu. Do bolso do paletó escapou um rádio de onde saía a voz de outro homem, quase sem fôlego.
+
+*O chefe tá no telhado com o morcego! Quem chegar primeiro sobe e tira ele de lá!*
+
+Juuzou apanhou o rádio.
+
+**Juuzou:**
+
+— Shinohara! Achei os amigos do Coringa!
+
+**Shinohara:**
+
+— Os de máscara?
+
+**Juuzou:**
+
+— Esses usam gravata.
+
+Na escadaria da escola, um bando deles já tinha derrubado dois investigadores. Outros vinham pela lateral do ginásio. Um ghoul da Aogiri tentou tomar a escada de volta e sumiu embaixo de meia dúzia de ternos baratos.
+
+O soldado de cinza correu pra porta da cozinha. Ainda saía gente de lá.
+
+Shinohara viu a abertura e foi atrás dele. Pegou a armadura na altura da cintura, virou o homem de lado e os dois rolaram escada abaixo. No alto, o último investigador de pé recebeu uma pancada na boca. A porta ficou livre.
+
+Por ela saíram a senhora Tanabe e o velho da farmácia, com o gato apertado contra o peito.
+
+Shinohara viu o que tinha feito.
+
+**Shinohara:**
+
+— Suzuya!
+
+Juuzou já ia. Saltou por cima dos dois, pôs um pé no corrimão e caiu entre o velho e os homens de gravata. O gato deu uma unhada na orelha dele de passagem.
+
+Abaixo da escada, a Aogiri avançou sobre a CCG outra vez. O soldado se soltou de Shinohara, arrancou um dos capangas de cima de um investigador e jogou o sujeito no meio dos de capa. Quando Shinohara tentou puxá-lo pelo ombro, levou uma cotovelada que fez o mundo apagar por um segundo.
+
+Voltou a enxergar a tempo de ver o velho atravessar a rua.
+
+No rádio que Juuzou tinha deixado cair, a mesma voz perguntava se alguém já tinha chegado ao telhado.
+
+### Lá em cima
+
+O Coringa ainda estava olhando pra escada quando o Batman o levantou pela lapela.
+
+**Batman:**
+
+— Tá esperando quem?
+
+O Coringa meteu o polegar na costela que o Bane tinha quebrado. O joelho do Batman cedeu. Os dois bateram na claraboia e o vidro trincou de ponta a ponta.
+
+O Coringa mordeu a luva que apertava a lapela dele. Duas vezes tentou jogar os dois da beirada. Na segunda, o Batman sentiu o calcanhar sair do telhado e ouviu o Coringa puxar o ar, feliz da vida. Na terceira vez, ele segurou o Coringa pela gola com as duas mãos e o prendeu contra o tubo de ventilação, e o Coringa parou de rir para recuperar o ar.
 
 ### Dois homens
 
@@ -248375,9 +248501,51 @@ Pela primeira vez, o Coringa não teve o que responder. Ficou olhando para o Kan
 
 ### Duas mãos
 
-O Batplano desceu sem luz por cima do ginásio às onze e vinte. Da rua, os bombeiros e a polícia comum, que tiravam as últimas pessoas pela porta da cozinha, viram uma sombra preta subir do telhado com duas silhuetas penduradas num cabo. Ninguém filmou direito. Estava escuro, e todo mundo estava ocupado demais contando crianças.
+O Batplano desceu sem luz por cima do ginásio às onze e vinte. Da rua, os bombeiros e a polícia comum, que distribuíam cobertores na saída da cozinha, viram uma sombra preta subir do telhado com duas silhuetas penduradas num cabo. Ninguém filmou direito. Estava escuro, e todo mundo estava ocupado demais contando crianças.
 
 Kaneki e o Ghost saíram pela cozinha por último, no meio dos bombeiros, sem ninguém prestar atenção num rapaz de capuz e num homem de jaqueta escura.
+
+### De volta à Infinity
+
+Às onze e meia, os de capa recuaram. Os últimos homens de gravata largaram a escadaria quando ouviram no rádio que o morcego já tinha levado o chefe. Na galeria, a CCG finalmente recuperou as duas entradas. Do outro lado só sobravam caixas de sapato espalhadas e um pé de chinelo infantil.
+
+Shinohara achou Juuzou sentado no meio-fio, com um curativo na orelha, olhando o último soldado de cinza subir pela rampa de um helicóptero. A perna esquerda estalou no alto da rampa.
+
+**Shinohara:**
+
+— Era esse?
+
+**Juuzou:**
+
+— Era. — Ele guardou a quinque. — Da próxima vez eu pego.
+
+O helicóptero passou por cima do Anteiku. Juuzou acompanhou a curva, esperando ver as luzes verdes acenderem no prédio da frente.
+
+Continuou tudo escuro.
+
+Os helicópteros ganharam altura sobre o rio. Os jatos VTOL deram uma última volta sobre o distrito e subiram atrás deles. Um a um, os pontos no céu sumiram sob a camuflagem da Infinity.
+
+Na cabine do último helicóptero, o piloto enxergou a pista do hangar se abrir no meio das nuvens. Pousou entre duas fileiras de aeronaves com as turbinas ainda quentes.
+
+**Controle de voo:**
+
+— Infinity pro comando. Última aeronave a bordo. Voltaram todas.
+
+Lá embaixo, Juuzou ainda esperava. Shinohara sentou do lado dele.
+
+**Juuzou:**
+
+— Sabe o que eu queria ter perguntado praquele cara?
+
+**Shinohara:**
+
+— O quê?
+
+**Juuzou:**
+
+— Onde é que eles guardam tudo isso?
+
+### A cela
 
 À meia-noite, num corredor branco que não ficava em lugar nenhum que a CCG conhecesse, o Slayer estava esperando na frente de uma porta de metal sem maçaneta. Do lado da porta, um painel com o desenho de duas mãos.
 
@@ -248457,13 +248625,17 @@ Segunda Coruja: avistada pelo Arima, ferida, fugiu com cúmplices durante o apag
 
 Aogiri: ataque pela saída leste, nove capturados, número de mortos ainda em contagem. Os de capa recuaram às onze e meia, todos ao mesmo tempo, como se alguém tivesse mandado.
 
-Palhaços: entre vinte e trinta. Nenhum capturado. Danos a vitrines e a três carros.
+Palhaços de máscara: entre vinte e trinta. Nenhum capturado. Danos a vitrines e a três carros.
+
+Homens de gravata roxa: tentativa de resgate do Coringa. O rádio recolhido na escadaria do ginásio foi entregue à perícia. Suzuya insistiu em dois registros separados.
+
+Tropa de armadura sem identificação: confronto com a CCG e a Aogiri em vários pontos do distrito. Nenhum soldado sob custódia. Galeria retomada vazia.
 
 Investigadores: muitos feridos. Quatro mortos. Os nomes chegariam de manhã.
 
 Civis: dezessete retirados de prédios dentro do cordão por gente do próprio bairro, segundo os depoimentos. Nenhum morto.
 
-Aeronaves militares sobre o Distrito 20. Origem desconhecida. O investigador do telhado nove acompanhou o colega ferido até uma oficina mecânica convertida em posto médico. Os dois voltaram de ambulância. O ferido conservou a perna.
+Aeronaves militares sobre o Distrito 20. Último contato visual sobre o rio. Origem e destino desconhecidos. O investigador do telhado nove acompanhou o colega ferido até uma oficina mecânica convertida em posto médico. Os dois voltaram de ambulância. O ferido conservou a perna.
 
 Indivíduo de grande porte, sem kagune, origem desconhecida: encontrado amarrado a um blindado na avenida e transferido para a Cochlea.
 
@@ -249109,9 +249281,17 @@ O diretor de óculos tirou da pasta uma fotografia do Anteiku. Na vitrine, refle
 
 — O rapaz do nove já agradeceu. Eu quero saber a quem.
 
+Shinohara puxou a manga do paletó. O pulso ainda estava imobilizado.
+
+**Shinohara:**
+
+— Eu tentei prender um deles na escola. Quando eu derrubei o soldado, deixei a porta da cozinha aberta pros homens do Coringa. O Suzuya chegou a tempo. Quero isso na ata.
+
+O diretor de óculos esperou a caneta do colega parar de correr pelo papel. Bateu com o indicador na fotografia.
+
 **Diretor de óculos:**
 
-— O dono da oficina?
+— E aquele civil que cedeu o imóvel pra eles? O dono da oficina?
 
 **Marude:**
 
