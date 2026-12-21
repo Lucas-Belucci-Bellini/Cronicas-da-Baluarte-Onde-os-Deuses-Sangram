@@ -8239,6 +8239,38 @@ Lembrou-se do salão vazio do Anteiku, as cadeiras em cima das mesas, a CCG inte
 
 — Em frente ao Anteiku.
 
+Na oficina, Jack Cooper estava tentando convencer BT-7274 de que o espaço entre os carros suspensos não fora projetado para um Titã. BT examinou o teto.
+
+**BT-7274:**
+
+— Cooper, concordo com sua avaliação. Permanecerei do lado de fora.
+
+**Jack:**
+
+— Finalmente uma discussão que eu ganho.
+
+Bumblebee respondeu pelo rádio com uma breve comemoração. Jack apontou para ele.
+
+**Jack:**
+
+— Não começa.
+
+Hinami, que passava acompanhada da mãe, parou para observar os dois gigantes. Perguntou se BT também era um Autobot.
+
+**BT-7274:**
+
+— Negativo. Sou um Titã Vanguard. Jack Cooper é meu piloto.
+
+**Hinami:**
+
+— Ah. Vocês são amigos?
+
+**BT-7274:**
+
+— Sim.
+
+Jack deixou a menina continuar o caminho sem acrescentar nada. Ryoko agradeceu pela companhia, e BT acompanhou as duas com o olhar até entrarem na oficina.
+
 ### Do outro lado da rua
 
 Slayer foi até a parede da frente da oficina, onde havia uma porta de enrolar, de aço, pintada de verde-escuro. Do lado da porta, um botão amarelo. Arima não tinha percebido que a oficina tinha uma frente. Achava que estavam debaixo da terra.
@@ -8546,6 +8578,22 @@ Destampou a caneta e começou a marcar, na lista comprida, os lugares que conhec
 **Arima:**
 
 — Pode contar comigo.
+
+Perto da entrada, Lindow discutia com Kota sobre a quantidade de gente que tinha aparecido na oficina. Kota queria conhecer os novos integrantes; Soma preferia que ele esperasse a apresentação.
+
+**Kota:**
+
+— Mas se eu esperar todo mundo falar, vai chegar a hora do almoço.
+
+**Alisa:**
+
+— Você está preocupado com os novos integrantes ou com o almoço?
+
+**Kota:**
+
+— Posso estar preocupado com os dois.
+
+Lenka abriu espaço para Ayato passar. Sakuya percebeu que o rapaz continuava olhando para a enfermaria e pediu aos outros que não o cercassem de perguntas. A QUEBEC acabou ficando próxima da PAPA, conversando entre si enquanto aguardava a apresentação. Para os recém-chegados, aquela pequena confusão era estranhamente familiar.
 
 ### A apresentação
 
@@ -9125,9 +9173,19 @@ Mas Irimi, quando passou pela mesa da janela com uma bandeja, leu. Era uma dedic
 
 ### O depósito
 
-O depósito do Anteiku ficava no fundo, depois da cozinha, atrás de uma porta que rangia. Era um cômodo de três metros por quatro, sem janela, com prateleiras de metal até o teto cheias de sacos de café verde, caixas de filtro, latas de leite em pó, um ventilador quebrado e uma cadeira de escritório com uma das rodinhas faltando, que alguém tinha calçado com um livro.
+Ken acordou no depósito do Anteiku com o cheiro dos grãos de café. Tinha dormido entre as prateleiras para ficar perto de Touka e do pai dela. A oficina continuava cheia.
 
-Ken tinha passado a primeira noite depois da Cochlea dormindo nele, num colchonete entre as prateleiras, porque a oficina estava cheia e porque Touka tinha passado a noite na cadeira do lado da cama do pai e ele não quis ficar longe demais. Tinha acordado às cinco, com o cheiro do café verde. Às seis, tinha arrastado a cadeira de rodinha quebrada pra frente da única mesa do depósito, uma mesa de dobrar onde Koma conferia as notas dos fornecedores. Às seis e meia, tinha limpado a mesa.
+Encontrou Koma na cozinha, emprestou-lhe uma caneta e pediu licença para usar o depósito durante a manhã.
+
+**Koma:**
+
+— Desde quando você precisa de escritório?
+
+**Ken:**
+
+— Desde ontem, aparentemente.
+
+Koma entregou a caneta e voltou ao café. Ken improvisou um lugar para receber Arima.
 
 Não sabia direito por quê. Tinha dito aquilo no jardim, de brincadeira, com a mão de Arima embaixo da dele e a lâmina da IXA travada a meio palmo do pescoço do professor. *Na minha sala. Sete da manhã.* Tinha sido uma piada, ou quase. Um jeito de dizer ao homem que ia ter um amanhã.
 
