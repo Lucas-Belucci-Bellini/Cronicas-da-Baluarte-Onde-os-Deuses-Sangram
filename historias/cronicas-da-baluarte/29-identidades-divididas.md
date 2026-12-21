@@ -5636,7 +5636,7 @@ Ela examinou o rosto dele. Depois tirou uma quarta borracha do estojo e, em vez 
 
 Era exatamente o que ele tinha pensado em fazer. Puxou a outra cadeira.
 
-Quando terminou de ler a ordem em voz alta, uma das famílias já tinha ido embora. Ryoko pediu o telefone. Ligou pra Amon e marcou de se apresentar na sede com a filha e um advogado. Fez o investigador repetir o endereço diante de Hinami.
+Quando terminou de ler a ordem em voz alta, uma das famílias já tinha ido embora. Ryoko pediu o telefone. Ligou pra Amon. Combinaram de se encontrar no escritório do advogado e seguir juntos até a sede. Koma ofereceu o carro e Irimi ficou de levar os papéis do leilão. Fez o investigador repetir o endereço diante de Hinami.
 
 A menina virou o mapa e escreveu embaixo da rua do jornal.
 

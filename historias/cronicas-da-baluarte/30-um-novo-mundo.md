@@ -131,6 +131,24 @@ Ken levantou. Slayer lhe entregou o capacete, pegou a mochila escolar que ele co
 
 Ken sabia. Na semana passada tinha ensinado aos Quinx como impedir uma fuga daquele prédio.
 
+### Na troca do turno
+
+Price voltou com três recibos de transferência e uma fotografia de Koma dentro da van, tirada depois de o portão da Cochlea se fechar. No primeiro recibo os quatro constavam na enfermaria. O segundo mandava as mulheres pra outro distrito. O terceiro registrava a saída de dois sacos lacrados com o peso de dois homens.
+
+**Price:**
+
+— O funcionário que falou comigo diz que o elevador voltou vazio. Quando pedi pra ele abrir a porta do bloco, desligou.
+
+**Kaneki:**
+
+— E se a gente errar o prédio?
+
+**Price:**
+
+— Eles vão ter tempo de sumir com as testemunhas que realmente estão lá.
+
+Naquela noite, da calçada em frente ao café, Ken viu Touka fechar as cortinas e deixar uma luz sobre a mesa da cozinha. Durante as três semanas seguintes ela faria isso toda noite. Do outro lado da rua, Sam Fisher e Ford Brody passariam as mesmas noites tentando convencer um guarda apavorado de que a filha dele estaria segura se voltasse a atender o telefone.
+
 <!-- fim do capítulo 3 -->
 
 ## Capítulo 4 — Domingo se paga em dobro
@@ -151,13 +169,23 @@ O sujeito fazia bico com o carro da empresa. Queria saber se ia perder o emprego
 
 O motorista tirou da carteira um envelope com o timbre da lavanderia que aparecia nas contas de Senda. No verso, uma anotação a lápis indicava a coleta seguinte. Amon conhecia o endereço do consultório de Kanou desde o caso das gêmeas.
 
-Na volta comprou um terceiro bilhete. Mandou a foto do envelope pra Akira e uma mensagem de voz pra Annette.
+Na ilha comprou uma passagem de volta e guardou o bilhete no bolso da camisa. Mandou a foto do envelope pra Akira e uma mensagem de voz pra Annette.
 
 **Amon:**
 
 — Procura a conta de domingo. Mesma pasta dos táxis. E atende a Akira, por favor. Ela tá convencida de que vocês duas não vão se entender.
 
 No fundo da gravação, alguém anunciou o desembarque em Rushima.
+
+O motorista tinha dito que a coleta seria feita junto ao antigo ambulatório. Amon encontrou a porta aberta e dezenas de uniformes de investigador separados em sacos transparentes. A etiqueta de um deles trazia a data em que perdera Takizawa.
+
+Reconheceu a voz do antigo colega além da divisória. Chamou por ele. Uma mão atravessou o tecido, arrancou o rádio do ombro de Amon e o esmagou. Do outro lado, um homem de cabelo branco tentava dizer alguma coisa.
+
+**Takizawa:**
+
+— Eu falei pra você correr.
+
+Amon ainda conseguiu agarrar o braço dele antes de o chão sumir. Ao acordar, viu Kanou conferindo o nome bordado no bolso de sua camisa. A passagem de volta estava presa a uma prancheta ao pé da cama.
 
 ### Segunda de manhã
 
@@ -309,7 +337,7 @@ O sorriso ficou. A mão sobre a mesa se fechou.
 
 — Aposto que de pai é que não era.
 
-Na visita seguinte, ela pediu a Kaneki que lesse o livro em voz alta. O agente atrás dele bocejou no segundo parágrafo. Ao terceiro, Eto o interrompeu.
+Na visita seguinte, autorizada por Arima a pedido da detenta, ela pediu a Kaneki que lesse o livro em voz alta. O agente atrás dele bocejou no segundo parágrafo. Ao terceiro, Eto o interrompeu.
 
 **Eto:**
 
@@ -322,6 +350,22 @@ Na visita seguinte, ela pediu a Kaneki que lesse o livro em voz alta. O agente a
 **Eto:**
 
 — A parede aqui carrega som. Me arruma um lápis?
+
+Ken viu Furuta pelo reflexo da janela da sala de visita anterior. Estava saindo com dois homens de preto. Um deles usava a insígnia que Eto rabiscara sobre a folha de guarda.
+
+**Eto:**
+
+— Minha mãe morreu porque procurou a ligação entre esses homens e os Washuu. A Rize fugiu da casa onde eles criam os filhos. A família que decide em quais portas colocar os detectores também decide quem passa sem ser examinado.
+
+**Kaneki:**
+
+— E botou tudo isso num romance?
+
+**Eto:**
+
+— Uma vez mandei uma carta pra um investigador. O jornal noticiou o acidente dele antes de a carta voltar. Agora tem um milhão de exemplares na rua.
+
+Ela repetiu o pedido do lápis.
 
 O agente negou. Ken apontou a lombada do romance. Entre a capa e o miolo, um lápis curto da biblioteca tinha viajado desde a livraria.
 
@@ -481,6 +525,22 @@ A conexão caiu. Price tirou os fones. Slayer ficou de pé diante da projeção 
 
 Annette fechou a gola do traje branco. No pulso, a última mensagem de Amon continuava marcada como favorita.
 
+Depois da chamada, Ken atravessou a rua. Arima o aguardava no Anteiku. Devolveu o passe de visitante dentro do romance de Eto. No verso havia uma autorização pra conferir a identidade da condenada antes da execução.
+
+**Arima:**
+
+— A porta de serviço abre pra um investigador. Você tem até o amanhecer.
+
+**Kaneki:**
+
+— E o senhor vai estar onde?
+
+**Arima:**
+
+— No caminho.
+
+Ken entrou com o plantão da noite. Ayato e Banjou foram pelo corredor esquecido na planta da prisão. À hora combinada, quando o primeiro risco de luz cruzou a baía, os dois já estavam lá dentro.
+
 ### Acima das nuvens
 
 Chris sentiu os dentes baterem quando os freios da cápsula entraram. Chamou o Wolf, depois as equipes. Recebeu quatro confirmações e uma interferência tão forte que precisou baixar o volume.
@@ -561,7 +621,7 @@ Depois ouviu Chris.
 
 — Você quer mesmo voltar pra buscar a tampa agora?
 
-Hinami conhecia aquela voz. No leilão, ele tinha perguntado três vezes se podia pegar Nao no colo.
+Hinami conhecia aquela voz. Na sala de espera do prédio três, ouvira pelo viva-voz o aviso de que os cobradores tinham largado as armas. Depois daquele aviso, dormira pela primeira vez em dois dias.
 
 **Hinami:**
 
@@ -571,7 +631,7 @@ O agente do turno, o mesmo que falara com Sam, apareceu no visor da porta com sa
 
 **Agente:**
 
-— A menina do avião mandou dizer que eu posso confiar neles.
+— Um deles acabou de me pôr no rádio com a minha filha. Ela tá segura. Quero ajudar.
 
 Hinami espiou pelo vidro. Um dos homens do Wolf segurava a porta corta-fogo nas costas pra dar passagem a uma maca.
 
@@ -611,7 +671,7 @@ Annette teve de abaixar a cabeça pra entrar. Do outro lado, Shockwave examinava
 
 — Queria muito.
 
-A mulher estava sentada no chão, com a calça dobrada sobre o gesso. Ryoko reconheceu a voz que dividira com ela vinte noites de insônia. Ajoelhou pra desfazer a dobra que apertava o joelho.
+A mulher da cela vizinha, transferida minutos antes pela equipe de Seki, estava sentada no chão, com a calça dobrada sobre o gesso. Ryoko reconheceu a voz que dividira com ela vinte noites de insônia. Ajoelhou pra desfazer a dobra que apertava o joelho.
 
 Annette retirou da bolsa a via azul. O médico responsável pela saída da mulher era o mesmo que atestara as condições de transporte de Ryoko.
 
@@ -731,7 +791,7 @@ Juuzou demorou a responder.
 
 ### O pátio das caldeiras
 
-O metal quente cedeu debaixo dos dedos de Houji. Ele perdeu a pele da luva ao puxar a mão. Do outro lado da passarela, Tatara pronunciou o nome do irmão que o investigador matara na China.
+O metal quente cedeu debaixo dos dedos de Houji. Ele perdeu o couro da luva ao puxar a mão. Do outro lado da passarela, Tatara pronunciou o nome do irmão que o investigador matara na China.
 
 Akira viu o calor crescer no visor. Ajoelhou atrás de uma coluna, com o rádio na boca. Antes que pedisse a retirada, uma figura desceu do telhado sobre Tatara.
 
@@ -905,6 +965,8 @@ O som voltou na ordem inversa. Yomo bateu a cabeça no metal, rindo de um jeito 
 
 — Quando a Hikari dormia, ele me chamava assim pra eu descer e abrir a garagem.
 
+Shimon e Kamui se meteram pelo vão de manutenção, um de cada lado. O fecho tinha derretido com o impacto das cápsulas. Quando a porta veio abaixo, Benio se ajoelhou diante do homem e esperou que ele aceitasse a mão que ela oferecia.
+
 Na outra ponta do corredor, Ayato tinha encontrado um homem de branco. A lança da IXA tocou o piso. Yomo empurrou os sobrinhos pra trás por puro reflexo, como na noite em que chegara tarde demais pra salvar a irmã.
 
 **Arima:**
@@ -1055,6 +1117,20 @@ O fio da Narukami cortou a flor presa à gola de Ken. Ele agarrou o punho de Ari
 
 — Ela leu metade deles pra mim.
 
+**Arima:**
+
+— Os Washuu ensinaram os filhos a caçar a própria espécie. Alguns de nós nasceram meio-humanos. Crescemos rápido, somos fortes e raramente passamos da idade em que um investigador comum chegaria à chefia. Quando fiquei velho demais pro trabalho, me deram uma sala cheia de meninos pra preparar.
+
+Ken pensou no horário em que o professor chegava pra treinar os mais novos. Imaginou outra criança na mesma sala, segurando uma arma grande demais.
+
+**Kaneki:**
+
+— Quem foi o primeiro a chamar o senhor de Rei?
+
+**Arima:**
+
+— A Eto. Ela achou que ia me irritar. Funcionou.
+
 O homem que a CCG mandava quando queria acabar com uma organização ghoul tinha passado anos escolhendo com a filha da Coruja quem herdaria a coroa.
 
 **Arima:**
@@ -1111,7 +1187,7 @@ Ken largou a mão dele.
 
 **Arima:**
 
-— A última vez que deixei uma arma boa com eles, fui obrigado a usá-la contra os filhos da dona.
+— Já tive de enfrentar os filhos da Hikari com uma arma feita dela. A Coruja não vai ficar aqui pra usarem contra a filha do Yoshimura.
 
 <!-- fim do capítulo 23 -->
 
@@ -1198,6 +1274,18 @@ Shockwave examinou o compactador e disparou. Os rolos despencaram no reservatór
 **Shockwave:**
 
 — Por precaução.
+
+Furuta foi até o poço conferir o estrago. Encontrou Eto ainda do lado de cima, ajudando os últimos feridos. Atravessou o corredor numa investida. As placas que ela ergueu se abriram sob uma kagune que a escritora reconheceu na mesma hora.
+
+**Eto:**
+
+— Você mandou o Kanou fazer isso com você também?
+
+**Furuta:**
+
+— A Rize e eu sempre tivemos muito em comum.
+
+O segundo golpe encontrou a lança de Arima. Ken puxou Eto pra fora da couraça partida enquanto a IXA fechava o corredor como uma grade. Furuta recuou pra escada que dava no parapeito superior. Por cima do metal, ouviu a chamada de Annette.
 
 ### Os últimos
 
@@ -1556,6 +1644,18 @@ Naki sentou na cadeira de Yamori. Pegou um guardanapo e o dobrou até acertar a 
 **Naki:**
 
 — Trinta por vez. Se tentar quarenta, o motorista abre o bico.
+
+Ken olhou em volta. Os homens de Hirako tinham tirado os distintivos. Os Ternos Brancos continuavam com as gravatas. Na porta, dois rapazes da Aogiri aguardavam a resposta de Naki.
+
+**Kaneki:**
+
+— Se ainda precisam de um Rei de Um Olho, eu aceito. Com uma condição. O primeiro humano que aparecer aqui com um pedido desses ganha o mesmo ônibus.
+
+**Naki:**
+
+— Se pagar a gasolina.
+
+Ken escreveu *Goat* no guardanapo e o passou a Eto. Ela reconheceu a lembrança de um livro que escrevera anos antes de conhecê-lo.
 
 A primeira decisão da Goat foi pagar uma segunda viagem.
 
@@ -1999,7 +2099,7 @@ Agora, com a foto no monitor do laboratório, Annette reconheceu o casaco dele n
 
 ### O gabinete
 
-A primeira versão da ordem tinha três páginas. Na segunda, uma relação de nomes repetia a lista das testemunhas que tinham deposto no caso Rose. Na terceira, uma linha em branco esperava a identificação da organização militar.
+A primeira versão da ordem tinha três páginas. Na segunda página, uma relação de nomes repetia a lista das testemunhas que tinham deposto no caso Rose. Na terceira, uma linha em branco esperava a identificação da organização militar.
 
 **Ui:**
 
@@ -2425,7 +2525,7 @@ A naturalidade da resposta doeu mais que o cheiro. Mutsuki tinha preparado um di
 
 Ele contornou o balcão, satisfeito de verdade. Era tão fácil acreditar naquele rosto.
 
-Mutsuki tirou a chave do Château do bolso e a colocou na mão estendida.
+Mutsuki tirou do bolso a chave que recebera na primeira noite no Château e a colocou na mão estendida.
 
 **Mutsuki:**
 
@@ -2481,7 +2581,7 @@ Lá fora, o reflexo de seis uniformes de Oggai apareceu no vidro.
 
 — Pai, leva todo mundo pra lavanderia. Ken, solta ele quando eu disser.
 
-Ela virou a placa pra fechado. Esperou o último passo na escada e derrubou a fileira de pires.
+Ken abriu os dedos da mão livre e devolveu a chave ao aluno. Touka virou a placa pra fechado. Esperou o último passo na escada e derrubou a fileira de pires.
 
 **Touka:**
 
@@ -2717,9 +2817,11 @@ Na entrada, Hide precisou fechar a corrente de Ken com um alicate emprestado de 
 
 Hide ajeitou a gola do traje cerimonial e deu um passo pra trás. A voz faltou na hora do último gracejo. Abraçou o amigo.
 
+Na primeira mesa, Annette cedeu a Amon o lugar junto ao corredor, onde ele podia esticar o braço sem bater em ninguém. Akira tentava decidir se o sujeito de tapa-olho que contava piadas pra Saiko era mesmo um general. Urie e Shirazu guardaram entre os dois uma cadeira pra Mutsuki. O cartão com o nome dele ficou de pé até o fim da festa.
+
 Os dois noivos fizeram o gesto tradicional no ombro um do outro. Na troca das alianças, Touka pegou a mão errada de propósito pra ouvir Arata sussurrar a correção da primeira fila. Ayato ouviu também e começou a rir.
 
-Havia gente no corredor que vira os dois crescerem. Havia gente que os conhecia fazia uma noite. De onde Ken estava via as vinte e uma equipes, os amigos do Anteiku, os alunos do Château que tinham vindo, as famílias inteiras que a CCG empurrara até ali. Num canto, Mutsuki observava pela abertura da porta de serviço, a chave do professor na mão. Ninguém o vira chegar.
+Havia gente no corredor que vira os dois crescerem. Havia gente que os conhecia fazia uma noite. De onde Ken estava via as vinte e uma equipes, os amigos do Anteiku, os alunos do Château, as famílias inteiras que a CCG empurrara até ali. Num canto, Mutsuki observava pela abertura da porta de serviço, a chave do Château na mão. Ninguém o vira chegar.
 
 ### A primeira garfada
 
@@ -3000,6 +3102,14 @@ Juuzou entrou de lado com a armadura Arata ativada. A lâmina roçou a máscara 
 Ken mudou de direção. Hajime apareceu no vão da única saída e abriu uma asa idêntica à que ele vira em Furuta. As outras onze responderam.
 
 Hanbee investiu pra tirar Ken dali. O choque entre os dois trajes esmagou o banco de espera. Juuzou desceu a lâmina sobre uma extensão vermelha que atravessava a couraça do professor. Cortou duas juntas do traje junto com ela.
+
+O comunicador de Juuzou abriu sozinho na frequência das equipes. Uma gravação de Furuta, na voz que usara pra falar aos garotos no auditório, repetia uma instrução de retorno. Hajime deu um passo pra obedecer. A massa vermelha que o prendia ao piso não acompanhou.
+
+**Hajime:**
+
+— Eu não tô conseguindo sair.
+
+Hanbee soltou Ken pra ajudar o garoto. Foi quando a plataforma se inclinou.
 
 Uma mulher chamou do outro lado do túnel.
 
@@ -3605,7 +3715,7 @@ O encarregado do primeiro caminhão exigiu recibo. O do segundo pediu café. O t
 
 — A oportunidade de continuar sendo primeiro-ministro de uma capital onde se possa morar.
 
-Karren entregou a prancheta a Shuu. A mão com que o segurara na queda ainda precisava de uma tala pra escrever durante muito tempo.
+Karren entregou a prancheta a Shuu. O pulso que machucara ao empurrá-lo de volta pro heliponto ainda precisava de uma tala quando ela escrevia por muito tempo.
 
 **Karren:**
 
@@ -3817,7 +3927,7 @@ Abriu o canal geral.
 
 ### No laboratório
 
-O rádio de Mutsuki tremia na mão. Urie ficou perto o bastante pra ouvir quando ele respondeu, contando da farmácia, do ferimento no ombro e do carro que vira sair pela rua dos fundos.
+Urie acompanhava a busca pelo canal que Marude abrira em conjunto com a Baluarte. Entregou o rádio a Mutsuki. O aparelho tremia na mão do rapaz. Urie ficou perto o bastante pra ouvir quando ele respondeu, contando da farmácia, do ferimento no ombro e do carro que vira sair pela rua dos fundos.
 
 Do outro lado, a voz que ele esperava ouvir furiosa perguntou pela menina dos Oggai.
 
@@ -3913,7 +4023,7 @@ A mão verde entrou na fresta.
 
 — Achei que fosse querer ouvir pessoalmente.
 
-O rádio de Slayer transmitiu o som de um homem respirando com dificuldade. Depois a voz de Touka dizendo a Ken pra parar de tentar levantar.
+O rádio de Slayer transmitiu o som de um homem respirando com dificuldade. Depois a voz de Touka pedindo aos socorristas que levantassem os dois ao mesmo tempo.
 
 Furuta ouviu também.
 
@@ -4309,7 +4419,7 @@ A criatura sobre a praça dobrava uma asa um instante depois da outra. Entre os 
 
 Arima abriu a maleta da Coruja pela primeira vez desde a Cochlea. Pôs o leitor de identificação junto à transmissão. A assinatura do revestimento era conhecida. O que a movia vinha de outra pessoa.
 
-Eto levantou de vez. Reconheceu a forma do tecido que deixara no prédio dos Tsukiyama.
+Eto levantou de vez. Reconheceu na asa a borda partida da couraça que largara na Cochlea, do outro lado da grade de Arima.
 
 **Eto:**
 
@@ -4410,3 +4520,939 @@ Ficou com ele até o fim.
 Na saída, Annette encontrou Amon procurando alguma coisa no chão. Ajoelhou ao lado dele e ajudou a recolher os pedaços da tigela.
 
 <!-- fim do capítulo 100 -->
+
+## Capítulo 101 — Os homens que vieram de branco
+
+### O pátio
+
+Kaiko passou pela asa caída da falsa Coruja sem desviar o olhar. Dois homens de V levantaram por baixo dele uma cobertura de lâminas. Ui viu a abertura, calculou o tempo de atravessá-la e decidiu que morreria no terceiro passo.
+
+Deu o primeiro.
+
+Uma gravata branca passou enroscada no visor dele.
+
+**Naki:**
+
+— Abaixa essa cabeça!
+
+Os Ternos Brancos entraram pelo vão. Atrás deles, Kurona derrubou o homem da esquerda e Takizawa veio por cima da carcaça, tão depressa que só viram a marca dos pés na asa.
+
+Ui completou os três passos. Chegou vivo ao lado de Hirako.
+
+### Dois minutos antes
+
+Matsuri Washuu entrara no posto de comando com a barba por fazer, exigindo de volta uma autoridade que ninguém ali pretendia lhe dar. Price lhe entregara um rádio sem bateria.
+
+**Price:**
+
+— Se conhece os homens daquele desgraçado, diga de onde vão vir os próximos.
+
+Matsuri examinara o mapa. Retirara do bolso a planta dos acessos reservados à família e, depois de uma hesitação, mostrara ao soldado a porta escondida debaixo das arquibancadas.
+
+**Matsuri:**
+
+— Meu pai me ensinou a usar isso se um dia precisasse fugir.
+
+**Price:**
+
+— Que bom que resolveu voltar.
+
+Agora, pelo acesso aberto, passavam os últimos feridos do pátio. Matsuri ficou de pé segurando a porta pro homem que um dia chamara de inimigo do pai. Marude passou por ele carregando uma criança e lhe deu um aceno curto.
+
+<!-- fim do capítulo 101 -->
+
+## Capítulo 102 — A voz de casa
+
+### Quatro níveis abaixo do rio
+
+Ayato perdeu a luz na descida. O visor de Ken mostrava o desenho das duas silhuetas e um ponto amarelo onde a parede tinha cedido sobre a saída.
+
+**Ayato:**
+
+— Se você repetir aquela pergunta da sua tela, eu te deixo aqui.
+
+**Kaneki:**
+
+— Eu ia perguntar se tá conseguindo respirar.
+
+**Ayato:**
+
+— Tô. E você?
+
+A resposta demorou. Na água até os joelhos, Ken vira o reflexo de um rapaz de uniforme. Olhou por cima do ombro. Era uma das criaturas, ainda com um pedaço da gola dos Oggai preso ao peito.
+
+Tentou dizer Hajime. A criatura abriu a boca e vieram outras, escalando as primeiras.
+
+Ayato lançou o cunhado pela abertura estreita entre duas paredes. Prendeu uma asa no vão e disparou até a água ferver de movimento.
+
+**Ayato:**
+
+— Vai! O caminho de volta eu garanto!
+
+Ken voltou dois passos. No mapa do capacete, abriu o canal que partilhava com Slayer.
+
+**Kaneki:**
+
+— Preciso de alguém com o Ayato. Vou ficar até ele chegar.
+
+A resposta veio de baixo dos pés deles. Uma placa de concreto subiu com as criaturas em cima. Slayer a virou contra a parede e saiu do buraco com um fio de metal enroscado no braço.
+
+**Slayer:**
+
+— Pode ir.
+
+Ayato olhou dentro da passagem recém-aberta.
+
+**Ayato:**
+
+— Isso era uma escada?
+
+**Slayer:**
+
+— Quando entrei, era.
+
+<!-- fim do capítulo 102 -->
+
+## Capítulo 103 — O homem da escada
+
+### A junção
+
+Durante a última hora Furuta ouvira os passos se aproximarem por baixo da cidade. Tinha desviado do coletor, atravessado o leito seco de um canal e feito uma volta inteira em torno da estação pra despistar o homem do elevador.
+
+Agora podia vê-lo através do vão na parede.
+
+Slayer também o viu.
+
+**Furuta:**
+
+— Eu quase fiquei triste quando você parou de correr atrás de mim.
+
+O homem de verde atravessou a água. Furuta deu um passo pra trás. O segundo acabou contra uma barra de ferro.
+
+No rádio, Ayato pediu ajuda. A voz falhou no meio do pedido.
+
+Furuta aproveitou o instante e sumiu por uma dobra da parede viva.
+
+### O retorno
+
+Slayer encontrou o rapaz preso pelo tornozelo. Um dente da estrutura tinha perfurado a vedação do traje. O indicador de ar mudava de cor a cada respiração.
+
+**Ayato:**
+
+— Ele tava aí, não tava?
+
+**Slayer:**
+
+— Tava.
+
+**Ayato:**
+
+— Então por que…
+
+Slayer fechou a mão sobre o dente e o quebrou. Entregou ao rapaz o próprio suprimento de reserva.
+
+**Slayer:**
+
+— Porque eu sei o seu nome. E sua irmã me viu levar vocês dois pro rio.
+
+Do outro lado da parede, Ken ouviu a última frase. Desligou o visor pra enxergar o clarão à frente. Furuta o esperava sobre uma plataforma de flores pálidas.
+
+<!-- fim do capítulo 103 -->
+
+## Capítulo 104 — Os filhos do Jardim
+
+### Dois irmãos
+
+Kaiko olhou pra Arima de cima da antiga bilheteria. Quando o viu alcançar os óculos por dentro do casaco, fez o gesto automático de mostrar dois dedos. Era o teste que aplicava no Jardim quando um aluno começava a tropeçar.
+
+Arima mostrou um dedo só. Atrás dele, Eto soltou uma gargalhada tão sincera que Hinami se assustou.
+
+**Kaiko:**
+
+— Você ainda tem alguma coisa minha.
+
+**Arima:**
+
+— Tenho uma lista inteira de crianças que vocês ainda esperam receber de volta.
+
+A IXA interceptou o avanço de Kaiko. Dessa vez Arima perdeu a distância por mais de um braço. Hirako ocupou a esquerda antes que a falha lhe custasse a vida. Ui passou por baixo da lança e obrigou Kaiko a girar.
+
+Juuzou já esperava do outro lado.
+
+### Nas flores
+
+Furuta contou a Ken que no Jardim havia uma árvore onde Rize subia pra não ouvir os adultos combinando o futuro dela. Ele ficava no chão, contando quanto tempo levava até as pernas dela aparecerem entre as folhas.
+
+**Furuta:**
+
+— Um dia eu ajudei ela a passar o muro.
+
+**Kaneki:**
+
+— E depois mandou derrubar as vigas em cima dela.
+
+**Furuta:**
+
+— Ela não voltou.
+
+O primeiro golpe atingiu o lugar onde Ken estivera. Flores se abriram no ar como papel rasgado.
+
+<!-- fim do capítulo 104 -->
+
+## Capítulo 105 — A vida que ele queria
+
+### O núcleo
+
+Furuta lutava como quem conhecia o corpo do adversário por dentro. No Jardim, Furuta estudara as lutas de Arima. Ken as conhecia do outro lado da lâmina. Quando Ken se protegia à esquerda, a kagune do outro já o esperava à direita.
+
+A lâmina atravessou a capa. Ken soltou o tecido e avançou por dentro da curva. Os dois caíram na água.
+
+**Furuta:**
+
+— Valeu a pena? Tudo isso por uma mulher e uma criança que você nem conhece?
+
+Ken tentou sair. A pressão debaixo da superfície dobrou o metal das botas. Desativou as placas pesadas. Ao sentir o chão, empurrou o rival até os dois voltarem a respirar.
+
+**Kaneki:**
+
+— Hoje de manhã um amigo me pediu pra ficar quieto e escutar. Eu consegui por uns vinte minutos. Ele dormiu na cadeira.
+
+Furuta cuspiu água e riu.
+
+**Furuta:**
+
+— Você tá me contando como passou a manhã?
+
+**Kaneki:**
+
+— Tô. É o que você tirou daquele pessoal todo. Um dia pra passar do jeito que quisessem.
+
+As duas kagunes se chocaram de novo. Uma luz branca atravessou a parede sob as flores. Por um momento Ken enxergou, do outro lado, o rosto de uma mulher de cabelo comprido.
+
+Furuta perdeu o ritmo.
+
+Ken entrou pela abertura e o derrubou.
+
+<!-- fim do capítulo 105 -->
+
+## Capítulo 106 — A última ordem de V
+
+### Na superfície
+
+Kaiko arrancou o capacete de Juuzou e encontrou um sorriso cheio de sangue. Tarde demais percebeu que a mão que o segurava pelo punho fechara a trava da armadura sobre a própria luva dele.
+
+**Juuzou:**
+
+— Agora, Ui.
+
+Ui partiu a lâmina. Hirako o alcançou pelo outro lado. Atrás dos três, os antigos alunos do Jardim abriram a passagem pros Ternos Brancos.
+
+Quando Kaiko caiu, ainda tentou chamar os jovens pelo número. Nenhum voltou.
+
+Arima recolheu os óculos da sarjeta. Uma das hastes estava quebrada. Eto apareceu com uma chave fina e um pequeno saco de parafusos.
+
+**Arima:**
+
+— Você anda com isso?
+
+**Eto:**
+
+— Meu pai diz que a quantidade de gente nesta família que não enxerga um palmo à frente justifica o investimento.
+
+### Entrada da estação
+
+Yomo trouxe Uta e Itori até a linha de atendimento. Um agente tentou algemar Uta antes de Sakuya acabar o curativo. Yomo o impediu.
+
+**Yomo:**
+
+— Espera ela terminar.
+
+**Uta:**
+
+— Sabia que você ainda gostava de mim.
+
+Yomo entregou ao investigador as duas máscaras do amigo e se sentou pra preencher o depoimento.
+
+**Yomo:**
+
+— E vou te visitar. Na quinta, depois das quatro.
+
+Itori pediu a folha de visitas antes que o sorriso sumisse do rosto de Uta.
+
+<!-- fim do capítulo 106 -->
+
+## Capítulo 107 — Amanhã também
+
+### Depois do duelo
+
+Furuta tentou levantar duas vezes. Na terceira soltou um suspiro e deixou a cabeça encostar no degrau. A água lavava as flores que grudaram no paletó.
+
+**Furuta:**
+
+— Você faria tudo outra vez?
+
+Ken pensou na cadeira vazia de Hajime. Nos nomes que ainda não conhecia. No homem que dera a ele o trabalho de ensinar uma turma e na mulher que o mandara abrir um café que já não tinha porta.
+
+**Kaneki:**
+
+— Eu mudaria um monte de coisa. Mas se você quer saber se eu trocava a vida que eu tenho por outra, não.
+
+Furuta fechou os olhos.
+
+**Furuta:**
+
+— Eu queria uma casa. Ela ia reclamar que eu chegava tarde. Eu ia levar alguma coisinha pra criança e ela ia reclamar disso também.
+
+Ken sentou no degrau de baixo. O rádio avisava que Slayer passara pela última curva.
+
+**Furuta:**
+
+— Você acha que eu ia ser um pai horrível?
+
+**Kaneki:**
+
+— Eu acho que a Rize tinha o direito de não querer descobrir.
+
+Furuta assentiu de leve. Ken esperou outra piada. Ela não veio.
+
+Quando Slayer entrou, o homem que procurara pela cidade inteira estava morto. A mão dele ainda segurava o tecido do casaco de Ken.
+
+Slayer se agachou, soltou os dedos um a um e ajudou o rapaz a ficar de pé.
+
+**Slayer:**
+
+— E agora?
+
+**Kaneki:**
+
+— Tem alguém ali dentro.
+
+<!-- fim do capítulo 107 -->
+
+## Capítulo 108 — A mulher da mesa dobrável
+
+### Na base
+
+Rize viu o próprio rosto surgir na transmissão. Tinha o cabelo do comprimento que ela usava antes de conhecer Ken. A pele junto à orelha direita não tinha a pequena cicatriz que ela ganhara, mais tarde, na primeira tentativa de sair do laboratório.
+
+**Rize:**
+
+— Pede pra ele falar com ela.
+
+Kimi ia dizer alguma coisa sobre os registros da caixa treze. Annette pousou a mão no caderno.
+
+**Annette:**
+
+— Ken. A Rize tá aqui comigo. Ela quer que você descubra se essa pessoa aí consegue responder.
+
+### No fundo
+
+Ken se aproximou da forma suspensa. Perguntou se estava ouvindo. A boca dela se mexeu repetindo os movimentos da dele. Quando Ken parou, ela parou. Quando a massa atrás da cabeça pulsou, dezenas de bocas iguais se abriram pelo corredor.
+
+Shockwave isolou na imagem as ramificações que alimentavam a névoa da superfície. Todas vinham do mesmo ponto atrás do rosto.
+
+Rize pediu o microfone.
+
+**Rize:**
+
+— Ele guardou uma parte de mim antes que eu pudesse dizer qualquer coisa. E quando eu disse, guardou do mesmo jeito. Quero que acabe com isso, Ken.
+
+**Kaneki:**
+
+— Eu vi você lá dentro. Quando eu tava dormindo.
+
+**Rize:**
+
+— Alguma coisa que eu deva saber?
+
+**Kaneki:**
+
+— Eu tava esperando que você me perdoasse.
+
+A mulher na base olhou pro batente encostado à mesa.
+
+**Rize:**
+
+— Você vai ter que me dar mais tempo do que uma noite de sono.
+
+<!-- fim do capítulo 108 -->
+
+## Capítulo 109 — O corte
+
+### Debaixo do rio
+
+Ayato calculou que tinham três minutos antes que o teto descesse. Slayer olhou pra água entrando pela fresta no concreto e dividiu a estimativa pela metade.
+
+Ken tirou a luva. Tocou o rosto de tecido vivo na altura em que deveria haver uma cicatriz. Durante anos imaginara que a vida inteira tinha acabado no primeiro encontro com aquela mulher. Agora ouvia Rize do outro lado do rádio mandando Annette trazer uma cadeira.
+
+**Kaneki:**
+
+— Obrigado por atender.
+
+A mão dele afundou atrás da forma que alimentava o núcleo. A kagune se fechou em torno das ramificações. Quando puxou, cada extensão vermelha ao longo da passagem acompanhou o movimento.
+
+As luzes do traje apagaram.
+
+### Superfície
+
+O primeiro sinal de que alguma coisa mudara foi o barulho dos pássaros. Até então a vibração do Dragão tinha ocupado todo o espaço entre um alarme e outro.
+
+Kimi conferiu a medição. A emissão nova caíra a zero. Ainda havia gente exposta nas ruas e áreas em que os médicos não conseguiam entrar.
+
+Na mesa de comando, o ponto de Ayato desapareceu. Depois o de Slayer.
+
+Arima pegou o rádio. A chave do :re permanecia presa no mapa com fita transparente.
+
+**Arima:**
+
+— Touka, vai pro rio. Eu fico aqui.
+
+<!-- fim do capítulo 109 -->
+
+## Capítulo 110 — Os três que desceram
+
+### O leito
+
+Ayato achou Ken pelo tato. Agarrou a gola do traje, bateu as costas no que sobrou da parede e perdeu o pouco ar que conseguira guardar.
+
+A luva que Arata alargara prendeu num pedaço de ferro. A costura nova cedeu. Ayato deixou o couro pra trás e estendeu a asa contra a correnteza.
+
+Acima dele, dois braços verdes seguravam uma placa de concreto. O espaço entre a placa e a parede dava pra uma pessoa.
+
+Empurrou Ken primeiro. Passou de lado. Virou e procurou a mão de Slayer.
+
+**Ayato:**
+
+— Agora você!
+
+O comandante soltou o concreto. A água os lançou no coletor antigo, por cima do desnível, até que o rio enfim se abriu sobre a cabeça deles.
+
+### O cais
+
+Touka avistou a asa antes do barco de resgate. Correu até a escada de ferro. O primeiro a chegar foi o irmão, puxando o marido dela pela gola com uma mão sem luva. O terceiro emergiu atrás, coberto de lodo.
+
+**Touka:**
+
+— Ken?
+
+Ele tossiu. O visor, de volta à vida com a bateria de reserva, fazia uma pergunta que ela não podia ler.
+
+**Kaneki:**
+
+— Ayato Kirishima.
+
+**Ayato:**
+
+— Eu tô aqui, seu idiota.
+
+**Kaneki:**
+
+— Tô respondendo pro traje.
+
+Touka começou a rir com a testa encostada na dele.
+
+Slayer deitou no cais. A primeira coisa que pediu pelo rádio foi uma contagem de todas as equipes. A segunda foi que alguém trouxesse uma chave grande o bastante pra tirar um peixe de dentro da ombreira.
+
+<!-- fim do capítulo 110 -->
+
+## Capítulo 111 — A conta que faltou
+
+### Primeira manhã
+
+Todas as vinte e uma equipes responderam. Price escreveu o último número no quadro e pousou o pincel. Os feridos ocupavam três alas. Nenhum integrante da Baluarte ficara sem localização.
+
+Slayer conferiu os nomes, agradeceu a cada responsável de turno e saiu pela porta lateral.
+
+Na tenda vizinha, um quadro dez vezes maior tinha espaços sem preencher.
+
+Ken estava sentado diante dele com um cobertor nos ombros. Segurava o cartão que Hajime levava na gola. A escrita borrara durante a queda. Dava pra ler o primeiro nome e metade do segundo.
+
+**Kaneki:**
+
+— O senhor sabe quanto tempo leva pra identificar todo mundo?
+
+**Slayer:**
+
+— No último prédio do vigésimo a gente ainda recebeu nome novo três meses depois.
+
+Ken abriu espaço no banco. Deixou que o comandante visse a lista dos Oggai.
+
+**Kaneki:**
+
+— Eu lembro o que fiz com eles.
+
+Slayer puxou o cobertor que arrastava no chão e o dobrou sobre os joelhos do rapaz.
+
+**Slayer:**
+
+— Leva isso pra quem vai colher o depoimento. Se quiser, eu sento junto.
+
+**Kaneki:**
+
+— E se eu não conseguir terminar?
+
+**Slayer:**
+
+— A gente volta amanhã.
+
+O funcionário da tenda distribuiu mais dez senhas. Ken ficou com a oito. Slayer precisou sair duas vezes pra atender o comando e voltou nas duas. Quando chamaram o número, Ken pediu que ele entrasse.
+
+<!-- fim do capítulo 111 -->
+
+## Capítulo 112 — Uma janela pra Saiko
+
+### Seis dias depois
+
+Urie entrou no quarto carregando uma frigideira embrulhada em jornal. A enfermeira o deteve antes que chegasse à cama.
+
+**Urie:**
+
+— Ela pediu pra sentir o cheiro.
+
+**Enfermeira:**
+
+— E eu pedi um formulário assinado.
+
+Saiko apontou por cima da coberta. Vinte e seis perguntas, mais três da madrugada, estavam respondidas na prancheta. Atrás delas, a autorização da médica responsável.
+
+Urie abriu o jornal. Saiko respirou uma vez e fez uma careta terrível.
+
+**Saiko:**
+
+— Você queimou de propósito?
+
+**Urie:**
+
+— Foi um acidente nas duas vezes.
+
+Kimi esperou o riso passar pra explicar os resultados. O avanço dos sintomas cedera. Os exames ainda não permitiam prever quanto tempo ela precisaria de acompanhamento. Saiko aceitou voltar na semana seguinte com a condição de poder ler o próprio prontuário antes da reunião.
+
+No quarto ao lado, a primeira alta de uma pessoa sem histórico de células implantadas provocou uma discussão. Ninguém sabia se a família ainda a receberia.
+
+Saiko pegou o celular. Ligou pro Château.
+
+**Saiko:**
+
+— Shirazu, a cama do professor ainda tá lá?
+
+**Shirazu:**
+
+— Tá. Por quê?
+
+**Saiko:**
+
+— Troca o lençol. E vê se você consegue abrir aquela janela. A moça aqui do lado tem um gato que gosta de sol.
+
+### De volta ao quarto
+
+Ao anoitecer, a mulher da cama vizinha pediu um pente emprestado. Ia receber a filha, que atravessara metade da cidade pra vir buscá-la. Saiko ligou de novo pro Château pra cancelar a reserva. Depois ligou uma terceira vez.
+
+**Saiko:**
+
+— Deixa o lençol limpo aí. Eu vou querer dormir naquela cama quando sair.
+
+Levou mais onze dias. Na volta, foi da porta ao quarto apoiada em Shirazu, que ainda andava de bengala. Quando chegaram à janela, os dois estavam rindo tanto que precisaram se sentar. No parapeito, um gato cinza tomava sol.
+
+<!-- fim do capítulo 112 -->
+
+## Capítulo 113 — O último plantão
+
+### Comissão de inquérito
+
+Seki chegou de paletó novo e munido de uma explicação simples. A ordem saíra da diretoria. Cabia a ele cumprir. A assinatura de Amon estava onde devia estar quando a folha lhe chegara às mãos.
+
+O advogado de Ryoko abriu a pasta azul.
+
+**Advogado:**
+
+— O senhor reconhece a segunda via?
+
+**Seki:**
+
+— Reconheço.
+
+**Advogado:**
+
+— O senhor disse que o investigador assinou diante do porteiro e desceu pela garagem às seis e vinte. Tem certeza do horário?
+
+Seki confirmou. Amon se endireitou na cadeira. Annette apertou seu braço.
+
+O advogado exibiu a primeira imagem da portaria, às seis e vinte. Era Seki quem escrevia no livro. Na segunda, vinte minutos depois, Amon derramava o café sobre a linha já preenchida. A gravação da segunda câmera mostrava Seki na garagem enquanto Amon ainda tentava limpar a página.
+
+**Advogado:**
+
+— Agora vamos ver de onde saiu a assinatura.
+
+Sobrepôs a folha azul a um recibo antigo do caso Senda. A mesma ponta de carimbo rompia a última letra do sobrenome. No recibo lia-se o resto da palavra. Na via de Ryoko havia um pedaço de tinta sem nenhuma outra marca em volta.
+
+### Intervalo
+
+O agente da Cochlea trouxe à comissão os registros originais e um pequeno saco plástico. Entregou o saco a Hinami.
+
+A borracha ainda tinha grafite na ponta.
+
+**Agente:**
+
+— Você vai precisar dela?
+
+**Hinami:**
+
+— Eu acho que vou guardar.
+
+Ao fim da sessão, a acusação contra Amon foi retirada. O processo de Seki e dos funcionários que vendiam as transferências continuaria por meses. Ryoko recebeu uma certidão atestando que ela e a filha haviam estado presas nos dias em que a CCG dizia que eram livres.
+
+Fez três cópias antes de voltar pra casa.
+
+<!-- fim do capítulo 113 -->
+
+## Capítulo 114 — O café sem porta
+
+### O sábado de Yoriko
+
+Yoriko entrou no que restava do :re carregando um bolo de dois andares. Parou no batente vazio e pediu que alguém fingisse tocar a campainha.
+
+Arata bateu numa xícara com uma colher.
+
+**Touka:**
+
+— Quem foi que te soltou?
+
+**Yoriko:**
+
+— Nossa, que saudade de você também.
+
+Puseram o bolo no único balcão que não perdera um pedaço. A prisão sustentada pela fotografia da escola fora anulada. Takeomi chegaria mais tarde, depois de visitar o pai no hospital.
+
+Touka tinha preparado uma explicação inteira sobre ghouls, sumiços e flores de casamento. Yoriko lhe entregou uma faca.
+
+**Yoriko:**
+
+— Corta daí até aqui. Se falar antes de tirar o andar de cima, a gente vai perder a torre.
+
+A torre desabou mesmo assim. As duas se sentaram no chão com dois garfos.
+
+**Touka:**
+
+— Eu fiquei com medo de que você tivesse medo de mim.
+
+**Yoriko:**
+
+— Eu tive. Durante umas duas horas, na primeira noite.
+
+**Touka:**
+
+— E depois?
+
+**Yoriko:**
+
+— Depois fiquei furiosa porque descobri pelo cara que me prendeu.
+
+Touka encostou a cabeça na parede, aceitando a bronca.
+
+### Na cozinha
+
+Arata guardava a louça quando Yomo entrou com a Narukami embrulhada no pano que tinha servido de cortina no abrigo. Touka reconheceu o formato. O tio cumpriu a promessa que fizera na cozinha do casamento. Explicou de onde viera a quinque. Depois contou o que a irmã fazia quando faltava luz no bairro.
+
+Touka demorou a tocar no tecido.
+
+**Touka:**
+
+— Ela acendeu uma rua inteira?
+
+**Yomo:**
+
+— E ficou de castigo um mês. Minha mãe teve que vender a televisão pra pagar o transformador.
+
+Arata deixou escapar uma risada. A filha percebeu que conhecia de cor os detalhes da morte de Hikari e nem sabia se ela gostava de televisão. Puxou um banco e perguntou qual programa a mãe perdera.
+
+Ao anoitecer, Ken chegou com uma porta emprestada do Anteiku. As amigas ainda conversavam no chão. Ele deu a volta no quarteirão com a porta nas costas pra dar mais uns minutos às duas.
+
+<!-- fim do capítulo 114 -->
+
+## Capítulo 115 — O dente do pente
+
+### Depoimento de Rize Kamishiro
+
+A primeira pergunta da repórter foi quantas pessoas Rize achava que tinham se tornado ghouls por causa dela.
+
+Rize fechou a pasta e foi embora.
+
+No corredor, Annette se preparou pra segui-la. A mulher apontou a cadeira ao lado da câmera. Queria que alguém ficasse ali pra guardar o lugar.
+
+Voltou quinze minutos depois com a fotografia de Kanou, a ordem assinada por Furuta e um pedaço de madeira com dois riscos de lápis. Pôs os três sobre a mesa.
+
+**Rize:**
+
+— O primeiro fez a coleta. O segundo mandou usar. E esse aqui era o homem que foi morto porque não quis contar onde eu estava. Agora pergunta outra vez.
+
+Na gravação que foi ao ar, a repórter pediu desculpas e leu os nomes em voz alta.
+
+### Uma semana depois
+
+Rize recebeu Arima na sala de visitas. A mão dele demorou a achar o encosto da cadeira. Ela não ajudou.
+
+**Rize:**
+
+— Eu quero saber o que ele disse antes de morrer.
+
+Arima contou desde o caminhão de mudança até a pergunta sobre os livros. Quando acabou, Rize pediu que saísse.
+
+No banco do pátio, abriu o romance que escolhera naquela manhã. O pente com um dente quebrado marcava a página vinte. Até a hora de fechar, conseguiu ler mais três.
+
+<!-- fim do capítulo 115 -->
+
+## Capítulo 116 — As chaves do Château
+
+### Sala de acompanhamento
+
+Mutsuki foi o último a entrar. Havia cinco cadeiras em volta da mesa. Pediu uma sexta pra profissional que o acompanhara e escolheu a mais perto da porta.
+
+Ken esperou que todos sentassem.
+
+**Mutsuki:**
+
+— Eu queria te pedir desculpa. E queria que você dissesse que tá tudo bem. A doutora falou que são duas coisas diferentes.
+
+**Kaneki:**
+
+— São.
+
+O rapaz contou como entrara no café, de onde viera a ordem e o que fizera quando Touka se interpôs. Saiko interrompeu duas vezes pra corrigir detalhes da noite na ponte. Na segunda, Mutsuki conseguiu olhar pra ela.
+
+Touka enviara uma declaração. Ainda não queria encontrá-lo. Ken a leu inteira, inclusive o pedido de que ele se mantivesse longe da casa e do estabelecimento.
+
+**Mutsuki:**
+
+— Eu entendi.
+
+Entregou a chave do Château a Urie.
+
+**Urie:**
+
+— Você vai precisar pedir outra quando tiver alta. A fechadura quebrou.
+
+**Mutsuki:**
+
+— Vocês ainda querem que eu vá lá?
+
+Shirazu, que viera com uma bengala e uma sacola de roupa da irmã, pôs um recibo na mesa.
+
+**Shirazu:**
+
+— A gente já comprou a tinta. Se você escolheu a cor errada, vai ter que passar outra mão.
+
+Ken saiu antes deles. Ouviu a discussão começar sobre quem devia cobrir o fogão. Pela primeira vez, ninguém se levantou pra pedir que o professor decidisse.
+
+<!-- fim do capítulo 116 -->
+
+## Capítulo 117 — A mesa de terça
+
+### Anteiku
+
+Arima não dirigia mais. A cada terça-feira um dos antigos alunos do Jardim o buscava com o pretexto de precisar de ajuda com algum documento. Dessa vez foi Hirako. Trouxe uma caixa de formulários e uma notícia.
+
+**Hirako:**
+
+— A gente conseguiu tirar os últimos menores dos alojamentos de V.
+
+Arima procurou uma caneta. Hirako pôs a mão sobre a dele.
+
+**Hirako:**
+
+— Já assinaram. Eu só vim contar.
+
+Yoshimura pousou a xícara. Eto lia em voz alta as primeiras páginas do livro novo pra uma mesa de leitores que incluía a filha do homem da livraria. No título, o nome de Shiono.
+
+Yomo depositou uma carta aberta ao lado do pires. Era a mesma que Arima trouxera na caixa depois da fuga. Pela janela, os dois viam o reflexo de Touka despedindo-se de Ayato.
+
+**Yomo:**
+
+— Eu li pra eles. O Ayato quer saber se o senhor lembra como era a voz da mãe dele.
+
+**Arima:**
+
+— Lembro.
+
+**Yomo:**
+
+— Então é pra você contar. Sem escrever dessa vez.
+
+Quando o relógio marcou sete, Arima recolheu o casaco. A senhora Eda o chamou antes da porta.
+
+**Eda:**
+
+— O senhor pode ficar? Tem família aqui que quer saber onde procurar os arquivos dos filhos.
+
+Arima olhou pra Ken. O rapaz já buscava outra cadeira.
+
+### Na oficina
+
+Juuzou recebeu do piloto uma encomenda. Dentro vinha um recibo assinado, uma foto da tripulação inteira diante da aeronave substituta e uma luva pro outro lado.
+
+Shinohara leu o bilhete por cima do ombro.
+
+*Agora você me deve o par.*
+
+Juuzou perguntou quantos dias de férias ainda tinha. Shinohara respondeu que nenhum daqueles dias autorizava pilotar coisa alguma.
+
+<!-- fim do capítulo 117 -->
+
+## Capítulo 118 — Quem fica
+
+### Assembleia dos moradores
+
+O representante da Terra Oca chegou com cinquenta chaves mestras penduradas no cinto. A senhora da lanterna ouviu o tilintar, perguntou quantos apartamentos aquilo abria e recebeu a resposta com um resmungo.
+
+**Moradora:**
+
+— Seiscentas casas e um homem só com todas as chaves. Vocês se esforçam pra não aprender.
+
+Slayer puxou uma cadeira e convidou a mulher a explicar o que faria.
+
+Demoraram a tarde inteira. Cada prédio escolheu responsáveis. A equipe da Terra Oca assumiu a manutenção, os elevadores e a passagem de emergência. A Goat manteve o abrigo e o direito de receber quem precisasse. O pessoal da antiga CCG que trabalharia com os ghouls ganhou uma sala de atendimento com entrada pela rua.
+
+À noite, o representante saiu com uma chave. A do próprio apartamento.
+
+### O laboratório
+
+Shockwave entregou a Kimi e Ogura os prontuários autorizados e a Ken um estojo com as próximas doses. A revisão depois do Dragão preservara o intervalo de sete dias.
+
+**Kaneki:**
+
+— E quando acabar?
+
+**Shockwave:**
+
+— Você tem consulta marcada. Confio que um homem que sobreviveu ao colapso de uma estação seja capaz de comparecer às nove de uma quarta-feira.
+
+Touka pegou o cartão da mão do marido.
+
+**Touka:**
+
+— Melhor me mandar o endereço também.
+
+Shockwave mostrou a segunda via já impressa.
+
+<!-- fim do capítulo 118 -->
+
+## Capítulo 119 — O portão
+
+### Partida
+
+Amon ajudou Annette a fechar a mala sentando em cima dela. Na terceira tentativa o zíper passou pela curva. Ela apontou a caneca que ele esquecera sobre o balcão.
+
+**Amon:**
+
+— Manda pelo correio.
+
+**Annette:**
+
+— Você tem ideia do preço do frete?
+
+Ele abriu a jaqueta e guardou a caneca no bolso interno.
+
+**Amon:**
+
+— Então você busca quando voltar.
+
+Akira chamou do carro. Tinham combinado levar Kurona ao primeiro depoimento sobre a ilha. Amon deu dois passos, tornou a voltar e abraçou Annette com tanta força que a asa da caneca quebrou entre os dois.
+
+**Annette:**
+
+— Agora vai ter que colar.
+
+**Amon:**
+
+— Até quarta eu resolvo.
+
+### Última chamada
+
+Os cinco integrantes da UNIFORM responderam do chão de Tóquio. Permaneceriam como equipe local, com passagem pela base da Terra Oca. Arima pediu ao comando que as reuniões fossem depois das dez. Eto pediu que constasse em ata o primeiro ato oficial da aposentadoria.
+
+Slayer esperou os outros atravessarem o portão. Ken devolveu a ele o capacete que segurara na manhã da prisão.
+
+**Kaneki:**
+
+— Eu nunca te perguntei quanto custou o meu traje.
+
+**Slayer:**
+
+— Caro pra cacete.
+
+**Kaneki:**
+
+— Eu pago como?
+
+Slayer apontou a porta nova do :re.
+
+**Slayer:**
+
+— Da próxima vez que eu passar aqui, abre essa merda no horário. Faz três dias que eu venho tomar café e tenho que ajudar a descarregar caminhão.
+
+Touka ouviu da calçada.
+
+**Touka:**
+
+— Amanhã chega a geladeira!
+
+Ele atravessou o portão antes que ela terminasse.
+
+<!-- fim do capítulo 119 -->
+
+## Capítulo 120 — A rua no verso, seis anos depois
+
+### Quarta-feira
+
+Ichika aprendeu a ler a palavra quarta antes de aprender a escrever o sobrenome inteiro. Era o dia em que o pai tomava o comprimido, o tio Ayato trazia pão e o avô deixava que ela escolhesse o desenho na casca da maçã.
+
+Naquela manhã pediu um dragão.
+
+Arata olhou pro genro. Ken baixou o jornal.
+
+**Kaneki:**
+
+— Começa pelo rabo. Se errar, dá pra dizer que era uma cobra.
+
+No rádio, uma equipe mista do serviço de segurança de Tóquio pedia aos motoristas que evitassem a velha ponte. A prefeitura finalmente ia trocar o piso provisório. Só levara seis anos.
+
+Saiko chegou com uma pasta de desenhos dos pacientes que acompanhava. Urie e Shirazu discutiam sobre qual deles perdera o presente de aniversário no trem. Mutsuki mandara um cartão pelo correio, como combinara com Touka, e ela o guardara na prateleira das cartas da família.
+
+Hinami entrou com a mãe e uma turma inteira de crianças que queriam água depois da visita ao museu. Usava a antiga borracha de grafite pra prender as páginas de um caderno na mesa do jardim.
+
+### Uma mesa pra mais um
+
+Hide atravessou a porta com o cabelo molhado e um mapa que Ichika pedira pra ele imprimir. A menina desenhou a escola, a ponte e uma praça do lado errado.
+
+**Kaneki:**
+
+— A praça vem depois, filha.
+
+**Ichika:**
+
+— Com você. Com a mamãe eu passo na banca.
+
+Touka levantou os olhos por cima do balcão. Ken ficou olhando pra mão da filha, a língua aparecendo no canto da boca de tanto esforço pra caber o nome da rua.
+
+Tirou do bolso a corrente que ainda usava, soltou o fecho consertado e deixou que ela pusesse o anel do avô no papel pra desenhar a praça em volta.
+
+A campainha tocou de novo. Um homem enorme de camiseta verde precisou abaixar a cabeça pra entrar. Atrás dele, Annette levantou uma caneca com a asa colada. Amon assobiou da mesa do fundo.
+
+**Slayer:**
+
+— Tá aberto?
+
+**Touka:**
+
+— Depende. Veio com o caminhão?
+
+O homem olhou pra rua com tanta desconfiança que ela começou a rir.
+
+Ken já estava de pé. Serviu uma xícara, virou a cadeira ao lado da sua e deixou o amigo passar.
+
+Shuu ofereceu uma régua à menina. Ichika mediu o espaço entre a praça e a margem. Devolveu a régua com um suspiro.
+
+Na hora de escrever o nome da rua, faltou papel.
+
+Ichika virou a folha.
+
+<!-- fim do capítulo 120 -->
