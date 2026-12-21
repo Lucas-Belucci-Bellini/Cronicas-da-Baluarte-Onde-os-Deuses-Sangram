@@ -258951,3 +258951,1227 @@ Ken puxou a cadeira dela mais pra perto.
 Ficaram ali até que a última pessoa da mesa recebesse a sobremesa.
 
 <!-- fim do capítulo 60 -->
+
+## Capítulo 61 — O primeiro convidado a sair
+
+### A mensagem
+
+O aparelho de Takeomi vibrou dentro do bolso de Urie. O noivo de Yoriko tinha emprestado o telefone ao colega pra que o pai pudesse falar com alguém sem passar pela central.
+
+*Estou subindo. Se ainda tem os documentos, é agora.*
+
+Urie mostrou a Hide. A foto que Marude mandara em seguida exibia os nomes das instituições e as cópias das ordens para o ataque. Uma delas trazia o endereço do salão onde estavam.
+
+O primeiro aviso chegou a Slayer quando Eto raspava o fundo da travessa de sobremesa.
+
+**Slayer:**
+
+— Quanto tempo?
+
+**Hide:**
+
+— A assinatura é de ontem.
+
+Slayer virou o rádio pro canal aberto. Urie saiu com Hide no carro que Marude deixara esperando na saída norte. Na primeira subida, passaram por um grupo de meninos descendo a pé.
+
+Um deles levantou a mão em cumprimento a Urie. Era o garoto do cadarço.
+
+### Na cozinha
+
+Mutsuki entrou. Tirou da mão de Touka uma bandeja que ia tombando. Pousou no balcão, quase com delicadeza.
+
+**Touka:**
+
+— Eu guardei um pedaço pra você.
+
+**Mutsuki:**
+
+— Eu ouvi ele prometer que ia abrir amanhã.
+
+Ken reconheceu a voz. Atravessou o salão a tempo de ver a porta de serviço se abrir inteira atrás de Mutsuki.
+
+Os Oggai entraram pelas cozinhas.
+
+<!-- fim do capítulo 61 -->
+
+## Capítulo 62 — O convidado de branco
+
+### Galeria oeste
+
+Juuzou esperava encontrar um depósito com seis homens armados. A primeira coisa que viu pelo visor foi um músico de terno tentando puxar um contrabaixo de uma porta estreita. A segunda foi Arima segurando a porta pra ele.
+
+**Juuzou:**
+
+— A gente pode conversar?
+
+**Arima:**
+
+— Hoje a agenda é sua. Eu entreguei quando saí.
+
+Uma senhora com a neta no colo passou entre os dois. Atrás dela vinham homens de armadura carregando camas, dois cozinheiros com uma maca improvisada e um casal de idosos brigando por causa de um gato.
+
+Hanbee comparou a planta da operação com o corredor.
+
+**Hanbee:**
+
+— Aqui era pra estar vazio.
+
+**Arima:**
+
+— A sua planta tem data?
+
+A primeira explosão levantou o piso. A parede atrás de Hanbee rachou na altura dos olhos. Juuzou percebeu o cano que vazava por trás dos tijolos novos.
+
+**Juuzou:**
+
+— O meu mapa é de antes da obra.
+
+**Arima:**
+
+— O de vocês todos.
+
+Do outro lado da rachadura, um Oggai passou correndo atrás de um menino que usava um colete da lavanderia. Arima largou a porta e abriu a IXA. Juuzou puxou a própria lâmina, por um instante com a certeza de que finalmente descobriria quem era mais rápido.
+
+Arima a usou pra escorar o teto.
+
+**Arima:**
+
+— Tira o menino daqui.
+
+<!-- fim do capítulo 62 -->
+
+## Capítulo 63 — A pasta de Kuroiwa
+
+### Vinte e oito minutos depois
+
+Kuroiwa pai esperava diante do gabinete com o botão do paletó aberto e a aliança girando no dedo. Urie o viu fazer aquilo na véspera do casamento do filho, enquanto ensaiava o discurso na escada.
+
+**Kuroiwa:**
+
+— Você trouxe as fichas dos menores?
+
+**Urie:**
+
+— E a prova de que o diretor sabia onde as famílias estavam.
+
+Hide desceu com Marude pela escada externa. Urie e Kuroiwa entraram pela porta da frente.
+
+Furuta lia o cardápio do casamento. Quis saber quem tinha feito o bolo. Kuroiwa desligou o aparelho de som e abriu a pasta.
+
+**Kuroiwa:**
+
+— Meu filho me pediu que eu não viesse aqui por causa da Yoriko. Ele tem razão. Eu devia ter vindo quando prenderam a primeira pessoa que eu não conhecia.
+
+Furuta olhou pro relógio.
+
+**Furuta:**
+
+— Você tem uma nora encantadora. E um péssimo senso de oportunidade.
+
+A cadeira de visitas se moveu sozinha. Urie viu os dedos de Shikorae contornarem o estofamento. Atrás de Kuroiwa, a copeira desfez o laço do avental.
+
+**Roma:**
+
+— Posso ir embora depois? Eu tô aqui desde a hora do almoço.
+
+A primeira parede a cair foi a do arquivo onde a CCG guardava as fichas dos Palhaços.
+
+<!-- fim do capítulo 63 -->
+
+## Capítulo 64 — A assinatura do diretor
+
+### Gabinete
+
+Urie nunca prestara muita atenção às fichas antigas. Teria dado o salário de um ano pra saber o que os investigadores da geração anterior tinham usado contra a fundadora dos Palhaços.
+
+Roma cresceu até apagar a janela. Engoliu a luz das mesas e o espaço onde ele pretendia recuar. Urie deixou a própria kagune sair além do limite que fixara depois de Donato. Desta vez ouviu Saiko mesmo sem ela estar ali.
+
+*Quem vem te buscar?*
+
+Kuroiwa agarrou seu cinto no instante em que ele rompeu a defesa de Roma. Puxou o rapaz de volta, escorregou no chão e caiu com ele. Shikorae fugiu pela janela quebrada.
+
+Do tapete, Urie viu Furuta ferir o homem que acabava de salvá-lo. Tentou levantar o braço. A mão não obedeceu.
+
+Um disparo vindo da escada externa atingiu Furuta. Marude passou pelo buraco com a arma em punho. Antes que pudesse atirar outra vez, o diretor já sumia pelo corredor.
+
+Hide se ajoelhou junto a Kuroiwa e apertou um pano contra o ferimento.
+
+**Kuroiwa:**
+
+— Meu filho…
+
+**Hide:**
+
+— Tá vindo. E mandou dizer que o discurso ficou ótimo.
+
+Urie conseguiu mover dois dedos. Apontou a gaveta aberta. Dentro havia uma segunda via da ordem de ataque, assinada antes de a CCG receber a denúncia sobre o esconderijo.
+
+<!-- fim do capítulo 64 -->
+
+## Capítulo 65 — A mão de Hikari
+
+### Distrito 24, durante o cerco
+
+Touka empurrou Arata pra trás do balcão e abriu a Narukami. O clarão azul passou pelo teto e arrancou a chapa que bloqueava a saída da cozinha.
+
+Yomo conhecia a curva daquela luz. Tinha seis anos quando Hikari a usara pra acender todas as lâmpadas de uma rua e levar a culpa por um transformador queimado.
+
+**Yomo:**
+
+— Touka, depois eu tenho uma coisa pra te contar sobre essa arma.
+
+**Touka:**
+
+— Depois você me conta duas. Vai com meu pai.
+
+Mutsuki tentou alcançar a noiva pela esquerda. Ela desviou, bateu o cabo no punho dele e perdeu uma das mangas do traje cerimonial. Uma mecha de cabelo caiu na bandeja de bolo.
+
+**Mutsuki:**
+
+— Ele deu a chave de casa pra você?
+
+**Touka:**
+
+— Ele ainda carrega a de vocês.
+
+Por um instante Mutsuki olhou pra mão vazia. Estava com a própria chave no bolso, a que Ken devolvera no café. A imagem do professor entrando pela porta do Château fez a raiva voltar com tanta força que errou o golpe seguinte.
+
+O piso da cozinha cedeu perto do forno. Touka caiu junto com a chapa, atravessou um duto de ar e aterrissou num corredor antigo. Lá em cima, Yomo gritou por ela.
+
+**Touka:**
+
+— Tô de pé!
+
+No rádio de Ken, só chegou o grito de Yomo.
+
+<!-- fim do capítulo 65 -->
+
+## Capítulo 66 — O peso do bairro
+
+### A lavanderia
+
+A senhora da lanterna tinha avisado que a praça era oca. Agora uma rachadura atravessava as datas gravadas nas pedras e deixava ver o que havia embaixo. Uma estação que saíra dos mapas antes do nascimento de Arata.
+
+Slayer se plantou debaixo da viga principal. O metal gemeu contra os ombros. À sua frente havia uma fila de gente que terminava muito depois da curva.
+
+**Slayer:**
+
+— Quantos ainda?
+
+**Price:**
+
+— Dois alojamentos e o pessoal da enfermaria.
+
+Chief e Titus assumiram as extremidades. Jin-Woo mandou as sombras seguirem cada família até a saída. As primeiras voltaram trazendo gente que as plantas davam como perdida. As seguintes chegaram cobertas de um líquido escuro que se movia em direção ao calor dos vivos.
+
+Shockwave pediu que ninguém pisasse nele.
+
+**Slayer:**
+
+— Desde quando isso tá aqui?
+
+**Shockwave:**
+
+— Sob a praça, há meses. Agora está crescendo.
+
+O piso inteiro inclinou. Na superfície, uma composição do metrô freou antes de mergulhar na abertura.
+
+Do alto, Benio encontrou a luz do capacete de Ken no corredor de baixo. Deu a posição ao comando. Rokuro e Shimon desceram com ela.
+
+Antes de chegarem ao chão, uma parede viva se fechou entre os três e o ponto onde Ken estivera.
+
+<!-- fim do capítulo 66 -->
+
+## Capítulo 67 — A promessa de Juuzou
+
+### Plataforma abandonada
+
+Ken saltou do duto e encontrou Hanbee retirando um Oggai debaixo de uma placa. A criança tinha uma fratura exposta pelo tecido da calça. Ken deu um passo pra ajudar. O menino se contorceu, a kagune crescendo em direção ao peito dele.
+
+Juuzou entrou de lado com a armadura Arata ativada. A lâmina roçou a máscara preta.
+
+**Juuzou:**
+
+— Afasta. Desde que você desceu aqui, eles começaram a fazer isso.
+
+**Kaneki:**
+
+— A Touka caiu perto da cozinha.
+
+**Juuzou:**
+
+— E eu tenho doze crianças que vão se partir ao meio se você chegar mais perto.
+
+Ken mudou de direção. Hajime apareceu no vão da única saída e abriu uma asa idêntica à que ele vira em Furuta. As outras onze responderam.
+
+Hanbee investiu pra tirar Ken dali. O choque entre os dois trajes esmagou o banco de espera. Juuzou desceu a lâmina sobre uma extensão vermelha que atravessava a couraça do professor. Cortou duas juntas do traje junto com ela.
+
+Uma mulher chamou do outro lado do túnel.
+
+Ken reconheceu Touka. Também reconheceu a expressão de Juuzou. Ambos tinham feito uma promessa a alguém que estava atrás do outro.
+
+Ele baixou a cabeça e avançou.
+
+<!-- fim do capítulo 67 -->
+
+## Capítulo 68 — Sete segundos
+
+### Registro do traje preto
+
+Depois, Tony passaria uma noite inteira olhando os sete segundos em que ainda podia falar com Ken.
+
+No primeiro, o rapaz usou o modo pesado pra atravessar a defesa de Hanbee. No segundo, virou o corpo pra poupar o investigador de uma haste que vinha pela direita. No terceiro, o golpe de Juuzou abriu a placa que já tinha perdido duas juntas.
+
+No quarto segundo, Tony disse pra ele ficar parado.
+
+No quinto, Ken ouviu a mulher chamar de novo.
+
+### Do outro lado
+
+Touka puxava uma menina pela cintura. A barra do vestido de festa prendia a criança ao banco. Ela pediu a Ken uma faca, como faria em casa se ele estivesse do outro lado do balcão.
+
+A faca veio deslizando pelo chão.
+
+Quando ergueu a cabeça, viu o marido de joelhos no meio dos Oggai. Hajime estava tão próximo que podia encostar a testa na dele. Os outros se fechavam em volta dos dois.
+
+O sexto segundo foi o último em que Tony viu o rosto de Ken. No sétimo, a câmera apontou pro teto.
+
+A gravação ainda guardava áudio.
+
+Era Ken perguntando se a menina tinha saído.
+
+<!-- fim do capítulo 68 -->
+
+## Capítulo 69 — O gosto de ferro
+
+### Embaixo da estação
+
+Ken tentou mover o braço e sentiu uma pressão a vários metros de distância, na altura em que devia estar a escada. A água corria sobre o rosto dele. Queria tossir, mas não achava ar.
+
+Alguém perto chorava baixinho. O garoto do cadarço.
+
+**Hajime:**
+
+— Ele disse que eu ia matar o Rei.
+
+Ken tentou enxergar. Os fios que saíam dos meninos haviam se prendido à sua kagune. Quando tentou puxar a própria de volta, ouviu o grito de Hajime.
+
+Soltou.
+
+Por alguns instantes ficou ali com ele, ouvindo o barulho da água. Pensou em Arima pedindo pra morrer num jardim e na facilidade com que o mandara aparecer no dia seguinte.
+
+O que ele queria, com uma intensidade que o envergonhou, era acordar amanhã na cama de baixo, bater a cabeça e ouvir Touka reclamar que ele roubara o cobertor.
+
+Tentou se arrastar. A fome voltou de uma vez.
+
+Ken sabia de quem era a matéria que sua kagune começava a consumir. Tentou parar uma vez, duas. Na terceira, ouviu Touka chamando e escolheu viver.
+
+Quando o chão começou a subir, o cadarço solto de Hajime ainda estava entre os dedos dele.
+
+<!-- fim do capítulo 69 -->
+
+## Capítulo 70 — O céu do vigésimo quarto
+
+### Canal geral
+
+A mensagem apareceu na viseira de Annette enquanto ela ajustava uma tala. Em seguida na de Chris, na de Price e no visor de Arima, ainda com o plástico de proteção que ele se esquecera de tirar.
+
+*UNIFORM — KEN KANEKI — SINAIS VITAIS PERDIDOS*
+
+**Touka:**
+
+— Ken!
+
+A resposta atravessou o chão. Quilômetros de kagune se enrolaram nas fundações e se ergueram levando asfalto, trilhos e água dos encanamentos. A plataforma abandonada se partiu entre Touka e o último ponto em que vira o marido.
+
+Ayato a segurou antes da segunda queda. Ela continuou chamando pelo nome dele mesmo depois que o som se perdeu.
+
+### Na avenida
+
+Deadpool tinha acabado de convencer o motorista de um ônibus a deixar o veículo em cima do canteiro quando o asfalto abriu a duas faixas dali.
+
+Ele ergueu a cabeça.
+
+A coisa passou da altura do prédio da seguradora. Passou da antena. Por trás dela, outra volta enorme se desenrolou entre os edifícios e arrancou uma caixa-d'água do alto de um hotel.
+
+Deadpool deu dois passos pra trás até encostar no espelho do ônibus. Continuou olhando pra cima.
+
+**Deadpool:**
+
+— Ih… fudeu.
+
+<!-- fim do capítulo 70 -->
+
+## Capítulo 71 — O agradecimento
+
+### Escada de serviço
+
+Mutsuki alcançou a rua de mãos vazias. No térreo, uma televisão presa ao teto de uma farmácia mostrava o mesmo cruzamento em que ele estava. A imagem vinha com atraso. Ainda dava pra ver o letreiro inteiro atrás dele.
+
+**Furuta:**
+
+— Eu devia te mandar flores.
+
+O antigo diretor estava sentado numa máquina de refrigerantes tombada, apertando um lenço contra o ombro.
+
+**Furuta:**
+
+— Tentei imaginar o que faria o seu professor descer até aqueles meninos. Você me poupou um trabalho enorme.
+
+Mutsuki lembrou da ordem. Acompanhar os Oggai até o ponto de encontro. Garantir que o alvo permanecesse próximo. A palavra *alvo* agora tinha a voz de alguém perguntando se ele queria mais arroz.
+
+**Mutsuki:**
+
+— O que tinha neles?
+
+**Furuta:**
+
+— A mesma moça que havia nele. O suficiente pra alimentar uma cidade, pelo visto.
+
+Na televisão, o letreiro caiu. Mutsuki ergueu o braço por reflexo. Quando baixou, Furuta já tinha sumido.
+
+Uma menina de uniforme rasgado saiu de trás do balcão da farmácia. Tinha o punho fechado em torno de uma fivela partida.
+
+**Menina:**
+
+— A gente pode ir pra casa agora?
+
+Mutsuki tentou lembrar em qual das nove instituições ela dormia.
+
+<!-- fim do capítulo 71 -->
+
+## Capítulo 72 — A outra sombra
+
+### Avenida dos ônibus
+
+Slayer saiu da estação quando Chief confirmou a retirada da última maca. Uma faixa vermelha piscava no visor desde o instante em que o chão cedera. Ele tentou chamar Ken pelo canal privado. Recebeu de volta a própria voz com atraso.
+
+**Slayer:**
+
+— Infinity, desativem a camuflagem. Tragam a nave sobre a cidade.
+
+Na avenida, um investigador da CCG viu uma sombra passar sobre os ônibus. Procurou a outra ponta da nave entre os prédios e precisou atravessar a rua. Do outro lado ainda não conseguiu vê-la.
+
+Dentro da viatura, o parceiro tentava preencher a ocorrência. O formulário pedia modelo, cor e matrícula da aeronave.
+
+**Investigador:**
+
+— Escreve que é cinza.
+
+**Parceiro:**
+
+— E o tamanho?
+
+O homem voltou pra calçada. Olhou pra sombra atravessando o rio.
+
+**Investigador:**
+
+— Põe o nome dos dois bairros.
+
+Slayer apontou pro terreno de exposições atrás dos ônibus.
+
+**Slayer:**
+
+— Construam uma base aqui no chão. Comunicações, hospital e um laboratório. Vou acompanhar as buscas daqui.
+
+Shockwave seguia com o olhar o movimento lento da criatura entre as torres.
+
+**Slayer:**
+
+— Shockwave, vamos descobrir um jeito de salvar ele. Você é o cientista. Descobre do que isso é feito.
+
+O olho vermelho se voltou pra faixa que piscava no visor do comandante.
+
+**Shockwave:**
+
+— Mantenha esse canal aberto.
+
+<!-- fim do capítulo 72 -->
+
+## Capítulo 73 — A mão do Gipsy
+
+### Viaduto
+
+Quando o Gipsy Danger apareceu sobre o rio, o maquinista do último trem ainda tentava destravar a composição. A primeira roda pendia fora do viaduto. Cada vez que um passageiro corria pro fundo, o engate estalava debaixo do piso.
+
+Raleigh sentiu no próprio pulso o peso do vagão antes que a imagem estabilizasse na cabine.
+
+**Mako:**
+
+— Mais dois dedos pra esquerda. Tem gente debaixo da ponte.
+
+A mão azul e cinza se abriu devagar. Uma criança encostou a palma no vidro, comparando os dedos com a faixa dourada que passava à altura da janela.
+
+O trem assentou. O maquinista chorou de alívio, apertou o botão errado e anunciou pelo alto-falante que a próxima estação tinha acesso ao museu.
+
+Alguns passageiros riram. Era a primeira vez em meia hora que alguém fazia outro som além de gritar.
+
+### Comando
+
+Price usava o capô de um carro como mesa. A cada vez que o Jaeger mudava o peso de perna, as moedas que marcavam os abrigos escorregavam no mapa.
+
+Touka tirou a chave do :re do bolso e a colocou sobre a estação.
+
+**Touka:**
+
+— Foi aqui que eu vi ele.
+
+Slayer pegou fita da caixa de primeiros socorros e prendeu a chave naquele ponto.
+
+<!-- fim do capítulo 73 -->
+
+## Capítulo 74 — Os mortos do doutor
+
+### Cemitério
+
+Kurona encontrou Kanou limpando uma folha molhada do sobrenome da família. A manga do jaleco tinha rasgado na fuga da ilha. Ele a dobrara pra dentro.
+
+**Kurona:**
+
+— Você lembra a data?
+
+**Kanou:**
+
+— De qual delas?
+
+A pergunta lhe deu a resposta. Ela recitou a data da morte de Nashiro e esperou enquanto o médico procurava aquela tarde entre centenas de outras.
+
+Kanou falou da mãe que perdera, das pesquisas que os Washuu haviam trancado e do que a medicina poderia ter feito com o que aprendera sobre ghouls. Olhava pra cidade tomada pelo Dragão como se assistisse à abertura de um congresso.
+
+**Kurona:**
+
+— Quando escreverem o primeiro livro sobre isso, qual das minhas irmãs vai aparecer no agradecimento?
+
+Ele enfim olhou pra ela.
+
+**Kanou:**
+
+— Você só tinha uma.
+
+**Kurona:**
+
+— Então ainda lembra alguma coisa.
+
+Kanou morreu por suicídio antes de prestar depoimento. Kurona esperou que chegassem os funcionários do cemitério. Deixou com eles o nome completo da irmã, pra que aparecesse pelo menos na declaração de quem o encontrara.
+
+Na sede da CCG, Marude recebeu a notícia com a cabeça entre as mãos. O agente da recepção ligou antes que ele desligasse a primeira chamada.
+
+Uma mulher com uma caixa de cadernos queria falar sobre o doutor.
+
+<!-- fim do capítulo 74 -->
+
+## Capítulo 75 — A pesquisadora
+
+### Sala sem janelas
+
+Kimi Nishino reconheceu o próprio nome numa das pastas que Marude trouxera. Estava entre os desaparecidos. Nishiki tinha atualizado a fotografia havia menos de dois meses.
+
+**Kimi:**
+
+— Ele ainda deixa vocês entrarem em contato?
+
+**Marude:**
+
+— Ele liga toda terça. Quer que eu faça a gentileza de atender amanhã?
+
+Ela pediu o telefone.
+
+Nishiki chegou antes que terminassem de conferir o primeiro caderno. Parou na porta. Kimi levantou a mão pra mostrar que estava bem. Aquilo pareceu irritá-lo mais do que se tivesse aparecido de maca.
+
+**Nishiki:**
+
+— Onde foi que eu te perdi?
+
+**Kimi:**
+
+— Na hora em que você resolveu que o nosso futuro dependia de ninguém descobrir o que você era.
+
+Ela queria entrar com ele num hospital, dizer que era da família e poder assinar uma ficha sem medo de entregar o homem que amava. Kanou conhecia o suficiente pra abrir essa porta. Ela o seguira até lugares que não sabia como explicar.
+
+**Nishiki:**
+
+— Eu teria ido junto.
+
+**Kimi:**
+
+— Eu sei. Foi por isso que eu não contei.
+
+Ele sentou do outro lado da mesa. Por um longo tempo os dois ficaram ouvindo Marude quebrar o grafite da lapiseira.
+
+**Nishiki:**
+
+— Você almoçou?
+
+Kimi cobriu o rosto com as mãos. Nishiki puxou a cadeira pra perto dela.
+
+<!-- fim do capítulo 75 -->
+
+## Capítulo 76 — O menino na tela
+
+### Laboratório de superfície
+
+O primeiro teto que os engenheiros montaram era baixo demais. Shockwave passou uma hora trabalhando com a cabeça do lado de fora até que alguém teve a ideia de erguer o piso das bancadas e deixar o grande cientista no pátio.
+
+Tony lhe deu os sete segundos do traje. Tinham encontrado pedaços da placa externa em três bairros. O transmissor principal repetia o último pacote sempre que a energia voltava.
+
+**Tony:**
+
+— Quantas vezes eu ouvi ele perguntar pela menina?
+
+**Shockwave:**
+
+— Trinta e duas.
+
+**Tony:**
+
+— Era pra você dizer que não tava contando.
+
+Na janela do outro lado do pátio, uma garota de vestido branco segurava um cartaz escrito em letra infantil. A mãe a levantou pra que Tony conseguisse ler.
+
+*EU SAÍ.*
+
+A menina vira na televisão o trecho que um socorrista gravara no rádio aberto. Queria saber se o rapaz de preto já tinha recebido a resposta.
+
+Tony buscou o celular e tirou uma foto. Em vez de reproduzir o registro mais uma vez, anexou a imagem à mensagem pendente no canal de Ken.
+
+**Tony:**
+
+— Agora, quando o traje voltar, ele vai saber.
+
+Shockwave desligou o repetidor. O silêncio permitiu que os dois ouvissem a batida grave que vinha do terreno inteiro.
+
+<!-- fim do capítulo 76 -->
+
+## Capítulo 77 — Uma xícara quente
+
+### O abrigo
+
+Itori distribuiu cobertores até chegar perto de Touka. Deixou o último nos ombros dela e ficou olhando a multidão reunida em volta do televisor.
+
+**Itori:**
+
+— Já pensou se ele resolveu devolver um pouquinho do que fizeram com vocês?
+
+Um homem que perdera os irmãos pra CCG levantou a cabeça. Alguém no fundo falou em justiça. Quando uma mulher começou a aplaudir as imagens de um prédio cedendo, Shuu desligou a televisão.
+
+**Shuu:**
+
+— Ele me fez atravessar três distritos atrás de uma livraria com uma poltrona verde. Vocês sabiam disso?
+
+Os aplausos morreram.
+
+**Shuu:**
+
+— Eu ofereci comprar a poltrona. Ele disse que gostava de ficar lá porque o dono deixava ele acabar o capítulo depois de fechar.
+
+Shuu tentou dobrar o cobertor que tinha nos braços. Os dedos falharam.
+
+**Shuu:**
+
+— Quem aqui acha que ele quis perder até o direito de sentar numa porcaria de poltrona?
+
+Hinami recolheu o tecido antes que tocasse o chão.
+
+**Hinami:**
+
+— Eu ainda preciso agradecer a ele por ter levado o meu dever.
+
+**Touka:**
+
+— E eu preciso que ele me ajude a escolher um nome.
+
+O homem que perdera os irmãos saiu da roda. Voltou meia hora depois com botas de borracha pra quem fosse subir na kagune.
+
+<!-- fim do capítulo 77 -->
+
+## Capítulo 78 — A porta principal
+
+### Sede da CCG
+
+Akira abotoou o casaco de Amon até o pescoço. Ele desfez o último botão. Ela tornou a fechar.
+
+**Amon:**
+
+— Tá me enforcando.
+
+**Akira:**
+
+— É pra você lembrar de me deixar falar primeiro.
+
+Hide ouviu a discussão enquanto contava os degraus da entrada. Tinha ensaiado uma porção de argumentos pra convencer os dois. No fim bastou contar que Ken ainda podia estar vivo.
+
+**Amon:**
+
+— Me diz uma coisa. Quantas vezes você vai fazer isso por ele?
+
+**Hide:**
+
+— Você tá me perguntando por que eu gosto do meu amigo?
+
+Amon riu. Abriu o botão outra vez.
+
+Na recepção, um guarda indicou a entrada de serviço pros homens e mulheres de máscara que vinham atrás. Hide mostrou a carteira que ganhara no mesmo dia em que Ken quase ficara preso na catraca.
+
+**Hide:**
+
+— Eles vêm comigo.
+
+A primeira pessoa a atravessar foi uma senhora de botas de borracha. Em seguida passaram Nishiki, Shuu, Touka e tantos outros que o guarda precisou travar a porta aberta.
+
+No auditório, Marude viu a comitiva inteira entrar e pediu à secretária que mandasse trazer todas as cadeiras.
+
+**Hide:**
+
+— Pode deixar. A gente tá craque nisso.
+
+<!-- fim do capítulo 78 -->
+
+## Capítulo 79 — A escolha de Suzuya
+
+### O auditório
+
+Kimi usou o desenho de uma árvore pra explicar o que aconteceria se conseguissem separar o corpo de origem da massa que continuava crescendo.
+
+**Marude:**
+
+— E se esperarmos secar sozinho?
+
+**Kimi:**
+
+— O senhor tem alguns anos?
+
+Hide levantou a mão. Nomeou Ken diante dos investigadores e explicou a distância que uma pessoa precisaria percorrer sobre a kagune instável. Os ghouls ali presentes se ofereciam pra cobri-la.
+
+Um investigador mostrou a cicatriz do rosto. Reconhecera na segunda fileira o homem que o ferira. O homem tirou a máscara. Faltava uma orelha.
+
+**Ui:**
+
+— Se a nossa função acaba quando não há mais ghouls pra matar, quem tira aquelas pessoas dos prédios?
+
+Marude anunciou a renúncia de Furuta e mostrou o documento que Urie recuperara. A data provava que a diretoria planejara a ofensiva. Ainda faltava demonstrar que o resultado também fora encomendado.
+
+O comando de campo cabia a Juuzou.
+
+Por um segundo Juuzou procurou Arima na galeria. Ele estava de pé ao lado de Slayer, de braços cruzados. Nem um gesto.
+
+**Juuzou:**
+
+— Eu vou procurar o Sasaki. Quem souber andar naquele negócio sem cair pode vir comigo.
+
+Marude aceitou a oferta de Hide. Antes de saírem, o investigador da cicatriz pediu ao homem da segunda fileira que falasse sempre do lado direito. Do outro, ele também não ouvia.
+
+<!-- fim do capítulo 79 -->
+
+## Capítulo 80 — Quarenta e três
+
+### A madrugada no laboratório
+
+Shockwave chamou Slayer às três e onze. Havia quarenta e três pontos pulsando no mapa. Todos devolviam o mesmo intervalo entre batimentos que o traje registrara pouco antes de falhar.
+
+Slayer pegou uma cadeira.
+
+**Slayer:**
+
+— Me mostra os que vocês já descartaram.
+
+Kimi apagou oito no rio. Os mergulhadores haviam encontrado tecido agarrado às pilastras. Outros nove vinham do mesmo arco de kagune, que vibrava de uma ponta à outra. A cada explicação o número diminuía. Quando o mapa ficou escuro, Kimi olhou pro relógio.
+
+**Kimi:**
+
+— Desculpa ter chamado o senhor.
+
+**Slayer:**
+
+— Quantos desses lugares os meus homens iam visitar uma segunda vez se eu não viesse?
+
+Ela puxou a cadeira ao lado dele. Recomeçaram pela ponte.
+
+### Na cantina
+
+Hide encontrou Touka sentada com a cabeça encostada na máquina de bebidas. O copo na mão dela estava vazio. Comprou outro e sentou no chão.
+
+**Touka:**
+
+— Ele ficava assim na faculdade? Até essa hora?
+
+**Hide:**
+
+— Na semana de prova. Eu tinha que tirar os óculos da cara dele quando dormia por cima dos livros.
+
+**Touka:**
+
+— Ele ainda dobra uma das hastes toda vez.
+
+Hide começou a rir. Lembrou do alicate que continuava no bolso do paletó desde a festa e enfiou a mão pra procurar.
+
+<!-- fim do capítulo 80 -->
+
+## Capítulo 81 — O que tinha na corrente
+
+### Cantina
+
+Hide tirou o alicate do bolso e, com ele, uma chuva de migalhas de bolo. Touka reconheceu o cabo amarelo.
+
+**Touka:**
+
+— Eu passei a véspera inteira tentando soltar aquele fecho com a unha.
+
+**Hide:**
+
+— Então era seu? O Ken me pediu ajuda antes de entrar no salão. O que ele tava usando?
+
+Touka fechou a mão sobre o anel que trazia consigo.
+
+**Touka:**
+
+— O do meu pai. Eu dei pra ele.
+
+O aquecedor da máquina ligou com um estalo. Uma moeda recusada apareceu no compartimento. Touka olhou a moeda, o anel e o corredor por onde tinham passado duas vezes sem conseguir notícia nenhuma.
+
+**Touka:**
+
+— Hide, vem comigo.
+
+### Laboratório
+
+Kimi ainda discutia o mapa com Shockwave quando Touka entrou.
+
+**Touka:**
+
+— Vocês têm detectores de metais?
+
+**Shockwave:**
+
+— Qual seria a finalidade?
+
+Touka abriu a mão. Na palma, uma aliança antiga.
+
+**Touka:**
+
+— Eu dei o outro pro Ken. Ele sempre carrega no pescoço.
+
+O olho de Shockwave ficou imóvel. A caneta de Kimi bateu no chão.
+
+**Kimi:**
+
+— Meu Deus… É isso! O detector pode encontrar o anel mesmo que a gente não consiga distinguir os sinais vitais dele dos do Dragão.
+
+**Slayer:**
+
+— Shockwave?
+
+**Shockwave:**
+
+— Passamos horas procurando uma assinatura biológica numa estrutura inteira que compartilha essa assinatura.
+
+Ele estendeu a mão enorme. Touka pousou o anel na ponta de um dedo.
+
+**Shockwave:**
+
+— Uma abordagem extremamente simples. E lógica.
+
+**Slayer:**
+
+— Quantos detectores temos?
+
+**Shockwave:**
+
+— Quantos deseja?
+
+**Slayer:**
+
+— Todos.
+
+<!-- fim do capítulo 81 -->
+
+## Capítulo 82 — O telefonema de Mirumo
+
+### Quatro e vinte
+
+O último detector da base saiu na garupa da moto de Ayato. Marude contemplou no mapa os bairros que continuavam sem cobertura e perguntou se aquele era um bom momento pra se aposentar também.
+
+Shuu pediu licença pra usar o telefone da sala.
+
+**Shuu:**
+
+— Papa? Eu preciso de uma coisa que talvez o senhor não tenha em casa.
+
+Do outro lado da linha, Mirumo ouviu os números sem interromper. Pediu ao filho que desse um beijo em Karren por ele. Ligou pro primeiro-ministro.
+
+### Seis e cinco
+
+O encarregado do primeiro caminhão exigiu recibo. O do segundo pediu café. O terceiro tinha vindo de um aeroporto com os aparelhos ainda etiquetados por terminal.
+
+**Marude:**
+
+— O que você ofereceu a esse homem?
+
+**Mirumo:**
+
+— A oportunidade de continuar sendo primeiro-ministro de uma capital onde se possa morar.
+
+Karren entregou a prancheta a Shuu. A mão com que o segurara na queda ainda precisava de uma tala pra escrever durante muito tempo.
+
+**Karren:**
+
+— Seu pai mandou alguma coisa pra mim?
+
+Shuu beijou a testa dela. Depois apontou o primeiro caminhão.
+
+**Shuu:**
+
+— O beijo foi dele. O café eu mesmo fui buscar.
+
+Karren tomou um gole e fez careta.
+
+**Karren:**
+
+— Vai procurar o Kaneki logo. Tem gente aqui precisando de um café decente.
+
+<!-- fim do capítulo 82 -->
+
+## Capítulo 83 — O primeiro apito
+
+### Setor da ponte
+
+O detector apitou debaixo do pé de Touka. Ela caiu de joelhos e abriu a superfície da kagune antes que Ayato pudesse pedir cuidado.
+
+Era uma fivela.
+
+Na segunda vez achou um fragmento preto do traje. Tony confirmou pelo rádio que pertencia ao ombro. Na terceira, a corrente de um relógio veio inteira, enrolada num tufo de tecido.
+
+Touka sentou sobre os calcanhares. As mãos já doíam.
+
+**Ayato:**
+
+— Me dá isso dez minutos.
+
+**Touka:**
+
+— Se você achar alguma coisa, vai abrir sozinho.
+
+**Ayato:**
+
+— Vou. Se for lixo, deixo você dizer que eu sou um idiota. Se for ele, te chamo.
+
+O aparelho mudou de mãos. Ayato deu dez passos, voltou dois, inclinou o sensor e arrancou da massa uma pequena chave de bicicleta.
+
+Na avenida, o investigador da cicatriz marcava os trechos examinados junto ao homem de uma orelha só. A cada apito um deles levantava a mão. O outro deixava uma bandeira no local.
+
+Touka pediu mais bandeiras.
+
+Ao olhar pra trás pela primeira vez, viu centenas delas, brancas e amarelas, tremulando da estação até o alto da ponte. Em cada uma alguém tinha parado, se ajoelhado e procurado o marido dela com as próprias mãos.
+
+<!-- fim do capítulo 83 -->
+
+## Capítulo 84 — O que caiu do alto
+
+### Viaduto norte
+
+A primeira criatura atingiu o teto de um ônibus vazio. Dobrou o veículo ao meio e ficou agachada no vão, a cabeça virando de um lado pro outro à procura do som mais próximo.
+
+O detector do investigador apitou.
+
+O ghoul da orelha ferida o derrubou um instante antes de a criatura saltar. Os dois rolaram por baixo do ônibus e viram dezenas de formas se desprendendo da massa acima deles.
+
+**Marude:**
+
+— Quantos são?
+
+**Mabuchi:**
+
+— Quer a resposta honesta?
+
+**Marude:**
+
+— Depois. Pessoal da sede, comigo na rua. Ghouls e Quinx, continuem procurando!
+
+A primeira linha de investigadores se organizou entre os aparelhos e as criaturas. Atrás dela, Lenka recolheu o motorista que voltara pra buscar a bolsa. Sakuya levou o homem até um posto montado na carroceria de um caminhão.
+
+No alto da ponte, o braço do Gipsy desceu formando uma cobertura sobre as bandeiras.
+
+Mabuchi finalmente trouxe a estimativa. Marude leu, dobrou a folha e enfiou no bolso.
+
+**Marude:**
+
+— Ainda bem que eu perguntei depois.
+
+Um dos homens que ele acabara de mandar pra rua era o funcionário que havia vinte anos cuidava da folha de pagamento. Na fotografia que saiu no jornal, foi ele quem apareceu salvando o ghoul de uma orelha só.
+
+<!-- fim do capítulo 84 -->
+
+## Capítulo 85 — A cozinha amarela
+
+### Debaixo da ponte
+
+Saiko viu a ponta de uma lâmina emergir pela lateral do detector. A lâmina sumiu. No lugar dela ficou o rosto de Mutsuki.
+
+**Mutsuki:**
+
+— Se vocês encontrarem ele, o que é que eu vou dizer?
+
+Urie entrou entre os dois. O golpe seguinte o acertou no ombro. Ele caiu sobre o aparelho e ficou ali, com um joelho no chão, até o amigo perceber o que tinha feito.
+
+**Mutsuki:**
+
+— Fui eu que levei eles até lá. O Furuta falou que eu…
+
+**Urie:**
+
+— Eu quero ouvir o que você tem pra dizer. O Furuta eu ouvi a semana inteira.
+
+Mutsuki largou a arma. Disse que queria ter ficado naquela caverna. Que os únicos dias em que se lembrava de ter acordado sem medo eram os do Château e que tinha destruído até aquilo.
+
+Saiko segurou as mãos dele, como na água rasa da ilha.
+
+**Saiko:**
+
+— Eu te amo, seu idiota. E tô com uma raiva de você que nem consigo falar direito. Me dá tempo pra ficar com menos raiva.
+
+O telefone de Urie vibrou. Uma mensagem de Shirazu, gravada no hospital. Saiko apertou o botão.
+
+**Shirazu:**
+
+— Alguém lembra o número da tinta da cozinha? A Haru disse que compra no caminho.
+
+Mutsuki chorou até faltar ar. Saiko ficou contando a respiração com ele. Quando Urie pegou o telefone pra responder, ouviu uma voz rouca perto do ombro.
+
+**Mutsuki:**
+
+— Cento e doze. Amarelo de manhã.
+
+<!-- fim do capítulo 85 -->
+
+## Capítulo 86 — Todas as cadeiras ocupadas
+
+### Uma sala dentro da água
+
+Ken chegou ao café ensopado até a cintura. Havia uma cadeira pra cada pessoa que conhecera e todas estavam ocupadas por Rize.
+
+Uma lia. Outra dormia com o rosto entre os braços. A que estava no caixa tinha o cabelo embaraçado atrás da orelha.
+
+**Rize:**
+
+— Quantos?
+
+**Kaneki:**
+
+— Eu não sei.
+
+**Rize:**
+
+— Você sempre pede uma mesa pra dois. Hoje eu queria saber quantas pessoas você trouxe.
+
+Ele olhou pra água. O cadarço de Hajime passava entre os pés de uma cadeira, arrastado por uma corrente que não chegava à porta.
+
+**Kaneki:**
+
+— Se eu disser que queria viver, o que acontece com eles?
+
+**Rize:**
+
+— Você quer que eu te dê um recibo?
+
+As outras cadeiras esvaziaram. Ken viu o que tinha feito à cidade refletido nas janelas. Numa delas, uma mulher tentava abrir a porta de casa e só encontrava o buraco onde ficava a fechadura.
+
+**Kaneki:**
+
+— Eu achei que se conseguisse proteger a Touka…
+
+**Rize:**
+
+— Ela ia te dar licença pra fazer qualquer coisa?
+
+Ken sentou no chão. A água subiu até o queixo.
+
+No mundo lá fora, alguém batia metal contra metal. Um som pequeno, insistente. Rize tirou os pés da cadeira da frente e esperou que ele a ocupasse.
+
+<!-- fim do capítulo 86 -->
+
+## Capítulo 87 — A prova
+
+### Comando de superfície
+
+Marude trouxe o gravador dentro de um saco de pão. Encontrara o aparelho no fundo falso da gaveta que Urie indicara. A gravação era de dois dias antes do casamento.
+
+Furuta explicava a um interlocutor como os Oggai reagiriam à presença de Ken. Falava da fome e do medo de perder a esposa. Ria ao imaginar o que o rapaz faria pra conseguir mais um minuto.
+
+Shockwave conferiu o horário e comparou os dados com os sete segundos do traje.
+
+Slayer pediu que Marude voltasse até a risada.
+
+Arima conhecia aquele silêncio. Fechou o livro que tentava ler.
+
+**Slayer:**
+
+— Assume a busca. Qualquer sinal do Ken, me chama.
+
+**Arima:**
+
+— E se eu precisar de você aqui?
+
+**Slayer:**
+
+— Eu volto.
+
+Abriu o canal geral.
+
+**Slayer:**
+
+— Quem foi o último a ver o Furuta?
+
+### No laboratório
+
+O rádio de Mutsuki tremia na mão. Urie ficou perto o bastante pra ouvir quando ele respondeu, contando da farmácia, do ferimento no ombro e do carro que vira sair pela rua dos fundos.
+
+Do outro lado, a voz que ele esperava ouvir furiosa perguntou pela menina dos Oggai.
+
+**Mutsuki:**
+
+— Tá com a doutora. Eu fiquei até ela pegar no sono.
+
+**Slayer:**
+
+— Certo. Quando ela acordar, quero que ela reconheça alguém lá.
+
+Mutsuki pegou o caminho de volta ao hospital.
+
+<!-- fim do capítulo 87 -->
+
+## Capítulo 88 — O risco por dentro
+
+### Acima da linha do trem
+
+O sinal era tão fraco que Ayato o perdeu ao mudar o aparelho de mão. Touka tirou a luva e encostou o detector direto na superfície molhada.
+
+Apitou.
+
+Abriu uma fenda. De início viu apenas uma coisa redonda, escura, lacrada na carne. Puxou até o aro girar. Por dentro, um arranhão de tesoura.
+
+A corrente estava partida.
+
+**Ayato:**
+
+— Touka, espera.
+
+Ela mergulhou o braço na abertura. A unha tocou um fecho. Adiante encontrou cabelo. Depois, a curva de uma orelha que conhecia bem de tanto passar a ponta do dedo nela quando Ken lia deitado.
+
+**Touka:**
+
+— Achei.
+
+Ayato largou o aparelho e abriu espaço com as duas mãos.
+
+**Touka:**
+
+— Renji! Eu achei ele!
+
+### O café
+
+Rize tinha voltado a ler. Ken se levantou da cadeira.
+
+**Kaneki:**
+
+— Eu queria ter conhecido você em outro dia.
+
+**Rize:**
+
+— Eu provavelmente ia pedir o mesmo livro.
+
+Ele abriu a porta. A água se foi de uma vez.
+
+### Na ponte
+
+Arima chamou Slayer antes que a equipe médica confirmasse o pulso. Touka ficou deitada ao lado de Ken enquanto cortavam o tecido que ainda o prendia. A primeira respiração dele saiu contra a bochecha dela.
+
+Foi assim que soube que o marido estava vivo.
+
+<!-- fim do capítulo 88 -->
+
+## Capítulo 89 — O botão de fechar
+
+### Subsolo da CCG
+
+Furuta entrou no elevador segurando o ombro. A porta começou a fechar quando Slayer dobrou a esquina do corredor.
+
+**Furuta:**
+
+— Vai ter que pegar a escada.
+
+No andar de baixo ouviu uma porta bater.
+
+Depois outra.
+
+E outra.
+
+Furuta se afastou da parede. Os olhos acompanhavam a descida dos números. Faltavam dois andares quando o barulho parou.
+
+O elevador chegou ao subsolo.
+
+Alguém do lado de fora apertou o botão de chamada.
+
+Furuta apertou o de fechar. Pela primeira vez desde menino, quando se escondia dos instrutores do Jardim, teve vontade de fazer uma promessa em troca de uma porta que não abrisse.
+
+A mão verde entrou na fresta.
+
+**Arima:**
+
+— Achei que fosse querer ouvir pessoalmente.
+
+O rádio de Slayer transmitiu o som de um homem respirando com dificuldade. Depois a voz de Touka dizendo a Ken pra parar de tentar levantar.
+
+Furuta ouviu também.
+
+**Furuta:**
+
+— Ele vai gostar de saber o que vem depois.
+
+A parede do fundo cedeu sob a kagune dele. Slayer segurou a cabine pelo vão quando os cabos se soltaram. Dois técnicos que trabalhavam no poço se encolheram sob o piso.
+
+Quando o último saiu, o túnel estava vazio. No concreto, uma trilha vermelha seguia em direção ao rio.
+
+<!-- fim do capítulo 89 -->
+
+## Capítulo 90 — O recado da menina
+
+### Enfermaria da CCG
+
+Ken acordou com uma coceira no nariz e duas mãos segurando a dele. Uma era de Touka. A outra, de um médico que contava os dedos pela terceira vez.
+
+**Kaneki:**
+
+— Faltou algum?
+
+O médico deu um pulo. Touka baixou a cabeça sobre o colchão. Ele sentiu o tremor dela pelo braço inteiro.
+
+A primeira coisa que Ken perguntou depois foi pela menina da estação.
+
+Tony pôs sobre a mesa um pedaço do visor ligado por fios a uma bateria. Uma foto ocupava a parte da tela que ainda funcionava. A menina de vestido branco erguia um cartaz acima da cabeça.
+
+*EU SAÍ.*
+
+Ken conseguiu ler duas vezes antes de as letras sumirem atrás das lágrimas.
+
+**Touka:**
+
+— A mãe dela quer devolver sua faca.
+
+**Kaneki:**
+
+— Pode ficar.
+
+**Touka:**
+
+— Eu disse isso. Ela falou que tem uma gaveta inteira de faca ruim e que a sua merece voltar pra casa.
+
+A porta abriu só um palmo. Hide perguntou se podia entrar. Ken viu a mão que segurava o batente, suja de tinta das bandeiras de busca.
+
+Pediu dez minutos.
+
+Hide se sentou no corredor. Quando completaram nove, a porta abriu de dentro pra fora. Era Touka, de anel no dedo e o outro preso na corrente remendada.
+
+**Touka:**
+
+— Ele tá morrendo de medo de falar com você. Entra logo.
+
+<!-- fim do capítulo 90 -->
