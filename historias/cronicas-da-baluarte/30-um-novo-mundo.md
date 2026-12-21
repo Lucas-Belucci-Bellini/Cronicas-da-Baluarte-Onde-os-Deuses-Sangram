@@ -7029,7 +7029,7 @@ Ken descobriu quando tentou se levantar e a mão afundou até o pulso na terra �
 
 Olhou pra cima. O buraco no teto, muito alto, deixava ver a luz vermelha da galeria B. A distância até lá devia ser de uns quinze metros. Do resto do teto, o que não tinha quebrado, vinha uma luz esverdeada e suave, de lâmpadas de cultivo presas em trilhos, que iluminava um jardim inteiro.
 
-Não era um jardim pequeno. Era do tamanho de um ginásio. Tinha caminhos de pedrisco, canteiros de flores, arbustos podados em forma redonda, duas árvores de verdade com o tronco grosso, um banco de madeira, uma fonte seca com uma estátua de criança no meio. Nas paredes, entre trepadeiras, havia painéis de vidro escurecido, como janelas pra lugar nenhum.
+O tamanho do jardim incomodou Ken mais do que a queda. Havia espaço suficiente para uma turma inteira brincar ali, mas nenhum sinal de que alguém tivesse vindo por vontade própria. Tinha caminhos de pedrisco, canteiros de flores, arbustos podados em forma redonda, duas árvores de verdade com o tronco grosso, um banco de madeira, uma fonte seca com uma estátua de criança no meio. Nas paredes, entre trepadeiras, havia painéis de vidro escurecido, como janelas pra lugar nenhum.
 
 Ken nunca tinha ouvido falar de um jardim embaixo da Cochlea. Duvidava que alguém tivesse.
 
@@ -7231,9 +7231,7 @@ Marude tinha passado duas noites procurando uma falha no livro de Takatsuki.
 
 Tinha lido o romance inteiro duas vezes, com um lápis na mão, marcando cada frase que podia ser provada ou desmentida. A primeira leitura tinha sido de raiva. Ele não gostava de escritora, não gostava de romance, não gostava de ghoul, e gostava menos ainda de uma ghoul escritora que resolvia contar ao país inteiro, num livro de capa dura vendido em supermercado, que a família que fundara a CCG tinha mentido por cem anos. A segunda leitura tinha sido de trabalho. Ele queria uma frase errada. Uma só. Uma data, um nome, um endereço. Qualquer coisa que permitisse chegar à coletiva de imprensa e dizer que o livro inteiro era invenção.
 
-Não achou nenhuma no livro.
-
-Achou no controle de entrada da própria sede.
+Na segunda noite, Marude fechou o livro e foi procurar respostas na própria CCG. Até aquele momento, ainda esperava voltar para casa com uma explicação banal. O que encontrou fez com que esquecesse o horário.
 
 Na madrugada de segunda, sem sono, tinha descido ao subsolo pra conferir uma coisa que o livro dizia de passagem. As portas da sede da CCG tinham sensores que detectavam células RC, as que só os ghouls tinham em quantidade. Toda pessoa que entrava passava por eles. Se o sensor apitasse, as portas travavam. Marude tinha visto isso funcionar dezenas de vezes.
 
@@ -7487,25 +7485,21 @@ Estava esperando que Ken fizesse alguma coisa. Qualquer coisa. Que o matasse pri
 
 ### O que Hide diria
 
-Quando Ken tinha doze anos, Hide emprestara a ele uma bicicleta sem freio.
+Quando Ken tinha doze anos, Hide o convencera a participar de uma apresentação da escola. Ken tinha decorado todas as falas, inclusive as dos colegas. Na hora de subir ao palco, porém, esqueceu a primeira palavra.
 
-Não tinha avisado que era sem freio. Tinha dito que era a bicicleta mais rápida do bairro, o que era verdade, e que Ken podia ficar com ela o sábado inteiro, o que também era verdade. Ken subiu na bicicleta no alto da ladeira da escola, deu o primeiro impulso e só na metade da descida, com o vento enchendo os olhos de lágrima e a esquina da avenida chegando rápido demais, apertou o manete e descobriu que o manete não estava ligado a nada.
+Hide, sentado na plateia, levantou o cartaz que os dois haviam pintado na véspera. Estava de cabeça para baixo. Ken riu. A professora também. A apresentação começou atrasada e terminou com uma fala improvisada que não estava no roteiro.
 
-Gritou que ia morrer.
+Na saída, Ken perguntou por que Hide tinha virado o cartaz.
 
-Hide correu atrás dele ladeira abaixo, aos berros. Ken não conseguia ouvir direito. Ouvia o vento e o barulho dos pneus no asfalto e o próprio coração. Hide gritava a mesma coisa, sem parar, cada vez mais perto, cada vez mais alto, até que, a vinte metros da esquina, a palavra finalmente atravessou o vento e entrou.
+**Hide:**
 
-Põe os pés no chão, imbecil.
+— Porque você tava tentando fazer tudo exatamente como mandaram. E tava dando errado.
 
-Ken pôs. Arrancou a sola dos dois tênis no asfalto, ralou os dois calcanhares e parou a um metro do meio-fio, com a bicicleta atravessada e o corpo inteiro tremendo. Hide chegou ofegante, se apoiou nos joelhos, olhou pra ele e começou a rir tanto que precisou sentar na calçada.
-
-Depois disse que a bicicleta nunca tinha tido freio, que ele mesmo sempre parava com os pés, e que tinha esquecido completamente que Ken não sabia.
-
-Ken ficou sem falar com ele até domingo. Domingo, Hide apareceu na porta com dois pares de tênis novos, um pra cada um, comprados com o dinheiro do aniversário.
+Ken nunca tinha descoberto se aquilo fora planejado ou se Hide simplesmente segurara o cartaz do lado errado.
 
 Ken pensou nisso no jardim embaixo da Cochlea, com a IXA tremendo no meio do pedrisco, as placas do cabo se abrindo uma a uma, e o professor parado na frente dela de braços abaixados.
 
-Tinha passado meses sem freio. Meses descendo uma ladeira, sendo outra pessoa, esperando alguém decidir quando ia parar.
+Tinha passado meses representando um papel, sendo outra pessoa, esperando alguém decidir quando ia parar.
 
 Pôs os pés no chão.
 
@@ -7734,6 +7728,10 @@ Estendeu a mão. Kotani entregou a maleta. Arima a pegou pela alça, sem olhar d
 Kotani ficou parado no corredor, com as mãos vazias, esperando que o investigador especial assinasse a saída. Era o procedimento. Toda quinque que saía do cofre precisava de assinatura. Ele tirou a prancheta do cinto e começou a procurar a caneta no bolso da camisa.
 
 Quando achou a caneta e levantou a cabeça, o corredor estava vazio.
+
+Kotani olhou para a prancheta. Pela primeira vez em três anos, não sabia a quem entregá-la.
+
+Um funcionário da manutenção apareceu carregando uma caixa de pertences pessoais. Reconheceu Kotani e perguntou se ele tinha visto a irmã, que trabalhava na recepção. Kotani não tinha. Deixou a prancheta sobre um balcão e acompanhou o colega. Havia coisas mais importantes do que uma assinatura naquela manhã.
 
 ### O corredor das visitas
 
@@ -7972,6 +7970,28 @@ Touka ficou parada um segundo, com os braços abertos, sem saber o que fazer com
 — Pra mim, não.
 
 Do lado dele, Irimi pegou a Narukami do chão, pelo cabo, com dois dedos, como quem pega um gato que não é seu. Entregou de volta a Touka sem comentar.
+
+Irimi observou a manga do paletó de Koma e balançou a cabeça.
+
+**Irimi:**
+
+— Italiano ou não, já estava precisando de aposentadoria.
+
+**Koma:**
+
+— Você também não ajuda.
+
+Mayura passou com uma pilha de cobertores e ofereceu um aos dois. Koma aceitou, ainda resmungando sobre a roupa. Irimi pegou outro e levou até a menina que permanecia junto do homem de cabelos brancos.
+
+**Mayura:**
+
+— Vocês se conhecem há muito tempo?
+
+**Irimi:**
+
+— Tempo suficiente pra eu saber que ele vai contar essa história do paletó durante os próximos dez anos.
+
+Koma abriu a boca para protestar. Touka riu antes que ele conseguisse responder. Ayato, que vinha logo atrás, parou por um instante. Fazia tempo que não ouvia a irmã rir daquele jeito.
 
 ### As macas
 
