@@ -4,9 +4,9 @@
       "id": "cronicas-da-baluarte",
       "titulo": "Crônicas da Baluarte: Onde os Deuses Sangram",
       "original": "originais/Crônicas de Baluarte_ Onde os Deuses Sangram.md.md",
-      "bytes": 12561606,
-      "linhas": 250576,
-      "sha256": "239477db963c40062a619712746a6c94f831e58996e249753a0f24e156b32283",
+      "bytes": 12725167,
+      "linhas": 256175,
+      "sha256": "051cb49a67403728ed4a8195c71c4e106d0d32364ad298ca9c548d35d57f0d73",
       "partes": [
         {
           "arquivo": "01-a-chegada-do-caos.md",
@@ -9981,6 +9981,317 @@
               "x": false
             }
           ]
+        },
+        {
+          "arquivo": "29-identidades-divididas.md",
+          "titulo": "Identidades Divididas",
+          "bytes": 163561,
+          "linhas": 5599,
+          "linha_inicial": 250577,
+          "sha256": "68e489251002397890298db78da641a1adca3e93b2149b60f6aadd3ed6ee6264",
+          "extra": false,
+          "capitulos": [
+            {
+              "t": "Capítulo 1 — A faixa dourada",
+              "n": "1",
+              "p": 563,
+              "x": false
+            },
+            {
+              "t": "Capítulo 2 — O quinto elevador",
+              "n": "2",
+              "p": 371,
+              "x": false
+            },
+            {
+              "t": "Capítulo 3 — Dois processos",
+              "n": "3",
+              "p": 421,
+              "x": false
+            },
+            {
+              "t": "Capítulo 4 — A mão na maçaneta",
+              "n": "4",
+              "p": 355,
+              "x": false
+            },
+            {
+              "t": "Capítulo 5 — O campo em branco",
+              "n": "5",
+              "p": 399,
+              "x": false
+            },
+            {
+              "t": "Capítulo 6 — A primeira sexta",
+              "n": "6",
+              "p": 929,
+              "x": false
+            },
+            {
+              "t": "Capítulo 7 — Quatro assinaturas",
+              "n": "7",
+              "p": 830,
+              "x": false
+            },
+            {
+              "t": "Capítulo 8 — A mulher do tanque",
+              "n": "8",
+              "p": 567,
+              "x": false
+            },
+            {
+              "t": "Capítulo 9 — Por vontade própria",
+              "n": "9",
+              "p": 437,
+              "x": false
+            },
+            {
+              "t": "Capítulo 10 — Acordar",
+              "n": "10",
+              "p": 930,
+              "x": false
+            },
+            {
+              "t": "Capítulo 11 — Uma chave a menos",
+              "n": "11",
+              "p": 717,
+              "x": false
+            },
+            {
+              "t": "Capítulo 12 — Dois professores",
+              "n": "12",
+              "p": 843,
+              "x": false
+            },
+            {
+              "t": "Capítulo 13 — Torso",
+              "n": "13",
+              "p": 515,
+              "x": false
+            },
+            {
+              "t": "Capítulo 14 — Orochi",
+              "n": "14",
+              "p": 474,
+              "x": false
+            },
+            {
+              "t": "Capítulo 15 — Quem voltou para buscar",
+              "n": "15",
+              "p": 352,
+              "x": false
+            },
+            {
+              "t": "Capítulo 16 — O custo de subir",
+              "n": "16",
+              "p": 342,
+              "x": false
+            },
+            {
+              "t": "Capítulo 17 — A autora",
+              "n": "17",
+              "p": 763,
+              "x": false
+            },
+            {
+              "t": "Capítulo 18 — O vaso do nove",
+              "n": "18",
+              "p": 552,
+              "x": false
+            },
+            {
+              "t": "Capítulo 19 — Quinta-feira",
+              "n": "19",
+              "p": 800,
+              "x": false
+            },
+            {
+              "t": "Capítulo 20 — Nutcracker",
+              "n": "20",
+              "p": 641,
+              "x": false
+            },
+            {
+              "t": "Capítulo 21 — A sexta dívida",
+              "n": "21",
+              "p": 389,
+              "x": false
+            },
+            {
+              "t": "Capítulo 22 — Dezoito dias",
+              "n": "22",
+              "p": 718,
+              "x": false
+            },
+            {
+              "t": "Capítulo 23 — O pedido de Juuzou",
+              "n": "23",
+              "p": 584,
+              "x": false
+            },
+            {
+              "t": "Capítulo 24 — Uma cadeira na plateia",
+              "n": "24",
+              "p": 741,
+              "x": false
+            },
+            {
+              "t": "Capítulo 25 — A grade aberta",
+              "n": "25",
+              "p": 529,
+              "x": false
+            },
+            {
+              "t": "Capítulo 26 — O homem no palco",
+              "n": "26",
+              "p": 465,
+              "x": false
+            },
+            {
+              "t": "Capítulo 27 — A ordem que veio tarde",
+              "n": "27",
+              "p": 596,
+              "x": false
+            },
+            {
+              "t": "Capítulo 28 — Do outro lado da porta",
+              "n": "28",
+              "p": 922,
+              "x": false
+            },
+            {
+              "t": "Capítulo 29 — O sexto",
+              "n": "29",
+              "p": 506,
+              "x": false
+            },
+            {
+              "t": "Capítulo 30 — Domingo no Château",
+              "n": "30",
+              "p": 1069,
+              "x": false
+            },
+            {
+              "t": "Capítulo 31 — A imagem parada",
+              "n": "31",
+              "p": 423,
+              "x": false
+            },
+            {
+              "t": "Capítulo 32 — Dois minutos",
+              "n": "32",
+              "p": 416,
+              "x": false
+            },
+            {
+              "t": "Capítulo 33 — O preço da correção",
+              "n": "33",
+              "p": 421,
+              "x": false
+            },
+            {
+              "t": "Capítulo 34 — Rose",
+              "n": "34",
+              "p": 402,
+              "x": false
+            },
+            {
+              "t": "Capítulo 35 — A fotografia de Chie",
+              "n": "35",
+              "p": 408,
+              "x": false
+            },
+            {
+              "t": "Capítulo 36 — O que Kanae comprou",
+              "n": "36",
+              "p": 410,
+              "x": false
+            },
+            {
+              "t": "Capítulo 37 — O vídeo de Kijima",
+              "n": "37",
+              "p": 395,
+              "x": false
+            },
+            {
+              "t": "Capítulo 38 — Uma mesa para dois",
+              "n": "38",
+              "p": 525,
+              "x": false
+            },
+            {
+              "t": "Capítulo 39 — O que consta na ficha",
+              "n": "39",
+              "p": 466,
+              "x": false
+            },
+            {
+              "t": "Capítulo 40 — A oferta de Eto",
+              "n": "40",
+              "p": 455,
+              "x": false
+            },
+            {
+              "t": "Capítulo 41 — A casa cercada",
+              "n": "41",
+              "p": 435,
+              "x": false
+            },
+            {
+              "t": "Capítulo 42 — A ordem de identificação",
+              "n": "42",
+              "p": 380,
+              "x": false
+            },
+            {
+              "t": "Capítulo 43 — Quem está no prédio",
+              "n": "43",
+              "p": 475,
+              "x": false
+            },
+            {
+              "t": "Capítulo 44 — O custo de liderar",
+              "n": "44",
+              "p": 466,
+              "x": false
+            },
+            {
+              "t": "Capítulo 45 — O heliponto",
+              "n": "45",
+              "p": 469,
+              "x": false
+            },
+            {
+              "t": "Capítulo 46 — O nome que Kanae escolheu",
+              "n": "46",
+              "p": 481,
+              "x": false
+            },
+            {
+              "t": "Capítulo 47 — A cadeira de Shirazu",
+              "n": "47",
+              "p": 429,
+              "x": false
+            },
+            {
+              "t": "Capítulo 48 — A assinatura",
+              "n": "48",
+              "p": 600,
+              "x": false
+            },
+            {
+              "t": "Capítulo 49 — Quem pagou a conta",
+              "n": "49",
+              "p": 742,
+              "x": false
+            },
+            {
+              "t": "Capítulo 50 — A outra chave",
+              "n": "50",
+              "p": 809,
+              "x": false
+            }
+          ]
         }
       ],
       "partesOcultas": []
@@ -11294,15 +11605,15 @@
     }
   ],
   "verificacao": {
-    "quando": "2026-12-21T02:31:32.038Z",
+    "quando": "2026-12-21T04:17:03.230Z",
     "por": "site/scripts/preparar.ts",
     "historias": [
       {
         "id": "cronicas-da-baluarte",
         "ok": true,
-        "bytes": 12561606,
-        "sha256": "239477db963c40062a619712746a6c94f831e58996e249753a0f24e156b32283",
-        "partes": 28
+        "bytes": 12725167,
+        "sha256": "051cb49a67403728ed4a8195c71c4e106d0d32364ad298ca9c548d35d57f0d73",
+        "partes": 29
       },
       {
         "id": "equipes-da-baluarte",
