@@ -5,35 +5,39 @@
 
 ### Cochlea, quarta-feira, sete e vinte
 
-Na hora em que devia estar passando pela banca de jornal, Hinami viu o homem da recepção fechar a tampa da caneta com os dentes. Ele soprou a etiqueta até a tinta secar, guardou o saquinho com a borracha numa gaveta e se levantou pra atender alguém que ela não conseguia ver. Por mais um instante ainda deu pra acompanhar o movimento dele pelo reflexo no vidro de um relógio. Aí os pés dela começaram a doer e Hinami desceu da ponta dos sapatos.
+Àquela hora, Hinami devia estar passando pela banca de jornal. Em vez disso, estava na ponta dos pés, tentando enxergar além do vidro da recepção de Cochlea.
 
-O chão dava uma impressão esquisita de estar afundando.
+O homem do outro lado se levantou. Hinami perdeu de vista o corredor e voltou para junto da mãe.
 
-Sentou. O banco de cimento era tão estreito que, pra dar lugar à mãe, precisou se espremer junto à pia. As duas ficaram com os braços colados do cotovelo até o ombro, do mesmo jeito que tinham vindo na van. Ryoko passou um dedo sob a alça do vestido da filha e puxou pra fora uma tira de tecido que dobrara durante a viagem. Havia uma marca na pele.
+— Você viu o senhor Koma? — perguntou Ryoko.
 
-**Ryoko:**
+— Não. Nem a Irimi.
 
-— Tá machucando?
+As duas se acomodaram no banco estreito. Ryoko ajeitou a alça do vestido da filha, dobrada desde a viagem na van.
 
-Hinami disse que não. A mãe ficou alisando o lugar até ela pegar na mão dela.
+— Está machucando?
 
-**Hinami:**
+Hinami negou e segurou a mão da mãe.
 
-— A senhora tá com a unha quebrada.
+— Sua unha quebrou.
 
-O polegar tinha lascado bem rente à carne. Ryoko examinou a mão com um ar de surpresa que deu à filha uma vontade absurda de chorar.
+— Foi na garagem, eu acho.
 
-**Ryoko:**
+A garagem. Hinami ainda ouvia na memória o anúncio de uma loja de móveis que tocava no rádio do carro de Koma. Lembrava da mãe tentando ajudá-lo, das portas abertas e da pasta que Irimi carregava. Não conseguia lembrar quem havia levado a pasta.
 
-— Deve ter sido na garagem. Eu prendi no cinto, lembra?
+Na noite anterior, Ken lhe pedira que prestasse atenção aos nomes e às pessoas ao redor, caso precisassem se separar. Também dissera que não havia problema se o medo a fizesse esquecer alguma coisa.
 
-Hinami lembrava de ter visto a mãe tentando achar o botão vermelho pra soltar o cinto de segurança de Koma. A porta do carro abrira antes que ele conseguisse desligar o motor. No tumulto, o rádio continuara tocando o anúncio de uma loja de móveis. Agora ela conseguia até cantar o telefone da loja, mas não tinha a menor ideia de qual dos homens levara a pasta de Irimi.
+— Mãe, eu tentei lembrar de tudo.
 
-Tinha prometido prestar atenção. Na noite anterior, quando a mãe fora até o caixa pedir o telefone emprestado, Ken lhe perguntara se ela conseguia fazer uma coisa difícil. Se alguém separasse as duas, queria que ela guardasse na memória o que acontecera logo antes. Quem estava por perto. Que nomes tinham sido chamados. Se chegasse a se assustar tanto que esquecesse tudo, tudo bem. Ele próprio já tinha esquecido coisas importantes.
+— Eu sei, filha.
 
-Na hora, Hinami achara que ele dizia aquilo pra tranquilizá-la.
+— Mas só lembro daquela música idiota do rádio.
 
-Agora fechou os olhos e tentou voltar à garagem. A música da loja de móveis começava do início toda vez que ela chegava perto da pasta.
+Ryoko apertou a mão dela.
+
+— Então não precisa tentar agora.
+
+Hinami encostou a cabeça no ombro da mãe. Queria perguntar quando voltariam para casa, mas percebeu que Ryoko também esperava uma resposta.
 
 Do outro lado da pia, uma mulher chamou por ela.
 
