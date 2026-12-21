@@ -1,822 +1,594 @@
 # Identidades Divididas
 
-## Capítulo 1 — O homem de casaco claro
+## Capítulo 1 — A faixa dourada
 
-### Terça-feira, oito e dez
+### Segunda, sete e meia
 
-O carro cinza tinha virado parte da rua.
+A catraca ficou vermelha três vezes. Na quarta, uma mão veio por cima do ombro do Kaneki e virou o crachá do lado certo.
 
-Fazia três semanas que estava ali, do outro lado, sempre na mesma vaga, sempre com um homem de terno diferente atrás do volante. Koma tinha dado nome aos turnos. O da manhã era o Bigode. O da tarde era o Rosquinha, porque comia uma às quatro em ponto. O da noite ninguém via direito, então era só o Coitado.
+**Hide:**
 
-Às oito e dez de uma terça, Kaneki estava atrás do balcão, moendo café, quando o sino da porta tocou e o Hetare não gritou.
+— Que vergonha pra instituição.
 
-Foi isso que ele notou primeiro. O passarinho, que gritava o próprio nome para cada cliente desde a reabertura, ficou quieto na caixa de sapato, de penas encolhidas, olhando para a porta.
+Kaneki atravessou. Hide ficou do outro lado, a testa franzida, comparando as duas fotos.
 
-O homem que entrou tinha cabelo branco, óculos e um casaco claro, de corte simples. Não carregava maleta. Não olhou em volta. Foi direto até o balcão e sentou na banqueta do meio, a que ficava na frente do Kaneki.
+**Hide:**
+
+— A minha tem fundo cinza. A sua também. Então me explica por que você ganhou a faixa dourada.
+
+**Kaneki:**
+
+— Bom dia pra você também.
+
+**Hide:**
+
+— E essa garrafa? Eu ia te pagar um café.
+
+Kaneki virou a térmica. Hide leu o recado da Hinami em voz baixa e devolveu a garrafa segurando pela tampa, pra não estragar a fita.
+
+**Hide:**
+
+— Tá. Esse eu não consigo pagar.
+
+A porta do elevador abriu. Arima segurou a folha de metal com a mão.
 
 **Arima:**
 
-— Bom dia. O café da casa, por favor.
+— Sasaki.
 
-Kaneki não parou de moer. Tinha aprendido isso com o Yoshimura no dia da reabertura, por causa da Akira: a mão continua, o ritmo continua, o resto se resolve depois.
+Kaneki continuou olhando para o Hide até sentir a ponta do sapato do amigo bater na canela dele.
 
-**Kaneki:**
+**Hide:**
 
-— É pra já.
+— É você, professor.
 
-### O balcão
+Entrou vermelho até as orelhas.
 
-Touka estava no caixa. Não se mexeu. Irimi, do lado dela, também não. Koma saiu da cozinha com uma bandeja de xícaras, viu quem estava no balcão, deu meia-volta e entrou de novo na cozinha com a bandeja, sem que ninguém tivesse visto ele sair.
+### O sexto andar
 
-Yoshimura estava na mesa dos fundos, conferindo notas. Levantou os olhos uma vez. Depois voltou para as notas.
-
-Kaneki passou o café devagar. Pôs a xícara na frente do Arima com a alça virada para a direita.
-
-Arima provou.
+A sala do sexto andar era grande, de janela para o centro de Tóquio, com uma mesa de madeira escura que parecia mais velha que o prédio. Atrás dela, um homem de cabelo grisalho bem penteado, de terno impecável, que levantou quando eles entraram e estendeu a mão para o Arima, não para o Kaneki.
 
 **Arima:**
 
-— É bom.
+— Diretor Washuu.
 
-**Kaneki:**
+**Yoshitoki Washuu:**
 
-— Obrigado. Ele torra.
-
-Arima olhou para a mesa dos fundos, para o Yoshimura, sem nenhuma expressão. Depois tirou um livro do bolso do casaco e abriu na página marcada. Kaneki viu a capa sem querer ver. Era um romance da Sen Takatsuki, o mais novo, o que ele ainda não tinha conseguido comprar.
-
-O Arima leu por quinze minutos. Tomou o café inteiro. Não pediu mais nada.
-
-### A conta
-
-Quando levantou, deixou o valor exato no balcão. Fechou o livro. Olhou para o Kaneki.
+— Kishou. — Ele soltou a mão do Arima e olhou para o Kaneki da cabeça aos pés, devagar. — Então esse é o seu projeto.
 
 **Arima:**
 
-— Quinta-feira eu volto. — Pausa. — Pra conversar com você. Não com ele.
+— É o instrutor do projeto Q.
+
+**Yoshitoki Washuu:**
+
+— Um meio-ghoul instruindo meio-humanos. — Ele sorriu de um jeito que não chegava aos olhos. — A sede vai adorar.
+
+Havia um papel na mesa, já preenchido. Kaneki leu antes de assinar, porque o Yoshimura tinha ensinado que se lê tudo antes de assinar, e porque o Hide tinha dito que *na CCG, papel é arma*. Era um termo de responsabilidade. O nome que assinava como responsável não era o dele. Era o do Arima.
+
+Kaneki assinou *Haise Sasaki* pela primeira vez. A letra saiu diferente da dele, um pouco mais inclinada. Não soube se tinha sido de propósito.
+
+Yoshitoki virou a página. Quatro fotografias, quatro nomes, um único quadrado para marcar *aptos*.
 
 **Kaneki:**
 
-— Aqui?
+— Cadê eles?
 
-**Arima:**
+**Yoshitoki Washuu:**
 
-— Não. Na beira do rio, no banco da frente da ponte velha. Às seis da tarde.
+— Você vai conhecê-los na semana que vem.
 
-Kaneki não respondeu. Arima também não esperou resposta. Saiu. O sino tocou.
+Kaneki devolveu a caneta. O diretor olhou para Arima. Arima, com toda a paciência do mundo, esperou que ele pegasse a caneta de volta.
 
-Do outro lado da rua, o Bigode ficou rígido no banco do carro cinza e só voltou a respirar quando o casaco claro virou a esquina.
+### O quarto andar
 
-### Depois
+Akira Mado recebeu o novo instrutor com uma pilha de pastas e uma pergunta.
 
-Ninguém falou nada por um minuto inteiro.
+**Akira:**
 
-Depois o Hetare se sacudiu na caixa de sapato, esticou o pescoço e gritou o próprio nome tão alto que uma cliente na mesa da janela derrubou o açúcar.
-
-**Koma:**
-
-— *(saindo da cozinha)* Ele foi embora?
-
-**Irimi:**
-
-— Foi.
-
-**Koma:**
-
-— Então eu posso dizer que eu não gostei dele.
-
-**Touka:**
-
-— Ninguém gostou dele, Koma.
-
-Yoshimura fechou o caderno de notas. Atravessou o café devagar, como andava desde a reforma, e parou do lado do Kaneki.
-
-**Yoshimura:**
-
-— Ele tomou o café inteiro.
+— A mesa quatro ainda balança?
 
 **Kaneki:**
 
-— Tomou.
+— O Koma botou um pedaço de papelão debaixo do pé. Se a senhora sentar do lado da parede, aguenta.
 
-**Yoshimura:**
+**Akira:**
 
-— Então não veio só olhar. — Ele pegou a xícara vazia do balcão, olhou o fundo, pôs na pia. — Você vai?
+— Eu sabia que era você.
 
-Kaneki enxugou as mãos no avental.
+Ela abriu a primeira pasta. Por baixo do clipe aparecia a ponta de uma foto. Uma garota de cabelo azul olhando para alguém à esquerda da câmera.
+
+**Akira:**
+
+— O diretor ligou. Disse que você se recusou a avaliar os candidatos.
 
 **Kaneki:**
 
-— Ele disse "não hoje". — Pausa. — Eu quero saber o que ele quer dizer com "quinta".
+— Eu me recusei a avaliar as fotos.
+
+Akira puxou uma cadeira com o pé.
+
+**Akira:**
+
+— Ótimo. Me ajuda a descobrir por que a assinatura dessa menina é igual à da mãe dela.
 
 <!-- fim do capítulo 1 -->
 
-## Capítulo 2 — Uma ala nova
+## Capítulo 2 — O quinto elevador
 
-### O bloco científico, quarta-feira
+### O bolso esquerdo
 
-O Shockwave tinha mudado a caixa de vidro de lugar.
+Às onze, Annette entrou na sede com a bolsa da katana no ombro e um pão doce inteiro no bolso da jaqueta branca. Amon vinha de jaqueta marrom.
 
-Ficava agora no meio da bancada, debaixo de uma lente que o Tony tinha montado por cima de um microscópio que já era grande demais, com três monitores mostrando a mesma coisa de três jeitos: as células da Rize, as que tinham sobrado da clínica, se dividindo devagar num meio de cultura cor de chá.
+A primeira coisa que Kaneki fez foi olhar pros cotovelos dele. Couro remendado nos dois lados.
 
-Kaneki tinha vindo buscar o comprimido da semana. Ficou para olhar.
+**Amon:**
 
-**Shockwave:**
+— É a única que eu tenho.
 
-— Elas continuam se acumulando do lado da sua amostra. — O olho vermelho não saía do monitor do meio. — Quarta repetição. Mesmo comportamento.
+**Annette:**
 
-**Kaneki:**
+— Obrigada pelo conselho, Sasaki. Ele foi buscar no fundo do armário. Caiu uma passagem de trem de cinco anos atrás.
 
-— Isso quer dizer o quê?
+**Amon:**
 
-**Shockwave:**
+— Você disse que era uma recomendação do Arima.
 
-— Quer dizer que eu tenho quatro repetições de uma coisa que eu ainda não sei explicar. — Pausa. — Pode ser afinidade. Pode ser química de superfície. Pode ser que eu esteja medindo errado. Não vou chamar de nada antes da décima.
+**Annette:**
 
-Ratchet, do outro lado da sala, de holoforma e jaleco, separava comprimidos num potinho de plástico.
+— Ele me passou pessoalmente.
 
-**Ratchet:**
+O primeiro elevador chegou cheio. No segundo vinha uma maca. O terceiro parou no andar de cima. O quarto abriu com uma placa de manutenção escorada no espelho.
 
-— Ele diz isso desde a segunda.
+No quinto, Juuzou estava sentado no chão com uma pasta de fotografias abertas em volta dele.
 
-**Shockwave:**
+**Juuzou:**
 
-— E continuará dizendo até a décima.
+— Cuidado com o fogo.
 
-### O que o JARVIS ouviu
+Amon tirou o pé de cima de uma fotografia do heliponto em chamas.
 
-O JARVIS falou do teto, sem aviso, como fazia quando achava que uma conversa precisava de uma informação.
+### Três vivos
 
-**JARVIS:**
+Juuzou juntou as fotos e deixou uma de fora. Um homem de joelhos, o macacão queimado nas costas, puxando outro pela gola.
 
-— Senhor Shockwave, a compra que o senhor me pediu para acompanhar foi aprovada hoje às nove e quarenta. A sede da CCG contratou a reforma de uma ala cirúrgica no subsolo do prédio principal. Equipamento de imunologia, quatro leitos de recuperação, um tanque de manutenção de grande volume.
+**Juuzou:**
 
-Shockwave virou o olho para o teto.
+— Alguém sabe como ele chama?
 
-**Shockwave:**
+Annette baixou a manga branca sobre o bracelete. Kaneki conhecia aquele movimento. Ele mesmo tinha acabado de fazer igual.
 
-— Quatro leitos.
-
-**JARVIS:**
-
-— Quatro leitos e um tanque, senhor. O nome do projeto, no edital, é só uma letra. *Q*.
-
-Kaneki sentiu o estômago esfriar. Lembrava da pasta da Annette, do que ela tinha contado ao Slayer depois da operação: os papéis do Kanou, a pasta *H*, humanos com tecido de ghoul.
-
-**Kaneki:**
-
-— O tanque é pra ela. Pra Rize.
-
-**Shockwave:**
-
-— É a hipótese mais simples. — Ele cruzou os braços. — A CCG tem uma ghoul viva com um órgão de Rc de alto rendimento e os cadernos de um homem que tentou pôr tecido de ghoul em humanos e falhou por rejeição. — Pausa. — Eu, no lugar deles, faria a mesma conta.
-
-**Ratchet:**
-
-— Você, no lugar deles, faria com mais cuidado.
-
-**Shockwave:**
-
-— Eu, no lugar deles, faria com mais dados.
-
-### O que ficou registrado
-
-Às onze, o Slayer recebeu o relatório no escritório do prédio um, com a cópia do edital que o JARVIS tinha tirado do registro público da prefeitura. Leu inteiro. Pôs embaixo de outra pasta.
-
-**Slayer:**
-
-— Não é com a gente.
-
-**Shockwave:** *(no comunicador)*
-
-*Ainda não, comandante.*
-
-O Slayer não respondeu. Mas não mandou tirar a pasta da mesa.
-
-### O comprimido
-
-Na saída do bloco científico, Ratchet pôs o potinho na mão do Kaneki.
-
-**Ratchet:**
-
-— Um por semana. Não mais. Se você sentir fome no meio da semana, você come do jeito normal, e não me esconde.
-
-**Kaneki:**
-
-— Eu sei.
-
-**Ratchet:**
-
-— Você sabe e esquece. — Ele olhou para o rosto do Kaneki. — Amanhã é quinta.
-
-Kaneki parou.
-
-**Kaneki:**
-
-— Todo mundo sabe?
-
-**Ratchet:**
-
-— O Koma contou pro Soap, que contou pra metade do complexo. — Pausa. — Se ele te machucar, eu quero saber primeiro.
-
-<!-- fim do capítulo 2 -->
-
-## Capítulo 3 — Quinta-feira
-
-### A ponte velha, seis da tarde
-
-O banco ficava na frente da ponte velha, de costas para a rua, de frente para o rio. Kaneki chegou às cinco e cinquenta. O Arima já estava sentado.
-
-Não tinha livro dessa vez. Tinha dois copos de café de máquina, de papel, um de cada lado.
-
-**Arima:**
-
-— Não é tão bom quanto o dele. — Ele empurrou um copo um pouco para o lado do Kaneki. — Mas é quente.
-
-Kaneki sentou. Não pegou o copo.
-
-Lá embaixo, a água passava escura. Um barco de carga descia devagar, com as luzes já acesas.
-
-**Arima:**
-
-— Você sabe quem eu sou.
-
-**Kaneki:**
-
-— Sei.
-
-**Arima:**
-
-— Eu sei quem você é. — Ele não virou a cabeça. — O garoto da máscara de tapa-olho. O do vigésimo, da Cochlea, do telhado. — Pausa. — Eu sei desde o telhado.
-
-Kaneki ficou parado. Do outro lado do rio, um homem passeava com um cachorro. Era a única coisa que se mexia.
-
-**Kaneki:**
-
-— E não contou pra ninguém.
-
-**Arima:**
-
-— Não.
-
-### A proposta
-
-O Arima pegou o próprio copo e bebeu um gole.
-
-**Arima:**
-
-— A sede vai fazer uma coisa nas próximas semanas. Vai pegar tecido da mulher do tanque e pôr dentro de investigadores voluntários. Humanos. — Ele falou do mesmo jeito que falaria a previsão do tempo. — Os cadernos do Kanou dizem que dá certo se a rejeição for contornada. Os nossos médicos acham que conseguem.
-
-**Kaneki:**
-
-— Por quê?
-
-**Arima:**
-
-— Porque quatro investigadores morreram no vigésimo e eu sou um só. — Pausa. — É a conta que eles fazem.
-
-Kaneki apertou as mãos uma na outra.
-
-**Kaneki:**
-
-— E o que isso tem a ver comigo?
-
-**Arima:**
-
-— Eles vão acordar com ela dentro. Vão sentir fome que não é deles. Vão ter coisa saindo das costas que ninguém ensinou a segurar. — Ele finalmente olhou para o Kaneki. — Ninguém na sede sabe como é isso. Você sabe.
-
-O barco passou debaixo da ponte. A buzina soou uma vez, longa.
-
-**Arima:**
-
-— Eu quero que você entre na CCG. Com outro nome. E ensine eles.
-
-### O que vinha junto
-
-Kaneki riu. Não era de graça. Era de susto.
-
-**Kaneki:**
-
-— Você quer que um ghoul ensine investigadores.
-
-**Arima:**
-
-— Quero que alguém que já passou por isso ensine gente que vai passar.
-
-**Kaneki:**
-
-— E em troca?
-
-**Arima:**
-
-— O arquivo daquele café fica fechado enquanto você estiver comigo. O carro sai da rua. — Pausa. — E eu te treino.
-
-Kaneki levantou os olhos.
-
-**Kaneki:**
-
-— Você me treina.
-
-**Arima:**
-
-— No telhado, você segurou um golpe que ia matar o seu chefe. — Arima pôs o copo no banco. — Segurou mal. Do jeito que alguém segura quando aprendeu com gente boa, mas pouco tempo. — Pausa. — Se um dia você quiser me enfrentar, é melhor que seja direito.
-
-### E se não
-
-**Kaneki:**
-
-— E se eu disser não?
-
-**Arima:**
-
-— Então nada muda. — Ele levantou, ajeitou o casaco. — Eu continuo tomando café às terças. O carro continua lá. E a sede faz o que vai fazer, sem você.
-
-Ele olhou para o rio mais um segundo.
-
-**Arima:**
-
-— Uma semana. Mesmo banco. Mesma hora.
-
-Foi embora a pé, pela ponte, sem pressa.
-
-Kaneki ficou sentado até o café de máquina esfriar. Depois bebeu. Era ruim, como o Arima tinha dito. Bebeu assim mesmo, porque o comprimido da semana ainda estava fazendo efeito e porque não sabia mais o que fazer com as mãos.
-
-<!-- fim do capítulo 3 -->
-
-## Capítulo 4 — A casa discute
-
-### Depois de fechar
-
-Ele contou naquela mesma noite, depois de fechar, na mesa grande dos fundos, com a placa virada e as cortinas abaixadas.
-
-Estavam o Yoshimura, a Touka, o Koma, a Irimi e o Yomo, que tinha aparecido às nove sem avisar e ficado encostado na parede do jeito que ficava sempre. Hinami já tinha subido com a Ryoko para o prédio quatro. Kaneki tinha pedido que ela não ficasse.
-
-Contou tudo. O banco, o rio, o café de máquina. O tanque. Os quatro leitos. O outro nome. O arquivo fechado. O treino.
-
-Quando terminou, ninguém falou por um tempo.
-
-### Touka
-
-Touka falou primeiro.
-
-**Touka:**
-
-— Você vai morar com eles.
-
-**Kaneki:**
-
-— Eu não disse que vou.
-
-**Touka:**
-
-— Mas vai. Eu tô vendo na tua cara. — Ela levantou da cadeira. — Você vai pôr um terno, vai ter um crachá, vai dormir num prédio da CCG, vai ensinar criança a caçar gente como a gente...
-
-**Kaneki:**
-
-— Eles não são criança.
-
-**Touka:**
-
-— ...e vai voltar aqui pra tomar café como se fosse cliente. Que nem a Mado.
-
-Isso doeu mais do que ele esperava. Ele não respondeu.
-
-**Koma:**
-
-— Touka-chan...
-
-**Touka:**
-
-— Não, Koma. — Ela olhou para o Yoshimura. — O senhor não vai falar nada?
-
-### Yoshimura
-
-Yoshimura estava com as mãos em volta de uma xícara que não bebia. Pensou antes de responder. Pensava sempre.
-
-**Yoshimura:**
-
-— Eu passei muitos anos escondendo uma filha de todo mundo, Touka-chan, porque achei que era a decisão certa pra ela. — Pausa. — Não era minha pra tomar. Era dela.
-
-Touka ficou parada.
-
-**Yoshimura:**
-
-— Essa também não é minha. — Ele olhou para o Kaneki. — Nem sua.
-
-**Touka:**
-
-— Então de quem é?
-
-**Yoshimura:**
-
-— Dele.
-
-### Yomo
-
-Yomo não tinha dito nada até ali. Falou da parede, sem desencostar.
-
-**Yomo:**
-
-— O Arima não pede nada duas vezes.
-
-Todo mundo virou para ele.
-
-**Yomo:**
-
-— Se ele disse uma semana, é uma semana. Se ele disse que fecha o arquivo, fecha. — Pausa. — Ele não mente. É pior do que mentir.
-
-**Irimi:**
-
-— Por que pior?
-
-**Yomo:**
-
-— Porque quando ele diz que vai fazer uma coisa, ele faz.
-
-Kaneki olhou para o Yomo. Era a frase mais longa que tinha ouvido dele desde que o conhecia. Touka também olhou, e por um segundo pareceu que ia perguntar como ele sabia tanto do Arima. Não perguntou.
-
-### A porta
-
-Touka pegou o casaco na cadeira.
-
-**Touka:**
-
-— Faz o que você quiser. — A voz estava baixa. — Você sempre faz.
-
-Saiu pela porta dos fundos. Não bateu. Isso foi pior.
-
-Koma olhou para a porta. Depois para o Kaneki.
-
-**Koma:**
-
-— Ela vai voltar.
-
-**Kaneki:**
-
-— Eu sei.
-
-**Koma:**
-
-— Não, eu digo agora. Ela esqueceu o cachecol. — Ele apontou para a cadeira. — Ela sempre volta pelo cachecol.
-
-Dois minutos depois, a porta dos fundos abriu, a Touka entrou, pegou o cachecol sem olhar para ninguém e saiu de novo.
-
-Koma abriu as mãos, como quem diz *eu falei*.
-
-Irimi deu um tapa na nuca dele.
-
-<!-- fim do capítulo 4 -->
-
-## Capítulo 5 — Hide
-
-### A lanchonete
-
-Hide pediu dois hambúrgueres, uma batata grande e um refrigerante, e empurrou a batata para o meio da mesa como fazia desde o colégio, mesmo sabendo que o Kaneki não ia comer.
-
-**Hide:**
-
-— O Arima. — Ele mordeu o hambúrguer. — No Anteiku. Às oito da manhã. Lendo Takatsuki.
-
-**Kaneki:**
-
-— Como você sabe que era Takatsuki?
-
-**Hide:**
-
-— Porque metade da copa da CCG viu ele lendo no metrô e ficou comentando que o Arima lê romance. — Ele deu de ombros. — É a fofoca do mês. Perdeu pra fofoca de que o Juuzou adotou um gato.
-
-**Kaneki:**
-
-— Ele adotou?
-
-**Hide:**
-
-— Não. Ele trouxe um gato e o gato adotou a mesa do Shinohara.
-
-Kaneki quase riu.
-
-### O que o Hide sabia
-
-Hide esperou ele terminar de quase rir. Depois limpou a boca no guardanapo.
-
-**Hide:**
-
-— Ele te ofereceu um emprego.
-
-Kaneki não perguntou como ele sabia. Tinha parado de perguntar isso.
-
-**Kaneki:**
-
-— Ofereceu.
-
-**Hide:**
+**Amon:**
 
 — Pra quê?
 
-Kaneki contou. Mais curto do que tinha contado no café. O tanque, os quatro, o outro nome.
+**Juuzou:**
 
-Hide ficou sério. Não do jeito que ficava sério de brincadeira. Do outro jeito, o que ele quase nunca mostrava.
+— Pra escrever aqui.
 
-**Hide:**
-
-— Tá. — Pausa. — Então eu vou te dizer duas coisas, e você não vai gostar de nenhuma.
+No verso da fotografia havia um formulário de ocorrência. No campo destinado à identificação das pessoas atingidas, alguém tinha escrito *material inimigo*. Juuzou riscara as duas palavras com tanta força que o papel tinha rasgado.
 
 **Kaneki:**
 
-— Fala.
+— Eram três. O que pulou na viatura saiu andando. Os dois aí também.
 
-### Primeira
+**Juuzou:**
 
-**Hide:**
+— Eu sei. Eu estava lá.
 
-— Lá dentro, eu vejo pouco. — Ele girou o copo de refrigerante. — Eu lavo xícara, tiro cópia, escuto pela parede. Eu sei o que passa pela copa do vigésimo. — Pausa. — Você, lá dentro, ia ver a sede. Ia ver quem manda. Ia ver o que fazem com o que tem no tanque.
+Ele escreveu o número três. O elevador chegou ao quarto andar.
 
-**Kaneki:**
+**Juuzou:**
 
-— Você quer que eu vá.
+— Você viu de onde?
 
-**Hide:**
-
-— Eu não disse isso. Eu disse o que você ia ver.
-
-### Segunda
-
-**Hide:**
-
-— A segunda é a importante. — Ele pôs o copo na mesa. — Se você for por minha causa, não vai.
-
-Kaneki abriu a boca.
-
-**Hide:**
-
-— Se você for pra ficar perto de mim, que nem eu fui pra ficar perto de você, não vai. Eu não quero. Um idiota nessa história já basta. — Ele apontou o próprio peito. — Esse aqui.
+As portas começaram a fechar. Kaneki segurou uma.
 
 **Kaneki:**
 
-— Não é por você.
+— Do outro lado da rua.
 
-**Hide:**
+Saiu sabendo que a próxima pergunta ia ser de qual janela.
 
-— Então é por quê?
+### Meio-dia
 
-Kaneki ficou olhando para a batata no meio da mesa.
-
-**Kaneki:**
-
-— Quando eu acordei no hospital, ninguém sabia o que eu era. Nem eu. — A voz saiu mais baixa do que ele queria. — Eu tive o Yoshimura, a Touka, a Baluarte. Gente que me ensinou a segurar. Demorou. Quase não deu.
-
-Hide esperou.
+Na copa, Annette partiu o pão e ofereceu metade. Kaneki abriu a garrafa de café.
 
 **Kaneki:**
 
-— Esses quatro vão acordar com ela dentro. — Pausa. — Eu quero que alguém esteja lá quando acordarem.
+— Hoje eu passo.
 
-### A batata
+Ela nem insistiu. Deu a metade ao Amon, que ficou com açúcar na jaqueta nova pelo resto do expediente.
 
-Hide ficou quieto muito tempo. Depois empurrou a batata mais um pouco para o lado do Kaneki.
+<!-- fim do capítulo 2 -->
 
-**Hide:**
+## Capítulo 3 — Dois processos
 
-— Tá bom. — Ele pegou o hambúrguer de novo. — Então vai. E, quando a Touka te bater, você me conta. Eu quero detalhes.
+### O rádio da escola
+
+Marude pôs um rádio com a carcaça rachada na frente de Amon. Ao lado, um saco transparente com uma gravata roxa. Havia um pedacinho de papel ainda preso ao nó.
+
+**Marude:**
+
+— A lavanderia entregou vinte e seis dessas na quinta anterior à operação. O dono guardou a segunda via. A polícia levou três semanas pra perguntar.
+
+**Amon:**
+
+— Quem pagou?
+
+**Marude:**
+
+— A firma que alugou os carros. E a firma fechou na segunda. Quero saber quem ficou com as chaves.
+
+Annette virou o saquinho. Conhecia a letra miúda do número sete. Tinha passado a manhã lendo o nome das vítimas do ginásio numa lista escrita com aquele mesmo sete cortado duas vezes.
+
+**Annette:**
+
+— Posso levar a ficha de quem recebeu o material?
+
+**Marude:**
+
+— Pode levar até a mesa se isso te ajudar.
+
+### A testemunha
+
+O rapaz do telhado nove veio de muletas. Pediu uma cadeira para apoiar a perna e identificou, entre seis retratos, o homem que tinha empurrado um bombeiro escada abaixo na escola. Vira tudo da ambulância, na volta da oficina.
+
+Depois apontou pra fotografia pregada na outra parede.
+
+**Investigador:**
+
+— Esse aí também.
+
+Akira destampou a caneta.
+
+**Akira:**
+
+— Também estava na escola?
+
+**Investigador:**
+
+— Não sei. Foi esse que veio comigo no helicóptero. Se acharem ele, eu queria devolver uma coisa.
+
+Tirou da bolsa uma luva cinza grande demais para a mão dele. Tinha passado a viagem inteira apertando aquela luva enquanto o soldado segurava as costas dele contra o banco.
+
+**Investigador:**
+
+— O médico precisou cortar a manga da minha camisa. Achei que ia cortar a perna também. Perguntei pro cara se ele tinha certeza de que o médico era bom.
+
+**Akira:**
+
+— E era?
+
+**Investigador:**
+
+— Ele disse que esperava que sim. Era a primeira vez que levava alguém pra operar numa oficina.
+
+Amon riu primeiro. O rapaz riu junto e precisou parar porque doeu.
+
+### Arquivo
+
+No fim da tarde, Akira encontrou os dois retratos grampeados à mesma requisição de busca. Tirou o grampo.
+
+O homem da gravata foi para a relação de procurados. O soldado ficou no processo das aeronaves, junto da luva e da declaração assinada.
+
+Marude trouxe o último despacho sobre o Anteiku. Arquivado por falta de provas. Akira conferiu o recibo de devolução do carro cinza, carimbou a capa e levou a pasta ao arquivo.
+
+Na volta passou na papelaria. Comprou quatro calços de borracha para uma mesa.
+
+<!-- fim do capítulo 3 -->
+
+## Capítulo 4 — A mão na maçaneta
+
+### Terça, dezoito e cinquenta e oito
+
+Arima segurou a mesa quatro pela borda enquanto Kaneki encaixava o último calço.
+
+**Arima:**
+
+— A Mado mandou dizer mais alguma coisa?
 
 **Kaneki:**
 
-— Ela já bateu.
+— Que agora espera conseguir cortar uma panqueca sem derramar o café.
 
-**Hide:**
+**Arima:**
 
-— Não, ela bateu no braço. Eu quero quando ela bater de verdade.
+— Ela mesma levou o processo pro arquivo ontem.
 
-Kaneki pegou uma batata. Pôs na boca. Ainda tinha o comprimido da semana, e ela ainda tinha gosto de batata.
+Kaneki soltou a mesa. Firme. Deu uma empurradinha de propósito.
 
-Hide fingiu não ver. Mas sorriu de boca cheia.
+**Kaneki:**
+
+— E se trocarem o senhor?
+
+**Arima:**
+
+— O arquivo fica. O envelope também.
+
+Às sete ele saiu. Uma mulher que esperava na calçada recuou quando viu o sobretudo branco. Arima segurou a porta, ela não entrou. Ele soltou a maçaneta e foi embora.
+
+Touka abriu de novo, pelo lado de dentro.
+
+**Touka:**
+
+— Pode entrar, dona Eda. É só a gente.
+
+### O rapaz da planta
+
+A senhora Eda costumava vir de mãos dadas com o filho. Tinham perdido o pai no inverno. Naquela noite, trouxe uma fotografia do rapaz com um vaso de manjericão nos braços.
+
+**Eda:**
+
+— Se alguém perguntar, eu vim por causa do meu marido. Meu filho ainda tá vivo.
+
+Ryoko puxou a cadeira ao lado dela. Por um tempo ficaram escutando a água ferver atrás do balcão.
+
+Ele trabalhava num bar do décimo primeiro, morava sozinho no prédio nove. Tinha combinado de buscar a mãe na estação na noite anterior. À uma e dezoito, mandara uma mensagem perguntando se ela precisava de alguma coisa da farmácia.
+
+**Eda:**
+
+— Eu demorei pra responder. Tava procurando a caixa pra escrever o nome certo.
+
+No telefone, a última mensagem era a foto de uma caixa de pastilhas pra garganta.
+
+**Touka:**
+
+— Posso falar com o pessoal do prédio? Só do seu filho. O que a gente conversa aqui fica aqui.
+
+A mulher assentiu. Depois pediu a foto de volta. Tinha uma melhor na carteira, de frente, da época em que ele usava óculos.
+
+Enquanto Touka copiava o número, Kaneki trouxe mais café. Ela pôs a mão na dele.
+
+**Touka:**
+
+— Dessa vez deixa eu começar.
+
+Ele deixou o bule e foi buscar o casaco dela.
+
+<!-- fim do capítulo 4 -->
+
+## Capítulo 5 — O campo em branco
+
+### Quarta, pasta H
+
+Akira cobriu os nomes dos três prontuários com uma folha. Deixou à vista as datas de entrada no laboratório do 24º e os horários em que os registros paravam.
+
+**Akira:**
+
+— O Kanou guardou até as contas de luz. Sabe o que eu não achei em nenhum dos três?
+
+**Kaneki:**
+
+— Quem assinou por eles.
+
+Ela virou a folha. Era a avaliação que ele tinha devolvido ao diretor.
+
+**Akira:**
+
+— Segunda, quinze minutos com cada um. Pode pedir mais tempo. Pedi uma cópia disso antes que alguém resolva te poupar trabalho.
+
+### Consultório do prédio três
+
+Naquela noite, Ratchet entregou a Kaneki um copo de água. Shockwave pôs na bancada um comprimido e uma folha com sete quadradinhos.
+
+Kaneki procurou a coluna das horas. Virou a folha.
+
+**Shockwave:**
+
+— Está do lado certo.
+
+**Kaneki:**
+
+— O senhor esqueceu de pôr onde eu marco quando passa.
+
+**Shockwave:**
+
+— Fiz algumas modificações. Você vai tomar um por semana. Hoje é quarta. A próxima vez que você precisa se preocupar com isso é na quarta que vem.
+
+**Kaneki:**
+
+— E amanhã?
+
+**Ratchet:**
+
+— Amanhã você almoça.
+
+**Kaneki:**
+
+— Sexta à noite?
+
+**Shockwave:**
+
+— Também faz parte da semana.
+
+Kaneki tomou o comprimido. Ainda segurava o copo quando Ratchet abriu a porta. Touka entrou com um embrulho da padaria, sentou ao lado dele e esperou.
+
+**Kaneki:**
+
+— Você já sabia?
+
+**Touka:**
+
+— Ele me perguntou o que você ia querer comer. Eu não sabia se você ainda gostava.
+
+Era um pão de creme com uma queimadinha no fundo. Da padaria entre Kamii e a estação. Ele costumava deixar o fundo pro Hide.
+
+Deu a primeira mordida. Na segunda, o creme caiu no punho da camisa.
+
+**Touka:**
+
+— Ainda gosta.
+
+### Metade
+
+Ratchet ofereceu um guardanapo. Kaneki pegou dois, embrulhou a metade que restava e guardou na mochila.
+
+**Ratchet:**
+
+— Alguma coisa errada com o gosto?
+
+**Kaneki:**
+
+— Eu quero comer o resto amanhã.
+
+Touka virou o rosto. Ele viu o sorriso dela no vidro do armário.
+
+No corredor, Annette esperava a vez de entrar. Shockwave tinha uma pergunta pra ela sobre a mulher que a CCG trouxera do laboratório.
+
+**Shockwave:**
+
+— Alguém perguntou à Rize o que ela quer?
+
+Annette, que tinha lido o relatório até o último anexo, precisou abrir a pasta outra vez.
 
 <!-- fim do capítulo 5 -->
 
-## Capítulo 6 — O comandante
+## Capítulo 6 — A primeira sexta
 
-### O prédio um, sábado
+### Quinta, no metrô
 
-O Slayer recebeu o Kaneki no escritório do prédio um, às sete da manhã de sábado, depois do treino. Kaneki ainda estava suado e com um roxo novo no ombro, assinado pelo Ghost.
+Kaneki comeu a outra metade do pão em pé, segurando na alça com a mão esquerda. Perdeu uma estação procurando o último pedaço de casquinha dentro do papel.
 
-Não estava só o Slayer. Estavam o Shockwave, numa tela na parede, o Jin-Woo, encostado na janela, o Price, sentado na ponta da mesa com a caneca de sempre, e o Ghost, que tinha vindo do pátio junto e ficado de pé na porta.
+Às oito e quatro, Touka recebeu uma foto do embrulho vazio.
 
-Kaneki contou de novo. Era a terceira vez. Estava ficando bom nisso.
+Às oito e cinco respondeu com a foto de uma vassoura e das migalhas que ele tinha deixado no balcão.
 
-### A resposta
+### Oito e cinquenta
 
-O Slayer ouviu até o fim sem interromper. Depois apoiou os cotovelos na mesa.
+Na primeira sexta de folga, Kaneki foi buscar o bolo do Arthur e chegou atrasado.
 
-**Slayer:**
+Não muito. Oito e cinquenta e dois. Mas o Koma estava na porta do Anteiku desde as oito e meia, de braços cruzados, olhando o relógio da parede a cada trinta segundos, e quando viu o cabelo branco virar a esquina gritou para dentro:
 
-— Você quer saber o que a gente acha.
+**Koma:**
 
-**Kaneki:**
+— Chegou! De terno!
 
-— Quero.
+Lá dentro, alguém aplaudiu. Kaneki achou que era o Wade. Era o Dante. O Wade estava ocupado assoviando.
 
-**Slayer:**
+### Sem camuflagem
 
-— A gente não precisa disso. — Ele disse sem rodeio. — O café está protegido com arquivo aberto ou fechado. Com carro ou sem carro. Se a CCG voltar naquela porta, quem encontra a CCG somos nós.
+Às nove, a Baluarte estava dentro, como em toda sexta, sem camuflagem e sem apresentação. O Kratos na banqueta de ferro. O Dante e o Wade disputando o último pedaço de bolo, que era do Arthur. O Soap contando uma história que ninguém tinha pedido. O Ghost no canto, de máscara, com um café que ninguém nunca via ele beber.
 
-Kaneki assentiu. Sabia disso. Tinha visto o apagão do Tony, as sombras na retirada.
+Kaneki entrou e o barulho diminuiu um pouco. Não muito. O suficiente para ele perceber que estavam esperando.
 
-**Slayer:**
+**Wade:**
 
-— Então, se você for, não vai pela gente. Nem pelo café. — Pausa. — Vai porque quer.
-
-**Kaneki:**
-
-— Eu quero.
-
-**Slayer:**
-
-— Então vai.
-
-### O Shockwave
-
-**Shockwave:** *(na tela)*
-
-— Comandante, se me permite.
-
-**Slayer:**
-
-— Fala.
-
-**Shockwave:**
-
-— Quatro humanos com tecido de Rc de uma doadora conhecida, acompanhados desde a cirurgia. É o experimento que eu não tenho como fazer. — O olho brilhou. — Os dados seriam...
-
-**Slayer:**
-
-— Não.
-
-**Shockwave:**
-
-— Eu não terminei.
-
-**Slayer:**
-
-— Não precisa. — O Slayer olhou para o Kaneki. — Ele não é nosso espião. Não leva papel de lá pra cá, não traz nome, não traz foto. Se ele quiser contar alguma coisa numa sexta, conta, como qualquer um conta do trabalho. — Pausa. — Só isso.
-
-Shockwave ficou em silêncio um segundo inteiro, o que para ele era muito.
-
-**Shockwave:**
-
-— Entendido. — Pausa. — Lamentável. Mas entendido.
-
-### O Jin-Woo
-
-O Jin-Woo desencostou da janela.
-
-**Jin-Woo:**
-
-— Uma coisa.
-
-Ele não esperou pergunta. Olhou para o chão, para a sombra do Kaneki, comprida por causa do sol baixo que entrava pela janela. A sombra tremeu. Alguma coisa entrou nela, escura dentro do escuro, e ficou.
-
-**Jin-Woo:**
-
-— Ela não te segue. Não olha. Não ouve. — Ele voltou a encostar na janela. — Só fica. Se você chamar, ela sai. Se você não chamar, ninguém nunca vai saber que está aí.
-
-Kaneki olhou para a própria sombra. Parecia normal. Era isso que dava medo.
+— Ora, ora. *Investigador.* — Ele fez uma reverência exagerada. — Senhor Sasaki. Haise Sasaki. Que nome bonito. Parece nome de dorama. Parece nome de quem chora no ponto de ônibus.
 
 **Kaneki:**
 
-— Como eu chamo?
+— Como você sabe o nome?
 
-**Jin-Woo:**
+**Wade:**
 
-— Você vai saber.
+— Eu sei tudo. — O Koma contou.
 
-### O Price
+**Koma:**
 
-Price bebeu um gole da caneca.
+— Eu não contei!
 
-**Price:**
+**Irimi:**
 
-— O treino continua. Sábado, seis, pátio do onze. — Ele olhou para o Ghost. — Certo?
+— Contou.
 
-**Ghost:**
+**Koma:**
 
-— Certo.
+— Contei pro Soap. O Soap que contou.
 
-**Price:**
+**Soap:**
 
-— E o Arima vai treinar você também. — Ele pôs a caneca na mesa. — Então você vai apanhar de dois lados.
+— Em minha defesa, eu contei pro Wade achando que ele não ia lembrar.
+
+### Hinami
+
+Hinami estava na mesa da janela com a Ryoko, fazendo dever. Levantou quando viu ele e correu, e parou a meio metro, sem saber se podia abraçar alguém de terno.
+
+Kaneki abriu os braços. Ela abraçou.
+
+**Hinami:**
+
+— Onii-chan. Você tá diferente.
 
 **Kaneki:**
 
-— Eu já apanho de dois lados. O Ghost e o Kratos.
+— É o terno. O Steve ajustou.
 
-**Ghost:**
+**Hinami:**
 
-— Três.
+— Não. — Ela olhou para o rosto dele. — Você tá cansado de outro jeito.
+
+Ela tirou alguma coisa do bolso do casaco. Um marcador de livro, de papelão, pintado à mão, com um kanji no meio. O mesmo que ela tinha escolhido antes, o da casa.
+
+**Hinami:**
+
+— Pra você levar. Pra pôr nos livros de lá.
+
+Kaneki pegou. Ficou olhando um tempo.
 
 **Kaneki:**
 
-— Quem é o terceiro?
+— Obrigado.
 
-**Ghost:**
+**Hinami:**
 
-— A Touka.
+— Não deixa ninguém de lá ver.
 
-Price riu tão alto que o Slayer teve que esperar ele parar para encerrar a reunião.
+**Kaneki:**
 
-<!-- fim do capítulo 6 -->
+— Ninguém vai ver.
 
-## Capítulo 7 — O telhado
+### A conta do bolo
 
-### Domingo, nove da noite
+O Batman estava na ponta do balcão. Tinha na mão um recibo de lavanderia que mal dava pra ler de tão dobrado.
 
-Touka estava no telhado do prédio quatro, sentada na beirada, de cachecol, olhando para a placa do Anteiku do outro lado da rua. Era o lugar onde ele tinha dito *volta* para ela, e ela tinha dito *é uma ordem* para ele, e os dois tinham fingido que era só sobre a operação.
+**Batman:**
 
-Kaneki subiu a escada de incêndio devagar, fazendo barulho de propósito, para ela ouvir que era ele.
+— O homem que assinou isso trabalhava no cais pro Pinguim. Vou precisar sair.
+
+Dante ergueu o garfo.
+
+**Dante:**
+
+— A gente guarda o teu pedaço.
+
+**Batman:**
+
+— Esse já é o meu.
+
+Kaneki cortou uma fatia pra si. Comeu conversando com Hinami sobre uma redação e só lembrou de olhar o relógio quando acabou. Eram dez e vinte. Fazia dois dias que tinha tomado o comprimido.
+
+### O telhado
+
+Touka tinha levado o prato dele lá pra cima. Restava um morango.
 
 **Touka:**
 
-— Eu sei que é você. Você pisa que nem um elefante.
+— Posso perguntar uma coisa meio idiota?
 
 **Kaneki:**
 
-— Eu tava fazendo barulho pra você saber.
+— Pode.
 
 **Touka:**
 
-— Você faz barulho sem querer também.
+— Se eu não tivesse mandado você voltar toda noite, você voltava?
 
-Ele sentou do lado dela. Não muito perto. Ela não chegou para lá.
-
-### Ela
-
-Ficaram um tempo olhando a rua. O carro cinza estava lá. O Coitado do turno da noite tinha acendido a luz de dentro para ler alguma coisa, e dava para ver o perfil dele.
-
-**Touka:**
-
-— Você já decidiu.
+Ele tirou o morango do prato pela folhinha.
 
 **Kaneki:**
 
-— Decidi.
+— Na segunda eu fiz o caminho da sede até aqui em quarenta e dois minutos. Na terça descobri que se eu trocar de linha uma estação antes dá pra fazer em trinta e seis.
 
 **Touka:**
 
-— Fala.
+— Kaneki.
 
 **Kaneki:**
 
-— Eu vou.
+— Eu queria mais seis minutos com você.
 
-Ela não respondeu logo. Puxou o cachecol mais para cima, até o queixo.
-
-**Touka:**
-
-— Eu achei que, se eu ficasse brava o bastante, você desistia.
-
-**Kaneki:**
-
-— Quase.
-
-**Touka:**
-
-— Mentiroso.
-
-**Kaneki:**
-
-— Quase de verdade. Na hora da porta. — Pausa. — Quando você voltou pelo cachecol, eu quase fui atrás.
-
-Ela olhou para ele pela primeira vez desde que ele tinha subido.
-
-### As condições
-
-**Touka:**
-
-— Tá. Então escuta. — Ela levantou um dedo. — Sexta à noite você vem. Toda sexta. Não interessa o que eles mandem você fazer.
-
-**Kaneki:**
-
-— Toda sexta.
-
-**Touka:**
-
-— Dois. — Outro dedo. — Você não mente pra mim. Pra eles você pode mentir o quanto quiser. Pra mim, não.
-
-**Kaneki:**
-
-— Não minto.
-
-**Touka:**
-
-— Três. — Terceiro dedo. — Se você virar um deles, se você começar a falar que nem eles, a olhar que nem eles, eu vou lá na sede da CCG e te trago de volta pelo cabelo.
-
-**Kaneki:**
-
-— Você entraria na sede da CCG.
-
-**Touka:**
-
-— Pelo cabelo. — Ela baixou a mão. — Esse branco aí. Dá pra ver de longe.
-
-Ele riu. Ela não riu, mas o canto da boca dela mexeu.
+Ela pegou o morango da mão dele e devolveu ao prato.
 
 ### O resto
 
@@ -842,7 +614,7 @@ Quando ela soltou, ele ficou parado, com a boca meio aberta, sem saber o que faz
 
 **Touka:**
 
-— Isso é pra você lembrar que tem que voltar na sexta. — Ela levantou, ajeitou o cachecol. — Se você contar pro Koma, eu te mato.
+— Amanhã também quero meus seis minutos. — Ela levantou, ajeitou o cachecol. — Se você contar pro Koma, eu te mato.
 
 **Kaneki:**
 
@@ -866,463 +638,31 @@ Quando ela soltou, ele ficou parado, com a boca meio aberta, sem saber o que faz
 
 Ela desceu a escada de incêndio. Ele ficou no telhado mais meia hora, sem conseguir parar de olhar para a placa do Anteiku, e sem conseguir parar de sorrir.
 
-Na janela do terceiro andar do prédio em frente, a cortina se mexeu. O Koma, que não precisava que ninguém contasse nada, fechou a cortina com muito cuidado e foi contar para a Irimi.
+Na janela do último andar do prédio em frente, a cortina se mexeu. O Koma, que não precisava que ninguém contasse nada, fechou a cortina com muito cuidado e foi contar para a Irimi.
 
-<!-- fim do capítulo 7 -->
+### Sábado, seis da manhã
 
-## Capítulo 8 — Sasaki
+Ghost parou o treino na terceira queda.
 
-### A ponte velha, quinta-feira
+**Ghost:**
 
-Uma semana depois, mesmo banco, mesma hora. O Arima já estava lá, com dois copos de café de máquina.
+— Dá pra ver.
 
-Kaneki sentou e, dessa vez, pegou o copo.
-
-**Kaneki:**
-
-— Eu vou.
-
-**Arima:**
-
-— Certo.
-
-Ele disse do mesmo jeito que dizia tudo. Como se nunca tivesse havido outra resposta possível.
+Kaneki tocou o fecho no pulso. O capacete continuava fechado.
 
 **Kaneki:**
 
-— Mas eu tenho condições.
+— O quê?
 
-Arima virou a cabeça um pouco. Era o máximo de surpresa que ele mostrava.
+**Ghost:**
 
-**Arima:**
+— Que você tá sorrindo aí dentro.
 
-— Fala.
+Na sombra do muro, Jin-Woo levantou a mão em sinal de confirmação.
 
-### As condições do Kaneki
+<!-- fim do capítulo 6 -->
 
-**Kaneki:**
-
-— Primeira. O arquivo do café fecha, e o carro sai da rua. Não amanhã. No dia em que eu entrar.
-
-**Arima:**
-
-— No dia em que você entrar.
-
-**Kaneki:**
-
-— Segunda. Sexta à noite eu vou pra casa. Toda sexta. Não interessa o que aconteça.
-
-**Arima:**
-
-— Se não tiver operação.
-
-**Kaneki:**
-
-— Toda sexta.
-
-Arima ficou olhando para ele um tempo.
-
-**Arima:**
-
-— Toda sexta. Se tiver operação, você sai depois dela.
-
-**Kaneki:**
-
-— Terceira. Ninguém me manda atrás de gente do café, nem de quem frequenta o café. Nem dos vizinhos.
-
-**Arima:**
-
-— Ninguém vai te mandar caçar um café. — Pausa. — Eu não posso prometer o que a cidade vai fazer. Posso prometer o que eu mando.
-
-Kaneki pensou nisso. Era honesto. Era o que o Yomo tinha dito: ele não mente.
-
-**Kaneki:**
-
-— Tá.
-
-**Arima:**
-
-— E a quarta?
-
-**Kaneki:**
-
-— Que quarta?
-
-**Arima:**
-
-— Você tem cara de quem trouxe quatro.
-
-Kaneki apertou o copo.
-
-**Kaneki:**
-
-— Eu não minto pra eles. Pros quatro. Se perguntarem o que eu sou, eu falo.
-
-Arima assentiu, uma vez.
-
-**Arima:**
-
-— Eles vão saber no primeiro dia. Eu ia falar mesmo.
-
-### O nome
-
-O barco de carga passou debaixo da ponte de novo. Talvez fosse o mesmo.
-
-**Arima:**
-
-— Você precisa de um nome.
-
-**Kaneki:**
-
-— Eu tenho um nome.
-
-**Arima:**
-
-— Tem. E ele está numa ficha da CCG, numa pasta do vigésimo, com uma foto de hospital e uma anotação de transplante. — Pausa. — Lá dentro, você vai ser outra pessoa. Não aqui. Lá dentro.
-
-Kaneki não respondeu.
-
-**Arima:**
-
-— Haise. — Ele disse devagar. — Haise Sasaki.
-
-**Kaneki:**
-
-— Por quê esse?
-
-**Arima:**
-
-— Sasaki era o sobrenome de um investigador de segunda classe que morreu sem família, há muitos anos. A ficha dele nunca foi fechada. — Pausa. — Haise, eu escolhi.
-
-**Kaneki:**
-
-— Por quê?
-
-O Arima não respondeu essa.
-
-Kaneki repetiu o nome em voz baixa, para ouvir como soava. *Haise Sasaki.* Parecia nome de alguém que acordava cedo e passava a camisa.
-
-**Kaneki:**
-
-— É só um nome. — Ele disse, mais para si do que para o Arima. — Eu não vou esquecer quem eu sou.
-
-**Arima:**
-
-— Eu não pedi que você esquecesse. — Ele levantou. — Pedi que você trabalhasse.
-
-### Segunda-feira
-
-**Arima:**
-
-— Segunda, sete e meia, portão principal da sede. Terno escuro. — Ele olhou para o cabelo do Kaneki. — Não precisa pintar.
-
-**Kaneki:**
-
-— Eu não ia pintar.
-
-**Arima:**
-
-— Ia pensar em pintar.
-
-Kaneki não respondeu, porque era verdade.
-
-O Arima foi embora pela ponte. Na metade, parou, sem se virar.
-
-**Arima:**
-
-— Diga a ele que o café estava bom.
-
-E foi.
-
-<!-- fim do capítulo 8 -->
-
-## Capítulo 9 — A sede
-
-### Portão principal, sete e meia
-
-O terno era do Steve. Tinha sido ajustado na noite anterior pela Tessia, que sabia costurar e não deixou ninguém mais encostar na agulha. Servia bem nos ombros e um pouco mal no resto, e o Kaneki passou o trajeto inteiro de metrô puxando a manga para baixo.
-
-O Arima estava no portão. Não disse bom dia. Entregou um crachá provisório com a foto que tinham tirado na quinta, numa sala sem janela, e com o nome embaixo: *SASAKI, Haise. Investigador de segunda classe. Acesso restrito.*
-
-**Arima:**
-
-— Primeiro, a assinatura.
-
-### O sexto andar
-
-A sala do sexto andar era grande, de janela para o centro de Tóquio, com uma mesa de madeira escura que parecia mais velha que o prédio. Atrás dela, um homem de cabelo grisalho bem penteado, de terno impecável, que levantou quando eles entraram e estendeu a mão para o Arima, não para o Kaneki.
-
-**Arima:**
-
-— Diretor Washuu.
-
-**Yoshitoki Washuu:**
-
-— Kishou. — Ele soltou a mão do Arima e olhou para o Kaneki da cabeça aos pés, devagar. — Então esse é o seu projeto.
-
-**Arima:**
-
-— É o instrutor do projeto Q.
-
-**Yoshitoki Washuu:**
-
-— Um meio-ghoul instruindo meio-humanos. — Ele sorriu de um jeito que não chegava aos olhos. — A sede vai adorar.
-
-Havia um papel na mesa, já preenchido. Kaneki leu antes de assinar, porque o Yoshimura tinha ensinado que se lê tudo antes de assinar, e porque o Hide tinha dito que *na CCG, papel é arma*. Era um termo de responsabilidade. O nome que assinava como responsável não era o dele. Era o do Arima.
-
-Ele assinou *Haise Sasaki* pela primeira vez. A letra saiu diferente da dele, um pouco mais inclinada. Não soube se tinha sido de propósito.
-
-### No corredor
-
-Na saída, no corredor, cruzaram com uma moça de cabelo claro e óculos, de terno branco, com dois assessores atrás. Ela parou de andar quando viu o Arima. Depois viu o Kaneki, e o rosto mudou.
-
-**Matsuri Washuu:**
-
-— Arima-san. — Ela não estendeu a mão. — Ouvi dizer que o senhor trouxe um animal de estimação.
-
-**Arima:**
-
-— Trouxe um instrutor.
-
-**Matsuri Washuu:**
-
-— Que tem fome de gente.
-
-**Arima:**
-
-— Que segura a fome melhor do que muita gente segura a língua.
-
-Os dois assessores olharam para o chão. A moça sorriu, fino, e seguiu pelo corredor sem responder.
-
-**Kaneki:**
-
-— Quem é ela?
-
-**Arima:**
-
-— Washuu. — Pausa. — Tem muitos.
-
-### O quarto andar
-
-A última sala era a da supervisora. Arima bateu na porta e abriu sem esperar.
-
-Akira Mado estava de pé atrás da mesa, de sobretudo, com uma pasta aberta na frente. Levantou os olhos para o Arima. Depois para o Kaneki.
-
-Kaneki viu o momento exato em que ela reconheceu.
-
-Não mudou nada no rosto. Mudou a mão dela, que estava apoiada na pasta e fechou devagar.
-
-**Akira:**
-
-— Arima-san.
-
-**Arima:**
-
-— Investigadora Mado. Este é o investigador Sasaki. Você vai supervisionar o trabalho dele com o projeto Q.
-
-**Akira:**
-
-— Eu sei quem ele é.
-
-**Arima:**
-
-— Sabe quem ele era.
-
-Akira saiu de trás da mesa. Parou na frente do Kaneki, perto. Era mais baixa do que ele. Não parecia.
-
-**Akira:**
-
-— Você servia café. Na mesa quatro. Moía em círculos sem mudar o ritmo. — Pausa. — Eu achei que era o melhor ator que eu já tinha visto.
-
-Kaneki não respondeu. Não tinha resposta que não fosse mentira, e tinha prometido não mentir para a Touka. A Akira não estava na lista. Mesmo assim, não quis.
-
-**Akira:**
-
-— Arima-san. Uma palavra.
-
-### A palavra
-
-Arima saiu com ela para o corredor. A porta ficou entreaberta. Kaneki ouviu sem querer, do mesmo jeito que o Hide ouvia pela parede da copa.
-
-**Akira:**
-
-— O senhor colocou um ghoul daquele café dentro da sede.
-
-**Arima:**
-
-— Coloquei.
-
-**Akira:**
-
-— Aquele café é o ninho da Coruja.
-
-**Arima:**
-
-— Aquele café era um lugar vazio, limpo e sem evidência na noite da operação. Está escrito no relatório que você mesma assinou. — Pausa. — E, a partir de hoje, não é mais da sua conta.
-
-**Akira:**
-
-— O carro...
-
-**Arima:**
-
-— O carro sai hoje.
-
-Silêncio.
-
-**Akira:**
-
-— Isso é uma ordem?
-
-**Arima:**
-
-— É uma troca. — Pausa. — Ele está comigo. Se ele fizer alguma coisa, a responsabilidade é minha. Está assinado no sexto andar.
-
-Mais silêncio. Depois os passos dela voltando.
-
-Akira entrou na sala, sentou atrás da mesa, abriu a pasta de novo e não olhou para ele.
-
-**Akira:**
-
-— Sente, investigador Sasaki. — A voz estava perfeitamente calma. — Nós temos quatro prontuários pra ler.
-
-<!-- fim do capítulo 9 -->
-
-## Capítulo 10 — O carro cinza vai embora
-
-### Vigésimo distrito, onze da manhã
-
-O carro cinza saiu da rua às onze e quatro de uma segunda-feira.
-
-Quem viu primeiro foi o Hetare. Ou pelo menos foi o primeiro a avisar: começou a gritar o próprio nome para a janela, sem ninguém entrar, e o Koma foi ver por quê.
-
-**Koma:**
-
-— *(da janela)* Ele foi embora.
-
-**Irimi:**
-
-— Quem?
-
-**Koma:**
-
-— O Bigode. Ligou o carro, deu seta, e foi. — Pausa. — Deu seta. Três semanas parado e deu seta pra sair.
-
-Touka, no caixa, não levantou os olhos. Mas parou de contar o troco no meio e teve que começar de novo.
-
-Yoshimura estava atrás do balcão. Foi até a janela, devagar, e olhou a vaga vazia por um tempo.
-
-**Yoshimura:**
-
-— Então ele cumpriu.
-
-**Koma:**
-
-— Quem? O Bigode?
-
-**Yoshimura:**
-
-— O homem do casaco claro.
-
-Ele voltou para o balcão e moeu café para ninguém. Depois passou, pôs numa xícara e deixou do lado da máquina, esfriando. Ninguém perguntou para quem era.
-
-### Vigésimo distrito, escritório da CCG, meio-dia
-
-Annette soube ao meio-dia, pela lista de circulação interna que chegava no escaninho de todo mundo uma vez por semana. *Novo investigador de segunda classe, lotação: sede, projeto Q. Supervisão: Mado, primeira classe. Responsável: Arima, especial.* Sem foto.
-
-Ela leu duas vezes. Dobrou o papel. Guardou no bolso.
-
-Amon, na mesa ao lado, viu ela dobrar o papel com mais cuidado do que se dobra uma lista de circulação.
-
-**Amon:**
-
-— Algum problema?
-
-**Annette:**
-
-— Não.
-
-**Amon:**
-
-— Você dobrou em quatro.
-
-**Annette:**
-
-— Eu dobro tudo em quatro.
-
-**Amon:**
-
-— Você dobra tudo em dois.
-
-Annette olhou para ele. Ele olhou de volta, sem sorrir, mas também sem desconfiança. Só atenção.
-
-**Annette:**
-
-— Depois.
-
-**Amon:**
-
-— Depois.
-
-### Sede, quatro da tarde
-
-Os dois foram chamados à sede às quatro para uma reunião sobre o relatório da operação, a terceira desde a noite do vigésimo. Na saída, no corredor do quarto andar, cruzaram com a Akira, que vinha com uma pilha de pastas, e com um rapaz de cabelo branco e terno um pouco largo, que vinha atrás dela carregando o resto.
-
-Annette não mudou o passo.
-
-Kaneki não mudou o passo.
-
-Os dois passaram um pelo outro a meio metro, olharam para frente, e seguiram.
-
-Amon andou mais cinco passos e parou.
-
-**Amon:**
-
-— Koenig.
-
-**Annette:**
-
-— Hm.
-
-**Amon:**
-
-— Você conhece ele.
-
-Annette não respondeu logo. Olhou para o fim do corredor, onde a Akira e o rapaz de cabelo branco tinham virado.
-
-**Annette:**
-
-— Conheço.
-
-**Amon:**
-
-— De onde?
-
-**Annette:**
-
-— De onde eu moro.
-
-Amon ficou quieto. Pensou no Hetare na janela do complexo, na noite da operação, que ele tinha visto e de que não tinha falado. Pensou na ponte. Pensou em quantas coisas ele já sabia e não tinha escrito em lugar nenhum.
-
-**Amon:**
-
-— Tá.
-
-**Annette:**
-
-— Só isso?
-
-**Amon:**
-
-— Só. — Ele voltou a andar. — Você me conta o resto quando quiser.
-
-Annette andou do lado dele até o elevador. Dentro do elevador, sozinhos, ela encostou o ombro no braço dele. Só por um andar. Depois desencostou.
-
-Amon olhou para os números do painel com muita atenção até o térreo.
-
-<!-- fim do capítulo 10 -->
-
-## Capítulo 11 — Quatro voluntários
+## Capítulo 7 — Quatro assinaturas
 
 ### A sala de espera
 
@@ -1362,7 +702,7 @@ Ele disse sem nenhuma vergonha. Kaneki gostou um pouco disso, apesar de tudo.
 
 **Urie:**
 
-— Meu pai era investigador. — Pausa curta. — Morreu em serviço. Ninguém da sede lembra o nome dele. Vão lembrar o meu.
+— Meu pai era investigador. — Urie alisou a gravata. — Morreu em serviço. Ninguém da sede lembra o nome dele. Vão lembrar o meu.
 
 **Kaneki:**
 
@@ -1380,7 +720,7 @@ Urie olhou para ele de cima a baixo, como o diretor Washuu tinha olhado.
 
 **Urie:**
 
-— Sei. A primeira classe me contou. — Pausa. — Eu não preciso que um ghoul me ensine nada.
+— Li o que dizem de você. Eu não preciso que um ghoul me ensine nada.
 
 **Kaneki:**
 
@@ -1412,7 +752,7 @@ O sorriso ficou no rosto, mas mudou de lugar.
 
 **Shirazu:**
 
-— Pagam o triplo. — Pausa. — Tenho uma irmã num hospital. O tratamento é caro. A sede paga o tratamento enquanto eu tiver no projeto.
+— Pagam o triplo. Tenho uma irmã num hospital. O tratamento é caro. A sede paga o tratamento enquanto eu estiver no projeto.
 
 Ele disse rápido, como quem tira um esparadrapo.
 
@@ -1424,7 +764,7 @@ Shirazu parou.
 
 **Shirazu:**
 
-— Haru. — Pausa. — Ninguém perguntou o nome dela até agora.
+— Haru. Ninguém perguntou o nome dela até agora.
 
 ### Mutsuki
 
@@ -1488,11 +828,11 @@ Ela ficou um tempo pensando, de boca meio aberta.
 
 **Kaneki:**
 
-— É.
+— Eu posso perguntar se existe outro lugar.
 
 **Saiko:**
 
-— Então não. — Ela se afundou na cadeira. — Aqui pelo menos tem quarto individual.
+— Então eu preciso pensar mais um pouco. — Ela se afundou na cadeira. — Dá pra voltar aqui sem trazer ela?
 
 ### Depois
 
@@ -1518,9 +858,33 @@ Akira olhou para ele. Era a primeira vez, desde o primeiro dia, que olhava sem d
 
 Ela registrou. Ele viu ela escrever. Depois, embaixo, em letra menor, ela escreveu mais uma linha, que ele não conseguiu ler de cabeça para baixo.
 
-<!-- fim do capítulo 11 -->
+### A segunda linha
 
-## Capítulo 12 — O tanque
+Akira deixou o bloco aberto quando saiu pra atender o telefone. Kaneki se levantou, deu a volta na mesa e leu.
+
+*Verificar se o alojamento da Academia aceita aluna fora do projeto.*
+
+Embaixo, três números de telefone e dois riscos. Quando a supervisora voltou, ele estava ligando pro terceiro.
+
+**Akira:**
+
+— E aí?
+
+Kaneki cobriu o bocal com a mão.
+
+**Kaneki:**
+
+— Tem beliche. Ela fica em cima ou embaixo?
+
+**Akira:**
+
+— Pergunta pra ela.
+
+Foi a primeira vez que ele viu Akira sorrir no trabalho.
+
+<!-- fim do capítulo 7 -->
+
+## Capítulo 8 — A mulher do tanque
 
 ### Subsolo dois
 
@@ -1528,7 +892,7 @@ A ala nova do subsolo tinha cheiro de tinta fresca e de álcool. Os quatro leito
 
 No fim do corredor, numa sala sem janela, estava o tanque.
 
-Era maior que o do Kanou. Mais limpo. Mais iluminado. Tinha um painel com números verdes do lado e um técnico de jaleco sentado na frente do painel, que levantou quando viu o crachá do Kaneki e depois viu o cabelo e ficou sem saber se devia sentar de novo.
+Tinham trocado o tanque trazido do laboratório do 24º. Este era maior. Mais limpo. Mais iluminado. Tinha um painel com números verdes do lado e um técnico de jaleco sentado na frente do painel, que levantou quando viu o crachá do Kaneki e depois viu o cabelo e ficou sem saber se devia sentar de novo.
 
 **Kaneki:**
 
@@ -1550,85 +914,167 @@ Lembrava de tudo. Nunca tinha esquecido nada. Às vezes queria.
 
 — Oi.
 
-Não sabia por que tinha dito. Ela não ouvia. O técnico, atrás dele, fingiu que não tinha ouvido também.
+Não sabia por que tinha dito. Não sabia se ela ouvia. O técnico, atrás dele, fingiu que não tinha ouvido também.
 
 **Kaneki:**
 
-— Eles vão pôr você em quatro pessoas. — Pausa. — Eu não sei se você ia achar engraçado ou se ia ficar furiosa. Acho que as duas coisas.
+— Eles vão pôr você em quatro pessoas. Eu não sei se você ia achar engraçado ou se ia ficar furiosa. Acho que as duas coisas.
 
 A Rize não respondeu. Uma bolha subiu do canto da boca dela e estourou na superfície.
 
-### O médico
+### O pedido
 
-O médico responsável pelo projeto entrou às dez, um homem baixo, de óculos grossos, com um tablet na mão e cara de quem não dormia direito desde que tinha recebido os cadernos do Kanou.
+Na quarta, enquanto Kaneki esperava a autorização de uma segunda visita, Ratchet mandou uma mensagem. *Já é quarta.* Ele tirou da bolsa o comprimido da semana, engoliu com água e guardou o estojo junto da marmita.
 
-**Médico:**
+Uma enfermeira saiu do quarto com uma prancheta.
 
-— Investigador Sasaki. Fui avisado de que o senhor viria.
+**Enfermeira:**
 
-**Kaneki:**
+— Ela acordou durante a transferência pra cama. Pediu pra corrigir uma coisa no prontuário.
 
-— Eu queria entender o que vão fazer.
-
-O médico explicou. Usou muitas palavras que o Kaneki conhecia do Shockwave e algumas que não conhecia. Um fragmento do órgão de Rc da doadora, implantado na região lombar. Um protocolo imunológico que contornava a rejeição que tinha matado os três humanos da pasta *H*. Um supressor para controlar o crescimento do tecido.
+No cabeçalho, alguém tinha passado um risco vermelho sobre *doadora*. Por cima, numa letra trêmula, espremido entre a linha e a margem, estava escrito *Kamishiro Rize*.
 
 **Kaneki:**
 
-— Os três da pasta morreram em setenta e duas horas.
+— Posso falar com ela?
 
-**Médico:**
+**Enfermeira:**
 
-— O Kanou não tinha a doadora estável. — Ele olhou para o tanque. — Nós temos.
-
-**Kaneki:**
-
-— E se não der certo?
-
-O médico ficou quieto um segundo.
-
-**Médico:**
-
-— Então nós paramos. Está no protocolo. Ninguém vai pra mesa duas vezes.
-
-Kaneki olhou para ele. Parecia verdade. Parecia alguém que tinha lido os prontuários da pasta *H* até tarde e não tinha gostado do que leu.
+— Ela perguntou se o senhor veio pelo projeto Q. Eu disse que sim.
 
 **Kaneki:**
 
-— Eu quero estar na sala de recuperação quando acordarem.
+— E ela?
 
-**Médico:**
+**Enfermeira:**
 
-— O investigador especial Arima já autorizou. — Pausa. — Ele disse que o senhor ia pedir.
+— Mandou o senhor ir pro inferno.
 
-### Antes de sair
+Ele soltou uma risada curta. A enfermeira o olhou, ofendida.
 
-Na porta, Kaneki se virou para o tanque uma última vez.
+**Kaneki:**
 
-A Rize estava exatamente igual. Os números verdes no painel estavam exatamente iguais. Mas, por um instante, ele teve certeza de que a mão dela, dentro do vidro, tinha fechado um pouco.
+— Desculpa. Eu estava com medo de que ela não conseguisse mais mandar ninguém pra lugar nenhum.
 
-Olhou para o técnico.
+### A data
 
-**Técnico:**
+Akira esperava com o termo que autorizava a equipe a usar o material já recolhido por Kanou. Uma coisa era a assinatura do diretor que recebera as caixas. Outra era a impressão digital atribuída a Rize na última página.
 
-— Acontece às vezes. — Ele deu de ombros, nervoso. — Reflexo. Ela não acorda.
+**Akira:**
 
-Kaneki saiu. No metrô, a caminho da sede para o quarto andar, mandou uma mensagem para o Ratchet, sem foto, sem nome, só uma frase: *A mão dela mexeu quando eu cheguei perto.*
+— Olha o mês.
 
-A resposta chegou em quatro segundos.
+O documento trazia o cabeçalho da nova ala da CCG. Na data impressa, a ala ainda era uma proposta na gaveta de Yoshitoki.
 
-*O Shockwave mandou dizer que isso não é a décima repetição. Mas anotou.*
+Akira pediu a suspensão de novas coletas e guardou o original. Kaneki levou as cópias das quatro fichas de volta à sala de espera. Tinha prometido dizer aos candidatos de onde vinha o que iam receber. Agora ia ter que dizer também o que ignorava.
 
-<!-- fim do capítulo 12 -->
+<!-- fim do capítulo 8 -->
 
-## Capítulo 13 — Acordar
+## Capítulo 9 — Por vontade própria
 
-### Sala de recuperação, terça-feira
+### A cama de cima
 
-As quatro cirurgias foram na segunda. Kaneki passou a noite numa cadeira de plástico no corredor do subsolo dois, de terno amassado, com um livro aberto no colo que não leu.
+Saiko chegou sozinha, de mochila. Escolheu a cadeira na frente da janela, abriu um pacote de biscoito e ofereceu o primeiro a Kaneki. Ele aceitou.
 
-A Akira apareceu às duas da manhã. Não disse nada. Deixou um copo de café de máquina no chão do lado da cadeira dele e foi sentar no fim do corredor, com uma pasta.
+**Saiko:**
 
-Ele bebeu. Era tão ruim quanto o da ponte. Bebeu assim mesmo.
+— Dormi lá ontem. A menina de baixo toca trombone. Mal.
+
+**Kaneki:**
+
+— A gente pode procurar outra vaga.
+
+**Saiko:**
+
+— Eu gostei dela. Ela toca mal porque começou na semana passada. Me emprestou um pijama.
+
+Tirou uma folha dobrada do bolso. Tinha feito uma lista nas costas de uma partitura. Quem ia ouvir as queixas dela se o médico do projeto dissesse que estava tudo bem? Quem decidia quando ela podia parar? Se ela mudasse de ideia agora, a mãe poderia assinar de novo?
+
+Kaneki leu devagar. Devolveu o papel.
+
+**Kaneki:**
+
+— A última eu sei responder. Sua mãe não entra mais nesta sala sem você chamar.
+
+**Saiko:**
+
+— E as outras?
+
+Ele puxou a cadeira pro lado dela. Ficaram os dois de frente para a mesa vazia da diretoria.
+
+**Kaneki:**
+
+— Vamos esperar.
+
+### Sob o sinal
+
+Naquela noite o Batman encontrou Arima na cobertura da sede. O refletor estava apagado, com uma poça de água em cima do vidro.
+
+**Batman:**
+
+— Se um deles desistir amanhã, o que acontece?
+
+**Arima:**
+
+— A cirurgia é cancelada.
+
+**Batman:**
+
+— E o tratamento da irmã do Shirazu?
+
+Arima tirou do bolso o papel que Saiko tinha escrito. No verso da partitura, em outra letra, o nome de Haru e um ponto de interrogação.
+
+**Arima:**
+
+— Tenho uma reunião às oito.
+
+**Batman:**
+
+— Que horas vão chamar os quatro?
+
+**Arima:**
+
+— Depois que eu sair de lá.
+
+### A cópia de cada um
+
+Na manhã seguinte, Shirazu ligou para o hospital na frente de todos. Repetiu duas vezes o nome da irmã. Pediu que a moça lesse em voz alta até quando estava pago o tratamento.
+
+Quando desligou, passou a mão pelos cabelos e sentou no chão.
+
+**Shirazu:**
+
+— Ela fica até o fim do ano. Mesmo se eu for embora hoje.
+
+Mutsuki leu a cláusula que permitia procurar um médico de fora. Urie perguntou pela procedência das amostras. Kaneki contou o que Rize tinha riscado e o que Akira investigava. A direção mantinha a autorização de uso do material apreendido. Nenhum dos quatro chamou aquilo de doação.
+
+Saiko foi a última a assinar. Pediu uma segunda cópia.
+
+**Saiko:**
+
+— Pra sua mãe? — leu ela, por cima do ombro da secretária. — Não. Pra mim. A outra eu vou perder.
+
+Na segunda marcada para o início do projeto, ela chegou com as duas.
+
+<!-- fim do capítulo 9 -->
+
+## Capítulo 10 — Acordar
+
+### Terça, antes do amanhecer
+
+As quatro cirurgias tinham terminado na tarde de segunda. Kaneki voltou pra casa, jantou com Touka e dormiu vestido até o despertador tocar às quatro. Às cinco estava de volta ao subsolo.
+
+Akira tinha passado a noite no corredor. Quando ele chegou, tirou os pés da cadeira ao lado. Ele encheu a tampa da garrafa de café e ofereceu a ela.
+
+**Akira:**
+
+— Se isso for da máquina, me deixa dormir.
+
+**Kaneki:**
+
+— É do senhor Yoshimura.
+
+Ela abriu os olhos.
 
 ### Saiko
 
@@ -1660,7 +1106,7 @@ Kaneki sentou na beirada da cama.
 
 **Kaneki:**
 
-— Aí passa. Não passa sozinho. Passa com alguém do lado explicando o que tá acontecendo. — Pausa. — Os médicos têm uma coisa pra vocês. Não é igual à minha. Mas ajuda.
+— Aí passa. Não passa sozinho. Passa com alguém do lado explicando o que tá acontecendo. Os médicos têm uma coisa pra vocês. Não é igual à minha. Mas ajuda.
 
 Saiko enxugou o rosto na manga da camisola.
 
@@ -1702,7 +1148,7 @@ Shirazu parou com a mão a meio caminho das costas.
 
 **Kaneki:**
 
-— Uma coisa que você ainda não sabe segurar. — Pausa. — Depois a gente aprende. Hoje, não coça.
+— Uma coisa que você ainda não sabe segurar. Depois a gente aprende. Hoje, não coça.
 
 Shirazu pôs as duas mãos na grade da cama e segurou com força. Ficou assim, de dentes cerrados, por meia hora. Não coçou.
 
@@ -1776,177 +1222,53 @@ Kaneki não entrou. Ficou na parede. Quando a respiração lá dentro voltou ao 
 
 **Médico:**
 
-— Setenta e duas horas começam a contar agora. — Pausa. — Os quatro estão estáveis. Nenhum sinal de rejeição.
+— Agora começa a espera das setenta e duas horas. Os quatro estão estáveis. Nenhum sinal de rejeição.
 
 Kaneki fechou os olhos.
 
 No fim do corredor, a Akira virou uma página da pasta e não disse nada. Mas ele ouviu ela soltar o ar.
 
-<!-- fim do capítulo 13 -->
+### Quatro portas abertas
 
-## Capítulo 14 — Sexta à noite
+Naquela tarde, por insistência de Mutsuki, as camas foram encostadas perto das portas. Ele queria perguntar uma coisa uma vez só.
 
-### Oito e cinquenta
+**Mutsuki:**
 
-Na primeira sexta, ele chegou atrasado.
-
-Não muito. Oito e cinquenta e dois. Mas o Koma estava na porta do Anteiku desde as oito e meia, de braços cruzados, olhando o relógio da parede a cada trinta segundos, e quando viu o cabelo branco virar a esquina gritou para dentro:
-
-**Koma:**
-
-— Chegou! De terno!
-
-Lá dentro, alguém aplaudiu. Kaneki achou que era o Wade. Era o Dante. O Wade estava ocupado assoviando.
-
-### Sem camuflagem
-
-Às nove, a Baluarte estava dentro, como em toda sexta, sem camuflagem e sem apresentação. O Kratos na banqueta de ferro. O Dante e o Wade disputando o último pedaço de bolo, que era do Arthur. O Soap contando uma história que ninguém tinha pedido. O Ghost no canto, de máscara, com um café que ninguém nunca via ele beber.
-
-Kaneki entrou e o barulho diminuiu um pouco. Não muito. O suficiente para ele perceber que estavam esperando.
-
-**Wade:**
-
-— Ora, ora. *Investigador.* — Ele fez uma reverência exagerada. — Senhor Sasaki. Haise Sasaki. Que nome bonito. Parece nome de dorama. Parece nome de quem chora no ponto de ônibus.
+— Como você sabe o que acontece com a gente? Aprendeu com quem fez isso em você?
 
 **Kaneki:**
 
-— Como você sabe o nome?
+— Eu só descobri quem fez muito tempo depois de acordar. Sou meio-ghoul. Eu era humano e ninguém perguntou se eu queria mudar.
 
-**Wade:**
+Shirazu virou o rosto no travesseiro.
 
-— Eu sei tudo. — Pausa. — O Koma contou.
+**Shirazu:**
 
-**Koma:**
-
-— Eu não contei!
-
-**Irimi:**
-
-— Contou.
-
-**Koma:**
-
-— Contei pro Soap. O Soap que contou.
-
-**Soap:**
-
-— Em minha defesa, eu contei pro Wade achando que ele não ia lembrar.
-
-### Hinami
-
-Hinami estava na mesa da janela com a Ryoko, fazendo dever. Levantou quando viu ele e correu, e parou a meio metro, sem saber se podia abraçar alguém de terno.
-
-Kaneki abriu os braços. Ela abraçou.
-
-**Hinami:**
-
-— Onii-chan. Você tá diferente.
+— Eu falei feito um idiota na entrevista, né?
 
 **Kaneki:**
 
-— É o terno. É do Steve.
+— A parte do professor de literatura foi boa.
 
-**Hinami:**
+Saiko quis saber se ele ainda conseguia comer biscoito. Ele contou do comprimido e da quarta-feira. Ela pareceu considerar aquela informação mais importante do que a visita da diretoria.
 
-— Não. — Ela olhou para o rosto dele. — Você tá cansado de outro jeito.
+Urie esperou a enfermeira sair.
 
-Ela tirou alguma coisa do bolso do casaco. Um marcador de livro, de papelão, pintado à mão, com um kanji no meio. O mesmo que ela tinha escolhido antes, o da casa.
+**Urie:**
 
-**Hinami:**
+— Na pasta do médico tem uma foto do seu olho. Diz que você é o modelo do projeto. Quem autorizou?
 
-— Pra você levar. Pra pôr nos livros de lá.
+Kaneki ainda estava procurando uma resposta quando ouviu a primeira porta se fechar. Do lado de dentro, Urie tinha começado a escrever.
 
-Kaneki pegou. Ficou olhando um tempo.
+<!-- fim do capítulo 10 -->
 
-**Kaneki:**
-
-— Obrigado.
-
-**Hinami:**
-
-— Não deixa ninguém de lá ver.
-
-**Kaneki:**
-
-— Ninguém vai ver.
-
-### Touka
-
-Touka estava atrás do balcão. Não tinha ido até a porta. Não tinha aplaudido. Estava enxugando xícaras que já estavam secas.
-
-Kaneki foi até o balcão e ficou do outro lado, como cliente.
-
-**Touka:**
-
-— Oito e cinquenta e dois.
-
-**Kaneki:**
-
-— O metrô parou.
-
-**Touka:**
-
-— Na sexta que vem, o metrô não para.
-
-**Kaneki:**
-
-— Não para.
-
-Ela pôs uma xícara na frente dele. O café da casa. Do jeito que ele gostava, que só ela e o Yoshimura sabiam.
-
-Depois, quando ninguém estava olhando, ou quando ela achou que ninguém estava olhando, ela pôs a mão por cima do balcão e encostou dois dedos no pulso dele. Só um segundo.
-
-Ninguém viu. O Koma viu. O Koma olhou para o teto.
-
-### O Ghost
-
-Às onze, quando ele estava saindo, o Ghost se levantou do canto e foi até a porta.
-
-**Ghost:**
-
-— Amanhã. Seis.
-
-**Kaneki:**
-
-— Eu sei.
-
-**Ghost:**
-
-— Você tá com cheiro de hospital.
-
-**Kaneki:**
-
-— Fiquei três noites num corredor.
-
-O Ghost ficou olhando para ele por trás da máscara.
-
-**Ghost:**
-
-— Os quatro?
-
-**Kaneki:**
-
-— Vivos. Acordaram. — Pausa. — Um quebrou um espelho.
-
-**Ghost:**
-
-— Só um?
-
-**Kaneki:**
-
-— Só um.
-
-**Ghost:**
-
-— Então é um bom começo.
-
-Ele abriu a porta. No telhado do prédio da frente, contra o céu escuro, uma silhueta de capa ficou parada um instante, olhando para a rua. Depois sumiu. Kaneki não perguntou. O Batman tinha o costume de olhar a rua do café às sextas, desde a noite da operação. Ninguém tinha pedido. Ninguém tinha mandado parar.
-
-<!-- fim do capítulo 14 -->
-
-## Capítulo 15 — A casa dos quatro
+## Capítulo 11 — Uma chave a menos
 
 ### O endereço
+
+Na manhã em que receberam alta, Saiko se recusou a devolver a caneca do hospital. Tinha uma vaquinha desenhada no fundo. Disse que fora a primeira coisa que reconhecera depois de acordar e que agora as duas eram amigas.
+
+A enfermeira embrulhou a caneca num jornal.
 
 A sede deu uma casa para o projeto.
 
@@ -1954,7 +1276,7 @@ Não era um alojamento. Era uma casa de verdade, de dois andares, num bairro res
 
 O Shirazu chamou de Château no primeiro dia, por causa de uma placa velha de madeira no jardim com essa palavra escrita. A placa era de um restaurante que tinha existido ali antes do diretor. O nome pegou.
 
-Kaneki ficou com o quarto do térreo, do lado da cozinha. Os quatro ficaram com os de cima. O do Mutsuki tinha tranca por dentro. Ninguém comentou.
+Kaneki devolveu a chave do quarto do térreo. Ficaria ali de dia e jantaria com eles. À noite voltava pro vigésimo. A cama de baixo ficava livre pra quem precisasse de companhia. Os quatro ficaram com os de cima. O do Mutsuki tinha tranca por dentro. Ninguém comentou.
 
 ### A tabela
 
@@ -1990,107 +1312,125 @@ Urie passou pela cozinha, leu a tabela, viu que o nome dele estava no lixo de te
 
 Kaneki cozinhava.
 
-Tinha aprendido no Anteiku, com o Yoshimura e com o Koma, porque um café que serve clientes humanos precisa de alguém que saiba quando o arroz está no ponto sem provar. Ele sabia pelo cheiro, pela textura, pelo som da panela.
+Tinha aprendido no Anteiku, com o Yoshimura e com o Koma, porque um café que serve clientes humanos precisa de alguém que saiba quando o arroz está no ponto sem ter que provar. Ele sabia pelo cheiro, pela textura, pelo som da panela.
 
 **Mutsuki:**
 
-— Sasaki-san. — Ele estava na porta da cozinha, olhando a panela. — Você... consegue comer isso?
+— Sasaki-san, tem um peixe grudado no fundo.
 
-**Kaneki:**
-
-— Não.
+Kaneki enfiou a espátula, virou o filé e arrancou uma ponta dourada. Soprou. Provou. Faltava sal.
 
 **Mutsuki:**
 
-— Então por que cozinha tão bem?
-
-Kaneki mexeu o caldo.
+— Eu achei que só ia poder comer na quarta.
 
 **Kaneki:**
 
-— Porque alguém me ensinou que dá pra cuidar de gente mesmo quando você não pode sentar na mesa com ela.
-
-Mutsuki ficou quieto.
+— Eu tomo o comprimido na quarta. Posso comer a semana inteira.
 
 **Mutsuki:**
 
-— Isso é triste.
+— Qualquer coisa?
 
 **Kaneki:**
 
-— É. — Ele sorriu. — Mas o caldo fica bom.
+— Qualquer coisa.
 
-### Domingo
+**Mutsuki:**
 
-O médico tinha dado aos quatro o supressor e uma dieta controlada. Eles ainda comiam comida humana, com dificuldade, em quantidade menor, e com um gosto que o Shirazu descrevia como *papelão molhado com tempero*.
+— Então por que deixou o pimentão todo na beirada do prato ontem?
 
-No domingo, Kaneki tomou o comprimido da semana de manhã, sozinho no quarto, com água.
+Ele nunca mais teve sossego no Château.
 
-No jantar, sentou à mesa com eles pela primeira vez.
+### Outra quarta
 
-Os quatro olharam. Ele serviu o próprio prato, pouco, e comeu. Devagar. Mastigando com cuidado. Era arroz, era caldo, era um pedaço de peixe. Tinha gosto de arroz, de caldo, de peixe.
-
-**Shirazu:**
-
-— Ei. Ei, ei, ei. Você disse que não conseguia.
-
-**Kaneki:**
-
-— Não consigo. Hoje eu consigo.
-
-**Urie:**
-
-— Isso não faz sentido.
-
-**Kaneki:**
-
-— Tem um remédio. Não é da CCG. Dura um pouco e passa. — Pausa. — Não é cura. Não funciona sempre. Eu tomo um por semana, e escolhi tomar hoje.
+Na terceira semana no Château, o telefone de Kaneki tocou enquanto ele lavava o arroz. Saiko, de plantão na louça, passou o estojo pra ele sem precisar perguntar.
 
 **Saiko:**
 
-— Por quê hoje?
-
-Kaneki pôs os hashis no prato.
+— Se esquecer um dia, o que acontece?
 
 **Kaneki:**
 
-— Porque é domingo. E domingo a gente janta junto.
+— Quando o efeito acaba, meu corpo volta a rejeitar comida comum. Aí fico no café e na água até tomar de novo.
 
-Ninguém respondeu. O Shirazu, depois de um tempo, empurrou a travessa de peixe para mais perto dele.
+Ele secou a mão no avental e tomou o comprimido. Saiko pegou o celular dele com licença e mudou o nome do alarme. Onde estava escrito *quarta* agora se lia *o cozinheiro também janta*.
+
+Na semana seguinte, quando o aviso apareceu no meio de uma reunião, Akira leu de cabeça pra baixo. Mandou todo mundo parar pro almoço.
+
+### O jantar de domingo
+
+Saiko trouxe o prato dele da cozinha coberto por uma tampa. Tinha pedido a Shirazu que fizesse a apresentação solene, o que o Shirazu levou muito a sério.
 
 **Shirazu:**
 
-— Então come direito, chefe. Tá magro.
+— Ao nosso instrutor, que passou a semana inteira fazendo a gente experimentar um pouquinho de cada coisa.
 
-Urie terminou o prato antes de todo mundo e levantou. Na porta, parou.
+Kaneki levantou a tampa.
 
-**Urie:**
+Pimentão recheado.
 
-— Esse remédio. De onde vem?
-
-**Kaneki:**
-
-— De um médico que eu conheço.
+Comeu até o último grão de arroz. Urie, que assistira a tudo em silêncio, empurrou a própria porção pra ele.
 
 **Urie:**
 
-— Que médico?
+— Eu também odeio. Só que eu não fiz discurso.
+
+### A ligação
+
+Às dez e vinte, já no apartamento, Kaneki recebeu uma chamada da Saiko. Ela queria saber se ele ia voltar cedo.
 
 **Kaneki:**
 
-— Um que não trabalha pra CCG.
+— Aconteceu alguma coisa?
 
-Urie ficou olhando para ele mais um segundo. Depois subiu. Kaneki ouviu a porta do quarto dele fechar sem bater.
+**Saiko:**
 
-<!-- fim do capítulo 15 -->
+— Não. É que eu queria saber se deixo o arroz de molho.
 
-## Capítulo 16 — Dois professores
+Ao amanhecer encontrou uma panela cheia até a boca, um bilhete dizendo *errei a quantidade* e quatro marmitas vazias esperando por ele.
+
+<!-- fim do capítulo 11 -->
+
+## Capítulo 12 — Dois professores
+
+### A testemunha
+
+Akira distribuiu quatro cópias da mesma ocorrência. Um homem tinha sido visto carregando uma mala manchada de sangue pela estação. A única testemunha era o rapaz encolhido no banco, com o capuz puxado até o nariz.
+
+Urie reconheceu os tênis do professor e riu.
+
+Cinco minutos depois pediu outra tentativa.
+
+**Akira:**
+
+— Você teve duas. Próximo.
+
+Saiko descobriu a cor da mala. Mutsuki conseguiu o horário do trem. Shirazu sentou ao lado do rapaz, percebeu que ele olhava a maleta de quinque e deixou a maleta com a Akira.
+
+**Shirazu:**
+
+— Eu também detesto esse negócio batendo na perna. Você mora longe?
+
+**Kaneki:**
+
+— Perto do cara da mala.
+
+**Shirazu:**
+
+— Quer que eu te acompanhe até em casa?
+
+Ganhou o endereço completo e o número do apartamento.
+
+Na avaliação, o relatório de Urie foi o único que acertou a sequência dos trens. Também foi o único em que o endereço apareceu sem explicação sobre como tinha sido obtido.
+
+Na quarta semana, as notas deram a Urie a liderança. Akira guardou os quatro relatórios.
 
 ### A sala de treino, sede, quarta-feira
 
 O Arima treinava às quartas, às seis da tarde, numa sala de treino do terceiro subsolo que ficava vazia nesse horário porque todo mundo sabia que era o horário dele.
 
-Na primeira quarta, Kaneki entrou, tirou o paletó, dobrou e pôs no banco.
+Na quarta seguinte, Kaneki entrou, tirou o paletó, dobrou e pôs no banco.
 
 **Arima:**
 
@@ -2154,7 +1494,7 @@ Kaneki não respondeu.
 
 **Arima:**
 
-— Tudo bem. — Pausa. — É bom. É de gente que luta com gente, não com ghoul. Gente que conta com que o outro vai fazer o que ninguém faria.
+— Tudo bem. É bom. É de gente que luta com gente, não com ghoul. Gente que conta com que o outro vai fazer o que ninguém faria.
 
 Kaneki levantou a cabeça.
 
@@ -2168,7 +1508,7 @@ Kaneki levantou a cabeça.
 
 **Arima:**
 
-— Porque você cai bem. — Pausa. — Cai como quem caiu muitas vezes na frente de alguém muito maior.
+— Porque você cai bem. Cai como quem caiu muitas vezes na frente de alguém muito maior.
 
 Kaneki pensou no Kratos. Não disse nada.
 
@@ -2206,7 +1546,7 @@ O Ghost ficou quieto um segundo.
 
 **Kaneki:**
 
-— Que eu seguro o golpe. — Pausa. — E que eu caio bem.
+— Que eu seguro o golpe. E que eu caio bem.
 
 Ghost cruzou os braços. Do outro lado do pátio, o Kratos, que estava esperando a vez dele, ouviu e levantou uma sobrancelha.
 
@@ -2228,7 +1568,7 @@ Ghost cruzou os braços. Do outro lado do pátio, o Kratos, que estava esperando
 
 **Kratos:**
 
-— E ainda não precisou. — Pausa. — Vai precisar.
+— E ainda não precisou. Vai precisar.
 
 ### O resto do sábado
 
@@ -2252,11 +1592,11 @@ Uma janela do prédio quatro abriu.
 
 **Touka:**
 
-— *(lá de cima)* Levanta! Você vai sujar o terno do Steve de novo!
+— *(lá de cima)* Levanta! Você vai sujar a roupa toda de novo!
 
 **Kaneki:**
 
-— Eu tô de moletom!
+— É roupa de treino!
 
 **Touka:**
 
@@ -2264,153 +1604,9 @@ Uma janela do prédio quatro abriu.
 
 Ele levantou.
 
-<!-- fim do capítulo 16 -->
+<!-- fim do capítulo 12 -->
 
-## Capítulo 17 — Sozinho
-
-### O primeiro mês
-
-No fim do primeiro mês, os quatro já soltavam o que a sede chamava de *quinque interno*: o tecido implantado, formando alguma coisa às costas, ainda instável, ainda pequena. O do Shirazu saía em forma de lâmina. O da Saiko saía em muitas, finas, e ela se cansava em dois minutos. O do Mutsuki saía em fios que ele tinha vergonha de mostrar. O do Urie saía rápido e forte e machucava quem estivesse perto, inclusive ele.
-
-A sede promoveu o Urie a líder do esquadrão na quarta semana, com base nas notas. O Shirazu bateu palma. A Saiko perguntou se isso queria dizer que ela podia dormir mais. O Mutsuki não disse nada.
-
-### O chamado
-
-Numa terça à noite, a central passou uma ocorrência leve pelo rádio do Château: um ghoul solitário, de classe baixa, atacando bêbados na saída de um bar do sexto distrito. Nada que pedisse esquadrão. Uma dupla de investigadores do sexto ia cuidar.
-
-O Urie ouviu. Kaneki viu ele ouvir.
-
-Às onze e meia, a porta da frente rangeu.
-
-### O sexto distrito
-
-Kaneki chegou à rua do bar às onze e cinquenta, de moletom, correndo pelos telhados como o Ghost tinha ensinado. O Urie já estava no beco.
-
-O ghoul era maior do que a central tinha dito. Muito maior. Tinha uma kagune de tipo bikaku, grossa, e estava ganhando.
-
-Urie sangrava de um corte na testa. O tecido às costas dele tinha saído inteiro, rápido, forte, e batido na parede do beco em vez de no ghoul. Ele estava de joelho.
-
-O ghoul levantou o braço.
-
-Kaneki desceu do telhado na frente do Urie e segurou o braço do ghoul com dois tentáculos. Os outros dois ficaram para trás, abertos, sem segurar nada.
-
-**Kaneki:**
-
-— Vai embora.
-
-O ghoul olhou para ele. Para os olhos. Para os quatro tentáculos vermelhos.
-
-**Ghoul:**
-
-— Você... é um de nós.
-
-**Kaneki:**
-
-— Sou. — Pausa. — E ele é meu. Vai embora.
-
-O ghoul foi.
-
-### O beco
-
-Kaneki recolheu os tentáculos. Virou para o Urie. O Urie estava de pé de novo, segurando a parede, com sangue escorrendo pela sobrancelha.
-
-**Urie:**
-
-— Você deixou ele ir.
-
-**Kaneki:**
-
-— Deixei.
-
-**Urie:**
-
-— Ele ataca gente.
-
-**Kaneki:**
-
-— A dupla do sexto vai pegar ele. O rádio disse que eles estavam a três quadras.
-
-**Urie:**
-
-— Eu tava pegando ele.
-
-**Kaneki:**
-
-— Você tava de joelho.
-
-Urie apertou a parede. O tecido às costas dele tremeu.
-
-**Urie:**
-
-— Eu não pedi ajuda.
-
-**Kaneki:**
-
-— Eu sei. — Pausa. — Ninguém pede, no começo.
-
-### No caminho de volta
-
-Voltaram de táxi. O Urie no banco da frente, o Kaneki atrás. Ninguém falou por dez minutos.
-
-**Urie:**
-
-— *(sem virar)* Você disse que eu era seu.
-
-**Kaneki:**
-
-— Disse.
-
-**Urie:**
-
-— Eu não sou seu.
-
-**Kaneki:**
-
-— Pra ele, era. — Pausa. — Era o que fazia ele ir embora.
-
-Urie ficou quieto até o Château. Na porta, antes de entrar, sem olhar para trás:
-
-**Urie:**
-
-— Não conta pra Mado.
-
-**Kaneki:**
-
-— Eu vou contar.
-
-**Urie:**
-
-— Por quê?
-
-**Kaneki:**
-
-— Porque eu não minto pra vocês. Também não vou mentir sobre vocês.
-
-Urie entrou. Bateu a porta do quarto, dessa vez.
-
-### Quarta-feira
-
-Na quarta, a Akira leu o relatório do Kaneki em silêncio, inteiro. Depois chamou o Urie na sala dela.
-
-Na quinta, a sede tirou o Urie da liderança e pôs o Shirazu.
-
-O Shirazu foi até o quarto do Urie com duas latas de refrigerante, bateu na porta, e ficou lá dentro uma hora. Ninguém sabe o que ele disse. Quando saiu, tinha um olho meio roxo e estava rindo.
-
-**Shirazu:**
-
-— Ele tá bem. Ele é idiota, mas tá bem.
-
-**Kaneki:**
-
-— Ele te bateu?
-
-**Shirazu:**
-
-— Eu bati primeiro. — Pausa. — Fazia parte.
-
-<!-- fim do capítulo 17 -->
-
-## Capítulo 18 — O caso do Torso
+## Capítulo 13 — Torso
 
 ### Sala da Akira, segunda-feira
 
@@ -2424,7 +1620,7 @@ O Shirazu engoliu em seco. A Saiko, pela primeira vez desde a cirurgia, estava a
 
 **Akira:**
 
-— O primeiro caso do esquadrão. A sede quer resultado em quatro semanas.
+— Primeiro caso do esquadrão em campo. A sede quer resultado em quatro semanas.
 
 **Shirazu:**
 
@@ -2432,55 +1628,43 @@ O Shirazu engoliu em seco. A Saiko, pela primeira vez desde a cirurgia, estava a
 
 **Akira:**
 
-— Porque vocês são quatro, são novos, e ninguém do décimo terceiro conhece o rosto de vocês. — Pausa. — E porque a sede quer saber se o projeto funciona fora de uma sala de treino.
+— Porque vocês são quatro, são novos, e ninguém do décimo terceiro conhece o rosto de vocês. E porque a sede quer saber se o projeto funciona fora de uma sala de treino.
 
-### O plano
+### O horário do ônibus
 
-O plano era simples. Simples demais, o Kaneki achou, mas não disse.
-
-Uma isca. Alguém do esquadrão, à paisana, pegando o último ônibus da linha mais atingida, descendo no ponto mais escuro, andando os quatrocentos metros até a próxima rua iluminada. Os outros três nos telhados, de rádio. O Kaneki no ponto de ônibus anterior, de prontidão.
-
-**Akira:**
-
-— Quem vai de isca?
-
-O silêncio durou dois segundos.
+Mutsuki virou as fotografias para cima uma de cada vez. Depois de ler as entrevistas pediu as páginas que faltavam. A assistente de Akira garantiu que estavam todas ali.
 
 **Mutsuki:**
 
-— Eu vou.
-
-Todo mundo olhou para ele.
-
-**Shirazu:**
-
-— Mutsuki, ele ataca mulher.
-
-**Mutsuki:**
-
-— Eu sei. — A voz estava firme, mais firme do que o Kaneki já tinha ouvido. — Eu vou.
-
-Akira olhou para o Mutsuki por um tempo longo. Depois para o Kaneki.
+— Aqui a irmã diz que ouviu a voz dele. O que ele falou?
 
 **Akira:**
 
-— Sasaki?
+— Não entrou na transcrição. Tenho o áudio.
 
-Kaneki olhou para o Mutsuki. O Mutsuki não desviou.
+Ouviram juntos. Ao fundo da ligação uma voz de homem perguntava se a moça ainda estava com frio. Mutsuki puxou a segunda ficha. Embaixo de *observações*, a lápis, a mesma pergunta. A terceira vítima tinha levado um casaco que não era dela pra lavanderia.
 
-**Kaneki:**
+Amon chegou depois do almoço com uma conta do bar onde trabalhava o filho da senhora Eda. Uma das moças tinha deixado o telefone anotado no verso. Por meia hora acharam que os dois tinham sumido juntos. A mãe entregou a foto da caixa de pastilhas com o horário da conversa. Quando ele entrou no metrô, a moça já estava do outro lado da cidade.
 
-— Se ele quer ir, ele vai. — Pausa. — Eu fico mais perto.
+**Mutsuki:**
 
-### As noites
+— Se ele falar comigo, eu reconheço a voz.
 
-Foram cinco noites.
+**Urie:**
 
-Na primeira, o ônibus quebrou. Na segunda, choveu tanto que nem o ghoul saiu de casa, segundo o Shirazu. Na terceira, um bêbado tentou puxar conversa com o Mutsuki no ponto e a Saiko, do telhado, jogou uma lata de refrigerante na cabeça dele, e o bêbado foi embora achando que tinha sido Deus.
+— E se você errar?
 
-Na quarta, nada.
+**Mutsuki:**
 
-Na quinta, Mutsuki desceu no ponto escuro às doze e quarenta, de casaco comprido e cachecol, e começou a andar os quatrocentos metros.
+— Você pode ficar perto o bastante pra me corrigir.
+
+### A quinta noite
+
+A primeira noite foi um sábado. Na quarta-feira seguinte, às seis, Kaneki renovou o lembrete no celular. Quando voltou do treino com Arima, tomou o comprimido da semana com o último gole de água da garrafa. Na mesa da cozinha, Saiko desenhou de memória o ponto de ônibus num guardanapo. Pôs os quatro no desenho e marcou o lugar de Haise com uma mancha de molho.
+
+Urie dobrou o papel e guardou no bolso.
+
+Pouco depois das onze, Mutsuki desceu no ponto escuro de casaco comprido e cachecol, e começou a andar os quatrocentos metros.
 
 No rádio, só a respiração dele.
 
@@ -2498,69 +1682,239 @@ Aos duzentos metros, a respiração mudou.
 
 *Ele tá... ele tá falando comigo. Ele sabe meu nome.*
 
-Kaneki correu.
+Urie ouviu o pedido. Viu uma segunda figura passar pelo telhado, olhou para o ponto onde prometera ficar e saiu atrás dela.
+
+<!-- fim do capítulo 13 -->
+
+## Capítulo 14 — Orochi
 
 ### O beco
 
-Quando ele chegou, o Mutsuki estava de costas para a parede de um beco, com o tecido às costas meio aberto, em fios, tremendo. Na boca do beco, de costas para a rua, um homem alto, magro, de cabelo comprido e casaco escuro.
-
-O homem virou devagar quando ouviu o Kaneki chegar.
+O homem atrás de Mutsuki trazia um casaco dobrado nos braços. Estava tão perto que a lã roçava nas costas do rapaz.
 
 **Torso:**
 
-— Ah. — A voz era suave, quase gentil. — O professor.
+— Tá com frio, Tooru?
 
-Kaneki soltou os quatro tentáculos.
+Mutsuki se virou. A voz era a mesma. Tinha ensaiado por cinco noites o que ia dizer no rádio e só conseguiu apertar o botão.
 
-O Torso olhou para eles. Depois olhou para o Mutsuki, por cima do ombro, com uma ternura que fez o Kaneki sentir frio na nuca.
+O estrondo veio de cima. Urie atravessou uma cobertura de plástico, bateu nas latas de lixo e levou metade delas pro chão. Outra figura pousou ao lado dele. Máscara comprida, uma cauda grossa varrendo os cacos do telhado.
 
-**Torso:**
+**Urie:**
 
-— Eu volto, Tooru-chan. — Ele sorriu. — Eu sempre volto.
+— Orochi!
 
-E foi embora. Não correu. Subiu a parede do beco como quem sobe uma escada, e sumiu no telhado antes que o Shirazu, que vinha pelo outro lado, conseguisse ver o rosto.
+Urie atacou de baixo pra cima. O golpe passou por um triz da cabeça de Mutsuki. Uma placa preta entrou entre os dois, com uma linha vermelha tão fina que ele só viu quando o braço já estava em volta dele.
 
-### Depois
+Haise pôs Mutsuki atrás das costas. A gola subiu, o visor fechou e os quatro tentáculos se abriram por entre as placas.
 
-Kaneki recolheu os tentáculos. Foi até o Mutsuki.
+**Orochi:**
 
-O Mutsuki estava tremendo inteiro. Não chorava. Só tremia.
+— Ah, pelo amor de Deus.
 
-**Kaneki:**
+Kaneki conhecia aquela voz. Tinha ouvido o dono dela reclamar de uma conta de luz na cozinha do Anteiku.
 
-— Ele te conhece.
+**Orochi:**
 
-**Mutsuki:**
-
-— Eu não sei. — Pausa. — Eu não sei quem ele é.
+— Até de capacete você faz isso. Entra na frente e só depois olha pra ver se o outro ainda tem cabeça.
 
 **Kaneki:**
 
-— Ele te chamou de Tooru-chan.
+— Nishiki?
 
-Mutsuki fechou os olhos.
+**Orochi:**
 
-**Mutsuki:**
+— Fala mais alto. Tem uma senhora no sexto andar que ainda não ouviu.
+
+### A escolha
+
+Torso já estava no muro. Shirazu vinha correndo do outro lado. Bastava um salto e Kaneki alcançava os dois.
+
+Urie se levantou cambaleando. A kagune dele continuou crescendo quando o braço parou. Mutsuki estava preso entre a parede e a ponta que tremia.
+
+Kaneki ficou.
+
+Enrolou dois tentáculos em volta da kagune de Urie. O impacto jogou os três contra o portão de uma garagem. Nishiki aparou o portão antes que caísse em cima deles.
+
+**Orochi:**
+
+— Da próxima vez que a gente se encontrar você vai me explicar o que tá ensinando pra esses moleques.
+
+Desapareceu por cima do muro. Do outro lado, Shirazu gritou que perdera o Torso.
+
+Mutsuki afrouxou os dedos. O rádio, preso na transmissão desde a pergunta do homem, deu um estalo e calou.
+
+### A gravação
+
+Saiko chegou com um pedaço de plástico enroscado no cabelo. Pôs o braço do Mutsuki sobre os ombros e o levou até a calçada.
+
+Na janela do sexto andar, uma senhora guardou o celular. O neto dela publicou o vídeo antes que os quatro chegassem em casa. Tinha onze segundos. Mostrava uma figura de preto protegendo um investigador da arma que saía das costas de outro.
+
+À meia-noite, metade do vigésimo já tinha visto. Touka, que esperava Kaneki com dois pratos de macarrão na mesa, só viu quando ele chegou e pediu pra ela olhar se dava pra reconhecer o Mutsuki.
+
+<!-- fim do capítulo 14 -->
+
+## Capítulo 15 — Quem voltou para buscar
+
+### A versão do líder
+
+Urie entregou seis páginas. A primeira linha da quinta dizia que Mutsuki saíra do campo de visão da equipe.
+
+**Akira:**
+
+— Vem aqui na janela.
+
+Lá embaixo, no pátio da sede, Shirazu esperava com um copo de papel na mão.
+
+**Akira:**
+
+— Tá vendo ele?
+
+**Urie:**
+
+— Tô.
+
+**Akira:**
+
+— Vai até a porta.
+
+Urie obedeceu. Da porta via a mesa, o cabide, a nuca de Kaneki e um pedaço de céu.
+
+**Akira:**
+
+— Quem saiu do campo de visão de quem?
+
+Ele voltou até a mesa. Riscou a frase devagar pra não rasgar a folha.
+
+**Urie:**
+
+— O Orochi estava olhando direto pra ele. Se eu deixo aquele cara ir embora e descubro depois que era o alvo, a senhora ia me perguntar por que eu fiquei parado.
+
+**Akira:**
+
+— Ia. E você ia me responder que tinha dado a sua palavra ao Mutsuki.
+
+### O copo de papel
+
+Na quinta, a decisão saiu na hora do almoço. Shirazu foi buscar o antigo líder no pátio. Tinha trocado de copo duas vezes. A bebida esfriava, ele tomava e ia comprar outra.
+
+**Shirazu:**
+
+— Eu falei pra Mado que quando ouvi o Mutsuki no rádio eu demorei pra ir. Achei que ela ia escolher a Saiko.
+
+**Urie:**
+
+— Parabéns.
+
+**Shirazu:**
+
+— Você é muito ruim nisso.
+
+**Urie:**
+
+— Em quê?
+
+**Shirazu:**
+
+— Em fingir que tá tudo bem. Toma.
+
+Urie aceitou o café. Ajeitou a tampa que o outro deixara torta.
+
+**Urie:**
+
+— Quatro segundos.
+
+**Shirazu:**
+
+— O quê?
+
+**Urie:**
+
+— Foi o que você demorou. Eu ouvi a gravação. Quatro segundos. Depois você voltou pra buscar ele.
+
+Tomou um gole. Doce demais.
+
+### Uma ligação
+
+No vestiário, uma mensagem da secretaria de Matsuri o esperava. Havia uma vaga para avaliação extraordinária dos limites do projeto.
+
+Por cima da tela do telefone, no espelho, Urie viu Shirazu arrancando o adesivo de líder do colete velho com uma régua. Ia estragar o tecido.
+
+Deixou o telefone no banco e foi mostrar como se fazia.
+
+<!-- fim do capítulo 15 -->
+
+## Capítulo 16 — O custo de subir
+
+### A consulta
+
+No consultório de Matsuri havia uma fotografia da Academia tirada vinte anos antes. Urie encontrou o pai na segunda fileira. Alguém tinha dobrado a foto pra caber na moldura e o braço esquerdo dele desaparecia na dobra.
+
+**Matsuri Washuu:**
+
+— Kuroiwa disse que você saiu inteiro do encontro com Orochi.
+
+**Urie:**
+
+— Porque o Sasaki chegou.
+
+**Matsuri Washuu:**
+
+— E se ele não chegar da próxima vez?
+
+Urie tinha passado o fim de semana fazendo aquela pergunta. Queria ampliar o limite da própria kagune. Queria que alguém lhe dissesse quanto ia doer. Principalmente, queria que a decisão fosse dele.
+
+A pasta deslizou pela mesa.
+
+**Matsuri Washuu:**
+
+— Falta só a sua assinatura.
+
+Embaixo de *parecer favorável*, a letra inclinada de Haise Sasaki. Data da primeira segunda-feira do instrutor na sede.
+
+**Urie:**
+
+— Posso levar uma cópia?
+
+### O papel dobrado
+
+Kaneki estava na cozinha do Château tirando espinhas de um peixe com uma pinça. Urie esperou a última cair no pires.
+
+**Urie:**
+
+— Naquela segunda o senhor já sabia quem eu era?
+
+**Kaneki:**
+
+— Sabia que você tinha tirado a foto de uniforme. Por quê?
+
+Urie abriu o papel. A pinça caiu dentro da pia.
+
+Meia hora depois, Akira trouxe a cópia que guardara. Puseram as duas contra a luz da janela. Os furos do grampo coincidiam. A mancha de café também. Na folha de Akira, o quadrado estava vazio.
+
+**Urie:**
+
+— Eu ia assinar.
+
+**Kaneki:**
 
 — Eu sei.
 
-Kaneki não perguntou mais nada. Tirou o próprio casaco e pôs em cima do Mutsuki, por cima do outro casaco, por cima do cachecol. O Mutsuki segurou a gola com as duas mãos.
+**Urie:**
 
-No rádio, a voz da Saiko, do telhado:
+— Se tivesse sido o senhor de verdade, eu assinava.
 
-**Saiko:** *(no rádio)*
+Kaneki secou as mãos no avental. Até aquele momento achara que o pior da história era alguém ter usado a assinatura dele.
 
-*Ele subiu pro norte. Eu perdi. Desculpa.*
+### O domingo seguinte
 
-**Kaneki:** *(no rádio)*
+Urie foi sozinho ao arquivo. Pediu os registros do pai. Saiu com uma fotografia inteira da turma, sem dobra, e o nome de quem tinha autorizado a reprodução dos pareceres do projeto Q.
 
-*Tá tudo bem. Desce. A gente vai pra casa.*
+Escreveu o nome no envelope, a lápis. Dessa vez, antes de seguir sozinho, ligou para Shirazu.
 
-Ninguém dormiu no Château naquela noite. Todo mundo ficou na sala, de televisão ligada num programa de culinária que ninguém assistia. O Mutsuki dormiu às quatro, sentado no sofá, com a cabeça no ombro da Saiko, que não se mexeu até as sete para não acordar ele.
+<!-- fim do capítulo 16 -->
 
-<!-- fim do capítulo 18 -->
-
-## Capítulo 19 — A autora
+## Capítulo 17 — A autora
 
 ### Livraria do primeiro distrito, sábado
 
@@ -2654,7 +2008,7 @@ Depois fechou o livro e ficou segurando, sem abrir, com o polegar em cima do nom
 
 **Yoshimura:**
 
-— Que ela escrevia? Imaginava. — Pausa. — Que era ela? Não.
+— Que ela escrevia? Imaginava. Que era ela? Não.
 
 Ele abriu o livro de novo, na última página. Leu o final. A menina na porta.
 
@@ -2670,7 +2024,7 @@ Yoshimura ficou muito tempo calado. Depois devolveu o livro para o Kaneki.
 
 **Yoshimura:**
 
-— Guarde. — Pausa. — E não conte pra mais ninguém. Nem pra Touka.
+— Guarde. E não conte pra mais ninguém. Nem pra Touka.
 
 **Kaneki:**
 
@@ -2680,99 +2034,83 @@ Yoshimura ficou muito tempo calado. Depois devolveu o livro para o Kaneki.
 
 — Não é mentir. É guardar uma coisa que não é sua. — Ele quase sorriu. — Você está aprendendo a diferença, Kaneki-kun. Eu vi no seu rosto quando você entrou.
 
-Kaneki pensou nisso. Pensou na Touka dizendo *pra eles você pode mentir o quanto quiser*. Pensou que, um dia, ia ter que contar para ela que tinha guardado uma coisa. Achou que ela ia entender. Achou que ela ia dar um soco no braço dele assim mesmo.
+No bolso da sobrecapa, uma ficha de encomenda que Kaneki tomara por recibo. Virou o papel e encontrou a mesma letra do autógrafo.
 
-Guardou o livro na mochila, do lado do marcador da Hinami.
+*O senhor Sasaki consegue descobrir quem é o dono dos quatro?*
 
-<!-- fim do capítulo 19 -->
+Kaneki leu duas vezes. A palavra *dono* começou a incomodar mais na segunda.
 
-## Capítulo 20 — O vizinho do nove
+**Kaneki:**
 
-### Prédio um, terça-feira
+— O senhor costuma mandar correspondência pra editora?
 
-O JARVIS avisou às sete da manhã.
+**Yoshimura:**
 
-**JARVIS:**
+— Mandei uma vez. Me devolveram uma fotografia autografada.
 
-— Senhor Slayer. Um morador do prédio nove não voltou para casa ontem à noite. Vinte e quatro anos, trabalha num bar do décimo primeiro distrito, sai à uma da manhã. A câmera da estação registrou a entrada dele no metrô do décimo primeiro à uma e dezoito. A câmera da estação do vigésimo não registrou a saída.
+**Kaneki:**
 
-O Slayer estava tomando café no escritório. Pôs a xícara na mesa.
+— E guardou?
 
-**Slayer:**
+Yoshimura puxou a gaveta dos panos limpos. A fotografia estava dentro de um saco plástico, entre dois guardanapos, longe da umidade.
 
-— Mais alguém?
+### A devolução
 
-**JARVIS:**
+Na manhã de sábado, Kaneki voltou à livraria com o exemplar embrulhado. Pediu ao livreiro que o devolvesse à autora por um defeito na última página.
 
-— Na mesma linha, nas últimas cinco semanas, a polícia registrou sete desaparecimentos de homens entre vinte e trinta anos. Todos saindo da mesma área de bares do décimo primeiro. A polícia passou os casos para a CCG na sexta. — Pausa. — A CCG classificou como provável atividade de um ghoul conhecido como *Nutcracker*. Fêmea, classe A. Suspeita de vender as vítimas.
+Na folha em branco depois do fim da história escrevera uma frase.
 
-**Slayer:**
+*Quando o Kanou precisa de dinheiro, pra quem ele liga?*
 
-— Vender pra quem?
+Na segunda, a editora telefonou. A autora reconhecia o defeito e queria saber se ele se importava de esperar até o próximo livro.
 
-**JARVIS:**
+<!-- fim do capítulo 17 -->
 
-— Para um leilão, senhor. O relatório da CCG não diz onde. Diz que acontece uma vez por mês.
+## Capítulo 18 — O vaso do nove
 
-### O nome
+### Terça, sete da manhã
 
-O Slayer pediu a ficha. Era curta. Nome, idade, apartamento, emprego. Morava sozinho. Pagava o aluguel em dia. Tinha uma planta na janela que os vizinhos de baixo regavam quando ele viajava.
+O manjericão tinha dado flor. O vizinho de baixo vinha cortando as pontas porque lera na internet que era preciso cortar. Guardara todas num copo de requeijão.
 
-Era um dos trezentos e oitenta e oito apartamentos ocupados. Um dos moradores de fora, dos que já estavam no distrito antes da Baluarte comprar os prédios e tinham ficado.
+**Vizinho:**
 
-**Slayer:**
+— Se ele gostava das flores, eu não sei o que eu digo.
 
-— Ele é nosso.
+Hinami ajoelhou perto do vaso. O recado que ela e Touka tinham deixado ali semanas antes continuava preso ao vidro. Embaixo da porta havia um envelope novo. *Devolução ao remetente*.
 
-**Price:** *(no comunicador)*
+A senhora Eda abriu na frente das duas. Um chaveiro com uma plaquinha de metal e uma carta de cobrança. O rapaz tinha guardado o casaco no clube onde trabalhara uma noite como garçom. Ninguém buscara o casaco. Agora estavam cobrando a diária do armário.
 
-*Entendido, comandante.*
+**Touka:**
 
-**Slayer:**
+— A senhora sabe que dia ele trabalhou lá?
 
-— Ezio, Connor. Achem o leilão. Jin-Woo, as sombras na linha do onze, toda noite, até achar a mulher. — Pausa. — Ninguém de rosto. Ninguém de símbolo.
+**Eda:**
 
-**Jin-Woo:** *(no comunicador)*
+— Eu sei até o que ele levou pra jantar.
 
-*Já estão lá.*
+### Duas ligações
 
-### O Shockwave
+Saiko recebeu o nome do clube durante o almoço. Puxou o caderno em que anotava as reclamações descartadas pela central. Os endereços batiam. Em duas gravações diferentes, no meio de duas pessoas pedindo ajuda, ouvia-se uma voz chamando o responsável pelo guarda-volumes.
 
-O Shockwave entrou na linha sem ser chamado.
+Ligou de volta. Uma das famílias ainda guardava a mesma carta.
 
-**Shockwave:** *(no comunicador)*
+No prédio um, Slayer ouviu o relato de Touka até o fim. O JARVIS já tinha conferido hospitais, estações e câmeras do complexo. A busca sempre terminava na entrada do metrô. Agora havia uma porta antes da estação.
 
-*Comandante. A CCG também vai atrás do leilão. Se as duas operações acontecerem no mesmo lugar...*
+**Touka:**
 
-**Slayer:**
-
-— Então acontecem.
-
-**Shockwave:**
-
-*O investigador Sasaki pode estar lá.*
-
-O Slayer ficou quieto um segundo.
+— O Kaneki vai receber isso no trabalho. O que eu digo se ele perguntar se vocês estão procurando também?
 
 **Slayer:**
 
-— Pode.
+— A verdade.
 
-**Shockwave:**
+**Touka:**
 
-*Devemos avisá-lo?*
-
-**Slayer:**
-
-— Não. — Pausa. — Ele não sabe de nada. Não precisa saber. Se a gente contar, ele vai ter que escolher entre mentir pra eles e mentir pra gente. Ele não vai fazer nem uma coisa nem outra, por causa da gente.
-
-**Shockwave:**
-
-*E se ele nos vir?*
+— E se ele quiser ajudar?
 
 **Slayer:**
 
-— Ele já viu muita coisa e não contou. — O Slayer pegou a xícara de novo. — Ele faz o trabalho dele. A gente faz o nosso.
+— Ele já está ajudando. Não põe o garoto pra escolher pra quem ele trabalha toda vez que alguém precisar dele.
 
 ### A sede
 
@@ -2780,7 +2118,7 @@ Na mesma terça, às dez, a Akira pôs a segunda pasta na mesa da sala de reuni�
 
 **Akira:**
 
-— Nutcracker. Ghoul fêmea. Atrai homens jovens nos bares do décimo primeiro e some com eles. — Pausa. — A sede acha que ela é fornecedora de um leilão. Se a gente pegar ela, pega o caminho do leilão.
+— Nutcracker. Ghoul fêmea. Atrai homens jovens nos bares do décimo primeiro e some com eles. — A sede acha que ela é fornecedora de um leilão. Se a gente pegar ela, pega o caminho do leilão.
 
 **Shirazu:**
 
@@ -2798,7 +2136,7 @@ Mutsuki não levantou os olhos da mesa.
 
 **Akira:**
 
-— O Nutcracker gosta de um tipo. Jovem, bonito, sozinho, num clube específico do décimo primeiro. — Ela olhou para os quatro, depois para o Kaneki. — A sede quer isca.
+— A Nutcracker gosta de um tipo. Jovem, bonito, sozinho, num clube específico do décimo primeiro. — Ela olhou para os quatro, depois para o Kaneki. — A sede quer isca.
 
 **Shirazu:**
 
@@ -2806,7 +2144,7 @@ Mutsuki não levantou os olhos da mesa.
 
 **Akira:**
 
-— Não. — Pausa. — O clube só deixa entrar mulher sozinha depois da meia-noite. Os homens entram acompanhados.
+— Não. — O clube só deixa entrar mulher sozinha depois das nove. Os homens entram acompanhados.
 
 Silêncio.
 
@@ -2840,21 +2178,13 @@ Akira fechou a pasta.
 
 **Akira:**
 
-— Sexta-feira. Meia-noite.
+— Quinta. Nove da noite no clube. À meia-noite o plantão muda. Eu mesma vou buscar vocês.
 
-**Kaneki:**
+<!-- fim do capítulo 18 -->
 
-— Sexta eu...
+## Capítulo 19 — Quinta-feira
 
-**Akira:**
-
-— Você sai depois da operação. — Ela levantou. — O Arima disse que essa era a regra.
-
-<!-- fim do capítulo 20 -->
-
-## Capítulo 21 — Haiko
-
-### O Château, sexta, nove da noite
+### O Château, quinta, sete da noite
 
 A Saiko nunca tinha estado tão acordada.
 
@@ -2962,7 +2292,7 @@ Na porta da cozinha, o Urie fez um barulho que podia ser uma tosse e podia ser u
 
 — Não.
 
-Era tarde. O nome tinha pegado. Às onze, quando a Akira chegou para buscar todo mundo de carro, a Saiko abriu a porta e anunciou:
+Era tarde. O nome tinha pegado. Às oito e meia, quando a Akira chegou para buscar todo mundo de carro, a Saiko abriu a porta e anunciou:
 
 **Saiko:**
 
@@ -2974,11 +2304,11 @@ Ficou um tempo calada.
 
 **Akira:**
 
-— Entra no carro. — Pausa. — E não fala. Sua voz estraga.
+— Entra no carro. E não fala. Sua voz estraga.
 
 ### No carro
 
-No carro, a caminho do décimo primeiro, a Akira dirigiu em silêncio. A Saiko dormiu em três minutos, encostada no vidro, exausta de tanto talento. O Shirazu repassou o plano pelo rádio com o Urie, que já estava no telhado do clube. O Mutsuki olhava pela janela.
+No carro, a caminho do décimo primeiro, a Akira dirigiu em silêncio. A Saiko dormiu em três minutos, encostada no vidro, exausta de tanto talento. O Shirazu repassou o plano com o Urie no banco de trás. O Mutsuki olhava pela janela.
 
 Num sinal fechado, a Akira olhou pelo retrovisor. Não para os quatro. Para ele.
 
@@ -2994,49 +2324,13 @@ Akira voltou a olhar para frente. O sinal abriu.
 
 **Akira:**
 
-— O seu é o melhor que eu já vi. — Pausa. — De novo.
+— O seu é o melhor que eu já vi. De novo.
 
 Kaneki entendeu a que ela se referia. O balcão. A mesa quatro. O moer em círculos.
 
 Não disse nada. Ela também não. Mas, pela primeira vez desde a sala do quarto andar, o silêncio entre os dois não parecia uma parede. Parecia só silêncio.
 
-### Do outro lado da cidade
-
-No vigésimo distrito, às onze e meia, o Anteiku estava com a luz acesa e a porta trancada, como em toda sexta.
-
-Touka olhou para o relógio da parede pela quarta vez.
-
-**Koma:**
-
-— Ele avisou que tinha operação.
-
-**Touka:**
-
-— Eu sei.
-
-**Koma:**
-
-— Ele vai vir depois.
-
-**Touka:**
-
-— Eu sei, Koma.
-
-Ela continuou olhando para o relógio. No canto, o Wade, que estava de costas para todo mundo mexendo no celular, levantou a cabeça de repente, olhou para a tela, olhou de novo, e começou a rir tanto que caiu da cadeira.
-
-**Touka:**
-
-— O que foi?
-
-**Wade:**
-
-— Nada. — Ele guardou o celular depressa. — Nada, nada. A sombra do Jin-Woo é muito fofoqueira. Só isso.
-
-<!-- fim do capítulo 21 -->
-
-## Capítulo 22 — Nutcracker
-
-### O clube, meia-noite e dez
+### O clube, nove e dez
 
 O clube ficava no subsolo de um prédio de escritórios, com uma porta preta sem placa e um segurança que olhou para a Haiko por dois segundos e abriu a corda.
 
@@ -3059,6 +2353,34 @@ Kaneki foi até o balcão. Pediu uma água com gelo, apontando, sem falar. Sento
 **Mutsuki:** *(no fone)*
 
 *Ela entrou. Porta dos fundos. Vestido vermelho.*
+
+### O guarda-volumes
+
+Depois de deixar Haise no balcão, Mutsuki seguiu para o guarda-volumes. Tinha escolhido o uniforme de funcionário temporário. Saiko achou o colete grande, mas ele dobrou a barra pra dentro e prendeu com o próprio crachá. Tinha aprendido a fazer aquilo na escola.
+
+Uma moça deixou dois casacos. Na volta, deu uma ficha só.
+
+**Mutsuki:**
+
+— O outro fica?
+
+**Cliente:**
+
+— Que outro?
+
+Saiko, de olho na porta, contou em voz baixa. Tinha visto o casal entrar. Viu a moça pegar um táxi sozinha. Atrás do balcão, o gerente já tinha anotado uma falta ao lado do número do homem.
+
+**Saiko:**
+
+— Mutsuki, o cara com a prancheta começou a contar as pessoas que não vão sair.
+
+Mutsuki passou o dedo pela fileira de cabides. Havia tantos casacos com a mesma cor de etiqueta que precisou das duas mãos pra separar o primeiro grupo.
+
+O casaco do rapaz do nove ainda estava lá.
+
+<!-- fim do capítulo 19 -->
+
+## Capítulo 20 — Nutcracker
 
 ### O vestido vermelho
 
@@ -3086,7 +2408,7 @@ Kaneki olhou para ela.
 
 **Nutcracker:**
 
-— Mas também não é o que eu procuro. — Ela inclinou a cabeça. — Você é *dos nossos*. Que engraçado. Um dos nossos de vestido, num clube de humanos, numa sexta. — Ela riu. — Tá caçando também?
+— Mas também não é o que eu procuro. — Ela inclinou a cabeça. — Você é *dos nossos*. Que engraçado. Um dos nossos de vestido, num clube de humanos, numa quinta. — Ela riu. — Tá caçando também?
 
 Kaneki não respondeu.
 
@@ -3114,269 +2436,177 @@ A Nutcracker fechou a porta atrás deles.
 
 **Nutcracker:**
 
-— Bonitos, né? Saem bem no leilão. — Ela se virou para ele. — Agora me diz, menina de vestido. Por que eu sinto cheiro de CCG em você?
+— Bonitos, né? Saem bem no leilão. — Ela se virou para ele. — Agora me diz, menina de vestido. Quem mais veio com você?
 
-A kagune dela saiu. Grossa, escura, pela lombar.
+### A lista
 
-### O Urie
+Pelo fone, Mutsuki leu o nome de três clientes do guarda-volumes. Um dos homens no chão levantou o rosto ao ouvir o segundo. Kaneki repetiu o nome em voz alta.
 
-A porta de ferro abriu com um estrondo antes de o Kaneki se mexer.
-
-O Urie entrou sozinho. Sem esperar ninguém. Sem avisar pelo rádio. O tecido às costas já estava aberto, rápido, forte, inteiro.
-
-**Kaneki:**
-
-— Urie! Espera...
-
-O Urie não esperou. Foi direto nela.
-
-E dessa vez não bateu na parede.
-
-Foi rápido. Rápido demais para o Kaneki entender tudo. A Nutcracker girou, a kagune dela desceu, o Urie passou por baixo, o tecido dele subiu, e, quando o Kaneki piscou, a Nutcracker estava no chão, de costas, com a kagune presa contra o cimento pelo tecido do Urie, sem conseguir levantar.
-
-O Urie estava de pé em cima dela, respirando rápido, com sangue no rosto que não era dele.
-
-**Urie:**
-
-— Classe A. — A voz tremia. — Sozinho.
-
-### O resto
-
-O Shirazu, a Saiko e o Mutsuki chegaram trinta segundos depois. O Shirazu viu a cena e ficou parado na porta.
-
-**Shirazu:**
-
-— Urie, seu...
-
-**Urie:**
-
-— Ela tá viva. — Ele não tirou o tecido de cima dela. — Algema.
-
-O Mutsuki algemou. A Nutcracker riu, no chão, com a cara no cimento.
+Nutcracker recuou.
 
 **Nutcracker:**
 
-— Vocês vão pro leilão de qualquer jeito, crianças. O convite tá no meu bolso. Vocês vão querer ir.
+— Eu sabia que conhecia esse cheiro. Papel velho. Café ruim. Vocês têm até no cabelo.
 
-O Kaneki se ajoelhou do lado dos três homens encostados na parede. Pegou o pulso do da tatuagem de planta. Batia. Devagar, mas batia.
+A porta abriu atrás dela. Shirazu viu os três no chão e a mulher entre ele e a escada. A maleta já estava aberta quando a voz do Mutsuki chegou de novo.
 
-**Kaneki:**
+*Mudaram as etiquetas. Tem gente sendo levada agora. Eu tô vendo o rapaz do nove na lista. Se ela sair, dá pra saber pra onde vão.*
 
-— Chama a ambulância.
-
-**Saiko:**
-
-— Já chamei. — Pausa. — Eu tô acordada, Sasaki-san.
-
-Kaneki olhou para o pulso do rapaz mais um segundo. Uma planta. Desenhada com cuidado.
-
-Não era o vizinho do prédio nove. Não sabia que existia um vizinho do prédio nove. Mas, por algum motivo, guardou a planta na cabeça.
-
-### Às duas da manhã
-
-Na calçada, enquanto a ambulância levava os três e o carro da CCG levava a Nutcracker, o Kaneki puxou a peruca da cabeça e ficou com ela na mão.
-
-O Urie estava encostado no muro, limpando o rosto com um lenço que a Saiko tinha dado.
+Shirazu teve tempo de olhar pra Kaneki. Kaneki tinha as duas mãos ocupadas segurando a cabeça do homem da tatuagem.
 
 **Kaneki:**
 
-— Você entrou sozinho de novo.
+— Você é o líder.
+
+**Shirazu:**
+
+— Urie, fica com a gente. Saiko, avisa a Mado. Quero saber onde esse carro vai parar.
+
+Nutcracker passou por ele rindo. A risada sumiu depois da primeira curva da escada.
+
+### O que ficou
+
+O homem da tatuagem acordou na ambulância. Perguntou se o amigo tinha voltado da estação. Quando Mutsuki descreveu o casaco, ele começou a chorar.
+
+**Sobrevivente:**
+
+— Ele esqueceu aqui. Voltou pra buscar. Eu falei pra deixar pra amanhã.
+
+Tirou de dentro da meia um cartão dobrado em quatro. Preto, com uma máscara dourada. Tinha passado a noite pisando nele dentro do sapato.
+
+**Shirazu:**
+
+— Por que você guardou isso?
+
+**Sobrevivente:**
+
+— Pra vocês acreditarem em mim dessa vez.
+
+Às onze e quarenta, Mado ligou. A vigilância tinha perdido o carro. Shirazu encostou a testa no vidro da ambulância até a porta fechar.
+
+Na volta, Urie sentou ao lado dele.
 
 **Urie:**
 
-— Entrei.
+— Se quiser eu escrevo o relatório.
 
-**Kaneki:**
+**Shirazu:**
 
-— E pegou ela.
-
-**Urie:**
-
-— Peguei.
-
-Kaneki ficou olhando para ele. O Urie esperou o sermão.
-
-**Kaneki:**
-
-— Foi bom. — Pausa. — Da próxima vez, entra comigo.
-
-O Urie abriu a boca. Fechou. Olhou para o outro lado.
+— E vai pôr o quê?
 
 **Urie:**
 
-— *(baixo)* Tira o batom. Você tá ridículo.
+— Que você escolheu ficar com três pessoas vivas e eu concordei.
 
-Às duas e vinte, Kaneki pegou um táxi para o vigésimo. Chegou no Anteiku às duas e cinquenta, ainda de vestido, porque não tinha dado tempo de trocar.
+Shirazu tirou a gravata. Deixou o nó armado pra não ter que fazer outro na manhã seguinte.
 
-A Touka abriu a porta. Olhou para ele de cima a baixo.
+<!-- fim do capítulo 20 -->
 
-Fechou a porta.
+## Capítulo 21 — A sexta dívida
 
-Abriu de novo.
+### Domingo, seis da tarde
+
+Amon levou o cartão preto até a lavanderia. O dono virou a placa da porta, puxou o livro das encomendas debaixo do balcão e abriu na página que tinha marcado com uma fita de cetim roxo.
+
+**Dono:**
+
+— Eu sabia que já tinha visto essa máscara.
+
+Na ficha de entrega das gravatas, prendendo uma segunda via do recibo, o mesmo desenho em relevo. Amon reconheceu o número da conta antes de terminar de ler. Havia uma cobrança mensal na pasta das empresas desaparecidas. Mudava o nome da firma, ficava a conta.
+
+**Amon:**
+
+— O senhor consegue reconhecer o sujeito que veio buscar?
+
+**Dono:**
+
+— Consigo. Ele tá ali fora.
+
+No ponto de ônibus, um homem de camisa estampada esperava com o jornal de domingo dobrado debaixo do braço. Amon saiu pela porta já tirando o rádio do bolso.
+
+O homem correu.
+
+### O guarda-chuva
+
+Annette alcançou o sujeito na banca de flores. Quando Amon dobrou a esquina, encontrou os dois ajoelhados na calçada catando moedas. A dona da banca não ia deixar ninguém ir embora antes de receber pelos vasos quebrados.
+
+O homem jurou que só trabalhava de motorista. Tinha levado seis homens de gravata até o ginásio no vigésimo e voltado pra buscar o restante. Pagavam por cabeça. Às vezes ninguém voltava e ele gastava gasolina à toa.
+
+**Annette:**
+
+— E quinta que vem?
+
+**Motorista:**
+
+— Quinta eu tô de folga.
+
+**Amon:**
+
+— A gente não falou em trabalho.
+
+Ele parou de catar moedas.
+
+### Na cobertura
+
+Quando Arima subiu, Batman já tinha estendido dois comprovantes de pagamento sobre a caixa do refletor. O primeiro era a cópia de Amon. O segundo tinha uma anotação no canto, a lápis, da comissão de Cobblepot.
+
+**Batman:**
+
+— O Pinguim alugou a frota pros homens do Coringa. Agora aluga pra Big Madam. Na ida ela paga por pessoa. Na volta, por carro vazio.
+
+**Arima:**
+
+— E os Palhaços?
+
+**Batman:**
+
+— A Roma vende ingresso. Cobra até de quem vai apresentar.
+
+Arima guardou os papéis.
+
+**Arima:**
+
+— Eu lembro que você me ficou devendo um.
+
+**Batman:**
+
+— O sexto. Eu lembro também.
+
+Na segunda página do contrato, embaixo da máscara dourada, o prazo de entrega dos carros terminava dali a dezoito dias, numa quinta-feira.
+
+<!-- fim do capítulo 21 -->
+
+## Capítulo 22 — Dezoito dias
+
+### O calendário
+
+A senhora Eda tinha comprado um calendário de arrancar a folha. Guardava os dias passados numa lata de biscoitos. Quando o filho voltasse, ia mostrar a ele quantas vezes tinha ido procurá-lo.
+
+Na quarta folha daquela semana, ligou pra Touka.
+
+**Eda:**
+
+— Chegou um áudio. Ele quer que eu pare de ir à delegacia.
+
+Ouviram a gravação na cozinha do Anteiku. Quase no fim, quando a voz do rapaz falhou na palavra *mãe*, Hinami pediu que voltassem um pouco.
+
+**Hinami:**
+
+— Tem uma moça com ele. Tá falando baixinho. Ela disse que o nome dela é Nao.
 
 **Touka:**
 
-— Entra. — Pausa. — Antes que o Wade veja.
+— Tem certeza?
 
-O Wade já tinha visto. O Wade tinha visto às meia-noite e vinte, pela sombra. O Wade estava esperando na mesa do canto com uma câmera.
+Hinami lembrou da voz pedindo um café pra viagem na mesma manhã em que a mãe dela fora à delegacia agradecer por terem encontrado a filha. Lembrou também que só a mãe tinha entrado no café.
 
-<!-- fim do capítulo 22 -->
+**Hinami:**
 
-## Capítulo 23 — O convite
-
-### A sede, segunda-feira
-
-O convite era um cartão preto, grosso, com uma borda dourada e uma máscara de baile em relevo. Dentro, um endereço no décimo primeiro distrito, uma data dali a dezoito dias e uma palavra: *Madam*.
-
-A Nutcracker não falou mais nada depois da primeira noite. Não precisava. O cartão falava por ela.
-
-A sala de reunião do sexto andar estava cheia como o Kaneki nunca tinha visto. O Marude na cabeceira. A Akira. O Shinohara. O Juuzou, girando uma faca de borboleta fechada no dedo. O Amon e a Annette, do vigésimo. Investigadores do décimo primeiro, do décimo terceiro, da sede. E o Arima, encostado na parede do fundo, sem cadeira, como sempre.
-
-E os quatro, de terno, sentados na ponta da mesa, sem saber onde pôr as mãos.
-
-### O Marude
-
-**Marude:**
-
-— Big Madam. Ghoul, classe S. Organiza um leilão de humanos uma vez por mês há pelo menos dois anos. Nunca no mesmo lugar. Os compradores são ghouls de dinheiro. — Ele bateu no cartão. — Pela primeira vez, a gente sabe o lugar antes.
-
-**Shinohara:**
-
-— Quantos?
-
-**Marude:**
-
-— Compradores? Cem, talvez mais. Seguranças? Não sei. — Pausa. — A Aogiri costuma mandar gente. E o Kanou foi visto comprando.
-
-O Kaneki sentiu o Arima, do fundo, olhar para ele. Não virou.
-
-**Marude:**
-
-— Operação conjunta. Todos os esquadrões que eu conseguir. O esquadrão Q entra disfarçado, como staff, uma hora antes. — Ele olhou para a ponta da mesa. — Vocês já mostraram que sabem se vestir.
-
-O Shirazu ficou vermelho até as orelhas. A Saiko sorriu de orgulho.
-
-**Marude:**
-
-— Suzuya entra pelo telhado. Shinohara pela garagem. Mado coordena. Amon e Koenig seguram a saída leste. — Pausa. — Arima de reserva.
-
-**Juuzou:**
-
-— O Arima de reserva. — Ele girou a faca. — Coitados dos ghouls.
-
-### A Annette
-
-Na saída, no corredor, a Annette e o Kaneki ficaram um segundo sozinhos na frente do elevador, esperando a porta abrir. O Amon tinha ido buscar o casaco.
-
-Os dois olharam para os números do painel.
-
-**Annette:**
-
-— *(sem virar)* Dezoito dias.
-
-**Kaneki:**
-
-— É.
-
-**Annette:**
-
-— Você sabe que eu vou contar em casa.
-
-**Kaneki:**
-
-— Sei.
-
-**Annette:**
-
-— Você quer que eu não conte?
-
-Kaneki pensou.
-
-**Kaneki:**
-
-— Não. — Pausa. — Eu não te peço nada que eu não pediria pra mim mesmo.
-
-O elevador chegou. A Annette entrou. Antes de a porta fechar, ela olhou para ele, finalmente.
-
-**Annette:**
-
-— Você tá diferente. — Pausa. — Ficou melhor de terno.
-
-A porta fechou.
-
-### O prédio um
-
-Naquela noite, a Annette contou ao Slayer. Tudo que tinha ouvido na sala. A data, o endereço, os esquadrões, o Arima de reserva.
-
-O Slayer ouviu em silêncio. Depois chamou o JARVIS.
-
-**Slayer:**
-
-— O endereço do cartão. Plantas do prédio.
-
-**JARVIS:**
-
-— Um antigo teatro, senhor. Fechado há onze anos. Três subsolos, dois deles fora das plantas da prefeitura. — Pausa. — Os túneis de serviço do terceiro subsolo ligam com o sistema de drenagem do décimo primeiro.
-
-**Slayer:**
-
-— Ezio. Connor.
-
-**Ezio:** *(no comunicador)*
-
-*Já estamos olhando, comandante.*
-
-**Slayer:**
-
-— Eu quero o nosso vizinho fora daquele palco antes de ele subir nele. E qualquer outro que estiver na fila. — Pausa. — Pelos túneis. Sem tocar na operação deles.
-
-**Connor:** *(no comunicador)*
-
-*E se a CCG estiver nos túneis?*
-
-**Slayer:**
-
-— Então vocês não estão.
-
-### A planta
-
-Na saída do prédio um, a Annette parou na porta.
-
-**Annette:**
-
-— Pai.
-
-**Slayer:**
-
-— Hm.
-
-**Annette:**
-
-— Um dos três que o esquadrão Q tirou do depósito do clube tinha uma tatuagem de planta no pulso. — Pausa. — O nosso vizinho do nove tem uma planta na janela.
-
-O Slayer levantou os olhos.
-
-**Annette:**
-
-— Não era ele. Eu vi o nome na lista do hospital. — Ela abriu a porta. — Mas o Kaneki estava lá. Ele viu os três. Ele não sabe do vizinho.
-
-**Slayer:**
-
-— E não vai saber por você.
-
-**Annette:**
-
-— Não. — Pausa. — Só achei que você ia querer saber que ele também guardou o pulso de um estranho na cabeça.
-
-Ela saiu. O Slayer ficou olhando para a porta por um tempo. Depois voltou para as plantas do teatro.
-
-<!-- fim do capítulo 23 -->
-
-## Capítulo 24 — Dezoito dias
+— A gente precisa perguntar se a Nao voltou mesmo.
 
 ### O Château
 
-Os dezoito dias passaram como passam os dias antes de uma coisa grande: devagar de manhã, rápido de noite.
+Enquanto a senhora Eda guardava as folhas na lata, os Quinx aprendiam a trabalhar num teatro.
 
 A Akira ensinou aos quatro como servir uma bandeja sem derrubar, como andar de cabeça baixa entre gente que não te vê, como olhar sem parecer que olha. O Shirazu derrubou onze bandejas na primeira tarde. A Saiko não derrubou nenhuma, porque passou a tarde inteira sentada dizendo que estava estudando a técnica.
 
@@ -3394,7 +2624,7 @@ Ele disse simples, sem peso. O Shirazu parou de rir.
 
 ### O que o Mutsuki disse
 
-Na décima noite, o Kaneki achou o Mutsuki na cozinha às três da manhã, de pé na frente da janela, olhando para a rua escura.
+Na décima noite, o Kaneki achou o Mutsuki na cozinha às nove e meia, de pé na frente da janela, olhando para a rua escura.
 
 **Kaneki:**
 
@@ -3408,7 +2638,7 @@ Kaneki não precisou perguntar quem.
 
 **Mutsuki:**
 
-— No leilão. Ele vai estar. — Pausa. — A última moça que ele levou foi vista no décimo primeiro. Ele conhece o lugar. Ele conhece aquela gente.
+— No leilão. Ele vai estar. — A última moça que ele levou foi vista no décimo primeiro. Ele conhece o lugar. Ele conhece aquela gente.
 
 **Kaneki:**
 
@@ -3418,7 +2648,7 @@ O Mutsuki virou para ele.
 
 **Mutsuki:**
 
-— Não. — Pausa. — Eu quero que ele me veja chegando. Uma vez. Em vez de eu ver ele.
+— Não. Eu quero que ele me veja chegando. Uma vez. Em vez de eu ver ele.
 
 Kaneki ficou do lado dele na janela. A rua estava vazia. Um gato atravessou.
 
@@ -3458,7 +2688,7 @@ Touka ficou quieta. Depois puxou o cachecol até o queixo.
 
 **Touka:**
 
-— Eu sei. Ele vai aonde tem briga. — Pausa. — Se você ver ele...
+— Eu sei. Ele vai aonde tem briga. Se você vir ele...
 
 **Kaneki:**
 
@@ -3466,89 +2696,149 @@ Touka ficou quieta. Depois puxou o cachecol até o queixo.
 
 **Touka:**
 
-— Não foi isso que eu ia dizer. — Ela olhou para ele. — Se você ver ele, manda ele pra casa. Pra minha casa. Diz que eu mandei.
+— Não foi isso que eu ia dizer. — Ela olhou para ele. Se você vir ele, manda ele pra casa. Pra minha casa. Diz que eu mandei.
 
-Kaneki pensou no Ayato na rua do café, dizendo que tinha gente que era dele e ninguém encostava. Pensou que os dois irmãos falavam igual e nenhum dos dois sabia.
+Kaneki pensou no que Touka tinha contado sobre Ayato barrando os de capa na rua do café. Pensou que os dois irmãos falavam igual e nenhum dos dois sabia.
 
 **Kaneki:**
 
 — Eu digo.
 
+### A lista dos que voltaram
+
+A mãe da Nao recebeu Hinami e Ryoko de chinelos, com o casaco por cima do pijama. Trouxe uma carta timbrada. O papel dizia que a filha tinha sido localizada e dispensara o contato da família.
+
+**Ryoko:**
+
+— A senhora falou com ela depois disso?
+
+**Mãe de Nao:**
+
+— Deixei mensagem todo dia. Se ela não quer falar comigo, eu tenho que respeitar, não tenho?
+
+Hinami segurou a mão da mulher enquanto ela ouvia a gravação. Na terceira vez, a mãe apontou uma pausa quase imperceptível.
+
+**Mãe de Nao:**
+
+— É aí que ela ia dizer o sobrenome. Ela sempre engasga no primeiro som.
+
+No fim da tarde de sábado, Amon tinha duas pessoas pra procurar no teatro. Uma ainda constava como desaparecida. A outra só entrou na lista porque a mãe insistiu em ficar no escritório até ver o investigador escrever o nome inteiro.
+
+<!-- fim do capítulo 22 -->
+
+## Capítulo 23 — O pedido de Juuzou
+
+### Segunda, três dias antes do leilão
+
+A sala de reunião do sexto andar estava cheia como o Kaneki nunca tinha visto. O Marude na cabeceira. A Akira. O Shinohara. O Juuzou, girando uma faca de borboleta fechada no dedo. O Amon e a Annette, do vigésimo. Investigadores do décimo primeiro, do décimo terceiro, da sede. E o Arima, encostado na parede do fundo, sem cadeira, como sempre.
+
+E os quatro, de terno, sentados na ponta da mesa, sem saber onde pôr as mãos.
+
+### O Marude
+
+**Marude:**
+
+— Big Madam. Ghoul, classe S. Organiza um leilão de humanos uma vez por mês há pelo menos dois anos. Nunca no mesmo lugar. Os compradores são ghouls de dinheiro. — Ele bateu no cartão que o homem da ambulância tinha guardado. — Pela primeira vez, a gente sabe o lugar antes.
+
+**Shinohara:**
+
+— Quantos?
+
+**Marude:**
+
+— Compradores? Cem, talvez mais. Seguranças? Não sei. A Aogiri costuma mandar gente. E o Kanou foi visto comprando.
+
+O Kaneki sentiu o Arima, do fundo, olhar para ele. Não virou.
+
+**Marude:**
+
+— Operação conjunta. Todos os esquadrões que eu conseguir. O esquadrão Q entra disfarçado, como staff, uma hora antes. — Ele olhou para a ponta da mesa. — Vocês já mostraram que sabem se vestir.
+
+O Shirazu ficou vermelho até as orelhas. A Saiko sorriu de orgulho.
+
+**Marude:**
+
+— Suzuya entra pelo telhado. Shinohara pela garagem. Mado coordena. Amon e Koenig seguram a saída leste. — Arima de reserva.
+
+**Juuzou:**
+
+— O Arima de reserva. — Ele girou a faca. — Coitados dos ghouls.
+
+### A dobradiça
+
+Quando todos saíram, Juuzou ficou na sala. Abriu a faca, fechou, abriu de novo. Shinohara puxou uma cadeira.
+
+**Juuzou:**
+
+— Eu conheço o barulho dos sapatos dela.
+
+Shinohara esperou.
+
+**Juuzou:**
+
+— Antes de ela entrar eu já sabia se vinha andando depressa. Se vinha depressa era porque tava brava. Eu tentava lembrar o que tinha feito. Quase nunca acertava.
+
+Fechou a faca. Guardou no bolso.
+
+**Juuzou:**
+
+— Quero ir.
+
+**Shinohara:**
+
+— Eu sei. Me diz o que você vai fazer se ouvir esses sapatos e alguém da sua equipe te chamar.
+
+Juuzou olhou pela janela. Tinha uma rachadura fina no canto, perto da dobradiça. Encostou o dedo nela.
+
+**Juuzou:**
+
+— No café você ia dizer pra eu esperar, né?
+
+**Shinohara:**
+
+— Ia.
+
+**Juuzou:**
+
+— Você bem que podia ter falado mais rápido.
+
+Shinohara soltou uma risada curta, contra a vontade.
+
+**Juuzou:**
+
+— Dessa vez eu escuto até o fim.
+
 ### O prédio um
 
-Na mesma sexta, às onze da noite, no escritório do prédio um, o Ezio abriu na mesa as plantas do teatro que tinha desenhado à mão, por cima das plantas da prefeitura.
-
-**Ezio:**
-
-— Os lotes ficam no segundo subsolo. Numa sala de espera, atrás do palco. O palco fica no térreo, com um elevador de carga no meio que sobe do segundo subsolo.
-
-**Connor:**
-
-— A porta da sala de espera dá pro corredor de serviço. O corredor de serviço dá pra uma grade. A grade dá pro túnel de drenagem. — Ele bateu no papel com o dedo. — Doze minutos do túnel até a superfície, no canal do décimo segundo.
+À noite, Annette levou ao pai os nomes do rapaz do nove e da moça que a CCG tinha dado como encontrada. A mãe de Nao tinha autorizado a procura. Hinami estava com ela no corredor.
 
 **Slayer:**
 
-— Quantos lotes?
+— E os outros?
 
-**Ezio:**
+**Annette:**
 
-— Pelo que as sombras viram nas últimas noites, entre oito e quinze. Humanos. O nosso vizinho entre eles.
+— Quinze no catálogo. Fora quem tá lá sem número.
 
-**Slayer:**
-
-— Cobertura?
+Slayer chamou Price. Os Wolfs tinham acompanhado os carros da firma até um teatro fechado havia onze anos. No registro da prefeitura, só existia um subsolo. Price estivera lá embaixo com os homens dele. Tinha contado três.
 
 **Price:**
 
-— A 141 nos telhados em volta, fora do cordão da CCG. Ninguém desce sem ordem. — Ele olhou para o Ghost. — Nem você.
-
-**Ghost:**
-
-— Eu não ia descer.
-
-**Soap:**
-
-— Ia, sim.
-
-**Shockwave:** *(na tela)*
-
-— O Kanou foi visto comprando nos leilões anteriores. Se ele estiver lá...
+— Se o garoto de cabelo branco cruzar comigo?
 
 **Slayer:**
 
-— Se ele estiver lá, ele não é a missão.
+— Ele vai atrás dos alunos dele. Vai atrás de quem tá preso.
 
-**Shockwave:**
+Hinami bateu na porta. Tinha trazido uma folha cheia de nomes escritos a lápis. A senhora Eda passara o dia ligando para famílias que conhecera na delegacia.
 
-— Comandante, o Kanou tem o disco rígido do laboratório. Tem a pesquisa inteira de...
+**Hinami:**
 
-**Slayer:**
+— Quinze são os que eles querem vender. A gente já contou dezesseis.
 
-— Eu sei o que ele tem. — Pausa. — O vizinho do nove primeiro. Depois a gente fala do Kanou.
+<!-- fim do capítulo 23 -->
 
-O Shockwave ficou em silêncio. O olho vermelho piscou uma vez, devagar.
-
-**Shockwave:**
-
-— Entendido.
-
-O Jin-Woo, encostado na janela, olhou para o chão, para a própria sombra, por um instante.
-
-**Jin-Woo:**
-
-— As sombras vão estar lá. Se o Kanou passar, elas vão ver pra onde ele vai.
-
-**Slayer:**
-
-— Ver. Só ver.
-
-**Jin-Woo:**
-
-— Só ver.
-
-<!-- fim do capítulo 24 -->
-
-## Capítulo 25 — O leilão
+## Capítulo 24 — Uma cadeira na plateia
 
 ### O teatro, nove da noite
 
@@ -3558,7 +2848,7 @@ O teatro tinha sido bonito um dia. Ainda tinha as cadeiras de veludo vermelho, o
 
 Ghouls de terno. Ghouls de vestido longo. Todos de máscara: máscaras de baile, de gesso, de porcelana, de pena. Conversavam baixo, riam baixo, bebiam alguma coisa escura em taças de cristal. Pareciam qualquer plateia de qualquer ópera.
 
-O Kaneki, de colete preto e gravata borboleta, com uma bandeja na mão e uma máscara simples de staff cobrindo metade do rosto, passava entre as fileiras servindo taças.
+O Kaneki, de colete preto e gravata borboleta, com uma bandeja na mão e uma máscara simples de funcionário cobrindo metade do rosto, passava entre as fileiras servindo taças.
 
 **Shirazu:** *(no fone)*
 
@@ -3628,331 +2918,335 @@ Nada.
 
 O Kaneki apertou a bandeja até o metal entortar.
 
+### O camarim
+
+Mutsuki estava de pé na frente de um espelho cercado de lâmpadas. No reflexo, uma figura de roupa impecável tirou do bolso dele o último fone.
+
+**Kanae:**
+
+— Eu te vi na chapelaria. O rapaz dos casacos.
+
+**Mutsuki:**
+
+— Se lembra de mim, lembra que eu guardei um pra você também.
+
+Kanae parou. O cabide do casaco verde. No bolso interno, um recibo dobrado em quatro. Mutsuki tinha visto o papel cair, devolvido sem ler e recebido uma gorjeta que pagava o jantar de uma semana.
+
+**Kanae:**
+
+— Onde tá o dono do casaco?
+
+**Mutsuki:**
+
+— Se eu soubesse onde estão os donos, não tinha vindo trabalhar aqui.
+
+A porta abriu. Uma mulher de máscara sorridente deu uma volta ao redor dele, ergueu a barra do colete e viu o crachá que prendia a dobra.
+
+**Roma:**
+
+— Olha só. O serviço tá incluído.
+
+Ela pegou duas etiquetas numeradas do aparador e trocou de lugar. Kanae agarrou o pulso dela.
+
+**Kanae:**
+
+— Combinamos que o dezesseis ia comigo.
+
+**Roma:**
+
+— Combinou com a dona. Eu só cuido da ordem de entrada.
+
 ### A cortina
 
-Às dez em ponto, as luzes da plateia baixaram. Um foco de luz caiu no púlpito.
+Às dez, Roma deu dois toques no microfone, anunciou a dona da casa e saiu levando no bolso a etiqueta original de Mutsuki. Big Madam abriu o catálogo sobre o púlpito. Mandou que trouxessem a primeira cadeira.
 
-Atrás do púlpito, uma mulher enorme, de vestido de cetim cor-de-rosa e uma máscara de borboleta incrustada de pedras, abriu os braços.
+Kaneki viu pelo vão da cortina um funcionário empurrando Mutsuki numa cadeira de rodas. O número preso ao encosto era o sete. A porta por onde ele desapareceu tinha um dezesseis pintado no vidro.
 
-**Big Madam:**
+**Kaneki:**
 
-— Senhoras e senhores. Bem-vindos.
+— Saiko, o sete tá em qual sala?
 
-A plateia aplaudiu.
+O chiado no ouvido dele durou o tempo de a plateia aplaudir.
 
-**Big Madam:**
+**Saiko:**
 
-— Esta noite, temos um catálogo especial. Quinze lotes. Frescos, saudáveis, selecionados com carinho. — Ela riu, uma risada grave e longa. — E, no fim, uma surpresa. Uma peça rara que chegou agora mesmo, de um fornecedor muito querido.
+— Na que você acabou de passar, professor.
 
-Ela bateu palmas duas vezes.
+Kaneki voltou. Abriu a porta da sala sete.
 
-A cortina abriu.
+Quinze pessoas levantaram a cabeça ao mesmo tempo. Nenhuma delas era Mutsuki.
 
-No meio do palco, o elevador de carga subia devagar do subsolo, com uma gaiola de ferro em cima. Dentro da gaiola, um homem jovem, de olhos vidrados, sentado no chão. O primeiro lote.
+<!-- fim do capítulo 24 -->
 
-**Big Madam:**
+## Capítulo 25 — A grade aberta
 
-— Lote um. Masculino, vinte e poucos anos, saudável. Lance inicial...
+### Quinze
 
-O Kaneki não ouviu o lance inicial.
+O primeiro a se levantar tinha uma marca vermelha no nariz, no lugar dos óculos.
 
-Estava olhando para o fundo do palco, para a coxia, onde, na sombra, um homem alto, magro, de cabelo comprido, estava de pé, encostado numa coluna, olhando para o elevador com uma expressão de quem espera a melhor parte do espetáculo.
+**Kaneki:**
 
-O Torso.
+— Sua mãe achou a caixa das pastilhas.
 
-**Kaneki:** *(no fone)*
+O rapaz abriu a boca. Um instante depois estava agarrado ao colete dele com as duas mãos.
 
-*Mado-san. O Torso está na coxia. Lado direito.*
+**Rapaz:**
 
-**Akira:** *(no fone)*
+— Eu voltei por causa de um casaco. Eu tava dentro do trem, eu já tava indo embora.
 
-*...Visto.*
+Ao fundo da sala, uma grade raspou no piso. Um punho enluvado levantou o ferro, e da escuridão veio uma voz conhecida.
 
-**Kaneki:** *(no fone)*
+**Price:**
 
-*O Mutsuki está com ele.*
+— Vai ficar aí na porta a noite toda, professor?
 
-Silêncio no fone.
+Kaneki soltou os dedos do rapaz um por um.
 
-**Akira:** *(no fone)*
+**Kaneki:**
 
-*Eu sei. — Pausa. — Fica na posição até o sinal. O sinal é a surpresa.*
+— Tá faltando uma moça. Nao. E tem um aluno meu do outro lado do palco.
 
-O Kaneki entendeu o que ela estava dizendo. A peça rara. A surpresa do fim.
+**Price:**
 
-Ficou na posição. Serviu mais duas taças. As mãos não tremeram. Ele não sabia como.
+— Eu fico com a moça.
 
-Dentro da sombra dele, no chão do teatro, alguma coisa escura esperou também.
+No túnel, Gaz segurou a grade. Soap passou o primeiro rapaz para ele. Do outro lado da parede começaram os gritos. Os Wolfs tinham encontrado os homens que o motorista chamava de cobradores.
+
+Kaneki olhou pra trás uma vez. O rapaz do nove ia andando sozinho. Tinha dado o braço a um homem mais velho que mal ficava em pé.
+
+### A voz no telefone
+
+Na sala de espera do prédio três, a senhora Eda segurava o telefone de Hinami entre as duas mãos. Price pusera a chamada no viva-voz. A mulher conseguiu dizer *filho* antes de começar a chorar. O rapaz conseguiu dizer *mãe*. Os dois começaram a rir um do outro.
+
+Depois que a ligação passou de volta pra mão do Soap, Hinami pediu silêncio.
+
+**Hinami:**
+
+— Tem alguém cantando?
+
+**Soap:**
+
+— Tem um teatro inteiro por cima da minha cabeça, pequena.
+
+**Hinami:**
+
+— A música para quando você fala. Pede pra todo mundo ficar quietinho um segundo.
+
+Price levantou a mão. O último par de sapatos parou de arrastar no chão.
+
+Três notas. Uma pausa. Três notas iguais.
+
+**Hinami:**
+
+— É o toque do telefone da mãe da Nao. Soap, canta de volta pra ela.
+
+Soap repetiu as notas. Uma voz de mulher corrigiu a última. Hinami cobriu a boca com as mãos. A mãe de Nao tinha feito a mesma correção quando lhe ensinara a música, ali na sala de espera.
+
+O som vinha de trás de uma divisória que acabava antes do teto. Gaz subiu no ombro do Soap e olhou por cima.
+
+**Gaz:**
+
+— Achei.
+
+### Dezesseis
+
+A mulher do outro lado usava um uniforme de funcionária do teatro. Tinha passado as últimas noites preparando as etiquetas das pessoas que iam à venda. Ninguém tinha feito uma pra ela.
+
+Quando Gaz estendeu a mão, ela encolheu os dedos.
+
+**Nao:**
+
+— Eu tenho que terminar.
+
+**Gaz:**
+
+— Quanto falta?
+
+Ela mostrou uma caixa cheia de papel picado. Ele se sentou no chão ao lado dela e pegou uma tesoura.
+
+**Gaz:**
+
+— Então a gente termina junto.
+
+Na metade da primeira etiqueta, Nao largou o papel e pediu pra sair.
+
+Price foi o último a passar. No ouvido dele, Chris avisou que os cobradores tinham largado as armas. Acima das cabeças dos dois, o assoalho do palco se rompeu de uma ponta à outra.
 
 <!-- fim do capítulo 25 -->
 
-## Capítulo 26 — O palco
+## Capítulo 26 — O homem no palco
 
-### A surpresa
+### O antigo investigador
 
-O décimo quarto lote saiu às dez e cinquenta. O décimo quinto, às dez e cinquenta e seis.
+Akira reconheceu a voz antes que a luz voltasse. Havia anos não ouvia aquele jeito irritante de esticar o nome dela quando queria pedir alguma coisa.
 
-Às onze, a Big Madam abriu os braços de novo.
+**Takizawa:**
 
-**Big Madam:**
+— Mado. Olha pra mim quando eu tô falando com você.
 
-— E agora, meus queridos. A surpresa.
+O refletor tombado iluminou um pé descalço. A gaiola pendurada no centro do palco girava devagar. Dentro dela, Mutsuki tentava alcançar a trava da cadeira com as mãos presas.
 
-O elevador desceu vazio e subiu de novo. A gaiola dessa vez era menor. E dentro dela, de joelhos, com as mãos amarradas nas costas, sem tapa-olho, com o olho descoberto vermelho por dentro, estava o Mutsuki.
+Amon ouviu pelo rádio e deu um passo pra dentro. Annette segurou o punho dele.
 
-**Big Madam:**
+**Amon:**
 
-— Uma raridade! Um dos novos brinquedos da CCG. Meio humano, meio nosso. Fresquinho. — A plateia murmurou. — O fornecedor pediu para dizer que ele é... muito especial pra ele.
+— Eu conheço ele.
 
-Na coxia, o Torso sorriu.
+**Annette:**
 
-**Akira:** *(no fone)*
+— Então chama.
 
-*Agora.*
+Ela entregou o próprio comunicador. Amon falou o nome inteiro do colega, com o mesmo tom de voz que usava na chamada da manhã.
 
-### Agora
+No palco, Takizawa virou o rosto para a caixa de som.
 
-As portas do teatro explodiram para dentro ao mesmo tempo, as três.
+**Takizawa:**
 
-Pelo telhado, um vidro do lustre se partiu e o Juuzou desceu por uma corda, rindo, com duas lâminas na mão. Pela garagem, o esquadrão do Shinohara. Pela entrada principal, investigadores do décimo primeiro, do décimo terceiro, da sede, de quinque na mão, gritando ordem de rendição que ninguém obedeceu.
+— Presente.
 
-A plateia virou caos. Ghouls de máscara de baile soltando kagune no meio do veludo vermelho. Taças estourando. O lustre balançando.
+Akira perdeu a linha do que estava dizendo à equipe. Precisou começar de novo.
 
-O Kaneki largou a bandeja.
+### O preço da entrada
 
-Soltou os quatro tentáculos.
+Big Madam ainda estava no púlpito. A primeira fileira tinha virado uma confusão de cadeiras, compradores e máscaras caídas. No camarote sete, a cadeira de Kanou estava vazia. O catálogo ficou aberto no colo de um homem que jurava que o médico tinha acabado de sair.
 
-E foi direto para o palco.
+Haise correu pelo corredor central. Uma câmera o acompanhou. Ele podia ver a própria imagem no telão, a gravata de garçom fora do lugar e a mão chegando ao bracelete.
 
-### A gaiola
+Tocou o fecho.
 
-A Big Madam viu ele vindo e riu.
+As placas pretas fecharam sobre o colete. O visor vermelho acendeu. As quatro aberturas nas costas se afastaram e a kagune apanhou a gaiola no instante em que Takizawa partiu a corrente.
 
-**Big Madam:**
+O peso o pôs de joelhos.
 
-— Ora, ora. O garçom!
+**Takizawa:**
 
-A kagune dela saiu, enorme, do tamanho do vestido, e desceu em cima do palco. O Kaneki não parou. Dois tentáculos baixo, dois alto. O segundo e o terceiro pararam antes do fim, como sempre.
+— Aposto que te perguntaram se você queria.
 
-O quarto não parou.
-
-A Big Madam caiu sentada no palco, com a kagune presa contra as tábuas, e ficou olhando para ele com uma expressão de puro espanto.
-
-**Big Madam:**
-
-— Você... você é um de nós...
+O golpe seguinte abriu as tábuas debaixo dos dois. Haise segurou a gaiola no alto enquanto o resto do corpo cedia. Pensou no campo em branco. Nos quatro nomes. Na enfermeira que tinha chamado Mutsuki de número três.
 
 **Kaneki:**
 
-— Sou.
+— Também não me perguntaram.
 
-Ele não ficou para ouvir o resto. O Shirazu, que tinha subido pelo outro lado do palco, já estava algemando ela com as duas mãos, de olho arregalado.
+Por um segundo Takizawa olhou pra ele com uma atenção terrível. Depois alguém atrás da cortina assobiou. Ele recuou, o rosto fechado, e sumiu por onde tinha vindo.
 
-**Shirazu:**
+### O lugar combinado
 
-— Chefe, cê... o terceiro...
+Haise apoiou a gaiola no chão. A porta bateu no piso. Mutsuki abriu os olhos e viu o reflexo do próprio rosto no visor.
+
+**Mutsuki:**
+
+— Você disse que ia estar onde eu pudesse te ver.
+
+Kaneki recolheu o capacete só depois que a cortina caiu entre eles e a plateia.
 
 **Kaneki:**
 
-— Depois.
+— Melhorou?
 
-Ele chegou na gaiola. Arrancou a porta com um tentáculo. O Mutsuki levantou a cabeça.
-
-**Kaneki:**
-
-— Eu disse que ia estar onde você me visse.
-
-O Mutsuki olhou para ele. Depois olhou para a coxia.
-
-O Torso não estava mais lá.
-
-### O corredor de serviço
-
-O Kaneki desamarrou as mãos do Mutsuki e pôs ele de pé. O Mutsuki tremia, mas ficou de pé.
+Mutsuki assentiu. Ainda estava preso à cadeira. Antes que Haise chegasse à última fivela, viu uma sombra crescer no pano, pegou o rádio caído e chamou o primeiro nome que encontrou na escala de apoio.
 
 **Mutsuki:**
 
-— Ele desceu. Pelo elevador. Pro subsolo.
-
-**Kaneki:**
-
-— Fica com o Shirazu.
-
-**Mutsuki:**
-
-— Não. — Ele limpou o rosto com o pulso. — Eu vou junto. Eu disse que queria que ele me visse chegando.
-
-Kaneki olhou para ele um segundo. Depois assentiu.
-
-Desceram pelo poço do elevador, de tentáculo e de fio, até o segundo subsolo. O corredor de serviço estava escuro, com uma luz de emergência piscando no fim.
-
-E, no meio do corredor, uma porta aberta. A sala de espera dos lotes.
-
-Vazia.
-
-Quinze cadeiras de plástico. Quinze cordas cortadas no chão. Nenhum humano.
-
-**Mutsuki:**
-
-— Onde...?
-
-O Kaneki olhou para o fim do corredor. Para a grade da drenagem, aberta, com a tranca cortada de um jeito limpo demais. Para a sombra, lá dentro, de alguém de capuz branco que estava de costas, ajudando um rapaz a passar pela grade. O rapaz cambaleou. O de capuz segurou ele pelo braço.
-
-O capuz virou meio rosto para trás. Só meio. O bastante.
-
-O Kaneki conhecia aquele capuz. Tinha visto encostado na parede do pátio do prédio onze, de luva desligada, nas tardes da Hinami.
-
-O Connor olhou para ele. Ele olhou para o Connor.
-
-Ninguém disse nada.
-
-O Connor passou o rapaz pela grade e sumiu no túnel. A grade ficou aberta.
-
-### O Mutsuki
-
-**Mutsuki:**
-
-— Sasaki-san. Tinha alguém ali.
-
-**Kaneki:**
-
-— Tinha.
-
-**Mutsuki:**
-
-— Quem?
-
-O Kaneki olhou para o corredor vazio. Para a grade. Pensou no Amon, na janela do complexo, vendo o Hetare e se calando. Pensou na Akira dizendo *o seu disfarce é o melhor que eu já vi*.
-
-Tinha prometido não mentir para os quatro.
-
-**Kaneki:**
-
-— Alguém tirando os lotes antes da gente. — Pausa. — Gente que eu conheço. E não vou dizer o nome.
-
-O Mutsuki olhou para ele muito tempo. O olho descoberto ainda estava vermelho.
-
-**Mutsuki:**
-
-— Eles estavam salvando as pessoas.
-
-**Kaneki:**
-
-— Estavam.
-
-**Mutsuki:**
-
-— Então... tá. — Ele respirou fundo. — Eu também não vi.
-
-Atrás deles, no fim do corredor, pela escada de serviço, alguém vinha descendo devagar, cantarolando.
-
-O Mutsuki ficou rígido.
+— Suzuya, eu preciso de você aqui.
 
 <!-- fim do capítulo 26 -->
 
-## Capítulo 27 — Quem desce cantando
+## Capítulo 27 — A ordem que veio tarde
 
-### O corredor
+### Os sapatos
 
-O Torso desceu o último degrau da escada de serviço e parou no fim do corredor, debaixo da luz de emergência que piscava.
+Juuzou ouviu os saltos de Big Madam descendo a escada de madeira.
 
-**Torso:**
-
-— Tooru-chan. — A voz estava tão gentil quanto no beco. — Você saiu da gaiola. Que levado.
-
-O Mutsuki não respondeu. O tecido às costas dele abriu, em fios, devagar. Dessa vez não tremeu.
-
-O Kaneki ficou um passo atrás. Não na frente. Atrás, do lado, onde o Mutsuki podia ver ele com o canto do olho.
-
-**Torso:**
-
-— E trouxe o professor. — O Torso inclinou a cabeça. — Eu esperei tanto tempo pra te ver de novo, Tooru-chan. Desde aquela noite. Você lembra daquela noite?
+Um passo. Outro. O arrastar curto do pé esquerdo no degrau. Podia fechar os olhos e dizer em qual dos três últimos ela estava.
 
 **Mutsuki:**
 
-— Lembro.
+— Suzuya?
 
-Foi tudo que ele disse. Mas o Torso parou de sorrir.
+**Juuzou:**
 
-**Mutsuki:**
-
-— Eu lembro de tudo. — Os fios às costas dele se esticaram pelo corredor inteiro, de parede a parede. — E agora você vai lembrar de mim.
-
-### Os fios
-
-O Torso veio. Rápido, mais rápido do que o Kaneki esperava, com a kagune aberta.
-
-Os fios do Mutsuki fecharam.
-
-Não pegaram ele. Não era essa a ideia. Fecharam o corredor, uma rede de fios finos de parede a parede, e o Torso bateu na rede e parou, a meio metro do Mutsuki, preso pelos braços e pela kagune, sem conseguir avançar e sem conseguir voltar.
-
-O Mutsuki ficou de pé na frente dele. Tremendo. Mas de pé.
+— Tô ouvindo. Termina de falar.
 
 **Mutsuki:**
 
-— Você me viu chegando.
+— Tem alguém atrás da cortina. Tá vindo pra cima do professor.
 
-O Torso olhou para ele. Pela primeira vez, sem ternura nenhuma.
+Juuzou deu as costas à escada.
 
-E rasgou a rede.
+Do outro lado do pano, Torso já tinha a mão no encosto da cadeira. A lâmina de Juuzou atravessou o tecido e pregou a manga do casaco dele na madeira. Torso escapou da roupa. Por um instante Mutsuki viu o rosto dele, tão perto quanto na rua do ponto de ônibus.
 
-Não toda. O bastante para soltar um braço e a kagune. Recuou, pela escada, subindo de costas, sem tirar os olhos do Mutsuki. No alto da escada, parou.
+Dessa vez foi Mutsuki que levantou. Puxou o freio da cadeira, empurrou a roda com o pé e acertou Torso nos joelhos. Juuzou chegou a cortar o ombro dele antes que fugisse pelo fosso da orquestra.
 
-**Torso:**
+**Juuzou:**
 
-— Isso não acabou, Tooru-chan.
-
-E sumiu.
-
-O Kaneki deu um passo para ir atrás. O Mutsuki segurou o braço dele.
+— Você sabe andar.
 
 **Mutsuki:**
 
-— Não. — A voz estava rouca. — Deixa. Eu quero ser eu da próxima vez também.
+— Sei.
 
-Kaneki ficou parado. Olhou para a escada vazia. Olhou para o Mutsuki, que ainda segurava o braço dele com uma força que não combinava com o tamanho.
+**Juuzou:**
 
-**Kaneki:**
+— Ótimo. Então corre comigo.
 
-— Tá.
+### A cabine
 
-### O túnel
+Shirazu achou Nutcracker curvada sobre os monitores, arrancando da parede fotografias dos homens que tinha levado até ali. Uma caiu de frente pra cima. O rapaz da tatuagem de planta tirando uma selfie com o amigo, os dois de avental.
 
-Trezentos metros abaixo, no túnel de drenagem, o Connor ia na frente com o vizinho do prédio nove apoiado no ombro, e o Ezio ia atrás com dois outros. Os doze restantes vinham no meio, em fila, de mão dada, como crianças numa excursão, porque o Ezio tinha dito que era o jeito mais fácil de não perder ninguém no escuro.
+**Nutcracker:**
 
-No cruzamento do túnel com uma galeria mais antiga, o Connor parou.
+— Você devia ter me prendido quando teve chance.
 
-Do outro lado da galeria, a trinta metros, alguém passava. Um vulto enorme, de manto preto e máscara branca, carregando nos braços um homem baixo de terno marrom, como quem carrega uma mala.
+Dessa vez ele abriu a maleta.
 
-O Noro. E o Kanou.
+A kagune dela atravessou a tampa e levou a maleta junto, por cima do ombro dele. Shirazu bateu contra a mesa. A quina pegou embaixo das costelas. Ficou sem ar até pra chamar Saiko.
 
-O Kanou viu o Connor. Viu os quinze humanos em fila. Por um segundo, os olhos dele brilharam atrás dos óculos, com uma curiosidade que dava mais medo que raiva.
+Ela veio assim mesmo. A porta estreita encheu de braços. Saiko segurou Nutcracker longe do rosto do colega, os pés deslizando no carpete até as costas baterem no batente.
 
-Depois o Noro virou na galeria e os dois sumiram.
+**Saiko:**
 
-**Connor:** *(no comunicador, baixo)*
+— Ginshi, eu não vou conseguir segurar muito.
 
-*Comandante. O Kanou. Galeria antiga, sentido norte. Com o grandalhão da Aogiri.*
+Shirazu se levantou com uma das lâminas nas costas despontando por cima do ombro. Nutcracker ainda tentou alcançar Saiko. Shirazu chegou primeiro. Os monitores apagaram quando ela caiu contra a mesa. Ele se arrastou até o rádio e pediu uma ambulância. Repetiu o pedido três vezes. Saiko sentou ao lado dele e ficou com a mão no ombro dele até a equipe chegar.
 
-**Slayer:** *(no comunicador)*
+A maca saiu coberta.
 
-*E o vizinho?*
+### A última fileira
 
-**Connor:** *(no comunicador)*
+Urie alcançou Big Madam sozinho. Tinha força pra um golpe antes que a dor voltasse. Tentou dois. No segundo, o braço dele deixou de obedecer.
 
-*No meu ombro.*
+A mulher o levantou pelo colarinho.
 
-**Slayer:** *(no comunicador)*
+**Big Madam:**
 
-*Então continua.*
+— Você veio sem os adultos?
 
-O Connor continuou.
+**Urie:**
 
-Na sombra da galeria antiga, alguma coisa escura se descolou da parede e seguiu o Noro, sem fazer barulho.
+— Shirazu. Última fileira. Eu preciso de ajuda.
 
-**Jin-Woo:** *(no comunicador)*
+A voz saiu baixa, quase uma vergonha. O rádio transmitiu.
 
-*Só ver.*
+Shirazu chegou pela esquerda, o braço preso às costelas. Saiko veio logo atrás, com as mãos sujas de pó do extintor que tinha estourado na cabine. Mutsuki puxou os pés de Urie pra fora do alcance da kagune. O primeiro tentáculo de Haise derrubou a última fila de cadeiras. O segundo parou antes de acertar a mulher. Ela veio pra frente, confiante.
+
+O terceiro passou reto, como Ghost tinha ensinado, e prendeu a kagune dela contra o piso. Do outro lado da fileira, Haise ainda usava o capacete. Urie nunca tinha sentido tanto alívio ao ver aquele risco vermelho no escuro.
+
+Quem fechou as algemas foi Urie. Precisou das duas mãos.
+
+**Shinohara:**
+
+— Suzuya, deixa a Big Madam com os Quinx. Vai ajudar o Mutsuki!
+
+Juuzou olhou para o rapaz ao lado dele. Mutsuki estava segurando o casaco que Torso deixara pra trás.
+
+**Juuzou:**
+
+— Shinohara, você ainda tá falando muito devagar.
+
+<!-- fim do capítulo 27 -->
+
+## Capítulo 28 — Do outro lado da porta
 
 ### A saída leste
 
@@ -3962,11 +3256,21 @@ A Aogiri tinha vindo, como o Marude tinha dito. Uns vinte, de capa branca, pela 
 
 O Ayato.
 
-A Annette segurava a katana na frente do corpo. O Amon, do lado dela, com a quinque. Atrás deles, dois investigadores do décimo primeiro feridos no chão.
+Tinha acompanhado de longe o carro em que a irmã chegara com as Fueguchi. Esperou até ver as três saírem.
+
+Annette soltou a katana da bolsa. A jaqueta branca se estendeu em duas abas, o capuz subiu e o visor preto fechou sobre o rosto. O Amon, do lado dela, com a quinque. Atrás deles, dois investigadores do décimo primeiro feridos no chão.
 
 **Ayato:**
 
 — Sai da frente, ruiva.
+
+**Annette:**
+
+— Como é que você...
+
+**Ayato:**
+
+— No vigésimo você também ficou entre um cara caído e a minha kagune. Sai.
 
 **Annette:**
 
@@ -4014,7 +3318,7 @@ O Ayato ficou olhando para eles. Depois, de repente, riu. Curto, sem graça nenh
 
 E assobiou. Os vinte de capa branca recuaram, todos ao mesmo tempo, e sumiram pela rua de trás.
 
-A Annette ficou parada, ofegante, com a katana na mão.
+Annette recolheu o visor. Respirou fundo duas vezes até conseguir soltar a katana.
 
 **Annette:**
 
@@ -4030,171 +3334,63 @@ A Annette ficou parada, ofegante, com a katana na mão.
 
 **Amon:**
 
-— Eu sei. — Pausa. — Você primeiro.
+— Eu sei. Você primeiro.
 
-<!-- fim do capítulo 27 -->
+### A décima sexta pessoa
 
-## Capítulo 28 — O saldo
+Às duas, Kaneki ligou para Touka da ambulância. Ela já estava no hospital com Ryoko e Hinami. O rapaz do nove esperava a mãe. Kaneki avisou que a perícia ainda queria ouvi-lo. Voltaria assim que pudesse.
 
-### O teatro, três da manhã
-
-Às três da manhã, o teatro estava cheio de luz branca, de fita amarela e de gente da CCG andando com pranchetas.
-
-O Marude estava no meio do palco, de colete aberto, ouvindo o saldo. Atrás dele, a gaiola vazia, com a porta arrancada.
-
-Big Madam: capturada viva pelo esquadrão Q. Classe S.
-
-Compradores: quarenta e um capturados. Dezenove mortos em confronto. O resto fugiu.
-
-Aogiri: vinte membros na saída leste, recuaram sem baixas dos dois lados. Dois investigadores feridos protegidos pelos investigadores Amon e Koenig.
-
-Torso: avistado. Fugiu ferido.
-
-Kanou: avistado no camarote sete. Fugiu durante a invasão.
-
-Investigadores: nenhum morto. Dezesseis feridos.
-
-Lotes humanos: quinze, segundo o catálogo apreendido. Encontrados no palco ou nos subsolos: zero.
-
-O Marude repetiu a última linha em voz alta.
-
-**Marude:**
-
-— Zero.
-
-**Investigador do décimo primeiro:**
-
-— A grade da drenagem do segundo subsolo estava aberta, senhor. Tranca cortada. Pegadas de pelo menos dezessete pessoas no túnel. A equipe seguiu até o canal do décimo segundo. — Pausa. — Os quinze foram deixados na porta de três hospitais diferentes, às duas da manhã. Todos vivos. Nenhum lembra direito do que aconteceu.
-
-O Marude fechou os olhos.
-
-**Marude:**
-
-— Pessoas não identificadas.
+No pronto-socorro do décimo segundo, um investigador segurava um saco com um uniforme de funcionária do teatro. Nao estava de camisola, os pés descalços no piso frio. A enfermeira tinha ido procurar chinelos.
 
 **Investigador:**
 
-— Aparentemente voluntárias, senhor.
+— Ela confeccionava as fichas. Tem a letra dela em todas.
 
-O Marude não riu. Mas chegou perto.
+**Hinami:**
 
-### A Akira
+— Eu sei. Fui eu que pedi pra procurarem ela.
 
-A Akira achou o Kaneki sentado na beirada do palco, de colete rasgado, sem a gravata borboleta, olhando para as cadeiras de veludo vermelho vazias.
+Ryoko estava ao lado da filha. Quando Kaneki chegou com Akira, Hinami já tinha escrito o nome inteiro no termo de declaração. A mão tremia um pouco. A letra, não.
 
-Ela sentou do lado dele. Não muito perto.
+**Hinami:**
 
-**Akira:**
+— Escuta a mensagem. Na hora em que ela tenta dizer o nome tem um homem mandando ela voltar pro serviço. É a voz dele que vocês têm que procurar.
 
-— Você desceu pro segundo subsolo com o Mutsuki.
-
-**Kaneki:**
-
-— Desci.
+Akira ouviu. Baixou o volume e ouviu de novo.
 
 **Akira:**
 
-— Antes da equipe do décimo primeiro.
+— Quem mais tem o original disso?
 
-**Kaneki:**
+**Hinami:**
 
-— Antes.
+— A senhora Eda. Eu trouxe o telefone dela.
 
-**Akira:**
+O investigador estendeu a mão pra pegar o aparelho. Hinami o entregou a Akira.
 
-— A sala dos lotes estava vazia quando vocês chegaram?
+**Hinami:**
 
-**Kaneki:**
+— A senhora me dá um recibo?
 
-— Estava.
+Kaneki reconheceu a pergunta. Tinha ensinado aquilo a ela quando a menina saiu sozinha pela primeira vez pra devolver livros na biblioteca.
 
-Akira esperou.
+### O responsável
 
-**Akira:**
+O plantonista queria levar Hinami à sede para esclarecer como tinha encontrado uma mulher num subsolo em outro distrito. Kaneki pediu que ela prestasse depoimento ali, com a mãe. Assinou embaixo como responsável por apresentá-la se fosse necessário novo contato.
 
-— Você viu alguém?
+Akira escreveu *testemunha* por extenso nas duas vias. Entregou uma a Ryoko.
 
-Kaneki olhou para as cadeiras. Pensou na promessa para os quatro. Pensou que a Akira não estava na lista. Pensou que não queria mentir para ela assim mesmo.
+Às três e meia, Hinami saiu do hospital de mãos dadas com a mãe. Nao, de chinelos verdes, foi com a dela.
 
-**Kaneki:**
-
-— Vi muita gente esta noite, Mado-san.
-
-Akira ficou olhando para o perfil dele. Muito tempo.
-
-**Akira:**
-
-— Essa é a resposta que você vai pôr no relatório?
-
-**Kaneki:**
-
-— É a resposta que eu tenho.
-
-Ela levantou. Ajeitou o sobretudo.
-
-**Akira:**
-
-— O meu pai teria te prendido por essa resposta. — Pausa. — Eu vou escrever que o investigador Sasaki capturou uma ghoul classe S, resgatou um integrante do esquadrão e chegou ao segundo subsolo depois que a sala já estava vazia.
-
-**Kaneki:**
-
-— É verdade.
-
-**Akira:**
-
-— Eu sei que é verdade. — Ela olhou para ele. — É por isso que eu vou escrever.
-
-Ela foi embora pelo corredor central do teatro, entre as cadeiras vazias. No meio do caminho, sem se virar:
-
-**Akira:**
-
-— Quinze pessoas vivas na porta de três hospitais. — Pausa. — Seja lá quem forem os voluntários, eu ainda quero saber que rosto eles têm.
-
-### O Shirazu
-
-O Shirazu sentou do outro lado do Kaneki quando a Akira saiu. Tinha um curativo na testa e os olhos brilhando.
-
-**Shirazu:**
-
-— Chefe.
-
-**Kaneki:**
-
-— Hm.
-
-**Shirazu:**
-
-— O terceiro tentáculo. Na Big Madam. Ele não parou.
-
-**Kaneki:**
-
-— Não parou.
-
-**Shirazu:**
-
-— Cê sempre para o terceiro. No treino, cê sempre para.
-
-Kaneki olhou para as próprias mãos.
-
-**Kaneki:**
-
-— Alguém me ensinou a fazer o outro achar que eu vou parar. — Pausa. — E não parar.
-
-**Shirazu:**
-
-— Quem?
-
-**Kaneki:**
-
-— Um homem com uma caveira na cara.
-
-O Shirazu ficou olhando para ele de boca aberta. Depois riu tão alto que um investigador do décimo primeiro mandou ele calar a boca.
+Na cópia que seguiu pra sede, o nome de Hinami aparecia imediatamente acima da assinatura de Haise Sasaki.
 
 ### A rua
 
-Às quatro, na calçada, o Kaneki viu uma silhueta de casaco azul rasgado, encostada num poste, do outro lado da rua, fora da fita amarela.
+Às quatro, na calçada do hospital, o Kaneki viu uma silhueta de casaco azul rasgado, encostada num poste, do outro lado da rua, fora da fita amarela.
 
 O Ayato.
+
+Tinha acompanhado de longe o carro em que a irmã chegara com as Fueguchi. Esperou até ver as três saírem.
 
 Os dois se olharam por cima da rua vazia. O Ayato não se mexeu. O Kaneki também não.
 
@@ -4202,7 +3398,7 @@ Depois o Kaneki atravessou. Parou a três metros.
 
 **Ayato:**
 
-— Que foi, meio-ghoul de terno?
+— Que foi, meio-ghoul de preto?
 
 **Kaneki:**
 
@@ -4216,7 +3412,7 @@ O Ayato ficou rígido.
 
 **Kaneki:**
 
-— Eu sei. Ela também sabe. — Pausa. — Ela mandou assim mesmo.
+— Eu sei. Ela também sabe. Ela mandou assim mesmo.
 
 O Ayato olhou para ele um tempo longo. Depois enfiou as mãos nos bolsos do casaco rasgado e virou as costas.
 
@@ -4230,13 +3426,123 @@ O Kaneki ficou parado na calçada até ele sumir na esquina. Não sabia o que aq
 
 <!-- fim do capítulo 28 -->
 
-## Capítulo 29 — Domingo
+## Capítulo 29 — O sexto
+
+### A mesma madrugada, no cais
+
+Às duas e vinte, enquanto a CCG contava os presos no teatro, Oswald Cobblepot discutia uma despesa de estacionamento.
+
+**Pinguim:**
+
+— Eu paguei pelo tempo que vocês ficaram esperando. Se o sujeito foi jantar, ele que pague pela meia hora.
+
+O encarregado fechou o livro das corridas. Tinha a gravata roxa dobrada no bolso de cima do paletó e a chave do último carro na mão.
+
+**Encarregado:**
+
+— Tem um homem lá embaixo querendo acertar a conta da escola.
+
+**Pinguim:**
+
+— Qual deles?
+
+Uma voz veio da sala ao lado.
+
+**Batman:**
+
+— O que ficou no telhado.
+
+Cobblepot fechou os olhos. O encarregado olhou a porta, olhou o patrão e decidiu na hora a quem devia lealdade. Correu com o livro.
+
+### O último carro
+
+O elevador demorou uma eternidade. Quando abriu, o homem viu uma mulher ruiva pressionando uma compressa contra o corte na testa de um investigador.
+
+**Annette:**
+
+— É esse?
+
+Amon levantou a cabeça.
+
+**Amon:**
+
+— É.
+
+O homem ainda tentou apertar o botão do térreo. Annette pôs o pé na porta.
+
+Amon reconheceu o rosto que o rapaz do telhado nove tinha apontado na fotografia. Na primeira página do livro, o sete cortado duas vezes. Na última, uma coluna inteira de nomes que alguém pagara para retirar dos registros de pessoas desaparecidas.
+
+O de Nao estava no meio.
+
+**Amon:**
+
+— E quem levou o dinheiro pra dar baixa nas fichas?
+
+O encarregado levantou os pulsos algemados.
+
+**Encarregado:**
+
+— Pra isso o senhor vai ter que perguntar lá dentro.
+
+Apontou com o queixo pro crachá que Amon trazia pendurado no pescoço.
+
+### O guarda-chuva fechado
+
+No escritório, o Pinguim tinha conseguido abrir a janela e pôr uma perna pra fora. Uma luva preta o puxou de volta pelo cinto.
+
+**Pinguim:**
+
+— Você sabe quanto eu perdi com aquele palhaço?
+
+**Batman:**
+
+— Sei.
+
+Ele deixou no colo de Cobblepot a segunda via da lavanderia. Pela primeira vez na noite, o homem não tentou discutir um preço.
+
+Arima chegou ao estacionamento quando Amon terminava de ler os direitos do encarregado. Batman esperava junto da última viatura. Cobblepot, algemado no banco de trás, batia com a ponta do sapato no vidro.
+
+**Batman:**
+
+— Seis.
+
+Arima abriu a porta pra tirar o guarda-chuva do colo do preso.
+
+**Arima:**
+
+— E o homem do ginásio?
+
+**Batman:**
+
+— Continua onde eu deixei.
+
+**Arima:**
+
+— Um dia vou perguntar onde fica.
+
+**Batman:**
+
+— Já perguntou.
+
+### A rasura
+
+Às seis, Marude recebeu o saldo. Dezesseis pessoas retiradas com vida. Big Madam sob custódia. Nutcracker morta. Torso e Takizawa desaparecidos. Kanou tinha deixado o catálogo e levado o lápis. Shinohara procurava saber por qual porta.
+
+Na lista das vítimas, o nome do rapaz do nove estava riscado. Por cima, em letra miúda, alguém escrevera *entregue à família*.
+
+Marude conferiu a data. O rapaz constava como devolvido havia seis semanas.
+
+Ligou para o arquivo e pediu que ninguém fosse embora antes de ele chegar.
+
+<!-- fim do capítulo 29 -->
+
+## Capítulo 30 — Domingo no Château
 
 ### O Château, meio-dia
 
 No domingo, todo mundo acordou ao meio-dia, menos a Saiko, que acordou às três, e o Urie, que acordou às seis e foi correr, como sempre, como se nada tivesse acontecido.
 
-O Kaneki tomou o comprimido da semana de manhã, no quarto, com água.
+Kaneki chegou do vigésimo com duas sacolas de feira. Tinha passado a manhã tentando escolher maçãs do jeito que a Tessia explicara.
 
 À tarde, cozinhou. Muito. Mais do que precisava. Arroz, caldo, peixe, um ensopado que tinha aprendido com o Koma e uma torta de maçã que tinha aprendido com a Tessia, por telefone, na noite anterior, enquanto ela ria dele do outro lado da linha.
 
@@ -4246,7 +3552,11 @@ O Shirazu passou a tarde na varanda, no celular. O Kaneki ouviu sem querer pela 
 
 **Shirazu:**
 
-— Não, Haru, eu tô bem. — Pausa. — Não, não machucou. Foi só um arranhão. — Pausa. — A gente pegou uma classe S. *A gente.* O chefe e eu. — Pausa longa. — Ele é legal. Ele é meio ghoul, mas é legal. Ele cozinha. — Pausa. — Não, ele não come a comida dele. Quer dizer, hoje ele come. É complicado. — Riso. — Tá bom. Tá bom. Eu falo pra ele.
+— Não, Haru, eu tô bem. Foi só um arranhão. A gente pegou uma classe S. *A gente.* O chefe e eu.
+
+Shirazu escutou um tempo, apoiado no parapeito.
+
+— Ele é legal. Cozinha bem pra caramba. Come até o que eu faço. — Ele riu. — Tá bom, tá bom. Eu falo pra ele.
 
 Quando entrou na cozinha, estava de olho vermelho e fingindo que não.
 
@@ -4262,57 +3572,59 @@ Quando entrou na cozinha, estava de olho vermelho e fingindo que não.
 
 — Por ter perguntado o nome dela. — Ele pegou um pedaço de torta antes da hora. — Eu contei pra ela. No primeiro dia. Ela não esqueceu.
 
-### O jantar
+### A caixa
 
-Às sete, sentaram os cinco.
+Do lado da cadeira de Shirazu havia uma caixa comprida. Tinha chegado de manhã, com uma ficha pra ele escolher o nome da futura quinque. O campo de origem já vinha preenchido.
 
-A Saiko comeu três pratos de ensopado, o que era mais do que ela tinha comido em qualquer refeição desde a cirurgia, e declarou que o tecido dela estava *em fase de crescimento acelerado*. O Shirazu contou a história da Big Madam pela quarta vez, e em cada versão o terceiro tentáculo ficava mais impressionante. O Mutsuki ouviu tudo, comeu pouco, e sorriu duas vezes.
+*Nutcracker.*
 
-O Urie comeu em silêncio, como sempre.
+**Shirazu:**
 
-No fim, quando o Kaneki levantou para buscar a torta, o Urie falou, sem levantar os olhos do prato.
+— Eu chamei o médico pra ela.
 
-**Urie:**
+Kaneki desligou a boca do fogão. A cozinha ficou tão quieta que deu pra ouvir a geladeira armando.
 
-— Sasaki.
+**Shirazu:**
 
-Todo mundo parou. Era a primeira vez que ele chamava o Kaneki pelo nome, sem *você* nem *o ghoul* nem nada.
-
-**Kaneki:**
-
-— Hm?
-
-**Urie:**
-
-— No clube. — Pausa. — Você disse que da próxima vez eu entrasse com você.
+— Eu sei o que ela fazia. Eu tava lá. Só queria que alguém tivesse me perguntado antes de mandar isso pra minha casa.
 
 **Kaneki:**
 
-— Disse.
+— Quer que eu devolva?
 
-**Urie:**
+Shirazu pensou. Passou o polegar no canto da ficha.
 
-— No leilão, você entrou no subsolo sem mim.
+**Shirazu:**
 
-O Kaneki pensou.
+— Quero que você venha comigo amanhã. Eu mesmo devolvo.
 
-**Kaneki:**
+### O lugar vazio
 
-— É verdade.
+Às sete, quatro pratos esfriavam na mesa e um continuava no armário. Saiko abriu a panela, escolheu os pedaços de carne que desmanchavam mais fácil e subiu.
 
-**Urie:**
+Mutsuki estava sentado no chão do quarto, com os fones nos ouvidos. Tirou um quando ela bateu.
 
-— Então da próxima vez você entra comigo.
+**Saiko:**
 
-Silêncio. A Saiko parou de mastigar. O Shirazu abriu um sorriso tão grande que parecia doer.
+— Vim comer aqui. Lá embaixo o Shirazu vai contar a história do terceiro tentáculo de novo.
 
-O Kaneki pôs a torta na mesa.
+**Mutsuki:**
 
-**Kaneki:**
+— Ele aumenta um metro cada vez.
 
-— Tá. Combinado.
+**Saiko:**
 
-O Urie pegou um pedaço de torta, o primeiro, antes de todo mundo, e comeu sem dizer mais nada. Mas não levantou da mesa até o fim.
+— Daqui a pouco chega aqui em cima.
+
+Mutsuki abriu espaço no tapete. Desceu com ela pra buscar a sobremesa.
+
+Na cozinha, o telefone de Kaneki acendeu. Uma mensagem de Matsuri, destinada à supervisora e copiada ao instrutor. Dois arquivos de vídeo. Na miniatura de um, o braço branco de Annette erguendo a katana. No outro, a mão dele fechada sobre a corrente da gaiola.
+
+*Segunda, oito horas. Tragam as fichas de equipamento.*
+
+Kaneki pôs o telefone de tela pra baixo e foi buscar os pratinhos.
+
+Urie cortava a torta em partes iguais com uma régua lavada. Kaneki já tinha roubado uma ponta da massa. Recebeu o pedaço menor sem reclamar.
 
 ### O Mutsuki
 
@@ -4328,149 +3640,31 @@ Mais tarde, quando os outros tinham subido, o Mutsuki ficou na cozinha ajudando 
 
 **Mutsuki:**
 
-— A gente que tirou as pessoas. Do túnel.
+— O pessoal que tirou as pessoas do túnel. Eu ouvi um deles te chamar de professor.
 
 O Kaneki continuou lavando o prato.
 
 **Mutsuki:**
 
-— Eu não vou perguntar quem é. — Ele enxugou um copo devagar. — Eu só queria dizer que... se eles também tiverem um café, ou uma casa, ou alguma coisa assim. Que nem você tem nas sextas. — Pausa. — Eu fico feliz que eles tenham.
+— Eu não vou perguntar quem é. — Ele enxugou um copo devagar. — Eu só queria dizer que... se eles também tiverem um café, ou uma casa, ou alguma coisa assim. Que nem você tem nas sextas. Eu fico feliz que eles tenham.
 
 O Kaneki parou de lavar. Olhou para o Mutsuki.
 
 O Mutsuki pôs o copo no armário, dobrou o pano de prato em quatro, deixou em cima da pia, e subiu.
 
-O Kaneki ficou na cozinha mais um tempo. Depois pegou o celular e mandou uma mensagem para a Touka.
+### A janela do nove
 
-*Sexta eu chego às oito e meia. O metrô não para.*
+Touka esperava na esquina. Foram andando até o prédio quatro. Na manhã de sexta, Kaneki tinha voltado do hospital a tempo de vê-la abrir o café. Mal conseguira dar o recado de Ayato antes de dormir sentado no banco do vestiário.
 
-A resposta veio em dez segundos.
+Agora ela quis ouvir de novo. Palavra por palavra.
 
-*Vou cronometrar.*
-
-<!-- fim do capítulo 29 -->
-
-## Capítulo 30 — Quarta e sexta
-
-### Quarta-feira, terceiro subsolo
-
-Na quarta, às seis, o Arima já estava na sala de treino. Mas não tinha tirado a quinque da maleta.
-
-Estava sentado no banco, com o livro da Takatsuki aberto no colo. Fechou quando o Kaneki entrou.
-
-**Arima:**
-
-— A Big Madam.
-
-**Kaneki:**
-
-— O que tem?
-
-**Arima:**
-
-— O terceiro tentáculo não parou.
-
-O Kaneki tirou o paletó, dobrou, pôs no banco do lado dele.
-
-**Kaneki:**
-
-— Não parou.
-
-**Arima:**
-
-— Quem te ensinou?
-
-**Kaneki:**
-
-— Você perguntou isso no primeiro dia.
-
-**Arima:**
-
-— E você não respondeu. — Pausa. — Continua não respondendo.
-
-**Kaneki:**
-
-— Continua.
-
-O Arima quase sorriu. Quase. Abriu a maleta.
-
-**Arima:**
-
-— Então hoje eu vou te mostrar o que acontece quando o terceiro não para e o outro já sabia que não ia parar.
-
-Às seis e três, o Kaneki estava no chão.
-
-### Seis e quarenta
-
-Às seis e quarenta, sentados no banco, os dois, o Kaneki com um corte na bochecha que fechava devagar e o Arima limpando a lâmina da quinque com um pano.
-
-**Arima:**
-
-— Tem gente no sexto andar perguntando quem eu trouxe.
-
-O Kaneki olhou para ele.
-
-**Arima:**
-
-— Depois do leilão. Uma classe S capturada viva por um esquadrão de um mês. — Ele dobrou o pano. — A Washuu mais nova pediu a sua ficha completa. Ontem.
-
-**Kaneki:**
-
-— A de terno branco.
-
-**Arima:**
-
-— A de terno branco. — Pausa. — A ficha que ela recebeu é a do Sasaki.
-
-**Kaneki:**
-
-— E se ela pedir a outra?
-
-O Arima guardou a quinque na maleta. Fechou.
-
-**Arima:**
-
-— Então ela vai ter que pedir pra mim. — Ele levantou. — Quarta que vem.
-
-Na porta, parou.
-
-**Arima:**
-
-— O café de terça estava bom. — Pausa. — Ele está comendo melhor.
-
-O Kaneki ficou sem resposta. Não sabia que o Arima continuava indo às terças.
-
-### Sexta-feira, oito e vinte e nove
-
-Na sexta, o Kaneki chegou à porta do Anteiku às oito e vinte e nove.
-
-A Touka estava do lado de dentro do vidro, de braços cruzados, olhando para o relógio da parede.
-
-Ele entrou. O sino tocou. O Hetare gritou o próprio nome.
-
-**Touka:**
-
-— Oito e vinte e nove.
-
-**Kaneki:**
-
-— O metrô não parou.
-
-**Touka:**
-
-— Eu vi.
-
-Ela não sorriu. Mas pegou o casaco dele e pendurou no gancho atrás do balcão, onde ficavam só os casacos de quem trabalhava ali.
-
-### O recado
-
-Mais tarde, no telhado do prédio quatro, ele contou do Ayato. A rua vazia, o poste, o casaco rasgado. *Fala pra ela que eu não tô com fome.*
+*Fala pra ela que eu não tô com fome.*
 
 A Touka ficou quieta muito tempo.
 
 **Touka:**
 
-— Quando a gente era pequeno, eu fazia comida pra ele. — A voz estava baixa. — Ele era chato pra comer. Quando ele não queria vir pra mesa, ele dizia isso. *Eu não tô com fome.* — Pausa. — Era o jeito dele de dizer que tava bem, mas que não ia vir.
+— Quando a gente era pequeno, eu fazia comida pra ele. — A voz estava baixa. — Ele era chato pra comer. Quando ele não queria vir pra mesa, ele dizia isso. *Eu não tô com fome.* — Era o jeito dele de dizer que tava bem, mas que não ia vir.
 
 **Kaneki:**
 
@@ -4496,70 +3690,38 @@ Ficaram um tempo quietos.
 
 Ela encostou a cabeça no ombro dele. Ele não se mexeu, para ela não tirar.
 
-### O vizinho
+O rapaz do nove estava no portão, de óculos novos, com o vaso de manjericão no colo. A senhora Eda brigava com a fechadura. Quando Hinami apareceu com a chave reserva, ele levantou a cabeça.
 
-Lá embaixo, na rua, um rapaz de vinte e poucos anos saía do prédio nove com um vaso de planta na mão, levando para a janela do vizinho de baixo, que tinha regado enquanto ele estava fora.
+**Rapaz:**
 
-**Touka:**
+— Foi você.
 
-— Aquele ali sumiu.
+Hinami parou no degrau.
 
-**Kaneki:**
+**Rapaz:**
 
-— Quem?
+— Eu ouvi você no telefone. Você pediu pra todo mundo ficar quietinho.
 
-**Touka:**
-
-— O do nove. O da planta. Sumiu quase um mês. — Pausa. — O Koma disse que ele tava viajando. Voltou na segunda, magro, sem lembrar direito onde tinha ido.
-
-O Kaneki olhou para o rapaz lá embaixo. Para a planta.
-
-Pensou no túnel. Na grade aberta. No capuz que tinha virado meio rosto.
-
-Não disse nada.
-
-A Touka levantou a cabeça do ombro dele e olhou para ele.
-
-**Touka:**
-
-— Você tá guardando alguma coisa.
+Ela confirmou. A senhora Eda largou a chave na mão de Touka e abraçou a menina.
 
 **Kaneki:**
 
-— Tô.
+— Você lembra quem te levou da estação pro teatro?
 
-**Touka:**
+O rapaz franziu a testa. Tentou lembrar. O polegar dele afundou na terra até a unha desaparecer.
 
-— Você prometeu não mentir.
+**Rapaz:**
 
-**Kaneki:**
+— Lembro de ter voltado pelo casaco. Depois lembro de você dizendo que ela achou a caixa. No meio... eu sei que tem um monte de dia no meio.
 
-— Eu não menti. — Pausa. — Tô guardando. É diferente. O Yoshimura que me ensinou.
+A mãe tirou da bolsa uma lata de biscoitos. Por um instante Kaneki achou que ela ia mostrar ao filho todas as folhas que guardara.
 
-A Touka ficou olhando para ele com os olhos apertados.
+Ela abriu a tampa. Dentro, em cima dos dias dobrados, estavam os óculos antigos dele.
 
-Depois deu um soco no braço dele. Fraco.
+**Eda:**
 
-**Touka:**
+— Experimenta esses. Os novos tão te machucando atrás da orelha.
 
-— Quando você puder contar, você conta.
-
-**Kaneki:**
-
-— Conto.
-
-**Touka:**
-
-— Tudo.
-
-**Kaneki:**
-
-— Tudo.
-
-Ela encostou a cabeça no ombro dele de novo.
-
-Lá embaixo, o rapaz do nove pôs a planta na janela do vizinho e ficou um tempo olhando para ela, como quem tenta lembrar de alguma coisa. Depois entrou.
-
-Do outro lado da rua, no Anteiku, a luz ficou acesa até tarde.
+Kaneki deixou a pergunta pra outra hora. Pegou o vaso pra ele trocar os óculos. Touka abriu a porta e, juntos, levaram o manjericão de volta à janela.
 
 <!-- fim do capítulo 30 -->
