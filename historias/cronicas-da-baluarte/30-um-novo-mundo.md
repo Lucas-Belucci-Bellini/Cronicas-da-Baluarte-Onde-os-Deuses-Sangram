@@ -3913,7 +3913,61 @@ Annette reconheceu a voz de Ryoko entre as demais. O traje branco destacava-se n
 
 Pela primeira vez naquela manhã, Hinami viu a mãe sorrir.
 
-Na central, Juuzou ainda segurava o telefone. O monitor mostrava o céu onde antes havia apenas concreto. Ele ficou alguns segundos sem encontrar uma piada.
+Na central, Juuzou ainda segurava o telefone. O monitor mostrava o céu onde antes havia apenas concreto.
+
+**Juuzou:**
+
+— Senhor Arima... lembra do helicóptero que eu destruí?
+
+**Arima:**
+
+— Lembro.
+
+**Juuzou:**
+
+— São eles. A mesma organização.
+
+O subdiretor se aproximou. Juuzou apontou para a imagem de Optimus, depois para Bumblebee. Quando Shockwave apareceu novamente, baixou a mão.
+
+**Juuzou:**
+
+— Tem três gigantes de metal. Um azul e vermelho, outro amarelo e aquele com um olho só. Tem gente de armadura por toda parte. E eu não sei explicar o que aconteceu com o teto.
+
+**Subdiretor:**
+
+— São ghouls?
+
+**Juuzou:**
+
+— Desde quando ghoul é feito de metal?
+
+Ninguém respondeu. Juuzou tentou rir, mas o som morreu antes de sair. Lembrou-se do helicóptero e de como, naquela ocasião, imaginara que conhecia o tamanho do problema.
+
+**Juuzou:**
+
+— E se vieram por minha causa?
+
+**Arima:**
+
+— Você viu alguém procurando por você?
+
+Juuzou observou uma mulher de traje branco conversando com uma prisioneira. Em outra imagem, um soldado oferecia a mão a um homem assustado.
+
+**Juuzou:**
+
+— Não. Estão falando com os presos.
+
+**Arima:**
+
+— Então não confunda o que teme com o que está vendo.
+
+Juuzou colocou o copo sobre a mesa. Só percebeu que sua mão tremia quando o plástico bateu duas vezes contra a superfície.
+
+**Juuzou:**
+
+— Sobre aqueles dois minutos... acho que podem ficar pra outro dia.
+
+O subdiretor virou o rosto. Aquilo, mais do que os gigantes na tela, fez com que entendesse a gravidade da situação.
 
 ### O outro telefone
 
@@ -3977,7 +4031,7 @@ Juuzou desligou. Virou o resto do chá frio de uma vez, fez careta e enfiou o sa
 
 Na porta, se virou pra olhar a tela cinco mais uma vez. Dois segundos atrasada, a tela ainda mostrava o homem de armadura cinza no estacionamento, olhando pra câmera.
 
-Juuzou acenou pra ele.
+Juuzou não acenou. Pela primeira vez, ficou aliviado por haver uma tela entre os dois.
 
 ### O cais
 
@@ -4029,7 +4083,7 @@ Na época aquilo tinha parecido humilhação. Agora, no cais, com a fumaça de R
 
 **Juuzou:**
 
-— De você, acho que não.
+— De você, acho que não. De mim... espero que também não.
 
 Deixou o rapaz embarcar primeiro. Depois pulou pra dentro, empurrou o píer com o pé e se sentou ao lado do leme.
 
