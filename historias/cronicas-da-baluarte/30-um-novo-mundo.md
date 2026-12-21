@@ -3749,7 +3749,7 @@ Quando olhou pra cima, o céu inteiro estava riscado de branco.
 
 <!-- fim do capítulo 10 -->
 
-## Capítulo 11 — Dois minutos · 1/4 — A moeda
+## Capítulo 11 — A moeda
 
 ### Central da Cochlea, quarta-feira, cinco e quarenta e oito
 
@@ -4045,9 +4045,9 @@ Juuzou olhou pra tela cinco. A mulher das sacolas acabava de sair do estacioname
 
 — Todos.
 
-<!-- fim do capítulo 11, parte 1 -->
+<!-- fim do capítulo 11 -->
 
-## Capítulo 11 — Dois minutos · 2/4 — A promessa
+## Capítulo 12 — A promessa
 
 ### Tela quatro
 
@@ -4357,9 +4357,9 @@ Juuzou sorriu. Na tela quatro o vapor saía pelas bordas da cápsula aberta. A b
 
 — Ele tá no estacionamento. Começando agora, por favor.
 
-<!-- fim do capítulo 11, parte 2 -->
+<!-- fim do capítulo 12 -->
 
-## Capítulo 11 — Dois minutos · 3/4 — A caixa de morangos
+## Capítulo 13 — A caixa de morangos
 
 ### Tela seis
 
@@ -4759,9 +4759,9 @@ Na outra ponta da linha, Arima ainda estava lá.
 
 — São eles.
 
-<!-- fim do capítulo 11, parte 3 -->
+<!-- fim do capítulo 13 -->
 
-## Capítulo 11 — Dois minutos · 4/4 — A última lancha
+## Capítulo 14 — A última lancha
 
 ### Do outro lado do vidro
 
@@ -5279,9 +5279,9 @@ A lancha se afastou. Juuzou tirou o sanduíche do bolso, olhou pra ele e deu met
 
 Atrás deles, a sirene da Cochlea continuava tocando. No pátio de carga, onde ninguém mais olhava, o cigarro do guarda terminou de queimar sozinho.
 
-<!-- fim do capítulo 11, parte 4 -->
+<!-- fim do capítulo 14 -->
 
-## Capítulo 12 — A parede canta
+## Capítulo 15 — A parede canta
 
 ### Bloco inferior, cinco e quarenta
 
@@ -5751,9 +5751,9 @@ No alto da folha, antes de qualquer nome, escreveu: homem da tosse.
 
 Do outro lado da parede, como se tivesse ouvido, ele tossiu.
 
-<!-- fim do capítulo 12 -->
+<!-- fim do capítulo 15 -->
 
-## Capítulo 13 — A segunda via
+## Capítulo 16 — A segunda via
 
 ### O chiado
 
@@ -5999,9 +5999,9 @@ Só veio estática.
 
 E do outro lado da baía, no mesmo instante, alguma coisa explodiu no pátio das caldeiras.
 
-<!-- fim do capítulo 13 -->
+<!-- fim do capítulo 16 -->
 
-## Capítulo 14 — O lugar de Mutsuki
+## Capítulo 17 — O lugar de Mutsuki
 
 ### A estrada do farol
 
@@ -6267,9 +6267,9 @@ Fez uma pausa.
 
 A maré subiu mais um palmo. Urie desligou, guardou o telefone e foi buscar os dois antes que a água tomasse a gruta.
 
-<!-- fim do capítulo 14 -->
+<!-- fim do capítulo 17 -->
 
-## Capítulo 15 — O que a irmã ouve
+## Capítulo 18 — O que a irmã ouve
 
 ### Armazém das redes
 
@@ -6553,9 +6553,9 @@ A médica explicou que ainda estava avaliando Hanbee. Juuzou assentiu e permanec
 
 Hanbee riu baixinho. Ford afastou-se para dar espaço à médica.
 
-<!-- fim do capítulo 15 -->
+<!-- fim do capítulo 18 -->
 
-## Capítulo 16 — Reconhecimento
+## Capítulo 19 — Reconhecimento
 
 ### O pátio das caldeiras
 
@@ -6795,9 +6795,9 @@ Quando falou, a voz saiu quase sem som. Rouca, raspada, como se tivesse gritado 
 
 — Presente.
 
-<!-- fim do capítulo 16 -->
+<!-- fim do capítulo 19 -->
 
-## Capítulo 17 — O peso da carga
+## Capítulo 20 — O peso da carga
 
 ### Dois rádios
 
@@ -7119,9 +7119,9 @@ Shikorae acenou pra Nishiki com a ponta dos dedos.
 
 Depois a luz do outro lado se apagou.
 
-<!-- fim do capítulo 17 -->
+<!-- fim do capítulo 20 -->
 
-## Capítulo 18 — Um lugar no barco
+## Capítulo 21 — Um lugar no barco
 
 ### Costa leste
 
@@ -7413,9 +7413,9 @@ Olhou pra quinque. Pro sangue.
 
 Abaixou a lâmina até a água e lavou, devagar, até sair tudo.
 
-<!-- fim do capítulo 18 -->
+<!-- fim do capítulo 21 -->
 
-## Capítulo 19 — O quinto nome
+## Capítulo 22 — O quinto nome
 
 ### O posto do bloco inferior
 
@@ -7791,9 +7791,9 @@ No corredor da galeria B, Arima levantou a lança de novo. Devagar. Dessa vez ol
 
 Yomo percebeu. Guardou.
 
-<!-- fim do capítulo 19 -->
+<!-- fim do capítulo 22 -->
 
-## Capítulo 20 — O lado esquerdo
+## Capítulo 23 — O lado esquerdo
 
 ### O painel
 
@@ -8165,9 +8165,9 @@ Ken olhou pra baixo. Através das rachaduras, lá embaixo, muito embaixo, viu fo
 
 O chão de vidro se abriu sob os dois.
 
-<!-- fim do capítulo 20 -->
+<!-- fim do capítulo 23 -->
 
-## Capítulo 21 — O jardim de baixo
+## Capítulo 24 — O jardim de baixo
 
 ### Vidro
 
@@ -8369,9 +8369,9 @@ A descarga acendeu a chuva de novo.
 
 Ken entrou pela esquerda.
 
-<!-- fim do capítulo 21 -->
+<!-- fim do capítulo 24 -->
 
-## Capítulo 22 — A cadeira do Rei
+## Capítulo 25 — A cadeira do Rei
 
 ### Uma hora antes, na baía
 
@@ -8627,9 +8627,9 @@ A lança tremeu, como coisa viva. As placas do cabo começaram a se abrir, uma a
 
 Estava esperando que Ken fizesse alguma coisa. Qualquer coisa. Que o matasse primeiro, pra acabar logo. Ou que deixasse a lança fazer o serviço pelos dois.
 
-<!-- fim do capítulo 22 -->
+<!-- fim do capítulo 25 -->
 
-## Capítulo 23 — Um emprego vago
+## Capítulo 26 — Um emprego vago
 
 ### O que Hide diria
 
@@ -8849,9 +8849,9 @@ Ken pensou em Touka. Cinco minutos, Ken. Tinham passado bem mais de cinco.
 
 — Vou.
 
-<!-- fim do capítulo 23 -->
+<!-- fim do capítulo 26 -->
 
-## Capítulo 24 — A maleta
+## Capítulo 27 — A maleta
 
 ### O armeiro
 
@@ -9073,9 +9073,9 @@ Levantou-se.
 
 — Agora eu tô pronta.
 
-<!-- fim do capítulo 24 -->
+<!-- fim do capítulo 27 -->
 
-## Capítulo 25 — Por precaução
+## Capítulo 28 — Por precaução
 
 ### O poço de descarte
 
@@ -9465,9 +9465,9 @@ No parapeito, Furuta tirou um dos cotovelos do corrimão e acenou. Um aceno pequ
 
 Depois o poço engoliu a luz, e a água engoliu os três.
 
-<!-- fim do capítulo 25 -->
+<!-- fim do capítulo 28 -->
 
-## Capítulo 26 — Onde vocês nos viram
+## Capítulo 29 — Onde vocês nos viram
 
 ### O canal
 
@@ -9761,9 +9761,9 @@ Deu um passo pro lado, abrindo caminho.
 
 — Primeiro é ela.
 
-<!-- fim do capítulo 26 -->
+<!-- fim do capítulo 29 -->
 
-## Capítulo 27 — Uniform
+## Capítulo 30 — Uniform
 
 ### A cortina
 
@@ -10151,9 +10151,9 @@ Ayato ficou parado no meio do caminho, entre o caminhão e a cortina, com as mã
 
 Ayato foi.
 
-<!-- fim do capítulo 27 -->
+<!-- fim do capítulo 30 -->
 
-## Capítulo 28 — A casca da maçã
+## Capítulo 31 — A casca da maçã
 
 ### A terceira cortina
 
@@ -10471,9 +10471,9 @@ Ayato não levantou a cabeça.
 
 — Você que demorou.
 
-<!-- fim do capítulo 28 -->
+<!-- fim do capítulo 31 -->
 
-## Capítulo 29 — Assunto de família
+## Capítulo 32 — Assunto de família
 
 ### A rua
 
@@ -10669,9 +10669,9 @@ Mas Irimi, quando passou pela mesa da janela com uma bandeja, leu. Era uma dedic
 
 *Para S., que acordava na frase ruim.*
 
-<!-- fim do capítulo 29 -->
+<!-- fim do capítulo 32 -->
 
-## Capítulo 30 — A primeira visita
+## Capítulo 33 — A primeira visita
 
 ### O depósito
 
@@ -10981,9 +10981,9 @@ Fez quatro cópias. Uma pro Urie. Uma pra Saiko. Uma pro Mutsuki. Uma pro Shiraz
 
 Depois dobrou o original em três, pôs num envelope de fornecedor de café, escreveu na frente o endereço da sede da CCG e entregou pra Irimi, que ia passar no correio antes do almoço.
 
-<!-- fim do capítulo 30 -->
+<!-- fim do capítulo 33 -->
 
-## Capítulo 31 — A cadeira de Haise
+## Capítulo 34 — A cadeira de Haise
 
 ### Château, sexta-feira
 
@@ -11227,9 +11227,9 @@ Sorriu.
 
 As portas abriram no andar da reunião. Mutsuki saiu. As portas fecharam atrás dele, o elevador continuou subindo, e Mutsuki ficou parado no corredor com a pasta apertada contra o peito, sem saber por que de repente estava com tanto frio.
 
-<!-- fim do capítulo 31 -->
+<!-- fim do capítulo 34 -->
 
-## Capítulo 32 — A mesa dos inimigos
+## Capítulo 35 — A mesa dos inimigos
 
 ### O porão
 
@@ -11563,9 +11563,9 @@ Arrancou a folha. Entregou a Naki.
 
 Naki leu. Dobrou. Guardou no bolso de dentro do terno branco, do lado do coração, onde Yamori guardava a lista dos devedores.
 
-<!-- fim do capítulo 32 -->
+<!-- fim do capítulo 35 -->
 
-## Capítulo 33 — A dívida de Nico
+## Capítulo 36 — A dívida de Nico
 
 ### O quarto emprestado
 
@@ -11883,9 +11883,9 @@ Ia chegar atrasado. Ia ter que explicar.
 
 Pela primeira vez em muitos anos, tinha alguma coisa pra contar que não podia dizer na televisão.
 
-<!-- fim do capítulo 33 -->
+<!-- fim do capítulo 36 -->
 
-## Capítulo 34 — A gata
+## Capítulo 37 — A gata
 
 ### Do lado de fora
 
@@ -12157,9 +12157,9 @@ A resposta veio em dez segundos.
 
 *Não tá não. Volta que o Koma quebrou a máquina de café.*
 
-<!-- fim do capítulo 34 -->
+<!-- fim do capítulo 37 -->
 
-## Capítulo 35 — As mães no parque
+## Capítulo 38 — As mães no parque
 
 ### O banco
 
@@ -12447,9 +12447,9 @@ Guardou o isqueiro no bolso do casaco, do lado do botão.
 
 Não acendeu o cigarro naquele dia.
 
-<!-- fim do capítulo 35 -->
+<!-- fim do capítulo 38 -->
 
-## Capítulo 36 — A cadeira maior
+## Capítulo 39 — A cadeira maior
 
 ### Diretoria
 
@@ -12587,9 +12587,9 @@ Marude desligou.
 
 Ficou um tempo com a mão no telefone. Depois guardou o avião de papel e a pasta na gaveta, trancou, pôs a chave no bolso, foi buscar um café na máquina do corredor e voltou pra ler o segundo depoimento.
 
-<!-- fim do capítulo 36 -->
+<!-- fim do capítulo 39 -->
 
-## Capítulo 37 — O avesso da máscara
+## Capítulo 40 — O avesso da máscara
 
 ### Distrito 9
 
@@ -12809,9 +12809,9 @@ O motorista pisou no freio com as duas pernas. O rapaz da máscara de borracha f
 
 Quando levantou, a porta dianteira do ônibus já estava aberta, e não tinha sido o motorista que tinha aberto.
 
-<!-- fim do capítulo 37 -->
+<!-- fim do capítulo 40 -->
 
-## Capítulo 38 — O filho do investigador
+## Capítulo 41 — O filho do investigador
 
 ### Escadaria da sede
 
@@ -13029,9 +13029,9 @@ Urie abriu os olhos. Olhou pro saguão lá embaixo, pro corrimão dourado retorc
 
 Urie não respondeu. Mas não se mexeu. E depois de um tempo, sem dizer nada, pôs a mão no ombro dela. No ombro que doía. E deixou lá.
 
-<!-- fim do capítulo 38 -->
+<!-- fim do capítulo 41 -->
 
-## Capítulo 39 — O homem sem rosto
+## Capítulo 42 — O homem sem rosto
 
 ### Entrada principal
 
@@ -13205,9 +13205,9 @@ Ele olhou pro telefone. Pôs na mesa. Ficou olhando as trinta e duas provas corr
 
 Depois pegou o casaco.
 
-<!-- fim do capítulo 39 -->
+<!-- fim do capítulo 42 -->
 
-## Capítulo 40 — A turma nova
+## Capítulo 43 — A turma nova
 
 ### Ala de observação
 
@@ -13519,9 +13519,9 @@ Urie olhou pra ele, e por um momento pareceu que ia dizer alguma coisa sobre aqu
 
 Saíram do auditório por portas diferentes.
 
-<!-- fim do capítulo 40 -->
+<!-- fim do capítulo 43 -->
 
-## Capítulo 41 — A conta de um almoço
+## Capítulo 44 — A conta de um almoço
 
 ### O restaurante de esquina
 
@@ -13681,9 +13681,9 @@ Furuta sorriu pro rosto congelado do dono.
 
 — Tenta convencer esse senhor a me pagar pra matar o melhor cliente dele.
 
-<!-- fim do capítulo 41 -->
+<!-- fim do capítulo 44 -->
 
-## Capítulo 42 — As quartas de Ken
+## Capítulo 45 — As quartas de Ken
 
 ### A mesa comprida
 
@@ -13935,9 +13935,9 @@ Ela conseguiu levar o irmão até o corredor. A luz do banheiro já estava acesa
 
 Um homem agarrou o outro braço dela e puxou.
 
-<!-- fim do capítulo 42 -->
+<!-- fim do capítulo 45 -->
 
-## Capítulo 43 — O campo em branco
+## Capítulo 46 — O campo em branco
 
 ### Na véspera da operação, décimo quarto andar
 
@@ -14257,9 +14257,9 @@ Hinami desceu do banco. Conferiu por cima do ombro se a enfermeira ainda estava 
 
 — Sei. O senhor tem uma hora e meia pra aprender.
 
-<!-- fim do capítulo 43 -->
+<!-- fim do capítulo 46 -->
 
-## Capítulo 44 — A luva
+## Capítulo 47 — A luva
 
 ### Estacionamento do vigésimo
 
@@ -14415,9 +14415,9 @@ Juuzou já tinha atravessado a rua.
 
 Shinohara ficou pra ver quem tinha mandado aquelas crianças pra lá.
 
-<!-- fim do capítulo 44 -->
+<!-- fim do capítulo 47 -->
 
-## Capítulo 45 — A primeira esquina
+## Capítulo 48 — A primeira esquina
 
 ### Portão de muro verde
 
@@ -14633,9 +14633,9 @@ Annette terminou o nó da gaze. Olhou pra rua, pros soldados nos telhados, pra v
 
 Pensou na foto do toldo. No braço saindo do nada. Pensou que, a partir daquela manhã, nenhum braço sairia mais do nada. Todo mundo ia ver de onde vinha.
 
-<!-- fim do capítulo 45 -->
+<!-- fim do capítulo 48 -->
 
-## Capítulo 46 — O aviso
+## Capítulo 49 — O aviso
 
 ### Fundos do Anteiku
 
@@ -14863,9 +14863,9 @@ Lá embaixo, Seki enfim falava ao telefone. Quando deu o endereço ao advogado, 
 
 Seki corrigiu o número sem olhar pra cima.
 
-<!-- fim do capítulo 46 -->
+<!-- fim do capítulo 49 -->
 
-## Capítulo 47 — Um piloto a pé
+## Capítulo 50 — Um piloto a pé
 
 ### A escada da farmácia
 
@@ -15101,9 +15101,9 @@ A marquise da lanchonete vergou sob os pés de Juuzou. Ele usou o impulso pra al
 
 O piloto manteve os olhos nos prédios à frente. Pediu ao artilheiro que olhasse por ele.
 
-<!-- fim do capítulo 47 -->
+<!-- fim do capítulo 50 -->
 
-## Capítulo 48 — O menino da fileira
+## Capítulo 51 — O menino da fileira
 
 ### Estacionamento elevado
 
@@ -15383,9 +15383,9 @@ Shinohara olhou pra lista.
 
 — Vou descobrir.
 
-<!-- fim do capítulo 48 -->
+<!-- fim do capítulo 51 -->
 
-## Capítulo 49 — Quem filmou
+## Capítulo 52 — Quem filmou
 
 ### Jornal da noite
 
@@ -15633,9 +15633,9 @@ Pela primeira vez desde que chegara ao trabalho, ele pôde ouvir o som da grava�
 
 Antes da primeira pancada na porta, tocava uma campainha.
 
-<!-- fim do capítulo 49 -->
+<!-- fim do capítulo 52 -->
 
-## Capítulo 50 — A casa que ficou aberta
+## Capítulo 53 — A casa que ficou aberta
 
 ### Na manhã da operação, Distrito 20
 
@@ -15951,9 +15951,9 @@ Ken se levantou do degrau. Pegou a planta do balcão, enrolou com cuidado, devol
 
 — Então amanhã a gente desce e pergunta.
 
-<!-- fim do capítulo 50 -->
+<!-- fim do capítulo 53 -->
 
-## Capítulo 51 — Os donos da rua
+## Capítulo 54 — Os donos da rua
 
 ### Distrito 24
 
@@ -16071,9 +16071,9 @@ Pela primeira vez desde a pensão, Ken ouviu Touka rir até perder o fôlego.
 
 Ela acrescentou uma patinha embaixo da conta e fechou o caderno.
 
-<!-- fim do capítulo 51 -->
+<!-- fim do capítulo 54 -->
 
-## Capítulo 52 — Dois açúcares
+## Capítulo 55 — Dois açúcares
 
 ### Quatro meses depois
 
@@ -16185,9 +16185,9 @@ A campainha enfim tocou às duas da tarde. Ken, equilibrado num banco, ainda seg
 
 Chamava-se Fujita. Touka fez questão de corrigir o livro.
 
-<!-- fim do capítulo 52 -->
+<!-- fim do capítulo 55 -->
 
-## Capítulo 53 — A chave ainda serve
+## Capítulo 56 — A chave ainda serve
 
 ### Depois do almoço
 
@@ -16285,9 +16285,9 @@ Mutsuki tirou do bolso a chave que recebera na primeira noite no Château e a co
 
 — Eu vim buscar o senhor. A gente pode ir agora?
 
-<!-- fim do capítulo 53 -->
+<!-- fim do capítulo 56 -->
 
-## Capítulo 54 — A mesa perto da porta
+## Capítulo 57 — A mesa perto da porta
 
 ### A última cliente
 
@@ -16423,9 +16423,9 @@ Ken voltou um degrau. Os dedos do aluno estavam presos em volta das barras, a ch
 
 Touka puxou Ken pra cima. O tiro arrancou um pedaço do corrimão.
 
-<!-- fim do capítulo 54 -->
+<!-- fim do capítulo 57 -->
 
-## Capítulo 55 — A torre
+## Capítulo 58 — A torre
 
 ### Acima dos trilhos
 
@@ -16573,9 +16573,9 @@ Ken olhou pra Touka. Ela puxou pra perto o bloco da mesa de cabeceira e escreveu
 
 Embaixo, acrescentou *depois das nove*.
 
-<!-- fim do capítulo 55 -->
+<!-- fim do capítulo 58 -->
 
-## Capítulo 56 — A testemunha da noiva
+## Capítulo 59 — A testemunha da noiva
 
 ### Algumas semanas depois
 
@@ -16683,9 +16683,9 @@ Annette já estava saindo quando Touka perguntou se a médica que trabalhava com
 
 Touka esperou ficar sozinha pra ligar. Marcou a consulta no primeiro horário. Quando a atendente perguntou se alguém ia acompanhar, ela olhou pro corredor vazio e disse que dessa vez ia por conta própria.
 
-<!-- fim do capítulo 56 -->
+<!-- fim do capítulo 59 -->
 
-## Capítulo 57 — O pedido
+## Capítulo 60 — O pedido
 
 ### Uma notícia só dos dois
 
@@ -16811,9 +16811,9 @@ Mais tarde, quando conseguiram se sentar, Arata pediu pra ver a folha da consult
 
 Touka percebeu a tempo de fechar os olhos. Ayato, sentado do outro lado do pai, levou o esguicho em cheio.
 
-<!-- fim do capítulo 57 -->
+<!-- fim do capítulo 60 -->
 
-## Capítulo 58 — Um risco por dentro
+## Capítulo 61 — Um risco por dentro
 
 ### A caixa de Hikari
 
@@ -16927,9 +16927,9 @@ Touka olhou pros canos acima da cabeça.
 
 — A gente precisa achar outro lugar pra conversar.
 
-<!-- fim do capítulo 58 -->
+<!-- fim do capítulo 61 -->
 
-## Capítulo 59 — Quantas cadeiras?
+## Capítulo 62 — Quantas cadeiras?
 
 ### O pedido da cozinha
 
@@ -17079,9 +17079,9 @@ Tomoya pegou o primeiro pão, cortou a ponta dourada e deu uma mordida.
 
 — Essa parte eu vou querer pra mim.
 
-<!-- fim do capítulo 59 -->
+<!-- fim do capítulo 62 -->
 
-## Capítulo 60 — À mesma mesa
+## Capítulo 63 — À mesma mesa
 
 ### O casamento
 
@@ -17231,9 +17231,9 @@ Quando a última pessoa da mesa recebeu a sobremesa, Touka reparou que o prato e
 
 Deixou o prato coberto junto à porta de serviço.
 
-<!-- fim do capítulo 60 -->
+<!-- fim do capítulo 63 -->
 
-## Capítulo 61 — O primeiro convidado a sair
+## Capítulo 64 — O primeiro convidado a sair
 
 ### A mensagem
 
@@ -17361,9 +17361,9 @@ Ken reconheceu a voz. Atravessou o salão a tempo de ver a porta de serviço se 
 
 Os Oggai entraram pelas cozinhas.
 
-<!-- fim do capítulo 61 -->
+<!-- fim do capítulo 64 -->
 
-## Capítulo 62 — O convidado de branco
+## Capítulo 65 — O convidado de branco
 
 ### Galeria oeste
 
@@ -17489,9 +17489,9 @@ Juuzou se abaixou até a altura dela.
 
 Ela deixou que o menino da lavanderia a levasse pela mão. Juuzou esperou até ver Saiko recolher os dois na curva. Depois desceu pelo buraco atrás de Hanbee.
 
-<!-- fim do capítulo 62 -->
+<!-- fim do capítulo 65 -->
 
-## Capítulo 63 — A pasta de Kuroiwa
+## Capítulo 66 — A pasta de Kuroiwa
 
 ### Vinte e oito minutos depois
 
@@ -17615,9 +17615,9 @@ Urie abriu a kagune e se meteu entre Kuroiwa e a mulher. Roma sorriu pra ele com
 
 A primeira parede a cair foi a do arquivo onde a CCG guardava as fichas dos Palhaços.
 
-<!-- fim do capítulo 63 -->
+<!-- fim do capítulo 66 -->
 
-## Capítulo 64 — A assinatura do diretor
+## Capítulo 67 — A assinatura do diretor
 
 ### Gabinete
 
@@ -17695,9 +17695,9 @@ Urie levou o telefone até o rosto de Kuroiwa. O velho respirou fundo. Da primei
 
 Do outro lado, a voz do filho falhou no meio da risada. Urie manteve o aparelho junto ao ouvido do velho até os socorristas chegarem.
 
-<!-- fim do capítulo 64 -->
+<!-- fim do capítulo 67 -->
 
-## Capítulo 65 — A mão de Hikari
+## Capítulo 68 — A mão de Hikari
 
 ### Distrito 24, os primeiros minutos do cerco
 
@@ -17787,9 +17787,9 @@ Touka encaixou a Narukami entre duas barras de ferro e começou a descer.
 
 Lá em cima, Ken enfim passou pelo vão da chapa. No rádio dele só tinha chegado o grito de Yomo.
 
-<!-- fim do capítulo 65 -->
+<!-- fim do capítulo 68 -->
 
-## Capítulo 66 — O peso do bairro
+## Capítulo 69 — O peso do bairro
 
 ### A lavanderia
 
@@ -17895,9 +17895,9 @@ Benio fez sinal pra Rokuro apagar a lanterna. No escuro, encontrou a luz do capa
 
 Antes de chegarem ao chão, uma parede viva se fechou entre os três e o ponto onde Ken estivera.
 
-<!-- fim do capítulo 66 -->
+<!-- fim do capítulo 69 -->
 
-## Capítulo 67 — A promessa de Juuzou
+## Capítulo 70 — A promessa de Juuzou
 
 ### Plataforma abandonada
 
@@ -17997,9 +17997,9 @@ Atrás dele, o banco onde Touka se apoiava arrancou do piso o primeiro de quatro
 
 Ele baixou a cabeça e avançou.
 
-<!-- fim do capítulo 67 -->
+<!-- fim do capítulo 70 -->
 
-## Capítulo 68 — Sete segundos
+## Capítulo 71 — Sete segundos
 
 ### Registro do traje preto
 
@@ -18065,9 +18065,9 @@ Entre o ruído da água e a pancada do capacete contra o piso, conseguiu disting
 
 — Ela saiu? A menina saiu?
 
-<!-- fim do capítulo 68 -->
+<!-- fim do capítulo 71 -->
 
-## Capítulo 69 — O gosto de ferro
+## Capítulo 72 — O gosto de ferro
 
 ### Embaixo da estação
 
@@ -18163,9 +18163,9 @@ Ken chamou o menino pelo nome. A voz saiu longe dali, por uma abertura entre os 
 
 Quando o chão começou a subir, o cadarço solto de Hajime ainda estava entre os dedos dele.
 
-<!-- fim do capítulo 69 -->
+<!-- fim do capítulo 72 -->
 
-## Capítulo 70 — O céu do vigésimo quarto
+## Capítulo 73 — O céu do vigésimo quarto
 
 ### Canal geral
 
@@ -18257,9 +18257,9 @@ Deadpool deu dois passos pra trás até encostar no espelho do ônibus. Continuo
 
 — Ih… fudeu.
 
-<!-- fim do capítulo 70 -->
+<!-- fim do capítulo 73 -->
 
-## Capítulo 71 — O agradecimento
+## Capítulo 74 — O agradecimento
 
 ### Escada de serviço
 
@@ -18347,9 +18347,9 @@ Ela estranhou a pergunta.
 
 — Ué. Você que levava a gente.
 
-<!-- fim do capítulo 71 -->
+<!-- fim do capítulo 74 -->
 
-## Capítulo 72 — A outra sombra
+## Capítulo 75 — A outra sombra
 
 ### Avenida dos ônibus
 
@@ -18419,9 +18419,9 @@ O olho vermelho se voltou pra Slayer. No canal privado, a voz do comandante acab
 
 — Mantenha esse canal aberto.
 
-<!-- fim do capítulo 72 -->
+<!-- fim do capítulo 75 -->
 
-## Capítulo 73 — A mão do Gipsy
+## Capítulo 76 — A mão do Gipsy
 
 ### Viaduto
 
@@ -18497,9 +18497,9 @@ O capô tremeu. Touka segurou a chave com as duas mãos.
 
 Slayer pegou fita da caixa de primeiros socorros. Passou uma tira sobre os dentes da chave, outra sobre a cabeça e esperou Touka tirar os dedos pra apertar bem as pontas.
 
-<!-- fim do capítulo 73 -->
+<!-- fim do capítulo 76 -->
 
-## Capítulo 74 — Os mortos do doutor
+## Capítulo 77 — Os mortos do doutor
 
 ### Cemitério
 
@@ -18585,9 +18585,9 @@ Marude tirou a mão da testa.
 
 — A moça aqui embaixo diz que pode esperar. Só pediu pra alguém vir ajudar a carregar a caixa.
 
-<!-- fim do capítulo 74 -->
+<!-- fim do capítulo 77 -->
 
-## Capítulo 75 — A pesquisadora
+## Capítulo 78 — A pesquisadora
 
 ### Sala sem janelas
 
@@ -18701,9 +18701,9 @@ Ela assentiu.
 
 Kimi cobriu o rosto com as mãos. Nishiki puxou a cadeira pra perto dela e ficou segurando a tampa da caixa até ela conseguir responder.
 
-<!-- fim do capítulo 75 -->
+<!-- fim do capítulo 78 -->
 
-## Capítulo 76 — O menino na tela
+## Capítulo 79 — O menino na tela
 
 ### Laboratório de superfície
 
@@ -18779,9 +18779,9 @@ Atrás dele, Shockwave desligou o repetidor. No silêncio que se seguiu, o vidro
 
 A batida veio de novo. Dessa vez ele sentiu nas solas dos pés.
 
-<!-- fim do capítulo 76 -->
+<!-- fim do capítulo 79 -->
 
-## Capítulo 77 — Uma xícara quente
+## Capítulo 80 — Uma xícara quente
 
 ### O abrigo
 
@@ -18867,9 +18867,9 @@ Touka ofereceu o café. Ele tomou um gole e fez uma careta.
 
 — É. Eu também tô aqui faz tempo.
 
-<!-- fim do capítulo 77 -->
+<!-- fim do capítulo 80 -->
 
-## Capítulo 78 — A porta principal
+## Capítulo 81 — A porta principal
 
 ### Sede da CCG
 
@@ -18967,9 +18967,9 @@ Hide já tinha achado o carrinho de dobráveis atrás da cortina. Empurrou uma p
 
 — Pode deixar. A gente tá craque nisso.
 
-<!-- fim do capítulo 78 -->
+<!-- fim do capítulo 81 -->
 
-## Capítulo 79 — A escolha de Suzuya
+## Capítulo 82 — A escolha de Suzuya
 
 ### O auditório
 
@@ -19069,9 +19069,9 @@ O homem da segunda fila indicou uma rampa a lápis. Falou alguma coisa que o inv
 
 Trocou de lugar com ele e segurou o papel enquanto o homem desenhava o caminho até a guarita.
 
-<!-- fim do capítulo 79 -->
+<!-- fim do capítulo 82 -->
 
-## Capítulo 80 — Quarenta e três
+## Capítulo 83 — Quarenta e três
 
 ### A madrugada no laboratório
 
@@ -19177,9 +19177,9 @@ Hide começou a rir. Uma vez, na biblioteca, tinha conseguido endireitar a haste
 
 Lembrou do alicate que continuava no bolso do paletó desde a festa e enfiou a mão pra procurar.
 
-<!-- fim do capítulo 80 -->
+<!-- fim do capítulo 83 -->
 
-## Capítulo 81 — O que tinha na corrente
+## Capítulo 84 — O que tinha na corrente
 
 ### Cantina
 
@@ -19321,9 +19321,9 @@ Na segunda, Touka ouviu um apito curto. Mudou o anel de lugar debaixo da amostra
 
 — Todos.
 
-<!-- fim do capítulo 81 -->
+<!-- fim do capítulo 84 -->
 
-## Capítulo 82 — O telefonema de Mirumo
+## Capítulo 85 — O telefonema de Mirumo
 
 ### Quatro e vinte
 
@@ -19423,9 +19423,9 @@ Karren tomou um gole e fez careta.
 
 — Vai procurar o Kaneki logo. Tem gente aqui precisando de um café decente.
 
-<!-- fim do capítulo 82 -->
+<!-- fim do capítulo 85 -->
 
-## Capítulo 83 — O primeiro apito
+## Capítulo 86 — O primeiro apito
 
 ### Setor da ponte
 
@@ -19525,9 +19525,9 @@ Demorou pra encontrar o rapaz. Ele vinha da estação, parando de vez em quando 
 
 Em cada uma alguém tinha parado, se ajoelhado e procurado o marido dela com as próprias mãos.
 
-<!-- fim do capítulo 83 -->
+<!-- fim do capítulo 86 -->
 
-## Capítulo 84 — O que caiu do alto
+## Capítulo 87 — O que caiu do alto
 
 ### Viaduto norte
 
@@ -19629,9 +19629,9 @@ Voltaram. O investigador da cicatriz ainda estava sentado no mesmo lugar. Recebe
 
 O investigador olhou o asfalto revolvido. Tirou uma amarela do bolso e chamou pelo rádio a dupla mais próxima.
 
-<!-- fim do capítulo 84 -->
+<!-- fim do capítulo 87 -->
 
-## Capítulo 85 — A cozinha amarela
+## Capítulo 88 — A cozinha amarela
 
 ### Debaixo da ponte
 
@@ -19727,9 +19727,9 @@ Quando Urie pegou o telefone pra responder, ouviu uma voz rouca perto do ombro b
 
 — Cento e doze. Amarelo de manhã.
 
-<!-- fim do capítulo 85 -->
+<!-- fim do capítulo 88 -->
 
-## Capítulo 86 — Todas as cadeiras ocupadas
+## Capítulo 89 — Todas as cadeiras ocupadas
 
 ### Uma sala dentro da água
 
@@ -19843,9 +19843,9 @@ Annette balançou a cabeça. Recolheu a colher que Rize tinha deixado cair e per
 
 Rize puxou com o pé a cadeira da frente. Annette sentou.
 
-<!-- fim do capítulo 86 -->
+<!-- fim do capítulo 89 -->
 
-## Capítulo 87 — A prova
+## Capítulo 90 — A prova
 
 ### Comando de superfície
 
@@ -19967,9 +19967,9 @@ Saiko guardou o telefone.
 
 Mutsuki assentiu. Na saída, pediu ao socorrista que tinha vindo da ponte que fosse junto.
 
-<!-- fim do capítulo 87 -->
+<!-- fim do capítulo 90 -->
 
-## Capítulo 88 — O risco por dentro
+## Capítulo 91 — O risco por dentro
 
 ### Acima da linha do trem
 
@@ -20097,9 +20097,9 @@ A boca de Ken se abriu um pouco contra a pele dela. O ar entrou com um ruído á
 
 Foi assim que soube que o marido estava vivo.
 
-<!-- fim do capítulo 88 -->
+<!-- fim do capítulo 91 -->
 
-## Capítulo 89 — O botão de fechar
+## Capítulo 92 — O botão de fechar
 
 ### Subsolo da CCG
 
@@ -20195,9 +20195,9 @@ Quando chegou ao túnel, a luz das lanternas alcançava a primeira curva. No con
 
 Slayer pôs o rádio de volta no lugar. Antes de seguir a trilha, pediu a Arima que deixasse ele ouvir mais uma vez.
 
-<!-- fim do capítulo 89 -->
+<!-- fim do capítulo 92 -->
 
-## Capítulo 90 — O recado da menina
+## Capítulo 93 — O recado da menina
 
 ### Enfermaria da CCG
 
@@ -20367,9 +20367,9 @@ Ela balançou a cabeça. Segurou um dos copos até ele ficar de pé e devolveu o
 
 — Ele tá morrendo de medo de falar com você. Entra logo.
 
-<!-- fim do capítulo 90 -->
+<!-- fim do capítulo 93 -->
 
-## Capítulo 91 — Perto da linha do cabelo
+## Capítulo 94 — Perto da linha do cabelo
 
 ### Visita
 
@@ -20499,9 +20499,9 @@ Quando os dois homens conseguiram prender o lençol no telhado, os cafés já es
 
 Ken ficou ali, passando devagar o polegar pelo caminho que a alça da mochila tinha feito no ombro do amigo.
 
-<!-- fim do capítulo 91 -->
+<!-- fim do capítulo 94 -->
 
-## Capítulo 92 — Uma transmissão particular
+## Capítulo 95 — Uma transmissão particular
 
 ### As telas da CCG
 
@@ -20601,9 +20601,9 @@ Na ida, a cada esquina, Ken tinha ouvido Saiko pelo telefone que Urie segurava. 
 
 — Liga a sirene, por favor.
 
-<!-- fim do capítulo 92 -->
+<!-- fim do capítulo 95 -->
 
-## Capítulo 93 — A pergunta de Saiko
+## Capítulo 96 — A pergunta de Saiko
 
 ### Isolamento
 
@@ -20707,9 +20707,9 @@ Kimi pegou uma folha limpa. Saiko esperou que ela acabasse o contorno e acrescen
 
 Ken ficou na porta pra ver como a aluna ia dar a aula.
 
-<!-- fim do capítulo 93 -->
+<!-- fim do capítulo 96 -->
 
-## Capítulo 94 — A caixa treze
+## Capítulo 97 — A caixa treze
 
 ### Arquivo de Kanou
 
@@ -20827,9 +20827,9 @@ Rize guardou as chaves no bolso. Tirou o pente do meio do caderno e puxou com o 
 
 — Quero saber quem conferiu a saída da caixa. Começa lendo do alto.
 
-<!-- fim do capítulo 94 -->
+<!-- fim do capítulo 97 -->
 
-## Capítulo 95 — Dois corações
+## Capítulo 98 — Dois corações
 
 ### O mapa novo
 
@@ -20945,9 +20945,9 @@ A trilha de sangue que vinha do elevador acabava onde a ponta do lápis de Ayato
 
 — A gente vai encontrar o mesmo filho da puta.
 
-<!-- fim do capítulo 95 -->
+<!-- fim do capítulo 98 -->
 
-## Capítulo 96 — As luvas de Ayato
+## Capítulo 99 — As luvas de Ayato
 
 ### Na beira do rio
 
@@ -21071,9 +21071,9 @@ Ken digitou o nome inteiro do cunhado.
 
 — Ainda bem. Eu já tinha avisado lá em casa.
 
-<!-- fim do capítulo 96 -->
+<!-- fim do capítulo 99 -->
 
-## Capítulo 97 — A primeira pedra
+## Capítulo 100 — A primeira pedra
 
 ### Praça da estação
 
@@ -21135,9 +21135,9 @@ Ui estendeu a mão pela janela. Um pedaço branco, comprido como uma pena, bateu
 
 Do alto da base, a equipe de comunicações tentava avisar que alguma coisa muito maior vinha da direção do terminal. Quando a mensagem chegou, uma asa branca já cobria a praça.
 
-<!-- fim do capítulo 97 -->
+<!-- fim do capítulo 100 -->
 
-## Capítulo 98 — O ouvido de Hinami
+## Capítulo 101 — O ouvido de Hinami
 
 ### Centro de triagem
 
@@ -21239,9 +21239,9 @@ Annette pegou o capacete que tinha deixado no degrau. Amon segurou a porta pra e
 
 — Se você for comigo, deixa eu entrar primeiro.
 
-<!-- fim do capítulo 98 -->
+<!-- fim do capítulo 101 -->
 
-## Capítulo 99 — O amigo do outro lado
+## Capítulo 102 — O amigo do outro lado
 
 ### Um bar sem balcão
 
@@ -21373,9 +21373,9 @@ Yomo passou o braço bom do amigo por cima dos ombros.
 
 — Depois eu espero você.
 
-<!-- fim do capítulo 99 -->
+<!-- fim do capítulo 102 -->
 
-## Capítulo 100 — O órfão
+## Capítulo 103 — O órfão
 
 ### O refeitório da igreja
 
@@ -21507,9 +21507,9 @@ Annette se ajoelhou ao lado dele. Procuraram debaixo dos bancos, no vão junto �
 
 A faixa azul ficou inteira na palma da mão dele.
 
-<!-- fim do capítulo 100 -->
+<!-- fim do capítulo 103 -->
 
-## Capítulo 101 — Os homens que vieram de branco
+## Capítulo 104 — Os homens que vieram de branco
 
 ### O pátio
 
@@ -21547,9 +21547,9 @@ Matsuri examinara o mapa. Retirara do bolso a planta dos acessos reservados à f
 
 Agora, pelo acesso aberto, passavam os últimos feridos do pátio. Matsuri ficou de pé segurando a porta pro homem que um dia chamara de inimigo do pai. Marude passou por ele carregando uma criança e lhe deu um aceno curto.
 
-<!-- fim do capítulo 101 -->
+<!-- fim do capítulo 104 -->
 
-## Capítulo 102 — A voz de casa
+## Capítulo 105 — A voz de casa
 
 ### Quatro níveis abaixo do rio
 
@@ -21599,9 +21599,9 @@ Ayato olhou dentro da passagem recém-aberta.
 
 — Quando entrei, era.
 
-<!-- fim do capítulo 102 -->
+<!-- fim do capítulo 105 -->
 
-## Capítulo 103 — O homem da escada
+## Capítulo 106 — O homem da escada
 
 ### A junção
 
@@ -21645,9 +21645,9 @@ Slayer fechou a mão sobre o dente e o quebrou. Entregou ao rapaz o próprio sup
 
 Do outro lado da parede, Ken ouviu a última frase. Desligou o visor pra enxergar o clarão à frente. Furuta o esperava sobre uma plataforma de flores pálidas.
 
-<!-- fim do capítulo 103 -->
+<!-- fim do capítulo 106 -->
 
-## Capítulo 104 — Os filhos do Jardim
+## Capítulo 107 — Os filhos do Jardim
 
 ### Dois irmãos
 
@@ -21685,9 +21685,9 @@ Furuta contou a Ken que no Jardim havia uma árvore onde Rize subia pra não ouv
 
 O primeiro golpe atingiu o lugar onde Ken estivera. Flores se abriram no ar como papel rasgado.
 
-<!-- fim do capítulo 104 -->
+<!-- fim do capítulo 107 -->
 
-## Capítulo 105 — A vida que ele queria
+## Capítulo 108 — A vida que ele queria
 
 ### O núcleo
 
@@ -21721,9 +21721,9 @@ Furuta perdeu o ritmo.
 
 Ken entrou pela abertura e o derrubou.
 
-<!-- fim do capítulo 105 -->
+<!-- fim do capítulo 108 -->
 
-## Capítulo 106 — A última ordem de V
+## Capítulo 109 — A última ordem de V
 
 ### Na superfície
 
@@ -21767,9 +21767,9 @@ Yomo entregou ao investigador as duas máscaras do amigo e se sentou pra preench
 
 Itori pediu a folha de visitas antes que o sorriso sumisse do rosto de Uta.
 
-<!-- fim do capítulo 106 -->
+<!-- fim do capítulo 109 -->
 
-## Capítulo 107 — Amanhã também
+## Capítulo 110 — Amanhã também
 
 ### Depois do duelo
 
@@ -21815,9 +21815,9 @@ Slayer se agachou, soltou os dedos um a um e ajudou o rapaz a ficar de pé.
 
 — Tem alguém ali dentro.
 
-<!-- fim do capítulo 107 -->
+<!-- fim do capítulo 110 -->
 
-## Capítulo 108 — A mulher da mesa dobrável
+## Capítulo 111 — A mulher da mesa dobrável
 
 ### Na base
 
@@ -21863,9 +21863,9 @@ A mulher na base olhou pro batente encostado à mesa.
 
 — Você vai ter que me dar mais tempo do que uma noite de sono.
 
-<!-- fim do capítulo 108 -->
+<!-- fim do capítulo 111 -->
 
-## Capítulo 109 — O corte
+## Capítulo 112 — O corte
 
 ### Debaixo do rio
 
@@ -21895,9 +21895,9 @@ Arima pegou o rádio. A chave do :re permanecia presa no mapa com fita transpare
 
 — Touka, vai pro rio. Eu fico aqui.
 
-<!-- fim do capítulo 109 -->
+<!-- fim do capítulo 112 -->
 
-## Capítulo 110 — Os três que desceram
+## Capítulo 113 — Os três que desceram
 
 ### O leito
 
@@ -21941,9 +21941,9 @@ Touka começou a rir com a testa encostada na dele.
 
 Slayer deitou no cais. A primeira coisa que pediu pelo rádio foi uma contagem de todas as equipes. A segunda foi que alguém trouxesse uma chave grande o bastante pra tirar um peixe de dentro da ombreira.
 
-<!-- fim do capítulo 110 -->
+<!-- fim do capítulo 113 -->
 
-## Capítulo 111 — A conta que faltou
+## Capítulo 114 — A conta que faltou
 
 ### Primeira manhã
 
@@ -21985,9 +21985,9 @@ Slayer puxou o cobertor que arrastava no chão e o dobrou sobre os joelhos do ra
 
 O funcionário da tenda distribuiu mais dez senhas. Ken ficou com a oito. Slayer precisou sair duas vezes pra atender o comando e voltou nas duas. Quando chamaram o número, Ken pediu que ele entrasse.
 
-<!-- fim do capítulo 111 -->
+<!-- fim do capítulo 114 -->
 
-## Capítulo 112 — Uma janela pra Saiko
+## Capítulo 115 — Uma janela pra Saiko
 
 ### Seis dias depois
 
@@ -22041,9 +22041,9 @@ Ao anoitecer, a mulher da cama vizinha pediu um pente emprestado. Ia receber a f
 
 Levou mais onze dias. Na volta, foi da porta ao quarto apoiada em Shirazu, que ainda andava de bengala. Quando chegaram à janela, os dois estavam rindo tanto que precisaram se sentar. No parapeito, um gato cinza tomava sol.
 
-<!-- fim do capítulo 112 -->
+<!-- fim do capítulo 115 -->
 
-## Capítulo 113 — O último plantão
+## Capítulo 116 — O último plantão
 
 ### Comissão de inquérito
 
@@ -22091,9 +22091,9 @@ Ao fim da sessão, a acusação contra Amon foi retirada. O processo de Seki e d
 
 Fez três cópias antes de voltar pra casa.
 
-<!-- fim do capítulo 113 -->
+<!-- fim do capítulo 116 -->
 
-## Capítulo 114 — O café sem porta
+## Capítulo 117 — O café sem porta
 
 ### O sábado de Yoriko
 
@@ -22155,9 +22155,9 @@ Arata deixou escapar uma risada. A filha percebeu que conhecia de cor os detalhe
 
 Ao anoitecer, Ken chegou com uma porta emprestada do Anteiku. As amigas ainda conversavam no chão. Ele deu a volta no quarteirão com a porta nas costas pra dar mais uns minutos às duas.
 
-<!-- fim do capítulo 114 -->
+<!-- fim do capítulo 117 -->
 
-## Capítulo 115 — O dente do pente
+## Capítulo 118 — O dente do pente
 
 ### Depoimento de Rize Kamishiro
 
@@ -22187,9 +22187,9 @@ Arima contou desde o caminhão de mudança até a pergunta sobre os livros. Quan
 
 No banco do pátio, abriu o romance que escolhera naquela manhã. O pente com um dente quebrado marcava a página vinte. Até a hora de fechar, conseguiu ler mais três.
 
-<!-- fim do capítulo 115 -->
+<!-- fim do capítulo 118 -->
 
-## Capítulo 116 — As chaves do Château
+## Capítulo 119 — As chaves do Château
 
 ### Sala de acompanhamento
 
@@ -22231,9 +22231,9 @@ Shirazu, que viera com uma bengala e uma sacola de roupa da irmã, pôs um recib
 
 Ken saiu antes deles. Ouviu a discussão começar sobre quem devia cobrir o fogão. Pela primeira vez, ninguém se levantou pra pedir que o professor decidisse.
 
-<!-- fim do capítulo 116 -->
+<!-- fim do capítulo 119 -->
 
-## Capítulo 117 — A mesa de terça
+## Capítulo 120 — A mesa de terça
 
 ### Anteiku
 
@@ -22283,9 +22283,9 @@ Shinohara leu o bilhete por cima do ombro.
 
 Juuzou perguntou quantos dias de férias ainda tinha. Shinohara respondeu que nenhum daqueles dias autorizava pilotar coisa alguma.
 
-<!-- fim do capítulo 117 -->
+<!-- fim do capítulo 120 -->
 
-## Capítulo 118 — Quem fica
+## Capítulo 121 — Quem fica
 
 ### Assembleia dos moradores
 
@@ -22321,9 +22321,9 @@ Touka pegou o cartão da mão do marido.
 
 Shockwave mostrou a segunda via já impressa.
 
-<!-- fim do capítulo 118 -->
+<!-- fim do capítulo 121 -->
 
-## Capítulo 119 — O portão
+## Capítulo 122 — O portão
 
 ### Partida
 
@@ -22385,9 +22385,9 @@ Touka ouviu da calçada.
 
 Ele atravessou o portão antes que ela terminasse.
 
-<!-- fim do capítulo 119 -->
+<!-- fim do capítulo 122 -->
 
-## Capítulo 120 — A rua no verso, seis anos depois
+## Capítulo 123 — A rua no verso, seis anos depois
 
 ### Quarta-feira
 
@@ -22443,4 +22443,4 @@ Na hora de escrever o nome da rua, faltou papel.
 
 Ichika virou a folha.
 
-<!-- fim do capítulo 120 -->
+<!-- fim do capítulo 123 -->
