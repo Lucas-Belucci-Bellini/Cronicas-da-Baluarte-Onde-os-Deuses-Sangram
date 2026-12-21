@@ -225,113 +225,49 @@ A mãe molhou a ponta do casaco na água que enfim saía limpa. Passou o tecido 
 
 ### Sete e cinquenta
 
-O homem que guardara a borracha reapareceu com a manga esquerda arregaçada e uma mancha de gesso na altura do cotovelo. Pôs uma pilha de papéis na bancada do posto, pegou o telefone e discou de memória.
-
-Hinami conhecia a voz do outro lado. Fraca, coberta pelo chiado da linha, mas era a voz que na véspera repetira pra elas o endereço do escritório onde estariam seguros pela manhã.
+Hinami reconheceu a voz de Amon antes mesmo de perceber que o agente estava ao telefone.
 
 **Amon:**
 
-— Quatro. A mãe, a filha e os dois que estavam no carro. Eu preciso ouvir do senhor se os quatro entraram.
-
-O agente consultou o papel de cima.
+— Ryoko, Hinami, Koma e Irimi. Os quatro chegaram?
 
 **Agente:**
 
-— Entraram.
+— Chegaram.
 
-A mão de Ryoko se fechou no ombro da filha.
-
-O homem virou a página. Um sujeito de risca branca no cabelo entrou no posto. O agente cobriu o fone com a mão e apontou duas vezes pra folha. Seki esticou o braço por cima dele, puxou o papel com a unha e tornou a pôr na mesa, bem debaixo do nariz do colega.
+Ryoko se aproximou da filha. Seki entrou no posto e mostrou uma folha ao colega, que hesitou antes de voltar a falar.
 
 **Agente:**
 
-— O senhor pode repetir o nome da menor, por gentileza?
+— Desculpe, investigador. Aqui consta que os quatro já saíram.
 
-Amon repetiu. Deu até a data de aniversário dela. Hinami encostou a boca no vão da porta e puxou ar pra gritar.
-
-**Agente:**
-
-— Os quatro já saíram, investigador. Consta aqui que o senhor acompanhou o transporte.
-
-Ryoko tapou a boca da filha.
-
-Hinami se debateu. Enfiou as unhas na mão de Ryoko e chegou a sentir a pele ceder. Amon ainda estava ali. Se fizesse barulho suficiente pra ele escutar, se conseguisse dizer uma palavra que só os dois conhecessem, alguém ia saber onde procurar por elas.
-
-Seki pousou o dedo no gancho. O ruído da ligação acabou.
-
-Ryoko soltou a filha.
-
-Por um tempo, o único barulho perto das duas foi o da água caindo da manga do casaco. Hinami se encolheu junto à pia. Tinha gosto de sangue na língua. De costas pra mãe, passou a mão na boca e conferiu os dedos.
-
-**Ryoko:**
-
-— Me deixa ver.
+Hinami tentou chamar Amon, mas a mãe a impediu. Seki encerrou a ligação. Quando Ryoko finalmente a soltou, a menina se afastou.
 
 **Hinami:**
 
-— Não.
+— Ele podia ter ouvido!
 
 **Ryoko:**
 
-— Você mordeu o lábio?
+— Eu sei. Mas fiquei com medo de que descobrissem o que você consegue ouvir.
 
 **Hinami:**
 
-— Eu disse que não!
+— E agora? Ele vai procurar a gente em outro lugar!
 
-O agente ergueu o rosto. Seki continuava virando as páginas. Hinami quis que ele viesse, abrisse a porta e perguntasse qual era o problema. Ia contar pra ele o que achava de gente que levava embora o papel de uma pessoa e depois dizia que ela tinha ido junto.
+Ryoko não encontrou uma resposta. Do outro lado da parede, a vizinha perguntou se as duas estavam bem.
 
-Foi então que viu as marcas na mão da mãe.
+**Ryoko:**
 
-Ryoko já estava debaixo da torneira. A água descia rosada pelo ralo. A unha do polegar, aquela que Hinami tivera tanto cuidado em proteger, se soltara de vez numa pontinha.
+— Posso responder, Hina?
+
+A menina assentiu e abriu espaço para a mãe no banco.
 
 **Hinami:**
 
-— Desculpa.
+— Pergunta se ela ouviu o telefone também.
 
-**Ryoko:**
-
-— Eu também te machuquei.
-
-**Hinami:**
-
-— Ele ia escutar.
-
-**Ryoko:**
-
-— Ia.
-
-A mãe se sentou na outra ponta do banco.
-
-**Ryoko:**
-
-— E o homem ali do lado dele também. Fiquei com medo do lugar pra onde ele ia levar a gente se descobrisse que você consegue ouvir até a outra pessoa no telefone.
-
-Hinami lembrava do elevador, da sensação da cela inteira despencando pelo prédio. Ainda assim, quando pensou no que teria dito a Amon, sentiu a raiva voltar.
-
-**Hinami:**
-
-— A senhora podia ter falado.
-
-**Ryoko:**
-
-— Podia. Eu vi você encher o peito e fiz a primeira coisa que me veio à cabeça.
-
-Tinha vontade de pedir que a mãe prometesse nunca mais fazer aquilo. Também queria que ela atravessasse os dois palmos de banco que as separavam e a deixasse deitar no colo. Era muito difícil conseguir as duas coisas na ordem certa.
-
-Do outro lado da pia, uma voz conhecida perguntou se elas tinham chegado bem.
-
-**Mulher:**
-
-— Mandaram a gente junto, pelo jeito. Ei, menina da ponte. Você tá aí?
-
-Ryoko esperou. Quando Hinami levantou os olhos, a mãe apontou pro cano e, dessa vez, perguntou.
-
-**Ryoko:**
-
-— Posso responder?
-
-Ela assentiu. Depois estendeu o braço e trouxe a mãe pro seu lado do banco.
+A mulher não ouvira. Hinami contou o que acontecera, e pela primeira vez desde que chegaram as três puderam conversar sobre o mesmo problema.
 
 ### O primeiro pedido
 
@@ -435,45 +371,37 @@ Adormeceu antes de chegar à ponte.
 
 ### Quarta-feira, sete e vinte
 
-O menino de colete amarelo pediu a Ken que abrisse a mochila.
-
-Era um menino muito pequeno pra estar tomando conta de um portão daquele tamanho. Tinha uma prancheta quase da largura do peito e um dente da frente que balançava quando falava. Atrás dele, duas fileiras de alunos se dividiam, uma pra cada escada da escola. De vez em quando um dos pequenos errava de lado e o garoto corrigia o trânsito com um movimento do cotovelo.
-
-**Kaneki:**
-
-— Tem algum problema?
-
-**Menino:**
-
-— Tem que tirar o estojo e a régua. A professora pediu pra levar só a folha.
-
-Do outro lado do pátio, uma mulher de avental xadrez viu a cena e veio correndo. No meio do caminho teve de desviar de uma bola.
-
-**Professora:**
-
-— Sato, o que a gente combinou sobre receber os pais?
-
-O menino olhou outra vez pra Ken. Uma das coisas de que Ken mais gostava na convivência com crianças era poder ver a dúvida se instalar inteira na cara de alguém. Sato baixou os olhos até o chaveiro de passarinho amarelo pendurado no bolso da mochila. Apontou pra ele com o lápis.
+Um menino de colete amarelo interceptou Ken no portão da escola.
 
 **Sato:**
 
-— É da Fueguchi. Ele vem buscar ela de vez em quando. Ele não é pai de ninguém.
+— Só pode entrar com a folha do trabalho.
+
+Ken olhou para a mochila. Tinha trazido o estojo e a régua de Hinami por hábito.
 
 **Kaneki:**
 
-— É verdade.
-
-**Professora:**
-
-— Mesmo assim. Deixa o moço entrar.
-
-A mulher se apresentou como professora Ono, da turma de Hinami. Ken se inclinou pra cumprimentá-la e a régua, mal enfiada no compartimento de trás, deslizou por cima do ombro dele. Sato a recolheu com uma expressão de quem já esperava por aquilo desde o começo da manhã.
+— Você trabalha aqui?
 
 **Sato:**
 
-— Agora só falta o estojo.
+— Hoje sim.
 
-Ken acabou deixando as duas coisas na portaria.
+Uma professora atravessou o pátio, desviando de uma bola.
+
+**Professora:**
+
+— Sato, não precisa revistar os visitantes.
+
+**Sato:**
+
+— Mas ele veio buscar a Fueguchi outras vezes. Eu conheço.
+
+**Kaneki:**
+
+— Hoje vim entregar o trabalho dela.
+
+O menino pareceu satisfeito. Guardou o estojo e a régua na portaria enquanto a professora Ono acompanhava Ken até a sala.
 
 A sala de Hinami ficava no fim de uma ala comprida que cheirava a madeira encerada. Nos ganchos da entrada pendiam sacolas de pano com desenhos de animais e nomes escritos a pincel. Tinha uma com um coelho tão torto que ele reconheceu a mão de Touka. Ela passara a madrugada de um sábado costurando aquilo em cima de uma fotografia de revista. De manhã, afirmara que a menina jamais seria capaz de distinguir o bicho de uma batata.
 
