@@ -5617,6 +5617,28 @@ No meio do vento, a voz de Amon, longe, quase apagada.
 
 Depois, o impacto. Depois, estática.
 
+Annette afastou os fones por um instante. O ruído do rádio continuava saindo pelo alto-falante, misturado às vozes de quem procurava notícias da ilha.
+
+Shockwave observava a imagem de Amon congelada na tela.
+
+— A transformação não explica por si só o comportamento dele — disse Annette.
+
+— Correto. Temos observações insuficientes.
+
+— Então não vamos tratá-lo como uma amostra.
+
+O cientista virou a cabeça.
+
+— Não propus isso.
+
+Uma auxiliar trouxe os materiais destinados aos sobreviventes. Ao ouvir a conversa, perguntou se deveria separar os pacientes humanos dos ghouls.
+
+Annette olhou para as duas caixas que a mulher carregava.
+
+— Pelo estado de saúde, não pela espécie. Se houver alguma necessidade diferente, nós explicamos.
+
+A auxiliar voltou ao trabalho. Shockwave retomou a análise, enquanto Annette procurava novamente a voz de Amon entre as transmissões.
+
 ### A promessa
 
 Slayer estava no corredor de cima, de pé na frente de uma fileira de guardas sentados no chão, quando Annette subiu pela escada de serviço de dois em dois degraus.
@@ -6069,6 +6091,30 @@ Amon virou a cabeça, devagar, pra olhar. A boca dele mexeu antes da voz sair.
 
 Fechou os olhos.
 
+Hampton recebeu os passageiros sem fazer perguntas sobre as placas que ainda cobriam parte do rosto de Amon. Morales trouxe cobertores e abriu espaço para a médica.
+
+Shuu subiu por último, segurando uma única meia.
+
+— Uma tragédia — anunciou.
+
+Morales olhou para o tecido encharcado.
+
+— O que aconteceu?
+
+— Era um par impecável.
+
+Naki apontou para Akira.
+
+— Dá pra deixar o funeral da meia pra depois?
+
+Shuu guardou a peça no bolso e ajudou a médica a acomodar a investigadora. Takizawa permaneceu ao lado dela, desconfiado de cada desconhecido que se aproximava.
+
+— Ela precisa descansar — explicou a médica. — Você pode ficar aqui.
+
+Takizawa pareceu não acreditar. Olhou para Hampton, esperando que o homem contradissesse a mulher. Hampton apenas lhe ofereceu um cobertor.
+
+O motor voltou a funcionar. Naki foi até a lateral da embarcação e observou a ilha se afastar. Pela primeira vez naquela manhã, ninguém lhe pedia que corresse.
+
 Na praia, atrás deles, Saiko voltou pra perto de Mutsuki e se sentou do lado dele na pedra. Urie ficou de pé na beira da água, com a quinque suja ainda na mão, olhando os dois barcos se encontrarem lá longe.
 
 Ia ter que escrever um relatório. Ia ter que explicar por que tinha deixado escapar um ghoul procurado, um ex-investigador transformado e uma investigadora ferida pela lâmina dele próprio.
@@ -6336,6 +6382,32 @@ Touka estava de pé na porta da cela. Não conseguia entrar. Não conseguia sair
 Não encontrava. E encontrava.
 
 Do lado dela, Ayato tinha parado de respirar.
+
+Mayura chegou trazendo uma manta. Kamui vinha atrás dela, carregando uma bolsa que um dos médicos lhe entregara.
+
+— Não faço ideia do que tem aqui — admitiu ele.
+
+— Então entrega pra quem sabe — respondeu Shimon.
+
+Kamui passou a bolsa à médica sem discutir. Rokuro estava perto de Benio, olhando para o homem que acabavam de encontrar. A reação dos irmãos Kirishima tinha acabado com qualquer comentário que ele pudesse fazer.
+
+Mayura se aproximou de Touka.
+
+— Quer ficar com ele?
+
+Touka assentiu. Não parecia disposta a conversar, e Mayura não insistiu. Ajudou a médica com a manta e deixou que a família tivesse aquele instante.
+
+Ayato olhou para Rokuro.
+
+— Vocês sabiam que ele estava aqui?
+
+— Não. A gente veio procurar os desaparecidos.
+
+Ayato voltou a olhar para o pai. Durante anos, imaginara o que diria se tivesse outra oportunidade de vê-lo. Agora que ela existia, não conseguia escolher uma palavra.
+
+Benio percebeu que Arata procurava os filhos com os olhos.
+
+— Eles estão aqui — disse ela, afastando-se um pouco para que pudesse vê-los melhor.
 
 ### O homem de branco
 
@@ -6682,6 +6754,32 @@ Quando Touka passou do lado de Ken, ela parou. Não olhou pra ele. Olhou pra fre
 — Cinco minutos, Ken.
 
 E foi.
+
+Em outra galeria, Lindow encontrou Sakuya acompanhando um grupo de pessoas recém-libertadas. Uma mulher se recusava a continuar sem o companheiro, que ainda estava sendo atendido.
+
+— Ele vem com a gente — explicou Sakuya.
+
+A mulher não se moveu.
+
+Lenka reconheceu a expressão. Não adiantaria repetir a mesma informação. Quando o médico apareceu acompanhado do homem, Lenka chamou a atenção dela e viu seus ombros finalmente relaxarem.
+
+Soma, que até então permanecera calado, entregou a Lindow uma garrafa de água.
+
+— Você também precisa.
+
+— Isso foi uma ordem?
+
+— Foi uma garrafa.
+
+Lindow aceitou. Ao longe, a voz de Kaneki surgiu entre as comunicações. Sakuya reconheceu o nome de Arima e olhou para os outros.
+
+— É o professor dele?
+
+— É — respondeu Lenka.
+
+Nenhum deles conhecia toda a história dos dois. Mas o tom de Kaneki deixava claro que aquele encontro significava algo diferente para ele.
+
+Sakuya voltou a acompanhar os sobreviventes. Havia pessoas ali que ainda precisavam de ajuda, independentemente do que acontecesse entre Kaneki e Arima.
 
 ### A pergunta
 
