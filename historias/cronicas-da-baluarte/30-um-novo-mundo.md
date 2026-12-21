@@ -5281,3 +5281,3913 @@ As bombas zumbiam. A água estava parada. Ayato respirava pelo nariz atrás da m
 Muito acima deles, acima do sexto nível, acima do quinto e do quarto, acima da prisão inteira, acima do vigésimo terceiro distrito e de Tóquio e das nuvens finas de dezembro, alguma coisa tinha começado a cair.
 
 <!-- fim do capítulo 10 -->
+
+## Capítulo 11 — A chamada
+
+### Cento e dez quilômetros
+
+A primeira coisa que Chris Redfield sentiu foi o assento sumindo.
+
+Não sumia de verdade. As cintas continuavam fechadas sobre os ombros e o peito, o casulo continuava apertado como um caixão de pé, e o metal continuava encostado nas costas. Mas a Infinity tinha soltado a cápsula, e por um segundo inteiro não havia nada empurrando para lado nenhum, e o estômago de Chris decidiu que aquilo era uma queda e começou a protestar.
+
+Depois a gravidade pegou a cápsula pelo nariz.
+
+A tela na altura dos olhos acendeu. Altitude: cento e dez quilômetros. Velocidade subindo. Um ponto verde piscando no centro de um mapa de Tóquio que, daquela altura, era só um borrão de luz alaranjada encostado no preto do mar.
+
+O casulo começou a tremer.
+
+No começo era pouco, um zumbido nas placas, como um caminhão passando longe. Depois ficou mais forte. A cápsula estava entrando na parte da atmosfera que tinha ar suficiente para reclamar, e o ar reclamava batendo no escudo térmico a uma velocidade que Chris preferia não ler na tela. Leu assim mesmo. Leu e desejou não ter lido.
+
+**Chris:**
+
+— Wolf. Chamada.
+
+A voz saiu mais calma do que ele estava. Tinha prática.
+
+**Canino:**
+
+*(rádio)*
+
+— Canino. Inteiro.
+
+**Tundra:**
+
+*(rádio)*
+
+— Tundra. Inteira.
+
+**Night Hawk:**
+
+*(rádio)*
+
+— Night Hawk. Inteiro. E com fome.
+
+**Chris:**
+
+— Lobo.
+
+Um segundo de chiado. Dois.
+
+**Lobo:**
+
+*(rádio)*
+
+— Lobo. Inteiro. — Uma pausa. — O joelho tá quieto.
+
+Chris fechou os olhos por meio segundo.
+
+**Chris:**
+
+— Que fique assim.
+
+Pela janela estreita da cápsula, na lateral, a escuridão começou a mudar de cor. Primeiro um laranja fraco, na borda do vidro. Depois mais forte. Depois a janela inteira ficou da cor de uma brasa, e o barulho subiu até virar uma coisa sólida, uma pressão no peito que não era som, e Chris parou de ouvir o próprio coração.
+
+Lembrou de uma vez, muitos anos antes, em outro lugar, em que tinha entrado numa mansão no meio da floresta achando que era uma missão de resgate. Tinha saído com menos gente do que entrou. Tinha voltado, anos depois, para buscar o resto, e o resto não estava mais lá.
+
+O Slayer tinha dito aquilo na reunião sem olhar para ele duas vezes. *Você é o único aqui que já saiu de uma prisão com uma lista incompleta.*
+
+Chris abriu os olhos. Na tela, a altitude caía em números grandes demais para acompanhar.
+
+### Todas as estações
+
+**Slayer:**
+
+*(rádio)*
+
+— Todas as estações. Chamada de descida.
+
+A voz veio pelo canal geral, limpa, sem pressa, como se ele estivesse falando de dentro de uma sala e não de dentro de um casulo de metal pegando fogo a quarenta quilômetros de altura.
+
+**Fisher:**
+
+*(rádio)*
+
+— BRAVO Um. No segundo nível. Sala de registros. Porta trancada por dentro. O papel tá inteiro.
+
+**Brody:**
+
+*(rádio)*
+
+— BRAVO Dois. Na rampa C. No chão há onze minutos. O caminhão tá na baia. Motor frio. Tem um motorista dormindo na cabine. — Uma pausa. — A unidade móvel não chegou ainda.
+
+**Slayer:**
+
+*(rádio)*
+
+— Deixa ele dormir.
+
+**Brody:**
+
+*(rádio)*
+
+— Era o plano.
+
+**Slayer:**
+
+*(rádio)*
+
+— Wolf.
+
+**Chris:**
+
+— Wolf. Quatro mais um. Trinta e oito quilômetros. Todo mundo inteiro.
+
+**Slayer:**
+
+*(rádio)*
+
+— ALFA.
+
+**Master Chief:**
+
+*(rádio)*
+
+— ALFA Dois. Em descida. Portão principal.
+
+**Titus:**
+
+*(rádio)*
+
+— ALFA Três. Em descida. Heliponto. — Um segundo. — Com o Dante.
+
+**Dante:**
+
+*(rádio)*
+
+— Oi, pessoal. A vista é linda daqui. Alguém trouxe pipoca?
+
+**Titus:**
+
+*(rádio)*
+
+— O canal geral não é pra isso.
+
+**Dante:**
+
+*(rádio)*
+
+— Então pra que é?
+
+**Kratos:**
+
+*(rádio)*
+
+— Em descida.
+
+**Vergil:**
+
+*(rádio)*
+
+— Em descida.
+
+**Annette:**
+
+*(rádio)*
+
+— ALFA Seis. Em descida. Quarto nível, ala leste.
+
+A voz dela estava firme. Chris conhecia aquele tipo de firmeza. Era a que se fazia de propósito.
+
+**Slayer:**
+
+*(rádio)*
+
+— PAPA.
+
+**Rokuro:**
+
+*(rádio)*
+
+— PAPA. Em descida. Cinco cápsulas. Todo mundo junto.
+
+**Benio:**
+
+*(rádio)*
+
+— Quase junto. A do Kamui tá trinta metros atrás.
+
+**Kamui:**
+
+*(rádio)*
+
+— Eu tô ouvindo.
+
+**Slayer:**
+
+*(rádio)*
+
+— QUEBEC.
+
+**Lindow:**
+
+*(rádio)*
+
+— QUEBEC. Em descida. Sete cápsulas. A Sakuya quer saber se alguém já tá ferido.
+
+**Sakuya:**
+
+*(rádio)*
+
+— Não é piada. Se alguém tiver se machucado no lançamento, eu quero saber agora, não lá embaixo.
+
+**Kota:**
+
+*(rádio)*
+
+— Eu bati o cotovelo.
+
+**Sakuya:**
+
+*(rádio)*
+
+— Kota.
+
+**Kota:**
+
+*(rádio)*
+
+— Desculpa.
+
+**Slayer:**
+
+*(rádio)*
+
+— Kaneki.
+
+A voz que respondeu vinha de muito mais baixo do que todas as outras, de debaixo da terra, abafada por concreto e água.
+
+**Kaneki:**
+
+*(rádio)*
+
+— Embaixo da tampa. Os quatro.
+
+**Slayer:**
+
+*(rádio)*
+
+— Fica embaixo até ouvir.
+
+**Kaneki:**
+
+*(rádio)*
+
+— Vou ouvir?
+
+**Slayer:**
+
+*(rádio)*
+
+— Vai.
+
+**Slayer:**
+
+*(rádio)*
+
+— Jin-Woo.
+
+**Jin-Woo:**
+
+*(rádio)*
+
+— Todas as portas.
+
+Não disse mais nada. Não precisava. No quarto nível, no quinto, no sexto, no sétimo, em cada cela onde estava alguém que a Baluarte tinha vindo buscar, uma sombra tinha se desgrudado do canto do teto e ficado de pé, do lado de dentro, encostada na porta.
+
+**Slayer:**
+
+*(rádio)*
+
+— Shockwave.
+
+Houve uma pausa mais longa que as outras.
+
+**Shockwave:**
+
+*(rádio)*
+
+— Em descida. A cápsula está girando em torno do eixo longitudinal a uma frequência de zero vírgula quatro rotações por segundo.
+
+**Tony:**
+
+*(rádio, de algum lugar que não era nenhuma cápsula)*
+
+— Eu disse que ia rolar.
+
+**Shockwave:**
+
+*(rádio)*
+
+— A rotação não compromete a trajetória.
+
+**Tony:**
+
+*(rádio)*
+
+— Não disse que comprometia. Disse que ia rolar.
+
+**Slayer:**
+
+*(rádio)*
+
+— Tony. Fora do canal.
+
+**Tony:**
+
+*(rádio)*
+
+— Fui.
+
+### O céu do vigésimo terceiro
+
+O guarda da torre norte da Cochlea se chamava Ishida e tinha quarenta e sete anos, dois filhos e uma dor nas costas que o médico da corporação dizia ser postura. Estava no fim de um turno de doze horas, de pé no parapeito da torre com uma garrafa térmica de chá de cevada, olhando para o leste, onde o céu ainda estava escuro mas começava a ficar com aquela cor de tinta diluída que vinha antes do amanhecer.
+
+Viu a primeira luz e achou que era um avião.
+
+Depois viu a segunda, e a terceira, e parou de achar que era um avião, porque aviões não vinham de cima. As luzes desciam do alto do céu, muito alto, em linhas retas, finas, brancas no meio e alaranjadas nas bordas, deixando um rastro comprido de fumaça clara que se abria atrás delas como um leque. Eram dez. Depois vinte. Depois Ishida parou de contar.
+
+Pareciam uma chuva de meteoros. Uma chuva de meteoros que tinha decidido cair toda no mesmo lugar.
+
+E o lugar era ali.
+
+A garrafa térmica caiu do parapeito e bateu no chão da torre. O chá de cevada escorreu pelas grades até a escada.
+
+Ishida pegou o rádio.
+
+**Ishida:**
+
+— Torre norte para controle. Torre norte para controle.
+
+**Controle:**
+
+*(rádio)*
+
+— Controle. Fala.
+
+**Ishida:**
+
+— Tem... — Ele parou. Não sabia como dizer. — Tem coisa caindo do céu. Muita. Em cima da gente.
+
+**Controle:**
+
+*(rádio)*
+
+— Repete.
+
+**Ishida:**
+
+— Olha pra cima. Pelo amor de Deus, alguém olha pra cima.
+
+### No mar
+
+Quarenta quilômetros ao sul, a doze nós sobre um mar cinzento e liso, a quinta embarcação da frota da CCG navegava em direção a Rushima com as luzes apagadas.
+
+Kuki Urie estava na popa, sozinho, encostado na amurada, olhando para trás.
+
+Não estava olhando para nada em particular. Estava olhando para Tóquio, que daquela distância era uma faixa baixa de luz entre o mar e o céu, e pensando que em algum lugar naquela faixa havia um hospital com um quarto onde Shirazu estava dormindo, e que ele tinha prometido voltar com os três.
+
+Então o céu em cima da faixa de luz se abriu.
+
+Não de uma vez. Primeiro uma linha branca, fina, descendo. Depois outra do lado. Depois dezenas, caindo juntas, paralelas, como se alguém tivesse riscado o céu com giz em cima da cidade. Os rastros brilhavam alaranjados nas pontas. Não faziam barulho. Daquela distância, ainda não.
+
+Urie se endireitou.
+
+Atrás dele, a porta da cabine abriu. Saiko saiu enrolada num cobertor, de olhos meio fechados, com um pacote de biscoito na mão.
+
+**Saiko:**
+
+— Urie, a Akira mandou dizer que daqui a vinte minutos...
+
+Parou. Olhou para onde ele estava olhando.
+
+**Saiko:**
+
+— Que que é aquilo?
+
+Urie não respondeu. Fez a conta do ângulo, da distância, do lugar onde as linhas terminavam. Fez de novo. Deu o mesmo resultado nas duas vezes.
+
+Vigésimo terceiro distrito.
+
+Mutsuki saiu da cabine atrás de Saiko, ainda calçando a segunda bota. Parou também. Ficou olhando as linhas descerem no céu de Tóquio e não disse nada, e Urie viu que ele estava segurando, com a mão que não calçava a bota, o bolso do casaco onde guardava sempre um caderno.
+
+Na cabine, o rádio da embarcação começou a chiar. Alguém da sede, em voz alta, pedindo confirmação de alguma coisa. Depois outra voz. Depois várias, uma em cima da outra.
+
+A porta da cabine de comando abriu e Akira Mado saiu para o convés. Não olhou para os três. Olhou para o céu de Tóquio, para as linhas que caíam, e ficou parada com o rádio na mão, e Urie viu no rosto dela uma coisa que ele não esperava ver.
+
+Não era surpresa.
+
+Akira levantou o rádio e apertou o botão.
+
+**Akira:**
+
+— Embarcação cinco. Mantendo o curso.
+
+**Sede:**
+
+*(rádio)*
+
+— Embarcação cinco, a Cochlea está sob...
+
+**Akira:**
+
+— Ouvi. Embarcação cinco mantendo o curso para Rushima. A ordem é Rushima.
+
+Soltou o botão. Baixou o rádio. Olhou para os três.
+
+**Akira:**
+
+— O que vocês estão olhando? A gente tem uma ilha.
+
+Voltou para dentro.
+
+Saiko olhou para Urie. Urie olhou para as linhas no céu, que já estavam terminando, que já tinham quase todas descido até a faixa de luz da cidade. Mutsuki terminou de calçar a bota.
+
+Ninguém disse nada. Mas, na ponta do horizonte, quando a última linha encostou no chão de Tóquio, chegou até eles, muito atrasado, muito baixo, um som como o de uma porta muito grande batendo muito longe.
+
+### Dois mil metros
+
+Na cápsula de Chris, a tela mudou de cor.
+
+O laranja na janela tinha ido embora. Agora era cinza-azulado, o céu de antes do amanhecer, e embaixo, cada vez maior, cada vez mais perto, uma mancha de concreto escuro cercada de muros, com torres nos cantos e um pátio largo no meio, onde luzes vermelhas tinham começado a piscar.
+
+Altitude: dois mil e cem metros.
+
+**Chris:**
+
+— Wolf. Retro em dez.
+
+Contou de cabeça. No sete, viu no telhado do bloco administrativo a carcaça escura de uma cápsula da BRAVO, aberta e fria, ali havia onze minutos. No quatro, viu as luzes da torre norte girando para cima, procurando alguma coisa no céu. No dois, o pátio da Cochlea encheu a janela inteira.
+
+No zero, os retrofoguetes acenderam.
+
+Foi como levar um soco no corpo inteiro ao mesmo tempo. As cintas morderam os ombros e o peito. A visão de Chris ficou escura nas bordas. Durante quatro segundos e meio não existia nada além do rugido embaixo da cápsula e do peso de três pessoas sentadas em cima do peito dele.
+
+Depois os retrofoguetes apagaram.
+
+Depois o chão.
+
+### Embaixo da tampa
+
+Embaixo do sexto nível, no reservatório, com a água parada pela cintura, Kaneki ouviu.
+
+Primeiro foi o teto. Uma vibração que veio de muito alto e desceu pela prisão inteira, pelos sete níveis de concreto, pelas colunas, pelas paredes, pela escada de manutenção encostada na coluna do meio, até a água, que se arrepiou em círculos finos em volta das pernas dele. Depois outra. Depois outra. Depois tantas que deixaram de ser vibrações separadas e viraram uma coisa contínua, um tremor longo, como um trem passando em cima.
+
+Pó caiu do teto. Musgo caiu das colunas.
+
+Ayato, segurando a base da escada, olhou para cima.
+
+**Ayato:**
+
+— Isso tudo é deles?
+
+Ninguém respondeu.
+
+No alto da escada, Touka tinha a palma da mão encostada no concreto. Estava sentindo o tremor subir pelo braço. Do outro lado da placa, as bombas do sexto nível continuavam zumbindo, e por cima do zumbido, abafado, alguém começou a gritar.
+
+Não era grito de dor. Era grito de quem acabou de ver alguma coisa que não sabia explicar.
+
+Depois uma sirene.
+
+Depois o tremor parou.
+
+E, no silêncio que veio depois, pelo rádio, a voz do Slayer:
+
+**Slayer:**
+
+*(rádio)*
+
+— ALFA no chão. Kaneki. Agora.
+
+Kaneki subiu a escada. Touka desceu dois degraus para dar lugar. Ele parou no penúltimo, encostou as duas mãos abertas na placa, e as placas das costas do traje se abriram em quatro pontos.
+
+A kagune saiu.
+
+<!-- fim do capítulo 11 -->
+
+## Capítulo 12 — Dois minutos
+
+### A sala de controle
+
+A sala de controle da Cochlea ficava no térreo do bloco administrativo, atrás de uma porta com duas fechaduras e um vidro que diziam ser à prova de bala. Tinha quarenta e oito monitores em quatro fileiras, um painel de alarmes do tamanho de uma mesa de jantar e três cadeiras giratórias, das quais Juuzou Suzuya ocupava duas: sentado numa, com os pés em cima da outra.
+
+Estava chupando um pirulito de uva e assistindo, no monitor trinta e um, a um rato atravessar o corredor do segundo subsolo.
+
+**Hanbee:**
+
+— O senhor não devia pôr o pé na cadeira do operador.
+
+**Juuzou:**
+
+— O operador foi ao banheiro.
+
+**Hanbee:**
+
+— Faz vinte minutos.
+
+**Juuzou:**
+
+— Então ele não volta mais. — Juuzou apontou com o pirulito. — Olha. Ele vai entrar na sala da caldeira.
+
+O rato entrou na sala da caldeira. Juuzou ficou satisfeito.
+
+Eram cinco e trinta e oito. O turno da noite terminava às seis. O esquadrão de Juuzou estava espalhado pela superfície em duplas, nas guaritas, no pátio, no portão, porque a diretoria tinha mandado reforçar a segurança por causa da escritora, e a diretoria nunca explicava o que queria dizer com reforçar. Juuzou tinha escolhido a sala de controle porque era quente e porque dali dava para ver tudo sem ter que andar.
+
+Nos monitores do terceiro nível, na escada central, um homem de cabelo branco estava sentado no quarto degrau de baixo para cima, com duas maletas no chão, uma de cada lado dos pés. Não se mexia. Estava ali desde as quatro e quarenta.
+
+Juuzou olhava para aquele monitor de vez em quando. Arima nunca olhava para a câmera.
+
+Às cinco e trinta e nove, o rádio do controle chiou.
+
+**Ishida:**
+
+*(rádio)*
+
+— Torre norte para controle. Torre norte para controle.
+
+Hanbee se inclinou e pegou o microfone, porque o operador não tinha voltado e Juuzou não ia fazer aquilo.
+
+**Hanbee:**
+
+— Controle. Fala.
+
+**Ishida:**
+
+*(rádio)*
+
+— Tem... tem coisa caindo do céu. Muita. Em cima da gente.
+
+Hanbee olhou para Juuzou. Juuzou tirou o pirulito da boca.
+
+**Hanbee:**
+
+— Repete.
+
+**Ishida:**
+
+*(rádio)*
+
+— Olha pra cima. Pelo amor de Deus, alguém olha pra cima.
+
+Juuzou tirou os pés da cadeira. Girou para a fileira de cima, onde ficavam as câmeras externas. Monitor três, a do alto da torre sul, apontada para o céu por causa de um defeito no motor que ninguém tinha consertado desde agosto.
+
+O céu do monitor três estava cheio de linhas.
+
+Juuzou ficou olhando. Não disse nada. Hanbee, atrás dele, disse alguma coisa que não era uma palavra.
+
+As linhas desciam retas, brancas no meio, alaranjadas nas pontas, e ficavam mais grossas a cada segundo, e no centro de cada uma havia uma coisa escura que não era fogo.
+
+Juuzou bateu com a palma da mão no botão vermelho do painel.
+
+### O alarme
+
+A sirene da Cochlea começou no térreo e desceu pelos sete níveis em menos de um segundo. Todas as luzes do corredor mudaram para vermelho. As portas de contenção entre as alas começaram a fechar, uma depois da outra, com um barulho de guilhotina que Juuzou ouviu através do chão.
+
+Então o pátio tremeu.
+
+Não foi uma explosão. Foi um soco. O monitor do pátio externo ficou branco de poeira durante um segundo, e quando a poeira baixou havia no meio do concreto uma coisa escura, comprida, cravada de pé até um terço do comprimento, com fumaça saindo das bordas. Depois outra, do lado. Depois outra, perto do portão. Os monitores do pátio, do heliponto, do portão principal, do telhado do bloco B, ficaram brancos e voltaram, brancos e voltaram, e a cada vez que voltavam havia mais coisas escuras cravadas no chão.
+
+A sala de controle inteira tremeu. Um copo caiu da mesa do operador. A cadeira em que Juuzou tinha posto os pés andou meio metro sozinha.
+
+**Hanbee:**
+
+— São... são mísseis?
+
+**Juuzou:**
+
+— Míssil explode.
+
+Ninguém explodia. As coisas escuras só caíam, se cravavam e ficavam ali, fumegando.
+
+Quatro delas, juntas, na ala leste do pátio, perto da entrada de funcionários. Caíram primeiro, antes das outras.
+
+Juuzou puxou a cadeira para perto do monitor dezoito, o da entrada leste, e se debruçou até o nariz quase encostar no vidro.
+
+### O joelho
+
+A porta da primeira cápsula se abriu para o lado com um estalo de ferrolho.
+
+Saiu de dentro um homem grande, de armadura escura e capacete, com um fuzil na mão. Olhou em volta uma vez, rápido, como alguém que já tinha saído de muitos lugares parecidos. Fez um sinal com a mão aberta para trás.
+
+As outras três portas abriram.
+
+Juuzou não estava olhando para o homem grande. Estava olhando para a cápsula do canto, a da esquerda, de onde saiu um soldado mais baixo que o primeiro e mais largo, de armadura cinza-chumbo com placas grossas, e com uma marca funda e comprida no peito que alguém tinha tentado polir e desistido.
+
+O soldado de cinza pôs o pé esquerdo no chão do pátio.
+
+Juuzou prendeu a respiração. Esperou.
+
+O joelho esquerdo dobrou. Esticou. Dobrou de novo.
+
+Nenhum estalo.
+
+Juuzou soltou o ar devagar.
+
+Ele sabia que não podia ter ouvido o estalo pelo monitor. O monitor não tinha som. Mas tinha ouvido assim mesmo, durante uma hora inteira, no vigésimo, na noite do Anteiku, atrás daquele homem, esperando, e quando o homem se virou e jogou ele de volta pela janela do café, o joelho tinha estalado no meio do movimento, e Juuzou tinha rido no ar enquanto caía para dentro do Anteiku, porque tinha acertado.
+
+Agora o joelho não estalava.
+
+**Juuzou:**
+
+— Ele trocou.
+
+**Hanbee:**
+
+— O quê?
+
+**Juuzou:**
+
+— O joelho. Ele trocou o joelho.
+
+Hanbee olhou para o monitor, depois para Juuzou, depois para o monitor de novo.
+
+**Hanbee:**
+
+— Senhor, a gente precisa...
+
+Juuzou já estava com o rádio na mão. Não o do controle. O dele, o pequeno, do bolso de dentro, o que tinha só um número salvo.
+
+Apertou o botão.
+
+**Juuzou:**
+
+— Lembra dos meus dois minutos?
+
+Um segundo de chiado.
+
+No monitor da escada central, o homem de cabelo branco não se mexeu. Continuou sentado no quarto degrau, de costas para a câmera, entre as duas maletas. Mas levou a mão ao ouvido.
+
+**Arima:**
+
+*(rádio)*
+
+— Lembro.
+
+**Juuzou:**
+
+— Eu quero eles agora.
+
+Arima não respondeu.
+
+Juuzou esperou. Contou até três. No quatro, desviou os olhos do monitor da escada e voltou para o dezoito.
+
+E a resposta estava lá.
+
+### A imagem seguinte
+
+Todas as cápsulas já estavam no chão.
+
+O pátio inteiro da Cochlea, de uma ponta à outra, estava cravado de casulos escuros fumegando, como estacas plantadas numa ordem que Juuzou não conseguia ler mas que era, claramente, uma ordem. No monitor do portão principal, uma figura de armadura verde-oliva e visor dourado estava de pé no meio da passagem, imóvel, com um fuzil atravessado no peito. No do heliponto, um gigante de armadura azul com uma águia dourada no peito estava parado ao lado de um homem de casaco vermelho e cabelo branco, que acenava para a câmera com a mão livre. A outra segurava uma espada maior do que ele.
+
+No monitor do pátio central, um homem de armadura verde-escura, maior que os outros, com um capacete fechado, atravessava o concreto andando em direção à porta da escada central. Não corria. Não olhava para os lados. Dois homens vinham atrás dele: um careca, de pele cinza e pintada de vermelho, com duas lâminas presas em correntes nas costas, e um de casaco azul, de cabelo branco penteado para trás, com uma katana na bainha.
+
+E, no meio do pátio, uma cápsula maior que todas as outras, redonda, cravada pela metade no concreto, estava se abrindo. De dentro dela, como alguém que se levanta de uma cadeira muito baixa, saiu uma coisa roxa e cinzenta, de seis metros de altura, com um olho único no lugar do rosto.
+
+O olho único se virou para a câmera.
+
+No monitor dezoito, o homem grande de armadura escura terminou de olhar em volta. Fez mais um sinal com a mão. Os quatro do Wolf se puseram em fila atrás dele, o soldado de cinza por último. O homem grande andou até a porta da entrada de funcionários e, antes de entrar, levantou a cabeça para a câmera presa na parede.
+
+Ficou parado um segundo, olhando.
+
+Depois levantou o fuzil, só um pouco, só o cano, num gesto que podia ser um cumprimento ou um aviso, e entrou.
+
+O soldado de cinza parou na porta, por último. Também levantou a cabeça para a câmera. Não acenou. Ficou olhando, como quem sabe exatamente quem está do outro lado.
+
+Depois entrou também.
+
+Juuzou ficou um tempo sem dizer nada.
+
+**Hanbee:**
+
+— Senhor...
+
+**Arima:**
+
+*(rádio)*
+
+— Juuzou.
+
+**Juuzou:**
+
+— Hm.
+
+**Arima:**
+
+*(rádio)*
+
+— Já tá correndo.
+
+Juuzou olhou para o relógio na parede. Cinco e quarenta e um. Olhou para o monitor da escada central. O homem de cabelo branco continuava sentado no quarto degrau, de costas, entre as duas maletas.
+
+Juuzou pôs o pirulito de volta na boca. Levantou. Pegou as facas da gaveta, que tinha trazido de casa e posto na gaveta do operador porque achou que o operador não ia se importar, e enfiou uma por uma nos lugares de sempre.
+
+**Hanbee:**
+
+— Senhor, o protocolo diz que...
+
+**Juuzou:**
+
+— O protocolo diz que o controle fica no controle. — Ele foi até a porta. — Você fica no controle.
+
+**Hanbee:**
+
+— E o senhor?
+
+**Juuzou:**
+
+— Eu tenho dois minutos.
+
+Saiu.
+
+### A entrada de funcionários
+
+O corredor de funcionários da ala leste era estreito, de teto baixo, com armários de metal dos dois lados e um cheiro de café velho e desinfetante. As luzes estavam vermelhas. A sirene ali dentro era mais alta que no pátio.
+
+Dois guardas estavam no meio do corredor, um de cada lado, com as armas apontadas para a porta. Eram jovens. Um deles estava com o capacete torto.
+
+Chris entrou com o fuzil baixo, apontado para o chão.
+
+**Chris:**
+
+— Bom dia.
+
+Os dois guardas olharam para ele. Depois para os quatro que vinham atrás. Depois para o fuzil apontado para o chão.
+
+**Guarda:**
+
+— Parado! Parado aí!
+
+**Chris:**
+
+— Tô parado.
+
+Estava. Os quatro do Wolf também tinham parado, um atrás do outro, ocupando o corredor inteiro.
+
+**Chris:**
+
+— Ninguém aqui precisa se machucar. A gente veio buscar umas pessoas que foram trazidas pra cá com um papel errado. A gente não veio por vocês. Vocês podem baixar a arma e ir pra sala de descanso, e a gente passa, e quando isso acabar vocês voltam pra casa e contam pros seus filhos que viram um monte de coisa estranha caindo do céu.
+
+**Guarda:**
+
+— Eu não tenho filho.
+
+**Chris:**
+
+— Então conta pra sua mãe.
+
+O guarda de capacete torto olhou para o outro. O outro estava olhando para o soldado de cinza no fim da fila, e para a marca no peito dele, e alguma coisa no rosto do rapaz mudou.
+
+**Guarda 2:**
+
+— Você é o do Anteiku.
+
+Lobo não respondeu.
+
+**Guarda 2:**
+
+— Eu tava no vigésimo naquela noite. Você jogou o Suzuya pela janela.
+
+**Lobo:**
+
+— De volta pela janela. Ele tinha saído por ela primeiro.
+
+O guarda abaixou a arma. Devagar, como se a arma tivesse ficado pesada de repente. O de capacete torto olhou para ele, olhou para Chris, e abaixou a dele também.
+
+**Chris:**
+
+— Obrigado.
+
+Os dois guardas se encostaram nos armários para deixar o Wolf passar. Quando Lobo passou, por último, o rapaz que tinha visto o vídeo falou baixo, quase para si mesmo:
+
+**Guarda 2:**
+
+— Ele tá vindo.
+
+Lobo parou.
+
+**Lobo:**
+
+— Eu sei.
+
+Continuou andando.
+
+### A tampa
+
+No sexto nível, na casa de bombas, o guarda que andava com a chave pesada no cinto tinha acabado de se virar para o painel do alarme quando o chão atrás dele explodiu para cima.
+
+Não era o chão. Era a tampa de concreto. Saltou inteira, num bloco, e bateu contra o teto, e caiu de volta torta, e pelo buraco aberto saíram quatro pontas vermelhas, compridas, que se curvaram no ar como dedos e se apoiaram na borda.
+
+E depois saiu o resto.
+
+Kaneki subiu pelo buraco devagar, com o capacete fechado e as fendas vermelhas acesas no visor. Ficou de pé na casa de bombas, no meio da poeira, com a água do reservatório escorrendo das pernas do traje.
+
+O guarda que andava levou a mão à arma.
+
+Uma das pontas da kagune encostou no pulso dele antes que a mão chegasse lá. Não apertou. Só encostou, e ficou.
+
+**Kaneki:**
+
+— Não.
+
+O guarda ficou imóvel.
+
+O outro, o que estava sentado, não tinha se levantado. Estava olhando para o buraco no chão, de onde subia uma mulher de máscara de coelho, um rapaz de máscara preta e, por último, um homem grande de pano escuro amarrado na cara, que saiu do buraco como quem sai de uma banheira e foi direto até o guarda da chave.
+
+Yomo estendeu a mão aberta.
+
+**Yomo:**
+
+— A chave.
+
+O guarda olhou para a ponta vermelha encostada no pulso dele. Olhou para Yomo. Tirou o molho de chaves do cinto e pôs na mão dele.
+
+**Yomo:**
+
+— Obrigado.
+
+**Kaneki:**
+
+— Vocês dois. No canto. Sentados. Mãos onde eu vejo.
+
+Os dois foram para o canto. Sentaram. Puseram as mãos nos joelhos. Kaneki recolheu a kagune.
+
+Touka já estava na porta da casa de bombas. Do lado de fora, o corredor do sexto nível estava vermelho e barulhento, com a sirene gritando e as portas de contenção fechadas nas duas pontas, e no meio dele, de um lado e do outro, as celas.
+
+Em todas as que importavam, havia uma sombra de pé, encostada na porta, do lado de dentro.
+
+E de uma delas, a terceira à esquerda, vinha uma voz.
+
+Cantando.
+
+Desafinada, alta, por cima da sirene, uma música que tocava no karaokê do décimo primeiro distrito todas as sextas e que ninguém no Anteiku aguentava mais ouvir. A mesma de todas as noites, a da chuva caindo sobre a estação.
+
+**Touka:**
+
+— Ah, não acredito.
+
+Da cela do lado, uma voz de mulher, cansada, irritada e muito viva:
+
+**Irimi:**
+
+— Koma. É *terminal*. Não é estação. Faz nove dias que eu te digo.
+
+Touka encostou a testa no batente da porta da casa de bombas e ficou assim um segundo, de olhos fechados, atrás da máscara de coelho.
+
+Depois foi.
+
+<!-- fim do capítulo 12 -->
+
+## Capítulo 13 — Do outro lado da porta
+
+### Contando
+
+Quando o primeiro impacto chegou ao quarto nível, Hinami estava sentada na cama, de pernas cruzadas, contando as rachaduras do teto pela terceira vez naquela madrugada.
+
+Quarenta e três. Sempre quarenta e três. Ela contava porque era uma coisa que não mudava.
+
+Então o teto tremeu, e um pouco de pó caiu de uma das rachaduras, a vigésima sétima, e Hinami perdeu a conta.
+
+O segundo impacto veio logo depois. O terceiro. Depois tantos que Hinami parou de conseguir separar um do outro, e a cama tremia, e o copo de plástico em cima da prateleira andou sozinho até a beira e caiu, e a luz do corredor, pela janelinha da porta, ficou vermelha.
+
+A sirene começou.
+
+Hinami pôs as duas mãos sobre as orelhas. Não por causa do barulho. Por costume. Era o que fazia quando era pequena e o barulho era lá fora e a mãe dizia que não era nada.
+
+No canto do teto, perto da câmera, a sombra se mexeu.
+
+Hinami tirou as mãos das orelhas.
+
+A sombra tinha descido do canto. Não de uma vez. Escorreu pela parede devagar, como tinta, até o chão, e lá ficou de pé. Tinha a altura de um homem. Não tinha rosto. Andou até a porta da cela, sem fazer barulho, e se encostou nela pelo lado de dentro, de costas para o metal, de frente para Hinami.
+
+Ficou ali. Parada. Esperando.
+
+Hinami olhou para ela por muito tempo. Depois, sem saber bem por quê, bateu na parede da catorze cinco vezes, lentas.
+
+*Eu tô contando.*
+
+A resposta veio logo. Uma batida.
+
+*Sim.*
+
+E depois, uma coisa nova. Uma arranhada longa, de cima para baixo, com a unha.
+
+*Não tenha medo.*
+
+### O silêncio
+
+Os impactos pararam.
+
+A sirene continuou, mas por baixo dela, de repente, havia um silêncio enorme, como o que fica numa sala depois que alguém derruba uma pilha de pratos. A cama parou de tremer. O pó parou de cair. Hinami ficou ouvindo, com o corpo inteiro.
+
+E ouviu passos.
+
+Vinham da escada. Do lado direito do corredor, onde ficava a porta de contenção da ala leste, que tinha fechado com um baque quando a sirene começou. Alguém tinha aberto a porta de novo, com chave, por dentro, e vinha andando pelo corredor.
+
+Não corria. Andava devagar. Pernas compridas.
+
+Hinami contou.
+
+Um. Dois. Três. Quatro.
+
+No quinto passo, já sabia. Contou assim mesmo, porque era assim que se fazia, porque se você parasse de contar no meio a conta não valia.
+
+Vinte e seis. Vinte e sete. Vinte e oito.
+
+Os passos pararam na frente da cela dezoito.
+
+**Agente:**
+
+— Fueguchi.
+
+A voz era a do cobertor. A do lápis. A da folha que ele não tinha assinado.
+
+**Agente:**
+
+— Afasta da porta.
+
+Hinami se levantou da cama, mas não se afastou. Ficou de pé no meio da cela, olhando para a janelinha, onde apareceram os óculos de leitura pendurados no cordão e, por cima deles, os olhos cansados do homem do turno da noite.
+
+A sombra continuava encostada na porta, do lado de dentro, entre os dois.
+
+O agente não via a sombra. Ou via e não sabia o que era. Olhou para Hinami através da janelinha, depois para baixo, para o molho de chaves que tinha na mão.
+
+**Agente:**
+
+— Eu não sei o que tá acontecendo lá em cima. Ninguém sabe. O rádio tá dizendo que caiu coisa do céu no pátio. A diretoria mandou fechar tudo e esperar. — Ele separou uma chave das outras. — Eu não vou esperar.
+
+**Hinami:**
+
+— Por quê?
+
+**Agente:**
+
+— Porque quando fecham tudo e mandam esperar, às vezes alguém aproveita pra descer pela escada de serviço com uma folha na mão. — Ele levantou a chave. — Eu vi a folha de hoje. Sete horas. Não é só a sua mãe.
+
+Hinami sentiu o estômago afundar.
+
+**Hinami:**
+
+— Quem mais?
+
+**Agente:**
+
+— Gente que não tá em lista nenhuma. — Ele baixou a voz, embora não houvesse ninguém no corredor para ouvir. — Tem quatro celas no fim deste corredor, depois da vinte e dois, que não aparecem no registro. As portas têm número. O registro pula. Do vinte e dois vai pro vinte e sete. Eu trabalho aqui há vinte e seis anos e faz três que eu passo na frente dessas portas todo dia e finjo que não sei contar.
+
+Hinami ficou calada.
+
+**Agente:**
+
+— Você sabe contar.
+
+**Hinami:**
+
+— Sei.
+
+**Agente:**
+
+— Então você vai saber que eu não tô mentindo. Eu abro a sua porta. Você vem comigo até o fim do corredor. Eu abro as outras quatro. E você fala com quem tiver dentro, porque eles não vão acreditar num homem de uniforme. Eu não acreditaria.
+
+Ele pôs a chave na fechadura.
+
+Não girou.
+
+**Agente:**
+
+— Mas só se você quiser. Se você quiser ficar aí até alguém que você conhece aparecer, eu entendo. Eu deixo a chave na porta e vou sozinho.
+
+### A conta
+
+Hinami olhou para a sombra.
+
+A sombra não se mexeu. Continuava de costas para a porta, de frente para ela. Não disse sim, não disse não. Hinami entendeu que a sombra não estava ali para decidir por ela. Estava ali para que ninguém decidisse por ela.
+
+Olhou para a manga do macacão. Por dentro, onde ninguém via, estava escrito com a letra pequena: *28. Não assinou.*
+
+Pensou na mãe. Sete horas. Pensou no tio Koma e na Irimi-san, que estavam em algum lugar embaixo dela. Pensou no onii-chan, que tinha dito uma vez, numa noite em que ela não conseguia dormir, que a coisa mais difícil não era ter coragem, era saber em quem confiar quando não dava tempo de conferir.
+
+E pensou na equação. Na que tinha errado o sinal. Na que o onii-chan tinha corrigido sem dizer que ela tinha errado, só apontando onde o menos devia estar.
+
+Às vezes a conta inteira estava certa e só um sinal estava trocado.
+
+**Hinami:**
+
+— Vinte e oito.
+
+O agente piscou.
+
+**Agente:**
+
+— O quê?
+
+**Hinami:**
+
+— Você dá vinte e oito passos da escada até aqui. O homem que bate na grade da dezessete dá vinte e dois. A moça da aliança dá trinta e um. — Ela respirou. — Você é o único que anda devagar.
+
+O agente ficou olhando para ela através da janelinha. Alguma coisa no rosto dele se desfez, devagar, como um nó que se solta.
+
+**Agente:**
+
+— É o joelho. — Ele quase sorriu. — Tá ficando velho.
+
+**Hinami:**
+
+— Abre.
+
+A sombra se descolou da porta. Deu um passo para o lado. A chave girou.
+
+### O Wolf
+
+A porta da cela dezoito se abriu para fora, e Hinami saiu para o corredor vermelho, de macacão cinza e meias, com o lápis no bolso, e a primeira coisa que viu não foi o agente.
+
+Foram cinco homens de armadura, parados no meio do corredor, a uns dez metros, entre a porta de contenção e a cela dela.
+
+Ela congelou. O agente também. Ele estava de costas para eles e não tinha ouvido. Virou devagar, com o molho de chaves ainda na mão.
+
+O da frente era grande, de armadura escura, com o fuzil apontado para o chão. Atrás dele, quatro em fila, e o último era cinza, com uma marca no peito.
+
+O agente se pôs entre Hinami e eles. Não pensou. Ela viu que ele não pensou. Simplesmente deu um passo para o lado e ficou na frente dela, com as chaves na mão, como se as chaves fossem alguma coisa.
+
+**Agente:**
+
+— Ela é uma testemunha. Ela tá sob a minha guarda.
+
+O homem grande olhou para ele. Depois para Hinami, atrás dele. Depois de novo para ele.
+
+**Chris:**
+
+— O senhor é o que não assinou.
+
+O agente não respondeu. Mas os ombros dele mudaram.
+
+**Chris:**
+
+— A gente sabe. A gente sabe desde a semana passada. — Chris abaixou o fuzil um pouco mais. — A gente veio buscar ela, a mãe dela e mais umas pessoas. A gente não veio pelo senhor. Mas fico feliz que o senhor esteja aqui.
+
+**Agente:**
+
+— Quem são vocês?
+
+**Chris:**
+
+— Gente que leu a mesma folha que o senhor.
+
+O agente olhou para os cinco. Depois olhou para Hinami. Ela estava olhando para o soldado de cinza, o último da fila, que tinha tirado o capacete e segurava ele debaixo do braço. Tinha um rosto comum, de barba por fazer, cansado, de alguém que tinha acordado cedo demais.
+
+**Hinami:**
+
+— Vocês conhecem o onii-chan?
+
+O soldado de cinza olhou para Chris. Chris fez que sim com a cabeça, uma vez.
+
+**Lobo:**
+
+— Ele tá subindo. Por baixo. Com a sua irmã de coelho e o tio grande.
+
+Hinami pôs as duas mãos na boca.
+
+**Chris:**
+
+— E tem gente nossa descendo por cima. Uma delas tá vindo pra cá agora. Você conhece ela.
+
+**Hinami:**
+
+— Quem?
+
+Chris não respondeu, porque não precisava. Atrás do Wolf, na porta de contenção, alguém tinha acabado de passar correndo, e parou.
+
+### A voz
+
+Era uma figura de branco.
+
+Uma jaqueta branca comprida, aberta em abas sobre as pernas, com luzes violetas pequenas acompanhando os fechos. Um capuz por cima de uma máscara lisa, de visor preto. Uma bolsa comprida de katana pendurada no ombro.
+
+Hinami não conhecia aquela roupa. Nunca tinha visto.
+
+A figura de branco ficou parada na porta. Olhou para o corredor, para o Wolf, para o agente, para Hinami. Depois levou a mão até o lado do capuz e apertou alguma coisa.
+
+A máscara se desfez. O capuz desceu. Um cabelo vermelho caiu sobre os ombros.
+
+**Annette:**
+
+— Hinami-chan.
+
+E Hinami reconheceu a voz antes de reconhecer o rosto. Era a voz que lia os problemas de matemática em voz alta no fundo do Anteiku, nas tardes de quinta, enquanto o Amon-san fingia que estava lendo jornal. A voz que dizia *de novo, devagar* quando Hinami errava, e *viu?* quando ela acertava.
+
+Hinami correu.
+
+Passou pelo agente, passou pelo Chris, passou pela fila do Wolf, que se encostou na parede para deixar ela passar, e bateu em Annette com tanta força que as duas quase caíram. Annette segurou. Ajoelhou no chão do corredor vermelho, com a jaqueta branca aberta em volta, e abraçou a menina inteira.
+
+Ninguém disse nada por um tempo.
+
+O agente olhou para o chão. Chris olhou para o teto. Lobo pôs o capacete de volta.
+
+**Annette:**
+
+*(baixo)*
+
+— Você contou?
+
+**Hinami:**
+
+*(contra o ombro dela)*
+
+— Tudo. Quarenta e três rachaduras. E os passos.
+
+**Annette:**
+
+— Muito bem.
+
+### O fim do corredor
+
+Hinami se soltou primeiro. Limpou o rosto com a manga, a de dentro, a que tinha o número escrito. Virou para o agente.
+
+**Hinami:**
+
+— Ele não assinou.
+
+**Annette:**
+
+— Eu sei.
+
+**Hinami:**
+
+— E ele disse que tem quatro celas depois da vinte e dois que não estão no registro.
+
+Annette levantou os olhos para o agente. O agente ainda tinha as chaves na mão. Fez que sim com a cabeça.
+
+**Agente:**
+
+— Vinte e três, vinte e quatro, vinte e cinco, vinte e seis. As portas existem. As pessoas existem. O papel diz que não.
+
+Annette olhou para Chris. Chris já estava com a mão no rádio.
+
+**Chris:**
+
+— Wolf para Slayer. Quarto nível, ala leste. Testemunha com a gente. Inteira. A ALFA Seis tá com ela.
+
+**Slayer:**
+
+*(rádio)*
+
+— Recebido.
+
+**Chris:**
+
+— Tem quatro celas no fim do corredor que não estão na planta. Vinte e três a vinte e seis. O funcionário tem a chave. Diz que tem gente dentro.
+
+Uma pausa curta.
+
+**Slayer:**
+
+*(rádio)*
+
+— Jin-Woo?
+
+**Jin-Woo:**
+
+*(rádio)*
+
+— Não estavam na lista que vocês me deram. — Outra pausa. — Mandei agora. Tem gente. Quatro. Um em cada.
+
+**Slayer:**
+
+*(rádio)*
+
+— Abre. Pergunta primeiro. Quem quiser vir, vem. A testemunha fala com eles se ela quiser.
+
+Hinami ouviu. Não entendeu tudo, mas entendeu a última parte.
+
+**Hinami:**
+
+— Eu quero.
+
+Annette olhou para ela. Depois se levantou, desfez a dobra da jaqueta, e estendeu a mão. Hinami pegou.
+
+**Annette:**
+
+— Então vamos.
+
+Andaram juntas pelo corredor vermelho, as duas na frente, o agente com as chaves logo atrás, o Wolf por último. Ao passar pela cela catorze, Hinami parou. Soltou a mão de Annette por um segundo e bateu na porta.
+
+Três vezes.
+
+*Bom-dia.*
+
+Do outro lado, a resposta veio rápida. Três batidas. E depois, de novo, a arranhada longa, de cima para baixo.
+
+**Hinami:**
+
+*(para o agente)*
+
+— Essa também.
+
+O agente procurou a chave no molho. Achou. Abriu.
+
+A mulher da catorze era mais velha do que Hinami tinha imaginado. Tinha cabelo grisalho cortado curto, rugas fundas em volta da boca e os nós dos dedos da mão direita machucados de tanto bater em parede. Ficou parada na porta aberta, olhando para a menina de macacão cinza que tinha passado nove dias contando com ela.
+
+Não disse nada.
+
+Bateu uma vez com os nós dos dedos no batente.
+
+*Sim.*
+
+<!-- fim do capítulo 13 -->
+
+## Capítulo 14 — O nome que falta
+
+### A sala de registros
+
+Sam Fisher estava dentro da sala de registros do segundo nível havia uma hora e dezenove minutos quando a primeira cápsula bateu no pátio.
+
+Tinha entrado pelo duto de ventilação às quatro e vinte, pouco depois de o funcionário do turno da noite subir com a última pasta do dia, e desde então estava sentado no chão, no canto mais escuro, atrás do último fichário, com os óculos de visão noturna levantados na testa e a luminária de braço articulado da mesa apagada. Não tinha tocado em nada. Tinha só olhado. As gavetas de metal do chão ao teto, cada uma com uma etiqueta datilografada. A mesa do meio com o carimbo, a almofada de tinta, o livro de protocolo aberto na página de sexta. O triturador de papel no canto, ligado na tomada, com a luz verde acesa.
+
+Fisher tinha desligado o triturador da tomada às quatro e vinte e um. Era a única coisa que tinha feito.
+
+Troska estava no corredor, deitado em cima do forro do teto, na altura da porta. Kerry e Armstrong, nas duas pontas do corredor do segundo nível, nos lugares onde as câmeras não pegavam.
+
+Quando a primeira cápsula bateu, o teto tremeu, e uma pasta caiu de cima de um fichário. Fisher não se mexeu.
+
+Quando a sirene começou, ele se levantou.
+
+**Fisher:**
+
+*(rádio, baixo)*
+
+— BRAVO Um. Vão vir.
+
+**Troska:**
+
+*(rádio)*
+
+— Já tão vindo. Dois. Da escada da administração. Um de terno, um de uniforme. O de terno tá com uma sacola de lona vazia.
+
+Fisher olhou para o triturador desligado. Depois para a porta.
+
+**Fisher:**
+
+— Deixa entrar.
+
+### O homem da sacola
+
+A porta abriu com a chave, e entraram dois homens, e o de terno acendeu a luz.
+
+Era um homem de quarenta e poucos anos, magro, de óculos de aro fino, com uma gravata cinza que ainda não tinha tido tempo de ser ajeitada naquela manhã. Trazia uma sacola de lona dobrada embaixo do braço. O de uniforme era mais novo, mais pesado, com a mão no coldre e a cara de quem não sabia por que estava ali.
+
+O de terno foi direto para o fichário da parede do fundo. Abriu a quarta gaveta de cima, a que tinha a etiqueta *Transferências — dezembro*, e começou a tirar as pastas e enfiar na sacola, sem olhar o que eram.
+
+**Uniforme:**
+
+— Senhor, o protocolo diz que em caso de invasão o registro fica...
+
+**Terno:**
+
+— O protocolo diz o que eu disser que diz.
+
+Pegou uma pasta azul. Parou. Abriu. Olhou. Fechou e enfiou na sacola também, com mais cuidado que as outras.
+
+Depois foi até o triturador e apertou o botão.
+
+Nada aconteceu.
+
+Apertou de novo.
+
+**Fisher:**
+
+— Tá desligado da tomada.
+
+O homem de terno se virou tão depressa que derrubou os óculos. O de uniforme puxou a arma do coldre e não chegou a apontar, porque Troska tinha descido do forro do teto atrás dele, sem barulho, e estava com a mão em volta do pulso dele antes que o cano subisse.
+
+Fisher saiu de trás do último fichário. Estava de preto, com os óculos de três lentes verdes levantados na testa, e não estava apontando nada para ninguém.
+
+**Fisher:**
+
+— Larga a sacola.
+
+O homem de terno apertou a sacola contra o peito.
+
+**Terno:**
+
+— Quem é você?
+
+**Fisher:**
+
+— Alguém que tá aqui desde as quatro e vinte. — Fisher deu um passo. — Eu vi você descer ontem à noite. Às onze e cinquenta. Você pegou a pasta azul, levou pro seu escritório e trouxe de volta às meia-noite e quarenta. Quando trouxe, ela tinha uma folha a mais.
+
+O homem não disse nada.
+
+**Fisher:**
+
+— Larga a sacola.
+
+Ele largou. A sacola caiu no chão com um barulho de papel. Troska tirou a arma do de uniforme, travou e enfiou no próprio cinto. O rapaz ficou parado, de mãos abertas, olhando para os dois com uma cara que estava decidindo entre medo e alívio.
+
+**Fisher:**
+
+— Senta. Os dois. Ali.
+
+Sentaram no chão, encostados no fichário.
+
+Fisher pegou a sacola, abriu, tirou a pasta azul. Colocou em cima da mesa do meio, embaixo da luminária. Acendeu a luminária.
+
+E então, pelo corredor, veio um barulho que fez o homem de terno encolher contra o fichário. Uma coisa muito pesada andando. Cada passo fazia a luminária tremer.
+
+### Oito metros
+
+O pé-direito do corredor principal do segundo nível era de oito metros, como Shockwave tinha dito, e ele cabia nele melhor que o caminhão.
+
+Mas não cabia na porta da sala de registros.
+
+Parou do lado de fora. Abaixou-se até o olho único ficar na altura do vão da porta, e o olho encheu o vão inteiro de luz roxa. O homem de terno fez um barulho que não era uma palavra. O de uniforme fechou os olhos.
+
+**Shockwave:**
+
+— Sam Fisher.
+
+**Fisher:**
+
+— Tá tudo aqui. A pasta azul tá na mesa.
+
+**Shockwave:**
+
+— Abra na página da transferência de Fueguchi Ryoko. Segure embaixo da luz. E vire as folhas devagar.
+
+Fisher abriu. Virou devagar. O olho de Shockwave acompanhou cada folha sem piscar, porque não piscava.
+
+**Shockwave:**
+
+— Mais uma. — Pausa. — Mais uma.
+
+Fisher virou.
+
+Era a folha que o agente do quarto nível tinha se recusado a assinar. Mesma letra datilografada. *Transferência programada. Sábado. Sete horas. Fueguchi Ryoko. Origem: nível cinco, ala oeste. Destino: unidade de pesquisa conveniada. Motivo: avaliação de compatibilidade.* Só que, embaixo, onde na quinta não havia nada, agora havia um carimbo vermelho, com a palavra *CONCLUÍDA*, e uma data. A de hoje. E uma hora. Seis e cinquenta e cinco.
+
+E uma assinatura, no campo do funcionário responsável.
+
+Não era a do agente.
+
+**Fisher:**
+
+— Fecharam antes de acontecer.
+
+**Shockwave:**
+
+— Fecharam antes de acontecer. — O olho se aproximou um pouco mais. — Às seis e cinquenta e cinco, oficialmente, a detenta Fueguchi Ryoko deixa de existir neste edifício. A partir dessa hora, qualquer busca por ela nos registros da CCG retorna uma transferência concluída para uma unidade conveniada. A unidade conveniada não tem endereço no registro. Tem um número de convênio.
+
+**Fisher:**
+
+— E o número?
+
+Shockwave leu em voz alta. Doze dígitos. Fisher não anotou, porque Shockwave nunca esquecia nada, mas repetiu os doze baixinho, para si mesmo, porque era assim que ele fazia.
+
+**Shockwave:**
+
+— O mesmo número aparece em outras quarenta e uma pastas deste fichário. Todas de dezembro e novembro. Todas com a mesma assinatura no campo de funcionário responsável. Todas com o carimbo de concluída.
+
+O homem de terno, no chão, tinha parado de tremer. Estava olhando para o olho roxo com uma coisa que parecia, agora, quase curiosidade.
+
+**Shockwave:**
+
+— O senhor assinou todas.
+
+**Terno:**
+
+— Eu carimbei. Eu não assinei. — Ele umedeceu os lábios. — A assinatura vem pronta.
+
+**Shockwave:**
+
+— De quem?
+
+O homem não respondeu.
+
+**Shockwave:**
+
+— Não precisa responder agora. — O olho se afastou do vão. — Mas alguém vai perguntar de novo. E não vai ser eu. Vai ser uma investigadora que conhece a letra.
+
+### Quinto nível
+
+No quinto nível, ala oeste, a luz era amarela, e a umidade escorria pela parede em fios finos, e a sirene ali embaixo soava abafada, como se viesse de dentro de um poço.
+
+Rokuro Enmado parou na frente da cela onde a sombra de Jin-Woo estava de pé, do lado de dentro, encostada na porta. Benio parou do lado dele. Shimon, Mayura e Kamui ficaram atrás, no meio do corredor, olhando para as outras portas, todas fechadas, todas com uma janelinha escura e, atrás de algumas, rostos.
+
+Rokuro não tinha chave. Não precisava. Mas antes de fazer qualquer coisa, encostou os nós dos dedos na porta e bateu.
+
+Duas vezes. Educado.
+
+**Rokuro:**
+
+— Fueguchi Ryoko-san?
+
+Do lado de dentro, depois de um silêncio, uma voz de mulher. Rouca de não falar. Firme de propósito.
+
+**Ryoko:**
+
+— Sou eu.
+
+Rokuro olhou para Benio. Benio puxou o rádio.
+
+**Benio:**
+
+*(rádio)*
+
+— PAPA para Shockwave. Quinto nível, ala oeste. Fueguchi Ryoko responde da cela. Viva. Agora. Cinco e cinquenta e dois.
+
+**Shockwave:**
+
+*(rádio)*
+
+— Registrado. Às cinco e cinquenta e dois, a detenta oficialmente transferida responde da cela de origem, a sessenta e três minutos da hora de conclusão da transferência. — Uma pausa. — Obrigado, Benio Adashino. Era o nome que faltava.
+
+Benio baixou o rádio. Rokuro encostou a mão aberta na porta. Algo passou pela mão dele, uma luz fraca e escura, e a tranca cedeu por dentro com um estalo, como se tivesse desistido.
+
+A porta abriu.
+
+Ryoko estava de pé no meio da cela, de macacão cinza, descalça, com os braços em volta do próprio corpo. Olhou para os dois jovens parados na porta, de roupas que ela não conhecia, e para a sombra escura que tinha se descolado do metal e dado um passo para o lado.
+
+**Ryoko:**
+
+— A minha filha.
+
+**Benio:**
+
+— No quarto nível. Tem gente nossa com ela. Ela tá inteira.
+
+Ryoko fechou os olhos. Abriu de novo. Não chorou. Kaneki tinha dito uma vez a Rokuro, num treino, que a senhora Fueguchi não chorava na frente de ninguém, que guardava para quando estava sozinha com a filha dormindo. Rokuro lembrou disso agora e olhou para o chão para dar a ela o espaço que dava.
+
+**Ryoko:**
+
+— Então eu vou até ela.
+
+**Rokuro:**
+
+— A gente leva a senhora.
+
+**Ryoko:**
+
+— Não. — Ela deu um passo para fora da cela, para o corredor amarelo, e virou para a porta do lado. — Primeiro essa aqui.
+
+### Quem só sai se sair todo mundo
+
+A porta do lado era a da menina de dezessete anos que chorava à noite.
+
+Rokuro abriu do mesmo jeito. A menina estava sentada no chão, no canto mais longe da porta, com os joelhos apertados contra o peito. Quando viu os dois, encolheu mais.
+
+Ryoko entrou antes deles. Ajoelhou na frente da menina. Não encostou nela.
+
+**Ryoko:**
+
+— Lembra da minha filha? A que conta tudo?
+
+A menina fez que sim.
+
+**Ryoko:**
+
+— Ela tá lá em cima. Esses dois vieram buscar a gente. Eu vou com eles. Você vem comigo.
+
+A menina olhou para Rokuro e Benio por cima do ombro de Ryoko.
+
+**Menina:**
+
+— E os outros?
+
+Ninguém respondeu logo.
+
+**Menina:**
+
+— Tem vinte e três no corredor. Eu contei. Igual a sua filha. Vinte e três. A maioria entrou depois de mim. Ninguém sabe que a gente tá aqui. Se vocês só levarem a senhora e eu... — Ela apertou mais os joelhos. — Eu não vou.
+
+Rokuro olhou para Benio. Benio olhou para Rokuro.
+
+Depois, os dois olharam para trás, para o corredor, onde Shimon, Mayura e Kamui estavam parados no meio das portas fechadas.
+
+**Rokuro:**
+
+— Shimon.
+
+Shimon Ikaruga se aproximou, de braços cruzados, com a cara séria de sempre.
+
+**Rokuro:**
+
+— O Slayer disse que sempre tem um. Ou uma.
+
+**Shimon:**
+
+— Disse.
+
+**Rokuro:**
+
+— É ela.
+
+Shimon olhou para a menina no canto da cela. Ficou um tempo olhando. Depois descruzou os braços, entrou na cela e se agachou do lado de Ryoko, na altura dos olhos da menina.
+
+**Shimon:**
+
+— Eu me chamo Shimon. Aquela de cabelo comprido é a Mayura. O grandão quieto é o Kamui. A gente vai abrir as vinte e três portas. Uma por uma. Vai perguntar pra cada um se quer vir. Quem quiser vem. Quem não quiser fica, e ninguém obriga. — Pausa. — E eu fico aqui com você até a última porta. Você sai quando todo mundo sair. Pode ser assim?
+
+A menina olhou para ele por muito tempo.
+
+**Menina:**
+
+— Promete?
+
+**Shimon:**
+
+— Eu não prometo coisa que eu não posso fazer. Essa eu posso.
+
+A menina soltou os joelhos.
+
+Rokuro se levantou. Ofereceu o braço para Ryoko. Ela pegou.
+
+**Rokuro:**
+
+— Benio, vai na frente. Mayura, Kamui, começa pela vinte e três. Pergunta direito.
+
+**Mayura:**
+
+— Direito como?
+
+**Rokuro:**
+
+— Como se fosse a primeira pessoa que pergunta pra eles alguma coisa em dois meses.
+
+Mayura não respondeu. Foi até a primeira porta do corredor, a mais próxima da escada, e bateu.
+
+Duas vezes. Educada.
+
+### A rampa C
+
+Na rampa de serviço C, embaixo do bloco administrativo, o motorista do caminhão continuava dormindo.
+
+Tinha acordado uma vez, quando as cápsulas caíram, levantado a cabeça do volante, olhado pelo para-brisa, visto o concreto da rampa tremer e o pó cair do teto, e voltado a dormir. Ford Brody achou aquilo a coisa mais impressionante que tinha visto em muito tempo.
+
+**Brody:**
+
+*(rádio)*
+
+— BRAVO Dois. Caminhão parado. Caçamba vazia. A folha da carga tá no painel. Uma linha. *Material biológico (1).* Sem nome.
+
+**Slayer:**
+
+*(rádio)*
+
+— E a unidade móvel?
+
+**Brody:**
+
+— Nada ainda.
+
+**Agente 47:**
+
+*(rádio)*
+
+— Chegando.
+
+A voz era a mesma de sempre, sem cor. Vinha de algum lugar do lado de fora da Cochlea, no estacionamento de um prédio de escritórios do outro lado da avenida, de onde se via a saída da rampa C.
+
+**Agente 47:**
+
+*(rádio)*
+
+— Furgão branco. Sem logotipo. Placa de empresa de logística. Dois na frente. Um atrás, pela janela, de jaleco. — Pausa. — Pararam na esquina. Estão olhando para o portão. Estão vendo a fumaça do pátio.
+
+**Brody:**
+
+— Vão entrar?
+
+**Agente 47:**
+
+*(rádio)*
+
+— Não.
+
+O furgão branco ficou parado na esquina por quarenta segundos. O homem de jaleco, no banco de trás, falou alguma coisa ao telefone. Depois o furgão deu ré, virou na rua lateral e foi embora, sem pressa, sem correr, como quem desiste de uma entrega que não vai sair.
+
+**Agente 47:**
+
+*(rádio)*
+
+— Foram. Tenho o rosto do de jaleco. Não é o Kanou. É alguém que trabalha pra ele.
+
+**Slayer:**
+
+*(rádio)*
+
+— Segue?
+
+**Agente 47:**
+
+*(rádio)*
+
+— Já tô seguindo.
+
+Na rampa C, o motorista do caminhão bocejou, ajeitou a cabeça no volante e continuou dormindo.
+
+<!-- fim do capítulo 14 -->
+
+## Capítulo 15 — A segunda via
+
+### Vinte e três a vinte e seis
+
+O registro pulava do vinte e dois para o vinte e sete. O corredor não.
+
+As quatro portas do fim da ala leste eram iguais às outras: metal cinza, janelinha com grade, uma fenda embaixo para a bandeja. A única diferença era que não tinham a plaquinha de plástico com o nome do detido presa ao lado. Tinham o número pintado e, embaixo do número, um retângulo mais claro na tinta, onde alguém tinha arrancado a plaquinha e não tinha pintado por cima.
+
+O agente parou na frente da vinte e três. Olhou para Hinami.
+
+**Agente:**
+
+— Eu abro. Você fala.
+
+**Hinami:**
+
+— O que eu falo?
+
+**Agente:**
+
+— A verdade. Que tem gente aqui pra tirar eles. Que eles podem vir. Que ninguém obriga.
+
+Hinami olhou para Annette. Annette fez que sim. Atrás delas, o Wolf tinha parado em fila no corredor, e Chris estava de costas para elas, olhando para a porta de contenção por onde tinham vindo.
+
+A chave girou.
+
+Dentro da vinte e três havia um homem velho, de barba branca e rala, sentado na cama com as mãos nos joelhos, exatamente como se estivesse esperando um ônibus. Olhou para a porta aberta, para a menina de macacão cinza e para a mulher ruiva de branco atrás dela, e não se levantou.
+
+**Hinami:**
+
+— Bom dia. Eu me chamo Fueguchi Hinami. Eu tava na dezoito. Tem gente aqui que veio tirar a gente. O senhor pode vir, se quiser.
+
+O velho ficou olhando para ela.
+
+**Velho:**
+
+— Que dia é hoje?
+
+**Hinami:**
+
+— Sábado.
+
+**Velho:**
+
+— De que mês?
+
+Hinami sentiu alguma coisa apertar no peito.
+
+**Hinami:**
+
+— Dezembro.
+
+O velho fechou os olhos. Contou alguma coisa nos dedos, devagar, de olhos fechados, mexendo os lábios. Quando terminou, abriu os olhos e se levantou da cama.
+
+**Velho:**
+
+— Então eu perdi dois Natais. — Ele foi até a porta. — Não vou perder o terceiro.
+
+Na vinte e quatro havia dois irmãos, um de uns vinte anos e outro mais novo, que dormiam abraçados na mesma cama estreita e acordaram assustados quando a porta abriu. Na vinte e cinco, uma mulher de meia-idade que não disse nada, não perguntou nada, só saiu andando pelo corredor como se soubesse para onde ir, e parou na frente de Chris e ficou olhando para ele até Chris, sem jeito, tirar o capacete.
+
+Na vinte e seis, a porta abriu e ninguém se mexeu lá dentro.
+
+Hinami chegou perto. Havia alguém deitado na cama, de costas para a porta, coberto até a cabeça.
+
+**Hinami:**
+
+— Oi?
+
+Nada.
+
+**Hinami:**
+
+— Eu me chamo Fueguchi Hinami. Eu tava na dezoito. Eu contava as rachaduras do teto. São quarenta e três na minha.
+
+Debaixo do cobertor, uma voz, rouca, muito baixa:
+
+**Voz:**
+
+— Cinquenta e uma.
+
+**Hinami:**
+
+— Na sua?
+
+**Voz:**
+
+— Na minha.
+
+**Hinami:**
+
+— Você contou mais vezes que eu, então.
+
+O cobertor se mexeu. Uma mulher jovem, magra demais, de cabelo comprido e embaraçado, virou na cama e olhou para Hinami. Tinha uma cicatriz fina e recente no braço, do cotovelo até o pulso, costurada com pontos regulares, bonitos demais para um lugar como aquele.
+
+Annette viu os pontos. Ficou muito parada.
+
+**Hinami:**
+
+— Qual é o seu nome?
+
+A mulher disse. Hinami tirou o lápis do bolso e, na parte de dentro da manga, embaixo do *28. Não assinou*, escreveu o nome com a letra pequena. Depois perguntou o do velho, o dos dois irmãos, o da mulher que não falava, que disse o nome para Chris e não para ela, e Chris repetiu em voz alta para Hinami anotar.
+
+Cinco nomes. Numa manga.
+
+**Hinami:**
+
+*(para Annette)*
+
+— Assim ninguém pode dizer que eles não estavam aqui.
+
+### A letra
+
+O visor de Annette acendeu com uma imagem que ela não tinha pedido.
+
+Era uma folha. Fotografada de cima, embaixo de uma luminária, com uma mão de luva preta segurando a borda. *Transferência programada. Sábado. Sete horas. Fueguchi Ryoko.* O carimbo vermelho de *CONCLUÍDA*. A hora. E, no campo do funcionário responsável, a assinatura.
+
+**Shockwave:**
+
+*(rádio, canal dela)*
+
+— Annette. Compare com a cópia que a investigadora Mado fotografou na quarta.
+
+Annette já tinha o celular na mão. Achou a foto. A via de testemunha de Ryoko, a que o homem de terno tinha levado no portão. A mesma assinatura no campo do investigador. Letra inclinada para a direita, caprichada, com um floreio no fim.
+
+Pôs as duas lado a lado, a do celular e a do visor.
+
+Eram iguais.
+
+Eram iguais demais.
+
+**Annette:**
+
+— É a mesma mão.
+
+**Shockwave:**
+
+*(rádio)*
+
+— É a mesma mão nas duas. A pergunta é se é a mão dele.
+
+Annette ficou olhando.
+
+Ela conhecia aquela assinatura. Tinha visto num relatório de desaparecimento encerrado oito dias depois de um enterro, no fim de novembro, quando o caso da Nao foi fechado sem que ninguém tivesse encontrado a Nao. Tinha visto também, muitas vezes, antes disso, quando o dono dela ainda estava vivo, sentado na sala de reunião do vigésimo, assinando a lista de presença com a caneta de tampa mordida. Ele assinava rápido, sem olhar, porque assinava aquilo havia quinze anos.
+
+E ele tinha um dedo torto. O indicador da mão direita. Quebrado num treino quando era novo, mal colado, que nunca mais dobrou direito. Por causa do dedo, o *a* do sobrenome dele nunca fechava. Ficava aberto em cima, como um *u* de cabeça para baixo, em toda folha que ele tinha assinado na vida. Annette tinha reparado nisso na primeira semana no vigésimo, sem querer, do jeito que se repara em coisas pequenas das pessoas.
+
+Na foto da via de Ryoko, o *a* estava fechado.
+
+No visor, o *a* estava fechado.
+
+**Annette:**
+
+— Não é dele.
+
+**Shockwave:**
+
+*(rádio)*
+
+— Explique.
+
+**Annette:**
+
+— O *a*. Ele não conseguia fechar o *a*. Tinha um dedo quebrado. Quem copiou copiou a forma, mas não sabia do dedo. Copiou de uma assinatura de tela, ou de uma foto ampliada, e fechou a letra porque achou que estava borrada.
+
+Um silêncio curto do outro lado.
+
+**Shockwave:**
+
+*(rádio)*
+
+— Isso não estava em nenhum registro.
+
+**Annette:**
+
+— Não estava. Eu sei porque eu vi ele assinar.
+
+**Shockwave:**
+
+*(rádio)*
+
+— Então a prova de que não é ele depende de alguém que viu. — Uma pausa. — Que bom que você viu.
+
+Annette baixou o celular.
+
+### O áudio
+
+Ela não precisava ouvir de novo. Sabia de cor. Tinha ouvido aquele áudio tantas vezes desde domingo que às vezes ouvia sem querer, de noite, no escuro do apartamento.
+
+Ouviu de novo assim mesmo. Com o fone, baixo, encostada na parede do corredor vermelho, enquanto Hinami ajudava a mulher da vinte e seis a calçar uma meia.
+
+*Annette. Desculpa o horário. Eu tô na garagem do prédio. A sala do terceiro andar tava aberta. Ninguém. Mas a gaveta da mesa do terno tava fechada com chave, e eu... enfim. Abri. Tá aqui comigo. A via da mãe dela. A original. Com a palavra. E embaixo tinha uma pasta de fornecedores. Material de laboratório. Tudo entregue num galpão do vigésimo quarto. O mesmo da verba de reforma que o Hide achou. E tem um nome no recibo de entrega. Eu conheço esse nome. Todo mundo conhece esse nome.*
+
+Uma pausa. O barulho de um carro passando. A respiração dele.
+
+*Tem um número no alto de cada folha. Um número comprido. Doze dígitos. É o mesmo em todas. Parece número de contrato. Eu vou ver de onde vem amanhã. Se eu não ligar, não vem sozinha.*
+
+Annette tinha esquecido dessa parte. Não tinha esquecido. Tinha ouvido tantas vezes a última frase que as anteriores tinham ficado mais baixas na memória.
+
+Doze dígitos.
+
+**Annette:**
+
+— Shockwave. O número de convênio.
+
+**Shockwave:**
+
+*(rádio)*
+
+— Leio de novo?
+
+**Annette:**
+
+— Lê.
+
+Ele leu. Doze dígitos, devagar.
+
+Annette não tinha os papéis que Amon encontrou. Os papéis tinham sumido com ele, com o carro, com o casaco dobrado no banco. Mas Amon tinha mandado uma foto, às onze e quarenta e oito daquele domingo, antes do áudio, sem texto. Uma foto torta, tirada às pressas, do canto de uma folha de fornecedor. Annette tinha passado dias olhando para aquela foto sem entender por que ele tinha mandado justamente aquele canto, onde não havia nome, nem endereço, nem valor.
+
+Só um número comprido no alto.
+
+Abriu a foto.
+
+Doze dígitos.
+
+Os mesmos.
+
+Annette encostou a cabeça na parede do corredor e fechou os olhos.
+
+**Shockwave:**
+
+*(rádio)*
+
+— Annette?
+
+**Annette:**
+
+— A pasta de fornecedores que o Amon achou na gaveta do homem de terno. O material de laboratório entregue no galpão do Kanou. Tem o mesmo número de convênio da transferência da Ryoko-san. — Ela abriu os olhos. — A unidade de pesquisa conveniada é o galpão. É o Kanou. Desde o começo, o destino das quarenta e duas transferências concluídas era ele.
+
+Do outro lado do rádio, Shockwave demorou para responder.
+
+**Shockwave:**
+
+*(rádio)*
+
+— Quarenta e uma. Mais a de Fueguchi Ryoko, que não chegou a sair. — Uma pausa. — E o investigador Amon descobriu isso domingo à noite. Sozinho. E foi ver de onde vinha o número.
+
+Annette não respondeu.
+
+**Slayer:**
+
+*(rádio, no canal dela, baixo)*
+
+— A gente acha ele.
+
+**Annette:**
+
+— Eu sei.
+
+**Slayer:**
+
+*(rádio)*
+
+— Não hoje. Mas a gente acha.
+
+### Dois minutos
+
+A escada leste da Cochlea descia em lances curtos, de dezesseis degraus cada, entre paredes de concreto pintadas de verde até a altura do ombro e de branco dali para cima. As luzes estavam vermelhas. A sirene tinha parado de gritar fazia um minuto e agora só piscava.
+
+Lobo estava no patamar entre o terceiro e o quarto nível quando ouviu a risada.
+
+Vinha de cima. Baixa, curta, de alguém que tinha acabado de achar uma coisa engraçada sozinho.
+
+Lobo parou. Lá embaixo, no quarto nível, Chris estava com os outros três e com os cinco detidos das celas sem registro, esperando a PAPA subir com a mãe da menina. Lobo tinha subido um lance para olhar a escada. Era o trabalho dele. Olhar a escada.
+
+Encostou o fuzil na parede.
+
+**Lobo:**
+
+*(rádio, baixo)*
+
+— Chris. Escada leste. Ele chegou.
+
+**Chris:**
+
+*(rádio)*
+
+— Precisa de mim?
+
+**Lobo:**
+
+— Não.
+
+**Chris:**
+
+*(rádio)*
+
+— Grita se precisar.
+
+**Lobo:**
+
+— Eu nunca grito.
+
+Juuzou Suzuya desceu os últimos degraus do lance de cima devagar, de pulo em pulo, com as mãos nos bolsos e um pirulito de uva na boca. Parou no último degrau, um acima do patamar, ficando assim da mesma altura que Lobo.
+
+Olhou para o peito da armadura cinza. Para a marca comprida e funda que alguém tinha tentado polir.
+
+**Juuzou:**
+
+— Ainda tá aí.
+
+**Lobo:**
+
+— Não sai.
+
+**Juuzou:**
+
+— Eu fiz com força.
+
+**Lobo:**
+
+— Eu sei.
+
+Juuzou tirou o pirulito da boca. Olhou para ele. Pôs de volta.
+
+**Juuzou:**
+
+— Você trocou o joelho.
+
+**Lobo:**
+
+— Troquei.
+
+**Juuzou:**
+
+— Por quê?
+
+**Lobo:**
+
+— Porque um investigador de sapato vermelho ficou uma hora atrás de mim esperando ele estalar.
+
+Juuzou sorriu com o pirulito na boca.
+
+**Juuzou:**
+
+— Eu tenho dois minutos.
+
+**Lobo:**
+
+— Dois minutos pra quê?
+
+**Juuzou:**
+
+— Pra isso.
+
+A primeira faca saiu do bolso antes de a mão de Juuzou sair do bolso.
+
+Lobo não desviou. Levantou o antebraço. A faca bateu na placa do antebraço e ricocheteou na parede, e antes de cair no chão a segunda já estava no ar, e a terceira, e Juuzou não estava mais no degrau, estava no teto, de pé, de cabeça para baixo, com os pés apoiados na viga de concreto, e jogou mais duas de lá.
+
+Lobo pegou uma delas no ar com a mão. Deixou a outra bater no capacete.
+
+Juuzou caiu do teto em cima dele.
+
+Não caiu em cima. Caiu do lado, girou no chão do patamar, passou por baixo do braço de Lobo e tentou cortar atrás do joelho esquerdo, no lugar onde a junta antiga estalava. A lâmina pegou o metal da junta nova e escorregou, sem fazer nada. Juuzou já estava de pé do outro lado. Cortou de novo, alto, na marca do peito.
+
+A lâmina entrou na marca.
+
+Não atravessou. Mas entrou, na mesma linha, no mesmo lugar, e aprofundou a marca antiga mais um centímetro, com um barulho de metal raspando que Lobo sentiu nos dentes.
+
+Juuzou riu.
+
+Lobo pegou ele pelo colarinho com uma mão e pela cintura com a outra, girou, e pregou o investigador contra a parede verde do patamar, com os pés fora do chão.
+
+Ficaram assim.
+
+Juuzou com as costas na parede, a faca ainda na mão, presa entre os dois, com a ponta encostada na placa do peito de Lobo. Lobo com o visor a dez centímetros do rosto dele.
+
+Ninguém se mexeu.
+
+**Juuzou:**
+
+— Você podia ter me jogado de novo.
+
+**Lobo:**
+
+— Não tem janela.
+
+**Juuzou:**
+
+— Tem a escada.
+
+**Lobo:**
+
+— Tem gente na escada.
+
+Juuzou olhou por cima do ombro de Lobo, para baixo, para o quarto nível. Dava para ver, pela grade do corrimão, um pedaço do corredor. Uma menina de macacão cinza de pé ao lado de uma mulher de branco. Cinco pessoas de macacão atrás delas. Um velho de barba branca e rala. Dois rapazes de mãos dadas.
+
+Juuzou ficou olhando.
+
+No bolso do casaco dele, o rádio pequeno chiou.
+
+**Arima:**
+
+*(rádio)*
+
+— Juuzou.
+
+Juuzou não respondeu.
+
+**Arima:**
+
+*(rádio)*
+
+— Acabou.
+
+Juuzou continuou olhando para o corredor do quarto nível. Para o velho de barba. Para os dois rapazes. Para a menina, que estava escrevendo alguma coisa na manga do macacão com um lápis.
+
+Depois soltou a faca.
+
+Ela caiu entre os dois e bateu no chão do patamar com um tinido.
+
+**Juuzou:**
+
+— Me põe no chão.
+
+Lobo pôs.
+
+Juuzou ajeitou o casaco. Tirou o pirulito da boca, olhou para ele, viu que tinha acabado e jogou o palito no canto do patamar. Abaixou-se, pegou a faca do chão e guardou.
+
+Olhou mais uma vez para a marca no peito da armadura cinza. Agora mais funda.
+
+**Juuzou:**
+
+— Da próxima vez eu atravesso.
+
+**Lobo:**
+
+— Da próxima vez eu troco o peito.
+
+Juuzou sorriu. Virou as costas. Subiu a escada de pulo em pulo, com as mãos nos bolsos, de volta para cima, na direção do terceiro nível.
+
+Lobo pegou o fuzil encostado na parede. Olhou para baixo, para o corredor. Hinami estava olhando para ele por entre as grades do corrimão, com o lápis parado na mão.
+
+**Hinami:**
+
+— Ele é do Anteiku também?
+
+Lobo pensou na pergunta.
+
+**Lobo:**
+
+— Ainda não.
+
+### Mãe e filha
+
+A PAPA chegou ao quarto nível pela escada central às cinco e cinquenta e oito.
+
+Benio vinha na frente. Rokuro vinha atrás, com o braço oferecido a uma mulher de macacão cinza, descalça, que não estava se apoiando nele, só segurando.
+
+A porta de contenção da ala leste estava aberta, e do outro lado, no meio do corredor vermelho, havia uma menina.
+
+Ryoko soltou o braço de Rokuro.
+
+Não correu. Não conseguia correr; estava fraca, estava descalça, estava com as pernas duras de dez dias numa cela. Andou. Hinami também não correu desta vez. Ficou parada onde estava, com o lápis na mão e o rosto todo apertado, como alguém que tem medo de que a coisa que está vendo vá desaparecer se ela se mexer rápido demais.
+
+Ryoko chegou nela. Ajoelhou. Pôs as duas mãos no rosto da filha.
+
+**Ryoko:**
+
+— Você contou?
+
+Hinami fez que sim. Não conseguiu falar.
+
+**Ryoko:**
+
+— Quanto?
+
+**Hinami:**
+
+— Tudo.
+
+Ryoko puxou a filha contra o peito e ficou ali, de joelhos no chão do corredor, de olhos fechados.
+
+Annette se afastou. Os do Wolf olharam para outros lados. Os cinco das celas sem registro ficaram parados contra a parede, e a mulher da vinte e cinco, a que não falava, cobriu a boca com a mão.
+
+Rokuro foi até Benio, que tinha parado ao lado da porta de contenção. Ficou do lado dela, olhando para o chão.
+
+**Rokuro:**
+
+— Ela disse que não chorava na frente de ninguém.
+
+Benio olhou para Ryoko, de joelhos no corredor, chorando no cabelo da filha sem fazer barulho nenhum.
+
+**Benio:**
+
+— A gente não é ninguém, então.
+
+**Rokuro:**
+
+— É.
+
+Ficaram ali um tempo.
+
+Depois Benio puxou o rádio.
+
+**Benio:**
+
+*(rádio)*
+
+— PAPA. Quarto nível. Mãe e filha juntas. Cinco e cinquenta e nove.
+
+**Slayer:**
+
+*(rádio)*
+
+— Recebido.
+
+Uma pausa. E depois, no canal geral, uma coisa que ninguém da Baluarte tinha ouvido o Slayer fazer numa operação.
+
+**Slayer:**
+
+*(rádio)*
+
+— Obrigado.
+
+<!-- fim do capítulo 15 -->
+
+## Capítulo 16 — O detido sem cela
+
+### Sexto nível
+
+A sombra de Jin-Woo se descolou da porta da cela de Koma no momento em que Touka chegou na frente dela.
+
+Não abriu a porta. Não precisava. Touka ficou parada um segundo olhando para a janelinha, de máscara de coelho, e do outro lado da janelinha a cantoria parou no meio de uma nota.
+
+**Koma:**
+
+— ...Touka-chan?
+
+Ela não respondeu. Olhou para trás.
+
+Yomo já vinha pelo corredor com o molho de chaves do guarda da casa de bombas na mão, separando uma por uma pelo número gravado na cabeça de cada chave. Achou a da terceira cela à esquerda. Pôs na fechadura. A porta abriu.
+
+Koma saiu de dentro como quem sai de um elevador lotado, de macacão cinza dois números menor que o dele, com a barba de dez dias e o cabelo amassado de um lado. Olhou para Touka. Olhou para Yomo. Olhou para o rapaz de máscara preta encostado na parede do corredor, de braços cruzados. Olhou para a figura de preto com o capacete fechado e duas fendas vermelhas no visor, parada perto da casa de bombas.
+
+**Koma:**
+
+— Vocês vieram pelo cano.
+
+**Touka:**
+
+— Viemos.
+
+**Koma:**
+
+— Eu tô com cheiro de cano também, faz dez dias. Ninguém aqui reparou.
+
+Yomo já estava abrindo a porta do lado.
+
+Irimi saiu devagar. Ficou na soleira, com uma mão no batente. Estava mais magra. Estava com o cabelo preso de qualquer jeito com um elástico que ela devia ter tirado da própria manga. Olhou para Yomo, que tinha aberto a porta e ficado ali, com a chave ainda na mão.
+
+**Irimi:**
+
+— Era você batendo.
+
+**Yomo:**
+
+— Era.
+
+**Irimi:**
+
+— Três da manhã. Na sexta.
+
+**Yomo:**
+
+— Eu queria que alguém soubesse.
+
+Irimi soltou o batente.
+
+**Irimi:**
+
+— Eu soube.
+
+Koma pôs a mão na cabeça de Touka por cima do capuz, rápido, de leve, como fazia no Anteiku quando ela era pequena e ele era o garçom engraçado e ela fingia não gostar. Depois tirou a mão antes que ela pudesse reclamar.
+
+**Koma:**
+
+— A Hinami?
+
+**Touka:**
+
+— No quarto nível. A Annette chegou nela. — Ela olhou para o rádio na gola de Kaneki. — Não chegou?
+
+Kaneki tocou a gola. A voz de Chris veio limpa, de dois andares acima.
+
+**Chris:**
+
+*(rádio)*
+
+— Quarto nível. Testemunha inteira, com a ALFA Seis. A PAPA tá subindo com a mãe.
+
+Touka fechou os olhos atrás da máscara. Abriu.
+
+**Touka:**
+
+— Então a gente sobe.
+
+### A escada
+
+O sexto nível tinha mais celas, muitas mais, e em quase todas havia alguém olhando pela janelinha. Gritando, batendo, perguntando o que estava acontecendo. Ninguém tinha vindo buscar nenhum deles. As sombras estavam só em duas portas.
+
+Ayato parou no meio do corredor. Olhou para as janelinhas.
+
+**Ayato:**
+
+— A gente vai deixar eles?
+
+Ninguém respondeu logo.
+
+**Kaneki:**
+
+— A QUEBEC tá descendo. O Slayer disse que eles iam perguntar quem quer sair. Um por um.
+
+**Ayato:**
+
+— E se todo mundo quiser?
+
+**Kaneki:**
+
+— Então todo mundo sai.
+
+Ayato olhou para ele através da máscara. Depois para a irmã. Depois de volta para as janelinhas.
+
+**Ayato:**
+
+— Essa organização de vocês é estranha.
+
+**Touka:**
+
+— Você só tá percebendo agora?
+
+A escada central do sexto nível ficava no meio do corredor, depois da quarta porta de contenção, que estava fechada. Kaneki pôs a mão aberta na porta. As placas das costas do traje se abriram, uma das pontas da kagune passou por cima do ombro dele, encontrou a junta entre a porta e o batente, e puxou. A porta de contenção dobrou para fora com um gemido de metal e ficou pendurada numa dobradiça.
+
+Do outro lado, subindo a escada, vinham cinco pessoas de armadura leve.
+
+O da frente era alto, de cabelo branco e roupa escura, com uma espada enorme apoiada no ombro, tão grande que parecia impossível alguém carregar. Do lado dele, uma moça de cabelo curto, com uma arma estranha nas costas que não era nem espada nem fuzil. Atrás, uma mulher de casaco claro e cabelo preto com uma maleta médica. E mais dois, que ficaram no patamar de baixo, de costas, segurando a escada.
+
+O de cabelo branco parou. Olhou para a porta pendurada. Olhou para Kaneki.
+
+**Soma:**
+
+— Você que é o professor?
+
+**Kaneki:**
+
+— Sou.
+
+**Soma:**
+
+— Hm. — Soma tirou a espada do ombro e apoiou a ponta no chão. — Achei que ia ser mais alto.
+
+**Lenka:**
+
+— Soma.
+
+**Soma:**
+
+— Tô só dizendo.
+
+Sakuya passou entre os dois, foi direto até Irimi, e antes que Irimi pudesse dizer qualquer coisa já estava com dois dedos no pulso dela e os olhos no rosto, conferindo a cor.
+
+**Sakuya:**
+
+— Quanto tempo sem comer?
+
+**Irimi:**
+
+— Dez dias.
+
+**Sakuya:**
+
+— Nada?
+
+**Irimi:**
+
+— Ofereceram. Eu sei o que eles oferecem aqui.
+
+Sakuya não disse nada. Tirou da maleta uma caixa térmica pequena, abriu, e dentro havia dois frascos de vidro com tampa de rosca. Pôs um na mão de Irimi e outro na de Koma.
+
+**Sakuya:**
+
+— Vem de doador. Do nosso banco. Ninguém morreu pra isso. Bebe devagar.
+
+Irimi olhou para o frasco. Olhou para Sakuya.
+
+**Irimi:**
+
+— Vocês trazem isso nas operações?
+
+**Sakuya:**
+
+— Eu trago. Eu sabia pra onde a gente vinha.
+
+Koma já tinha bebido metade. Parou, olhou para o frasco, e fez uma cara de quem tinha provado o melhor café da vida.
+
+**Koma:**
+
+— Eu vou casar com você.
+
+**Sakuya:**
+
+— Eu tenho compromisso.
+
+**Koma:**
+
+— Com quem?
+
+Lindow, que tinha acabado de chegar ao patamar pela escada, de cigarro apagado atrás da orelha, levantou a mão.
+
+**Lindow:**
+
+— Oi.
+
+**Koma:**
+
+— Ah. — Koma olhou para Lindow de cima a baixo. — Parabéns.
+
+**Lindow:**
+
+— Obrigado.
+
+### Quem sobe e quem fica
+
+**Kaneki:**
+
+— Touka. Leva eles pro quarto nível. A Hinami tá lá. A mãe dela tá chegando.
+
+Touka olhou para ele. Não disse nada. Mas olhou para cima, para o alto da escada, e depois para ele de novo, e ele soube que ela estava perguntando a outra coisa.
+
+**Kaneki:**
+
+— Depois do quarto, eu subo mais um.
+
+**Touka:**
+
+— Sozinho.
+
+**Kaneki:**
+
+— Ele disse que ia estar sozinho.
+
+Touka ficou um segundo parada. Depois pegou Irimi pelo braço e começou a subir.
+
+**Touka:**
+
+— Ayato.
+
+Ayato descruzou os braços, olhou para Kaneki uma vez, de alto a baixo, e foi atrás da irmã. Koma foi junto, com o frasco na mão.
+
+Yomo não se mexeu.
+
+Kaneki olhou para ele. Yomo estava parado no meio do corredor do sexto nível, ao lado da porta de contenção pendurada, olhando para trás, para o lado de onde tinham vindo. Para a casa de bombas.
+
+**Kaneki:**
+
+— Yomo-san?
+
+**Yomo:**
+
+— Vai na frente.
+
+**Kaneki:**
+
+— Você não vem?
+
+**Yomo:**
+
+— Daqui a pouco.
+
+Kaneki ficou olhando para ele. Yomo continuava olhando para a casa de bombas.
+
+**Shockwave:**
+
+*(rádio, canal privado de Kaneki)*
+
+— Kaneki. Deixe-o.
+
+Kaneki não respondeu. Subiu.
+
+### A galeria B
+
+A casa de bombas do sexto nível tinha duas portas.
+
+A primeira era a do corredor, por onde tinham saído. A segunda ficava no fundo, atrás das bombas, numa parede de concreto mais antiga que o resto, escurecida de umidade. Era uma porta de ferro baixa, pintada de cinza, com uma placa de esmalte rachada: *Bombas — Galeria B. Acesso restrito.* Ninguém tinha olhado para ela na descida. Era só mais uma porta de manutenção.
+
+Yomo tinha olhado.
+
+Tinha olhado na quinta, quando encostou a mão na tampa do reservatório pelo lado de baixo e ouviu, além das bombas, um outro barulho, mais fraco, mais regular, que não era de máquina. Tinha olhado de novo hoje, quando subiu pelo buraco e viu a porta no fundo. Tinha ouvido o mesmo barulho do lado de cá.
+
+Lindow e Soma estavam com ele. Lenka ficou na porta da casa de bombas. Sakuya veio atrás, com a maleta.
+
+**Lindow:**
+
+*(rádio)*
+
+— Shockwave. A gente tá na casa de bombas do sexto. Tem uma porta pra uma galeria B. Tá na sua planta?
+
+**Shockwave:**
+
+*(rádio)*
+
+— Não está na planta atual. Está nas plantas originais, de antes da reforma. Uma galeria de manutenção do reservatório, com quatro câmaras de inspeção. Na reforma, foi declarada lacrada.
+
+**Lindow:**
+
+— Não tá lacrada. Tem cadeado novo.
+
+**Shockwave:**
+
+*(rádio)*
+
+— Então não está lacrada.
+
+Soma pôs a mão na espada. Yomo pôs a mão no braço dele.
+
+**Yomo:**
+
+— Não.
+
+Tirou o molho de chaves do guarda do bolso. Procurou. A chave do cadeado novo estava ali, pequena, de latão, sem número na cabeça, a única do molho sem número.
+
+O cadeado abriu.
+
+A galeria B era um corredor estreito e comprido, de teto baixo, de concreto antigo, com uma linha de lâmpadas fluorescentes no teto, metade queimada. Cheirava a desinfetante e a outra coisa, por baixo, que Yomo conhecia de sangue ghoul guardado em lugar fechado. No chão, presas às paredes, mangueiras e cabos corriam em feixe até o fundo.
+
+Havia quatro câmaras de inspeção, como Shockwave tinha dito. Três estavam vazias, com as portas abertas. Em uma delas havia uma mesa de metal e um armário de vidro com frascos etiquetados. Na parede, um calendário de papel, com um dia de cada mês marcado com caneta vermelha. O último marcado era de novembro.
+
+A quarta câmara estava fechada.
+
+Na porta, à altura dos olhos, alguém tinha colado com fita adesiva um papel plastificado. Datilografado. *0-7.*
+
+O barulho regular vinha de lá de dentro. Yomo agora sabia o que era. Era uma máquina de respiração. E, por baixo da máquina, um coração que não era de máquina, batendo devagar.
+
+### Doze anos
+
+A porta não tinha fechadura. Tinha uma trava externa, de alavanca. Yomo puxou.
+
+Dentro, a câmara era pequena, de paredes forradas de azulejo branco, com um ralo no chão. No meio, presa ao chão por quatro pés de ferro aparafusados, havia uma estrutura de metal inclinada, como uma cama de hospital posta de pé, e na estrutura, preso por cintas largas de couro nos pulsos, na cintura, nos tornozelos e no peito, havia um homem.
+
+Era muito magro. A pele tinha a cor do azulejo. O cabelo, que tinha sido escuro, estava comprido e ralo, e caía na frente do rosto. Das costas dele, da altura das omoplatas, saíam dois tubos grossos e transparentes que desciam até uma máquina no chão, e pelos tubos corria, devagar, uma coisa escura.
+
+Tinha uma máscara de oxigênio no rosto. Os olhos estavam fechados.
+
+Sakuya entrou atrás de Yomo e parou. Lindow parou na porta. Soma ficou no corredor e não olhou para dentro.
+
+Yomo não se mexeu.
+
+Ficou de pé no meio da câmara, de pano escuro amarrado na cara, com o molho de chaves na mão, olhando para o homem preso na estrutura. Olhando muito. Olhando como se estivesse comparando, traço por traço, com alguma coisa que guardava havia muito tempo.
+
+A testa. O desenho da sobrancelha. A cicatriz pequena no queixo, do lado esquerdo, de uma briga num beco do quarto distrito quando os dois eram muito novos e Yomo ainda não tinha aprendido a ficar quieto.
+
+As mãos. As mãos presas nas cintas, com os dedos compridos. Touka tinha aquelas mãos.
+
+Yomo tirou o pano do rosto.
+
+**Sakuya:**
+
+*(baixo)*
+
+— Você conhece ele.
+
+Yomo não respondeu.
+
+Andou até a estrutura. Parou na frente do homem. Levantou a mão, devagar, e afastou o cabelo do rosto dele, com dois dedos, como se tivesse medo de quebrar alguma coisa.
+
+O homem abriu os olhos.
+
+Eram olhos cansados, embaçados, com as escleras escuras e as íris vermelhas de quem está com fome há muito, muito tempo. Demoraram para focar. Foram de um lado da câmara ao outro, procurando, sem achar. Depois acharam o rosto na frente deles.
+
+Pararam ali.
+
+Por trás da máscara de oxigênio, a boca do homem se mexeu. Não saiu som. Mexeu de novo.
+
+Yomo se inclinou para perto.
+
+A voz que saiu era um fio. Quase nada. Mas era uma palavra só, e Yomo ouviu.
+
+**Arata:**
+
+— ...Renji.
+
+Yomo fechou os olhos.
+
+Ficou assim muito tempo. Lindow tirou o cigarro de trás da orelha, olhou para ele e guardou no bolso. Sakuya pôs a maleta no chão, sem barulho, e esperou.
+
+Quando Yomo abriu os olhos de novo, eles estavam molhados, e ele não fez nada para esconder.
+
+**Yomo:**
+
+— Oi, Arata.
+
+O homem preso na estrutura continuou olhando para ele. A boca se mexeu de novo, devagar, com esforço. Duas palavras desta vez.
+
+**Arata:**
+
+— ...As crianças?
+
+Yomo segurou a mão dele, presa na cinta. Apertou.
+
+**Yomo:**
+
+— Vivas. As duas. — Ele engoliu. — Grandes.
+
+Os olhos de Arata se encheram. Ele tentou mexer a cabeça, tentou dizer mais alguma coisa, mas a máquina no chão fez um barulho diferente, um alarme baixo, e a cabeça dele caiu para o lado.
+
+Sakuya já estava do lado dele.
+
+### O que não se conta ainda
+
+**Sakuya:**
+
+— Lindow. A máquina tá tirando mais do que ele aguenta. Se eu desligar de uma vez, o coração para. Se eu deixar, ele não acorda mais.
+
+**Lindow:**
+
+— E aí?
+
+**Sakuya:**
+
+— Eu preciso de vinte minutos, da Ratchet no rádio e de alguém que segure ele quando os tubos saírem. — Ela olhou para Yomo. — Os tubos tão presos no kakuhou. Vai doer.
+
+Yomo soltou a mão de Arata e foi para trás da estrutura. Pôs as duas mãos nos ombros do homem preso, por cima das cintas, firme.
+
+**Yomo:**
+
+— Eu seguro.
+
+Sakuya olhou para ele. Depois abriu a maleta e começou a tirar coisas.
+
+**Lindow:**
+
+*(rádio)*
+
+— QUEBEC para Slayer. Sexto nível, galeria B, câmara quatro. Achamos o zero-sete. Vivo. Em mau estado. A Sakuya precisa de vinte minutos e da Ratchet no canal.
+
+**Slayer:**
+
+*(rádio)*
+
+— Ratchet tá no canal. Vinte minutos. Quem é?
+
+Lindow olhou para Yomo.
+
+Yomo não tirou as mãos dos ombros de Arata. Levantou os olhos para Lindow e fez que não com a cabeça. Uma vez.
+
+**Lindow:**
+
+*(rádio)*
+
+— Alguém que o Yomo conhece.
+
+Do outro lado, um silêncio curto.
+
+**Slayer:**
+
+*(rádio)*
+
+— Entendido.
+
+**Shockwave:**
+
+*(rádio, canal privado, para Yomo)*
+
+— Renji Yomo.
+
+Yomo não respondeu.
+
+**Shockwave:**
+
+*(rádio)*
+
+— Eu tinha uma hipótese desde segunda-feira. Não lhe disse. Uma hipótese não é informação, e eu não quis lhe entregar doze anos de espera em forma de probabilidade. — Uma pausa. — Peço desculpas se errei.
+
+Yomo olhou para o homem preso na estrutura. Para os tubos. Para o calendário na outra câmara, com um dia de cada mês marcado em vermelho.
+
+**Yomo:**
+
+*(rádio, baixo)*
+
+— Não errou.
+
+**Shockwave:**
+
+*(rádio)*
+
+— Touka Kirishima e Ayato Kirishima estão a dois níveis de distância.
+
+**Yomo:**
+
+— Eu sei.
+
+**Shockwave:**
+
+*(rádio)*
+
+— Quer que eu diga a eles?
+
+Yomo ficou calado. Sakuya tinha começado a trabalhar, com as mãos nos tubos, falando baixo com a voz de Ratchet no fone.
+
+**Yomo:**
+
+— Não. — Ele apertou os ombros de Arata. — Quando ele conseguir abrir os olhos de novo, quem diz sou eu. E eles vão ver ele de pé.
+
+**Shockwave:**
+
+*(rádio)*
+
+— Entendido.
+
+Sakuya pôs a mão no primeiro tubo.
+
+**Sakuya:**
+
+— No três. Um. Dois.
+
+Arata gritou sem voz. Yomo segurou.
+
+<!-- fim do capítulo 16 -->
+
+## Capítulo 17 — A última leitora
+
+### O elevador de carga
+
+O sétimo nível tinha só oito celas, e sete estavam vazias, e por isso Eto ouvia tudo.
+
+Ouvia as bombas do sexto, em cima, sempre iguais. Ouvia a água que corria por dentro das paredes quando alguém dava descarga três andares acima. Ouvia o elevador de carga, que ficava no fim do corredor, atrás de uma porta de grade, e que descia do térreo até o sétimo e voltava, e que de dia quase não se mexia.
+
+De noite se mexia.
+
+Na primeira noite que passou ali, uma quinta, Eto ouviu o elevador descer às duas da manhã. Parar no sétimo. A grade abrir. Passos de três pessoas, uma delas arrastando os pés, outra empurrando alguma coisa de rodinhas. E uma voz de homem, de quem lê uma folha em voz alta para conferir, sem interesse nenhum, como quem confere uma lista de compras:
+
+*— Nível cinco, ala oeste, catorze. Transferência concluída em vinte e oito do mês passado. Confere?*
+
+E outra voz, mais baixa, que respondia *confere*, e o barulho de rodinhas indo até o fim do corredor, onde havia outra porta, e a porta abrindo, e depois o elevador subindo de novo.
+
+Na segunda noite, a mesma coisa. Outro nome. Outra data de transferência concluída, semanas antes.
+
+Eto não tinha caneta naquela noite. Na terceira, tinha. Tinha pedido papel e caneta para escrever, e a CCG tinha dado, porque era a escritora, e a escritora tinha se entregado na frente das câmeras, e havia gente na diretoria que achava que ela ia escrever uma confissão.
+
+Ela escreveu nomes.
+
+Na margem das páginas do manual de jardinagem, que era o livro que tinha mais margem. Um nome por noite, às vezes dois. A data em que o papel dizia que a pessoa tinha saído do prédio. E a data em que Eto tinha ouvido a voz de homem ler aquele nome no corredor do sétimo nível, conferindo, como se a pessoa ainda estivesse ali.
+
+Porque estava.
+
+Até a noite em que a voz de homem lia o nome. Depois, não estava mais.
+
+Eto tinha passado nove noites no sétimo nível. Tinha onze nomes na margem do manual de jardinagem, entre o capítulo da poda de roseiras e o dos enxertos.
+
+Nenhum deles tinha voltado pelo elevador.
+
+### Sábado
+
+Na madrugada de sábado, Eto não dormiu.
+
+Não porque estivesse com medo. Porque estava esperando, e esperar era uma coisa que ela fazia acordada, com um livro aberto no colo e a luz fraca da cela batendo na página, lendo devagar, sem prestar atenção, como se lê na sala de espera de um consultório.
+
+Sabia que ele vinha. Tinha perguntado a Arima, na sexta à noite, através da porta, e Arima tinha dito que vinha, e quando ela perguntou quando, ele tinha dito que não sabia, e ela tinha dito *mentira*, e ele não tinha respondido. Era a resposta.
+
+Às quatro e quarenta e cinco, ouviu passos descendo a escada central até o terceiro nível e parando lá. Não continuaram. Ela sabia de quem eram.
+
+Às cinco e trinta e nove, o teto tremeu.
+
+### O céu caindo
+
+Não era um tremor de terremoto. Eto conhecia os de terremoto, que começavam devagar e cresciam e balançavam tudo para os lados. Esse veio de cima, seco, como um murro no alto do prédio, e desceu reto pelos sete níveis até o chão da cela dela, e o livro pulou no colo.
+
+Depois outro. Outro. Dezenas, um em cima do outro.
+
+A sirene começou.
+
+Eto fechou o livro com o dedo marcando a página e ficou ouvindo com a cabeça inclinada, como um passarinho.
+
+**Eto:**
+
+— Ah.
+
+Contou os impactos. Perdeu a conta em trinta e sete. Não era importante. O importante era que eram muitos, e que vinham de cima, e que nenhum deles tinha explodido.
+
+Riu baixinho, sozinha, na cela vazia.
+
+**Eto:**
+
+— Vocês não fazem nada pela metade, né?
+
+### A voz no duto
+
+O duto de ventilação da cela ficava em cima da porta, uma grade quadrada de vinte por vinte, por onde vinha o ar das bombas e, de vez em quando, o som do sexto nível. Eto tinha ouvido Koma cantar por aquele duto durante nove noites. Tinha ouvido Irimi corrigir as letras. Tinha passado a gostar dos dois sem nunca ter visto o rosto de nenhum, só pela voz, como se gosta de personagens.
+
+Às cinco e quarenta e um, a cantoria parou no meio de uma nota.
+
+Às cinco e quarenta e dois, ouviu uma porta de metal se dobrar com um gemido longo. Ouviu passos pesados subindo a escada do sexto. Ouviu vozes que não conhecia. Uma de homem jovem, seca, desinteressada. Uma de moça, chamando a atenção do rapaz. Uma de mulher, perguntando quanto tempo sem comer.
+
+E então, no meio delas, uma voz que ela conhecia.
+
+**Kaneki:**
+
+*(abafado, pelo duto)*
+
+— Sou.
+
+Só isso. Uma palavra. Alguém tinha perguntado se ele era o professor e ele tinha dito que era.
+
+Eto ficou imóvel.
+
+Ouviu mais. Ouviu o rapaz de voz seca dizer que tinha achado que ele ia ser mais alto. Ouviu a moça repreender o rapaz. Ouviu Koma pedir em casamento uma mulher que tinha acabado de dar sangue para ele, e um homem dizer *oi*, e Koma dizer *parabéns*.
+
+Ouviu Kaneki dizer a Touka que levasse os outros para o quarto nível. E Touka perguntar *sozinho?*, e Kaneki dizer que *ele disse que ia estar sozinho*.
+
+Eto apertou o livro contra o peito.
+
+Depois ouviu os passos dele subindo a escada, e o som foi ficando mais fraco, nível por nível, até sumir.
+
+Ela continuou olhando para o duto por muito tempo depois de não haver mais nada para ouvir.
+
+### O visitante
+
+Às seis e cinco, alguém desceu pelo elevador de carga.
+
+Eto ouviu a grade abrir. Ouviu passos, de uma pessoa só, leves, quase saltitantes. Ouviu a pessoa assobiar uma música que ela não conhecia, desafinada de propósito. Os passos vieram pelo corredor do sétimo nível, passaram pelas sete celas vazias, e pararam na frente da dela.
+
+A janelinha se abriu por fora.
+
+Pela grade, Eto viu um rosto jovem, de cabelo escuro cortado em franja reta, olhos estreitos e um sorriso que parecia ter sido desenhado com régua. O rapaz se inclinou até o rosto encher a janelinha inteira.
+
+**Furuta:**
+
+— Bom dia! Bom dia, bom dia. A senhora deve ser a escritora.
+
+Eto não respondeu.
+
+**Furuta:**
+
+— Eu sou um grande fã. Grande. Li todos. O da chuva é o meu preferido. Aquele em que a menina come a mãe no final, sabe? Lindo. Chorei.
+
+**Eto:**
+
+— Ela não come a mãe.
+
+**Furuta:**
+
+— Não? — Ele pareceu genuinamente surpreso. — Então eu li errado. Ou li o que eu queria. — Sorriu mais. — Acontece muito comigo.
+
+Ficou olhando para ela pela grade. Eto olhou de volta. Do lado de fora, longe, a sirene continuava piscando sem som.
+
+**Furuta:**
+
+— A senhora tá ouvindo o barulho lá em cima?
+
+**Eto:**
+
+— Difícil não ouvir.
+
+**Furuta:**
+
+— Pois é. Caiu um monte de coisa do céu no pátio. Coisa de filme. Todo mundo lá em cima tá correndo de um lado pro outro sem saber o que fazer. A diretoria tá ligando pra sede, a sede tá ligando pra diretoria, ninguém atende ninguém. — Ele deu de ombros. — Eu achei que, já que ninguém sabe o que fazer, eu ia descer e dar bom dia pra senhora. Pra senhora não ficar sozinha.
+
+**Eto:**
+
+— Que gentil.
+
+**Furuta:**
+
+— Eu sou muito gentil. Todo mundo diz.
+
+Ele olhou de lado, para o fim do corredor, para a porta de grade do elevador de carga e para a outra porta, a de metal, no extremo oposto, por onde as rodinhas iam nas noites de transferência.
+
+Depois voltou a olhar para ela.
+
+**Furuta:**
+
+— O Arima-san tá lá no terceiro nível, sentado na escada, esperando alguém. A senhora sabe quem?
+
+Eto não respondeu.
+
+**Furuta:**
+
+— Eu acho que sei. — Ele baixou a voz, como quem conta um segredo. — Eu acho que é aquele professor simpático que o Arima-san gosta tanto. O de cabelo branco. O que come comida de gente às quartas.
+
+Eto continuou sem responder. Mas apertou um pouco mais o livro contra o peito, e Furuta viu, porque era o tipo de pessoa que via essas coisas.
+
+**Furuta:**
+
+— Vai ser uma luta tão bonita. — Ele suspirou. — Pena que eu não vou poder assistir de perto. Tenho que ficar aqui embaixo. Ordem. — Piscou. — Mas quem sabe depois eu passo aqui de novo pra senhora me contar como foi.
+
+**Eto:**
+
+— Eu não vou estar aqui depois.
+
+Furuta parou de sorrir por um segundo. Só um. Depois o sorriso voltou, igual, como se nunca tivesse saído.
+
+**Furuta:**
+
+— Não? Que pena. — Ele começou a fechar a janelinha. — Então boa viagem, escritora. Manda lembranças pro professor. E pro seu pai.
+
+A janelinha fechou.
+
+Eto ficou olhando para a porta.
+
+Ouviu os passos dele voltarem pelo corredor, leves, saltitantes, assobiando a mesma música desafinada. Ouviu a grade do elevador abrir e fechar. Ouviu o elevador subir.
+
+Não ouviu o elevador chegar a lugar nenhum. Parou no meio, entre o sétimo e o sexto, e ficou parado ali.
+
+### O caderno de margens
+
+Eto abriu o manual de jardinagem.
+
+Foi até o capítulo dos enxertos, onde a margem tinha mais espaço, e embaixo do décimo primeiro nome escreveu, com a letra miúda e inclinada que os leitores de Takatsuki conheciam:
+
+*Sábado. 6h05. F. desceu pelo elevador de carga. Sabia do Arima na escada. Sabia do professor. Sabia de quarta. Sabia do meu pai.*
+
+Parou. A caneta ficou suspensa sobre o papel.
+
+Depois escreveu mais uma linha, mais devagar:
+
+*Não desceu pra me dar bom dia. Desceu por causa da porta do fim do corredor.*
+
+Fechou o livro.
+
+Levantou-se da cama. Foi até a porta da cela e encostou a orelha no metal, como tinha visto a menina do quarto nível fazer pelas câmeras na semana anterior, quando a CCG ainda passava as imagens de todas as celas no monitor do corredor do sétimo e Eto ficava olhando para elas por entre a grade da janelinha, no tédio das tardes.
+
+Lá do fim do corredor não vinha som nenhum. A porta de metal por onde iam as rodinhas estava quieta.
+
+Mas Eto tinha ouvido, um minuto antes, enquanto ele passava assobiando de volta para o elevador, uma coisa pequena no meio da música desafinada. Um estalo seco. O de uma trava pesada sendo aberta, e não fechada de novo.
+
+Nas nove noites anteriores, aquela porta tinha sido trancada todas as vezes, logo depois das rodinhas.
+
+Eto ficou ouvindo. Depois voltou para a cama, sentou, abriu o livro de novo no capítulo da poda de roseiras, onde tinha parado às cinco e trinta e nove, e recomeçou a ler em voz alta, mudando a voz para cada roseira, com o dedo marcando a margem onde estavam os onze nomes.
+
+Não ia parar de ler até ouvir a escada.
+
+<!-- fim do capítulo 17 -->
+
+## Capítulo 18 — O que ele consegue dizer
+
+### Domingo
+
+O que Koutarou Amon conseguia dizer sobre o domingo era pouco.
+
+Lembrava da garagem do prédio do primeiro distrito. Do cheiro de óleo e de concreto frio. De estar sentado no carro, com a porta aberta, o celular na mão, gravando o áudio para Annette. De dizer *se eu não ligar, não vem sozinha* e de achar, no momento em que disse, que estava sendo exagerado.
+
+Lembrava de mandar o áudio. De mandar antes a foto do canto da folha, o número de doze dígitos, porque achou que ela ia entender por quê.
+
+Lembrava de dobrar o casaco no banco do passageiro. Fazia isso sempre, desde a academia. Um instrutor tinha dito uma vez que um investigador com o casaco amassado parece alguém que dormiu no carro, e Amon nunca mais tinha deixado o casaco amassar.
+
+Lembrava de um cheiro doce, enjoativo, que veio de trás, e de pensar *anestésico* antes de pensar qualquer outra coisa.
+
+Depois disso, o domingo acabava.
+
+### Segunda, ou terça
+
+Acordou numa mesa.
+
+Não sabia que era uma mesa. Sabia que estava deitado em alguma coisa dura e fria, de costas, e que não conseguia mexer os braços nem as pernas, e que havia uma luz muito forte em cima do rosto, e que alguém estava cantarolando.
+
+A música era antiga. Uma ária. Amon conhecia de algum lugar e não sabia de onde.
+
+**Voz:**
+
+— Ah. Acordou cedo. Que bom. Gosto dos que acordam cedo.
+
+Era uma voz de homem velho, educada, tranquila, de médico de família.
+
+**Voz:**
+
+— Não precisa tentar falar. A garganta vai estar seca. Eu molho daqui a pouco. — O barulho de luvas sendo calçadas. — O senhor é um homem muito forte, investigador. Muito. Eu acompanho a sua carreira há algum tempo. Os relatórios do vigésimo são sempre tão bem escritos. Os seus principalmente.
+
+Amon tentou virar a cabeça. Não conseguiu. Havia uma cinta na testa.
+
+**Voz:**
+
+— O senhor encontrou uma pasta que não era para o senhor encontrar. Não foi culpa sua. Foi culpa de quem deixou a gaveta mal fechada. Já conversei com essa pessoa. — Uma pausa. — Mas já que o senhor veio, e já que o senhor é tão forte, eu pensei: por que desperdiçar?
+
+O rosto entrou na luz. Um homem de cabelo grisalho penteado para trás, óculos redondos, um sorriso gentil. Um rosto que estava em cartazes de procurado em todas as delegacias de Tóquio havia anos.
+
+Amon conhecia o nome. Todo mundo conhecia aquele nome.
+
+Não conseguiu dizer.
+
+### O que ele não consegue dizer
+
+Sobre o que aconteceu entre aquela luz e a seguinte, Amon não consegue dizer quase nada.
+
+Não porque não lembre. Lembra. Mas é um lembrar sem palavras, feito de pedaços que não se encaixam, como um quebra-cabeça de que alguém jogou fora a tampa da caixa. Um cheiro de ferro. Um frio que entrava pelas costas, entre as omoplatas, e não saía mais. A voz do velho dizendo números, como quem confere uma receita. A ária, de novo e de novo, sempre a mesma.
+
+E uma coisa crescendo dentro dele.
+
+Não uma dor. A dor veio depois e foi embora, e voltou, e foi embora de novo. Era outra coisa. Uma coisa que ocupava espaço onde antes não havia nada, embaixo das costelas, na altura da lombar, e que pulsava num ritmo que não era o do coração dele.
+
+Quando tentar explicar isso para alguém, um dia, Amon vai dizer só *era como ter mais um órgão*. E vai parar. E a pessoa vai entender que ele não quer dizer mais nada.
+
+### Quarta
+
+Na quarta, sentiu fome.
+
+Não fome de comida. Sabia porque trouxeram comida, uma bandeja de plástico com arroz, peixe grelhado e sopa de missô, e puseram ao lado da cama onde agora ele estava deitado, numa sala menor, sem a luz forte, com uma parede de vidro na frente.
+
+Ele olhou para o arroz e o arroz não tinha cheiro de nada.
+
+Olhou para o peixe e o peixe tinha cheiro de alguma coisa morta havia muito tempo.
+
+Afastou a bandeja com a mão, que agora estava solta. Os pés não estavam. A sopa caiu no chão.
+
+Do outro lado da parede de vidro, numa sala igual à dele, alguém riu.
+
+**Takizawa:**
+
+— Na primeira semana eu também jogava a bandeja no chão.
+
+Amon levantou a cabeça.
+
+Do outro lado do vidro, sentado no chão, com as costas na parede e os joelhos dobrados, estava um homem jovem de cabelo branco, branco como de velho, com o rosto magro e uma das pálpebras repuxada num tique. Usava um macacão cinza rasgado nos ombros. Estava sorrindo de um jeito que não chegava aos olhos.
+
+Amon conhecia aquele rosto também.
+
+Tinha conhecido antes de ser branco. Antes de ser magro. Antes do tique. Tinha conhecido na academia, um ano atrás dele, um rapaz ansioso e invejoso que tentava demais, que falava demais, que achava que todo mundo era melhor do que ele e passava o tempo inteiro tentando provar que não era. Que tinha sido dado como desaparecido numa operação contra a Aogiri e que, no leilão, Amon tinha chamado pelo nome inteiro num comunicador, com a voz da chamada da manhã, sem saber se ele ia ouvir.
+
+Seidou Takizawa.
+
+Amon abriu a boca. A voz saiu rouca, estranha, de quem não falava havia três dias.
+
+**Amon:**
+
+— ...Seidou.
+
+Takizawa parou de sorrir.
+
+**Takizawa:**
+
+— Ninguém me chama assim.
+
+**Amon:**
+
+— Você tá vivo.
+
+**Takizawa:**
+
+— Tô? — Ele inclinou a cabeça. O tique na pálpebra disparou. — É, deve ser. O velho diz que eu sou o melhor resultado dele. Ele diz isso pra todo mundo. Vai dizer pra você também. — Ele se aproximou do vidro de quatro, como um bicho. — Sabe o que é engraçado, Amon-senpai? Eu passei a academia inteira querendo ser você. E agora você vai passar o resto da vida querendo ser eu.
+
+Amon não respondeu.
+
+**Takizawa:**
+
+— Vai ficar com fome. Vai ficar com tanta fome que vai olhar pra Mado e vai sentir cheiro de comida. — O sorriso voltou, maior. — Aí você vai lembrar de mim.
+
+Amon olhou para ele através do vidro por muito tempo.
+
+**Amon:**
+
+— Não.
+
+Takizawa riu. Foi se sentar de volta no canto da sala dele, com as costas na parede.
+
+**Takizawa:**
+
+— Todo mundo diz não na quarta.
+
+### Quinta, sexta
+
+Amon começou a contar.
+
+Contava as refeições que não comia. Três por dia. Contava as visitas do velho, que vinha de manhã, cantarolando, olhava para ele através do vidro, anotava alguma coisa numa prancheta e ia embora. Contava os passos de Takizawa do outro lado do vidro, que andava em círculos durante a noite, sempre no sentido do relógio, sempre o mesmo número de voltas antes de parar.
+
+Contava também outra coisa.
+
+A coisa embaixo das costelas pulsava. Ele aprendeu a sentir o ritmo dela. No começo, era rápido, irregular, como um animal assustado. Depois foi ficando mais lento. Mais forte. E Amon descobriu, na sexta à noite, que se ficasse muito quieto, de olhos fechados, respirando devagar, conseguia fazer o ritmo da coisa ficar igual ao do coração dele.
+
+Não sabia o que isso queria dizer. Mas era a primeira coisa, desde domingo, que ele conseguia controlar.
+
+Na sexta à noite, o velho veio mais tarde que de costume. Não cantarolava. Parecia apressado. Parou na frente do vidro de Amon, olhou para ele por um tempo longo, depois olhou para o vidro de Takizawa.
+
+**Kanou:**
+
+— Amanhã vamos ter visitas. Muitas. Barulhentas. — Ele ajeitou os óculos. — Eu não vou estar aqui para recebê-las. Tenho um compromisso em Tóquio. Uma entrega importante.
+
+Takizawa, no canto, levantou a cabeça.
+
+**Kanou:**
+
+— Seidou. Quando as visitas chegarem, você sai. Faz o que você faz. Eu quero que elas fiquem ocupadas com você e não com o que está nesta ala.
+
+**Takizawa:**
+
+— E o senpai?
+
+O velho olhou para Amon.
+
+**Kanou:**
+
+— O investigador ainda não está pronto. — Uma pausa. — Mas ele é muito forte. Talvez fique pronto amanhã, com a motivação certa.
+
+Foi embora.
+
+Amon ficou olhando para o lugar onde ele tinha estado.
+
+*Uma entrega importante. Em Tóquio.*
+
+Pensou no número de doze dígitos. Na folha de programação do galpão que nunca chegou a ver. Pensou no nome que tinha na pasta de fornecedores, embaixo da via original de Ryoko Fueguchi. Pensou em Annette, que ia ouvir o áudio e ia entender o número, porque ela entendia as coisas pequenas.
+
+E pensou, pela primeira vez desde domingo, que talvez ela não estivesse procurando sozinha.
+
+### Sábado
+
+O barulho começou antes do amanhecer.
+
+Primeiro foram os motores. Muitos, longe, no mar, chegando. Depois as sirenes, na ilha, por todo lado. Depois os primeiros tiros, longe, do lado do porto oeste, e o som de alguma coisa grande explodindo.
+
+Takizawa estava de pé no meio da sala dele, do outro lado do vidro, com os braços abertos, rindo. A porta da sala dele tinha se aberto sozinha às cinco e dez, com um estalo de trava elétrica, e ele não tinha saído ainda. Estava esperando. Saboreando.
+
+**Takizawa:**
+
+— Tá ouvindo, senpai? São eles. Os nossos. — Ele virou para o vidro. — A Mado deve estar lá. Ela não perde uma. Você acha que ela tá na frente oeste ou na sul? Eu aposto na sul. A sul é a do laboratório. Ela sempre vai onde é mais difícil.
+
+Amon não respondeu.
+
+**Takizawa:**
+
+— Vou lá dar bom dia pra ela.
+
+Saiu pela porta aberta. Amon ouviu os passos dele no corredor, rápidos, e depois não ouviu mais.
+
+Ficou sozinho na sala, de pés presos, com a coisa embaixo das costelas pulsando no mesmo ritmo do coração.
+
+Fechou os olhos.
+
+Lembrou do jantar com Annette. Da última quarta antes do domingo. Do restaurante pequeno no vigésimo, de comida simples, onde ela pediu o mesmo prato que ele e disse que ia aprender a cozinhar aquilo. Lembrou de Akira, na sala do vigésimo, com a gravata do pai no bolso do casaco. Lembrou do professor de cabelo branco que comia às quartas.
+
+Lembrou de dizer a Annette, uma vez, que um investigador não é quem caça ghouls. É quem fica entre quem pode machucar e quem pode ser machucado.
+
+A coisa embaixo das costelas pulsou mais forte.
+
+Amon abriu os olhos.
+
+Olhou para as cintas nos tornozelos. Eram de couro grosso, presas a argolas de aço chumbadas no chão. Feitas para segurar um homem. Talvez um ghoul recém-transformado, assustado, fraco de fome.
+
+Não tinham sido feitas para segurar o que estava crescendo embaixo das costelas dele.
+
+Amon respirou devagar. Deixou o ritmo da coisa ir um pouco mais rápido que o do coração. Só um pouco.
+
+As costas dele se abriram.
+
+<!-- fim do capítulo 18 -->
+
+## Capítulo 19 — A frente sul
+
+### O porto oeste
+
+A embarcação cinco encostou no cais do porto oeste de Rushima às cinco e cinquenta e dois, vinte minutos depois das outras, porque Akira tinha mandado reduzir a velocidade quando as linhas caíram no céu de Tóquio e só mandou acelerar de novo quando a última encostou no chão.
+
+Ninguém perguntou por quê.
+
+O cais estava em chamas numa ponta e vazio na outra. As primeiras equipes tinham desembarcado sob fogo, e o fogo tinha ido embora para dentro da ilha, atrás delas, deixando no concreto cartuchos, manchas escuras, uma bota sozinha e um investigador sentado no chão, encostado num poste, segurando o próprio braço e dizendo a quem passava que estava bem.
+
+Akira desceu primeiro. Pisou no concreto, olhou para a esquerda, para a direita, para o morro baixo onde ficavam os prédios do laboratório, três blocos cinzentos meio escondidos atrás de uma cortina de árvores, com as janelas apagadas.
+
+**Akira:**
+
+— Frente sul. Comigo. Os Quinx atrás de mim, em formação. Urie, você comanda o esquadrão. Saiko, cobertura. Mutsuki...
+
+Mutsuki estava de pé no cais, com a quinque ainda na maleta e os olhos no morro.
+
+**Akira:**
+
+— Mutsuki.
+
+**Mutsuki:**
+
+— Senhora.
+
+**Akira:**
+
+— Comigo.
+
+Ele piscou. Olhou para ela.
+
+**Mutsuki:**
+
+— Do seu lado?
+
+**Akira:**
+
+— Do meu lado. — Ela não explicou. — Vamos.
+
+### Os prédios
+
+A trilha até o morro era de terra batida, larga o bastante para um carro, com árvores dos dois lados. A Aogiri tinha deixado coisas nela. Uma barricada de troncos que Saiko derrubou com uma rajada da quinque antes que alguém precisasse pedir. Dois ghouls de máscara branca que saíram do mato pela direita e foram parar no chão do mato pela esquerda, quando Urie passou entre eles sem diminuir o passo. Um terceiro, mais novo, quase um menino, que saiu do mato com as mãos levantadas e a máscara tirada, tremendo.
+
+Urie parou na frente dele, com a quinque erguida.
+
+O menino fechou os olhos.
+
+**Akira:**
+
+— Urie.
+
+Urie não baixou a quinque.
+
+**Akira:**
+
+— Ele tá com as mãos levantadas.
+
+**Urie:**
+
+— Ele é da Aogiri.
+
+**Akira:**
+
+— Ele é da Aogiri com as mãos levantadas. — Ela passou por Urie e parou na frente do menino. — Senta no chão. Mãos na cabeça. Fica aí. Quando o pessoal do cais subir, você vai com eles. Ninguém vai te machucar se você ficar aí.
+
+O menino sentou. Pôs as mãos na cabeça.
+
+Akira voltou a andar. Urie ficou um segundo olhando para o menino, depois para as costas dela, e foi atrás.
+
+Saiko emparelhou com ele.
+
+**Saiko:**
+
+*(baixo)*
+
+— O professor ia ter feito a mesma coisa.
+
+**Urie:**
+
+— Eu sei.
+
+**Saiko:**
+
+— Então por que você não fez?
+
+Urie não respondeu.
+
+### Mutsuki
+
+Os três prédios do laboratório ficavam numa clareira no alto do morro, ligados por passarelas de concreto no segundo andar. Na frente do primeiro, o maior, havia um pátio de cascalho com uma fonte seca no meio e, em cima da fonte, sentado na beira, como quem espera um ônibus, um homem.
+
+Era magro, de ombros caídos, com uma roupa escura e comprida. Tinha um rosto comprido também, pálido, com uma barba rala e mal feita. E sorria. Não para eles. Para alguma coisa que só ele via.
+
+Mutsuki parou de andar.
+
+Akira sentiu. Não olhou para trás. Sentiu, do lado dela, o rapaz parar como se tivesse batido numa parede de vidro.
+
+O homem da fonte levantou a cabeça.
+
+**Torso:**
+
+— Ah. Ah, ah. Você veio.
+
+A voz era suave, quase carinhosa. Olhava para Mutsuki. Só para Mutsuki.
+
+**Torso:**
+
+— Eu sabia que você vinha. Eu disse pra eles. Eu disse: ela vem. Ela vai vir atrás de mim, porque ela me deve. — Ele se levantou da fonte, devagar. — Você cortou o cabelo. Não precisava. Eu gostava do comprido.
+
+Mutsuki não se mexia. Não respirava. Akira viu, de canto de olho, a mão dele apertando a alça da maleta da quinque até os nós ficarem brancos.
+
+**Akira:**
+
+— Mutsuki. Respira.
+
+**Mutsuki:**
+
+— Ele...
+
+**Akira:**
+
+— Eu sei quem ele é. Respira.
+
+**Torso:**
+
+— Ela não precisa respirar. Ela precisa vir comigo. — Ele abriu os braços. — Vem. Eu guardei o seu lugar.
+
+Urie deu um passo à frente, com a quinque erguida. Saiko também.
+
+**Akira:**
+
+— Não.
+
+Os dois pararam.
+
+Akira olhou para Mutsuki. Não para Torso. Para o rapaz do lado dela, que estava tremendo da cabeça aos pés e não conseguia tirar os olhos do homem da fonte.
+
+**Akira:**
+
+— Mutsuki. Eu te pus do meu lado por isso. — Ela falava baixo, só para ele. — Eu sabia que ele estava aqui. A escritora deu a lista da ilha inteira. Ele tava na lista. Eu podia ter te mandado pro porto. Podia ter te deixado no barco. Não deixei. Sabe por quê?
+
+Mutsuki não respondeu.
+
+**Akira:**
+
+— Porque se eu te deixasse no barco, você ia passar o resto da vida achando que alguém te tirou daqui antes de você poder escolher. — Ela abriu a maleta da própria quinque. — Então escolhe. Se você quiser ir embora, eu cuido dele. Se você quiser ficar, eu fico do seu lado. Mas quem escolhe é você.
+
+Mutsuki olhou para ela.
+
+Depois olhou para Torso, que estava descendo da fonte, andando na direção deles pelo cascalho, devagar, com os braços abertos e o sorriso suave.
+
+Mutsuki abriu a maleta.
+
+### O que ele escolheu
+
+Não durou muito.
+
+Urie ia lembrar disso depois, muitas vezes, nos meses seguintes. Que não durou muito. Que ele esperava uma luta longa, difícil, e que se preparou para entrar a qualquer momento, e que Akira tinha levantado a mão aberta para ele não entrar, e que ele obedeceu, e que não precisou.
+
+Torso veio rindo. A kagune saiu das costas dele, comprida, segmentada, e varreu o cascalho do pátio numa onda. Mutsuki não desviou. Foi para dentro da onda, por baixo, com a quinque nas duas mãos, e a lâmina entrou na kagune de Torso perto da base, onde ela saía das costas, e cortou.
+
+Torso gritou. Não de dor. De surpresa.
+
+Mutsuki girou. A quinque passou de novo. E de novo. Ele não gritava. Não dizia nada. Não fazia barulho nenhum. Só cortava, com o rosto completamente vazio, como alguém que está fazendo uma tarefa doméstica que já fez mil vezes.
+
+Torso caiu de joelhos no cascalho. Olhou para cima, para o rapaz de pé na frente dele.
+
+**Torso:**
+
+— Você... você era tão bonita...
+
+Mutsuki levantou a quinque.
+
+Akira desviou os olhos. Urie não. Saiko pôs a mão na manga do casaco de Urie e apertou.
+
+Quando acabou, Mutsuki ficou de pé no meio do pátio, com a quinque baixa, olhando para o que estava no chão. Não se mexia.
+
+Akira foi até ele. Pôs a mão no ombro dele.
+
+**Akira:**
+
+— Acabou.
+
+Mutsuki continuou olhando.
+
+**Mutsuki:**
+
+— Ele não vai mais...
+
+**Akira:**
+
+— Não vai.
+
+Mutsuki fez que sim. Uma vez. Depois guardou a quinque na maleta, com cuidado, fechou os fechos um por um, e ficou de pé com a maleta na mão, olhando para o prédio do laboratório como se nada tivesse acontecido.
+
+Saiko soltou a manga de Urie.
+
+**Saiko:**
+
+*(muito baixo)*
+
+— Urie.
+
+**Urie:**
+
+— Eu vi.
+
+**Saiko:**
+
+— Ele não piscou.
+
+**Urie:**
+
+— Eu vi.
+
+### A ala do laboratório
+
+A porta do prédio principal estava aberta. Dentro, um saguão de piso de cerâmica branca, com um balcão de recepção vazio e uma escada que subia para o segundo andar. Cheiro de desinfetante, forte, e de alguma coisa por baixo que Akira não quis nomear.
+
+As luzes do saguão piscavam.
+
+**Akira:**
+
+— Urie, Saiko. Segundo andar, ala leste. Mutsuki, comigo. Ala oeste. Se acharem alguém vivo, chamem. Se acharem o Kanou...
+
+**Takizawa:**
+
+— O velho não tá.
+
+A voz veio do alto da escada.
+
+Ele estava sentado no último degrau, como Torso estava sentado na fonte. De macacão cinza rasgado nos ombros, cabelo branco, a pálpebra pulando num tique. Tinha os cotovelos nos joelhos e o queixo nas mãos e estava olhando para Akira com um carinho horrível.
+
+**Takizawa:**
+
+— Oi, Mado.
+
+Akira ficou parada no meio do saguão.
+
+Tinha visto aquele rosto no leilão, de longe, num palco, por um segundo. Tinha ouvido Amon chamar o nome inteiro dele num comunicador. Tinha passado semanas dizendo a si mesma que tinha visto errado.
+
+**Akira:**
+
+— Takizawa.
+
+**Takizawa:**
+
+— Você lembra. — Ele sorriu. — Eu sabia que você ia lembrar. Você lembra de tudo. Você sempre foi a melhor da turma. Melhor que eu. Melhor que todo mundo. — O tique disparou. — Sabe quanto eu odiava isso?
+
+**Akira:**
+
+— Sei.
+
+**Takizawa:**
+
+— Não sabe. — Ele se levantou do degrau. — Mas vai saber.
+
+As costas dele se abriram, e o que saiu delas não se parecia com nada que Akira tinha visto nos relatórios. Era branco, enorme, irregular, como asas mal desenhadas por uma criança, e ocupou o alto da escada inteiro.
+
+Urie se pôs na frente de Akira. Saiko na frente de Urie. Mutsuki não se mexeu.
+
+Takizawa pulou.
+
+### Entre quem pode machucar
+
+Ele não chegou neles.
+
+Alguma coisa atravessou a parede do saguão pela esquerda, de dentro do prédio, de um corredor que ninguém tinha olhado ainda, e bateu em Takizawa no ar como um caminhão batendo num pássaro.
+
+Os dois caíram juntos no chão de cerâmica, no meio do saguão, a três metros de Akira, e rolaram, e se separaram, e ficaram de pé um de frente para o outro.
+
+Takizawa, com as asas brancas abertas, rindo.
+
+E na frente dele, de costas para Akira, um homem grande.
+
+De ombros largos. De cabelo escuro cortado curto, à moda da academia. Descalço. Vestindo uma calça de hospital e mais nada da cintura para cima. As costas nuas, largas, com uma cicatriz recente entre as omoplatas, costurada com pontos regulares, bonitos demais.
+
+E, saindo da cicatriz, uma coisa escura, comprida, segmentada, que se curvava sobre o ombro dele e apontava para Takizawa como um braço a mais.
+
+Akira não respirou.
+
+Conhecia aquelas costas. Conhecia aquele jeito de ficar de pé, com o peso igual nas duas pernas, os ombros um pouco para frente. Tinha passado dois anos na mesma sala que aquelas costas. Tinha olhado para elas no campo de treino, na viatura, no corredor do vigésimo. Tinha olhado para elas na noite em que o pai dela morreu.
+
+**Takizawa:**
+
+— Senpai! — Ele riu mais alto. — Você saiu! O velho disse que você não tava pronto!
+
+**Amon:**
+
+— Ele errou.
+
+A voz era a de Amon. Rouca, estranha, mas era. Takizawa avançou. A coisa escura saiu do ombro de Amon e encontrou as asas brancas no meio do caminho, e o barulho foi de duas portas de aço batendo uma na outra.
+
+Akira ficou parada no meio do saguão, com a maleta da quinque aberta e a quinque na mão, e não conseguiu fazer nada.
+
+Não porque não soubesse o que fazer. Porque não conseguia tirar os olhos das costas dele.
+
+### Dois minutos de Seidou Takizawa
+
+A luta foi no saguão inteiro. Na escada, no balcão da recepção, que virou lenha, na parede, que ganhou dois buracos do tamanho de uma pessoa. Takizawa era rápido e não tinha medo de nada, nem de morrer, e ria o tempo todo. Amon era mais lento, desajeitado, como alguém que aprendeu a andar ontem. Mas não recuava. Nem um passo. Ficava sempre entre Takizawa e o lugar onde Akira estava, e quando Takizawa tentava passar por ele, pelo lado, por cima, por baixo, a coisa escura do ombro estava lá.
+
+Urie tentou entrar. Amon gritou para ele não entrar. Urie não entrou.
+
+No fim, Takizawa parou.
+
+Estava no alto da escada de novo, com uma das asas brancas rasgada ao meio e sangue escorrendo do canto da boca. Ofegante. Ainda sorrindo, mas o sorriso estava torto.
+
+Olhou para Amon, no pé da escada, com a coisa escura curvada sobre o ombro e o peito subindo e descendo.
+
+Olhou para Akira, atrás dele.
+
+**Takizawa:**
+
+— Ela nem olhou pra mim.
+
+Ninguém respondeu.
+
+**Takizawa:**
+
+— Eu passei a vida inteira e ela nem... — O tique na pálpebra disparou três vezes seguidas. Ele riu, um riso curto, quebrado. — Fica com ela, senpai. Fica. Vocês se merecem. Vocês dois.
+
+Virou as costas e sumiu pelo corredor do segundo andar. Ouviram uma janela quebrar, longe. Depois mais nada.
+
+### O que se faz com um homem que salvou você
+
+Amon caiu de joelhos.
+
+A coisa escura recolheu para dentro das costas dele com um som molhado. Ele ficou de joelhos no chão de cerâmica, com as mãos apoiadas nas coxas e a cabeça baixa, respirando como se tivesse corrido uma maratona.
+
+Akira largou a quinque.
+
+Foi até ele. Ajoelhou na frente dele. Pôs as duas mãos no rosto dele e levantou, para ele olhar para ela.
+
+O olho esquerdo de Amon estava preto, com a íris vermelha.
+
+O direito, não.
+
+**Amon:**
+
+— Mado.
+
+**Akira:**
+
+— Cala a boca.
+
+**Amon:**
+
+— Eu...
+
+**Akira:**
+
+— Eu disse cala a boca.
+
+Ficou olhando para ele. Para o olho preto. Para o olho normal. Para a cicatriz nas costas, com os pontos bonitos demais.
+
+Urie e Saiko estavam de pé no meio do saguão. Mutsuki, um pouco atrás, com a maleta na mão.
+
+**Urie:**
+
+— Mado-san.
+
+Akira não se virou.
+
+**Urie:**
+
+— Ele é um ghoul.
+
+**Akira:**
+
+— Eu tenho olhos.
+
+**Urie:**
+
+— O protocolo diz...
+
+**Akira:**
+
+— Eu sei o que o protocolo diz. — Ela se levantou. Ficou de pé entre Amon e os três Quinx, como Amon tinha ficado de pé entre ela e Takizawa. — O protocolo diz que esse homem morreu aqui hoje. Na ala do laboratório. Atacado pelo indivíduo conhecido como Coruja. O corpo vai num saco preto, na embarcação cinco, de volta pra Tóquio. Eu vou assinar o relatório. Com o meu nome. A minha letra. — Ela olhou para Urie. — Você viu o corpo?
+
+Urie olhou para Amon, de joelhos no chão, com o olho preto e o olho normal.
+
+Olhou para Akira.
+
+Lembrou do menino de mãos levantadas no mato. Lembrou de Saiko perguntando por que ele não tinha feito o que o professor faria. Lembrou de Shirazu na cama do hospital dizendo *volta com os três*.
+
+**Urie:**
+
+— Vi.
+
+Saiko soltou o ar.
+
+**Saiko:**
+
+— Eu também vi.
+
+Os três olharam para Mutsuki.
+
+Mutsuki estava olhando para Amon. Não com medo. Não com nojo. Com uma coisa que nenhum dos três conseguiu ler.
+
+**Mutsuki:**
+
+— Eu tava na ala oeste. Não vi nada.
+
+Akira fechou os olhos por um segundo.
+
+Depois tirou o rádio do cinto. Não o da CCG. O outro, pequeno, que tinha deixado ligado no canal do vigésimo desde as quatro da manhã, como tinha pedido a Annette que deixasse o dela.
+
+Apertou o botão.
+
+**Akira:**
+
+— Annette.
+
+Um segundo de chiado. Dois. Três.
+
+**Annette:**
+
+*(rádio, longe, com eco de corredor de concreto)*
+
+— Akira?
+
+**Akira:**
+
+— Achei ele.
+
+Do outro lado, um silêncio muito longo.
+
+**Akira:**
+
+— Tá vivo. Tá diferente. Mas tá vivo. — Ela olhou para Amon, que tinha levantado a cabeça ao ouvir a voz no rádio, e estava olhando para o aparelho na mão dela como se fosse a primeira coisa no mundo. — Vou levar ele pra casa.
+
+<!-- fim do capítulo 19 -->
+
+## Capítulo 20 — A escada central
+
+### Quarto nível
+
+Quando Touka saiu da escada central no quarto nível, a primeira coisa que viu foi uma menina de macacão cinza, de meias, sentada no chão do corredor ao lado da mãe, escrevendo alguma coisa na manga com um lápis.
+
+A menina levantou a cabeça.
+
+Touka tirou a máscara de coelho.
+
+Hinami não correu. Já tinha corrido uma vez naquela manhã, e as pernas estavam bambas. Ficou sentada, olhando para Touka, com o lápis parado no ar, e o rosto dela fez aquela coisa que os rostos fazem quando estão tentando não chorar e não conseguem.
+
+**Hinami:**
+
+— Onee-chan.
+
+Touka atravessou o corredor em quatro passos e ajoelhou na frente dela e não disse nada. Pôs a testa na testa de Hinami e ficou assim, de olhos fechados, com as mãos nos ombros da menina.
+
+Ryoko, do lado, pôs a mão nas costas de Touka.
+
+Atrás, na escada, Koma subiu o último degrau, olhou para a cena, e pôs a mão no peito.
+
+**Koma:**
+
+— Ai. Ai, ai.
+
+**Irimi:**
+
+— Não começa.
+
+**Koma:**
+
+— Eu não comecei nada.
+
+**Irimi:**
+
+— Você tá começando.
+
+Koma estava chorando abertamente, com o frasco de sangue vazio ainda na mão. Irimi olhou para ele, revirou os olhos, e depois desviou o rosto para a parede e ficou ali, olhando para a parede, por um tempo longo.
+
+Ayato ficou na escada. Encostado no batente da porta de contenção, de braços cruzados, de máscara preta. Olhando para a irmã ajoelhada no chão do corredor com a testa na testa da menina que ele tinha ajudado com matemática uma vez, num telhado, num verão que parecia de outra vida.
+
+Hinami abriu os olhos por cima do ombro de Touka. Viu ele na porta.
+
+**Hinami:**
+
+— Ayato-kun.
+
+Ayato não se mexeu.
+
+**Hinami:**
+
+— Você veio também.
+
+**Ayato:**
+
+— Vim buscar uma coisa que eu esqueci.
+
+Hinami ficou olhando para ele. Depois, devagar, sorriu.
+
+**Hinami:**
+
+— O sinal?
+
+Ayato abriu a boca. Fechou. Olhou para o teto.
+
+**Ayato:**
+
+— É. O sinal.
+
+### O que ela escreveu
+
+Kaneki subiu a escada um minuto depois dos outros.
+
+Ficou parado na porta de contenção, de traje preto, com o capacete fechado e as fendas vermelhas no visor, atrás de Ayato. Não entrou no corredor. Ficou olhando.
+
+Hinami viu ele.
+
+Por um segundo, ela não soube quem era. Kaneki viu o segundo acontecer, viu os olhos dela irem para o capacete, para as fendas vermelhas, para as placas das costas, e ficarem com medo. Só um segundo.
+
+Ele tocou o bracelete.
+
+O capacete se desfez. A gola baixou. O cabelo branco ficou à mostra, amassado do capacete.
+
+**Hinami:**
+
+— Onii-chan.
+
+Ele entrou no corredor. Ajoelhou do lado de Touka. Hinami soltou uma das mãos de Touka e pegou a manga do traje dele, com força, como pegava a manga do casaco dele quando atravessavam a rua, quando ela era menor.
+
+**Hinami:**
+
+— Eu contei.
+
+**Kaneki:**
+
+— Eu sei.
+
+**Hinami:**
+
+— Quarenta e três rachaduras. E os passos de todo mundo. E eu escrevi o nome de quem tava nas celas sem número. — Ela mostrou a manga. Cinco nomes, embaixo do *28. Não assinou*, na letra pequena. — Assim ninguém pode dizer que eles não estavam aqui.
+
+Kaneki olhou para os nomes. Leu um por um. Depois olhou para ela.
+
+**Kaneki:**
+
+— Você corrigiu o sinal.
+
+Hinami não entendeu. Depois entendeu.
+
+**Hinami:**
+
+— Você leu? No caderno?
+
+**Kaneki:**
+
+— Eu escrevi uma coisa embaixo. Tá na mesa da sala. Quando a gente voltar, você lê.
+
+**Hinami:**
+
+— O que você escreveu?
+
+**Kaneki:**
+
+— Quando a gente voltar.
+
+Hinami fez uma cara de quem ia insistir. Depois não insistiu. Soltou a manga dele.
+
+Kaneki ficou de pé.
+
+Touka levantou a cabeça. Olhou para ele. Não disse nada. Não precisava.
+
+### A notícia de Rushima
+
+O rádio da gola de Kaneki chiou num canal que não era o geral. O da ALFA.
+
+**Annette:**
+
+*(rádio)*
+
+— Kaneki.
+
+Kaneki olhou para o fim do corredor. Annette estava lá, de branco, encostada na parede, perto das celas sem número, com o celular numa mão e o rádio na outra. Estava olhando para ele. O rosto dela estava molhado.
+
+**Kaneki:**
+
+— Annette-san.
+
+**Annette:**
+
+*(rádio)*
+
+— A Akira achou o Amon. Em Rushima. Vivo.
+
+Kaneki ficou parado.
+
+**Annette:**
+
+*(rádio)*
+
+— Ele... — Ela parou. — Depois eu te conto. Ele tá vivo. A Akira vai trazer ele.
+
+**Kaneki:**
+
+— Que bom.
+
+**Annette:**
+
+*(rádio)*
+
+— É. — Ela enxugou o rosto com as costas da mão. — Agora vai. Ele tá esperando faz uma hora e meia.
+
+### Slayer
+
+Kaneki estava no primeiro degrau da escada para o terceiro nível quando o Slayer falou no canal privado.
+
+**Slayer:**
+
+*(rádio)*
+
+— Kaneki.
+
+**Kaneki:**
+
+— Senhor.
+
+**Slayer:**
+
+*(rádio)*
+
+— Eu tô no quarto nível. Do outro lado da escada central. Kratos e Vergil comigo. — Uma pausa. — Eu posso subir junto.
+
+Kaneki parou no degrau.
+
+**Slayer:**
+
+*(rádio)*
+
+— Não tô mandando. Tô perguntando. Ele é o melhor que a CCG tem. Você sabe disso. Eu sei disso. Ninguém aqui vai achar que você é menor se subir com alguém do lado.
+
+Kaneki olhou para cima. A escada central subia em lances largos, de concreto, com o corrimão de metal pintado de verde. As luzes estavam vermelhas. A sirene tinha parado. Lá em cima, no patamar do terceiro nível, não havia barulho nenhum.
+
+**Kaneki:**
+
+— Ele disse que ia estar sozinho.
+
+**Slayer:**
+
+*(rádio)*
+
+— Ele disse isso pra Eto.
+
+**Kaneki:**
+
+— Disse pra mim também. Na terça. Quando me deu a ordem com o campo em branco. — Kaneki pôs a mão no corrimão. — Ele sabia que eu ia ler o campo em branco e entender que era pra eu escrever. Ele sabia que eu ia vir. E ele sentou na escada e esperou sozinho uma hora e meia pra eu chegar.
+
+**Slayer:**
+
+*(rádio)*
+
+— E?
+
+**Kaneki:**
+
+— E se eu subir com alguém, ele vai lutar com quem tiver do meu lado. E não vai me dizer o que ele quer.
+
+Do outro lado do rádio, o Slayer ficou em silêncio.
+
+**Kaneki:**
+
+— Eu subo sozinho.
+
+**Slayer:**
+
+*(rádio)*
+
+— Tá.
+
+**Kaneki:**
+
+— Obrigado.
+
+**Slayer:**
+
+*(rádio)*
+
+— Não agradece. — Uma pausa. — Eu fico no quarto. No pé da escada. Se o teu sinal cair, eu subo. Não pergunto.
+
+**Kaneki:**
+
+— Entendido.
+
+**Slayer:**
+
+*(rádio)*
+
+— Kaneki.
+
+**Kaneki:**
+
+— Senhor.
+
+**Slayer:**
+
+*(rádio)*
+
+— Volta.
+
+Kaneki tirou a mão do corrimão. Tocou o bracelete. O capacete se fechou sobre o rosto e as fendas vermelhas acenderam.
+
+Subiu.
+
+### Terceiro nível
+
+O patamar do terceiro nível era largo, quadrado, de concreto, com a escada continuando para cima de um lado e uma porta de contenção fechada do outro. As luzes eram vermelhas. A escada para cima subia até sumir na escuridão do segundo nível, onde alguém tinha desligado as lâmpadas.
+
+Kishou Arima estava sentado no quarto degrau do lance que subia, de cabelo branco penteado para trás e óculos de aro fino. Estava de casaco branco, do uniforme, fechado até o pescoço. As mãos estavam no colo. Ao lado dos pés, no chão, duas maletas. Uma prateada, mais comprida. Uma preta.
+
+Não se levantou quando Kaneki chegou.
+
+Mais acima, no décimo segundo degrau, quase no escuro, Juuzou Suzuya estava sentado de pernas cruzadas, com um pirulito novo na boca e as facas guardadas. Não disse nada. Olhou para Kaneki, de alto a baixo, com interesse.
+
+Kaneki parou no meio do patamar.
+
+Arima olhou para ele.
+
+Ficaram assim. Um tempo.
+
+**Arima:**
+
+— Bom dia.
+
+**Kaneki:**
+
+— Bom dia.
+
+**Arima:**
+
+— Você demorou.
+
+**Kaneki:**
+
+— Passei no quarto nível.
+
+**Arima:**
+
+— A menina?
+
+**Kaneki:**
+
+— Inteira. Com a mãe. Contou tudo.
+
+Arima fez que sim, devagar.
+
+**Arima:**
+
+— Ela é boa nisso.
+
+Kaneki tocou o bracelete. O capacete se desfez. Ficou de rosto descoberto, de cabelo branco, no meio do patamar, de frente para Arima. Arima olhou para o rosto dele por um tempo, como quem confere alguma coisa.
+
+**Kaneki:**
+
+— Eu vim perguntar uma coisa.
+
+**Arima:**
+
+— Pergunta.
+
+**Kaneki:**
+
+— O que você quer?
+
+Arima não respondeu logo. Juuzou, lá em cima, tirou o pirulito da boca.
+
+**Kaneki:**
+
+— Você nunca diz. Diz onde vai estar. Diz o que a sede decidiu. Diz o que vai acontecer. Me deu um nome. Me deu um carro cinza e depois tirou o carro. Me deu uma ordem com um campo em branco. — Kaneki deu um passo. — Mas nunca disse o que você quer. Eu acho que ninguém nunca perguntou.
+
+Arima tirou os óculos.
+
+Dobrou as hastes. Segurou na mão.
+
+**Arima:**
+
+— Você tá certo. Ninguém nunca perguntou.
+
+**Kaneki:**
+
+— Então eu tô perguntando.
+
+Arima ficou olhando para os óculos na mão. Depois levantou os olhos.
+
+**Arima:**
+
+— Eu quero saber o que você vai fazer se ganhar.
+
+Kaneki não se mexeu.
+
+**Arima:**
+
+— Não o que você vai fazer hoje. Hoje você vai tirar a menina, a mãe, os dois do sexto e quem mais a sua organização quiser tirar. Isso eu sei. Isso eu deixei a porta aberta pra acontecer. — Ele pôs os óculos no bolso do casaco. — Eu quero saber o que você vai fazer depois. Com o que sobrar. Com essa cidade. Com os ghouls que não estão em nenhuma lista. Com os investigadores que vão vir atrás de você amanhã. Com os quatro que você deixou no Château.
+
+**Kaneki:**
+
+— E pra saber isso a gente precisa lutar?
+
+**Arima:**
+
+— Precisa.
+
+**Kaneki:**
+
+— Por quê?
+
+Arima se levantou.
+
+Não depressa. Com a calma de quem se levanta de uma cadeira depois do café. Abaixou-se, pegou a maleta prateada pela alça, e ficou de pé no quarto degrau, com a maleta na mão direita.
+
+**Arima:**
+
+— Porque eu já ouvi muita gente dizer o que ia fazer. Muita gente boa. Na sala de reunião, no telefone, no café. — Ele olhou para Kaneki. — E aí ganharam. E fizeram outra coisa.
+
+**Kaneki:**
+
+— Eu não sou eles.
+
+**Arima:**
+
+— Eu sei. É por isso que eu quero ver.
+
+Apertou o botão da maleta.
+
+A maleta se abriu na mão dele como uma flor de metal, e as peças se desdobraram e se encaixaram umas nas outras com um barulho de relógio, e em dois segundos Arima estava segurando uma lança comprida, branca e prateada, com a ponta afiada como uma agulha. A IXA.
+
+A maleta preta continuou fechada no chão, ao lado do quarto degrau.
+
+**Arima:**
+
+— Se você ganhar, você me diz.
+
+**Kaneki:**
+
+— E se você ganhar?
+
+Arima apontou a lança para o chão, entre os dois.
+
+**Arima:**
+
+— Aí eu volto a tomar café às terças. E você continua tentando.
+
+Lá em cima, no décimo segundo degrau, Juuzou pôs o pirulito de volta na boca e se inclinou para a frente, com os cotovelos nos joelhos.
+
+Kaneki tocou o bracelete.
+
+O capacete se fechou sobre o rosto. As fendas vermelhas acenderam. As placas das costas se separaram em quatro pontos, e as abas do casaco se abriram, e a kagune saiu, quatro pontas vermelhas, compridas, curvando-se no ar do patamar como dedos de uma mão muito grande.
+
+**Kaneki:**
+
+— Tá.
+
+Arima desceu do quarto degrau.
+
+<!-- fim do capítulo 20 -->
