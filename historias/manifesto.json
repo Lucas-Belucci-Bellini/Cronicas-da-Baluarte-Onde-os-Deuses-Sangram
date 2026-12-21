@@ -6,9 +6,9 @@
       "titulo": "Crônicas da Baluarte: Onde os Deuses Sangram",
       "original": "originais/Crônicas de Baluarte_ Onde os Deuses Sangram.md.md",
       "pasta": "historias/cronicas-da-baluarte",
-      "bytes": 12848613,
-      "linhas": 260177,
-      "sha256": "4d2799a8d8334380b94f6b74836edb76b11586416a72c2e7499815c3cc23b9a6",
+      "bytes": 12864908,
+      "linhas": 260683,
+      "sha256": "ab0327fe82ba0540a9ea7e1c42229a463b4b30589b9a5569f7847d9d5ed87668",
       "partes": [
         {
           "ordem": 0,
@@ -296,19 +296,19 @@
           "titulo": "Identidades Divididas",
           "tipo": "texto",
           "linha_inicial": 250577,
-          "linhas": 5599,
-          "bytes": 163561,
-          "sha256": "68e489251002397890298db78da641a1adca3e93b2149b60f6aadd3ed6ee6264"
+          "linhas": 5695,
+          "bytes": 167220,
+          "sha256": "5070ef4aeebf156a6f5527d73fbd04d2f73b24ea536f793390d88281f6566d3a"
         },
         {
           "ordem": 29,
           "arquivo": "30-um-novo-mundo.md",
           "titulo": "Um Novo Mundo",
           "tipo": "texto",
-          "linha_inicial": 256176,
-          "linhas": 4002,
-          "bytes": 123446,
-          "sha256": "ab9519d4e22fa1316821255b1ec34dbe3f85529ce59ed6be484c812ebdcec016"
+          "linha_inicial": 256272,
+          "linhas": 4412,
+          "bytes": 136082,
+          "sha256": "49850076aaaef0260afc9a39379c232e4ce7e2d49d8e3901f651331db544ba74"
         }
       ]
     },

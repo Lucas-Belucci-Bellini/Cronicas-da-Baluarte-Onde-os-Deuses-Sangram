@@ -5596,4 +5596,100 @@ Kaneki dobrou o papel, guardou no bolso que Touka tinha costurado e puxou uma ca
 
 — Posso. Me mostra onde você parou.
 
+### A rua do jornal
+
+Hinami tinha desenhado uma praça no lugar errado. Era isso que ela queria que Kaneki conferisse. O enunciado mandava reproduzir em escala o caminho de casa até a escola. No papel dela, a praça vinha antes da ponte.
+
+**Kaneki:**
+
+— Você sempre atravessa aqui comigo.
+
+**Hinami:**
+
+— Com você. De manhã eu vou com a mamãe.
+
+Ryoko, que já recolhia os livros pra dar lugar à senhora Eda, empurrou uma borracha até ele.
+
+**Ryoko:**
+
+— Vai lá. Mostra pra ele onde a gente compra o jornal.
+
+A menina refez o caminho, cortando por uma rua tão estreita que o nome teve de ir no verso. Ken viu onde as duas estariam às sete e vinte da manhã seguinte. Sentiu no peito a quina do papel que Arima acabara de lhe dar.
+
+**Kaneki:**
+
+— Hinami, amanhã você pode faltar?
+
+**Hinami:**
+
+— É a entrega.
+
+**Kaneki:**
+
+— Eu levo.
+
+Ela examinou o rosto dele. Depois tirou uma quarta borracha do estojo e, em vez de entregar, pôs a mão sobre o mapa.
+
+**Hinami:**
+
+— Você vai contar pra mim também ou eu tenho que ficar ouvindo da cozinha?
+
+Era exatamente o que ele tinha pensado em fazer. Puxou a outra cadeira.
+
+Quando terminou de ler a ordem em voz alta, uma das famílias já tinha ido embora. Ryoko pediu o telefone. Ligou pra Amon e marcou de se apresentar na sede com a filha e um advogado. Fez o investigador repetir o endereço diante de Hinami.
+
+A menina virou o mapa e escreveu embaixo da rua do jornal.
+
+**Hinami:**
+
+— Se eu não for pra escola, você entrega mesmo assim?
+
+Naquela noite Ken dormiu no banco do café com a mochila dela debaixo da cabeça.
+
+### Quarta, seis e quarenta
+
+Amon chegou cedo ao prédio do advogado. O porteiro tinha acabado de fazer café. Ofereceu um copo e abriu o livro pra visita assinar.
+
+Três linhas acima, o nome de Amon constava em letra de forma, ao lado de uma autorização para retirar quatro pessoas pela garagem.
+
+O café caiu no livro.
+
+Na rua de trás, Koma tinha conseguido manter a porta da van aberta com o salto do sapato. Irimi lia em voz alta a placa e o número do agente. Ryoko segurava o braço da filha. Da calçada, o advogado discutia com um homem que Amon reconheceu pela risca branca no cabelo.
+
+**Amon:**
+
+— Inspetor Seki! A responsabilidade é minha!
+
+Seki virou a prancheta.
+
+**Seki:**
+
+— Eu sei. Você assinou.
+
+Por um segundo, Amon pensou em puxar Koma pelo paletó. Viu as mãos dos homens dentro da van subirem às quinques. Koma também viu. Tirou o pé.
+
+**Irimi:**
+
+— A segunda via! Ela tem direito!
+
+O advogado arrancou a folha de baixo. Seki deixou. Amon só entendeu a facilidade quando viu, no campo do investigador encarregado da retirada, a cópia perfeita da própria assinatura.
+
+### A chegada
+
+A van parou duas vezes antes de entrar na prisão. Na primeira, trocaram o motorista. Na segunda, um homem entrou com uma pasta no colo e recolheu os documentos de todos.
+
+Hinami decorou o caminho pelos ruídos. A ponte de juntas largas, a cancela que rangia, o trecho de chão de chapa em que a voz do Koma parecia sair de um ventilador.
+
+Na recepção da Cochlea, um agente pediu que ela depositasse os objetos pessoais numa bandeja. Trazia só uma borracha, suja de grafite na ponta. O homem ensacou a borracha e escreveu um número.
+
+**Hinami:**
+
+— O senhor pode escrever o meu nome também?
+
+O agente olhou em volta. Seki já estava no elevador. Pegou uma caneta.
+
+Quando fecharam a porta da cela, Hinami ficou na ponta dos pés pra enxergar pelo vidro. Viu o homem voltar até a mesa e escrever o nome dela devagar, conferindo cada caractere na cópia da ordem.
+
+Do lado de fora, na etiqueta do saco, ainda havia lugar pra ela.
+
 <!-- fim do capítulo 50 -->

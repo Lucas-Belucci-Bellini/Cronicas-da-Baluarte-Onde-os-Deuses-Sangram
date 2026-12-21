@@ -1,89 +1,59 @@
 
 # Um Novo Mundo
 
-## Capítulo 1 — A quarta borracha
+## Capítulo 1 — O primeiro verso
 
-### Terça, sete da noite
+### Cochlea, quarta de manhã
 
-Hinami tinha desenhado uma praça no lugar errado. Era isso que ela queria que Kaneki conferisse. O enunciado mandava reproduzir em escala o caminho de casa até a escola. No papel dela, a praça vinha antes da ponte.
-
-**Kaneki:**
-
-— Você sempre atravessa aqui comigo.
+A mulher na cela ao lado já sabia o nome de Hinami. Pronunciou com uma pausa no meio, experimentando as sílabas, e perguntou se ela tinha vindo da parte velha do vigésimo.
 
 **Hinami:**
 
-— Com você. De manhã eu vou com a mamãe.
+— Como a senhora sabe?
 
-Ryoko, que já recolhia os livros pra dar lugar à senhora Eda, empurrou uma borracha até ele.
+**Mulher:**
 
-**Ryoko:**
+— O rapaz da portaria falou no elevador. Quando a gente encosta aqui, escuta a conversa toda.
 
-— Vai lá. Mostra pra ele onde a gente compra o jornal.
+Ryoko tirou o casaco e o pôs no banco de cimento. Fez sinal pra filha sentar. Hinami preferiu ficar de joelhos, o ouvido colado na parede junto à pia.
 
-A menina refez o caminho, cortando por uma rua tão estreita que o nome teve de ir no verso. Ken viu onde as duas estariam às sete e vinte da manhã seguinte. Sentiu no peito a quina do papel que Arima acabara de lhe dar.
+Às sete e quarenta, ouviu a porta do elevador abrir. Koma reclamou que alguém pisara no sapato dele. Irimi chamou o homem de exagerado. Hinami avisou a mãe de que os dois estavam perto.
 
-**Kaneki:**
-
-— Hinami, amanhã você pode faltar?
+Às sete e cinquenta, o agente da recepção informou pelo telefone que os quatro tinham acabado de ir embora.
 
 **Hinami:**
 
-— É a entrega.
+— Mãe?
 
-**Kaneki:**
+Ryoko tinha ouvido também. Pegou a caneca de metal, bateu de leve no cano. A mulher do outro lado pediu que parasse antes que o plantão ouvisse.
 
-— Eu levo.
+Na sala de espera do prédio três, Hinami descobrira que uma música ainda podia passar onde ninguém conseguia entrar. Nao respondera à voz de Soap corrigindo uma nota. Hinami lembrava de cada uma.
 
-Ela examinou o rosto dele. Depois tirou uma quarta borracha do estojo e, em vez de entregar, pôs a mão sobre o mapa.
+Começou bem baixinho. A mãe entrou na segunda estrofe.
 
-**Hinami:**
-
-— Você vai contar pra mim também ou eu tenho que ficar ouvindo da cozinha?
-
-Era exatamente o que ele tinha pensado em fazer. Puxou a outra cadeira.
-
-Quando terminou de ler a ordem em voz alta, uma das famílias já tinha ido embora. Ryoko pediu o telefone. Ligou pra Amon e marcou de se apresentar na sede com a filha e um advogado. Fez o investigador repetir o endereço diante de Hinami.
-
-A menina virou o mapa e escreveu embaixo da rua do jornal.
-
-**Hinami:**
-
-— Se eu não for pra escola, você entrega mesmo assim?
-
-Naquela noite Ken dormiu no banco do café com a mochila dela debaixo da cabeça.
+Quando terminaram, uma voz de muito longe pediu que cantassem de novo. Fazia tanto tempo que o homem não ouvia uma mulher cantar que já nem se lembrava do nome daquela música.
 
 <!-- fim do capítulo 1 -->
 
-## Capítulo 2 — O nome na linha
+## Capítulo 2 — A rua no verso
 
-### Quarta, seis e quarenta
+### A escola
 
-Amon chegou cedo ao prédio do advogado. O porteiro tinha acabado de fazer café. Ofereceu um copo e abriu o livro pra visita assinar.
+A professora passou o dedo pela linha torta junto ao rio. Virou a folha, descobriu o nome da rua apertado no verso e sorriu.
 
-Três linhas acima, o nome de Amon constava em letra de forma, ao lado de uma autorização para retirar quatro pessoas pela garagem.
+**Professora:**
 
-O café caiu no livro.
+— Ela insistiu que dava pra fazer numa página só. Você é o irmão?
 
-Na rua de trás, Koma tinha conseguido manter a porta da van aberta com o salto do sapato. Irimi lia em voz alta a placa e o número do agente. Ryoko segurava o braço da filha. Da calçada, o advogado discutia com um homem que Amon reconheceu pela risca branca no cabelo.
+Ken disse que sim. Era a primeira vez que alguém da escola perguntava. A mulher entregou um envelope com a lição da semana e um aviso de visita ao museu.
 
-**Amon:**
+**Professora:**
 
-— Inspetor Seki! A responsabilidade é minha!
+— Se ela melhorar até sexta, ainda dá tempo. Precisa da assinatura da mãe.
 
-Seki virou a prancheta.
+No portão, Ken tentou ligar pra Ryoko. A chamada caiu na caixa postal. Koma também não atendeu. O telefone de Irimi tocou até a ligação cair.
 
-**Seki:**
-
-— Eu sei. Você assinou.
-
-Por um segundo, Amon pensou em puxar Koma pelo paletó. Viu as mãos dos homens dentro da van subirem às quinques. Koma também viu. Tirou o pé.
-
-**Irimi:**
-
-— A segunda via! Ela tem direito!
-
-O advogado arrancou a folha de baixo. Seki deixou. Amon só entendeu a facilidade quando viu, no campo do investigador encarregado da retirada, a cópia perfeita da própria assinatura.
+A caminho do Anteiku, passou na banca de jornal. A placa da rua ficava escondida atrás de uma trepadeira. Hinami acertara até o hífen.
 
 ### O café
 
@@ -4000,3 +3970,443 @@ Hide se sentou no corredor. Quando completaram nove, a porta abriu de dentro pra
 — Ele tá morrendo de medo de falar com você. Entra logo.
 
 <!-- fim do capítulo 90 -->
+
+## Capítulo 91 — Perto da linha do cabelo
+
+### Visita
+
+Hide chegou ao leito com dois copos de café. Sendo a CCG, nenhum tinha gosto de café. Ken segurou o dele com as duas mãos e pediu ao amigo que levantasse a franja.
+
+**Hide:**
+
+— Tá tão ruim assim o corte?
+
+**Kaneki:**
+
+— Quero ver a cicatriz.
+
+Hide afastou o cabelo. A marca parecia um acento fora de lugar. Ken encostou o dedo ali e se viu outra vez no chão do túnel, com Nishiki caído e o cheiro de sangue do melhor amigo na boca.
+
+**Kaneki:**
+
+— Eu queria te comer, Hide.
+
+**Hide:**
+
+— Eu sei.
+
+**Kaneki:**
+
+— Você tava acordado?
+
+**Hide:**
+
+— Uma parte. A outra eu juntei depois.
+
+O copo de Ken amassou. Hide o tomou das mãos antes que o líquido quente atingisse o lençol.
+
+**Kaneki:**
+
+— Por que você nunca me perguntou?
+
+**Hide:**
+
+— Passei meses esperando você perguntar se eu tinha ficado com medo.
+
+**Kaneki:**
+
+— Ficou?
+
+**Hide:**
+
+— Pra caramba. E ontem de novo.
+
+A honestidade fez um estrago que nenhuma das frases de consolo do hospital conseguira fazer. Ken afundou o rosto na camisa do amigo.
+
+Hide o abraçou com cuidado, como fazia no tempo das costelas quebradas.
+
+**Hide:**
+
+— Da próxima vez que eu disser que tô com medo, você pode ficar comigo um pouco? Tem hora que eu canso de ser o engraçado.
+
+Ken puxou a cadeira pro lado da cama. Ficou ouvindo até os dois cafés esfriarem.
+
+<!-- fim do capítulo 91 -->
+
+## Capítulo 92 — Uma transmissão particular
+
+### As telas da CCG
+
+Furuta apareceu nos televisores do corredor, descabelado e com uma das mangas presa por um nó. Atrás dele, uma criatura caída no asfalto se desfazia numa névoa escura.
+
+O técnico desligou a televisão. O som continuou vindo da sala de espera.
+
+Na imagem seguinte, um homem que respirara a névoa tentava explicar ao socorrista que a mancha em seu olho não estava ali quando ele saíra de casa.
+
+Saiko já conhecia aquela esquina. Estava nela.
+
+### O cruzamento
+
+Urie carregava uma mulher que não sentia as pernas. Saiko estendeu a kagune por cima dos dois e segurou o peso da criatura até o último pedestre passar. Só percebeu a rachadura na máscara quando sentiu o gosto doce no ar.
+
+Ken saiu da ambulância de pés descalços, vestindo a primeira calça que coubera nele. Num único movimento tirou a criatura de cima da aluna. Do chão cresceram formas que ele ainda não sabia comandar direito. Uma passou perto do rosto de Urie e parou quando Ken mandou.
+
+**Saiko:**
+
+— Maman, o médico deixou você sair?
+
+**Kaneki:**
+
+— Ele tá vindo atrás.
+
+Saiko começou a rir. A risada emendou numa tosse que não a deixava puxar ar.
+
+Ken a levou pra mesma ambulância em que viera. Dessa vez foi ele que pediu uma sirene.
+
+<!-- fim do capítulo 92 -->
+
+## Capítulo 93 — A pergunta de Saiko
+
+### Isolamento
+
+Kimi trouxe os resultados. Saiko pediu que ela explicasse devagar. A diferença entre ser uma Quinx e o que estava acontecendo agora cabia numa palavra escrita a lápis no canto da folha. Progressivo.
+
+Outros pacientes chegavam com os mesmos sinais. Um homem sem qualquer cirurgia anterior apresentava alterações semelhantes às dos ghouls. A equipe médica tentava entender o que ainda podia regredir.
+
+**Saiko:**
+
+— Quando eu sair daqui, vou conseguir comer o arroz do Urie?
+
+**Kimi:**
+
+— Ainda não sei.
+
+**Saiko:**
+
+— Então pelo menos uma coisa boa.
+
+Do outro lado do vidro Urie riu. Saiko viu a cara dele se desfazer assim que virou de costas.
+
+Ken tinha trazido a cartela de quarta-feira. Mostrou a Shockwave pela abertura da porta. O cientista a devolveu.
+
+**Shockwave:**
+
+— Isso foi ajustado para o seu organismo em condições que já mudaram. Quero examinar você também.
+
+Ken pensou em argumentar. Lembrou de Rize escrevendo no rodapé do formulário e guardou a cartela.
+
+**Kaneki:**
+
+— Posso perguntar pra ela se quer participar?
+
+**Shockwave:**
+
+— Quando ela terminar de fazer perguntas. Até agora são vinte e seis.
+
+Pela primeira vez desde que acordara, Ken reconheceu a professora que Saiko poderia se tornar.
+
+<!-- fim do capítulo 93 -->
+
+## Capítulo 94 — A caixa treze
+
+### Arquivo de Kanou
+
+Annette localizou o número do lote na fotografia que Amon enviara da balsa. A última caixa da coleta de domingo trazia um risco vermelho sobre a palavra doadora. Naquela semana ninguém além dos dois soubera onde procurar o original.
+
+Agora Rize estava sentada à mesa da base, de pente na mão, esperando que Kimi terminasse de ler.
+
+**Rize:**
+
+— Eu disse que não podiam usar.
+
+**Annette:**
+
+— Eu tava lá.
+
+**Rize:**
+
+— Então por que tem mais uma caixa?
+
+Kimi abriu o caderno de Kanou. Os registros de material duplicado começavam muito antes de a CCG tomar o laboratório. As ordens de retirada, porém, tinham continuado depois da recusa. A última vinha assinada por Furuta.
+
+Na tela, o material retirado da estação reagia ao mesmo ritmo de um sinal sob o rio.
+
+**Kimi:**
+
+— A gente achou a parte que continuou crescendo sem o Ken.
+
+**Rize:**
+
+— E agora vocês querem o quê de mim?
+
+Annette entregou a ela as chaves de uma gaveta onde guardara o depoimento e a cópia da apreensão.
+
+**Annette:**
+
+— Saber se você quer denunciar isso com seu nome.
+
+Rize examinou o caderno. Puxou uma cadeira pra Kimi.
+
+**Rize:**
+
+— Quero saber quem conferiu a saída da caixa. Começa lendo do alto.
+
+<!-- fim do capítulo 94 -->
+
+## Capítulo 95 — Dois corações
+
+### O mapa novo
+
+Depois do resgate, o pulso sob a ponte diminuiu. A medição do rio ganhou força. Shockwave exibiu as duas curvas ao lado da gravação dos últimos passos de Ken na plataforma.
+
+**Arima:**
+
+— Então podíamos ter passado o resto da vida esperando aquilo parar.
+
+**Kimi:**
+
+— E a cada semana teríamos mais gente no estado da Saiko.
+
+Kaneki olhou pra própria ficha. Os sinais da exposição que derrubara a aluna desapareciam do sangue dele depressa demais pra que os médicos medissem quanto tempo duravam.
+
+**Kaneki:**
+
+— Eu vou descer.
+
+Touka largou o lápis. Ken virou o mapa na direção dela.
+
+**Kaneki:**
+
+— Preciso que você me diga por onde. E quero alguém que conheça a parte antiga.
+
+Ayato tomou o lápis da mesa. Marcou uma passagem junto ao leito do rio.
+
+**Ayato:**
+
+— Se eu sumir, o meu pai vai passar a próxima década me procurando. Você vai ter que me trazer de volta.
+
+**Kaneki:**
+
+— É justo.
+
+Touka riscou metade do caminho. A parede da lavanderia continuava de pé, lembrava? O desvio passava por cima.
+
+Slayer entrou com poeira do túnel da CCG até a cintura. Acompanhou o traço novo até o ponto em que terminava a trilha vermelha do elevador.
+
+**Slayer:**
+
+— A gente vai encontrar o mesmo filho da puta.
+
+<!-- fim do capítulo 95 -->
+
+## Capítulo 96 — As luvas de Ayato
+
+### Na beira do rio
+
+Arata trouxe um par de luvas. Uma tinha três dedos um pouco mais curtos e uma costura grossa no polegar. Ayato as reconheceu da fotografia que Yomo guardava no carro.
+
+**Ayato:**
+
+— Não vão caber.
+
+**Arata:**
+
+— Você pode experimentar antes de me contrariar por esporte?
+
+Tinham sido abertas nas laterais e alargadas com couro de avental. O encaixe na mão esquerda ficou perfeito. A direita pinicava no pulso.
+
+Arata se sentou na calçada, tirou do bolso uma agulha e começou a corrigir a costura.
+
+**Ayato:**
+
+— Passei anos sem lembrar da sua voz. Aí você fala duas coisas e eu já sei o que vem depois.
+
+**Arata:**
+
+— O que vem?
+
+**Ayato:**
+
+— Que eu vou pegar uma gripe se entrar molhado no carro.
+
+O pai mordeu a linha e tomou o cuidado de olhar pra outra direção enquanto sorria.
+
+### Na entrada
+
+Shockwave conferiu a vedação do equipamento de Ayato. Ken recebeu o visor reparado e uma bateria de reserva. Antes de descer, pediu que Tony retirasse da tela a mensagem que surgia a cada inicialização.
+
+Tony salvou a fotografia da menina no arquivo pessoal dele.
+
+**Tony:**
+
+— Agora tem uma pergunta diferente quando liga.
+
+Ken fechou o capacete.
+
+*Quem vai voltar com você?*
+
+Digitou o nome do cunhado.
+
+<!-- fim do capítulo 96 -->
+
+## Capítulo 97 — A primeira pedra
+
+### Praça da estação
+
+O ataque de V começou pela ambulância vazia que os investigadores tinham usado de abrigo do vento. Uma lâmina atravessou as duas portas traseiras e se enterrou no banco do motorista.
+
+Ui tirou a cabeça da janela. Conhecia o homem que avançava pela praça. Kaiko passara anos entrando em reuniões da diretoria sem que ninguém lhe pedisse identificação.
+
+**Kaiko:**
+
+— Você ainda pode sair daí.
+
+**Ui:**
+
+— Quem vai me dar baixa?
+
+Kaiko examinou os ghouls e investigadores que ocupavam a mesma linha de defesa. Levantou a mão. Homens de preto desceram dos telhados.
+
+Hirako tomou a posição à esquerda de Ui, como fazia nas operações de Arima. O primeiro ataque os empurrou até a ambulância. Na segunda investida, um escudo de metal travou o avanço.
+
+**Steve:**
+
+— Espero que vocês tenham outro veículo.
+
+Ui olhou o estado da carroceria.
+
+**Ui:**
+
+— Você tem carteira daqui?
+
+Steve encaixou o escudo no braço.
+
+**Steve:**
+
+— Você dirige.
+
+Do alto da base, a equipe de comunicações tentava avisar que algo muito maior vinha da direção do terminal. Quando a mensagem chegou, uma asa branca já cobria a praça.
+
+<!-- fim do capítulo 97 -->
+
+## Capítulo 98 — O ouvido de Hinami
+
+### Centro de triagem
+
+Os primeiros relatos identificavam a Coruja. Yoshimura, que passava café pros socorristas havia seis horas, ergueu os olhos pro teto. Eto, dormindo encolhida em duas cadeiras, abriu um olho.
+
+**Eto:**
+
+— Se alguém perguntar, a gente tem testemunha.
+
+Hinami pediu que desligassem o moinho.
+
+A criatura sobre a praça dobrava uma asa um instante depois da outra. Entre os impactos, Hinami ouvia um pequeno estalo, como uma articulação seca. O estalo vinha do prédio da antiga igreja. A asa respondia.
+
+**Hinami:**
+
+— Tem alguém mexendo nela.
+
+Arima abriu a maleta da Coruja pela primeira vez desde a Cochlea. Pôs o leitor de identificação junto à transmissão. A assinatura do revestimento era conhecida. O que a movia vinha de outra pessoa.
+
+Eto levantou de vez. Reconheceu a forma do tecido que deixara no prédio dos Tsukiyama.
+
+**Eto:**
+
+— Alguém andou catando meu lixo.
+
+Hinami entregou os fones a Amon. Sob a estática, uma voz assobiava oito notas, parava e começava de novo.
+
+Amon tirou os fones com as duas mãos.
+
+**Amon:**
+
+— Era assim que chamavam a gente pra mesa.
+
+Annette pegou o capacete. Ele pediu que, se fosse com ele, o deixasse entrar primeiro.
+
+<!-- fim do capítulo 98 -->
+
+## Capítulo 99 — O amigo do outro lado
+
+### Um bar sem balcão
+
+Uta tinha escolhido o lugar da briga antes de a rua afundar. Do antigo bar sobravam uma parede de garrafas e o banco em que Yomo tinha arrancado dois dentes dele na juventude.
+
+**Uta:**
+
+— Sabe o que eu mais sinto falta? Você chegava sem uma mensagem dizendo quanto tempo podia ficar.
+
+Yomo desviou da máscara que veio na altura dos olhos. Itori lhe acertou as pernas com o banco. A queda doeu mais no orgulho do que nas costas.
+
+**Itori:**
+
+— Eu avisei que ele ainda lembrava desse banco.
+
+Uta cresceu acima da parede quebrada. Yomo sentiu a descarga subir pelos braços. Por um instante viu a irmã de costas pra ele, cruzando a rua de mãos dadas com os dois filhos.
+
+Descarregou a energia no poste que atravessava a massa de Uta. As luzes do quarteirão se apagaram.
+
+Quando tornou a enxergar, tinha a mão encostada à garganta do amigo. Uta esperou. Yomo afastou a mão.
+
+**Uta:**
+
+— Sempre vai ter alguém te esperando em casa, né?
+
+**Yomo:**
+
+— Hoje tem. Você quer ir junto?
+
+Itori riu até precisar sentar. Uta levou uma eternidade pra responder.
+
+**Uta:**
+
+— Tem café?
+
+**Yomo:**
+
+— O seu você vai pagar.
+
+<!-- fim do capítulo 99 -->
+
+## Capítulo 100 — O órfão
+
+### O refeitório da igreja
+
+Donato tinha deixado uma tigela a mais no fim da mesa. Amon sentiu o cheiro de sopa antes de ver o padre. Por um instante os pés lembraram onde parar pra receber a bênção.
+
+**Donato:**
+
+— Chegou na hora.
+
+Um fio vermelho saía da manga do homem e sumia numa rachadura. Amon ouviu no rádio a notícia de que a Coruja levantara voo outra vez.
+
+**Amon:**
+
+— O que aconteceu com o menino que dormia perto da janela?
+
+**Donato:**
+
+— Qual deles?
+
+**Amon:**
+
+— Exatamente.
+
+A primeira pancada partiu a mesa. Donato se desfez em dezenas de figuras menores. Annette entrou atrás de Amon e protegeu a porta da cozinha, onde duas famílias se escondiam desde a primeira sirene.
+
+O padre recuou pra longe da luz. Amon encontrou o corpo verdadeiro guiado pela música que continuava ouvindo, mesmo quando todas as bocas se calaram. A tigela bateu no chão.
+
+Quando o fio se rompeu, a Coruja caiu na praça.
+
+Donato agonizava contra a parede. Perguntou se o filho enfim se sentia melhor.
+
+**Amon:**
+
+— Eu amava você. É por isso que eu ainda lembro da cara de cada menino que desapareceu.
+
+Ficou com ele até o fim.
+
+Na saída, Annette encontrou Amon procurando alguma coisa no chão. Ajoelhou ao lado dele e ajudou a recolher os pedaços da tigela.
+
+<!-- fim do capítulo 100 -->
