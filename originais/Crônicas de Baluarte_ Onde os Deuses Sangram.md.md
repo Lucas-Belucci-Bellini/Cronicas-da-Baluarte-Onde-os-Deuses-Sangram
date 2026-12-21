@@ -262888,43 +262888,105 @@ O chão de vidro se abriu sob os dois.
 
 ### Vidro
 
-As flores eram de verdade. Ken descobriu quando tentou se levantar e a mão afundou na terra úmida. Um dos cacos tinha cortado o tubo de irrigação. Chovia pelo lado de dentro do jardim.
+As flores eram de verdade.
 
-Arima caiu de pé. Abriu a Narukami.
+Ken descobriu quando tentou se levantar e a mão afundou até o pulso na terra úmida. Tinha caído de costas num canteiro. Em volta dele havia flores brancas, pequenas, de cinco pétalas, centenas delas, amassadas pelo peso do corpo e pelos cacos de vidro que ainda caíam lá de cima, devagar, girando na luz, como neve grossa.
 
-A descarga acendeu a água no ar. O traje preto fechou o visor e isolou as juntas. Ken sentiu o gosto de uma moeda na língua.
+Olhou pra cima. O buraco no teto, muito alto, deixava ver a luz vermelha da galeria B. A distância até lá devia ser de uns quinze metros. Do resto do teto, o que não tinha quebrado, vinha uma luz esverdeada e suave, de lâmpadas de cultivo presas em trilhos, que iluminava um jardim inteiro.
+
+Não era um jardim pequeno. Era do tamanho de um ginásio. Tinha caminhos de pedrisco, canteiros de flores, arbustos podados em forma redonda, duas árvores de verdade com o tronco grosso, um banco de madeira, uma fonte seca com uma estátua de criança no meio. Nas paredes, entre trepadeiras, havia painéis de vidro escurecido, como janelas pra lugar nenhum.
+
+Ken nunca tinha ouvido falar de um jardim embaixo da Cochlea. Duvidava que alguém tivesse.
+
+Um dos cacos tinha cortado o tubo de irrigação que corria pelo teto. A água escapava pelo corte num jato fino, se abria no ar e descia sobre o jardim. Chovia pelo lado de dentro.
+
+Arima tinha caído de pé.
+
+Estava no meio do caminho de pedrisco, a dez passos de Ken, com o casaco branco salpicado de terra e água. Tinha largado a IXA, que estava cravada num canteiro ao lado dele, de pé, como uma bandeira. Na mão, agora, segurava outra coisa. Uma maleta estreita que trazia presa às costas desde a galeria. A maleta se abriu num estalo e virou outra arma.
+
+Ken conhecia aquela arma das aulas. Todos os alunos conheciam. Uma lâmina comprida e estreita, com um cabo longo e uma série de pontas metálicas que corriam pelo lado, como dentes de um pente muito grande. A Narukami.
+
+Conhecia também a história dela. Touka tinha contado na cozinha do Anteiku, na noite anterior, sem olhar pra ele. Sei até como ele segura a arma que fizeram com o corpo da minha mãe.
+
+A primeira descarga acendeu a água no ar. Foi como se a chuva dentro do jardim, de repente, virasse fios de luz azul, todos ao mesmo tempo, ligando o teto ao chão, e todos eles vindo na direção de Ken.
+
+O traje respondeu.
+
+A camada preta saiu de baixo da camisa e fechou sobre o corpo em menos de um segundo, placas sobrepostas, do pescoço aos tornozelos. O visor desceu sobre o rosto. Ken sentiu as juntas do traje se isolarem com um estalo seco, nos cotovelos, nos joelhos, nos ombros, como portas se fechando numa casa grande. A descarga bateu nele e se espalhou pela superfície das placas, crepitando, procurando um caminho pra dentro, e não achou.
+
+Sentiu na língua o gosto de uma moeda.
+
+Ficou de pé.
+
+### O que o senhor pediu
 
 **Arima:**
 
 — Se precisa chegar à saída, por que parou?
 
+A voz dele era a mesma da sala de aula. Calma, sem volume, sem pressa. A mesma voz com que perguntava a um aluno por que tinha escolhido aquela resposta.
+
 **Kaneki:**
 
 — Porque o senhor pediu que eu fosse trabalhar amanhã.
 
-Outra descarga. A capa escura se prendeu numa haste partida. Ken mudou pro segundo modo do traje, ganhou espaço nos ombros e saiu da linha da lança.
+Arima girou a Narukami. Outra descarga, mais concentrada, um único raio grosso que atravessou o jardim. A capa escura que o traje tinha formado sobre os ombros de Ken se prendeu numa haste de metal de um canteiro, partida pela queda, e o puxou pro lado no pior momento. O raio passou a um palmo do visor.
+
+Ken tocou o fecho do punho duas vezes. O traje mudou pro segundo modo. As placas dos ombros se afastaram, ganhando espaço, e a capa se soltou da haste. Ele saiu da linha da lança e caiu agachado do outro lado do canteiro.
 
 **Arima:**
 
 — Faz meses que eu pedi isso.
 
+Fazia. Ken lembrava da noite. A pior noite da vida dele. No dia seguinte, Arima tinha mandado chamá-lo pra uma sala no sexto andar e, de pé atrás de uma mesa vazia, tinha perguntado se ele queria trabalhar. Não tinha dito por quê. Não tinha dito o que esperava. Tinha dito o horário.
+
+Ken tinha aparecido. Tinha aceitado um nome que não era o dele. Tinha passado meses sendo outra pessoa durante o dia e voltando pra casa à noite.
+
 **Kaneki:**
 
-— Eu fui. Toda manhã. Até quando o senhor mandou me tirarem da rua.
+— Eu fui. Toda manhã.
 
-A IXA o apanhou nas costelas. As flores desapareceram debaixo de uma onda de terra. Através da viseira, Ken viu uma luz verde no alto. Slayer tinha alcançado a borda do poço.
+Arima avançou. Não com a Narukami. Puxou a IXA do canteiro com a outra mão, num único movimento, e veio com as duas armas ao mesmo tempo.
+
+**Kaneki:**
+
+— Até quando o senhor mandou me tirarem da rua.
+
+A IXA o apanhou nas costelas.
+
+Ken nem viu de onde vinha. Sentiu. Uma pancada do lado direito, logo abaixo do braço, que atravessou as placas do traje como se fossem papelão molhado e encontrou osso. Ele voou. Bateu de costas numa das árvores e o tronco rachou. As flores do canteiro em volta da árvore desapareceram debaixo de uma onda de terra que subiu com o impacto e caiu sobre ele.
+
+Ficou um tempo ali, deitado de lado, com terra no visor, ouvindo a chuva.
+
+### Uma luz verde
+
+Através da terra no visor, Ken viu uma luz no alto.
+
+Era verde. Pequena. Estava na borda do buraco do teto, lá em cima, na galeria B, e se mexia de um lado pro outro, procurando alguma coisa. Ken conhecia aquela luz. Era a do visor de um capacete que ele tinha visto de perto numa oficina, na noite em que alguém lhe entregara um traje preto e dissera, sem explicar nada, que era pra uma emergência.
+
+Slayer tinha alcançado a borda do poço.
+
+A voz dele veio pelo rádio do traje, baixa.
 
 **Slayer:**
 
 — Ken?
 
-Arima levantou o rosto pra ver com quem ele falava. Uma abertura perfeita. Ken podia ter encerrado a luta ali.
+Arima ouviu. Ken viu o professor levantar o rosto pra ver com quem ele falava e ficar olhando pro buraco do teto, pro visor verde, pela fração de um segundo.
+
+Uma abertura perfeita.
+
+Ken estava a seis passos. O professor estava de rosto erguido, a guarda baixa, as duas armas viradas pro lado errado. A kagune podia sair das costas de Ken e atravessar aqueles seis passos antes que Arima baixasse a cabeça. Ken sabia disso. Tinha medido sem querer. Podia ter encerrado a luta ali.
+
+Não se mexeu.
 
 **Kaneki:**
 
 — Me dá cinco minutos.
 
-Slayer se afastou da borda. Arima voltou a olhar pra ele.
+Lá em cima, a luz verde ficou parada. Depois se afastou da borda.
+
+Arima voltou a olhar pra ele. Ficou olhando. Abaixou a Narukami até a ponta encostar no pedrisco.
 
 **Arima:**
 
@@ -262932,7 +262994,79 @@ Slayer se afastou da borda. Arima voltou a olhar pra ele.
 
 **Kaneki:**
 
-— Eu contei quatro. O senhor perdeu uma na esquerda.
+— Eu contei quatro.
+
+Ken se levantou do canteiro devagar, apoiado no tronco rachado da árvore. As costelas do lado direito estalaram. O traje fechou as placas sobre o lugar quebrado e apertou, como uma tala.
+
+**Kaneki:**
+
+— O senhor perdeu uma na esquerda.
+
+### A chuva
+
+Arima não respondeu.
+
+Ken andou até o caminho de pedrisco. Pisou devagar, sentindo cada pedra pela sola do traje. A chuva dentro do jardim continuava. Batia nas placas do ombro dele e escorria. Batia no casaco de Arima e deixava manchas escuras no branco.
+
+**Kaneki:**
+
+— A primeira foi na galeria. O senhor virou a cabeça pra me acompanhar e ficou com o lado direito aberto. A segunda foi quando a gente caiu. O senhor caiu de pé, mas olhou pro chão antes de olhar pra mim. A terceira foi agora, com o Slayer.
+
+**Arima:**
+
+— E a quarta?
+
+**Kaneki:**
+
+— Quando o senhor puxou a IXA do canteiro. Puxou com a mão esquerda e ficou meio segundo procurando o cabo. Não achou de primeira. Teve que olhar.
+
+Arima ficou quieto.
+
+**Kaneki:**
+
+— O senhor nunca olha pra pegar uma arma. Na aula, o senhor fazia a gente pegar a quinque no escuro, trinta vezes, até conseguir de olho fechado. O senhor mesmo pegava sem olhar. Eu ficava olhando a sua mão. Todo mundo ficava.
+
+Parou a quatro passos dele.
+
+**Kaneki:**
+
+— Hoje o senhor teve que olhar.
+
+A água escorria pelo rosto de Arima, pelos óculos, pelo queixo. Ele tirou os óculos com a mão livre, devagar, e limpou as lentes na manga molhada do casaco, o que não adiantou nada. Pôs de volta.
+
+**Arima:**
+
+— Você ficou esperando a chance de me dizer isso desde quando?
+
+**Kaneki:**
+
+— Desde ontem. No Anteiku. Eu sentei do seu lado direito e o senhor virou a cabeça inteira. Não os olhos. A cabeça. Eu achei que era impressão. Depois o Yomo viu o senhor errar o passo.
+
+**Arima:**
+
+— O Renji te contou?
+
+**Kaneki:**
+
+— A Touka contou. Gritando.
+
+Arima quase sorriu. Ken viu o canto da boca dele subir e descer, rápido, como uma coisa que escapou sem permissão.
+
+**Arima:**
+
+— Ela grita bastante.
+
+**Kaneki:**
+
+— O senhor ainda não viu nada.
+
+A Narukami se levantou do pedrisco.
+
+Dessa vez Ken viu. Viu o ombro de Arima se mover meio segundo antes da lâmina, viu o pé direito girar, viu o peso passar de uma perna pra outra. Viu tudo, porque estava olhando pro lado esquerdo do professor, onde Arima não via, e Arima, sem perceber, protegia aquele lado com o corpo, se virando, deixando a lança sempre do lado onde enxergava. O movimento inteiro tinha ficado previsível. Não muito. Um pouco.
+
+A descarga acendeu a chuva de novo.
+
+Ken entrou pela esquerda.
 
 <!-- fim do capítulo 21 -->
 
@@ -262940,7 +263074,25 @@ Slayer se afastou da borda. Arima voltou a olhar pra ele.
 
 ### Uma hora antes, na baía
 
-Marude tinha passado duas noites procurando uma falha no livro de Takatsuki. Achou uma no controle de entrada da própria sede. As portas que detectavam ghouls ignoravam uma lista de famílias. A primeira era a do homem sentado à frente dele.
+Marude tinha passado duas noites procurando uma falha no livro de Takatsuki.
+
+Tinha lido o romance inteiro duas vezes, com um lápis na mão, marcando cada frase que podia ser provada ou desmentida. A primeira leitura tinha sido de raiva. Ele não gostava de escritora, não gostava de romance, não gostava de ghoul, e gostava menos ainda de uma ghoul escritora que resolvia contar ao país inteiro, num livro de capa dura vendido em supermercado, que a família que fundara a CCG tinha mentido por cem anos. A segunda leitura tinha sido de trabalho. Ele queria uma frase errada. Uma só. Uma data, um nome, um endereço. Qualquer coisa que permitisse chegar à coletiva de imprensa e dizer que o livro inteiro era invenção.
+
+Não achou nenhuma no livro.
+
+Achou no controle de entrada da própria sede.
+
+Na madrugada de segunda, sem sono, tinha descido ao subsolo pra conferir uma coisa que o livro dizia de passagem. As portas da sede da CCG tinham sensores que detectavam células RC, as que só os ghouls tinham em quantidade. Toda pessoa que entrava passava por eles. Se o sensor apitasse, as portas travavam. Marude tinha visto isso funcionar dezenas de vezes.
+
+O livro dizia que o sistema tinha uma lista de exceção.
+
+Ele pediu ao técnico do turno da noite que abrisse a configuração dos sensores. O técnico, sonolento, abriu. Havia de fato uma lista. Uma pequena tabela num menu escondido, protegida por senha que o técnico conhecia porque ninguém nunca tinha mudado, com sobrenomes de famílias cujas leituras os sensores deviam ignorar.
+
+O primeiro nome da lista era Washuu.
+
+Agora, uma hora antes de o céu se encher de riscos brancos, Marude estava sentado numa cabine do navio-comando da operação de Rushima, ancorado na baía, entre a Cochlea e a ilha. Na frente dele, do outro lado de uma mesa de fórmica parafusada no chão, estava sentado o diretor-geral da CCG, Yoshitoki Washuu, de terno escuro, segurando uma xícara de chá que não tinha tocado.
+
+Marude tinha posto a folha impressa da configuração dos sensores entre os dois. Yoshitoki tinha olhado pra ela sem pegar.
 
 **Yoshitoki:**
 
@@ -262948,33 +263100,153 @@ Marude tinha passado duas noites procurando uma falha no livro de Takatsuki. Ach
 
 **Marude:**
 
-— Fui padrinho no casamento da sua sobrinha. Queria muito que você me desse um jeito de sair dessa conversa parecendo um idiota.
+— Eu acredito numa planilha. Uma planilha não tem motivo pra mentir.
 
-O navio adernou. O disparo de Marude riscou a madeira atrás da cadeira. Entre o projétil e a testa de Yoshitoki Washuu havia uma asa que nenhum investigador humano poderia produzir.
+**Yoshitoki:**
 
-Quando Matsuri entrou na cabine, encontrou o pai morto e a janela aberta pro mar.
+— Uma planilha pode ter sido feita por alguém que tinha.
+
+**Marude:**
+
+— Pode. Aí eu queria saber por que a senha é o aniversário da sua filha.
+
+Yoshitoki não respondeu. Pôs a xícara na mesa, devagar, sem barulho.
+
+Marude se inclinou pra frente.
+
+**Marude:**
+
+— Fui padrinho no casamento da sua sobrinha, Yoshitoki. Fiz discurso. Chorei no discurso, e todo mundo riu de mim por um ano. Eu conheço a sua família faz vinte e seis anos.
+
+Fez uma pausa.
+
+**Marude:**
+
+— Queria muito que você me desse um jeito de sair dessa conversa parecendo um idiota.
+
+Yoshitoki olhou pra ele por um tempo longo. Os olhos dele, por trás dos óculos, estavam cansados de um jeito que Marude não tinha reparado antes. Cansados de muito tempo.
+
+**Yoshitoki:**
+
+— Eu também queria.
+
+O navio adernou.
+
+Não foi uma onda. Foi um tranco que veio de longe, da direção da Cochlea, uma pancada no casco que fez a xícara de chá deslizar pela mesa e cair no chão. Lá fora, alguém gritou. Marude, que tinha passado a conversa inteira com a mão direita no colo, por baixo da mesa, levantou a mão com a pistola.
+
+Não sabia, depois, se tinha atirado de propósito. Achava que não. Achava que o tranco do navio tinha feito o dedo apertar. Achava muitas coisas, nas noites seguintes.
+
+O disparo atravessou a cabine.
+
+Entre o projétil e a testa de Yoshitoki Washuu havia uma asa.
+
+Marude viu por uma fração de segundo. Uma asa de penas escuras e brilhantes, que não eram penas, saída das costas do diretor-geral pelo meio do paletó, rasgando o tecido, e que se fechou na frente do rosto dele como uma mão se fecha na frente de uma vela. A bala bateu na asa e caiu no chão da cabine, achatada.
+
+Nenhum investigador humano podia produzir aquilo.
+
+Yoshitoki olhou pra Marude por cima da asa. Não parecia zangado. Parecia triste.
+
+**Yoshitoki:**
+
+— Agora você sabe.
+
+A asa se abriu. Marude sentiu o golpe no peito antes de ver. Foi jogado contra a parede da cabine, bateu a nuca num extintor e escorregou pro chão.
+
+A última coisa que viu antes de apagar foi o diretor-geral de pé, com a asa recolhida pela metade, olhando pela janela redonda da cabine pros riscos brancos que começavam a descer sobre a Cochlea, do outro lado da baía.
+
+### A janela
+
+Quando acordou, quarenta minutos depois, havia alguém ajoelhado do lado dele.
+
+Matsuri Washuu. Filho de Yoshitoki. Investigador especial. Um homem magro, de cabelo claro penteado com cuidado, que Marude nunca tinha visto despenteado. Estava despenteado. Segurava o pulso de Marude, contando os batimentos, e o rosto dele estava branco.
+
+**Matsuri:**
+
+— Ele tá vivo. Tragam uma maca.
+
+Marude virou a cabeça.
+
+A cabine estava revirada. A mesa de fórmica estava torta, arrancada de um dos parafusos. A folha impressa da configuração dos sensores estava no chão, pisada. A xícara de chá, quebrada.
+
+Yoshitoki estava sentado na cadeira dele, do outro lado da mesa.
+
+Estava com as mãos no colo, a cabeça inclinada pra frente, como quem cochila. O paletó estava rasgado nas costas. A asa não existia mais. No lugar dela, no lugar onde ela tinha saído, havia uma ferida funda, limpa, que não era de bala.
+
+Atrás dele, a janela redonda da cabine estava aberta. O vento do mar entrava por ela e mexia o cabelo do diretor-geral.
+
+Ninguém naquele navio sabia como abrir aquela janela por fora.
+
+**Marude:**
+
+— Matsuri…
+
+**Matsuri:**
+
+— Eu sei.
+
+**Marude:**
+
+— Não fui eu.
+
+Matsuri olhou pra ele. Olhou pra pistola no chão, a um metro da mão de Marude. Olhou pra bala achatada no piso, embaixo da mesa. Olhou pro pai.
+
+**Matsuri:**
+
+— Eu sei que não foi o senhor.
+
+Fechou os olhos do pai com dois dedos, com o mesmo cuidado com que penteava o cabelo. Depois se levantou e foi fechar a janela.
 
 ### O jardim
 
-O fio da Narukami cortou a flor presa à gola de Ken. Ele agarrou o punho de Arima e sentiu o tremor que a luva escondia.
+O fio da Narukami cortou uma flor que tinha ficado presa na gola de Ken.
+
+Ele estava perto. Tinha entrado pela esquerda e Arima tinha virado, tarde, e a lâmina tinha passado rente ao pescoço dele, tão rente que levou a flor e uma faixa da placa do ombro. Ken não recuou. Estendeu a mão e agarrou o punho de Arima, o punho da mão que segurava a Narukami, e apertou.
+
+Sentiu o tremor.
+
+Era pequeno. Uma vibração fina, constante, que vinha de dentro do braço do professor e que a luva de couro escondia. Ken não teria sentido se não estivesse segurando com força. A mão de Arima, a mão mais famosa da CCG, a que pegava a quinque no escuro sem olhar, tremia.
+
+Ficaram assim, parados no meio do caminho de pedrisco, com a chuva caindo nos dois.
 
 **Arima:**
 
-— No Jardim, a gente envelhece depressa. Primeiro perdi a precisão pra ler. Depois comecei a decorar os relatórios pra ninguém reparar.
+— No Jardim, a gente envelhece depressa.
+
+Disse aquilo baixo, sem tirar os olhos de Ken.
+
+**Arima:**
+
+— Primeiro eu perdi a precisão pra ler. Letra pequena. Depois letra normal. Comecei a decorar os relatórios pra ninguém reparar que eu não lia mais. Depois foi o olho esquerdo. Começou pelas bordas. Hoje eu vejo uma mancha clara desse lado, e às vezes nem isso.
 
 **Kaneki:**
 
-— Eto sabe?
+— A Eto sabe?
 
 **Arima:**
 
 — Ela leu metade deles pra mim.
 
+Ken soltou o punho dele. Arima não aproveitou. Ficou com a Narukami baixa, a ponta encostada no pedrisco molhado.
+
+**Kaneki:**
+
+— Que Jardim?
+
+Arima olhou em volta. Pras flores brancas, pras árvores, pra fonte seca com a estátua de criança, pros painéis de vidro escurecido nas paredes.
+
 **Arima:**
 
-— Os Washuu ensinaram os filhos a caçar a própria espécie. Alguns de nós nasceram meio-humanos. Crescemos rápido, somos fortes e raramente passamos da idade em que um investigador comum chegaria à chefia. Quando fiquei velho demais pro trabalho, me deram uma sala cheia de meninos pra preparar.
+— Esse aqui é uma cópia. Os Washuu mandaram fazer quando inauguraram a Cochlea. Uma lembrança. O de verdade fica num lugar que não tem endereço. Um orfanato. Os Washuu ensinaram os filhos a caçar a própria espécie. Alguns de nós nasceram de mãe humana e pai ghoul, ou o contrário. Meio-humanos. Crescemos rápido, somos fortes, enxergamos no escuro, aguentamos o que um investigador comum não aguenta.
 
-Ken pensou no horário em que o professor chegava pra treinar os mais novos. Imaginou outra criança na mesma sala, segurando uma arma grande demais.
+Fez uma pausa.
+
+**Arima:**
+
+— E raramente passamos da idade em que um investigador comum chegaria à chefia. O corpo gasta mais depressa. Como uma vela acesa dos dois lados. Quando eu fiquei velho demais pro campo, eles me deram uma sala cheia de meninos pra preparar.
+
+Ken pensou no horário em que o professor chegava pra treinar os mais novos. Sempre cedo, sempre antes de todo mundo, sempre de pé no canto da sala com as mãos nas costas. Pensou em quantas vezes tinha achado aquilo admirável.
+
+Imaginou outra criança na mesma sala. Muitos anos antes. Pequena, magra, de cabelo branco, segurando uma arma grande demais pra ela, enquanto um homem de terno escuro dizia o que ela tinha que fazer com aquilo.
 
 **Kaneki:**
 
@@ -262982,15 +263254,63 @@ Ken pensou no horário em que o professor chegava pra treinar os mais novos. Ima
 
 **Arima:**
 
-— A Eto. Ela achou que ia me irritar. Funcionou.
+— A Eto.
 
-O homem que a CCG mandava quando queria acabar com uma organização ghoul tinha passado anos escolhendo com a filha da Coruja quem herdaria a coroa.
+Quase sorriu de novo.
 
 **Arima:**
 
-— O Rei de Um Olho precisa morrer aqui. E todo mundo precisa saber quem venceu.
+— Ela achou que ia me irritar. Funcionou.
 
-Ken ouviu o estalo da trava da IXA se soltando.
+### O pacto
+
+Ken se lembrou do nome que circulava entre os ghouls. Rei de Um Olho. Um nome que a Aogiri usava como bandeira e que ninguém sabia a quem pertencia. Um ghoul que ia unir todos os outros. Uma lenda.
+
+O homem que a CCG mandava quando queria acabar com uma organização ghoul inteira tinha passado anos, em segredo, escolhendo com a filha da Coruja quem herdaria aquela coroa.
+
+**Kaneki:**
+
+— O senhor e a Eto planejaram tudo isso.
+
+**Arima:**
+
+— Planejamos uma saída. Pra eles. Pros ghouls. Pros meninos do Jardim. Pra qualquer um que nasceu do lado errado de uma lista. Os Washuu não iam cair sozinhos. Alguém tinha que derrubar. E depois que caíssem, alguém tinha que ficar de pé no lugar.
+
+**Kaneki:**
+
+— E por que eu?
+
+**Arima:**
+
+— Porque você foi o primeiro que eu encontrei que perdia todas as lutas e continuava levantando.
+
+A chuva tinha diminuído. O jato do tubo cortado perdia pressão. Agora caíam gotas grossas, espaçadas, que batiam nas folhas das árvores com um barulho de dedos tamborilando.
+
+**Arima:**
+
+— O Rei de Um Olho precisa morrer aqui.
+
+Ken olhou pra ele.
+
+**Arima:**
+
+— Hoje. Nesse jardim. Na frente de testemunhas, se possível. A CCG precisa encontrar um corpo. Os ghouls precisam saber que o Rei caiu. E todo mundo precisa saber quem venceu. Aí a coroa troca de cabeça. É assim que funciona. É assim que sempre funcionou.
+
+**Kaneki:**
+
+— O senhor tá me pedindo pra…
+
+Não terminou a frase.
+
+Ouviu um estalo seco, metálico, que conhecia das aulas. O estalo que a IXA fazia quando a trava de segurança do cabo se soltava e a lança ficava livre pra se abrir na forma de escudo ou de chuva de lâminas.
+
+Arima não estava segurando a IXA. A IXA estava cravada no chão, a dois passos dele, de pé no meio do pedrisco.
+
+Ele tinha soltado a trava com a ponta do pé.
+
+A lança tremeu, como coisa viva. As placas do cabo começaram a se abrir, uma a uma, com um zumbido crescente. Ken entendeu o que ia acontecer: a IXA ia disparar sozinha, em todas as direções, uma chuva de lâminas que nenhum dos dois ia conseguir evitar por completo. E Arima estava parado na frente dela, de braços abaixados, sem nenhuma intenção de se proteger.
+
+Estava esperando que Ken fizesse alguma coisa. Qualquer coisa. Que o matasse primeiro, pra acabar logo. Ou que deixasse a lança fazer o serviço pelos dois.
 
 <!-- fim do capítulo 22 -->
 
@@ -262998,17 +263318,63 @@ Ken ouviu o estalo da trava da IXA se soltando.
 
 ### O que Hide diria
 
-Quando Ken tinha doze anos, Hide emprestara a ele uma bicicleta sem freio. Na primeira descida Ken gritou que ia morrer. Hide correu atrás aos berros até que o amigo enfim entendeu o conselho.
+Quando Ken tinha doze anos, Hide emprestara a ele uma bicicleta sem freio.
+
+Não tinha avisado que era sem freio. Tinha dito que era a bicicleta mais rápida do bairro, o que era verdade, e que Ken podia ficar com ela o sábado inteiro, o que também era verdade. Ken subiu na bicicleta no alto da ladeira da escola, deu o primeiro impulso e só na metade da descida, com o vento enchendo os olhos de lágrima e a esquina da avenida chegando rápido demais, apertou o manete e descobriu que o manete não estava ligado a nada.
+
+Gritou que ia morrer.
+
+Hide correu atrás dele ladeira abaixo, aos berros. Ken não conseguia ouvir direito. Ouvia o vento e o barulho dos pneus no asfalto e o próprio coração. Hide gritava a mesma coisa, sem parar, cada vez mais perto, cada vez mais alto, até que, a vinte metros da esquina, a palavra finalmente atravessou o vento e entrou.
 
 Põe os pés no chão, imbecil.
 
-Ken fincou os pés. A kagune cresceu pelas costas, cobriu o ombro e recebeu o avanço de Arima. A primeira camada se partiu. A segunda aguentou até ele alcançar a mão do professor.
+Ken pôs. Arrancou a sola dos dois tênis no asfalto, ralou os dois calcanhares e parou a um metro do meio-fio, com a bicicleta atravessada e o corpo inteiro tremendo. Hide chegou ofegante, se apoiou nos joelhos, olhou pra ele e começou a rir tanto que precisou sentar na calçada.
 
-Fechou a trava da IXA com o polegar.
+Depois disse que a bicicleta nunca tinha tido freio, que ele mesmo sempre parava com os pés, e que tinha esquecido completamente que Ken não sabia.
+
+Ken ficou sem falar com ele até domingo. Domingo, Hide apareceu na porta com dois pares de tênis novos, um pra cada um, comprados com o dinheiro do aniversário.
+
+Ken pensou nisso no jardim embaixo da Cochlea, com a IXA tremendo no meio do pedrisco, as placas do cabo se abrindo uma a uma, e o professor parado na frente dela de braços abaixados.
+
+Tinha passado meses sem freio. Meses descendo uma ladeira, sendo outra pessoa, esperando alguém decidir quando ia parar.
+
+Pôs os pés no chão.
+
+### A chuva de lâminas
+
+A IXA disparou.
+
+Foi como Ken tinha imaginado e pior. A lança se abriu de uma vez, num leque de lâminas brancas, finas como agulhas e compridas como braços, todas saindo ao mesmo tempo em todas as direções. As lâminas cortaram as folhas das árvores, os arbustos redondos, as flores, a estátua da criança na fonte seca. Cortaram o ar.
+
+Ken já estava na frente de Arima.
+
+Não tinha decidido. Os pés tinham decidido, fincados no pedrisco, empurrando o corpo pra frente. A kagune saiu das costas dele, vermelha, escamada, os quatro tentáculos de Rize, e em vez de atacar se dobrou pra frente, por cima do ombro, e se fechou na frente dos dois como uma concha.
+
+A primeira camada se partiu. Ken sentiu cada lâmina entrando, como agulhas de injeção, dezenas delas, e a dor subiu pelas costas até a nuca. A segunda camada aguentou. Aguentou o tempo exato de Ken esticar o braço por baixo dela, pelo lado, e agarrar o cabo da IXA.
+
+Arima tinha agarrado também. No último segundo, por reflexo, a mão dele tinha ido ao cabo, como tinha ido milhares de vezes. Agora as duas mãos estavam no mesmo cabo, a de Ken por cima da de Arima.
+
+Ken achou a trava com o polegar. Fechou.
+
+As lâminas pararam. Recuaram pra dentro da lança, todas de uma vez, com um zumbido que foi diminuindo até sumir. A IXA voltou a ser só uma lança branca, comprida, cravada no chão, com duas mãos segurando o cabo.
+
+A kagune de Ken se desfez. Pedaços dela caíram no pedrisco, cortados, e se dissolveram na água da chuva.
+
+### A demissão
+
+Ficaram assim. Os dois de pé, as mãos no cabo da lança, o rosto de um a meio metro do rosto do outro.
+
+Ken não soltou.
 
 **Kaneki:**
 
-— Eu posso dizer que ganhei. Passei meses ouvindo o senhor mentir pro pessoal da diretoria. Acho que aprendi.
+— Eu posso dizer que ganhei.
+
+Arima olhou pra ele.
+
+**Kaneki:**
+
+— Eu passei meses ouvindo o senhor mentir pro pessoal da diretoria. Toda segunda, na reunião, o senhor dizia que tava tudo sob controle, que eu tava me adaptando bem, que o projeto ia bem. Eu ficava sentado no fundo da sala ouvindo. Acho que aprendi.
 
 **Arima:**
 
@@ -263018,79 +263384,343 @@ Fechou a trava da IXA com o polegar.
 
 — Entrega a carta de demissão.
 
-Arima tentou soltar a mão. Ken apertou mais.
+Arima tentou soltar a mão do cabo. Ken apertou mais. Sentiu o tremor da mão do professor por baixo da dele, mais forte agora.
 
 **Kaneki:**
 
-— O senhor mandou um garoto de dezoito anos aparecer na sua sala no dia seguinte à pior noite da vida dele. Aparece amanhã na minha.
+— O senhor mandou um garoto de dezoito anos aparecer na sua sala no dia seguinte à pior noite da vida dele.
 
-O rádio de Arima chamou pela quarta vez. Um armeiro esperava instruções no corredor superior. Havia homens de V descendo pelos elevadores de serviço.
+Disse aquilo devagar, uma palavra de cada vez.
 
-Arima levou o comunicador à boca.
+**Kaneki:**
+
+— Eu apareci. Eu nem sabia por quê. Eu achei que o senhor ia me matar. Eu entrei naquela sala achando que ia morrer, e o senhor me disse o horário do expediente. E eu apareci no dia seguinte. E no outro. E no outro.
+
+Arima não respondeu.
+
+**Kaneki:**
+
+— Agora é a sua vez. Aparece amanhã na minha.
+
+**Arima:**
+
+— Na sua o quê?
+
+**Kaneki:**
+
+— Na minha sala. Sete da manhã. Eu ainda não sei onde fica. Eu dou um jeito.
+
+O canto da boca de Arima subiu de novo. Dessa vez ficou mais tempo.
+
+### O rádio
+
+O rádio no colarinho de Arima chamou.
+
+Tinha chamado antes. Ken tinha ouvido, durante a luta, o chiado curto no colarinho do professor, três vezes, e Arima tinha ignorado as três. Agora chamou pela quarta vez, mais longo, insistente.
+
+Arima soltou a mão do cabo da IXA. Ken deixou.
+
+O professor levou a mão ao colarinho e apertou o botão.
+
+**Armeiro:**
+
+— Senhor Arima? Senhor Arima, aqui é do almoxarifado de armas. Eu tô no corredor superior, na entrada da galeria C. O senhor pediu que eu esperasse instruções. Tem… tem homens descendo pelos elevadores de serviço. Não são guardas. Não são da CCG. Usam máscara branca, terno escuro. Uns doze. Eles mataram o guarda do elevador três sem falar nada. Eu me escondi atrás de uma coluna. O senhor quer que eu faça o quê?
+
+Arima ficou quieto um segundo. Ken viu o rosto dele mudar. Não muito. O suficiente.
+
+**Kaneki:**
+
+— Quem são?
+
+**Arima:**
+
+— V.
+
+Ken lembrou da folha de guarda do livro de Eto. Dois sobrenomes. Washuu e Kamishiro. E embaixo deles, um V tão fundo que rasgou o papel.
+
+**Arima:**
+
+— Os que limpam o que os Washuu sujam. Vieram buscar alguma coisa. Ou alguém.
+
+Apertou o botão de novo.
 
 **Arima:**
 
 — Manda a melhor quinque que vocês têm.
 
-Ken largou a mão dele.
+Ken largou a IXA de uma vez. Deu um passo pra trás.
 
 **Kaneki:**
 
 — Eu achei que a gente tivesse se entendido.
 
+Arima olhou pra ele. Não pareceu ofendido. Pareceu paciente.
+
 **Arima:**
 
-— Já tive de enfrentar os filhos da Hikari com uma arma feita dela. A Coruja não vai ficar aqui pra usarem contra a filha do Yoshimura.
+— Você sabe qual é a melhor quinque do almoxarifado da Cochlea?
+
+Ken não sabia.
+
+**Arima:**
+
+— Classificação SSS. Fica num cofre separado, no nível sete, com três senhas. Feita do kakuhou de um ghoul vivo, extraído há muitos anos, numa operação que eu comandei. A CCG chama de Coruja.
+
+Ken sentiu o sangue sair do rosto.
+
+**Kaneki:**
+
+— Do Yoshimura.
+
+**Arima:**
+
+— Do Yoshimura. Ele sobreviveu à extração. Você toma café com ele toda semana. Ele não sabe que a CCG ainda guarda a arma. Ou sabe e nunca perguntou.
+
+Fez uma pausa.
+
+**Arima:**
+
+— Se os homens de V chegarem ao nível sete antes da gente, eles vão sair daqui com aquela maleta. E na próxima vez que alguém da família Yoshimura aparecer na frente deles, eles vão abrir a maleta.
+
+A chuva tinha parado. O tubo cortado só pingava. O jardim estava em silêncio, com as flores cortadas espalhadas pelo chão e a estátua da criança sem cabeça na fonte seca.
+
+**Arima:**
+
+— Eu já tive que enfrentar os filhos da Hikari com uma arma feita dela.
+
+Olhou pra Narukami, ainda na mão esquerda dele, molhada, com uma flor branca presa nos dentes da lâmina.
+
+**Arima:**
+
+— A Coruja não vai ficar aqui pra usarem contra a filha do Yoshimura.
+
+Ken ficou olhando pra ele. Depois pra Narukami. Depois pro buraco no teto, lá em cima, onde a luz verde do visor de Slayer tinha voltado a aparecer, parada, esperando.
+
+**Kaneki:**
+
+— A filha dele tá presa aqui?
+
+**Arima:**
+
+— No isolamento. Nível oito. Desde a coletiva.
+
+**Kaneki:**
+
+— A Eto.
+
+Arima arrancou a IXA do chão. Prendeu a Narukami de volta na maleta das costas.
+
+**Arima:**
+
+— Você vem?
+
+Ken pensou em Touka. Cinco minutos, Ken. Tinham passado bem mais de cinco.
+
+**Kaneki:**
+
+— Vou.
 
 <!-- fim do capítulo 23 -->
 
 ## Capítulo 24 — A maleta
 
+### O armeiro
+
+O armeiro se chamava Kotani, tinha vinte e seis anos e nunca tinha segurado uma quinque fora de um carrinho.
+
+Trabalhava no almoxarifado de armas da Cochlea fazia três anos. Conferia lacres, assinava saídas, limpava maletas, preenchia planilhas de manutenção. Tinha uma caneta presa no bolso da camisa e uma prancheta presa no cinto. Tinha decorado as senhas dos três cofres do nível sete porque o chefe dele tinha preguiça de decorar e mandava ele abrir. Nunca tinha aberto o terceiro sozinho.
+
+Abriu naquela manhã, com as mãos tremendo, depois de descer seis lances de escada correndo e se esconder duas vezes atrás de colunas, enquanto homens de máscara branca passavam nos corredores sem fazer barulho nenhum.
+
+A maleta da Coruja era mais pesada do que ele imaginava. Era de metal escuro, sem etiqueta, com um único fecho e uma alça de couro gasto. Ele a carregou com as duas mãos, abraçada contra o peito, como quem carrega uma criança dormindo, pelos corredores do nível sete até a escada de serviço, e pela escada até o corredor das visitas, onde o rádio tinha dito pra ele esperar.
+
+Arima chegou pela outra ponta do corredor. Vinha molhado, com terra até nos cabelos, a IXA numa mão. Do lado dele vinha um homem de roupa preta e justa, cheia de placas, sem rosto, com um visor escuro onde devia estar a cara.
+
+Kotani quase deixou a maleta cair.
+
+**Arima:**
+
+— Obrigado.
+
+Estendeu a mão. Kotani entregou a maleta. Arima a pegou pela alça, sem olhar dentro, sem abrir, sem nem conferir o fecho. Só pegou.
+
+Kotani ficou parado no corredor, com as mãos vazias, esperando que o investigador especial assinasse a saída. Era o procedimento. Toda quinque que saía do cofre precisava de assinatura. Ele tirou a prancheta do cinto e começou a procurar a caneta no bolso da camisa.
+
+Quando achou a caneta e levantou a cabeça, o corredor estava vazio.
+
 ### O corredor das visitas
 
-O armeiro trouxe a Coruja com as duas mãos. Arima pegou a maleta. O rapaz ainda procurava uma caneta quando percebeu que ficara sozinho.
+Touka vinha pelo corredor com uma barra de metal torta.
 
-Touka vinha pelo corredor com uma barra de metal torta. Tinha tentado levantar duas divisórias no braço. A terceira prendia Irimi e Koma na ala de visitas.
+Tinha deixado o pai com Banjou e com a moça da PAPA no pé da escada de manutenção, onde a equipe médica da Baluarte estava montando um posto de triagem, e voltado sozinha. Yomo tinha gritado com ela. Ayato tinha tentado segurar o braço dela. Ela tinha soltado o braço e ido, porque Koma e Irimi ainda estavam presos, e porque Ken tinha dito cinco minutos e já fazia muito mais que cinco minutos.
 
-Arima olhou pra ela, depois pra Ken.
+A ala de visitas ficava no mesmo nível da galeria B, do outro lado da prisão. Era um corredor comprido, com parlatórios dos dois lados, cabines de vidro onde os presos conversavam com os parentes por um telefone. Na hora do impacto das cápsulas, o sistema de segurança tinha baixado divisórias de aço a cada vinte metros, isolando o corredor em seções. Koma e Irimi estavam na última seção. Touka ouvira a voz de Irimi pelo rádio da PAPA, pedindo calma a alguém. Ouvira Koma, ao fundo, reclamando que ninguém tinha avisado que a prisão não servia café.
+
+Tinha levantado a primeira divisória no braço. Puxou a barra de baixo até ela subir o suficiente pra passar por baixo, e passou. Tinha levantado a segunda do mesmo jeito, com mais esforço, e a barra de metal que usava como alavanca tinha entortado. A terceira não subia. Ela já tinha tentado quatro vezes. Na quarta, sentiu alguma coisa estalar no ombro.
+
+Estava parada na frente da terceira divisória, com a barra torta na mão, respirando com raiva, quando ouviu passos.
+
+Arima vinha pelo corredor. Do lado dele, Ken, de traje preto, sem a capa, com as placas do lado direito amassadas e uma rachadura no visor. Arima carregava uma maleta numa mão e outra presa nas costas.
+
+Touka olhou pra Ken. Olhou pro professor. Não largou a barra.
+
+Atrás dela, Yomo tinha chegado. Não devia ter chegado. Estava com o ombro enfaixado pela equipe médica, o braço preso contra o corpo, e respirava pela boca. Tinha seguido ela.
+
+Arima olhou pra Touka. Depois pra Ken. Depois pra barra torta.
+
+Pôs a maleta da Coruja no chão, encostada na parede. Abriu a maleta das costas e tirou a Narukami, inteira, a lâmina comprida e estreita com os dentes metálicos correndo pelo lado.
 
 **Arima:**
 
 — Bom… Touka, pega isso.
 
-A Narukami girou uma vez. Touka a segurou pelo meio. Yomo, atrás dela, aspirou o ar entre os dentes.
+Jogou a Narukami pra ela.
+
+A arma girou uma vez no ar. Touka largou a barra torta, que caiu no chão com um barulho de sino, e pegou a Narukami pelo meio, no ar, com as duas mãos.
+
+Atrás dela, Yomo aspirou o ar entre os dentes.
+
+Touka ficou segurando a arma. Olhou pra ela. Olhou pra lâmina, pros dentes metálicos, pelo cabo comprido, pela textura estranha do material, que não era metal, que era mais leve do que parecia e mais quente do que devia. Sentiu alguma coisa que não sabia nomear. Uma coisa que vinha de muito longe, de quando ela era muito pequena.
+
+As mãos dela não tremeram. Ken viu. Ela fez tanta força pra elas não tremerem que os nós dos dedos ficaram brancos.
 
 **Arima:**
 
-— Usa pra quebrar o que tiver no caminho. Eu e o Kaneki vamos buscar alguém.
+— Usa pra quebrar o que tiver no caminho.
+
+Pegou a maleta da Coruja do chão.
+
+**Arima:**
+
+— Eu e o Kaneki vamos buscar alguém.
+
+Já ia na metade do corredor, de volta pelo caminho por onde tinham vindo, quando Ken o alcançou.
+
+**Kaneki:**
+
+— A Eto.
+
+**Arima:**
+
+— A Eto.
+
+Atrás deles, um clarão azul iluminou o corredor inteiro. Ken olhou pra trás. A terceira divisória de aço estava no chão, partida ao meio, com as bordas da fenda ainda vermelhas e fumegando. Touka estava de pé na frente dela, com a Narukami na mão, a lâmina soltando faíscas.
+
+Do outro lado, Koma apareceu, com o paletó chamuscado na manga.
+
+**Koma:**
+
+— Você queimou a minha manga!
+
+Touka chamou Ayato pelo rádio e fez sinal pros outros passarem.
 
 **Touka:**
 
 — Ken!
 
-Ela jogou o papel de Hinami. Ken o apanhou no ar.
+Ken virou. Touka tinha tirado do bolso a folha de Hinami. Tinha mostrado a folha à câmera do rádio da PAPA no caminho, pra Annette fotografar. Agora jogou de volta pra ele, dobrada, por cima da divisória caída.
+
+**Touka:**
+
+— A Annette já tem a foto. O original é teu. Você prometeu pra ela.
+
+Ken pegou a folha no ar.
 
 ### Isolamento
 
-Eto acabara de escrever o décimo sétimo nome na margem do romance. Os quatro que faltavam tinham passado direto pelo corredor e ela só ouvira os números. Marcou a página com a haste quebrada dos óculos de Shiono.
+O isolamento ficava no nível oito, abaixo de tudo. Uma ala de celas individuais, sem visor, sem abertura, sem janela, cada uma com uma câmera no teto e uma porta de aço grossa como a de um cofre. Era pra onde a CCG mandava os presos que não podiam falar com ninguém.
 
-A ponta da IXA atravessou a fechadura. Um puxão arrancou a porta inteira.
+Só uma cela estava ocupada.
 
-Arima vestia um casaco molhado, tinha terra até nos cabelos e carregava na mão esquerda uma maleta que Eto conhecia bem demais.
+Eto tinha acabado de escrever o décimo sétimo nome na margem do romance.
+
+Escrevia com um toco de lápis que tinha conseguido com um guarda, em troca de autografar um exemplar pra filha dele. Escrevia nas margens de um exemplar do próprio último livro, que Furuta tinha deixado de propósito na cela depois do segundo interrogatório, achando que seria um castigo. Escrevia nomes. Nomes de presos que ela tinha ouvido passar no corredor, nas últimas semanas, levados em carrinhos de roda solta, todos pra mesma direção, todos pro elevador de carga. Ela não via nada. Ouvia.
+
+A maioria ela conhecia pelo nome, porque os guardas chamavam. Interna quarenta e seis, transferência. Interno doze, transferência. Às vezes um guarda mais novo errava o número e o colega corrigia com o nome. Eto anotava os dois.
+
+Os quatro últimos tinham passado direto, só com números. Ela tinha deixado quatro espaços na margem, um embaixo do outro, com o número de cada um. Não sabia os nomes. Isso a incomodava mais do que a cela.
+
+Marcou a página com uma haste quebrada de óculos. Os óculos tinham sido de Shiono, o editor dela. Furuta os tinha posto em cima da mesa do parlatório, dentro de uma sacola de livraria, na tarde em que Shiono não chegou. Ainda tinham a fita transparente que o editor enrolara na ponte depois da viagem de trem. Eto pediu pra ficar com eles. Furuta deixou, sorrindo, como quem dá um presente.
+
+A ponta da IXA atravessou a fechadura.
+
+Eto não se assustou. Levantou os olhos do livro e ficou olhando pra ponta branca da lança, que tinha entrado pela fechadura da porta de aço e parado a um palmo da parede da cela, pingando terra.
+
+A lança girou. Um puxão.
+
+A porta inteira saiu do batente, com fechadura, dobradiças e um pedaço da parede, e foi arrastada pra fora da cela, pro corredor, onde caiu deitada no chão com um estrondo que fez tremer a câmera do teto.
+
+No vão da porta estava Arima.
+
+Vestia um casaco molhado. Tinha terra até nos cabelos. Os óculos estavam tortos. Na mão direita carregava a IXA, que ainda soltava pedaços de fechadura. Na mão esquerda, uma maleta de metal escuro, com uma alça de couro gasto, que Eto conhecia bem demais.
+
+Ela olhou pra maleta.
+
+Tinha visto aquela maleta uma única vez, muito tempo antes, numa foto, num arquivo que tinha roubado da CCG pra escrever um livro que nunca publicou. A foto mostrava a maleta aberta. Mostrava o que tinha dentro. A legenda dizia: material extraído do indivíduo conhecido como Coruja, 20º Distrito, operação bem-sucedida, indivíduo sobrevivente.
 
 **Arima:**
 
 — Vamos.
 
-Ela levantou o livro.
+Eto olhou pra porta caída. Depois pra maleta na mão dele. Depois pro rosto dele, de novo.
+
+Levantou o livro.
 
 **Eto:**
 
 — Você vai me devolver a porta se eu disser que tô ocupada?
 
-Ken estendeu a lista. Nos quatro últimos espaços, Hinami anotara nomes e sobrenomes.
+**Arima:**
 
-Eto fechou o romance em volta da folha e saiu.
+— Não.
+
+**Eto:**
+
+— Foi o que eu pensei.
+
+Atrás de Arima, no corredor, apareceu outra figura. Roupa preta, placas, visor rachado. Eto não conhecia a roupa. Conhecia o jeito de ficar de pé. Um pouco curvado, as mãos meio abertas, como quem espera que alguém derrube alguma coisa.
+
+O homem de preto tocou o fecho do punho. O visor se recolheu. Era Ken.
+
+Eto sorriu de verdade pela primeira vez em semanas.
+
+**Eto:**
+
+— Haise. Você veio me buscar? Que romântico. A Touka sabe?
+
+**Kaneki:**
+
+— A Touka tá com a Narukami na mão.
+
+Eto ficou séria um segundo. Olhou pra Arima.
+
+**Eto:**
+
+— Você deu a Narukami pra filha da Hikari?
+
+**Arima:**
+
+— Dei.
+
+**Eto:**
+
+— Você tá bem?
+
+**Arima:**
+
+— Não sei ainda.
+
+Ken entrou na cela. Estendeu a folha de Hinami. Eto pegou, desdobrou e leu. Leu de cima pra baixo, depressa, do jeito que lia provas de editora, marcando com o olho. Chegou ao fim. Parou.
+
+Nos quatro últimos espaços da lista de Hinami, onde Eto só tinha números, a menina tinha nomes e sobrenomes. Tinha ouvido os quatro cantarem do outro lado da parede, em noites diferentes, e cada um tinha dito o próprio nome no meio da música, pra ela anotar.
+
+Eto ficou olhando pros nomes. Depois abriu o livro na página marcada pela haste dos óculos, onde estavam os quatro espaços com os números. Pôs a folha de Hinami dentro do livro, por cima da página, e fechou o romance em volta dela, com cuidado, como quem fecha uma carta.
+
+Levantou-se.
+
+**Eto:**
+
+— Agora eu tô pronta.
 
 <!-- fim do capítulo 24 -->
 
@@ -263098,37 +263728,237 @@ Eto fechou o romance em volta da folha e saiu.
 
 ### O poço de descarte
 
-A primeira coisa que Koma fez ao sair foi reclamar que Touka queimara a manga do paletó dele. A segunda foi abraçá-la com tanta força que a Narukami caiu no chão.
+O poço de descarte ficava no fim da galeria norte do terceiro nível, atrás de uma porta de serviço que ninguém na Cochlea abria sem luva. Era por ali que a prisão jogava fora o que não queria guardar: lençol de cela, resto de comida, o que sobrava das quinques quebradas no laboratório. O poço descia em linha reta até o reservatório de água do subsolo, que se ligava ao canal pelo lado de fora da muralha. A Baluarte tinha descoberto isso numa planta velha de 1998 que a Sam encontrou num arquivo da prefeitura, carimbada e esquecida.
 
-Slayer contou as macas. Avisou a Eto que Yoshimura tinha deixado o café aberto. Ela quis perguntar se o pai sabia. A chegada de Arima interrompeu a conversa.
+Quando Ken, Arima e Eto chegaram, a galeria já parecia o corredor de um hospital de campanha. Macas encostadas na parede. Gente sentada no chão com cobertor térmico nos ombros. Um homem de uniforme laranja de interno, de cabelo branco, segurando a mão de uma menina que não devia ter mais de dez anos e que não soltava a mão dele nem pra coçar o nariz.
+
+Koma estava encostado na porta de serviço, com a manga esquerda do paletó queimada até o cotovelo, o tecido preto ainda soltando um fiozinho de fumaça. Quando viu Touka chegando pelo outro lado da galeria, com a Narukami na mão, endireitou o corpo.
+
+**Koma:**
+
+— Touka-chan. Esse paletó eu comprei em 1987. Era italiano.
+
+**Touka:**
+
+— Desculpa.
+
+**Koma:**
+
+— Italiano. De verdade. Tinha etiqueta.
+
+**Touka:**
+
+— Eu já pedi desculpa.
+
+Koma olhou pra manga. Olhou pra ela. Depois deu dois passos e abraçou a moça com tanta força que a Narukami escorregou da mão dela e bateu no chão, soltando uma faísca azul que fez a menina do uniforme laranja dar um pulo.
+
+Touka ficou parada um segundo, com os braços abertos, sem saber o que fazer com eles. Depois fechou os braços nas costas do velho.
+
+**Koma:**
+
+— Você cresceu. Ninguém me avisou que você ia crescer.
+
+**Touka:**
+
+— Já faz anos, Koma-san.
+
+**Koma:**
+
+— Pra mim, não.
+
+Do lado dele, Irimi pegou a Narukami do chão, pelo cabo, com dois dedos, como quem pega um gato que não é seu. Entregou de volta a Touka sem comentar.
+
+### As macas
+
+Slayer estava na borda do poço, de pé, a armadura riscada de cinza da poeira do jardim. Contava as macas com o dedo, devagar, como quem conta os carros de um trem. Ao lado dele, um soldado da PAPA segurava uma prancheta e marcava cada uma que descia.
+
+O sistema era simples. Embaixo, no reservatório, a ALFA tinha estendido uma rede de resgate presa em quatro pontos da parede. A maca descia presa a um cabo, a rede segurava, e os barcos da Annette levavam até a saída do canal. De lá, o resto do caminho era por terra, em vans sem placa, até o Distrito 20.
+
+**Slayer:**
+
+— Trinta e uma.
+
+**Soldado da PAPA:**
+
+— Trinta e uma, senhor.
+
+Eto tinha parado do lado dele. Olhava pro buraco, pro cabo esticado, pra luz das lanternas lá embaixo refletindo na água escura. Tinha o livro debaixo do braço, fechado em volta da folha de Hinami.
+
+**Slayer:**
+
+— O Yoshimura deixou o café aberto.
+
+Eto virou a cabeça.
+
+**Eto:**
+
+— Hoje?
+
+**Slayer:**
+
+— Desde ontem à noite. Disse que ia esperar com a luz acesa, porque não sabia que horas vocês iam chegar.
+
+Eto ficou quieta um tempo. Abriu a boca. Ia perguntar se o pai sabia. Se o pai sabia o que ela tinha feito nos últimos anos, o nome que ela usava, quantas pessoas tinham morrido debaixo da máscara da Coruja de Um Olho. Se ele sabia e mesmo assim tinha deixado a luz acesa.
+
+Não perguntou. Arima tinha chegado pelo outro lado com o rádio de Kotani apitando no bolso do casaco, e a pergunta ficou na garganta.
+
+### O rádio
+
+O rádio apitou de novo. Arima tirou do bolso. A voz que saiu era de Marude, arrastada, rouca, de quem tinha batido a cabeça numa coisa dura e ainda não tinha parado de ver estrela.
 
 **Marude:**
 
-— Arima, a direção exige você de volta ao posto. Quer que eu diga o quê?
+— Arima. Arima, tá na escuta?
+
+**Arima:**
+
+— Estou.
+
+**Marude:**
+
+— O diretor-geral morreu. Faz quarenta minutos. Tá todo mundo no navio-comando correndo de um lado pro outro, e o Matsuri não fala com ninguém. A direção exige você de volta ao posto. Agora. Disseram que, se você não voltar em vinte minutos, vão te dar por desertor.
+
+Arima olhou pro rádio. Ken, a três metros, viu o rosto dele não mudar.
+
+**Marude:**
+
+— Arima. Eu não sei o que tá acontecendo aí embaixo e, pra ser sincero, não sei mais o que tá acontecendo em lugar nenhum. Mas preciso dizer alguma coisa pra eles. Quer que eu diga o quê?
+
+Arima pensou. Pensou de verdade, com os olhos no teto, e Eto, que conhecia ele havia quinze anos, percebeu que era a primeira vez em muito tempo que ele pensava numa pergunta antes de responder.
 
 **Arima:**
 
 — Acho que tá na hora de me aposentar.
 
-Entregou o rádio ao armeiro que viera atrás dele com a caneta.
+Do outro lado, Marude ficou um tempo calado.
 
-Chris inclinou a lanterna sobre o poço. No fundo, duas fileiras de dentes de aço encaixavam uma na outra.
+**Marude:**
+
+— É isso que eu digo?
+
+**Arima:**
+
+— É isso.
+
+**Marude:**
+
+— Tá bom.
+
+Mais um silêncio. Um chiado.
+
+**Marude:**
+
+— Boa sorte, Arima.
+
+Arima desligou o rádio. Olhou em volta. Kotani, o armeiro, tinha vindo atrás dele desde o cofre, a prancheta do recibo da Coruja numa mão e a caneta na outra, ofegante, com cara de quem tinha corrido três andares atrás de uma assinatura.
+
+**Kotani:**
+
+— Senhor. A saída. Toda quinque que sai do cofre precisa…
+
+Arima pegou a caneta. Apoiou a prancheta no antebraço e assinou o recibo no campo do investigador responsável, com a letra miúda e reta de sempre. Pôs a data. Pôs a hora. Conferiu o número de série da maleta com o número impresso no formulário, porque era o procedimento. Devolveu a prancheta e a caneta. Depois pôs o rádio em cima da prancheta.
+
+**Arima:**
+
+— Pode levar isso também.
+
+Kotani olhou pro rádio, pra assinatura, pra maleta, pro homem que tinha acabado de se aposentar pelo rádio. Guardou a caneta no bolso da camisa.
+
+**Kotani:**
+
+— Tá tudo certo, senhor. Documentado.
+
+**Arima:**
+
+— Obrigado, Kotani.
+
+Kotani voltou pela galeria, devagar, com a prancheta apertada no peito. Eto, que tinha visto a cena inteira, se aproximou de Arima pelo lado.
+
+**Eto:**
+
+— Você acabou de roubar a CCG?
+
+**Arima:**
+
+— Assinei o recebimento.
+
+Eto ficou olhando pra ele. Depois riu, uma risada curta e rouca, a primeira em muitos meses, que fez dois soldados da PAPA virarem a cabeça.
+
+### Os dentes
+
+Chris Redfield chegou pela escada de serviço com Wolf atrás dele, os dois cobertos de pó. Tinham acabado de limpar o terceiro nível de cima a baixo, porta por porta, procurando interno que tivesse ficado pra trás. Wolf trazia no ombro um rapaz de óculos quebrados, desmaiado, que entregou a um soldado da PAPA sem dizer nada.
+
+Chris se aproximou da borda do poço. Pegou a lanterna do colete e inclinou o facho pra dentro.
+
+O poço descia uns doze metros. Lá embaixo, antes da água, a luz bateu numa coisa que não estava na planta de 1998. Duas fileiras de rolos de aço atravessadas no poço, de parede a parede, uma encaixada na outra, cheias de dentes do tamanho de um dedo. Um compactador. A prisão triturava o lixo antes de jogar no reservatório. As macas tinham passado por um vão estreito na lateral, junto da parede, onde o cabo descia rente aos rolos.
+
+Chris olhou os dentes. Olhou o vão. Olhou pra Slayer.
 
 **Chris:**
 
 — É por aí que a gente vai descer?
 
-Shockwave examinou o compactador e disparou. Os rolos despencaram no reservatório. Do outro lado da prisão, Furuta apertou o comando e ouviu um motor girar em falso.
+**Slayer:**
+
+— Pelo vão.
+
+**Chris:**
+
+— Com isso aí do lado.
+
+**Slayer:**
+
+— Tá desligado. A Sam cortou a energia da ala norte antes da gente entrar.
+
+Shockwave estava a dois metros, encostado na parede do outro lado da porta. Não tinha dito uma palavra desde que chegara. O olho único, vermelho, estava virado pra dentro do poço. Ficou olhando um tempo pros rolos. Depois deu um passo à frente, apontou o canhão do braço pro fundo e disparou.
+
+O tiro desceu como uma coluna de luz roxa. Bateu no primeiro eixo e cortou. Bateu no segundo e cortou. Os dois rolos se soltaram dos suportes com um rangido comprido de metal torcido e despencaram no reservatório, levantando uma onda que molhou os soldados da ALFA lá embaixo. Alguém xingou em inglês. A rede balançou.
+
+Ao mesmo tempo, do outro lado da prisão, no posto de controle do segundo nível, Nimura Furuta apertou um botão vermelho num painel que tinha acabado de religar com um cabo emprestado de outro circuito. Esperou o ronco do compactador. Ouviu, em vez disso, um motor girar em falso, sem nada pra puxar, um zumbido agudo e vazio que durou cinco segundos e morreu.
+
+Furuta tirou o dedo do botão. Ficou olhando pro painel.
+
+**Furuta:**
+
+— Ah.
+
+No poço, Chris ainda estava com a lanterna apontada pro buraco onde antes estavam os rolos.
 
 **Chris:**
 
 — Aquilo tava desligado.
 
+Shockwave baixou o braço.
+
 **Shockwave:**
 
 — Por precaução.
 
-Furuta foi até o poço conferir o estrago. Encontrou Eto ainda do lado de cima, ajudando os últimos feridos. Atravessou o corredor numa investida. As placas que ela ergueu se abriram sob uma kagune que a escritora reconheceu na mesma hora.
+Wolf, atrás de Chris, fez um barulho curto com o nariz que podia ser uma risada. Chris guardou a lanterna. Não discutiu.
+
+### A investida
+
+Furuta não mandou ninguém. Foi ele mesmo.
+
+Desceu a escada do posto de controle pulando de três em três degraus, atravessou a galeria do segundo nível por cima do corrimão e pegou o corredor de manutenção que desembocava na galeria norte, por trás das macas. Não estava com pressa de pegar ninguém. Queria ver o estrago. Queria ver quem tinha estragado o compactador dele.
+
+Quando saiu do corredor, viu Eto.
+
+Ela estava do lado de cima do poço, ainda. Tinha ficado pra ajudar os últimos feridos a descer, porque a maioria dos internos da ala dela não confiava em soldado de armadura e confiava menos ainda em cabo de aço. Estava agachada junto de uma mulher de meia-idade com o braço enfaixado, explicando como ia ser. Tinha posto o livro no chão, do lado.
+
+Furuta atravessou o corredor numa investida.
+
+Eto ouviu. Não viu, ouviu, o barulho de um sapato social batendo no chão de concreto rápido demais pra ser de gente. Levantou-se e ergueu as placas da kagune dela na frente da mulher, três placas de ukaku encaixadas como escamas, do jeito que tinha feito a vida inteira.
+
+O golpe veio de cima. Não foi uma lâmina. Foram quatro tentáculos de rinkaku, vermelhos e escuros, grossos como braço, saídos das costas de Furuta pela fenda do paletó. Bateram nas placas e as placas se abriram, uma, duas, três, como portas de armário que alguém chuta.
+
+Eto conhecia aquela kagune. Conhecia o jeito de mexer, a curva da ponta, a forma como os quatro tentáculos se separavam e se juntavam de novo antes de bater. Tinha visto aquilo uma vez, havia muitos anos, quando uma moça de óculos tinha entrado no café do pai pra pedir um café e não pagou.
+
+**Eto:**
+
+— Rize.
+
+Furuta sorriu. Recolheu os tentáculos com calma, como quem recolhe uma vara de pescar.
 
 **Eto:**
 
@@ -263136,43 +263966,225 @@ Furuta foi até o poço conferir o estrago. Encontrou Eto ainda do lado de cima,
 
 **Furuta:**
 
+— Mandei, não. Pedi. Com educação.
+
+Inclinou a cabeça pro lado.
+
+**Furuta:**
+
 — A Rize e eu sempre tivemos muito em comum.
 
-O segundo golpe encontrou a lança de Arima. Ken puxou Eto pra fora da couraça partida enquanto a IXA fechava o corredor como uma grade. Furuta recuou pra escada que dava no parapeito superior. Por cima do metal, ouviu a chamada de Annette.
+O segundo golpe veio por baixo, na altura da cintura. Eto não tinha mais placa. Viu os tentáculos vindo e pensou, com uma clareza esquisita, que ia morrer na frente de um poço de lixo, com o livro do Shiono no chão.
+
+O golpe encontrou a lança de Arima.
+
+A IXA tinha entrado entre os dois sem barulho. Arima segurava a quinque com as duas mãos, de lado, e os tentáculos de Furuta bateram na haste e escorregaram pra cima, faiscando. Furuta deu um passo pra trás, surpreso, mais com a cara do que com o corpo.
+
+**Furuta:**
+
+— Arima-san. O senhor tá de folga?
+
+Arima não respondeu. Girou a IXA e ela se abriu, como tinha se aberto no jardim, em lâminas finas que se espetaram no chão, no teto e nas paredes do corredor, uma do lado da outra, fechando a passagem como a grade de uma cela. Furuta ficou do outro lado. Eto ficou do lado de cá.
+
+Ken tinha chegado junto com Arima. Agarrou Eto pelo braço e puxou pra trás, pra longe da grade, pra longe dos restos da couraça partida, que ainda se desfaziam no chão em escamas que viravam pó. Pegou o livro do chão no caminho.
+
+Do outro lado da grade, Furuta olhou as lâminas. Pôs um dedo numa delas, com cuidado, e tirou o dedo com um corte fino na ponta. Olhou o sangue.
+
+**Furuta:**
+
+— O senhor sabe que eu sei o caminho do canal, né? Fui eu que assinei a reforma do reservatório.
+
+**Arima:**
+
+— Sei.
+
+**Furuta:**
+
+— E sabe que eu não vou atrás do senhor hoje.
+
+**Arima:**
+
+— Sei também.
+
+Furuta sorriu de novo. Virou as costas e foi embora pelo corredor de manutenção, sem pressa, assobiando. No fim do corredor, em vez de voltar pro posto de controle, pegou a escada que subia pro parapeito superior, a passarela de vigia que dava a volta no teto da galeria norte, de onde dava pra ver o poço de cima.
+
+Antes de sumir na escada, ouviu, por cima do metal, a voz de Annette no rádio de alguém.
 
 ### Os últimos
 
-Annette confirmou pelo rádio a chegada de Hinami. Eto riscou o último nome. Ken segurou a Coruja enquanto Arima guardava os óculos.
+**Annette:**
+
+— Aqui é ALFA. Recebi a Hinami. Repito, a Hinami Fueguchi tá no barco. Tá molhada, tá com raiva de mim porque eu não deixei ela voltar pra buscar a lista, mas tá inteira.
+
+Uma pausa. O chiado da água batendo no casco.
+
+**Annette:**
+
+— Só faltam vocês três.
+
+A galeria tinha esvaziado enquanto Arima segurava a grade. Os últimos feridos tinham descido. Koma e Irimi tinham descido. Touka tinha descido com a Narukami amarrada nas costas com o cinto de um soldado, e Yomo tinha descido logo atrás dela, sem tirar os olhos dela. Chris e Wolf tinham descido. Shockwave tinha descido, o que tinha exigido um cabo extra e um palavrão em inglês do pessoal da ALFA lá embaixo. Slayer estava na borda do poço, segurando o cabo, esperando.
+
+Eto abriu o livro. A lista dela estava na página marcada pela haste dos óculos de Shiono, com a folha de Hinami por cima. Dezessete nomes. Ela tinha riscado dezesseis, um por um, conforme cada maca passava pela borda, com uma caneta que pedira emprestada ao soldado da PAPA. Faltava um.
+
+O último nome da lista era o dela. Tinha escrito ali, de manhã, na cela, sem saber direito por quê.
+
+Riscou.
+
+**Slayer:**
+
+— Vocês três vão juntos. O cabo aguenta. Ken primeiro, depois a Eto, depois o senhor.
+
+Arima soltou a IXA da parede. As lâminas voltaram pro cabo, uma por uma, com um barulho de leque se fechando. A grade se desfez. O corredor de manutenção atrás dela estava vazio.
+
+Arima se virou pra Ken. Estendeu a maleta da Coruja.
+
+**Arima:**
+
+— Segura um instante.
+
+Ken segurou. A maleta era mais pesada do que parecia, e estava morna, como se alguma coisa lá dentro estivesse respirando.
+
+Arima tirou os óculos. Dobrou as hastes, uma de cada vez, com o cuidado de quem fecha um livro emprestado. Guardou os óculos no bolso de dentro do casaco, do lado esquerdo, e abotoou o bolso. Sem os óculos, o rosto dele parecia mais novo, e mais cansado, e Ken pensou que nunca tinha visto Arima sem óculos fora de um campo de treino.
+
+Arima pegou a maleta de volta.
+
+Eto fechou o livro em volta da lista. Pôs debaixo do braço. Olhou pra Arima, que estava de pé na borda do poço, de casaco branco, com a maleta da Coruja numa mão e a IXA na outra, sem óculos, olhando pro buraco.
 
 **Eto:**
 
 — Pronto, professor?
 
+Arima olhou pra ela. Depois pro poço.
+
 **Arima:**
 
 — E lá vamos nós.
 
-Os três saltaram. Ao olhar pra trás, Arima viu Furuta inclinado no parapeito. Por um segundo, viu também o menino que dividia com ele uma carteira no Jardim.
+Ken pegou o cabo. Eto se segurou no ombro de Ken. Arima se segurou no cabo com a mão da IXA, por cima da mão de Ken, do jeito que tinha segurado a mão dele no jardim pra travar a lâmina.
 
-Furuta acenou com a ponta dos dedos.
+Os três saltaram.
+
+### O parapeito
+
+No meio da queda, no escuro, Arima olhou pra cima.
+
+Não devia ter conseguido ver. Sem os óculos, do lado esquerdo, o mundo era uma mancha. Mas a luz do corredor ainda estava acesa lá em cima, e a boca do poço era um quadrado branco no meio do escuro, e na beirada do parapeito superior havia uma silhueta inclinada, com os cotovelos apoiados no corrimão, olhando pra baixo.
+
+Furuta.
+
+Por um segundo, Arima não viu o homem. Viu um menino de cabelo cortado rente, de uniforme cinza, sentado do lado dele numa carteira dupla, numa sala sem janela, no Jardim. Um menino que copiava as respostas dele nas provas e depois errava de propósito duas ou três, pra ninguém perceber. Que dividia com ele a fruta do almoço, quando tinha fruta. Que tinha perguntado uma vez, de noite, no dormitório, se Arima achava que eles iam morrer velhos. Arima tinha dito que não sabia. O menino tinha dito que ele ia, porque alguém precisava ver.
+
+No parapeito, Furuta tirou um dos cotovelos do corrimão e acenou. Um aceno pequeno, só com a ponta dos dedos, o tipo de aceno que se dá pra um colega de sala do outro lado da rua.
+
+Depois o poço engoliu a luz, e a água engoliu os três.
 
 <!-- fim do capítulo 25 -->
 
 ## Capítulo 26 — Onde vocês nos viram
 
-### Esconderijo da Baluarte
+### O canal
 
-Arima sentiu o cheiro de ferro quente na hora em que o elevador chegou. Duas fileiras de macas sumiam numa oficina onde os mecânicos tinham suspendido três carros pra liberar o chão. Um sujeito de barba discutia com um médico sobre a utilidade de uma chave de roda na redução de uma fratura.
+A água do reservatório era tão fria que Ken perdeu o fôlego antes de perder o cabo. Bateu na rede, afundou até o peito, sentiu a mão de alguém agarrar a gola do casaco e puxar. Quando abriu os olhos, estava deitado no fundo de um barco de borracha, com a cara colada numa bota preta, e uma voz de mulher dizia em inglês alguma coisa que terminava em "três de três".
 
-Slayer apareceu por baixo de um dos carros com uma menina adormecida no colo. Arima esperou que entregasse a criança à mãe.
+Annette estava de pé na proa, com o rádio no ouvido, a viseira levantada. Olhou pra Ken, olhou pra Eto, que tossia água sentada no banco do meio, olhou pra Arima, que tinha subido no barco sozinho, pela borda, sem pedir ajuda, ainda segurando a maleta e a lança.
+
+**Annette:**
+
+— ALFA pra todos. Recebi os três. A Cochlea tá vazia do nosso lado. Saindo.
+
+O barco deu a partida. O motor era baixo, abafado, de um tipo que Ken nunca tinha ouvido. Atravessaram o reservatório no escuro, passaram por uma grade que alguém tinha cortado com maçarico e entraram num túnel de concreto que cheirava a ferrugem e a mato. Depois de um tempo que Ken não soube medir, o túnel se abriu num canal a céu aberto, e o céu estava cinzento, e chovia fino.
+
+Havia três barcos na frente deles, enfileirados. No último, Ken viu Hinami. Estava sentada na popa, enrolada num cobertor térmico dourado que fazia barulho de papel, com o cabelo grudado no rosto. Olhava pra trás, pro túnel. Quando viu o barco de Annette sair, levantou a mão. Ken levantou a dele.
+
+Na margem do canal, debaixo de um viaduto, quatro vans sem placa esperavam com o motor ligado.
+
+### O elevador
+
+Arima sentiu o cheiro de ferro quente antes de ver qualquer coisa.
+
+A van tinha parado dentro de um galpão no Distrito 20, numa rua de oficinas mecânicas, de portas de enrolar abaixadas. Um homem de macacão tinha aberto uma porta de aço no chão do galpão, e embaixo da porta havia uma plataforma, e a plataforma era um elevador de carga, do tamanho de um caminhão. Desceram nele, as vans, os barcos dobrados, os feridos que ainda estavam de pé, a equipe ALFA, Chris e Wolf. Desceram muito. Arima contou os segundos e parou de contar no quarenta.
+
+Quando a plataforma parou e a grade se abriu, o cheiro de ferro quente ficou mais forte.
+
+Era uma oficina. Uma oficina de verdade, com fosso, compressor, bancada de ferramentas, cartaz de calendário de 2009 na parede com uma moça de biquíni sentada num pneu. Os mecânicos tinham suspendido três carros nos elevadores hidráulicos, lá no alto, pra liberar o chão, e no chão, debaixo dos carros, havia duas fileiras de macas que sumiam no fundo do galpão, mais longe do que Arima conseguia enxergar sem óculos.
+
+Médicos de avental verde andavam entre as macas. Enfermeiros. Gente de armadura sem capacete, carregando caixa de soro. Um homem de barba ruiva e macacão sujo de graxa discutia com um médico de cabelo branco, na frente de uma maca onde um interno da Cochlea gemia com a perna torta.
+
+**Mecânico:**
+
+— É só pôr a chave de roda aqui, dar um quarto de volta e pronto, o osso volta pro lugar.
+
+**Médico:**
+
+— O osso não é uma porca.
+
+**Mecânico:**
+
+— Tudo é uma porca, doutor, se o senhor olhar com calma.
+
+**Médico:**
+
+— Sai da minha frente.
+
+O mecânico saiu da frente. Ficou olhando o médico trabalhar, com a chave de roda na mão, meio ofendido.
+
+Arima pôs a maleta da Coruja no chão, encostada numa coluna. Pôs a IXA do lado. Tirou os óculos do bolso de dentro do casaco, desabotoando com dedos que ainda não tinham esquentado, e os segurou na mão sem pôr.
+
+### A menina
+
+Slayer apareceu por baixo de um dos carros suspensos.
+
+Tinha descido por outro caminho e chegado antes. Continuava de capacete, o visor verde aceso, e a armadura riscada de cinza do jardim ainda pingava água do reservatório. Arima reparou que ele andava devagar entre as macas, desviando dos fios de soro com cuidado, como um homem grande andando numa casa cheia de louça.
+
+No colo dele, dormindo, estava a menina do uniforme laranja.
+
+Era a menina que segurava a mão do homem de cabelo branco na galeria norte. Tinha dormido no barco e não tinha acordado na van nem no elevador. Estava com a boca aberta e um fio de baba no ombro da armadura de Slayer, e segurava na mão fechada uma coisa que Arima não conseguiu ver o que era.
+
+Uma mulher veio correndo do fundo da oficina. Não estava de avental nem de armadura. Estava de casaco de lã e chinelo, com o cabelo preso de qualquer jeito, e corria de um jeito desengonçado, de quem não corre há muito tempo. Parou na frente de Slayer. Não disse nada. Estendeu os braços.
+
+Slayer passou a menina pra ela com cuidado, uma mão por baixo da cabeça, como se a criança fosse de vidro. A mulher apertou a filha contra o peito e se sentou no chão, ali mesmo, no concreto sujo de óleo, e ficou balançando pra frente e pra trás.
+
+A menina abriu os olhos. Olhou pra mãe. Abriu a mão fechada. Dentro estava um avião de papel amassado, feito de uma folha pautada de livro de registro, com carimbo da Cochlea no canto.
+
+**Menina:**
+
+— O vovô mandou pra você.
+
+A mãe olhou o avião. Começou a chorar. O homem de cabelo branco, o avô, vinha chegando atrás, mancando, amparado por Irimi. Sentou-se no chão do lado das duas.
+
+Slayer ficou olhando um tempo. Depois virou as costas e foi até Arima. Arima tinha esperado.
+
+### Onde vocês nos viram
 
 **Arima:**
 
-— O Furuta estava lá. Viu a gente pular. Vai dar problema.
+— O Furuta estava lá.
 
 **Slayer:**
 
-— Disso a gente sabe. Por que você acha que o Distrito 20 tá todo preparado?
+— Eu vi.
+
+**Arima:**
+
+— Viu a gente pular. Me deu adeus do parapeito.
+
+Arima pôs os óculos, finalmente. O mundo do lado direito ficou nítido. O do lado esquerdo continuou borrado, só um pouco menos.
+
+**Arima:**
+
+— Vai dar problema. Ele sabe que eu tô vivo. Sabe que a Eto tá viva. Sabe que o Kaneki tá do nosso lado. E agora, com o Yoshitoki morto, não tem mais ninguém em cima dele na CCG, só o presidente. Ele vai querer o Distrito 20. Vai querer os ghouls daqui, os que sobraram depois da operação do ano passado. Vai usar o que aconteceu hoje como desculpa.
+
+**Slayer:**
+
+— Disso a gente sabe.
+
+Slayer apontou com o queixo pra parede do fundo da oficina, onde havia uma lousa branca coberta de mapas. Arima reconheceu as ruas. O Distrito 20, quarteirão por quarteirão, com quadradinhos vermelhos em umas trinta esquinas e números escritos a caneta do lado.
+
+**Slayer:**
+
+— Por que você acha que o Distrito 20 tá todo preparado?
+
+Arima olhou pros quadradinhos vermelhos. Eram posições. Equipes. Ele tinha passado a vida desenhando mapas daquele jeito.
 
 **Arima:**
 
@@ -263180,47 +264192,105 @@ Slayer apareceu por baixo de um dos carros com uma menina adormecida no colo. Ar
 
 **Slayer:**
 
-— Não. Era pra vocês.
+— Não.
 
-Arima ficou com os óculos a meio caminho do rosto.
+Slayer olhou pra maleta da Coruja, encostada na coluna. Olhou pra Eto, que estava sentada numa maca vazia no fim da fileira, com o livro no colo, olhando pro nada. Olhou pra Ken, que tinha ido até Hinami e estava agachado na frente dela, ouvindo alguma coisa que ela dizia com as mãos.
 
 **Slayer:**
 
-— Se o Furuta decidir ir atrás dos ghouls, minhas tropas já estão lá esperando por ele.
+— Era pra vocês.
+
+Arima ficou com a mão parada no meio do caminho, a ponta dos dedos na haste dos óculos, que tinha ido ajeitar e não ajeitou.
+
+**Slayer:**
+
+— A gente prepara isso desde antes daquela noite. Os helipontos, os túneis, as equipes nas esquinas. A gente sabia que um dia ia ter que tirar vocês da Cochlea, ou do Jardim, ou de onde quer que a CCG guardasse vocês. Sabia que ia precisar de um lugar pra trazer todo mundo. E sabia que, quando trouxesse, alguém lá em cima ia vir atrás.
+
+**Slayer:**
+
+— Então a gente se preparou pra quando viesse. Se o Furuta decidir ir atrás dos ghouls daqui, minhas tropas já estão lá esperando por ele. Em cada esquina dessas.
 
 **Arima:**
 
 — Por que lá?
 
+**Arima:**
+
+— Por que o Distrito 20? Vocês podiam ter levado todo mundo pra qualquer lugar. Pra fora do Japão, até. Por que deixar a gente a três quarteirões da sede regional da CCG?
+
+Slayer não respondeu de imediato. Ficou olhando pra Arima um tempo, com o visor refletindo a luz fluorescente.
+
 **Slayer:**
 
 — Antes de hoje, onde foi que vocês encontraram a gente pela última vez?
 
-Arima se lembrou do reflexo de Juuzou numa janela inteira. Além do vidro, começavam a girar as pás de um helicóptero.
+Arima pensou.
+
+Lembrou-se do salão vazio do Anteiku, as cadeiras em cima das mesas, a CCG inteira entrando por uma porta que ninguém tinha trancado. Do reflexo de Juuzou na janela, a única coisa que se mexia lá dentro, olhando pra fora. De Juuzou gritando "contato em cima" e quebrando o vidro com o cotovelo antes que alguém entendesse o que ele tinha visto. Do heliponto no telhado da frente, e depois de todos os telhados do bairro, um atrás do outro, soltando helicópteros e jatos de decolagem vertical, como se o Distrito 20 inteiro tivesse levantado voo. Das figuras de armadura sem bandeira, sem patente, que ninguém na CCG soube explicar no relatório. Da frase de Marude, na viatura, na volta: que tinham ido caçar a Coruja e encontrado um exército.
 
 **Arima:**
 
 — Em frente ao Anteiku.
 
-Slayer levantou a porta da oficina. Do outro lado da rua, Yoshimura tirava as cadeiras de cima das mesas.
+### Do outro lado da rua
+
+Slayer foi até a parede da frente da oficina, onde havia uma porta de enrolar, de aço, pintada de verde-escuro. Do lado da porta, um botão amarelo. Arima não tinha percebido que a oficina tinha uma frente. Achava que estavam debaixo da terra.
+
+Estavam. Mas a oficina era em dois andares, e o andar de cima dava pra rua.
+
+Slayer subiu uma escada de ferro, chamando Arima com a mão. Arima subiu atrás. Lá em cima, outra porta de enrolar. Slayer apertou o botão. A porta subiu com um barulho de corrente.
+
+Lá fora, a chuva tinha parado. A rua estava molhada e vazia, com a luz cinza da manhã refletindo no asfalto. Do outro lado da rua, a menos de vinte metros, havia uma porta de vidro com uma coruja desenhada.
+
+O Anteiku.
+
+A placa de "fechado" estava virada pro lado de dentro. As luzes estavam acesas. Atrás do vidro, um velho de colete preto e camisa branca tirava as cadeiras de cima das mesas, uma por uma, e punha no chão com cuidado, sem arrastar, pra não riscar o piso.
+
+Yoshimura.
+
+Arima ficou parado na porta da oficina, com a chuva velha pingando da beirada do telhado em cima do sapato dele.
 
 **Slayer:**
 
 — Você ainda toma café lá?
 
-Arima conferiu o relógio. Pela primeira vez em muito tempo, podia atravessar a rua sem esperar que fosse terça.
+Arima não respondeu. Tirou o relógio do bolso. Era um relógio de bolso antigo, de prata, que ele tinha comprado numa loja de penhores de Ginza no primeiro ano como investigador, e que nunca tinha atrasado.
+
+Desde a reabertura do café, Arima tinha ido ao Anteiku às terças-feiras. Só às terças, porque às terças não havia operação marcada no Distrito 20, e ninguém na CCG estranhava que o investigador mais famoso do Japão tirasse uma hora pra tomar café sozinho num bairro qualquer. Nos outros dias, passava do lado de lá da calçada, sem atravessar. Sentava no balcão. Pedia o mesmo café. Pagava e esperava o troco. Às vezes, Yoshimura perguntava se ele estava dormindo bem, e Arima dizia que sim, e os dois sabiam que era mentira.
+
+Arima conferiu o relógio. Eram sete e dez da manhã de uma quinta-feira.
+
+Pela primeira vez em muito tempo, podia atravessar a rua sem esperar que fosse terça.
+
+Guardou o relógio. Olhou pra trás, pra escada de ferro, por onde Eto estava subindo devagar, com o livro debaixo do braço, olhando pra porta aberta como quem olha um precipício.
+
+**Arima:**
+
+— Eu vou depois.
+
+Deu um passo pro lado, abrindo caminho.
+
+**Arima:**
+
+— Primeiro é ela.
 
 <!-- fim do capítulo 26 -->
 
 ## Capítulo 27 — Uniform
 
-### A apresentação
+### A cortina
 
-Ayato puxou uma cadeira pra irmã. Touka sentou. O irmão ficou atrás dela, os olhos acompanhando o movimento de uma sombra na cortina da enfermaria.
+A enfermaria do esconderijo era o fundo da oficina, separado do resto por uma fileira de cortinas de plástico penduradas num cano, do tipo que se usa em câmara fria de açougue. Atrás das cortinas ficavam os casos que não podiam ficar no corredor. Arata Kirishima estava atrás da terceira.
+
+Ayato puxou uma cadeira de ferro dobrável pra irmã e abriu com o pé. Touka sentou. Ele ficou de pé atrás dela, com as mãos no encosto, e os olhos dele acompanhavam uma sombra que se mexia do outro lado do plástico. Uma enfermeira trocando um soro. Um médico conferindo alguma coisa num monitor. A sombra de um homem deitado, que não se mexia.
+
+Os dois tinham visto o pai por três segundos, no barco, quando a BRAVO trouxe a maca dele pela rede. Um homem magro demais, de barba comprida e grisalha, com os pulsos marcados de algema e um tubo no nariz. Touka tinha reconhecido as mãos antes do rosto. Ayato não tinha reconhecido nada, e isso, pelo jeito como ele apertava o encosto da cadeira, era o que mais doía.
+
+Slayer chegou por trás deles, sem barulho, apesar da armadura.
 
 **Slayer:**
 
-— O médico vem chamar quando o pai de vocês acordar. Podem esperar aqui.
+— O médico vem chamar quando o pai de vocês acordar. Ele tá sedado. Pode ser uma hora, pode ser dez. Podem esperar aqui.
 
 **Ayato:**
 
@@ -263228,97 +264298,563 @@ Ayato puxou uma cadeira pra irmã. Touka sentou. O irmão ficou atrás dela, os 
 
 **Slayer:**
 
-— Pra ele acordar ou pra eu terminar?
+— Pra ele acordar ou pra eu terminar o que eu vim falar?
 
-Touka puxou a segunda cadeira com o pé.
+Ayato olhou pra ele. Touka, sem levantar, esticou o pé, enganchou a perna de uma segunda cadeira dobrada encostada na parede e puxou. A cadeira caiu aberta do lado dela, com um estalo.
 
-Slayer espalhou as duas listas sobre o capô de um caminhão. Havia gente esperando parentes em seis distritos. Algumas daquelas portas se fechariam na cara de qualquer um de armadura.
+**Touka:**
+
+— Senta. Fala daí.
+
+Slayer olhou pra cadeira. Era uma cadeira de ferro dobrável, de festa de escola. Ele não sentou. Mas ficou.
+
+### O capô
+
+O que Slayer tinha vindo falar estava em cima do capô de um caminhão de entrega estacionado no meio da oficina, a três metros das cortinas. Duas listas, impressas em papel contínuo, de impressora matricial, com aquelas tiras furadas dos lados. Uma comprida, outra curta. Alguém tinha prendido as duas no capô com fita adesiva pra não voarem com o vento do exaustor.
+
+Ken tinha chegado antes e estava lendo. Eto também, de pé do outro lado do caminhão, com o livro debaixo do braço. Arima chegou por último, descendo a escada de ferro devagar, os óculos de volta no rosto, e parou atrás de Ken.
+
+A lista comprida tinha nomes de gente que estava presa em outros lugares. Não na Cochlea. Em delegacias, em centros de detenção da CCG espalhados pela cidade, em laboratórios que não apareciam em nenhuma planta, em porões de prédios comerciais que tinham sido alugados por empresas que não existiam. Ghouls, a maioria. Alguns humanos. Alguns que ninguém sabia direito o que eram.
+
+A lista curta tinha nomes de quem estava esperando por eles. Mães, filhos, irmãos, vizinhos. Gente que tinha procurado a Baluarte, ou que a Baluarte tinha encontrado, nos últimos meses, perguntando por alguém que tinha sumido. Seis distritos. Cada nome tinha um endereço e, do lado, escrito à mão por alguém da equipe de inteligência, uma observação curta. "Não abre a porta pra desconhecido." "Mora com a sogra, que não sabe." "Só fala com mulher." "Tem medo de uniforme."
+
+Ken leu a última observação duas vezes.
 
 **Slayer:**
 
-— Quero vocês cinco trabalhando juntos. Quem topa?
+— Hoje a gente entrou na Cochlea com quatro equipes, um esquadrão e um cybertroniano. Deu certo porque era um lugar só, com uma planta só, e a gente tinha dois meses pra estudar.
+
+Apontou a lista comprida.
+
+**Slayer:**
+
+— Isso aqui são quarenta e três lugares. A gente não vai descer de drop pod em quarenta e três lugares. Vai ter que entrar a pé, um por um, sem barulho, com gente que conhece a cidade, que conhece a CCG por dentro, que sabe como um ghoul pensa quando tá com medo.
+
+Apontou a lista curta.
+
+**Slayer:**
+
+— E depois alguém vai ter que bater nessas portas. Algumas dessas portas vão se fechar na cara de qualquer um de armadura. Na minha, com certeza.
+
+Ninguém disse nada. O exaustor girava. Atrás das cortinas, um monitor apitou e parou.
+
+**Slayer:**
+
+— Ainda tem gente lá fora que vai precisar da mesma ajuda que vocês tiveram hoje. Quero vocês cinco juntos.
+
+Olhou pra Ken. Pra Touka, que tinha virado a cadeira pra ficar de frente pro caminhão. Pra Ayato, atrás dela. Pra Eto. Pra Arima.
+
+**Slayer:**
+
+— Quem topa?
+
+### A Narukami
+
+Antes que alguém respondesse, Yomo atravessou a oficina.
+
+Vinha da área de descontaminação, de cabelo molhado e camiseta emprestada, grande demais, com o logotipo de uma equipe de beisebol americana que ninguém ali conhecia. Tinha ido tomar banho porque Touka mandou. Vinha secando o cabelo com uma toalha. Parou do lado da cadeira de Touka e olhou pra Narukami.
+
+Touka tinha encostado a quinque na perna da cadeira, em pé, com o cabo pra cima. Desde a galeria norte, não tinha largado a arma nem pra subir no barco. Tinha descido o poço com ela amarrada nas costas com o cinto de um soldado.
+
+Yomo ficou olhando pra Narukami muito tempo. Ken viu a toalha parar no meio do caminho.
+
+**Yomo:**
+
+— Onde você arrumou isso?
+
+**Touka:**
+
+— O Arima jogou pra mim. Na Cochlea. Disse pra eu usar pra quebrar o que tivesse no caminho.
+
+Yomo virou a cabeça pra Arima. Arima, do outro lado do caminhão, sustentou o olhar.
+
+**Yomo:**
+
+— Você sabe o que é isso?
+
+**Touka:**
+
+— Uma quinque. Ukaku. Solta raio.
+
+**Yomo:**
+
+— É a sua mãe.
+
+A oficina não ficou em silêncio. O exaustor continuou girando, e lá no fundo um mecânico deixou cair uma chave no chão de concreto, e alguém riu de alguma coisa perto do elevador. Mas em volta da cadeira de Touka o barulho sumiu.
+
+Touka olhou pra Narukami. Pro cabo. Pra lâmina, que ainda tinha, perto da ponta, um resto de fuligem da manga de Koma. Ayato, atrás dela, tinha soltado o encosto da cadeira.
+
+**Ayato:**
+
+— A mãe tá morta.
+
+**Yomo:**
+
+— Tá. A CCG pegou a Hikari quando vocês eram pequenos. Fizeram isso com o kakuhou dela. Eu vi essa lâmina uma vez, de longe, há muito tempo, e reconheci o cheiro. Achei que nunca mais ia ver.
+
+Ayato contornou a cadeira. Ficou de frente pro caminhão, pra Arima.
+
+**Ayato:**
+
+— Você sabia.
+
+**Arima:**
+
+— Sabia.
+
+**Ayato:**
+
+— E deu pra ela. Assim. Jogou.
+
+**Arima:**
+
+— Dei.
+
+Arima tirou os óculos. Limpou as lentes na barra do casaco, que ainda estava úmido, o que não adiantou nada. Pôs de volta.
+
+**Arima:**
+
+— Eu usei essa quinque por muitos anos. Contra muita gente. Não sabia o que fazer com ela depois de hoje. Não podia deixar na Cochlea, pra alguém usar de novo contra vocês. Não podia carregar comigo pra sempre. Achei que o lugar dela era com quem tinha direito.
+
+**Ayato:**
+
+— Direito.
+
+**Arima:**
+
+— É a mãe dela.
+
+Ayato abriu a boca. Fechou. Olhou pra irmã.
+
+Touka tinha pegado a Narukami. Segurava pelo cabo, no colo, atravessada nos joelhos, com as duas mãos, como quem segura alguma coisa que pode quebrar. Não estava chorando. Estava olhando a lâmina com uma atenção que Ken conhecia, a mesma atenção com que ela olhava as xícaras do Anteiku quando secava, procurando rachadura.
+
+**Touka:**
+
+— Ela usou isso pra me proteger, uma vez. Eu lembro. Eu era pequena, a gente tava na rua, e um cara chegou perto. A mãe abriu as asas e eu senti o cheiro de queimado. Achei que fosse trovão.
+
+Levantou-se. Foi até o caminhão, passou por Ayato e por Yomo, e pôs a Narukami deitada em cima do capô, por cima das duas listas, do lado da maleta da Coruja que Arima tinha deixado ali.
+
+Olhou pra Slayer.
+
+**Touka:**
+
+— Vocês queriam saber quem topa.
+
+### Quem topa
 
 **Kaneki:**
 
-— Se mandarem meus alunos atrás de mim, eu falo com eles primeiro.
+— Eu topo.
+
+Ken tinha falado primeiro porque alguém precisava falar primeiro, e porque Touka tinha olhado pra ele. Mas não tinha terminado.
+
+**Kaneki:**
+
+— Mas tem uma coisa. Se a CCG mandar os meus alunos atrás de mim, o Urie, a Saiko, o Mutsuki, o Shirazu quando ele voltar a andar, eu quero falar com eles primeiro. Antes de qualquer um de vocês encostar neles. Eles não sabem quem eu sou de verdade. Alguns desconfiam. Mas eles vão ouvir de mim, e não de um relatório.
 
 **Slayer:**
 
 — Combinado.
 
+**Kaneki:**
+
+— Combinado assim fácil?
+
+**Slayer:**
+
+— Eu também tenho gente que eu treinei e que um dia pode ser mandada atrás de mim. Eu ia querer a mesma coisa.
+
+Ken olhou pra ele um tempo. Depois assentiu.
+
 **Touka:**
 
-— Eu vou. E eu escolho quem vai dar notícia ruim pras famílias.
+— Tô dentro.
+
+Não explicou. Não precisava. Estava com a mão em cima do cabo da Narukami, em cima do capô.
+
+**Touka:**
+
+— Mas eu escolho quem vai bater em cada porta dessa lista. Tem gente aí que vai receber notícia ruim. Não vai ser um soldado de capacete que vai dar.
+
+**Slayer:**
+
+— É teu.
 
 **Ayato:**
 
-— Melhor ela do que ele. Tô dentro.
+— Eu também.
 
-Eto ainda observava os carros suspensos.
+Ayato tinha falado olhando pra Narukami, não pra Slayer.
+
+**Ayato:**
+
+— Melhor eu do lado dela do que ela sozinha com esse povo. E melhor eu fazendo alguma coisa do que eu sentado nessa cadeira olhando pra uma cortina.
+
+Eto ainda não tinha dito nada. Estava encostada no para-choque do caminhão, com o livro debaixo do braço, olhando pros carros suspensos lá em cima, nos elevadores hidráulicos, como se estivesse calculando quanto tempo um carro aguentava pendurado antes de cair.
+
+Todo mundo olhou pra ela.
 
 **Eto:**
 
-— Conta comigo. Agora, o aposentado aqui eu já não sei…
+— Eu passei a vida inteira montando uma organização pra tirar ghoul de buraco. A Aogiri. Vocês sabem o que ela virou. Eu sei melhor que vocês.
+
+Olhou a lista comprida. Passou o dedo por um dos nomes. Parou.
+
+**Eto:**
+
+— Esse aqui era meu. Eu mandei ele pra uma missão no Distrito 11. Achei que tinha morrido.
+
+Tirou o dedo da lista.
+
+**Eto:**
+
+— Conta comigo.
+
+Virou a cabeça, devagar, pra Arima. O canto da boca subiu.
+
+**Eto:**
+
+— Agora, o aposentado aqui eu já não sei…
+
+Arima não respondeu de imediato. Contornou o caminhão. Pegou uma das cadeiras dobráveis que estavam encostadas na parede, abriu, pôs do lado da cadeira de Touka e sentou. Puxou a lista comprida pra perto, soltando a fita adesiva de um dos cantos com a unha.
 
 **Arima:**
 
 — Eu me aposentei da CCG, Eto.
 
-Sentou ao lado de Touka e puxou a lista mais comprida.
+Tirou uma caneta do bolso do casaco. Era a caneta do Kotani. Tinha ficado com ela sem perceber.
+
+**Arima:**
+
+— Não do resto.
+
+Destampou a caneta e começou a marcar, na lista comprida, os lugares que conhecia por dentro. Eram muitos.
 
 **Arima:**
 
 — Pode contar comigo.
 
-Slayer chamou o pessoal que voltava da descontaminação.
+### A apresentação
+
+Slayer deixou os cinco ali e foi até o meio da oficina. Assobiou, um assobio curto e alto, com dois dedos, que fez parar o barulho do compressor.
+
+O pessoal que voltava da descontaminação parou. Chris, de toalha no pescoço. Wolf, ainda de armadura, com o capacete debaixo do braço. Três integrantes da PAPA sentados num pneu, dividindo uma barra de cereal. Lindow, da QUEBEC, encostado na parede com um cigarro apagado na boca, porque ali dentro não podia acender. Annette, de cabelo molhado e o traje branco aberto até a cintura, com as mangas amarradas na barriga. Os mecânicos. Os médicos que não estavam com paciente. Koma e Irimi, sentados numa caixa de ferramentas, comendo alguma coisa de um pote de plástico que Ken preferiu não saber o que era.
 
 **Slayer:**
 
-— Conheçam a nova equipe da Baluarte. UNIFORM. Ken Kaneki, Touka Kirishima, Kishou Arima, Eto Yoshimura e Ayato Kirishima.
+— Pessoal. Quero apresentar a nova equipe da Baluarte.
 
-Chris olhou de Arima pra Eto.
+Apontou o caminhão com o queixo.
+
+**Slayer:**
+
+— Indicativo UNIFORM. Ken Kaneki. Touka Kirishima. Kishou Arima. Eto Yoshimura. Ayato Kirishima.
+
+Houve um silêncio de três segundos, que é o tempo que leva pra quarenta pessoas olharem pra mesma coisa e entenderem o que estão vendo.
+
+Do lado do caminhão estavam sentados, numa fileira de cadeiras dobráveis de festa de escola, o Rei de Um Olho, a Coruja de Um Olho, o Ceifador da CCG, o ex-comandante da Aogiri e uma moça de cabelo curto que tinha passado a noite quebrando divisória de prisão com a mãe dela.
+
+Chris tirou a toalha do pescoço. Olhou de Arima pra Eto. De Eto pra Arima. Os dois estavam lado a lado, a menos de um metro, e Eto tinha pegado a caneta de Arima pra marcar uma coisa na lista, e Arima tinha deixado.
 
 **Chris:**
 
 — E eu achando que a parte difícil era tirar vocês de lá.
 
-Atrás da cortina, uma voz rouca pediu aos berros que deixassem o homem dormir. Touka derrubou as duas cadeiras de uma vez.
+Lindow riu. Os três da PAPA riram. Annette não riu. Estava olhando pra Ken, e Ken, quando percebeu, olhou de volta, e os dois fizeram com a cabeça o mesmo gesto pequeno de quem tinha usado o mesmo tipo de traje por um ano sem poder contar pra ninguém.
+
+Koma levantou da caixa de ferramentas. Bateu palma. Sozinho, três vezes, devagar. Irimi revirou os olhos e bateu junto. Depois a PAPA. Depois os mecânicos, sem saber direito por quê.
+
+Eto, no meio do aplauso, se inclinou pra Arima.
+
+**Eto:**
+
+— Quem é o comandante?
+
+**Arima:**
+
+— Ninguém disse.
+
+**Eto:**
+
+— Você vai querer?
+
+**Arima:**
+
+— Não.
+
+**Eto:**
+
+— Mentiroso.
+
+### Atrás da cortina
+
+O aplauso ainda não tinha acabado quando a cortina da terceira divisória se mexeu.
+
+Não foi a enfermeira. A enfermeira estava do lado de fora, olhando o aplauso como todo mundo. Foi uma mão. Uma mão magra, de dedos compridos, que agarrou o plástico pelo lado de dentro e puxou, com força, até o cano entortar.
+
+E uma voz rouca, que não falava alto havia muitos anos e que não sabia mais regular o volume, gritou por cima do aplauso, da oficina, do compressor que tinha voltado a funcionar:
+
+**Arata:**
+
+— Dá pra deixar o homem dormir?!
+
+O aplauso parou de uma vez.
+
+Touka levantou tão depressa que derrubou as duas cadeiras, a dela e a de Arima, que estava vazia porque Arima tinha se levantado pra ver. As duas cadeiras bateram no chão de concreto com um barulho de ferro que ecoou pela oficina inteira. Ela não olhou pra trás. Já estava na cortina.
+
+Ayato ficou parado no meio do caminho, entre o caminhão e a cortina, com as mãos abertas do lado do corpo. Yomo pôs a mão no ombro dele. Não empurrou. Só deixou lá.
+
+Ayato foi.
 
 <!-- fim do capítulo 27 -->
 
 ## Capítulo 28 — A casca da maçã
 
-### Enfermaria
+### A terceira cortina
 
-Arata não reconheceu a filha. Pediu desculpa quando viu a expressão dela e perguntou se podia tentar outra vez depois de dormir.
+Arata não reconheceu a filha.
 
-Touka disse que sim. Ficou ali mesmo assim.
+Estava sentado na cama, com as costas contra a parede, o cano da cortina torto em cima dele e o tubo do soro esticado até o limite. Tinha arrancado o tubo do nariz. Os olhos dele, fundos, cercados de olheira roxa, passaram por Touka quando ela entrou, passaram por Ayato, que entrou atrás e ficou parado na abertura do plástico, e voltaram pra Touka. Ficaram nela um tempo. Ela viu os olhos dele procurando alguma coisa no rosto dela, como quem procura uma palavra que está na ponta da língua.
 
-De madrugada, uma enfermeira trouxe uma maçã pro acompanhante. Arata pediu a faca de plástico. Virou a fruta com movimentos pequenos. A tira de casca se rompeu duas vezes antes que ele conseguisse deixar duas orelhas na ponta de uma fatia.
+Não acharam.
+
+**Arata:**
+
+— Desculpa. Eu gritei. Eu não sei onde eu tô. Tinha um barulho de palma, e eu achei que era…
+
+Parou. Olhou pras próprias mãos.
+
+**Arata:**
+
+— Achei que era outra coisa.
+
+Touka ficou de pé do lado da cama. Ela tinha pensado no que ia dizer durante o caminho inteiro, desde o barco. Tinha ensaiado na van, no elevador, na cadeira de ferro na frente da cortina. Tinha frases prontas. Nenhuma servia.
+
+**Touka:**
+
+— Você tá num lugar seguro. É um hospital. Mais ou menos um hospital.
+
+**Arata:**
+
+— Mais ou menos.
+
+**Touka:**
+
+— Tem uns carros pendurados no teto.
+
+Arata olhou pra cima, pro cano torto, pro teto da oficina, onde, além da cortina, aparecia o fundo de um carro suspenso num elevador hidráulico, com o escapamento pingando óleo. Ficou olhando um tempo. Depois voltou a olhar pra ela, e Touka viu que ele tinha entendido que ela tinha feito uma piada, e que tinha achado graça, e que estava com vergonha de não saber quem ela era.
+
+**Arata:**
+
+— A senhora trabalha aqui?
+
+Touka sentiu o "senhora" entrar como uma farpa debaixo da unha.
+
+**Touka:**
+
+— Não.
+
+**Arata:**
+
+— Eu devia saber quem a senhora é. Pela sua cara, eu devia saber.
+
+Ela não respondeu. Ele baixou os olhos.
+
+**Arata:**
+
+— Desculpa. Eu… Posso tentar de novo depois de dormir? Às vezes, depois de dormir, as coisas voltam. Lá embaixo era assim. Eu esquecia o nome da rua onde eu morava, e depois dormia, e acordava lembrando. Pode ser que volte.
+
+**Touka:**
+
+— Pode.
+
+**Arata:**
+
+— A senhora volta depois?
+
+**Touka:**
+
+— Eu vou ficar aqui.
+
+Ele piscou, devagar.
+
+**Arata:**
+
+— Aqui mesmo?
+
+**Touka:**
+
+— Aqui mesmo.
+
+Arata olhou pra ela mais um pouco. Depois escorregou na cama, se deitou de lado, de frente pra ela, e fechou os olhos. Não dormiu logo. Ela percebeu, pela respiração, que ele estava acordado, conferindo de vez em quando, por baixo da pálpebra, se ela continuava ali.
+
+Ela continuou ali.
+
+Ayato, na abertura da cortina, tinha ouvido tudo. Não entrou. Depois de um tempo, Touka ouviu os passos dele se afastando.
+
+### A cama do lado
+
+A quarta cortina ficava encostada na terceira. Do outro lado do plástico, Touka ouvia duas vozes baixas, uma de homem e uma de mulher, e uma terceira respiração, mais lenta, de quem dormia de verdade.
+
+Era Annette. Tinha vindo da apresentação direto pra enfermaria, ainda com o traje branco amarrado na cintura, e estava sentada numa caixa de soro virada de cabeça pra baixo, do lado de uma cama onde Koutarou Amon estava deitado de barriga pra cima, com o braço direito enfaixado até o ombro e o olho esquerdo vermelho e preto.
+
+Na cama seguinte, sem cortina entre as duas, porque Amon tinha pedido pra tirarem, Akira Mado dormia. Tinha um curativo do tamanho de uma mão aberta do lado esquerdo do corpo, na altura das costelas, onde a lâmina de Urie tinha entrado quando ela se pôs na frente de Takizawa. Estava pálida. Mas a respiração era regular, e o monitor do lado dela apitava num ritmo que até Annette, que não entendia nada de monitor, sabia que era bom.
+
+Annette e Amon estavam conversando havia meia hora e ainda não tinham falado sobre nada importante.
+
+**Annette:**
+
+— A comida do barco do Hampton era horrível.
+
+**Amon:**
+
+— Era. Ele me ofereceu um sanduíche de atum. Eu disse que não podia comer. Ele disse que ninguém podia comer aquilo, que era por isso que tinha sobrado.
+
+Annette riu. Depois parou de rir, e olhou pro olho esquerdo dele, e Amon viu que ela tinha olhado.
+
+**Amon:**
+
+— Não precisa fingir que não tá vendo.
+
+**Annette:**
+
+— Eu não tô fingindo. Eu tô olhando.
+
+**Amon:**
+
+— E?
+
+**Annette:**
+
+— E eu passei esses meses todos procurando você em armazém de empresa de fachada. Eu achei o recibo da Senda com o seu peso escrito. "Com os três quilos." Eu achei o armazém quatro. Eu achei o laboratório do Kanou vazio, com a cama onde amarraram você e a marca das correias no colchão. Eu sabia o que eu ia encontrar quando encontrasse você.
+
+Ela pegou a mão dele, a que não estava enfaixada.
+
+**Annette:**
+
+— Eu passei esse tempo todo me preparando pra esse olho. Tô preparada. Não vai ser ele que vai me assustar.
+
+Amon olhou pra mão dela em cima da dele. A mão dela estava quente. A dele, desde o laboratório, nunca mais tinha ficado quente de verdade.
+
+**Amon:**
+
+— Eu tô com fome, Annette.
+
+Ele disse baixo. Disse como quem confessa.
+
+**Amon:**
+
+— Desde que eu acordei no barco. Não é fome de comida. Eu sinto o cheiro de todo mundo nessa oficina. Do médico, da enfermeira, dos mecânicos. De você. Principalmente de você, porque você tá perto. E eu odeio isso. E eu tenho medo do que eu vou fazer quando ficar pior.
+
+Annette não soltou a mão.
+
+**Annette:**
+
+— Tem um cientista nessa organização que fez um comprimido pro Ken. Uma vez por semana. Ele come o que quiser.
+
+**Amon:**
+
+— O Haise?
+
+**Annette:**
+
+— O Ken. Um dia você vai entender. O cientista se chama Shockwave. Ele tem um olho só, é roxo, tem uns seis metros de altura e não sabe fazer piada. Mas ele faz o comprimido. Amanhã eu levo você lá.
+
+Amon ficou olhando pra ela.
+
+**Amon:**
+
+— Seis metros?
+
+**Annette:**
+
+— Por aí. Depende do humor dele.
+
+Na cama do lado, Akira fez um barulho no sono, um murmúrio, e virou a cabeça pro lado deles. Não acordou. Mas a mão dela, que estava em cima do lençol, se esticou um pouco na direção da cama de Amon, até a beirada do colchão, e parou.
+
+Amon esticou o braço enfaixado e encostou dois dedos na mão dela. Ficou assim.
+
+Annette olhou. Não disse nada. Apertou um pouco mais a outra mão dele.
+
+### A maçã
+
+De madrugada, a oficina ficou quieta. O compressor desligou. Os mecânicos foram dormir em colchonetes no andar de cima. As luzes fluorescentes de cima das macas foram apagadas uma por uma, e só ficaram as luzes pequenas dos monitores e uma lâmpada amarela no fundo, em cima da bancada de ferramentas.
+
+Uma enfermeira passou pela terceira cortina com uma bandeja. Tinha uma maçã, um copo de água e um pacote de bolacha. Era pro acompanhante. Deixou a bandeja em cima da mesinha de cabeceira, do lado de Touka, e foi embora sem fazer barulho.
+
+Touka não comia maçã. Não podia. Ficou olhando pra fruta.
+
+Arata abriu os olhos.
+
+Tinha dormido umas duas horas. Touka tinha contado. Ele olhou pra ela, depois pra bandeja, depois pra maçã. Ela viu alguma coisa mudar no rosto dele, não uma lembrança, ainda não, mas uma coisa parecida com uma lembrança, como o cheiro de uma casa onde a gente morou quando criança.
+
+**Arata:**
+
+— Tem faca?
+
+Touka olhou a bandeja. Tinha uma faca de plástico, branca, dessas de festa, embrulhada num guardanapo. Entregou.
+
+Arata se sentou na cama. Pegou a maçã com a mão esquerda e a faca com a direita. A mão direita tremia. Ele apoiou o cotovelo no joelho pra firmar. Começou a descascar.
+
+Não descascou em espiral, como quem quer tirar a casca inteira. Cortou a maçã em fatias primeiro, devagar, contra o polegar, a faca de plástico entortando a cada corte. Depois pegou uma fatia e começou a fazer uma coisa com a casca, com movimentos muito pequenos, a ponta da faca indo e voltando.
+
+A tira de casca se rompeu na primeira tentativa. Ele pegou outra fatia. A tira se rompeu de novo. Ele parou, respirou, olhou pra mão que tremia como se fosse a mão de outra pessoa.
+
+Na terceira fatia, conseguiu.
+
+Duas orelhas. Duas tirinhas de casca vermelha, levantadas na ponta da fatia, presas só pela base. Um coelho. Um coelho de maçã, desses que mãe e pai fazem na lancheira de criança.
+
+Arata pôs o coelho na bandeja. Ficou olhando pra ele.
+
+Touka olhou pro coelho. Sentiu a garganta fechar. Tinha oito anos de novo, e estava sentada numa cadeira alta, numa cozinha pequena, e o pai estava fazendo coelhos de maçã pra ela e pro irmão, porque os dois não podiam comer maçã, mas gostavam de ver.
+
+Uma das orelhas do coelho estava maior que a outra.
 
 **Touka:**
 
 — O coelho do Ayato sempre ficava com a orelha maior.
 
+Arata levantou a cabeça.
+
 **Arata:**
 
 — Ele chorava se eu fizesse igual.
 
-A mão parou. Arata olhou pro homem de pé na porta, depois pra mulher que segurava o coelho.
+Disse sem pensar. Disse do jeito que se diz o nome de uma rua que a gente esqueceu e lembrou de repente, antes de saber que lembrou. A mão com a faca parou no ar.
+
+Arata olhou pra ela. Olhou de verdade, pela primeira vez. O cabelo curto. Os olhos. O jeito de segurar os joelhos com as mãos, que era o jeito da mãe dela.
+
+Depois olhou pra abertura da cortina.
+
+Ayato estava lá. Tinha voltado. Não sabia quando. Estava de pé na abertura, com o ombro encostado no cano, e tinha visto o coelho, e tinha ouvido a frase.
+
+Arata olhou pro rapaz alto, de cabelo escuro, de pé na porta. Olhou pra moça sentada na cadeira, com o coelho de maçã na bandeja na frente dela. Olhou pra própria mão, magra, com a marca da algema no pulso.
 
 **Arata:**
 
 — Quanto tempo eu dormi?
 
-Ayato saiu pro corredor. Touka ouviu o chute no bebedouro. Levou ao pai um copo de água que transbordou entre os dedos dos dois.
+Ninguém respondeu.
+
+Ayato virou as costas e saiu. Touka ouviu os passos dele no corredor de cortinas, depressa, e depois, lá fora, perto do elevador, um barulho de metal amassando. Um chute. Um chute forte, num bebedouro de ferro, que fez a água jorrar e bater no chão.
+
+Touka pegou o copo de água da bandeja. A mão dela tremia. A mão de Arata tremia. Ela levou o copo até a boca dele, e ele levantou as mãos pra pegar, e as quatro mãos se encontraram em volta do copo, e a água transbordou e escorreu entre os dedos dos dois, pingando no lençol.
+
+Nenhum dos dois soltou o copo.
 
 ### Do lado de fora
 
-Yomo estava agachado junto ao aparelho, catando moedas.
+Yomo estava agachado do lado do bebedouro, catando moedas.
+
+O bebedouro tinha uma máquina de café acoplada, dessas de moeda, e o chute de Ayato tinha soltado a caixinha de troco. As moedas tinham se espalhado pelo chão de concreto, misturadas com a água que ainda escorria do cano amassado. Yomo catava uma por uma e punha na palma da mão, sem pressa, como se fosse importante devolver tudo.
+
+Ayato estava encostado na parede do lado, com o pé direito latejando dentro da bota.
 
 **Ayato:**
 
 — Eu passei metade da vida jurando que ele tinha largado a gente.
+
+Yomo pegou uma moeda de dez ienes de dentro de uma poça.
 
 **Yomo:**
 
@@ -263328,69 +264864,305 @@ Yomo estava agachado junto ao aparelho, catando moedas.
 
 — Você sabia?
 
+Yomo parou de catar moeda. Ficou agachado, com a mão cheia, olhando pra poça.
+
+**Yomo:**
+
+— A CCG me mandou uma caixa, uma vez. Lacrada. Disseram que era o que tinham achado do Arata depois da operação. Eu não abri. Enterrei no terreno atrás da casa de vocês, debaixo da ameixeira. Contei pra vocês que ele tinha morrido.
+
 **Yomo:**
 
 — Eu enterrei uma caixa fechada. Achei que sabia.
 
-O rapaz escorregou pela parede até sentar. Encostou a testa no ombro do tio.
+Ayato escorregou pela parede até sentar no chão molhado. Ficou ali, com as pernas esticadas e as mãos no colo, olhando pro teto da oficina, pros carros pendurados.
 
-Quando voltou ao quarto, o coelho maior esperava por ele num pires. A fruta começava a escurecer nas beiradas.
+Depois de um tempo, sem dizer nada, inclinou o corpo pro lado e encostou a testa no ombro do tio.
+
+Yomo não se mexeu. Ficou agachado, com a mão cheia de moedas molhadas, deixando o sobrinho apoiado nele. A camiseta emprestada, grande demais, com o logotipo do time de beisebol americano, ficou com uma mancha escura no ombro, e não era da água do bebedouro.
+
+### O coelho maior
+
+Quando Ayato voltou ao quarto, quase uma hora depois, Touka tinha dormido na cadeira, com a cabeça encostada na beirada da cama. Arata estava acordado. Estava de lado, olhando pra ela, com a mão em cima do cabelo dela, sem mexer.
+
+Na mesinha de cabeceira, em cima de um pires que a enfermeira tinha trazido junto com a bandeja, havia um coelho de maçã. Só um. Com uma das orelhas visivelmente maior que a outra.
+
+A fruta começava a escurecer nas beiradas.
+
+Arata olhou pra Ayato. Ayato olhou pro coelho. Sentou na cadeira dobrável do outro lado da cama, pegou o pires com as duas mãos e ficou segurando, sem comer, porque não podia, e sem largar, porque não queria.
+
+**Arata:**
+
+— Ayato.
+
+Ayato não levantou a cabeça.
+
+**Ayato:**
+
+— Hm.
+
+**Arata:**
+
+— Você cresceu.
+
+**Ayato:**
+
+— Você que demorou.
 
 <!-- fim do capítulo 28 -->
 
 ## Capítulo 29 — Assunto de família
 
-### Anteiku, antes de abrir
+### A rua
 
-Eto experimentou três mesas antes de escolher o banco do balcão. Yoshimura pôs na frente dela o café que preparara na primeira vez. Já estava frio.
+A rua tinha vinte metros. Eto levou quase cinco minutos pra atravessar.
+
+Não foi por causa das pernas. As pernas estavam boas, melhores do que ela merecia depois de uma noite inteira de Cochlea, poço e água fria. Foi porque, no meio da rua, ela parou. Ficou de pé em cima da faixa amarela pintada no asfalto, com o livro debaixo do braço, olhando pra porta de vidro com a coruja desenhada, e não conseguiu dar o passo seguinte.
+
+Da porta da oficina, do outro lado, Arima esperava. Não chamou. Não fez sinal. Ficou encostado no batente, de casaco branco ainda úmido, com as mãos nos bolsos, do jeito que tinha ficado tantas vezes do lado de fora da cela dela, na Cochlea, nos meses em que ia lá conversar sobre livros e fingir que era interrogatório.
+
+Um caminhão de lixo virou a esquina. O motorista buzinou. Eto não se mexeu. O caminhão desviou por ela, devagar, e o motorista olhou pela janela pra moça parada no meio da rua, de cabelo verde bagunçado e roupa de presidiária por baixo de um casaco militar emprestado, e decidiu que não era problema dele.
+
+Do outro lado do vidro, Yoshimura tinha parado de descer cadeiras. Estava de pé atrás do balcão, com um pano de prato no ombro, olhando pra ela.
+
+Eto deu o passo.
+
+### O balcão
+
+O sino da porta tocou. Era o mesmo sino. Eto não lembrava do sino até ouvir, e quando ouviu, lembrou de tudo: de ser pequena demais pra alcançar a maçaneta, de entrar no café pela porta dos fundos, de ficar no colo de uma mulher que não era a mãe dela e que cheirava a canela.
+
+O Anteiku estava vazio. As cadeiras de metade das mesas ainda estavam em cima, de pernas pro ar. A luz era a luz amarela de antes de abrir, só as lâmpadas de trás do balcão acesas. O cheiro era de café, de madeira encerada e de alguma coisa doce que ela não conseguiu identificar.
+
+Eto experimentou três mesas.
+
+Sentou na primeira, a do canto, perto da janela, e levantou logo, porque dali dava pra ver a oficina do outro lado da rua e Arima encostado na porta, e ela não queria ser vista. Sentou na segunda, no meio do salão, e levantou também, porque era longe demais do balcão e parecia que ela estava esperando ser atendida. Sentou na terceira, a dos fundos, perto da escada que descia pro porão, e ficou uns trinta segundos, olhando pra escada, antes de levantar.
+
+Yoshimura não disse nada durante a escolha. Continuou atrás do balcão, enxugando uma xícara que já estava seca.
+
+Eto foi até o balcão. Puxou um dos bancos altos, de assento de couro vermelho rachado. Sentou.
+
+Yoshimura pôs na frente dela uma xícara de café. Não tinha preparado agora. Estava ali, do lado da máquina, num pires, desde antes de ela entrar. Era um café preto, sem açúcar, numa xícara branca com a borda azul. Eto pôs a mão em volta da xícara.
+
+Estava frio.
 
 **Eto:**
 
 — Esperou bastante?
 
+Yoshimura dobrou o pano de prato. Pôs em cima do balcão.
+
+**Yoshimura:**
+
+— Eu fiz quando o Slayer ligou dizendo que vocês tinham saído do canal. Contei o tempo do canal até a oficina. Contei o elevador. Contei a rua.
+
+Olhou pra xícara.
+
 **Yoshimura:**
 
 — Eu contei mal a distância da oficina até aqui.
 
-Ela riu pelo nariz. Tirou da bolsa os óculos de Shiono e o livro, inchado pela umidade. Deixou as duas coisas entre eles.
+Eto riu pelo nariz. Foi uma risada curta, surpresa, que saiu antes que ela conseguisse impedir. Tomou um gole do café frio. Era bom. Mesmo frio, era o melhor café que ela tinha tomado em anos, e ela não sabia se era o café ou se era outra coisa.
+
+### Os óculos
+
+Tirou o livro de debaixo do braço. Pôs no balcão.
+
+Era o livro que tinha passado a noite com ela, na cela, no poço, no barco. Um romance de capa dura, de editora pequena, com o título apagado de tanto ser segurado. A água do reservatório tinha inchado as páginas, e o livro tinha ficado com o dobro da grossura, as folhas onduladas como uma sanfona. A lista dela e a folha de Hinami continuavam lá dentro, presas entre as páginas inchadas, e Eto não teve coragem de abrir pra ver se a tinta tinha borrado.
+
+Abriu o livro só o suficiente pra tirar de dentro uma haste de óculos, a que tinha servido de marcador a noite inteira. Do bolso do casaco tirou o resto: um par de óculos de armação fina, de metal dourado, fora de moda, com uma haste só. Na ponte do nariz, alguém tinha enrolado fita adesiva transparente, já amarelada, pra segurar uma rachadura.
+
+Pôs os óculos do lado do livro.
+
+Yoshimura olhou pros óculos. Não perguntou de quem eram. Esperou.
+
+**Eto:**
+
+— Eram do meu editor. Shiono. O homem que publicou todos os livros da Sen Takatsuki. Ele nunca soube quem eu era. Achava que eu era uma moça esquisita que escrevia bem e entregava tudo atrasado.
+
+**Eto:**
+
+— Quando a CCG descobriu quem era a Takatsuki, levaram ele pra depor. Ele não voltou. Numa tarde em que ele devia ter aparecido, quem apareceu no parlatório foi o Furuta, com uma sacola de livraria. Pôs os óculos em cima da mesa, do meu lado do vidro. Disse que tinha achado que eu ia querer.
+
+Ela passou o dedo na fita adesiva da ponte.
+
+**Eto:**
+
+— Essa fita foi ele que pôs. Deixou cair os óculos no trem, voltando de uma feira de livros em Osaka, e alguém pisou. Ele chegou na editora com a ponte enrolada em fita, todo orgulhoso, e disse que agora os óculos tinham história. Usou assim por dois anos. Disse que dava sorte.
+
+Ficou olhando os óculos.
 
 **Eto:**
 
 — Meu editor morreu por acreditar que eu sabia o que tava fazendo.
 
-Yoshimura buscou uma chave fina na gaveta do caixa. Tentou encaixar a haste. Faltava o parafuso.
+Yoshimura não respondeu. Abriu a gaveta do caixa, embaixo do balcão. Mexeu lá dentro, entre notas de troco e recibos, e tirou um estojo pequeno de couro, desses de relojoeiro. Abriu. Dentro havia chaves de fenda minúsculas, uma pinça, um vidro de parafusos do tamanho de grão de arroz.
+
+Pegou os óculos de Shiono e a haste avulsa. Pegou a chave mais fina. Tentou encaixar a haste na dobradiça.
+
+Não encaixou. Olhou mais de perto, segurando os óculos contra a luz da lâmpada de trás do balcão.
+
+**Yoshimura:**
+
+— Falta o parafuso.
+
+**Eto:**
+
+— Eu sei.
+
+Yoshimura pôs os óculos de volta no balcão, com cuidado, do lado da xícara. Não guardou o estojo.
+
+### A pergunta
+
+Ficaram um tempo assim. Eto com a mão em volta da xícara fria. Yoshimura do outro lado do balcão, de mãos apoiadas na madeira. Lá fora, a rua começou a acordar. Um homem de terno passou com pressa, falando no celular. Uma senhora passou empurrando um carrinho de feira.
+
+Eto foi quem quebrou o silêncio. Falou olhando pra xícara.
 
 **Eto:**
 
 — Você vai me perguntar quantas pessoas morreram por minha causa?
 
+Era a pergunta que ela tinha preparado. Tinha passado a noite inteira preparando a resposta, na cela, no poço, no barco. Tinha números. Tinha nomes, alguns. Tinha os relatórios que leu nas paredes da Cochlea, os que Arima trazia. Tinha a Aogiri inteira na cabeça, cada operação, cada ordem que deu e cada ordem que não deu e devia ter dado. Ia responder tudo. Ia deixar que ele julgasse.
+
+Yoshimura pegou a xícara fria da frente dela. Jogou o café na pia. Começou a preparar outro, devagar, moendo o grão na mão, num moedor de manivela de madeira.
+
+**Yoshimura:**
+
+— Hoje, não.
+
+Girou a manivela.
+
 **Yoshimura:**
 
 — Hoje eu queria saber como ele era.
 
-Foi uma pergunta tão difícil que Eto precisou de uma segunda xícara. Contou que Shiono dormia durante as leituras e acordava exatamente no trecho em que ela tentava esconder uma frase ruim. O velho contou que a mãe dela lia os finais primeiro.
+Eto ficou olhando pra ele.
 
-Às oito, Irimi abriu a porta. Ao meio-dia, quando Koma foi buscar troco, encontrou na gaveta um par de óculos com um parafuso cor de cobre.
+**Eto:**
 
-Eto estava na mesa da janela, escrevendo a dedicatória de um livro que ainda não tinha começado.
+— Quem?
+
+**Yoshimura:**
+
+— O seu editor.
+
+Foi uma pergunta tão difícil que Eto precisou de uma segunda xícara.
+
+Ele fez o café na frente dela, coando devagar, num filtro de pano, com a água num bule de bico fino, em círculos, do jeito que fazia desde antes de ela nascer. Pôs a xícara quente na frente dela. Ela segurou com as duas mãos e ficou um tempo só sentindo o calor.
+
+Depois começou a falar.
+
+Contou que Shiono era magro e desengonçado e usava gravata de bolinha. Que tinha medo de cachorro. Que dormia durante as leituras dela, as leituras que ela fazia em voz alta no escritório da editora quando terminava um capítulo, de olho fechado e boca entreaberta, e que ela ficava furiosa, e que ele sempre, sempre acordava exatamente no trecho em que ela tentava esconder uma frase ruim. Abria um olho só. Dizia: "essa aí, não". E voltava a dormir.
+
+Contou que ele mandava cartão de aniversário todo ano, pro endereço falso que ela tinha dado, e que ela nunca respondeu, e que os cartões voltavam pra editora com o carimbo de "destinatário desconhecido", e que ele guardava os cartões devolvidos numa gaveta, e que no ano seguinte mandava outro.
+
+Contou que ele chorou quando leu o final do segundo livro. Que ele tentou esconder e não conseguiu.
+
+Yoshimura ouviu tudo. Não interrompeu. Quando ela parou pra tomar café, ele contou uma coisa também.
+
+**Yoshimura:**
+
+— A sua mãe lia os finais primeiro.
+
+Eto levantou a cabeça.
+
+**Yoshimura:**
+
+— Todo livro que caía na mão dela. Abria na última página, lia, e depois voltava pro começo. Eu dizia que estragava tudo. Ela dizia que não, que só assim ela conseguia prestar atenção no caminho, porque já não estava preocupada com o lugar onde ia chegar.
+
+**Yoshimura:**
+
+— Ela ia gostar dos seus livros. Ia ler todos de trás pra frente.
+
+Eto pôs a xícara no pires. Olhou pro livro inchado em cima do balcão. Não disse nada por muito tempo.
+
+Depois esticou a mão por cima do balcão e pôs em cima da mão do pai. Só pôs. Ele virou a mão dele, por baixo, e segurou.
+
+### Às oito
+
+Às oito em ponto, Irimi abriu a porta.
+
+Tinha vindo da oficina também, de banho tomado e roupa trocada, com o avental do Anteiku dobrado debaixo do braço. Entrou, viu Eto no balcão e Yoshimura do outro lado com a mão dela na dele, e parou na porta um segundo. Depois virou a plaquinha de "fechado" pra "aberto", sem comentar, e começou a descer as cadeiras que ainda estavam em cima das mesas.
+
+O primeiro cliente entrou às oito e cinco. Era um estudante de óculos que pediu um café com leite e sentou na mesa da janela pra estudar. Não olhou pro balcão. Não sabia que, a três metros dele, estava sentada a Coruja de Um Olho, de roupa de presidiária, tomando o terceiro café da manhã.
+
+Eto pediu um quarto café. Pediu papel. Yoshimura deu um bloco de comanda, desses de anotar pedido, e uma caneta.
+
+Ela foi pra mesa da janela do outro lado, a que tinha rejeitado primeiro. Agora não se importou que desse pra ver a oficina. Sentou. Abriu o bloco de comanda.
+
+### Ao meio-dia
+
+Ao meio-dia, Koma chegou pra ajudar no movimento do almoço, ainda com o paletó queimado, porque não tinha outro. Foi buscar troco na gaveta do caixa, porque um cliente tinha pagado com nota grande.
+
+Abriu a gaveta. Entre as notas e os recibos, em cima do estojo de relojoeiro, havia um par de óculos de armação dourada, fina, fora de moda, com fita adesiva amarelada na ponte do nariz.
+
+As duas hastes estavam no lugar. Na dobradiça da esquerda, onde antes faltava alguma coisa, brilhava um parafuso minúsculo, novo, cor de cobre, diferente dos outros, que eram dourados. Alguém tinha passado a manhã inteira procurando, num vidro de parafusos de relógio, um que servisse.
+
+Koma olhou pros óculos. Olhou pro balcão, onde Yoshimura secava xícaras de costas pra ele. Olhou pra mesa da janela.
+
+Eto estava lá, curvada sobre o bloco de comanda, com a caneta na mão e uma xícara vazia do lado. Tinha arrancado oito folhas do bloco e amassado, e as bolinhas de papel estavam em cima da mesa, do lado do livro inchado. Na nona folha, tinha escrito uma linha só, no alto, com a letra miúda e inclinada que os leitores da Sen Takatsuki conheciam das dedicatórias autografadas.
+
+Koma não leu. Fechou a gaveta, pegou o troco de outro lugar e voltou pro salão.
+
+Mas Irimi, quando passou pela mesa da janela com uma bandeja, leu. Era uma dedicatória. De um livro que ainda não tinha título, nem primeira frase, nem capítulo nenhum.
+
+*Para S., que acordava na frase ruim.*
 
 <!-- fim do capítulo 29 -->
 
 ## Capítulo 30 — A primeira visita
 
-### Sete da manhã
+### O depósito
 
-Ken tinha brincado sobre o escritório. Ainda assim, às sete em ponto, Arima apareceu na porta do depósito, trazendo duas caixas de papel e um atestado de óbito em branco.
+O depósito do Anteiku ficava no fundo, depois da cozinha, atrás de uma porta que rangia. Era um cômodo de três metros por quatro, sem janela, com prateleiras de metal até o teto cheias de sacos de café verde, caixas de filtro, latas de leite em pó, um ventilador quebrado e uma cadeira de escritório com uma das rodinhas faltando, que alguém tinha calçado com um livro.
+
+Ken tinha passado a primeira noite depois da Cochlea dormindo nele, num colchonete entre as prateleiras, porque a oficina estava cheia e porque Touka tinha passado a noite na cadeira do lado da cama do pai e ele não quis ficar longe demais. Tinha acordado às cinco, com o cheiro do café verde. Às seis, tinha arrastado a cadeira de rodinha quebrada pra frente da única mesa do depósito, uma mesa de dobrar onde Koma conferia as notas dos fornecedores. Às seis e meia, tinha limpado a mesa.
+
+Não sabia direito por quê. Tinha dito aquilo no jardim, de brincadeira, com a mão de Arima embaixo da dele e a lâmina da IXA travada a meio palmo do pescoço do professor. *Na minha sala. Sete da manhã.* Tinha sido uma piada, ou quase. Um jeito de dizer ao homem que ia ter um amanhã.
+
+Ainda assim, às seis e cinquenta, estava sentado na cadeira de rodinha quebrada, atrás da mesa de dobrar, olhando pra porta.
+
+Às sete em ponto, a porta rangeu.
+
+Arima estava no batente. Tinha trocado de roupa. Não estava mais de casaco branco. Estava de camisa cinza, de botão, por dentro de uma calça escura, e um casaco de lã por cima, tudo emprestado, tudo um pouco grande, e Ken pensou que nunca tinha visto Arima com roupa que não fosse dele. Segurava duas caixas de papelão, uma em cima da outra, apoiadas no antebraço, e em cima das caixas havia uma folha de papel.
+
+**Kaneki:**
+
+— Eu disse amanhã. Isso foi anteontem.
+
+**Arima:**
+
+— Ontem eu tava ocupado.
+
+**Kaneki:**
+
+— Fazendo o quê?
+
+**Arima:**
+
+— Me aposentando. Pulando num poço. Tomando café do outro lado da rua.
+
+Entrou. Pôs as caixas no chão, do lado da mesa. Pegou a folha de papel que estava em cima e pôs na mesa, na frente de Ken, virada pra ele.
+
+Era um atestado de óbito. Um formulário oficial, impresso, com o brasão da prefeitura de Tóquio no alto e o carimbo da CCG no canto. Estava em branco, quase todo. Os campos da causa da morte, do local, da hora, estavam vazios. Mas no campo do falecido havia um nome, escrito à mão, com a letra miúda e reta que Ken conhecia dos relatórios: *Kishou Arima*.
+
+E no campo da testemunha, mais embaixo, outro nome. *Ken Kaneki.*
 
 **Arima:**
 
 — Isso aqui era o plano original.
 
-Ken leu o próprio nome no campo reservado à testemunha. Rasgou a folha pelo meio.
+Ken leu o próprio nome. Leu duas vezes. Ficou olhando a letra de Arima escrevendo o nome dele, no campo de quem assiste.
+
+Não perguntou nada. Não precisava. Tinha entendido no jardim, quando Arima soltou a trava da IXA com o pé. Tinha entendido antes, talvez, nas aulas de luta, nas vezes em que o professor abria a guarda do lado esquerdo e esperava pra ver se ele via.
+
+Pegou a folha. Rasgou pelo meio. Juntou as duas metades e rasgou de novo. Pôs os quatro pedaços em cima da mesa, um em cima do outro, e empurrou pro lado.
 
 **Kaneki:**
 
 — O rei morreu?
+
+Era uma pergunta e não era. Arima tinha chamado Ken de Rei no jardim. Tinha dito que o Rei de Um Olho precisava morrer ali. Ken não sabia qual dos dois reis ele estava perguntando.
+
+Arima olhou os pedaços de papel.
 
 **Arima:**
 
@@ -263398,29 +265170,207 @@ Ken leu o próprio nome no campo reservado à testemunha. Rasgou a folha pelo me
 
 **Kaneki:**
 
+— Que trabalho?
+
+Arima apontou as caixas com o queixo.
+
+**Kaneki:**
+
 — Vou perguntar pra quem precisa dele.
 
-Na primeira caixa estavam os registros dos jovens do Jardim. Na segunda, cartas que Arima nunca entregara. O envelope de Yomo tinha marcas de ter sido aberto uma dúzia de vezes.
+### As caixas
+
+A primeira caixa estava cheia de pastas. Pastas pardas, de cartolina, com elástico, do tipo que a CCG usava nos arquivos de pessoal. Cada uma tinha uma etiqueta com um nome e um número. Ken abriu a primeira. Era uma ficha. Foto três por quatro de uma criança de uns oito anos, de cabelo raspado, olhando pra câmera sem sorrir. Nome. Data de entrada no Jardim. Data de nascimento, com um ponto de interrogação do lado. Peso. Altura. Uma lista de exames. Uma estimativa, no fim da página, carimbada em vermelho, da idade em que o corpo ia começar a falhar.
+
+Ken fechou a pasta. Pegou outra. Outra criança. Outra estimativa.
+
+Eram todos os jovens do Jardim. Os que estavam vivos. Os que estavam na CCG, como Hirako, como Ui, como Itori, como os gêmeos Kuramoto. Os que tinham saído e ninguém sabia pra onde. Os que não tinham saído.
+
+**Arima:**
+
+— Eu tirei isso do arquivo da Sunlit Garden faz três anos. Ninguém percebeu. Achei que um dia alguém ia precisar saber quanto tempo cada um tem.
+
+**Kaneki:**
+
+— E o senhor?
+
+**Arima:**
+
+— A minha tá aí também. No fundo.
+
+Ken não procurou.
+
+A segunda caixa era menor. Estava cheia de envelopes. Envelopes brancos, comuns, de papelaria, alguns novos, outros amarelados, com o nome de alguém escrito na frente, na mesma letra miúda e reta. Nenhum tinha selo. Nenhum tinha endereço. Nenhum tinha sido entregue.
+
+Ken pegou um punhado. *Juuzou Suzuya. Akira Mado. Seidou Takizawa* — esse, com a letra mais antiga, a tinta desbotada. *Take Hirako.* *Família Kirishima.* *Yoshimura Kuzen.*
+
+*Renji Yomo.*
+
+O envelope de Yomo era diferente dos outros. Estava mole, gasto nas pontas, a aba amassada de tanto ser aberta e fechada. Tinha uma mancha de café num canto. Tinha marcas de dedo. Tinha sido aberto, Ken calculou, uma dúzia de vezes, talvez mais, e fechado de novo, e guardado de novo, e nunca entregue.
+
+Ken segurou o envelope sem abrir.
+
+**Kaneki:**
+
+— É sobre o Arata?
+
+**Arima:**
+
+— É.
+
+**Kaneki:**
+
+— O senhor sabia que ele tava vivo.
+
+**Arima:**
+
+— Eu sabia onde ele tava. Sabia o que estavam fazendo com ele. Escrevi isso pra contar pro Yomo. Escrevi na semana em que mandaram a caixa lacrada pra ele. Nunca entreguei.
+
+Ken olhou pro envelope. Pensou no Yomo agachado do lado do bebedouro, catando moeda com a água escorrendo. Na caixa enterrada debaixo da ameixeira.
 
 **Kaneki:**
 
 — O senhor vai me deixar fazer isso?
 
-Arima pegou o envelope.
+Arima ficou olhando o envelope na mão de Ken.
+
+Depois esticou a mão e pegou. Com cuidado, como quem pega uma coisa que é dele e que ele não tem certeza se ainda quer.
+
+**Arima:**
+
+— Esse aqui não.
+
+Guardou o envelope no bolso de dentro do casaco emprestado, do lado esquerdo, onde guardava os óculos.
+
+**Arima:**
+
+— Os outros são seus. Entrega pra quem estiver vivo. Lê pros que não estiverem, se tiver alguém pra ouvir.
+
+Olhou em volta, pro depósito. As prateleiras. A cadeira de rodinha quebrada. O ventilador.
 
 **Arima:**
 
 — Me empresta a sala quando terminar?
 
-### No outro extremo da cidade
+**Kaneki:**
 
-Donato saiu pelos corredores da Cochlea usando os sapatos do diretor. Uta o esperava com uma máscara e uma notícia sobre a morte de Yoshitoki. Naquela noite, quando Furuta entrou no gabinete do presidente Tsuneyoshi Washuu, os dois estavam atrás dele.
+— Pra quê?
 
-A secretária ouviu o presidente perguntar pelo filho. Uma voz que ela conhecia desde menino respondeu que ele estava bem ali.
+**Arima:**
+
+— O Yomo vem trazer o café verde às quintas. O Koma me disse.
+
+Ken entendeu. Ficou olhando pro professor um tempo.
+
+**Kaneki:**
+
+— A sala é sua quando quiser.
+
+### Donato
+
+Um dia antes, na manhã seguinte à invasão, no outro extremo da cidade, a Cochlea ainda soltava fumaça pelo terceiro respirador.
+
+Os bombeiros tinham ido embora de madrugada. A polícia tinha isolado o perímetro, e a CCG tinha posto investigadores em cada portão. Mas a CCG estava contando internos, e os internos não batiam com a lista, e ninguém sabia se a lista estava errada ou se os internos tinham sumido, e no meio da contagem ninguém reparou num homem de batina cinza e cabelo branco penteado pra trás que saiu andando pela porta de serviço do bloco administrativo, de mãos nos bolsos, como quem sai do turno.
+
+Donato Porpora estava calçando os sapatos do diretor da Cochlea. Sapatos de couro preto, italianos, número quarenta e quatro, um número maior que o dele. Tinha achado no armário da sala da direção, depois que a sala foi abandonada, e tinha calçado porque os sapatos de presidiário faziam barulho no concreto e os do diretor, não.
+
+Andou três quarteirões. Virou numa rua de armazéns. No fim da rua, encostado num poste, um rapaz magro de cabelo raspado dos lados e tatuagens no pescoço esperava, com uma sacola de papel na mão.
+
+Uta.
+
+**Uta:**
+
+— Padre.
+
+**Donato:**
+
+— Mascarado.
+
+Uta tirou da sacola uma máscara. Era nova. Era branca, lisa, de porcelana, sem olho, sem boca, só uma linha fina no lugar onde devia ficar o nariz. Donato pegou e olhou.
+
+**Donato:**
+
+— Você não perde o hábito.
+
+**Uta:**
+
+— É um presente de boas-vindas. E tem uma notícia.
+
+Contou. Contou devagar, com o prazer de quem conta a fofoca mais suculenta da estação. O diretor-geral da CCG, Yoshitoki Washuu, estava morto. Tinha morrido num navio, na baía, na noite anterior, durante a operação de Rushima. A CCG estava dizendo que tinha sido um ataque de ghoul. Ninguém na CCG acreditava nisso. Ninguém na rua acreditava também.
+
+**Uta:**
+
+— E o filho dele, o Matsuri, não tá falando com ninguém. Tá trancado no navio. Dizem que achou o pai com a escotilha aberta.
+
+Donato pôs a máscara no rosto. Ficou parado um tempo, olhando por ela, que não tinha buraco pra olho, e Uta sabia que ele estava vendo tudo mesmo assim.
+
+**Donato:**
+
+— E quem senta na cadeira?
+
+**Uta:**
+
+— É aí que fica interessante.
+
+### O gabinete
+
+Naquela noite, às onze e quarenta, Nimura Furuta subiu sozinho pelo elevador privativo até o último andar da sede da CCG, onde ficava o gabinete do presidente.
+
+Não estava sozinho. Ninguém viu os outros dois. A secretária do presidente, uma senhora de sessenta e dois anos que trabalhava naquele andar havia trinta, viu Furuta passar pela mesa dela, cumprimentar com a cabeça, sorrir do jeito educado de sempre, e bater na porta do gabinete. Não viu o homem de máscara branca e o rapaz de tatuagem no pescoço que passaram atrás dele. Depois, quando a polícia perguntou, ela jurou que o corredor estava vazio.
+
+Tsuneyoshi Washuu, presidente da Comissão de Contramedidas contra Ghouls, estava sentado atrás da mesa, de terno, com a luz da luminária acesa e uma foto emoldurada do filho na frente dele. Estava acordado havia vinte horas. Não tinha chorado. Não sabia mais como se fazia.
+
+A secretária ouviu a porta abrir. Ouviu a voz do presidente, cansada, rouca, sem levantar a cabeça.
+
+**Tsuneyoshi:**
+
+— Furuta. Você tem notícias do meu filho? Do corpo? Disseram que iam trazer de manhã.
+
+Houve um silêncio. Depois uma voz respondeu.
+
+A secretária conhecia aquela voz. Conhecia desde menino. Era a voz de um garoto que crescia nos corredores daquele prédio, filho de ninguém, que trazia recado de um andar pro outro e que todo mundo achava muito educado. Era a voz de Furuta. Mas, naquela noite, a voz tinha alguma coisa a mais. Um calor. Uma intimidade de quem fala com alguém da família.
+
+**Furuta:**
+
+— Ele está bem ali, vovô.
+
+A secretária não ouviu mais nada. Ninguém gritou. Ninguém pediu socorro. A porta ficou fechada até as seis da manhã.
+
+### Duas cadeiras
 
 De manhã, havia duas cadeiras vagas na direção da CCG.
 
-No depósito do Anteiku, Ken usou a última página limpa do bloco de encomendas pra escrever o pedido de desligamento de Haise Sasaki. Fez quatro cópias antes de entregar o original.
+Uma era a de Yoshitoki Washuu, diretor-geral, morto no navio-comando durante a operação de Rushima. A outra era a de Tsuneyoshi Washuu, presidente, encontrado no gabinete, de manhã cedo, pela equipe de limpeza. A nota oficial falava em parada cardíaca. A nota oficial falava em luto. A nota oficial falava em continuidade institucional e informava que, até nova decisão do conselho, o comando interino da Comissão ficaria a cargo do investigador especial Nimura Furuta, por indicação do próprio presidente, em documento assinado na noite anterior.
+
+A assinatura do presidente, no documento, estava perfeita. Ninguém conferiu a hora.
+
+### A carta de Haise
+
+No depósito do Anteiku, Ken ouviu a notícia pelo rádio da cozinha, que Irimi deixava ligado baixinho durante a manhã. Ouviu o nome de Furuta. Ouviu "comando interino". Ouviu Koma, do outro lado da porta, derrubar uma bandeja.
+
+Arima tinha ido embora meia hora antes, com o envelope de Yomo no bolso, pra esperar a quinta-feira. Tinha deixado as duas caixas.
+
+Ken olhou pras caixas. Olhou pros quatro pedaços do atestado de óbito em cima da mesa. Olhou pro bloco de encomendas que Koma usava pra anotar os pedidos de café verde aos fornecedores, um bloco de papel carbonado, desses que fazem cópia, aberto do lado do telefone.
+
+Puxou o bloco. Folheou até achar a última página limpa. Destampou a caneta.
+
+Escreveu devagar. Com a letra que Haise Sasaki usava nos relatórios da CCG, um pouco mais redonda que a dele.
+
+*À Comissão de Contramedidas contra Ghouls. Eu, Haise Sasaki, investigador de primeira classe, mentor do esquadrão Quinx, venho por meio desta solicitar meu desligamento, em caráter definitivo, a partir desta data.*
+
+Parou. Pensou nos meninos. Em Urie, que ia ler isso com raiva. Em Saiko, que ia chorar. Em Mutsuki, que ia guardar o papel. Em Shirazu, numa cama de hospital, que ia rir e depois ia ficar quieto.
+
+Escreveu mais uma linha.
+
+*Aos meus alunos: eu vou falar com vocês pessoalmente. Esperem por mim.*
+
+Assinou *Haise Sasaki*.
+
+Arrancou a folha. Embaixo dela, no papel carbono, ficou a cópia. Ken olhou a cópia. Arrancou também. Escreveu de novo, na folha seguinte, igual. Arrancou. Mais uma vez. E outra.
+
+Fez quatro cópias. Uma pro Urie. Uma pra Saiko. Uma pro Mutsuki. Uma pro Shirazu.
+
+Depois dobrou o original em três, pôs num envelope de fornecedor de café, escreveu na frente o endereço da sede da CCG e entregou pra Irimi, que ia passar no correio antes do almoço.
 
 <!-- fim do capítulo 30 -->
 
