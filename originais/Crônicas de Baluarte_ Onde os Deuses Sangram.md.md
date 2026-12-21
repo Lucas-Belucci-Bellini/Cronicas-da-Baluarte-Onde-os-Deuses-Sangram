@@ -265366,3 +265366,1597 @@ O capacete se fechou sobre o rosto. As fendas vermelhas acenderam. As placas das
 Arima desceu do quarto degrau.
 
 <!-- fim do capítulo 20 -->
+
+## Capítulo 21 — IXA
+
+### O primeiro passo
+
+Arima desceu do quarto degrau e o mundo ficou mais lento.
+
+Não para ele. Para Kaneki. Foi isso que Kaneki entendeu no primeiro segundo, e entendeu tarde demais, porque no primeiro segundo a ponta da IXA já tinha atravessado os três metros do patamar e estava encostando na placa do ombro esquerdo dele.
+
+Não entrou. A placa segurou. Mas o golpe tinha vindo de um lugar onde Kaneki não estava olhando, num ângulo que ele não esperava, numa velocidade que não combinava com a calma com que Arima tinha descido o degrau, e a força dele girou Kaneki meio corpo para a direita.
+
+Duas das pontas da kagune foram para onde Arima estava.
+
+Arima não estava mais lá.
+
+Estava do lado esquerdo de Kaneki, a um passo, com a lança recolhida junto ao corpo. Não atacou. Esperou Kaneki se virar.
+
+Kaneki se virou.
+
+A IXA bateu na placa do peito. Na do quadril. Na da coxa direita. Três golpes, tão próximos que fizeram um barulho só, e Kaneki deu dois passos para trás e bateu as costas na parede do patamar.
+
+Arima recolheu a lança.
+
+**Arima:**
+
+— O traje é bom.
+
+Kaneki não respondeu. Estava ofegante. Não tinha feito quase nada e estava ofegante.
+
+**Arima:**
+
+— Mas você tá confiando nele. — Arima girou a IXA uma vez na mão, devagar. — Não confia.
+
+### Na tela
+
+No quarto nível, do outro lado do pé da escada central, o Slayer estava parado com as costas na parede e o capacete fechado.
+
+Do lado dele, Kratos, de braços cruzados, olhando para o teto como se pudesse ver através dele. Vergil, encostado na parede oposta, de olhos fechados, com a mão no punho da katana.
+
+No visor do Slayer, num canto, uma janela pequena mostrava uma silhueta humana desenhada em linhas verdes. A silhueta tinha um nome embaixo: *KANEKI, K.* E números ao lado. Frequência cardíaca. Pressão. Oxigenação. Integridade do traje, placa por placa, em porcentagens.
+
+A frequência cardíaca estava em cento e trinta e oito.
+
+Três placas tinham ficado amarelas.
+
+**Ratchet:**
+
+*(rádio, canal do comando)*
+
+— Cento e trinta e oito, e ele ainda não fez nada.
+
+**Slayer:**
+
+— Ele tá fazendo.
+
+**Ratchet:**
+
+*(rádio)*
+
+— O quê?
+
+**Slayer:**
+
+— Aprendendo.
+
+### Quatro pontas
+
+Kaneki saiu da parede.
+
+Desta vez não deixou Arima vir. Foi ele. As quatro pontas da kagune saíram juntas, abertas em leque, uma para cada lado, para não deixar Arima ter para onde ir.
+
+Arima não foi para lado nenhum.
+
+Foi para a frente. Entre as pontas. A IXA girou na mão dele num movimento curto, e duas das pontas da kagune foram desviadas para fora, e a terceira passou rente ao rosto dele, levantando o cabelo branco, e a quarta encontrou o cabo da lança no meio do caminho, de lado, e escorregou.
+
+E Arima estava na frente de Kaneki de novo.
+
+A IXA bateu no capacete.
+
+Não foi forte. Foi exato. No lado esquerdo, perto da fenda do visor. O mundo de Kaneki ficou branco por meio segundo, e quando voltou ele estava de joelho no concreto do patamar, com um zumbido na cabeça e uma das fendas do visor piscando.
+
+Lá em cima, no décimo segundo degrau, Juuzou fez um barulho baixo, de quem viu um bom lance num jogo.
+
+Arima ficou de pé na frente de Kaneki, a um passo, com a lança baixa.
+
+**Arima:**
+
+— Levanta.
+
+Kaneki levantou.
+
+### O que ele sabia
+
+Kaneki conhecia aquilo.
+
+Não o jeito de Arima lutar. Esse ele nunca tinha visto de perto; no telhado da fábrica, Arima tinha levantado a quinque e baixado sem usar. Conhecia outra coisa.
+
+Conhecia o *levanta*.
+
+Ghost tinha dito aquilo, no ginásio da Infinity, centenas de vezes, nas primeiras semanas. Batendo sempre, sem pressa, sem parar, um golpe no ombro, um no joelho, um na costela, até Kaneki baixar a guarda meio centímetro para respirar e o bastão encostar no pescoço dele, de leve. *Levanta.* E Kaneki levantava. E Ghost começava de novo.
+
+Ghost não estava tentando machucar. Estava mostrando onde Kaneki deixava a porta aberta.
+
+Kaneki olhou para Arima.
+
+Arima não estava tentando machucar. Estava mostrando onde Kaneki deixava a porta aberta.
+
+O ombro esquerdo. A placa do peito. O quadril. A coxa direita. O capacete, do lado esquerdo. Todos os golpes tinham sido do mesmo lado. Do lado do olho que não era de ghoul.
+
+Kaneki tirou duas pontas da kagune do lado direito e trouxe para o esquerdo.
+
+Arima viu. Os olhos dele, sem os óculos, foram até a kagune e voltaram para o rosto de Kaneki, ou para onde estaria o rosto, atrás do visor.
+
+Não disse nada. Mas mudou a mão na lança.
+
+### A lança que não é só lança
+
+O terceiro ataque de Arima veio pela direita.
+
+Kaneki estava esperando. As duas pontas que tinham ficado do lado direito pegaram a IXA no meio do cabo e seguraram. Pela primeira vez desde que tinham começado, a lança de Arima parou.
+
+Kaneki puxou.
+
+Arima soltou a lança.
+
+Kaneki não esperava isso. A força que ele tinha posto no puxão não encontrou resistência, e a IXA veio inteira para o lado dele, presa nas duas pontas da kagune, e Kaneki perdeu o equilíbrio meio passo para a direita.
+
+Arima já estava do lado esquerdo.
+
+De mãos vazias.
+
+Pôs a palma da mão aberta no peito do traje de Kaneki, onde o coração estava, e empurrou. Não foi um soco. Foi um empurrão. Mas veio de baixo, dos pés, passou pelo quadril, pelo ombro, e chegou à palma de uma vez, e Kaneki saiu do chão e voou para trás e bateu na porta de contenção do terceiro nível com um estrondo que ecoou pela escada inteira.
+
+A IXA caiu das pontas da kagune e quicou no concreto.
+
+Arima não foi buscar.
+
+Estendeu a mão aberta para o lado, para a lança no chão, e a lança se mexeu sozinha. Não voou para a mão dele. Fez outra coisa. As peças se separaram, abriram, mudaram de forma, e de dentro da IXA saíram, pelo chão do patamar, como raízes crescendo em velocidade, dezenas de pontas finas e brancas, e todas correram pelo concreto na direção de Kaneki.
+
+Kaneki rolou para o lado.
+
+As pontas brancas cravaram no lugar onde ele estava, na porta de contenção, no chão, na parede. Uma delas pegou a placa da canela esquerda dele de raspão e arrancou um pedaço.
+
+Kaneki ficou de pé de novo, do outro lado do patamar, perto da escada que descia. Olhou para a porta de contenção. Estava cravada de pontas brancas como uma almofada de alfinetes.
+
+A IXA tinha voltado a ser lança. Estava na mão de Arima, de novo. Kaneki não tinha visto ele pegar.
+
+**Juuzou:**
+
+*(lá de cima)*
+
+— Ele faz isso.
+
+Kaneki olhou para cima.
+
+**Juuzou:**
+
+— A lança. Ela anda sozinha. Ele não precisa estar segurando. — Juuzou tirou o pirulito da boca. — Demorei três anos pra perceber.
+
+**Arima:**
+
+— Juuzou.
+
+**Juuzou:**
+
+— Tô só comentando.
+
+### Cento e cinquenta
+
+No quarto nível, a frequência cardíaca na janela do visor do Slayer estava em cento e cinquenta e um.
+
+Sete placas amarelas. Duas laranja. A da canela esquerda, vermelha.
+
+Kratos tinha descruzado os braços.
+
+**Kratos:**
+
+— Ele está perdendo.
+
+**Slayer:**
+
+— Tá.
+
+**Kratos:**
+
+— E você vai ficar aqui.
+
+**Slayer:**
+
+— Vou.
+
+Kratos olhou para ele. O Slayer não tirou os olhos da janela no visor.
+
+**Slayer:**
+
+— Ele pediu pra subir sozinho. Se eu subir agora, ele perde mais do que a luta.
+
+Kratos ficou calado um tempo. Depois cruzou os braços de novo e voltou a olhar para o teto.
+
+**Kratos:**
+
+— Eu tive um filho que pedia isso.
+
+**Slayer:**
+
+— E você deixava?
+
+**Kratos:**
+
+— Não o suficiente.
+
+Vergil abriu os olhos, olhou para os dois, e fechou de novo.
+
+### O lado que ele não vê
+
+O que Kaneki entendeu, de pé perto da escada que descia, com a canela esquerda queimando e o zumbido do golpe no capacete ainda na cabeça, foi que não ia ganhar daquele jeito.
+
+Arima era mais rápido. Arima lia o que ele ia fazer antes de ele fazer. Arima tinha uma lança que andava sozinha e uma calma que não era calma, era outra coisa, uma coisa que Kaneki não tinha nome para dar. E Arima estava contendo a força dele. Kaneki sabia disso. Cada golpe que tinha recebido tinha sido exato e controlado. Arima podia ter atravessado a placa do ombro no primeiro segundo. Não atravessou.
+
+Estava esperando alguma coisa.
+
+Kaneki olhou para as pontas brancas cravadas na porta de contenção. Para a maleta preta, ainda fechada, ao lado do quarto degrau. Para Juuzou, lá em cima. Para a escada que subia até o escuro do segundo nível, onde alguém tinha desligado as luzes.
+
+E olhou para Arima. Para os olhos dele, sem os óculos.
+
+Arima enxergava mal.
+
+Não era um segredo. Kaneki tinha visto ele pôr e tirar os óculos às terças, centenas de vezes, no Anteiku, para ler o cardápio que ele já sabia de cor, para olhar a rua pela janela. Tinha visto ele aproximar o livro do rosto. Tinha visto ele errar, uma vez, o troco do café, porque confundiu duas moedas.
+
+Arima tinha tirado os óculos antes de começar.
+
+Não porque precisasse. Porque queria lutar daquele jeito.
+
+**Kaneki:**
+
+— Você tirou os óculos.
+
+Arima não respondeu.
+
+**Kaneki:**
+
+— Você enxerga mal sem eles. E tirou assim mesmo. — Kaneki deu um passo para o lado, para a direita, devagar. — Você sempre faz isso? Ou só comigo?
+
+**Arima:**
+
+— Só quando importa.
+
+Kaneki deu mais um passo para a direita. Arima virou a cabeça para acompanhar. Um pouco mais devagar do que antes. Um pouco.
+
+Kaneki subiu a escada.
+
+Não para o terceiro degrau, onde Arima esperava. Subiu correndo, com as quatro pontas da kagune puxando o corpo dele para cima pelo corrimão, passou por Juuzou, que se encolheu contra a parede com uma risada de surpresa, e entrou no escuro do segundo nível.
+
+Arima ficou parado no patamar, olhando para cima.
+
+Juuzou olhou para ele.
+
+**Juuzou:**
+
+— Ele fugiu?
+
+**Arima:**
+
+— Não.
+
+Arima abaixou-se. Pegou a maleta preta pela alça.
+
+**Arima:**
+
+— Ele foi pra onde eu enxergo pior.
+
+<!-- fim do capítulo 21 -->
+
+## Capítulo 22 — Narukami
+
+### O escuro
+
+O lance de escada entre o terceiro e o segundo nível tinha vinte e dois degraus e um patamar no meio, e alguém tinha desligado as lâmpadas dos dois. Não era defeito. Kaneki viu os interruptores, no patamar, os dois para baixo, com uma marca de dedo fresca na poeira de um deles.
+
+Ficou de pé no patamar do meio, de costas para a parede, no escuro.
+
+O visor do capacete via no escuro. Mostrava a escada em tons de cinza, os degraus, o corrimão de metal, a porta de contenção do segundo nível no alto, fechada. Mostrava, lá embaixo, no patamar do terceiro, a luz vermelha das lâmpadas que funcionavam e, no meio dela, um homem de casaco branco com uma maleta preta na mão.
+
+O homem não subiu.
+
+Kaneki esperou.
+
+Arima pôs a maleta preta no chão. Ajoelhou-se do lado dela, com a IXA atravessada nas costas, presa por uma alça que Kaneki não tinha visto antes. Abriu os fechos, um por um.
+
+**Juuzou:**
+
+*(baixo, do décimo segundo degrau, que agora estava abaixo de Kaneki)*
+
+— Ah, ele vai abrir essa.
+
+Kaneki olhou para baixo. Juuzou tinha se encolhido no degrau, de pernas recolhidas, e estava com as duas mãos tapando as orelhas.
+
+Arima tirou de dentro da maleta uma coisa preta, comprida, fina, com a forma de uma lâmina e o cabo envolvido em fita escura. Ficou de pé. Segurou a coisa com a mão direita, com a ponta para baixo.
+
+A ponta acendeu.
+
+Não foi uma luz. Foi um estalo, seco, alto, e um fio azul-branco que pulou da ponta da lâmina para o chão do patamar e voltou, e outro, e outro, e o patamar do terceiro nível encheu de um cheiro de tempestade.
+
+**Arima:**
+
+— Narukami.
+
+Olhou para cima. Para o escuro.
+
+**Arima:**
+
+— Eu enxergo mal, Kaneki. Mas não preciso enxergar o que eu ilumino.
+
+Levantou a lâmina.
+
+### Relâmpago
+
+O primeiro raio subiu a escada inteira de uma vez.
+
+Kaneki viu o clarão antes de sentir. O escuro do lance de escada desapareceu, branco, cada degrau, cada mancha na parede, cada risco no corrimão desenhado em luz, e no meio da luz, ele mesmo, encostado na parede do patamar, sem lugar nenhum para se esconder.
+
+Pulou.
+
+O raio bateu na parede onde ele estava e arrancou o concreto num círculo do tamanho de uma mesa. Kaneki caiu no degrau de cima, rolou, ficou de pé. O visor estava piscando. A fenda esquerda tinha voltado a funcionar. A direita estava cheia de manchas.
+
+O segundo raio veio quando ele ainda estava se levantando.
+
+Ele pôs duas pontas da kagune na frente do corpo.
+
+O raio bateu nas pontas. E não parou nelas. Passou por elas, desceu por elas como água desce por um cano, entrou no traje pelas costas, onde as placas se abriam para a kagune sair, e o corpo inteiro de Kaneki ficou branco por dentro.
+
+Ele não gritou. Não tinha ar para gritar.
+
+Caiu de joelhos na escada. As duas pontas que tinham segurado o raio estavam pretas, fumegando, e não respondiam.
+
+No visor, num canto, uma linha vermelha piscou. *INTEGRIDADE DORSAL — 41%.*
+
+Lá embaixo, Arima baixou a lâmina. Os fios azuis pararam de pular. O patamar do terceiro nível voltou a ser vermelho e silencioso.
+
+**Arima:**
+
+— Levanta.
+
+### Cento e setenta e dois
+
+No quarto nível, o Slayer tinha tirado as costas da parede.
+
+A janela do visor estava cheia de vermelho. Frequência cardíaca, cento e setenta e dois. Uma linha nova piscando embaixo das outras: *CARGA ELÉTRICA EXTERNA DETECTADA — PROTEÇÃO DORSAL COMPROMETIDA.*
+
+**Ratchet:**
+
+*(rádio)*
+
+— Isso foi um raio. Isso foi um raio de verdade. O traje não foi feito pra...
+
+**Shockwave:**
+
+*(rádio, do segundo nível)*
+
+— O traje foi feito para conduzir a carga para fora pela malha da superfície. Está conduzindo. A kagune não está. A kagune é tecido vivo e carrega a corrente para dentro, pela base.
+
+**Slayer:**
+
+— Ele vai aguentar outro?
+
+**Shockwave:**
+
+*(rádio)*
+
+— Um. Talvez.
+
+O Slayer deu um passo na direção da escada.
+
+Kratos pôs a mão no ombro dele.
+
+Não segurou. Só pôs.
+
+**Kratos:**
+
+— Ainda não caiu.
+
+O Slayer ficou parado. Olhou para a mão de Kratos no ombro dele. Olhou para a janela no visor, onde a frequência cardíaca de Kaneki estava descendo, devagar. Cento e sessenta e oito. Cento e sessenta e cinco.
+
+Levantando.
+
+O Slayer voltou para a parede.
+
+### O corrimão
+
+Kaneki levantou.
+
+As duas pontas queimadas pendiam das costas dele, mortas. As outras duas ainda respondiam. Ele estava de pé no décimo quinto degrau, no escuro, com a mão esquerda apoiada no corrimão de metal para não cair.
+
+O corrimão.
+
+Kaneki olhou para a mão no corrimão.
+
+Era de metal. De ferro, pintado de verde, grosso, preso na parede a cada dois metros por suportes chumbados no concreto. Descia a escada inteira, do segundo nível até o terceiro, e continuava descendo, e Kaneki sabia, porque tinha subido por ele, que descia até o sexto, até a casa de bombas, até a água.
+
+*O traje foi feito para conduzir a carga para fora pela malha da superfície.*
+
+Kaneki tinha ouvido. O canal estava aberto.
+
+Recolheu as duas pontas queimadas para dentro das costas. Doeu como arrancar um dente. As placas dorsais se fecharam sobre elas.
+
+Ficou com duas.
+
+Lá embaixo, Arima levantou a Narukami de novo. Os fios azuis voltaram a pular da ponta.
+
+Kaneki desceu um degrau. Mais um. Sem pressa, com a mão esquerda deslizando pelo corrimão, saindo do escuro do lance de cima para a luz vermelha do patamar. Parou no último degrau, a dois metros de Arima, com a mão ainda no corrimão.
+
+Arima olhou para ele.
+
+Olhou para a mão no corrimão.
+
+Kaneki viu a coisa acontecer nos olhos dele. Viu ele entender. Viu ele decidir não mudar nada.
+
+**Arima:**
+
+— Tem certeza?
+
+**Kaneki:**
+
+— Não.
+
+O terceiro raio veio.
+
+### A terra
+
+Kaneki não pôs a kagune na frente.
+
+Deixou o raio bater no peito.
+
+O traje acendeu inteiro, cada placa, cada costura, uma silhueta de luz branco-azulada desenhada no meio do patamar vermelho. E a luz não entrou. Correu pela superfície, pela malha que Annette tinha desenhado e que Shockwave tinha descrito no rádio, dos ombros para os braços, dos braços para as mãos.
+
+Para a mão esquerda.
+
+Para o corrimão.
+
+O corrimão da escada central da Cochlea brilhou de cima a baixo, do segundo nível até onde a vista alcançava, e o raio foi embora por ele, descendo, nível por nível, até o sexto, até as bombas, até a água parada do reservatório onde Yomo tinha marcado com giz as vezes que veio procurar alguém.
+
+O patamar ficou escuro de novo. O corrimão fumegava. A pintura verde tinha descascado inteira.
+
+Kaneki ainda estava de pé.
+
+E já estava em cima de Arima.
+
+### Duas pontas
+
+Não foi bonito. Não foi como Arima lutava, exato e econômico. Foi rápido e sujo, de alguém que tinha uma chance só e sabia.
+
+As duas pontas da kagune que sobravam saíram das costas juntas. Uma foi na mão direita de Arima, na que segurava a Narukami. Enrolou no pulso dele e torceu. A lâmina preta saltou da mão de Arima, girou no ar, bateu no corrimão fumegante com um estalo de faísca, e caiu pelo vão da escada, para baixo, sumindo no vermelho dos níveis de baixo.
+
+A outra ponta foi na IXA.
+
+Arima estava puxando a lança das costas. A ponta da kagune chegou na alça antes da mão dele, e arrancou a alça, e a IXA saiu das costas de Arima ainda dobrada e foi parar do outro lado do patamar, no chão, junto da porta de contenção cravada de pontas brancas.
+
+Arima ficou de mãos vazias.
+
+Kaneki não parou. Entrou no espaço entre os dois, de ombro, e o ombro dele bateu no peito de Arima, e os dois foram para trás juntos, e as costas de Arima bateram nos degraus da escada que subia, e Kaneki estava em cima dele.
+
+Uma ponta da kagune prendeu o braço direito de Arima no degrau.
+
+A outra ficou no ar. A dois centímetros da garganta dele.
+
+E parou ali.
+
+### A pergunta
+
+Ficaram assim.
+
+Arima deitado de costas na escada, com os degraus nas costas, o braço direito preso, o esquerdo livre mas parado. Kaneki em cima dele, de joelhos num degrau, com o capacete fechado e uma fenda do visor piscando. A ponta da kagune no ar, entre os dois, sem tremer.
+
+A respiração de Kaneki era a única coisa que se ouvia.
+
+Juuzou, lá em cima, tinha tirado as mãos das orelhas. Tinha tirado o pirulito da boca. Estava sentado no degrau, de pernas cruzadas, olhando para baixo, para os dois, com a cara de alguém que estava vendo uma coisa que ia contar para alguém depois e que ninguém ia acreditar.
+
+Arima olhou para a ponta da kagune na frente da garganta dele.
+
+Depois olhou para cima. Para o visor.
+
+**Arima:**
+
+— Bom.
+
+Kaneki não se mexeu.
+
+**Arima:**
+
+— E agora?
+
+**Kaneki:**
+
+— Agora você me pergunta.
+
+Arima ficou calado.
+
+**Kaneki:**
+
+— Você disse que se eu ganhasse eu te dizia o que ia fazer. — A voz saía rouca pelo alto-falante do capacete. — Então pergunta.
+
+Arima olhou para o visor por muito tempo.
+
+Depois, deitado na escada, com o braço preso e a ponta da kagune na frente da garganta, sem os óculos, sem a lança, sem a lâmina, Kishou Arima perguntou.
+
+**Arima:**
+
+— O que você vai fazer?
+
+<!-- fim do capítulo 22 -->
+
+## Capítulo 23 — O que ele escolhe
+
+### A resposta
+
+Kaneki tocou o bracelete.
+
+O capacete se desfez. A fenda que piscava sumiu junto. Ficou de rosto descoberto, em cima de Arima, na escada, com o cabelo branco grudado de suor na testa e um corte no lábio que ele não sabia quando tinha ganhado. A ponta da kagune continuou no ar, onde estava.
+
+**Kaneki:**
+
+— Eu vou tirar daqui quem a gente veio buscar. A Hinami, a mãe dela, o Koma, a Irimi. E os que a menina escreveu na manga. E os vinte e três do quinto que quiserem sair. E quem mais aparecer no caminho que não tenha papel nenhum dizendo por que tá aqui.
+
+Arima ouviu.
+
+**Kaneki:**
+
+— Depois eu vou pra casa. Tem uma mesa no Anteiku que tá posta faz dez dias. Eu vou sentar nela. Vou tomar café com quem eu trouxe.
+
+**Arima:**
+
+— E depois?
+
+**Kaneki:**
+
+— Depois a CCG vai vir atrás de mim. Eu sei. Vai mandar gente. — Ele respirou. — Se mandarem os quatro, eu falo com eles primeiro. Antes de qualquer outra coisa. Eu prometi pro Mutsuki.
+
+**Arima:**
+
+— E se eles não quiserem falar?
+
+**Kaneki:**
+
+— Então eu falo mesmo assim. E eles ouvem ou não ouvem. Mas eu não levanto a mão pra eles antes de falar.
+
+Arima não disse nada.
+
+**Kaneki:**
+
+— Eu não vou matar ninguém porque é investigador. Não vou matar ninguém porque é ghoul. Eu já vi muita gente fazer isso dos dois lados e chamar de justiça. — Ele olhou para a ponta da kagune, parada no ar. — Eu vou ficar na frente de quem não tem ninguém na frente. Do jeito que o Amon-san dizia. Na rua, no café, no corredor. Onde precisar.
+
+**Arima:**
+
+— Sozinho?
+
+**Kaneki:**
+
+— Não. — Kaneki quase sorriu. — Isso eu aprendi. Sozinho eu já tentei. Não funciona. Eu vou com quem quiser ir. Com o Slayer, com a Touka, com o Hide, com o velho. Com quem não tem nome em lista nenhuma.
+
+Arima olhou para ele por muito tempo.
+
+**Kaneki:**
+
+— E com você, se você quiser.
+
+Arima não respondeu.
+
+**Kaneki:**
+
+— Eu não vim te matar. Eu vim perguntar o que você queria. Você me disse. Eu te disse. — Ele recolheu a ponta da kagune. Ela voltou para as costas devagar, e as placas se fecharam sobre ela. — Agora você decide.
+
+Tirou o peso de cima de Arima. Ficou de pé no degrau de baixo. Estendeu a mão.
+
+### Os óculos
+
+Arima olhou para a mão estendida.
+
+Não pegou logo. Ficou deitado na escada um tempo, de costas nos degraus, olhando para o teto do lance, onde o concreto tinha ficado preto em volta do lugar em que o primeiro raio bateu.
+
+Lá em cima, Juuzou estava completamente imóvel no décimo segundo degrau.
+
+**Arima:**
+
+— Vinte anos atrás, um homem me disse quase a mesma coisa.
+
+**Kaneki:**
+
+— E o que ele fez?
+
+**Arima:**
+
+— Ganhou. — Arima fechou os olhos. — E fez outra coisa.
+
+Kaneki não baixou a mão.
+
+Arima abriu os olhos de novo. Levou a mão esquerda ao bolso interno do casaco. Tirou os óculos, ainda dobrados. Abriu as hastes, devagar, uma de cada vez. Pôs no rosto.
+
+Olhou para Kaneki pelas lentes.
+
+Depois pegou a mão dele.
+
+Kaneki puxou. Arima levantou. Ficaram de pé no patamar do terceiro nível, um de frente para o outro, a um passo de distância, no meio da luz vermelha, com a porta de contenção cravada de pontas brancas de um lado e o corrimão descascado e fumegante do outro.
+
+**Arima:**
+
+— Então faz.
+
+### O nome
+
+Arima foi até a IXA, no chão, perto da porta de contenção. Abaixou-se, pegou, e a lança recolheu as pontas brancas da porta para dentro de si, uma por uma, com um barulho de chuva ao contrário. Depois dobrou-se em maleta. Arima ficou segurando pela alça.
+
+Não se virou para Kaneki quando falou.
+
+**Arima:**
+
+— Tem um nome que eu carrego há muito tempo. Não é da CCG. A CCG não sabe dele.
+
+Kaneki esperou.
+
+**Arima:**
+
+— É dos ghouls. De alguns ghouls. Dos que esperavam alguém que não fosse nem de um lado nem do outro. Que tivesse um olho de cada. — Ele olhou para a maleta na mão. — Chamam de Rei de Um Olho.
+
+**Kaneki:**
+
+— E era você?
+
+**Arima:**
+
+— Eu era o que estava sentado no lugar. Esperando quem ia tirar de mim. — Ele se virou. — A Eto sabe disso melhor do que eu. Ela escreveu livros inteiros sobre isso sem dizer o nome.
+
+**Kaneki:**
+
+— Eu não quero ser rei de nada.
+
+**Arima:**
+
+— Eu sei. — Arima olhou para ele pelos óculos. — É por isso que eu tô te dando. Ninguém que quer devia receber.
+
+**Kaneki:**
+
+— E se eu não pegar?
+
+**Arima:**
+
+— Então fica no chão. E alguém pior pega. — Ele fez uma pausa. — Você decide. Não hoje. Não precisa ser hoje. Mas é seu. Eu não carrego mais.
+
+Kaneki ficou parado.
+
+Lá em cima, Juuzou tinha voltado a se mexer. Estava descendo a escada devagar, degrau por degrau, de mãos nos bolsos, sem pirulito. Parou no quarto degrau de baixo, o mesmo onde Arima tinha esperado uma hora e meia. Olhou para Arima.
+
+**Juuzou:**
+
+— Você perdeu.
+
+**Arima:**
+
+— Perdi.
+
+**Juuzou:**
+
+— Você nunca perde.
+
+**Arima:**
+
+— Perdi hoje.
+
+Juuzou ficou olhando para ele. Depois olhou para Kaneki. De cima a baixo, devagar, como tinha olhado para Lobo no patamar da escada leste.
+
+**Juuzou:**
+
+— Ele tirou os óculos pra você.
+
+**Kaneki:**
+
+— Eu vi.
+
+**Juuzou:**
+
+— Ele nunca tira pra ninguém.
+
+### A requisição
+
+Arima tirou o rádio do cinto. Não o pequeno, do bolso. O da CCG, o oficial, preso ao casaco.
+
+**Arima:**
+
+— Arima, terceiro nível, escada central. Para o cofre de quinques.
+
+Um chiado. Uma voz de homem, nervosa, falando rápido.
+
+**Cofre:**
+
+*(rádio)*
+
+— Cofre. Arima-san, a diretoria mandou lacrar o cofre quando o alarme...
+
+**Arima:**
+
+— Requisição. Classe SSS. Registro de origem do vigésimo distrito. A maleta da Coruja.
+
+Um silêncio do outro lado.
+
+**Cofre:**
+
+*(rádio)*
+
+— Senhor... a Coruja?
+
+**Arima:**
+
+— A Coruja.
+
+**Cofre:**
+
+*(rádio)*
+
+— Senhor, essa requisição precisa de autorização de dois diretores, e com o alarme ativo...
+
+**Arima:**
+
+— Eu sou o investigador especial responsável por este edifício enquanto o alarme estiver ativo. Diz o regimento. Artigo quarenta e um. — Arima esperou. — Leia, se quiser.
+
+Silêncio. O som de papel sendo virado.
+
+**Cofre:**
+
+*(rádio)*
+
+— ...Confirmado. O senhor tem autoridade. — Uma pausa. — Mas eu não posso sair do cofre, senhor. Ninguém aqui pode. Se o senhor quiser a maleta, alguém vai ter que vir buscar.
+
+Arima olhou para Juuzou.
+
+Juuzou olhou para Arima.
+
+**Juuzou:**
+
+— Eu?
+
+**Arima:**
+
+— Você tem dois minutos sobrando.
+
+**Juuzou:**
+
+— Eu gastei eles com o soldado cinza.
+
+**Arima:**
+
+— Não gastou tudo.
+
+Juuzou ficou parado um segundo, olhando para Arima, depois para Kaneki, depois para a maleta da IXA na mão de Arima. Depois tirou um pirulito novo do bolso, de morango, desembrulhou, pôs na boca.
+
+**Juuzou:**
+
+— Por que a Coruja?
+
+Arima não respondeu logo.
+
+**Arima:**
+
+— Porque o dono dela ainda tá vivo. Servindo café no vigésimo. — Ele olhou para Kaneki. — E não vai ficar aqui embaixo quando eu sair.
+
+Juuzou tirou o pirulito da boca.
+
+**Juuzou:**
+
+— Quando você sair?
+
+Arima não respondeu.
+
+Juuzou ficou olhando para ele. Depois pôs o pirulito de volta, virou as costas e começou a subir a escada, de pulo em pulo, na direção do primeiro nível, do cofre.
+
+No meio do lance, parou. Virou a cabeça.
+
+**Juuzou:**
+
+— A lâmina preta caiu no vão. Tá lá no quarto, no chão, do lado do pé da escada. Tem um cara de armadura verde parado do lado dela, olhando pra ela, sem encostar.
+
+**Arima:**
+
+— Eu sei.
+
+**Juuzou:**
+
+— Ele é mais alto que você.
+
+**Arima:**
+
+— É.
+
+**Juuzou:**
+
+— Hm.
+
+Subiu.
+
+### O sinal
+
+No quarto nível, no pé da escada central, a Narukami estava no chão de concreto, a meio metro das botas do Slayer, ainda soltando fiozinhos azuis de vez em quando, cada vez mais fracos.
+
+O Slayer olhava para ela. Não tocou.
+
+No visor, a janela de Kaneki tinha mudado. Frequência cardíaca, cento e doze. Caindo. As placas vermelhas continuavam vermelhas, mas não havia nenhuma nova. A linha *INTEGRIDADE DORSAL* tinha parado em trinta e oito por cento e não descia mais.
+
+E o rádio de Kaneki, no canal geral, abriu.
+
+**Kaneki:**
+
+*(rádio)*
+
+— Terceiro nível. Acabou.
+
+O Slayer fechou os olhos atrás do capacete. Só por um segundo.
+
+Do lado dele, Kratos descruzou os braços. Vergil abriu os olhos.
+
+**Slayer:**
+
+— Recebido. Situação?
+
+**Kaneki:**
+
+*(rádio)*
+
+— Eu tô de pé. Ele tá de pé. — Uma pausa. — Ele quer descer. Ao sétimo.
+
+O Slayer ficou calado um momento.
+
+**Slayer:**
+
+— Sozinho?
+
+**Kaneki:**
+
+*(rádio)*
+
+— Comigo.
+
+Atrás do Slayer, na porta de contenção da ala leste do quarto nível, alguém tinha chegado. Uma moça de máscara de coelho na mão, de cabelo preso, com a respiração curta de quem tinha corrido o corredor inteiro ao ouvir a voz no rádio de alguém.
+
+Touka olhou para o Slayer. Olhou para a escada central. Olhou para a lâmina preta no chão.
+
+**Touka:**
+
+— Ele tá bem?
+
+**Slayer:**
+
+— Tá de pé.
+
+**Touka:**
+
+— Isso não é a mesma coisa.
+
+**Slayer:**
+
+— Não é. — O Slayer olhou para a Narukami. Depois para ela. — Mas é o que a gente tem.
+
+Touka não esperou mais nada. Passou pelo Slayer, passou por Kratos, que se afastou meio passo para deixar ela passar, e subiu a escada central correndo, dois degraus de cada vez, de máscara de coelho na mão.
+
+O Slayer olhou para Kratos.
+
+**Kratos:**
+
+— Não olhe para mim.
+
+O Slayer se abaixou. Pegou a Narukami pelo cabo, com cuidado, como quem pega um animal que acabou de morder alguém. Os fiozinhos azuis subiram pelo braço da armadura e morreram na luva.
+
+Subiu a escada atrás de Touka, sem pressa, com Kratos e Vergil logo atrás.
+
+<!-- fim do capítulo 23 -->
+
+## Capítulo 24 — A maleta
+
+### Touka
+
+Touka chegou ao patamar do terceiro nível com a máscara de coelho na mão e parou no último degrau.
+
+Kaneki estava de pé no meio do patamar, de rosto descoberto. O traje estava preto de fuligem nas costas. Tinha um corte no lábio. A placa da canela esquerda estava arrancada pela metade, e por baixo dela o tecido estava queimado. Duas das quatro aberturas das costas estavam fechadas de um jeito diferente das outras, tortas.
+
+Do lado dele, a um passo, Kishou Arima. De óculos. De casaco branco com a frente suja de poeira de concreto. Segurando uma maleta prateada pela alça.
+
+Os dois olharam para ela.
+
+Touka não olhou para Arima. Desceu o último degrau, atravessou o patamar, parou na frente de Kaneki e ficou olhando para ele. Para o corte no lábio. Para a fuligem. Para as aberturas tortas nas costas, por cima do ombro dele.
+
+**Touka:**
+
+— Você tá horrível.
+
+**Kaneki:**
+
+— Eu sei.
+
+**Touka:**
+
+— Você ganhou?
+
+Kaneki olhou para Arima. Arima olhou para a parede.
+
+**Kaneki:**
+
+— Eu perguntei.
+
+Touka ficou um segundo parada, tentando entender. Depois entendeu, ou entendeu o suficiente. Pôs a mão aberta no peito dele, em cima da placa, onde o raio tinha batido. Deixou ali.
+
+**Touka:**
+
+— Tá quente.
+
+**Kaneki:**
+
+— Foi um raio.
+
+**Touka:**
+
+— Claro que foi.
+
+Ela tirou a mão. Virou-se para Arima, pela primeira vez. Olhou para ele de cima a baixo.
+
+Arima olhou de volta.
+
+Não disseram nada. Não havia nada que os dois soubessem dizer um ao outro ainda. Ele tinha matado gente que ela conhecia. Ela tinha estado do outro lado de coisas que ele tinha comandado. Os dois sabiam disso, e os dois sabiam que o outro sabia, e ficaram parados no patamar do terceiro nível um de frente para o outro sem dizer nada, e foi Touka quem desviou os olhos primeiro, não por medo, mas porque tinha coisa mais importante para olhar.
+
+Atrás dela, na escada, os passos pesados do Slayer subindo.
+
+### A lâmina preta
+
+O Slayer parou no penúltimo degrau. Kratos e Vergil ficaram no patamar de baixo.
+
+Na mão esquerda dele, segura pelo cabo, a Narukami. Os fiozinhos azuis tinham parado de pular.
+
+O Slayer olhou para Kaneki. De cima a baixo, devagar. Demorou na canela. Demorou nas costas.
+
+Depois olhou para Arima.
+
+Os dois tinham se visto antes, na semana do Coringa. Tinham trabalhado do mesmo lado durante dias inteiros sem nunca ficar no mesmo cômodo mais tempo que o necessário.
+
+O Slayer estendeu a Narukami para Arima, pelo cabo.
+
+Arima olhou para a lâmina. Para a mão de armadura verde que a segurava.
+
+Pegou.
+
+**Slayer:**
+
+— O corrimão vai precisar de pintura.
+
+**Arima:**
+
+— Eu sei.
+
+**Slayer:**
+
+— E o traje.
+
+**Arima:**
+
+— Esse eu não sei consertar.
+
+**Slayer:**
+
+— Eu sei quem sabe.
+
+Ficaram um momento em silêncio. Depois o Slayer desceu um degrau, para dar espaço no patamar, e ficou ali, de lado, com as costas na parede.
+
+### A maleta da Coruja
+
+Juuzou desceu a escada que vinha do segundo nível um minuto e meio depois, de pulo em pulo, com uma maleta grande, preta, de cantos reforçados com metal, segura nas duas mãos na frente do corpo, como uma criança carregando uma caixa de presente maior do que ela.
+
+Parou no quarto degrau de cima. Olhou para o patamar. Para Arima, Kaneki, Touka. Para o Slayer encostado na parede, de armadura verde, mais alto que todo mundo. Para Kratos e Vergil, no lance de baixo.
+
+**Juuzou:**
+
+— Tem gente demais aqui.
+
+Ninguém respondeu.
+
+Juuzou desceu os últimos degraus. Parou na frente de Arima. Estendeu a maleta.
+
+Arima pegou a maleta da Coruja.
+
+Não abriu. Não olhou para dentro. Segurou pela alça, na mão esquerda, com a Narukami na direita e a maleta prateada da IXA presa de novo nas costas.
+
+**Juuzou:**
+
+— O cara do cofre chorou.
+
+**Arima:**
+
+— Por quê?
+
+**Juuzou:**
+
+— Ele disse que era a primeira vez em onze anos que essa maleta saía de lá. E que ia ser demitido. — Juuzou deu de ombros. — Eu disse pra ele que você ia ser demitido primeiro.
+
+Arima olhou para ele.
+
+**Arima:**
+
+— Obrigado, Juuzou.
+
+Juuzou não respondeu. Ficou olhando para a maleta da Coruja na mão de Arima por um tempo. Depois para o rosto de Arima, por trás dos óculos.
+
+Depois pôs as mãos nos bolsos, virou e subiu a escada de novo, devagar, sem pular, até o décimo segundo degrau, e sentou lá, no escuro, de pernas cruzadas, onde estava antes.
+
+Não disse mais nada.
+
+### Bom
+
+Arima olhou pra Touka, depois pro Kaneki.
+
+**Arima:**
+
+— Bom... Touka, pega isso.
+
+Jogou a Narukami pra ela.
+
+Touka pegou no ar, com as duas mãos. Pelo cabo. A lâmina estava morna. Ela segurou longe do corpo, sem entender o que tinha nas mãos, olhando para a lâmina preta e depois para Arima.
+
+**Arima:**
+
+— Usa pra quebrar o que tiver no caminho. Eu e o Kaneki vamos buscar alguém.
+
+E já estava descendo a escada.
+
+Touka olhou para Kaneki. Kaneki olhou para as costas de Arima, que desciam para o quarto nível, passando pelo Slayer, que se encostou mais na parede para deixar ele passar, passando por Kratos e Vergil sem olhar para nenhum dos dois.
+
+Kaneki foi atrás.
+
+### O corredor
+
+Arima já ia na metade do lance seguinte quando Kaneki o alcançou.
+
+**Kaneki:**
+
+— Quem?
+
+Arima não respondeu. Continuou descendo.
+
+No quarto nível, no pé da escada, passaram por Hinami e Ryoko, sentadas no chão com Annette. Passaram por Koma, Irimi, os cinco das celas sem número, o Wolf encostado na parede. Chris olhou para Arima descendo com uma maleta em cada mão e não disse nada. Lobo pôs a mão no fuzil e tirou de novo.
+
+Hinami olhou para Arima. Depois para Kaneki.
+
+Kaneki fez um sinal com a mão. *Tá tudo bem.*
+
+Hinami não pareceu convencida. Mas ficou sentada.
+
+Desceram para o quinto. Para o sexto. A cada nível, a porta de contenção da escada central estava fechada, a mesma porta grossa, de aço, que tinha baixado como uma guilhotina quando a sirene começou. No quinto, a porta já estava aberta, porque a PAPA tinha passado por ela. No sexto, estava pendurada numa dobradiça, porque Kaneki tinha passado por ela.
+
+No pé da escada do sexto, havia outra porta. Uma que Kaneki não tinha visto na subida. A porta para o sétimo nível. Mais grossa que as outras, com duas fechaduras e um painel de código.
+
+Arima digitou o código sem olhar para o painel. As fechaduras destravaram. A porta subiu meio metro, devagar, rangendo, e Arima passou por baixo dela, e Kaneki passou atrás.
+
+Do outro lado, o corredor do sétimo nível era mais estreito, mais baixo, de luz branca. Oito portas de cela. Sete abertas e escuras. Uma no fim, fechada, com a luz acesa na janelinha.
+
+Atrás deles, a porta do sétimo nível parou de subir. Ficou um segundo parada no meio. Depois desceu de novo, com um baque surdo, e as duas fechaduras travaram sozinhas.
+
+Kaneki olhou para trás. Arima não olhou.
+
+**Kaneki:**
+
+— Quem?
+
+Arima continuou andando pelo corredor, na direção da luz acesa.
+
+Lá atrás, um clarão iluminou o corredor. A primeira porta de contenção caiu.
+
+Caiu inteira, para dentro, num estrondo que fez o chão tremer. As duas fechaduras e o painel de código ficaram pendurados no batente, soltando faísca. No vão aberto, de pé no último degrau da escada, Touka, com a Narukami fumegando na mão e uma cara de quem não sabia que aquilo ia acontecer.
+
+Atrás dela, Ayato olhou para a porta no chão.
+
+**Ayato:**
+
+— ...Caramba.
+
+**Touka:**
+
+— Eu não sabia que ia fazer isso.
+
+**Ayato:**
+
+— Eu também não.
+
+Touka chamou Ayato e fez sinal pros outros passarem.
+
+### A oitava cela
+
+Da oitava cela, a do fim, vinha uma voz de mulher, lendo em voz alta. Lendo sobre roseiras.
+
+Arima andou até a porta. Kaneki foi do lado dele. Atrás, os outros pararam no começo do corredor, perto da porta caída, e ficaram ali, sem saber se deviam seguir.
+
+A voz parou.
+
+Arima parou diante da última cela. Pela abertura na porta, Kaneki viu uma mulher sentada no chão, com um livro sobre os joelhos.
+
+Ela era pequena. Tinha o cabelo verde-escuro, comprido, preso de qualquer jeito com um lápis. Os pés estavam descalços. O macacão cinza era grande demais para ela e tinha as mangas dobradas três vezes. O livro no colo era um manual de jardinagem, aberto no meio, com as margens cheias de uma letra miúda e inclinada.
+
+Ela não levantou os olhos.
+
+Arima pôs a maleta da Coruja no chão, encostada na parede do corredor. Tirou a IXA das costas.
+
+A maleta se abriu na mão dele como uma flor de metal.
+
+A IXA atravessou a porta de aço. Arima puxou a quinque de volta e a porta veio junto.
+
+Arrancada das dobradiças, da tranca, do batente, presa nas pontas brancas que tinham atravessado o aço como se fosse papel, a porta da oitava cela do sétimo nível da Cochlea saiu inteira e caiu no corredor, de lado, com um barulho que ecoou pelos sete níveis do prédio, e ficou ali.
+
+Eto levantou os olhos do livro.
+
+**Arima:**
+
+— Vamos.
+
+Eto olhou pra porta caída, depois pra maleta na mão dele. Fechou o livro e se levantou.
+
+### A xícara
+
+Ela não saiu logo.
+
+Ficou de pé no meio da cela, com o livro apertado contra o peito, olhando para Arima. Depois para Kaneki, do lado dele, de rosto descoberto, com a fuligem e o corte no lábio. Os olhos dela foram até as aberturas tortas nas costas do traje, até a canela arrancada.
+
+**Eto:**
+
+— Ele te bateu muito.
+
+**Kaneki:**
+
+— Bastante.
+
+**Eto:**
+
+— E você ganhou mesmo assim.
+
+**Kaneki:**
+
+— Eu perguntei.
+
+Eto sorriu. Era um sorriso pequeno, torto, que Kaneki nunca tinha visto nela, nem nas fotos da coletiva, nem no telhado do décimo primeiro, nem nas dedicatórias dos livros.
+
+**Eto:**
+
+— Eu ouvi pelo duto. Você dizendo *sou*. Alguém perguntou se você era o professor.
+
+**Kaneki:**
+
+— Era um rapaz de espada grande.
+
+**Eto:**
+
+— Ele achou que você ia ser mais alto.
+
+**Kaneki:**
+
+— Todo mundo acha.
+
+Eto deu um passo para fora da cela. Pisou descalça no aço da porta caída, que estava atravessada no corredor. Parou ali, em cima da porta, quase da altura de Kaneki.
+
+Kaneki lembrou do Anteiku. Da sexta à noite. Do pano dobrado em quatro em cima do balcão.
+
+**Kaneki:**
+
+— Seu pai mandou um recado.
+
+Eto ficou muito quieta.
+
+**Kaneki:**
+
+— Ele disse que eu não precisava abrir a porta. Que você não tinha pedido isso. Que ninguém te devia nada. — Kaneki olhou para a porta caída debaixo dos pés dela. — Mas que, se eu passasse na frente, e se você estivesse acordada, e se você perguntasse...
+
+**Eto:**
+
+— Eu não perguntei.
+
+**Kaneki:**
+
+— Eu sei. Eu tô dizendo assim mesmo.
+
+Eto não respondeu.
+
+**Kaneki:**
+
+— Tem uma xícara. Na mesa do fundo. Ele pôs ontem à noite, do lado das outras seis. Emborcada. Com o pires.
+
+Eto ficou parada em cima da porta caída por muito tempo.
+
+Depois desceu. Pisou no chão do corredor. Passou por Kaneki, passou por Arima, e foi andando pelo corredor do sétimo nível na direção dos outros, descalça, com o livro contra o peito, sem dizer nada.
+
+No meio do corredor, parou. Não se virou.
+
+**Eto:**
+
+— Ele lavou primeiro?
+
+Kaneki pensou na xícara branca de borda lascada, a primeira que Yoshimura enxugava toda noite, por dentro, por fora, pela asa.
+
+**Kaneki:**
+
+— Lavou. Todas as noites.
+
+Eto ficou parada mais um segundo. Depois continuou andando.
+
+Arima pegou a maleta da Coruja do chão. Recolheu a IXA. Olhou para Kaneki.
+
+Kaneki não disse nada. Os dois foram atrás dela.
+
+<!-- fim do capítulo 24 -->
+
+## Capítulo 25 — O último salto
+
+### A lista
+
+Eto chegou ao começo do corredor do sétimo nível, onde os outros esperavam perto da porta caída, e parou na frente de Touka.
+
+As duas se olharam.
+
+Touka segurava a Narukami ainda fumegando na mão direita, com a ponta para baixo. Eto segurava o manual de jardinagem contra o peito. Eram quase da mesma altura. Touka um pouco mais alta.
+
+**Eto:**
+
+— Você é a Kirishima mais velha.
+
+**Touka:**
+
+— E você é a escritora.
+
+**Eto:**
+
+— Às vezes.
+
+Touka olhou para o livro. Depois para o rosto dela. Kaneki, que vinha atrás com Arima, viu Touka fazer a conta de novo, a mesma da sexta à noite, quando Yoshimura pôs a sétima xícara na mesa. Viu ela chegar no resultado. Viu ela decidir que não era a hora de perguntar.
+
+**Touka:**
+
+— Tá descalça.
+
+**Eto:**
+
+— Eles não me deram sapato.
+
+Touka olhou para trás. Koma estava no meio do grupo, de meias, porque também não tinham dado sapato para ele, mas Irimi estava de chinelo de borracha, e Hinami estava de meias, e Ryoko estava descalça.
+
+**Touka:**
+
+— Ninguém aqui tem sapato.
+
+**Eto:**
+
+— Então eu tô na moda.
+
+Eto passou por ela. Parou na frente de Hinami, que estava sentada no degrau de baixo da escada, do lado da mãe, com a manga do macacão dobrada para mostrar os nomes.
+
+Eto se agachou. Olhou para a manga.
+
+**Eto:**
+
+— Você escreveu nomes.
+
+**Hinami:**
+
+— Cinco. De quem tava nas celas sem número.
+
+Eto abriu o manual de jardinagem. Folheou até o capítulo dos enxertos. Virou o livro para Hinami ver as margens. A letra miúda e inclinada, em fila, onze linhas.
+
+**Eto:**
+
+— Eu também.
+
+Hinami se inclinou para ler.
+
+**Hinami:**
+
+— Quem são?
+
+**Eto:**
+
+— Gente que o papel dizia que já tinha saído daqui. E que um homem chamava pelo nome no corredor, de noite, conferindo, semanas depois. — Eto passou o dedo pelas linhas. — Depois que chamavam, eles não voltavam mais.
+
+Hinami olhou para os onze nomes. Depois para a própria manga.
+
+**Hinami:**
+
+— Nenhum é igual.
+
+**Eto:**
+
+— Não. Os seus ainda estavam aqui. Os meus já foram.
+
+Ficaram as duas em silêncio, uma olhando para a margem do livro, a outra para a manga.
+
+Do lado delas, Annette tirou o celular do bolso. Fotografou a margem do livro, página por página. Depois a manga de Hinami. Mandou as fotos sem texto para um número que tinha só uma letra no nome.
+
+**Shockwave:**
+
+*(rádio, no fone de Annette)*
+
+— Recebido. Onze nomes. Comparando com as quarenta e uma pastas.
+
+Um segundo.
+
+**Shockwave:**
+
+*(rádio)*
+
+— Os onze estão nas quarenta e uma. Os onze foram para o mesmo número de convênio. — Uma pausa. — Restam trinta. Trinta pessoas que o registro diz que saíram e que ninguém ouviu ser chamado. Não sabemos se ainda estão no prédio. Não sabemos se estão vivos.
+
+Annette baixou o celular.
+
+**Annette:**
+
+— A lista tá incompleta.
+
+Chris, encostado na parede, ouviu. Levantou os olhos.
+
+Não disse nada. Mas Kaneki viu o rosto dele mudar, só um pouco, como o rosto de quem reconhece um lugar onde já esteve antes e não gostou.
+
+### Aposentadoria
+
+Arima chegou ao começo do corredor por último, com a maleta da Coruja numa mão e a IXA dobrada nas costas.
+
+O grupo inteiro estava ali. No corredor do sétimo nível, nos degraus da escada, no patamar do sexto. Hinami e Ryoko. Koma e Irimi. Touka e Ayato. Annette. Os cinco das celas sem número. Chris e o Wolf. O Slayer, de pé no alto da escada, com Kratos e Vergil. Da PAPA, Rokuro e Benio, que tinham descido com os primeiros dos vinte e três do quinto; Shimon, Mayura e Kamui ainda estavam lá em cima com os outros, e com a menina de dezessete anos que só saía quando todo mundo saísse.
+
+Todos olharam para Arima.
+
+Ele parou. Olhou para eles. Para a menina de macacão cinza com nomes na manga. Para a mulher que a tinha posto no mundo, descalça. Para o rapaz de máscara preta encostado na parede, que ele tinha visto da última vez em cima de um telhado no décimo primeiro, de kagune aberta. Para a moça com a Narukami na mão. Para o homem de armadura verde, no alto da escada, mais alto que todo mundo.
+
+Para Eto, agachada do lado de Hinami, com o livro aberto.
+
+Para Kaneki.
+
+Pôs a maleta da Coruja no chão. Encostou na parede. Tirou os óculos, olhou para eles, limpou as lentes na manga do casaco e pôs de novo.
+
+**Arima:**
+
+— Acho que tá na hora de me aposentar.
+
+Ninguém disse nada por um segundo.
+
+Depois Koma riu. Não alto. Uma risada curta, pelo nariz, de alguém que não esperava ouvir aquilo e achou a melhor coisa que tinha ouvido em dez dias.
+
+Eto fechou o livro.
+
+**Eto:**
+
+— Vinte anos atrasado.
+
+**Arima:**
+
+— Eu sei.
+
+### A porta do fim do corredor
+
+A porta do fim do corredor do sétimo nível, a do lado oposto ao das celas, era de metal cinza, sem janelinha, com uma trava pesada de alavanca por fora.
+
+A trava estava aberta.
+
+Eto olhou para ela quando passaram. Não disse nada a ninguém. Abriu o livro de novo, no capítulo dos enxertos, e ficou olhando para a última anotação que tinha feito, a das seis e cinco. Depois fechou.
+
+Do outro lado da porta havia uma sala alta.
+
+Muito mais alta que o corredor. O teto ficava lá em cima, no escuro, três ou quatro andares acima, atravessado por vigas de aço e por uma galeria de manutenção com parapeito de ferro que contornava a sala inteira na altura do sexto nível. Numa das paredes, a porta de grade do elevador de carga, aberta, e atrás dela o poço do elevador, largo como um caminhão, vazio. A cabine não estava lá.
+
+No meio da sala, no chão, um buraco redondo de seis metros de diâmetro, com uma borda de concreto da altura do joelho.
+
+O poço de descarte.
+
+De dentro dele subia um ar úmido, frio, com cheiro de água parada e ferro.
+
+E, ao lado do buraco, ocupando um terço da sala, de pé, com o olho único brilhando roxo no meio da escuridão, Shockwave.
+
+Kaneki olhou para ele. Depois para o poço do elevador de carga, atrás dele. Na borda do poço, presos ao concreto, havia arranhões fundos, compridos, de quatro dedos de metal cada.
+
+**Kaneki:**
+
+— Você desceu pelo elevador.
+
+**Shockwave:**
+
+— Pelo poço do elevador. A cabine estava parada entre o sexto e o sétimo nível. — O olho se voltou para o canto da sala. Lá, encostada na parede, amassada como uma lata de refrigerante, estava a cabine do elevador de carga. — Removi.
+
+**Kaneki:**
+
+— Alguém deixou ela parada ali.
+
+**Shockwave:**
+
+— Sim. — Shockwave não disse quem.
+
+### Os dentes
+
+Chris se debruçou sobre a borda do poço.
+
+Lá embaixo, muito embaixo, cento e quarenta metros de concreto liso e redondo, iluminado de cima pelas lanternas do Wolf, o poço terminava num fundo de metal. Não era um fundo. Eram rolos. Dois conjuntos de rolos grossos, de aço, cobertos de dentes, encostados um no outro, com os dentes de um encaixados nos dentes do outro, como mandíbulas fechadas.
+
+Conferiu o mapa da prisão no visor e virou a tela de lado.
+
+**Chris:**
+
+— É por aí que a gente vai descer?
+
+Shockwave olhou para o fundo do poço. Com um único disparo, arrancou o conjunto de rolos do lugar.
+
+O tiro saiu do braço dele sem aviso, um feixe roxo que desceu o poço inteiro em linha reta e bateu lá embaixo, e os rolos soltaram dos eixos, e os dentes se desencaixaram, e o conjunto inteiro despencou para dentro do coletor, mais embaixo ainda, girando. O barulho do metal batendo lá embaixo demorou a acabar. Ecoou pelo poço, subiu, bateu nas vigas do teto da sala, desceu de novo. Hinami tapou as orelhas.
+
+Quando acabou, o fundo do poço era um buraco escuro. Lá embaixo, longe, o barulho de água corrente.
+
+Chris olhou para o buraco. Depois para Shockwave.
+
+**Chris:**
+
+— Aquilo tava desligado.
+
+**Shockwave:**
+
+— Por precaução.
+
+Do fundo do grupo, Night Hawk fez um barulho que podia ser uma risada. Tundra deu uma cotovelada nele.
+
+### A ordem
+
+O Slayer não fez discurso.
+
+**Slayer:**
+
+— Lá embaixo tem um coletor. Do coletor sai um túnel. Vinte minutos de túnel até o esconderijo. O Fisher tá lá desde as cinco. Tem cama, tem comida, tem a Ratchet. — Ele olhou para o poço. — Cento e quarenta metros. A gente desce com cabo. Quem não consegue descer de cabo, desce com alguém.
+
+**Koma:**
+
+— E quem consegue pular?
+
+O Slayer olhou para ele.
+
+**Slayer:**
+
+— Pula.
+
+**Shockwave:**
+
+— Nos últimos vinte metros há um campo de desaceleração. Instalei às cinco e cinquenta. Quem pular chega ao fundo à velocidade de quem desce uma escada correndo. — O olho se voltou para Koma. — Correndo depressa.
+
+Koma olhou para o poço. Engoliu.
+
+**Koma:**
+
+— Tá. Eu desço de cabo.
+
+**Irimi:**
+
+— Ele consegue pular.
+
+**Koma:**
+
+— Eu desço de cabo, Irimi.
+
+A ordem foi assim. A QUEBEC primeiro, para receber lá embaixo, com Sakuya e com uma maca que vinha descendo pelo poço do elevador de carga presa num cabo de aço, segura por Yomo de um lado e Soma do outro. Na maca, coberto até o queixo com uma manta térmica prateada, ia alguém. Touka olhou para a maca quando ela passou para a borda do poço. Viu só um pedaço de cabelo escuro, comprido e ralo, para fora da manta. Olhou para o tio.
+
+Yomo não olhou para ela.
+
+**Touka:**
+
+— Quem é?
+
+**Yomo:**
+
+— Alguém que tava aqui sem cela.
+
+**Touka:**
+
+— Você conhece ele?
+
+Yomo segurou o cabo da maca com as duas mãos.
+
+**Yomo:**
+
+— Lá embaixo eu te conto.
+
+Touka ficou olhando para ele. Depois para a maca. Depois para o tio de novo, que continuava sem olhar para ela.
+
+Não perguntou mais nada. Mas ficou parada na borda do poço vendo a maca descer até sumir no escuro.
+
+Depois da QUEBEC, os vinte e três do quinto, que a PAPA tinha trazido, um por um, de cabo, com Rokuro e Benio descendo junto com quem tinha medo. Depois os cinco das celas sem número. A menina de dezessete anos desceu por último dos vinte e três, com Shimon do lado. Antes de pular, olhou para cima, para o corredor do sétimo, para a escada.
+
+**Menina:**
+
+— Todo mundo saiu?
+
+**Shimon:**
+
+— Todo mundo que quis.
+
+**Menina:**
+
+— Quantos ficaram?
+
+**Shimon:**
+
+— Dois. Um velho que disse que ia esperar o neto vir buscar pela porta da frente. E um rapaz que disse que não tinha pra onde ir.
+
+A menina pensou nisso.
+
+**Menina:**
+
+— O velho tá certo.
+
+Pulou.
+
+Depois Ryoko e Hinami, com Annette. Annette prendeu as duas no próprio cinto, uma de cada lado, e desceu de costas pelo cabo, devagar, de traje branco, com as abas da jaqueta abertas no ar do poço como asas.
+
+Depois Koma e Irimi. Irimi pulou. Koma desceu de cabo, com os olhos fechados, cantando baixinho a música do terminal.
+
+Depois o Wolf. Depois Kratos e Vergil, que não precisaram de cabo. Depois Ayato, que não precisou de cabo e não deixou ninguém oferecer. Depois Touka, com a Narukami presa nas costas numa alça que Chris improvisou com uma correia.
+
+Antes de pular, Touka olhou para Kaneki.
+
+Não disse nada. Pulou.
+
+Depois o Slayer.
+
+Antes de descer, parou na borda, de costas para o poço, e olhou para os três que ficavam. Kaneki. Arima. Eto.
+
+**Slayer:**
+
+— Vocês três por último.
+
+**Arima:**
+
+— Por quê?
+
+**Slayer:**
+
+— Porque a Eto ainda tá contando.
+
+Eto estava de pé na borda do poço, com o livro aberto e uma caneta na mão, riscando nomes. Não os da margem. Os de uma folha que tinha arrancado do fim do livro, onde tinha escrito, enquanto os outros desciam, os nomes de todo mundo que tinha saído da Cochlea naquela manhã. Um por um. Riscando cada um conforme Annette confirmava pelo rádio que tinha chegado lá embaixo.
+
+**Annette:**
+
+*(rádio)*
+
+— Recebi o Slayer.
+
+Eto riscou.
+
+O Slayer desceu.
+
+### E lá vamos nós
+
+Ficaram os três na sala alta, em volta do poço, com o olho roxo de Shockwave iluminando tudo.
+
+Shockwave ia descer por último de todos, pelo poço do elevador, que era o único buraco do prédio em que ele cabia. Antes, esperava de pé, imóvel, ao lado da borda, com o campo lá embaixo ligado e o olho voltado para os três.
+
+**Annette:**
+
+*(rádio)*
+
+— Recebi a Hinami. Só faltam vocês três.
+
+Era a segunda vez que ela dizia o nome da menina. A primeira tinha sido quando chegou com ela lá embaixo. Agora estava dizendo de novo, Kaneki entendeu, porque Hinami tinha pedido para ela dizer. Para os três lá em cima saberem.
+
+Eto riscou o último nome e guardou a lista no livro.
+
+Kaneki já estava com um pé na borda quando Arima lhe estendeu a maleta da Coruja.
+
+**Arima:**
+
+— Segura um instante.
+
+Kaneki pegou a maleta. Era mais pesada do que parecia. Arima tirou os óculos, dobrou as hastes e os guardou no bolso interno do casaco. Pegou a maleta de volta.
+
+**Eto:**
+
+— Pronto, professor?
+
+**Arima:**
+
+— E lá vamos nós.
+
+Os três saltaram juntos.
+
+O ar frio do poço subiu em volta deles de uma vez. Kaneki viu as paredes de concreto passando, lisas, molhadas, iluminadas de baixo pelas lanternas de quem já tinha chegado. Viu Eto do lado dele, de olhos abertos, com o livro apertado contra o peito e o cabelo verde subindo em volta da cabeça como fumaça. Viu Arima do outro lado.
+
+Arima não estava olhando para baixo.
+
+Arima olhou para trás a tempo de ver Furuta se inclinar sobre o parapeito.
+
+Lá em cima, na galeria de manutenção que contornava a sala alta na altura do sexto nível, de cotovelos apoiados no ferro, olhando para baixo, para o poço, para os três caindo. De cabelo escuro cortado em franja reta. Com o sorriso desenhado com régua.
+
+Por um instante, os dois se olharam.
+
+Furuta acenou com a ponta dos dedos.
+
+Depois a borda do poço subiu e cobriu a galeria, e Kaneki não viu mais nada além das paredes de concreto passando e da luz lá embaixo, cada vez mais perto, e da mão de Eto, que no meio da queda tinha soltado o livro de um lado e agarrado a manga do traje dele.
+
+<!-- fim do capítulo 25 -->
