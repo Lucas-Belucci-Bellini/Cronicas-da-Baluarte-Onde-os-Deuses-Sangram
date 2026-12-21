@@ -14585,6 +14585,34 @@ Ken se levantou do degrau. Pegou a planta do balcão, enrolou com cuidado, devol
 
 ### Distrito 24
 
+O primeiro morador do Distrito 24 que Ken encontrou estava roubando a roda de um carrinho da Baluarte.
+
+Era um garoto de colete verde, deitado de costas no chão, com uma chave de boca entre os dentes. Já tinha tirado duas porcas. Quando a bota de Slayer entrou no campo de visão dele, o menino cuspiu a chave na mão.
+
+**Menino:**
+
+— A de vocês é do mesmo tamanho.
+
+Apontou pra trás. Na boca do túnel, um carrinho de lavanderia pendia de lado, apoiado numa pilha de tijolos. Havia uns trinta lençóis molhados dentro. A água escorria pelo fundo de arame e ia se juntar numa poça aos pés de uma velha de botas de borracha.
+
+**Moradora:**
+
+— Te mandei perguntar se eles tinham uma sobrando.
+
+**Menino:**
+
+— Eles deixaram quatro aqui.
+
+Touka virou o rosto pra parede. Ken conhecia aquele tremor nos ombros dela.
+
+Slayer levantou a traseira do carrinho com uma mão. Com a outra soltou a roda reserva presa embaixo do estrado. O garoto aceitou a peça e voltou a apertar as porcas, dessa vez com uma pressa danada.
+
+Foi assim que conseguiram companhia até a praça.
+
+Pelo caminho, Ken contou dezessete portas. Algumas tinham um número pintado a cal. Outras eram pedaços de cobertor presos ao teto com pregos. O drone da véspera tinha passado por cima de tudo aquilo, seguindo o vão de ventilação. Na gravação, os telhados de chapa pareciam o piso de uma galeria vazia.
+
+Na praça, Ken abriu o caderno de Touka na página dos alojamentos. Explicou onde estavam dormindo as cento e doze pessoas, quantas precisavam de ajuda pra descer escadas e o que a Baluarte podia trazer na primeira viagem.
+
 A senhora da lanterna ouviu a proposta de Ken até o fim, pediu pra ver a planta que Slayer levava e rasgou o papel bem onde a linha azul atravessava a praça.
 
 **Moradora:**
@@ -14596,6 +14624,14 @@ Slayer se agachou pra olhar o chão. Entre as pedras, no que o levantamento cham
 **Moradora:**
 
 — Os primeiros vieram trazer luz. Os segundos, água. Até hoje tenho dois recibos de mudança e nenhum endereço pra voltar.
+
+Um engenheiro que vinha atrás já tinha descarregado a primeira seção de tubo. Slayer fez sinal pra deixar no chão. Desligou o projetor no pulso e perguntou à mulher onde eles buscavam água.
+
+Ela apontou pro carrinho que o garoto acabava de consertar.
+
+**Moradora:**
+
+— Na volta ele traz seis galões. Quando a roda aguenta.
 
 Touka pediu a lanterna emprestada. Seguiu com a mulher pelo túnel, anotando as curvas na palma da mão. Voltaram por uma galeria de teto baixo que cheirava a roupa secando.
 
@@ -14609,13 +14645,53 @@ Touka pediu a lanterna emprestada. Seguiu com a mulher pelo túnel, anotando as 
 
 Slayer olhou o vão. Tirou a ombreira esquerda e entregou a Ken.
 
+### A primeira torneira
+
+A ombreira era pesada o bastante pra obrigar Ken a sentar num tanque. Ficou ali com a peça no colo enquanto o engenheiro, de pé nas costas de Slayer, abria espaço entre as vigas. A cada pancada, caía reboco no cabelo dos dois.
+
+Do outro lado da parede, Touka e a velha discutiam a altura da torneira. A mulher queria na altura da cintura pra encher os baldes sem se curvar. Touka lembrou do avô de cadeira de rodas que tinha dormido no ônibus.
+
+Quando o engenheiro pediu a medida definitiva, recebeu duas marcas a giz.
+
+**Engenheiro:**
+
+— Comandante, vou precisar de mais uma conexão.
+
+**Slayer:**
+
+— Pede duas. Essa aí na sua mão tá rachada.
+
+Na primeira vez que abriram o registro, o cano deu um coice. A junta soltou bem em cima de Ken. Ele ainda conseguiu proteger o caderno com a ombreira. Touka teve que torcer a barra da camisa dele em cima do tanque.
+
+A segunda tentativa encheu um copo. A mulher examinou a água contra a luz da lanterna e chamou o garoto. Ele bebeu metade, despejou o resto na nuca e saiu aos berros pelo corredor.
+
+Em poucos minutos havia baldes enfileirados até a curva da galeria. O menino voltou com o carrinho vazio. Queria saber em qual dos ônibus estava o velho que precisava de ajuda pra descer.
+
 Ao fim da tarde a senhora levou o primeiro balde de água limpa até a praça. Lavou o nome do marido. Só então assinou, junto aos outros moradores, o convite pra que a Baluarte instalasse ali um posto permanente.
+
+Ken emendou a planta com fita e deixou o lápis correr pela volta mais comprida, atrás da lavanderia. A mulher pediu que ele pusesse a data.
+
+**Moradora:**
+
+— E deixa uma cópia comigo. Da outra vez eu assinei e levaram as duas.
+
+Slayer esperou a impressora do posto terminar. Entregou a ela a primeira via.
 
 <!-- fim do capítulo 51 -->
 
 ## Capítulo 52 — Dois açúcares
 
 ### Quatro meses depois
+
+Às cinco e meia, Touka abriu a porta do café novo e ficou alguns segundos do lado de fora, de chave na mão, esperando a campainha tocar.
+
+Tinha esquecido de instalar a maldita campainha.
+
+Nos últimos quatro meses, o Anteiku virara endereço pra correspondência de gente sem casa, ponto de encontro de famílias separadas pelas buscas e, duas vezes por semana, consultório. Na última tentativa de servir um almoço, um senhor tinha passado quarenta minutos esperando o filho sair de uma consulta na mesa seis. O filho estava na cozinha, esperando o pai chegar.
+
+Quando acharam aquele ponto a duas ruas da estação, Touka pediu ao dono que deixasse o balcão e levasse todas as divisórias. Queria poder ver quem entrava, mesmo com as mãos dentro da pia.
+
+Agora tinha uma porta muda e um pai mexendo nos armários que ela arrumara na noite anterior.
 
 A primeira manhã do :re começou com uma discussão sobre a altura dos pires. Arata colocara tudo na prateleira mais baixa, ao alcance de uma menina que já não precisava de banco pra chegar ao fogão.
 
@@ -14630,6 +14706,28 @@ A primeira manhã do :re começou com uma discussão sobre a altura dos pires. A
 Ela pegou três de uma vez. Quebrou um.
 
 Ken entrou pela porta da cozinha e, por sugestão de Arata, teve o bom senso de fingir que não vira nada. Terminou de pintar os dois pontos do letreiro. Da calçada, o reflexo do vidro permitia ver pai e filha trabalhando lado a lado.
+
+### A primeira conta
+
+O primeiro cliente foi um motorista de ônibus que entrou procurando um banheiro. Pediu um café por educação, tomou em pé e saiu com a carteira na mão, correndo atrás do próprio ônibus que o colega já tirava da vaga.
+
+Ken ficou com uma moeda no balcão e uma dívida de cento e vinte ienes.
+
+**Touka:**
+
+— Escreve aí. Se ele voltar amanhã, a gente cobra.
+
+**Kaneki:**
+
+— Nome?
+
+**Touka:**
+
+— Banheiro.
+
+Ken abriu o livro de contas do :re e escreveu *senhor Banheiro* com a melhor letra que tinha. Touka se inclinou por cima do ombro dele pra conferir. Estava tão perto que, quando ela começou a rir, ele sentiu o sopro na orelha.
+
+Foi nessa hora que a porta abriu de novo.
 
 Yoshimura apareceu de terno, pediu um café com dois açúcares, mexeu por um minuto inteiro e entregou a xícara ao homem que tinha vindo com ele.
 
@@ -14647,7 +14745,47 @@ Da mesa junto à janela, Yomo olhou pro cunhado. Arata sustentou o olhar de Arim
 
 — Se ele ficar, vai me contar onde puseram o resto das coisas da Hikari.
 
-Arima se levantou pra puxar outra cadeira.
+Arima se levantou pra puxar outra cadeira. Yomo segurou o encosto antes que ele pudesse se sentar.
+
+**Yomo:**
+
+— A minha irmã usava um relógio de pulseira vermelha. Você lembra?
+
+**Arima:**
+
+— Lembro da pulseira. No inventário escreveram marrom. O vidro estava quebrado.
+
+Yomo soltou a cadeira.
+
+Arima tirou os óculos. Precisava chegar perto do papel pra escrever os números pequenos. No verso da comanda anotou o depósito, o corredor e uma sequência de seis algarismos. Depois acrescentou o próprio nome.
+
+**Arima:**
+
+— O relógio e as chaves foram pra lá. A roupa foi destruída. Eu assinei a baixa.
+
+Arata puxou a comanda pro lado dele. Alisou o papel com a palma da mão até a umidade dos dedos começar a borrar a tinta.
+
+**Arata:**
+
+— A chave pequena era da caixa de costura. Ela passava um barbante pelo buraco e amarrava no pulso do Ayato. Ele gostava do barulhinho dela batendo no chão.
+
+Touka se lembrava desse barulho. Tinha passado anos achando que vinha de um brinquedo de madeira que o irmão arrastava pela casa.
+
+**Arata:**
+
+— Você vai comigo buscar?
+
+**Arima:**
+
+— Vou.
+
+Yomo puxou a terceira cadeira pra si.
+
+Ficaram até o movimento do almoço. Arima bebeu o café frio, doce demais, e comeu as duas torradas que Arata deixou na frente dele. Na hora de pagar, descobriu que o irmão de Hikari tinha levado a comanda.
+
+A campainha enfim tocou às duas da tarde. Ken, equilibrado num banco, ainda segurava a chave de fenda quando o motorista voltou pra acertar a dívida.
+
+Chamava-se Fujita. Touka fez questão de corrigir o livro.
 
 <!-- fim do capítulo 52 -->
 
@@ -14657,9 +14795,55 @@ Arima se levantou pra puxar outra cadeira.
 
 Mutsuki encontrou o professor pela letra. Uma mulher do prédio da frente tinha publicado a foto de um cartão preso a um guarda-chuva esquecido. No canto, a correção minúscula de uma data. Haise também fazia aquele sete com dois riscos.
 
-Passou três tardes ensaiando como entraria. Na quarta choveu e um cliente segurou a porta aberta. Teve que entrar ou explicar por que estava ali.
+O guarda-chuva era azul-marinho, com cabo de madeira, uma vareta torta. No cartão, alguém tinha escrito que guardaria o objeto por mais uma semana. A mulher achou graça porque o funcionário se dera ao trabalho de voltar à rua pra corrigir o prazo de devolução.
+
+Mutsuki ampliou a foto até os quadradinhos engolirem o sete.
+
+Na gaveta do Château ainda havia um maço de contas de luz antigas. Haise dividia a despesa por todos, arredondava pra baixo e pagava a diferença. Uma vez Saiko descobriu e passou a deixar moedas dentro dos sapatos dele. Durante meses o professor sacudiu os dois antes de calçar.
+
+Encontrou um sete na terceira folha. Pôs o celular ao lado.
+
+Naquela noite, quando Urie voltou do treino, havia duas canecas de café na mesa e as contas de quase um ano espalhadas pelo chão.
+
+**Urie:**
+
+— Ele ligou de novo?
+
+Mutsuki virou o celular com a tela pra baixo.
+
+**Mutsuki:**
+
+— Se eu soubesse onde ele tá, você ia comigo?
+
+Urie largou a bolsa. Tirou uma meia molhada de dentro do tênis e levou os dois até a varanda. Mutsuki teve tempo de se arrepender de ter perguntado.
+
+**Urie:**
+
+— Ia. Se ele pedisse pra ficar, eu voltava sozinho. Você voltava?
+
+O café esfriou nas duas canecas.
+
+### Do outro lado da rua
+
+Passou três tardes ensaiando como entraria. Na primeira, viu o velho de cabelo branco recolher as cadeiras da calçada. Na segunda, seguiu o homem da entrega até a esquina e descobriu que o pão vinha da padaria de uma colega de escola da dona. Na terceira, chegou a atravessar a rua. A campainha tocou do lado de dentro e Mutsuki passou direto, quase correndo.
+
+Na quarta choveu e um cliente segurou a porta aberta. Teve que entrar ou explicar por que estava ali.
 
 O lugar inteiro cheirava a ghoul.
+
+O instinto mandou contar as saídas. Porta da frente. Cozinha. Corredor estreito com uma seta indicando o banheiro. A janela maior abria pra fora, mas tinha uma jardineira de ferro na altura da cintura.
+
+Uma senhora de capa transparente pediu licença pra passar. Mutsuki recuou e esbarrou no suporte de guarda-chuvas.
+
+O azul ainda estava lá. Reconheceu a vareta torta.
+
+Quando o telefone vibrou, a mensagem apareceu inteira na tela.
+
+*Dezessete em posição. Aguardando.*
+
+Mutsuki tinha pedido uma equipe de apoio pra retirar um investigador mantido sob coação. No campo destinado ao número de suspeitos, escrevera *desconhecido*. Agora havia seis garotos esperando debaixo da cobertura da estação e uma senhora que não conseguia fechar o próprio guarda-chuva.
+
+Ajudou a mulher a prender a tira. Digitou *esperem lá fora* e guardou o telefone.
 
 Ken estava atrás do balcão, tomando café com a moça de cabelo escuro. Ela cortou a ponta queimada de uma torrada, ficou com a parte crocante e entregou o miolo a ele.
 
@@ -14679,6 +14863,24 @@ A naturalidade da resposta doeu mais que o cheiro. Mutsuki tinha preparado um di
 
 Ele contornou o balcão, satisfeito de verdade. Era tão fácil acreditar naquele rosto.
 
+Ken puxou a manga do suéter até a base do polegar pra secar uma gota de chuva no queixo de Mutsuki. Parou no meio do gesto, foi buscar uma toalha limpa e ofereceu com as duas mãos.
+
+**Kaneki:**
+
+— O aquecedor do seu quarto ainda desliga sozinho?
+
+Tinha vindo preparado pra ouvir outro nome, uma negativa, talvez até uma ameaça. A pergunta sobre o aquecedor desmanchou três tardes de ensaio.
+
+**Mutsuki:**
+
+— O Shirazu consertou. Ficou fazendo um barulho.
+
+**Kaneki:**
+
+— Ele sempre deixa uma peça de fora.
+
+Por alguns segundos estavam de volta à cozinha do Château. Então a moça atrás do balcão chamou *Ken* e os dois olharam pra ela.
+
 Mutsuki tirou do bolso a chave que recebera na primeira noite no Château e a colocou na mão estendida.
 
 **Mutsuki:**
@@ -14689,7 +14891,17 @@ Mutsuki tirou do bolso a chave que recebera na primeira noite no Château e a co
 
 ## Capítulo 54 — A mesa perto da porta
 
-### O último cliente
+### A última cliente
+
+A chuva engrossou. O motorista de um táxi parou junto ao meio-fio e buzinou duas vezes. A senhora de capa transparente acenou pra ele esperar enquanto procurava dinheiro na bolsa.
+
+Touka fechou o caixa, deixou um pouco de troco de fora e levou até a mesa um bule de café. Mutsuki tinha dobrado a toalha molhada num quadrado perfeito.
+
+**Touka:**
+
+— Vou deixar vocês conversarem.
+
+Ao passar por Ken, tocou de leve o ombro dele. Mutsuki acompanhou a mão dela até os dedos se soltarem do tecido.
 
 Ken sentou na cadeira que deixava a entrada à vista do aluno. Fazia isso desde os primeiros depoimentos do caso Torso.
 
@@ -14704,6 +14916,26 @@ Ken sentou na cadeira que deixava a entrada à vista do aluno. Fazia isso desde 
 **Kaneki:**
 
 — Então por não ter ido.
+
+**Mutsuki:**
+
+— No meu aniversário a Saiko fez um bolo no micro-ondas. A gente comeu de colher mesmo, porque no meio ficou cru. Ela guardou sua parte na geladeira até o Urie jogar fora.
+
+Ken sabia a data. Naquela noite tinha ficado na oficina de Hirako até tarde, com o telefone carregando ao lado do cotovelo. Chegou a escrever uma mensagem. Apagou quando percebeu que estava pedindo ao aluno que guardasse segredo dos colegas.
+
+**Kaneki:**
+
+— Eu podia ter ligado de lá. Fiquei com medo do que você ia perguntar.
+
+**Mutsuki:**
+
+— Eu ia perguntar quando o senhor voltava.
+
+**Kaneki:**
+
+— Eu sei.
+
+A chuva bateu mais forte no toldo. Ken pôs a chave entre os dois, com os dentes virados pra si, e perguntou se ainda tinha um lugar pra ele à mesa aos domingos.
 
 Mutsuki sentiu uma esperança tão súbita que quase deixou escapar um sorriso.
 
@@ -14727,6 +14959,24 @@ Uma colher bateu no pires. Arata desligou o moedor.
 
 — Eu ouvi. E eu tenho que ser honesto com você sobre o que eu posso te dar.
 
+**Kaneki:**
+
+— Eu fui seu professor. Sinto falta de vocês todos os dias. Se eu disser que sinto por você o que você sente por mim, vou estar mentindo. E você já esperou demais por uma resposta minha.
+
+Mutsuki tentou pegar a toalha. A mão fechou no ar, um palmo à esquerda dela.
+
+**Mutsuki:**
+
+— Fala isso olhando pra mim. Sem conferir se ela tá ouvindo.
+
+Ken virou a cadeira de frente pro aluno.
+
+**Kaneki:**
+
+— Eu não vou voltar a morar no Château.
+
+O táxi buzinou outra vez. No balcão, Touka percebeu que o motorista olhava pelo retrovisor. Um dos meninos de cinza estava batendo no vidro dele, mandando tirar o carro dali.
+
 Mutsuki se levantou bruscamente. A lâmina passou junto ao rosto de Ken em direção a Touka. Ele segurou o pulso do aluno. Touka já estava saindo do alcance e conduzia a última cliente até os fundos.
 
 Lá fora, o reflexo de seis uniformes de Oggai apareceu no vidro.
@@ -14741,11 +14991,75 @@ Ken abriu os dedos da mão livre e devolveu a chave ao aluno. Touka virou a plac
 
 — Agora!
 
+### A grade
+
+O estampido da louça fez os seis se abaixarem. Touka puxou a corrente da persiana de aço. O primeiro golpe abriu uma barriga na chapa antes que ela tocasse o chão.
+
+Ken soltou Mutsuki e virou a mesa de lado pra aparar os estilhaços da janela. Do outro lado do tampo, o aluno gritava no telefone.
+
+**Mutsuki:**
+
+— Eu mandei esperar! Tem civil aqui dentro!
+
+A resposta veio alta o bastante pra Touka ouvir.
+
+**Hajime:**
+
+— Mudaram a ordem, senhor.
+
+Pelos fundos, Arata avisou que a cliente já tinha atravessado. Um soldado da Baluarte segurava a passagem de serviço aberta enquanto outro guiava a mulher até a escada da lavanderia.
+
+Touka agarrou a manga de Ken. Correram pelo corredor estreito até a bifurcação sob os trilhos. À esquerda, o pai tinha deixado a porta encostada. À direita, uma escada de metal subia até a torre de manutenção.
+
+Mutsuki veio atrás com a lâmina ainda na mão. Atrás dele, pelo buraco na persiana, entrava o primeiro uniforme cinza.
+
+Se seguissem Arata, levariam os seis até o posto.
+
+Touka chutou a porta da esquerda pra fechar, correu pra direita e puxou a alavanca da grade assim que Ken passou. Mutsuki chegou um instante depois. A lâmina bateu nas barras e caiu do lado de cá.
+
+**Mutsuki:**
+
+— Professor!
+
+Ken voltou um degrau. Os dedos do aluno estavam presos em volta das barras, a chave apertada contra o ferro. Por cima do ombro dele, Ken viu Hajime erguer a arma.
+
+Touka puxou Ken pra cima. O tiro arrancou um pedaço do corrimão.
+
 <!-- fim do capítulo 54 -->
 
 ## Capítulo 55 — A torre
 
 ### Acima dos trilhos
+
+O último lance de escada acabava num alçapão emperrado. Ken empurrou com o ombro. Quando cedeu, os dois caíram pra dentro de uma sala cheirando a óleo quente e cigarro velho.
+
+Touka trancou o alçapão. Pela janela, viu três vultos cinzentos alcançarem a passarela e se dividirem. Um correu na direção da estação. Os outros dois desapareceram debaixo da torre.
+
+O rádio de Ken tinha levado um tiro de raspão. Cada vez que apertava o botão, acendia uma luz vermelha e o aparelho esquentava na mão. Touka tirou a bateria antes que ele queimasse os dedos. Usou o telefone fixo da manutenção pra ligar pro pai.
+
+Arata atendeu no primeiro toque. Ao fundo, uma senhora exigia que alguém avisasse o taxista que ela não ia pagar aquela corrida.
+
+**Arata:**
+
+— Tão aí em cima?
+
+**Touka:**
+
+— A gente tá bem. Eles viram vocês?
+
+**Arata:**
+
+— Um veio até a entrada. O pessoal do Price já fechou a passagem. E o seu irmão quer ir buscar vocês pelo lado dos trilhos.
+
+**Touka:**
+
+— Se o Ayato aparecer aqui eu jogo ele lá embaixo.
+
+**Ayato, ao fundo:**
+
+— Eu ouvi!
+
+O alívio veio tão forte que ela precisou sentar. Deixou o pai terminar de explicar que iam esperar o último trem passar pra tirar os dois de lá. Pediu que avisasse quando a passarela estivesse livre.
 
 A torre de manutenção tinha uma mesa, duas banquetas e uma janela que tremia à passagem de cada trem. Touka tirou uma lasca de louça do cabelo de Ken e a guardou no bolso.
 
@@ -14756,6 +15070,38 @@ A torre de manutenção tinha uma mesa, duas banquetas e uma janela que tremia �
 Ken começou a rir. A risada virou choro com uma facilidade que assustou os dois.
 
 Ele tinha deixado Mutsuki do outro lado da grade, chamando pelo professor. Queria voltar, explicar melhor, inventar uma frase que fizesse o rapaz querer viver sem precisar dele por perto.
+
+Touka puxou a segunda banqueta pra perto. Ken tentava enxugar o rosto com a manga e só conseguia espalhar uma mancha de graxa pela bochecha.
+
+**Kaneki:**
+
+— Ele passou meses dormindo com a luz do corredor acesa. Quando começou a apagar sozinho, eu achei que tinha feito alguma coisa boa por ele.
+
+**Touka:**
+
+— Fez.
+
+**Kaneki:**
+
+— Hoje ele olhou pra mim atrás daquela grade e eu fiquei com medo dele.
+
+**Touka:**
+
+— Eu também. A faca era pra mim, Ken.
+
+Ele baixou a manga. Só então percebeu o corte na gola dela. Tocou a borda do tecido rasgado com o indicador.
+
+**Kaneki:**
+
+— Eu devia ter perguntado se você tava bem.
+
+**Touka:**
+
+— Tô com tanta raiva que se eu abrir a boca agora pra falar dele vou acabar descontando em você.
+
+Ela foi até a janela. O trem seguinte vinha de longe, uma sequência de retângulos iluminados fazendo a curva junto ao rio. Numa das janelas, uma mulher dormia com a cabeça encostada no ombro do companheiro.
+
+Touka esperou até o último vagão passar.
 
 **Touka:**
 
@@ -14775,19 +15121,79 @@ Era um envelope. Tinha dinheiro, uma autorização e instruções pra devolver o
 
 — Eu queria que você estivesse lá quando eu chegasse com o primeiro cliente. Você tava. Era isso que eu queria. Amanhã eu vou querer outra coisa. Você precisa estar vivo pra ouvir.
 
+**Kaneki:**
+
+— Eu queria morar com você desde aquele dia em que a gente foi comprar as cadeiras.
+
+Touka franziu a testa.
+
+**Touka:**
+
+— Você odiou as cadeiras.
+
+**Kaneki:**
+
+— Odiei. Aí você sentou em todas pra escolher uma que não doesse nas minhas costas. Eu fiquei pensando como ia ser bom chegar em casa e…
+
 O trem cobriu metade da resposta. Ela entendeu a outra metade e o beijou.
 
-Passaram aquela noite juntos. De manhã, Ken ligou pra Urie e contou o que acontecera. Pela primeira vez pediu ajuda antes de explicar o que pretendia fazer.
+Quando Arata telefonou pra dizer que a passagem estava livre, foi Ken quem atendeu. Touka escutou o pai perguntar três vezes se ele tinha certeza de que sabia o caminho. Na quarta, tomou o fone e mandou Arata ir dormir.
+
+Voltaram pelo caminho dos trilhos até o alojamento do posto. Passaram aquela noite juntos.
+
+### De manhã
+
+Ken ligou pra Urie antes que a coragem acabasse.
+
+**Kaneki:**
+
+— Preciso da sua ajuda. Você consegue encontrar o Mutsuki?
+
+Do outro lado, uma janela correu no trilho. Urie sempre ia pra varanda quando o assunto era sério.
+
+**Urie:**
+
+— Ele voltou às quatro. Tá no quarto. O que aconteceu?
+
+Ken contou desde a chegada ao café até o tiro na grade. Quando terminou, ouviu o barulho de alguém recolhendo os pratos do café da manhã.
+
+**Urie:**
+
+— Ele perguntou se eu iria buscar o senhor. Eu podia ter ido junto.
+
+**Kaneki:**
+
+— Eu também tô fazendo essa conta desde ontem.
+
+Urie ficou na linha. Pela primeira vez, Ken conseguiu deixar o silêncio durar sem preencher o espaço com instruções.
+
+**Urie:**
+
+— Vou chamar o Shirazu. A gente vai bater na porta dele. Se ele quiser falar com o senhor, qual número eu dou?
+
+Ken olhou pra Touka. Ela puxou pra perto o bloco da mesa de cabeceira e escreveu o número do quarto.
+
+Embaixo, acrescentou *depois das nove*.
 
 <!-- fim do capítulo 55 -->
 
 ## Capítulo 56 — A testemunha da noiva
 
-### Um envelope creme
+### Algumas semanas depois
 
 Yoriko tinha deixado dois lugares vagos no casamento. Um pra Touka. Outro pra qualquer desculpa esfarrapada que a amiga resolvesse levar de acompanhante.
 
 Takeomi riu quando ela explicou os cartões em branco. Guardou os dois no bolso interno do paletó.
+
+No salão, os dois lugares ficavam ao lado da janela. Yoriko tinha escolhido aquele canto porque dava pra entrar pela porta do jardim sem passar pelo meio dos convidados. Mesmo assim, a cada vez que a porta principal abria, ela perdia o fio da conversa.
+
+Durante a sobremesa o garçom perguntou se podia recolher os pratos vazios. Yoriko deixou. Pediu só que embrulhasse as duas fatias de bolo.
+
+Na saída, encontrou um buquê pequeno preso à maçaneta do carro com uma fita do uniforme da escola. No meio das flores havia uma espiga de trigo torta, dobrada do mesmo jeito que Touka fazia com os canudos de papel quando ficava nervosa.
+
+Takeomi demorou alguns minutos pra tirar o laço sem estragar a fita. Guardou a espiga no bolso, junto dos cartões.
+
+### A padaria
 
 No dia seguinte, homens da CCG vieram buscá-la na padaria. Tinham uma fotografia das duas de uniforme escolar e uma pergunta sobre quem entregara as flores da cerimônia.
 
@@ -14796,6 +15202,30 @@ No dia seguinte, homens da CCG vieram buscá-la na padaria. Tinham uma fotografi
 — A floricultura. Querem o telefone?
 
 Só compreendeu a gravidade da situação quando viu o marido do outro lado do vidro e um investigador o impediu de entrar.
+
+O investigador que conduzia a entrevista abriu um envelope creme. Tirou de dentro uma ampliação da fotografia das duas na escola e uma segunda imagem, tirada da rua, de um rapaz de cabelo escuro recebendo caixas pela porta dos fundos da padaria.
+
+**Investigador:**
+
+— Sua assinatura aparece nas entregas desse café.
+
+**Yoriko:**
+
+— Também aparece nas entregas do refeitório de vocês. A moça que assina lá chama Ogawa. Quer que eu soletre?
+
+Ele empurrou um formulário pela mesa. Yoriko leu até o fim. O texto dizia que ela conhecia a natureza dos frequentadores do :re desde a primeira encomenda.
+
+Pediu uma caneta. O homem abriu a tampa pra ela.
+
+No espaço da assinatura, escreveu o nome do advogado da família Kuroiwa e devolveu a folha.
+
+Do outro lado do vidro, Takeomi enfim conseguiu chegar perto da porta. Tinha saído de casa com tanta pressa que ainda usava a gravata clara do casamento, manchada de creme na ponta. Yoriko achou que fosse aguentar até ele ir embora.
+
+Então ele levantou os dois cartões brancos contra o vidro. Tinha escrito uma palavra em cada um.
+
+*Estou aqui.*
+
+Ela pediu um lenço.
 
 ### Distrito 24
 
@@ -14819,13 +15249,59 @@ Ela ficou quieta. Nishiki voltou com uma toalha. Entregou também o endereço de
 
 — A escolha de quem vai saber é sua.
 
-Touka pediu a Annette que levasse o pedido de habeas corpus a Takeomi. A consulta, marcou sozinha.
+Touka lavou o rosto, estendeu a toalha no encosto da cadeira e foi procurar Annette. Encontrou a médica sentada no chão da enfermaria, de chave de fenda na mão, tentando recuperar uma folha que a impressora tinha engolido.
+
+Era a terceira página do pedido de habeas corpus que Sakai acabava de mandar.
+
+**Annette:**
+
+— Se eu puxar mais, vou acabar entregando metade da assinatura dele.
+
+Touka abriu a tampa de trás e soltou a folha. Ficou segurando o papel quente, lendo o nome da amiga, agora com o sobrenome novo, repetido tantas vezes.
+
+**Touka:**
+
+— Eu devia ter entrado. Fiquei no jardim até começarem a servir o bolo.
+
+**Annette:**
+
+— Ela sabe que você foi?
+
+**Touka:**
+
+— Deixei uma coisa no carro.
+
+Annette juntou as páginas, alisou o canto amassado e guardou tudo na bolsa.
+
+**Touka:**
+
+— Você leva isso pro Takeomi? Se eu for até lá, vão ter a foto que ainda falta.
+
+Annette já estava saindo quando Touka perguntou se a médica que trabalhava com Ogura atendia cedo. A resposta veio da porta.
+
+**Annette:**
+
+— Às sete. O telefone daqui pega melhor do lado da janela.
+
+Touka esperou ficar sozinha pra ligar. Marcou a consulta no primeiro horário. Quando a atendente perguntou se alguém ia acompanhar, ela olhou pro corredor vazio e disse que dessa vez ia por conta própria.
 
 <!-- fim do capítulo 56 -->
 
 ## Capítulo 57 — O pedido
 
 ### Uma notícia só dos dois
+
+Touka voltou da consulta com uma folha dobrada dentro do bolso e uma sacola de mexericas que comprara sem saber por quê.
+
+A médica tinha perguntado se ela queria uns minutos sozinha. Touka disse que sim. Assim que a porta fechou, quis que a mulher voltasse e repetisse tudo desde o começo, inclusive a parte em que ainda era cedo pra responder à maioria das perguntas.
+
+No caminho de volta, parou na banca de frutas. O cheiro das mexericas lembrava o inverno na casa antiga, quando Arata trazia uma caixa inteira pra deixar em cima da mesa caso algum vizinho aparecesse. Ayato enfiava as unhas na casca pra esguichar óleo no olho dela.
+
+Comprou seis. Passou a viagem inteira escolhendo a primeira pessoa pra quem ia contar depois de Ken.
+
+Quando chegou ao posto, ele estava numa chamada com o escritório de Sakai. Segurava o telefone entre a orelha e o ombro e anotava recados no antebraço porque o bloco tinha acabado.
+
+Touka entrou no quarto sem fazer barulho.
 
 Ken levou duas horas pra conseguir linha com o advogado. Quando voltou, encontrou Touka deitada no beliche de baixo, a mão enfiada entre as ripas de cima.
 
@@ -14861,6 +15337,52 @@ Touka apoiou a bochecha no ombro dele.
 
 Ela deu um tapa leve no joelho dele.
 
+Ken virou de lado pra ficar de frente pra ela. O colchão afundou mais um pouco e uma mexerica escapou da sacola, rolou pela beirada e caiu dentro da bota dele.
+
+**Kaneki:**
+
+— O que a médica falou?
+
+Touka tirou a folha do bolso. Leram juntos. Ele voltou duas vezes ao trecho sobre a próxima consulta. Na terceira, ela cobriu o papel com a mão.
+
+**Touka:**
+
+— Pode vir comigo na próxima. Se quiser.
+
+**Kaneki:**
+
+— Quero.
+
+Ela ficou esperando as perguntas sobre o que podia comer, se precisava parar de trabalhar, se a médica sabia cuidar de uma criança como a deles. Eram as perguntas que ela mesma tinha feito. Ken, porém, estava de olho na própria bota.
+
+**Kaneki:**
+
+— Tem uma coisa lá dentro que eu ia te mostrar quando o café abrisse de novo.
+
+**Touka:**
+
+— Dentro da mexerica?
+
+**Kaneki:**
+
+— Do café, Touka.
+
+Era uma mesa pequena, explicou. Duas cadeiras, uma de cada lado. Tinha passado três noites lixando o tampo na oficina, e pretendia levar tudo pra varanda do apartamento de cima. A ideia era fazer o pedido ali, depois do expediente. Ainda precisava convencer o proprietário a alugar o apartamento pra eles.
+
+**Touka:**
+
+— Aquele com a infiltração no quarto?
+
+**Kaneki:**
+
+— Ele disse que conserta.
+
+**Touka:**
+
+— Ele disse isso em março.
+
+Ken riu. Ficou um tempo passando o polegar pelo lugar no dedo dela onde imaginava a aliança.
+
 **Kaneki:**
 
 — Quer casar comigo?
@@ -14869,7 +15391,27 @@ Ela deu um tapa leve no joelho dele.
 
 — Quero. E quero contar pra eles hoje.
 
-Mais tarde, na frente da Goat, ele repetiu o pedido. A resposta se perdeu quando Arata deixou cair uma pilha inteira de bandejas. Ayato precisou segurar o pai, que ria tanto que não conseguia ficar em pé.
+### Antes do jantar
+
+Arata achou que a filha queria ajuda com a sacola. Estendeu a mão livre sem largar as bandejas.
+
+**Touka:**
+
+— Pai, você vai ser avô.
+
+As bandejas bateram no chão uma depois da outra. Ayato, que vinha atrás com uma panela de sopa, conseguiu entregar a panela a Yomo a tempo de segurar o pai. Arata ria tanto que não conseguia ficar em pé.
+
+Hinami apareceu à porta. Atrás dela vieram Nishiki, Shuu e metade da Goat, atraídos pelo estrondo. Touka olhou pra Ken por cima do ombro do irmão.
+
+**Touka:**
+
+— A outra parte é com você.
+
+Ken repetiu o pedido ali mesmo, no meio das bandejas. Dessa vez todo mundo ouviu o sim.
+
+Mais tarde, quando conseguiram se sentar, Arata pediu pra ver a folha da consulta. Leu devagar, devolveu à filha e pediu uma das mexericas.
+
+Touka percebeu a tempo de fechar os olhos. Ayato, sentado do outro lado do pai, levou o esguicho em cheio.
 
 <!-- fim do capítulo 57 -->
 
@@ -14877,17 +15419,67 @@ Mais tarde, na frente da Goat, ele repetiu o pedido. A resposta se perdeu quando
 
 ### A caixa de Hikari
 
-Arata guardava a caixa num daqueles lugares tão seguros que precisou chamar Yomo pra lembrar onde era. A madeira cheirava a sabão. Entre os anéis havia um retalho do vestido de Hikari.
+Arata guardava a caixa num daqueles lugares tão seguros que precisou chamar Yomo pra lembrar onde era. Acharam no alto do armário da rouparia, atrás de um cobertor que Yomo jurava ter jogado fora. Pra abrir, Arata tirou do chaveiro uma chave miúda, ainda com a etiqueta do depósito da CCG.
+
+Touka reconheceu o número da comanda.
+
+**Touka:**
+
+— E o relógio?
+
+Yomo levantou a manga. A pulseira vermelha tinha recebido dois furos novos pra caber no pulso dele. O vidro continuava rachado.
+
+**Yomo:**
+
+— Adianta seis minutos por dia. Seu pai diz que sempre foi assim.
+
+**Arata:**
+
+— E mesmo assim ela conseguia se atrasar.
+
+A chave prendeu na metade da volta. Arata fez menção de forçar, mas Yomo apertou a tampa com a palma da mão. A fechadura cedeu com um estalinho.
+
+A madeira cheirava a sabão. Entre os anéis havia um retalho do vestido de Hikari.
 
 **Arata:**
 
 — Ela marcava o meu com a ponta de uma tesoura. Quando a gente tirava pra lavar louça, eu vivia tentando enfiar o dela.
 
+Havia também um dedal amassado, um saquinho com botões de quatro cores e um papel dobrado em oito. Touka abriu o papel esperando encontrar uma carta.
+
+Era um molde de manga de criança. Um lado estava marcado com o nome dela. Do outro, alguém tinha escrito *aumentar dois dedos pro Ayato*.
+
+**Touka:**
+
+— Eu odiava essa blusa. Tinha uma gola que pinicava aqui.
+
+Passou a unha pela nuca. Yomo soltou uma risada curta.
+
+**Yomo:**
+
+— Você enfiou a tesoura nela na primeira vez que ficou sozinha.
+
+**Arata:**
+
+— E pôs a tesoura no berço do seu irmão.
+
+Touka olhou pro pai.
+
+**Touka:**
+
+— Vocês sabiam?
+
+**Arata:**
+
+— Ele tinha sete meses.
+
+Os três riram. Arata foi o primeiro a parar. Alisou a dobra do molde com a unha e quis saber se podia guardar aquilo mais um tempo. Touka pediu que ele guardasse tudo. Talvez ainda precisassem da manga.
+
 Touka encontrou o risco no aro maior. Arata estendeu a mão como se fosse vesti-lo mais uma vez. Fechou os dedos da filha sobre os dois.
 
 ### Na volta
 
-Ken a esperava junto à tubulação que Slayer ajudara a instalar. Era o único lugar onde podiam falar sem que Hinami ouvisse do refeitório.
+Ken a esperava junto à tubulação que Slayer ajudara a instalar. Até aquele dia, os dois acreditavam que o barulho da água impedia Hinami de ouvir as conversas dali.
 
 **Touka:**
 
@@ -14903,15 +15495,51 @@ Ken experimentou. O anel passou fácil demais pela junta do dedo. Quando baixou 
 
 — Deixa assim. Um dia a gente pode mostrar pro nosso filho o tamanho da mão do avô.
 
-Tirou do pescoço a corrente que usava e passou pelo aro. O fecho estava duro. Ken conseguiu abri-lo com a unha e o escondeu sob a camisa.
+Touka tirou do pescoço a corrente que usava. O fecho estava duro. Ken conseguiu abri-lo com a unha, passou a corrente pelo aro e deixou que ela a prendesse na nuca dele.
 
-Touka ficou com o anel da mãe. Na oficina, duas alianças novas esperavam pela cerimônia.
+Touka ficou com o anel da mãe. Ken tentou pôr a corrente por cima da camisa pra olhar o risco outra vez. O fecho fisgou um fio de cabelo na nuca. Touka soltou o fio e ajeitou o aro no meio do peito dele.
+
+Touka contou a história da blusa enquanto tentava desfazer o último nó na corrente. Ken quis saber se o pai dela já usava o anel no pescoço naquela época.
+
+**Touka:**
+
+— Quando eu era pequena, meu pai chegava tarde e vinha ver se a gente tava dormindo. Ele se abaixava assim, ó.
+
+Puxou Ken de leve pela gola até que a corrente pendesse sobre a palma aberta dela.
+
+**Touka:**
+
+— O anel era gelado. Encostava na minha testa toda vez. Eu fingia que não acordava, senão ele ia parar de vir.
+
+Ken fechou a mão em volta do aro até o metal esquentar.
+
+**Kaneki:**
+
+— Vou ter que tomar cuidado pra não acordar o bebê.
+
+**Touka:**
+
+— Vai nada. Quero dormir pelo menos metade da noite. Se acordar, é seu.
+
+Na oficina, duas alianças novas esperavam pela cerimônia. Foram buscar as duas antes do jantar. No caminho, ouviram Hinami perguntar lá do refeitório se era verdade que o Ayato tinha levado a culpa pela blusa.
+
+Touka olhou pros canos acima da cabeça.
+
+**Touka:**
+
+— A gente precisa achar outro lugar pra conversar.
 
 <!-- fim do capítulo 58 -->
 
 ## Capítulo 59 — Quantas cadeiras?
 
 ### O pedido da cozinha
+
+Hinami tinha prometido a Touka uma festa pequena. Na primeira folha do caderno couberam os dois noivos, as famílias, os amigos do Anteiku e uma anotação de Ayato exigindo que o cunhado se sentasse longe do microfone.
+
+Na segunda folha apareceram os nomes do pessoal da enfermaria. Na terceira, o menino da lavanderia escreveu o nome da avó e acrescentou entre parênteses que ela podia trazer a própria cadeira.
+
+Foi aí que Hinami pegou a trena.
 
 O encarregado do refeitório recebeu três pedidos de extensão de mesas e nenhum de comida. Foi tirar satisfação pessoalmente. Encontrou Hinami medindo o corredor com uma trena e um livro de aritmética.
 
@@ -14935,6 +15563,66 @@ Houve uma pausa. Depois a voz de Slayer chegou a todos os cozinheiros do turno.
 
 — Que casamento?
 
+Okabe afastou o rádio da boca. Por cima da divisória da cozinha viu o noivo, de mangas arregaçadas até os cotovelos, tentando tirar uma etiqueta do fundo de uma jarra.
+
+**Okabe:**
+
+— Kaneki. Você convidou o comando?
+
+Ken largou a jarra na pia.
+
+**Kaneki:**
+
+— O Ayato ficou de entregar os convites da equipe.
+
+Do outro lado da cozinha, Ayato levantou a cabeça.
+
+**Ayato:**
+
+— Eu entreguei os cinco. O que eu ia fazer, adivinhar que você queria chamar o planeta inteiro?
+
+O rádio continuava aberto.
+
+**Slayer:**
+
+— Kaneki.
+
+**Kaneki:**
+
+— Senhor.
+
+**Slayer:**
+
+— A Touka sabe que você me deixou de fora?
+
+Touka apareceu atrás de Ken com um maço de envelopes presos por um elástico. Pegou o rádio.
+
+**Touka:**
+
+— O seu tá aqui desde segunda. Toda vez que eu chego no posto dizem que você acabou de sair.
+
+**Slayer:**
+
+— Tô chegando.
+
+A transmissão terminou. Ayato abriu a boca. A irmã apontou pra pilha de louça e ele voltou a enxugar os pratos.
+
+Slayer apareceu antes que Ken conseguisse tirar a etiqueta. Recebeu o envelope de Touka, abriu com cuidado pela aba e leu até o fim. No rodapé, de próprio punho, ela tinha escrito que quem estivesse de serviço podia passar mais tarde, que guardariam comida.
+
+**Slayer:**
+
+— Quanto tempo leva a cerimônia?
+
+**Touka:**
+
+— Uns vinte minutos. Depende de quanto meu pai chorar.
+
+Slayer chamou Price no rádio e mandou organizar a troca de turno em duas etapas. Depois pediu a Hinami um lápis.
+
+**Slayer:**
+
+— Onde eu ponho meu nome?
+
 ### Uma hora depois
 
 Price trouxe a lista de ALFA. Sam entregou a de BRAVO. CHARLIE, DELTA, ECHO e FOXTROTT responderam no mesmo papel porque estavam usando a mesma mesa de oficina. GOLF pediu espaço pra uma cadeira de rodas. HOTEL e INDIA ofereceram os bancos. JULIETT, KILO e LIMA ficaram com os pratos. MIKE e NOVEMBER apareceram com músicos que discordavam sobre o repertório.
@@ -14951,6 +15639,48 @@ Quando OSCAR, PAPA, QUEBEC, ROMEO, SIERRA e TANGO acabaram de confirmar, Hinami 
 
 Arima, que ajudava a carregar as cadeiras, parou tempo suficiente pra ler onde escreveram o nome dele.
 
+Entre Yomo e Eto.
+
+**Arima:**
+
+— Foi você que escolheu esse lugar?
+
+**Hinami:**
+
+— O Yomo precisa ficar na ponta pra sair com as travessas. A Eto pediu pra ficar do seu lado porque tem uma coisa que quer te perguntar. Se preferir, eu troco.
+
+Arima olhou pra outra ponta da mesa. Arata estava de óculos na ponta do nariz, conferindo os nomes. Quando chegou ao de Arima, passou o lápis por baixo e escreveu qualquer coisa ao lado.
+
+**Arima:**
+
+— Acho que seu trabalho ainda vai mudar.
+
+Hinami foi conferir. Voltou com o caderno aberto.
+
+Ao lado do nome de Arima, em letra apertada, Arata tinha escrito *dois açúcares*.
+
+Arima levou a cadeira até o lugar marcado.
+
+### Na cozinha
+
+Okabe encontrou Tomoya esperando junto à bancada. O rapaz trazia uma folha arrancada do bloco de Annette, com os nomes dos voluntários que iam jantar ali e as anotações do que cada um já conseguia comer.
+
+**Tomoya:**
+
+— A Mei pediu pra separar o dela antes de pôr a cobertura. E eu queria saber se o senhor ainda precisa de alguém pra cortar pão.
+
+Okabe abriu a gaveta dos aventais. Entregou um ao rapaz e afastou a tábua pra dar espaço aos dois.
+
+**Okabe:**
+
+— Com casca ou sem?
+
+Tomoya pegou o primeiro pão, cortou a ponta dourada e deu uma mordida.
+
+**Tomoya:**
+
+— Essa parte eu vou querer pra mim.
+
 <!-- fim do capítulo 59 -->
 
 ## Capítulo 60 — À mesma mesa
@@ -14958,6 +15688,22 @@ Arima, que ajudava a carregar as cadeiras, parou tempo suficiente pra ler onde e
 ### O casamento
 
 Touka descobriu que tinham contado as famílias dos alojamentos na comida, mas faltavam cadeiras pra elas no salão. Mandou abrir as divisórias. Quem chegou cedo passou a manhã montando uma mesa comprida até a lavanderia.
+
+A senhora da lanterna chegou com a cadeira que tinha prometido. Trazia junto um banquinho baixo, o neto e uma garrafa térmica. Sentou perto da passagem onde o ar corria melhor e, em dez minutos, já tinha posto dois soldados da Baluarte pra mudar a mesa de lugar.
+
+**Moradora:**
+
+— Se deixar essa ponta aqui, o rapaz da cadeira de rodas vai ter que pedir licença toda vez que quiser sair.
+
+Um dos soldados apontou pro chão. Tinham acabado de prender os pés da mesa pra compensar o desnível das pedras.
+
+A velha chamou o neto. Ele tirou a chave de boca do bolso do colete.
+
+**Menino:**
+
+— Qual ponta?
+
+### Os padrinhos
 
 Na entrada, Hide precisou fechar a corrente de Ken com um alicate emprestado de um mecânico.
 
@@ -14971,11 +15717,93 @@ Na entrada, Hide precisou fechar a corrente de Ken com um alicate emprestado de 
 
 Hide ajeitou a gola do traje cerimonial e deu um passo pra trás. A voz faltou na hora do último gracejo. Abraçou o amigo.
 
-Na primeira mesa, Annette cedeu a Amon o lugar junto ao corredor, onde ele podia esticar o braço sem bater em ninguém. Akira tentava decidir se o sujeito de tapa-olho que contava piadas pra Saiko era mesmo um general. Urie e Shirazu guardaram entre os dois uma cadeira pra Mutsuki. O cartão com o nome dele ficou de pé até o fim da festa.
+Ken sentiu a mão dele apertar a nuca, do jeito que fazia na escola quando queria obrigar Ken a baixar a cabeça pra passar por baixo da cerca do campo. Ficaram assim até alguém pigarrear atrás deles.
+
+Era Ayato. Trazia um recado da irmã.
+
+**Ayato:**
+
+— Ela quer saber se você desistiu ou se é o seu amigo que tá demorando pra arrumar a gravata.
+
+**Hide:**
+
+— Fala que a gente fugiu junto.
+
+Ayato olhou pro corredor por onde tinha vindo.
+
+**Ayato:**
+
+— Você fala. Eu gosto dos meus dentes.
+
+### A cerimônia
+
+Touka esperava com Arata atrás de uma divisória da lavanderia. Tinha prendido o retalho do vestido da mãe por dentro da manga. A ponta de uma linha escapava junto ao punho. Arata puxou a linha um pouquinho e ela pediu que deixasse.
+
+**Touka:**
+
+— Se eu começar a chorar lá na frente, você fala alguma coisa idiota.
+
+**Arata:**
+
+— Eu preparei um discurso de oito páginas.
+
+**Touka:**
+
+— Ótimo. Já começou.
+
+O pai ofereceu o braço. Ela se apoiou nele e os dois atravessaram a porta. Na primeira curva tiveram que andar de lado entre a parede e um contrabaixo que alguém achou boa ideia deixar ali.
+
+Foi assim, de lado e rindo, que Ken viu Touka chegar.
+
+Na primeira mesa, Annette cedeu a Amon o lugar junto ao corredor, onde ele podia esticar o braço sem bater em ninguém. Akira tentava decidir se o sujeito de tapa-olho que contava piadas pra Saiko era mesmo um general. Urie e Shirazu guardaram entre os dois uma cadeira pra Mutsuki. Urie conferiu o telefone uma última vez antes dos votos.
+
+Quando chegou a hora dos votos, Ken tirou do bolso uma folha tão dobrada que Hide reconheceu de longe o papel do caderno de pedidos.
+
+**Kaneki:**
+
+— Eu escrevi isso na primeira manhã do café. Você saiu pra trocar dinheiro e eu fiquei sozinho uns dez minutos. Foi o tempo que eu levei pra descobrir que o dono do apartamento de cima aceitava alugar pra gente.
+
+Touka levantou uma sobrancelha.
+
+**Kaneki:**
+
+— Eu perguntei da infiltração ontem. Ele consertou. O Yomo foi lá conferir.
+
+Yomo confirmou da primeira fila.
+
+**Kaneki:**
+
+— Ainda quero aquela varanda. Quero uma mesa onde você possa largar as contas e eu possa deixar um livro aberto sem perder a página. Quero que nosso filho cresça sabendo onde me encontrar. E quando eu tiver medo de voltar pra casa e te contar alguma coisa, eu prometo que vou voltar assim mesmo.
+
+Touka pegou o papel da mão dele. No verso havia uma planta mal desenhada, com uma mesa redonda grande demais pra varanda e três cadeiras espremidas em volta.
+
+**Touka:**
+
+— A terceira vai ter que ser daquelas que dobram.
+
+Dobrou a folha e guardou junto ao retalho da mãe.
+
+**Touka:**
+
+— Eu quero que você volte até nos dias em que a gente brigar feio e eu disser que não quero ver a sua cara. Pode ficar de costas pra mim na varanda até eu me acalmar. Eu vou levar café pra nós dois.
+
+Ken encostou a testa na dela. Por um instante, o único som que chegou até os dois foi o choro de Arata, que tinha apostado com Ayato que aguentaria até a troca das alianças.
 
 Os dois noivos fizeram o gesto tradicional no ombro um do outro. Na troca das alianças, Touka pegou a mão errada de propósito pra ouvir Arata sussurrar a correção da primeira fila. Ayato ouviu também e começou a rir.
 
-Havia gente no corredor que vira os dois crescerem. Havia gente que os conhecia fazia uma noite. De onde Ken estava via as vinte e uma equipes, os amigos do Anteiku, os alunos do Château, as famílias inteiras que a CCG empurrara até ali. Num canto, Mutsuki observava pela abertura da porta de serviço, a chave do Château na mão. Ninguém o vira chegar.
+Havia gente no corredor que vira os dois crescerem. Havia gente que os conhecia fazia uma noite. De onde Ken estava via as vinte e uma equipes, os amigos do Anteiku, os alunos do Château, as famílias inteiras que a CCG empurrara até ali. ### A porta de serviço
+
+Mutsuki tinha chegado a tempo de ouvir a promessa da varanda. Pela abertura da porta via metade do salão e, entre os ombros de Urie e Shirazu, o próprio nome num cartão dobrado.
+
+Shirazu afastou a cadeira vazia pra deixar uma menina passar. Quando a menina chegou ao outro lado, puxou a cadeira de volta e endireitou o cartão.
+
+No bolso, o telefone vibrou. Uma mensagem de Urie.
+
+*Guardei seu lugar.*
+
+Mutsuki começou a responder. Escreveu que já sabia, apagou, guardou o telefone. A chave do Château tinha deixado uma marca funda na palma da mão.
+
+Ninguém no salão o vira chegar.
 
 ### A primeira garfada
 
@@ -14999,7 +15827,9 @@ Ken puxou a cadeira dela mais pra perto.
 
 — Combinado.
 
-Ficaram ali até que a última pessoa da mesa recebesse a sobremesa.
+Quando a última pessoa da mesa recebeu a sobremesa, Touka reparou que o prato entre Urie e Shirazu continuava vazio. Cortou uma fatia de bolo, escolheu um garfo limpo e levou os dois pra cozinha antes que Hide pudesse pedir uma terceira porção.
+
+Deixou o prato coberto junto à porta de serviço.
 
 <!-- fim do capítulo 60 -->
 
