@@ -15837,11 +15837,45 @@ Deixou o prato coberto junto à porta de serviço.
 
 ### A mensagem
 
-O aparelho de Takeomi vibrou dentro do bolso de Urie. O noivo de Yoriko tinha emprestado o telefone ao colega pra que o pai pudesse falar com alguém sem passar pela central.
+Urie estava tirando uma mancha de cobertura da gravata de Shirazu quando o telefone de Takeomi vibrou no bolso dele.
+
+Era o terceiro aparelho que carregava naquela noite. O de serviço estava desligado. No pessoal, a mensagem que mandara pra Mutsuki continuava sem resposta. Takeomi tinha emprestado o dele pra que o pai pudesse falar com Urie sem passar pela central.
+
+Na tela apareceu uma foto de família. Yoriko ainda usava o vestido de noiva e Kuroiwa, de olhos fechados, ria de alguma coisa que o filho tinha dito. A mensagem do velho veio logo embaixo.
 
 *Estou subindo. Se ainda tem os documentos, é agora.*
 
 Urie mostrou a Hide. A foto que Marude mandara em seguida exibia os nomes das instituições e as cópias das ordens para o ataque. Uma delas trazia o endereço do salão onde estavam.
+
+Urie ampliou a imagem. Na planta, o salão terminava na parede que Touka mandara abrir de manhã. Havia seis pontinhos pretos onde agora ficavam os músicos.
+
+**Urie:**
+
+— Seis suspeitos armados. De onde tiraram esse número?
+
+Hide virou o aparelho de lado. A segunda folha estava deitada, presa à primeira por um clipe. Dava pra ler a solicitação de reforço e, bem embaixo, o nome de quem ia comandar a entrada pela galeria oeste.
+
+**Hide:**
+
+— Liga pro Suzuya.
+
+Urie tentou. Na terceira chamada, ouviu uma gravação da central informando que a equipe já estava em operação.
+
+Shirazu arrancou a gravata manchada e largou no encosto da cadeira.
+
+**Shirazu:**
+
+— Eu vou pela lavanderia. Se ele vier por onde tá desenhado, dá pra pegar o cara antes da curva.
+
+**Urie:**
+
+— Leva a Saiko. E se o Mutsuki aparecer…
+
+Shirazu olhou pro cartão entre as duas cadeiras.
+
+**Shirazu:**
+
+— Eu sei. Vai.
 
 O primeiro aviso chegou a Slayer quando Eto raspava o fundo da travessa de sobremesa.
 
@@ -15853,13 +15887,61 @@ O primeiro aviso chegou a Slayer quando Eto raspava o fundo da travessa de sobre
 
 — A assinatura é de ontem.
 
-Slayer virou o rádio pro canal aberto. Urie saiu com Hide no carro que Marude deixara esperando na saída norte. Na primeira subida, passaram por um grupo de meninos descendo a pé.
+**Urie:**
+
+— O esquadrão do Suzuya já saiu do ar.
+
+Slayer virou o rádio pro canal aberto.
+
+**Slayer:**
+
+— Price, tira as famílias pelos alojamentos. Chief, confere a saída da estação. Quem tiver contato com a CCG, avisa que tem criança aqui dentro.
+
+O contrabaixo ainda tocou três notas sozinho depois que os outros instrumentos pararam. Do fundo do salão uma criança começou a bater palmas. O músico fez uma reverência, apanhou o instrumento pelo braço e foi ajudar a abrir caminho.
+
+Ken alcançou Hide na saída. Vinha com a gravata solta e a maleta do traje na mão.
+
+**Kaneki:**
+
+— Aonde você vai?
+
+**Hide:**
+
+— Levar uns papéis pro pai do Takeomi. Você consegue dar um jeito de ninguém comer a minha parte do bolo?
+
+**Kaneki:**
+
+— Já comi.
+
+**Hide:**
+
+— Que beleza de casamento.
+
+Hide ergueu a mão. Ken bateu na palma dele de passagem e seguiu pro vestiário. Só quando chegou ao carro Hide percebeu que ainda estava com o alicate do mecânico no bolso.
+
+### Saída norte
+
+Urie saiu com Hide no carro que Marude deixara esperando na saída norte. Na primeira subida, passaram por um grupo de meninos descendo a pé.
 
 Um deles levantou a mão em cumprimento a Urie. Era o garoto do cadarço.
+
+Urie pisou no freio. Pelo retrovisor, viu o último menino dobrar a curva. O garoto levava uma maleta grande demais e precisava descer de lado pra que a quina não batesse nos joelhos.
+
+O sinal do telefone voltou junto à boca do túnel. Urie passou a posição pelo rádio de Hide.
+
+**Urie:**
+
+— Shirazu, tem uma segunda equipe descendo pelo norte. São os Oggai.
+
+A resposta veio cortada pelo ruído de louça quebrando.
 
 ### Na cozinha
 
 Mutsuki entrou. Tirou da mão de Touka uma bandeja que ia tombando. Pousou no balcão, quase com delicadeza.
+
+Touka reconheceu a toalha dobrada no bolso do casaco. Era do café. Ainda tinha o remendo torto que o pai fizera num dos cantos.
+
+Lá fora, Okabe e Tomoya empurravam o último carrinho de pratos pra longe da passagem. Touka tirou a tampa que cobria a fatia de bolo.
 
 **Touka:**
 
@@ -15868,6 +15950,12 @@ Mutsuki entrou. Tirou da mão de Touka uma bandeja que ia tombando. Pousou no ba
 **Mutsuki:**
 
 — Eu ouvi ele prometer que ia abrir amanhã.
+
+**Touka:**
+
+— Então ouviu o que eu pedi. Eu queria dormir até tarde uma vez na vida.
+
+Mutsuki baixou os olhos pro garfo limpo. Por um instante, Touka achou que ele ia se sentar.
 
 Ken reconheceu a voz. Atravessou o salão a tempo de ver a porta de serviço se abrir inteira atrás de Mutsuki.
 
@@ -15879,6 +15967,14 @@ Os Oggai entraram pelas cozinhas.
 
 ### Galeria oeste
 
+O convite tinha chegado às mãos de Juuzou no elevador da sede, cinco minutos antes da chamada geral. Shinohara abriu o envelope, leu por cima do ombro dele e perguntou se ainda dava tempo de comprar um presente.
+
+Juuzou disse que já tinha um terno branco. Shinohara explicou que era costume dar alguma coisa aos noivos.
+
+Agora, debaixo das placas da armadura, a ponta do envelope espetava a costela dele a cada passo. O endereço do convite era o de um café perto da estação. A moça que atendeu o telefone disse que a festa tinha mudado de lugar.
+
+Quando a porta de aço correu no trilho, ele finalmente descobriu pra onde.
+
 Juuzou esperava encontrar um depósito com seis homens armados. A primeira coisa que viu pelo visor foi um músico de terno tentando puxar um contrabaixo de uma porta estreita. A segunda foi Arima segurando a porta pra ele.
 
 **Juuzou:**
@@ -15888,6 +15984,22 @@ Juuzou esperava encontrar um depósito com seis homens armados. A primeira coisa
 **Arima:**
 
 — Hoje a agenda é sua. Eu entreguei quando saí.
+
+O músico puxou com força demais e acertou Hanbee na barriga com a caixa do instrumento. Hanbee segurou o contrabaixo por reflexo. O rapaz agradeceu, entregou a ele também o arco e voltou correndo pra buscar a avó.
+
+**Juuzou:**
+
+— Quantos aqui dentro?
+
+**Arima:**
+
+— No começo da cerimônia ou agora?
+
+Juuzou encostou dois dedos no ouvido. A voz da central insistia que o corredor estava livre pra entrada. Pediu que repetissem a última informação e estendeu o comunicador pra Arima ouvir.
+
+**Central:**
+
+— Nenhuma presença civil confirmada. Avancem até o depósito.
 
 Uma senhora com a neta no colo passou entre os dois. Atrás dela vinham homens de armadura carregando camas, dois cozinheiros com uma maca improvisada e um casal de idosos brigando por causa de um gato.
 
@@ -15900,6 +16012,14 @@ Hanbee comparou a planta da operação com o corredor.
 **Arima:**
 
 — A sua planta tem data?
+
+Hanbee procurou a data no rodapé. Antes que pudesse responder, um rapaz de dentes tortos surgiu na curva com uma garota de cabelo azul nas costas. Ela vinha virada pra trás, a kagune estendida pelo corredor inteiro, amparando uma fileira de beliches que ameaçava tombar sobre as pessoas que passavam.
+
+**Shirazu:**
+
+— Suzuya! Sai de cima da tampa!
+
+Juuzou olhou pros pés. Entre as botas, uma linha fina de poeira saltava a cada batida que vinha de baixo.
 
 A primeira explosão levantou o piso. A parede atrás de Hanbee rachou na altura dos olhos. Juuzou percebeu o cano que vazava por trás dos tijolos novos.
 
@@ -15919,6 +16039,56 @@ Arima a usou pra escorar o teto.
 
 — Tira o menino daqui.
 
+### Debaixo da porta
+
+Juuzou passou de lado pela abertura. O garoto da lavanderia tinha chegado ao fim do corredor e tentava soltar uma porca na base da grade. A chave de boca escapava toda vez que ele fazia força.
+
+A Oggai vinha atrás dele, uma das mãos fechada contra o peito. Juuzou reconheceu o elástico de bolinhas coloridas. Ela também o reconheceu.
+
+**Menina:**
+
+— Ele disse que sabe sair daqui.
+
+**Menino:**
+
+— Eu sabia até vocês explodirem a escada!
+
+Uma pancada do outro lado da grade fez os dois recuarem. Abaixo deles, uma voz pediu que se afastassem. Juuzou agarrou os dois pela cintura e deu um salto pra trás no instante em que a tampa se abriu.
+
+Hanbee emergiu do vão, coberto de pó até as sobrancelhas.
+
+**Juuzou:**
+
+— Cadê o contrabaixo?
+
+**Hanbee:**
+
+— Devolvi. Tem uma plataforma inteira aqui embaixo, senhor. Achei mais onze deles. Um tá preso pela perna.
+
+A menina se soltou do braço de Juuzou.
+
+**Menina:**
+
+— O dezessete tá lá?
+
+Hanbee fez que não. Do corredor norte chegou o som de uma maleta raspando na parede. A menina deu um passo naquela direção e parou. Uma voz no rádio chamava os números em sequência. Quando chegou o dela, apertou a mão contra o peito com mais força.
+
+Juuzou se abaixou até a altura dela.
+
+**Juuzou:**
+
+— Hoje eu vou contar quem saiu. Você vai com ele e me espera lá em cima.
+
+**Menina:**
+
+— O Hajime sempre volta pra me buscar.
+
+**Juuzou:**
+
+— Então hoje eu busco o Hajime.
+
+Ela deixou que o menino da lavanderia a levasse pela mão. Juuzou esperou até ver Saiko recolher os dois na curva. Depois desceu pelo buraco atrás de Hanbee.
+
 <!-- fim do capítulo 62 -->
 
 ## Capítulo 63 — A pasta de Kuroiwa
@@ -15926,6 +16096,10 @@ Arima a usou pra escorar o teto.
 ### Vinte e oito minutos depois
 
 Kuroiwa pai esperava diante do gabinete com o botão do paletó aberto e a aliança girando no dedo. Urie o viu fazer aquilo na véspera do casamento do filho, enquanto ensaiava o discurso na escada.
+
+Dessa vez o discurso cabia numa folha dobrada em quatro. Urie viu a primeira linha quando o velho tirou o papel do bolso à procura dos óculos. *Na condição de investigador especial, solicito o afastamento imediato…*
+
+A secretária de Furuta tinha ido embora. O café na mesa ainda soltava vapor.
 
 **Kuroiwa:**
 
@@ -15935,13 +16109,73 @@ Kuroiwa pai esperava diante do gabinete com o botão do paletó aberto e a alian
 
 — E a prova de que o diretor sabia onde as famílias estavam.
 
-Hide desceu com Marude pela escada externa. Urie e Kuroiwa entraram pela porta da frente.
+Urie entregou a pasta. Shinohara tinha separado os comprovantes de pagamento às nove instituições por mês, cada maço preso com um elástico. A primeira ficha de matrícula trazia uma foto de um menino no colo de um cachorro enorme. O animal ocupava quase toda a imagem.
+
+Kuroiwa conhecia o cachorro. Pertencera a um colega morto em serviço. Na semana do enterro, o filho dele tinha perguntado se podia levar o bicho pro abrigo.
+
+**Kuroiwa:**
+
+— Fui eu que assinei a indicação desse lugar pro conselho. Faz oito anos.
+
+Virou a página. No verso, ao lado do carimbo da instituição, uma funcionária anotara que a criança se adaptava bem desde que o deixassem telefonar pra casa aos domingos.
+
+**Urie:**
+
+— Pra quem ele ligava?
+
+Kuroiwa fechou a pasta.
+
+**Kuroiwa:**
+
+— Pra minha mulher.
+
+O telefone de Takeomi vibrou de novo. Dessa vez era o próprio Takeomi, ligando do aparelho de um colega. Kuroiwa olhou a tela até a chamada cair.
+
+**Kuroiwa:**
+
+— Se ele ligar de novo, atende você. Eu vou acabar dizendo onde a gente tá.
+
+Na outra ponta do andar, Hide abriu a porta corta-fogo pra Marude. Levava uma segunda pasta debaixo do braço. Mostrou a lombada a Urie antes de desaparecer pela escada externa.
+
+Urie e Kuroiwa entraram pela porta da frente.
+
+### O cardápio
 
 Furuta lia o cardápio do casamento. Quis saber quem tinha feito o bolo. Kuroiwa desligou o aparelho de som e abriu a pasta.
+
+A música parou no meio de uma valsa. No silêncio que ficou, Urie ouviu um garfo bater num prato atrás do biombo. Uma copeira recolhia os restos do jantar sem pressa.
+
+Kuroiwa tirou a folha do bolso. Olhou a primeira linha e deixou o papel dobrado em cima do aparelho de som.
 
 **Kuroiwa:**
 
 — Meu filho me pediu que eu não viesse aqui por causa da Yoriko. Ele tem razão. Eu devia ter vindo quando prenderam a primeira pessoa que eu não conhecia.
+
+Furuta estendeu a mão pra pasta. Kuroiwa abriu na fotografia do cachorro.
+
+**Kuroiwa:**
+
+— Onde ele tá?
+
+**Furuta:**
+
+— O senhor vai precisar ser mais específico. Temos duzentas páginas aí.
+
+**Kuroiwa:**
+
+— Era pra ele estar terminando o primeiro ano do ensino médio. Minha mulher mandou um relógio de presente em abril e a caixa voltou.
+
+Furuta puxou a fotografia pra perto. Anotou um número no verso do cardápio e consultou uma lista sobre a mesa.
+
+**Furuta:**
+
+— Se o senhor tivesse chegado antes da sobremesa, dava pra falar com ele pelo rádio.
+
+Urie avançou um passo. Kuroiwa esticou o braço pra contê-lo, o mesmo gesto que fizera tantas vezes nos treinos, quando o rapaz perdia a paciência e deixava o lado esquerdo descoberto.
+
+**Urie:**
+
+— Manda suspender a operação. A gente já entregou cópias pra gente de fora.
 
 Furuta olhou pro relógio.
 
@@ -15955,6 +16189,10 @@ A cadeira de visitas se moveu sozinha. Urie viu os dedos de Shikorae contornarem
 
 — Posso ir embora depois? Eu tô aqui desde a hora do almoço.
 
+O aviso de Urie saiu tarde. Kuroiwa ainda conseguiu se virar, mas a mesa veio junto com a cadeira e o prensou contra a divisória. O aparelho de som caiu de quina no chão. A valsa voltou aos trancos, repetindo as mesmas quatro notas.
+
+Urie abriu a kagune e se meteu entre Kuroiwa e a mulher. Roma sorriu pra ele com um pedacinho de alface preso nos dentes.
+
 A primeira parede a cair foi a do arquivo onde a CCG guardava as fichas dos Palhaços.
 
 <!-- fim do capítulo 63 -->
@@ -15965,13 +16203,43 @@ A primeira parede a cair foi a do arquivo onde a CCG guardava as fichas dos Palh
 
 Urie nunca prestara muita atenção às fichas antigas. Teria dado o salário de um ano pra saber o que os investigadores da geração anterior tinham usado contra a fundadora dos Palhaços.
 
-Roma cresceu até apagar a janela. Engoliu a luz das mesas e o espaço onde ele pretendia recuar. Urie deixou a própria kagune sair além do limite que fixara depois de Donato. Desta vez ouviu Saiko mesmo sem ela estar ali.
+Por um instante, as fichas estiveram todas ali, rodopiando no ar quente que saía do arquivo. Uma grudou no peito da camisa de Urie. A foto era da mesma mulher que acabara de lhe oferecer café na sala de espera mais cedo.
+
+Roma cresceu até apagar a janela. Engoliu a luz das mesas e o espaço onde ele pretendia recuar. A primeira investida de Urie abriu um rasgo na lateral da criatura. Quando ele puxou o braço de volta, a abertura já tinha fechado em torno do cotovelo. A pressão aumentou até os dedos dele se abrirem sozinhos.
+
+Atrás da mesa tombada, Kuroiwa apoiou os dois pés na madeira e empurrou. Ganhou espaço pra tirar uma perna, depois a outra. Shikorae caiu sobre ele antes que conseguisse se levantar.
+
+Urie viu a mão do velho procurar a maleta no chão. Faltava um palmo. Chutou a alça na direção dele e sentiu os próprios sapatos perderem contato com o tapete.
+
+**Roma:**
+
+— Vocês dois vão me dar uma indigestão.
+
+Kuroiwa abriu a quinque deitado. O golpe arrancou Shikorae de cima dele e levou junto metade da luminária. Urie aproveitou o clarão pra procurar o rosto de Roma. Encontrou dois olhos pequenos, muito acima de onde deveriam estar, acompanhando cada movimento de Kuroiwa.
+
+Ela ia pegar o velho assim que ele ficasse de pé.
+
+Urie deixou a própria kagune sair além do limite que fixara depois de Donato. Desta vez ouviu Saiko mesmo sem ela estar ali.
 
 *Quem vem te buscar?*
 
+Naquela outra vez, Saiko precisou gritar até perder a voz. Agora Urie conseguia lembrar até da irritação dela por ter de perguntar uma segunda vez.
+
+*Quem vem te buscar, Uricchi?*
+
+Tentou responder. Da boca saiu um som baixo, quase um rosnado. Roma começou a rir. A vibração afrouxou por um instante a pressão em torno do braço dele.
+
+Urie enterrou os pés na lateral da mesa, lançou o corpo pra frente e atravessou a camada que protegia o rosto dela. O riso parou. A massa em volta dele se contraiu de uma vez, arrastando junto as estantes do arquivo.
+
 Kuroiwa agarrou seu cinto no instante em que ele rompeu a defesa de Roma. Puxou o rapaz de volta, escorregou no chão e caiu com ele. Shikorae fugiu pela janela quebrada.
 
-Do tapete, Urie viu Furuta ferir o homem que acabava de salvá-lo. Tentou levantar o braço. A mão não obedeceu.
+Do tapete, Urie viu os sapatos de Furuta. O diretor contornou a poça de café, abaixou-se ao lado de Kuroiwa e enfiou a lâmina por baixo do braço que o velho ainda mantinha em volta da cintura de Urie.
+
+**Furuta:**
+
+— Seu filho tá ligando de novo.
+
+O telefone vibrava entre os dois. Urie tentou levantar o braço. A mão não obedeceu.
 
 Um disparo vindo da escada externa atingiu Furuta. Marude passou pelo buraco com a arma em punho. Antes que pudesse atirar outra vez, o diretor já sumia pelo corredor.
 
@@ -15987,13 +16255,55 @@ Hide se ajoelhou junto a Kuroiwa e apertou um pano contra o ferimento.
 
 Urie conseguiu mover dois dedos. Apontou a gaveta aberta. Dentro havia uma segunda via da ordem de ataque, assinada antes de a CCG receber a denúncia sobre o esconderijo.
 
+Marude recolheu o documento pelas bordas. Conferiu os horários no relógio da parede, que continuava funcionando pendurado por um fio.
+
+**Marude:**
+
+— A denúncia entrou hoje às nove e doze. Ele mandou as equipes pra lá ontem à noite.
+
+Hide apertou o pano com as duas mãos e indicou o telefone com o queixo. Urie conseguiu virar o aparelho e atender com o polegar.
+
+**Takeomi:**
+
+— Urie? Meu pai tá com você?
+
+Urie levou o telefone até o rosto de Kuroiwa. O velho respirou fundo. Da primeira vez saiu só ar. Na segunda, Takeomi conseguiu ouvir.
+
+**Kuroiwa:**
+
+— Contei a piada cedo demais?
+
+Do outro lado, a voz do filho falhou no meio da risada. Urie manteve o aparelho junto ao ouvido do velho até os socorristas chegarem.
+
 <!-- fim do capítulo 64 -->
 
 ## Capítulo 65 — A mão de Hikari
 
-### Distrito 24, durante o cerco
+### Distrito 24, os primeiros minutos do cerco
+
+A porta da cozinha abriu com tanta força que a maçaneta atravessou o azulejo. O primeiro garoto entrou de costas, empurrado pelos que vinham atrás. Antes de levantar a arma, precisou se livrar de um avental que caiu do gancho em cima da cabeça dele.
+
+Tomoya reconheceu o uniforme da televisão. Largou o carrinho e correu pra onde a irmã tinha ficado com os pratos de sobremesa.
+
+O primeiro disparo pegou o carrinho de lado. A pilha de pratos estourou. Okabe agarrou Tomoya pela cintura e os dois caíram debaixo da bancada.
+
+**Okabe:**
+
+— A Mei já foi! Eu mesmo botei ela no elevador!
+
+O estrondo da galeria oeste sacudiu as panelas. A divisória de incêndio despencou entre Ken e a cozinha. Pela abertura que ainda restava junto ao chão, Touka viu as placas pretas do traje cobrirem a mão do marido quando ele tentou erguer a chapa.
+
+**Kaneki:**
+
+— Afasta da porta!
+
+Arata se abaixou pra ajudar. Touka viu o reflexo de uma asa no aço polido atrás do pai. Puxou a maleta debaixo da pia com a ponta do sapato e soltou as travas.
 
 Touka empurrou Arata pra trás do balcão e abriu a Narukami. O clarão azul passou pelo teto e arrancou a chapa que bloqueava a saída da cozinha.
+
+Ken segurou a chapa antes que atingisse as mesas. Steve enfiou o escudo debaixo de uma ponta e abriu passagem pra Okabe e Tomoya saírem de quatro. O garoto que tinha se enrolado no avental passou logo atrás deles, agarrado à barra da calça do cozinheiro.
+
+Dois Oggai correram pra escada de carga. Um terceiro caiu de joelhos junto ao forno, as mãos apertadas contra os ouvidos. Do comunicador na gola dele saía uma voz alegre, repetindo o número da plataforma.
 
 Yomo conhecia a curva daquela luz. Tinha seis anos quando Hikari a usara pra acender todas as lâmpadas de uma rua e levar a culpa por um transformador queimado.
 
@@ -16004,6 +16314,14 @@ Yomo conhecia a curva daquela luz. Tinha seis anos quando Hikari a usara pra ace
 **Touka:**
 
 — Depois você me conta duas. Vai com meu pai.
+
+Yomo agarrou o cunhado pela cintura. Arata ainda tentou se virar pra buscar a filha. Dessa vez foi ele quem viu a luz correndo sob a pele do punho dela, seguindo o caminho que a mão de Hikari fazia quando preparava o golpe.
+
+**Arata:**
+
+— Solta o indicador, Touka! Senão ela puxa pra esquerda!
+
+Touka obedeceu por reflexo. A ponta da arma se firmou.
 
 Mutsuki tentou alcançar a noiva pela esquerda. Ela desviou, bateu o cabo no punho dele e perdeu uma das mangas do traje cerimonial. Uma mecha de cabelo caiu na bandeja de bolo.
 
@@ -16017,13 +16335,37 @@ Mutsuki tentou alcançar a noiva pela esquerda. Ela desviou, bateu o cabo no pun
 
 Por um instante Mutsuki olhou pra mão vazia. Estava com a própria chave no bolso, a que Ken devolvera no café. A imagem do professor entrando pela porta do Château fez a raiva voltar com tanta força que errou o golpe seguinte.
 
-O piso da cozinha cedeu perto do forno. Touka caiu junto com a chapa, atravessou um duto de ar e aterrissou num corredor antigo. Lá em cima, Yomo gritou por ela.
+A lâmina de Mutsuki cravou na tábua de cortar pão. Touka prendeu o punho dele contra a bancada. Tinha a ponta da Narukami debaixo do queixo do rapaz quando sentiu a primeira vibração nas solas dos pés.
+
+O Oggai junto ao forno afundou até os joelhos.
+
+Mutsuki também viu. Os dois se soltaram ao mesmo tempo e correram pra pegar o garoto. Mutsuki alcançou a alça do colete. Touka enfiou a arma por baixo do braço da criança e fez força pra cima.
+
+**Touka:**
+
+— Puxa!
+
+Mutsuki caiu de costas com o menino em cima dele. A tábua de cortar pão escorregou da bancada, passou entre os pés de Touka e sumiu.
+
+O piso da cozinha cedeu perto do forno. Touka caiu junto com a base de metal do forno, atravessou um duto de ar e aterrissou num corredor antigo. Lá em cima, Yomo gritou por ela.
 
 **Touka:**
 
 — Tô de pé!
 
-No rádio de Ken, só chegou o grito de Yomo.
+O som voltou das paredes, fraco. Touka apalpou o chão até achar a Narukami. Estava de joelhos, com uma das pernas presa debaixo da saia. A mão livre foi direto à barriga.
+
+Ficou alguns segundos esperando a tontura passar. Quando conseguiu se levantar de verdade, ouviu alguém fungar do outro lado do corredor.
+
+**Menina:**
+
+— Moça, se eu largar aqui eu caio.
+
+Na claridade azul que ainda saía da arma, Touka viu uma fileira de bancos de estação inclinada sobre um vão. Uma menina de vestido amarelo se agarrava ao último encosto.
+
+Touka encaixou a Narukami entre duas barras de ferro e começou a descer.
+
+Lá em cima, Ken enfim passou pelo vão da chapa. No rádio dele só tinha chegado o grito de Yomo.
 
 <!-- fim do capítulo 65 -->
 
@@ -16032,6 +16374,26 @@ No rádio de Ken, só chegou o grito de Yomo.
 ### A lavanderia
 
 A senhora da lanterna tinha avisado que a praça era oca. Agora uma rachadura atravessava as datas gravadas nas pedras e deixava ver o que havia embaixo. Uma estação que saíra dos mapas antes do nascimento de Arata.
+
+O primeiro a enxergar os trilhos foi o garoto da lavanderia. Estava de barriga no chão, tentando alcançar a lanterna da avó, que rolara pra dentro da fenda e parara com o facho apontado pra baixo.
+
+**Menino:**
+
+— Vó, tem uma placa com o nome da nossa rua.
+
+A velha agarrou o neto pelo cinto do colete e puxou. Uma mão de sombra saiu do piso junto aos dois, apanhou a lanterna e ofereceu de volta pelo cabo.
+
+Ela pegou.
+
+**Moradora:**
+
+— Obrigada. Agora vê se acha a menina que veio com ele. Tava aqui agorinha.
+
+A sombra mergulhou na fresta entre as pedras.
+
+Na outra ponta da praça, um dos pilares antigos abriu de alto a baixo. A poeira chegou à lavanderia antes do estrondo. A fila parou. Um homem tentou voltar contra a corrente pra pegar a mulher que vinha de cadeira de rodas. Price subiu num tanque, localizou a cadeira do outro lado das máquinas e apontou pra ele onde esperar.
+
+Foi quando a viga desceu.
 
 Slayer se plantou debaixo da viga principal. O metal gemeu contra os ombros. À sua frente havia uma fila de gente que terminava muito depois da curva.
 
@@ -16043,9 +16405,45 @@ Slayer se plantou debaixo da viga principal. O metal gemeu contra os ombros. À 
 
 — Dois alojamentos e o pessoal da enfermaria.
 
-Chief e Titus assumiram as extremidades. Jin-Woo mandou as sombras seguirem cada família até a saída. As primeiras voltaram trazendo gente que as plantas davam como perdida. As seguintes chegaram cobertas de um líquido escuro que se movia em direção ao calor dos vivos.
+**Price:**
 
-Shockwave pediu que ninguém pisasse nele.
+— Tem um problema com a porta da enfermaria. As camas não passam na curva. A Annette tá transferindo um por um.
+
+**Slayer:**
+
+— O que tem do outro lado da parede?
+
+Price olhou pelo vidro estreito da porta.
+
+**Price:**
+
+— Roupa de cama.
+
+**Slayer:**
+
+— Abre.
+
+Price avisou Annette pelo rádio. Do lado da rouparia, Titus meteu os dedos na junta dos tijolos e puxou um trecho inteiro de parede pra dentro. Um lençol branco ficou pendurado no alto do capacete dele. A primeira cama passou tão rente que a roda bateu na bota do gigante.
+
+Na terceira, um senhor de camisola pediu pra parar. Tinha esquecido os dentes num copo.
+
+Titus estendeu a mão por cima da cama e entregou o copo.
+
+**Titus:**
+
+— O senhor já pediu duas vezes.
+
+**Paciente:**
+
+— E você já achou. Bom serviço.
+
+Chief e Titus assumiram as extremidades da viga assim que a passagem ficou livre. Jin-Woo mandou as sombras seguirem cada família até a saída. As primeiras voltaram trazendo gente que as plantas davam como perdida. As seguintes chegaram cobertas de um líquido escuro que se movia em direção ao calor dos vivos.
+
+Uma gota caiu perto da bota de Price. Subiu pela lateral da sola, parou no metal frio da fivela e se esticou em direção ao vão entre a luva e a manga dele.
+
+Price sacudiu o braço. A gota acertou o cano de água quente e se espalhou depressa pela curva.
+
+Shockwave pediu que ninguém pisasse no líquido.
 
 **Slayer:**
 
@@ -16055,9 +16453,25 @@ Shockwave pediu que ninguém pisasse nele.
 
 — Sob a praça, há meses. Agora está crescendo.
 
-O piso inteiro inclinou. Na superfície, uma composição do metrô freou antes de mergulhar na abertura.
+**Price:**
 
-Do alto, Benio encontrou a luz do capacete de Ken no corredor de baixo. Deu a posição ao comando. Rokuro e Shimon desceram com ela.
+— Há meses? Eu tava aqui quando abriram essa parede.
+
+**Shockwave:**
+
+— Comparei o que estou vendo com a gravação da obra. Na época, a espessura era a de uma camada de tinta. Volte a câmera pro cano.
+
+Price obedeceu. O cano inteiro tinha desaparecido sob uma cobertura vermelha que engrossava a cada pulsação.
+
+O piso inclinou. Na linha que corria perto da superfície, uma composição do metrô freou a poucos metros da abertura. Pelas janelas da frente os passageiros viram os dois trilhos se curvarem juntos pra dentro do buraco.
+
+### Abaixo da praça
+
+Benio desceu até o primeiro patamar com uma ponta da corda presa à cintura. A outra ficou nas mãos de Shimon. Do alto, Rokuro apontou a lanterna pra uma faixa de metal amassada na parede.
+
+Alguém tinha passado por ali à força. Nas bordas do duto havia marcas de dedos impressas na chapa.
+
+Benio fez sinal pra Rokuro apagar a lanterna. No escuro, encontrou a luz do capacete de Ken no corredor de baixo. Deu a posição ao comando. Shimon prendeu a corda na coluna e os dois desceram atrás dela.
 
 Antes de chegarem ao chão, uma parede viva se fechou entre os três e o ponto onde Ken estivera.
 
@@ -16067,6 +16481,24 @@ Antes de chegarem ao chão, uma parede viva se fechou entre os três e o ponto o
 
 ### Plataforma abandonada
 
+O duto terminava quatro metros acima dos trilhos. Ken ficou pendurado pela mão esquerda enquanto o visor procurava uma rota até o sinal da Narukami. A indicação mudava de lado cada vez que ele virava a cabeça.
+
+**Tony:**
+
+— Tem duas estações aí, uma em cima da outra. A planta que eu tenho só mostra a de cima. Consegue ler o que tá escrito na parede?
+
+Ken limpou o visor com o antebraço. A água que vazava da tubulação descia pela placa de azulejos, carregando uma sujeira avermelhada que apagava metade das letras.
+
+**Kaneki:**
+
+— Consigo ler o nome da rua. É a mesma da lavanderia.
+
+**Tony:**
+
+— Ótimo. Quando você sair daí, vou ter uma conversa com o sujeito que numerou esses andares.
+
+Um pedido de ajuda veio debaixo dele. Ken reconheceu a voz de Hanbee.
+
 Ken saltou do duto e encontrou Hanbee retirando um Oggai debaixo de uma placa. A criança tinha uma fratura exposta pelo tecido da calça. Ken deu um passo pra ajudar. O menino se contorceu, a kagune crescendo em direção ao peito dele.
 
 Juuzou entrou de lado com a armadura Arata ativada. A lâmina roçou a máscara preta.
@@ -16074,6 +16506,16 @@ Juuzou entrou de lado com a armadura Arata ativada. A lâmina roçou a máscara 
 **Juuzou:**
 
 — Afasta. Desde que você desceu aqui, eles começaram a fazer isso.
+
+Ken recuou. A ponta da kagune do menino baixou junto com os ombros dele. Hanbee conseguiu tirar a placa e, pela primeira vez desde que Ken chegara, o garoto puxou uma respiração inteira.
+
+Juuzou se pôs entre os dois. A armadura branca trazia uma faixa de sangue na altura da cintura. Ken procurou o ferimento.
+
+**Juuzou:**
+
+— É dele. Eu tava segurando a perna quando ele começou a se debater. Olha os outros.
+
+Havia crianças sentadas ao longo de toda a plataforma. Algumas tinham arrancado os coletes e tentavam soltar das costas uns filamentos que já desciam pelas frestas do cimento. Uma delas tinha farinha no cabelo e uma marca de dedos brancos no rosto.
 
 **Kaneki:**
 
@@ -16083,11 +16525,33 @@ Juuzou entrou de lado com a armadura Arata ativada. A lâmina roçou a máscara 
 
 — E eu tenho doze crianças que vão se partir ao meio se você chegar mais perto.
 
+**Kaneki:**
+
+— Me dá a passagem junto à parede. Eu vou por trás dos bancos.
+
+Juuzou olhou o espaço entre as colunas. Começou a abrir caminho de costas, de olho no garoto ferido. Ken conseguiu avançar três passos antes que uma lâmina vermelha atravessasse o assento de madeira mais próximo.
+
 Ken mudou de direção. Hajime apareceu no vão da única saída e abriu uma asa idêntica à que ele vira em Furuta. As outras onze responderam.
 
 Hanbee investiu pra tirar Ken dali. O choque entre os dois trajes esmagou o banco de espera. Juuzou desceu a lâmina sobre uma extensão vermelha que atravessava a couraça do professor. Cortou duas juntas do traje junto com ela.
 
 O comunicador de Juuzou abriu sozinho na frequência das equipes. Uma gravação de Furuta, na voz que usara pra falar aos garotos no auditório, repetia uma instrução de retorno. Hajime deu um passo pra obedecer. A massa vermelha que o prendia ao piso não acompanhou.
+
+**Juuzou:**
+
+— Hajime! A menina do elástico tá te esperando lá em cima. Falei pra ela que ia te levar.
+
+Hajime ergueu o rosto. Tinha uma lasca de vidro presa na sobrancelha e piscava depressa pra tirar o sangue do olho.
+
+**Hajime:**
+
+— Ela conseguiu subir?
+
+**Juuzou:**
+
+— Foi com o menino do colete verde. Você vai ter que me ajudar aqui. Quando eu puxar, levanta o pé.
+
+Juuzou passou a lâmina rente à sola do sapato dele. Os fios cortados se enrolaram no tornozelo do outro pé. Hajime tentou se abaixar e o próprio corpo o obrigou a endireitar as costas.
 
 **Hajime:**
 
@@ -16097,7 +16561,19 @@ Hanbee soltou Ken pra ajudar o garoto. Foi quando a plataforma se inclinou.
 
 Uma mulher chamou do outro lado do túnel.
 
-Ken reconheceu Touka. Também reconheceu a expressão de Juuzou. Ambos tinham feito uma promessa a alguém que estava atrás do outro.
+Ken reconheceu Touka. Também reconheceu a expressão de Juuzou. Ken tinha ouvido a promessa que Juuzou fizera ao menino. Olhando a mão dele estendida pra Hajime, entendeu que o investigador ia ficar ali mesmo que a plataforma viesse abaixo.
+
+Juuzou firmou a ponta da lâmina no chão. A outra mão continuou estendida pro menino.
+
+**Juuzou:**
+
+— Professor, eu preciso de um minuto.
+
+Atrás dele, o banco onde Touka se apoiava arrancou do piso o primeiro de quatro parafusos. Ken ouviu a peça rolar escada abaixo. A segunda veio logo em seguida.
+
+**Kaneki:**
+
+— Quando eu passar, abaixa.
 
 Ele baixou a cabeça e avançou.
 
@@ -16109,9 +16585,31 @@ Ele baixou a cabeça e avançou.
 
 Depois, Tony passaria uma noite inteira olhando os sete segundos em que ainda podia falar com Ken.
 
-No primeiro, o rapaz usou o modo pesado pra atravessar a defesa de Hanbee. No segundo, virou o corpo pra poupar o investigador de uma haste que vinha pela direita. No terceiro, o golpe de Juuzou abriu a placa que já tinha perdido duas juntas.
+Na primeira vez, assistiu em velocidade normal. O banco tombou, três pessoas cruzaram o campo de visão e a câmera foi parar de frente pra uma fileira de lâmpadas apagadas.
+
+Na segunda, tirou o som. Queria entender por que o traje tinha autorizado o modo pesado com duas juntas rompidas.
+
+Na décima, voltou ao primeiro segundo e abriu a imagem da câmera presa ao ombro esquerdo.
+
+Hanbee tinha largado o braço de Ken pra socorrer Hajime. Quando a plataforma inclinou, escorregou de volta pro caminho dele, de braços abertos, e tentou segurar os dois. A bota direita de Ken afundou no piso. As placas se sobrepuseram da cintura até o pescoço. O modo pesado entrou com força suficiente pra atravessar a defesa de Hanbee e levar o investigador junto.
+
+No segundo seguinte, Ken girou o corpo.
+
+Tony conhecia aquele movimento. Tinha passado uma tarde inteira na oficina tentando convencer Ken a deixar o traje completar a rotação sozinho. Ken insistira em poder interromper o giro no meio.
+
+Na imagem do ombro dava pra ver por quê.
+
+Uma haste de ferro vinha pela direita, na altura do pescoço de Hanbee. Ken meteu o próprio ombro no caminho. A haste riscou a placa danificada e desviou por cima da cabeça do investigador.
+
+No terceiro segundo, Juuzou golpeou de baixo pra cima. A ponta da lâmina entrou pelo risco que a haste acabava de deixar. A placa do peito abriu como a capa de um livro.
+
+Tony congelou a imagem.
+
+Por baixo do metal, entre a malha preta e a pele de Ken, já corriam fios vermelhos. Um deles tinha atravessado a proteção da câmera interna. A cada batida do coração, a imagem inteira ganhava um tom rosado.
 
 No quarto segundo, Tony disse pra ele ficar parado.
+
+A ordem ficou registrada em dois canais. Num deles Tony parecia calmo. No outro, aberto por engano na oficina, dava pra ouvir o estrondo da cadeira que ele derrubou ao levantar.
 
 No quinto, Ken ouviu a mulher chamar de novo.
 
@@ -16119,15 +16617,33 @@ No quinto, Ken ouviu a mulher chamar de novo.
 
 Touka puxava uma menina pela cintura. A barra do vestido de festa prendia a criança ao banco. Ela pediu a Ken uma faca, como faria em casa se ele estivesse do outro lado do balcão.
 
+**Touka:**
+
+— Ken, a faca!
+
+Desde a queda, Touka tinha conseguido passar o braço em volta da menina e prender os dois pés na armação de ferro do banco. O tecido amarelo se enrolara num parafuso torto. Cada vez que ela puxava, a gola apertava mais o pescoço da criança.
+
 A faca veio deslizando pelo chão.
+
+No sexto segundo, a câmera interna ainda mostrava o rosto de Ken. No sétimo, a imagem virou pro teto.
+
+Touka pegou a faca pelo cabo. Deu um corte na costura e sentiu o peso inteiro da menina cair no braço dela. Empurrou a criança pro patamar de cima, onde duas mãos saíram de um buraco na parede e a puxaram pelos ombros.
+
+Era Ayato. Tinha descido pela passagem atrás da lavanderia. A boca dele se mexia, mas no ouvido de Touka só havia um apito fino.
 
 Quando ergueu a cabeça, viu o marido de joelhos no meio dos Oggai. Hajime estava tão próximo que podia encostar a testa na dele. Os outros se fechavam em volta dos dois.
 
-O sexto segundo foi o último em que Tony viu o rosto de Ken. No sétimo, a câmera apontou pro teto.
+### Na oficina, naquela noite
 
-A gravação ainda guardava áudio.
+Tony tentou voltar um quadro. A imagem pulou direto pro início. Outra vez a bota, a haste, o golpe. Desligou a repetição automática e ficou olhando pro próprio reflexo na tela escura.
 
-Era Ken perguntando se a menina tinha saído.
+Havia uma última faixa de som abaixo dos canais de comunicação. Era do microfone interno do capacete, o mesmo que registrava a respiração do piloto durante os testes. Tony isolou a faixa e aumentou o volume.
+
+Entre o ruído da água e a pancada do capacete contra o piso, conseguiu distinguir uma pergunta.
+
+**Kaneki:**
+
+— Ela saiu? A menina saiu?
 
 <!-- fim do capítulo 68 -->
 
@@ -16137,15 +16653,61 @@ Era Ken perguntando se a menina tinha saído.
 
 Ken tentou mover o braço e sentiu uma pressão a vários metros de distância, na altura em que devia estar a escada. A água corria sobre o rosto dele. Queria tossir, mas não achava ar.
 
+Fechou os olhos. A estação continuou ali.
+
+Conseguia sentir os dentes de uma chave de boca esquecida entre duas pedras, o peso dos sapatos de alguém correndo pelo mezanino e uma corrente de ar frio que entrava por uma janela quebrada, muito acima da cabeça dele.
+
+Tentou fechar a mão. Em algum lugar, um lance inteiro de corrimão se dobrou.
+
+Parou de se mexer.
+
+A última coisa de que se lembrava com clareza era de ter soltado a faca. Depois, a testa do garoto encostando na dele, o capacete se abrindo junto ao queixo e a sensação de cair pra dentro de água gelada.
+
+Queria saber se Ayato tinha conseguido pegar a menina. Tinha feito a pergunta em voz alta. Pelo menos achava que tinha.
+
 Alguém perto chorava baixinho. O garoto do cadarço.
 
 **Hajime:**
 
 — Ele disse que eu ia matar o Rei.
 
+**Kaneki:**
+
+— Quem disse?
+
+**Hajime:**
+
+— O diretor. Na frente da turma toda.
+
+Hajime tentou limpar o nariz na manga. O braço parou no meio do caminho. Ken conseguia sentir o esforço que o menino fazia no próprio ombro.
+
+**Hajime:**
+
+— Ele perguntou quem queria ir primeiro. Eu levantei a mão.
+
 Ken tentou enxergar. Os fios que saíam dos meninos haviam se prendido à sua kagune. Quando tentou puxar a própria de volta, ouviu o grito de Hajime.
 
 Soltou.
+
+**Hajime:**
+
+— Faz isso de novo.
+
+**Kaneki:**
+
+— Tá machucando você.
+
+**Hajime:**
+
+— Quando você puxou, eu consegui mexer o pé.
+
+Ken procurou o lugar onde tinha sentido a resistência. Tentou separar um fio, só um, do emaranhado que prendia os dois. Dessa vez Hajime mordeu a manga pra segurar o grito. O pé se moveu debaixo da água e bateu no joelho de Ken.
+
+**Hajime:**
+
+— Viu?
+
+Ken viu. O sapato tinha se soltado do calcanhar. Abaixou a mão até encontrar a ponta do cadarço e enrolou no indicador pra não perder de novo a noção de onde acabava o braço dele e começava a perna do menino.
 
 Por alguns instantes ficou ali com ele, ouvindo o barulho da água. Pensou em Arima pedindo pra morrer num jardim e na facilidade com que o mandara aparecer no dia seguinte.
 
@@ -16153,7 +16715,31 @@ O que ele queria, com uma intensidade que o envergonhou, era acordar amanhã na 
 
 Tentou se arrastar. A fome voltou de uma vez.
 
-Ken sabia de quem era a matéria que sua kagune começava a consumir. Tentou parar uma vez, duas. Na terceira, ouviu Touka chamando e escolheu viver.
+Na quarta de manhã, antes de tomar o comprimido, ele tinha ficado sentado na cama ouvindo Touka discutir com Ayato pelo telefone. Discutiam se valia a pena pagar um sujeito pra tirar fotos da festa quando metade dos convidados tinha câmera no capacete.
+
+Parecia impossível ter sentido fome naquela manhã e chamar pelo mesmo nome o que sentia agora.
+
+Uma fisgada percorreu as costas dele. Lá em cima, junto à escada, o metal que sustentava o mezanino começou a ceder. Alguma coisa quente desceu pelos fios até o peito de Ken. Pela primeira vez desde a queda ele conseguiu encher os pulmões.
+
+Hajime soltou a manga.
+
+**Hajime:**
+
+— Professor?
+
+Era a primeira vez que o menino chamava Ken assim.
+
+Ele sabia de quem era a matéria que sua kagune começava a consumir. Contraiu as costas até a corrente parar. O ar foi embora junto. Tentou uma segunda vez, agarrado à esperança de que o peito aprendesse a subir sozinho se ele aguentasse mais um pouco.
+
+Ouviu a voz de Touka vindo de tantos lugares ao mesmo tempo que por um instante teve a impressão de que ela estava deitada ali, ao lado dele.
+
+Quis responder.
+
+Na terceira vez, Ken escolheu viver.
+
+O ar entrou com um gosto de ferro. A mão de Hajime, que até então puxava a manga pra perto da boca, foi ficando leve contra o ombro dele.
+
+Ken chamou o menino pelo nome. A voz saiu longe dali, por uma abertura entre os trilhos. A única coisa que voltou foi o eco.
 
 Quando o chão começou a subir, o cadarço solto de Hajime ainda estava entre os dedos dele.
 
@@ -16167,6 +16753,36 @@ A mensagem apareceu na viseira de Annette enquanto ela ajustava uma tala. Em seg
 
 *UNIFORM — KEN KANEKI — SINAIS VITAIS PERDIDOS*
 
+Annette terminou de prender a tala antes de abrir o canal médico. O paciente, um rapaz da equipe de som, viu a mão dela errar duas vezes o botão no lado do capacete.
+
+**Annette:**
+
+— Tony, eu perdi a leitura do Ken. Você tem alguma coisa aí?
+
+**Tony:**
+
+— Perdi a câmera. Tô tentando puxar o sinal da placa reserva.
+
+**Annette:**
+
+— E o pulso?
+
+O silêncio durou o tempo de Chris atravessar o corredor com uma maca vazia e se ajoelhar ao lado dela.
+
+**Tony:**
+
+— A última leitura que eu tenho é a mesma que você tem.
+
+Chris pegou a ficha do rapaz e terminou de preencher. Annette chamou a enfermaria, pediu que deixassem uma mesa livre e repetiu a ordem quando perguntaram pra quem.
+
+Na galeria oeste, Arima ainda mantinha a IXA aberta contra o teto. Leu a mensagem até que as letras sumissem. Uma ponta do plástico de proteção tinha soltado com o calor. Ele puxou a película inteira, amassou na mão e tentou chamar o aluno.
+
+**Arima:**
+
+— Kaneki, responde.
+
+No canal da UNIFORM entrou a respiração ofegante de Ayato. Depois a voz da irmã dele, tão perto do microfone que estourou no ouvido de todos.
+
 **Touka:**
 
 — Ken!
@@ -16175,11 +16791,43 @@ A resposta atravessou o chão. Quilômetros de kagune se enrolaram nas fundaçõ
 
 Ayato a segurou antes da segunda queda. Ela continuou chamando pelo nome dele mesmo depois que o som se perdeu.
 
+A menina de vestido amarelo estava sentada no patamar, os braços apertados contra o peito. Ayato tinha conseguido prender a faixa do vestido dela na grade pra que não escorregasse. Agora, com o braço ocupado segurando Touka, não alcançava o nó.
+
+**Ayato:**
+
+— Touka, preciso da faca!
+
+Ela ainda segurava o cabo. Olhou pra lâmina e por um segundo a cozinha voltou inteira. O bolo coberto, o garfo sobre o guardanapo, o jeito que Ken tinha puxado a cadeira dela pra perto.
+
+Ayato gritou outra vez.
+
+Touka cortou a faixa. A menina se agarrou ao pescoço dela. Os três alcançaram o vão na parede quando o último pedaço da plataforma virou de lado e desapareceu.
+
 ### Na avenida
 
 Deadpool tinha acabado de convencer o motorista de um ônibus a deixar o veículo em cima do canteiro quando o asfalto abriu a duas faixas dali.
 
-Ele ergueu a cabeça.
+O ônibus estava cheio de passageiros retirados da estação. A porta da frente emperrou assim que as rodas subiram na guia. O motorista insistia em apertar o botão, cada vez mais depressa, enquanto uma senhora com uma sacola de mercado explicava que já tinha acontecido aquilo com ela na linha de domingo.
+
+Deadpool enfiou os dedos na fresta e abriu as duas folhas de uma vez.
+
+**Deadpool:**
+
+— Desembarque pela frente. Quem esqueceu bolsa, celular ou parente chato vai ter que buscar amanhã.
+
+A senhora da sacola desceu por último e voltou pra puxar o motorista pela manga.
+
+**Motorista:**
+
+— Ainda tem um lá atrás.
+
+Deadpool subiu os degraus. No último banco, debaixo de uma jaqueta, encontrou um garoto de fones de ouvido dormindo com a testa encostada no vidro. Pela janela, viu uma fileira inteira de carros estacionados subir à altura dos olhos dele.
+
+Pegou o garoto no colo e saiu pela porta da frente. Na calçada, entregou o menino ao motorista. O garoto acordou perguntando se já tinham passado do ponto.
+
+Foi aí que todas as janelas do prédio da seguradora acenderam ao mesmo tempo, refletindo uma coisa vermelha que subia do outro lado da avenida.
+
+Deadpool ergueu a cabeça.
 
 A coisa passou da altura do prédio da seguradora. Passou da antena. Por trás dela, outra volta enorme se desenrolou entre os edifícios e arrancou uma caixa-d'água do alto de um hotel.
 
