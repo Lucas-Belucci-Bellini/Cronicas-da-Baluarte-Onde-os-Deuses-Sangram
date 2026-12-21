@@ -5709,7 +5709,7 @@ Quando falou, a voz saiu quase sem som. Rouca, raspada, como se tivesse gritado 
 
 ### Dois rádios
 
-A palavra chegou à Cochlea no meio de outras.
+Entre todas as vozes que chegavam à Cochlea, havia uma que Annette não esperava ouvir.
 
 Annette estava com as duas mãos na cabeceira de uma maca, empurrando pelo buraco da parede o primeiro dos velhos sedados, e o rádio aberto no ombro despejava tudo ao mesmo tempo. Sakuya pedindo um extintor no corredor de cima. Price informando que o elevador de carga estava preso no subsolo e que alguém tinha deixado um carrinho de lavanderia lá dentro. Chris contando nomes em voz alta, um por um, enquanto alguém escrevia. Um guarda que não era de ninguém perguntando, num canal que não devia estar aberto, se dava pra mandar uma ambulância pra ala B. E por baixo de tudo, no canal que Akira lhe dera na bilheteria da balsa, um chiado com vozes dentro, que Annette tinha deixado aberto depois de chamar e não ter resposta.
 
@@ -6273,7 +6273,23 @@ Amon virou a cabeça, devagar, pra olhar. A boca dele mexeu antes da voz sair.
 
 Fechou os olhos.
 
-Hampton recebeu os passageiros sem fazer perguntas sobre as placas que ainda cobriam parte do rosto de Amon. Morales trouxe cobertores e abriu espaço para a médica.
+Hampton estendeu a mão a Naki, que hesitou antes de aceitar. Morales apareceu com cobertores e chamou a médica. Quando Amon chegou ao convés, Hampton percebeu que o homem procurava alguém entre os rostos desconhecidos.
+
+**Hampton:**
+
+— Annette sabe que vocês chegaram. Assim que puder, ela vem conversar.
+
+Amon assentiu. Naki, que até então não tinha largado a lateral do barco, finalmente se sentou.
+
+**Morales:**
+
+— Primeira vez que alguém chega aqui e reclama menos do que o Hampton.
+
+**Hampton:**
+
+— Eu ouvi.
+
+Naki soltou uma risada cansada. Morales entregou-lhe um cobertor e voltou para junto da médica.
 
 Shuu subiu por último, segurando uma única meia.
 
@@ -6311,7 +6327,7 @@ Abaixou a lâmina até a água e lavou, devagar, até sair tudo.
 
 ### O posto do bloco inferior
 
-Mori insistia em quatro.
+Ford já estava cansado de ouvir o mesmo número. Mori insistia em quatro, mas a lembrança daquela quinta voz não o deixava em paz.
 
 Ford Brody tinha ouvido cinco. Tinha ouvido na noite anterior, na oficina, com os fones de Price no ouvido, a gravação inteira da chamada, três vezes seguidas. No fim, logo antes da imagem congelar, uma voz do outro lado da linha pedia que deixassem um carrinho no andar de baixo pro quinto. Ford tinha levantado a mão aberta pra Sam, cinco dedos separados. Sam tinha feito que sim.
 
@@ -6693,7 +6709,7 @@ Ken chegou ao bloco inferior pela escada dos funcionários, com o passe de Arima
 
 Tinha levado quarenta minutos pra descer quatro níveis. Os elevadores estavam parados, as escadas principais cheias de guardas correndo, e cada porta corta-fogo pedia o cartão. O cartão abria todas. A cada uma, Ken esperava que alguma coisa desse errado, que a luz ficasse vermelha, que um alarme novo começasse. A luz ficava verde. A porta abria. Arima não tinha mentido.
 
-No caminho tinha ouvido a música. Estava no meio de uma escada quando os alto-falantes começaram, e ficou parado no degrau, com a mão no corrimão, até a menina chegar em casa na última estrofe. Depois ouviu as respostas. Contou até perder a conta.
+O que mais o perturbava não era o alarme. Era a música que ouvira no caminho. Estava no meio de uma escada quando os alto-falantes começaram, e ficou parado no degrau, com a mão no corrimão, até a menina chegar em casa na última estrofe. Depois ouviu as respostas. Contou até perder a conta.
 
 Chris estava de pé na frente da cela. Viu Ken chegar e não pareceu surpreso.
 
