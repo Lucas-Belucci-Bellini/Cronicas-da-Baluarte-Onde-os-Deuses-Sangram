@@ -3887,7 +3887,19 @@ A abertura fantástica que surgiu sobre a estrutura revelou um espaço que nenhu
 
 Nas galerias superiores, os prisioneiros começaram a chamar uns pelos outros. Nos níveis inferiores, separados por paredes espessas, ainda não era possível distinguir as vozes.
 
-No vasto espaço circular, soldados da Baluarte apareceram suspensos por cordas, enquanto Slayer, Katros, Dante e Vergil surgiram com a liberdade de movimento que suas capacidades extraordinárias permitiam. Lindow observou as galerias, impressionado apesar de si mesmo.
+No vasto espaço circular, soldados da Baluarte apareceram suspensos por cordas, enquanto Slayer, Katros, Dante e Vergil surgiram com a liberdade de movimento que suas capacidades extraordinárias permitiam. A CCG reagiu. O estrondo dos disparos atravessou o edifício, seguido pelo clarão de um confronto com a Baluarte. A resistência, porém, não conseguiu deter os recém-chegados.
+
+Na central, um investigador encarou o monitor.
+
+**Investigador:**
+
+— Isso não se parece com uma invasão da Aogiri.
+
+O subdiretor não respondeu. As imagens mostravam uma organização que não se confundia com nenhum dos grupos de ghouls conhecidos pela CCG.
+
+Touka ficou em silêncio. Até aquele momento, conhecia a Baluarte principalmente pelas pessoas com quem havia convivido. A dimensão daquela organização ainda conseguia surpreendê-la.
+
+Quando o barulho diminuiu, os pedidos de ajuda voltaram a ser ouvidos. Lindow observou as galerias, impressionado apesar de si mesmo.
 
 **Lindow:**
 
