@@ -8487,7 +8487,33 @@ Hinami, que passava acompanhada da mãe, parou para observar os dois gigantes. P
 
 — Sim.
 
-Jack deixou a menina continuar o caminho sem acrescentar nada. Ryoko agradeceu pela companhia, e BT acompanhou as duas com o olhar até entrarem na oficina.
+Hinami reparou numa marca antiga na carcaça do Titã.
+
+**Hinami:**
+
+— Você também precisa de médico?
+
+**BT-7274:**
+
+— Minha manutenção está em dia.
+
+**Jack:**
+
+— Ele é mais obediente com os mecânicos do que eu com os médicos.
+
+Ryoko agradeceu pela companhia. Antes que as duas entrassem, Jack perguntou se precisavam de alguma coisa. Hinami respondeu que queria recuperar os livros que deixara em casa. Cooper anotou o pedido, sem prometer que conseguiria encontrá-los. BT perguntou quantos eram.
+
+— Muitos — respondeu Hinami, finalmente animada.
+
+**BT-7274:**
+
+— Entendido. Será necessária uma caixa.
+
+Jack olhou para Ryoko.
+
+**Jack:**
+
+— Ele gosta de resolver problemas. Acabou de arranjar outro.
 
 ### Do outro lado da rua
 
@@ -8812,6 +8838,42 @@ Perto da entrada, Lindow discutia com Kota sobre a quantidade de gente que tinha
 — Posso estar preocupado com os dois.
 
 Lenka abriu espaço para Ayato passar. Sakuya percebeu que o rapaz continuava olhando para a enfermaria e pediu aos outros que não o cercassem de perguntas. A QUEBEC acabou ficando próxima da PAPA, conversando entre si enquanto aguardava a apresentação. Para os recém-chegados, aquela pequena confusão era estranhamente familiar.
+
+Enquanto os cinco conversavam, Lindow percebeu que Kota estava tentando acompanhar a discussão sem entender os nomes.
+
+**Kota:**
+
+— Então eles vão morar com a gente?
+
+**Sakuya:**
+
+— Não foi isso que combinaram.
+
+**Lenka:**
+
+— Eles ainda têm uma cidade inteira aqui.
+
+Ayato ouviu a última frase e virou para Lenka.
+
+**Ayato:**
+
+— Pelo menos alguém entendeu.
+
+**Alisa:**
+
+— Vocês conhecem Tóquio melhor que nós. Quando precisarmos entender alguma coisa daqui, vamos perguntar.
+
+Eto ergueu uma sobrancelha.
+
+**Eto:**
+
+— Inclusive quando eu disser que vocês estão errados?
+
+**Lindow:**
+
+— Principalmente nessa hora.
+
+A resposta arrancou uma risada de Kota. Arima observou a conversa sem participar. Aquela organização não parecia exigir que seus novos integrantes abandonassem a vida anterior. Era uma diferença que ele ainda estava aprendendo a reconhecer.
 
 ### A apresentação
 
@@ -9159,6 +9221,24 @@ Depois de um tempo, sem dizer nada, inclinou o corpo pro lado e encostou a testa
 
 Yomo não se mexeu. Ficou agachado, com a mão cheia de moedas molhadas, deixando o sobrinho apoiado nele. A camiseta emprestada, grande demais, com o logotipo do time de beisebol americano, ficou com uma mancha escura no ombro, e não era da água do bebedouro.
 
+Ratchet encontrou os dois no corredor quando voltava de uma avaliação. A voz metálica fez Ayato levantar a cabeça.
+
+**Ratchet:**
+
+— Seu pai perguntou por você.
+
+Ayato levantou depressa, mas hesitou diante da cortina.
+
+**Ayato:**
+
+— Ele vai lembrar de tudo?
+
+**Ratchet:**
+
+— Não posso garantir. Posso acompanhar a recuperação dele. E você pode voltar amanhã, depois de amanhã e quantas vezes precisar.
+
+Yomo se levantou e entregou as moedas recolhidas a um funcionário da oficina. Ayato ficou alguns segundos olhando para o médico Cybertroniano, depois agradeceu em voz baixa.
+
 ### O coelho maior
 
 Quando Ayato voltou ao quarto, quase uma hora depois, Touka tinha dormido na cadeira, com a cabeça encostada na beirada da cama. Arata estava acordado. Estava de lado, olhando pra ela, com a mão em cima do cabelo dela, sem mexer.
@@ -9211,11 +9291,11 @@ O sino da porta tocou. Era o mesmo sino. Eto não lembrava do sino até ouvir, e
 
 O Anteiku estava vazio. As cadeiras de metade das mesas ainda estavam em cima, de pernas pro ar. A luz era a luz amarela de antes de abrir, só as lâmpadas de trás do balcão acesas. O cheiro era de café, de madeira encerada e de alguma coisa doce que ela não conseguiu identificar.
 
-Eto experimentou três mesas.
+Eto tentou se acomodar longe do balcão, mas mudou de ideia duas vezes. Nenhum lugar parecia adequado para a conversa que tinha adiado por tantos anos.
 
 Sentou na primeira, a do canto, perto da janela, e levantou logo, porque dali dava pra ver a oficina do outro lado da rua e Arima encostado na porta, e ela não queria ser vista. Sentou na segunda, no meio do salão, e levantou também, porque era longe demais do balcão e parecia que ela estava esperando ser atendida. Sentou na terceira, a dos fundos, perto da escada que descia pro porão, e ficou uns trinta segundos, olhando pra escada, antes de levantar.
 
-Yoshimura não disse nada durante a escolha. Continuou atrás do balcão, enxugando uma xícara que já estava seca.
+Yoshimura esperou sem interrompê-la. Quando ela finalmente se aproximou, afastou o pano de prato.
 
 Eto foi até o balcão. Puxou um dos bancos altos, de assento de couro vermelho rachado. Sentou.
 
@@ -9393,7 +9473,7 @@ Mas Irimi, quando passou pela mesa da janela com uma bandeja, leu. Era uma dedic
 
 Ken acordou no depósito do Anteiku com o cheiro dos grãos de café. Tinha dormido entre as prateleiras para ficar perto de Touka e do pai dela. A oficina continuava cheia.
 
-Encontrou Koma na cozinha, emprestou-lhe uma caneta e pediu licença para usar o depósito durante a manhã.
+Encontrou Koma na cozinha, pediu-lhe uma caneta e pediu licença para usar o depósito durante a manhã.
 
 **Koma:**
 
@@ -9554,6 +9634,32 @@ Ken entendeu. Ficou olhando pro professor um tempo.
 **Kaneki:**
 
 — A sala é sua quando quiser.
+
+Do lado de fora do depósito, alguém derrubou uma caixa de filtros. Ken reconheceu a voz de Soap reclamando da embalagem e a de Ghost perguntando por que ele tinha tentado carregar três caixas de uma vez.
+
+Arima olhou para a porta.
+
+**Arima:**
+
+— Eles sempre são assim?
+
+**Kaneki:**
+
+— Pelo que eu conheço, hoje estão quietos.
+
+Soap apareceu no batente, devolveu um pacote que havia caído perto da porta e percebeu que interrompera uma conversa particular.
+
+**Soap:**
+
+— Foi mal. O Koma mandou avisar que o café tá pronto.
+
+Quando ele saiu, Ken voltou aos documentos. Separou as fichas do Jardim dos envelopes pessoais.
+
+**Kaneki:**
+
+— Quero que os médicos da Baluarte conheçam esses casos. Mas as cartas são suas. Não vou decidir por você quem deve recebê-las.
+
+Arima assentiu. Pela primeira vez naquela manhã, afastou as mãos das caixas.
 
 ### Donato
 
