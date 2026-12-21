@@ -3923,7 +3923,7 @@ A sirene mudou de tom. O subdiretor gritava no rádio pedindo o fechamento dos n
 
 — O Shinohara tá ligando pra você faz quatro minutos. Atende.
 
-A ligação caiu.
+Juuzou ia desligar quando outra imagem chamou sua atenção.
 
 ### A manhã dos gigantes
 
@@ -4019,11 +4019,11 @@ Na central, Juuzou ainda segurava o telefone. O monitor mostrava o céu onde ant
 
 — São eles. A mesma organização.
 
-O subdiretor se aproximou. Juuzou apontou para a imagem de Optimus, depois para Bumblebee. Quando Shockwave apareceu novamente, baixou a mão.
+O subdiretor se aproximou. Juuzou apontou para a imagem de Optimus, depois para Bumblebee. BT-7274 apareceu ao lado dos dois, acompanhado de Jack Cooper. Juuzou não conhecia nenhum dos nomes. Quando Shockwave apareceu novamente, baixou a mão.
 
 **Juuzou:**
 
-— Tem três gigantes de metal. Um azul e vermelho, outro amarelo e aquele com um olho só. Tem gente de armadura por toda parte. E eu não sei explicar o que aconteceu com o teto.
+— Tem pelo menos quatro gigantes de metal. Tem outro perto do amarelo, e um homem conversando com ele como se fosse normal. Um azul e vermelho, outro amarelo e aquele com um olho só. Tem gente de armadura por toda parte. E eu não sei explicar o que aconteceu com o teto.
 
 **Subdiretor:**
 
@@ -4121,7 +4121,7 @@ Juuzou desligou. Virou o resto do chá frio de uma vez, fez careta e enfiou o sa
 
 — Então tá ótimo.
 
-Na porta, se virou pra olhar a tela cinco mais uma vez. Dois segundos atrasada, a tela ainda mostrava o homem de armadura cinza no estacionamento, olhando pra câmera.
+Na porta, virou-se para a tela cinco. O estacionamento estava vazio. Mesmo assim, a lembrança do visor cinza fez Juuzou hesitar.
 
 Juuzou não acenou. Pela primeira vez, ficou aliviado por haver uma tela entre os dois.
 
@@ -5431,35 +5431,35 @@ Ajeitou o braço de Hanbee no ombro.
 
 Os três chegaram com a maca.
 
-Quando avistou o cais, Juuzou percebeu que os barcos não pertenciam todos à Comissão. Um homem de uniforme desconhecido ajudava um investigador a descer de uma embarcação.
-
-— Ford — apresentou-se o desconhecido quando Juuzou passou.
-
-— Juuzou. Você tem batatas?
-
-Ford olhou para o saco amassado que ele carregava.
-
-— Pelo visto, você já tem.
-
-— Essas são do Hanbee.
-
-Hanbee abriu um olho.
-
-— Desde quando?
-
-— Desde agora.
-
-A médica que acompanhava Ford recebeu Hanbee e perguntou se Juuzou também precisava de atendimento. Ele negou, mas permaneceu perto enquanto ela conversava com o companheiro.
-
-Ford percebeu que o rapaz não pretendia ir embora antes de saber se Hanbee estava bem. Em vez de insistir, trouxe uma cadeira para ele.
-
-Juuzou colocou o saco de batatas sobre o assento e continuou de pé. Juuzou ajudou a deitar Hanbee em cima dela, com cuidado, segurando a cabeça.
+Juuzou ajudou a deitar Hanbee em cima dela, com cuidado, segurando a cabeça.
 
 **Juuzou:**
 
 — Quando ele acordou, eu perguntei. Era Taro.
 
 Ajeitou o saco de batatas em cima do peito de Hanbee, de novo, como se fosse uma coisa importante, e foi andando na frente da maca, em direção ao cais, sem olhar pra trás.
+
+No cais, Ford Brody recebeu a maca junto de uma médica. Juuzou acompanhou os dois até Hanbee estar acomodado.
+
+**Ford:**
+
+— Você também precisa de atendimento?
+
+**Juuzou:**
+
+— Preciso saber se ele vai ficar bem.
+
+A médica explicou que ainda estava avaliando Hanbee. Juuzou assentiu e permaneceu ao lado do companheiro. Ford ofereceu uma cadeira. Ele colocou o saco de batatas no assento.
+
+**Hanbee:**
+
+— Você vai mesmo guardar isso pra mim?
+
+**Juuzou:**
+
+— Depende de quanto tempo você demorar.
+
+Hanbee riu baixinho. Ford afastou-se para dar espaço à médica.
 
 <!-- fim do capítulo 15 -->
 
