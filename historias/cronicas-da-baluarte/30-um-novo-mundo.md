@@ -11299,7 +11299,7 @@ A ala de observação do hospital da CCG ficava no sexto andar e tinha uma regra
 
 Ele estava ali fazia quatro dias. Tinha entrado com os formulários de reintegração preenchidos à mão, em letra de forma, e saído da sala do departamento de pessoal com um encaminhamento. O homem atrás da mesa tinha sido gentil. Tinha dito que era rotina, que todo investigador que pedia transferência depois de uma dissolução de esquadrão passava por uma avaliação, que três dias de observação não eram nada. Já eram quatro.
 
-Na mesinha de cabeceira havia um copo de água, um controle remoto que não funcionava e a chave do armário do Château. Mutsuki não lembrava de ter tirado a chave do bolso. Lembrava de acordar e ela estar ali, em cima do guardanapo de papel, alinhada com a borda da mesa.
+Na mesinha de cabeceira havia um copo de água, um controle remoto que não funcionava e a chave da porta da frente do Château, a mesma que tinha entrado pela metade e travado na fechadura do armário do quarto dele na noite dos envelopes. Mutsuki não lembrava de ter tirado a chave do bolso. Lembrava de acordar e ela estar ali, em cima do guardanapo de papel, alinhada com a borda da mesa.
 
 Às três da tarde, bateram na porta.
 
@@ -11371,15 +11371,15 @@ Furuta tirou do bolso do paletó um pêssego solto, que não estava na caixa. Co
 
 — Sabe, Mutsuki, eu fiquei muito chateado com o que aconteceu com o esquadrão de vocês. Muito. Vocês eram o projeto mais bonito que essa instituição já teve. Quatro pessoas que ninguém queria, que todo mundo achava que iam dar errado, e que deram certo por causa de um homem só. Um homem que acreditou em vocês.
 
-Fez uma pausa. A casca do pêssego caiu inteira no guardanapo de papel, ao lado da chave do armário.
+Fez uma pausa. A casca do pêssego caiu inteira no guardanapo de papel, ao lado da chave da porta da frente.
 
 **Furuta:**
 
-— E aí esse homem foi embora sem explicar nada pra ninguém. Deixou quatro envelopes no armário e sumiu. Eu fico pensando em como deve ser isso pra vocês. Acreditar tanto em alguém e um dia descobrir que esse alguém tinha um outro nome o tempo todo.
+— E aí esse homem foi embora sem explicar nada pra ninguém. Mandou quatro envelopes pelo correio e sumiu. Eu fico pensando em como deve ser isso pra vocês. Acreditar tanto em alguém e um dia descobrir que esse alguém tinha um outro nome o tempo todo.
 
 Mutsuki olhou pra chave.
 
-No envelope dele, Haise tinha escrito: *Eu ainda tenho a chave do quarto de vocês. Se um dia você quiser que eu devolva, é só pedir.* Mutsuki tinha lido isso umas quarenta vezes. Na primeira vez, achou que era uma despedida. Na décima, achou que era uma promessa. Na trigésima, não sabia mais o que achava, e foi por isso que pediu os formulários de reintegração: porque se ele voltasse a ser só um investigador, com uma mesa e um horário, talvez parasse de ler.
+No envelope dele, Haise tinha escrito: *Eu ainda tenho a chave. Se um dia você quiser terminar aquela conversa, eu escuto.* Era a cópia da chave do quarto, a que Mutsuki tinha devolvido numa noite de pesadelo pra que alguém pudesse abrir a porta se ele não conseguisse. Mutsuki tinha lido isso umas quarenta vezes. Na primeira vez, achou que era uma despedida. Na décima, achou que era uma promessa. Na trigésima, não sabia mais o que achava, e foi por isso que pediu os formulários de reintegração: porque se ele voltasse a ser só um investigador, com uma mesa e um horário, talvez parasse de ler.
 
 **Furuta:**
 
@@ -11587,7 +11587,7 @@ Alguém tinha olhado pro Château e decidido que aquilo dava pra fazer em série
 
 Um instrutor voltou pela porta lateral e bateu palmas duas vezes. Os vinte e quatro viraram à direita ao mesmo tempo e saíram em fila, aos pares. O menino do cadarço ia na sexta dupla. A menina que tinha segurado o cotovelo dele ia logo atrás.
 
-Mutsuki pôs a mão no bolso. A chave do armário estava lá, morna de ficar perto do corpo.
+Mutsuki pôs a mão no bolso. A chave da porta da frente estava lá, morna de ficar perto do corpo.
 
 **Urie:**
 
