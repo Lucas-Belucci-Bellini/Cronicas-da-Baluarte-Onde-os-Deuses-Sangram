@@ -41,8 +41,11 @@ A primeira execução cobre os capítulos 1–30. Não antecipar o casamento, o 
 | 21–23 | Arima | Duelo com IXA e Narukami. Arima ouve a escolha de Kaneki. |
 | 24 | A maleta | Coruja requisitada e mantida fechada; Narukami para Touka; cela de Eto. |
 | 25 | O último salto | Compactador ("Por precaução"), "E lá vamos nós", Furuta vê a deserção. |
-| 26–27 | Esconderijo e UNIFORM | Conversa sobre o Distrito 20 e o Anteiku; aposentadoria; nova equipe; reações. |
-| 28–30 | Reencontros | Arata e os filhos; Eto e Yoshimura; a mesa posta; Annette e Amon. |
+| 26 | No esconderijo | Chegada à caverna, famílias pelo túnel sul, conversa de Arima e Slayer sobre o Distrito 20 e o Anteiku. |
+| 27 | UNIFORM | Anúncio da equipe (Kaneki, Touka, Arima, Eto, Ayato), comando em aberto, fala do Chris. Juuzou na escada: "Aposentou." |
+| 28 | Duas batidas | Yomo conta a Touka e Ayato. Arata de pé; Touka o reconhece pelas duas batidas na porta. Ayato precisa de tempo. |
+| 29 | A sétima xícara | Eto volta ao Anteiku pelos canos; Yoshimura serve sem perguntar. Kaneki e Arima do lado de fora. |
+| 30 | Mesa para todos | Annette e Amon no estacionamento; Akira fica na CCG. Domingo no Anteiku, Hide devolve a caneca, oitava xícara para Arata. Gancho de Furuta. |
 
 ## Decisões aplicadas
 
@@ -63,3 +66,4 @@ A primeira execução cobre os capítulos 1–30. Não antecipar o casamento, o 
 - Nome e personalidade do agente da Cochlea que se recusou a assinar.
 - Liderança local da Goat (proposta: Banjou), a validar antes do capítulo 51.
 - Integrantes nomeados do Wolf (Canino, Lobo, Tundra, Night Hawk) e qual deles é o soldado de cinza do arco 28.
+- Fatos inventados nos capítulos 26–30, a validar: Arata batia duas vezes na porta de casa para os filhos saberem que era ele; Arata ouvia os passos de Yomo no esgoto por uma grade da Galeria B e contava; Akira registrou Amon como morto e incinerado em Rushima e continua na CCG; Yoshimura guarda os livros de Takatsuki Sen no Anteiku; a oitava xícara fica emborcada para Arata; Furuta liga para Kanou e diz saber "onde eles comem".

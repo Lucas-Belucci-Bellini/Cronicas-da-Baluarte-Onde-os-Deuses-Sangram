@@ -266960,3 +266960,1757 @@ Furuta acenou com a ponta dos dedos.
 Depois a borda do poço subiu e cobriu a galeria, e Kaneki não viu mais nada além das paredes de concreto passando e da luz lá embaixo, cada vez mais perto, e da mão de Eto, que no meio da queda tinha soltado o livro de um lado e agarrado a manga do traje dele.
 
 <!-- fim do capítulo 25 -->
+
+## Capítulo 26 — No esconderijo
+
+### O coletor
+
+O campo de Shockwave pegou os três a vinte metros do fundo, e a queda virou outra coisa. Não parou. Ficou lenta, pesada, como cair dentro de mel. Kaneki sentiu o estômago voltar para o lugar. Eto soltou a manga dele. Arima pousou de pé, com a maleta da Coruja na mão, no chão molhado do coletor, e deu dois passos para não cair, e não caiu.
+
+O coletor era um tubo de concreto do tamanho de um túnel de metrô, com água correndo pelo meio, na altura do tornozelo, escura e fria. Os rolos do compactador estavam caídos ali, a dez metros, tortos, metade dentro da água, com os dentes para cima.
+
+Na margem seca, do lado esquerdo, havia lanternas acesas presas na parede, em fila, apontando para dentro de um túnel lateral mais estreito. E, de pé na boca do túnel, de traje branco, com a máscara desfeita e o cabelo vermelho preso de novo, Annette, com o rádio na mão.
+
+**Annette:**
+
+— Recebi os três.
+
+Eto olhou para ela. Depois para a lista, dentro do livro. Abriu. Riscou o próprio nome, o de Kaneki e o de Arima, os três últimos, um embaixo do outro.
+
+Fechou.
+
+**Eto:**
+
+— Agora sim.
+
+Lá em cima, no alto do poço, o olho roxo de Shockwave desapareceu da borda. Um segundo depois, longe, ouviram um barulho de metal descendo, arranhando concreto, pelo poço do elevador de carga, e depois um baque, e depois o barulho de alguma coisa muito grande andando pela água do coletor, vindo de outra direção.
+
+### O túnel
+
+O túnel lateral tinha vinte minutos de caminhada, como o Slayer tinha dito. Subia um pouco no começo, depois ficava plano, depois descia de novo. As lanternas na parede iam até o fim, uma a cada dez metros, e alguém tinha escrito embaixo de cada uma, com tinta branca, um número, contando para trás. Vinte. Dezenove. Dezoito.
+
+Kaneki ia no meio. Annette na frente. Arima e Eto atrás.
+
+Ninguém falava.
+
+No número onze, Kaneki ouviu Eto dizer alguma coisa baixinho, atrás dele, e Arima responder. Não entendeu as palavras. Não se virou para ouvir.
+
+No número quatro, o túnel abriu numa caverna.
+
+### A caverna
+
+Era grande. Mais do que Kaneki tinha imaginado pelas imagens que Fisher tinha mandado na quinta. A abóbada subia em arco, de pedra escura, e Fisher tinha passado cabos com luzes por ela inteira, de modo que a caverna tinha um teto de pontos amarelos, como estrelas baixas.
+
+Embaixo das luzes, gente.
+
+Muita gente.
+
+Sentada nas camas de campanha, que agora eram quarenta em vez de vinte, e não bastavam, e havia gente sentada no chão em mantas, em grupos, em volta de quem tinha chegado primeiro. Os vinte e três do quinto nível, de macacão cinza, com copos de alguma coisa quente nas mãos. Os cinco das celas sem número. O velho de barba branca, sentado numa cadeira de plástico, de olhos fechados, com uma manta nos ombros, sorrindo. Os dois irmãos, dormindo abraçados numa cama só, como dormiam na cela.
+
+Na tenda médica, com a porta enrolada para cima, Sakuya e a holoforma de Ratchet trabalhavam em volta de uma maca. Yomo estava sentado num banco do lado de fora da tenda, de costas para ela, de cotovelos nos joelhos, olhando para o chão.
+
+E no meio da caverna, a mesa comprida de dobrar, sem toalha, com cadeiras de plástico em volta e um copo descartável na frente de cada cadeira.
+
+Já tinha gente sentada nela.
+
+Koma estava na cabeceira, comendo alguma coisa de um pote de vidro com uma colher, de olhos fechados, com a cara de quem estava num restaurante de três estrelas. Irimi do lado dele, com um frasco na mão, olhando para Koma comer com uma paciência infinita. Ayato numa ponta, de braços cruzados, de máscara tirada, sem comer nada. Touka de pé atrás de uma cadeira vazia, com a Narukami ainda presa nas costas, olhando para o túnel.
+
+Viu Kaneki sair dele.
+
+Não se mexeu. Continuou de pé atrás da cadeira. Mas soltou o encosto, que estava apertando, e Kaneki viu os dedos dela se abrirem.
+
+### As famílias
+
+As famílias chegavam pelo outro túnel.
+
+O do lado sul, o estreito, que seguia até a rede velha do vigésimo quarto. Kaneki não sabia disso até ver. Vinham em grupos de três, quatro, guiados por homens da BRAVO com lanternas. Mulheres de casaco por cima de pijama. Um homem de terno amassado. Duas crianças de mãos dadas com uma avó. Um rapaz de uniforme de loja de conveniência.
+
+Paravam na boca do túnel e olhavam para a caverna. Para as luzes no teto. Para as camas. Para as pessoas de macacão cinza.
+
+E aí alguém de macacão cinza levantava de uma cama, ou do chão, ou de uma cadeira, e alguém do túnel corria.
+
+Kaneki ficou parado no meio da caverna, vendo.
+
+**Annette:**
+
+*(baixo, do lado dele)*
+
+— O Hide passou a noite ligando.
+
+**Kaneki:**
+
+— Pra quem?
+
+**Annette:**
+
+— Pras famílias. Dos vinte e três. Dos cinco. Os nomes que a sombra mandou na sexta, e os da manga da Hinami, que eu mandei pra ele do quarto nível. Ele achou os telefones. Não sei como. Ligou pra cada um. Disse que tinha um amigo que trabalhava numa organização que ajudava presos sem processo. Que se eles quisessem ver alguém de novo, era pra estar num estacionamento do vigésimo quarto às sete da manhã. — Ela olhou para o túnel sul. — A BRAVO foi buscar.
+
+**Kaneki:**
+
+— Todos vieram?
+
+**Annette:**
+
+— Os que tinham família.
+
+Kaneki olhou para o velho de barba branca, sentado na cadeira de plástico, de olhos fechados. Ninguém tinha vindo do túnel sul procurar por ele. Ele continuava sorrindo assim mesmo.
+
+### De costas
+
+O Slayer estava de pé perto da boca do túnel sul, de costas para a caverna, olhando as famílias chegarem.
+
+Tinha tirado o capacete. Segurava ele debaixo do braço. Não falava com ninguém. Não fazia nada. Ficava só olhando, cada grupo que saía do túnel, cada nome que alguém gritava, cada abraço.
+
+Arima encontrou Slayer de costas, acompanhando a chegada das famílias.
+
+Parou a dois passos dele. Não disse nada. Esperou.
+
+Ryoko e Hinami passaram entre os dois, de mãos dadas, indo para a mesa comprida, onde Koma tinha levantado da cabeceira e estava acenando com a colher. Hinami olhou para Arima ao passar. Olhou para o Slayer. Não parou.
+
+Arima esperou que Ryoko e Hinami passassem.
+
+**Arima:**
+
+— O Furuta estava lá. Viu a gente pular.
+
+Slayer se virou.
+
+**Arima:**
+
+— Vai dar problema.
+
+**Slayer:**
+
+— Disso a gente sabe. Por que você acha que o Distrito 20 tá todo preparado?
+
+**Arima:**
+
+— Por causa daquela vez, com o Coringa?
+
+**Slayer:**
+
+— Não. Era pra vocês.
+
+Arima tirou os óculos do bolso, mas demorou a colocá-los.
+
+**Slayer:**
+
+— E se o Furuta decidir ir atrás dos ghouls, nossas tropas já estão lá esperando por ele.
+
+**Arima:**
+
+— Por que lá?
+
+**Slayer:**
+
+— Antes de hoje, onde foi que vocês encontraram a gente pela última vez?
+
+Arima lembrou da primeira imagem que Juuzou mandara da operação. Dava pra ver o reflexo dela na janela ainda inteira. Do outro lado da rua, as pás de um helicóptero começavam a girar.
+
+**Arima:**
+
+— Bem em frente ao Anteiku.
+
+O Slayer não respondeu. Não precisava.
+
+Arima pôs os óculos.
+
+Ficaram os dois de pé, lado a lado, olhando para a boca do túnel sul. Saiu de lá um rapaz de uniforme de loja de conveniência, sozinho, olhando para todos os lados. Uma das mulheres de macacão cinza, a da cela vinte e cinco, a que não falava, levantou de uma cama no fundo da caverna. O rapaz viu. Correu.
+
+A mulher da vinte e cinco disse alguma coisa pela primeira vez desde que tinha saído da cela. Uma palavra só. Ninguém ouviu qual.
+
+**Arima:**
+
+— Você sabia quem estava no fundo daquele prédio quando decidiu descer?
+
+**Slayer:**
+
+— Não. Sabia que tinha gente que eu não conhecia.
+
+**Arima:**
+
+— E desceu assim mesmo.
+
+**Slayer:**
+
+— É pra isso que serve descer.
+
+Arima olhou para ele de lado.
+
+**Arima:**
+
+— Você fala como o velho do café.
+
+**Slayer:**
+
+— Eu tomei café com ele.
+
+**Arima:**
+
+— Eu também. Às terças.
+
+**Slayer:**
+
+— Eu sei. Ele me contou.
+
+Arima não disse nada por um tempo.
+
+**Arima:**
+
+— O que mais ele contou?
+
+O Slayer pôs o capacete em cima de uma caixa de equipamento, do lado dele. Virou o rosto para Arima. Era um rosto comum, cansado, de barba curta, com uma cicatriz que descia da sobrancelha até a maçã do rosto. Poucos na caverna já tinham visto.
+
+**Slayer:**
+
+— Que um dia você ia descer uma escada com a maleta dele na mão. E que, quando isso acontecesse, era pra eu não perguntar nada. Só deixar você sentar.
+
+Arima olhou para a maleta da Coruja na mão dele.
+
+**Slayer:**
+
+— Tem cadeira.
+
+Apontou para a mesa comprida.
+
+### A cadeira
+
+Na mesa, Touka continuava de pé atrás da cadeira vazia.
+
+Kaneki chegou. Parou do lado dela. Olhou para a cadeira.
+
+**Kaneki:**
+
+— É pra mim?
+
+**Touka:**
+
+— É pra quem sentar.
+
+Kaneki sentou.
+
+Touka sentou do lado dele. Não disse nada. Pegou a mão dele por baixo da mesa e ficou segurando, com força, sem olhar para ele, olhando para a frente, para Koma, que tinha voltado a comer e estava explicando para Hinami, com a colher, que aquilo era a melhor coisa que ele tinha comido em dez dias, e que se chamava *sopa de sangue de doador com especiarias*, e que ele ia pedir a receita.
+
+Hinami estava rindo.
+
+Eto chegou à mesa e parou na ponta, ao lado de Ayato. Ficou olhando para as cadeiras. Ayato olhou para ela. Depois, sem dizer nada, sem descruzar os braços, empurrou com o pé a cadeira do lado dele para fora da mesa.
+
+Eto sentou.
+
+Arima chegou por último. Ficou de pé um tempo na ponta da mesa, com a maleta da Coruja numa mão e a IXA nas costas, olhando para as cadeiras ocupadas, para as pessoas de macacão cinza, para Koma e a colher, para Hinami rindo. Para Kaneki e Touka, de mãos dadas por baixo da mesa, achando que ninguém via.
+
+Depois pôs a maleta da Coruja no chão, encostada no pé da mesa. Tirou a IXA das costas e pôs do lado dela.
+
+Puxou a última cadeira de plástico e sentou.
+
+Na frente dele, como na frente de todas as outras cadeiras, havia um copo descartável. Alguém tinha posto café nele. Estava frio.
+
+Arima bebeu assim mesmo.
+
+<!-- fim do capítulo 26 -->
+
+## Capítulo 27 — UNIFORM
+
+### Uma hora depois
+
+A caverna tinha mudado de som.
+
+Na primeira meia hora, era o som de gente chegando: botas na pedra, o rangido das macas, nomes chamados em voz alta e respondidos de longe, a voz de Eto conferindo a lista a cada um que passava pela boca do túnel. Depois veio o som de gente comendo. Agora, uma hora depois do último salto, era outro. Mais baixo. Cobertores sendo esticados nas camas de campanha. Um rádio sintonizado em lugar nenhum, só para ter um chiado no fundo. Uma criança da família que tinha chegado pelo túnel sul dormindo no colo da mãe, com a boca aberta, e a mãe sem coragem de se mexer para não acordar.
+
+As lanternas do túnel tinham sido apagadas uma a uma, a partir da entrada, e só as vinte e poucas do salão continuavam acesas.
+
+Atrás de uma cortina de lona, no canto mais quente da caverna, Sakuya trocava pela terceira vez a bolsa de sangue do homem da maca. Yomo estava sentado num caixote do lado da cama, com os cotovelos nos joelhos, olhando para o chão. Não tinha tirado o casaco. Não tinha comido. Toda vez que alguém puxava a cortina para perguntar se precisava de alguma coisa, ele fazia que não com a cabeça sem levantar os olhos, e a pessoa ia embora.
+
+Touka tinha passado pela cortina duas vezes. Nas duas, parou do lado de fora, olhou para a sombra do tio projetada na lona e seguiu em frente.
+
+Fisher e Brody estavam no fundo, perto do gerador, com um mapa de Tóquio aberto sobre dois caixotes, marcando com caneta as saídas de esgoto do 24º que a BRAVO tinha usado de madrugada. Rokuro dormia sentado, encostado na parede, com a espada no colo e a cabeça caída para o lado. Benio tinha posto o próprio casaco sobre ele e fingia não saber de quem era. Lindow fumava perto da boca do túnel sul, onde o ar corria, e Soma estava do lado dele dizendo que ali dentro não podia, e Lindow concordava e continuava fumando.
+
+Chris estava encostado num pilar de pedra, com o capacete debaixo do braço, vendo os Wolfs recolherem o equipamento. O Lobo mancava um pouco. Não da perna trocada. Da outra.
+
+Shockwave não cabia em lugar nenhum da caverna sem ocupar metade dela, então tinha escolhido a parede leste, onde a rocha fazia uma reentrância alta, e estava parado ali, de pé, imóvel, com o olho único aceso e um painel holográfico aberto na frente do peito, fazendo e refazendo uma lista com trinta linhas vazias.
+
+E Slayer estava na mesa pequena.
+
+### A mesa pequena
+
+Não era a mesa comprida, a das cadeiras de plástico, onde as pessoas tinham comido. Era uma mesa de metal dobrável, no canto oeste, perto da parede onde alguém tinha pregado uma folha grande com a planta dos sete níveis da Cochlea, cheia de marcas de caneta vermelha. Ali tinham planejado a descida. Ali, na noite anterior, Price e Fisher tinham discutido a ordem das cápsulas até as duas da manhã.
+
+Slayer estava de pé ao lado dela, sem capacete, com a cicatriz da sobrancelha ao malar escura à luz da lanterna. Não tinha se sentado desde que chegara.
+
+Arima foi o primeiro a vir.
+
+Não foi chamado. Levantou-se da mesa comprida depois do café frio, pegou a maleta da Coruja do chão e atravessou o salão até a mesa pequena. Pôs a maleta em cima dela, deitada, com as travas viradas para a parede. Ficou olhando para a planta da Cochlea pregada na pedra. O dedo dele passou, sem tocar o papel, pela linha da escada central, do quarto nível ao terceiro.
+
+Slayer não disse nada. Arima também não.
+
+Depois veio Kaneki, porque Touka levantou e ele levantou com ela, e Touka veio porque estava com a Narukami.
+
+Ela não tinha largado a arma desde o sétimo nível. Tinha descido o poço com ela, comido com ela encostada na cadeira, e agora atravessava a caverna com ela na mão, pela empunhadura, a lâmina larga virada para baixo, do jeito que se carrega uma coisa que não é sua e que você não sabe muito bem onde pôr.
+
+Chegou à mesa. Olhou para a maleta da Coruja. Olhou para Arima, que continuava de costas, olhando para a parede.
+
+Touka pôs a Narukami na mesa, ao lado da maleta de Arima.
+
+Fez barulho. Metal contra metal. Algumas cabeças se viraram na mesa comprida.
+
+Ayato vinha atrás. Ele olhou para a mesa, para a irmã de pé, para as cadeiras dobráveis encostadas na parede. Puxou uma, abriu, pôs atrás de Touka, e ficou de pé atrás dela, com as mãos no encosto.
+
+Touka olhou para trás, para ele. Sentou.
+
+Eto foi a última. Veio devagar, descalça, com o manual de jardinagem debaixo do braço e um lápis atrás da orelha que alguém da PAPA tinha emprestado. Não sentou. Apoiou o quadril na beira da mesa, ao lado de Kaneki, abriu o livro e continuou lendo, ou fingindo ler, enquanto os outros se acomodavam. As margens estavam cheias de nomes. Alguns, agora, tinham um risco do lado.
+
+Kaneki ficou de pé.
+
+Slayer olhou para os cinco.
+
+Não tinha discurso. Nunca tinha. A Baluarte inteira sabia disso, e quem não sabia aprendia no primeiro briefing, quando ele dizia o que precisava ser dito e parava, e o silêncio depois era a parte que ninguém esquecia.
+
+Ele apoiou as duas mãos na mesa.
+
+**Slayer:**
+
+— Ainda tem gente lá fora que vai precisar da mesma ajuda que vocês tiveram hoje. Quero vocês cinco juntos. Quem topa?
+
+### Quem topa
+
+Ninguém respondeu de imediato.
+
+Na mesa comprida, Koma tinha parado de falar. Hinami tinha se virado na cadeira. Fisher levantou os olhos do mapa e não abaixou mais.
+
+Kaneki olhou para a planta da Cochlea na parede. Para o terceiro nível. Depois para o chão. Pensou em quatro pessoas, e numa quinta que fazia fisioterapia num hospital em Shinjuku, e num alarme de jantar que tocava às sete da noite num apartamento onde ninguém ia mais acender a luz da cozinha. Pensou em Mutsuki dizendo *eu não vi nada* para Akira, num barco, longe dali, e nem sabia que isso tinha acontecido.
+
+**Kaneki:**
+
+— Eu topo. Mas se a CCG mandar meus alunos atrás de mim, eu quero falar com eles primeiro.
+
+Slayer não precisou pensar.
+
+**Slayer:**
+
+— Combinado.
+
+Touka nem olhou para Kaneki. Estava olhando para a Narukami na mesa, para o próprio reflexo torto na lâmina.
+
+**Touka:**
+
+— Tô dentro.
+
+Atrás dela, as mãos de Ayato apertaram o encosto da cadeira. Ele olhou para a nuca da irmã. Depois para Slayer.
+
+**Ayato:**
+
+— Eu também.
+
+Eto fechou o livro.
+
+Fez isso com cuidado, marcando a página com o lápis, e pôs o manual debaixo do braço de novo. Olhou para Slayer com o rosto inteiro, sem as bandagens, e com o canto da boca um pouco levantado, que era o jeito dela de sorrir desde criança, quando ainda não sabia que podia.
+
+**Eto:**
+
+— Conta comigo. Agora, o aposentado aqui eu já não sei…
+
+Virou a cabeça para Arima.
+
+Ele continuava de costas. Continuava olhando para a parede, para a linha vermelha da escada central. Ficou assim mais um segundo. Depois se virou.
+
+**Arima:**
+
+— Eu me aposentei da CCG, Eto.
+
+Puxou a cadeira ao lado de Touka e se sentou.
+
+Touka não se mexeu. A Narukami estava na mesa entre os dois, com a empunhadura virada para o lado dela. Arima olhou para a arma. Não estendeu a mão. Não empurrou para lado nenhum. Deixou onde estava.
+
+**Arima:**
+
+— Pode contar comigo.
+
+### O indicativo
+
+Por um momento, ninguém na mesa pequena soube o que fazer com as mãos.
+
+Ayato foi o primeiro a falar. Não tinha tirado as mãos do encosto da cadeira.
+
+**Ayato:**
+
+— E quem manda?
+
+Kaneki olhou para ele. Eto olhou para Arima. Arima olhou para Slayer. Touka não olhou para ninguém.
+
+**Slayer:**
+
+— Vocês decidem.
+
+**Ayato:**
+
+— Hoje?
+
+**Slayer:**
+
+— Não. Hoje ninguém decide nada. Hoje vocês dormem.
+
+Ayato abriu a boca, fechou, e não insistiu. Parecia aliviado e irritado ao mesmo tempo, e talvez fosse as duas coisas.
+
+**Kaneki:**
+
+— E o nome?
+
+**Slayer:**
+
+— Cada equipe da Baluarte tem um indicativo. Vai em ordem. A última foi a TANGO. — Ele olhou para os cinco, um de cada vez. — Vocês são a UNIFORM.
+
+Touka franziu a testa.
+
+**Touka:**
+
+— Uniforme?
+
+**Slayer:**
+
+— É uma letra.
+
+**Touka:**
+
+— Eu sei que é uma letra. — Ela olhou para Kaneki, para o macacão cinza da Cochlea que ele ainda estava usando por cima do traje, porque não tinha tido tempo de tirar. Depois para Arima, para o sobretudo branco com a gola manchada. — A gente acabou de tirar um.
+
+Eto riu.
+
+Foi uma risada curta, pelo nariz, e ela tampou a boca com o dorso da mão logo depois, como se tivesse escapado. Kaneki olhou para ela, surpreso. Arima também. Ayato desviou os olhos para o teto.
+
+Slayer não riu. Mas ficou um tempo sem dizer nada, olhando para Touka, e quem conhecia ele saberia que aquilo era o mais perto que ele chegava.
+
+**Slayer:**
+
+— Então vocês escolhem o próximo.
+
+### A apresentação
+
+Slayer se endireitou.
+
+Virou-se para o salão. Para a mesa comprida, para as camas de campanha, para o gerador e o mapa sobre os caixotes, para a boca do túnel sul onde Lindow apagava o cigarro na pedra às pressas, porque tinha visto o movimento. Não levantou a voz. Não precisou. Quando Slayer se virava daquele jeito, a Baluarte inteira se virava junto.
+
+Slayer chamou a atenção das equipes que tinham acabado de voltar da Cochlea.
+
+**Slayer:**
+
+— Pessoal, quero apresentar a nova equipe da Baluarte. Ken Kaneki, Touka Kirishima, Kishou Arima, Eto Yoshimura e Ayato Kirishima.
+
+O silêncio durou o tempo de todo mundo processar o terceiro nome.
+
+Fisher, no fundo, perto do gerador, pôs a caneta no mapa e cruzou os braços. Brody olhou para Fisher. Rokuro acordou, porque Benio tinha dado uma cotovelada nele, e perguntou o que tinha perdido, e Benio disse *depois*. Soma estava olhando para Arima com a boca meio aberta. Lindow, do lado dele, tinha um sorriso torto que não estava ali antes.
+
+Na mesa comprida, Hinami olhou para Touka. Depois para Eto. Depois de novo para Touka, e o rosto dela fez uma coisa que não era bem um sorriso, era mais como se ela tivesse acabado de entender uma conta de matemática difícil.
+
+Koma bateu palmas. Sozinho. Três vezes. Irimi pôs a mão no braço dele e ele parou.
+
+Chris tinha descolado do pilar.
+
+Estava olhando para a mesa pequena. Primeiro para Arima, sentado com as mãos sobre os joelhos e as costas retas, como se ainda estivesse numa reunião da diretoria. Depois para Eto, encostada na mesa, descalça, com o manual de jardinagem debaixo do braço. Chris tinha passado uma madrugada inteira na Cochlea arriscando a vida dos homens dele para tirar gente de dentro de celas. Duas daquelas celas, ele sabia agora, tinham sido postas ali por aquele homem de sobretudo branco. E a mulher descalça era a pessoa que a CCG chamava de Coruja de Um Olho, e que tinha matado, segundo os relatórios que ele tinha lido no briefing, mais investigadores do que Chris tinha conseguido contar.
+
+E os dois estavam sentados na mesma mesa, a um metro um do outro, como gente que se conhece faz tempo.
+
+Chris olhou de Arima pra Eto.
+
+**Chris:**
+
+— E eu achando que a parte difícil era tirar vocês de lá.
+
+Alguém riu na mesa comprida. Depois outra pessoa. Brody riu alto, e Fisher, que não ria, descruzou os braços.
+
+Lindow levantou o copo descartável na direção da mesa pequena, mesmo vazio.
+
+**Lindow:**
+
+— UNIFORM.
+
+Ninguém repetiu. Mas o copo ficou levantado até Soma levantar o dele também, e depois Koma, e depois metade da mesa comprida, que nem sabia direito por que estava fazendo aquilo e fez mesmo assim.
+
+Kaneki olhou para os copos. Não sabia o que fazer. Touka segurou o pulso dele por baixo da mesa, de novo, e ele parou de tentar saber.
+
+### O que fica de fora
+
+Kratos não levantou copo nenhum.
+
+Estava sentado sozinho na ponta da mesa comprida, de costas para a parede, com o machado encostado ao lado, e tinha assistido à cena inteira sem expressão. Quando os copos baixaram e o barulho voltou ao normal, Slayer atravessou o salão e parou do lado dele.
+
+**Kratos:**
+
+— O homem do sobretudo.
+
+**Slayer:**
+
+— O que tem ele.
+
+**Kratos:**
+
+— Ele lutou contra o menino como quem quer perder. — Kratos olhou para a mesa pequena. — E lutou bem demais pra isso.
+
+Slayer não respondeu.
+
+**Kratos:**
+
+— Os dois vão querer saber, um dia, o que o outro teria feito se tivesse vencido.
+
+**Slayer:**
+
+— O Kaneki já falou o que ia fazer. Lá em cima.
+
+**Kratos:**
+
+— Eu sei. Eu ouvi. — Kratos se levantou. Pegou o machado. — Não é o menino que me preocupa.
+
+Saiu na direção do túnel sul, onde o ar corria. Slayer ficou olhando para a mesa pequena.
+
+Arima tinha tirado os óculos e estava limpando as lentes na barra do sobretudo, devagar, olhando para o nada. Eto tinha voltado a abrir o livro. Ayato tinha finalmente soltado o encosto da cadeira. E Touka e Kaneki continuavam ali, lado a lado, achando que ninguém via as mãos.
+
+### A escada central
+
+Na Cochlea, às nove e quarenta da manhã, o terceiro nível ainda tinha cheiro de ozônio.
+
+A escada central estava interditada com fita amarela do quarto ao segundo nível. Um técnico de perícia fotografava o corrimão de ferro, a parte onde o metal tinha derretido e escorrido e endurecido de novo, em gotas pretas, até o degrau de baixo. Outro media com uma trena as marcas na parede, os doze furos alinhados que a IXA tinha deixado na pedra quando Kaneki desviou da última estocada.
+
+Juuzou estava sentado no décimo segundo degrau, por dentro da fita.
+
+Ninguém tinha pedido para ele sair. Ninguém tinha coragem. Estava com os pés descalços apoiados no degrau de baixo e Hanbee em pé, dois degraus acima, segurando um copo de café da máquina do primeiro nível que Juuzou não tinha tocado.
+
+Passos na escada. Marude, de terno, sem gravata, com a cara de quem tinha sido acordado às seis da manhã por um telefonema e não tinha parado desde então. Parou na fita. Olhou para o corrimão derretido. Olhou para os furos na parede. Olhou para Juuzou.
+
+**Marude:**
+
+— Suzuya.
+
+**Juuzou:**
+
+— Bom dia.
+
+**Marude:**
+
+— Onde está o Arima?
+
+Juuzou olhou para o corrimão. Para o lugar exato, dois degraus acima, onde tinha visto Arima pôr os óculos de volta e segurar a mão que o tinha derrubado.
+
+**Juuzou:**
+
+— Aposentou.
+
+Marude ficou olhando para ele. Juuzou não acrescentou nada. Hanbee, dois degraus acima, parou de respirar por um momento.
+
+**Marude:**
+
+— O relatório do cofre diz que ele requisitou a Coruja pelo rádio. Artigo quarenta e um. Diz que você foi buscar.
+
+**Juuzou:**
+
+— Fui.
+
+**Marude:**
+
+— E entregou.
+
+**Juuzou:**
+
+— Ele pediu.
+
+Marude passou a mão pelo rosto. Olhou para baixo, pelo vão da escada, para o quarto nível, onde a Narukami tinha caído e onde agora não havia nada, só uma marca de queimado no piso.
+
+**Marude:**
+
+— E o Sasaki?
+
+Juuzou pensou um pouco.
+
+**Juuzou:**
+
+— O Sasaki ganhou.
+
+Marude não perguntou mais nada. Ficou ali mais um tempo, na fita, olhando para a escada como quem olha para uma cena de acidente onde já não há ninguém para socorrer. Depois desceu.
+
+Na sala de comando, no primeiro nível, alguém estava montando a lista oficial dos foragidos. Na tela, a primeira linha dizia *SSS — Coruja de Um Olho (Eto Yoshimura)*. A segunda dizia *Kishou Arima — paradeiro desconhecido*, e o campo de status estava vazio, porque ninguém tinha tido coragem de escrever nada nele. A terceira dizia *Haise Sasaki — afastado de operações*, a mesma coisa que já dizia antes daquela manhã.
+
+Ainda ninguém tinha mudado aquela linha.
+
+No décimo segundo degrau, Juuzou finalmente pegou o copo de café da mão de Hanbee. Estava frio. Bebeu assim mesmo.
+
+<!-- fim do capítulo 27 -->
+
+## Capítulo 28 — Duas batidas
+
+### Seis da tarde
+
+A caverna não tinha dia nem noite, mas tinha relógio. O de Fisher dizia seis e quatro da tarde quando Sakuya puxou a cortina de lona e chamou Yomo pelo nome, baixo, sem pôr a cabeça para fora.
+
+Yomo estava sentado no mesmo caixote. Tinha cochilado uma vez, por volta das três, sentado, com o queixo no peito, e acordado no susto meia hora depois, com a mão já estendida na direção da maca. Desde então, não tinha fechado os olhos.
+
+Levantou.
+
+O homem da maca estava de olhos abertos.
+
+Não muito. Uma fresta. O suficiente para a luz da lanterna pendurada na estaca brilhar no olho esquerdo. Os tubos do sexto nível tinham saído do corpo dele de manhã, na Galeria B, e no lugar deles havia agora curativos brancos, quadrados, nas costas, na altura do kakuhou, que Sakuya trocava a cada duas horas. A bolsa de sangue de doador pendurada na estaca era a sétima. O cabelo, comprido e sem corte havia anos, estava espalhado no travesseiro dobrado. Alguém, Benio talvez, tinha passado um pano molhado no rosto dele de tarde, e agora dava para ver o rosto. Os ossos dele, principalmente.
+
+Yomo parou do lado da maca.
+
+**Arata:**
+
+— Renji.
+
+A voz era de alguém que não usava a garganta para nada além de gritar havia muito tempo.
+
+**Yomo:**
+
+— Tô aqui.
+
+**Arata:**
+
+— Onde...
+
+**Yomo:**
+
+— Embaixo do vigésimo quarto. Longe da Cochlea. Gente boa.
+
+Arata fechou os olhos. Abriu de novo. A mão direita dele se mexeu sobre o cobertor, devagar, procurando alguma coisa. Yomo pôs a mão dele embaixo da dela.
+
+**Arata:**
+
+— As crianças.
+
+**Yomo:**
+
+— Tão aqui.
+
+O olho esquerdo de Arata abriu mais.
+
+**Yomo:**
+
+— Do outro lado da lona. Os dois. Vieram buscar você e nem sabiam.
+
+Arata ficou um tempo sem dizer nada. A respiração dele mudou. Sakuya, do outro lado da maca, olhou para o monitor portátil que Shockwave tinha montado, e depois para Yomo, e fez um gesto pequeno com a mão aberta: *devagar*.
+
+**Arata:**
+
+— Eles sabem?
+
+**Yomo:**
+
+— Não.
+
+**Arata:**
+
+— Por quê?
+
+Yomo olhou para a mão de Arata em cima da dele.
+
+**Yomo:**
+
+— Porque eu queria que eles vissem você de pé.
+
+Arata soltou o ar pelo nariz. Podia ser uma risada. Fazia tanto tempo que era difícil saber.
+
+**Arata:**
+
+— Então me levanta.
+
+**Sakuya:**
+
+— Não.
+
+Os dois olharam para ela.
+
+**Sakuya:**
+
+— Senhor Kirishima, o senhor tem seis perfurações no kakuhou que estavam abertas há doze anos. Tem músculo de quem passou doze anos amarrado numa estrutura de metal. Eu não sei como o senhor ainda tá acordado. Se o senhor levantar dessa maca, eu não respondo pelo que acontece.
+
+Arata olhou para ela com o olho aberto. Depois para Yomo.
+
+**Arata:**
+
+— Ela é sempre assim?
+
+**Yomo:**
+
+— Desde de manhã.
+
+**Arata:**
+
+— Gostei dela. — Ele fechou o olho. — Me levanta mesmo assim. Mas primeiro conta pra eles.
+
+Sakuya abriu a boca para protestar. Yomo pôs a mão no ombro dela, de leve, uma vez, e ela fechou.
+
+### Do outro lado da lona
+
+Touka estava sentada no chão, encostada na parede de pedra perto da mesa comprida, com os joelhos dobrados e a cabeça no ombro de Kaneki. Não estava dormindo. Kaneki sabia porque, de vez em quando, ela apertava o pulso dele, sem motivo, e soltava.
+
+Ayato estava em pé, a três metros, encostado num pilar, de braços cruzados, olhando para a boca do túnel sul como se esperasse alguma coisa sair dela. Hinami estava sentada numa cadeira de plástico perto dele, de costas para a mesa, com os pés balançando sem tocar o chão. Não estavam conversando. Mas estavam perto.
+
+Yomo saiu de trás da lona.
+
+Kaneki viu primeiro. Viu o rosto dele, e endireitou as costas sem pensar. Touka sentiu o ombro mudar debaixo da cabeça e levantou os olhos.
+
+Yomo parou na frente dos dois. Depois olhou para Ayato.
+
+**Yomo:**
+
+— Preciso falar com vocês dois.
+
+Ayato descruzou os braços.
+
+**Ayato:**
+
+— Fala.
+
+**Yomo:**
+
+— Aqui não.
+
+Touka já estava de pé. Kaneki fez menção de se levantar também, e ela pôs a mão no ombro dele, para baixo, e ele ficou. Ela olhou para Ayato. Ayato olhou para ela. Os dois seguiram Yomo até a boca do túnel sul, onde as lanternas tinham sido apagadas e o ar corria frio, e onde, de manhã, Lindow tinha fumado escondido.
+
+Hinami ficou olhando eles irem. Depois olhou para Kaneki.
+
+**Hinami:**
+
+— Onii-chan. É ruim?
+
+Kaneki olhou para a cortina de lona, para a sombra de Sakuya projetada nela, mexendo na estaca do soro. Pensou em Yomo, que tinha ficado para trás no sexto nível enquanto os outros subiam, e que só tinha aparecido de novo na boca do poço. Pensou no homem da maca, descendo o poço amarrado, e em Touka perguntando quem era, e em Yomo dizendo *lá embaixo eu te conto*.
+
+**Kaneki:**
+
+— Não sei.
+
+### O túnel sul
+
+No escuro do túnel, Yomo não acendeu a lanterna. Ficou parado de frente para os dois, contra a pouca luz que vinha do salão, de modo que eles viam só o contorno dele.
+
+**Yomo:**
+
+— O homem da maca.
+
+**Touka:**
+
+— Você disse que contava lá embaixo. A gente tá lá embaixo faz doze horas.
+
+**Yomo:**
+
+— Eu sei.
+
+**Ayato:**
+
+— Quem é?
+
+Yomo não respondeu de imediato. Kaneki, se estivesse ali, teria reconhecido o silêncio: era o mesmo que ele tinha feito no esgoto, na frente da parede cheia de riscos de giz, quando Touka perguntou quantas vezes.
+
+**Yomo:**
+
+— É o pai de vocês.
+
+Touka não se mexeu.
+
+Ayato riu. Foi a mesma risada do terraço, a que começava baixa e ia subindo e não tinha graça nenhuma.
+
+**Ayato:**
+
+— Não.
+
+**Yomo:**
+
+— Ele tava no sexto nível. Numa galeria que não tá em planta nenhuma. Amarrado numa estrutura de metal, com tubo no kakuhou. Desde o dia em que a CCG levou ele. Tiravam dele uma vez por mês. Doze anos.
+
+**Ayato:**
+
+— Não. Você falou. — Ele apontou para Yomo, o dedo tremendo. — Você falou que ele nunca voltou.
+
+**Yomo:**
+
+— Ele não voltou. A gente foi buscar.
+
+**Touka:**
+
+— Eu falei pra todo mundo que a CCG tinha matado ele.
+
+A voz dela saiu normal. Isso foi o pior. Saiu como se ela estivesse lendo uma coisa escrita numa parede.
+
+**Touka:**
+
+— Eu falei pro Kaneki. Na cozinha do Anteiku. Eu falei pra Hinami. Eu falei pra mim mesma. Toda noite, durante anos. *A CCG matou ele.* Porque se tivessem matado, pelo menos tinha acabado.
+
+Yomo não disse nada.
+
+**Ayato:**
+
+— Desde quando você sabe?
+
+**Yomo:**
+
+— Desde as seis e meia da manhã.
+
+**Ayato:**
+
+— Seis e meia. — Ele deu um passo para a frente. — E você passou o dia inteiro sentado do lado de uma lona. E não falou.
+
+**Yomo:**
+
+— Não.
+
+**Ayato:**
+
+— Por quê?
+
+**Yomo:**
+
+— Porque ele tava preso numa estrutura de metal com seis tubos nas costas. Porque ele não abria o olho. Porque eu não sabia se ele ia acordar. — A voz dele não mudou. — E eu não ia fazer vocês dois perderem ele duas vezes no mesmo dia.
+
+Ayato parou.
+
+Ficou ali, a um passo do tio, com a mão ainda meio levantada, sem saber o que fazer com ela. Depois baixou a mão. Virou de costas. Andou dois passos para dentro do túnel escuro e parou de novo, de costas para os dois, com as mãos na cabeça.
+
+Touka olhou para Yomo.
+
+**Touka:**
+
+— Os riscos.
+
+**Yomo:**
+
+— Hm.
+
+**Touka:**
+
+— Na parede do esgoto. Os de giz. Você parou de marcar quando?
+
+Yomo demorou.
+
+**Yomo:**
+
+— Quando a Hinami veio morar no Anteiku. Achei que eu tinha que parar de procurar gente que não ia voltar e começar a cuidar de gente que tava aqui.
+
+Touka fechou os olhos.
+
+**Yomo:**
+
+— Eu parei de marcar. Não parei de descer.
+
+### De pé
+
+Quando os três voltaram para o salão, a cortina de lona estava aberta.
+
+Arata estava de pé.
+
+Não sozinho. Sakuya estava do lado esquerdo dele, com o braço dele passado por cima dos ombros dela e a cara de quem já tinha dito tudo o que tinha para dizer e tinha perdido. Do lado direito estava a estaca do soro, e a mão de Arata estava agarrada nela como numa bengala. As pernas tremiam. Os pés descalços, brancos, quase transparentes, estavam plantados na pedra com uma teimosia que dava para ver do outro lado do salão. Ele usava um macacão cinza da Cochlea que alguém tinha cortado nas costas para não encostar nos curativos.
+
+O salão inteiro tinha ficado quieto. Na mesa comprida, Koma tinha parado com a colher no ar. Fisher tinha se levantado do caixote. Kaneki estava de pé do lado da parede, e Hinami do lado dele, segurando a manga do macacão cinza.
+
+Touka parou no meio do salão.
+
+Ela olhou para o homem de pé na frente da maca. Para o cabelo comprido, para a barba falhada, para os ossos do rosto, para os ombros que já tinham sido largos e agora pareciam um cabide segurando o macacão. Olhou procurando. Kaneki viu ela procurar, e viu que ela não achava. Doze anos. Ela tinha seis anos da última vez. Lembrava de um homem grande. Lembrava de uma voz. Aquele homem não era grande, e não tinha voz.
+
+Arata olhou para ela também.
+
+Depois soltou a estaca do soro.
+
+Sakuya se assustou e segurou o peso dele com o corpo. Arata não caiu. Levantou a mão direita, a que estava livre, devagar, como se o braço pesasse mais do que tudo o que ele tinha carregado em doze anos. Fechou a mão. E bateu duas vezes com os nós dos dedos na estaca de madeira que segurava a cortina de lona.
+
+*Toc. Toc.*
+
+Não foi forte. Na caverna inteira, talvez só cinco pessoas tenham ouvido.
+
+Touka ouviu.
+
+Kaneki não sabia o que aquilo queria dizer. Não precisou saber. Viu o rosto de Touka. Viu acontecer, no meio do salão, à luz das lanternas, o rosto dela voltar a ter seis anos, sentada no chão da sala de uma casa no vigésimo, ouvindo duas batidas na porta da frente à noite, as duas batidas que queriam dizer *sou eu, não é a CCG, pode abrir*, as duas batidas que o pai dava na própria porta, na própria casa, para os filhos não terem medo.
+
+Touka andou.
+
+Não correu. Andou. Atravessou o resto do salão, passou pela mesa comprida, passou por Koma com a colher no ar, e parou na frente do pai, a meio metro. Ele era mais baixo do que ela lembrava. Não. Ela é que era mais alta.
+
+Arata baixou a mão.
+
+**Arata:**
+
+— Touka.
+
+Ela não respondeu. Ficou olhando para ele. As mãos dela estavam fechadas do lado do corpo.
+
+**Arata:**
+
+— Você deixou o cabelo crescer.
+
+**Touka:**
+
+— Faz tempo.
+
+**Arata:**
+
+— Eu sei. — Ele olhou para ela, de cima a baixo, e depois de novo para o rosto. — Eu sei.
+
+Touka levantou a mão. Ficou com ela no ar, a um palmo do peito dele, onde o macacão cinza afundava entre as costelas. Não sabia se podia encostar. Não sabia se ia machucar.
+
+Arata pegou a mão dela e pôs no próprio peito.
+
+Ela deixou.
+
+Depois encostou a testa no ombro dele, de leve, com todo o cuidado do mundo, como quem encosta numa coisa que pode quebrar, e ficou ali. Não chorou alto. Os ombros dela tremeram uma vez, só, e pararam. Arata pôs a mão na nuca dela. Sakuya, segurando os dois, olhou para o teto da caverna e piscou muito.
+
+### Ayato
+
+Ayato tinha voltado do túnel junto com eles. Estava parado na boca do túnel sul, ainda no escuro, onde a luz do salão não chegava direito.
+
+Arata viu ele por cima do ombro de Touka.
+
+Ayato não se mexeu.
+
+Os dois ficaram se olhando de um lado ao outro da caverna. O pai, de pé por teimosia, com a filha encostada no ombro. O filho, no escuro, de braços cruzados de novo, com o rosto que Kaneki só tinha visto nele uma vez, no telhado do prédio, quando Touka disse *ele procurava o pai*.
+
+Arata não chamou.
+
+Fez só um movimento com a cabeça. Pequeno. Para baixo e para cima. Como quem diz *tudo bem*. Como quem diz *quando você quiser*.
+
+Ayato descruzou os braços. Deu meio passo para fora do escuro.
+
+Depois virou e entrou de novo no túnel sul, e sumiu.
+
+Touka levantou a cabeça do ombro do pai. Olhou para trás, para o túnel vazio. Fez menção de ir.
+
+**Arata:**
+
+— Deixa.
+
+Touka olhou para ele.
+
+**Arata:**
+
+— Ele tinha quatro anos. Não lembra das batidas. — Arata respirou fundo, e a respiração doeu, e ele deixou doer. — Ele vai precisar de outra coisa.
+
+Kaneki olhou para o túnel. Depois para Hinami, do lado dele, que ainda segurava a manga do macacão. Ela também estava olhando para o túnel.
+
+Hinami soltou a manga.
+
+Foi até a mesa comprida, pegou dois copos descartáveis e a garrafa térmica de café que Irimi tinha feito de tarde. Encheu os dois copos. E atravessou o salão, devagar, para não derramar, e entrou no túnel sul atrás de Ayato, sem pedir licença a ninguém.
+
+Ninguém foi atrás dela.
+
+### Doze anos
+
+Mais tarde, quando Arata já estava deitado de novo, e Sakuya tinha trocado os curativos pela quarta vez e dito a ele, sem levantar a voz, exatamente o que achava de pacientes que soltam a estaca do soro, e Touka tinha adormecido sentada no chão ao lado da maca, com a cabeça encostada no colchão e a mão do pai no cabelo dela, Yomo voltou para o caixote.
+
+Arata estava acordado. Olhando para o teto de pedra.
+
+**Arata:**
+
+— Renji.
+
+**Yomo:**
+
+— Hm.
+
+**Arata:**
+
+— Você ficou com eles.
+
+**Yomo:**
+
+— Do lado de fora.
+
+**Arata:**
+
+— É o que dá pra fazer, às vezes. — Ele virou a cabeça no travesseiro, devagar, para olhar para Yomo. — Eu ouvia vocês.
+
+Yomo não entendeu.
+
+**Arata:**
+
+— Lá embaixo. Nos tubos. Tinha uma grade no teto da galeria que dava pro esgoto. De vez em quando, de noite, eu ouvia alguém andando na água. Passos. Iam e voltavam. Eu não sabia quem era. — Ele olhou para o teto de novo. — Mas eu contava.
+
+Yomo ficou muito quieto.
+
+**Arata:**
+
+— Quantas vezes você desceu?
+
+Do lado da maca, Touka se mexeu no sono e não acordou. A mão de Arata continuou no cabelo dela.
+
+Yomo olhou para a própria mão, em cima do joelho. Para os nós dos dedos, que tinham batido em tantas paredes de túnel procurando um eco que não vinha.
+
+**Yomo:**
+
+— Eu parei de marcar.
+
+Arata fechou o olho.
+
+**Arata:**
+
+— Eu não.
+
+<!-- fim do capítulo 28 -->
+
+## Capítulo 29 — A sétima xícara
+
+### Pelos canos
+
+Eto pediu às oito da noite.
+
+Não pediu a Slayer. Pediu a Kaneki, na mesa comprida, enquanto ele ajudava Irimi a recolher os copos descartáveis num saco de lixo. Chegou por trás, descalça, sem fazer barulho, e ficou parada do lado dele até ele perceber.
+
+**Eto:**
+
+— Você sabe chegar no vigésimo por baixo?
+
+Kaneki parou com um copo na mão.
+
+**Kaneki:**
+
+— Sei.
+
+**Eto:**
+
+— Hoje?
+
+Kaneki olhou para ela. Para o manual de jardinagem debaixo do braço, que ela não tinha largado o dia inteiro. Para os pés descalços. Para o rosto, que ele tinha visto pela primeira vez de verdade naquela manhã, atrás de uma porta arrancada, e que tinha alguma coisa do rosto de Yoshimura que ele não sabia apontar onde estava.
+
+**Kaneki:**
+
+— A CCG tá procurando você na cidade inteira.
+
+**Eto:**
+
+— Tá procurando em cima. — Ela apontou para o chão com o queixo. — Eu tô pedindo embaixo.
+
+Slayer autorizou em vinte segundos. Disse que a BRAVO já tinha dois homens no vigésimo desde a madrugada, num apartamento em frente ao café, e que Fisher ia na frente pelos túneis com os óculos de visão noturna e não ia falar com ninguém, e que se alguém visse alguma coisa que não devia ver, voltavam. Não perguntou por que ela queria ir naquela noite. Não precisava.
+
+Arima ouviu da mesa pequena. Levantou, pegou o sobretudo branco do encosto da cadeira e vestiu. Não pegou a maleta da Coruja. Não pegou a IXA.
+
+**Eto:**
+
+— Você não foi convidado.
+
+**Arima:**
+
+— Eu sei.
+
+**Eto:**
+
+— Vai assim mesmo.
+
+**Arima:**
+
+— Vou até a porta.
+
+Eto olhou para ele um tempo. Depois deu de ombros e foi andando na direção do túnel sul.
+
+### Embaixo do vigésimo
+
+Foram três horas.
+
+Fisher na frente, a dez metros, uma silhueta preta com três lentes verdes brilhando no escuro, parando nas bifurcações, levantando o punho fechado, esperando, seguindo. Kaneki atrás dele, com uma lanterna de cabeça e o traje no modo de rua, macacão escuro sem as placas. Eto no meio. Arima por último.
+
+Eto andou o caminho inteiro descalça. Kaneki ofereceu as próprias botas duas vezes, e na segunda ela olhou para ele com tanta paciência que ele não ofereceu a terceira.
+
+Na galeria grande que passava debaixo do rio, a água subiu até a cintura. Eto levantou o manual de jardinagem acima da cabeça com as duas mãos e atravessou assim, devagar, como quem carrega uma coisa que não pode molhar de jeito nenhum. Arima, atrás dela, viu a página que ficou aberta por um momento contra a luz da lanterna. Uma lista de nomes na margem. Alguns riscados.
+
+Perto da meia-noite, a galeria começou a subir. As paredes mudaram de concreto para tijolo velho. Kaneki parou numa bifurcação que tinha três saídas e foi pela da esquerda sem hesitar.
+
+**Eto:**
+
+— Você conhece isso aqui.
+
+**Kaneki:**
+
+— O Yomo me mostrou. Faz tempo. — Ele iluminou a parede. Havia riscos de giz nela, verticais, em grupos de cinco. Poucos, ali. — Ele usava esse caminho.
+
+Eto passou a mão nos riscos, de leve, sem perguntar o que eram.
+
+Às doze e dez, Fisher parou embaixo de uma tampa de bueiro e levantou o punho. Ficou um minuto inteiro ouvindo. Depois falou, pela primeira vez em três horas, baixo, no rádio.
+
+**Fisher:**
+
+*(rádio)*
+
+— Dois, aqui é Fisher. Beco de trás do café. Tá limpo?
+
+**BRAVO:**
+
+*(rádio)*
+
+— Limpo. Rua vazia. Luz acesa no térreo. Só uma.
+
+**Fisher:**
+
+*(rádio)*
+
+— Entendido.
+
+Fisher subiu a escada de ferro, empurrou a tampa sem barulho e saiu. Kaneki foi depois. Depois Eto. Arima por último, e foi ele quem fechou a tampa.
+
+### O beco
+
+Chovia fino. O beco atrás do Anteiku tinha cheiro de lixo molhado e de café, que era o cheiro que o beco sempre tinha tido. Na noite anterior, Kaneki tinha saído por aquela mesma porta sem saber se ia voltar. Ficou parado um momento com a chuva no rosto.
+
+A porta de trás era de metal pintado de verde, com a tinta descascando perto da maçaneta. Havia uma lâmpada amarela em cima dela, acesa.
+
+Eto parou na frente da porta.
+
+Não bateu. Ficou ali, descalça, molhada até a cintura, com a chuva colando o cabelo no rosto e o manual de jardinagem apertado contra o peito, olhando para a porta como tinha olhado para o teto da cela durante não se sabe quanto tempo.
+
+Kaneki esperou. Arima esperou. Fisher tinha sumido em algum lugar do beco, como se nunca tivesse estado ali.
+
+**Eto:**
+
+— Ele vai perguntar onde eu estive.
+
+**Kaneki:**
+
+— Não vai.
+
+Eto olhou para ele.
+
+**Kaneki:**
+
+— Ele pôs uma xícara a mais na mesa do fundo ontem à noite. Uma sétima. Ninguém perguntou pra quem era. Ele não explicou. — Kaneki olhou para a porta. — Ele não é de perguntar.
+
+Eto ficou mais um tempo olhando para a porta.
+
+Depois levantou a mão e bateu. Uma vez.
+
+### Lá dentro
+
+A porta abriu antes do segundo segundo.
+
+Yoshimura estava do outro lado, de avental, com um pano de prato no ombro. Atrás dele, a cozinha dos fundos do Anteiku, a pia de inox, o escorredor com as xícaras lavadas viradas para baixo. Uma só luz acesa, a de cima da pia.
+
+Ele olhou para ela.
+
+Eto olhou para ele.
+
+A chuva continuava caindo no beco, na lâmpada amarela, no cabelo dela.
+
+Yoshimura deu um passo para o lado, para abrir caminho.
+
+**Yoshimura:**
+
+— Entra. Você tá molhada.
+
+Eto entrou.
+
+Kaneki ficou no beco. Arima também. A porta verde ficou aberta, e pela fresta Kaneki viu Yoshimura tirar o pano de prato do ombro e pôr na cabeça dela, e esfregar, devagar, como se faz com uma criança que voltou da chuva. Eto ficou parada, de olhos fechados, deixando.
+
+Depois a porta fechou sozinha, com a mola.
+
+### O balcão
+
+Lá dentro, Yoshimura levou a filha para o salão.
+
+As cadeiras estavam viradas sobre as mesas, como sempre depois do fechamento, menos as do balcão e as da mesa do fundo. A luz do salão estava apagada. Só a do balcão, uma luminária baixa de cobre, estava acesa, e a claridade dela chegava fraca até a mesa do fundo, onde sete xícaras continuavam emborcadas sobre os pires, em fila, como na noite anterior.
+
+Eto parou no meio do salão e olhou para elas.
+
+Yoshimura foi até a mesa do fundo. Pegou a sétima, a da ponta, uma branca com a borda lascada que ninguém usava para servir cliente. Levou para o balcão e pôs na madeira escura, ainda de boca para baixo.
+
+Eto olhou para a xícara.
+
+Yoshimura passou para o outro lado do balcão. Pôs a chaleira no fogo. Pegou o moedor manual da prateleira, abriu a lata, mediu o café com a colher, sem pressa, e começou a moer. O barulho do moedor encheu o café vazio.
+
+Eto subiu na banqueta. Pôs o manual de jardinagem no balcão, ao lado da xícara. Ficou olhando as mãos do pai.
+
+Nenhum dos dois disse nada enquanto ele moía.
+
+Quando a água ferveu, Yoshimura desvirou a xícara. Pôs o filtro de pano. Despejou a água devagar, em círculos, do jeito que ele fazia para todos os clientes havia trinta anos, do jeito que ele tinha ensinado a Touka, a Kaneki, a Hinami. O cheiro subiu. Eto fechou os olhos de novo.
+
+Ele pôs a xícara na frente dela.
+
+**Yoshimura:**
+
+— Cuidado. Tá quente.
+
+Eto abriu os olhos. Pegou a xícara com as duas mãos. Não bebeu logo. Ficou segurando, sentindo o calor nas palmas.
+
+**Eto:**
+
+— O Kaneki disse que você lavava ela toda noite.
+
+**Yoshimura:**
+
+— Lavava.
+
+**Eto:**
+
+— Mesmo sem ninguém usar.
+
+**Yoshimura:**
+
+— Xícara parada pega poeira.
+
+Eto olhou para ele por cima da borda. Ele estava secando a chaleira com o pano, olhando para a chaleira.
+
+Ela bebeu.
+
+### A prateleira
+
+Atrás do balcão, na parede, entre a prateleira das latas de café e a dos bules, havia uma prateleira estreita de livros que não estava ali da última vez que Eto tinha posto os pés naquele café, anos antes, de bandagens, numa noite em que tinha vindo só para olhar de longe.
+
+Eram dela.
+
+Todos. Os romances de Takatsuki Sen, do primeiro ao último, em ordem de publicação, com as lombadas gastas. Alguns com papéis marcando páginas. O último, o que ela tinha escrito sabendo que ia ser o último, estava com tantos papéis que parecia ter penas.
+
+Eto pôs a xícara no pires.
+
+**Eto:**
+
+— Você leu.
+
+Yoshimura olhou para onde ela olhava.
+
+**Yoshimura:**
+
+— Li.
+
+**Eto:**
+
+— Todos?
+
+**Yoshimura:**
+
+— O último, duas vezes. — Ele dobrou o pano e pôs no balcão. — A primeira vez eu não entendi. A segunda eu entendi demais.
+
+Eto não disse nada. Olhou para a prateleira, para o livro cheio de papéis. Depois para o manual de jardinagem na frente dela, com as margens cheias de nomes escritos a lápis, numa letra pequena e apertada que não era a mesma letra dos romances. Era mais nova. Era de quem escrevia sem saber se alguém ia ler.
+
+Empurrou o manual pelo balcão, na direção do pai.
+
+**Eto:**
+
+— Esse aqui ninguém leu ainda.
+
+Yoshimura pôs os óculos de leitura. Abriu o manual na primeira página marcada. Leu os nomes da margem, um por um, devagar, passando o dedo sem encostar no papel. Virou a página. Mais nomes. Alguns riscados.
+
+**Yoshimura:**
+
+— Quem são?
+
+**Eto:**
+
+— Gente que chamaram de noite, no elevador de carga. Gente que não voltou. — Ela olhou para a xícara. — Os riscados são os que chegaram hoje no esconderijo.
+
+Yoshimura virou mais uma página. Contou os riscados. Contou os outros.
+
+**Yoshimura:**
+
+— Faltam muitos.
+
+**Eto:**
+
+— Faltam trinta. Que a gente saiba.
+
+Yoshimura fechou o manual. Tirou os óculos. Ficou olhando para a capa, para o desenho desbotado de uma mulher de chapéu de palha regando um canteiro de tomates.
+
+**Yoshimura:**
+
+— Então tem trabalho.
+
+Eto olhou para ele.
+
+Esperou alguma coisa. Uma pergunta. *Por que você demorou tanto. Onde você esteve. O que você fez.* Esperou como quem espera um golpe, com os ombros um pouco levantados. Doze anos de Aogiri, de bandagens, de sangue, de livros escritos para alguém ler entre as linhas. Uma cela no sétimo nível. Tudo isso entre ela e aquele balcão.
+
+Yoshimura pegou a xícara vazia dela. Lavou na pia. Secou. Pôs de novo na frente dela, de boca para cima.
+
+**Yoshimura:**
+
+— Mais um?
+
+Eto abaixou os ombros.
+
+**Eto:**
+
+— Mais um.
+
+### Do outro lado da rua
+
+Na calçada da frente, debaixo do toldo de uma loja de ferragens fechada, Kaneki e Arima estavam de pé, um do lado do outro, olhando para a única janela iluminada do Anteiku, embaçada de vapor, onde dava para ver, borrados, um homem de avental atrás de um balcão e uma mulher pequena numa banqueta.
+
+A chuva escorria do toldo numa cortina fina na frente deles.
+
+Arima olhou para a rua. Para o asfalto molhado, brilhando debaixo do poste. Para o lugar exato, do outro lado, na frente da vitrine, onde, naquela noite, tinha estado uma linha de investigadores com as armas apontadas, e para o terreno no fim da quadra, de onde tinha subido um helicóptero preto.
+
+**Arima:**
+
+— Da última vez que eu tive aqui, vocês tinham um helicóptero.
+
+**Kaneki:**
+
+— Ainda têm.
+
+**Arima:**
+
+— Eu imaginei.
+
+Ficaram quietos. Na janela, a sombra do homem de avental pegou alguma coisa da prateleira e pôs no balcão. A sombra da mulher pequena se inclinou para a frente.
+
+**Kaneki:**
+
+— Por que você veio?
+
+Arima demorou para responder. Tirou os óculos, que estavam molhados de chuva, e limpou na barra do sobretudo. Sem eles, os olhos dele procuravam a janela do café e não achavam direito. Ficou olhando mesmo assim.
+
+**Arima:**
+
+— Porque eu fiquei vinte anos do lado de fora dessa porta.
+
+Kaneki olhou para ele.
+
+**Arima:**
+
+— Do outro lado da mesa. Com uma pasta na mão. Sabendo quem estava aqui dentro. — Ele pôs os óculos de volta. — Eu queria ver como era daqui. Da calçada. Sem a pasta.
+
+**Kaneki:**
+
+— E como é?
+
+Arima olhou para a janela embaçada.
+
+**Arima:**
+
+— Molhado.
+
+Kaneki riu baixo, pelo nariz, e Arima não riu, mas ficou mais um tempo olhando para a janela, e Kaneki teve a impressão, que não ia conseguir explicar para ninguém depois, de que ele estava quase.
+
+### A porta da frente
+
+À uma e meia, a porta da frente do Anteiku abriu. A sineta de cima tocou.
+
+Yoshimura saiu na calçada, de avental ainda, com um guarda-chuva preto aberto numa mão e duas xícaras na outra, equilibradas uma em cima da outra, com os pires. Atravessou a rua devagar, sem olhar para os lados, porque não havia ninguém, e parou debaixo do toldo da loja de ferragens.
+
+Deu uma xícara a Kaneki. A outra a Arima.
+
+Arima segurou a xícara e ficou olhando para ela, como se não soubesse o que era.
+
+**Yoshimura:**
+
+— Ela tá dormindo. Em cima. No quarto que era da Touka. — Ele fechou o guarda-chuva e encostou na parede. — Dormiu na banqueta, com a cabeça no balcão. Eu levei ela no colo. Pesa menos do que eu imaginava.
+
+Kaneki olhou para a janela do andar de cima. Estava escura.
+
+Yoshimura olhou para Arima.
+
+Os dois homens ficaram um tempo se olhando debaixo do toldo, na chuva, com a xícara entre eles. Kaneki não sabia o que havia entre os dois. Sabia que havia alguma coisa. Vinte anos de coisa.
+
+**Yoshimura:**
+
+— Obrigado.
+
+**Arima:**
+
+— Eu não fiz nada.
+
+**Yoshimura:**
+
+— Você abriu a porta.
+
+Arima olhou para a xícara na mão dele. Depois bebeu um gole. Estava quente.
+
+**Arima:**
+
+— Ela que veio sozinha. Eu só abri.
+
+**Yoshimura:**
+
+— Eu sei. — Yoshimura pegou o guarda-chuva da parede. — Por isso.
+
+Voltou para o café. A sineta tocou de novo. A luz do salão apagou. Ficou só a do balcão.
+
+Kaneki e Arima ficaram debaixo do toldo até terminar o café. Depois Kaneki devolveu as duas xícaras, lavadas na água da chuva que escorria do toldo, no degrau da porta da frente do Anteiku, uma em cima da outra, com os pires, do jeito que Yoshimura tinha trazido.
+
+E os dois voltaram para o bueiro, onde Fisher esperava, sem dizer nada, havia uma hora e meia.
+
+<!-- fim do capítulo 29 -->
+
+## Capítulo 30 — Mesa para todos
+
+### O estacionamento
+
+O estacionamento ficava no subsolo de um prédio comercial abandonado no vigésimo quarto, três andares de concreto rachado com as vagas pintadas de amarelo desbotado e um portão de ferro que a BRAVO tinha destrancado na sexta à noite e deixado encostado. Na manhã de sábado, às sete, as famílias que Hide tinha avisado por telefone durante a madrugada tinham chegado ali uma a uma, de táxi, de bicicleta, a pé, e descido pela escada de serviço até o túnel sul.
+
+No domingo, às cinco e quarenta da manhã, só havia uma pessoa lá.
+
+Annette estava sentada no capô de um carro abandonado sem rodas, de traje branco, sem o capacete, com as mãos entre os joelhos. Tinha chegado às quatro e meia. Brody, que estava de guarda no portão, tinha oferecido café duas vezes e ela tinha recusado duas vezes. Depois ele parou de oferecer e só ficou ali, encostado no portão, de olho na rua, sem dizer nada, que era o que a BRAVO fazia melhor.
+
+Às cinco e cinquenta, faróis viraram a esquina.
+
+Um sedã cinza, comum, sem identificação nenhuma, com o para-choque dianteiro amassado. Desceu a rampa devagar e parou no meio do estacionamento, com o motor ligado. Os faróis apagaram.
+
+Annette desceu do capô.
+
+A porta do motorista abriu primeiro. Akira saiu. Estava com a mesma roupa de Rushima, o casaco escuro manchado de sal até o cotovelo, e o rosto de quem não tinha dormido. Olhou para Annette por cima do teto do carro. Não disse nada. Fez um gesto pequeno com a cabeça na direção do banco de trás.
+
+Depois foi até o porta-malas, abriu, e tirou de lá um saco preto dobrado, vazio, e jogou numa lixeira de concreto encostada na parede.
+
+A porta de trás abriu.
+
+### O que fizeram com você
+
+Amon saiu do carro devagar.
+
+Estava com uma blusa de moletom com capuz, grande demais, que devia ser de algum Quinx, porque a manga tinha um rasgo de quinque costurado com linha branca. O capuz estava levantado. Uma faixa de gaze cobria o olho esquerdo, presa com esparadrapo, e por baixo do esparadrapo, na pele do rosto, havia uma linha fina e escura que não era sujeira. As mãos estavam nos bolsos do moletom. Ele ficou parado do lado do carro, com a porta aberta, como quem não sabe se pode sair de perto dela.
+
+Annette estava a dez metros.
+
+Ela não correu. Ficou ali, de traje branco, com as mãos do lado do corpo, olhando para ele. Para o capuz. Para a gaze no olho. Para as mãos escondidas nos bolsos. Para o jeito como ele estava de pé, curvado para a frente, como se as costas doessem, ou como se tivesse alguma coisa nas costas que ele não queria que ninguém visse.
+
+Akira encostou no carro, do outro lado, e cruzou os braços. Olhou para o teto do estacionamento.
+
+Annette deu um passo. Depois outro. Parou a dois metros dele.
+
+**Annette:**
+
+— Kotarou.
+
+Amon levantou os olhos. O olho direito, o que não estava coberto. Olhou para ela como tinha olhado para o rádio na mão de Akira, em Rushima, quando ouviu a voz dela do outro lado.
+
+**Amon:**
+
+— Annette.
+
+Ela olhou para ele mais um tempo. Para o rosto. Para a linha escura que saía da gaze e descia pela bochecha, fina como um fio de cabelo.
+
+**Annette:**
+
+— O que fizeram com você?
+
+Amon tirou as mãos dos bolsos.
+
+Estavam enfaixadas. As duas. Até o pulso. Nos dedos, onde a gaze não cobria, as unhas estavam escuras, e não era de sangue.
+
+Ele olhou para as próprias mãos, como se também estivesse vendo pela primeira vez.
+
+**Amon:**
+
+— Eu não sei tudo.
+
+**Annette:**
+
+— Me fala o que você sabe.
+
+Amon respirou fundo.
+
+**Amon:**
+
+— Clorofórmio. No domingo. Na garagem. — A voz saiu baixa, pausada, de quem escolhia cada palavra e descartava as outras. — Acordei numa sala branca. Tinha um homem de jaleco. Ele me chamava de *investigador* como se fosse uma piada. — Parou. — Ele abriu as minhas costas. Eu tava acordado. Ele colocou alguma coisa lá dentro. — Parou de novo. — Depois disso tem uns dias que eu não lembro.
+
+Annette não se mexeu.
+
+**Amon:**
+
+— Tinha outro homem. Na cela do lado. Ele dizia que todo mundo diz não na quarta. — Amon olhou para o chão do estacionamento. — Eu disse não na quarta. E na quinta. E na sexta. E no sábado, quando a Akira chegou, alguma coisa saiu das minhas costas sozinha e eu não consegui fazer voltar.
+
+Ele levantou os olhos para ela.
+
+**Amon:**
+
+— Eu não sei o que eu sou agora.
+
+Annette ficou quieta. Brody, no portão, tinha virado de costas para a cena, olhando para a rua com uma atenção que a rua não merecia.
+
+**Annette:**
+
+— Você deixou um áudio.
+
+Amon piscou.
+
+**Annette:**
+
+— Na garagem. Antes. Você disse *se eu não ligar, não vem sozinha*.
+
+**Amon:**
+
+— Eu lembro.
+
+**Annette:**
+
+— Eu não vim sozinha. — Ela olhou para trás, por cima do ombro, para o túnel escuro da escada de serviço, que descia cento e sessenta metros até uma caverna cheia de gente que tinha saído de uma prisão no dia anterior. Depois olhou para ele de novo. — Eu trouxe todo mundo.
+
+Amon olhou para ela.
+
+E então a cara dele fez uma coisa que Akira, do outro lado do carro, ia descrever depois, para ninguém, só para si mesma, de noite, como o momento em que ela teve certeza de que o homem do saco preto ainda era o Amon. Não chorou. Só baixou a cabeça, devagar, até o queixo encostar no peito, e ficou assim, como quem finalmente pode parar de ficar em pé por conta própria.
+
+Annette encurtou os dois metros.
+
+Não abraçou. Pegou as duas mãos enfaixadas dele nas dela, com cuidado, por baixo, como quem segura uma coisa que não sabe se dói, e ficou segurando. Ele deixou.
+
+**Annette:**
+
+— Você é o Kotarou. O resto a gente descobre.
+
+### Akira
+
+Akira esperou até os dois se virarem para a escada de serviço. Depois fechou a porta de trás do carro.
+
+Annette parou.
+
+**Annette:**
+
+— Você não vem?
+
+**Akira:**
+
+— Não.
+
+**Annette:**
+
+— Akira.
+
+**Akira:**
+
+— Eu assinei um relatório ontem à noite dizendo que esse homem morreu em Rushima. Com o meu nome. A minha letra. Entreguei o saco preto no necrotério da sede às onze da noite e disse que o corpo tinha sido incinerado na ilha por causa do risco de contaminação, e o médico de plantão assinou embaixo porque estava cansado e porque era eu. — Ela abriu a porta do motorista. — Se eu sumir hoje, alguém vai querer saber por quê. E vai abrir o saco.
+
+Amon olhou para ela por cima do teto do carro.
+
+**Amon:**
+
+— Akira.
+
+**Akira:**
+
+— Eu sei.
+
+**Amon:**
+
+— Obrigado.
+
+**Akira:**
+
+— Não agradece. — Ela entrou no carro. Baixou o vidro. Olhou para os dois, Annette de branco e Amon de capuz, de pé no concreto rachado. — Alguém tem que ficar lá dentro. Pra ver o que eles fazem quando acham que ninguém tá olhando.
+
+**Annette:**
+
+— Você vai estar sozinha.
+
+Akira pensou um pouco.
+
+**Akira:**
+
+— Não. O Suzuya tá lá. E eu tenho três Quinx que viram um corpo que não existe. — Ela ligou o motor. — Eles sabem mentir pra mim. Vão aprender a mentir pros outros.
+
+Deu ré. Subiu a rampa. Os faróis acenderam na saída e sumiram na rua.
+
+Brody fechou o portão.
+
+### Domingo
+
+O Anteiku não abria aos domingos.
+
+Nunca tinha aberto. Era o único dia da semana em que Yoshimura deixava a porta da frente trancada e as cortinas fechadas, e em que o café, por dentro, ficava parecido com uma casa. Naquele domingo, às sete da noite, as cortinas estavam fechadas como sempre, e a placa na porta dizia *Fechado* como sempre, e na calçada da frente, debaixo do toldo da loja de ferragens, um homem da BRAVO fumava um cigarro que não estava acendendo e olhava para todos os lados ao mesmo tempo.
+
+Lá dentro, a mesa do fundo estava cheia.
+
+Não era uma mesa grande. Era a de sempre, a de madeira escura com as quatro cadeiras e o banco comprido encostado na parede, e para caber todo mundo tinham juntado a mesa do lado e mais duas cadeiras do balcão. Mesmo assim, Koma estava sentado num caixote de latas de café virado de cabeça para baixo, e dizia que era o melhor lugar.
+
+Kaneki contou. Não conseguiu evitar. Era um hábito do caixa.
+
+Yoshimura na cabeceira, de avental. Touka do lado direito dele. Kaneki do lado de Touka. Hinami do lado de Kaneki, com um caderno novo aberto na frente, que alguém da PAPA tinha dado a ela de manhã. Yomo no banco da parede, encostado, de braços cruzados, de casaco. Koma no caixote. Irimi do lado de Koma, com o braço no encosto da cadeira dele, como quem segura alguma coisa para não sair voando. Nishiki na outra ponta, com uma cara de quem não tinha sido consultado sobre aquilo e estava ali mesmo assim.
+
+E Eto.
+
+Estava do lado esquerdo do pai. Tinha tomado banho e vestido uma roupa da Touka, uma blusa de lã cinza grande demais, e estava com os pés descalços em cima da cadeira, os joelhos dobrados debaixo do queixo. Na frente dela, a xícara branca com a borda lascada. Cheia.
+
+Ayato tinha chegado por último. Às sete e quinze. Hinami tinha descido com ele pelos túneis, os dois sozinhos, e ninguém tinha perguntado nada aos dois sobre a noite anterior no túnel sul, e os dois não tinham contado. Ele tinha entrado pela porta dos fundos, parado na porta da cozinha, olhado para a mesa cheia, para a irmã, para Eto, que ele tinha conhecido de bandagens e de capuz e de ordens dadas numa voz que não era aquela, e tinha ficado ali parado tanto tempo que Nishiki finalmente disse *ou entra ou sai, que a corrente tá esfriando a comida*.
+
+Ayato entrou. Sentou na única cadeira vazia, entre Eto e Yomo. Não disse nada a nenhum dos dois.
+
+Eto empurrou o açucareiro na direção dele sem olhar.
+
+### As xícaras
+
+Na quarta, eram seis. Na sexta, sete.
+
+Agora havia xícaras na frente de todo mundo. Yoshimura tinha tirado da prateleira, uma por uma, as que ainda estavam lá, as dos clientes, e ninguém sabia mais qual era a de quem, e não importava. Na frente de Kaneki, a xícara era uma azul com um desenho de pássaro que Touka tinha comprado numa feira, anos antes, e que ele nunca tinha visto ninguém usar.
+
+**Nishiki:**
+
+— Então.
+
+Todo mundo olhou para ele. Nishiki apontou o queixo na direção de Eto.
+
+**Nishiki:**
+
+— Eu falei na sexta. Se fosse mais um pra eu lavar a xícara, eu queria saber o nome.
+
+Eto tirou os joelhos de baixo do queixo. Olhou para ele por cima da xícara.
+
+**Eto:**
+
+— Eto.
+
+Nishiki olhou para ela um tempo. Depois para Yoshimura. Depois para ela de novo.
+
+**Nishiki:**
+
+— Hm. — Pegou a própria xícara. — Nome curto. Pelo menos é fácil de escrever na lista da louça.
+
+Eto riu. A mesma risada curta, pelo nariz, que tinha escapado na mesa pequena da caverna, e de novo ela tampou a boca com o dorso da mão logo depois. Koma riu junto, alto, porque Koma ria de tudo, e Irimi deu um tapa na nuca dele, e a mesa inteira ficou um pouco mais barulhenta do que estava.
+
+Yoshimura não riu. Mas pegou a chaleira e encheu a xícara da filha de novo, sem ela pedir.
+
+### A caneca
+
+Às sete e quarenta, alguém bateu na porta da frente.
+
+Três batidas, rápidas, e depois uma quarta, mais devagar. O homem da BRAVO na calçada falou alguma coisa no rádio, e Kaneki ouviu o chiado no ouvido, porque ainda estava com o comunicador.
+
+**BRAVO:**
+
+*(rádio)*
+
+— Um civil. Loiro. Mochila. Diz que tem uma coisa pra devolver.
+
+Kaneki já estava de pé.
+
+Abriu a porta da frente. A sineta tocou.
+
+Hide estava na calçada, de casaco amarelo, com a mochila nas costas e as duas mãos estendidas na frente do corpo, segurando uma caneca branca de café, lavada, com um desenho desbotado de um gato de óculos. A caneca de Kaneki. A que ele tinha levado para a varanda na sexta de madrugada, e que tinha ido parar, por algum mistério, na casa de Hide.
+
+**Hide:**
+
+— Oi. — Ele levantou a caneca um pouco. — Isso é seu. Não sei como foi parar lá em casa. Mistério.
+
+Kaneki olhou para a caneca. Para Hide. Para a caneca de novo.
+
+**Kaneki:**
+
+— Você mandou mensagem às três e sete da manhã.
+
+**Hide:**
+
+— Eu acordei pra ir ao banheiro.
+
+**Kaneki:**
+
+— Você ligou pra família de cada preso daquela lista no meio da madrugada, Hide. A Annette me contou.
+
+**Hide:**
+
+— Elas também tinham acordado pra ir ao banheiro. Coincidência. — Ele empurrou a caneca no peito de Kaneki. — Pega logo, tá frio.
+
+Kaneki pegou.
+
+Ficou segurando a caneca com as duas mãos, na porta, com a sineta ainda balançando em cima da cabeça, e Hide na calçada, de mochila, sorrindo daquele jeito que ele sorria desde os oito anos, que dizia *eu sei de tudo e não vou falar de nada*.
+
+**Hide:**
+
+— E aí? — Ele espiou por cima do ombro de Kaneki, para dentro do café escuro, para a luz da mesa do fundo. — Voltou?
+
+Kaneki olhou para trás. Para a mesa cheia. Para Touka, que tinha se virado na cadeira e estava olhando para ele. Para Eto com os pés na cadeira. Para Yomo no banco, de braços cruzados, com uma xícara na mão pela primeira vez em três dias. Para Ayato, que estava, sem perceber, mexendo o açúcar do café de Eto, porque ela tinha posto o açucareiro na frente dele e ele tinha entendido aquilo como uma tarefa.
+
+**Kaneki:**
+
+— Voltei.
+
+**Hide:**
+
+— Que bom. — Hide tirou a mochila das costas. — Porque eu trouxe bolo e não ia comer sozinho na calçada.
+
+Entrou. Ninguém perguntou quem tinha convidado. Yoshimura já tinha levantado para pegar mais uma xícara na prateleira.
+
+Hide parou a mão dele.
+
+**Hide:**
+
+— Não precisa. — Pegou a caneca do gato de óculos da mão de Kaneki. — Eu tomo nessa. Já é praticamente minha.
+
+### A oitava
+
+Mais tarde, quando o bolo tinha acabado e Koma tinha cantado a música errada duas vezes e Irimi tinha desistido de corrigir, e Hinami tinha adormecido com a cabeça no caderno aberto, e Hide e Nishiki estavam discutindo baixinho, na ponta da mesa, sobre o melhor caminho de bicicleta até a faculdade, Yomo se levantou do banco.
+
+**Yomo:**
+
+— Eu vou descer.
+
+Touka olhou para ele.
+
+**Yomo:**
+
+— A Sakuya fica até meia-noite. Depois alguém tem que ficar do lado.
+
+**Touka:**
+
+— Eu vou com você.
+
+**Yomo:**
+
+— Amanhã. Hoje ele me pediu uma coisa.
+
+**Touka:**
+
+— O quê?
+
+Yomo olhou para a mesa cheia. Para as xícaras de todos os tamanhos e cores. Para Ayato, que tinha parado de mexer o café de Eto e estava olhando para ele também.
+
+**Yomo:**
+
+— Ele pediu pra vocês dois ficarem aqui hoje. Na mesa. — Pausa. — Disse que já perdeu doze anos de jantar. Não quer que vocês percam mais um por causa dele.
+
+Ninguém disse nada.
+
+Yomo vestiu o casaco. Passou a mão na cabeça de Hinami, que dormia, sem acordar ela. Saiu pela porta dos fundos.
+
+Ayato ficou olhando para a porta por onde o tio tinha saído. Depois para o próprio café. Depois, sem levantar os olhos, empurrou a cadeira um pouco para trás, só um pouco, como se fosse se levantar, e não se levantou.
+
+Touka viu.
+
+Não disse nada. Pôs a mão em cima da mão do irmão, na mesa, por um segundo. Tirou.
+
+Yoshimura tinha se levantado também.
+
+Foi até a prateleira atrás do balcão, onde ainda restavam algumas xícaras, as mais velhas, as de louça grossa. Escolheu uma. Marrom, simples, sem desenho, com a asa grande. Passou o pano por dentro, depois por fora, depois pela asa.
+
+Voltou para a mesa do fundo e pôs a xícara na ponta, ao lado da de Ayato, no espaço onde não havia cadeira.
+
+Emborcada. Com o pires.
+
+Touka olhou para a xícara. Ayato também. Os dois olharam para Yoshimura.
+
+**Yoshimura:**
+
+— Para quando ele conseguir subir a escada.
+
+Ayato ficou muito tempo olhando para a xícara emborcada.
+
+Depois estendeu a mão. Não para pegar. Só para endireitar o pires, que tinha ficado um pouco torto em relação à borda da mesa.
+
+### Do outro lado da cidade
+
+No mesmo domingo, às onze e meia da noite, no décimo oitavo andar da sede da CCG, uma única sala estava com a luz acesa.
+
+Furuta estava sentado com os pés em cima da mesa e uma lata de refrigerante na mão, olhando para três telas.
+
+Na da esquerda, congelada, a imagem que a câmera do pátio da Cochlea tinha gravado às cinco e quarenta e um da manhã de sábado: um homem de armadura saindo de uma cápsula fumegante e olhando direto para a lente. Na do meio, a câmera da galeria de manutenção da sala de descarte alta, às sete e pouco: três pessoas na beira de um poço escuro, de costas, e uma delas, uma mulher pequena e descalça, segurando a manga do homem do lado.
+
+Na da direita, a lista oficial dos foragidos. *SSS — Coruja de Um Olho (Eto Yoshimura). Kishou Arima — paradeiro desconhecido. Haise Sasaki — afastado de operações.*
+
+Furuta tomou um gole de refrigerante.
+
+Depois apertou uma tecla, e a imagem do meio andou um quadro para a frente, e outro, e outro, até o momento em que as três pessoas pulavam. Voltou. Pulavam de novo. Voltou.
+
+Parou no quadro em que a mulher descalça segurava a manga.
+
+**Furuta:**
+
+— Olha só.
+
+Ficou olhando a manga.
+
+O telefone em cima da mesa vibrou. Um número sem nome. Furuta deixou tocar três vezes e atendeu, sem tirar os pés da mesa.
+
+**Furuta:**
+
+— Professor. Que horas são aí na estrada?
+
+Do outro lado, uma voz falou por um bom tempo. Furuta ouviu sem interromper, girando a lata na mão.
+
+**Furuta:**
+
+— Eu sei. Perdeu a ilha. — Pausa. — Eu perdi a prisão. Ficou empatado. — Pausa. — Não, não, ninguém sabe o nome deles. Nem eu. Ainda.
+
+Tirou os pés da mesa. Inclinou-se para a frente, até o rosto ficar a um palmo da tela do meio, da mulher descalça segurando a manga do homem que um dia tinha sido Haise Sasaki.
+
+**Furuta:**
+
+— Mas eu sei onde eles comem.
+
+Desligou.
+
+Ficou mais um tempo olhando para a tela. Depois apagou a luz da sala e deixou as três telas acesas no escuro, a da esquerda com o homem de armadura olhando para a câmera, como se ainda estivesse olhando para ele.
+
+<!-- fim do capítulo 30 -->
