@@ -6,9 +6,9 @@
       "titulo": "Crônicas da Baluarte: Onde os Deuses Sangram",
       "original": "originais/Crônicas de Baluarte_ Onde os Deuses Sangram.md.md",
       "pasta": "historias/cronicas-da-baluarte",
-      "bytes": 12561606,
-      "linhas": 250576,
-      "sha256": "239477db963c40062a619712746a6c94f831e58996e249753a0f24e156b32283",
+      "bytes": 12725167,
+      "linhas": 256175,
+      "sha256": "051cb49a67403728ed4a8195c71c4e106d0d32364ad298ca9c548d35d57f0d73",
       "partes": [
         {
           "ordem": 0,
@@ -289,6 +289,16 @@
           "linhas": 19955,
           "bytes": 708047,
           "sha256": "dbf5b841a3986a120c43d99e4dd9f6d954f840ecc8c69f0a50c6a968ee5021e3"
+        },
+        {
+          "ordem": 28,
+          "arquivo": "29-identidades-divididas.md",
+          "titulo": "Identidades Divididas",
+          "tipo": "texto",
+          "linha_inicial": 250577,
+          "linhas": 5599,
+          "bytes": 163561,
+          "sha256": "68e489251002397890298db78da641a1adca3e93b2149b60f6aadd3ed6ee6264"
         }
       ]
     },
