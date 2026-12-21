@@ -19277,7 +19277,13 @@ Ela balançou a cabeça. Segurou um dos copos até ele ficar de pé e devolveu o
 
 ### Visita
 
-Hide chegou ao leito com dois copos de café. Sendo a CCG, nenhum tinha gosto de café. Ken segurou o dele com as duas mãos e pediu ao amigo que levantasse a franja.
+Hide chegou ao leito com dois copos de café. Sendo a CCG, nenhum tinha gosto de café. Deu a Ken o que tinha experimentado por último e puxou a cadeira.
+
+Ken segurou o copo com as duas mãos.
+
+**Kaneki:**
+
+— Levanta a franja pra mim?
 
 **Hide:**
 
@@ -19287,7 +19293,7 @@ Hide chegou ao leito com dois copos de café. Sendo a CCG, nenhum tinha gosto de
 
 — Quero ver a cicatriz.
 
-Hide afastou o cabelo. A marca parecia um acento fora de lugar. Ken encostou o dedo ali e se viu outra vez no chão do túnel, com Nishiki caído e o cheiro de sangue do melhor amigo na boca.
+Hide afastou o cabelo. A marca parecia um acento fora de lugar, bem perto da linha do cabelo. Ken encostou o dedo ali e se viu outra vez no chão do túnel, com Nishiki caído e o cheiro de sangue do melhor amigo na boca.
 
 **Kaneki:**
 
@@ -19305,15 +19311,55 @@ Hide afastou o cabelo. A marca parecia um acento fora de lugar. Ken encostou o d
 
 — Uma parte. A outra eu juntei depois.
 
-O copo de Ken amassou. Hide o tomou das mãos antes que o líquido quente atingisse o lençol.
+O copo de Ken amassou. Hide o tomou das mãos antes que o líquido quente atingisse o lençol. Tentou devolver a forma à borda com o polegar. O papel tinha vincado bem onde Ken costumava apoiar a boca.
+
+**Hide:**
+
+— Você lembra de eu pedir pra você tirar o joelho de cima da minha mochila?
+
+Ken balançou a cabeça.
+
+**Hide:**
+
+— Pois é. Eu lembro de pedir. Agora, se eu consegui falar ou se eu só pensei muito alto, aí já não sei.
+
+Tinha uma alça presa no braço dele. Cada vez que tentava se arrastar, o peso da mochila puxava o ombro pra trás. Ele ouvia Ken respirar perto da testa dele e fazia força pra sair da alça sem que Ken percebesse.
+
+**Hide:**
+
+— Sabe o que eu ia fazer se conseguisse?
+
+Ken esperou.
+
+**Hide:**
+
+— Ia correr. Ia deixar você lá com o Nishiki e sair correndo até encontrar uma rua com gente.
+
+Hide tomou um gole. Do lado de fora da janela, um funcionário de macacão azul tentava estender um lençol sobre a parte quebrada do telhado vizinho. O vento devolvia o lençol inteiro na cara dele.
+
+**Hide:**
+
+— Depois, quando eu já sabia que você tinha voltado a estudar, fiz o caminho até lá um dia. Queria ver quanto eu ia ter que correr.
 
 **Kaneki:**
 
-— Por que você nunca me perguntou?
+— E quanto era?
+
+**Hide:**
+
+— Da boca do túnel até a primeira loja, uns quinze metros. Era uma farmácia. Fechava às seis.
+
+O homem do telhado se sentou em cima do lençol. Hide acompanhou com os olhos a chegada de outro homem, também de azul.
+
+**Kaneki:**
+
+— Por que você nunca me perguntou o que aconteceu lá dentro?
 
 **Hide:**
 
 — Passei meses esperando você perguntar se eu tinha ficado com medo.
+
+Ken recolheu a mão que ainda estava levantada perto do rosto dele.
 
 **Kaneki:**
 
@@ -19323,15 +19369,39 @@ O copo de Ken amassou. Hide o tomou das mãos antes que o líquido quente atingi
 
 — Pra caramba. E ontem de novo.
 
-A honestidade fez um estrago que nenhuma das frases de consolo do hospital conseguira fazer. Ken afundou o rosto na camisa do amigo.
+**Kaneki:**
 
-Hide o abraçou com cuidado, como fazia no tempo das costelas quebradas.
+— Quando eu…
+
+**Hide:**
+
+— Quando eu vi a Touka vindo me mostrar aquele pedaço do seu traje. Eu tava lá embaixo, escrevendo nas bandeirinhas. Ela vinha de longe e eu conseguia ver que ela tava carregando alguma coisa preta. Até ela chegar perto eu achei que era tudo que tinha sobrado de você.
+
+Ken afundou o rosto na camisa do amigo. Hide o abraçou com cuidado, como fazia no tempo das costelas quebradas. Ficou um tempo com o queixo no alto da cabeça dele.
+
+**Hide:**
+
+— Eu tinha até pensado numa piada pra contar quando entrasse aqui.
+
+**Kaneki:**
+
+— Era boa?
+
+**Hide:**
+
+— Era ótima. Você ia engasgar e eu ia ter que explicar pro médico como é que eu consegui acabar com o trabalho dele em dois minutos.
+
+Ken sentiu o queixo de Hide tremer.
 
 **Hide:**
 
 — Da próxima vez que eu disser que tô com medo, você pode ficar comigo um pouco? Tem hora que eu canso de ser o engraçado.
 
-Ken puxou a cadeira pro lado da cama. Ficou ouvindo até os dois cafés esfriarem.
+Ken puxou a cadeira pra junto da cama. Quis saber o que Hide tinha feito depois de encontrar a farmácia fechada.
+
+Quando os dois homens conseguiram prender o lençol no telhado, os cafés já estavam frios. Hide ainda falava. Pouco depois, com o braço dobrado debaixo da cabeça e a testa na beirada do colchão, pegou no sono.
+
+Ken ficou ali, passando devagar o polegar pelo caminho que a alça da mochila tinha feito no ombro do amigo.
 
 <!-- fim do capítulo 91 -->
 
@@ -19339,19 +19409,85 @@ Ken puxou a cadeira pro lado da cama. Ficou ouvindo até os dois cafés esfriare
 
 ### As telas da CCG
 
-Furuta apareceu nos televisores do corredor, descabelado e com uma das mangas presa por um nó. Atrás dele, uma criatura caída no asfalto se desfazia numa névoa escura.
+Ken estava tentando alcançar a bacia na mesa de cabeceira sem acordar Hide quando Furuta perguntou se ele já tinha lavado o rosto.
 
-O técnico desligou a televisão. O som continuou vindo da sala de espera.
+A voz vinha do corredor. Ken derrubou o sabonete. Hide acordou com o barulho e os dois viram, pelo vão da porta, um técnico subir numa cadeira pra desligar a televisão.
 
-Na imagem seguinte, um homem que respirara a névoa tentava explicar ao socorrista que a mancha em seu olho não estava ali quando ele saíra de casa.
+O som continuou vindo da sala de espera.
 
-Saiko já conhecia aquela esquina. Estava nela.
+**Furuta:**
+
+— Pergunto porque eu tô desde ontem com uma coisa no olho.
+
+Na tela em frente aos elevadores, Furuta puxou a pálpebra inferior com o indicador. Estava descabelado, com uma das mangas presa por um nó. A imagem balançava. Atrás dele, no asfalto, uma criatura caída se desfazia numa névoa escura.
+
+A câmera virou pra um homem sentado no meio-fio. Um socorrista tentava limpar o olho dele com uma gaze. O homem se esquivava, repetindo que aquela mancha não estava ali quando saíra de casa.
+
+**Furuta:**
+
+— Você tirou uma soneca e olha só o tanto de gente que acordou parecida com você.
+
+A gravação voltou ao começo. No canto da tela, por baixo do horário em que Furuta gravara a mensagem, Ken conseguiu ler o nome da farmácia na esquina. Reconheceu o cruzamento da última foto que Saiko mandara pro grupo do Château. O letreiro já estava torto na foto.
+
+Hide já estava com o telefone no ouvido.
+
+**Hide:**
+
+— Saiko, sai daí.
 
 ### O cruzamento
 
-Urie carregava uma mulher que não sentia as pernas. Saiko estendeu a kagune por cima dos dois e segurou o peso da criatura até o último pedestre passar. Só percebeu a rachadura na máscara quando sentiu o gosto doce no ar.
+Saiko ouviu metade do próprio nome. O telefone caiu na água quando ela precisou das duas mãos pra empurrar uma mulher pra fora da passagem de pedestres.
 
-Ken saiu da ambulância de pés descalços, vestindo a primeira calça que coubera nele. Num único movimento tirou a criatura de cima da aluna. Do chão cresceram formas que ele ainda não sabia comandar direito. Uma passou perto do rosto de Urie e parou quando Ken mandou.
+A criatura tinha despencado do alto da farmácia. Uma das patas atravessou o capô de um táxi. A outra ficou pendurada sobre o teto, procurando apoio. O motorista ainda estava lá dentro.
+
+Urie chegou pelo lado da calçada. Tinha tirado o braço da tipoia e agora tentava convencer a mulher a se segurar no ombro bom dele.
+
+**Mulher:**
+
+— Eu não tô sentindo as pernas.
+
+**Saiko:**
+
+— Pode ir com ele, tia. Eu fico aqui até o moço sair.
+
+Estendeu a kagune por cima dos dois. Sentiu o peso da criatura mudar de lado quando a pata se soltou do carro. O táxi afundou mais um pouco. Pelo vidro de trás, Saiko viu o motorista passar pro banco dos passageiros e desaparecer de vista.
+
+A rachadura na máscara era tão fina que ela só percebeu quando sentiu o gosto doce no ar.
+
+### Na garagem da CCG, minutos antes
+
+O médico alcançou Ken de calça emprestada, descalço, tentando subir o degrau de uma ambulância.
+
+**Médico:**
+
+— Você mal consegue ficar de pé.
+
+Ken pôs o telefone na mão dele. Urie tinha encontrado o aparelho de Saiko. Na imagem torta, quase rente ao chão, dava pra ver a aluna com os dois joelhos no asfalto e uma ponta da kagune dela cedendo sobre um carro.
+
+**Kaneki:**
+
+— Se ela largar, tem um homem ali embaixo.
+
+O médico olhou pra maca vazia. Abriu a outra porta.
+
+**Médico:**
+
+— Deita.
+
+### De volta à esquina
+
+O último pedestre passou por baixo do braço de Saiko levando o motorista nas costas. Ela tentou recolher a kagune. Uma das patas tinha atravessado a dobra que sustentava o resto. Quando puxou, a dor fez as luzes da rua se apagarem por um instante.
+
+Ouviu a voz do professor pedindo que fechasse os olhos.
+
+Ken saiu da ambulância e tirou a criatura de cima dela. Do asfalto cresceram formas vermelhas que ele ainda não sabia comandar direito. Uma passou tão perto do rosto de Urie que levantou uma mecha do cabelo dele.
+
+**Kaneki:**
+
+— Para!
+
+A ponta ficou suspensa no ar. Ken abriu a mão devagar. A coisa recuou até desaparecer entre as pedras. Urie continuou de pé no mesmo lugar, a mulher agarrada ao pescoço dele.
 
 **Saiko:**
 
@@ -19361,9 +19497,13 @@ Ken saiu da ambulância de pés descalços, vestindo a primeira calça que coube
 
 — Ele tá vindo atrás.
 
-Saiko começou a rir. A risada emendou numa tosse que não a deixava puxar ar.
+Saiko começou a rir. A risada emendou numa tosse que não a deixava puxar ar. Ken a levou pra mesma ambulância em que viera. O médico pôs nela uma máscara limpa e pediu que apertasse a mão dele.
 
-Ken a levou pra mesma ambulância em que viera. Dessa vez foi ele que pediu uma sirene.
+Na ida, a cada esquina, Ken tinha ouvido Saiko pelo telefone que Urie segurava. Agora, com a boca dela a um palmo do ouvido dele, só conseguia ouvir o motorista pedindo passagem pela janela.
+
+**Kaneki:**
+
+— Liga a sirene, por favor.
 
 <!-- fim do capítulo 92 -->
 
@@ -19371,9 +19511,43 @@ Ken a levou pra mesma ambulância em que viera. Dessa vez foi ele que pediu uma 
 
 ### Isolamento
 
-Kimi trouxe os resultados. Saiko pediu que ela explicasse devagar. A diferença entre ser uma Quinx e o que estava acontecendo agora cabia numa palavra escrita a lápis no canto da folha. Progressivo.
+Quando Kimi trouxe os resultados, Saiko já tinha descoberto que dava pra ler o prontuário pelo reflexo no vidro do quarto. Levava tempo. A letra do médico era ruim até do lado certo.
 
-Outros pacientes chegavam com os mesmos sinais. Um homem sem qualquer cirurgia anterior apresentava alterações semelhantes às dos ghouls. A equipe médica tentava entender o que ainda podia regredir.
+**Saiko:**
+
+— Aquilo ali é um P ou um F?
+
+Kimi virou a prancheta pra ela. No canto da folha, a lápis, alguém tinha escrito *progressivo*.
+
+**Saiko:**
+
+— Explica devagar. Se eu levantar a mão é porque você foi depressa demais.
+
+Kimi puxou uma cadeira. Mostrou primeiro o exame que Saiko fizera antes de ir pra ilha. Havia uma linha desenhada em volta do que a equipe acompanhava desde a cirurgia dos Quinx. Saiko reconheceu a imagem. Uma vez, numa consulta, tinha desenhado duas orelhas no alto da linha e levado uma bronca de Urie.
+
+Na folha seguinte, Kimi apontou uma mancha fora daquele contorno. Na terceira, a mancha alcançava a margem da fotografia.
+
+Saiko levantou a mão.
+
+**Saiko:**
+
+— O que puseram em mim tá vazando?
+
+**Kimi:**
+
+— Foi o que eu pensei quando você chegou. Aí chegou o motorista do táxi.
+
+Do outro lado do corredor, um homem de meia e camisa social pedia a uma enfermeira que avisasse à companhia onde tinha deixado o carro. O olho que Saiko conseguia ver estava vermelho.
+
+**Kimi:**
+
+— Ele nunca passou pela cirurgia. A gente encontrou a mesma alteração nele. E já tem mais quatro pessoas da esquina lá embaixo esperando quarto.
+
+**Saiko:**
+
+— Então o P é porque tá aumentando.
+
+Kimi confirmou. Saiko puxou o lençol até o queixo. Pela primeira vez desde que abrira os olhos, quis que Urie entrasse. Ele estava do outro lado do vidro, com a tipoia de volta e a testa quase encostada no aviso de isolamento.
 
 **Saiko:**
 
@@ -19387,9 +19561,31 @@ Outros pacientes chegavam com os mesmos sinais. Um homem sem qualquer cirurgia a
 
 — Então pelo menos uma coisa boa.
 
-Do outro lado do vidro Urie riu. Saiko viu a cara dele se desfazer assim que virou de costas.
+Pelo interfone veio uma risada curta. Saiko viu a cara de Urie se desfazer assim que virou de costas.
 
-Ken tinha trazido a cartela de quarta-feira. Mostrou a Shockwave pela abertura da porta. O cientista a devolveu.
+**Saiko:**
+
+— Ô, Kuki. Arruma uma caneta pra mim?
+
+Ele voltou com uma caneta e a prancheta do posto. A enfermeira precisou tirar de cima dela a escala de folgas de um mês inteiro.
+
+Saiko escreveu a pergunta do arroz na primeira linha. Na segunda quis saber se a mulher que Urie tinha carregado voltara a sentir as pernas. Na terceira, se alguém tinha avisado ao motorista que ele conseguira sair do carro.
+
+**Kimi:**
+
+— Essa eu posso responder. Foi ele que me contou que você ficou lá.
+
+Saiko fez um risco na margem. Pediu mais papel.
+
+### No corredor
+
+Ken tinha mandado buscar a cartela de quarta-feira. Mostrou a Shockwave pela abertura da porta do pátio, junto com a ficha em que Annette anotara as doses anteriores.
+
+**Kaneki:**
+
+— Se o problema for comida, dá pra tentar com o meu?
+
+Shockwave devolveu a cartela.
 
 **Shockwave:**
 
@@ -19399,13 +19595,21 @@ Ken pensou em argumentar. Lembrou de Rize escrevendo no rodapé do formulário e
 
 **Kaneki:**
 
-— Posso perguntar pra ela se quer participar?
+— Posso perguntar pra Saiko se ela quer participar?
 
 **Shockwave:**
 
 — Quando ela terminar de fazer perguntas. Até agora são vinte e seis.
 
-Pela primeira vez desde que acordara, Ken reconheceu a professora que Saiko poderia se tornar.
+No quarto, Saiko tinha virado a prancheta pra Kimi. Batia com a caneta numa linha perto do fim da página.
+
+**Saiko:**
+
+— Se você escrever assim ele vai achar que é culpa dele. Explica pro moço do táxi do jeito que você me explicou. Começa pelo desenho.
+
+Kimi pegou uma folha limpa. Saiko esperou que ela acabasse o contorno e acrescentou duas orelhas no alto.
+
+Ken ficou na porta pra ver como a aluna ia dar a aula.
 
 <!-- fim do capítulo 93 -->
 
@@ -19413,9 +19617,41 @@ Pela primeira vez desde que acordara, Ken reconheceu a professora que Saiko pode
 
 ### Arquivo de Kanou
 
-Annette localizou o número do lote na fotografia que Amon enviara da balsa. A última caixa da coleta de domingo trazia um risco vermelho sobre a palavra doadora. Naquela semana ninguém além dos dois soubera onde procurar o original.
+Akira tinha guardado as duas fotos daquele domingo numa pasta com o nome da ilha. A primeira, tirada do convés da balsa, mostrava uma caminhonete da lavanderia. A segunda era a conta de um restaurante.
 
-Agora Rize estava sentada à mesa da base, de pente na mão, esperando que Kimi terminasse de ler.
+Amon apontou a porta do passageiro na primeira foto.
+
+**Amon:**
+
+— O Takeda me contou que os filhos dele amassaram essa porta jogando beisebol. A caminhonete que tava no barco tinha a placa dele e a porta inteira.
+
+**Akira:**
+
+— Disso eu lembro. Agora, o que você queria que eu visse na conta? Eu passei uma semana procurando no cardápio alguma coisa que custasse o que você pagou.
+
+**Amon:**
+
+— Olha embaixo do prato.
+
+No canto da foto, debaixo da borda do prato, aparecia a cópia do recibo que Amon tinha guardado no bolso do paletó. Akira ampliou a imagem. Dava pra ler a placa inteira e metade de um carimbo.
+
+Annette foi buscar a pasta dos táxis. Ainda tinha no gravador a mensagem que Amon deixara pra ela no terminal, pedindo que procurasse a conta de domingo. Abriu a pasta na nota que encontrara na Cochlea. Um volume, do terminal de Rushima ao armazém quatro. Na coluna do peso, o peso de Amon.
+
+Ela passou a folha depressa. Amon pôs a mão sobre a dela e voltou uma página.
+
+**Amon:**
+
+— Já passou, Annette. Pode olhar.
+
+Era o mesmo carimbo, dessa vez inteiro. A metade que faltava na foto trazia o número da viagem. No livro da lavanderia, a viagem ocupava duas linhas. A primeira registrava uma remessa do antigo consultório de Kanou. A segunda, o transporte de um homem do terminal até o armazém.
+
+Kimi achou o número da primeira remessa no índice dos cadernos. Seguiu a linha com o dedo até a coluna dos lotes e pediu a Akira que lesse os algarismos em voz alta enquanto procurava a etiqueta correspondente.
+
+Na última página da coleta de domingo, a caixa treze trazia o mesmo número e um risco vermelho sobre a palavra *doadora*.
+
+### A mesa dobrável
+
+Rize estava sentada à mesa da base, de pente na mão, esperando que Kimi terminasse de ler. Tinha pedido que lesse inclusive o que estava riscado.
 
 **Rize:**
 
@@ -19429,25 +19665,67 @@ Agora Rize estava sentada à mesa da base, de pente na mão, esperando que Kimi 
 
 — Então por que tem mais uma caixa?
 
-Kimi abriu o caderno de Kanou. Os registros de material duplicado começavam muito antes de a CCG tomar o laboratório. As ordens de retirada, porém, tinham continuado depois da recusa. A última vinha assinada por Furuta.
+Kimi abriu o primeiro caderno. Levou um tempo procurando uma data. Rize virou o livro na direção dela mesma e pôs o pente no meio das duas páginas pra que o vento do pátio parasse de fechar o caderno.
 
-Na tela, o material retirado da estação reagia ao mesmo ritmo de um sinal sob o rio.
+Havia uma coluna pro material recolhido e outra pras cópias que o laboratório conservava. Na linha em que aparecia o nome dela, a segunda coluna terminava numa seta. Kimi mostrou onde a seta continuava, três páginas adiante.
+
+**Kimi:**
+
+— Quando a CCG tomou o laboratório, já tinha material seu guardado em mais de um lugar. Essa aqui é a primeira cópia que eu consegui seguir até o fim.
+
+**Rize:**
+
+— Lê a data da saída.
+
+Kimi leu. Rize pediu que Annette abrisse o depoimento na página em que ela tinha escrito a recusa. Pôs as duas datas lado a lado.
+
+A caixa tinha saído depois.
+
+**Rize:**
+
+— Quem pediu?
+
+Na última via, por cima do carimbo da lavanderia, dava pra ler a assinatura inteira de Nimura Furuta.
+
+Kimi puxou a folha pra perto. No rodapé havia duas letras que ela mesma escrevera, anos antes, ao lado de uma medida. Mostrou a Rize.
+
+**Kimi:**
+
+— Essa parte fui eu que conferi. Ainda era do primeiro lote. Eu posso mostrar onde termina a minha letra.
+
+Rize olhou as duas letras. Depois olhou pra mão de Kimi, que continuava segurando a folha pela pontinha.
+
+**Rize:**
+
+— Mostra.
+
+Levaram quase meia hora. Quando terminaram, Shockwave tinha mandado duas imagens pro monitor da mesa. Na primeira, o material retirado da estação se contraía no fundo de um recipiente. Na outra, uma linha subia e descia no mesmo ritmo. A legenda indicava o leito do rio.
 
 **Kimi:**
 
 — A gente achou a parte que continuou crescendo sem o Ken.
 
+Rize esperou uma contração. Depois outra.
+
 **Rize:**
 
 — E agora vocês querem o quê de mim?
 
-Annette entregou a ela as chaves de uma gaveta onde guardara o depoimento e a cópia da apreensão.
+Annette entregou a ela as chaves da gaveta onde guardara o depoimento e a cópia da apreensão.
 
 **Annette:**
 
 — Saber se você quer denunciar isso com seu nome.
 
-Rize examinou o caderno. Puxou uma cadeira pra Kimi.
+**Rize:**
+
+— Se eu disser que não, eu fico com a chave?
+
+**Annette:**
+
+— Fica.
+
+Rize guardou as chaves no bolso. Tirou o pente do meio do caderno e puxou com o pé uma cadeira pra Kimi.
 
 **Rize:**
 
@@ -19459,7 +19737,39 @@ Rize examinou o caderno. Puxou uma cadeira pra Kimi.
 
 ### O mapa novo
 
-Depois do resgate, o pulso sob a ponte diminuiu. A medição do rio ganhou força. Shockwave exibiu as duas curvas ao lado da gravação dos últimos passos de Ken na plataforma.
+A chave do :re continuava presa ao mapa com duas tiras de fita da caixa de primeiros socorros. Price tinha recortado um quadradinho no plástico que protegia o papel pra que os dentes da chave não rasgassem a cobertura toda vez que alguém dobrava o mapa.
+
+Touka encontrou o quadrado vazio.
+
+**Price:**
+
+— Tá com ele.
+
+Ken estava do outro lado da mesa. Tinha passado o indicador pelo buraco da chave e tentava tirar do metal um resto de cola com a unha.
+
+**Kaneki:**
+
+— Você me levou bem mais longe do que eu achei que tinha ido.
+
+Touka acompanhou o caminho que Price marcara desde a estação até o lugar onde Ayato perdera o sinal ao trocar o detector de mão. A linha atravessava o rio. Do outro lado havia uma segunda marca, novinha, ainda com o papel absorvendo a tinta.
+
+**Touka:**
+
+— Quem vocês acharam aqui?
+
+Shockwave abriu duas gravações. Na primeira, a batida que fazia o vidro do laboratório vibrar se repetia com tanta força que as caixas de som da sala começaram a chiar. Na outra dava pra ouvir água correndo. Por baixo dela, bem fraco, vinha o mesmo som.
+
+As duas gravações tinham sido feitas antes de tirarem Ken debaixo da ponte.
+
+**Shockwave:**
+
+— Agora observem o horário.
+
+Na tela apareceu a luva de Annette entrando no vão que Yomo segurava aberto. A batida da ponte perdeu força. Touka ouviu a própria voz pedindo que levantassem os dois juntos.
+
+O som do rio continuou.
+
+Shockwave adiantou a gravação até a manhã seguinte. Dessa vez a água mal se ouvia. A cada batida no leito do rio, a amostra que Kimi trouxera da estação estremecia dentro do recipiente.
 
 **Arima:**
 
@@ -19469,19 +19779,59 @@ Depois do resgate, o pulso sob a ponte diminuiu. A medição do rio ganhou forç
 
 — E a cada semana teríamos mais gente no estado da Saiko.
 
-Kaneki olhou pra própria ficha. Os sinais da exposição que derrubara a aluna desapareciam do sangue dele depressa demais pra que os médicos medissem quanto tempo duravam.
+Ela pôs ao lado do mapa uma cópia da última folha do caderno de Kanou. A seta que Rize tinha acompanhado por três páginas terminava no número treze. Num canto da folha havia um desenho de duas formas redondas ligadas por um traço fino.
+
+**Kimi:**
+
+— Eu achava que isso aqui era o antes e o depois. Passei a manhã procurando a data do segundo desenho.
+
+**Kaneki:**
+
+— E eram os dois ao mesmo tempo.
+
+Kimi assentiu.
+
+Ken olhou pra própria ficha. Tinha respirado a mesma névoa que Saiko. No intervalo entre a primeira coleta e a chegada da ambulância ao hospital, os sinais da exposição quase tinham desaparecido do sangue dele.
+
+**Kaneki:**
+
+— Quanto tempo eu aguento lá embaixo?
+
+**Kimi:**
+
+— Se eu te der um número, você vai ficar lá até o último segundo. Eu nem sei o que você vai encontrar depois da primeira curva.
+
+Ken fechou a mão em volta da chave.
 
 **Kaneki:**
 
 — Eu vou descer.
 
-Touka largou o lápis. Ken virou o mapa na direção dela.
+Touka largou o lápis. Ele virou o mapa na direção dela.
 
 **Kaneki:**
 
 — Preciso que você me diga por onde. E quero alguém que conheça a parte antiga.
 
-Ayato tomou o lápis da mesa. Marcou uma passagem junto ao leito do rio.
+**Touka:**
+
+— E se eu te disser que pela parte antiga você vai dar de cara com a minha lavanderia?
+
+**Ayato:**
+
+— Eu digo que ela tá certa.
+
+O irmão pegou o lápis. Marcou uma passagem junto ao leito do rio e seguiu a linha até a praça. Touka riscou metade do caminho.
+
+**Touka:**
+
+— A parede continua de pé, lembra? A gente passou os canos por cima.
+
+Ayato refez a volta, dessa vez pelo alto. Quando chegou à última curva, Ken segurou a ponta do lápis.
+
+**Kaneki:**
+
+— Você quer ir?
 
 **Ayato:**
 
@@ -19491,9 +19841,9 @@ Ayato tomou o lápis da mesa. Marcou uma passagem junto ao leito do rio.
 
 — É justo.
 
-Touka riscou metade do caminho. A parede da lavanderia continuava de pé, lembrava? O desvio passava por cima.
+A porta abriu. Slayer entrou com poeira do túnel da CCG até a cintura. Pôs sobre a mesa uma planta do coletor antigo, ainda úmida nas dobras. Price levantou o plástico pra encaixar a folha por baixo.
 
-Slayer entrou com poeira do túnel da CCG até a cintura. Acompanhou o traço novo até o ponto em que terminava a trilha vermelha do elevador.
+A trilha de sangue que vinha do elevador acabava onde a ponta do lápis de Ayato tinha furado o papel.
 
 **Slayer:**
 
@@ -19505,7 +19855,9 @@ Slayer entrou com poeira do túnel da CCG até a cintura. Acompanhou o traço no
 
 ### Na beira do rio
 
-Arata trouxe um par de luvas. Uma tinha três dedos um pouco mais curtos e uma costura grossa no polegar. Ayato as reconheceu da fotografia que Yomo guardava no carro.
+Ayato reconheceu as luvas antes de o pai terminar de tirar o embrulho de dentro da sacola. Uma tinha três dedos um pouco mais curtos e uma costura grossa no polegar.
+
+Na fotografia que Yomo guardava no carro, Ayato usava as duas pra segurar uma bola de neve quase do tamanho da cabeça dele. Touka aparecia ao fundo, de boca aberta, um instante antes de descobrir pra quem era a bola.
 
 **Ayato:**
 
@@ -19515,9 +19867,45 @@ Arata trouxe um par de luvas. Uma tinha três dedos um pouco mais curtos e uma c
 
 — Você pode experimentar antes de me contrariar por esporte?
 
-Tinham sido abertas nas laterais e alargadas com couro de avental. O encaixe na mão esquerda ficou perfeito. A direita pinicava no pulso.
+Ayato enfiou a mão esquerda. Os dedos chegaram ao fundo com uma folga pequena. Virou a palma pra cima e viu duas faixas de couro escuro nas laterais.
 
-Arata se sentou na calçada, tirou do bolso uma agulha e começou a corrigir a costura.
+**Ayato:**
+
+— Você cortou o avental da Touka?
+
+**Arata:**
+
+— O meu. Se ela perguntar, você me viu procurando ele a manhã inteira.
+
+A direita pinicava no pulso. Ayato tentou disfarçar. Fechou a mão duas vezes e já ia guardar as luvas no bolso quando o pai estendeu a dele.
+
+**Arata:**
+
+— Qual é o lado?
+
+Ayato mostrou. Arata se sentou na calçada, tirou do bolso uma agulha com a linha já passada e começou a desfazer os últimos pontos.
+
+Na margem, dois homens da Baluarte puxavam um bote pra fora da água. Um terceiro veio avisar que faltavam cinco minutos. Ayato fez sinal de que tinha ouvido. O pai continuou tirando a linha, um pontinho de cada vez.
+
+**Ayato:**
+
+— Como é que você acertou o tamanho?
+
+**Arata:**
+
+— Pedi pro seu tio pôr a mão em cima de um papel. A sua é um pouquinho menor.
+
+**Ayato:**
+
+— Era.
+
+Arata pôs a mão do filho sobre a dele. O dedo médio de Ayato passava uma unha inteira da ponta do seu.
+
+**Arata:**
+
+— É. Vou ter que soltar mais um pouco aqui também.
+
+Ayato sentou ao lado dele. Durante anos, quando tentava lembrar da voz do pai, acabava ouvindo a de Yomo. Uma vez chegara a discutir com a irmã porque ela insistia que Arata falava depressa. Agora o homem estava ali, com dois pedaços de linha presos no canto da boca, resmungando que o filho ia entrar na água com aquela roupa toda e depois ia querer voltar pra casa no carro do tio.
 
 **Ayato:**
 
@@ -19533,11 +19921,31 @@ Arata se sentou na calçada, tirou do bolso uma agulha e começou a corrigir a c
 
 O pai mordeu a linha e tomou o cuidado de olhar pra outra direção enquanto sorria.
 
+Ayato experimentou a luva. Dessa vez conseguiu fechar a mão em volta da mão do pai sem que nada pinicasse.
+
 ### Na entrada
 
-Shockwave conferiu a vedação do equipamento de Ayato. Ken recebeu o visor reparado e uma bateria de reserva. Antes de descer, pediu que Tony retirasse da tela a mensagem que surgia a cada inicialização.
+Shockwave conferiu a vedação do traje de Ayato. As luvas de couro couberam por cima da proteção fina das mãos. Arata, da calçada, fez sinal de que queria ver o punho direito mais uma vez. Ayato levantou o polegar.
 
-Tony salvou a fotografia da menina no arquivo pessoal dele.
+Ao lado dele, Ken recebeu o visor reparado e uma bateria de reserva. Assim que o capacete fechou, a menina de vestido branco abriu o cartaz na frente dos olhos dele.
+
+*EU SAÍ.*
+
+Ken esperou a foto sumir. Desligou o visor e ligou outra vez.
+
+**Kaneki:**
+
+— Tony, dá pra guardar ela em outro lugar?
+
+**Tony:**
+
+— Ficou pequena demais?
+
+**Kaneki:**
+
+— Ficou boa. É que toda vez que eu vejo ela eu volto praquele banco. E eu preciso prestar atenção no que tá na minha frente.
+
+Tony salvou a fotografia no arquivo pessoal de Ken. Ficou um instante com os dedos parados sobre a tela.
 
 **Tony:**
 
@@ -19547,7 +19955,25 @@ Ken fechou o capacete.
 
 *Quem vai voltar com você?*
 
-Digitou o nome do cunhado.
+Olhou pra margem. Ayato tinha dado as costas pro rio pra gritar alguma coisa pro pai. Pelo canal aberto, Ken ouviu o fim da discussão.
+
+**Ayato:**
+
+— Então deixa uma toalha no carro, porra!
+
+Ken digitou o nome inteiro do cunhado.
+
+**Ayato:**
+
+— Que foi?
+
+**Kaneki:**
+
+— Perguntou quem vai voltar comigo. Pus você.
+
+**Ayato:**
+
+— Ainda bem. Eu já tinha avisado lá em casa.
 
 <!-- fim do capítulo 96 -->
 
@@ -19557,7 +19983,9 @@ Digitou o nome do cunhado.
 
 O ataque de V começou pela ambulância vazia que os investigadores tinham usado de abrigo do vento. Uma lâmina atravessou as duas portas traseiras e se enterrou no banco do motorista.
 
-Ui tirou a cabeça da janela. Conhecia o homem que avançava pela praça. Kaiko passara anos entrando em reuniões da diretoria sem que ninguém lhe pedisse identificação.
+Ui tirou a cabeça da janela. Tinha acabado de entrar pela cintura pra buscar no painel a chave que o último motorista jurava ter deixado ali.
+
+O homem que avançava pela praça passou por baixo do relógio da estação. Ui conhecia aquele paletó. Durante anos vira Kaiko entrar nas reuniões da diretoria sem que ninguém lhe pedisse identificação. Numa tarde de chuva, o próprio Ui passara quarenta minutos no saguão segurando o guarda-chuva dele.
 
 **Kaiko:**
 
@@ -19567,15 +19995,25 @@ Ui tirou a cabeça da janela. Conhecia o homem que avançava pela praça. Kaiko 
 
 — Quem vai me dar baixa?
 
-Kaiko examinou os ghouls e investigadores que ocupavam a mesma linha de defesa. Levantou a mão. Homens de preto desceram dos telhados.
+Entre os dois havia uma fileira de bancos de concreto. À direita de Ui, junto à escada da estação, os investigadores ajudavam as famílias a descer até a plataforma. Do lado esquerdo, os ghouls que tinham passado a noite na ponte carregavam os feridos do terminal pro centro de triagem.
 
-Hirako tomou a posição à esquerda de Ui, como fazia nas operações de Arima. O primeiro ataque os empurrou até a ambulância. Na segunda investida, um escudo de metal travou o avanço.
+Kaiko acompanhou a passagem de uma maca de uma ponta à outra da praça. Levantou a mão.
+
+Os homens de preto desceram dos telhados.
+
+A primeira pedra soltou do alto da fachada e caiu no degrau onde uma menina acabava de pôr o pé. A mãe puxou a criança pra trás. Quem vinha descendo tropeçou nas duas. Em segundos a fila parou até a bilheteria.
+
+Ui correu pra escada. Hirako chegou pela esquerda, como fazia nas operações de Arima, e os dois conseguiram segurar a primeira investida pelo tempo que a mãe levou pra pôr a menina de pé. Quando a fachada voltou a ceder, a fila deu meia-volta. A segunda investida empurrou os dois de volta até a ambulância.
+
+O ombro de Ui bateu no retrovisor. Viu o vidro cair, o rosto de Kaiko se multiplicar nos cacos e uma faixa de metal passar na frente dos olhos dele.
+
+O impacto contra o escudo fez Steve recuar um passo. A carroceria afundou atrás das costas dele.
 
 **Steve:**
 
 — Espero que vocês tenham outro veículo.
 
-Ui olhou o estado da carroceria.
+Ui olhou o estado da ambulância. No chão, entre o pneu e a ponta do sapato dele, estava a chave com uma etiqueta de plástico verde.
 
 **Ui:**
 
@@ -19587,7 +20025,19 @@ Steve encaixou o escudo no braço.
 
 — Você dirige.
 
-Do alto da base, a equipe de comunicações tentava avisar que algo muito maior vinha da direção do terminal. Quando a mensagem chegou, uma asa branca já cobria a praça.
+A porta do motorista abriu pela metade. Ui se espremeu pra dentro, passou pro banco ao lado e conseguiu dar a partida de lá. Pelo pedaço de espelho que sobrara viu Hirako tirar um rapaz do caminho.
+
+A ambulância andou de ré aos solavancos até encostar num banco de concreto. No espaço que ela deixara livre, dois homens da Goat passaram carregando um velho numa cadeira de plástico. Atrás deles veio a mãe com a menina, que tinha perdido um sapato na escada.
+
+Hirako pegou a criança no colo. A mãe avistou o marido acenando pra ela da outra ponta dos bancos, onde os primeiros da fila já voltavam a descer. A menina apontou por cima da cabeça dele.
+
+**Menina:**
+
+— Tá nevando.
+
+Ui estendeu a mão pela janela. Um pedaço branco, comprido como uma pena, bateu no dorso da mão dele. Era quente.
+
+Do alto da base, a equipe de comunicações tentava avisar que alguma coisa muito maior vinha da direção do terminal. Quando a mensagem chegou, uma asa branca já cobria a praça.
 
 <!-- fim do capítulo 97 -->
 
@@ -19595,7 +20045,11 @@ Do alto da base, a equipe de comunicações tentava avisar que algo muito maior 
 
 ### Centro de triagem
 
-Os primeiros relatos identificavam a Coruja. Yoshimura, que passava café pros socorristas havia seis horas, ergueu os olhos pro teto. Eto, dormindo encolhida em duas cadeiras, abriu um olho.
+O primeiro a identificar a Coruja pelo rádio foi um investigador que tinha trabalhado na operação do Anteiku. Pediu reforço. Na segunda chamada, deu até o nome do gerente.
+
+Yoshimura, que passava café pros socorristas havia seis horas, ergueu os olhos pro teto. Uma poeira fina caiu dentro do coador.
+
+Eto, dormindo encolhida em duas cadeiras, abriu um olho.
 
 **Eto:**
 
@@ -19603,29 +20057,91 @@ Os primeiros relatos identificavam a Coruja. Yoshimura, que passava café pros s
 
 Hinami pediu que desligassem o moinho.
 
-A criatura sobre a praça dobrava uma asa um instante depois da outra. Entre os impactos, Hinami ouvia um pequeno estalo, como uma articulação seca. O estalo vinha do prédio da antiga igreja. A asa respondia.
+Yoshimura tirou o aparelho da tomada. A menina continuou de cabeça baixa, os dedos apertados contra a borda da mesa. Quando o teto tremeu de novo, o velho estendeu a mão por cima da dela pra segurar as xícaras nos pires.
 
 **Hinami:**
 
-— Tem alguém mexendo nela.
+— Pode soltar uma?
 
-Arima abriu a maleta da Coruja pela primeira vez desde a Cochlea. Pôs o leitor de identificação junto à transmissão. A assinatura do revestimento era conhecida. O que a movia vinha de outra pessoa.
+Ele soltou a mais perto da beirada. A louça bateu duas vezes. Na segunda, a xícara andou um pouquinho pra esquerda.
 
-Eto levantou de vez. Reconheceu na asa a borda partida da couraça que largara na Cochlea, do outro lado da grade de Arima.
+Pela porta aberta, Hinami via a ponta de uma asa baixar atrás da bilheteria. A outra descia um instante depois. Entre uma pancada e outra havia um estalo seco, parecido com o que o joelho de Koma fazia quando ele se levantava depois de muito tempo sentado.
+
+A xícara tornou a bater. Hinami fechou os olhos.
+
+Na Cochlea tinha passado noites aprendendo a separar o que vinha dos canos do que acontecia no corredor. Bastava alguém bater uma porta perto da cela pra ela perder o fio da voz que vinha cantando lá do fundo. Ryoko tinha ensinado a filha a esperar a hora em que a pessoa do outro lado precisava respirar.
+
+O estalo veio no intervalo que a asa levava pra subir.
+
+Dessa vez, Hinami ouviu também o que vinha antes dele.
+
+**Hinami:**
+
+— Seu Yoshimura, onde é que tem um sino aqui perto?
+
+**Yoshimura:**
+
+— Na igreja velha, atrás do terminal. Tiraram a corda quando fecharam o prédio.
+
+**Hinami:**
+
+— Ele tá tocando baixinho. Toda vez que o chão de lá mexe.
+
+Arima chegou com a maleta da Coruja. Abriu pela primeira vez desde a Cochlea e pediu à equipe de comunicações que pusesse na tela a imagem que o pessoal da praça estava vendo.
+
+A comparação com o registro da maleta confirmou o que o investigador reconhecera no primeiro golpe. Aí a asa virou. Eto sentou de vez.
+
+**Eto:**
+
+— Volta um pouco.
+
+Na borda da couraça, uma falha comprida acabava em três pontas desiguais. Eto se lembrava de ver a maior delas cair do outro lado da grade de Arima quando Ken a puxara pra trás na Cochlea.
 
 **Eto:**
 
 — Alguém andou catando meu lixo.
 
-Hinami entregou os fones a Amon. Sob a estática, uma voz assobiava oito notas, parava e começava de novo.
+Um novo estalo. A asa direita baixou.
 
-Amon tirou os fones com as duas mãos.
+**Hinami:**
+
+— Tem alguém mexendo nela. Vem da igreja. A gente tá ouvindo daqui o que essa pessoa faz antes de a asa mexer.
+
+Arima passou o rádio pra ela. Do outro lado, Hirako tentava atravessar o trecho descoberto entre a ambulância e a escada com a menina no colo.
+
+**Hinami:**
+
+— Espera, senhor Hirako.
+
+A asa subiu. O sino vibrou.
+
+**Hinami:**
+
+— Agora abaixa!
+
+A ponta branca passou por cima do banco onde Hirako acabara de se agachar. Na subida, ele cobriu o resto do caminho. Hinami ouviu a menina pedir o sapato de volta.
+
+### Atrás do terminal
+
+Amon já estava na esquina da igreja quando recebeu de Hinami o pedido pra deixar o rádio aberto. Annette o viu parar junto à parede, debaixo da janela alta do refeitório.
+
+**Hinami, pelo rádio:**
+
+— Dá pra ouvir melhor aí. Tem alguém assobiando?
+
+Amon tirou um dos fones. O som vinha abafado pela parede. Oito notas, uma pausa, as mesmas oito notas. Na segunda vez, ele terminou a melodia um pouco antes de quem assobiava lá dentro.
+
+Tirou os fones com as duas mãos.
 
 **Amon:**
 
 — Era assim que chamavam a gente pra mesa.
 
-Annette pegou o capacete. Ele pediu que, se fosse com ele, o deixasse entrar primeiro.
+Annette pegou o capacete que tinha deixado no degrau. Amon segurou a porta pra ela, como fazia toda vez que entravam juntos em algum lugar. Dessa vez ficou no caminho.
+
+**Amon:**
+
+— Se você for comigo, deixa eu entrar primeiro.
 
 <!-- fim do capítulo 98 -->
 
@@ -19633,23 +20149,103 @@ Annette pegou o capacete. Ele pediu que, se fosse com ele, o deixasse entrar pri
 
 ### Um bar sem balcão
 
-Uta tinha escolhido o lugar da briga antes de a rua afundar. Do antigo bar sobravam uma parede de garrafas e o banco em que Yomo tinha arrancado dois dentes dele na juventude.
+Uta tinha escolhido o lugar da briga antes de a rua afundar. Agora, pra chegar ao antigo bar, Yomo precisou descer pelo buraco da calçada e entrar por onde costumava ficar a pia do banheiro.
+
+Do balcão sobrava no piso uma faixa comprida de ladrilho mais claro. Atrás dela, uma parede de garrafas. Na frente, o banco em que Yomo tinha arrancado dois dentes de Uta na juventude.
+
+Itori estava sentada nele, com uma perna cruzada sobre a outra, tentando tirar a rolha de uma garrafa com a unha.
+
+**Itori:**
+
+— Se você encontrar um saca-rolha aí embaixo, faz o favor.
+
+Yomo olhou pro relógio.
 
 **Uta:**
 
-— Sabe o que eu mais sinto falta? Você chegava sem uma mensagem dizendo quanto tempo podia ficar.
+— Sabe do que eu mais sinto falta? Você chegava sem uma mensagem dizendo quanto tempo podia ficar.
 
-Yomo desviou da máscara que veio na altura dos olhos. Itori lhe acertou as pernas com o banco. A queda doeu mais no orgulho do que nas costas.
+A voz vinha do outro lado da parede de garrafas. Pelo vidro verde de uma delas, Yomo viu o olho do amigo crescer até ocupar o fundo inteiro.
+
+**Yomo:**
+
+— Você me chamou pra quê?
+
+**Uta:**
+
+— Pra ver se você vinha.
+
+A máscara atravessou a prateleira na altura dos olhos dele. Yomo desviou. Itori já tinha levantado do banco quando ele virou o corpo. As pernas de madeira acertaram a dobra dos joelhos dele.
+
+Caiu sentado na faixa de ladrilho claro. Doeu mais no orgulho do que nas costas.
 
 **Itori:**
 
 — Eu avisei que ele ainda lembrava desse banco.
 
-Uta cresceu acima da parede quebrada. Yomo sentiu a descarga subir pelos braços. Por um instante viu a irmã de costas pra ele, cruzando a rua de mãos dadas com os dois filhos.
+Uta passou por cima do que restava da parede. Yomo o recebeu com os dois pés no peito. Os dois deslizaram em direções opostas, varrendo o chão de cacos. Quando pararam, Uta tinha a cabeça no colo de Itori e Yomo estava com as costas na pia.
 
-Descarregou a energia no poste que atravessava a massa de Uta. As luzes do quarteirão se apagaram.
+Por uns instantes os três riram.
 
-Quando tornou a enxergar, tinha a mão encostada à garganta do amigo. Uta esperou. Yomo afastou a mão.
+Na primeira vez que tinham brigado ali, o dono fechara a porta e se recusara a deixar qualquer um sair até pagarem o prejuízo. Itori fizera as contas num guardanapo. Uta, ainda cuspindo sangue por causa dos dentes, tinha perguntado se o homem aceitava um retrato da mulher dele.
+
+**Yomo:**
+
+— Você chegou a entregar o desenho?
+
+**Uta:**
+
+— Entreguei. Tava pendurado ali até hoje de manhã.
+
+Apontou pro espaço vazio onde antes ficava a porta da rua. Por cima da abertura, uma ponta da asa branca passou tão perto que as últimas garrafas tombaram.
+
+Yomo se levantou pra sair. Alguma coisa enrolou na cintura dele e o puxou de volta.
+
+**Uta:**
+
+— Já?
+
+Dessa vez, quando Yomo bateu na parede, a pia caiu. Uma das pontas de porcelana abriu um talho no antebraço dele. Uta cresceu acima da parede quebrada, enchendo o buraco da calçada até tapar a luz da rua.
+
+Itori largou a garrafa.
+
+**Itori:**
+
+— Uta. Ele não tá conseguindo respirar.
+
+Yomo ouviu a voz dela de longe. A pressão na cintura subiu pelas costelas. Tentou alcançar o rosto do amigo e sentiu os dedos fecharem em volta de uma segunda máscara, por baixo da primeira.
+
+**Uta:**
+
+— Quando era só a gente, você também queria tanto assim voltar pra casa?
+
+Por cima do ombro dele, no pedaço de rua que ainda conseguia ver, Yomo viu Hikari de costas, atravessando de mãos dadas com os dois filhos. Touka tinha dado um pulo pra alcançar a calçada. Ayato exigira que a mãe voltasse e fizesse o mesmo com ele.
+
+Era sempre ali que a lembrança terminava. Dessa vez Yomo se lembrou também de quem estava ao lado dele naquele dia, sentado no meio-fio, desenhando os três no verso de uma conta de bar.
+
+A descarga subiu pelos braços dele e alcançou o poste tombado que atravessava a massa de Uta.
+
+As luzes do quarteirão se apagaram.
+
+Quando tornou a enxergar, Yomo estava de joelhos no ladrilho, com a mão encostada à garganta do amigo. Uta tinha voltado ao tamanho de sempre. Um pedaço de vidro se projetava do ombro dele. A cada respiração a ponta se movia um pouco.
+
+Uta esperou.
+
+Yomo afastou a mão.
+
+**Yomo:**
+
+— Naquele tempo eu ficava até você ir embora. Você levava duas horas pra acabar um café.
+
+**Uta:**
+
+— Você reparou?
+
+**Yomo:**
+
+— Eu pagava o segundo e você deixava esfriar.
+
+Itori veio se agachando pelos cacos com o casaco dobrado no braço. Ajudou Yomo a acomodar o ombro de Uta. Quando ele tentou levantar sozinho, os dois tiveram que segurar.
 
 **Uta:**
 
@@ -19669,19 +20265,37 @@ Itori riu até precisar sentar. Uta levou uma eternidade pra responder.
 
 — O seu você vai pagar.
 
+Recolheu as duas máscaras do chão. Antes de pôr o amigo de pé, avisou que o primeiro lugar por onde iam passar era o posto da estação. Tinha um investigador da CCG na entrada e Yomo ia contar a ele o que acontecera ali.
+
+**Uta:**
+
+— E depois?
+
+Yomo passou o braço bom do amigo por cima dos ombros.
+
+**Yomo:**
+
+— Depois eu espero você.
+
 <!-- fim do capítulo 99 -->
 
 ## Capítulo 100 — O órfão
 
 ### O refeitório da igreja
 
-Donato tinha deixado uma tigela a mais no fim da mesa. Amon sentiu o cheiro de sopa antes de ver o padre. Por um instante os pés lembraram onde parar pra receber a bênção.
+Donato tinha deixado uma tigela a mais no fim da mesa.
+
+Amon sentiu o cheiro de sopa antes de ver o padre. Por um instante os pés lembraram onde parar pra receber a bênção. O joelho direito chegou a dobrar.
 
 **Donato:**
 
 — Chegou na hora.
 
-Um fio vermelho saía da manga do homem e sumia numa rachadura. Amon ouviu no rádio a notícia de que a Coruja levantara voo outra vez.
+A tigela era branca, com uma faixa azul na borda. No orfanato, os meninos disputavam as que tinham a faixa inteira. Quem ficava por último pegava uma lascada e passava o jantar virando a louça na mão pra achar um lugar bom de encostar a boca.
+
+Amon quase sempre chegava por último. Quase sempre encontrava uma inteira esperando por ele.
+
+Um fio vermelho saía da manga de Donato e sumia numa rachadura da parede. O padre mexeu a mão pra indicar o banco. No ouvido de Amon, a voz de Hinami avisou que a Coruja tinha levantado voo outra vez.
 
 **Amon:**
 
@@ -19695,21 +20309,107 @@ Um fio vermelho saía da manga do homem e sumia numa rachadura. Amon ouviu no r�
 
 — Exatamente.
 
-A primeira pancada partiu a mesa. Donato se desfez em dezenas de figuras menores. Annette entrou atrás de Amon e protegeu a porta da cozinha, onde duas famílias se escondiam desde a primeira sirene.
+A porta da cozinha rangeu atrás do padre. Pela fresta apareceu um olho à altura da maçaneta. Donato virou a cabeça e o olho sumiu.
 
-O padre recuou pra longe da luz. Amon encontrou o corpo verdadeiro guiado pela música que continuava ouvindo, mesmo quando todas as bocas se calaram. A tigela bateu no chão.
+Amon atravessou o refeitório.
 
-Quando o fio se rompeu, a Coruja caiu na praça.
+Donato levantou a mão. A primeira pancada partiu a mesa. A ponta de cá subiu, a de lá bateu no chão e a tigela correu pelo tampo até parar num vinco da toalha. Donato se desfez em dezenas de figuras menores. Uma agarrou Amon pela perna. Outras subiram pelos bancos e correram em direção à cozinha.
 
-Donato agonizava contra a parede. Perguntou se o filho enfim se sentia melhor.
+Annette entrou logo atrás dele. Alcançou a porta antes das primeiras figuras e a empurrou com as costas, abrindo espaço pra passar. Lá dentro, duas famílias se apertavam entre o fogão e a despensa. Um menino segurava a maçaneta com as duas mãos.
+
+**Annette:**
+
+— Você consegue soltar um pouquinho pra eu fechar?
+
+O menino soltou. Annette ouviu as pancadas do outro lado da madeira.
+
+**Menino:**
+
+— A gente veio porque ele chamou pra comer.
+
+Do refeitório vieram oito notas assobiadas, tão altas que as crianças na cozinha levantaram a cabeça ao mesmo tempo.
+
+### Do lado de fora da cozinha
+
+Amon caiu sobre um dos bancos. A madeira cedeu no meio e ele bateu com o queixo na ponta da mesa partida. Uma mão pequena agarrou a gola dele. Quando conseguiu arrancá-la, havia outras duas no lugar.
+
+Todas as figuras tinham o rosto do padre. Todas assobiavam.
+
+**Hinami, pelo rádio:**
+
+— Amon, ela tá voltando pra cima da escada!
+
+Ele tentou responder. O som que saiu da boca dele foi o mesmo que fazia quando era pequeno e acordava no meio da noite com a garganta fechada, tentando chamar alguém.
+
+Naquela época, Donato vinha com um copo de água. Sentava na cama e ficava ali, batendo com o indicador na borda do copo até o menino conseguir acompanhar o ritmo com a respiração.
+
+As primeiras quatro notas devagar. As outras quatro um pouco mais depressa.
+
+Amon bateu o braço no chão. As figuras se espalharam. Ele se levantou cambaleando, com metade do banco ainda presa à barra da calça.
 
 **Amon:**
 
-— Eu amava você. É por isso que eu ainda lembro da cara de cada menino que desapareceu.
+— Eu sei o que você fazia quando eu dormia.
 
-Ficou com ele até o fim.
+As bocas se calaram.
 
-Na saída, Annette encontrou Amon procurando alguma coisa no chão. Ajoelhou ao lado dele e ajudou a recolher os pedaços da tigela.
+As quatro últimas notas continuaram, bem baixinho, na louça.
+
+Atrás da ponta levantada da mesa, na sombra junto à parede, uma mão de homem batia com a unha na faixa azul da tigela. O fio vermelho tremia a cada toque.
+
+Amon avançou. Donato ergueu o braço e o fio esticou entre os dois. Por um instante Amon viu o rosto inteiro do padre, a testa franzida pelo esforço, o canto da boca levantado daquele jeito que ele tinha quando o menino acertava uma conta difícil.
+
+Dessa vez o joelho aguentou.
+
+Amon alcançou Donato. Os dois bateram juntos na parede, com força suficiente pra abrir a rachadura até o piso. O fio se rompeu. A tigela caiu.
+
+### Na praça
+
+A asa branca parou no alto. Hirako ainda teve tempo de empurrar o último homem pra dentro da escada antes que a sombra cobrisse a entrada inteira.
+
+A falsa Coruja caiu de lado, arrancou a fileira de bancos de concreto e deslizou pelo pátio até os pés de Kaiko.
+
+Hinami tirou os fones. O sino da igreja ainda vibrava. Esperou o estalo que costumava vir depois.
+
+Dessa vez ouviu só o sino.
+
+### À mesa
+
+Quando Annette abriu a porta da cozinha, Amon estava sentado no chão ao lado de Donato. As figuras pequenas tinham sumido. A sopa escorria por uma junta do piso até a ponta do sapato dele.
+
+O padre respirava com dificuldade. Amon tirou do bolso um lenço e limpou o canto da boca dele. Dobrou a parte suja pra dentro e passou de novo.
+
+**Donato:**
+
+— Tá se sentindo melhor, meu filho?
+
+Amon precisou de um tempo pra entender por que esperava tanto por aquela pergunta. Durante anos, quando imaginava os dois sozinhos outra vez, tinha uma resposta comprida. Sabia até onde ia fazer uma pausa pra olhar bem na cara do homem.
+
+**Amon:**
+
+— Eu amava você.
+
+O lenço já não tinha um canto limpo.
+
+**Amon:**
+
+— É por isso que eu ainda lembro da cara de cada menino que desapareceu. Eu ficava olhando pra cama vazia e querendo que você viesse sentar na minha.
+
+Donato moveu a mão. Amon deixou que ela descansasse sobre a dele.
+
+Na cozinha, Annette pediu às famílias que saíssem pela porta do pátio dos fundos. Acompanhou as duas até encontrar os socorristas e voltou sozinha.
+
+Amon continuava na mesma posição. Ela se sentou num banco perto da porta. Esperou com ele até que o padre parasse de respirar.
+
+Na hora de ir embora, já com um pé no corredor, ouviu Amon mexendo em alguma coisa debaixo da mesa. Voltou. Ele tinha juntado no lenço quase todos os pedaços da tigela. Tentava encaixar dois cacos brancos pela curva da borda.
+
+**Amon:**
+
+— Tá faltando um pedaço aqui.
+
+Annette se ajoelhou ao lado dele. Procuraram debaixo dos bancos, no vão junto à parede, entre as dobras da toalha. Quando ela achou o último pedaço, Amon abriu o lenço pra receber.
+
+A faixa azul ficou inteira na palma da mão dele.
 
 <!-- fim do capítulo 100 -->
 
