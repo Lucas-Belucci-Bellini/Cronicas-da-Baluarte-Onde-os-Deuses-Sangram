@@ -4,9 +4,9 @@
       "id": "cronicas-da-baluarte",
       "titulo": "Crônicas da Baluarte: Onde os Deuses Sangram",
       "original": "originais/Crônicas de Baluarte_ Onde os Deuses Sangram.md.md",
-      "bytes": 12443135,
-      "linhas": 247810,
-      "sha256": "9ac5ae4d4219a98caf29ca3436bbbaf4414fba13f685ae8e78ee947466c8a2de",
+      "bytes": 12535683,
+      "linhas": 249862,
+      "sha256": "31a30d08a7378aa62be21b2cb4c50375fe2c76a3a2ceb1b3a78b9226e73dc008",
       "partes": [
         {
           "arquivo": "01-a-chegada-do-caos.md",
@@ -9272,10 +9272,10 @@
         {
           "arquivo": "28-a-ruptura.md",
           "titulo": "A Ruptura",
-          "bytes": 589576,
-          "linhas": 17189,
+          "bytes": 682124,
+          "linhas": 19241,
           "linha_inicial": 230622,
-          "sha256": "216f3b296a21cbea395d4f130b0f44f5a7484942004fcd8807bd4c738db650bb",
+          "sha256": "bd546396450236996a5a04ad9f5ad857cadd290a25e8721d155ee67a68bac7e8",
           "extra": false,
           "capitulos": [
             {
@@ -9461,13 +9461,13 @@
             {
               "t": "Capítulo 31 — A lacuna",
               "n": "31",
-              "p": 814,
+              "p": 1400,
               "x": false
             },
             {
-              "t": "Capítulo 32 — A cela",
+              "t": "Capítulo 32 — Nível cinco",
               "n": "32",
-              "p": 1014,
+              "p": 1208,
               "x": false
             },
             {
@@ -9483,483 +9483,501 @@
               "x": false
             },
             {
-              "t": "Capítulo 35 — A fenda",
+              "t": "Capítulo 35 — Três e dez",
               "n": "35",
-              "p": 1236,
+              "p": 1235,
               "x": false
             },
             {
               "t": "Capítulo 36 — A caverna",
               "n": "36",
-              "p": 725,
+              "p": 1594,
               "x": false
             },
             {
-              "t": "Capítulo 37 — O convidado",
+              "t": "Capítulo 37 — O rastro do médico",
               "n": "37",
-              "p": 1061,
+              "p": 1305,
               "x": false
             },
             {
-              "t": "Capítulo 38 — Sexta cedo",
+              "t": "Capítulo 38 — O galpão",
               "n": "38",
-              "p": 819,
+              "p": 747,
               "x": false
             },
             {
-              "t": "Capítulo 39 — Primeiro dia",
+              "t": "Capítulo 39 — Alerta",
               "n": "39",
-              "p": 779,
+              "p": 1094,
               "x": false
             },
             {
-              "t": "Capítulo 40 — Segundo dia",
+              "t": "Capítulo 40 — Sexta cedo",
               "n": "40",
-              "p": 1124,
+              "p": 848,
               "x": false
             },
             {
-              "t": "Capítulo 41 — Terceiro dia",
+              "t": "Capítulo 41 — Ninguém atende",
               "n": "41",
-              "p": 942,
+              "p": 722,
               "x": false
             },
             {
-              "t": "Capítulo 42 — Cinquenta perguntas",
+              "t": "Capítulo 42 — A véspera",
               "n": "42",
-              "p": 1149,
+              "p": 719,
               "x": false
             },
             {
-              "t": "Capítulo 43 — A sopa",
+              "t": "Capítulo 43 — Mesa posta",
               "n": "43",
-              "p": 1381,
+              "p": 1153,
               "x": false
             },
             {
-              "t": "Capítulo 44 — A noite inteira",
+              "t": "Capítulo 44 — Reunião da casa",
               "n": "44",
-              "p": 1255,
+              "p": 2220,
               "x": false
             },
             {
-              "t": "Capítulo 45 — O que se aposta",
+              "t": "Capítulo 45 — Cinquenta perguntas",
               "n": "45",
-              "p": 972,
+              "p": 1514,
               "x": false
             },
             {
-              "t": "Capítulo 46 — Dois mil",
+              "t": "Capítulo 46 — O que se aposta",
               "n": "46",
-              "p": 1005,
+              "p": 1968,
               "x": false
             },
             {
-              "t": "Capítulo 47 — SSS",
+              "t": "Capítulo 47 — A sopa",
               "n": "47",
-              "p": 703,
+              "p": 2795,
               "x": false
             },
             {
-              "t": "Capítulo 48 — A família",
+              "t": "Capítulo 48 — Portão Sete",
               "n": "48",
-              "p": 927,
+              "p": 911,
               "x": false
             },
             {
-              "t": "Capítulo 49 — O galpão",
+              "t": "Capítulo 49 — O palco",
               "n": "49",
-              "p": 629,
+              "p": 1221,
               "x": false
             },
             {
-              "t": "Capítulo 50 — Alerta",
+              "t": "Capítulo 50 — Tóquio, prepare-se!",
               "n": "50",
-              "p": 689,
+              "p": 2090,
               "x": false
             },
             {
-              "t": "Capítulo 51 — A véspera",
+              "t": "Capítulo 51 — Irmãos",
               "n": "51",
-              "p": 802,
+              "p": 839,
               "x": false
             },
             {
-              "t": "Capítulo 52 — Portão Sete",
+              "t": "Capítulo 52 — Corredor vazio",
               "n": "52",
-              "p": 886,
+              "p": 1103,
               "x": false
             },
             {
-              "t": "Capítulo 53 — O palco",
+              "t": "Capítulo 53 — A noite inteira",
               "n": "53",
-              "p": 1049,
+              "p": 1282,
               "x": false
             },
             {
-              "t": "Capítulo 54 — Tóquio, prepare-se!",
+              "t": "Capítulo 54 — Vigilante",
               "n": "54",
-              "p": 1215,
+              "p": 692,
               "x": false
             },
             {
-              "t": "Capítulo 55 — Irmãos",
+              "t": "Capítulo 55 — Dois mil",
               "n": "55",
-              "p": 835,
+              "p": 1376,
               "x": false
             },
             {
-              "t": "Capítulo 56 — Corredor vazio",
+              "t": "Capítulo 56 — O que se paga",
               "n": "56",
-              "p": 972,
+              "p": 1001,
               "x": false
             },
             {
-              "t": "Capítulo 57 — Vigilante",
+              "t": "Capítulo 57 — SSS",
               "n": "57",
-              "p": 925,
+              "p": 1273,
               "x": false
             },
             {
-              "t": "Capítulo 58 — Guarda-chuva",
+              "t": "Capítulo 58 — A família",
               "n": "58",
-              "p": 939,
+              "p": 1607,
               "x": false
             },
             {
-              "t": "Capítulo 59 — Torra",
+              "t": "Capítulo 59 — Guarda-chuva",
               "n": "59",
-              "p": 683,
+              "p": 1187,
               "x": false
             },
             {
-              "t": "Capítulo 60 — Máscaras",
+              "t": "Capítulo 60 — Torra",
               "n": "60",
               "p": 683,
               "x": false
             },
             {
-              "t": "Capítulo 61 — Os nomes",
+              "t": "Capítulo 61 — Máscaras",
               "n": "61",
-              "p": 1482,
+              "p": 689,
               "x": false
             },
             {
-              "t": "Capítulo 62 — Cara ou coroa",
+              "t": "Capítulo 62 — Os nomes",
               "n": "62",
+              "p": 1541,
+              "x": false
+            },
+            {
+              "t": "Capítulo 63 — Cara ou coroa",
+              "n": "63",
               "p": 1435,
               "x": false
             },
             {
-              "t": "Capítulo 63 — Metade",
-              "n": "63",
-              "p": 1060,
-              "x": false
-            },
-            {
-              "t": "Capítulo 64 — O projetor",
+              "t": "Capítulo 64 — Metade",
               "n": "64",
-              "p": 897,
+              "p": 1062,
               "x": false
             },
             {
-              "t": "Capítulo 65 — Você me chamou?",
+              "t": "Capítulo 65 — O projetor",
               "n": "65",
-              "p": 858,
+              "p": 1092,
               "x": false
             },
             {
-              "t": "Capítulo 66 — Uma história velha, parte um",
+              "t": "Capítulo 66 — Você me chamou?",
               "n": "66",
-              "p": 727,
+              "p": 1159,
               "x": false
             },
             {
-              "t": "Capítulo 67 — A cliente da mesa quatro",
+              "t": "Capítulo 67 — O plantão seguinte",
               "n": "67",
+              "p": 1606,
+              "x": false
+            },
+            {
+              "t": "Capítulo 68 — Uma história velha, parte um",
+              "n": "68",
+              "p": 767,
+              "x": false
+            },
+            {
+              "t": "Capítulo 69 — A cliente da mesa quatro",
+              "n": "69",
               "p": 625,
               "x": false
             },
             {
-              "t": "Capítulo 68 — Prancheta",
-              "n": "68",
-              "p": 612,
+              "t": "Capítulo 70 — Prancheta",
+              "n": "70",
+              "p": 614,
               "x": false
             },
             {
-              "t": "Capítulo 69 — Coruja",
-              "n": "69",
+              "t": "Capítulo 71 — Coruja",
+              "n": "71",
               "p": 611,
               "x": false
             },
             {
-              "t": "Capítulo 70 — Charada",
-              "n": "70",
+              "t": "Capítulo 72 — Charada",
+              "n": "72",
               "p": 974,
               "x": false
             },
             {
-              "t": "Capítulo 71 — Respostas",
-              "n": "71",
-              "p": 902,
+              "t": "Capítulo 73 — Respostas",
+              "n": "73",
+              "p": 904,
               "x": false
             },
             {
-              "t": "Capítulo 72 — Sexta-feira, vista de cima",
-              "n": "72",
+              "t": "Capítulo 74 — Sexta-feira, vista de cima",
+              "n": "74",
               "p": 686,
               "x": false
             },
             {
-              "t": "Capítulo 73 — Debaixo da cidade",
-              "n": "73",
+              "t": "Capítulo 75 — Debaixo da cidade",
+              "n": "75",
               "p": 1412,
               "x": false
             },
             {
-              "t": "Capítulo 74 — Monstro",
-              "n": "74",
+              "t": "Capítulo 76 — Monstro",
+              "n": "76",
               "p": 1332,
               "x": false
             },
             {
-              "t": "Capítulo 75 — Corte",
-              "n": "75",
+              "t": "Capítulo 77 — Corte",
+              "n": "77",
               "p": 662,
               "x": false
             },
             {
-              "t": "Capítulo 76 — Medo",
-              "n": "76",
-              "p": 1802,
+              "t": "Capítulo 78 — Medo",
+              "n": "78",
+              "p": 1908,
               "x": false
             },
             {
-              "t": "Capítulo 77 — Antídoto",
-              "n": "77",
+              "t": "Capítulo 79 — Antídoto",
+              "n": "79",
               "p": 1948,
               "x": false
             },
             {
-              "t": "Capítulo 78 — O escritório do Price",
-              "n": "78",
-              "p": 818,
+              "t": "Capítulo 80 — O escritório do Price",
+              "n": "80",
+              "p": 822,
               "x": false
             },
             {
-              "t": "Capítulo 79 — Ordem de operação",
-              "n": "79",
+              "t": "Capítulo 81 — Ordem de operação",
+              "n": "81",
               "p": 831,
               "x": false
             },
             {
-              "t": "Capítulo 80 — A conversa longa",
-              "n": "80",
-              "p": 660,
-              "x": false
-            },
-            {
-              "t": "Capítulo 81 — Uma história velha, parte dois",
-              "n": "81",
-              "p": 677,
-              "x": false
-            },
-            {
-              "t": "Capítulo 82 — Pergunta de frente",
+              "t": "Capítulo 82 — A conversa longa",
               "n": "82",
-              "p": 525,
-              "x": false
-            },
-            {
-              "t": "Capítulo 83 — A rua",
-              "n": "83",
-              "p": 684,
-              "x": false
-            },
-            {
-              "t": "Capítulo 84 — O que o Amon contou",
-              "n": "84",
-              "p": 678,
-              "x": false
-            },
-            {
-              "t": "Capítulo 85 — A coruja quer ser vista",
-              "n": "85",
-              "p": 677,
-              "x": false
-            },
-            {
-              "t": "Capítulo 86 — Bane",
-              "n": "86",
-              "p": 1311,
-              "x": false
-            },
-            {
-              "t": "Capítulo 87 — O morcego caído",
-              "n": "87",
-              "p": 1468,
-              "x": false
-            },
-            {
-              "t": "Capítulo 88 — Três hipóteses",
-              "n": "88",
-              "p": 580,
-              "x": false
-            },
-            {
-              "t": "Capítulo 89 — O galpão vazio",
-              "n": "89",
-              "p": 707,
-              "x": false
-            },
-            {
-              "t": "Capítulo 90 — Eu sei",
-              "n": "90",
-              "p": 750,
-              "x": false
-            },
-            {
-              "t": "Capítulo 91 — Carta sem remetente",
-              "n": "91",
-              "p": 665,
-              "x": false
-            },
-            {
-              "t": "Capítulo 92 — O que o Amon não fez",
-              "n": "92",
-              "p": 608,
-              "x": false
-            },
-            {
-              "t": "Capítulo 93 — Sete noites",
-              "n": "93",
-              "p": 1010,
-              "x": false
-            },
-            {
-              "t": "Capítulo 94 — A sede",
-              "n": "94",
-              "p": 766,
-              "x": false
-            },
-            {
-              "t": "Capítulo 95 — A escolha da casa",
-              "n": "95",
-              "p": 736,
-              "x": false
-            },
-            {
-              "t": "Capítulo 96 — Fechado para reforma",
-              "n": "96",
-              "p": 634,
-              "x": false
-            },
-            {
-              "t": "Capítulo 97 — Os palhaços querem ingresso",
-              "n": "97",
-              "p": 355,
-              "x": false
-            },
-            {
-              "t": "Capítulo 98 — Visita",
-              "n": "98",
-              "p": 1024,
-              "x": false
-            },
-            {
-              "t": "Capítulo 99 — A véspera da véspera",
-              "n": "99",
-              "p": 740,
-              "x": false
-            },
-            {
-              "t": "Capítulo 100 — Vinte e duas horas",
-              "n": "100",
-              "p": 698,
-              "x": false
-            },
-            {
-              "t": "Capítulo 101 — Gente na rua",
-              "n": "101",
-              "p": 794,
-              "x": false
-            },
-            {
-              "t": "Capítulo 102 — O relógio",
-              "n": "102",
-              "p": 1050,
-              "x": false
-            },
-            {
-              "t": "Capítulo 103 — A garçonete",
-              "n": "103",
-              "p": 702,
-              "x": false
-            },
-            {
-              "t": "Capítulo 104 — Pai e filha",
-              "n": "104",
-              "p": 740,
-              "x": false
-            },
-            {
-              "t": "Capítulo 105 — Achei",
-              "n": "105",
               "p": 666,
               "x": false
             },
             {
-              "t": "Capítulo 106 — O último ato",
+              "t": "Capítulo 83 — Uma história velha, parte dois",
+              "n": "83",
+              "p": 677,
+              "x": false
+            },
+            {
+              "t": "Capítulo 84 — Pergunta de frente",
+              "n": "84",
+              "p": 525,
+              "x": false
+            },
+            {
+              "t": "Capítulo 85 — A rua",
+              "n": "85",
+              "p": 684,
+              "x": false
+            },
+            {
+              "t": "Capítulo 86 — O que o Amon contou",
+              "n": "86",
+              "p": 678,
+              "x": false
+            },
+            {
+              "t": "Capítulo 87 — A coruja quer ser vista",
+              "n": "87",
+              "p": 677,
+              "x": false
+            },
+            {
+              "t": "Capítulo 88 — Bane",
+              "n": "88",
+              "p": 1311,
+              "x": false
+            },
+            {
+              "t": "Capítulo 89 — O morcego caído",
+              "n": "89",
+              "p": 1495,
+              "x": false
+            },
+            {
+              "t": "Capítulo 90 — Três hipóteses",
+              "n": "90",
+              "p": 607,
+              "x": false
+            },
+            {
+              "t": "Capítulo 91 — O galpão vazio",
+              "n": "91",
+              "p": 769,
+              "x": false
+            },
+            {
+              "t": "Capítulo 92 — Eu sei",
+              "n": "92",
+              "p": 756,
+              "x": false
+            },
+            {
+              "t": "Capítulo 93 — Carta sem remetente",
+              "n": "93",
+              "p": 704,
+              "x": false
+            },
+            {
+              "t": "Capítulo 94 — O que o Amon não fez",
+              "n": "94",
+              "p": 648,
+              "x": false
+            },
+            {
+              "t": "Capítulo 95 — Sete noites",
+              "n": "95",
+              "p": 1033,
+              "x": false
+            },
+            {
+              "t": "Capítulo 96 — A sede",
+              "n": "96",
+              "p": 1044,
+              "x": false
+            },
+            {
+              "t": "Capítulo 97 — A escolha da casa",
+              "n": "97",
+              "p": 756,
+              "x": false
+            },
+            {
+              "t": "Capítulo 98 — Fechado para reforma",
+              "n": "98",
+              "p": 643,
+              "x": false
+            },
+            {
+              "t": "Capítulo 99 — Os palhaços querem ingresso",
+              "n": "99",
+              "p": 391,
+              "x": false
+            },
+            {
+              "t": "Capítulo 100 — Visita",
+              "n": "100",
+              "p": 1107,
+              "x": false
+            },
+            {
+              "t": "Capítulo 101 — A véspera da véspera",
+              "n": "101",
+              "p": 746,
+              "x": false
+            },
+            {
+              "t": "Capítulo 102 — Vinte e duas horas",
+              "n": "102",
+              "p": 742,
+              "x": false
+            },
+            {
+              "t": "Capítulo 103 — Gente na rua",
+              "n": "103",
+              "p": 798,
+              "x": false
+            },
+            {
+              "t": "Capítulo 104 — O relógio",
+              "n": "104",
+              "p": 970,
+              "x": false
+            },
+            {
+              "t": "Capítulo 105 — A garçonete",
+              "n": "105",
+              "p": 719,
+              "x": false
+            },
+            {
+              "t": "Capítulo 106 — Pai e filha",
               "n": "106",
-              "p": 1927,
+              "p": 778,
               "x": false
             },
             {
-              "t": "Capítulo 107 — O laboratório",
+              "t": "Capítulo 107 — Achei",
               "n": "107",
-              "p": 705,
+              "p": 712,
               "x": false
             },
             {
-              "t": "Capítulo 108 — Voltei",
+              "t": "Capítulo 108 — O último ato",
               "n": "108",
+              "p": 1966,
+              "x": false
+            },
+            {
+              "t": "Capítulo 109 — O laboratório",
+              "n": "109",
+              "p": 731,
+              "x": false
+            },
+            {
+              "t": "Capítulo 110 — Voltei",
+              "n": "110",
               "p": 730,
               "x": false
             },
             {
-              "t": "Capítulo 109 — Ele disse o meu nome",
-              "n": "109",
-              "p": 619,
+              "t": "Capítulo 111 — Ele disse o meu nome",
+              "n": "111",
+              "p": 645,
               "x": false
             },
             {
-              "t": "Capítulo 110 — Os papéis do Kanou",
-              "n": "110",
+              "t": "Capítulo 112 — Os papéis do Kanou",
+              "n": "112",
               "p": 560,
               "x": false
             },
             {
-              "t": "Capítulo 111 — Sob o sinal",
-              "n": "111",
-              "p": 1102,
-              "x": false
-            },
-            {
-              "t": "Capítulo 112 — Voltamos",
-              "n": "112",
-              "p": 1014,
-              "x": false
-            },
-            {
-              "t": "Capítulo 113 — A proposta",
+              "t": "Capítulo 113 — Sob o sinal",
               "n": "113",
-              "p": 1267,
+              "p": 1389,
               "x": false
             },
             {
-              "t": "Capítulo 114 — Quatro condições",
+              "t": "Capítulo 114 — A assinatura",
               "n": "114",
-              "p": 1683,
+              "p": 1215,
+              "x": false
+            },
+            {
+              "t": "Capítulo 115 — Voltamos",
+              "n": "115",
+              "p": 1151,
+              "x": false
+            },
+            {
+              "t": "Capítulo 116 — A proposta",
+              "n": "116",
+              "p": 2085,
+              "x": false
+            },
+            {
+              "t": "Capítulo 117 — Quatro condições",
+              "n": "117",
+              "p": 1822,
               "x": false
             }
           ]
@@ -11276,14 +11294,14 @@
     }
   ],
   "verificacao": {
-    "quando": "2026-12-20T18:34:24.297Z",
+    "quando": "2026-12-21T00:57:49.433Z",
     "por": "site/scripts/preparar.ts",
     "historias": [
       {
         "id": "cronicas-da-baluarte",
         "ok": true,
-        "bytes": 12443135,
-        "sha256": "9ac5ae4d4219a98caf29ca3436bbbaf4414fba13f685ae8e78ee947466c8a2de",
+        "bytes": 12535683,
+        "sha256": "31a30d08a7378aa62be21b2cb4c50375fe2c76a3a2ceb1b3a78b9226e73dc008",
         "partes": 28
       },
       {
