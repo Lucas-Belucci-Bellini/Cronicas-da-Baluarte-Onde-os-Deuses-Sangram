@@ -789,31 +789,55 @@ E então, pra surpresa dos três, precisou se apoiar no batente.
 
 ### O posto em frente
 
-O advogado nunca tinha visto uma oficina tão limpa. No caminho entre a porta de enrolar e o gabinete envidraçado, parou duas vezes pra olhar as solas dos sapatos. Na segunda, o mecânico que vinha atrás dele desenrolou um pedaço de borracha no chão e, com toda a paciência do mundo, pediu que pisasse no meio.
-
-O piso desceu.
-
-O homem alcançou a manga de Amon com uma mão e a pasta que ele levava debaixo da camisa com a outra. Do lado de fora do quadrado de borracha, o mecânico continuou enxugando o cavalete com uma flanela. A última coisa que enxergaram dele foi a ponta de uma bota amarela de graxa.
+O advogado reconheceu a oficina antes de Touka anunciar que haviam chegado.
 
 **Advogado:**
 
-— Faz oito anos que eu trago meu carro aqui.
+— Eu conheço esse lugar. Trago meu carro aqui há oito anos.
 
 **Touka:**
 
-— Tem quanto tempo que o senhor não troca o óleo?
+— E nunca desconfiou de nada?
 
 **Advogado:**
 
-— Uns seis meses.
+— Desconfiei do preço da última revisão.
+
+Amon quase riu. A pasta que carregava, entretanto, continha os nomes de quatro pessoas desaparecidas. Não conseguia esquecer nenhum deles.
+
+A oficina escondia uma instalação da Baluarte. Quando chegaram ao interior, o advogado perdeu a vontade de reclamar do preço. Havia trabalhadores descarregando alimentos, técnicos discutindo com um mecânico e gente que cumprimentava Touka como uma velha conhecida.
+
+**Ford:**
+
+— Touka! O Yoshimura mandou dizer que quer a garrafa térmica de volta.
 
 **Touka:**
 
-— Então era outro sujeito.
+— Então parem de esquecer de devolver.
 
-Amon teria rido em qualquer outro dia. Naquela manhã era a primeira vez que via o interior das instalações dos homens que fora encarregado de identificar no vigésimo. Em menos de dez segundos, o elevador passou por um pavimento com dois veículos de transporte que ele não saberia classificar e um segundo onde homens armados levantavam sacos de farinha de dentro de uma caçamba. Um deles parou pra cumprimentar Touka.
+Sam Fisher apareceu ao lado de Ford, que imediatamente apontou para ele.
 
-Quando a plataforma parou, sentiu na nuca o ar quente da saída de uma máquina. O som dos ventiladores lhe trouxe à memória o dia em que visitara o laboratório onde guardavam Rize. Instintivamente procurou no teto as câmeras de segurança.
+**Ford:**
+
+— Dessa vez foi culpa dele.
+
+**Sam:**
+
+— Eu nem tomo café naquela garrafa.
+
+Amon observou os dois. Durante meses, tentara entender aquela organização pelos relatórios da CCG. Nenhum documento o preparara para encontrar seus integrantes discutindo sobre uma garrafa térmica.
+
+**Amon:**
+
+— Preciso falar com Annette. É sobre a Hinami.
+
+Ford deixou de sorrir.
+
+**Ford:**
+
+— Ela está esperando vocês.
+
+Quando chegaram, Amon procurou instintivamente as câmeras no teto.
 
 **Annette:**
 
@@ -1191,11 +1215,31 @@ A lâmpada da cozinha ficaria acesa por mais vinte noites.
 
 ### Oito quilômetros a pé
 
-Segundo o departamento de despesas da CCG, no domingo em que levara Akira ao enterro de um colega, Amon também fizera uma viagem a Rushima, trouxera de volta quatrocentos quilos de roupa de cama e pedira reembolso por dois cafés.
+Amon encontrou seu próprio nome numa viagem que nunca fizera.
 
-Amon tinha certa consideração pelo trabalho que dava sustentar uma mentira dessas. Alguém tinha de se dar ao trabalho de conferir os horários, procurar os nomes de quem já estivesse longe, fazer a letra combinar com a que aparecia no papel de três meses antes. Esperava pelo menos algum capricho. Em vez disso, na primeira tarde com acesso aos livros da contabilidade, encontrou uma sequência de viagens em que nem se tinham dado ao trabalho de variar o valor do troco.
+No domingo em questão, estivera com Akira no enterro de um colega. Segundo os registros da CCG, porém, também viajara a Rushima e transportara quatrocentos quilos de roupa de cama.
 
-Na segunda tarde, a funcionária que carimbava as folhas trouxe de casa um par de sapatos baixos pra trocar com os saltos do uniforme. Era uma senhora perto da aposentadoria que conseguia ficar uma hora inteira sem dizer uma palavra e depois, no meio da soma, contar uma história que levava mais uma hora. Amon ficou sabendo do casamento das três filhas dela e do preço de alugar um salão com vista pro rio.
+Levou a descoberta à funcionária responsável pelas despesas.
+
+**Amon:**
+
+— A senhora se lembra de ter me visto aqui naquele domingo?
+
+**Funcionária:**
+
+— Domingo? Eu estava no aniversário da minha neta.
+
+**Amon:**
+
+— Pois parece que nós dois trabalhamos sem saber.
+
+Ela examinou o registro. O sorriso desapareceu.
+
+**Funcionária:**
+
+— Espere. Esse motorista esteve aqui reclamando do pagamento.
+
+Amon puxou uma cadeira. Pela primeira vez naquela semana, tinha diante de si alguém que talvez conhecesse uma pessoa envolvida na história, e não apenas mais uma assinatura.
 
 Na sexta, o café chegou com um pires extra.
 
