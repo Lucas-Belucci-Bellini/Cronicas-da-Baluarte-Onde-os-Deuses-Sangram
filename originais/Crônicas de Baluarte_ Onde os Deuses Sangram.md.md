@@ -247451,7 +247451,41 @@ Juuzou apertou o rádio.
 
 — Contato em cima!
 
-Shinohara recuou pra rua, de quinque erguida. Procurou a kagune contra o céu. Deu de cara com a barriga de um helicóptero passando por cima dele.
+Shinohara virou a tempo de ver Juuzou quebrar a janela com a maleta.
+
+**Shinohara:**
+
+— Juuzou, espe...
+
+Juuzou já tinha um pé no parapeito. Saltou pelo vão, a mão direita saiu do paletó e uma das facas quinque acertou o helicóptero em pleno voo.
+
+Lá dentro, o piloto ouviu uma pancada seca junto ao ouvido esquerdo. Virou o rosto. A ponta da lâmina tinha atravessado o revestimento da cabine e arrancado uma lasca da pintura do capacete dele.
+
+**Piloto:**
+
+— Comando, recebi um ataque na decolagem! Veio do café!
+
+A aeronave inclinou sobre a rua. Da porta lateral, um soldado de armadura cinza saltou em cima do teto de uma viatura. As quatro portas se abriram de uma vez.
+
+Juuzou caiu na calçada entre os cacos, já com outra faca na mão. O soldado pegou o pulso dele antes do segundo arremesso e o jogou de volta pra dentro do Anteiku.
+
+O sino tocou com o impacto das costas de Juuzou na porta, pelo lado de dentro.
+
+**Investigador:**
+
+— Derrubaram o Suzuya!
+
+Shinohara ainda tentou segurar o homem pelo colete. Ele escapou. A primeira quinque bateu no peito do soldado. A segunda veio de trás. Do prédio em frente, a Baluarte desceu pra buscar o companheiro.
+
+Quando Juuzou levantou a cabeça por cima do parapeito, tinha um investigador pendurado no toldo, dois de armadura atravessando a rua e Shinohara tentando tirar o motorista de dentro da viatura amassada.
+
+**Juuzou:**
+
+— Shinohara! Quer que eu tire ele daí?
+
+**Shinohara:**
+
+— Quero que você use a porta!
 
 *Posto, aqui é o nove! Tem outro subindo do estacionamento!*
 
@@ -247461,13 +247495,11 @@ Shinohara recuou pra rua, de quinque erguida. Procurou a kagune contra o céu. D
 
 — São três. Daqui dá pra ver os três.
 
-Ele saiu pra contar o resto.
+Dessa vez ele usou a porta. Ajudou Shinohara a tirar o motorista e, quando olhou pra cima de novo, perdeu a conta.
 
-Desistiu na esquina.
+De todos os helipontos do Distrito 20, as aeronaves levantaram voo. Os helicópteros subiam entre os prédios, sacudindo os toldos das lojas. Mais alto, jatos VTOL erguiam-se na vertical, de nariz apontado pro rio. O primeiro inclinou e passou sobre a avenida. O ronco engoliu o que Shinohara estava dizendo. Na esquina, o soldado de cinza arrancou do peito a lâmina quebrada de uma quinque e correu pro leste. Juuzou foi atrás.
 
-De todos os helipontos do Distrito 20, as aeronaves levantaram voo. Os helicópteros subiam entre os prédios, sacudindo os toldos das lojas. Mais alto, jatos VTOL erguiam-se na vertical, de nariz apontado pro rio. O primeiro inclinou e passou sobre a avenida. O ronco engoliu o que Shinohara estava dizendo. Por toda a extensão da rua, os investigadores tinham parado de correr.
-
-Um deles ainda segurava a porta da viatura aberta pra um colega que tinha esquecido de entrar.
+No rádio da CCG, a voz de Shinohara tentava explicar quem tinha atacado primeiro. Ninguém deixava ele terminar.
 
 ### O mapa do pai
 
@@ -247519,7 +247551,7 @@ Marude baixou a cabeça. Apertou a ponte do nariz com dois dedos.
 
 ### A rua do café
 
-Na rua do café, Amon estava na calçada oposta, do lado da Annette, com a maleta na mão. Ouviu o rádio inteiro sem se mexer.
+Na rua do café, Amon estava na calçada oposta, do lado da Annette, com a maleta na mão. Tinha acabado de descer o colega do toldo quando ouviu a ordem de Marude pro telhado nove.
 
 Do outro lado da rua, no sexto andar do prédio quatro do complexo, a janela de um apartamento estava com a luz apagada. Tinha uma caixa de transporte pendurada nela, com um passarinho amarelo dentro, olhando para a rua.
 
@@ -247567,7 +247599,7 @@ Annette passou do lado dele sem sacar a katana. Pegou o investigador ferido pelo
 
 ### A ordem de Shinohara
 
-Quando Shinohara chegou à saída leste, o homem que tinha ferido o investigador já estava de joelhos. Um soldado de armadura cinza segurava a kagune dele contra o asfalto com a sola da bota.
+Quando Shinohara alcançou Juuzou na saída leste, o homem que tinha ferido o investigador já estava de joelhos. O soldado da rua do café segurava a kagune dele contra o asfalto com a sola da bota. No peito da armadura cinza, a marca funda da lâmina quebrada.
 
 A uns dez metros dali, mais dois soldados faziam uma fila de moradores passar pela entrada da galeria. Entre eles ia uma menina de olho vermelho, sem máscara, carregando o pai nas costas.
 
@@ -249271,7 +249303,17 @@ Marude falou primeiro, porque tinha que falar.
 
 — Não a nós. — Ele disse seco, de uma vez, para acabar logo. — A uma senhora de xale, a um bombeiro de folga, a um homem de capa e a alguém que cortou uma mangueira e não deixou nome.
 
-O diretor de óculos tirou da pasta uma fotografia do Anteiku. Na vitrine, refletido com uma nitidez que permitia contar os rebites da porta, um helicóptero.
+O diretor de óculos tirou da pasta duas imagens da câmera de uma viatura. Na primeira, um helicóptero refletido na vitrine do Anteiku. Na segunda, a vitrine em pedaços e o Suzuya no ar, com o braço direito estendido.
+
+**Diretor de óculos:**
+
+— Quem deu a ordem de atacar a aeronave?
+
+**Shinohara:**
+
+— Ninguém. O Juuzou atacou primeiro. Eu vi.
+
+O diretor virou a primeira fotografia de volta pra cima.
 
 **Diretor de óculos:**
 
@@ -249470,6 +249512,8 @@ Na segunda de manhã, antes de todo mundo chegar, Shinohara tirou da parede da s
 O Anteiku reabriu numa quinta-feira, doze dias depois da operação, às oito em ponto.
 
 Yoshimura virou a placa ele mesmo. Andava com um pouco mais de cuidado. Segurava no batente da porta um segundo a mais. Mas virou a placa, tirou o papel de *fechado para reforma* da porta, dobrou em quatro e guardou no bolso da camisa, do lado de um marcador de livro preto com um furo no meio.
+
+Koma tinha passado a manhã de quarta com o vidraceiro. Ainda assim, quando puxou a primeira cadeira junto à janela nova, achou um caquinho de vidro preso no feltro de um dos pés.
 
 Hetare voltou para a caixa de sapato ao lado do caixa e passou a primeira hora gritando o próprio nome para cada cliente que entrava, como quem conta presença.
 
