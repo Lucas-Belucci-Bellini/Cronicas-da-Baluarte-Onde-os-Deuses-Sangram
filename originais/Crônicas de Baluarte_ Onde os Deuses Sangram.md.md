@@ -246775,7 +246775,7 @@ Mas não insistiu. Olhou para o Kaneki. Ele olhou de volta. Nenhum dos dois diss
 
 **Slayer:**
 
-— A gente cobre. — Ele contou nos dedos. — Ghost e Kaneki com o Yoshimura. A 141 na superfície, tirando civil do caminho. Jin-Woo com sombra em cada esquina. Batman na rua. Tony e o Steve no complexo. Annette com o Amon, onde a CCG mandar. — Ele baixou a mão. — Ninguém de uniforme. Ninguém com símbolo. Ninguém diz o nosso nome.
+— A gente cobre. — Ele contou nos dedos. — Ghost e Kaneki com o Yoshimura. A 141 na superfície, tirando civil do caminho. Jin-Woo com sombra em cada esquina. Batman na rua. Tony e o Steve no complexo. Annette com o Amon, onde a CCG mandar. — Ele baixou a mão. — Na rua, ninguém de uniforme. Ninguém com símbolo. Ninguém diz o nosso nome.
 
 **Batman:**
 
@@ -247287,6 +247287,56 @@ Na tela grande, o JARVIS mostrava em câmera lenta o vídeo do Portão Sete que 
 
 — Por isso eu não vou brigar com ele. — O Batman vestiu a capa. — Eu vou fazer ele brigar com o relógio.
 
+### Sábado, antes do cordão
+
+Às seis da tarde, Price veio buscar a chave da oficina. O dono já tinha tirado os carros. Faltava um, suspenso no elevador, sem as quatro rodas.
+
+**Dono da oficina:**
+
+— Esse aí fica. Você disse que precisava do chão.
+
+Price olhou por baixo do carro. Dava pra passar uma maca com folga.
+
+**Price:**
+
+— E o senhor, vai pra onde?
+
+**Dono da oficina:**
+
+— Pra casa da minha filha. Se baixar o elevador, eu te mato.
+
+Às sete, um médico da Baluarte já atendia ali uma senhora que tinha torcido o pé na mudança. Ela foi a primeira a reclamar do cheiro de óleo.
+
+Price saiu pelos fundos. No estacionamento, os blindados esperavam debaixo da camuflagem. Do outro lado do rio, a equipe da estação acabava de avisar que o último abrigo estava pronto.
+
+Na tela que ele levava na mão, as doze quadras que a CCG ia fechar cabiam debaixo do polegar. Price diminuiu a imagem até enxergar o Distrito 20 inteiro. Da oficina até o terminal da outra ponta, cada setor tinha onde receber feridos, onde abrigar famílias e de onde tirar gente pelo ar. A Baluarte tinha passado a semana preparando o distrito pra uma guerra.
+
+**Price (no comunicador):**
+
+*Slayer. A CCG vem atrás da Coruja. A Aogiri vem em cima deles. E o palhaço?*
+
+**Slayer:**
+
+*Vem junto. O que ele quer fazer quando chegar é que eu queria saber.*
+
+**Price:**
+
+*Tem investigador que vai passar a noite a dez metros de um helicóptero nosso. Assim que o primeiro subir, acabou o segredo.*
+
+**Slayer:**
+
+*Eu sei.*
+
+**Price:**
+
+*E se a sede deles ligar perguntando de quem é?*
+
+**Slayer:**
+
+*Dá o telefone do Stark.*
+
+Price guardou a tela. O primeiro carro da polícia estava dobrando a esquina.
+
 <!-- fim do capítulo 101 -->
 
 ## Capítulo 102 — Vinte e duas horas
@@ -247323,7 +247373,7 @@ As lanternas varreram o salão. Mesas. Cadeiras viradas em cima das mesas. O bal
 
 **Juuzou:**
 
-— Ninguém em casa.
+— A cafeteria tá vazia, Shinohara. Não tem ninguém aqui.
 
 Eles entraram com cuidado. Cozinha: limpa. Depósito: sacos de café, caixas de guardanapo. O andar de cima: um quarto com uma cama feita, uma estante de livros, uma xícara lavada de boca para baixo no parapeito. Nada que cheirasse a ghoul. Nada que não cheirasse a café.
 
@@ -247374,6 +247424,98 @@ Marude pegou o próprio rádio.
 — Todas as unidades. Plano dois. A Coruja não está no ninho. A Coruja está no distrito. — Ele olhou para o canto vazio onde o Arima não estava. — Arima. Norte.
 
 Ninguém respondeu no rádio. Ninguém precisava.
+
+### A janela
+
+Shinohara já estava com um pé na calçada quando ouviu Juuzou bater com os nós dos dedos no vidro.
+
+**Shinohara:**
+
+— Juuzou, vamos! Mandaram a gente pro leste.
+
+**Juuzou:**
+
+— Um pouquinho.
+
+Ele tinha soltado a pena em cima do balcão pra fechar a maleta. Agora ela corria pelo assoalho, aos pulinhos, na direção da porta. O vidro vibrava debaixo dos dedos dele.
+
+Juuzou encostou a testa na janela e olhou pra cima.
+
+No prédio baixo em frente, bem onde ele tinha visto duas caixas-d’água na chegada, acendeu um círculo de luzes verdes. Por um segundo ainda dava pra ver os azulejos azuis de uma das caixas atravessando a cabine do piloto. A imagem se desfez.
+
+No meio do heliponto, um helicóptero militar já estava com o trem de pouso a um palmo do chão.
+
+Juuzou apertou o rádio.
+
+**Juuzou:**
+
+— Contato em cima!
+
+Shinohara recuou pra rua, de quinque erguida. Procurou a kagune contra o céu. Deu de cara com a barriga de um helicóptero passando por cima dele.
+
+*Posto, aqui é o nove! Tem outro subindo do estacionamento!*
+
+*Negativo, nove, esse aqui saiu do hospital!*
+
+**Juuzou:**
+
+— São três. Daqui dá pra ver os três.
+
+Ele saiu pra contar o resto.
+
+Desistiu na esquina.
+
+De todos os helipontos do Distrito 20, as aeronaves levantaram voo. Os helicópteros subiam entre os prédios, sacudindo os toldos das lojas. Mais alto, jatos VTOL erguiam-se na vertical, de nariz apontado pro rio. O primeiro inclinou e passou sobre a avenida. O ronco engoliu o que Shinohara estava dizendo. Por toda a extensão da rua, os investigadores tinham parado de correr.
+
+Um deles ainda segurava a porta da viatura aberta pra um colega que tinha esquecido de entrar.
+
+### O mapa do pai
+
+No banco, Akira tirou o fone de um ouvido. O barulho continuou igual. Caiu pó do forro em cima da mesa.
+
+**Marude:**
+
+— Quem pediu apoio aéreo?
+
+**Akira:**
+
+— Eu liguei pra sede assim que o Suzuya avisou. Estão perguntando se foi o senhor.
+
+Do outro lado da linha, o operador da estação central pediu pra repetir. Atrás da voz dele, Marude ouviu o mesmo rugido que acabava de passar por cima do banco.
+
+**Marude:**
+
+— A estação fica a oito quilômetros daqui.
+
+Akira puxou o mapa do pai de debaixo dos outros. Era o único que pegava o distrito inteiro. Marcou a estação, o hospital, o estacionamento. O lápis foi parando cada vez mais longe do café.
+
+**Akira:**
+
+— O Shinohara falou isso lá na sede. — Ela passou o lápis por uma fileira de alfinetes do pai. — Tranquilo demais. Lembra?
+
+**Marude:**
+
+— A gente veio caçar a Coruja de um olho só e encontrou uma organização militar.
+
+Mais uma chamada. Akira fez outra cruz, dessa vez na margem do rio.
+
+**Marude:**
+
+— Então era por isso que o vigésimo era tão quieto.
+
+*Posto, aqui é o nove. Um deles tá descendo na minha frente. Tem um homem na porta. Ele tá...*
+
+**Marude:**
+
+— Tá o quê, nove?
+
+*Perguntando se o nosso ferido pode ir deitado.*
+
+Marude baixou a cabeça. Apertou a ponte do nariz com dois dedos.
+
+**Marude:**
+
+— Pode, nove. Manda alguém nosso junto e me avisa onde pousar.
 
 ### A rua do café
 
@@ -247470,6 +247612,12 @@ O homem de chapéu era o Price. Atrás da loja, no beco, ele recebeu a mulher e 
 *Leva os dois, Soap.*
 
 Ninguém da 141 usava uniforme. Ninguém usava símbolo. Para quem olhasse de longe, eram homens de jaqueta escura tirando gente de prédios, como faz qualquer bombeiro, só que mais rápido e sem sirene.
+
+Na esquina da oficina, Gaz precisou parar. Um investigador atravessou a rua de costas, abrindo caminho pra uma maca. O homem na frente, de capacete e viseira escura, era o mesmo que, minutos antes, tinha perguntado pelo ferido na porta do helicóptero.
+
+O ferido levantou dois dedos pra agradecer a passagem. Gaz respondeu com dois no volante.
+
+Debaixo do carro sem rodas, o médico já esperava por ele.
 
 ### Ayato
 
@@ -248027,7 +248175,25 @@ Uma lanterna acendeu no alto, no palco de formatura da escola, no fundo da quadr
 
 **Coringa:**
 
-— Boa noite! — Ele acenou com o controle remoto. — Hoje a gente vai fazer um jogo. É bem simples. Tem ghouls entre vocês.
+— Boa noite! — Ele acenou com o controle remoto.
+
+Um helicóptero passou tão baixo que as tabelas de basquete tremeram. Um menino na primeira fila olhou pro teto.
+
+**Coringa:**
+
+— Eu também achei que eles iam entrar por aí.
+
+Esperou o barulho se afastar. O menino continuou olhando pra cima.
+
+**Coringa:**
+
+— Sabe qual é o problema de ter tanta gente lá fora brigando com a Aogiri? — Ele inclinou a cabeça até entrar no campo de visão do garoto. — Ninguém veio brincar aqui dentro.
+
+Puxou a cadeira pra beira do palco.
+
+**Coringa:**
+
+— Hoje a gente vai fazer um jogo. É bem simples. Tem ghouls entre vocês.
 
 Ninguém respirou.
 
@@ -248296,6 +248462,8 @@ Palhaços: entre vinte e trinta. Nenhum capturado. Danos a vitrines e a três ca
 Investigadores: muitos feridos. Quatro mortos. Os nomes chegariam de manhã.
 
 Civis: dezessete retirados de prédios dentro do cordão por gente do próprio bairro, segundo os depoimentos. Nenhum morto.
+
+Aeronaves militares sobre o Distrito 20. Origem desconhecida. O investigador do telhado nove acompanhou o colega ferido até uma oficina mecânica convertida em posto médico. Os dois voltaram de ambulância. O ferido conservou a perna.
 
 Indivíduo de grande porte, sem kagune, origem desconhecida: encontrado amarrado a um blindado na avenida e transferido para a Cochlea.
 
@@ -248931,7 +249099,33 @@ Marude falou primeiro, porque tinha que falar.
 
 — Não a nós. — Ele disse seco, de uma vez, para acabar logo. — A uma senhora de xale, a um bombeiro de folga, a um homem de capa e a alguém que cortou uma mangueira e não deixou nome.
 
-O diretor de óculos anotou alguma coisa.
+O diretor de óculos tirou da pasta uma fotografia do Anteiku. Na vitrine, refletido com uma nitidez que permitia contar os rebites da porta, um helicóptero.
+
+**Diretor de óculos:**
+
+— E esses aqui? Também vamos agradecer?
+
+**Marude:**
+
+— O rapaz do nove já agradeceu. Eu quero saber a quem.
+
+**Diretor de óculos:**
+
+— O dono da oficina?
+
+**Marude:**
+
+— Me trouxe uma conta de luz. Disse que, se eu descobrir quem alugou o lugar, é pra mandar pra eles. — Marude virou a foto de frente pro diretor. — Temos imagens de uma força militar operando no distrito inteiro. Se o senhor achar nessa foto alguma coisa que ligue o piloto ao dono do café, me mostra. Minha equipe tá procurando desde domingo.
+
+**Diretor de óculos:**
+
+— E vai continuar?
+
+**Marude:**
+
+— Vai. Abri uma investigação separada. O primeiro depoimento é do Suzuya. Ele desenhou até as caixas-d’água.
+
+O diretor de óculos virou a fotografia de lado, procurando as caixas.
 
 **Marude:**
 
