@@ -6,9 +6,9 @@
       "titulo": "Crônicas da Baluarte: Onde os Deuses Sangram",
       "original": "originais/Crônicas de Baluarte_ Onde os Deuses Sangram.md.md",
       "pasta": "historias/cronicas-da-baluarte",
-      "bytes": 13263023,
-      "linhas": 269261,
-      "sha256": "6ceb0294236dcc555adde3fb35dbcd75e38763c73d52dcbfd01bd988708b0fcb",
+      "bytes": 13370706,
+      "linhas": 271319,
+      "sha256": "97f3a05ae190124853a1d786aedef65d7b93039a89d8787597911fb01995703b",
       "partes": [
         {
           "ordem": 0,
@@ -306,9 +306,9 @@
           "titulo": "Um Novo Mundo",
           "tipo": "texto",
           "linha_inicial": 256272,
-          "linhas": 12990,
-          "bytes": 534106,
-          "sha256": "a9d481d4fb0ce07a6a6f456e9477798250f992a7d155d338228ea10d0d80182c"
+          "linhas": 15048,
+          "bytes": 641789,
+          "sha256": "86cbda828b31e02204d6b3d2003b49852ca2f79ce9bc936cda857d4a62b33086"
         }
       ]
     },

@@ -9107,99 +9107,575 @@ Depois dobrou o original em três, pôs num envelope de fornecedor de café, esc
 
 ### Château, sexta-feira
 
-O alarme das seis e meia tocou na cozinha. Saiko tirou a panela do fogo. Durante um mês aquele som significara que o professor já tinha saído, que o jantar de sexta era por conta deles e que o primeiro a reclamar da comida ficava com a louça.
+O alarme das seis e meia tocou na cozinha.
+
+Era um despertador de corda, de metal vermelho, com dois sinos em cima, que Haise tinha comprado numa loja de usados no primeiro mês do Château porque dizia que alarme de celular não tinha autoridade. Ficava em cima da geladeira. Tocava às seis e meia toda sexta-feira, desde o começo, e durante um mês aquele som tinha significado sempre a mesma coisa: que o professor já tinha saído pro plantão de fim de semana na sede, que o jantar de sexta era por conta deles, e que o primeiro a reclamar da comida ficava com a louça.
+
+Saiko tirou a panela do fogo.
+
+Era curry. Tinha sido sempre curry, nas sextas, porque era a única coisa que Saiko sabia fazer sem queimar, e mesmo assim ela errava a pimenta toda semana, ora pra mais, ora pra menos, e toda semana alguém reclamava. Shirazu reclamava da pimenta. Urie reclamava da batata, que Saiko cortava em pedaços do tamanho de um punho. Mutsuki não reclamava nunca, mas comia devagar e bebia três copos de água, e todo mundo sabia que aquilo era uma reclamação também.
+
+Saiko pôs a panela no meio da mesa. Sentou.
 
 Dessa vez ninguém reclamou.
 
-Urie abriu os quatro envelopes. Cada um tinha uma cópia do desligamento e uma anotação diferente no verso. A dele dizia que o horário de visita da irmã de Shirazu tinha mudado.
+Os quatro ficaram olhando pra panela. O vapor subia, a cozinha cheirava a cebola e a cominho, o despertador em cima da geladeira tinha parado de tocar, e o silêncio que ficou depois era o tipo de silêncio que tem formato.
+
+A cadeira da ponta, a de Haise, estava vazia. Não era novidade. Nas sextas ela sempre estava vazia. Mas nas outras sextas estava vazia porque ele ia voltar no domingo. Nas outras sextas, Shirazu punha os pés nela.
+
+Shirazu estava sentado na cadeira de rodas, do lado da mesa, porque ainda não conseguia ficar muito tempo numa cadeira comum. Tinha voltado do hospital na quarta, com um dreno a menos e uma cicatriz a mais, atravessada nas costelas, que ele mostrava pra quem pedisse e pra quem não pedisse. Tinha posto os pés no estribo da cadeira de rodas. Não tinha esticado as pernas pra cadeira da ponta.
 
 **Shirazu:**
 
-— No meu ele pôs o número do barbeiro. Que desgraçado.
+— Alguém vai comer ou a gente vai fazer um minuto de silêncio pro curry?
 
-Saiko mostrou um desenho muito ruim de uma nave espacial. Mutsuki dobrou o papel antes que alguém pudesse ler.
+Ninguém riu. Saiko serviu os pratos. Os quatro comeram. A pimenta estava certa, pela primeira vez em um mês, e ninguém disse nada sobre isso também.
+
+### Os envelopes
+
+Os envelopes tinham chegado de manhã, pelo correio comum, dentro de um envelope maior de papel pardo com o logotipo de uma distribuidora de café verde no canto. O carteiro tinha deixado na caixa do portão. Urie tinha pegado quando saiu pra correr e tinha deixado na mesa da sala o dia inteiro, fechado, como se fosse uma coisa que pudesse explodir.
+
+Depois do jantar, com os pratos ainda sujos, Urie foi buscar.
+
+Abriu o envelope pardo com a faca de manteiga. Dentro havia quatro envelopes menores, brancos, comuns, cada um com um nome escrito à mão. A letra era a de Haise, redonda, inclinada pra direita, com o *a* fechado do jeito que ele ensinava a fechar nos relatórios, pra ninguém confundir com *o*.
+
+*Urie. Saiko. Mutsuki. Shirazu.*
+
+Urie distribuiu. Ficou com o dele por último.
+
+Dentro de cada envelope havia uma folha fina, de papel carbonado, com o texto do pedido de desligamento. Igual nas quatro. *À Comissão de Contramedidas contra Ghouls. Eu, Haise Sasaki, investigador de primeira classe, mentor do esquadrão Quinx, venho por meio desta solicitar meu desligamento, em caráter definitivo, a partir desta data.* E embaixo, uma linha a mais, que não costumava estar em pedido de desligamento nenhum: *Aos meus alunos: eu vou falar com vocês pessoalmente. Esperem por mim.*
+
+Mas no verso de cada folha, escrito à mão com uma caneta diferente, de tinta azul, havia uma anotação. Diferente em cada uma.
+
+Urie leu a dele primeiro, de pé, do lado da janela, de costas pros outros.
+
+*O horário de visita da irmã do Shirazu mudou. Agora é das três às cinco. Ela tem medo de ir sozinha porque o ônibus passa na frente do cemitério. Alguém precisa ir com ela às terças, e o Shirazu ainda não consegue. Você é o único que tem carro.*
+
+Urie leu duas vezes. Dobrou a folha em quatro e guardou no bolso da camisa.
+
+**Saiko:**
+
+— O que tá escrito no teu?
+
+**Urie:**
+
+— Nada.
+
+**Shirazu:**
+
+— No meu ele pôs o número do barbeiro.
+
+Shirazu levantou a folha. No verso, embaixo de um número de telefone, a letra de Haise dizia: *Esse corta sem fazer pergunta. Fala que é aluno meu e ele dá desconto. Pelo amor de Deus, corta esse cabelo antes de voltar a trabalhar.*
+
+**Shirazu:**
+
+— Que desgraçado.
+
+Disse sorrindo. Disse com os olhos vermelhos. Passou a mão pela cabeça, pelo cabelo que tinha crescido no hospital, desigual, com uma faixa raspada do lado onde os médicos tinham posto um curativo, e ficou com a mão lá.
+
+Saiko virou a folha dela pra mesa, pra todo mundo ver.
+
+No verso, Haise tinha desenhado uma nave espacial. Era um desenho muito ruim. A nave parecia uma berinjela com asas, as asas pareciam orelhas, e tinha uma janelinha redonda com um bonequinho dentro acenando. Embaixo, uma flecha apontava pro bonequinho, com uma legenda: *Você, um dia, se quiser. Não precisa ser investigadora pra sempre.*
+
+Saiko olhou pro desenho muito tempo. Depois riu, uma risada curta e molhada, e passou a manga do moletom no nariz.
+
+**Saiko:**
+
+— Ele desenha muito mal.
+
+**Shirazu:**
+
+— Horrível.
+
+**Saiko:**
+
+— Parece um pepino.
+
+**Urie:**
+
+— Berinjela.
+
+Os três olharam pra Mutsuki.
+
+Mutsuki estava sentado do outro lado da mesa, com a folha dele na mão. Tinha lido o verso. Ninguém sabia quando. Ninguém tinha visto ele virar a folha. Quando os três olharam, ele já estava dobrando o papel, em dois, em quatro, em oito, até virar um quadradinho do tamanho de um selo, com a rapidez de quem não quer que ninguém leia nem de cabeça pra baixo.
+
+**Saiko:**
+
+— Mucchan…
+
+**Mutsuki:**
+
+— É só uma lista de livro. Ele me deve uns livros.
+
+Guardou o quadradinho no bolso da calça. Levantou e começou a recolher os pratos.
+
+### A louça
+
+Ninguém disse que era a vez de Mutsuki lavar. Ninguém tinha reclamado do curry.
+
+Ele lavou mesmo assim.
+
+Urie ficou na mesa, olhando pra ele. Shirazu ficou na cadeira de rodas. Saiko ficou com o desenho da nave na mão. Mutsuki lavou os quatro pratos, os quatro copos, a panela do curry, as colheres, a concha, a tábua de cortar. Enxugou tudo com o pano de prato xadrez que Haise tinha trazido de casa. Guardou cada coisa no lugar certo, do jeito que Haise tinha ensinado, os copos de boca pra baixo, as colheres no compartimento da esquerda.
+
+Urie esperou ele terminar. Quando Mutsuki pendurou o pano no puxador do forno, Urie falou.
 
 **Urie:**
 
 — Vai se apresentar amanhã?
 
+Mutsuki demorou a responder. Estava olhando pro escorredor, onde a última colher ainda pingava.
+
+Amanhã era sábado. Amanhã, os quatro tinham que se apresentar na sede pra reunião de reorganização do esquadrão. A nota interna tinha chegado na quarta, junto com Shirazu. O esquadrão Quinx, sem mentor, ia ser redistribuído. Ninguém sabia pra onde. Urie tinha ouvido no corredor que o novo diretor interino, Furuta, queria conhecer cada um pessoalmente.
+
 **Mutsuki:**
 
 — Vou.
 
-Ficou até o último talher secar. No quarto, trancou a porta e releu as duas linhas.
+**Urie:**
+
+— Mesmo depois disso?
+
+Apontou com o queixo pro bolso da calça de Mutsuki, onde estava o quadradinho de papel.
+
+**Mutsuki:**
+
+— É exatamente por causa disso.
+
+Ficou na cozinha até a última colher secar no escorredor. Ficou olhando a gota que se formava na ponta, crescia, caía. Formava de novo. Caía. Quando a colher parou de pingar, ele guardou.
+
+Depois apagou a luz da cozinha e subiu.
+
+### O quarto
+
+No quarto, Mutsuki trancou a porta.
+
+Era um quarto pequeno, no fim do corredor do segundo andar, com uma cama de solteiro, um armário de madeira escura, uma escrivaninha e uma janela que dava pro muro do vizinho. Mutsuki tinha escolhido aquele quarto no primeiro dia porque era o único com fechadura que funcionava. Haise tinha percebido, sem dizer nada, e no segundo dia tinha trocado a fechadura por uma nova, mais forte, e dado a Mutsuki as duas chaves.
+
+Uma Mutsuki guardava no chaveiro. A outra, tinha devolvido a Haise, numa noite em que tinha acordado gritando, Haise tinha batido na porta, e Mutsuki tinha demorado quatro minutos pra conseguir destrancar. *Fica com essa*, tinha dito. *Se eu não abrir, você abre.*
+
+Sentou na cama. Tirou o quadradinho de papel do bolso. Desdobrou, devagar, em oito, em quatro, em dois, alisando as dobras na coxa.
+
+No verso da folha, embaixo do texto do desligamento, estavam as duas linhas.
 
 *Eu ainda tenho a chave. Se um dia você quiser terminar aquela conversa, eu escuto.*
 
-Experimentou a própria chave na fechadura do armário, como se precisasse confirmar que só abria a porta da rua.
+Mutsuki leu. Leu de novo. Leu tantas vezes que as palavras perderam o sentido e viraram só desenho, e ele continuou lendo mesmo assim.
 
-Na manhã seguinte pediu ao setor de pessoal os formulários pra reintegração de um investigador.
+*Aquela conversa.* Ele sabia qual. Tinha sido na noite da gruta de Torso, no carro, na volta, com a cabeça encostada no vidro e o corpo inteiro tremendo debaixo do casaco de Haise. Mutsuki tinha começado a dizer uma coisa. Uma coisa sobre o pai. Sobre a mãe. Sobre a irmã. Sobre a noite em que tudo aconteceu e o que ele tinha feito naquela noite. Tinha dito três frases e parado, porque o carro tinha parado no sinal e ele tinha visto o próprio rosto no reflexo do vidro e não tinha reconhecido. Haise não tinha insistido. Tinha posto a mão no ombro dele e esperado o sinal abrir.
+
+Ele ainda tem a chave.
+
+Mutsuki tirou o chaveiro do bolso. Tinha três chaves. A do portão do Château. A da porta da frente. A do quarto.
+
+Levantou. Foi até o armário de madeira escura. O armário tinha uma fechadura também, pequena, de latão, que nunca tinha sido usada, porque Mutsuki nunca tinha tido nada que precisasse trancar.
+
+Experimentou a chave do quarto na fechadura do armário. Não entrou. Experimentou a do portão. Não entrou. Experimentou a da porta da frente. Entrou pela metade e travou.
+
+Ficou parado, com a chave enfiada pela metade na fechadura do armário, a mão no chaveiro.
+
+Não sabia o que tinha esperado. Que uma das chaves abrisse uma porta que ele não conhecia. Que alguma delas, por algum milagre, servisse num lugar onde ele ainda não tinha ido.
+
+Tinha só as chaves que tinha. Uma que abria o portão. Uma que abria a porta da rua. Uma que trancava ele ali dentro.
+
+Puxou a chave da fechadura do armário. Sentou de novo na cama. Ficou segurando a folha com as duas linhas até a luz do poste lá fora acender.
+
+### Sábado
+
+Na manhã seguinte, Mutsuki chegou à sede da CCG às sete e quarenta, vinte minutos antes da reunião de reorganização. Estava de terno, com a gravata apertada até o pescoço e o cabelo penteado com água.
+
+Não subiu pro andar da reunião. Desceu pro setor de pessoal, uma sala comprida com balcão de fórmica e quatro funcionários de camisa branca atrás de quatro computadores. Ficou na fila atrás de um investigador de segunda classe que queria trocar o plano de saúde.
+
+Quando chegou a vez dele, a funcionária do balcão, uma moça de óculos e franja reta, levantou os olhos.
+
+**Funcionária:**
+
+— Pois não?
+
+**Mutsuki:**
+
+— Eu queria os formulários pra reintegração de um investigador.
+
+A moça digitou alguma coisa.
+
+**Funcionária:**
+
+— Reintegração de quem?
+
+**Mutsuki:**
+
+— De um investigador que pediu desligamento esta semana. Eu queria saber o que precisa. Os documentos. Os prazos. Quem tem que assinar.
+
+A moça olhou pra ele por cima dos óculos.
+
+**Funcionária:**
+
+— O próprio investigador tem que pedir, senhor. Não dá pra pedir no lugar dele.
+
+**Mutsuki:**
+
+— Eu sei. Eu só queria os formulários.
+
+**Funcionária:**
+
+— Pra quê, se não é o senhor que vai preencher?
+
+Mutsuki não respondeu. Ficou olhando pra ela com uma expressão tão tranquila, tão educada, que a moça, depois de um tempo, sem saber direito por quê, abriu a gaveta embaixo do balcão e tirou um bloco de formulários grampeados.
+
+Mutsuki agradeceu. Pôs os formulários na pasta, do lado da folha dobrada em oito, e subiu pro andar da reunião.
+
+No elevador, um homem de cabelo escuro e sorriso fácil, de terno bem cortado, entrou no segundo andar. Apertou o botão do último. Olhou pra Mutsuki, pra pasta, pro rosto dele.
+
+**Furuta:**
+
+— Você é do esquadrão Quinx, não é? O do Sasaki.
+
+**Mutsuki:**
+
+— Sou.
+
+**Furuta:**
+
+— Que pena o que aconteceu com ele.
+
+Sorriu.
+
+**Furuta:**
+
+— Eu queria muito conversar com você qualquer dia desses.
+
+As portas abriram no andar da reunião. Mutsuki saiu. As portas fecharam atrás dele, o elevador continuou subindo, e Mutsuki ficou parado no corredor com a pasta apertada contra o peito, sem saber por que de repente estava com tanto frio.
 
 <!-- fim do capítulo 31 -->
 
 ## Capítulo 32 — A mesa dos inimigos
 
-### Porão do café
+### O porão
 
-Naki chegou carregando a cadeira que Yamori usava. A madeira tinha um remendo tosco no assento e um dos pés curtos. Plantou a cadeira vazia entre ele e Ken.
+O porão do Anteiku nunca tinha recebido tanta gente que queria matar uma à outra.
+
+Era uma sala comprida, de teto baixo, com paredes de tijolo pintadas de branco e uma lâmpada pendurada no meio que balançava quando alguém passava no salão de cima. Yoshimura usava aquele porão havia trinta anos pra reuniões que não podiam acontecer no salão. Tinha uma mesa de madeira maciça, comprida, com doze cadeiras, e um armário de louça onde ninguém guardava louça.
+
+Naquela noite havia vinte e três pessoas no porão. As doze cadeiras não davam.
+
+De um lado da mesa estavam os homens de Hirako. Take Hirako, o subordinado mais antigo de Arima, de rosto comprido e olhos que pareciam sempre meio fechados de sono, sentado na cabeceira da esquerda com as mãos cruzadas em cima da mesa. Atrás dele, de pé, quatro investigadores que tinham saído da CCG na mesma semana que Arima, sem pedir desligamento, sem avisar, simplesmente não aparecendo mais no trabalho. Ainda usavam terno. Tinham tirado os distintivos da lapela. Dava pra ver o furinho no tecido, onde o alfinete costumava ficar.
+
+Do outro lado da mesa estavam os Ternos Brancos. Os que tinham sobrado de Yamori. Seis rapazes e uma moça, todos de terno branco, alguns com a gravata desfeita, alguns com a gravata impecável, todos com cara de quem tinha vindo pra uma briga e estava esperando a primeira desculpa.
+
+Na porta, encostados no batente, dois rapazes da Aogiri. Não eram de ninguém. Tinham vindo porque um amigo de um amigo tinha dito que o Rei de Um Olho ia estar lá. Estavam com as mãos nos bolsos e olhavam pra tudo.
+
+E no meio, na cabeceira da direita, Ken. Com Eto sentada do lado dele, de óculos escuros, com o bloco de comanda do Anteiku no colo e uma caneta atrás da orelha. Touka de pé, encostada no armário de louça, de braços cruzados. Ayato do lado dela.
+
+Ninguém tinha falado ainda. Fazia dez minutos.
+
+### A cadeira
+
+Naki chegou atrasado.
+
+Desceu a escada do porão fazendo barulho, um degrau de cada vez, carregando alguma coisa pesada. Os Ternos Brancos se endireitaram quando ouviram os passos. Os homens de Hirako, não.
+
+Naki apareceu no pé da escada com uma cadeira nos braços.
+
+Era uma cadeira de madeira escura, de espaldar alto, pesada, do tipo que se acha em casa de avó. Tinha um remendo tosco no assento, uma tábua pregada por cima de outra tábua com pregos grandes demais, e um dos pés era mais curto que os outros, de modo que a cadeira, quando ele a pôs no chão, balançou.
+
+Os Ternos Brancos reconheceram. Ken viu nos rostos deles. Um dos rapazes baixou a cabeça. A moça fechou os olhos.
+
+Era a cadeira de Yamori. A que ele usava no armazém do Distrito 11, onde tinha prendido Ken por dez dias. Ken também reconheceu. Reconheceu pelo cheiro, antes de ver. O cheiro de ferrugem e de madeira velha. O som do pé curto batendo no chão.
+
+Naki atravessou a sala com a cadeira. Os homens de Hirako abriram espaço. Naki parou na cabeceira da direita, entre o lugar dele e o lugar de Ken, e plantou a cadeira no chão, de frente pra mesa. Vazia.
 
 **Naki:**
 
 — Explica pra ele primeiro.
 
-Hirako, antigo subordinado de Arima, fez menção de mandar o rapaz sentar. Ken levantou a mão.
+Hirako se mexeu na cabeceira da esquerda. Fez menção de falar, de mandar o rapaz sentar, de dizer que aquilo era uma reunião e não um velório. Ken levantou a mão.
+
+Hirako parou.
+
+Ken olhou pra cadeira vazia muito tempo. A cadeira balançou um pouco, sozinha, no pé curto, e parou.
 
 **Kaneki:**
 
 — Se ele estivesse aqui, eu teria medo de ficar nesta sala.
 
-Naki abriu a boca. Esperava uma provocação, talvez um pedido de desculpa.
+Naki abriu a boca. Esperava uma provocação. Esperava, talvez, um pedido de desculpa. Esperava qualquer coisa que pudesse responder aos gritos, porque tinha vindo preparado pra gritar.
+
+Não esperava aquilo.
 
 **Kaneki:**
 
-— Eu sei o que ele fez comigo. Sei muito pouco do que ele fez por você.
+— Eu sei o que ele fez comigo. Dez dias. Eu contei cada um. Ainda conto, às vezes, quando não consigo dormir.
 
-Naki contou. Na primeira semana na rua, Yamori tinha voltado quatro vezes pra mostrar qual ônibus passava perto da casa dele. Na quarta, entrou no ônibus junto.
+Ken não olhou pra Touka. Sabia que ela estava olhando pra ele.
 
-Quando acabou, Naki estava de pé havia quase meia hora.
+**Kaneki:**
+
+— Mas eu sei muito pouco do que ele fez por você.
+
+Naki ficou parado, com as mãos abertas do lado do corpo.
+
+**Kaneki:**
+
+— Conta.
+
+### O ônibus
+
+Naki contou.
+
+No começo, contou de pé, alto, com raiva, como quem joga pedra. Contou que tinha chegado a Tóquio com quinze anos, sem saber ler direito, fugido de um orfanato no interior onde descobriram o que ele era. Que tinha passado a primeira semana dormindo debaixo de um viaduto, comendo o que achava, sem saber que ghoul não podia comer o que achava, vomitando tudo, ficando cada vez mais fraco.
+
+Que Yamori tinha achado ele na quinta noite. Que tinha chegado de terno branco e sapato engraxado debaixo do viaduto, olhado pra ele deitado no papelão, e perguntado o nome dele.
+
+Depois contou mais devagar.
+
+Contou que Yamori tinha dado comida pra ele naquela noite. Comida de verdade. Que tinha levado ele pra um quarto, num prédio velho do Distrito 11, com uma cama e um chuveiro. Que tinha ensinado a ler, à noite, com gibi, porque Naki dormia em cima de livro.
+
+E contou do ônibus.
+
+**Naki:**
+
+— Na primeira semana, eu não sabia voltar pra casa. Eu saía de manhã pra fazer o que ele mandava e de noite não achava o prédio. Tóquio é tudo igual. Os prédios são iguais. As ruas são iguais. Eu ficava andando até de madrugada.
+
+**Naki:**
+
+— Ele voltou quatro vezes. Quatro vezes, de noite, ele saiu do armazém e voltou pro ponto onde eu tava perdido. Me mostrou qual ônibus passava perto de casa. Me mostrou o número. Me fez decorar a cor. Me mostrou onde descer.
+
+A voz dele tinha baixado. Estava falando pra cadeira, não pra Ken.
+
+**Naki:**
+
+— Na quarta vez, eu ainda não sabia. Eu errei o ônibus de novo. Ele não gritou. Ele só suspirou, daquele jeito, e entrou no ônibus junto. Sentou do meu lado. Um ghoul de terno branco, num ônibus de linha do Distrito 11, às onze da noite, com uma velhinha do lado segurando uma sacola de cebola. E foi comigo até o ponto. E desceu comigo. E me levou até a porta.
+
+**Naki:**
+
+— Depois disso eu nunca mais errei.
+
+Quando Naki acabou, estava de pé havia quase meia hora. Ninguém tinha interrompido. Os Ternos Brancos estavam todos de cabeça baixa. Um dos rapazes da Aogiri, na porta, tinha tirado as mãos do bolso.
+
+Ken não disse que sentia muito. Não disse que entendia. Ficou olhando pra Naki, com as mãos em cima da mesa, e esperou.
+
+Naki respirou fundo. Levantou a cabeça. A raiva tinha voltado pro rosto dele, mas era outra raiva, uma raiva cansada, sem pedra.
 
 **Naki:**
 
 — E se eu disser que não quero você de rei?
 
+A sala ficou quieta. Hirako descruzou as mãos.
+
+Ken pensou na pergunta. Pensou de verdade. Depois respondeu com outra.
+
 **Kaneki:**
 
-— Amanhã ainda tem quarenta pessoas precisando sair do nono. Você conhece o caminho?
+— Amanhã ainda tem quarenta pessoas precisando sair do Distrito 9. A CCG cercou o quarteirão onde elas moram. A gente tem dois ônibus e um motorista que não faz pergunta. Ninguém aqui conhece aquelas ruas. Ninguém aqui sabe por onde passar sem ser parado.
 
-Naki sentou na cadeira de Yamori. Pegou um guardanapo e o dobrou até acertar a altura do pé.
+Olhou pra Naki.
+
+**Kaneki:**
+
+— Você conhece o caminho?
+
+Naki ficou parado.
+
+Depois de um tempo, foi até a cadeira de Yamori. Puxou pra perto da mesa. Sentou.
+
+A cadeira balançou no pé curto. Naki olhou pro pé. Pegou um guardanapo de papel do porta-guardanapo no meio da mesa, dobrou em dois, em quatro, em oito, e se abaixou pra pôr embaixo do pé curto. Não deu. Tirou. Dobrou mais uma vez. Pôs de novo. A cadeira parou de balançar.
+
+Naki se endireitou na cadeira de Yamori.
 
 **Naki:**
 
-— Trinta por vez. Se tentar quarenta, o motorista abre o bico.
-
-Ken olhou em volta. Os homens de Hirako tinham tirado os distintivos. Os Ternos Brancos continuavam com as gravatas. Na porta, dois rapazes da Aogiri aguardavam a resposta de Naki.
+— Trinta por vez.
 
 **Kaneki:**
 
-— Se ainda precisam de um Rei de Um Olho, eu aceito. Com uma condição. O primeiro humano que aparecer aqui com um pedido desses ganha o mesmo ônibus.
+— Por quê?
+
+**Naki:**
+
+— Porque se tentar quarenta, o motorista abre o bico. Eu conheço ele. Ele leva trinta sem perguntar. Trinta e um, ele começa a contar. Quarenta, ele liga pra polícia.
+
+**Kaneki:**
+
+— Então são duas viagens.
+
+**Naki:**
+
+— Duas viagens e meia. Tem uma família de seis que não vai querer se separar.
+
+### A condição
+
+Ken olhou em volta.
+
+Os homens de Hirako tinham tirado os distintivos. Os Ternos Brancos continuavam de gravata. Na porta, os dois rapazes da Aogiri aguardavam a resposta de Naki, e agora que Naki tinha sentado, aguardavam outra coisa. Olhavam pra Ken.
+
+Eto tinha tirado a caneta de trás da orelha. Estava escrevendo alguma coisa no bloco de comanda, de cabeça baixa, rápido.
+
+Ken se levantou.
+
+**Kaneki:**
+
+— Eu não pedi pra ser rei. O Arima me chamou disso num lugar onde ninguém mais tava ouvindo. A Eto me chamou disso antes dele. Eu acho o nome ridículo.
+
+Um dos Ternos Brancos riu pelo nariz. Ken deixou.
+
+**Kaneki:**
+
+— Mas se ainda precisam de um Rei de Um Olho, eu aceito.
+
+Olhou pra mesa inteira. Pra Hirako. Pra Naki. Pros rapazes da porta.
+
+**Kaneki:**
+
+— Com uma condição.
+
+**Kaneki:**
+
+— O primeiro humano que aparecer aqui com um pedido desses ganha o mesmo ônibus.
+
+Silêncio. Os Ternos Brancos se entreolharam. Um dos homens de Hirako, atrás dele, ergueu as sobrancelhas.
+
+**Ternos Brancos:**
+
+— Humano?
+
+**Kaneki:**
+
+— Humano. Se a mulher do andar de baixo de um desses quarenta bater na porta amanhã dizendo que também tá com medo da CCG, que o marido dela foi levado pra depor e não voltou, que ela precisa sair dali com os filhos, ela entra no ônibus. Sem pergunta. Igual.
+
+**Kaneki:**
+
+— Se não for assim, eu não sirvo pra isso. Vocês arrumam outro rei.
+
+Ninguém respondeu de imediato. Naki olhou pro guardanapo embaixo do pé da cadeira. Depois olhou pra Ken.
 
 **Naki:**
 
 — Se pagar a gasolina.
 
-Ken escreveu *Goat* no guardanapo e o passou a Eto. Ela reconheceu a lembrança de um livro que escrevera anos antes de conhecê-lo.
+Os Ternos Brancos riram. Dessa vez todos. Hirako sorriu, devagar, pela primeira vez na noite. Os rapazes da Aogiri, na porta, se entreolharam e entraram na sala.
 
-A primeira decisão da Goat foi pagar uma segunda viagem.
+### O guardanapo
+
+Ken pegou um guardanapo do porta-guardanapo. Pediu a caneta a Eto. Ela deu.
+
+Ele escreveu uma palavra no guardanapo e passou pra ela.
+
+Eto olhou o guardanapo. Ficou um tempo olhando. Depois tirou os óculos escuros, devagar, e olhou de novo.
+
+*Goat.*
+
+Era o nome de um conto que ela tinha escrito aos dezessete anos, antes de qualquer livro publicado, antes de Sen Takatsuki existir, antes de conhecer Ken, antes de conhecer qualquer pessoa ali. Um conto sobre um bode que o povo de uma aldeia carregava com todos os pecados e mandava pro deserto pra morrer, e que, no deserto, em vez de morrer, encontrava outros bodes, mandados de outras aldeias, carregando outros pecados, e com eles construía uma aldeia nova. Tinha publicado numa revista literária de faculdade, com pseudônimo, que ninguém lia. Tinha certeza de que ninguém no mundo tinha lido.
+
+Olhou pra Ken.
+
+**Eto:**
+
+— Onde você achou isso?
+
+**Kaneki:**
+
+— Na biblioteca da Universidade Kamii. No segundo ano. Eu lia tudo que tinha lá, até revista de faculdade. Eu gostei do bode.
+
+Eto olhou o guardanapo de novo. Pôs os óculos escuros de volta. Dobrou o guardanapo e guardou dentro do livro inchado que carregava pra todo lado, do lado da folha de Hinami.
+
+**Eto:**
+
+— Ninguém nunca gostou do bode.
+
+**Kaneki:**
+
+— Eu gostei.
+
+### A primeira decisão
+
+A reunião durou até as duas da manhã.
+
+Decidiram muita coisa. Que os homens de Hirako cuidariam dos documentos, porque sabiam como a CCG fazia os documentos e como desfazer. Que os Ternos Brancos cuidariam do transporte, porque Naki conhecia todos os motoristas de Tóquio que não faziam pergunta. Que os rapazes da Aogiri, que se chamavam Kenji e Daisuke e tinham dezenove anos, ficariam com Touka, aprendendo a bater nas portas da lista. Que Eto escreveria o que precisasse ser escrito.
+
+Que o Anteiku seria o ponto de encontro, mas não o esconderijo. Que o esconderijo seria a oficina do outro lado da rua, enquanto desse.
+
+Que a Baluarte não mandava na Goat, e a Goat não mandava na Baluarte, e que quando precisassem uma da outra, Ken ligava pro Slayer, e Slayer atendia.
+
+Mas a primeira decisão da Goat, a primeira que entrou no bloco de comanda de Eto como decisão, com número e tudo, foi outra.
+
+Naki, já de saída, já no pé da escada, voltou. Ficou parado na porta do porão com a mão no corrimão.
+
+**Naki:**
+
+— A família de seis.
+
+**Kaneki:**
+
+— Que família?
+
+**Naki:**
+
+— A que não vai querer se separar. No Distrito 9. Se ela for na primeira viagem, sobram vinte e quatro lugares. Se for na segunda, sobram vinte e quatro também. Não cabe em nenhuma das duas sem deixar gente pra trás.
+
+Ken olhou pra Eto. Eto olhou pro bloco.
+
+**Kaneki:**
+
+— Quanto custa uma terceira viagem?
+
+**Naki:**
+
+— Gasolina e o jantar do motorista.
+
+**Kaneki:**
+
+— Paga.
+
+Eto escreveu no bloco, com a letra miúda e inclinada.
+
+*Decisão número um da Goat. Pagar uma segunda viagem. Pagar uma terceira, se precisar. Ninguém fica pra trás porque a família é grande demais.*
+
+Arrancou a folha. Entregou a Naki.
+
+Naki leu. Dobrou. Guardou no bolso de dentro do terno branco, do lado do coração, onde Yamori guardava a lista dos devedores.
 
 <!-- fim do capítulo 32 -->
 
 ## Capítulo 33 — A dívida de Nico
 
-### Quarto emprestado
+### O quarto emprestado
 
-A febre de Akira voltava toda tarde. Sakuya conseguia baixá-la pelo tempo necessário pra trocar a roupa de cama. Depois, até o lençol machucava.
+A febre de Akira voltava toda tarde.
 
-Nishiki foi comprar gelo e encontrou Nico esperando no freezer dos sorvetes com um endereço escrito no punho da camisa.
+Começava às três, mais ou menos, com um tremor nas mãos que ela tentava esconder debaixo do lençol. Às quatro, a testa estava quente. Às cinco, o termômetro marcava trinta e nove e meio, e Akira começava a falar coisas que não faziam sentido, números de processo, nomes de ruas, a voz do pai.
+
+O quarto era emprestado. Ficava no segundo andar de uma casa de chá fechada, a duas quadras da oficina, que a Baluarte tinha alugado por intermédio de um advogado que não fazia pergunta. Tinha tatame no chão, uma janela redonda de papel e uma cama hospitalar que não combinava com nada, trazida da oficina em peças e montada ali por dois mecânicos que reclamaram da escada o tempo inteiro. Akira tinha pedido pra sair da oficina. Disse que não conseguia dormir com o barulho do compressor. Todo mundo sabia que não era o compressor. Era o cheiro. A oficina cheirava a ghoul.
+
+Sakuya conseguia baixar a febre. Era a médica de campo da QUEBEC, a equipe de Lindow, acostumada a atender gente ferida por coisas muito maiores que ghouls, no meio de ruínas, com a arma pendurada no ombro e a bolsa de atendimento no outro. Não se impressionava com quase nada. Baixava a febre com compressa, com remédio, com gelo nas axilas e na nuca. Baixava pelo tempo necessário pra trocar a roupa de cama, que estava sempre encharcada.
+
+Depois a febre voltava. E até o lençol machucava.
+
+O problema não era a ferida. A ferida estava fechando. O curativo do lado esquerdo, na altura das costelas, onde a lâmina de Urie tinha entrado, estava limpo, sem pus, com as bordas rosadas de quem está sarando. O problema era o que tinha ficado dentro. A lâmina de Urie não era uma lâmina comum. Era uma kagune. Células RC tinham entrado na corrente sanguínea de Akira junto com o corte, e o corpo dela, que era humano, não sabia o que fazer com elas. Atacava. Atacava todo dia às três da tarde.
+
+Os médicos da Baluarte sabiam tratar ferida de bala, de lâmina, de queimadura, de radiação, de coisas que não tinham nome naquele mundo. Não sabiam tratar aquilo. Shockwave tinha analisado o sangue dela e dito que precisava de duas semanas pra entender o mecanismo. Akira, pelo ritmo da febre, não tinha duas semanas.
+
+Sakuya disse isso a Ken numa tarde, na escada da casa de chá, com a voz baixa, pra Akira não ouvir.
+
+Ken ligou pra Nishiki.
+
+### O freezer
+
+Nishiki foi comprar gelo.
+
+Era o terceiro saco do dia. A loja de conveniência da esquina já conhecia ele. O rapaz do caixa, um estudante magro de óculos que estudava pra vestibular entre um cliente e outro, tinha começado a separar os sacos de gelo no freezer da frente, perto da porta, pra ele não ter que procurar.
+
+Nishiki abriu o freezer da frente. Não tinha gelo.
+
+Abriu o do lado, o de sorvete. Tinha alguém esperando dentro.
+
+Não dentro. Na frente. Encostado no freezer de sorvete, com o cotovelo apoiado na tampa de vidro, de casaco de pele falsa cor-de-rosa e óculos escuros, mesmo de noite, mesmo dentro de uma loja de conveniência com luz fluorescente.
+
+Nico.
+
+Tinha um endereço escrito no punho da camisa. Com caneta esferográfica azul, na pele do pulso, onde a manga do casaco não cobria.
+
+**Nico:**
+
+— Nishiki-chan.
 
 **Nishiki:**
 
@@ -9209,27 +9685,261 @@ Nishiki foi comprar gelo e encontrou Nico esperando no freezer dos sorvetes com 
 
 — E perder a oportunidade de ver você tentando decidir se me dá um soco ou um beijo?
 
+Nishiki tirou o saco de gelo de trás de um pote de sorvete de chocolate, onde alguém tinha escondido, e pôs no ombro.
+
 **Nishiki:**
 
 — Uma das opções tá ganhando de lavada.
 
-Ogura recebeu Nishiki, Ken e Shuu num consultório cheio de cartazes da Grande Roda. Antes de falar de Akira, quis garantia de que os médicos não sairiam dali numa viatura.
+Nico sorriu. Tirou os óculos escuros. Os olhos dele estavam cansados. Nishiki percebeu e não disse nada.
 
-Ken chamou Amon por vídeo. O investigador levou tempo pra conseguir ligar a câmera com a mão ainda deformada.
+**Nico:**
 
-**Amon:**
+— Ouvi dizer que a filha do Mado tá com febre de kagune.
 
-— Se alguém vier buscar vocês, vai ter que passar por mim.
+**Nishiki:**
+
+— Quem disse?
+
+**Nico:**
+
+— Todo mundo que importa. É Tóquio, Nishiki-chan. Uma investigadora da CCG levou um corte de kagune de outro investigador da CCG e foi parar num quarto de casa de chá no Distrito 20, cuidada por gente de armadura. Isso é fofoca de primeira. Os ghouls do 20 não falam de outra coisa.
+
+Estendeu o pulso. O endereço era de um prédio comercial no Distrito 4.
+
+**Nico:**
+
+— Tem um médico ali. Ogura. Hisashi Ogura. Ele tratou de três investigadores com febre de kagune nos últimos dez anos. Os três sobreviveram. Ele sabe o que fazer.
+
+**Nishiki:**
+
+— Ogura. O da televisão?
+
+**Nico:**
+
+— O da televisão. O especialista em ghouls que dá entrevista em programa de auditório. O que escreveu aquele livro horroroso sobre como identificar um ghoul pelo jeito de mastigar.
+
+**Nishiki:**
+
+— E ele vai tratar uma investigadora num esconderijo da… do pessoal da armadura?
+
+**Nico:**
+
+— Vai. Porque ele me deve.
+
+Nishiki olhou pra ele.
+
+**Nishiki:**
+
+— Te deve o quê?
+
+Nico pôs os óculos escuros de volta.
+
+**Nico:**
+
+— Isso é entre mim e ele. Eu tô passando a dívida pra você. Diz que foi o Nico que mandou. Ele vai entender.
+
+Nishiki ficou olhando o endereço no pulso de Nico. Depois tirou o celular do bolso e fotografou.
+
+**Nishiki:**
+
+— E você? O que você quer em troca?
+
+Nico já estava indo pra porta. Parou com a mão no vidro.
+
+**Nico:**
+
+— Eu? Nada. Diz pro seu Rei de Um Olho que a dívida agora é dele. Um dia eu cobro.
+
+Saiu. O sininho da porta tocou. O rapaz do caixa olhou pra Nishiki por cima do livro de vestibular.
+
+**Caixa:**
+
+— O senhor vai levar o gelo ou não?
+
+### O consultório
+
+O consultório de Ogura ficava no sexto andar de um prédio comercial no Distrito 4, entre um escritório de contabilidade e uma agência de viagens que vendia pacotes pro Havaí. Tinha uma placa dourada na porta com o nome dele e os títulos embaixo. A sala de espera tinha sofás de couro branco e uma máquina de café expresso. As paredes eram cobertas de cartazes emoldurados de um programa de televisão chamado *A Grande Roda*, um programa de auditório de domingo à tarde em que Ogura era jurado fixo, e em todos os cartazes ele estava sorrindo, de terno claro, com o mesmo sorriso.
+
+Ogura estava sentado atrás de uma mesa de vidro. Era mais baixo do que parecia na televisão. Mais magro. Tinha o cabelo pintado de um preto que não era natural e uma gravata de seda amarela. Estava olhando pros três homens que tinham entrado no consultório como quem olha pra três cobras.
+
+Nishiki. Ken, de boné e jaqueta. Shuu Tsukiyama, de terno lilás, que tinha insistido em vir porque, nas palavras dele, um médico de televisão merecia uma plateia à altura.
 
 **Ogura:**
 
-— Eu já ouvi essa promessa de um homem de sobretudo.
+— O Nico mandou vocês.
+
+**Nishiki:**
+
+— Mandou.
+
+Ogura passou a mão no rosto.
+
+**Ogura:**
+
+— Aquele desgraçado. Eu sabia que um dia ia cobrar.
+
+Levantou-se. Foi até a janela. Ficou olhando a rua lá embaixo.
+
+**Ogura:**
+
+— Vocês sabem o que eu sou? Eu sou o homem que vai na televisão todo domingo explicar pras donas de casa como identificar um ghoul. Eu escrevi um livro sobre isso. Vendeu trezentas mil cópias. Se alguém descobrir que eu entrei num esconderijo de ghoul pra tratar uma investigadora, eu perco tudo. O programa. O livro. O consultório. A CCG me prende por colaboração.
+
+**Kaneki:**
+
+— A gente sabe.
+
+**Ogura:**
+
+— Então por que eu iria?
+
+Ken tirou o boné.
+
+Ogura olhou pro rosto dele. O cabelo branco. Os olhos. Ken viu o médico reconhecer, primeiro o rosto de Haise Sasaki, que tinha aparecido no noticiário da semana anterior como investigador desaparecido depois do ataque à Cochlea, e depois, por trás dele, outra coisa. Uma coisa que Ogura conhecia dos livros, das pesquisas, das teses que lia de madrugada e nunca citava na televisão.
+
+**Ogura:**
+
+— Você é o meio-ghoul.
+
+**Kaneki:**
+
+— Sou.
+
+**Ogura:**
+
+— O do Kanou.
+
+**Kaneki:**
+
+— O do Kanou.
+
+Ogura sentou de novo. Devagar.
+
+**Ogura:**
+
+— Antes de eu falar de qualquer paciente, eu quero uma garantia. Eu quero saber que, se eu entrar lá, eu saio. E que eu saio pela porta da frente, andando, e não numa viatura. Nem da CCG, nem da polícia, nem de quem quer que vocês sejam. Eu tenho uma filha. Ela tem nove anos. Ela me espera pra jantar toda quinta.
+
+Ken pensou. Depois tirou o celular do bolso.
+
+### A promessa
+
+A chamada de vídeo demorou a conectar.
+
+Do outro lado, a imagem tremeu, ficou preta, ficou branca, voltou. Depois apareceu um teto. Um teto de tatame. E uma mão, enorme, enfaixada, com os dedos rígidos, tentando virar o celular.
+
+A mão de Amon ainda não funcionava direito. Os dedos da direita tinham ficado tortos depois do laboratório de Kanou, duros, com uma força que ele não controlava, e qualquer coisa pequena, um botão, uma maçaneta, uma tela de celular, era uma batalha. Ken ouviu Amon xingar baixinho, do outro lado, enquanto a câmera girava pelo teto, pela parede, pela janela redonda de papel.
+
+Finalmente apareceu o rosto. O olho direito castanho. O olho esquerdo vermelho e preto. A barba por fazer.
+
+Ogura deu um passo pra trás da mesa.
 
 **Amon:**
 
-— Eu também já fiz essa promessa e cheguei atrasado. Hoje vou ficar na porta.
+— Doutor Ogura.
 
-Ogura pegou a maleta. Naquela tarde, pela primeira vez, Sakuya deixou um médico da cidade assumir o plantão. Dormiu de sapatos na escada, o saco de gelo no colo.
+**Ogura:**
+
+— Você é… Você é o investigador Amon. Koutarou Amon. Eu vi seu nome no jornal. Disseram que você tinha morrido em serviço.
+
+**Amon:**
+
+— Disseram muita coisa.
+
+Amon virou a câmera, com esforço, pra mostrar a cama hospitalar ao lado. Akira estava deitada, de olhos fechados, com o rosto vermelho de febre e o cabelo grudado na testa. Sakuya trocava a compressa. Na cabeceira, a câmera pegou um pedaço do curativo.
+
+Amon virou a câmera de volta pro próprio rosto.
+
+**Amon:**
+
+— O senhor quer uma garantia. Eu tô dando. Se alguém vier buscar o senhor nesse quarto, seja quem for, vai ter que passar por mim.
+
+Ogura ficou olhando pro olho vermelho na tela.
+
+**Ogura:**
+
+— Eu já ouvi essa promessa antes. De um homem de sobretudo. Um investigador. Ele me prometeu que eu ia estar seguro se testemunhasse num caso. Três semanas depois, a casa da minha ex-mulher pegou fogo.
+
+Amon não desviou o olhar.
+
+**Amon:**
+
+— Eu também já fiz essa promessa. Pra uma colega que me esperava numa ponte. E cheguei atrasado.
+
+Akira, na cama, se mexeu no sono. Amon não virou a câmera. Mas Ken viu, no canto da tela, a mão boa dele ir até a beirada do colchão dela e ficar ali.
+
+**Amon:**
+
+— Hoje eu vou ficar na porta.
+
+### O plantão
+
+Ogura pegou a maleta.
+
+Era uma maleta de médico antiga, de couro marrom, com as iniciais dele gravadas em dourado, que ele não usava havia anos e que estava guardada no armário do consultório, atrás dos cartazes da *Grande Roda*. Abriu, conferiu o que tinha dentro, fechou. Pegou o casaco.
+
+**Ogura:**
+
+— Se eu morrer, alguém liga pra minha filha às seis da tarde de quinta. Ela vai estar esperando.
+
+**Shuu:**
+
+— Doutor, se o senhor morrer, eu pessoalmente vou levar sua filha pra jantar no melhor restaurante de Tóquio todas as quintas pelo resto da vida dela.
+
+Ogura olhou pra Shuu. Pro terno lilás.
+
+**Ogura:**
+
+— Isso não é tão reconfortante quanto você imagina.
+
+Chegaram à casa de chá às quatro e meia. A febre estava no pico. Ogura subiu a escada estreita de dois em dois degraus, com a maleta batendo na parede. Entrou no quarto. Viu Amon de pé na porta, enorme, de camiseta e calça de moletom, com o braço enfaixado e o olho vermelho, encostado no batente como um armário.
+
+Ogura passou por ele sem olhar.
+
+Foi até a cama. Olhou Akira. Tocou a testa dela. Abriu o curativo, cheirou, fechou. Pegou o pulso, contou, soltou. Tirou da maleta uma seringa e um frasco com um líquido âmbar.
+
+**Ogura:**
+
+— Desde quando tá assim?
+
+**Sakuya:**
+
+— Seis dias. Pico às cinco da tarde. Trinta e nove e meio, quarenta. Delírio.
+
+**Ogura:**
+
+— Vocês deram antitérmico.
+
+**Sakuya:**
+
+— Demos.
+
+**Ogura:**
+
+— Não funciona. O corpo dela tá brigando com as células RC. A febre é a briga. Se baixar a febre, ela perde a briga. Tem que ajudar o corpo a ganhar, não a parar de brigar.
+
+Encheu a seringa.
+
+**Ogura:**
+
+— Isso aqui é um supressor que eu desenvolvi há doze anos. Nunca publiquei. A CCG não sabe que existe. Vai doer.
+
+Sakuya olhou pra seringa. Olhou pra Ogura. Olhou pra Amon na porta. Amon assentiu.
+
+Sakuya se afastou da cama.
+
+Pela primeira vez desde que Akira tinha chegado, Sakuya deixou outro médico assumir o plantão.
+
+Desceu a escada. Sentou no último degrau, do lado de fora da porta da casa de chá, com o saco de gelo que Nishiki tinha trazido no colo, porque não tinha onde pôr. Encostou a cabeça na parede.
+
+Dormiu ali mesmo. De sapatos. Com o gelo derretendo no colo e escorrendo pelo degrau.
+
+Às onze da noite, quando Ogura desceu, a febre de Akira estava em trinta e sete e oito. Não subiu de novo.
+
+Ogura passou por Sakuya dormindo no degrau. Parou. Tirou o próprio casaco e pôs em cima dela. Depois saiu pra rua, de camisa, no frio, procurando um táxi, porque eram onze da noite de uma quinta-feira e ele tinha prometido jantar com a filha às seis.
+
+Ia chegar atrasado. Ia ter que explicar.
+
+Pela primeira vez em muitos anos, tinha alguma coisa pra contar que não podia dizer na televisão.
 
 <!-- fim do capítulo 33 -->
 
@@ -9237,31 +9947,171 @@ Ogura pegou a maleta. Naquela tarde, pela primeira vez, Sakuya deixou um médico
 
 ### Do lado de fora
 
-Amon apareceu com uma caixa de transporte. Dentro, Maris Stella o odiava com toda a força que uma gata podia dedicar a um homem que errara o caminho três vezes.
+Amon apareceu na casa de chá com uma caixa de transporte de plástico azul na mão boa.
+
+Dentro dela, Maris Stella o odiava com toda a força que uma gata de seis quilos podia dedicar a um homem que errara o caminho três vezes, pegara dois ônibus errados, descera no ponto errado e passara vinte minutos parado numa esquina do Distrito 20 tentando lembrar se a casa de chá ficava à direita ou à esquerda da farmácia.
+
+A gata era cinza, de pelo longo, com uma mancha branca no peito que parecia uma gravata. Era de Akira desde os tempos da academia. Amon tinha ido buscar no apartamento dela, no Distrito 1, de madrugada, entrando pela escada de incêndio porque o porteiro do prédio conhecia ele e todo mundo achava que ele tinha morrido. A gata estava magra. Tinha comido a ração que Annette deixara num pote grande, duas semanas antes, e depois mais nada. Tinha arranhado o sofá inteiro. Quando Amon abriu a porta, ela olhou pra ele, olhou pro olho esquerdo dele, e se escondeu debaixo da cama.
+
+Ele demorou quarenta minutos pra pôr ela na caixa. Tinha três arranhões novos no antebraço que não estava enfaixado.
+
+Ken estava sentado no degrau da casa de chá quando Amon chegou. Tinha vindo trazer o relatório de Ogura pra Sakuya e estava esperando ela descer. Viu Amon dobrando a esquina, enorme, de moletom cinza, com a caixa azul batendo na perna e um miado furioso saindo de dentro dela a cada passo.
+
+Amon parou na frente do degrau. Ficou olhando pra porta.
 
 **Kaneki:**
 
 — Ela vai reconhecer você?
 
+Amon olhou pra caixa. Dentro, Maris Stella rosnou.
+
 **Amon:**
 
 — Eu espero que sim.
 
-Ken nem sabia mais de qual das duas estavam falando.
+Ken não sabia mais de qual das duas estavam falando.
 
-Sentaram no degrau. Amon queria entender por que um homem que acabara de deixar a CCG se dispunha a mandar em outra organização.
+### O degrau
+
+Amon não entrou.
+
+Sentou no degrau do lado de Ken, com a caixa no colo, porque as pernas tinham decidido que ele não ia subir ainda. A gata, sentindo que tinham parado, se calou dentro da caixa. Ficou só olhando pela grade, com os olhos amarelos, pra rua.
+
+Ficaram um tempo assim. Passou um homem de bicicleta. Passou uma senhora com um cachorro pequeno que latiu pra caixa e foi arrastado pela coleira. Do outro lado da rua, numa padaria, alguém tirava do forno uma fornada de pão, e o cheiro chegou até o degrau, e Ken percebeu Amon fechar os olhos e respirar, e entendeu que Amon não estava sentindo o cheiro do pão.
 
 **Kaneki:**
 
-— Ontem o Naki me ligou porque o motorista queria receber em dinheiro. Se eu tiver que largar o cargo, quero que ainda tenha alguém pra atender esse telefone.
+— A Annette falou com você sobre o comprimido?
 
-Amon assentiu. A porta abriu atrás deles. Annette, com o cabelo preso por uma caneta, fez sinal pra ele entrar.
+**Amon:**
 
-Akira ignorou o pedido de desculpas. Pôs a caixa na cama, abriu a grade e deixou a gata subir pelo cobertor.
+— Falou. Eu fui ontem. O… Shockwave.
+
+Disse o nome com cuidado, como quem pronuncia uma palavra de uma língua que não fala.
+
+**Amon:**
+
+— Ele me examinou por três horas. Não disse uma palavra que não fosse técnica. Depois me deu uma cartela com quatro comprimidos e disse que eu tinha que tomar às quartas, igual você. Disse que no meu caso ia demorar mais pra fazer efeito, porque o Kanou fez um trabalho, nas palavras dele, "grosseiro, mas persistente".
+
+**Kaneki:**
+
+— É o jeito dele de dizer que sente muito.
+
+**Amon:**
+
+— Ele sente?
+
+**Kaneki:**
+
+— Não sei. Mas ele fez o comprimido.
+
+Amon ficou olhando pra caixa no colo.
+
+**Amon:**
+
+— Eu queria te perguntar uma coisa, Sasaki. Kaneki. Não sei mais como te chamo.
+
+**Kaneki:**
+
+— Qualquer um dos dois.
+
+**Amon:**
+
+— Por que um homem que acabou de sair da CCG, que passou um ano fingindo ser outra pessoa pra trabalhar lá, que finalmente tá livre, aceita mandar em outra organização? Eu ouvi falar da reunião no porão. Da Goat. Do Rei de Um Olho. Você podia ter ido embora. Podia ter pegado a Touka e sumido. Ninguém ia achar vocês.
+
+Ken pensou.
+
+**Kaneki:**
+
+— Ontem o Naki me ligou às duas da manhã. O motorista do ônibus que leva o pessoal do Distrito 9 queria receber em dinheiro, não em transferência. O Naki não tinha dinheiro. O motorista ameaçou parar o ônibus no meio do caminho, com trinta pessoas dentro, se ninguém pagasse.
+
+**Amon:**
+
+— E?
+
+**Kaneki:**
+
+— E eu fui até um caixa eletrônico de madrugada, de pijama, e saquei o dinheiro, e levei até o ponto onde o ônibus tava parado. O motorista contou o dinheiro na minha frente, nota por nota. Depois ligou o ônibus.
+
+**Kaneki:**
+
+— Eu não aceitei porque eu queria mandar em alguém, Amon-san. Aceitei porque alguém precisava atender o telefone às duas da manhã. E se um dia eu tiver que largar o cargo, eu quero que ainda tenha alguém pra atender esse telefone.
+
+Amon assentiu, devagar. Ficou olhando pra rua.
+
+**Amon:**
+
+— Eu passei a vida achando que o trabalho era caçar. Que se eu caçasse direito, ninguém ia precisar ligar pra ninguém às duas da manhã.
+
+**Kaneki:**
+
+— E agora?
+
+**Amon:**
+
+— Agora eu tô sentado num degrau com uma gata que me odeia, com medo de subir uma escada.
+
+### A porta
+
+A porta da casa de chá abriu atrás deles.
+
+Annette estava parada no batente. Tinha o cabelo preso no alto da cabeça com uma caneta esferográfica atravessada no coque, do jeito que prendia quando estava trabalhando no laboratório e não achava elástico. Estava de calça jeans e moletom da Baluarte, com as mangas arregaçadas, e tinha uma mancha de tinta azul na bochecha.
+
+Olhou pra Amon. Olhou pra caixa. Olhou pra Ken.
+
+Não disse nada. Fez um sinal com a cabeça, pra dentro.
+
+Amon levantou. A caixa balançou e Maris Stella reclamou. Ele olhou pra Annette, parado no degrau, como quem pede licença.
+
+**Annette:**
+
+— Ela tá acordada. A febre não voltou. O Ogura disse que, se passar de hoje sem febre, passou.
+
+Amon continuou parado.
+
+**Annette:**
+
+— Koutarou. Sobe.
+
+Ele subiu.
+
+Ken ficou no degrau. Annette também. Ficou encostada no batente, olhando pra escada, até ouvir a porta do quarto lá em cima abrir e fechar. Depois sentou no degrau do lado de Ken, no lugar onde Amon tinha estado.
+
+Ken não perguntou nada. Ela também não falou.
+
+### O quarto
+
+Akira estava sentada na cama, encostada em três travesseiros, de pijama azul, com o cabelo loiro preso de qualquer jeito e o rosto ainda pálido, mas sem o vermelho da febre. Tinha um livro aberto no colo que não estava lendo.
+
+Viu Amon entrar. Viu a caixa.
+
+Amon parou no meio do quarto, entre a porta e a cama. Tinha ensaiado o que ia dizer. Tinha ensaiado no ônibus, no ponto errado, na esquina da farmácia, no degrau. Tinha uma frase pronta que começava com *desculpa* e terminava com *se você quiser que eu vá embora, eu vou*.
+
+Abriu a boca.
+
+Akira levantou a mão. Ele parou.
+
+Ela não olhou pra ele. Olhou pra caixa.
+
+**Akira:**
+
+— Põe aqui.
+
+Bateu com a mão no cobertor, do lado da perna.
+
+Amon atravessou o quarto. Pôs a caixa na cama, com cuidado, do lado dela. Akira se inclinou, com uma careta de dor por causa do curativo nas costelas, e abriu a grade da caixa.
+
+Maris Stella não saiu de imediato. Ficou lá dentro, olhando. Depois pôs a cabeça pra fora. Cheirou o cobertor. Cheirou a mão de Akira. Saiu da caixa devagar, uma pata de cada vez, e subiu pelo cobertor, por cima das pernas de Akira, até o colo, e deitou em cima do livro aberto, e começou a ronronar tão alto que Amon ouviu de onde estava.
+
+Akira afundou os dedos no pelo da gata. Ficou assim um tempo, de olhos fechados.
+
+Depois falou, sem abrir os olhos.
 
 **Akira:**
 
 — Você ficou com a chave do meu apartamento esse tempo todo?
+
+Amon tinha a chave no bolso. Era uma chave que ela tinha dado a ele um ano antes, quando viajou pra um curso em Osaka e precisou de alguém pra dar comida pra gata. Ele nunca tinha devolvido. Ela nunca tinha pedido.
 
 **Amon:**
 
@@ -9271,29 +10121,127 @@ Akira ignorou o pedido de desculpas. Pôs a caixa na cama, abriu a grade e deixo
 
 — Então foi você que regou a samambaia.
 
+A samambaia ficava na janela da sala do apartamento dela. Era uma samambaia enorme, antiga, que tinha sido da mãe dela, e que Akira regava toda manhã antes de sair, havia dez anos, e que teria morrido em três dias sem água.
+
+Amon olhou pra baixo.
+
 **Amon:**
 
 — Foi a Annette.
 
-Ela olhou pra moça à porta.
+Akira abriu os olhos.
+
+**Amon:**
+
+— Quando eu sumi, ela foi no seu apartamento procurar pista. Procurar alguma coisa que você soubesse de mim. Achou a gata com fome e a samambaia seca. Voltou todo dia, durante três semanas, enquanto você trabalhava dobrado pra me achar. Dava comida pra gata e regava a samambaia. E depois, quando você embarcou pra Rushima, deixou ração pra duas semanas e deixou a samambaia na banheira, com dois dedos de água, pra aguentar.
+
+Akira ficou olhando pra ele.
+
+Depois virou a cabeça pra janela redonda de papel, como se pudesse ver através dela o degrau lá embaixo, onde Annette estava sentada com Ken.
+
+**Akira:**
+
+— Ela tá lá embaixo?
+
+**Amon:**
+
+— Tá.
+
+Akira ficou quieta um tempo.
+
+**Akira:**
+
+— Chama ela.
+
+Amon foi até a janela. Abriu o papel. Lá embaixo, no degrau, Annette olhou pra cima.
+
+Ela subiu. Parou na porta do quarto. Akira olhou pra ela. Pra caneta atravessada no cabelo. Pra mancha de tinta azul na bochecha.
 
 **Akira:**
 
 — Obrigada.
 
-Quando ele se virou pra sair, Akira pegou a barra da manga vazia.
+Annette assentiu. Só isso. Não entrou. Desceu de novo.
+
+### A manga
+
+Amon ficou mais meia hora. Não falaram muito. Akira fez perguntas sobre o laboratório de Kanou, sobre o barco, sobre o que Shockwave tinha dito. Amon respondeu com frases curtas. A gata dormiu.
+
+Quando a luz da janela redonda ficou alaranjada, Amon se levantou.
+
+**Amon:**
+
+— Eu vou deixar você descansar.
+
+Virou pra sair.
+
+Akira esticou a mão e pegou a barra da manga dele. A manga direita, a do braço enfaixado, que ficava solta, vazia, porque o braço estava preso numa tipoia por dentro do moletom. Ela pegou a ponta da manga vazia entre os dedos e segurou.
+
+Amon parou.
+
+Ela não puxou. Só segurou.
 
 **Akira:**
 
-— Amanhã traz a escova dela. E vem sem ensaiar o que vai me dizer.
+— Amanhã traz a escova dela.
+
+**Amon:**
+
+— A escova.
+
+**Akira:**
+
+— A escova de pentear. Ela solta pelo. Tá no banheiro, na gaveta de cima. É uma escova rosa.
+
+Soltou a manga.
+
+**Akira:**
+
+— E vem sem ensaiar o que vai me dizer. Eu vi você ensaiando lá embaixo, da janela. Você mexia a boca. Parecia um peixe.
+
+Amon ficou parado na porta.
+
+Depois, pela primeira vez em muitos meses, pela primeira vez desde o laboratório, desde o barco, desde antes, Koutarou Amon riu. Uma risada baixa, grossa, que saiu meio presa, como uma porta que não é aberta há muito tempo.
+
+**Amon:**
+
+— Amanhã.
+
+Desceu a escada. No degrau, Annette e Ken ainda estavam sentados. Annette levantou quando ele chegou. Olhou pro rosto dele.
+
+Não perguntou como tinha sido. Pegou a mão boa dele e foram embora juntos, devagar, pela rua, na direção da oficina, com Amon um pouco curvado pra ficar da altura dela.
+
+Ken ficou no degrau, olhando os dois irem. Depois pegou o celular e mandou uma mensagem pra Touka.
+
+*Acho que tô aprendendo como funciona.*
+
+A resposta veio em dez segundos.
+
+*Não tá não. Volta que o Koma quebrou a máquina de café.*
 
 <!-- fim do capítulo 34 -->
 
 ## Capítulo 35 — As mães no parque
 
-### O balanço
+### O banco
 
-Touka encontrou Akira tentando acender um cigarro com o braço imobilizado. Tirou o isqueiro da mão dela e o guardou no próprio bolso.
+O parque ficava a quatro quadras da casa de chá, atrás de uma escola primária. Era pequeno: um gramado irregular, três árvores, uma caixa de areia com um muro baixo de concreto, um escorregador de metal descascado, dois balanços. Nas manhãs de dia de semana, ficava vazio. As mães do bairro levavam as crianças à tarde, depois da escola. De manhã, só tinha pombo.
+
+Akira tinha começado a ir lá na terceira manhã sem febre. Ogura tinha dito que ela precisava andar. Sakuya tinha dito que ela precisava de sol. Amon tinha dito que ia junto. Akira tinha dito que, se ele fosse junto, ela ia de táxi pra Osaka.
+
+Ia sozinha. Sentava no banco de madeira do lado dos balanços, de casaco comprido por cima do pijama, com o braço esquerdo preso numa tipoia, porque cada movimento do braço puxava os pontos nas costelas. Ficava uma hora. Depois voltava.
+
+Naquela manhã, tentava acender um cigarro.
+
+Era o primeiro cigarro em três semanas. Tinha comprado o maço na loja de conveniência da esquina, a mesma onde Nishiki comprava gelo, e o rapaz do caixa tinha olhado pra tipoia, pra cara dela, e vendido sem comentar. Mas acender com uma mão só era difícil. O isqueiro era desses de pedra, de rodinha. Ela segurava o cigarro na boca, o isqueiro na mão direita, e tentava girar a rodinha com o polegar, e a chama acendia e o vento apagava, e acendia e o vento apagava.
+
+Na quarta tentativa, uma mão tirou o isqueiro da mão dela.
+
+Akira levantou os olhos. Touka estava de pé na frente do banco, de jaqueta jeans e cachecol, com o isqueiro na mão.
+
+Touka guardou o isqueiro no bolso da jaqueta.
+
+Akira tirou o cigarro da boca.
 
 **Akira:**
 
@@ -9301,43 +10249,249 @@ Touka encontrou Akira tentando acender um cigarro com o braço imobilizado. Tiro
 
 **Touka:**
 
-— Vim devolver uma coisa do seu pai.
+— Não vim.
 
-Era um botão do sobretudo de Kureo. Ryoko o encontrara preso à roupa da filha depois do beco.
+**Akira:**
+
+— Então devolve o isqueiro.
 
 **Touka:**
 
-— Eu quis matar seu pai. O Kratos chegou quando ele ia atingir a Hinami. Foi ele que impediu.
+— Também não.
+
+Sentou no banco, do outro lado. Deixou um espaço entre as duas, do tamanho de uma pessoa.
+
+### O botão
+
+Ficaram um tempo sem falar. Um pombo pousou na caixa de areia e começou a ciscar. Lá na escola, tocou um sinal, e o barulho das crianças entrando nas salas chegou abafado pelo muro.
+
+Touka tirou do bolso da calça um embrulho pequeno, de papel de seda branco. Pôs no espaço entre as duas, em cima da madeira do banco.
+
+**Touka:**
+
+— Vim devolver uma coisa do seu pai.
+
+Akira olhou o embrulho. Não pegou.
+
+Depois pegou. Abriu o papel de seda com uma mão só, devagar, desdobrando com o polegar.
+
+Dentro havia um botão. Um botão grande, de casaco, de osso escuro, com quatro furos, com um fiapo de linha cinza ainda preso num dos furos. Akira reconheceu na hora. Era do sobretudo do pai. O sobretudo cinza, comprido, que Kureo Mado usava em todas as estações, inclusive no verão, e que a mãe dela tinha costurado os botões de volta umas cem vezes, porque ele tinha mania de arrancar um botão quando ficava nervoso, girando entre os dedos até a linha soltar.
+
+**Akira:**
+
+— Onde você achou isso?
+
+**Touka:**
+
+— Não fui eu. Foi a mãe da Hinami. A Ryoko.
+
+Touka olhou pros balanços.
+
+**Touka:**
+
+— Depois do beco. Daquela noite. Quando ela tirou a Hinami de lá e levou pra casa e foi trocar a roupa dela, achou isso preso no casaco da menina. Enganchado num botão do casaco da Hinami. Ela não sabe como. Deve ter sido quando ele…
+
+Parou.
+
+**Touka:**
+
+— Quando ele foi pra cima dela.
+
+Akira fechou a mão em volta do botão.
+
+### A primeira versão
+
+**Touka:**
+
+— Eu tenho que te contar uma coisa. Eu vou contar uma vez só. Depois você faz o que quiser com isso.
+
+Akira não respondeu.
+
+**Touka:**
+
+— Eu quis matar seu pai.
+
+Disse olhando pra frente, pros balanços, com as mãos nos bolsos da jaqueta.
+
+**Touka:**
+
+— Naquela noite. Eu e o Ken, a gente sabia que ele tava caçando a Hinami e a mãe dela. Eu fui atrás. Eu tinha certeza do que eu ia fazer quando achasse ele. Eu tinha dezesseis anos e tinha certeza.
+
+**Touka:**
+
+— Eu cheguei tarde. Quando eu cheguei no beco, ele tava com a quinque levantada em cima da Hinami. A Ryoko tava no chão, do lado, ferida. A Hinami tava encolhida contra a parede.
+
+**Touka:**
+
+— Eu ia pular. Eu ia.
+
+Touka parou um segundo.
+
+**Touka:**
+
+— O Kratos chegou primeiro. Um homem enorme, careca, com o corpo pintado. Da Baluarte. Eu nunca tinha visto ele antes. Ele saiu do escuro e parou a quinque do seu pai com a mão. Com a mão. E depois…
+
+Não terminou.
+
+**Touka:**
+
+— Foi ele que impediu. Não fui eu. Eu não fiz nada. Eu fiquei parada no fim do beco olhando.
 
 **Akira:**
 
 — Eu li o laudo.
 
+Disse seca. Disse rápido. Touka virou a cabeça pra ela.
+
+**Akira:**
+
+— Eu li o laudo da perícia umas trinta vezes. Eu sei de cor. Ferimento por golpe contundente, um só. O laudo não diz quem. Diz "agressor não identificado, de grande porte". Eu passei um ano procurando um agressor de grande porte. Eu nunca achei. Agora eu sei por quê.
+
 **Touka:**
 
 — E o que você queria que tivesse acontecido?
 
-Akira olhou pra menina no balanço. Ryoko empurrava de leve, segurando as duas correntes sempre que a filha começava a subir demais.
+Akira não respondeu de imediato.
+
+Na caixa de areia, o pombo tinha achado alguma coisa e estava brigando com ela. Lá na rua, passou um caminhão de entrega.
+
+### A segunda versão
+
+Uma corrente rangeu.
+
+Akira virou a cabeça. Tinha alguém no balanço. Não tinha visto chegar. Uma menina de cabelo castanho preso em duas marias-chiquinhas, de vestido amarelo e meia-calça branca, sentada no balanço da esquerda, balançando devagar. E atrás dela, de pé, empurrando o balanço de leve, uma mulher de quarenta e poucos anos, magra, de cabelo castanho preso num coque, de casaco bege.
+
+Hinami e Ryoko Fueguchi.
+
+Ryoko segurava as duas correntes do balanço toda vez que a menina começava a subir demais. Não deixava passar da altura do próprio ombro. Empurrava, segurava. Empurrava, segurava. Tinha as mãos firmes nas correntes e os olhos no banco.
+
+Akira ficou olhando.
+
+**Touka:**
+
+— Elas vieram comigo. Eu disse que ia falar com você primeiro. A Hinami quis vir. A Ryoko… A Ryoko demorou pra decidir.
+
+Akira olhou pra menina no balanço. Pras marias-chiquinhas. Pras mãos da mãe nas correntes.
+
+Lembrou do laudo. *Vítimas: duas, mãe e filha. Estado da mãe: ferida, consciente. Estado da filha: ilesa.*
+
+Olhou pro botão na mão fechada.
 
 **Akira:**
 
 — Queria que alguém tivesse tirado a arma da mão dele dez anos antes.
 
-O balanço parou. Hinami veio devagar, como se estivesse se aproximando de um animal ferido.
+Touka não disse nada.
+
+**Akira:**
+
+— Antes da minha mãe morrer. Antes de ele começar a arrancar os botões. Antes de ele passar a dormir com a quinque do lado da cama. Eu tinha doze anos quando percebi que ele não ia parar nunca. Que ia continuar até morrer ou até matar todos. Eu queria que alguém tivesse tirado a arma da mão dele naquela época. Eu queria que tivesse sido eu.
+
+Abriu a mão. Olhou o botão.
+
+**Akira:**
+
+— Não foi. Ninguém tirou. E aí ele foi pra cima de uma menina num beco e um homem que eu nem sei o nome resolveu do único jeito que dava naquela hora.
+
+Ficou calada um tempo.
+
+**Akira:**
+
+— Eu não sei se eu odeio esse homem. Eu passei um ano achando que sim.
+
+### A terceira versão
+
+O balanço parou.
+
+Hinami tinha posto os pés no chão. Estava olhando pro banco. Desceu do balanço devagar e veio andando pela grama, devagar, como quem se aproxima de um animal ferido que pode morder. Ryoko ficou parada atrás do balanço, com as mãos nas correntes vazias.
+
+Hinami parou na frente do banco. Olhou pra Akira. Olhou pro espaço vazio entre Akira e Touka, onde a bolsa de Akira estava.
 
 **Hinami:**
 
 — Posso sentar aí?
 
-Akira tirou a bolsa do banco. Quando a cabeça da menina encostou no peito dela, o botão deixou uma marca redonda na palma de sua mão.
+Akira olhou pra menina. Hinami tinha catorze anos agora, ou quinze, era difícil dizer. Tinha crescido na Cochlea. Tinha os olhos fundos de quem passou meses numa cela, e tinha marcas pequenas nos pulsos, e tinha as mãos fechadas na frente do vestido amarelo, apertando uma na outra.
 
-Ryoko ficou junto ao balanço. No caminho de volta disse a Touka que não conseguira dar um passo.
+Akira tirou a bolsa do banco. Pôs no chão.
+
+Hinami sentou. Ficou um tempo sentada, reta, com as mãos no colo. Depois falou, olhando pro chão.
+
+**Hinami:**
+
+— Eu lembro dele.
+
+Akira ficou parada.
+
+**Hinami:**
+
+— Eu lembro do casaco. Do cheiro. De tabaco e de chuva. Eu lembro que ele falava baixinho, mesmo quando tava levantando a arma. Ele falava "pronto, pronto", como quem fala com um cachorro. Eu tinha muito medo.
+
+**Hinami:**
+
+— Mas eu também lembro que, antes, quando ele achou a gente no beco, ele parou. Ele parou um segundo, olhando pra mim. Eu acho que ele ia… Eu acho que, por um segundo, ele não ia fazer. Eu vi alguma coisa na cara dele. Aí a mamãe se mexeu, e ele levantou a arma.
+
+Hinami levantou os olhos pra Akira.
+
+**Hinami:**
+
+— Eu não sei se ajuda. Mas eu queria que você soubesse que teve um segundo.
+
+Akira ficou olhando pra menina.
+
+Depois, sem pensar, sem decidir, levantou o braço direito, o que não estava na tipoia, e passou por cima do ombro de Hinami. Hinami se encostou nela. Devagar, primeiro o ombro, depois a cabeça. Encostou a cabeça no peito de Akira, do lado direito, longe do curativo.
+
+Akira apertou a mão fechada. O botão de osso deixou uma marca redonda na palma dela, com quatro furinhos.
+
+Ficaram assim. A investigadora e a menina, no banco do parque, de manhã, com o pombo ciscando na caixa de areia.
+
+### A volta
+
+Ryoko não saiu de perto do balanço.
+
+Ficou lá o tempo inteiro, com as mãos nas correntes vazias, olhando a filha no banco com a filha do homem que tinha tentado matar as duas. Touka levantou depois de um tempo e foi até ela.
+
+Ficaram as duas olhando o banco.
+
+**Ryoko:**
+
+— Eu queria ir até lá. Eu queria dizer alguma coisa. Eu tinha uma coisa preparada. Eu passei a noite pensando.
+
+**Ryoko:**
+
+— Eu não consegui dar um passo.
+
+Touka olhou pra Ryoko. Pras mãos dela, brancas, apertando as correntes.
 
 **Touka:**
 
 — Você trouxe ela até aqui.
 
-Devolveu o isqueiro pela janela do carro. Akira ainda estava no banco com Hinami.
+Ryoko olhou pra Touka.
+
+**Touka:**
+
+— Ela veio porque você trouxe. Você empurrou o balanço até ela ter coragem de descer. Isso foi o passo.
+
+Ryoko não respondeu. Mas soltou as correntes.
+
+No caminho de volta, Touka levou Ryoko de carro até a oficina. Hinami quis ficar mais um pouco no parque, com Akira. Touka deixou. Disse que voltava em uma hora.
+
+No sinal da esquina, Touka parou o carro do lado do parque. Abaixou o vidro. Do banco, Akira olhou.
+
+Touka tirou o isqueiro do bolso da jaqueta e jogou pela janela. Akira pegou com a mão direita, no ar, sem soltar Hinami.
+
+**Touka:**
+
+— Só depois que ela for embora.
+
+O sinal abriu. Touka arrancou.
+
+Akira ficou olhando o carro sumir na esquina. Depois olhou o isqueiro na mão. Depois olhou pra Hinami, que tinha cochilado encostada nela, com a boca aberta, do jeito que só criança cochila em banco de parque.
+
+Guardou o isqueiro no bolso do casaco, do lado do botão.
+
+Não acendeu o cigarro naquele dia.
 
 <!-- fim do capítulo 35 -->
 
@@ -9345,37 +10499,199 @@ Devolveu o isqueiro pela janela do carro. Akira ainda estava no banco com Hinami
 
 ### Diretoria
 
-Furuta mandou baixar a cadeira dois dedos. Queria ver os rostos do outro lado da mesa por inteiro, especialmente o de Ui quando lesse o relatório da fuga.
+A sala de reunião da diretoria da CCG ficava no penúltimo andar da sede. Tinha uma mesa oval de madeira escura para dezoito lugares, uma parede inteira de vidro com vista para a baía e, na cabeceira, uma cadeira de espaldar alto, de couro preto, que tinha sido de Tsuneyoshi Washuu por vinte e dois anos.
 
-O primeiro vídeo mostrava Arima rompendo a porta de uma cela. O segundo terminava em Eto saindo com ele. Faltavam os quarenta minutos durante os quais gente de armadura carregara investigadores pra fora do prédio.
+Furuta mandou baixar a cadeira dois dedos.
+
+O funcionário da manutenção levou vinte minutos. Precisou deitar a cadeira no chão, soltar o pistão com uma chave, regular, apertar de novo. Furuta ficou de pé do lado, olhando, com as mãos nos bolsos do terno, conversando com o homem sobre o filho dele, que ia fazer vestibular. Quando a cadeira ficou pronta, Furuta sentou, testou, levantou, pediu mais meio dedo.
+
+Os diretores de departamento esperavam no corredor. Não sabiam por que estavam esperando. Às nove e quarenta, a porta abriu e eles entraram.
+
+Furuta já estava sentado. A cadeira, agora mais baixa, deixava os olhos dele na altura exata dos olhos de quem sentava do outro lado da mesa. Não por cima. Na altura. Queria ver os rostos por inteiro. Queria ver as mãos em cima da mesa. Queria ver, especialmente, o rosto de Kori Ui quando ele lesse o relatório da fuga da Cochlea.
+
+Ui sentou na terceira cadeira da direita. Era um homem de trinta e poucos anos, de cabelo escuro partido ao meio, com olheiras fundas e um terno cinza que parecia ter sido passado às três da manhã. Tinha sido aluno do Jardim. Tinha sido aluno de Arima. Tinha sido, até nove dias antes, o investigador especial responsável pela segurança da Cochlea.
+
+Furuta empurrou uma pasta pra ele.
+
+### Os vídeos
+
+O relatório tinha quarenta páginas e dois vídeos.
+
+Ui abriu a pasta, leu a primeira página e parou. Furuta apertou um botão no controle remoto e a parede de vidro escureceu. Desceu do teto uma tela.
+
+O primeiro vídeo tinha um minuto e doze segundos. Era de uma câmera do oitavo nível da Cochlea, a ala de isolamento. Mostrava um corredor vazio, branco, iluminado por lâmpadas fluorescentes. Depois mostrava Kishou Arima entrando no quadro pela esquerda, de casaco branco, com uma lança numa mão e uma maleta na outra. Ele parava na frente de uma porta de aço. A lança se abria em lâminas. As lâminas entravam na porta. A porta saía da parede, inteira, com o batente.
+
+Alguns diretores se mexeram nas cadeiras.
+
+O segundo vídeo tinha quarenta segundos. Era da mesma câmera. Mostrava a cela aberta, e de dentro dela saía uma mulher pequena, de cabelo verde desgrenhado, com um livro debaixo do braço. Saía andando, sem pressa, do lado de Arima. Os dois sumiam pela direita do quadro. Antes de sumir, a mulher olhava direto pra câmera e acenava.
+
+O vídeo acabava ali.
+
+Ui ficou olhando a tela escura.
+
+Depois folheou o relatório. Passou pelo resumo, pela cronologia, pela lista de internos desaparecidos. Chegou ao índice de anexos. Contou os vídeos listados. Contou de novo.
+
+A Cochlea tinha trezentas e doze câmeras. A invasão tinha durado, pelo relatório, uma hora e cinquenta minutos. O relatório tinha dois vídeos, que somavam menos de dois minutos.
+
+Faltavam os quarenta minutos em que gente de armadura, com capacete e sem bandeira, tinha carregado investigadores feridos pra fora do prédio, um por um, pela escada de emergência, enquanto o terceiro nível pegava fogo. Ui sabia daqueles quarenta minutos porque tinha estado lá. Tinha sido carregado. Um homem de armadura verde tinha tirado ele de baixo de uma viga caída no corredor da galeria C, posto no ombro e descido seis andares de escada com ele, e deixado ele no pátio de carga, do lado de uma ambulância, e voltado pra dentro.
+
+Nenhum daqueles minutos estava no relatório.
 
 **Ui:**
 
 — Quem fez a seleção?
 
+Furuta sorriu.
+
 **Furuta:**
 
 — Quem teve a bondade de arrumar os arquivos depois que meu pai morreu.
 
-Ninguém ousou perguntar a qual dos mortos ele se referia.
+A sala ficou quieta.
 
-Furuta empurrou pra Juuzou uma pasta com a agenda de Arima. A primeira página trazia horários de treino às quatro da manhã.
+Ninguém sabia se ele estava falando de Yoshitoki, morto no navio, ou de Tsuneyoshi, morto no gabinete. Ninguém sabia, até aquela manhã, que Furuta chamava algum dos dois de pai. Ninguém ousou perguntar a qual dos mortos ele se referia.
+
+Ui fechou a pasta. Pôs as mãos em cima dela. Não disse mais nada.
+
+### A agenda
+
+Furuta passou ao próximo item.
+
+Era outra pasta, mais fina, de capa preta. Furuta não entregou na mão. Empurrou pela mesa, deslizando na madeira escura, passando na frente de cinco diretores, até parar na frente da cadeira da ponta, do outro lado, onde Juuzou Suzuya estava sentado de pernas cruzadas em cima do assento, descalço, com os sapatos no chão e uma bala de morango na boca.
+
+Juuzou olhou a pasta. Abriu.
+
+Era a agenda de Arima. A agenda de verdade, não a oficial. Uma cópia da caderneta de capa de couro que Arima carregava no bolso de dentro do casaco havia quinze anos, com a letra miúda e reta dele. A primeira página trazia horários de treino. Segunda, quatro da manhã. Terça, quatro da manhã. Quarta, quatro da manhã. Todos os dias, quatro da manhã, no ginásio do subsolo, sozinho, por duas horas, antes de qualquer outra coisa.
+
+Juuzou virou a página. Mais horários. Reuniões. Visitas à Cochlea, às quintas, com uma anotação ao lado: *livros*. Café, às terças, sem endereço.
 
 **Furuta:**
 
 — Quero que assuma o lugar dele.
 
+Juuzou tirou a bala da boca. Olhou pra ela. Pôs de volta.
+
+**Juuzou:**
+
+— O lugar dele. O de Ceifador.
+
+**Furuta:**
+
+— O de investigador especial de classe máxima. O de referência. O de nome que os ghouls têm medo de ouvir. Alguém tem que ocupar. A cidade tá com medo. Precisa de um rosto.
+
+Juuzou ficou olhando a agenda. Os horários de quatro da manhã.
+
 **Juuzou:**
 
 — Vou precisar de aumento.
 
-Alguns riram. Furuta também. Juuzou continuou com a mão estendida até receber a caneta.
+Alguns diretores riram. Um riso nervoso, de alívio, de quem estava esperando o pior e recebeu uma piada. Furuta também riu. Riu alto, jogando a cabeça pra trás, batendo a mão na mesa.
+
+Juuzou não riu. Continuou com a mão estendida, por cima da mesa, aberta, com a palma pra cima, esperando.
+
+O riso parou.
+
+Furuta olhou pra mão estendida. Ficou olhando um segundo a mais do que devia. Depois tirou uma caneta do bolso do paletó, uma caneta-tinteiro preta, pesada, com detalhes dourados, que tinha sido de Tsuneyoshi, e pôs na palma de Juuzou.
+
+Juuzou fechou a mão em volta da caneta. Assinou a nomeação na última página da pasta preta, com a letra torta dele, sem ler. Fechou a pasta. Guardou a caneta no bolso.
+
+Não devolveu.
+
+### O corredor
+
+Na saída da reunião, Ui alcançou Juuzou no corredor.
+
+**Ui:**
+
+— Suzuya.
+
+Juuzou parou. Estava com os sapatos na mão, descalço no carpete.
+
+**Ui:**
+
+— Você leu a agenda inteira?
+
+**Juuzou:**
+
+— Não.
+
+**Ui:**
+
+— Lê. Lê a página das quintas.
+
+Juuzou abriu a pasta preta ali mesmo, no corredor. Achou a página. Quintas-feiras. *Cochlea, nível 8. Livros.* E embaixo, em todas as quintas desde que ela fora presa, uma lista de títulos. Romances. Poesia. Um livro de botânica. Um livro de receitas. Uma tradução de um autor russo. Todos riscados, um por um, como entregues.
+
+**Ui:**
+
+— Ele levava livro pra ela. Toda semana. Desde o primeiro dia dela lá dentro. Ninguém sabia.
+
+Juuzou ficou olhando a lista.
+
+**Juuzou:**
+
+— Agora sabe.
+
+**Ui:**
+
+— Agora o Furuta sabe.
+
+Os dois ficaram parados no corredor. Atrás deles, a porta da sala de reunião estava aberta, e lá dentro Furuta conversava com o funcionário da manutenção de novo, rindo, pedindo pra baixar a cadeira mais meio dedo.
 
 ### Arquivo
 
-Marude abriu uma caixa entregue por um rapaz da manutenção. Dentro havia uma pasta inteira de depoimentos de funcionários salvos na Cochlea. Na capa, um avião de papel preso com fita.
+Três andares abaixo, no fim do corredor do arquivo geral, Marude abriu uma caixa.
 
-O primeiro depoente identificava o homem que o carregara. Marude reconheceu o nome. Era o mesmo soldado que a versão oficial acusava de tê-lo matado.
+Não era uma caixa oficial. Não tinha protocolo nem carimbo. Era uma caixa de papelão de mudança, dessas de supermercado, com o logotipo de uma marca de detergente impresso no lado, fechada com fita adesiva marrom. Um rapaz da manutenção tinha deixado na mesa dele às sete da manhã, sem dizer nada. Marude perguntou quem tinha mandado. O rapaz disse que tinha achado na porta do almoxarifado, de madrugada, com o nome de Marude escrito em cima, à mão.
+
+Marude cortou a fita com a chave do carro.
+
+Dentro havia uma pasta. Uma só, grossa, de capa azul, de arquivo, com elástico. E presa na capa com fita adesiva transparente, um avião de papel.
+
+Marude tirou o avião. Desdobrou. Era uma folha pautada de livro de registro, com o carimbo da Cochlea no canto superior direito. Uma folha do livro de plantão do quinto nível. Tinha uma data, de semanas antes, e uma lista de entradas e saídas, e nas costas, onde a folha tinha sido dobrada pra virar asa, alguém tinha desenhado, com lápis de cor, uma casa com chaminé e uma menina na janela.
+
+Marude dobrou o avião de volta, com cuidado, seguindo as dobras. Pôs em cima da mesa.
+
+Abriu a pasta.
+
+Eram depoimentos. Quarenta e sete depoimentos, escritos à mão, assinados, com data, de funcionários da Cochlea. Guardas, enfermeiros, cozinheiros, técnicos de manutenção, uma recepcionista, um armeiro. Todos estavam no prédio na noite da invasão. Todos tinham sobrevivido. Nenhum depoimento tinha sido protocolado na CCG. Alguém tinha recolhido aquilo por fora. Alguém tinha ido de casa em casa.
+
+Marude leu o primeiro.
+
+Era de um guarda do terceiro nível. Tinha quarenta e um anos, dois filhos, morava no Distrito 7. Contava que, na noite da invasão, tinha ficado preso debaixo de uma estante de metal na sala de controle do terceiro nível, quando a parede desabou. Que tinha ficado ali vinte minutos, com a perna presa, sentindo cheiro de fumaça. Que um homem de armadura tinha tirado a estante de cima dele, sozinho, com as duas mãos, e carregado ele pela escada de emergência até o pátio.
+
+O guarda descrevia a armadura. Descrevia o capacete. Descrevia uma marca na ombreira esquerda, um número pintado em branco, de três dígitos.
+
+Marude parou de ler.
+
+Conhecia aquele número. Tinha visto aquele número naquela mesma manhã, num relatório preliminar que tinha passado pela mesa dele pra conferência, um relatório da diretoria sobre as baixas da Cochlea. No relatório, aquele número aparecia como identificação de um "invasor armado, responsável direto pela morte de pelo menos um funcionário do terceiro nível".
+
+O funcionário morto do terceiro nível tinha nome. Marude foi conferir. Pegou o relatório preliminar na pilha da esquerda, abriu na página das baixas, passou o dedo pela lista.
+
+Era o mesmo nome do guarda que tinha assinado o depoimento.
+
+Marude ficou olhando as duas folhas, uma do lado da outra. O relatório oficial dizendo que o homem estava morto, morto pelo soldado de número tal. O depoimento, com a letra do homem, com a assinatura dele, com o endereço dele no Distrito 7, dizendo que o soldado de número tal tinha salvado a vida dele.
+
+Marude pegou o telefone. Discou o número que estava no rodapé do depoimento.
+
+Tocou quatro vezes. Atendeu uma criança.
+
+**Criança:**
+
+— Alô?
+
+**Marude:**
+
+— Oi. Seu pai tá em casa?
+
+**Criança:**
+
+— Tá. Ele tá com a perna engessada. Tá vendo televisão.
+
+Marude desligou sem dizer mais nada.
+
+Ficou um tempo parado, com a mão no telefone. Depois pegou o avião de papel em cima da mesa e guardou na gaveta, junto com a pasta azul, e trancou a gaveta, e pôs a chave no bolso.
+
+Depois foi até a máquina de café do corredor, comprou um café, voltou pra mesa, sentou e começou a ler o segundo depoimento.
 
 <!-- fim do capítulo 36 -->
 
@@ -9383,9 +10699,31 @@ O primeiro depoente identificava o homem que o carregara. Marude reconheceu o no
 
 ### Distrito 9
 
-A primeira máscara caiu quando Juuzou tropeçou num carrinho de feira. Ao se levantar, viu que o homem caído diante dele mordia uma tira de couro com tanta força que mal conseguia respirar.
+A primeira máscara caiu quando Juuzou tropeçou num carrinho de feira.
 
-Cortou a tira. O rapaz pediu por um menino de boné azul.
+Era terça-feira de manhã, dia de feira livre na rua principal do Distrito 9. As barracas de lona azul ocupavam três quarteirões, de calçada a calçada, com peixe, verdura, roupa barata, brinquedo de plástico, panela. Às dez e quinze, a central da CCG recebeu a primeira chamada: ghouls mascarados atacando a feira. Às dez e vinte e dois, Juuzou desceu da viatura no meio da rua, com a maleta numa mão e a bala de morango na boca, e viu sete figuras de máscara correndo entre as barracas, derrubando caixa, virando mesa, gritando.
+
+Juuzou correu atrás da mais próxima. Pulou uma banca de tomate. Não viu o carrinho de feira, um desses carrinhos de duas rodas, de ferro, que as senhoras puxam com a compra, abandonado no meio da calçada. O pé dele bateu no ferro. Ele voou. Caiu rolando por cima de uma pilha de caixas de papelão vazias e foi parar de costas no asfalto, com o céu azul em cima, a maleta a dois metros.
+
+A figura mascarada que ele perseguia tinha caído também. Tinha tropeçado no mesmo carrinho, logo depois dele. Estava caída de bruços a meio metro de Juuzou, e a máscara tinha voado longe.
+
+Juuzou se levantou num pulo, pronto. Pegou a maleta. Abriu.
+
+Parou.
+
+O homem caído não se levantava. Estava de bruços, tremendo, com os braços dobrados embaixo do corpo. Juuzou se aproximou devagar, com a quinque pronta. Virou o homem com o pé.
+
+Era um rapaz de vinte e poucos anos, magro, de camisa social branca e calça de tergal. Tinha a cara vermelha, os olhos arregalados, cheios de lágrima. E tinha uma tira de couro enfiada na boca, passada por trás da cabeça e amarrada na nuca, apertada, uma mordaça improvisada de couro grosso, do tipo que se usa em cinto. Mordia a tira com tanta força que mal conseguia respirar. O ar entrava e saía pelo nariz, rápido, assobiando.
+
+Juuzou olhou as mãos dele. Não tinham garra. Não tinham nada. Eram mãos de gente. Com tinta vermelha nos dedos.
+
+Juuzou fechou a maleta.
+
+Tirou do bolso uma faquinha pequena, de cabo de madeira, que carregava sempre, e cortou a tira de couro na nuca do rapaz. A mordaça caiu. O rapaz puxou o ar, uma vez, duas vezes, tossindo, e depois falou, com a voz arranhada.
+
+**Rapaz:**
+
+— O menino. O menino de boné azul. Cadê o menino de boné azul?
 
 **Juuzou:**
 
@@ -9393,43 +10731,167 @@ Cortou a tira. O rapaz pediu por um menino de boné azul.
 
 **Rapaz:**
 
-— Meu aluno. A gente veio de ônibus. Tem mais dois ônibus.
+— Meu aluno.
 
-A central relatava ocorrências iguais no segundo, no décimo oitavo e no décimo nono. Shinohara ouviu Juuzou pedir que ninguém golpeasse os mascarados antes de verificar as mãos.
+O rapaz tentou se levantar. As pernas não deixaram. Juuzou segurou ele pelo braço.
+
+**Rapaz:**
+
+— Eu sou professor. Da escola primária do Distrito 12. A gente tava numa excursão. Pro museu de ciência. Trinta e dois alunos, eu e mais duas professoras. A gente veio de ônibus. O ônibus foi parado na estrada. Entraram uns homens de máscara de palhaço. Separaram os adultos. Puseram máscara na gente. Amarraram isso na boca. Disseram que se a gente não corresse pela feira gritando, eles…
+
+Parou. Engoliu.
+
+**Rapaz:**
+
+— Tem mais dois ônibus. Tem mais dois ônibus de outras escolas. Eu ouvi eles falando no rádio.
+
+### A central
+
+A central relatava ocorrências iguais em outros quatro distritos. Segundo. Décimo oitavo. Décimo nono. Décimo primeiro. Ghouls mascarados atacando feira, praça, estação de metrô, entrada de shopping. Sempre a mesma máscara: rosto branco, nariz vermelho, boca pintada num sorriso largo. Sempre correndo, gritando, derrubando coisa. Nunca ferindo ninguém.
+
+Os investigadores dos outros distritos já estavam no local. Já estavam com as maletas abertas.
+
+Shinohara chegou à feira do Distrito 9 três minutos depois de Juuzou, correndo, de terno, com a maleta. Encontrou Juuzou ajoelhado no asfalto, do lado de um rapaz de camisa social, falando no rádio.
+
+**Juuzou:**
+
+— Aqui Suzuya. Pra todas as unidades em campo. Ninguém golpeia mascarado antes de verificar as mãos. Repito. Ninguém golpeia antes de verificar as mãos. Se não tiver garra, se não tiver kagune, não é ghoul. É refém.
+
+O rádio chiou. Uma voz respondeu, do Distrito 18, perguntando com autorização de quem.
+
+**Juuzou:**
+
+— Minha.
+
+Desligou o rádio.
+
+Shinohara se ajoelhou do lado dele.
 
 **Shinohara:**
 
 — O que você viu?
 
+Juuzou pegou a mão do professor. Virou pra cima. Mostrou pra Shinohara os dedos manchados de vermelho. Não era sangue. Era tinta. Tinta vermelha de caneta, dessas de ponta grossa, que tinha entrado nas dobras dos dedos e na pele em volta das unhas.
+
 **Juuzou:**
 
-— Prova de matemática. Esse aqui corrigiu vinte e três hoje.
+— Prova de matemática. Esse aqui corrigiu vinte e três hoje de manhã, no ônibus, antes de pararem eles.
 
-O professor tinha tinta vermelha nos dedos. No bolso do avental, a lista da excursão.
+Shinohara olhou a mão. Olhou o rapaz.
+
+O professor tinha um avental de professor por baixo da camisa, um avental azul de escola primária, com o nome da escola bordado no peito. No bolso do avental, dobrada, uma folha de papel. Shinohara tirou. Era a lista da excursão. Trinta e dois nomes, com idade e telefone dos pais. O último nome da lista estava sublinhado duas vezes. Ao lado, a lápis: *boné azul, alergia a amendoim*.
 
 ### Distrito 20
 
-Batman colocou uma das máscaras na mesa da oficina. A câmera da cela do Coringa mostrava o prisioneiro tentando acertar uma bolinha de papel numa caneca.
+Batman colocou uma das máscaras em cima da bancada da oficina.
+
+Era a máscara que o professor tinha usado. Juuzou tinha deixado cair no asfalto, e um soldado da PAPA, que estava de vigia no telhado de um prédio na esquina da feira, à paisana, tinha descido e recolhido no meio da confusão. Tinha trazido pra oficina num saco plástico, dentro da mochila.
+
+A máscara era de papelão grosso, recortada à mão, pintada de branco com tinta guache, com o nariz de bolinha de isopor pintada de vermelho, colada com cola quente. A boca era um sorriso de orelha a orelha feito com canetinha vermelha. Tinha dois furos pros olhos, mal cortados, um maior que o outro. O elástico pra prender atrás da cabeça era desses de dinheiro, amarrados uns nos outros.
+
+Batman examinou a máscara com uma lupa, sem tocar, com luva.
+
+Do lado da bancada, um monitor mostrava a imagem de uma câmera de segurança. Uma cela branca, acolchoada, sem janela. No meio da cela, sentado no chão de pernas cruzadas, um homem de cabelo verde, de macacão laranja, com uma caneca de plástico na frente dele. Fazia bolinhas de papel com páginas arrancadas de uma Bíblia que um capelão tinha deixado na cela e tentava acertar as bolinhas dentro da caneca. Errava. Fazia outra. Errava de novo. Estava fazendo isso havia quatro horas, segundo o registro da câmera.
+
+O Coringa. Preso desde a noite do Distrito 20, numa cela que a Baluarte mantinha longe de qualquer lugar onde ele pudesse fazer mal a alguém.
+
+Price estava encostado na bancada, de braços cruzados, olhando o monitor e a máscara.
 
 **Price:**
 
 — Algum conhecido?
 
+Batman não tirou os olhos da máscara.
+
 **Batman:**
 
-— A tinta é de uma loja de material escolar. Compraram junto com trezentas folhas de cartolina.
+— Não é dele.
 
-Price fechou a mochila.
+**Price:**
+
+— Tem certeza? Máscara de palhaço, ataque em vários pontos ao mesmo tempo, refém fantasiado de vilão. Parece bem o estilo.
+
+**Batman:**
+
+— Parece. Não é.
+
+Pegou a máscara com a pinça. Virou do avesso. No lado de dentro, no papelão cru, havia um carimbo pequeno, quase apagado, de tinta roxa. O logotipo de uma loja.
+
+**Batman:**
+
+— Ele nunca compraria em loja. Ele roubaria. E nunca faria uma coisa tão malfeita. Isso aqui foi feito por gente que quer parecer com ele. Gente daqui. Que ouviu falar dele pela televisão.
+
+Apontou o carimbo.
+
+**Batman:**
+
+— A tinta é de uma loja de material escolar. No Distrito 6. Papelaria Hoshino. Esse papelão, esse guache, essa canetinha. Compraram tudo junto. Trezentas folhas de cartolina branca, pelo tamanho do lote. Na semana passada.
+
+Price descruzou os braços.
+
+**Price:**
+
+— Trezentas folhas. Quantas máscaras dá?
+
+**Batman:**
+
+— Seiscentas, se cortar direito. Eles não cortam direito. Quatrocentas.
+
+**Price:**
+
+— Quatrocentas máscaras.
+
+Ficou um tempo calado.
+
+**Price:**
+
+— A CCG tá dizendo que são ghouls. Uma organização chamada Palhaços. Que existe há anos.
+
+**Batman:**
+
+— Os Palhaços existem. Os Palhaços são ghouls. Mas quem tá correndo na rua hoje de máscara de cartolina não é. São professores. São motoristas. São gente que tava num ônibus na hora errada.
+
+Price pegou a mochila do chão. Pôs no ombro.
 
 **Price:**
 
 — Crianças?
 
+Batman finalmente tirou os olhos da máscara. Olhou pra Price.
+
 **Batman:**
 
-— Um ônibus ainda tá rodando.
+— A central da CCG registrou três ônibus escolares parados na estrada hoje de manhã. Dois já foram achados, vazios, no acostamento. Os adultos tão na rua de máscara. As crianças tão no lugar onde estavam os adultos antes. Como garantia.
+
+**Batman:**
+
+— O terceiro ônibus ainda tá rodando.
+
+### O ponto
+
+O terceiro ônibus era amarelo, de escola, com o nome de uma escola primária do Distrito 12 pintado na lateral em letras pretas.
+
+Às onze e cinquenta, passou pela avenida principal do Distrito 3, devagar, no trânsito, como qualquer ônibus. As janelas estavam com as cortinas fechadas. O motorista era um senhor de sessenta anos, de uniforme azul da escola, com uma máscara de palhaço de cartolina enfiada no alto da cabeça, torta, como um chapéu de festa. O uniforme estava rasgado no ombro. Atrás dele, no primeiro banco, um rapaz de máscara de borracha, uma máscara de verdade, de loja de fantasia, estava sentado de lado, com o braço apoiado no encosto do banco do motorista e uma coisa na mão que o motorista não queria olhar. Mascava chiclete.
+
+Às onze e cinquenta e dois, parou num sinal vermelho. Na esquina, havia um ponto de ônibus, com cobertura de acrílico, um banco de metal e uma propaganda de refrigerante.
+
+Às onze e cinquenta e três, o sinal abriu. O motorista engatou a primeira.
 
 Dessa vez, quando o veículo dobrou a esquina, havia um homem de capa esperando no teto do ponto.
+
+O motorista não viu. Estava olhando o retrovisor, pras cortinas fechadas, pro que tinha atrás delas. Viu só uma sombra passar por cima do para-brisa, rápida, escura, como uma nuvem.
+
+Depois ouviu um barulho no teto do ônibus. Um barulho pesado, de bota em cima de chapa de metal. Um só.
+
+O motorista olhou pra cima.
+
+Depois olhou pra frente, pro para-brisa.
+
+Do lado de fora do para-brisa, de cabeça pra baixo, pendurado pela beirada do teto, havia uma máscara negra com orelhas pontudas olhando direto pra ele.
+
+O motorista pisou no freio com as duas pernas. O rapaz da máscara de borracha foi jogado pra frente, por cima do banco, e bateu a cabeça no painel.
+
+Quando levantou, a porta dianteira do ônibus já estava aberta, e não tinha sido o motorista que tinha aberto.
 
 <!-- fim do capítulo 37 -->
 
@@ -9437,31 +10899,175 @@ Dessa vez, quando o veículo dobrou a esquina, havia um homem de capa esperando 
 
 ### Escadaria da sede
 
-Donato reconheceu Urie pela maneira de virar o queixo quando ouvia o nome do pai. Experimentou duas vezes antes de atacar.
+Às três da tarde do mesmo dia, os Palhaços de verdade chegaram à sede da CCG.
 
-A escada virou uma sucessão de portas. Atrás de cada uma, Urie encontrava o mesmo corredor de hospital, o mesmo funcionário com uma pasta no colo e a mesma pergunta sobre quem viria buscá-lo.
+Não eram professores de máscara de cartolina. Eram ghouls. Uns trinta, de máscara de porcelana, de borracha, de pano, cada um com a sua, todas sorrindo. Entraram pela frente, pela garagem e pelo telhado ao mesmo tempo, enquanto metade dos investigadores da sede estava espalhada por cinco distritos, verificando as mãos de reféns na rua.
 
-Na terceira porta, o funcionário tinha a voz de Shirazu.
+Urie estava na escadaria principal quando o vidro da fachada desabou.
+
+Era uma escadaria larga, de mármore branco, que subia do saguão até o mezanino do segundo andar em dois lances, com um corrimão de metal dourado e um tapete vermelho no meio dos degraus. Urie estava descendo. Tinha ido ao setor de pessoal entregar o formulário de transferência que Furuta tinha mandado preencher: o esquadrão Quinx estava sendo dissolvido, e Urie, como líder interino, ia ser realocado para a divisão de Ui. Estava com o formulário na mão quando o saguão encheu de vidro.
+
+Largou o formulário. Abriu a maleta.
+
+Do meio da fumaça, no pé da escadaria, apareceu um homem de batina cinza.
+
+Não estava de máscara. Era o único ali sem máscara. Era alto, magro, de cabelo branco penteado pra trás, com rugas finas em volta dos olhos e uma expressão de padre que vai dar a extrema-unção. Usava sapatos pretos de couro italiano, grandes demais pra ele.
+
+Donato Porpora parou no primeiro degrau. Olhou pra Urie, lá em cima, no meio do segundo lance.
+
+Não atacou de imediato. Ficou olhando. Inclinou a cabeça. Ficou olhando o jeito como Urie segurava a quinque, o jeito como os ombros dele estavam, o jeito como ele mexia o queixo.
+
+**Donato:**
+
+— Urie.
+
+Urie não respondeu.
+
+**Donato:**
+
+— Urie. Esse nome eu conheço. Teve um investigador com esse nome, uns doze anos atrás. Urie Kuki. Não. Kuki é você. O pai. Como era o nome do pai?
+
+Urie sentiu o queixo virar. Não queria. O queixo virou sozinho, pro lado, meio centímetro, como sempre virava quando alguém dizia o nome do pai dele. Era um tique que ele tinha desde os dez anos e que nunca tinha conseguido controlar.
+
+Donato viu. Sorriu.
+
+**Donato:**
+
+— Ah. Aí está.
+
+Experimentou de novo.
+
+**Donato:**
+
+— O investigador Urie. Morreu numa operação contra a Aogiri, não foi? A família recebeu o corpo num caixão fechado. O filho tinha dez anos. Ninguém foi buscar o menino na escola naquele dia. Ele ficou esperando no portão até as sete da noite.
+
+O queixo de Urie virou de novo.
+
+Donato subiu um degrau.
+
+**Donato:**
+
+— Ninguém veio buscar você, Kuki.
+
+### As portas
+
+Urie atacou.
+
+Ativou a kagune Quinx, a que tinha sido implantada nas costas dele no programa, e a kagune respondeu como sempre respondia quando ele estava com raiva: rápido demais, forte demais, mais do que devia. Desceu a escadaria num salto, com a quinque numa mão e a kagune aberta atrás dele, em direção ao padre.
+
+Donato não estava mais lá.
+
+Urie aterrissou no pé da escadaria, no saguão, no meio do vidro. Girou. Donato estava no alto da escadaria, no mezanino, de onde Urie tinha saído. Não tinha passado por ele. Não tinha subido. Estava lá.
+
+Urie subiu de novo.
+
+Quando chegou no meio do primeiro lance, a escada mudou.
+
+Não mudou de verdade. Urie sabia, num canto da cabeça, que não tinha mudado de verdade. Era a kagune. Era o que acontecia quando ele usava demais, quando o corpo dele ficava cheio de célula RC, quando a parte de dentro da cabeça começava a confundir o que via com o que lembrava. Tinha lido nos relatórios. Tinha sido avisado. Frenesi. Distúrbio de percepção. Risco de perda de controle.
+
+A escada virou uma sucessão de portas.
+
+Ele subia um degrau e o degrau virava uma porta. Branca, de madeira, com uma maçaneta redonda de metal. Ele abria a porta e atrás dela tinha um corredor. Um corredor de hospital, de chão de linóleo verde, com cadeiras de plástico encostadas na parede. No fim do corredor, sentado numa das cadeiras, um funcionário. Um homem de terno, com uma pasta no colo. O funcionário levantava os olhos quando Urie entrava e fazia uma pergunta.
+
+**Funcionário:**
+
+— Quem vem te buscar, menino?
+
+Urie fechava a porta. Subia o degrau seguinte. O degrau virava outra porta.
+
+O mesmo corredor. O mesmo linóleo verde. O mesmo funcionário. A mesma pasta.
+
+**Funcionário:**
+
+— Quem vem te buscar?
+
+Era o corredor do hospital da CCG onde tinham levado o Urie de dez anos no dia em que o pai morreu, porque não sabiam onde deixar ele. Ele tinha ficado sentado naquela cadeira de plástico até as onze da noite. O funcionário da pasta tinha perguntado a mesma coisa umas dez vezes, sem nunca esperar a resposta. Ninguém veio. No fim, uma assistente social levou ele pra um abrigo.
+
+Urie abriu a terceira porta.
+
+O mesmo corredor. O mesmo funcionário. Mas, dessa vez, quando o funcionário levantou a cabeça, tinha a voz de Shirazu.
+
+**Funcionário:**
+
+— Urie. Quem vem te buscar?
 
 Urie arrebentou a parede.
 
+Não a porta. A parede do lado. Com a kagune. Um golpe só, de raiva, de puro desespero, e a parede do corredor de hospital desabou, e atrás dela não tinha nada, e Urie caiu pelo buraco.
+
 ### Do outro lado
 
-Saiko se pendurou nas costas dele. O primeiro movimento a jogou contra o corrimão. O segundo arrancou o corrimão junto. Na rua, investigadores armavam quinques apontadas pro antigo colega.
+Do lado de fora, na escadaria de verdade, o que os investigadores viram foi outra coisa.
+
+Viram Kuki Urie, investigador de primeira classe, líder interino do esquadrão Quinx, de pé no meio do segundo lance da escadaria principal da sede, sozinho, com a kagune aberta atrás dele, enorme, maior do que devia ser, se debatendo contra o nada. Viram ele abrir e fechar a mão no ar como quem abre uma porta. Viram ele subir um degrau, parar, subir outro, parar. Viram ele gritar. Viram ele golpear a parede lateral da escadaria com a kagune e derrubar um pedaço do revestimento de mármore.
+
+Donato tinha ido embora. Ninguém tinha visto quando.
+
+Saiko viu tudo do mezanino.
+
+Tinha vindo com Urie entregar o formulário dela também. Tinha ficado lá em cima, no setor de pessoal, discutindo com a moça de franja reta sobre um campo que ela não sabia preencher. Quando ouviu o vidro, desceu correndo. Chegou ao mezanino a tempo de ver Urie se virar pra ela, no meio da escada, com os olhos vermelhos e pretos, a kagune estalando no ar, sem reconhecer ninguém.
+
+Saiko pulou.
+
+Pulou do mezanino direto pras costas dele. Se pendurou nas costas de Urie com os dois braços em volta do pescoço e as pernas em volta da cintura, como uma criança pendurada no pai, como uma mochila. Pesava quarenta e quatro quilos. Urie mal sentiu.
+
+O primeiro movimento dele jogou Saiko contra o corrimão. Ela bateu com o ombro no metal dourado. Doeu. Ela não soltou.
+
+O segundo movimento arrancou o corrimão junto. O corrimão inteiro, o segundo lance todo, saiu da parede e caiu no saguão com um barulho de sino. Saiko continuou pendurada.
+
+Pela fachada quebrada, Saiko viu a rua. Na calçada, investigadores que tinham voltado correndo dos distritos armavam as quinques. Quatro, cinco, seis maletas abertas, seis quinques apontadas pra escadaria. Pra Urie. Pro antigo colega deles.
+
+Um deles gritou alguma coisa sobre frenesi. Sobre protocolo. Sobre neutralizar.
 
 **Saiko:**
 
-— Desliga isso! Tá piorando!
+— Desliga isso! Tá piorando! Kuki, desliga!
 
-Viu o olho dele procurar uma saída entre as portas que só ele enxergava. Encostou a testa na dele.
+Urie não ouviu. A kagune estalava. Ele virava a cabeça de um lado pro outro, procurando alguma coisa. Saiko viu o olho dele, de perto, por cima do ombro. O olho vermelho e preto se mexia rápido, de um ponto pro outro, procurando uma saída entre portas que só ele enxergava.
+
+Saiko soltou um dos braços do pescoço dele. Com a mão livre, pegou o rosto de Urie pelo queixo. Virou o rosto dele pra ela, à força. Encostou a testa na testa dele.
+
+**Saiko:**
+
+— Kuki.
+
+O olho dele parou em cima do dela.
 
 **Saiko:**
 
 — Kuki. Quem vem te buscar hoje sou eu.
 
-A boca dele continuou aberta num grito que perdera o som. Saiko repetiu a frase até sentir o peso do rapaz ceder. Os dois escorregaram pela parede.
+A boca dele continuou aberta. Num grito que tinha perdido o som. Ele estava gritando e não saía nada.
 
-Quando Urie conseguiu falar, perguntou se alguém tinha visto Donato sair.
+**Saiko:**
+
+— Quem vem te buscar hoje sou eu. Tá ouvindo? Eu. A Saiko. Eu vim. Eu tô aqui. Ninguém vai te deixar sentado em cadeira de plástico. Eu vim te buscar.
+
+Repetiu.
+
+Repetiu de novo.
+
+Repetiu a mesma frase umas quinze vezes, testa com testa, com a mão segurando o queixo dele, enquanto lá embaixo os investigadores esperavam com as quinques levantadas, e o corrimão dourado estava no chão do saguão, e a fumaça dos Palhaços ainda saía pela fachada quebrada.
+
+Na décima quinta vez, Saiko sentiu o peso dele ceder.
+
+A kagune encolheu. Devagar, estalando, como uma coisa que volta pra dentro de uma concha. As pernas de Urie dobraram. Os dois escorregaram juntos, Saiko ainda pendurada nas costas dele, pela parede da escadaria, até sentar no degrau.
+
+Lá embaixo, um investigador baixou a quinque. Depois outro.
+
+### O degrau
+
+Ficaram sentados no degrau um tempo.
+
+Urie estava encostado na parede, com os olhos fechados, respirando fundo, com o rosto molhado. Saiko estava sentada no degrau de baixo, entre as pernas dele, com as costas apoiadas no peito dele, porque não tinha força pra sair dali. O ombro dela, o que tinha batido no corrimão, latejava.
+
+Quando Urie conseguiu falar, a voz saiu rouca.
+
+**Urie:**
+
+— Alguém viu o Donato sair?
+
+Saiko pensou.
 
 **Saiko:**
 
@@ -9469,11 +11075,43 @@ Quando Urie conseguiu falar, perguntou se alguém tinha visto Donato sair.
 
 **Urie:**
 
-— A gente perdeu ele?
+— A gente perdeu ele.
 
 **Saiko:**
 
-— Você vai ficar me devendo um corrimão. O resto eu resolvo amanhã.
+— Perdeu.
+
+Urie ficou quieto. Saiko sentiu o peito dele subir e descer atrás das costas dela.
+
+**Urie:**
+
+— Eu ouvi o Shirazu. Lá dentro. Na porta. Ele perguntava quem vinha me buscar.
+
+**Saiko:**
+
+— O Shirazu tá em casa, na cadeira de rodas, vendo desenho animado. Eu liguei pra ele de manhã.
+
+**Urie:**
+
+— Eu sei.
+
+Ficaram mais um tempo calados.
+
+**Urie:**
+
+— Você me deve uma explicação de como você pulou do mezanino.
+
+**Saiko:**
+
+— Você me deve um corrimão.
+
+Urie abriu os olhos. Olhou pro saguão lá embaixo, pro corrimão dourado retorcido no meio do vidro.
+
+**Saiko:**
+
+— O resto eu resolvo amanhã. Hoje eu vou ficar sentada aqui.
+
+Urie não respondeu. Mas não se mexeu. E depois de um tempo, sem dizer nada, pôs a mão no ombro dela. No ombro que doía. E deixou lá.
 
 <!-- fim do capítulo 38 -->
 
@@ -9481,29 +11119,175 @@ Quando Urie conseguiu falar, perguntou se alguém tinha visto Donato sair.
 
 ### Entrada principal
 
-Juuzou sabia que era Uta porque Shinohara jamais pisaria de propósito numa flor de plástico caída no chão. Tinha passado o último Natal recolhendo as que a equipe espalhara pelo escritório.
+Juuzou chegou à sede às três e vinte, com os sapatos na mão e o rádio no ouvido.
 
-O falso Shinohara esmagou a flor e sorriu.
+Tinha deixado o professor da feira com uma ambulância e Shinohara com a lista da excursão, e tinha vindo correndo do Distrito 9 quando a central avisou que a sede estava sob ataque. Correndo mesmo, a pé, pulando por cima de carro parado no trânsito, porque era mais rápido que a viatura. Chegou pela praça da frente. A fachada de vidro estava no chão. Do saguão saía fumaça. Na escadaria, lá no fundo, alguém tinha arrancado o corrimão.
+
+Na porta principal, no meio do vidro quebrado, Shinohara estava esperando.
+
+Estava de terno escuro, com a maleta na mão, o cabelo grisalho cortado rente, a cara larga e tranquila. Estava de pé, parado, olhando Juuzou atravessar a praça. Quando Juuzou chegou perto, Shinohara sorriu.
+
+**Shinohara:**
+
+— Juuzou. Graças a Deus. Vem. Tem gente presa no terceiro andar.
+
+Juuzou parou a três metros dele.
+
+Olhou pro chão.
+
+No chão, entre Shinohara e ele, no meio dos cacos de vidro, havia uma flor de plástico. Uma margarida branca, de miolo amarelo, de plástico barato, do tipo que se compra em pacote de cem na loja de um real. Tinha caído de algum lugar. Do saguão, talvez. Da mesa da recepção, onde ficava um vaso com flores de plástico que ninguém trocava havia anos.
+
+Shinohara deu um passo na direção de Juuzou.
+
+O pé dele, o sapato preto, social, número quarenta e três, pisou em cima da margarida. Esmagou. O plástico estalou.
+
+Juuzou sabia que não era Shinohara.
+
+Sabia porque Yukinori Shinohara jamais pisaria de propósito numa flor de plástico caída no chão. Tinha passado o último Natal inteiro recolhendo as que a equipe tinha espalhado pelo escritório. Juuzou tinha sido o culpado. Tinha comprado três pacotes de cem margaridas de plástico na loja de um real pra enfeitar a sala do esquadrão na festa de fim de ano, e tinha espalhado pelo chão, por cima das mesas, dentro das gavetas, nos bolsos dos casacos pendurados, porque achava bonito. A festa acabou às onze da noite. Às onze e cinco, Shinohara estava de joelhos no chão da sala, com um saco de lixo, recolhendo as margaridas uma por uma. Juuzou perguntou por que ele não varria. Shinohara disse que vassoura quebrava as pétalas. Que se ia jogar fora, pelo menos ia jogar fora inteira.
+
+Ficou até a uma da manhã. Recolheu as trezentas. Juuzou ajudou com as últimas cinquenta.
+
+O homem que estava na frente dele tinha pisado na margarida sem olhar.
+
+O falso Shinohara viu Juuzou olhar pro chão. Olhou pro chão também. Viu a flor esmagada embaixo do sapato.
+
+Sorriu. Não o sorriso de Shinohara. Outro.
 
 **Uta:**
 
 — Demorou.
 
-Juuzou cortou a manga do impostor. Uta trocou de rosto durante o giro. Quando tornou a se virar, tinha os óculos de Arima e uma expressão de tédio impecável.
+### A troca
+
+Juuzou atacou primeiro.
+
+A quinque dele saiu da maleta em meio segundo, uma lâmina comprida e fina, e cortou de baixo pra cima, na diagonal, rápido. Uta girou o corpo e a lâmina passou rente, cortando a manga do terno de Shinohara do pulso até o cotovelo. O tecido se abriu.
+
+Uta trocou de rosto durante o giro.
+
+Juuzou viu acontecer. Não viu como. Viu o rosto de Shinohara se virar pro lado, no giro, e quando o rosto voltou, do outro lado do giro, era outro rosto. Mais fino. Mais pálido. Com óculos. Óculos de armação fina, de metal, de lente redonda. E uma expressão de tédio impecável. Um tédio perfeito, conhecido, de quem já viu tudo e não acha mais graça em nada.
+
+Kishou Arima olhou pra Juuzou por cima dos óculos.
+
+Era perfeito. O cabelo branco. O casaco branco, que tinha aparecido no lugar do terno de Shinohara. A postura. O jeito de inclinar a cabeça meio centímetro pra esquerda, que Juuzou conhecia de três anos de treino com ele.
+
+Juuzou ficou parado. Por um segundo, só um, o coração dele pulou.
+
+Depois ele viu as mãos. As mãos de Uta continuavam de Uta. Magras, cheias de anel, com as unhas pintadas de preto. Uta tinha mudado o rosto e o corpo e esquecido as mãos.
+
+Juuzou riu.
 
 **Juuzou:**
 
 — Esse aí pediu aposentadoria. Tá fazendo hora extra?
 
-Uta riu. A quinque prendeu a gola dele à parede. O casaco ficou quando o corpo se desfez em sombras vermelhas.
+O falso Arima piscou.
 
-Lá fora, uma criança de boné azul desceu de um ônibus e correu pro professor. O motorista saiu de mãos levantadas, a capa de Batman caindo sobre os ombros pra cobrir o uniforme rasgado.
+Depois riu também. Uma risada que não era de Arima, alta, aguda, encantada, de quem foi pego numa brincadeira e achou graça.
 
-Juuzou guardou a flor de plástico no bolso.
+**Uta:**
 
-Na transmissão daquela noite, o corte da câmera fez parecer que todos os passageiros tinham desembarcado de joelhos diante da CCG. Furuta agradeceu aos investigadores pela eliminação dos ghouls.
+— Ah, você é bom. Ele disse que você era bom.
 
-O professor ligou pra redação. Passou quarenta minutos ouvindo uma gravação dizer que a opinião dele era importante.
+**Juuzou:**
+
+— Quem disse?
+
+**Uta:**
+
+— O homem dos sapatos grandes. Ele disse que você ia ser o único que ia perceber.
+
+Juuzou atacou de novo.
+
+Dessa vez não foi um corte. Foi uma estocada. A ponta da quinque entrou pela gola do casaco branco, por cima do ombro, sem tocar no pescoço, e atravessou o tecido e foi cravar na moldura de concreto da porta principal, atrás de Uta. Prendeu a gola do casaco na parede, como um alfinete prende uma borboleta num quadro.
+
+Uta olhou pra quinque cravada do lado do rosto dele.
+
+Sorriu pra Juuzou.
+
+E se desfez.
+
+Não fugiu. Não se soltou. Se desfez. O corpo dentro do casaco branco virou outra coisa, uma coisa sem forma, uma fumaça escura com fios vermelhos, como tinta derramada na água, e escorreu pra baixo, por dentro do casaco, e pelo chão, por entre os cacos de vidro, e sumiu pelo ralo de escoamento da calçada.
+
+O casaco branco ficou. Pendurado na parede pela gola, pela quinque de Juuzou, vazio, balançando de leve com o vento que entrava pela fachada quebrada.
+
+Juuzou ficou olhando o casaco vazio.
+
+Depois abaixou. Pegou a margarida de plástico esmagada no chão. Estava torta, com duas pétalas quebradas. Juuzou endireitou as pétalas que dava pra endireitar, com cuidado, com a ponta dos dedos. Guardou no bolso da camisa.
+
+### Lá fora
+
+Às quatro e cinco, um ônibus escolar amarelo entrou na praça da frente da sede, devagar, e parou no meio fio.
+
+Os investigadores que estavam na praça, cuidando dos feridos do ataque, levantaram a cabeça. Alguns abriram as maletas. O ônibus tinha o nome de uma escola primária do Distrito 12 pintado na lateral. As cortinas estavam abertas.
+
+A porta dianteira abriu com um chiado de pistão.
+
+O primeiro a descer foi um menino. Oito anos, talvez nove. De bermuda e camiseta da escola, com uma mochila nas costas maior que ele e um boné azul enfiado na cabeça até as orelhas. Desceu os três degraus do ônibus de uma vez, pulando, e saiu correndo pela praça.
+
+Do outro lado da praça, perto de uma ambulância, sentado no meio-fio com um cobertor nos ombros, um rapaz de camisa social e avental azul de professor levantou a cabeça.
+
+O menino de boné azul atravessou a praça inteira correndo e se jogou em cima do professor. O professor caiu pra trás no meio-fio com o menino em cima, e abraçou ele, e começou a chorar, e o menino também, e os dois ficaram ali, no chão, chorando e rindo, enquanto a mochila do menino escorregava pro lado.
+
+Atrás do menino, as outras crianças desceram do ônibus. Trinta e uma. Em fila. Uma das professoras tinha organizado a fila lá dentro, por ordem alfabética, porque era o que ela sabia fazer pra manter as crianças calmas, e as crianças desceram em fila, de mãos dadas, de dois em dois, e atravessaram a praça na direção das ambulâncias, onde estavam os outros adultos, os professores das máscaras de cartolina, esperando.
+
+O último a descer foi o motorista.
+
+Era o senhor de sessenta anos, de uniforme azul da escola. Desceu os degraus devagar, de mãos levantadas, as duas, na altura da cabeça, como quem se rende. Os investigadores da praça apontaram as quinques pra ele, por reflexo. Ele não abaixou as mãos.
+
+Por cima dos ombros dele, cobrindo o uniforme rasgado, havia uma capa. Uma capa preta, comprida, pesada, de um tecido que nenhum dos investigadores conseguiu identificar, que ia até os tornozelos do velho e arrastava no chão.
+
+Ninguém soube explicar de onde tinha vindo a capa. O motorista, quando perguntaram, disse que tinha sido um homem. Um homem que entrou pela porta do ônibus com o veículo andando, tirou o rapaz de máscara de borracha do primeiro banco, tirou o motorista do volante, assumiu o volante, dirigiu até ali, parou, tirou a própria capa e pôs nos ombros dele, porque o uniforme estava rasgado e o velho estava tremendo de frio.
+
+Depois, o homem tinha sumido. O motorista disse que ele tinha olhado pra trás uma vez, pras crianças, e depois saído pela janela do motorista. Pela janela. Com o ônibus parado.
+
+Juuzou ficou olhando o velho com a capa nos ombros.
+
+Tirou a margarida do bolso. Olhou pra ela. Guardou de novo.
+
+### A transmissão
+
+Na transmissão daquela noite, no telejornal das nove, a matéria sobre o ataque dos Palhaços durou quatro minutos e vinte segundos.
+
+Mostrou a fachada da sede destruída. Mostrou o corrimão dourado no chão do saguão. Mostrou os ghouls de máscara correndo pela feira do Distrito 9, de longe, filmados por uma câmera de celular. Não mostrou as mãos deles.
+
+E mostrou o ônibus.
+
+O ônibus chegando à praça. A porta abrindo. Mas a câmera, que era de uma emissora parceira posicionada do outro lado da rua, tinha um ângulo ruim. Pegava o ônibus de lado, de longe, com uma árvore no meio. E a edição tinha cortado o vídeo num ponto específico: logo depois de a porta abrir, quando as crianças estavam descendo em fila, de mãos dadas, de dois em dois, e se abaixando pra passar por baixo de um galho da árvore que pendia por cima da calçada.
+
+Na imagem que foi ao ar, congelada, as crianças pareciam de joelhos. Todas. Em fila. Na frente da sede da CCG.
+
+Em cima da imagem congelada, a voz do novo diretor interino, Nimura Furuta, numa declaração gravada naquela tarde.
+
+**Furuta:**
+
+— Eu quero agradecer a todos os investigadores que hoje, com coragem, enfrentaram a ameaça dos ghouls em seis pontos da cidade e na nossa própria casa. Graças a eles, a ameaça foi eliminada. Todos os ghouls envolvidos foram neutralizados. Os cidadãos de Tóquio podem dormir tranquilos.
+
+A matéria terminou. Entrou a previsão do tempo.
+
+### O telefone
+
+Às nove e meia da noite, o professor ligou pra redação.
+
+Estava em casa, num apartamento de dois cômodos no Distrito 12, sentado na mesa da cozinha, com a caixa de provas de matemática que tinha levado na excursão em cima da mesa. Vinte e três corrigidas. Nove por corrigir. O menino de boné azul estava dormindo no sofá da sala, porque os pais dele só iam conseguir buscar de manhã.
+
+O professor tinha visto a matéria. Tinha visto as mãos não mostradas. Tinha visto as crianças de joelhos.
+
+Procurou o número da emissora no site. Ligou.
+
+Uma gravação atendeu. Uma voz de mulher, calma, educada, disse que a opinião dele era muito importante para a emissora e que ele seria atendido em breve. Depois entrou uma música. Uma música instrumental, de piano, com violinos.
+
+O professor ficou na linha.
+
+A gravação repetiu a frase. A opinião dele era muito importante. Voltou a música.
+
+Ficou quarenta minutos ouvindo a gravação dizer que a opinião dele era importante. Durante os quarenta minutos, corrigiu as nove provas que faltavam, com a caneta vermelha, com o telefone preso entre o ombro e a orelha. Na prova do menino de boné azul, a questão sete estava errada. Ele marcou o erro. Depois, do lado, escreveu: *Quase. Amanhã eu te mostro.*
+
+Às dez e dez, a ligação caiu sozinha.
+
+Ele olhou pro telefone. Pôs na mesa. Ficou olhando as trinta e duas provas corrigidas, empilhadas.
+
+Depois pegou o casaco.
 
 <!-- fim do capítulo 39 -->
 
@@ -9511,41 +11295,315 @@ O professor ligou pra redação. Passou quarenta minutos ouvindo uma gravação 
 
 ### Ala de observação
 
-Furuta levou pêssegos ao hospital. Mutsuki não gostava de pêssegos, mas gostava menos ainda de explicar a uma visita por que não conseguia dormir de luz apagada.
+A ala de observação do hospital da CCG ficava no sexto andar e tinha uma regra que ninguém escrevia em lugar nenhum: as luzes do corredor nunca apagavam. Diziam que era por segurança. Mutsuki achava que era pra que os pacientes soubessem que estavam sendo olhados.
+
+Ele estava ali fazia quatro dias. Tinha entrado com os formulários de reintegração preenchidos à mão, em letra de forma, e saído da sala do departamento de pessoal com um encaminhamento. O homem atrás da mesa tinha sido gentil. Tinha dito que era rotina, que todo investigador que pedia transferência depois de uma dissolução de esquadrão passava por uma avaliação, que três dias de observação não eram nada. Já eram quatro.
+
+Na mesinha de cabeceira havia um copo de água, um controle remoto que não funcionava e a chave do armário do Château. Mutsuki não lembrava de ter tirado a chave do bolso. Lembrava de acordar e ela estar ali, em cima do guardanapo de papel, alinhada com a borda da mesa.
+
+Às três da tarde, bateram na porta.
+
+Furuta entrou sem esperar resposta. Trazia uma caixa de pêssegos embrulhada em papel de seda, com um laço de fita amarela, do tipo que se compra em loja de departamento pra levar a um parente doente. Pôs a caixa na mesinha, empurrando o copo de água pro lado com a ponta dos dedos.
+
+**Furuta:**
+
+— Não sabia do que você gostava. Pêssego todo mundo gosta.
+
+Mutsuki não gostava de pêssegos. A pele dava aflição. Mas gostava menos ainda de explicar a uma visita por que não conseguia dormir com a luz apagada, e Furuta tinha cara de quem ia perguntar sobre as duas coisas se ele abrisse espaço pra uma.
+
+**Mutsuki:**
+
+— Obrigado, senhor diretor.
+
+**Furuta:**
+
+— Nimura. Aqui dentro eu sou visita, não diretor.
+
+Puxou a cadeira de plástico pra perto da cama e sentou de lado, com um braço no encosto, como quem está num bar. Olhou pro quarto. Olhou pro controle remoto. Pegou, apertou dois botões, viu que não funcionava e pôs de volta exatamente no mesmo lugar, com o mesmo ângulo.
+
+**Furuta:**
+
+— Tão te tratando bem?
+
+**Mutsuki:**
+
+— Tão.
+
+**Furuta:**
+
+— A comida é horrível, né. Eu fiquei internado aqui uma vez. Uma semana. Gelatina verde todo dia. Até hoje não consigo olhar pra gelatina verde.
+
+Riu sozinho. Mutsuki sorriu também, porque era o que se fazia. Ficaram um tempo em silêncio. Lá fora, no corredor, alguém passou empurrando um carrinho de roupa de cama, e a roda do carrinho guinchava a cada volta.
+
+Furuta inclinou a cabeça.
 
 **Furuta:**
 
 — Seu professor ainda liga?
 
+Mutsuki não perguntou como ele sabia. Na CCG, quem perguntava como o diretor sabia das coisas descobria, mais cedo ou mais tarde, que a pergunta também ficava registrada.
+
 **Mutsuki:**
 
 — Duas vezes essa semana.
 
-Uma chamada durara sete segundos. Na outra, Mutsuki ouvira o som de xícaras e desligara antes de Ken terminar o cumprimento.
+Era verdade. A primeira ligação tinha vindo na segunda-feira, de um número que ele não conhecia. Ele atendeu, ouviu a respiração do outro lado, e ouviu Ken dizer "Tooru". Só isso. O nome dele, do jeito que Haise falava, com uma pausa pequena antes, como se pedisse licença. Mutsuki ficou sete segundos sem conseguir dizer nada, e depois apertou o botão vermelho. Contou os segundos depois, olhando o registro de chamadas. Sete.
+
+A segunda ligação tinha vindo na quarta. Dessa vez ele demorou a atender, e quando atendeu ouviu, antes de qualquer voz, um barulho de xícaras. Xícara batendo em pires. Uma colher. Alguém rindo longe, uma risada de mulher. Uma máquina de café chiando. Ouviu Ken começar a dizer "Oi, Tooru, eu só queria…" e desligou antes de saber o que ele queria.
+
+Depois ficou a noite inteira pensando no barulho das xícaras. Ken tinha ligado de um café. De um lugar com gente rindo. De um lugar onde as pessoas faziam café pra ele.
 
 **Furuta:**
 
-— Tenho gente que pode ajudar você a descobrir onde ele anda.
+— E você não atende.
 
-### Auditório
+**Mutsuki:**
 
-Os Oggai entraram aos pares. Um deles perdeu o passo porque o cadarço se soltara. A menina de trás segurou o cotovelo dele e seguiu marchando sem olhar pra baixo.
+— Atendi. Desliguei.
 
-Na última fileira, Urie reconheceu a costura dos uniformes de treino do Château. Perguntou ao funcionário da porta onde estavam os responsáveis.
+**Furuta:**
 
-**Funcionário:**
+— Entendo.
 
-— O diretor tá discursando.
+Furuta tirou do bolso do paletó um pêssego solto, que não estava na caixa. Começou a descascar com a unha do polegar, devagar, uma tira comprida de casca que ia se enrolando sobre si mesma.
+
+**Furuta:**
+
+— Sabe, Mutsuki, eu fiquei muito chateado com o que aconteceu com o esquadrão de vocês. Muito. Vocês eram o projeto mais bonito que essa instituição já teve. Quatro pessoas que ninguém queria, que todo mundo achava que iam dar errado, e que deram certo por causa de um homem só. Um homem que acreditou em vocês.
+
+Fez uma pausa. A casca do pêssego caiu inteira no guardanapo de papel, ao lado da chave do armário.
+
+**Furuta:**
+
+— E aí esse homem foi embora sem explicar nada pra ninguém. Deixou quatro envelopes no armário e sumiu. Eu fico pensando em como deve ser isso pra vocês. Acreditar tanto em alguém e um dia descobrir que esse alguém tinha um outro nome o tempo todo.
+
+Mutsuki olhou pra chave.
+
+No envelope dele, Haise tinha escrito: *Eu ainda tenho a chave do quarto de vocês. Se um dia você quiser que eu devolva, é só pedir.* Mutsuki tinha lido isso umas quarenta vezes. Na primeira vez, achou que era uma despedida. Na décima, achou que era uma promessa. Na trigésima, não sabia mais o que achava, e foi por isso que pediu os formulários de reintegração: porque se ele voltasse a ser só um investigador, com uma mesa e um horário, talvez parasse de ler.
+
+**Furuta:**
+
+— Eu não vou te pedir nada. Você tá aqui pra descansar. Mas se um dia você quiser saber onde ele anda, onde ele tá morando, com quem tá andando, de onde ele liga pra você com barulho de xícara no fundo…
+
+Comeu um pedaço do pêssego. Mastigou sem pressa.
+
+**Furuta:**
+
+— Eu tenho gente que pode ajudar você a descobrir onde ele anda.
+
+Mutsuki não respondeu. Furuta também não esperou resposta. Levantou, limpou os dedos no guardanapo, pôs o resto do pêssego em cima da casca e foi até a porta.
+
+**Furuta:**
+
+— Amanhã tem a apresentação da turma nova, no auditório da sede. Você devia ir. Faz bem sair do quarto. E eu acho que você vai gostar de ver quem vai ocupar o lugar que vocês deixaram.
+
+Saiu.
+
+Mutsuki ficou olhando o pêssego comido pela metade em cima da chave. Depois de um tempo, pegou o guardanapo pelas pontas, embrulhou tudo junto, a casca, o pêssego, e jogou no lixo do banheiro.
+
+A chave ele pegou antes, e pôs no bolso do pijama.
+
+### Corredor do auditório
+
+O auditório da sede ficava no subsolo do prédio principal, uma sala de trezentos lugares com poltronas vermelhas e um palco de madeira clara, usado pra formaturas, condecorações e, uma vez por ano, a palestra de segurança no trabalho que ninguém assistia acordado. Na entrada, um funcionário com uma prancheta conferia os nomes.
+
+Mutsuki chegou de uniforme. Tinha recebido alta às dez da manhã, com um papel dizendo que estava apto ao serviço administrativo, e a enfermeira tinha devolvido as roupas dele dobradas num saco plástico. O uniforme estava amarrotado. Ele não tinha passado. Não tinha onde passar: o Château estava lacrado desde a dissolução, com uma fita amarela na porta e um aviso de patrimônio da CCG.
+
+Na fila da entrada, viu Urie.
+
+Urie estava de terno escuro, não de uniforme, e parecia mais magro. Tinha um curativo pequeno na têmpora e a mão direita enfaixada até o pulso. A transferência dele pro esquadrão do Ui tinha saído no papel, mas Mutsuki sabia, pelos boatos do refeitório do hospital, que alguma coisa tinha acontecido na escadaria de mármore no dia do ataque dos palhaços, e que Saiko tinha pulado do mezanino, e que um corrimão inteiro tinha sido arrancado da parede.
+
+Urie também viu Mutsuki. Não acenou. Não sorriu. Fez com a cabeça um movimento curto, de um centímetro, que podia ser um cumprimento ou só um ajuste no pescoço.
+
+Mutsuki foi até ele.
+
+**Mutsuki:**
+
+— Como tá a Saiko?
 
 **Urie:**
 
-— Pelos meninos.
+— Com fome.
 
-O funcionário conferiu a folha e deu a mesma resposta.
+**Mutsuki:**
 
-Furuta prometeu uma cidade sem ghouls. Quando a plateia se levantou, Mutsuki permaneceu sentado, olhando pro garoto do cadarço. O menino esperou os superiores saírem e fez um nó duplo, exatamente como Haise ensinava.
+— E você?
 
-Tinha o nome de Hajime costurado na manga.
+Urie olhou pra mão enfaixada.
+
+**Urie:**
+
+— Devo um corrimão.
+
+Mutsuki não entendeu, e Urie não explicou. Entraram juntos e sentaram na última fileira, com uma poltrona vazia entre eles, porque nenhum dos dois sabia mais qual era a distância certa.
+
+### Auditório
+
+As luzes baixaram. Uma música de banda militar começou a tocar nos alto-falantes, um pouco alta demais, e a porta lateral do palco se abriu.
+
+Os Oggai entraram aos pares.
+
+Eram vinte e quatro. Mutsuki contou. Usavam uniformes de combate cinza-escuros, sem patente, sem nome no peito, com o símbolo da CCG costurado no ombro esquerdo. O mais alto devia ter um metro e setenta. O mais baixo, se tivesse um e meio, era muito. Marchavam em passo perfeito, com os braços duros e os olhos fixos num ponto que ficava em algum lugar acima da plateia, como se alguém lá em cima estivesse segurando uma placa com instruções.
+
+Pareciam crianças. Mutsuki pensou isso e, no mesmo instante, corrigiu: eram crianças. O rosto do menino da terceira fileira tinha espinha. A menina da quinta tinha o cabelo preso com um elástico de bolinha, do tipo que se vende em cartela na papelaria.
+
+No meio do palco, um dos meninos perdeu o passo.
+
+Foi uma coisa pequena. O cadarço da bota esquerda tinha se soltado, e ele pisou na ponta com o pé direito, e o corpo inteiro deu uma guinada pro lado. Por meio segundo ele ficou desequilibrado, com os braços abertos, a cara de quem sabe que vai cair na frente de trezentas pessoas.
+
+A menina que vinha atrás dele segurou o cotovelo do menino.
+
+Não olhou pra baixo. Não mudou a expressão. Não quebrou o passo. Só esticou a mão, segurou o cotovelo dele com firmeza, devolveu o corpo dele ao eixo e soltou, tudo no tempo de uma batida da música. E os dois seguiram marchando, como se nada tivesse acontecido.
+
+Mutsuki sentiu uma coisa no peito que não sabia nomear. Ao lado dele, Urie tinha parado de respirar.
+
+**Mutsuki:**
+
+— Urie?
+
+Urie estava olhando pro uniforme do menino. Não pro menino, pro uniforme. Pros punhos, pra gola, pra costura dupla que corria pela lateral da calça.
+
+**Urie:**
+
+— Essa costura.
+
+**Mutsuki:**
+
+— O quê?
+
+**Urie:**
+
+— É do Château. Dos uniformes de treino. Quem fez os nossos foi uma costureira do Distrito 2 que o Sasaki achou numa lista telefônica, porque os uniformes da intendência rasgavam no joelho. Ela usava linha dupla na lateral. Ninguém mais usa linha dupla na lateral.
+
+Mutsuki olhou. Era verdade. Ele mesmo tinha tido três daquelas calças. Ainda tinha uma, no fundo da mochila, com o joelho remendado por Haise numa noite de domingo, com a linha errada, cor de laranja, porque era a única que tinha na caixinha.
+
+Alguém tinha pegado o molde. Alguém tinha ido atrás da costureira que Haise achou numa lista telefônica, ou de outra que copiava o trabalho dela, e mandado fazer vinte e quatro uniformes iguais. Pra crianças.
+
+Urie levantou.
+
+Mutsuki achou que ele ia sair. Mas Urie foi até a porta do auditório, onde o funcionário da prancheta estava encostado na parede, e falou baixo, com a voz muito controlada.
+
+**Urie:**
+
+— Onde estão os responsáveis por eles?
+
+O funcionário olhou pra ele, depois pra prancheta, depois pro palco.
+
+**Funcionário:**
+
+— O diretor tá discursando, senhor. Ele vai falar daqui a pouco.
+
+**Urie:**
+
+— Não perguntei pelo diretor. Perguntei pelos responsáveis. Pelos meninos.
+
+O funcionário conferiu a folha. Passou o dedo pela lista de nomes, de cima a baixo. Virou a página. Voltou.
+
+**Funcionário:**
+
+— O responsável é o diretor, senhor.
+
+Urie ficou parado na frente dele. Mutsuki, da última fileira, viu a mão enfaixada de Urie se fechar devagar, e viu a mão se abrir de novo, também devagar. Era uma coisa que Haise ensinava: quando der vontade de bater, conta até cinco com a mão aberta. Se depois de cinco ainda der vontade, conta de novo.
+
+Urie contou duas vezes. Depois voltou e sentou.
+
+**Urie:**
+
+— Eles não têm ninguém.
+
+Mutsuki não respondeu. Pensou na chave no bolso. Pensou no barulho das xícaras.
+
+### O discurso
+
+Furuta subiu no palco sem paletó, de camisa branca com as mangas dobradas até o cotovelo, como um professor que chegou atrasado pra aula. Ajustou o microfone, bateu nele com o dedo, sorriu quando o som estourou.
+
+**Furuta:**
+
+— Desculpa. Eu nunca aprendo a mexer nisso.
+
+A plateia riu. Era uma plateia de investigadores, de funcionários administrativos, de dois ou três jornalistas credenciados com crachá pendurado no pescoço. Riram porque ele tinha cara de quem ia ser engraçado.
+
+**Furuta:**
+
+— Eu queria começar agradecendo. Vocês todos sabem o que aconteceu nessa casa há poucos dias. Sabem que perdemos colegas. Sabem que perdemos o nosso diretor-geral. E sabem que, nos últimos meses, perdemos coisas que não aparecem em lista de baixa, que é a confiança de que as pessoas em quem a gente acreditava eram quem diziam ser.
+
+Pausa. Olhou pra plateia, devagar, de um lado ao outro. Mutsuki teve a impressão de que o olhar dele parou meio segundo na última fileira.
+
+**Furuta:**
+
+— Eu não vou fingir que isso não aconteceu. Não vou. Mas eu acredito numa coisa. Eu acredito que essa instituição só fica de pé se a gente tiver coragem de construir de novo, do zero, com quem ainda acredita nela. E essas meninas e esses meninos acreditam.
+
+Abriu o braço na direção dos Oggai. Os vinte e quatro estavam em posição de sentido, em duas filas, sem mexer um músculo.
+
+**Furuta:**
+
+— Eles não conheceram outra casa. Não conheceram outra família. Cresceram aqui, treinaram aqui, aprenderam com o que essa instituição tem de melhor. E eu prometo a vocês, eu prometo a cada um dos cidadãos de Tóquio que tá vendo isso pela televisão, que com eles a gente vai ter uma coisa que nunca teve. Uma cidade sem ghouls.
+
+Os aplausos começaram na primeira fileira e foram subindo, fileira por fileira, como água enchendo um tanque. Na metade do auditório, as pessoas já estavam de pé. Os jornalistas fotografavam. A banda militar voltou a tocar nos alto-falantes, mais alto ainda.
+
+Urie ficou sentado. Mutsuki também.
+
+Não foi uma decisão. Mutsuki só percebeu que não estava de pé quando viu que todo mundo à frente dele estava, e que ele via o palco entre as costas das pessoas, por um vão estreito entre o ombro de um homem e o rabo de cavalo de uma mulher. Por aquele vão, ele via o menino do cadarço.
+
+O menino continuava em posição de sentido. Olhos no ponto acima da plateia. Braços colados no corpo. O cadarço ainda solto, arrastando no chão de madeira do palco.
+
+Mutsuki ficou olhando pro cadarço.
+
+### Fim da cerimônia
+
+Os superiores saíram primeiro. Furuta desceu do palco pela escada lateral, apertando mãos, parando pra uma foto com um senhor de bigode que devia ser alguém importante. Os instrutores dos Oggai, três homens de colete preto, saíram atrás dele, conversando entre si, rindo de alguma coisa.
+
+Por dez segundos, o palco ficou sem adulto nenhum.
+
+Os vinte e quatro continuaram em posição de sentido. Ninguém tinha dado ordem de descansar. Então ninguém descansou.
+
+E aí, só aí, quando a última costa de colete preto sumiu pela porta lateral, o menino do cadarço se abaixou.
+
+Ajoelhou com um joelho só, rápido, olhando pros lados como quem faz uma coisa proibida. Pegou as duas pontas do cadarço. Cruzou uma sobre a outra. Fez uma alça. Passou a outra ponta por trás e puxou, e fez a segunda alça. Depois fez uma coisa que quase ninguém faz: cruzou as duas alças de novo e passou uma por dentro da outra, e puxou. Um nó duplo. Um nó que não solta nem correndo.
+
+Mutsuki conhecia aquele nó.
+
+Haise ensinou aquele nó na primeira semana do Château, numa manhã em que Shirazu tropeçou no próprio cadarço descendo a escada e quase rolou os degraus de bunda. Haise sentou os quatro na escada, um do lado do outro, e mostrou devagar, três vezes. Disse que era o nó que a mãe dele ensinou. Disse que quem amarra o sapato assim pode correr pra onde precisar sem ter medo de cair. Saiko achou chato e amarrou errado de propósito. Urie fingiu que não estava olhando. Shirazu fez certo na segunda tentativa e ficou orgulhoso o dia inteiro.
+
+Mutsuki fez certo na primeira e nunca disse a ninguém que já sabia. Que a mãe dele também ensinava assim, antes de tudo.
+
+O menino terminou o nó, se levantou, voltou à posição de sentido. Na manga direita do uniforme, perto do punho, havia um nome costurado em linha branca, em letras pequenas, do jeito que se costura o nome em uniforme de escola primária pra não perder no vestiário.
+
+*Hajime.*
+
+Ao lado dele, Urie também tinha visto.
+
+**Urie:**
+
+— Quem ensinou isso pra ele?
+
+**Mutsuki:**
+
+— Não sei.
+
+Mas Mutsuki sabia que ninguém ensina um nó assim por acaso. Alguém tinha sentado com aquele menino numa escada, ou num banco, ou no chão de um vestiário, e mostrado devagar, três vezes. Alguém tinha copiado a costura dupla. Alguém tinha copiado o nó.
+
+Alguém tinha olhado pro Château e decidido que aquilo dava pra fazer em série.
+
+Um instrutor voltou pela porta lateral e bateu palmas duas vezes. Os vinte e quatro viraram à direita ao mesmo tempo e saíram em fila, aos pares. O menino do cadarço ia na sexta dupla. A menina que tinha segurado o cotovelo dele ia logo atrás.
+
+Mutsuki pôs a mão no bolso. A chave do armário estava lá, morna de ficar perto do corpo.
+
+**Urie:**
+
+— Você vai fazer alguma coisa?
+
+**Mutsuki:**
+
+— Vou atender da próxima vez que ele ligar.
+
+Urie olhou pra ele, e por um momento pareceu que ia dizer alguma coisa sobre aquilo. Depois só concordou com a cabeça, aquele movimento de um centímetro.
+
+**Urie:**
+
+— Pergunta se ele sabe quem costurou.
+
+Saíram do auditório por portas diferentes.
 
 <!-- fim do capítulo 40 -->
 
