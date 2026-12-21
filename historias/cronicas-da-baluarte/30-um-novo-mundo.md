@@ -4915,6 +4915,26 @@ Mutsuki tinha passado aquela hora inteira esfregando a fita das mãos contra uma
 
 Ele se virou.
 
+No cais, Ford Brody recebeu a notícia de que os Quinx ainda estavam procurando um companheiro. Sam Fisher estava sentado perto de uma embarcação, ajudando um funcionário da ilha a entender por que havia tanta gente desconhecida chegando.
+
+— Vocês são da CCG? — perguntou o funcionário.
+
+— Não — respondeu Ford.
+
+— Então quem vai pagar pelo barco?
+
+Sam olhou para Ford.
+
+— Finalmente alguém fazendo as perguntas importantes.
+
+Ford deixou escapar uma risada. O funcionário, entretanto, continuava esperando uma resposta.
+
+— A gente resolve isso depois. Primeiro precisamos trazer as pessoas de volta.
+
+Uma médica da Baluarte apareceu com roupas secas e perguntou se havia notícias dos desaparecidos. Ford negou. Ela deixou as roupas perto da entrada e foi atender os demais passageiros.
+
+Do outro lado da ilha, Urie ainda não sabia que havia gente esperando por eles.
+
 ### A maré
 
 Urie precisou passar de lado pela entrada, como Shirazu tinha dito. A água já batia na altura do joelho. Ele entrou com a quinque na frente do corpo, a lanterna presa no ombro, esperando qualquer coisa.
@@ -5227,7 +5247,31 @@ Ajeitou o braço de Hanbee no ombro.
 
 — Ele respondia tudo. Na minha cabeça. Sempre dizia o que eu queria ouvir. Um dia eu perguntei o nome do cachorro que ele teve quando era criança, porque ele vivia falando do cachorro. E ele não respondeu. Eu fiquei esperando a voz dele na minha cabeça e não veio nada, porque eu não sabia.
 
-Os três chegaram com a maca. Juuzou ajudou a deitar Hanbee em cima dela, com cuidado, segurando a cabeça.
+Os três chegaram com a maca.
+
+Quando avistou o cais, Juuzou percebeu que os barcos não pertenciam todos à Comissão. Um homem de uniforme desconhecido ajudava um investigador a descer de uma embarcação.
+
+— Ford — apresentou-se o desconhecido quando Juuzou passou.
+
+— Juuzou. Você tem batatas?
+
+Ford olhou para o saco amassado que ele carregava.
+
+— Pelo visto, você já tem.
+
+— Essas são do Hanbee.
+
+Hanbee abriu um olho.
+
+— Desde quando?
+
+— Desde agora.
+
+A médica que acompanhava Ford recebeu Hanbee e perguntou se Juuzou também precisava de atendimento. Ele negou, mas permaneceu perto enquanto ela conversava com o companheiro.
+
+Ford percebeu que o rapaz não pretendia ir embora antes de saber se Hanbee estava bem. Em vez de insistir, trouxe uma cadeira para ele.
+
+Juuzou colocou o saco de batatas sobre o assento e continuou de pé. Juuzou ajudou a deitar Hanbee em cima dela, com cuidado, segurando a cabeça.
 
 **Juuzou:**
 
@@ -5396,6 +5440,32 @@ Houji estava no chão, ao pé da coluna mais próxima da caldeira três.
 Akira chegou até ele de joelhos. Pôs a mão no pescoço dele, procurando o pulso, do jeito que tinha aprendido na academia. Não encontrou. Procurou de novo. Os olhos dele estavam abertos e ainda molhados.
 
 Ela tirou a mão.
+
+Perto da costa, uma investigadora da CCG reconheceu o uniforme de um colega entre os recém-chegados e correu para ajudá-lo. Só depois reparou em Sam Fisher, que vinha acompanhando o grupo.
+
+— Ele é um dos nossos — disse ela.
+
+— Eu imaginei.
+
+— E vocês?
+
+Sam apontou para Ford, que conversava com os responsáveis pelas embarcações.
+
+— Estamos ajudando quem precisa sair daqui.
+
+A investigadora olhou para o interior da ilha. Ainda havia colegas por lá. Entre eles, pessoas com quem discutira na véspera por motivos que agora pareciam ridículos.
+
+— A Mado não voltou.
+
+Ford ouviu o nome quando se aproximou.
+
+— Akira Mado?
+
+Ela assentiu, surpresa por ele reconhecer a investigadora.
+
+— Conhecemos o nome — explicou Ford. — Ainda não temos notícias dela.
+
+A mulher permaneceu olhando para a ilha. Sam não tentou preencher o silêncio com promessas. Ficou ao lado dela até que outro grupo chegasse ao cais.
 
 ### Você viu
 
