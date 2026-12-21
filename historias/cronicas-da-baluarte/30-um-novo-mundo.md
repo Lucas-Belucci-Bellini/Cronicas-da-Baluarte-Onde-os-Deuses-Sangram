@@ -3615,7 +3615,7 @@ Mais adiante, na primeira janela de onde se avistava o canal, Ken parou pra aper
 
 Na água escura, uma coisa azul passou por baixo da passarela. Um remo se ergueu, pingando, e sumiu na sombra do concreto.
 
-Quatro horas depois, quando o plantão da madrugada começou a recolher as canecas de café, Ayato já tinha encontrado a primeira escada do barbeiro. Touka, atrás dele, encostou dois dedos na parede. Do outro lado alguém arrastava uma cadeira.
+Quatro horas depois, Ayato e Touka encontraram Yomo nas proximidades da Cochlea. Touka mal respondeu ao cumprimento do tio. Desde que Ken entrara, não recebera nenhuma notícia dele. Ayato percebeu que ela estava olhando para a prisão e guardou a pergunta que pretendia fazer.
 
 ### Acima das nuvens
 
@@ -3885,13 +3885,7 @@ Mayura ofereceu água a Touka. Rokuro perguntou a Ayato se conhecia os demais pr
 
 A abertura fantástica que surgiu sobre a estrutura revelou um espaço que nenhum deles havia imaginado daquela perspectiva: galerias circulares, uma coluna central e níveis que desapareciam na penumbra. A luz do céu alcançou o interior. Rostos apareceram atrás das grades.
 
-Hinami ouviu vozes desconhecidas e, entre elas, uma que reconheceria em qualquer lugar.
-
-**Hinami:**
-
-— Mãe! A Touka!
-
-Ryoko levantou-se.
+Nas galerias superiores, os prisioneiros começaram a chamar uns pelos outros. Nos níveis inferiores, separados por paredes espessas, ainda não era possível distinguir as vozes.
 
 No vasto espaço circular, soldados da Baluarte apareceram suspensos por cordas, enquanto Slayer, Katros, Dante e Vergil surgiram com a liberdade de movimento que suas capacidades extraordinárias permitiam. Lindow observou as galerias, impressionado apesar de si mesmo.
 
@@ -3905,13 +3899,7 @@ No vasto espaço circular, soldados da Baluarte apareceram suspensos por cordas,
 
 Lenka respondeu ao aceno de um prisioneiro. Soma, ao lado dele, percebeu que o homem chamava por alguém de outro andar.
 
-Annette reconheceu a voz de Ryoko entre as demais. O traje branco destacava-se na penumbra.
-
-**Annette:**
-
-— Ryoko! Sou eu!
-
-Pela primeira vez naquela manhã, Hinami viu a mãe sorrir.
+Annette, reconhecível pelo traje branco, parou junto de uma mulher que chamava pelo filho. A médica ouviu o nome dele e prometeu procurar notícias. Touka observou a cena, inquieta. Ainda não havia encontrado Hinami.
 
 Na central, Juuzou ainda segurava o telefone. O monitor mostrava o céu onde antes havia apenas concreto.
 
@@ -3951,7 +3939,7 @@ Ninguém respondeu. Juuzou tentou rir, mas o som morreu antes de sair. Lembrou-s
 
 — Você viu alguém procurando por você?
 
-Juuzou observou uma mulher de traje branco conversando com uma prisioneira. Em outra imagem, um soldado oferecia a mão a um homem assustado.
+Juuzou observou Annette conversando com uma prisioneira. Em outra imagem, um soldado oferecia a mão a um homem assustado.
 
 **Juuzou:**
 
@@ -4508,6 +4496,42 @@ Touka ouviu o final da música e reconheceu a voz de Ryoko. Ayato, ao seu lado, 
 — Agora sabe.
 
 Dessa vez, Touka não precisou esconder o alívio.
+
+Annette chegou acompanhada de Benio. Tinha ouvido a música e reconhecido as duas vozes.
+
+**Annette:**
+
+— São elas, não são?
+
+Touka assentiu. Tentou chamar Hinami, mas a própria voz se perdeu entre as conversas da galeria.
+
+**Benio:**
+
+— Ela vai ouvir você quando estivermos mais perto.
+
+Ayato ficou olhando para os prisioneiros que respondiam à música. Um deles perguntou se os recém-chegados conheciam a menina que cantava.
+
+**Ayato:**
+
+— Conhecemos. Ela é da família.
+
+Touka virou a cabeça, surpresa. O irmão fingiu não perceber.
+
+Perto deles, Rokuro ajudava um senhor a se acomodar. Shimon apareceu com notícias de outras pessoas que aguardavam atendimento. Nenhum dos dois conhecia Hinami, mas ambos haviam parado para ouvir o final da canção.
+
+**Rokuro:**
+
+— Quando encontrar essa menina, quero agradecer a ela.
+
+**Touka:**
+
+— Por quê?
+
+**Rokuro:**
+
+— Olha em volta.
+
+Ela olhou. Pela primeira vez, reparou que os desconhecidos conversavam entre si. Alguns perguntavam nomes; outros tentavam descobrir se parentes ainda estavam ali. A música tinha dado a todos um assunto que não era o medo.
 
 Chris pegou o microfone de volta. Ficou olhando pra ele, depois pra folha de Mori.
 
