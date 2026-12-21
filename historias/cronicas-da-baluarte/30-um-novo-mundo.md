@@ -1549,15 +1549,19 @@ A primeira coisa que fez quando acabou foi ir até o balcão pedir uma cópia pr
 
 ### O pacote de Shiono
 
-Na décima oitava manhã sem Hinami, o carteiro deixou na porta do Anteiku um livro com a lombada virada pro lado errado.
+Na décima oitava manhã sem Hinami, chegou ao Anteiku um livro defeituoso. A capa estava invertida, e a etiqueta autorizava a troca.
 
-Yoshimura percebeu o defeito antes de cortar o barbante. O envelope de papel pardo tinha aberto numa quina e, no pedacinho de capa que se conseguia ver pelo buraco, o rosto da mulher desenhada a carvão olhava de cabeça pra baixo. Virou o pacote. A inscrição no dorso continuou invertida.
-
-A etiqueta dizia *Troca autorizada*. Abaixo do endereço da editora vinha, a caneta, uma pergunta.
+Yoshimura encontrou uma pergunta escrita à mão no embrulho.
 
 *O senhor se importou muito de esperar?*
 
-Na mesa do café, Ken separava fotografias dos funcionários que entravam e saíam da Cochlea. Sam Fisher mandara duas ampliações da área de desembarque. Numa delas dava pra ver o nó da gravata do homem que recebera a van e, atrás da cadeira dele, um quadro de horários. Ken passara a madrugada inteira tentando ler o nome do encarregado do turno da noite. Quando o gerente pôs o pacote sobre as fotos, levou um instante pra conseguir enxergar alguma coisa a mais de um palmo do próprio nariz.
+Ken estava cercado pelas fotografias que Sam Fisher lhe enviara. Tinha passado a madrugada pensando em Hinami e nas outras pessoas desaparecidas. Yoshimura colocou o pacote diante dele.
+
+**Kaneki:**
+
+— É da editora?
+
+O gerente assentiu. Ken afastou as fotografias, esfregando os olhos.
 
 **Yoshimura:**
 
@@ -2179,13 +2183,25 @@ Dentro do quarto, Rize apontou o lápis. No espaço da data, escreveu o nome do 
 
 ### A hora de voltar
 
-Eto sabia quanto tempo um homem levava pra sair da sede da CCG e chegar à Cochlea de táxi. Acrescentara à estimativa quinze minutos pra discussão inevitável com o motorista a respeito do caminho, dez pra localizar uma máquina que aceitasse a única nota grande da carteira e cinco pra Shiono encontrar, no meio dos recibos, o cartão de identidade que guardava junto da fotografia da sobrinha.
+Eto esperava por Shiono desde o meio da tarde.
 
-Às quatro e vinte ele devia ter passado pelo primeiro portão.
+Quando o agente veio recolher a cadeira reservada ao visitante, ela pediu mais meia hora. Ele concordou, mas não voltou. Em seu lugar apareceu uma guarda jovem, que parecia desconfortável com o silêncio.
 
-Às cinco, quando o agente ofereceu levar de volta a cadeira que trouxera pra visita, ela pediu mais meia hora.
+**Eto:**
 
-A cadeira ficou. Quem foi embora foi o agente, substituído por uma mulher de cabelo muito curto que usava as duas mãos pra destrancar a portinhola e mantinha os cotovelos colados ao corpo. Eto lhe perguntou há quanto tempo trabalhava ali. Pela maneira como a moça consultou o superior com os olhos antes de responder, calculou que a admissão tinha acontecido naquela manhã.
+— Primeiro dia?
+
+A guarda olhou para o superior antes de responder.
+
+**Guarda:**
+
+— É tão evidente assim?
+
+**Eto:**
+
+— Já tive editores com essa mesma expressão.
+
+A moça quase sorriu. Eto olhou novamente para a cadeira vazia. Começava a desconfiar de que Shiono não viria.
 
 Pediu um livro. O pedido subiu dois andares, passou pelo gabinete do diretor e voltou indeferido. A moça teve a gentileza de explicar que o único título disponível naquele bloco era de uma autora considerada imprópria pela direção.
 
@@ -3012,6 +3028,38 @@ Um pano de prato voou da janela e caiu na cabeça de Urie. Ken se debruçou no p
 Saiko tombou pro lado, rindo com a boca cheia. Shirazu viu a cortina se mexer na janela do segundo andar. Mutsuki tirou uma foto antes que Urie conseguisse arrancar o pano da cara. Da sala, pelo vão da porta, vinha o som do programa de perguntas que ninguém naquela casa admitia assistir.
 
 Quando a dor deu uma trégua, Shirazu pediu o braço de Urie. Subiu um degrau de cada vez. No último teve de parar e contar até quinze. O outro ficou esperando, com a tábua equilibrada na mão livre, discutindo se a cabeça do peixe entrava na conta do peso por pessoa.
+
+### Uma visita inesperada
+
+O telefone de Kaneki vibrou enquanto os Quinx discutiam na cozinha. Era uma chamada de Ratchet, que queria saber como Shirazu estava se recuperando.
+
+**Shirazu:**
+
+— Já consigo andar.
+
+**Saiko:**
+
+— Ele acabou de perder uma corrida contra a escada.
+
+**Ratchet:**
+
+— Então espero que a escada não esteja inscrita na próxima competição.
+
+Shirazu soltou uma gargalhada. Urie apareceu na porta, ainda de avental.
+
+**Urie:**
+
+— Alguém pode me ajudar com o jantar?
+
+**Saiko:**
+
+— O médico disse que o Shirazu precisa descansar. Eu vou supervisionar.
+
+**Shirazu:**
+
+— Você nem falou com o médico!
+
+Kaneki deixou os dois discutirem. Fazia tempo que não ouvia aquela casa tão barulhenta.
 
 ### O lado de cá da mesa
 
