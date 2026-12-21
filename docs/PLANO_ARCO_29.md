@@ -1,6 +1,6 @@
 # Arco 29 — Identidades Divididas
 
-O [texto dos capítulos 1–30](../historias/cronicas-da-baluarte/29-identidades-divididas.md) continua o capítulo 117 de A Ruptura, com a revisão da PR #308. A [issue #257](https://github.com/Lucas-Belucci-Bellini/Cronicas-da-Baluarte-Onde-os-Deuses-Sangram/issues/257) mantém o planejamento até o capítulo 50. A contagem pode mudar com o ritmo da história.
+O [texto dos capítulos 1–50](../historias/cronicas-da-baluarte/29-identidades-divididas.md) continua o capítulo 117 de A Ruptura, com a revisão da PR #308. A [issue #257](https://github.com/Lucas-Belucci-Bellini/Cronicas-da-Baluarte-Onde-os-Deuses-Sangram/issues/257) registra o planejamento que orientou os 50 capítulos.
 
 ## Regra alimentar
 
@@ -15,9 +15,15 @@ No capítulo 5, Shockwave entrega a Kaneki o comprimido modificado. Uma dose por
 | 13–18 | Nishiki reconhece Kaneki. Shirazu sucede Urie. Há uma assinatura falsa em um parecer do projeto Q. Eto recebe uma pergunta sobre o financiamento de Kanou. O casaco do rapaz do nove liga as duas buscas. |
 | 19–23 | Clube na quinta. Nutcracker escapa. O cartão vem de uma vítima. Amon e Annette ligam a lavanderia ao Pinguim. Nao estava dada como localizada. Juuzou escolhe atender o rádio. |
 | 24–30 | Dezesseis resgatados, incluindo Nao, com Price, 141, Chris e Wolfs. O resgate depende de Hinami. Big Madam viva sob custódia, Nutcracker morta, Torso ferido em fuga, Takizawa e Kanou desaparecidos. Batman entrega Cobblepot a Arima. O encarregado preso ainda não revelou o cúmplice da sede. |
+| 31–33 | O pedido de abertura do envelope não prospera. Juuzou confirma a sobrevivência dos tripulantes. A falsa notícia das mortes revela o uso da assinatura de um investigador morto. |
+| 34–40 | Shuu entrega a cópia do recibo e Yuta aceita depor. O vídeo de Kijima foi editado. Rize registra a recusa por escrito. Amon e Annette encontram as fichas antigas. |
+| 41–46 | Mirumo se entrega. Urie deixa Senda fugir para salvar Shirazu. Kaneki se recusa a identificar a força de resgate. Shuu ouve o nome de Karren. Ela e Eto sobrevivem. O original do recibo se perde, mas há cópia e testemunha. |
+| 47–50 | Shirazu em recuperação. Os quatro recebem acesso aos prontuários. Kaneki mantém o nome civil lacrado, fica fora das operações e recebe a chave do Château. Senda e o comprador são presos. A ordem sobre Hinami chega depois das prisões. |
 
-## Retomar no capítulo 31
+## Passagem para o Arco 30
 
-Matsuri pede as fichas de equipamento para segunda, às oito. As filmagens mostram os dois trajes. Arima conhece os dois modelos, mas a CCG não tem prova da origem. O nome civil de Sasaki continua protegido. Preservar o plano da visita do piloto e a investigação dos Washuu. Shirazu quer devolver a caixa com Kaneki ao lado.
+Na terça, às 19h, Hinami ainda está no Anteiku com Ryoko. A ordem existe e o campo do investigador está vazio. Abrir a próxima etapa mostrando quem assina e como se passa da ordem à prisão. Seguir a [issue #258](https://github.com/Lucas-Belucci-Bellini/Cronicas-da-Baluarte-Onde-os-Deuses-Sangram/issues/258) para o ataque à Cochlea. Eto permanece viva. Preservar a autonomia de Kaneki no confronto com Arima.
 
-Hinami está livre com Ryoko. Akira registrou a condição de testemunha e Haise assinou como responsável. Esse papel pode reaparecer na transição para o Arco 30. Nenhuma prisão na Cochlea aconteceu aqui. Eto está viva.
+Marude possui indícios contra uma subsidiária dos Washuu. A autoria das ordens permanece em aberto. A CCG tem o rosto de um piloto, imagens dos dois trajes e o depoimento restrito de Haise. Não conhece a localização da Infinity, a escala da Baluarte ou o vínculo de Batman com ela. Há uma diferença entre o que Arima viu e o que a sede pode provar.
+
+O afastamento de Haise alcança as operações. Ele ainda pode acompanhar os alunos e comparecer às audiências. O compromisso das sextas, a rotina do comprimido e a volta para casa continuam valendo.

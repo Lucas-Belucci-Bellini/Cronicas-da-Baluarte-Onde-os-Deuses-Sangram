@@ -3725,3 +3725,1875 @@ Ela abriu a tampa. Dentro, em cima dos dias dobrados, estavam os óculos antigos
 Kaneki deixou a pergunta pra outra hora. Pegou o vaso pra ele trocar os óculos. Touka abriu a porta e, juntos, levaram o manjericão de volta à janela.
 
 <!-- fim do capítulo 30 -->
+
+## Capítulo 31 — A imagem parada
+
+### Segunda, oito horas
+
+Shirazu chegou à sede com a caixa da quinque debaixo do braço e o nó da gravata do lado errado. Kaneki pôs a pasta no chão pra arrumar o nó.
+
+**Shirazu:**
+
+— Você tem reunião, chefe.
+
+**Kaneki:**
+
+— Combinei de ir com você.
+
+**Shirazu:**
+
+— E se pedirem pra abrir a caixa lá em cima?
+
+Kaneki tirou a senha do atendimento e entregou a ele. Faltavam onze pessoas.
+
+**Kaneki:**
+
+— Então a gente sobe sem a caixa.
+
+Às oito e dezessete os dois assinaram a devolução. O funcionário pediu um motivo. Shirazu respondeu que queria ter o direito de lembrar da mulher sem precisar carregar uma parte dela pro trabalho.
+
+O homem do guichê digitou até o último ponto. Girou a tela.
+
+**Funcionário:**
+
+— Confere pra mim? Eu não sabia onde acabava o que você disse e começava o que era pra escrever.
+
+Shirazu leu. Pediu uma cópia.
+
+### O polegar
+
+Matsuri deixou Kaneki em pé nos primeiros dez minutos. Annette afastou a bolsa da katana com o pé e ele acabou sentando no chão ao lado dela.
+
+No telão, a mão de Annette fechava em volta da empunhadura. Na outra metade, a de Haise segurava uma corrente com o peso de Mutsuki na ponta.
+
+**Matsuri:**
+
+— O armeiro diz que vocês dois têm uma peça idêntica na base do polegar. Ele quer saber onde compra. Tivemos três investigadores com a mão quebrada na quinta.
+
+**Annette:**
+
+— Como está o da saída leste?
+
+**Matsuri:**
+
+— Vai perder movimento em dois dedos.
+
+Ela olhou de novo para a mão na tela.
+
+**Annette:**
+
+— Eu posso perguntar se fazem uma pra ele.
+
+A caneta de Matsuri parou.
+
+**Matsuri:**
+
+— A quem?
+
+Kaneki ouviu o fecho da bolsa dela bater de leve no piso.
+
+**Annette:**
+
+— À pessoa que me entregou o bracelete. Arima Kishou. O senhor tem o ramal dele?
+
+### A segunda assinatura
+
+Marude recebeu o pedido de abertura do envelope antes do almoço. A justificativa ocupava uma página inteira. No verso, alguém pedira também a relação de endereços frequentados por Sasaki nas sextas.
+
+**Marude:**
+
+— Qual é o fato novo e grave?
+
+**Matsuri:**
+
+— Um equipamento sem procedência dentro de uma operação da CCG.
+
+**Marude:**
+
+— Então abre uma sindicância de material. Eu assino agora.
+
+Empurrou a caneta pelo tampo. Matsuri recolheu os papéis e saiu.
+
+Naquela tarde, o armeiro recebeu uma ligação da investigadora Koenig. Ela queria saber se o rapaz era destro ou canhoto.
+
+<!-- fim do capítulo 31 -->
+
+## Capítulo 32 — Dois minutos
+
+### A portaria do vigésimo
+
+O homem de macacão colocou um capacete chamuscado no balcão. O recepcionista perguntou se era pra entregar nos achados e perdidos.
+
+**Piloto:**
+
+— Eu queria falar com quem fez esse buraco.
+
+Juuzou, que estava do outro lado da divisória procurando uma moeda embaixo da máquina de bebidas, levantou depressa demais. Bateu a cabeça. A moeda caiu de novo.
+
+Foi até a escada. Ligou pro Arima.
+
+**Juuzou:**
+
+— Lembra dos meus dois minutos?
+
+**Arima:**
+
+— Lembro.
+
+**Juuzou:**
+
+— Acho que já gastou uns quinze segundos.
+
+**Arima:**
+
+— Então anda.
+
+Desceu um lance inteiro. No patamar, pela janela, dava pra ver o homem de perfil. Ele tinha tirado uma folha dobrada do bolso e procurava os óculos pra ler.
+
+Juuzou subiu de volta.
+
+### O erro
+
+O recorte era de um jornal de bairro. A manchete dizia que dois homens tinham morrido no incêndio do heliponto. Uma fotografia mostrava o piloto ajoelhado, tentando arrancar o colega do que sobrara da cabine.
+
+**Juuzou:**
+
+— Eu escrevi três vivos.
+
+**Piloto:**
+
+— Foi o que me disseram. O jornal pediu uma testemunha da CCG. Você viu ele sair?
+
+**Juuzou:**
+
+— Vi. Ele caiu, levantou e depois voltou pra pegar alguma coisa.
+
+**Piloto:**
+
+— Minha carteira. Tinha uma foto da minha filha dentro.
+
+Abriu a carteira. Uma menina sem os dois dentes da frente segurava um peixe pelo rabo.
+
+**Juuzou:**
+
+— Desse tamanho eu também pegava.
+
+**Piloto:**
+
+— Minha filha tinha quatro anos.
+
+**Juuzou:**
+
+— Eu também já tive quatro anos.
+
+O piloto olhou pra ele por cima dos óculos. Juuzou pegou o formulário, escreveu o que vira e acrescentou que a faca era dele. Pediu um carimbo ao recepcionista.
+
+**Juuzou:**
+
+— Você veio sozinho?
+
+**Piloto:**
+
+— Até aqui, sim.
+
+**Juuzou:**
+
+— Até onde você consegue ir sozinho?
+
+**Piloto:**
+
+— Hoje? Até a fisioterapia. Depois do almoço meu joelho incha.
+
+Foi só quando o homem saiu que Juuzou percebeu como ele tinha apoiado o peso no balcão o tempo todo.
+
+### O troco
+
+Shinohara encontrou o rapaz sentado no chão perto da máquina. Estendeu uma lata gelada pra ele pôr no galo.
+
+**Shinohara:**
+
+— Já acabou o prazo pra você sumir?
+
+**Juuzou:**
+
+— Eu podia ter acertado a menina.
+
+Shinohara esperou.
+
+**Juuzou:**
+
+— Se a faca tivesse passado mais pra cá, pegava a carteira.
+
+Pôs a lata na testa. Dessa vez, quando a moeda rolou até o sapato de Shinohara, deixou que ele a pegasse.
+
+<!-- fim do capítulo 32 -->
+
+## Capítulo 33 — O preço da correção
+
+### A foto da portaria
+
+O rosto do piloto ocupava a tela inteira na ponte da Infinity. Atrás da orelha esquerda dava até pra ver onde ele tinha errado a costeleta.
+
+**V:**
+
+— Essa é a cópia que foi pra sede. Tem outra na redação de um jornal e pelo menos uma na mão do porteiro. Ele mandou pra mulher pra provar que era verdade.
+
+**Slayer:**
+
+— Fui eu que autorizei a visita.
+
+O piloto endireitou a perna debaixo da mesa.
+
+**Piloto:**
+
+— A minha cara vai continuar aí quando eu terminar de falar?
+
+V apagou a tela.
+
+**Piloto:**
+
+— Obrigado. Ontem jogaram uma pedra na janela do investigador do nove. Tinha um bilhete amarrado. Dizia que ele tinha aceitado carona de dois homens que os colegas dele mataram. O filho dele dorme naquele quarto.
+
+**Master Chief:**
+
+— E quem te contou?
+
+**Piloto:**
+
+— Ele. O cara tem ligado pra oficina toda semana pra devolver uma luva. Dessa vez eu tava lá.
+
+Slayer olhou a imagem do quarto que V pôs no lugar da fotografia. Um cobertor azul, uma coleção de carrinhos no peitoril. Vidro no travesseiro.
+
+**Slayer:**
+
+— Leva a família pra um dos apartamentos vazios se eles quiserem. E pede pro dono da oficina passar a conta da luz pro Stark. O Marude não vai pagar.
+
+### A errata
+
+Na manhã seguinte o jornal corrigiu a notícia. O editor foi pessoalmente ao vigésimo com a mensagem que recebera da assessoria da sede.
+
+Marude leu o nome no rodapé. Mandou chamar o pessoal que estava no arquivo conferindo a data do resgate.
+
+Chegaram dois. Um de muletas, trazendo o recibo da luva devolvida. Outro, mais novo, trouxe uma relação de desaparecidos dada como encerrada no mês anterior.
+
+**Marude:**
+
+— Quem autorizou a nota dos pilotos?
+
+O mais novo apontou a assinatura impressa.
+
+**Marude:**
+
+— Eu sei ler. Quero saber quem estava sentado na cadeira.
+
+**Arquivista:**
+
+— Naquela noite? Ninguém. O homem que assinou morreu na operação do vigésimo.
+
+Marude puxou a folha dos desaparecidos. A mesma assinatura encerrava a busca por Nao, oito dias depois do enterro.
+
+### Flores
+
+Shinohara recebeu a notícia no meio do plantão. Tirou da gaveta o programa do funeral. No verso, a mãe do morto tinha anotado o telefone dela e uma receita de bolinho de arroz que o filho levava nas viagens.
+
+Discou o número. Quando a mulher atendeu, perguntou primeiro se ainda dava tempo de passar lá pro café.
+
+<!-- fim do capítulo 33 -->
+
+## Capítulo 34 — Rose
+
+### A cadeira emprestada
+
+Koori Ui apareceu no Château às sete da manhã, impecável, com um mapa enrolado debaixo do braço. Sentou na única cadeira livre e afundou até a altura da mesa.
+
+**Saiko:**
+
+— Essa é a minha. Eu tirei um pedaço das pernas pra jogar.
+
+Ui aceitou outra cadeira. Espalhou o mapa por cima da toalha de plástico. Ao redor dos círculos em vermelho, pequenas rosas feitas a caneta.
+
+**Ui:**
+
+— Nome do caso. Rose. Antes que perguntem, o desenho foi o único jeito de o meu chefe parar de chamar isso de operação Jardim de Infância.
+
+O mapa ligava cozinhas industriais, empresas de importação e imóveis de uma família que pagava boa parte das bolsas de Kamii. Nos últimos seis meses, nove funcionários tinham desaparecido. Três reapareceram na lista do leilão.
+
+Urie aproximou o mapa do rosto.
+
+**Urie:**
+
+— A pessoa que autorizou as cópias dos nossos pareceres mora aqui.
+
+**Ui:**
+
+— O prédio tem duzentos apartamentos.
+
+**Urie:**
+
+— E um porteiro que joga beisebol com o Shirazu todo sábado.
+
+Shirazu largou a torrada.
+
+**Shirazu:**
+
+— Eu falei pra você me ligar antes de inventar coisa.
+
+**Urie:**
+
+— Eu liguei.
+
+**Shirazu:**
+
+— Você perguntou se eu tinha uma luva!
+
+### À mesa dos Tsukiyama
+
+Shuu Tsukiyama tinha recebido uma cópia do livro de corridas de Cobblepot junto com a correspondência da manhã. Reconheceu o nome do comprador. O homem tinha ensinado Shuu a dar nó em gravata-borboleta quando ele ainda precisava subir numa cadeira pra alcançar o espelho.
+
+Na coluna ao lado, o nome do rapaz que regava as orquídeas da mãe.
+
+Tirou os óculos de leitura do pai de cima do jornal e os entregou a ele.
+
+**Shuu:**
+
+— Papai, quando foi a última vez que o senhor viu o Yuta?
+
+**Mirumo:**
+
+— No dia em que você brigou com ele por causa de uma flor.
+
+Shuu lembrava. A orquídea tinha aberto de madrugada. Yuta acordara a casa inteira para que ninguém perdesse a primeira floração. Shuu, saindo de um jantar com o homem do guarda-chuva, mandara que ele arrumasse um emprego num lugar onde acordassem cedo.
+
+**Mirumo:**
+
+— Achei que ele tivesse seguido o seu conselho.
+
+No fundo da sala, o serviço de prata bateu uma vez contra a bandeja.
+
+Kanae se desculpou. Recolheu as xícaras e levou também a que Shuu ainda não tinha usado.
+
+<!-- fim do capítulo 34 -->
+
+## Capítulo 35 — A fotografia de Chie
+
+### Um minuto antes
+
+Chie Hori trouxe três ampliações num envelope de farmácia. Sentou no banco do parque ao lado de Shuu e pediu que ele escolhesse a mais bonita.
+
+**Shuu:**
+
+— Você me chamou de manhã pra escolher entre três fotografias de um estacionamento?
+
+**Chie:**
+
+— A do meio ficou ótima. Olha o espelho do carro.
+
+No reflexo, Kanae ajudava Yuta a descer. O rapaz tinha a gola do uniforme aberta, a cabeça caída no ombro de quem o carregava. No canto do quadro aparecia o número da licença do veículo.
+
+**Shuu:**
+
+— Quero o negativo.
+
+**Chie:**
+
+— Quero uma câmera que ainda use negativo. A gente pode sair daqui decepcionado junto.
+
+Ele pegou as outras duas. Na primeira, Yuta ainda estava dentro do carro. Na última, já estava longe, e Kanae voltava para entregar um envelope ao motorista.
+
+**Chie:**
+
+— Agora me diz por que o carro que trouxe teu jardineiro foi buscar um rapaz na estação um minuto depois.
+
+**Shuu:**
+
+— Você acompanhou o carro?
+
+**Chie:**
+
+— Eu tava fotografando os relógios do bairro. O da estação adianta seis minutos. Me custou uma tarde inteira descobrir em qual ordem as coisas aconteceram.
+
+### Sessenta minutos
+
+Kaneki escolheu um banco de pedra no pátio de Kamii para ouvir o que Shuu tinha a dizer. Uma turma de calouros fazia fila perto da biblioteca pra ganhar uma caneca.
+
+**Shuu:**
+
+— O convite do Cobblepot. Ele queria que eu o apresentasse a certas pessoas. Eu dei a ele o nome de um funcionário do meu pai.
+
+**Kaneki:**
+
+— O comprador.
+
+**Shuu:**
+
+— Eu disse que podia procurar o homem se precisasse de um salão. Tenho repetido a frase desde o café da manhã pra ver se ela fica melhor.
+
+**Kaneki:**
+
+— Ficou?
+
+**Shuu:**
+
+— Piorou consideravelmente.
+
+Kaneki passou o dedo no número da placa. Era o carro em que o rapaz da senhora Eda tinha entrado.
+
+**Shuu:**
+
+— Até amanhã. É o que eu te peço.
+
+**Kaneki:**
+
+— Daqui a uma hora eu encontro o Ui. Vou mostrar as fotos. Se tiver alguma coisa que você quer que ele ouça da sua boca, aproveita.
+
+Shuu pegou o telefone. Na quarta tentativa, a chamada de Kanae foi direto pra caixa postal.
+
+Na quinta, caiu na saudação que Kanae tinha gravado naquela manhã.
+
+*Não precisa ficar acordado, senhor Shuu. Deixei a roupa de amanhã na cadeira.*
+
+<!-- fim do capítulo 35 -->
+
+## Capítulo 36 — O que Kanae comprou
+
+### Cinquenta e três minutos
+
+A roupa separada na cadeira incluía um casaco verde que Shuu não usava desde o inverno anterior. Faltava o botão de cima. Ao lado dele, na mesa de cabeceira, uma linha já passada na agulha.
+
+Kanae estava no chão do quarto, de costas para a cama.
+
+**Shuu:**
+
+— Onde está o Yuta?
+
+**Kanae:**
+
+— Na casa da irmã. Ele quebrou o pulso quando tentaram colocar ele no carro. Se telefonar, espera tocar bastante. Ela trabalha de noite.
+
+**Shuu:**
+
+— Quanto custou?
+
+Kanae puxou do forro do casaco o recibo que Mutsuki devolvera na chapelaria.
+
+**Kanae:**
+
+— O suficiente pra eu ter que vender o relógio do seu avô. O resto saiu da conta da casa.
+
+**Shuu:**
+
+— Posso comprar outro relógio.
+
+**Kanae:**
+
+— Eu sei.
+
+Era justamente isso que tornava a conversa tão difícil.
+
+### O dezesseis
+
+Havia mais gente no carro naquela noite. Kanae escolhera o único rosto conhecido. Uma mulher tentara descer atrás de Yuta e o motorista empurrara a porta contra os dedos dela.
+
+**Kanae:**
+
+— Eu disse que voltava. Ela me fez repetir. Eu voltei com o resto do dinheiro no dia do leilão. Me deram o número dezesseis.
+
+**Shuu:**
+
+— Nao.
+
+Kanae levantou o rosto.
+
+**Shuu:**
+
+— Ela saiu de lá. Tá com a mãe.
+
+O alívio durou até Shuu estender a mão pedindo o recibo.
+
+**Kanae:**
+
+— Vão seguir o dinheiro até seu pai.
+
+**Shuu:**
+
+— Vão.
+
+**Kanae:**
+
+— O senhor passou a vida inteira fazendo gente sumir da memória dos outros. Por que resolveu ter escrúpulos logo comigo?
+
+Shuu abaixou a mão.
+
+**Shuu:**
+
+— Porque quando você me disse que o Yuta estava vivo eu fiquei tão feliz que esqueci de perguntar pelos outros. Ia chegar amanhã e eu ainda não ia ter perguntado.
+
+Kanae pôs o recibo na palma dele. A linha ficou pendurada na agulha.
+
+### Quarenta segundos
+
+Shuu entrou no escritório de Ui com a respiração curta, o paletó aberto e a gola presa de um lado só.
+
+Kaneki levantou da cadeira. Ui olhou o relógio.
+
+**Ui:**
+
+— O senhor tem quarenta segundos antes de eu sair pra reunião.
+
+**Shuu:**
+
+— Vou precisar de menos. Quero prestar depoimento sobre a minha família. E quero começar pelo que eu fiz.
+
+Quando saiu, três horas depois, ainda faltava o botão do casaco. Pela primeira vez em anos, não havia ninguém esperando pra avisar.
+
+<!-- fim do capítulo 36 -->
+
+## Capítulo 37 — O vídeo de Kijima
+
+### A voz antes da imagem
+
+O primeiro aviso veio do telefone da Saiko, no meio do jantar. Uma mensagem do irmão com um link pro site da CCG e uma pergunta.
+
+*Você trabalha com esse cara?*
+
+Ela abriu o vídeo. Antes de aparecer o rosto do prisioneiro, Mutsuki reconheceu a voz de Kijima mandando alguém repetir a resposta.
+
+Pediu que ela parasse.
+
+**Saiko:**
+
+— Quer que eu tire?
+
+**Mutsuki:**
+
+— Volta um pouquinho. Bem no começo.
+
+Um homem de uniforme se inclinava sobre uma mesa. Atrás dele, um ghoul com a cabeça baixa dizia que tinha atendido às ordens dos Tsukiyama. No canto da tela, a data. No rodapé, um pedido de informações sobre Rose.
+
+**Mutsuki:**
+
+— Fazia quanto tempo que ele tava ali?
+
+**Shirazu:**
+
+— Tá dizendo onze minutos.
+
+**Mutsuki:**
+
+— Olha pro relógio da parede quando ele abaixa. Agora olha quando ele termina a frase.
+
+Entre a palavra *ordens* e o sobrenome da família, o ponteiro das horas avançava quase meia volta.
+
+### A visita
+
+Akira levou a gravação até Kijima. Encontrou o investigador comendo macarrão de um pote de plástico. O nome na porta ainda era do ocupante anterior. A caixa de mudança servia de apoio pros pés.
+
+**Kijima:**
+
+— Quer saber se eu cortei? Claro que cortei. Quem vai assistir a cinco horas de um sujeito pedindo água?
+
+**Akira:**
+
+— Eu. E quero ouvir a pergunta que o senhor fez antes de ele dizer o nome da família.
+
+Kijima puxou os pés da caixa e procurou entre os papéis. Entregou a ela uma autorização de visita. Akira chegou ao elevador antes de perceber que a data tinha vencido na véspera.
+
+Quando voltou, a porta estava trancada.
+
+### O resto da frase
+
+Na casa dos Tsukiyama, Mirumo viu o vídeo inteiro uma vez. Mandou desligar a televisão e pediu a Matsumae que buscasse a mulher do prisioneiro.
+
+**Matsumae:**
+
+— Ela já saiu. Foi se entregar em troca dele.
+
+Do outro lado da cidade, Kanae também recebera o link. Sentou no primeiro degrau de uma escadaria pública, com o telefone apagado entre as mãos.
+
+Uma mulher de óculos redondos sentou no segundo. Tinha dois livros iguais dentro de uma sacola e a ponta de um curativo saindo da manga.
+
+**Eto:**
+
+— Eu tenho a versão comprida. Quer ver?
+
+<!-- fim do capítulo 37 -->
+
+## Capítulo 38 — Uma mesa para dois
+
+### A visita de quarta
+
+Rize queria uma mesa. A equipe trouxe uma bandeja de hospital com rodinhas e ela devolveu três vezes. Na quarta tentativa, Annette apareceu empurrando uma mesa de bar dobrável e carregando duas cadeiras debaixo do braço.
+
+**Rize:**
+
+— Até que enfim alguém que já saiu de casa.
+
+Escolheu a cadeira mais perto da porta. Annette sentou de costas pra janela. Abriu a bolsa. Rize acompanhou o movimento até que de dentro saiu um pente.
+
+**Annette:**
+
+— A enfermeira disse que você pediu um.
+
+Rize passou o polegar pelos dentes largos. Começou pelas pontas do cabelo.
+
+**Rize:**
+
+— O rapaz dos livros tá vivo?
+
+**Annette:**
+
+— Tá.
+
+**Rize:**
+
+— E você veio pedir pra eu salvar mais quantos?
+
+**Annette:**
+
+— Vim perguntar se você quer receber o pessoal do projeto Q.
+
+**Rize:**
+
+— Não.
+
+Annette anotou a resposta, virou a folha pra ela ler e esperou. Rize pegou a caneta.
+
+*Também não autorizo que usem o que ainda têm guardado.*
+
+Assinou. O nó no cabelo, atrás da orelha, tinha apertado durante a conversa. Ela entregou o pente pelo cabo.
+
+**Rize:**
+
+— Você sabe desfazer isso?
+
+Annette passou a cadeira pro outro lado da mesa. Levou vinte minutos. Na saída, o médico perguntou se houvera progresso.
+
+**Annette:**
+
+— Bastante. Ela conseguiu escolher duas coisas hoje.
+
+### O prato da Ryoko
+
+No prédio três, Shockwave anotou a hora em que Ryoko afastou o prato. Era a segunda vez que ela tentava provar uma fatia de maçã. Na primeira, só o cheiro tinha bastado pra encerrar a sessão.
+
+Dessa vez ela segurou a fatia até a borda ficar marrom.
+
+**Ryoko:**
+
+— Por hoje chega.
+
+Ratchet tirou o prato. Hinami ficou inclinada sobre o caderno de Shockwave, tentando ler uma palavra que ele tinha escrito pequena demais até pra si próprio.
+
+**Hinami:**
+
+— O senhor vai pôr que deu errado?
+
+**Shockwave:**
+
+— O que você poria?
+
+**Hinami:**
+
+— Que hoje ela ficou comigo até eu terminar meu dever. Antes a gente precisava abrir a janela.
+
+Ele empurrou o caderno na direção dela. Hinami escreveu a frase e desenhou uma maçã na margem. Quando foi fechar, viu o nome do irmão no alto da outra página, com uma fileira de quartas-feiras.
+
+**Hinami:**
+
+— Um dia ela vai conseguir tomar um por semana também?
+
+**Shockwave:**
+
+— Eu ainda não sei.
+
+Ryoko puxou a cadeira pro lado da filha.
+
+**Ryoko:**
+
+— Se você me der mais cinco minutos eu acho que consigo fazer essa conta com você.
+
+**Hinami:**
+
+— A da maçã?
+
+**Ryoko:**
+
+— A de fração. Você somou os números de baixo de novo.
+
+### O cozinheiro também janta
+
+Na mesma noite, o celular de Kaneki tocou no meio do caixa do mercado. Touka segurou a fila por ele enquanto tomava o comprimido com água. Quando voltou, ele encontrou dois pacotes de pão de creme na sacola.
+
+**Touka:**
+
+— Um é do Hide. Se você comer os dois eu vou contar pra ele.
+
+**Kaneki:**
+
+— Posso pelo menos tirar o fundo do meu?
+
+**Touka:**
+
+— Já pedi queimado. Ele disse que gosta assim.
+
+<!-- fim do capítulo 38 -->
+
+## Capítulo 39 — O que consta na ficha
+
+### O porteiro
+
+Shirazu comprou duas luvas de beisebol usadas e apareceu num sábado de manhã na frente do prédio marcado no mapa de Ui.
+
+O porteiro olhou as luvas. Olhou os dois investigadores.
+
+**Porteiro:**
+
+— Qual de vocês é o mentiroso?
+
+Urie levantou a mão.
+
+**Porteiro:**
+
+— Ótimo. Você pega as bolas que caírem no mato.
+
+Jogaram quarenta minutos no terreno do lado. O porteiro conhecia o homem do envelope. Chamava-se Senda, era chefe de expediente na sede e tinha devolvido as chaves do apartamento na noite em que o vídeo de Kijima foi ao ar. Deixara uma caixa na portaria pro pessoal do escritório.
+
+**Shirazu:**
+
+— E vieram buscar?
+
+**Porteiro:**
+
+— Quatro vezes. Todo mundo diz que é do escritório. Ninguém trouxe o recibo.
+
+Urie telefonou pra Akira. Quando ela chegou com a ordem de recolhimento, o porteiro já ganhava por seis corridas.
+
+### A cópia limpa
+
+No fundo da caixa, Amon encontrou uma pasta com o nome de Urie. A primeira folha tinha uma mancha de café, um quadrado vazio e a anotação *aguardar entrevista*. A segunda era a autorização que Matsuri entregara ao rapaz.
+
+Havia mais três pastas.
+
+Annette abriu a de Saiko. Leu em silêncio, puxou uma cadeira e tornou a ler.
+
+**Annette:**
+
+— Tem uma autorização pra transferir os quatro pra outra unidade se o instrutor ficar indisponível. A mãe dela assinou antes da cirurgia.
+
+**Amon:**
+
+— Essa assinatura foi anulada.
+
+**Annette:**
+
+— Na ficha nova. Eles guardaram a velha.
+
+O telefone da mesa tocou. Amon atendeu. Escutou até o fim, pediu à pessoa que repetisse o cargo e desligou.
+
+Pegou uma folha em branco e começou outra declaração. Annette leu por cima do ombro dele.
+
+*Recebi orientação para encerrar a conferência das pastas e observar os deslocamentos da investigadora Koenig fora do expediente.*
+
+**Annette:**
+
+— E você disse o quê?
+
+**Amon:**
+
+— Que pretendia convidar você pra jantar e não queria que a sede escolhesse o restaurante.
+
+### Depois do plantão
+
+No estacionamento vazio ela ativou o bracelete. A gola branca subiu, as abas se estenderam e o visor preto escondeu os olhos dela. Depois desfez o movimento, voltando à jaqueta curta.
+
+**Annette:**
+
+— Você me perguntou uma vez por que eu não te mostrei antes. Se alguém te chamasse pra depor, eu queria que você pudesse dizer que não sabia.
+
+**Amon:**
+
+— Agora eu sei.
+
+**Annette:**
+
+— Eu sei que sabe.
+
+Ele guardou as chaves no bolso. Ela continuava parada na frente da porta do carro.
+
+**Amon:**
+
+— E aquele jantar?
+
+**Annette:**
+
+— Domingo. Você escolhe.
+
+**Amon:**
+
+— Tem um lugar perto da estação.
+
+**Annette:**
+
+— Amon, se for a lanchonete onde você come de pé olhando pro relógio, eu aceito a transferência.
+
+<!-- fim do capítulo 39 -->
+
+## Capítulo 40 — A oferta de Eto
+
+### Cinco horas
+
+Kanae assistiu a tudo. Até os trechos em que a sala ficava vazia, com um copo de plástico fora do alcance do homem algemado.
+
+Na versão inteira, a pergunta de Kijima era simples.
+
+*Qual é o nome da família que sua mulher foi procurar quando você desapareceu?*
+
+O prisioneiro respondera *Tsukiyama* e pedira água outra vez.
+
+**Kanae:**
+
+— De onde você tirou isso?
+
+Eto ajeitou o curativo no pulso.
+
+**Eto:**
+
+— Tem muita gente na CCG que ainda se incomoda com certas coisas. Uma delas gosta dos meus livros.
+
+Deu a Kanae um dos exemplares da sacola. Na capa, uma porta entreaberta. Dentro, a relação de pessoas que tinham recebido dinheiro de uma empresa ligada a Rose. Dois nomes circulados. O de Senda e o do homem que comprara Yuta.
+
+**Eto:**
+
+— Leva o Sasaki pro heliponto do prédio da família quando a CCG vier. Quero falar com ele longe dos alunos.
+
+**Kanae:**
+
+— E o que eu ganho?
+
+**Eto:**
+
+— Uma hora com o Shuu sem ninguém pra arrumar a gravata dele. Pede pra ele escolher entre você e o bom nome da família. Aposto que você já sabe a resposta.
+
+Kanae fechou o livro.
+
+**Kanae:**
+
+— Ele entregou o recibo.
+
+**Eto:**
+
+— Eu sei. E ainda assim você ficou do lado de fora do escritório, esperando ele sair.
+
+### Dois horários
+
+No Château, Saiko estava usando o verso da escala de serviço pra somar as despesas da semana quando viu a marca de duas assinaturas atravessando o papel. Virou a folha e comparou com a ordem de Ui na geladeira.
+
+**Saiko:**
+
+— Ginshi, desde quando a gente vai pro anexo sem o professor?
+
+Shirazu tirou a fita da geladeira. Na ordem mais recente, os quatro ficavam juntos com Haise. A escala impressa de manhã já os mandava para o anexo sozinhos.
+
+Ligaram pra Ui. Ele levou um tempo procurando os óculos antes de pedir que lessem os horários outras duas vezes.
+
+**Ui:**
+
+— Eu só soube da existência desse anexo depois do almoço.
+
+### O telefonema
+
+Na madrugada de domingo, Kaneki atendeu ainda deitado. Estendeu a mão procurando o interruptor e derrubou o livro da cabeceira.
+
+**Shuu:**
+
+— Minha família vai se entregar. Quero que você venha ouvir isso do meu pai.
+
+Ao fundo, alguém batia na porta com tanta força que o som chegava distorcido.
+
+**Kaneki:**
+
+— Onde você tá?
+
+A ligação caiu. Uma mensagem com o endereço chegou logo depois, acompanhada de uma fotografia.
+
+Era um homem de uniforme de jardineiro com o pulso engessado. Mostrava um papel que dizia *Eu quero falar*.
+
+O aviso do plantão cobriu o rosto do jardineiro na tela.
+
+<!-- fim do capítulo 40 -->
+
+## Capítulo 41 — A casa cercada
+
+### Domingo, cinco e vinte
+
+Mirumo Tsukiyama abriu a porta de roupão. Pediu um instante para trocar de sapatos. Um investigador atrás de Ui achou que era uma piada, até que o velho ergueu um pé e mostrou a sola de feltro da pantufa.
+
+**Mirumo:**
+
+— Se me levarem assim, meu filho vai passar o resto da vida dizendo que eu me entreguei de chinelos.
+
+Ui deixou que calçasse os sapatos. Mirumo estendeu os pulsos.
+
+No portão do casarão, uma lente comprida acompanhou o clique das algemas. A imprensa tinha chegado antes dos carros da sede.
+
+**Ui:**
+
+— Quem chamou os fotógrafos?
+
+**Mirumo:**
+
+— Eu. O senhor acha que eu ia sair pela porta da frente sem testemunha depois do que fizeram com o meu funcionário?
+
+Entregou a casa, a chave do escritório e uma cópia da folha de pagamento. Deu a Ui também a lista das pessoas que tinham dormido ali. No fim, acrescentado a lápis, o nome da mulher que fora se entregar por causa do marido.
+
+Ela estava no banco da cozinha, com um cobertor nos ombros. Matsumae a buscara na escadaria da delegacia antes que conseguisse entrar.
+
+### O anexo
+
+A oito quadras dali, no edifício comercial dos Tsukiyama, o elevador de serviço parou no andar das máquinas e abriu com um solavanco. Shirazu levantou a maleta. Um rapaz de pulso engessado saiu de dentro com os braços esticados acima da cabeça.
+
+**Yuta:**
+
+— Eu pedi o de cabelo branco.
+
+**Shirazu:**
+
+— Também tô procurando ele. Pode abaixar o braço. Tá ficando roxo.
+
+No gesso, alguém tinha escrito nomes em duas colunas. O rapaz precisava virar o pulso até o limite pra mostrar os últimos.
+
+**Yuta:**
+
+— Tiraram o papel de mim duas vezes. Aí minha irmã teve uma ideia.
+
+Mutsuki leu a segunda coluna. Reconheceu Nao. Um pouco abaixo, o sobrenome Eda. Na outra coluna, ao lado de cada nome, uma pessoa que atestara o regresso da vítima.
+
+Saiko fotografou o gesso. Havia cinco assinaturas de um investigador morto.
+
+### A passagem
+
+Matsumae e Mairo chegaram ao anexo pelo corredor coberto. Shuu os esperava diante da escada, com o telefone na mão.
+
+**Matsumae:**
+
+— Seu pai já está com a CCG. Vamos.
+
+**Shuu:**
+
+— E Kanae?
+
+Mairo fechou a porta de vidro atrás deles. Do lado de lá, uma sombra enorme arrastava alguma coisa pelo corredor.
+
+**Mairo:**
+
+— Pediu pra encontrar o senhor lá em cima.
+
+A sombra bateu no vidro. Matsumae empurrou Shuu escada acima. Mairo segurou a maçaneta até a porta sair inteira do batente.
+
+<!-- fim do capítulo 41 -->
+
+## Capítulo 42 — A ordem de identificação
+
+### O ruído
+
+Haise chegou ao anexo no carro de Akira. A rua estava coberta de pedacinhos de vidro verde. Uma funcionária de camisola e crachá tentava estancar o sangue na testa do porteiro com uma toalha de rosto.
+
+Kaneki estava ajudando a mulher a sentar o porteiro quando ouviu o motor.
+
+Soube qual era antes que a aeronave aparecesse entre os edifícios. Naquela primeira noite, ele calculara quantas viagens seriam necessárias pra tirar todo mundo do prédio quatro. Agora se pegou contando as janelas do anexo.
+
+O rádio chamou pelo nome profissional duas vezes.
+
+**Matsuri:**
+
+— Sasaki, a comissão recebeu seu depoimento sobre o Distrito 20. Identifique a tripulação. Precisamos saber de onde estão vindo.
+
+**Kaneki:**
+
+— Daqui eu vejo um compartimento médico e uma maca na porta.
+
+**Matsuri:**
+
+— O senhor sabe o que eu perguntei.
+
+Akira pegou a toalha da mão dele. A aeronave desceu o bastante pra projetar a sombra do casco na fachada inteira.
+
+**Kaneki:**
+
+— Arima, o senhor tá ouvindo?
+
+**Arima:**
+
+— Estou.
+
+**Kaneki:**
+
+— Lembra do que eu pedi antes de o senhor escolher meu nome?
+
+Demorou tanto que Akira conferiu o canal.
+
+**Arima:**
+
+— Lembro.
+
+**Kaneki:**
+
+— Então eu vou buscar meus alunos. Se alguém quer usar o que eu sei pra ir atrás daquela gente, vai ter que conseguir de outro jeito.
+
+### O registro
+
+Na sala de comando, Arima puxou o microfone pra perto.
+
+**Arima:**
+
+— A identificação fica comigo. Sasaki responde pelo esquadrão Q.
+
+Ui tirou os olhos do monitor. Tinha acabado de chegar da casa de Mirumo, ainda com a chave do escritório no bolso.
+
+**Ui:**
+
+— Tenho que registrar a recusa.
+
+**Arima:**
+
+— Registra a minha resposta junto.
+
+O operador devolveu a gravação dez segundos. No intervalo entre uma voz e outra, debaixo do ruído dos motores, ouviram Saiko chamar três vezes.
+
+*Tem gente aqui embaixo. Tem criança no alojamento dos funcionários. A lista de vocês tá errada.*
+
+Ui abriu a relação que Mirumo lhe entregara. Só havia nomes de adultos. No verso, a anotação que não tinha visto ao dobrar a folha. *Levem a caixa de cartões da cozinha pro anexo.*
+
+Pegou o telefone e pediu que trouxessem o velho de volta.
+
+<!-- fim do capítulo 42 -->
+
+## Capítulo 43 — Quem está no prédio
+
+### A chamada
+
+Com o escudo às costas e o rosto protegido, Steve Rogers recebeu de Mirumo uma caixa de sapatos cheia de cartões coloridos. Ui tinha trazido o velho até a entrada da creche, ainda algemado. Um pra cada criança que ficava na creche durante o turno dos pais. Naquela madrugada, com a casa cercada, alguns tinham trazido a família inteira pro trabalho.
+
+**Steve:**
+
+— Quantos ficaram pra dormir?
+
+**Mirumo:**
+
+— Os cartões azuis. Os amarelos foram embora.
+
+O menino agarrado à perna do velho estendeu um cartão amarelo.
+
+**Menino:**
+
+— Eu voltei. Esqueci meu dinossauro.
+
+Steve guardou os cartões no bolso.
+
+**Steve:**
+
+— Tá bom. A gente vai bater em todas as portas.
+
+### A escada
+
+No quinto andar, Price encontrou um investigador segurando uma porta corta-fogo com o ombro. Do outro lado, dois ghouls de uniforme cinza carregavam um armário caído. Embaixo havia uma funcionária da limpeza com a perna presa.
+
+**Price:**
+
+— Onde tá o resto da sua equipe?
+
+**Investigador:**
+
+— Ajudando do outro lado. Eles acham que eu tô prendendo esses dois.
+
+**Price:**
+
+— E tá?
+
+**Investigador:**
+
+— Se eu largar a porta agora, perco os dois e o emprego.
+
+Price encostou o próprio ombro na porta.
+
+**Price:**
+
+— Vai ajudar a tirar a moça daí. Teu chefe reclama comigo.
+
+No andar de baixo, Chris e os Wolfs desceram com as últimas crianças da creche. Uma delas carregava num braço um dinossauro de borracha e, no outro, o capacete de um soldado que precisava das duas mãos pra carregar a irmã dela.
+
+### O piloto
+
+Juuzou chegou à rua com a manga rasgada e o rádio pendurado pelo fio. Viu a aeronave pousada na avenida e, na janela aberta, um homem ajeitando uma tira de couro debaixo do queixo.
+
+Na lateral do capacete, uma faixa nova de tinta cobria o risco que ele conhecia.
+
+**Juuzou:**
+
+— Você já consegue dobrar o joelho?
+
+**Piloto:**
+
+— Troquei de lugar com o outro. Hoje eu vou sentado à esquerda.
+
+Dois maqueiros vieram com um ghoul algemado. Um investigador segurou a ponta da maca.
+
+**Investigador:**
+
+— O preso fica comigo.
+
+Juuzou levantou a fita amarela pra deixar os maqueiros passarem.
+
+**Juuzou:**
+
+— Vai ter que subir, então.
+
+O homem olhou pra aeronave. O piloto apontou um banco livre. Ele subiu.
+
+Shinohara, na calçada, já preparava o que ia dizer ao Marude quando ouviu um assobio. Juuzou estava com a mão na porta da cabine.
+
+**Juuzou:**
+
+— Shinohara, ele quer saber se a gente vai devolver a luva!
+
+**Shinohara:**
+
+— A gente já devolveu!
+
+**Piloto:**
+
+— Mandaram a esquerda. O sujeito perdeu as duas.
+
+Por um momento, com a rua fechada, o anexo soltando fumaça e a sede chamando no rádio, Shinohara teve que se apoiar num poste de tanto rir.
+
+<!-- fim do capítulo 43 -->
+
+## Capítulo 44 — O custo de liderar
+
+### A porta de serviço
+
+Urie reconheceu Mairo pelo sapato. Vira o mesmo par de couro claro nas fotografias de Ui. O resto do homem estava coberto de pó, com uma perna presa no vão do batente.
+
+Matsumae mantinha Noro afastado da escada. A cada golpe que acertava, a abertura no corpo dele se fechava antes que ela recuperasse o equilíbrio.
+
+**Shirazu:**
+
+— Mutsuki, leva o homem do gesso. Saiko, pega a moça. Urie, você fica com o rádio.
+
+**Urie:**
+
+— O rádio é do líder.
+
+**Shirazu:**
+
+— Eu sei pra quem eu tô dando.
+
+Urie pegou o aparelho. Tinha esperado meses pra ouvir aquilo. Agora queria enfiar o rádio de volta na mão dele.
+
+### A contagem
+
+Shirazu aguentou o primeiro choque com os dois pés firmes no piso. No segundo, o calcanhar entrou num buraco onde antes passava o trilho da porta. Sentiu quebrar alguma coisa.
+
+Disparou a kagune contra Noro. O impacto abriu espaço suficiente pra Matsumae puxar Mairo pelo colarinho e passar debaixo da chapa de aço pendurada por uma ponta.
+
+Do lado mais distante, Yuta gritava um nome. Mutsuki o puxava pelo braço bom. Urie viu, no corredor que dava pro estacionamento, um homem de paletó com a caixa de documentos da sede apertada contra a barriga.
+
+Senda.
+
+Tinha a fotografia dele no bolso. Tinha o caminho livre.
+
+O rádio estalou.
+
+**Shirazu:**
+
+— Urie, conta.
+
+**Urie:**
+
+— O Yuta passou. O casal também. Mutsuki comigo. Saiko?
+
+Ninguém respondeu.
+
+### Do lado de lá
+
+Saiko estava sentada no piso, o rosto quase encostado no joelho, a kagune estendida em volta da chapa. Tinha tirado o fone porque Shirazu não parava de mandar que ela fosse embora.
+
+**Shirazu:**
+
+— Saiko, eu tô te dando uma ordem.
+
+**Saiko:**
+
+— Eu sei. Por isso tirei o fone.
+
+Noro avançou. A chapa dobrou pelo meio. Uma das lâminas de Shirazu atravessou a máscara dele. Por um instante, no lugar do rosto apareceu uma coisa antiga, imóvel, que já não parecia saber onde estava.
+
+A massa enorme desabou. O peso veio todo de uma vez sobre a chapa.
+
+Urie voltou correndo.
+
+Mais tarde, Saiko lembraria do barulho do metal e de sentir o peso diminuir antes mesmo de Urie chegar. Alguém tinha segurado a porta pelo lado de fora.
+
+### A resposta
+
+Conseguiram arrastar Shirazu até o elevador. A camisa dele escurecia debaixo do colete. Urie apertou o botão do térreo tantas vezes que Mutsuki precisou segurar a mão dele.
+
+**Shirazu:**
+
+— Quantos?
+
+Urie olhou em volta. Contou os rostos. Contou de novo, porque na primeira vez tinha esquecido de contar a si mesmo.
+
+**Urie:**
+
+— Sete. Com você, sete.
+
+Shirazu soltou o ar devagar.
+
+**Shirazu:**
+
+— Oito. Tem um cara lá fora.
+
+<!-- fim do capítulo 44 -->
+
+## Capítulo 45 — O heliponto
+
+### O oitavo
+
+Haise encontrou o elevador descendo. Na fresta entre as portas viu o cabelo azul de Saiko e ouviu Urie pedir atendimento urgente no térreo.
+
+Uma mão de sombra segurava a chapa no alto. Ao lado dela apareceu um segundo braço. Depois um terceiro. Quando o elevador chegou ao térreo, os três se dissolveram no chão.
+
+Jin-Woo saiu da sombra do batente. Sob a chapa, os últimos fios da kagune de Noro se desfizeram. A máscara quebrada caiu de lado. Kaneki esperou o corpo se recompor. Nada se mexeu.
+
+Jin-Woo olhou pra escada.
+
+**Jin-Woo:**
+
+— Teus quatro desceram vivos. O médico já tá esperando.
+
+Kaneki encostou a testa no metal frio. O telefone vibrou no bolso.
+
+**Jin-Woo:**
+
+— É a terceira vez que ele liga. Atende.
+
+### O papel
+
+Shuu o esperava no heliponto de joelhos, as mãos à vista, um recibo preso no chão debaixo do telefone pra não voar.
+
+**Shuu:**
+
+— O Ui ficou com uma cópia. Disse que o original precisava ser entregue a alguém que pudesse jurar de onde ele veio. Até agora a única pessoa disposta a fazer isso sou eu.
+
+Kaneki pegou o recibo. A linha do valor acabava com sete algarismos. Abaixo, de outra cor, alguém tinha anotado um abatimento pela devolução de mercadoria.
+
+**Kaneki:**
+
+— Yuta tá vivo. Veio falar.
+
+Shuu baixou a cabeça.
+
+**Shuu:**
+
+— Eu queria contar pra ele que soube cuidar da flor. Morreu em dois dias.
+
+O vento virou. A porta da escada bateu com tanta força que o vidro trincou.
+
+### A leitora
+
+Kanae apareceu primeiro. A roupa rasgada, a gravata de Shuu enrolada na mão como se tivesse saído de casa no meio de uma tarefa. Atrás, uma figura pequena com uma sacola de livraria.
+
+**Eto:**
+
+— Seu aluno deixou o Senda escapar. O homem que assinou as cópias, lembra? Pegou o carro da própria CCG e foi embora.
+
+Kaneki apertou o recibo.
+
+**Eto:**
+
+— E agora você quer levar essas testemunhas pra lá. Quando entregarem a lista, quem é que vai proteger elas de vocês?
+
+**Kaneki:**
+
+— Você me deve uma resposta. Pra quem o Kanou liga?
+
+Ela tirou da sacola o livro que ele tinha devolvido. Uma página dobrada no meio. Na margem, ao lado da pergunta, um número de telefone.
+
+**Eto:**
+
+— Liga. Pergunta pelo departamento que paga o seu salário.
+
+Kaneki reconheceu o ramal. Tinha passado a primeira semana na sede ouvindo a gravação daquele setor enquanto tentava conseguir um quarto pra Saiko.
+
+Shuu se levantou. Kanae recuou um passo.
+
+**Shuu:**
+
+— Eu procurei você.
+
+**Kanae:**
+
+— Eu fiquei a vida inteira a dois passos do senhor. Hoje resolveu olhar pra trás?
+
+A kagune se abriu de uma vez. Kaneki mal teve tempo de fechar o capacete.
+
+<!-- fim do capítulo 45 -->
+
+## Capítulo 46 — O nome que Kanae escolheu
+
+### Duas vezes
+
+No primeiro golpe, Kaneki protegeu Shuu. No segundo, percebeu que Kanae atacava a mão em que ele segurava o recibo.
+
+Abriu os dedos.
+
+O vento levou o papel até a grade do heliponto. Kanae caiu de joelhos sobre ele, alisando as dobras com pressa. Shuu tirou o casaco e tentou cobrir os ombros de quem tantos anos passara cobrindo os dele.
+
+**Kanae:**
+
+— Se fizer isso agora, eu não consigo falar.
+
+Shuu parou com o casaco no ar.
+
+**Kanae:**
+
+— A mulher no carro perguntou meu nome. Eu disse o nome da sua casa. Ela perguntou de novo. Sabe quanto tempo faz que ninguém pergunta duas vezes?
+
+**Shuu:**
+
+— Como você quer que eu te chame?
+
+**Kanae:**
+
+— Karren.
+
+Ele repetiu com cuidado.
+
+**Karren:**
+
+— Você falava mais bonito quando a gente era criança.
+
+O riso dele saiu junto com um soluço. Karren puxou a ponta da gravata que ainda tinha na mão.
+
+**Karren:**
+
+— Eu fiquei com medo de acabar a única coisa que eu sabia fazer. Cuidar de você.
+
+### A escolha
+
+Eto olhava para a rua por cima da grade quando os primeiros estalos correram pelo concreto. No andar de baixo, o peso de Noro tinha arrancado parte da sustentação da passarela. Uma faixa inteira do piso cedeu do lado onde Shuu estava.
+
+Karren o empurrou com os dois braços.
+
+Shuu caiu sobre a parte firme. Ela desapareceu na abertura.
+
+Kaneki viu Eto saltar para o telhado vizinho com a lista de pagamentos na mão. Viu também o sapato de Karren bater numa janela dois andares abaixo.
+
+Virou de costas pra Eto e mergulhou.
+
+O primeiro tentáculo arrancou um pedaço do parapeito. O segundo prendeu numa viga. Os outros dois fecharam em volta de Karren. O tranco roubou o ar dos dois. Ficaram balançando entre o concreto e o letreiro luminoso de uma loja de colchões.
+
+**Karren:**
+
+— O recibo...
+
+**Kaneki:**
+
+— Deixa cair.
+
+**Karren:**
+
+— É a única coisa que prova que eu fui buscar ele.
+
+**Kaneki:**
+
+— O Yuta tá lá embaixo. Ele mesmo vai dizer.
+
+Os dedos dela se abriram. O papel saiu rodando pela avenida.
+
+### Abaixo da linha das janelas
+
+Uma plataforma de manutenção veio subindo aos solavancos. Ghost em pé, seguro por uma das mãos, estendeu o outro braço pra receber Karren.
+
+**Ghost:**
+
+— Você tem uma atração esquisita por cair de prédio com alguém no colo.
+
+**Kaneki:**
+
+— Eu ia agradecer.
+
+**Ghost:**
+
+— Agradece quando eu conseguir fazer isso descer.
+
+No telhado ao lado, Eto apertou o curativo do braço, outra vez manchado de vermelho. Olhou a plataforma até ver os pés de Karren em segurança.
+
+Depois guardou a cópia da lista dentro do livro e tomou o caminho mais comprido pra casa. O mais curto passava na porta do café do pai.
+
+<!-- fim do capítulo 46 -->
+
+## Capítulo 47 — A cadeira de Shirazu
+
+### Visitas de cinco minutos
+
+Ratchet saiu do centro cirúrgico em holoforma com a touca de tecido ainda na cabeça. Tinha esquecido de tirar. Saiko ficou olhando pra estampa de patinhos enquanto ele falava.
+
+**Ratchet:**
+
+— A perna direita vai dar trabalho. O resto agora depende de descanso. Um de cada vez. Cinco minutos.
+
+**Urie:**
+
+— Tem risco de ele...
+
+**Ratchet:**
+
+— Ele acordou e reclamou que cortaram a calça boa. Vai lá.
+
+Urie entrou com o relatório enrolado na mão. Shirazu estava com um cobertor fino até o peito, a perna suspensa e um vaso de flores brancas na mesinha.
+
+**Shirazu:**
+
+— Da Haru. A enfermeira ligou pra ela quando eu acordei. Sabe o que a desgraçada disse? Que já tava na minha vez de comer gelatina ruim.
+
+Tentou rir. Doeu.
+
+**Urie:**
+
+— Eu perdi o Senda.
+
+**Shirazu:**
+
+— Me lê.
+
+**Urie:**
+
+— O quê?
+
+**Shirazu:**
+
+— Isso aí que você tá amassando. Daqui a pouco não vai dar pra ler mais nada.
+
+### A oitava pessoa
+
+Urie leu a hora da entrada, a descrição de Yuta, os nomes do casal, o instante em que Shirazu transferiu o comando. Leu também a parte em que abandonara a perseguição sem autorização pra voltar pela equipe.
+
+**Shirazu:**
+
+— E o cara da porta?
+
+**Urie:**
+
+— Eu não vi o rosto.
+
+**Shirazu:**
+
+— Então escreve que não viu o rosto. Não deixa ele de fora.
+
+Urie puxou a cadeira. Precisou apoiar o papel no joelho pra escrever. Quando terminou, haviam passado dezessete minutos. Saiko abriu a porta com uma expressão de profundo desprezo pela capacidade dele de ler um relógio.
+
+Trazia a caneca da vaquinha.
+
+**Saiko:**
+
+— Emprestada. Quero de volta quando você sair.
+
+### A ligação
+
+Do lado de fora, Kaneki deixou que os quatro decidissem sozinhos como iam quebrar a regra das visitas. Ligou pra Touka.
+
+**Kaneki:**
+
+— Hoje eu não sei que horas eu chego.
+
+**Touka:**
+
+— Olha pro estacionamento.
+
+Ela estava na calçada com duas sacolas de comida, um casaco pra ele e o carregador de celular que ele esquecia toda vez que precisava passar o dia fora.
+
+Kaneki foi até lá. Quando encostou a testa no ombro dela, a alça de uma das sacolas arrebentou. Ficaram daquele jeito mesmo, com as marmitas espalhadas pelo chão.
+
+À noite, voltaram juntos. No Château, a cadeira de Shirazu ficou encostada à mesa e o nome dele continuou na escala de tirar o lixo.
+
+Na terça, às cinco da manhã, Urie fez a parte dos dois.
+
+<!-- fim do capítulo 47 -->
+
+## Capítulo 48 — A assinatura
+
+### Quarta, sete da manhã
+
+O alarme tocou na cozinha do Anteiku. Kaneki tomou o comprimido e cancelou o aviso no telefone. Por um segundo ficou olhando o nome que Saiko tinha inventado. *O cozinheiro também janta.*
+
+**Touka:**
+
+— Eles sabem que a reunião é hoje?
+
+**Kaneki:**
+
+— O Urie mandou quatro mensagens. O Mutsuki me mandou um mapa do prédio onde eu trabalho. O Shirazu ligou pra perguntar se eu lembrava que dia era.
+
+**Touka:**
+
+— E a Saiko?
+
+Ele mostrou o alarme.
+
+**Touka:**
+
+— Tá. Vieram os quatro.
+
+### A proposta
+
+Matsuri ofereceu café. Kaneki aceitou. A máquina do último andar moía o grão na hora, e ele finalmente entendeu por que a diretoria sempre recusava o pedido de troca das máquinas dos outros andares.
+
+**Matsuri:**
+
+— Seu afastamento pode durar meses. As pessoas que estavam no anexo vão precisar depor. Uma delas ainda está numa cama de hospital que nem pertence à CCG.
+
+Kaneki pousou a xícara.
+
+**Matsuri:**
+
+— Há uma saída. O senhor reconhece que perdeu contato com a equipe. O projeto assume a tutela dos quatro durante a revisão. Eu retiro a representação por insubordinação.
+
+O papel previa transferência imediata. Os prontuários acompanhariam os alunos em envelopes fechados. Só o responsável da unidade de destino teria acesso. No espaço reservado à assinatura de Saiko estava o nome da mãe.
+
+**Kaneki:**
+
+— Posso levar o café?
+
+**Matsuri:**
+
+— Como?
+
+**Kaneki:**
+
+— A sala da comissão é no segundo andar. O de lá é horrível.
+
+### A porta fechada
+
+Havia cinco pessoas na sala, incluindo a escrivã. Arima sentou no fundo, longe da mesa. A cadeira reservada ao superior imediato de Haise ficou com Akira.
+
+A gravação da rua terminou com a voz de Arima assumindo a identificação da aeronave. Pediram que Haise explicasse por que hesitara antes de obedecer.
+
+**Kaneki:**
+
+— Eu não hesitei. Recusei.
+
+A escrivã apagou duas palavras.
+
+**Diretor:**
+
+— O que exatamente o senhor considera obrigação sua, investigador?
+
+**Kaneki:**
+
+— Ensinar os quatro a reconhecer o que tá acontecendo com eles. Pra isso eu preciso contar o que aconteceu comigo. Eu sou meio-ghoul.
+
+A escrivã levantou os olhos. Kaneki esperou que voltasse a escrever.
+
+**Kaneki:**
+
+— A primeira vez que consegui perguntar ao meu médico o que ele tinha feito, eu já tinha passado tempo demais achando que tava ficando louco. Se vocês mandarem esses quatro embora sem deixar nenhum deles ler a própria ficha, eu quero que fique registrado que avisei aonde isso pode levar.
+
+Akira apresentou as duas versões do parecer de Urie. Depois a autorização antiga da mãe de Saiko, a revogação e a proposta que Matsuri acabara de entregar.
+
+**Akira:**
+
+— O senhor vai encontrar a mesma assinatura três vezes. Uma dessas folhas diz que ela não vale mais. A única cópia que a aluna tem estava guardada entre duas páginas de uma partitura.
+
+### As cópias
+
+Foram quatro horas de discussão. Ao fim, a comissão suspendeu a transferência e autorizou a entrega dos prontuários individuais aos interessados. A apuração da recusa de Haise continuava. Até a conclusão, ele ficava fora das operações.
+
+A escrivã o alcançou no elevador. Trazia um envelope menor, sem lacre.
+
+**Escrivã:**
+
+— Seu depoimento. A via do senhor.
+
+**Kaneki:**
+
+— E o outro envelope?
+
+**Escrivã:**
+
+— Continua fechado. Ninguém pediu o seu nome aqui dentro.
+
+Ele leu a última página no caminho até o térreo. Onde esperava encontrar uma linha para assinar, encontrou duas. Uma para o instrutor e outra para a pessoa que tinha prestado depoimento.
+
+Assinou Haise Sasaki nas duas.
+
+<!-- fim do capítulo 48 -->
+
+## Capítulo 49 — Quem pagou a conta
+
+### A companhia da noite
+
+O rapaz do nove chegou à delegacia com a mãe. Trazia duas fotografias do mesmo estacionamento e um saco plástico com o casaco que Mutsuki tinha recuperado no clube.
+
+**Eda:**
+
+— Posso entrar com ele?
+
+O rapaz respondeu antes de Amon.
+
+**Rapaz:**
+
+— Posso tentar sozinho primeiro?
+
+Ela se sentou no corredor. Annette comprou dois cafés. Quando voltou, a senhora Eda tinha aberto a lata de biscoitos no colo.
+
+Cada folha do calendário trazia uma anotação. O número da delegacia que ligara naquele dia, o horário, o nome de quem atendera. Em cinco noites diferentes, uma pessoa telefonara pra dizer que o filho dela tinha voltado.
+
+**Annette:**
+
+— Foi sempre a mesma voz?
+
+**Eda:**
+
+— Foi. Na quinta vez botei no viva-voz pra vizinha escutar. Ela trabalha na sede de vocês. Disse que conhecia o homem do pagamento das diárias.
+
+Na sala, Amon deixou o rapaz examinar as fotografias em silêncio. Na primeira entrevista, ele só tinha conseguido falar do casaco. Dessa vez trouxera o comprovante de táxi que a mãe achou ao desfazer a costura de um bolso rasgado.
+
+O rapaz parou diante da fotografia de Senda.
+
+**Rapaz:**
+
+— Esse aqui. Ele pagou o táxi de volta pro clube. Falou que o gerente ia me descontar o casaco se eu deixasse lá.
+
+Na segunda foto, reconheceu o homem que negociara sua entrega dentro do carro. Era o mesmo que ensinara Shuu a dar o nó na gravata.
+
+### Sábado, as chaves do carro
+
+Na quinta, antes de ir pra casa, Kaneki tinha mostrado a Amon o número que Eto escrevera no livro. Era o telefone geral do setor de pagamentos. Amon reconheceu o ramal. O pedido de reembolso pelo táxi do rapaz do nove tinha passado por lá.
+
+No sábado de manhã, a assinatura no verso do recibo confirmou o depoimento. Amon pediu os dois mandados.
+
+Yuta foi quem disse aonde Senda ia quando precisava de dinheiro. Uma empresa de adiantamentos no primeiro distrito. Na portaria, o homem ainda usava o crachá da sede. Estava preenchendo uma solicitação de reembolso da gasolina gasta no domingo.
+
+Quando Amon o chamou pelo sobrenome, ele estendeu o formulário por cima do ombro.
+
+**Senda:**
+
+— Tem que descontar o pedágio da volta. Eu perdi o recibo.
+
+Annette deu a volta no balcão.
+
+**Annette:**
+
+— Eu tenho um que o senhor vai querer ver.
+
+Era a cópia que Ryoko emprestara a Akira naquela manhã. Em cima do nome de Hinami, na via da mãe, a palavra *testemunha*. Na via recuperada da caixa, a mesma linha coberta por uma etiqueta branca.
+
+Senda largou a caneta. Pediu um advogado.
+
+Amon o levou preso. Outra equipe encontrou o comprador na casa de uma irmã dele, fazendo as malas. A mulher entregou aos investigadores o recibo da passagem e perguntou se ainda dava pra pedir o dinheiro de volta.
+
+### O jantar de domingo
+
+O restaurante tinha quatro mesas, seis banquetas e um aquário vazio com um aviso de que o peixe estava de férias. Annette escolheu a mesa mais longe da televisão. Era o domingo seguinte ao cerco. Tinham conseguido remarcar a reserva três vezes.
+
+**Amon:**
+
+— O pagamento veio de uma subsidiária dos Washuu. A Akira tem o extrato. Até agora ninguém conseguiu dizer quem deu a ordem.
+
+**Annette:**
+
+— Você tem direito a mais uma frase sobre trabalho.
+
+Ele pensou enquanto a garçonete anotava o pedido da mesa ao lado.
+
+**Amon:**
+
+— O rapaz do nove conseguiu dar o depoimento inteiro sozinho.
+
+Annette sorriu.
+
+**Annette:**
+
+— Boa escolha.
+
+Ela tirou da bolsa uma caixinha branca. Amon reconheceu o formato e olhou para os próprios pulsos.
+
+**Annette:**
+
+— Calma. É pro investigador que perdeu o movimento dos dedos. Lembra que eu falei que ia perguntar?
+
+Abriu. Uma luva leve, feita sob medida. O bilhete de Ratchet dizia para o rapaz experimentar primeiro com uma coisa que sentia falta de fazer.
+
+**Amon:**
+
+— Ele toca piano.
+
+**Annette:**
+
+— Eu sei.
+
+Amon virou a caixa e leu o bilhete de novo. Annette tinha tirado o cabeçalho da oficina, mas deixara o desenho de uma clave de sol que o médico fizera à mão. Quando devolveu, manteve a mão em cima da dela.
+
+**Annette:**
+
+— Já gastou sua frase.
+
+**Amon:**
+
+— Posso ficar quieto.
+
+Ficou. A garçonete trouxe os pratos e precisou pedir duas vezes pra eles liberarem o meio da mesa.
+
+<!-- fim do capítulo 49 -->
+
+## Capítulo 50 — A outra chave
+
+### Segunda, hora de devolver
+
+A chave da sala de Haise tinha um pedaço de fita vermelha enrolado na cabeça. Hide pusera ali no segundo dia depois de assistir ao amigo tentar abrir a copa com ela três vezes seguidas.
+
+Agora o funcionário do patrimônio queria que tirasse a fita.
+
+**Hide:**
+
+— Me dá aqui.
+
+Usou a unha pra levantar uma ponta, puxou o resto inteiro e colou a tira na lateral da garrafa térmica. O recado de Hinami já estava meio apagado de tanto lavar.
+
+**Kaneki:**
+
+— Eu vou continuar vindo pra audiência.
+
+**Hide:**
+
+— Ótimo. Na próxima traz a minha caneca. Tem um mês que você fala que vai trazer.
+
+O funcionário conferiu a chave e bateu o carimbo. No corredor, Hide esperou a porta fechar.
+
+**Hide:**
+
+— Se eu tivesse falado qualquer outra coisa eu ia chorar na frente daquele cara. Ele joga bola com o pessoal da copa. Eu ia ouvir isso até me aposentar.
+
+Kaneki entregou a garrafa a ele e abriu a mochila. Tirou de dentro uma caneca embrulhada num pano de prato.
+
+Hide olhou pra caneca.
+
+**Hide:**
+
+— Ah, vai se ferrar.
+
+Chorou ali mesmo.
+
+### Um jantar sem escala
+
+Na saída, Mutsuki estava esperando com um envelope de farmácia. Disse que era de todo mundo e foi embora antes que Kaneki abrisse.
+
+Dentro havia uma chave nova, um cartão e uma folha de caderno com um desenho da cozinha do Château. Saiko tinha circulado a gaveta em que guardavam os talheres porque, segundo ela, o professor ainda errava depois de todo aquele tempo.
+
+Urie escrevera os quatro horários disponíveis pra visita no hospital. Mutsuki acrescentara que a porta do térreo continuava com defeito e era preciso puxar um pouco antes de girar.
+
+No rodapé, em letra torta, Shirazu tinha escrito da cama do hospital.
+
+*Você devolveu a primeira porque ia dormir em casa. A gente sabe. Essa aqui é pra você entrar.*
+
+Kaneki voltou ao Château. Puxou a porta, girou a chave e encontrou três pratos de macarrão instantâneo na pia. Em cima da mesa, quatro cópias de prontuários. A de Shirazu estava fechada, esperando a volta dele.
+
+**Saiko:**
+
+— Se você falar da louça eu vou pegar a chave de volta.
+
+Kaneki pôs água pra ferver.
+
+**Kaneki:**
+
+— Ainda tem um desses de camarão?
+
+### A porta dos fundos
+
+Chegou ao Anteiku pouco antes das dez. A chave da sala já não ocupava o bolso do sobretudo. A do Château tinha dentes mais compridos e enganchava no forro.
+
+Ainda estava tentando soltar a mão quando a porta abriu por dentro.
+
+**Touka:**
+
+— Você vai ficar aí até amanhã?
+
+Mostrou o cartão a ela. Touka leu até a última linha e foi buscar uma caixinha de costura.
+
+**Touka:**
+
+— Tira o casaco. Se rasgar esse bolso o Steve vai falar que a culpa foi minha.
+
+Enquanto ela costurava, ele contou do Hide no corredor, dos pratos na pia e do alívio que tinha sentido ao encontrar a cópia de Shirazu fechada.
+
+**Touka:**
+
+— E agora? Ainda quer ser professor?
+
+**Kaneki:**
+
+— Quero.
+
+**Touka:**
+
+— Então amanhã você vai lá de novo. E leva comida. Aquilo que a Saiko compra tem gosto de pacote.
+
+### Terça, dezoito e cinquenta e nove
+
+Arima chegou no horário, pediu o café de sempre e bebeu metade. Passou vinte e oito minutos falando de um livro que os dois tinham detestado por razões diferentes.
+
+Faltando um minuto pras sete, tirou do bolso uma folha dobrada.
+
+**Arima:**
+
+— Chegou hoje. A via da mãe dela ainda diz testemunha?
+
+**Kaneki:**
+
+— Diz.
+
+Abriu o papel.
+
+*Fueguchi Hinami.*
+
+O número do processo era o do leilão. A ordem tinha sido assinada naquela manhã, três dias depois da prisão de Senda. No campo de destino, uma palavra que Kaneki conhecia de todos os mapas pregados na sala de Akira.
+
+*Cochlea.*
+
+**Kaneki:**
+
+— Ela tá em casa?
+
+**Arima:**
+
+— Quando entrei aqui, estava fazendo o dever na mesa do fundo.
+
+Kaneki olhou pelo vão entre as prateleiras. Hinami tinha espalhado livros, uma régua e três borrachas em volta do caderno. Ryoko tentava convencer a filha de que as famílias iam precisar de espaço.
+
+**Kaneki:**
+
+— Por que o senhor trouxe isso pra mim?
+
+Arima virou a folha. Na última linha, o campo reservado ao investigador que cumpriria a ordem continuava vazio.
+
+**Arima:**
+
+— Porque amanhã de manhã vai ter um nome aí.
+
+O relógio da parede bateu sete. Arima saiu. Segurou a porta pra senhora Eda, que entrou de braço dado com o filho.
+
+Da mesa do fundo, Hinami levantou o caderno.
+
+**Hinami:**
+
+— Onii-chan, você pode conferir uma coisa pra mim?
+
+Kaneki dobrou o papel, guardou no bolso que Touka tinha costurado e puxou uma cadeira pra perto dela.
+
+**Kaneki:**
+
+— Posso. Me mostra onde você parou.
+
+<!-- fim do capítulo 50 -->
