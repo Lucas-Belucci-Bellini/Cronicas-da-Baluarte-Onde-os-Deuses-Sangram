@@ -3749,31 +3749,225 @@ Quando olhou pra cima, o céu inteiro estava riscado de branco.
 
 <!-- fim do capítulo 10 -->
 
-## Capítulo 11 — Dois minutos
+## Capítulo 11 — Dois minutos · 1/4 — A moeda
 
 ### Central da Cochlea, quarta-feira, cinco e quarenta e oito
 
-A tela quatro mostrava o estacionamento dos funcionários. A cinco mostrava o mesmo estacionamento, por outra câmera, com dois segundos de atraso. Ninguém na central sabia explicar por quê. O técnico que viera consertar o problema no verão tinha passado uma tarde inteira mexendo nos cabos e ido embora dizendo que era coisa do servidor do andar de baixo.
+**Juuzou:**
 
-Juuzou tinha achado ótimo.
+— Você tem uma moeda?
 
-Gostava de ficar de pé na frente da câmera do corredor, jogar uma moeda pra cima e correr até a sala a tempo de se ver pegando. Na maioria das vezes perdia. Duas vezes tinha conseguido. Na segunda, o subdiretor do turno da noite entrou bem na hora e o encontrou batendo palmas sozinho diante de um monitor em que não acontecia nada.
+**Operador:**
 
-Naquela manhã ele nem tinha moeda. Tinha um copo de chá de máquina que esfriara antes do primeiro gole, um sanduíche de ovo que alguém deixara na geladeira sem nome e duas horas pra matar até a lancha. A operação de Rushima começava às seis e meia. A frota saía do cais da própria Cochlea, porque era o único píer da baía onde dava pra embarcar quinque pesada sem que um repórter fotografasse as maletas. Hanbee e os outros dormiam num dos alojamentos do térreo. Juuzou tinha preferido subir.
+— Já devolvi a sua.
 
-Dali dava pra ver a prisão inteira, andar por andar, em quarenta quadradinhos cinzentos. Ele gostava de saber onde as coisas estavam.
+**Juuzou:**
 
-Na tela doze, um guarda saiu pra fumar no pátio de carga. Juuzou acompanhou o homem procurar o isqueiro em três bolsos, proteger a chama com a mão em concha, falhar, tentar de novo.
+— Eu sei. Gastei.
 
-Depois o guarda levantou o rosto.
+**Operador:**
 
-Juuzou levantou também. A central não tinha janela pro céu, só pra baía, e a baía ainda era um vidro escuro com as luzes do continente espetadas na beira. Ele voltou pra tela doze. O guarda tinha deixado o cigarro cair e estava parado de boca aberta, olhando pra cima.
+— Então vai passar vontade. O senhor me fez procurar aquela desgraça debaixo da mesa até as três da manhã.
+
+**Juuzou:**
+
+— E achou.
+
+**Operador:**
+
+— Com a testa. Olha aqui.
+
+O rapaz levantou a franja. Tinha um quadradinho roxo bem no meio da testa.
+
+**Juuzou:**
+
+— Ah, foi na gaveta.
+
+**Operador:**
+
+— Como é que o senhor sabe?
+
+Juuzou puxou a própria franja pra cima. A marca dele já estava amarela.
+
+O operador riu. Tirou uma moeda do bolso, pensou melhor e guardou de volta.
+
+**Operador:**
+
+— Hoje não. O subdiretor tá aí.
+
+**Juuzou:**
+
+— Ele gosta.
+
+**Operador:**
+
+— Ele mandou chamar o técnico por sua causa.
+
+**Juuzou:**
+
+— E o técnico falou o quê?
+
+**Operador:**
+
+— Que o problema é do servidor do andar de baixo.
+
+**Juuzou:**
+
+— Viu? Eu tô no andar de cima.
+
+As telas quatro e cinco mostravam o mesmo estacionamento. Na quatro, uma funcionária de sobretudo fechou a porta do carro com o quadril. Na cinco, ainda estava tirando as sacolas do banco de trás.
+
+**Juuzou:**
+
+— Dois segundos certinhos. Quer ver uma coisa? Se você ficar ali na porta do corredor e jogar a moeda bem alto…
+
+**Operador:**
+
+— Eu sei. Dá tempo de correr pra cá e se ver pegando. O senhor já me mostrou umas quarenta vezes.
+
+**Juuzou:**
+
+— Duas.
+
+**Operador:**
+
+— Duas que deram certo.
+
+Na segunda, o subdiretor entrara bem a tempo de pegar Juuzou batendo palmas sozinho diante de uma tela vazia.
+
+O rapaz empurrou a cadeira até a mesa ao lado. Voltou com o telefone na mão.
+
+**Operador:**
+
+— Falando em gente que gosta do senhor. O grandão ligou de novo.
+
+**Juuzou:**
+
+— Tem um monte de grandão que gosta de mim.
+
+**Operador:**
+
+— O que pediu pra eu avisar que tá saindo com a primeira lancha. Dei o recado faz meia hora. O senhor falou pra eu lembrar o senhor de lembrar ele de uma coisa.
+
+Juuzou ficou com o sanduíche de ovo a meio caminho da boca.
+
+**Juuzou:**
+
+— Era importante?
+
+**Operador:**
+
+— Eu tava esperando que o senhor soubesse.
+
+**Juuzou:**
+
+— Hanbee levou a maleta?
+
+**Operador:**
+
+— Levou.
+
+**Juuzou:**
+
+— Levou os outros três?
+
+**Operador:**
+
+— Tive que acordar um deles.
+
+**Juuzou:**
+
+— Então só pode ser a batata.
+
+**Operador:**
+
+— A batata.
+
+**Juuzou:**
+
+— A lanchonete do cais começa a fritar às seis. Ele ia me deixar o dinheiro. Que horas são?
+
+O rapaz apontou pros quarenta relógios iguais no canto dos monitores.
+
+**Juuzou:**
+
+— Ah. Ainda dá tempo.
+
+**Operador:**
+
+— A operação de Rushima começa às seis e meia. O senhor pretende ir a nado?
+
+**Juuzou:**
+
+— Guardei a última lancha pra mim.
+
+**Operador:**
+
+— E o pessoal da manutenção sabe?
+
+Juuzou tomou um gole do chá de máquina. Já estava frio.
+
+**Juuzou:**
+
+— Era isso que eu tinha que lembrar de falar pro Hanbee.
+
+### Tela doze
+
+No pátio de carga, um guarda procurou o isqueiro em três bolsos. Juuzou encostou a ponta do sanduíche na tela.
+
+**Juuzou:**
+
+— No da camisa.
+
+O homem apalpou o peito. Achou o isqueiro.
+
+**Operador:**
+
+— O senhor conhece a prisão inteira?
+
+**Juuzou:**
+
+— Ele guarda no mesmo lugar todo dia. A mulher dele costurou um bolsinho do lado de dentro pra ele parar de perder o isqueiro.
+
+**Operador:**
+
+— E isso o senhor viu em qual câmera?
+
+**Juuzou:**
+
+— Ela me contou. Eu converso com as pessoas, sabia?
+
+O guarda protegeu a chama com a mão em concha. Na parede atrás dele apareceu a sombra dos cinco dedos, comprida o bastante pra alcançar o telhado da garagem.
+
+O cigarro caiu da boca dele.
+
+**Juuzou:**
+
+— Volta um pouquinho.
+
+**Operador:**
+
+— Quanto?
+
+**Juuzou:**
+
+— Até ele acender.
+
+O rapaz voltou a gravação. A sombra subiu pela parede outra vez.
+
+**Operador:**
+
+— Que foi?
+
+**Juuzou:**
+
+— Ele ainda tá tentando acender.
+
+Na imagem ao vivo o guarda tinha levantado a cabeça. Juuzou levantou também. Pela janela da central só dava pra ver a baía, um vidro escuro com as luzes do continente espetadas na beira.
 
 **Juuzou:**
 
 — Quem tem câmera virada pro alto?
-
-O operador da mesa ao lado, um rapaz que sempre comia com o fone ainda no ouvido, demorou a entender a pergunta.
 
 **Operador:**
 
@@ -3785,17 +3979,57 @@ O operador da mesa ao lado, um rapaz que sempre comia com o fone ainda no ouvido
 
 **Operador:**
 
-— A do heliponto. Mas ela só mexe se…
+— A do heliponto. Me deixa chegar aí que eu…
 
-Juuzou já tinha empurrado a cadeira dele pro lado. Achou o controle da câmera do heliponto, girou a alavanca até o fim e esperou o motor da câmera, lá no teto, terminar de ranger.
-
-O céu sobre a baía estava riscado. Não era como avião. Avião deixava uma linha só, comportada, que ia engordando e sumia. Aquilo eram traços brancos com a ponta acesa, uns vinte, talvez mais, descendo todos ao mesmo tempo num ângulo que não fazia sentido nenhum. Um deles era maior que os outros. Tão maior que Juuzou pensou primeiro que fosse defeito da lente.
-
-Nenhum alarme tocou. Os radares da prisão olhavam pra baía, pros barcos, pras pontes. Ninguém nunca tinha pensado em olhar pra cima.
+A cadeira dele já estava correndo pro outro lado da sala. Juuzou ocupou o lugar. O rapaz voltou a pé, ainda com o fio do fone esticado atrás dele.
 
 **Operador:**
 
-— Isso é…
+— Devagar, senão passa do…
+
+**Juuzou:**
+
+— Peraí.
+
+O céu sobre a baía estava riscado de branco.
+
+**Operador:**
+
+— São os aviões da ilha?
+
+**Juuzou:**
+
+— Quantos você tá vendo?
+
+**Operador:**
+
+— Seis. Não, ali tem mais. Onze, doze…
+
+**Juuzou:**
+
+— Conta só os que tão ficando maiores.
+
+O rapaz parou no dezessete.
+
+**Operador:**
+
+— Todos.
+
+Um dos riscos já ocupava a tela de cima a baixo. Na ponta dele ardia uma luz que deixava uma mancha verde quando Juuzou piscava.
+
+Da mesa ao lado veio a voz do guarda do cigarro. O rádio estalava tanto que o operador teve que apertar o fone contra a orelha.
+
+**Guarda, pelo rádio:**
+
+— Central, vocês tão vendo o que eu tô vendo?
+
+**Operador:**
+
+— Tô. O senhor tá onde agora?
+
+**Guarda, pelo rádio:**
+
+— Eu tô olhando pra cima da minha cabeça, rapaz. Você quer que eu vá pra onde?
 
 **Juuzou:**
 
@@ -3805,25 +4039,45 @@ Nenhum alarme tocou. Os radares da prisão olhavam pra baía, pros barcos, pras 
 
 — Qual?
 
-Juuzou pensou um segundo.
+Juuzou olhou pra tela cinco. A mulher das sacolas acabava de sair do estacionamento.
 
 **Juuzou:**
 
 — Todos.
 
+<!-- fim do capítulo 11, parte 1 -->
+
+## Capítulo 11 — Dois minutos · 2/4 — A promessa
+
 ### Tela quatro
 
-O primeiro chegou ao estacionamento dos funcionários enquanto a sirene ainda subia.
+**Operador:**
 
-Na tela quatro, um carro branco saiu do chão. Não foi atingido. O asfalto embaixo dele simplesmente subiu e o carro foi junto, inteiro, e desceu de lado em cima de outro. A imagem tremeu e voltou cheia de poeira.
+— Cadê o carro dela?
 
-Na tela cinco, dois segundos depois, Juuzou viu tudo de novo. Dessa vez sabia pra onde olhar. Antes do carro subir, por uma fração, alguma coisa escura e comprida entrou no quadro de cima pra baixo, rápida demais pra ter forma.
+Na tela quatro só tinha poeira. Juuzou agarrou o rapaz pela manga.
+
+**Juuzou:**
+
+— Olha na cinco.
+
+Dois segundos depois, os dois viram o asfalto levantar debaixo do carro branco. O carro subiu inteiro, virou de lado e caiu em cima de outro.
+
+Dessa vez Juuzou viu também o que chegara antes. Uma coisa escura, comprida, entrando no quadro de cima pra baixo.
 
 **Juuzou:**
 
 — Ah. Então é pra isso que serve.
 
-O prédio inteiro tremeu. Na mesa, o copo de chá deslizou até a beirada. Juuzou o pegou sem olhar. Mais dois impactos vieram, um em cima do outro, e depois uma série tão rápida que parecia uma pessoa batendo os dedos na mesa. Uma das telas apagou. Outra ficou presa numa imagem de pombos levantando voo do telhado do bloco de visitas.
+**Operador:**
+
+— O quê?
+
+**Juuzou:**
+
+— O atraso.
+
+O prédio tremeu. Juuzou pegou o copo de chá na beirada da mesa. Vieram mais duas pancadas, depois uma série tão rápida que parecia alguém batendo os dedos na madeira.
 
 O subdiretor entrou correndo, a camisa abotoada errado.
 
@@ -3833,27 +4087,87 @@ O subdiretor entrou correndo, a camisa abotoada errado.
 
 **Juuzou:**
 
-— Acho que não. Míssil não abre.
+— Acho que não.
 
-Na tela quatro, o objeto que tinha jogado o carro pra longe estava abrindo. Era uma cápsula do tamanho de uma van, fincada no asfalto como uma estaca. A parte da frente se separou em quatro pétalas grossas que desceram devagar, soltando vapor.
+**Subdiretor:**
 
-Os primeiros tiros vieram de dentro da cápsula.
+— Acha?
 
-O som chegou à central antes da imagem. Quando a tela quatro voltou a acompanhar o que Juuzou ouvia, a vidraça da guarita já tinha caído inteira em cima da mesa do plantão. Um guarda tentava levantar o colega pelo fundo do colete. Um pé do homem continuava preso debaixo da cadeira de rodinhas.
+**Juuzou:**
 
-O subdiretor arrancou o microfone do suporte. Ainda estava procurando o nome de quem comandava o turno quando as outras cápsulas abriram. A Baluarte saiu atirando.
+— Míssil não abre.
 
-Só então veio a resposta da CCG. O clarão encheu a tela de branco. Juuzou ouviu alguém berrar que tinha gente caída no estacionamento e, por baixo da gritaria, o som miúdo e insistente de uma buzina.
+Na tela quatro, a frente da cápsula se separou em quatro pétalas grossas. Ainda estavam descendo quando vieram os primeiros tiros lá de dentro.
 
-Quando a imagem clareou, o primeiro homem já estava passando pela guarita. Armadura cinza-esverdeada, riscada, um visor que não deixava ver nada. Virou o rosto direto pra câmera.
+A vidraça da guarita caiu em cima da mesa do plantão.
+
+**Guarda, pelo rádio:**
+
+— Tem gente no chão! Central, manda uma maca pro estacionamento!
+
+O subdiretor arrancou o microfone do suporte.
+
+**Subdiretor:**
+
+— Quem tá falando? Quem tá com o turno aí embaixo?
+
+**Guarda, pelo rádio:**
+
+— Eu tô sozinho com ele! A perna dele tá presa, eu não consigo…
+
+As outras cápsulas abriram. A Baluarte saiu atirando.
+
+Só então veio a resposta da CCG. O clarão encheu a tela de branco. Por baixo da gritaria, Juuzou ouviu o som miúdo e insistente de uma buzina.
+
+**Operador:**
+
+— Eu conheço essa voz. É o moço que trouxe os morangos, não é?
+
+**Juuzou:**
+
+— Os dois trouxeram. Um deles tá debaixo da cadeira. Olha o pé dele.
+
+**Operador:**
+
+— Vou chamar a enfermaria.
+
+**Juuzou:**
+
+— Fala pra levarem duas.
+
+Quando a poeira baixou, um homem de armadura cinza-esverdeada passou pela guarita. Tinha um risco comprido do lado do visor.
+
+O homem virou o rosto direto pra câmera.
 
 Juuzou parou de mastigar.
 
-Conhecia aquela armadura. Conhecia o jeito de virar a cabeça, como se tudo em volta fosse só uma parte chata do caminho. Da última vez que a vira, estava do outro lado de uma janela do Anteiku, e ele próprio estava entrando pela janela, com a quinque na mão e a certeza de que a noite ia acabar bem. Não lembrava direito o que acontecera depois. Lembrava do vidro ficando pra trás e da calçada chegando rápido. Lembrava que o homem nem tinha virado o corpo pra fazer aquilo. Só o braço.
+**Subdiretor:**
 
-Por semanas, Juuzou acordou com a mão ainda fechada no cabo da arma.
+— Suzuya, você já viu um desses?
 
-Pegou o telefone interno e discou o ramal que sabia de cor. Chamou duas vezes.
+**Juuzou:**
+
+— Desse lado, nunca.
+
+**Subdiretor:**
+
+— Como assim, desse lado?
+
+**Juuzou:**
+
+— A última vez que a gente se viu eu tava do lado de fora da janela. Aí eu entrei.
+
+**Operador:**
+
+— E aí?
+
+**Juuzou:**
+
+— Voltei pro lado de fora.
+
+Na tela cinco, o homem virou a cabeça de novo. Juuzou sentiu a mão direita fechar sozinha. Durante semanas depois da operação do Anteiku tinha acordado assim, com as unhas enterradas na palma da mão.
+
+Pousou o copo. Pegou o telefone interno e discou de memória.
 
 **Arima:**
 
@@ -3863,7 +4177,7 @@ Pegou o telefone interno e discou o ramal que sabia de cor. Chamou duas vezes.
 
 — Senhor Arima, lembra daquela coisa que o senhor me prometeu?
 
-Do outro lado veio um barulho de vento. Arima estava em algum lugar aberto, ou perto de um poço de ventilação. Juuzou conseguia ouvir a sirene atrás da voz dele com o mesmo atraso da tela cinco.
+Do outro lado veio um barulho de vento. A sirene chegou ao ouvido de Juuzou um pouco atrasada, como o carro da tela cinco.
 
 **Arima:**
 
@@ -3873,41 +4187,253 @@ Do outro lado veio um barulho de vento. Arima estava em algum lugar aberto, ou p
 
 — Meus dois minutos.
 
-No hospital, depois da janela, Arima aparecera uma tarde pra levar um livro que Juuzou nunca leu. Sentou na cadeira do acompanhante, perguntou como estavam os pontos e ficou ouvindo, por quase uma hora, Juuzou explicar o que faria com o homem de armadura cinza se o pegasse sozinho. Quando a enfermeira veio avisar o fim da visita, Arima se levantou e disse que, se aquele homem aparecesse outra vez, Juuzou teria dois minutos antes de qualquer outro investigador chegar perto.
+### No hospital, depois da operação do Anteiku
 
-Juuzou nunca soube se ele falara sério. Tinha guardado a promessa mesmo assim, do jeito que guardava as moedas.
+Arima tinha levado um livro. Juuzou nunca chegou a ler. Na primeira visita descobriu que, deitado aberto sobre o peito, o livro escondia direitinho a mão que mexia nos pontos.
+
+**Arima:**
+
+— A enfermeira disse que se você arrancar mais um vai me mandar embora.
+
+**Juuzou:**
+
+— Ela nem tá aqui.
+
+**Arima:**
+
+— E eu gostaria de ficar até o fim da visita.
+
+Juuzou tirou a mão de baixo do livro.
+
+**Juuzou:**
+
+— Ela contou pro senhor como eu caí?
+
+**Arima:**
+
+— O Shinohara contou.
+
+**Juuzou:**
+
+— Ah, então contou errado. Pega a cadeira.
+
+Arima puxou a cadeira do acompanhante.
+
+**Juuzou:**
+
+— Mais pra lá. Aí. Agora o senhor é a janela.
+
+**Arima:**
+
+— Achei que eu fosse o homem.
+
+**Juuzou:**
+
+— O homem é o senhor também. Espera eu entrar.
+
+Usou dois dedos pra fazer o caminho pelo parapeito da cama. Saltou por cima da jarra de água e pousou na manga do casaco branco.
+
+**Juuzou:**
+
+— Viu? Eu cheguei até aqui. O Shinohara disse que eu nem entrei.
+
+**Arima:**
+
+— Você chegou bem perto.
+
+**Juuzou:**
+
+— Perto o bastante pra ver que ele tinha um risco aqui do lado. Aí ele pegou no meu pulso. Pega.
+
+Arima segurou o pulso dele.
+
+**Juuzou:**
+
+— Mais fraco.
+
+Arima afrouxou os dedos.
+
+**Juuzou:**
+
+— Mais.
+
+**Arima:**
+
+— Se eu soltar mais, você escapa.
+
+Juuzou ficou olhando pra mão dele.
+
+**Juuzou:**
+
+— Pois é. Eu também achei.
+
+Dessa vez os dois dedos fizeram o caminho de volta pelo ar e caíram em cima do travesseiro.
+
+**Arima:**
+
+— O que você queria que o Shinohara tivesse visto?
+
+**Juuzou:**
+
+— Que eu entrei.
+
+Arima esperou.
+
+**Juuzou:**
+
+— E que eu tava com os dois sapatos quando entrei. Descontaram o esquerdo do meu pagamento.
+
+Quase uma hora depois, quando a enfermeira abriu a porta, a jarra já era o prédio da frente, a janela tinha mudado de lado duas vezes e Arima continuava na cadeira, com dois dedos de Juuzou presos na manga.
+
+**Enfermeira:**
+
+— Acabou a visita, seu Arima.
+
+**Juuzou:**
+
+— Me dá dois minutos?
+
+**Enfermeira:**
+
+— Você me pediu dois minutos faz vinte.
+
+**Juuzou:**
+
+— Pra senhora, não. Pra ele.
+
+**Arima:**
+
+— Estou ouvindo.
+
+**Juuzou:**
+
+— Se aquele homem voltar, eu quero dois minutos sozinho com ele. Antes de chegar o resto do pessoal. O senhor consegue isso pra mim?
+
+Arima tirou a jarra da beirada da cama. Encheu o copo de Juuzou e deixou onde ele podia alcançar.
+
+**Arima:**
+
+— A partir de quando?
+
+**Juuzou:**
+
+— Eu aviso.
+
+**Arima:**
+
+— Então tá combinado.
+
+**Juuzou:**
+
+— O senhor promete?
+
+**Arima:**
+
+— Prometo. E você me promete que vai deixar esses pontos quietos?
+
+Juuzou puxou a coberta até o queixo.
+
+**Juuzou:**
+
+— Aí eu já não sei.
+
+### De volta à central
+
+**Arima:**
+
+— Você ainda tem aquele livro?
+
+**Juuzou:**
+
+— Tenho. O senhor quer de volta?
+
+**Arima:**
+
+— Quando você acabar de ler.
+
+Juuzou sorriu. Na tela quatro o vapor saía pelas bordas da cápsula aberta. A buzina tinha parado.
 
 **Juuzou:**
 
 — Ele tá no estacionamento. Começando agora, por favor.
 
+<!-- fim do capítulo 11, parte 2 -->
+
+## Capítulo 11 — Dois minutos · 3/4 — A caixa de morangos
+
 ### Tela seis
 
-A resposta veio pela tela seguinte.
+**Operador:**
 
-A tela seis mostrava a entrada do bloco inferior, onde os guardas da madrugada costumavam fazer a contagem. Ali tinham caído três cápsulas menores. Juuzou reconheceu o pátio pela faixa de tinta branca onde os presos punham os pés. O resto tinha sumido na fumaça.
+— Suzuya! Achei os dois!
 
-Um homem de armadura escura passou correndo, o rosto descoberto, um emblema no ombro. Atrás dele vieram outros seis ou sete. Os disparos se atropelavam no som da câmera. Um dos homens tropeçou num pedaço de asfalto, xingou em inglês e foi levantado pelo colega sem que os dois parassem de correr.
-
-O guarda que tentava erguer o companheiro no estacionamento apareceu na beirada da imagem. Tinha conseguido soltar o pé dele. Arrastava o homem de costas, um pouquinho de cada vez, deixando duas linhas escuras na faixa branca.
-
-Juuzou conhecia os dois. Na segunda-feira tinham dividido com ele uma caixa de morangos que a mulher de um deles mandara do interior.
+O rapaz apontou pra faixa branca onde os presos punham os pés na hora da contagem. O guarda tinha conseguido soltar o companheiro. Arrastava o homem de costas, um pouquinho de cada vez, deixando duas linhas escuras na tinta branca.
 
 **Juuzou:**
 
-— Manda alguém da enfermaria pro pátio.
+— A enfermaria atendeu?
 
-O operador apertou o fone contra a orelha. Juuzou teve que repetir aos gritos.
+**Operador:**
 
-Então alguma coisa enorme passou na frente da câmera e a tela ficou cinza.
+— Mandaram eu esperar na linha.
 
-Juuzou levou um segundo pra entender que aquilo era uma porta. Uma porta de aço da garagem de manutenção, arrancada do trilho, que alguém do lado de fora tinha encostado na lente como quem tampa um buraco com a mão.
+**Juuzou:**
+
+— Me dá aqui.
+
+**Operador:**
+
+— O senhor já tá com um telefone.
+
+**Juuzou:**
+
+— Eu tenho duas orelhas.
+
+Prendeu Arima entre o ombro e o queixo. Do outro lado, uma gravação agradeceu a paciência dele e pediu que, em caso de emergência, ligasse pro número que o operador acabava de discar.
+
+**Juuzou:**
+
+— Ah, que bom. A gente acertou.
+
+Na tela seis, um homem de armadura escura passou correndo, o rosto descoberto, um emblema no ombro. Outros seis ou sete vieram atrás. Um tropeçou no asfalto quebrado. O colega o levantou pela gola sem diminuir o passo.
+
+**Guarda, pelo rádio:**
+
+— Central, vocês ainda tão aí?
+
+**Juuzou:**
+
+— Tô! Eu tô te vendo, você tá bem na frente da…
+
+A tela ficou cinza.
+
+**Juuzou:**
+
+— Cadê ele?
+
+**Operador:**
+
+— Peraí. Tem uma coisa na frente.
 
 **Subdiretor:**
 
-— Quem fez isso?
+— Que coisa?
 
-Na tela sete, por um instante, Juuzou viu de onde vinha a mão. Uma silhueta da altura de três andares atravessava o pátio de carga, com um único olho vermelho no meio de um rosto sem boca. O guarda do cigarro estava agachado contra a parede, as mãos na cabeça. A silhueta passou por cima dele sem diminuir o passo, como alguém que passa por cima de um gato na calçada.
+**Operador:**
+
+— A porta da garagem.
+
+**Subdiretor:**
+
+— A garagem fica do outro lado do pátio!
+
+**Operador:**
+
+— Eu sei onde eu estaciono, senhor.
+
+Na tela sete apareceu a mão que tinha trazido a porta. Juuzou acompanhou o braço de metal até o alto de três andares. Um olho vermelho virou na direção do pátio de carga.
+
+O guarda do cigarro se encolheu contra a parede. O gigante passou por cima dele como quem passa por cima de um gato na calçada.
 
 **Arima:**
 
@@ -3921,7 +4447,11 @@ Na tela sete, por um instante, Juuzou viu de onde vinha a mão. Uma silhueta da 
 
 — Então você está no prédio errado.
 
-Juuzou olhou pra tela quatro. O homem de armadura cinza não estava mais lá. Restavam a cápsula aberta, o carro de lado e o vapor subindo devagar.
+Juuzou olhou pra tela quatro. A cápsula aberta, o carro de lado, o vapor subindo devagar. O homem tinha sumido.
+
+**Juuzou:**
+
+— Ele passou por aí?
 
 **Arima:**
 
@@ -3935,77 +4465,291 @@ Juuzou olhou pra tela quatro. O homem de armadura cinza não estava mais lá. Re
 
 — Prometi dois minutos com ele. Não prometi que ele ia esperar você terminar o sanduíche.
 
-A sirene mudou de tom. O subdiretor gritava no rádio pedindo o fechamento dos níveis. Pelos alto-falantes da central, Juuzou ouviu o barulho grave das celas descendo pros andares de segurança, todas ao mesmo tempo, como um prédio inteiro engolindo em seco.
+Juuzou olhou pro pedaço de pão em cima da mesa.
+
+**Juuzou:**
+
+— Como o senhor sabe que eu tô comendo um sanduíche?
+
+**Arima:**
+
+— Tinha um de ovo na geladeira quando eu saí.
+
+**Juuzou:**
+
+— Tava sem nome.
+
+**Arima:**
+
+— Eu sei.
+
+O subdiretor pediu pelo rádio o fechamento dos níveis. Um barulho grave subiu pelo piso da central. Nos monitores, fileiras de celas começaram a descer ao mesmo tempo.
 
 **Arima:**
 
 — O Shinohara tá ligando pra você faz quatro minutos. Atende.
 
-Juuzou ia desligar quando outra imagem chamou sua atenção.
+**Operador:**
+
+— Suzuya, espera. Tem uma mulher de branco chegando perto deles.
+
+Juuzou devolveu o fone da enfermaria.
+
+**Juuzou:**
+
+— Põe o som.
 
 ### A manhã dos gigantes
 
-Touka chegou ao pátio com gosto de pó de cimento na boca. Do outro lado, Ayato gritava alguma coisa. Ela só entendeu quando o irmão voltou, pegou a mão dela e bateu com os nós dos dedos no próprio peito.
+**Touka:**
 
-A fotografia de Hinami ainda estava ali, dentro do casaco dele. Tinha sido a primeira coisa que Touka perguntara quando saíram do barco. Ayato achava que ela continuava procurando a foto.
+— Ayato! Cadê ele?
+
+**Ayato:**
+
+— Tá aqui!
+
+O irmão voltou correndo no meio da poeira. Pegou a mão dela e bateu com os nós dos dedos no próprio peito. Dentro do casaco, a fotografia de Hinami estalou.
+
+**Ayato:**
+
+— Eu falei que guardei quando a gente saiu do barco!
 
 **Touka:**
 
 — Eu perguntei pelo Banjou!
 
+**Banjou:**
+
+— Se um dos dois puder parar de berrar e vir aqui atrás eu agradeço!
+
 O remo apareceu primeiro. Banjou vinha de costas, segurando uma ponta. Na outra, agarrado com as duas mãos, vinha um rapaz da CCG com a calça escura de sangue na altura do joelho.
-
-Uma pancada fez a passarela de cima despejar vidro no pátio. Yomo cobriu os dois sobrinhos. O vidro bateu com um barulho de chuva forte em alguma coisa bem acima das costas dele.
-
-Quando Touka olhou pra cima, viu a palma de uma mão amarela. Bumblebee esperou Banjou tirar o rapaz dali antes de levantar o braço.
-
-Do outro lado do pátio, Optimus Prime ergueu um pedaço do teto que tinha cedido sobre a galeria. Shockwave recebeu o peso do outro lado. Uma tira de céu se abriu de uma ponta à outra da Cochlea.
-
-Da beirada, Touka viu pela primeira vez até onde ia a prisão. As passarelas davam voltas em torno de um precipício. A luz da manhã alcançou as primeiras portas, desceu mais um pouco e se perdeu no escuro. Lá embaixo, clarões curtos iluminavam as grades por dentro.
-
-Os soldados da Baluarte já desciam pelas cordas. Slayer sumiu no andar de baixo com Kratos. Dante e Vergil apareceram do outro lado do vão, no meio de uma correria de uniformes brancos. O barulho dos tiros dava a volta na galeria e voltava tão alto que Touka sentia a pancada nos dentes.
-
-Um preso enfiou o braço entre as grades. Apontava pra baixo. No andar seguinte, outra mão fazia o mesmo gesto.
 
 **Ayato:**
 
-— É lá?
+— Você foi buscar um investigador?
 
-Touka se debruçou. No último lance que ainda dava pra enxergar, uma fileira inteira de portas estava descendo pra dentro do piso. Do visor de uma delas saiu a ponta de um pedaço de pano. A parede engoliu o pano.
+**Banjou:**
+
+— Fui buscar meu remo. Ele veio junto.
+
+**Rapaz:**
+
+— Eu posso soltar.
+
+**Banjou:**
+
+— Experimenta soltar pra você ver o tempo que eu vou levar pra te catar do chão de novo. Ayato, pega ele aqui.
+
+Ayato passou o braço do rapaz pelo pescoço. Uma pancada fez a passarela de cima despejar vidro no pátio. Yomo cobriu os dois sobrinhos.
+
+O vidro bateu com um barulho de chuva forte em alguma coisa bem acima das costas dele.
+
+**Touka:**
+
+— Tio?
+
+**Yomo:**
+
+— Fica aí.
+
+**Touka:**
+
+— Eu tô aí. Olha o tamanho da mão.
+
+A palma amarela de Bumblebee cobria os cinco. Entre dois dedos dele, um caco de vidro escorregou até a ponta e caiu no chão com um tinido.
+
+**Banjou:**
+
+— A gente vai sair por ali. Dá pra você ir com a mão junto?
+
+A mão se deslocou até a passagem coberta. Banjou andou debaixo dela com Ayato e o rapaz. Na entrada, dois socorristas receberam o ferido.
+
+**Rapaz:**
+
+— Ei!
+
+Banjou se virou.
+
+**Rapaz:**
+
+— Obrigado.
+
+**Banjou:**
+
+— Fala pra ele também. Ele que segurou o telhado.
+
+O rapaz olhou pra cima. Levantou a mão, meio sem jeito. Um polegar amarelo do tamanho dele se ergueu de volta.
+
+Do outro lado do pátio, Optimus Prime levantou uma parte do teto que tinha cedido sobre a galeria. Shockwave recebeu o peso na outra ponta. Uma tira de céu se abriu de uma extremidade à outra da Cochlea.
+
+Touka chegou à beirada. As passarelas davam voltas em torno de um precipício. A luz da manhã alcançou as primeiras portas e se perdeu no escuro.
+
+**Touka:**
+
+— A gente tá em qual andar?
+
+**Yomo:**
+
+— Pelo lado de fora, no térreo.
+
+**Ayato:**
+
+— E pelo lado de dentro?
+
+Uma fileira inteira de celas passou descendo na frente dos três.
+
+**Yomo:**
+
+— Agora eu também queria saber.
+
+Soldados da Baluarte já desciam pelas cordas. Slayer sumiu no andar de baixo com Kratos. Dante e Vergil apareceram do outro lado do vão, no meio de uma correria de uniformes brancos.
+
+Os tiros davam a volta na galeria. Touka sentia a pancada nos dentes. Puxou a fotografia de dentro do casaco do irmão e mostrou ao primeiro homem que conseguiu alcançar entre as grades.
+
+**Touka:**
+
+— O senhor viu essa menina? Ela tá com a mãe!
+
+**Preso:**
+
+— Mais perto!
+
+Touka encostou o papel nas grades.
+
+**Preso:**
+
+— Essa aí é a que canta?
+
+**Touka:**
+
+— Canta. Como é que o senhor sabe?
+
+**Preso:**
+
+— Ontem de noite ela me ensinou o fim da música. Eu tava cantando errado fazia uma semana.
+
+**Ayato:**
+
+— Onde ela tá?
+
+O homem enfiou o braço entre as grades e apontou pra baixo. No andar seguinte, outra mão fazia o mesmo gesto.
+
+**Preso:**
+
+— Quando achar ela, fala que eu aprendi!
+
+No último lance que ainda dava pra enxergar, a ponta de um pano branco saiu pelo visor de uma porta. A parede engoliu o pano.
 
 **Touka:**
 
 — Hina!
 
-Yomo precisou puxar a sobrinha de volta. Os três correram pra escada.
+Yomo a segurou pela cintura. Uma das botas dela já tinha saído do chão.
 
-Na central, um investigador encarou o monitor.
+**Yomo:**
 
-**Investigador:**
+— Olha pra mim. Você viu ela?
 
-— Isso não se parece com uma invasão da Aogiri.
+**Touka:**
 
-O subdiretor não respondeu. As imagens mostravam uma organização que não se confundia com nenhum dos grupos de ghouls conhecidos pela CCG.
+— Vi um pano. Eu achei que…
 
-No pátio, os tiros começaram a espaçar. Lindow encontrou Sakuya de joelhos junto à faixa branca. Tinha um guarda sentado no chão ao lado dela, as duas mãos fechadas em volta de uma caixa de plástico vazia.
+**Yomo:**
+
+— Tá. Vamos descer até ter certeza.
+
+Ayato já estava na escada. Touka voltou um passo, só o suficiente pra que o homem atrás das grades pudesse ver o rosto dela.
+
+**Touka:**
+
+— Eu dou o recado!
+
+### A faixa branca
+
+**Sakuya:**
+
+— Moço, eu preciso que você tire a mão um pouquinho.
 
 **Guarda:**
 
-— A mulher dele vai ligar às oito. Ela liga quando põe o menino no ônibus.
+— Ele vai bater a cabeça.
 
-Sakuya olhou o relógio e anotou a hora na ficha. Cobriu o rosto do outro guarda. O homem sentado no chão continuou falando dos horários do ônibus até Lindow se abaixar e perguntar se ele queria que ficasse ali pra atender com ele.
+**Sakuya:**
 
-A caixa tinha uma etiqueta na tampa. Uma criança desenhara um morango com duas pernas compridas e um boné da CCG.
+— Eu seguro. Pode tirar.
 
-Na passarela, Lenka respondeu ao aceno de um prisioneiro. Soma, ao lado dele, percebeu que o homem chamava por alguém de outro andar.
+O guarda tirou a mão debaixo da nuca do colega. Ficou de joelhos junto à faixa, esfregando os dedos na perna da calça. Lindow recolheu uma caixa de plástico vazia que tinha caído ao lado dos dois.
 
-Annette, reconhecível pelo traje branco, parou junto de uma mulher que chamava pelo filho. A médica ouviu o nome dele e prometeu procurar notícias. Na escada, Touka ainda chamava por Hinami.
+**Lindow:**
 
-Na central, Juuzou ainda segurava o telefone. O monitor mostrava o céu onde antes havia apenas concreto.
+— É sua?
+
+**Guarda:**
+
+— Dele. Ele trouxe morango na segunda. Eu fiquei de devolver a caixa lavada e esqueci. Hoje de manhã botei na mesa dele.
+
+Sakuya olhou o relógio. Anotou a hora na ficha e cobriu o rosto do homem.
+
+O guarda destampou a caixa. Tornou a tampar.
+
+**Guarda:**
+
+— A mulher dele vai ligar às oito.
+
+Lindow se abaixou ao lado dele.
+
+**Guarda:**
+
+— Ela liga quando põe o menino no ônibus. Se ele não atende, ela liga aqui na guarita. Eu que atendo quando ele tá fazendo a ronda.
+
+**Lindow:**
+
+— Quer que eu fique aqui com você?
+
+**Guarda:**
+
+— Até as oito?
+
+**Lindow:**
+
+— Até as oito.
+
+**Guarda:**
+
+— E se ela ligar antes?
+
+**Lindow:**
+
+— Eu já tô aqui.
+
+Na tampa, uma criança tinha desenhado um morango com duas pernas compridas e um boné da CCG.
+
+### Na central
+
+**Operador:**
+
+— A enfermaria atendeu.
 
 **Juuzou:**
 
-— Senhor Arima... lembra do helicóptero que eu destruí?
+— Fala que tem um ferido sentado junto à faixa. É o que tá segurando a caixa.
+
+**Operador:**
+
+— E o que eu digo desse aí?
+
+Juuzou abriu a boca. O rapaz esperou um instante, virou a cadeira de costas pra sala e deu o recado ele mesmo.
+
+Na outra ponta da linha, Arima ainda estava lá.
+
+**Arima:**
+
+— Juuzou?
+
+**Juuzou:**
+
+— Senhor Arima… lembra do helicóptero que eu destruí?
 
 **Arima:**
 
@@ -4013,13 +4757,47 @@ Na central, Juuzou ainda segurava o telefone. O monitor mostrava o céu onde ant
 
 **Juuzou:**
 
-— São eles. A mesma organização.
+— São eles.
 
-O subdiretor se aproximou. Juuzou apontou para a imagem de Optimus, depois para Bumblebee. BT-7274 apareceu ao lado dos dois, acompanhado de Jack Cooper. Juuzou não conhecia nenhum dos nomes. Quando Shockwave apareceu novamente, baixou a mão.
+<!-- fim do capítulo 11, parte 3 -->
+
+## Capítulo 11 — Dois minutos · 4/4 — A última lancha
+
+### Do outro lado do vidro
+
+**Subdiretor:**
+
+— Suzuya, quantos você tá vendo?
 
 **Juuzou:**
 
-— Tem pelo menos quatro gigantes de metal. Tem outro perto do amarelo, e um homem conversando com ele como se fosse normal. Um azul e vermelho, outro amarelo e aquele com um olho só. Tem gente de armadura por toda parte. E eu não sei explicar o que aconteceu com o teto.
+— De gente ou de prédio?
+
+**Subdiretor:**
+
+— Daquelas coisas que andam.
+
+**Juuzou:**
+
+— O azul e vermelho. O amarelo. Aquele com um olho só que trouxe a porta pra gente…
+
+**Operador:**
+
+— Tem outro atrás do amarelo.
+
+**Juuzou:**
+
+— Esse é o mesmo de antes.
+
+O rapaz puxou a imagem do estacionamento. BT-7274 se inclinou pra ouvir Jack Cooper, que tinha subido num carro pra conversar com ele.
+
+**Operador:**
+
+— O de antes tinha um homem em cima do capô falando com ele?
+
+**Juuzou:**
+
+— Quatro, então.
 
 **Subdiretor:**
 
@@ -4029,37 +4807,153 @@ O subdiretor se aproximou. Juuzou apontou para a imagem de Optimus, depois para 
 
 — Desde quando ghoul é feito de metal?
 
-Ninguém respondeu. Juuzou tentou rir, mas o som morreu antes de sair. Lembrou-se do helicóptero e de como, naquela ocasião, imaginara que conhecia o tamanho do problema.
+O subdiretor olhou pro teto. Pela primeira vez desde que entrara na sala, baixou a voz.
+
+**Subdiretor:**
+
+— Eu tenho que dizer alguma coisa pra sede.
 
 **Juuzou:**
 
-— E se vieram por minha causa?
+— Diz que o teto sumiu. Se perguntarem como, passa pra mim. Também quero saber.
+
+Esperou o operador rir. O rapaz estava escrevendo a hora que Sakuya tinha anotado na ficha. Voltou a gravação pra conferir os minutos.
+
+Juuzou virou de costas pra ele. Apertou o telefone contra a orelha.
+
+**Juuzou:**
+
+— Senhor Arima, o senhor acha que eles sabem?
+
+**Arima:**
+
+— O quê?
+
+**Juuzou:**
+
+— Que fui eu. Lá no heliponto do 20.
+
+**Arima:**
+
+— Você quer saber se alguém contou a eles o seu nome?
+
+**Juuzou:**
+
+— Quero saber se vieram por minha causa.
+
+Arima demorou a responder. Juuzou ouviu os passos dele mudarem de som. A voz que voltou pelo telefone tinha eco.
 
 **Arima:**
 
 — Você viu alguém procurando por você?
 
-Juuzou observou Annette conversando com uma prisioneira. Em outra imagem, um soldado oferecia a mão a um homem assustado.
+**Juuzou:**
+
+— O homem olhou direto pra mim.
+
+**Arima:**
+
+— Onde você estava?
 
 **Juuzou:**
 
-— Não. Estão falando com os presos.
+— Aqui.
+
+**Arima:**
+
+— E ele?
+
+**Juuzou:**
+
+— No estacionamento.
+
+**Arima:**
+
+— O que ele tá fazendo agora?
+
+Juuzou procurou o visor cinza nos quadradinhos. Numa passarela, Lenka respondia ao aceno de um preso. Soma puxou o colega pela manga e mostrou a mão de outro homem, um andar abaixo.
+
+Na escada, uma mulher de armadura branca tentava entender o que uma senhora dizia entre as grades.
+
+**Juuzou:**
+
+— Aumenta essa. A da moça de branco.
+
+O operador abriu o som.
+
+**Mulher:**
+
+— Ele tem vinte e três anos. Eu sei que na foto ele é pequenininho, mas é que eu só tenho essa.
+
+**Annette:**
+
+— Como é que ele gosta de ser chamado?
+
+**Mulher:**
+
+— Se chamar de Taku ele vira. Até quando é outra pessoa que tão chamando, ele vira.
+
+**Annette:**
+
+— Então eu vou chamar de Taku. Posso levar a foto comigo?
+
+A mulher segurou a fotografia pelas duas pontas.
+
+**Annette:**
+
+— Tá bom. Segura assim mesmo pra mim, deixa eu tirar uma cópia.
+
+Juuzou ficou olhando até a mulher de branco mostrar à senhora como a foto tinha ficado.
+
+**Arima:**
+
+— Juuzou?
+
+**Juuzou:**
+
+— Não. Ninguém tá procurando por mim. Tão perguntando pros presos quem é que tá faltando.
 
 **Arima:**
 
 — Então não confunda o que teme com o que está vendo.
 
-Juuzou colocou o copo sobre a mesa. Só percebeu que sua mão tremia quando o plástico bateu duas vezes contra a superfície.
+Juuzou pegou o chá. Na hora de pôr o copo de volta, o fundo bateu duas vezes na mesa.
 
 **Juuzou:**
 
-— Sobre aqueles dois minutos... acho que podem ficar pra outro dia.
+— Sobre aqueles dois minutos…
 
-O subdiretor virou o rosto. Aquilo, mais do que os gigantes na tela, fez com que entendesse a gravidade da situação.
+**Arima:**
+
+— Sim?
+
+**Juuzou:**
+
+— Acho que podem ficar pra outro dia.
+
+**Arima:**
+
+— Ficam.
+
+**Juuzou:**
+
+— O senhor não vai perguntar por quê?
+
+**Arima:**
+
+— Se eu perguntar, você vai me contar?
+
+**Juuzou:**
+
+— Hoje não.
+
+**Arima:**
+
+— Então fica pra outro dia também.
 
 ### O outro telefone
 
-Juuzou tirou o celular do bolso. Tinha onze chamadas. Nove de Shinohara, uma de Hanbee e uma de um número que ele não conhecia e que depois descobriria ser da lanchonete do cais.
+O celular tinha onze chamadas perdidas. Nove de Shinohara, uma de Hanbee e uma de um número que Juuzou não conhecia. Quando tentou ligar pra Hanbee, entrou a décima de Shinohara.
 
 **Shinohara:**
 
@@ -4079,13 +4973,53 @@ Juuzou tirou o celular do bolso. Tinha onze chamadas. Nove de Shinohara, uma de 
 
 **Shinohara:**
 
-— Começava. Alguém do outro lado acordou cedo. A primeira equipe desembarcou e encontrou a praia vazia. A segunda encontrou a Aogiri inteira esperando nos armazéns. O Houji tá preso no pátio das caldeiras. Eu tô com feridos na areia e o seu pessoal desembarcou sem você.
+— Começava. Alguém do outro lado acordou cedo.
 
-Juuzou olhou pras telas. A sete mostrava agora o pátio de carga vazio. A doze, o cigarro caído no chão, ainda aceso. Na oito, que pegava a escada do bloco B, uma fila de guardas descia correndo em direção a alguma coisa que ele não conseguia ver.
+Uma voz perto de Shinohara pediu ajuda. Juuzou ouviu o telefone raspar em alguma coisa e a voz do velho contando até três. Na volta, ele estava sem fôlego.
 
-Em algum lugar daquele prédio estava o homem de armadura cinza. E em algum lugar estava Arima, que prometera dois minutos e agora mandava ele embora.
+**Juuzou:**
 
-Pensou no barulho do vidro do Anteiku. Pensou em Hanbee, que dormia de meias porque tinha vergonha das unhas e que nunca na vida pulara de um barco antes de Juuzou mandar.
+— O senhor tá na areia?
+
+**Shinohara:**
+
+— Tô. Com os feridos da segunda equipe.
+
+**Juuzou:**
+
+— E a primeira?
+
+**Shinohara:**
+
+— Passou direto. A praia tava vazia. A segunda encontrou a Aogiri inteira esperando nos armazéns. O Houji tá preso no pátio das caldeiras.
+
+**Juuzou:**
+
+— Cadê o Hanbee?
+
+**Shinohara:**
+
+— Desembarcou com os outros três.
+
+**Juuzou:**
+
+— Tem certeza? O Hanbee só pula do barco quando eu mando.
+
+**Shinohara:**
+
+— Hoje ele pulou primeiro.
+
+Juuzou ficou olhando pro nome de Hanbee na lista de chamadas.
+
+**Juuzou:**
+
+— Ele deixou algum recado?
+
+**Shinohara:**
+
+— Deixou. Disse que você ia ficar bravo e que ele preferia pedir desculpa pessoalmente.
+
+Na tela sete o pátio de carga estava vazio. Na doze, o cigarro ainda queimava no chão. Na oito, uma fila de guardas descia correndo pela escada do bloco B.
 
 **Juuzou:**
 
@@ -4103,7 +5037,7 @@ Pensou no barulho do vidro do Anteiku. Pensou em Hanbee, que dormia de meias por
 
 — Ia dizer pra você trazer alguma coisa da lanchonete. Ninguém aqui comeu.
 
-Juuzou desligou. Virou o resto do chá frio de uma vez, fez careta e enfiou o sanduíche no bolso do casaco. Na saída, parou ao lado do subdiretor, que tentava falar com três rádios ao mesmo tempo.
+Juuzou desligou, virou o resto do chá frio de uma vez e enfiou o sanduíche no bolso do casaco. Na saída, parou ao lado do subdiretor, que tentava falar com três rádios ao mesmo tempo.
 
 **Juuzou:**
 
@@ -4117,13 +5051,39 @@ Juuzou desligou. Virou o resto do chá frio de uma vez, fez careta e enfiou o sa
 
 — Então tá ótimo.
 
-Na porta, virou-se para a tela cinco. O estacionamento estava vazio. Mesmo assim, a lembrança do visor cinza fez Juuzou hesitar.
+**Operador:**
 
-Juuzou não acenou. Pela primeira vez, ficou aliviado por haver uma tela entre os dois.
+— Suzuya!
+
+Juuzou já tinha passado da porta quando o operador jogou a moeda. Pegou no ar, deu dois passos de volta pra sala e ainda viu na tela cinco a própria mão se fechando.
+
+**Operador:**
+
+— Três.
+
+**Juuzou:**
+
+— Essa foi fácil. Você jogou baixinho.
+
+**Operador:**
+
+— Então depois o senhor volta pra fazer direito.
+
+Juuzou guardou a moeda. O estacionamento apareceu atrás do reflexo dele no vidro da tela. Vazio.
+
+**Juuzou:**
+
+— Volto.
 
 ### O cais
 
-Desceu pela escada de serviço porque os elevadores tinham travado no primeiro tremor. Em cada andar havia guardas correndo pra algum lado, sempre o oposto do que ele ia. Num patamar, encontrou dois deles tentando abrir uma porta corta-fogo que tinha empenado no batente. Juuzou chutou a parte de baixo, onde a porta raspava, e ela se abriu de uma vez. Os dois o olharam como se ele tivesse feito mágica.
+Os elevadores tinham travado no primeiro tremor. Juuzou desceu a escada de serviço desviando de gente que subia. Num patamar, encontrou dois guardas às voltas com uma porta empenada.
+
+**Guarda:**
+
+— Dá pra ajudar aqui?
+
+Juuzou deu um chute. A porta abriu de uma vez e os dois quase caíram do outro lado.
 
 **Guarda:**
 
@@ -4133,17 +5093,67 @@ Desceu pela escada de serviço porque os elevadores tinham travado no primeiro t
 
 — Sei que eu tô atrasado.
 
-O cais da Cochlea ficava do lado da prisão que dava pro mar aberto. Dali a cidade virava uma faixa de luz cor de laranja e Rushima era só uma sombra no horizonte, com uma coluna de fumaça preta subindo de um ponto que devia ser o porto. Três lanchas da CCG já tinham saído. Restava a quarta, a menor, com o motor ligado e ninguém no leme.
+O telefone tocou de novo. O número desconhecido.
 
-Hanbee tinha ido na primeira, como mandava o plano. O plano não tinha lugar pra um líder que subira pra ver televisão.
+**Juuzou:**
 
-No píer, um rapaz da manutenção tentava soltar a amarra da proa com as duas mãos. Era magro, tinha o macacão sujo de graxa até o cotovelo e as mãos tremiam tanto que a corda escapava toda vez que ele conseguia afrouxar o nó.
+— Se for pra pedir pra eu esperar na linha, hoje eu não espero mais.
 
-Juuzou pegou a ponta da corda. Desfez o nó de um puxão só e jogou a amarra pra dentro do barco.
+**Mulher:**
+
+— Ótimo. Porque eu também não. Você vem buscar essa batata ou eu dou pro pessoal do cais?
+
+Juuzou parou no último degrau.
+
+**Juuzou:**
+
+— Foi o Hanbee que pediu?
+
+**Mulher:**
+
+— Um moço grandão, educado. Falou que o chefe dele só toma café da manhã se botar a comida na mão dele.
+
+**Juuzou:**
+
+— E ele pagou?
+
+**Mulher:**
+
+— Pagou. Falou que tava te devendo um almoço.
+
+**Juuzou:**
+
+— Mentiroso. Era eu que tava devendo pra ele.
+
+Na saída da escada, a mulher apareceu na porta da lanchonete com o telefone numa mão e um saco de papel na outra. Juuzou desligou.
+
+**Mulher:**
+
+— É você o chefe?
+
+**Juuzou:**
+
+— Sou. Dá pra pôr mais um pouco aí dentro?
+
+Ela olhou o saco, olhou a coluna de fumaça que subia no horizonte do lado de Rushima e virou o cesto inteiro por cima da primeira porção.
+
+**Mulher:**
+
+— Leva. O sal tá no fundo.
+
+Três lanchas da CCG já tinham saído. Restava a quarta, a menor, com o motor ligado e ninguém no leme.
+
+No píer, um rapaz da manutenção tentava soltar a amarra da proa. Tinha graxa até o cotovelo e as mãos tremiam tanto que a corda escapava toda vez que ele conseguia afrouxar o nó.
+
+**Juuzou:**
+
+— Segura pra mim?
+
+O rapaz recebeu o saco quente contra o peito. Juuzou desfez o nó e jogou a amarra pra dentro do barco.
 
 **Rapaz:**
 
-— Obrigado. Eles mandaram eu levar a última lancha pra ilha. Eu nunca pilotei com o mar assim.
+— Obrigado. Mandaram eu levar a última lancha pra ilha. Eu nunca pilotei com o mar assim.
 
 **Juuzou:**
 
@@ -4157,23 +5167,101 @@ Juuzou pegou a ponta da corda. Desfez o nó de um puxão só e jogou a amarra pr
 
 — Bati num píer. Mas o píer era menor.
 
-O rapaz riu de nervoso. Depois olhou por cima do ombro de Juuzou, pra prisão. Dali dava pra ver o topo de uma das cápsulas fincada no telhado do bloco de visitas, ainda soltando fumaça. Um pedaço de calha balançava pendurado, rangendo.
+O rapaz riu de nervoso. Devolveu o saco. No casaco de Juuzou ficou a marca preta de um cotovelo.
+
+**Rapaz:**
+
+— Desculpa. Eu pago pra lavar.
+
+**Juuzou:**
+
+— Pode deixar. Eu tenho um dinheirão aqui no bolso.
+
+Fez a moeda bater no botão do casaco. O rapaz nem olhou. Por cima do ombro de Juuzou dava pra ver uma das cápsulas fincada no telhado do bloco de visitas. Um pedaço de calha balançava pendurado, rangendo.
 
 **Rapaz:**
 
 — Eles vieram atrás da gente?
 
-Juuzou olhou pra janela da central, lá no alto. Quebrada. Não tinha percebido quando acontecera. Na sala atrás do vidro, o subdiretor gesticulava com um rádio em cada mão.
-
-A mão direita de Juuzou ainda lembrava o peso da quinque que levara até a janela do Anteiku. Lembrava também do homem de armadura cinza segurando o pulso dele, sem força nenhuma, só firme, e empurrando de volta pelo mesmo caminho por onde tinha entrado. Ninguém lá dentro morrera naquela noite. Nem ele.
-
-Na época aquilo tinha parecido humilhação. Agora, no cais, com a fumaça de Rushima subindo do outro lado da água, parecia outra coisa, que ele ainda não sabia nomear.
+Juuzou olhou pra janela da central, lá no alto. Quebrada. Nem tinha percebido quando acontecera. Na sala atrás do vidro, o subdiretor gesticulava com um rádio em cada mão.
 
 **Juuzou:**
 
-— De você, acho que não. De mim... espero que também não.
+— Uma vez eu entrei pela janela de um café e dei de cara com um deles.
 
-Deixou o rapaz embarcar primeiro. Depois pulou pra dentro, empurrou o píer com o pé e se sentou ao lado do leme.
+**Rapaz:**
+
+— E você fez o quê?
+
+**Juuzou:**
+
+— Na hora eu achei que tinha dado um trabalhão pra ele.
+
+Abriu a mão direita. Com a outra, segurou o próprio pulso do jeito que tinha passado uma tarde inteira tentando ensinar a Arima.
+
+**Juuzou:**
+
+— Ele me pegou assim, ó. Com uma mão só. Podia ter me largado lá dentro com o resto do pessoal.
+
+**Rapaz:**
+
+— E o que ele fez?
+
+**Juuzou:**
+
+— Me pôs de volta na rua.
+
+**Rapaz:**
+
+— Pela janela?
+
+**Juuzou:**
+
+— É. A porta tava aberta, inclusive.
+
+O rapaz esperou. Juuzou passou o polegar pela marca das unhas na palma da mão.
+
+**Juuzou:**
+
+— Naquela noite ninguém morreu lá dentro.
+
+A sirene mudou de tom. O rapaz tornou a olhar pra prisão.
+
+**Rapaz:**
+
+— E hoje?
+
+Juuzou pensou na caixa de morangos. Na segunda-feira, um dos guardas tinha deixado ele escolher o maior. O outro tinha cortado ao meio pra ter certeza de que não tinha bicho.
+
+**Juuzou:**
+
+— Hoje morreu um amigo meu.
+
+O rapaz desceu o pé que já tinha posto na borda da lancha.
+
+**Rapaz:**
+
+— Quer que eu espere você subir lá?
+
+**Juuzou:**
+
+— Quero. Mas eu tenho um amigo do outro lado também. E ele ficou de me pedir desculpa pessoalmente.
+
+Estendeu a mão pro rapaz embarcar.
+
+**Rapaz:**
+
+— Então o senhor acha que eles vieram atrás da gente mesmo?
+
+**Juuzou:**
+
+— De você, acho que não. De mim… espero que também não.
+
+Pulou pra dentro, empurrou o píer com o pé e se sentou ao lado do leme. Acomodou o saco de batatas entre os joelhos.
+
+**Rapaz:**
+
+— Se o senhor quiser, eu posso ir mais devagar até a gente sair daqui.
 
 **Juuzou:**
 
@@ -4181,9 +5269,17 @@ Deixou o rapaz embarcar primeiro. Depois pulou pra dentro, empurrou o píer com 
 
 A lancha se afastou. Juuzou tirou o sanduíche do bolso, olhou pra ele e deu metade pro rapaz.
 
+**Rapaz:**
+
+— É de quê?
+
+**Juuzou:**
+
+— Do Arima.
+
 Atrás deles, a sirene da Cochlea continuava tocando. No pátio de carga, onde ninguém mais olhava, o cigarro do guarda terminou de queimar sozinho.
 
-<!-- fim do capítulo 11 -->
+<!-- fim do capítulo 11, parte 4 -->
 
 ## Capítulo 12 — A parede canta
 
