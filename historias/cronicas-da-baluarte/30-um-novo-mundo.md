@@ -22219,31 +22219,97 @@ A faixa azul ficou inteira na palma da mão dele.
 
 ## Capítulo 127 — Os homens que vieram de branco
 
-### O pátio
+### A praça
 
-Kaiko passou pela asa caída da falsa Coruja sem desviar o olhar. Dois homens de V levantaram por baixo dele uma cobertura de lâminas. Ui viu a abertura, calculou o tempo de atravessá-la e decidiu que morreria no terceiro passo.
+Ui saiu pela janela da ambulância. A Coruja tinha empurrado um banco de concreto contra a porta do motorista.
+
+Do outro lado da asa caída, Hirako segurava com a mão livre um homem que insistia em voltar pra praça.
+
+**Hirako:**
+
+— Ela tá comigo! Olha aqui!
+
+Ergueu um pouco a menina. O homem viu a filha por cima do ombro dele e parou de empurrar. Atrás dos dois, a fila inteira começou a subir de volta.
+
+**Ui:**
+
+— Hirako! O que aconteceu lá embaixo?
+
+**Hirako:**
+
+— Acabou a escada!
+
+Kaiko passou pela ponta da asa da falsa Coruja. Dois homens de V vieram com ele, um de cada lado. Ui calculou a distância até Hirako e decidiu que morreria no terceiro passo.
 
 Deu o primeiro.
 
-Uma gravata branca passou enroscada no visor dele.
+Uma gravata branca enroscou no visor dele.
 
 **Naki:**
 
 — Abaixa essa cabeça!
 
-Os Ternos Brancos entraram pelo vão. Atrás deles, Kurona derrubou o homem da esquerda e Takizawa veio por cima da carcaça, tão depressa que só viram a marca dos pés na asa.
+Ui se abaixou. Kurona passou por cima dos dois e derrubou o homem da esquerda. O da direita olhou pra cima a tempo de ver Takizawa arrancar um pedaço da asa com o impulso dos pés.
 
-Ui completou os três passos. Chegou vivo ao lado de Hirako.
+Os Ternos Brancos entraram pelo vão. Um deles puxou Ui pelo braço. Ele completou os três passos e chegou vivo ao lado de Hirako.
 
-### Dois minutos antes
+**Naki:**
 
-Matsuri Washuu entrara no posto de comando com a barba por fazer, exigindo de volta uma autoridade que ninguém ali pretendia lhe dar. Price lhe entregara um rádio sem bateria.
+— Cadê a porta?
+
+**Ui:**
+
+— Que porta?
+
+**Naki:**
+
+— A que o bigodudo disse que você ia abrir pra mim!
+
+**Ui:**
+
+— Qual bigodudo?
+
+Naki pôs dois dedos debaixo do nariz e fez uma cara tão infeliz que Ui reconheceu Marude na hora.
+
+### Dois minutos antes, posto de comando
+
+Matsuri Washuu entrou com a barba por fazer, passou entre dois soldados da Baluarte e estendeu a mão pra Price.
+
+**Matsuri:**
+
+— Vou reassumir o comando. Me dá isso aqui.
+
+Price entregou o rádio. Matsuri apertou o botão duas vezes.
+
+**Matsuri:**
+
+— Tá sem bateria.
 
 **Price:**
 
-— Se conhece os homens daquele desgraçado, diga de onde vão vir os próximos.
+— Faz meia hora. Se conhece os homens daquele desgraçado, me diz de onde vêm os próximos.
 
-Matsuri examinara o mapa. Retirara do bolso a planta dos acessos reservados à família e, depois de uma hesitação, mostrara ao soldado a porta escondida debaixo das arquibancadas.
+No mapa da praça, uma faixa de lápis vermelho passava por baixo das arquibancadas. Matsuri esfregou o polegar na ponta da linha.
+
+**Matsuri:**
+
+— Quem desenhou isso?
+
+**Marude:**
+
+— Eu. Faz uns quinze anos que eu vejo seu pai sumir de um lado dessa porcaria e aparecer do outro de carro.
+
+**Matsuri:**
+
+— E o senhor nunca perguntou?
+
+**Marude:**
+
+— Perguntei. Ele me deu a chave de um banheiro.
+
+Matsuri abriu a carteira. Atrás da foto da família, dobrada até ficar do tamanho de um cartão, guardava a planta dos acessos reservados aos Washuu.
+
+O papel abriu uma fenda na dobra. Marude segurou uma ponta enquanto ele alisava a outra.
 
 **Matsuri:**
 
@@ -22253,15 +22319,77 @@ Matsuri examinara o mapa. Retirara do bolso a planta dos acessos reservados à f
 
 — Que bom que resolveu voltar.
 
-Agora, pelo acesso aberto, passavam os últimos feridos do pátio. Matsuri ficou de pé segurando a porta pro homem que um dia chamara de inimigo do pai. Marude passou por ele carregando uma criança e lhe deu um aceno curto.
+Matsuri marcou a saída no mapa. Marude já estava chamando Ui quando uma voz lá fora avisou que a Coruja tinha caído.
+
+### Debaixo das arquibancadas
+
+**Ui:**
+
+— Tá me ouvindo agora? Repete desde a parte do banheiro.
+
+**Marude, pelo rádio:**
+
+— Esquece o banheiro! Tá vendo a parede com os nomes dos campeões?
+
+**Ui:**
+
+— Tô.
+
+**Marude:**
+
+— Abre por fora. A gente tá empurrando daqui.
+
+Ui passou a mão nos nomes. Sentiu a parede inteira bater contra a palma dele. Naki meteu os dedos na fresta e puxou. Uma placa de bronze caiu no pé dos dois.
+
+**Naki:**
+
+— Porra!
+
+Do outro lado, Matsuri Washuu disse exatamente a mesma coisa.
+
+Hirako entregou a menina ao pai. Os Ternos Brancos foram buscar quem tinha ficado nos degraus de baixo. Kurona veio de costas até a porta, o braço esquerdo pendurado junto ao corpo.
+
+**Kurona:**
+
+— Seidou, já deu!
+
+Takizawa ainda estava em cima da asa. Daquela altura conseguia ver os últimos bancos, a ambulância e um par de pernas pequenas se mexendo debaixo dela.
+
+**Takizawa:**
+
+— Falta um!
+
+Desapareceu atrás do veículo. Quando voltou, trazia um menino esperneando debaixo do braço e um sapato de menina na mão.
+
+**Menino:**
+
+— Eu falei que dava pra pegar!
+
+**Takizawa:**
+
+— E eu falei o quê?
+
+**Menino:**
+
+— Um palavrão.
+
+Marude recebeu o menino no colo. Matsuri continuou segurando a porta pra ele passar.
+
+**Marude:**
+
+— Seu pai me fez devolver a chave, sabia?
+
+Pela primeira vez desde que entrara no posto, Matsuri sorriu.
+
+Ouviu o bronze arranhar o chão. Na praça, Kaiko acabava de pisar na placa. Olhava por cima da cabeça dos dois, na direção da antiga bilheteria.
+
+Arima vinha atravessando a rua.
 
 <!-- fim do capítulo 127 -->
 
 ## Capítulo 128 — A voz de casa
 
 ### Quatro níveis abaixo do rio
-
-Ayato perdeu a luz na descida. O visor de Ken mostrava o desenho das duas silhuetas e um ponto amarelo onde a parede tinha cedido sobre a saída.
 
 **Ayato:**
 
@@ -22275,29 +22403,117 @@ Ayato perdeu a luz na descida. O visor de Ken mostrava o desenho das duas silhue
 
 — Tô. E você?
 
-A resposta demorou. Na água até os joelhos, Ken vira o reflexo de um rapaz de uniforme. Olhou por cima do ombro. Era uma das criaturas, ainda com um pedaço da gola dos Oggai preso ao peito.
+Ken estendeu a mão pra trás. Os dedos de Ayato bateram nos dele um pouco mais à esquerda do que devia. Desde que a luz do cunhado apagara na descida, os dois andavam de mãos dadas nos trechos mais estreitos. Ken à frente, uma mão na parede, a outra procurando Ayato a cada mudança de direção.
 
-Tentou dizer Hajime. A criatura abriu a boca e vieram outras, escalando as primeiras.
+No visor, o desenho do túnel acabava num ponto amarelo. Era onde o teto tinha caído sobre a saída que pretendiam usar.
 
-Ayato lançou o cunhado pela abertura estreita entre duas paredes. Prendeu uma asa no vão e disparou até a água ferver de movimento.
+**Kaneki:**
+
+— Tô ouvindo sua irmã.
+
+**Ayato:**
+
+— Então você tá bem pior que eu.
+
+**Touka, pelo rádio:**
+
+— Eu também tô te ouvindo, Ayato.
+
+Ayato parou tão de repente que Ken sentiu os dedos dele apertarem sua mão.
+
+**Ayato:**
+
+— Onde é que você tá?
+
+**Touka:**
+
+— Na base. O Tony me deu vinte segundos pra ver se chega aí embaixo. Vocês tão vendo uma faixa de azulejo azul?
+
+**Kaneki:**
+
+— A gente tá no escuro.
+
+**Touka:**
+
+— Passa a mão. É igual à da cozinha do Anteiku. Aquela que arrancava um pedaço da esponja toda vez que a gente lavava.
+
+Ken achou uma fileira de quadradinhos lisos na altura da cintura. A borda de cima vinha coberta de limo. Esfregou com o polegar até sentir os sulcos fundos que conhecia de tantas noites fechando a cozinha.
+
+**Kaneki:**
+
+— Achei.
+
+**Touka:**
+
+— O desenho que o pessoal do rio trouxe acaba aí. A saída velha fica do lado da faixa. Guarda bem onde vocês tão.
+
+**Ayato:**
+
+— E o pai?
+
+**Touka:**
+
+— Tá aqui. Quer falar com…
+
+Veio um estalo. Ayato ficou esperando.
+
+**Kaneki:**
+
+— Deu os vinte.
+
+**Ayato:**
+
+— Eu sei contar.
+
+Deram mais uns passos na água pelos joelhos. Um fio de luz atravessou a parede à direita. No reflexo da água, Ken viu um rapaz de uniforme onde só devia aparecer o rosto de Ayato.
+
+Virou tão depressa que esbarrou no cunhado.
+
+### A gola
+
+Uma criatura se erguia da água. Do peito pendia um pedaço da gola dos Oggai. A ponta de um cartão apareceu quando ela inclinou a cabeça.
+
+**Kaneki:**
+
+— Haji…
+
+A boca se abriu. Outras cabeças romperam a superfície atrás dela. Ayato agarrou Ken pelo ombro e o lançou pela abertura estreita de onde vinha a luz.
+
+Ken caiu de lado. Quando conseguiu se virar, uma asa de Ayato ocupava o vão inteiro. Do lado de lá, a água fervia de movimento.
 
 **Ayato:**
 
 — Vai! O caminho de volta eu garanto!
 
-Ken voltou dois passos. No mapa do capacete, abriu o canal que partilhava com Slayer.
+**Kaneki:**
+
+— Me dá a mão!
+
+**Ayato:**
+
+— Se eu soltar aqui, vai passar tudo junto!
+
+O cartão tinha saído da gola e ficado preso entre os dedos de Ken. Guardou o plástico no bolso do peito e abriu o canal que partilhava com Slayer.
 
 **Kaneki:**
 
-— Preciso de alguém com o Ayato. Vou ficar até ele chegar.
-
-A resposta veio de baixo dos pés deles. Uma placa de concreto subiu com as criaturas em cima. Slayer a virou contra a parede e saiu do buraco com um fio de metal enroscado no braço.
+— Preciso de alguém com o Ayato. Vou ficar até você chegar.
 
 **Slayer:**
 
-— Pode ir.
+— Tira o pé.
 
-Ayato olhou dentro da passagem recém-aberta.
+**Kaneki:**
+
+— O quê?
+
+**Slayer:**
+
+— O esquerdo.
+
+Ken recolheu a perna. A placa de concreto embaixo da bota subiu com três criaturas em cima. Slayer virou a placa contra a parede e saiu do buraco com um fio de metal enroscado no braço.
+
+Do outro lado do vão, Ayato conseguiu dobrar a asa. Passou de costas e ficou sentado na beirada, olhando os degraus pendurados no fio.
 
 **Ayato:**
 
@@ -22307,31 +22523,117 @@ Ayato olhou dentro da passagem recém-aberta.
 
 — Quando entrei, era.
 
+Ken se ajoelhou ao lado do cunhado.
+
+**Kaneki:**
+
+— Você me ouviu chamar ele?
+
+**Ayato:**
+
+— Ouvi você começar a chamar um moleque. Viu a cara dele?
+
+Ken fez que não.
+
+**Ayato:**
+
+— Então guarda o que você pegou. A gente olha lá em cima, com luz.
+
+Lá adiante, o clarão se estreitou até virar uma linha. A parede estava fechando.
+
+**Slayer:**
+
+— Pode ir. Eu fico com ele.
+
+Ken passou de lado. Antes que a abertura fechasse às suas costas, ouviu uma voz de homem perguntar pelo filho.
+
+**Ayato:**
+
+— Pai? Tô aqui. Fala logo que esse pão-duro só dá vinte segundos.
+
+A risada de Arata acompanhou Ken por mais uns metros no escuro.
+
 <!-- fim do capítulo 128 -->
 
 ## Capítulo 129 — O homem da escada
 
-### A junção
+### O coletor, depois da fuga do elevador
 
-Durante a última hora Furuta ouvira os passos se aproximarem por baixo da cidade. Tinha desviado do coletor, atravessado o leito seco de um canal e feito uma volta inteira em torno da estação pra despistar o homem do elevador.
+Furuta tirou a mão da parede. Na curva do túnel ficou a marca vermelha dos cinco dedos. Tentou levantar o braço pra limpar com a manga e precisou sentar.
 
-Agora podia vê-lo através do vão na parede.
+Lá atrás, debaixo do elevador, um homem perguntou pelo colega. A resposta veio acompanhada de um choro de alívio que o concreto carregou até onde Furuta estava.
 
-Slayer também o viu.
+**Furuta:**
+
+— Dois.
+
+Tinha apostado consigo mesmo que o homem de verde ia largar a cabine assim que o primeiro saísse.
+
+O lenço encharcado escorregou do ombro. Furuta o recolheu, dobrou e tornou a apertar contra o ferimento. Quando ouviu as botas no coletor, já estava de pé.
+
+### O canal seco
+
+Na primeira vez que atravessou o leito do canal, ainda conseguia ler os nomes das ruas nas placas da manutenção. Na segunda, quase uma hora depois, reconheceu o próprio lenço boiando numa poça.
+
+**Furuta:**
+
+— Que maravilha.
+
+Uma volta inteira em torno da estação. A saída pro rio tinha desaparecido atrás de uma parede que respirava.
+
+Encostou a testa nela. A cada contração, alguma coisa puxava o chão debaixo dos pés dele. Do outro lado, bem baixinho, vinha o ruído de água batendo em degraus.
+
+**Furuta:**
+
+— Você cresceu bastante desde a última vez que eu vim aqui.
+
+A parede se abriu junto ao rosto dele. Uma flor branca roçou seu queixo. Por um instante, Furuta enxergou a ponta da plataforma onde costumava ficar de pé pra ver o que tinham conseguido fazer com o conteúdo da caixa treze.
+
+Tentou passar. A abertura se fechou no ombro ruim.
+
+O grito saiu tão alto que, do outro lado do canal, os passos pararam.
+
+### A junção, agora
+
+Slayer ajudou Ayato a se levantar. Na parede em frente à escada destruída, um vão estreito dava pro canal. Do outro lado, um homem de paletó segurava o ombro com a mão esquerda.
 
 **Furuta:**
 
 — Eu quase fiquei triste quando você parou de correr atrás de mim.
 
-O homem de verde atravessou a água. Furuta deu um passo pra trás. O segundo acabou contra uma barra de ferro.
+**Ayato:**
 
-No rádio, Ayato pediu ajuda. A voz falhou no meio do pedido.
+— Vai. Eu alcanço vocês.
 
-Furuta aproveitou o instante e sumiu por uma dobra da parede viva.
+Slayer atravessou a água. Furuta deu um passo pra trás. O segundo acabou contra uma barra de ferro.
 
-### O retorno
+**Furuta:**
 
-Slayer encontrou o rapaz preso pelo tornozelo. Um dente da estrutura tinha perfurado a vedação do traje. O indicador de ar mudava de cor a cada respiração.
+— Os dois saíram?
+
+**Slayer:**
+
+— Saíram.
+
+**Furuta:**
+
+— Achei que você fosse largar o segundo.
+
+Por cima do ombro de Slayer, viu a parede se contrair. Esperou a água bater nos degraus.
+
+**Ayato, pelo rádio:**
+
+— Preciso de uma…
+
+A voz falhou. Slayer se virou.
+
+Furuta já estava com meio corpo dentro da abertura quando sentiu o tecido do paletó prender. Por um segundo gelado achou que daquela vez o homem ia com ele.
+
+Era só a ponta da barra. Deixou nela um pedaço do forro e caiu de joelhos nas flores.
+
+### A escada
+
+Ayato tinha conseguido tirar uma perna. A outra continuava presa pelo tornozelo. Um dente da estrutura atravessara a vedação do traje. O indicador de ar mudava de cor a cada respiração.
 
 **Ayato:**
 
@@ -22345,39 +22647,137 @@ Slayer encontrou o rapaz preso pelo tornozelo. Um dente da estrutura tinha perfu
 
 — Então por que…
 
-Slayer fechou a mão sobre o dente e o quebrou. Entregou ao rapaz o próprio suprimento de reserva.
+Slayer quebrou o dente. Entregou ao rapaz o próprio suprimento de reserva.
 
 **Slayer:**
 
 — Porque eu sei o seu nome. E sua irmã me viu levar vocês dois pro rio.
 
-Do outro lado da parede, Ken ouviu a última frase. Desligou o visor pra enxergar o clarão à frente. Furuta o esperava sobre uma plataforma de flores pálidas.
+Ayato ficou sentado até a respiração voltar ao normal.
+
+**Ayato:**
+
+— Ela vai querer os três de volta.
+
+**Slayer:**
+
+— Quanto tempo você tem?
+
+**Ayato:**
+
+— Se você parar de me fazer falar, um pouco mais.
+
+Na passagem do outro lado, Ken ouviu a última frase. A luz branca crescia à medida que ele descia. Desligou o visor pra enxergar onde acabavam os degraus.
+
+Na ponta da plataforma, um homem de paletó rasgado sacudia pétalas da calça. Ao ouvir os passos, ergueu os olhos.
+
+**Furuta:**
+
+— Ah, professor. Você veio pelo caminho curto.
 
 <!-- fim do capítulo 129 -->
 
 ## Capítulo 130 — Os filhos do Jardim
 
-### Dois irmãos
+### A bilheteria
 
-Kaiko olhou pra Arima de cima da antiga bilheteria. Quando o viu alcançar os óculos por dentro do casaco, fez o gesto automático de mostrar dois dedos. Era o teste que aplicava no Jardim quando um aluno começava a tropeçar.
+O rapaz ao lado de Hirako endireitou as costas. Do outro lado da porta, uma moça fez o mesmo. Arima conhecia aquele movimento. Ainda acordava às vezes com os calcanhares juntos, deitado de lado na cama.
 
-Arima mostrou um dedo só. Atrás dele, Eto soltou uma gargalhada tão sincera que Hinami se assustou.
+Kaiko olhava pra eles do alto da antiga bilheteria.
+
+**Moça:**
+
+— Ele viu a gente?
+
+**Arima:**
+
+— Faz tempo.
+
+**Moça:**
+
+— Eu perguntei pro Take.
+
+**Hirako:**
+
+— E desde quando vocês dois acham que eu enxergo melhor que ele?
+
+Arima tirou os óculos do bolso. Kaiko levantou dois dedos. Era o teste que aplicava no Jardim quando um aluno começava a tropeçar.
+
+Arima mostrou um dedo só.
+
+Atrás dele, Eto soltou uma gargalhada tão sincera que Hinami se assustou.
+
+**Eto:**
+
+— Você tá aprendendo umas coisas ótimas com os meus amigos.
+
+**Arima:**
+
+— Quantos ele mostrou?
+
+Eto parou de rir.
+
+**Arima:**
+
+— Eu tô perguntando a sério.
+
+**Eto:**
+
+— Dois. E desceu da bilheteria. Tá vindo pelo seu lado.
+
+Kaiko parou junto à grade caída. Por cima do ombro dele, os homens de V se espalhavam pela praça.
 
 **Kaiko:**
 
-— Você ainda tem alguma coisa minha.
+— Você ainda tem alguma coisa minha, Kishou.
 
 **Arima:**
 
 — Tenho uma lista inteira de crianças que vocês ainda esperam receber de volta.
 
-A IXA interceptou o avanço de Kaiko. Dessa vez Arima perdeu a distância por mais de um braço. Hirako ocupou a esquerda antes que a falha lhe custasse a vida. Ui passou por baixo da lança e obrigou Kaiko a girar.
+**Kaiko:**
 
-Juuzou já esperava do outro lado.
+— Lê o primeiro nome.
 
-### Nas flores
+O rapaz ao lado de Hirako abriu a boca.
 
-Furuta contou a Ken que no Jardim havia uma árvore onde Rize subia pra não ouvir os adultos combinando o futuro dela. Ele ficava no chão, contando quanto tempo levava até as pernas dela aparecerem entre as folhas.
+**Hirako:**
+
+— Você quer mesmo que ele saiba como você se chama agora?
+
+O rapaz fechou a boca. Deu um passo pra trás. A moça apertou a mão dele.
+
+### Debaixo do rio
+
+**Furuta:**
+
+— Quando eu era pequeno, tinha uma árvore tão alta no Jardim que, daqui de baixo, eu só via a sola do sapato dela.
+
+Ken olhou pra cima. As flores saíam até das rachaduras do teto.
+
+**Kaneki:**
+
+— Da Rize?
+
+**Furuta:**
+
+— Ela subia quando os velhos começavam a conversar sobre os filhos que ela ia ter. Fazia assim com o pé.
+
+Apoiou o calcanhar na beirada da plataforma e balançou a ponta do sapato.
+
+**Furuta:**
+
+— Um dia parou. Eu fiquei lá embaixo até escurecer. Achei que tinha caído pro outro lado do muro.
+
+**Kaneki:**
+
+— E ela?
+
+**Furuta:**
+
+— Tava lá em cima lendo. Tinha tirado o sapato e pendurado num galho pra eu ir embora.
+
+Riu sozinho. Ken conhecia a sensação de passar um tempão olhando pra Rize até ela levantar os olhos de um livro.
 
 **Furuta:**
 
@@ -22391,27 +22791,115 @@ Furuta contou a Ken que no Jardim havia uma árvore onde Rize subia pra não ouv
 
 — Ela não voltou.
 
-O primeiro golpe atingiu o lugar onde Ken estivera. Flores se abriram no ar como papel rasgado.
+### Na praça
+
+A IXA bateu no ferro da grade. Arima tinha errado a distância por mais de um braço.
+
+Hirako ocupou a esquerda antes que a falha lhe custasse a vida. Ui passou por baixo da lança. Kaiko girou. Do lado em que devia encontrar os dois antigos alunos, encontrou Juuzou.
+
+**Juuzou:**
+
+— Oi.
+
+A pancada arrastou os dois até a bilheteria. O vidro estalou nas costas de Juuzou.
+
+Eto puxou Arima pra trás da mureta. Uma das lentes dos óculos caiu no colo dela. A armação foi parar na sarjeta.
+
+**Arima:**
+
+— Os meninos?
+
+**Eto:**
+
+— Eles tão…
+
+O rapaz do Jardim apareceu correndo na frente dos Ternos Brancos. A moça vinha ao lado dele, segurando a ponta de uma gravata pra guiar um homem com o rosto coberto de pó.
+
+**Eto:**
+
+— Olha só. Você saiu da frente e eles até que se viram bem.
+
+### Nas flores
+
+**Kaneki:**
+
+— Você voltou lá? Depois que ela foi embora?
+
+**Furuta:**
+
+— Todo dia.
+
+O pé saiu da beirada. O primeiro golpe atingiu o lugar onde Ken estivera. Flores se abriram no ar como papel rasgado.
 
 <!-- fim do capítulo 130 -->
 
 ## Capítulo 131 — A vida que ele queria
 
-### O núcleo
+### A plataforma
 
-Furuta lutava como quem conhecia o corpo do adversário por dentro. No Jardim, Furuta estudara as lutas de Arima. Ken as conhecia do outro lado da lâmina. Quando Ken se protegia à esquerda, a kagune do outro já o esperava à direita.
+Na primeira vez que Arima o derrubara daquele jeito, Ken tinha passado a tarde inteira com uma bolsa de gelo no ombro, sentado no chão da sala de treino.
 
-A lâmina atravessou a capa. Ken soltou o tecido e avançou por dentro da curva. Os dois caíram na água.
+Na segunda, a bolsa já estava esperando por ele em cima do banco.
 
 **Furuta:**
 
-— Valeu a pena? Tudo isso por uma mulher e uma criança que você nem conhece?
+— Terceira.
 
-Ken tentou sair. A pressão debaixo da superfície dobrou o metal das botas. Desativou as placas pesadas. Ao sentir o chão, empurrou o rival até os dois voltarem a respirar.
+Ken bateu de costas na plataforma. O ar saiu todo de uma vez.
 
 **Kaneki:**
 
-— Hoje de manhã um amigo me pediu pra ficar quieto e escutar. Eu consegui por uns vinte minutos. Ele dormiu na cadeira.
+— Você… tava lá?
+
+**Furuta:**
+
+— Na salinha de cima. A gente tinha que assistir e escrever o que você fazia de errado. Eu parei de entregar na sexta semana.
+
+Ken rolou. A kagune de Furuta atravessou a capa e arrancou uma lasca do degrau junto à orelha dele.
+
+**Furuta:**
+
+— Ele repetia tanto as aulas que dava pra entregar a mesma folha o ano inteiro.
+
+**Kaneki:**
+
+— Ele lia?
+
+**Furuta:**
+
+— Corrigia até a pontuação.
+
+Ken soltou a capa. Avançou por dentro da curva da kagune e os dois caíram na água.
+
+O fundo cedeu sob as botas. Alguma coisa se enrolou nas placas de metal e puxou. Por um instante Ken viu a luz das flores se afastando, o paletó preto subindo feito um guarda-chuva aberto.
+
+Desligou as placas pesadas. Os pés escaparam e bateram num degrau. Quando voltou à tona, trazia um punhado do paletó na mão.
+
+Furuta chegou tossindo à beirada. Tentou se erguer pelo braço ferido e escorregou. Ken também precisou de duas tentativas.
+
+Sentaram no mesmo degrau, a uma distância ridícula um do outro.
+
+**Furuta:**
+
+— E aí? Valeu a pena?
+
+Ken espremeu a água da gola.
+
+**Furuta:**
+
+— Tudo isso por uma mulher e uma criança que você nem conhece?
+
+**Kaneki:**
+
+— Hoje de manhã um amigo meu veio sentar do lado da cama. Falou que dessa vez eu ia ficar quieto e escutar até o fim.
+
+**Furuta:**
+
+— Foi difícil?
+
+**Kaneki:**
+
+— Um pouco. Ele dormiu na cadeira.
 
 Furuta cuspiu água e riu.
 
@@ -22421,31 +22909,177 @@ Furuta cuspiu água e riu.
 
 **Kaneki:**
 
-— Tô. É o que você tirou daquele pessoal todo. Um dia pra passar do jeito que quisessem.
+— Tô. Eu fiquei uns vinte minutos ali, esperando ele acordar. Queria muito saber o fim da história.
 
-As duas kagunes se chocaram de novo. Uma luz branca atravessou a parede sob as flores. Por um momento Ken enxergou, do outro lado, o rosto de uma mulher de cabelo comprido.
+**Furuta:**
 
-Furuta perdeu o ritmo.
+— E ele acordou?
 
-Ken entrou pela abertura e o derrubou.
+**Kaneki:**
+
+— Veio uma enfermeira trocar a roupa de cama. Quando eu lembrei de perguntar, ele já tinha ido embora.
+
+Furuta passou a mão no cabelo. Parecia genuinamente aborrecido.
+
+**Furuta:**
+
+— Agora eu também quero saber.
+
+**Kaneki:**
+
+— É o que você tirou daquele pessoal todo. Um dia pra passar do jeito que quisessem. Até pra perder tempo.
+
+A água se levantou entre os dois. Ken recebeu o impacto no peito e atravessou a primeira fileira de flores.
+
+### A salinha de cima
+
+Na sexta semana, depois de dispensar os alunos da galeria, Arima tinha voltado à sala de treino com duas latas de café. Uma gelada, pro ombro de Ken.
+
+**Arima:**
+
+— O que você fica olhando?
+
+**Kaneki:**
+
+— Pro senhor.
+
+**Arima:**
+
+— Pra onde?
+
+**Kaneki:**
+
+— Pra sua mão. Eu sei que o senhor vai trocar de lado. Só não sei quando.
+
+Arima olhou pro vidro escuro da salinha de cima.
+
+**Arima:**
+
+— Já acabou a aula faz dez minutos. Você pode parar de tentar adivinhar o que eu quero ouvir.
+
+Ken baixou a lata.
+
+**Kaneki:**
+
+— Eu olho pro relógio. Fico querendo que acabe.
+
+**Arima:**
+
+— Eu sei. É quando você olha que eu te derrubo.
+
+### A luz
+
+Furuta veio de novo. Ken sentiu o degrau no calcanhar e soube onde ia cair antes mesmo que as duas kagunes se chocassem.
+
+Uma luz branca atravessou a parede sob as flores.
+
+Do outro lado, uma mulher de cabelo comprido abriu a boca. Furuta virou o rosto.
+
+**Furuta:**
+
+— Ri…
+
+A pressão sobre o peito de Ken sumiu. Pela primeira vez, o golpe que vinha sempre do outro lado demorou a chegar.
+
+Ken continuou em frente. A kagune dele atingiu Furuta antes que o olhar do outro voltasse das flores. Os dois bateram na parede. O clarão se apagou.
+
+Furuta escorreu até o degrau de baixo. A mão boa tateou a água à procura de alguma coisa em que se apoiar.
+
+Ken ainda estava de pé quando sentiu os dedos dele se fecharem na barra do seu casaco.
 
 <!-- fim do capítulo 131 -->
 
 ## Capítulo 132 — A última ordem de V
 
-### Na superfície
+### Na bilheteria
 
-Kaiko arrancou o capacete de Juuzou e encontrou um sorriso cheio de sangue. Tarde demais percebeu que a mão que o segurava pelo punho fechara a trava da armadura sobre a própria luva dele.
+Ui ouviu Juuzou chamar uma vez. Na segunda, chegou perto o bastante pra entender.
+
+**Juuzou:**
+
+— Tira ele daqui!
+
+**Ui:**
+
+— Tô tentando!
+
+**Juuzou:**
+
+— O menino, Ui!
+
+Pelo buraco no vidro, Ui viu o rapaz do Jardim encolhido debaixo do guichê. Tinha chegado até ali de volta com os Ternos Brancos. Um pedaço do teto prendia a barra do casaco dele ao chão.
+
+**Ui:**
+
+— Sai do casaco!
+
+**Rapaz:**
+
+— Meu braço tá aí dentro!
+
+Ui se abaixou. A manga escura parecia vazia até ele enxergar, lá no fundo, dois dedos se mexendo. Chamou Naki. Juntos levantaram o pedaço do teto o suficiente pra soltar o rapaz.
+
+Do lado de fora, Kaiko arrancou o capacete de Juuzou e encontrou um sorriso cheio de sangue.
 
 **Juuzou:**
 
 — Agora, Ui.
 
-Ui partiu a lâmina. Hirako o alcançou pelo outro lado. Atrás dos três, os antigos alunos do Jardim abriram a passagem pros Ternos Brancos.
+Kaiko tentou recuar. A luva dele tinha ficado presa na trava da armadura de Juuzou.
 
-Quando Kaiko caiu, ainda tentou chamar os jovens pelo número. Nenhum voltou.
+Ui partiu a lâmina. Hirako o alcançou pelo outro lado. Atrás dos três, a moça do Jardim chamou os companheiros e abriu passagem pros Ternos Brancos.
 
-Arima recolheu os óculos da sarjeta. Uma das hastes estava quebrada. Eto apareceu com uma chave fina e um pequeno saco de parafusos.
+Quando Kaiko caiu, Juuzou foi junto. Bateu a cabeça no meio-fio e ficou deitado, olhando o céu passar do cinza pro branco e voltar.
+
+**Kaiko:**
+
+— Dezessete.
+
+O rapaz com o braço machucado parou de andar.
+
+**Kaiko:**
+
+— Volta aqui.
+
+A moça esperou. Depois de um instante, ele estendeu o braço bom pra ela.
+
+**Rapaz:**
+
+— Você sabe onde é que tão atendendo?
+
+**Moça:**
+
+— Sei. Vem comigo.
+
+Kaiko chamou mais dois números. Ninguém voltou. Hirako ficou ao lado dele até o último homem de V na praça se render.
+
+Ui se ajoelhou junto a Juuzou.
+
+**Ui:**
+
+— Quantos dedos?
+
+**Juuzou:**
+
+— Hoje todo mundo resolveu fazer isso?
+
+**Ui:**
+
+— Quantos?
+
+**Juuzou:**
+
+— Três. Esse aqui tá dobrado pro lado errado.
+
+Ui olhou pra própria mão. Só então começou a doer.
+
+**Juuzou:**
+
+— Enfermeiro! Pra dois!
+
+### Na sarjeta
+
+Arima achou a armação pelo brilho da haste quebrada. Eto apareceu com a lente na palma da mão, uma chave fina e um saquinho de parafusos.
 
 **Arima:**
 
@@ -22455,9 +23089,37 @@ Arima recolheu os óculos da sarjeta. Uma das hastes estava quebrada. Eto aparec
 
 — Meu pai diz que a quantidade de gente nesta família que não enxerga um palmo à frente justifica o investimento.
 
+Tentou encaixar a lente. Na terceira vez, Arima segurou a mão dela.
+
+**Arima:**
+
+— Você tá tremendo.
+
+**Eto:**
+
+— Eu vi você errar.
+
+**Arima:**
+
+— Eu também.
+
+**Eto:**
+
+— Duvido.
+
+A chave minúscula escapou entre os dedos dela. Arima a pegou antes que fosse parar no bueiro. Sentou ao lado de Eto e abriu a mão. Ela pegou a chave de volta.
+
+**Eto:**
+
+— Na próxima, quando eu disser que ele tá vindo pelo seu lado, você me faz o favor de perguntar qual.
+
+**Arima:**
+
+— Combinado.
+
 ### Entrada da estação
 
-Yomo trouxe Uta e Itori até a linha de atendimento. Um agente tentou algemar Uta antes de Sakuya acabar o curativo. Yomo o impediu.
+Sakuya já tinha tirado o vidro do ombro de Uta quando um investigador tentou algemar o braço que ela ainda segurava.
 
 **Yomo:**
 
@@ -22467,39 +23129,195 @@ Yomo trouxe Uta e Itori até a linha de atendimento. Um agente tentou algemar Ut
 
 — Sabia que você ainda gostava de mim.
 
-Yomo entregou ao investigador as duas máscaras do amigo e se sentou pra preencher o depoimento.
+Yomo entregou ao investigador as duas máscaras do amigo. Itori, sentada na cadeira ao lado, viu o homem guardar as duas no mesmo saco.
+
+**Itori:**
+
+— Se ele disser que já tava riscada, é mentira. Eu vi o senhor arranhar essa aí agora.
+
+O investigador suspirou. Pediu outra embalagem e puxou uma folha pra Yomo.
+
+**Investigador:**
+
+— Escreve aqui o que aconteceu no bar. Desde a hora em que ele atacou o senhor.
 
 **Yomo:**
 
-— E vou te visitar. Na quinta, depois das quatro.
+— Eu fui lá atrás dele.
 
-Itori pediu a folha de visitas antes que o sorriso sumisse do rosto de Uta.
+**Investigador:**
+
+— Então começa por aí.
+
+Uta acompanhou a primeira linha de cabeça pra baixo. Na segunda, Sakuya apertou o curativo e ele fechou os olhos.
+
+**Uta:**
+
+— Você disse que ia esperar.
+
+**Yomo:**
+
+— Tô aqui.
+
+**Uta:**
+
+— Eu sei como é. Hoje você espera. Amanhã abre a loja, depois tem que levar café, aí passa um ano.
+
+Yomo terminou de escrever o endereço do bar. Pediu ao investigador os horários de visita.
+
+**Yomo:**
+
+— Quinta, depois das quatro. Dá tempo de fazer a entrega e pegar o trem das três e vinte.
+
+**Uta:**
+
+— Você já viu o horário do trem?
+
+**Yomo:**
+
+— Tive tempo. Você demorou duas horas pra subir uma escada.
+
+Itori estendeu a mão por cima do balcão.
+
+**Itori:**
+
+— Me dá a folha de visitas também.
+
+**Uta:**
+
+— Quinta?
+
+**Itori:**
+
+— Terça. Vai ter que arrumar assunto pra dois dias.
 
 <!-- fim do capítulo 132 -->
 
 ## Capítulo 133 — Amanhã também
 
-### Depois do duelo
+### O degrau de baixo
 
-Furuta tentou levantar duas vezes. Na terceira soltou um suspiro e deixou a cabeça encostar no degrau. A água lavava as flores que grudaram no paletó.
+Furuta tentou se levantar duas vezes. Na terceira, soltou um suspiro e deixou a cabeça encostar no degrau. A água lavava as flores que tinham grudado no paletó.
 
 **Furuta:**
 
 — Você faria tudo outra vez?
 
-Ken pensou na cadeira vazia de Hajime. Nos nomes que ainda não conhecia. No homem que dera a ele o trabalho de ensinar uma turma e na mulher que o mandara abrir um café que já não tinha porta.
-
 **Kaneki:**
 
-— Eu mudaria um monte de coisa. Mas se você quer saber se eu trocava a vida que eu tenho por outra, não.
-
-Furuta fechou os olhos.
+— Desde quando?
 
 **Furuta:**
 
-— Eu queria uma casa. Ela ia reclamar que eu chegava tarde. Eu ia levar alguma coisinha pra criança e ela ia reclamar disso também.
+— Começa no Anteiku. Você vê uma moça bonita com um livro que acabou de ler. Vai falar com ela?
 
-Ken sentou no degrau de baixo. O rádio avisava que Slayer passara pela última curva.
+Ken tentou lembrar o que dissera a Rize naquele dia. Estranho. Lembrava até a cor do marcador que saía do livro. As primeiras palavras tinham sumido.
+
+**Kaneki:**
+
+— Eu ia ter medo.
+
+**Furuta:**
+
+— Dessa vez você já sabe o que acontece.
+
+**Kaneki:**
+
+— É.
+
+**Furuta:**
+
+— E mesmo assim?
+
+A ponta do cartão no bolso raspou no peito de Ken quando ele se sentou. Tirou o plástico e esfregou a superfície com o polegar. A tinta começou a sair. Parou antes que levasse a primeira letra junto.
+
+**Kaneki:**
+
+— Você sabe o nome dos doze que estavam na plataforma?
+
+**Furuta:**
+
+— Tem uma foto muito boa da turma inteira no jornal da CCG.
+
+**Kaneki:**
+
+— Na foto tem vinte e quatro. Eu queria saber quem tava comigo.
+
+**Furuta:**
+
+— Me deixa ver.
+
+Ken aproximou o cartão. Furuta precisou piscar algumas vezes.
+
+**Furuta:**
+
+— Hajime. Esse aí você conhece.
+
+**Kaneki:**
+
+— E o que tava do lado dele?
+
+**Furuta:**
+
+— Como é que ele era?
+
+**Kaneki:**
+
+— A gola era cinza. Tinha o símbolo da CCG aqui no ombro e…
+
+Baixou a mão. Tinha acabado de descrever os vinte e quatro. Tentou outra vez.
+
+**Kaneki:**
+
+— Ele ficava puxando a manga até cobrir os dedos. Quando eu mandei eles levantarem as mãos, ele teve que puxar de volta com os dentes.
+
+Furuta ficou olhando pra própria manga molhada.
+
+**Furuta:**
+
+— Eu não sei.
+
+O rádio avisou que Slayer passara pela última curva. Ken guardou o cartão.
+
+**Kaneki:**
+
+— Eu mudaria um monte de coisa. Se é isso que você quer saber. Mas se você tá perguntando se eu trocava a vida que eu tenho por outra, não.
+
+### A casa
+
+**Furuta:**
+
+— Eu queria uma casa.
+
+A voz dele tinha baixado tanto que Ken precisou se inclinar.
+
+**Furuta:**
+
+— Uma daquelas que têm uma escadinha na entrada. Eu ia chegar tarde. Ela ia reclamar. Eu ia tirar alguma coisinha do bolso pra criança e ela ia reclamar disso também.
+
+**Kaneki:**
+
+— Por quê?
+
+**Furuta:**
+
+— Porque se você trouxer uma coisa toda vez, no dia em que esquecer, como é que faz?
+
+Ken pensou em Touka abrindo os bolsos dele pelo avesso antes de lavar a roupa. Uma vez encontrara um pedaço de pão tão duro que perguntou se devia guardar pra devolver a alguém.
+
+**Furuta:**
+
+— E no dia seguinte eu ia passar na mesma loja. Ia comprar outra coisinha.
+
+**Kaneki:**
+
+— Amanhã também?
+
+**Furuta:**
+
+— Amanhã também.
+
+Fechou os olhos. Ken achou que ele tinha dormido até sentir um puxão fraco no casaco.
 
 **Furuta:**
 
@@ -22511,97 +23329,397 @@ Ken sentou no degrau de baixo. O rádio avisava que Slayer passara pela última 
 
 Furuta assentiu de leve. Ken esperou outra piada. Ela não veio.
 
-Quando Slayer entrou, o homem que procurara pela cidade inteira estava morto. A mão dele ainda segurava o tecido do casaco de Ken.
+### Atrás das flores
+
+Quando Slayer entrou, o homem que procurara pela cidade inteira estava morto. A mão dele ainda segurava a barra do casaco de Ken.
 
 Slayer se agachou, soltou os dedos um a um e ajudou o rapaz a ficar de pé.
 
 **Slayer:**
 
-— E agora?
+— O Ayato ficou na curva. A água já cobriu metade da volta.
+
+**Kaneki:**
+
+— Me empresta a sua luz?
+
+Slayer iluminou a parede. Ken afastou as flores com as duas mãos. Na superfície lisa, à altura do seu rosto, uma boca se abriu.
 
 **Kaneki:**
 
 — Tem alguém ali dentro.
 
+Pediu que Slayer baixasse a luz até o queixo da mulher. A cabeça acompanhou o movimento da dele. Ken recuou um passo.
+
+**Slayer:**
+
+— Você conhece?
+
+**Kaneki:**
+
+— Conheço. Ela ficou lá em cima.
+
 <!-- fim do capítulo 133 -->
 
 ## Capítulo 134 — A mulher da mesa dobrável
 
-### Na base
+### A mesa dobrável
 
-Rize viu o próprio rosto surgir na transmissão. Tinha o cabelo do comprimento que ela usava antes de conhecer Ken. A pele junto à orelha direita não tinha a pequena cicatriz que ela ganhara, mais tarde, na primeira tentativa de sair do laboratório.
+Annette chegou da igreja com uma mancha de sopa na manga. Rize viu a mancha, viu que ela vinha sozinha e puxou com o pé a cadeira da frente.
+
+**Rize:**
+
+— Cadê o Amon?
+
+**Annette:**
+
+— Com a Akira. Eu já volto pra lá. O Ken pediu pra falar com você.
+
+**Rize:**
+
+— E precisa dessa gente toda?
+
+Annette olhou em volta. Dois soldados, um médico e um rapaz com um rolo de fio debaixo do braço esperavam que ela ligasse a tela.
+
+**Annette:**
+
+— Só até o moço do fio me dizer onde enfia essa ponta.
+
+O rapaz mostrou. Annette esperou que os quatro saíssem. Kimi já estava fechando o caderno quando Rize pôs o pente no meio das páginas.
+
+**Rize:**
+
+— Você fica. Se eu tiver que ler aquela letra de novo, vou precisar de ajuda.
+
+A primeira coisa que apareceu na transmissão foi uma orelha.
+
+Rize levou a mão à sua. Encontrou com a unha a cicatriz pequena que ganhara na primeira tentativa de sair do laboratório. Na tela, a pele era lisa. A imagem se afastou até mostrar o rosto inteiro e o cabelo do comprimento que ela usava antes de conhecer Ken.
+
+**Kimi:**
+
+— Na folha da caixa treze…
+
+**Rize:**
+
+— Ela tá ouvindo a gente?
+
+Kimi olhou pra Annette.
 
 **Rize:**
 
 — Pede pra ele falar com ela.
 
-Kimi ia dizer alguma coisa sobre os registros da caixa treze. Annette pousou a mão no caderno.
-
-**Annette:**
-
-— Ken. A Rize tá aqui comigo. Ela quer que você descubra se essa pessoa aí consegue responder.
-
 ### No fundo
 
-Ken se aproximou da forma suspensa. Perguntou se estava ouvindo. A boca dela se mexeu repetindo os movimentos da dele. Quando Ken parou, ela parou. Quando a massa atrás da cabeça pulsou, dezenas de bocas iguais se abriram pelo corredor.
+**Kaneki:**
 
-Shockwave isolou na imagem as ramificações que alimentavam a névoa da superfície. Todas vinham do mesmo ponto atrás do rosto.
+— Você consegue me ouvir?
 
-Rize pediu o microfone.
+A boca da mulher desenhou a última sílaba junto com ele. Ken aproximou o ouvido. Só escutou a água correndo por trás da parede.
 
-**Rize:**
+**Rize, pelo rádio:**
 
-— Ele guardou uma parte de mim antes que eu pudesse dizer qualquer coisa. E quando eu disse, guardou do mesmo jeito. Quero que acabe com isso, Ken.
+— Faz uma pergunta que dê pra responder com a cabeça.
 
 **Kaneki:**
 
-— Eu vi você lá dentro. Quando eu tava dormindo.
+— Quer que eu tire você daí?
+
+A cabeça permaneceu imóvel. Ken inclinou a sua. A outra acompanhou.
 
 **Rize:**
 
-— Alguma coisa que eu deva saber?
+— Fica quietinho um instante.
+
+Ken ficou. Na tela da mesa, Rize viu a boca parar exatamente quando a dele parou. Um instante depois a massa atrás da cabeça se contraiu. Dezenas de bocas iguais se abriram ao longo do corredor.
+
+Do fone de Annette veio a voz de Shockwave pedindo que Kimi comparasse as duas imagens. Ela abriu no monitor a gravação da amostra da estação. Uma batida. As bocas se abriram. Outra. A linha que indicava a emissão de névoa subiu de novo.
+
+**Kimi:**
+
+— Tá vendo onde os ramos se juntam? Atrás do rosto?
+
+**Rize:**
+
+— Tô vendo.
+
+**Kimi:**
+
+— Eu reconheço esse desenho. É o tecido que continuou crescendo depois que tiraram o Ken. Tem uma cópia da página na sua gaveta.
+
+Rize tirou a chave do bolso. Ficou com ela na mão até as pontas dos dentes deixarem uma marca funda na pele.
+
+**Rize:**
+
+— Me dá o microfone.
+
+### Duas cadeiras
+
+**Rize:**
+
+— Ken, na noite em que você tava lá dentro eu fiquei aqui com a Annette. Nessa mesma mesa. Você lembra de ter me visto?
 
 **Kaneki:**
 
-— Eu tava esperando que você me perdoasse.
-
-A mulher na base olhou pro batente encostado à mesa.
+— No café. Tinha uma de você em cada cadeira. No fim sobrou uma só, lendo.
 
 **Rize:**
 
-— Você vai ter que me dar mais tempo do que uma noite de sono.
+— Pelo menos uma de nós conseguiu.
+
+Ken soltou uma risada curta. Rize ouviu a respiração dele mudar.
+
+**Kaneki:**
+
+— Eu sabia que era coisa da minha cabeça. Mesmo assim eu fiquei esperando você dizer uma coisa.
+
+**Rize:**
+
+— O quê?
+
+**Kaneki:**
+
+— Que me perdoava.
+
+A mulher à mesa passou o polegar por um dos riscos de lápis no batente que Annette trouxera da casa de Shachi.
+
+**Rize:**
+
+— E eu disse?
+
+**Kaneki:**
+
+— Você virou a página.
+
+**Rize:**
+
+— Pois é. Você vai ter que me dar mais tempo do que uma noite de sono, Ken. E pode ser que eu nunca diga.
+
+**Kaneki:**
+
+— Eu sei.
+
+**Rize:**
+
+— Sabe mesmo?
+
+Ele demorou um pouco.
+
+**Kaneki:**
+
+— Eu queria ouvir até agora.
+
+Rize largou a chave na mesa. Virou o caderno pra página da saída da caixa. Embaixo do carimbo, o nome de Furuta.
+
+**Rize:**
+
+— Guardaram uma parte de mim antes que eu pudesse dizer qualquer coisa. Quando eu disse que não podiam usar, ele mandou buscar do mesmo jeito.
+
+O barulho da água quase cobria a voz de Ken. A cada onda ela perdia uma palavrinha do que ele dizia.
+
+**Rize:**
+
+— Ken, olha aqui pra mim. Pra câmera.
+
+Ele olhou.
+
+**Rize:**
+
+— Eu quero que você corte. Ali atrás, onde junta tudo. E quero ficar aqui até acabar.
+
+**Kaneki:**
+
+— Tá bom.
+
+Annette começou a se levantar. Rize segurou a manga manchada.
+
+**Rize:**
+
+— Traz uma cadeira pra você também.
 
 <!-- fim do capítulo 134 -->
 
 ## Capítulo 135 — O corte
 
-### Debaixo do rio
+### A curva
 
-Ayato calculou que tinham três minutos antes que o teto descesse. Slayer olhou pra água entrando pela fresta no concreto e dividiu a estimativa pela metade.
+Ayato desenhou um risco no teto com a ponta da unha. A rachadura passou dele antes que terminasse de contar até cinco.
 
-Ken tirou a luva. Tocou o rosto de tecido vivo na altura em que deveria haver uma cicatriz. Durante anos imaginara que a vida inteira tinha acabado no primeiro encontro com aquela mulher. Agora ouvia Rize do outro lado do rádio mandando Annette trazer uma cadeira.
+**Ayato:**
+
+— Ken, eu dou uns três minutos pra isso aqui descer.
+
+**Slayer, pelo rádio:**
+
+— Quanto você ainda tem de ar?
+
+**Ayato:**
+
+— A gente tá falando do teto.
+
+**Slayer:**
+
+— Eu sei.
+
+Ayato olhou o indicador da reserva que Slayer tinha entregado a ele. Deu um tapinha de leve pra ver se o número mudava. Mudou pra menos.
+
+**Ayato:**
+
+— Um minuto e meio.
+
+**Slayer:**
+
+— Então é isso que a gente tem.
+
+Ayato voltou até a faixa de azulejo. A água cobria os quadradinhos que o cunhado tinha limpado. Mergulhou a mão. Seguiu a fileira até a curva e encontrou uma corrente fria passando entre os dedos.
+
+**Ayato:**
+
+— Touka, tá aí?
+
+**Touka:**
+
+— Tô.
+
+**Ayato:**
+
+— Aquela saída velha dá no rio mesmo?
+
+**Touka:**
+
+— Dá no coletor que passa embaixo do cais. O que você achou?
+
+**Ayato:**
+
+— Água de fora. Tá gelada pra cacete.
+
+**Touka:**
+
+— E os dois?
+
+**Ayato:**
+
+— Vou buscar.
+
+### A plataforma
+
+Ken tirou a luva. Tocou o rosto de tecido vivo na altura em que deveria haver uma cicatriz.
+
+Durante anos imaginara que a vida inteira tinha acabado no primeiro encontro com aquela mulher. Agora ouvia Rize do outro lado do rádio brigando com Annette porque ela tinha arrumado uma cadeira com uma perna curta.
 
 **Kaneki:**
 
 — Obrigado por atender.
 
-A mão dele afundou atrás da forma que alimentava o núcleo. A kagune se fechou em torno das ramificações. Quando puxou, cada extensão vermelha ao longo da passagem acompanhou o movimento.
+**Rize:**
 
-As luzes do traje apagaram.
+— Ken?
 
-### Superfície
+**Kaneki:**
 
-O primeiro sinal de que alguma coisa mudara foi o barulho dos pássaros. Até então a vibração do Dragão tinha ocupado todo o espaço entre um alarme e outro.
+— Oi.
 
-Kimi conferiu a medição. A emissão nova caíra a zero. Ainda havia gente exposta nas ruas e áreas em que os médicos não conseguiam entrar.
+**Rize:**
+
+— Quando sair daí, lava essa mão antes de passar no olho. Arde feito o diabo.
+
+Ele afastou o cabelo do rosto. Viu os ramos se juntarem bem onde Kimi mostrara. A cada batida, o mesmo movimento corria pela parede até desaparecer debaixo dos pés de Slayer.
+
+**Kaneki:**
+
+— Se eu puxar, vem o chão junto.
+
+**Slayer:**
+
+— Até onde?
+
+Ken seguiu com os olhos a linha vermelha que atravessava o último degrau. A ponta sumia dentro da rachadura no alto da curva.
+
+**Kaneki:**
+
+— Até o Ayato.
+
+Slayer já estava na água quando o rapaz apareceu na entrada.
+
+**Ayato:**
+
+— O que vocês tão esperando?
+
+**Kaneki:**
+
+— Você sair daí!
+
+Um pedaço do teto desceu. Slayer chegou por baixo dele e o segurou a um palmo da cabeça de Ayato. A água mudou de direção. As flores começaram a correr pra curva.
+
+**Slayer:**
+
+— Agora, Ken!
+
+Ken enfiou a mão atrás da forma. Sentiu a pulsação na palma inteira. A kagune se fechou em volta dos ramos. Por um segundo, tudo veio junto, o rosto, as flores, o chão.
+
+Então ele cortou.
+
+As extensões vermelhas ao longo da passagem se encolheram de uma vez. O degrau virou debaixo dos pés de Ken. A última coisa que viu antes que as luzes do traje apagassem foi a mão de Ayato tentando alcançar a dele.
+
+### Na superfície
+
+O primeiro a ouvir os pássaros foi Yoshimura. Parou com a chaleira inclinada sobre o coador. Até ali, a vibração do Dragão tinha ocupado todo o espaço entre um alarme e outro.
+
+Na mesa dobrável, Kimi esperou a linha subir de novo.
+
+**Rize:**
+
+— Quantas batidas já deviam ter vindo?
+
+**Kimi:**
+
+— Quatro.
+
+**Rize:**
+
+— E agora?
+
+**Kimi:**
+
+— Cinco.
+
+O rapaz das comunicações apareceu na porta.
+
+**Rapaz:**
+
+— Posso passar pro pessoal da rua que acabou?
+
+**Kimi:**
+
+— Diz que parou de sair névoa nova. Ainda tem gente respirando a que ficou lá. A equipe da ponte já conseguiu entrar?
+
+O rapaz correu pra perguntar. Annette sentiu a cadeira parar de balançar. Rize tinha enfiado o caderno dobrado debaixo do pé mais curto.
 
 Na mesa de comando, o ponto de Ayato desapareceu. Depois o de Slayer.
 
-Arima pegou o rádio. A chave do :re permanecia presa no mapa com fita transparente.
+Touka já tinha riscado no mapa o caminho do coletor até o cais. Tentou soltar o papel debaixo do plástico. Antes de descer, Ken tinha devolvido a chave do :re ao quadradinho vazio. Uma ponta da fita que ele usara pra prender a chave grudou na manga de Touka.
 
 **Arima:**
 
-— Touka, vai pro rio. Eu fico aqui.
+— Touka.
+
+Ela puxou com força demais. A fita rasgou.
+
+**Touka:**
+
+— Eu falei pra ele por onde sair. Se eu largar aqui e eles chamarem de novo…
+
+Arima estendeu a mão. Touka colocou o rádio nela.
+
+**Arima:**
+
+— Me mostra onde é a curva.
+
+Ela guiou o dedo dele pelo traço de lápis até a margem do rio.
+
+**Arima:**
+
+— Pode ir. Eu fico aqui.
 
 <!-- fim do capítulo 135 -->
 
@@ -22609,29 +23727,91 @@ Arima pegou o rádio. A chave do :re permanecia presa no mapa com fita transpare
 
 ### O leito
 
-Ayato achou Ken pelo tato. Agarrou a gola do traje, bateu as costas no que sobrou da parede e perdeu o pouco ar que conseguira guardar.
+Ayato achou Ken pelo tato. Primeiro a borda lisa do capacete. Depois o lugar onde a gola se dobrava pra dentro. Enfiou a mão esquerda ali e puxou até bater de costas no que sobrara da parede.
 
-A luva que Arata alargara prendeu num pedaço de ferro. A costura nova cedeu. Ayato deixou o couro pra trás e estendeu a asa contra a correnteza.
+O ar que ainda tinha na boca escapou. As bolhas subiram junto à orelha e viraram de repente pra direita.
 
-Acima dele, dois braços verdes seguravam uma placa de concreto. O espaço entre a placa e a parede dava pra uma pessoa.
+A água corria pro coletor.
 
-Empurrou Ken primeiro. Passou de lado. Virou e procurou a mão de Slayer.
+Tentou ir junto. O braço direito ficou pra trás.
+
+A luva de couro tinha prendido num pedaço de ferro. Ayato fechou a mão por reflexo, como fizera na margem do rio quando o pai perguntara se ainda pinicava.
+
+Dessa vez sentiu a linha correr.
+
+O primeiro ponto soltou no pulso. O segundo, na base do polegar. Ayato puxou de novo. A costura que Arata abrira e refizera naquela manhã cedeu inteira. A mão saiu da luva só com a proteção fina do traje.
+
+Acima dele, dois braços verdes ainda seguravam a placa de concreto. Entre a placa e a parede, o espaço dava pra uma pessoa.
+
+Empurrou Ken primeiro. Passou de lado, estendeu a asa contra a correnteza e encontrou um resto de ar debaixo da curva do teto.
 
 **Ayato:**
 
 — Agora você!
 
-O comandante soltou o concreto. A água os lançou no coletor antigo, por cima do desnível, até que o rio enfim se abriu sobre a cabeça deles.
+Slayer soltou uma das mãos. A placa baixou junto. A borda da ombreira bateu no concreto e ficou presa.
 
-### O cais
+**Ayato:**
 
-Touka avistou a asa antes do barco de resgate. Correu até a escada de ferro. O primeiro a chegar foi o irmão, puxando o marido dela pela gola com uma mão sem luva. O terceiro emergiu atrás, coberto de lodo.
+— Me dá a outra!
+
+**Slayer:**
+
+— Se eu soltar, você vai ter que segurar os dois.
+
+**Ayato:**
+
+— Eu sei contar até dois também, porra!
+
+A mão verde se fechou na dele. Por um instante Ayato sentiu todo o peso de Slayer no pulso direito. Depois a placa caiu e a água empurrou os três pelo coletor antigo, por cima do desnível.
+
+A asa raspou no fundo. Ayato dobrou o corpo em volta de Ken. Quando conseguiu abrir os olhos, havia um pedaço de céu entre os dois.
+
+### A escada do cais
+
+Touka avistou a asa antes do pessoal do barco.
+
+**Touka:**
+
+— À esquerda! Volta um pouco!
+
+O piloto olhou pra própria esquerda.
+
+**Touka:**
+
+— A minha! Aqui, ó!
+
+Correu até a escada de ferro. Desceu dois degraus e se sentou no patamar, um braço passado por trás do corrimão. Estendeu o outro pro irmão.
+
+**Ayato:**
+
+— Você ficou maluca?
+
+**Touka:**
+
+— Me dá a mão!
+
+**Ayato:**
+
+— Pega ele primeiro!
+
+Ela agarrou a gola ao lado dos dedos do irmão. Um socorrista chegou por cima do ombro dela. Entre os três, puseram Ken de costas no patamar. Ayato subiu de joelhos, a mão direita sem a luva de couro.
+
+**Touka:**
+
+— Cadê o terceiro?
+
+Uma mão verde apareceu na borda do barco. O piloto tentou ajudar. O barco inclinou tanto que o homem acabou sentado no fundo.
+
+Slayer soltou a borda e veio nadando até a escada.
 
 **Touka:**
 
 — Ken?
 
-Ele tossiu. O visor, de volta à vida com a bateria de reserva, fazia uma pergunta que ela não podia ler.
+Ele tossiu. Uma luz fraca acendeu dentro do capacete. A bateria de reserva levou alguns segundos pra devolver as letras ao visor.
+
+*Quem vai voltar com você?*
 
 **Kaneki:**
 
@@ -22645,9 +23825,75 @@ Ele tossiu. O visor, de volta à vida com a bateria de reserva, fazia uma pergun
 
 — Tô respondendo pro traje.
 
-Touka começou a rir com a testa encostada na dele.
+Touka começou a rir com a testa encostada na dele. Riu até sentir o marido procurar a mão dela. Apertou os dedos dele com tanta força que Ken reclamou.
 
-Slayer deitou no cais. A primeira coisa que pediu pelo rádio foi uma contagem de todas as equipes. A segunda foi que alguém trouxesse uma chave grande o bastante pra tirar um peixe de dentro da ombreira.
+**Ayato:**
+
+— Fala pro negócio aí que veio mais um.
+
+**Kaneki:**
+
+— Tony, dá pra pôr dois nomes?
+
+**Tony, pelo rádio:**
+
+— Dá. Só espera um pouco que eu tô tentando convencer seu sogro a me devolver o microfone.
+
+**Arata:**
+
+— Ayato?
+
+O rapaz olhou pro pulso direito. Escondeu a mão debaixo do braço.
+
+**Ayato:**
+
+— Pai, eu perdi uma.
+
+**Arata:**
+
+— Uma o quê?
+
+**Ayato:**
+
+— Das luvas. Abriu bem ali onde você mexeu.
+
+Houve um silêncio. Ayato ouviu a porta de um carro bater.
+
+**Arata:**
+
+— Consegue mexer os dedos?
+
+Ayato fechou a mão e abriu. Do outro lado do cais, junto ao carro, um homem com uma toalha no ombro levantou o polegar.
+
+Ayato fez o mesmo.
+
+### No alto da escada
+
+Slayer deitou no cais. Uma coisa bateu duas vezes dentro da ombreira. O socorrista se abaixou pra escutar. Na terceira pancada apareceu a ponta de uma cauda prateada.
+
+**Slayer:**
+
+— Arruma uma chave grande pra mim?
+
+O rapaz saiu correndo. Slayer chamou Price.
+
+**Price:**
+
+— Tô vendo os três daqui.
+
+**Slayer:**
+
+— E os outros?
+
+**Price:**
+
+— A última chamada foi antes de cair o teto. Quer que eu comece por quem tava no rio?
+
+Slayer virou a cabeça. Ayato tinha finalmente conseguido a toalha e agora tentava secar os cabelos da irmã com ela. Ken, sentado no patamar, abria o bolso do peito com cuidado.
+
+**Slayer:**
+
+— Começa pelo rio. Depois chama as vinte e uma equipes. Quero a contagem de todo mundo.
 
 <!-- fim do capítulo 136 -->
 
