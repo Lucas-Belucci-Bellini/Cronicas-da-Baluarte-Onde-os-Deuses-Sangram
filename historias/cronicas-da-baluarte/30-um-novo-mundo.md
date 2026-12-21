@@ -4429,39 +4429,41 @@ Do outro lado da parede, como se tivesse ouvido, ele tossiu.
 
 ## Capítulo 13 — A segunda via
 
-### O som da prateleira
+### O chiado
 
 Annette tinha decorado o barulho.
 
-Desde a noite anterior, na oficina, ouvira a gravação de Mori tantas vezes que agora, no corredor escuro do subsolo da Cochlea, conseguia separar o ruído do aparelho de todos os outros. Por baixo da sirene, por baixo do zumbido das celas presas entre andares, por baixo das botas de Lindow no piso molhado, vinha aquele chiado curto, um intervalo, outro chiado. Uma máquina empurrando ar pra dentro de alguém que não conseguia fazer isso sozinho.
+Ouvira a gravação de Mori tantas vezes na oficina que agora, no subsolo escuro da Cochlea, conseguia separar aquele som de todos os outros. Por baixo da sirene, por baixo das botas de Lindow no chão molhado, por baixo do próprio coração batendo no ouvido, estava ele. Um chiado curto. Uma pausa. Outro chiado.
+
+Uma máquina respirando por alguém.
 
 **Annette:**
 
 — Esquerda.
 
-Lindow virou à esquerda sem perguntar. Sakuya vinha atrás com a bolsa de atendimento no ombro e uma lanterna presa ao cano da arma. A luz batia em portas numeradas, todas com a pintura descascada, todas com a mesma placa de metal parafusada no meio: ALA DESATIVADA. A sinalização de emergência daquele corredor nem acendia. Alguém tinha tirado as lâmpadas.
+Lindow virou sem perguntar. Sakuya vinha atrás, com a lanterna presa ao cano da arma, e a luz passava por portas de tinta descascada, todas com a mesma placa: ALA DESATIVADA. Alguém tinha tirado as lâmpadas do corredor. Não queimado. Tirado.
 
-O traje de Annette tinha fechado em modo de combate no momento em que a cápsula tocou o chão. Ela ainda não estava acostumada com aquilo. A camada branca endurecia nas juntas, o visor baixava sozinho e o mundo ganhava uma borda azulada onde o calor dos corpos aparecia em manchas amarelas. Pelo visor, o corredor estava vazio. Do outro lado da parede da direita havia três manchas deitadas, quase imóveis, e uma quarta, sentada no chão, que se mexia.
+O visor do traje mostrava o mundo com uma borda azul, e do outro lado da parede da direita havia manchas amarelas de calor. Três deitadas. Uma sentada, que se mexia.
 
 **Lindow:**
 
-— A porta é aquela?
+— A porta é qual?
 
 **Annette:**
 
-— Não sei. A planta que o Sam conseguiu é de quinze anos atrás.
+— Não sei.
 
 **Lindow:**
 
-— Então qualquer uma.
+— Ótimo. Então qualquer uma.
 
-A parede da direita estremeceu.
+A parede estremeceu antes que ele escolhesse.
 
-Um pedaço de reboco caiu na frente deles. Depois outro, maior. Depois a parede inteira se abriu pra dentro, de cima até embaixo, e no lugar dela apareceu um ombro de metal do tamanho de um carro. O ombro recuou devagar, levando junto o resto da alvenaria, e no buraco ficou só a luz vermelha do olho de Shockwave, olhando de fora pra dentro.
+O reboco caiu primeiro, em placas. Depois a parede inteira veio pra dentro, de cima a baixo, e no lugar dela surgiu um ombro de metal do tamanho de um carro. O ombro recuou devagar, levando o entulho junto, e no buraco ficou só o olho vermelho de Shockwave, olhando lá de fora.
 
 **Shockwave:**
 
-— A ala tem uma entrada pelo pátio de serviço. Achei mais conveniente.
+— Havia uma entrada pelo pátio de serviço. Achei mais conveniente.
 
 **Lindow:**
 
@@ -4471,29 +4473,33 @@ Um pedaço de reboco caiu na frente deles. Depois outro, maior. Depois a parede 
 
 — Para mim.
 
-Annette entrou pelo buraco.
+Annette passou pelo buraco antes que a poeira baixasse.
 
-### Enfermaria
+### Os leitos
 
-Era uma sala comprida, com oito leitos de ferro encostados na parede. Cinco estavam vazios, com os colchões enrolados e amarrados com barbante. Nos outros três havia gente. Dois homens muito velhos e uma mulher de cabelo curto, todos com máscara no rosto, todos ligados a aparelhos antigos com o mesmo chiado da gravação. Os fios desciam pra uma tomada no chão, junto de uma extensão que alguém tinha puxado do corredor.
+Oito camas de ferro contra a parede. Cinco vazias, com o colchão enrolado e amarrado com barbante, como se alguém tivesse feito mudança e esquecido de levar. Nas outras três, dois velhos e uma mulher de cabelo curto, de máscara no rosto, ligados a aparelhos tão antigos que tinham botão de girar. Os fios iam todos pra uma extensão só, puxada do corredor por baixo da porta.
 
-Sakuya foi direto pros leitos. Annette viu as mãos dela verificarem pulso, máscara, tubo, tudo na mesma ordem, rápido, como quem já fez aquilo em lugares piores.
+Se alguém tropeçasse naquele fio, três pessoas paravam de respirar.
+
+Sakuya foi direto pros leitos. Pulso, máscara, tubo. Pulso, máscara, tubo. As mãos dela não hesitavam.
 
 **Sakuya:**
 
-— Estão sedados. Sedação pesada.
+— Sedados. Faz tempo.
 
 **Annette:**
 
-— Desde quando?
+— Quanto tempo?
+
+Sakuya levantou o braço de um dos velhos. A pele ficou marcada onde os dedos dela tocaram, e demorou a voltar.
 
 **Sakuya:**
 
-— Pelo jeito, faz muito tempo.
+— Muito.
 
-No meio da sala, entre os leitos e o buraco na parede, havia um carrinho de lavanderia virado. O lençol cinza que o cobria tinha caído no chão. Ao lado dele, sentada no piso frio, com as costas apoiadas na perna de um leito, estava uma mulher de uns cinquenta anos, de cabelo preso num coque desfeito e roupa de interna. A perna esquerda tinha gesso do tornozelo ao joelho. A calça do uniforme estava dobrada por cima do gesso, apertada demais, enrolada várias vezes, do jeito que alguém dobra quando quer enfiar uma pessoa num lugar estreito.
+No meio da sala havia um carrinho de lavanderia virado de lado. E encostada na perna de uma das camas, sentada no chão frio, uma mulher de uns cinquenta anos, de coque desfeito e uniforme de interna. A perna esquerda estava engessada do tornozelo ao joelho, e por cima do gesso alguém tinha enrolado a barra da calça várias vezes, apertado, do jeito que se dobra uma coisa pra fazer caber num lugar pequeno.
 
-Ela levantou os olhos pra Annette e pareceu escolher, entre todas as coisas que podia sentir, a curiosidade.
+Ela olhou pra Annette. Pro traje branco. Pro buraco na parede. Pareceu escolher, entre tudo o que podia sentir, a curiosidade.
 
 **Mulher:**
 
@@ -4501,33 +4507,33 @@ Ela levantou os olhos pra Annette e pareceu escolher, entre todas as coisas que 
 
 **Annette:**
 
-— Não. A senhora tá machucada?
+— Não, senhora.
 
 **Mulher:**
 
-— Só a perna. Que já tava. Eles me largaram quando a parede começou a tremer. O moço de risca no cabelo correu primeiro.
+— Ah. Que bom. Os da lavanderia correram quando a parede começou a tremer. O de risca no cabelo correu primeiro.
 
-Annette se ajoelhou ao lado dela. A placa de identificação no peito do uniforme tinha um número. Quarenta e seis.
+No peito do uniforme dela havia uma placa. Quarenta e seis.
 
-Pelo buraco na parede, Shockwave inclinou a cabeça. Um feixe fino de luz vermelha passou pela placa, depois pelo rosto da mulher, depois foi embora.
+Lá fora, Shockwave inclinou a cabeça. Um fio de luz vermelha passou pela placa, pelo rosto dela, e se apagou.
 
 **Shockwave:**
 
-— Segundo o sistema da instalação, a interna quarenta e seis deixou a Cochlea há onze dias. Transferência concluída. Destino: instituição de tratamento psiquiátrico no Distrito 9.
+— Segundo o sistema, a interna quarenta e seis saiu da Cochlea há onze dias. Transferida para uma clínica psiquiátrica no Distrito 9.
 
-A mulher olhou pro buraco. Pro olho vermelho. Pro tamanho do que estava do outro lado do buraco. Annette viu a garganta dela se mexer.
+A mulher olhou pro olho vermelho. Pro tamanho do que estava do outro lado do buraco. Engoliu.
 
 **Mulher:**
 
-— Queria muito.
+— Eu queria muito.
 
-Lindow riu pelo nariz. Sakuya olhou feio pra ele.
+Lindow riu pelo nariz. Sakuya olhou feio pra ele, e ele parou.
 
 ### A música
 
-Foi aí que os alto-falantes do teto começaram a cantar.
+Foi aí que o alto-falante do teto começou a cantar.
 
-Annette levou um susto. Todos levaram, menos Shockwave. A voz saiu de uma caixa velha presa no canto da sala, chiando, cheia de estática, e Annette demorou a perceber que era uma voz de menina. Cantava devagar, meio desafinada no começo, uma música que Annette não conhecia sobre uma menina que tinha esquecido o caminho de casa.
+Uma caixa velha, presa no canto, chiando de estática. E dentro da estática, uma voz de menina. Cantava devagar, meio desafinada no começo, uma música sobre uma menina que tinha esquecido o caminho de casa.
 
 A mulher do gesso fechou os olhos.
 
@@ -4541,97 +4547,59 @@ A mulher do gesso fechou os olhos.
 
 **Mulher:**
 
-— A gente divide o cano da pia.
+— A gente divide o cano da pia. Ela bate três vezes de manhã pra dizer bom-dia.
 
-Na segunda estrofe, outra voz entrou, adulta, um pouco antes da hora, segurando o tom pra menina respirar. Annette só conhecia a voz de Ryoko Fueguchi pelas gravações que Sam passara na oficina e não conseguiria reconhecê-la entre outras. A mulher do gesso conseguiu. Abriu a boca e cantou junto, baixinho, errando a letra do mesmo jeito que devia ter errado todas as noites. Do outro lado do buraco, Shockwave ficou imóvel, escutando.
+Na segunda estrofe, entrou uma voz de mulher, um pouco antes da hora, segurando o tom pra menina poder respirar. Ryoko. Annette nunca tinha ouvido a voz dela ao vivo e não saberia reconhecer. A mulher do gesso sabia. Abriu a boca e cantou junto, baixinho, errando a mesma palavra que devia errar todas as noites.
 
-Na pausa entre as estrofes, a resposta veio do prédio inteiro. Batidas em grades. Vozes. Alguém assobiando. Um homem gritando de muito longe que não sabia a letra mas que estava ali.
+E na pausa entre as estrofes, o prédio respondeu.
 
-A mulher do gesso chorava sem fazer barulho, ainda cantando.
+Batidas em grade. Muitas. De cima, de baixo, de longe. Alguém assobiando a melodia. Um homem gritando de muito longe que não sabia a letra mas estava ali.
 
-Annette olhou pra calça dobrada em cima do gesso. Sakuya já estava ajoelhada do outro lado, desfazendo a dobra, uma volta por vez, devagar, até a pele inchada do joelho aparecer, marcada em vermelho pelas costuras.
+Annette ficou parada no meio da sala, de capacete, de traje de combate, com uma arma na cintura, e sentiu os olhos arderem dentro do visor.
+
+Sakuya já estava ajoelhada ao lado da mulher, desenrolando a barra da calça de cima do gesso. Uma volta. Outra. Devagar, até aparecer o joelho inchado, marcado de vermelho pela costura.
 
 **Sakuya:**
 
-— Quem dobrou isso aqui queria que coubesse.
+— Quem dobrou isso queria que coubesse.
 
 **Mulher:**
 
 — No carrinho. Disseram que era só até o elevador.
 
-### A via azul
+A mulher continuou cantando enquanto Sakuya trabalhava. As lágrimas desciam sem barulho nenhum, e ela não limpava.
 
-Do lado do leito mais próximo havia uma mesinha de metal com uma gaveta. Lindow abriu a gaveta com a ponta da lâmina e encontrou uma pasta de papelão com o nome da ala escrito à mão. Dentro havia formulários de transferência. Muitos. Cada um em três vias, branca, rosa e azul. A branca ia pro arquivo, a rosa pra instituição que recebia o preso, a azul ficava com o médico que atestava as condições de transporte.
+### A assinatura
 
-As vias azuis estavam todas ali.
+Lindow tinha achado uma pasta numa gaveta. Abriu, folheou, fez uma careta e jogou pra Annette por cima de uma cama.
 
-Annette achou a da interna quarenta e seis em menos de um minuto. Atestado de condições de transporte. Paciente apta. Assinatura do médico responsável no pé da folha.
+Eram papéis de transferência. Annette achou o da quarenta e seis sem procurar, porque estava por cima. *Paciente apta para transporte.* E embaixo, uma assinatura.
 
-Conhecia a assinatura.
+Annette parou de respirar.
 
-Pegou do próprio cinto a bolsa impermeável onde carregava os documentos que Amon reunira antes de desaparecer. Lá dentro, numa das folhas, estava a cópia do atestado de transporte de Ryoko Fueguchi. Mesmo médico. Mesma assinatura, a mesma inclinação, o mesmo traço comprido no fim do sobrenome que terminava num pequeno borrão de tinta, como se a caneta tivesse falhado e voltado.
+Conhecia aquela assinatura. O traço comprido no fim do sobrenome, e o pequeno borrão de tinta no final, onde a caneta-tinteiro sempre falhava. O médico do ambulatório do Distrito 20. Um velho gentil que guardava bala de menta no bolso do jaleco pra dar às crianças depois da vacina.
 
-Annette pôs as duas folhas lado a lado em cima do colchão enrolado.
+Ela tinha ido ao enterro dele em abril.
 
-**Annette:**
+Lembrava da chuva. Lembrava de o Amon ter sido o único investigador do 20 que apareceu, de terno escuro, segurando o guarda-chuva sobre a viúva a cerimônia inteira e ficando ele mesmo encharcado.
 
-— Estive no enterro dele em abril.
-
-**Lindow:**
-
-— Do médico?
-
-**Annette:**
-
-— Do médico. Ele cuidava do ambulatório do Distrito 20. Tinha mania de assinar com caneta-tinteiro. A caneta borrava sempre no mesmo lugar. Ele morreu de infarto na escada do metrô, numa sexta-feira, e no sábado o Amon foi o único investigador do 20 que apareceu no velório.
-
-Ela tocou o visor e ampliou as duas imagens. O traje fez o resto. As duas assinaturas cresceram até ocupar o campo inteiro de visão, uma por cima da outra, e a máquina procurou diferenças.
-
-Não havia nenhuma. Nem uma fibra do papel fora do lugar. Até o borrão era idêntico, ponto por ponto, como se a tinta tivesse falhado do mesmo jeito em duas folhas diferentes, com seis meses de diferença, na mão de um homem que estava enterrado desde abril.
-
-**Annette:**
-
-— Até o borrão voltou à vida.
+Virou a folha seguinte. A mesma assinatura. A seguinte. A mesma. O mesmo borrão, no mesmo lugar, idêntico, como se um morto tivesse passado meses sentado numa sala do subsolo assinando a saída de gente que nunca saiu dali.
 
 **Shockwave:**
 
-— Reprodução por impressão. Provavelmente digitalizada de um documento anterior à morte do signatário. A mesma imagem aparece em pelo menos quarenta formulários desta pasta.
+— Impressa. Copiada de um documento antigo. Quarenta e três folhas nesta pasta.
 
 **Lindow:**
 
-— Quarenta?
+— Quarenta e três pessoas.
 
-**Shockwave:**
+Ninguém respondeu. O chiado dos aparelhos continuou.
 
-— Quarenta e três.
-
-Lindow fechou a pasta devagar.
-
-Do corredor, a voz de Sakuya chamou pelo rádio. Ela tinha ido buscar outra maca na cápsula e encontrara dois guardas sentados no chão do corredor de cima, com o rosto sujo de pó, sem arma, esperando alguém dizer o que fazer.
-
-**Sakuya:**
-
-— Preciso de mais uma maca. E de alguém pra explicar pra eles que a gente não vai matar ninguém.
-
-**Lindow:**
-
-— Diz que eu vou.
-
-**Sakuya:**
-
-— Eles vão acreditar mais se não for você.
-
-Lindow encolheu os ombros e saiu mesmo assim.
+Annette fechou a pasta.
 
 ### O recado
 
-Annette se ajoelhou de novo ao lado da interna quarenta e seis.
-
-**Annette:**
-
-— A gente vai levar a senhora daqui. Vai ter um médico de verdade e uma cama com lençol limpo.
-
-A mulher fez que sim. Depois, quando Annette se levantou, a mão dela agarrou o braço branco do traje, na altura do cotovelo. Agarrou com força. A camada de combate registrou a pressão e mostrou um número no canto do visor que Annette ignorou.
+Quando ela se levantou, a mulher do gesso agarrou o braço dela. Agarrou com força, na altura do cotovelo, e não largou.
 
 **Mulher:**
 
@@ -4643,47 +4611,53 @@ A mulher fez que sim. Depois, quando Annette se levantou, a mão dela agarrou o 
 
 **Mulher:**
 
-— Ele vem no sábado. Todo segundo sábado. Traz bala de gengibre, que eu nem gosto, porque o pai dele gostava. Se ele chegar e disserem que eu fui transferida, ele vai pro Distrito 9. Vai ficar no portão de lá pedindo pra me ver. E lá vão dizer que eu nunca cheguei.
+— Ele vem no segundo sábado do mês. Traz bala de gengibre, que eu nem gosto, mas o pai dele gostava. Se ele chegar e falarem que eu fui transferida, ele vai pro Distrito 9. Vai ficar no portão de lá pedindo pra me ver. E lá vão dizer que eu nunca cheguei.
 
-Annette não soube o que responder. Lembrou do próprio gravador. Do botão gasto de tanto apertar, da mensagem de Amon marcada como favorita, do barulho da balsa se afastando.
+Annette abriu a boca e não achou nada pra dizer.
 
-Tirou o gravador do bolso do cinto, apertou o botão e pôs na mão da mulher.
+Pensou no próprio gravador, no bolso do cinto. No botão gasto de tanto apertar. Na mensagem de Amon que ela ouvia toda noite antes de dormir, ele avisando, todo sem graça, que ia chegar tarde, e o barulho da balsa indo embora no fundo.
+
+Tirou o gravador do bolso. Apertou o botão vermelho. Pôs na mão da mulher.
 
 **Annette:**
 
 — Fala pra ele. O que a senhora quiser. A gente entrega.
 
-A mulher olhou pro aparelho por muito tempo. Depois aproximou a boca e começou a falar, primeiro baixo e atrapalhado, depois mais firme. Disse o nome do filho. Disse que a perna estava melhor. Disse que tinha gente boa cantando no prédio. Pediu que ele não fosse pro Distrito 9.
+A mulher olhou pro aparelho como se fosse uma coisa frágil. Depois chegou a boca perto e começou a falar. Baixinho, atrapalhada, depois mais firme. Disse o nome do filho. Disse que a perna estava melhor. Disse que tinha gente boa cantando no prédio. Pediu pra ele não ir pro Distrito 9.
 
-Annette se afastou pra dar a ela um pouco de espaço.
+Annette se afastou pra deixar ela falar sozinha.
 
-### O peso
+### Três quilos
 
-Na pasta de Lindow, por baixo das vias azuis, havia um envelope pardo mais grosso. Annette o abriu porque não tinha mais nada pra fazer com as mãos.
+No fundo da pasta havia um envelope pardo. Annette abriu porque precisava fazer alguma coisa com as mãos.
 
-Eram recibos. Notas de transporte da lavanderia Senda, a mesma lavanderia do caminhão que Price passara uma tarde estudando nas gravações das docas. A mesma que, segundo os papéis da contabilidade, tinha transportado quatrocentos quilos de roupa de cama de Rushima num domingo em que Amon pedira reembolso por dois cafés. No domingo anterior ao desaparecimento, ele tinha posto aquela conta na frente dela, no ambulatório, e dito que era a coisa mais idiota que já tinha visto. Ninguém leva quatrocentos quilos de lençol pra uma ilha que tem lavanderia própria.
+Notas da lavanderia Senda. Ela conhecia aquele nome. Amon tinha jogado uma conta da Senda na mesa dela, semanas antes de sumir, rindo de raiva: quatrocentos quilos de lençol levados pra Rushima num domingo. *Quem leva lençol pra uma ilha que tem lavanderia própria, Annette? Quem?*
 
-Ela folheou os recibos. Todos eram cobrados na conta da enfermaria da Cochlea. Todos tinham a mesma rota. Enfermaria desativada, elevador de carga, cais de serviço, Rushima. Na coluna do conteúdo, todos diziam roupa de enfermaria. Na coluna do peso, alguém tinha preenchido os quilos a máquina.
+Ela folheou as notas sem ler direito. Até a última.
 
-O último recibo era diferente. Era de domingo, o domingo em que Amon pegou a balsa das dez. A rota ia do terminal de passageiros de Rushima ao armazém quatro, sem passar pela Cochlea. Um volume só. E na coluna do peso, a lápis, escrito por alguém com pressa, um número.
+A última era de um domingo. O domingo em que Amon pegou a balsa das dez e não voltou. Um volume só, do terminal de Rushima até um tal armazém quatro. E na coluna do peso, a lápis, às pressas, um número.
 
 Annette conhecia aquele número.
 
-Três semanas antes, no ambulatório do Distrito 20, Amon tinha subido na balança pra exame periódico, olhado pro visor e reclamado em voz alta que aquilo estava errado, que ele não tinha engordado três quilos em um mês, que a balança devia estar desregulada. A enfermeira mandou descer e subir de novo. Deu o mesmo número. Annette riu dele a tarde inteira. Ele passou a semana sem comer o doce do café.
+Três semanas antes de sumir, Amon tinha subido na balança do ambulatório pro exame periódico. Olhou o visor e reclamou alto que estava errado, que não tinha engordado três quilos num mês, que a balança era uma porcaria. A enfermeira mandou descer e subir de novo. Deu o mesmo número. Annette riu dele a tarde inteira. Ele passou a semana sem comer o doce do café, de pirraça.
 
 Era aquele número. Com os três quilos.
 
-O chiado dos aparelhos continuou. A música nos alto-falantes tinha chegado à última estrofe, a da menina que chegava em casa. A mulher do gesso falava baixinho no gravador.
+Annette ficou de joelhos no chão frio, segurando a nota com as duas mãos. O alto-falante cantava a última estrofe, a da menina que finalmente chegava em casa. Atrás dela, a mulher do gesso falava com o filho dentro de um gravador.
 
-Annette dobrou o recibo duas vezes e guardou dentro do traje, contra o peito, onde a camada branca fechou por cima.
+Alguém tinha pesado o Amon. Ninguém pesa um corpo pra mandar pra um armazém. Pesa uma carga. Uma carga viva.
 
-Depois ligou o rádio no canal que Akira lhe dera na bilheteria da balsa.
+Dobrou a nota duas vezes e guardou dentro do traje, contra o peito, e a camada branca fechou por cima.
+
+Ligou o rádio no canal que Akira tinha dado a ela na bilheteria da balsa.
 
 **Annette:**
 
 — Akira. Armazém quatro. Ele tá no armazém quatro.
 
-Só veio estática. Do outro lado da baía, no mesmo instante, alguma coisa explodia no pátio das caldeiras.
+Só veio estática.
+
+E do outro lado da baía, no mesmo instante, alguma coisa explodiu no pátio das caldeiras.
 
 <!-- fim do capítulo 13 -->
 
