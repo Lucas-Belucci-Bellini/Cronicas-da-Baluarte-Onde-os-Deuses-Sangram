@@ -17763,7 +17763,25 @@ Lembrou do alicate que continuava no bolso do paletó desde a festa e enfiou a m
 
 ### Cantina
 
-Hide tirou o alicate do bolso e, com ele, uma chuva de migalhas de bolo. Touka reconheceu o cabo amarelo.
+Hide tirou o alicate do bolso e, com ele, uma chuva de migalhas de bolo. Uma caiu dentro do copo. Touka viu o pedaço de cobertura boiar no restinho de café.
+
+**Touka:**
+
+— Você guardou bolo no bolso?
+
+**Hide:**
+
+— Era pro caminho de volta.
+
+Bateu o forro do paletó sobre a lixeira. Quando tornou a sentar, Touka tinha pegado o alicate pelo cabo amarelo.
+
+**Touka:**
+
+— Foi isso que fez vocês dois demorarem tanto?
+
+**Hide:**
+
+— O fecho da corrente dele. Eu falei pra deixar comigo até depois da festa. Ele disse que sem aquilo não entrava.
 
 **Touka:**
 
@@ -17771,19 +17789,49 @@ Hide tirou o alicate do bolso e, com ele, uma chuva de migalhas de bolo. Touka r
 
 **Hide:**
 
-— Então era seu? O Ken me pediu ajuda antes de entrar no salão. O que ele tava usando?
+— Então a corrente era sua? O que ele tava usando nela?
 
-Touka fechou a mão sobre o anel que trazia consigo.
+Touka procurou no bolso de dentro da roupa o anel de Hikari. Tinha guardado ali antes da cerimônia, com medo de confundir os dois na hora de pôr a aliança nova no dedo de Ken.
 
 **Touka:**
 
 — O do meu pai. Eu dei pra ele.
 
-O aquecedor da máquina ligou com um estalo. Uma moeda recusada apareceu no compartimento. Touka olhou a moeda, o anel e o corredor por onde tinham passado duas vezes sem conseguir notícia nenhuma.
+**Hide:**
+
+— Ah. Ainda bem que eu consegui fechar.
+
+Touka quis saber se tinha ficado firme. Hide mostrou com a ponta do alicate onde tinha apertado a argolinha que prendia o fecho ao último elo. Até tinha dado um puxão pra conferir. Ken reclamara que ele ia acabar levando um pedaço da nuca junto.
+
+O aquecedor da máquina ligou com um estalo. Uma moeda recusada caiu no compartimento. Hide enfiou dois dedos na abertura e tentou pescar a moeda pela borda.
 
 **Touka:**
 
-— Hide, vem comigo.
+— Como é que ela sabe?
+
+**Hide:**
+
+— Quem?
+
+**Touka:**
+
+— A máquina. Como é que ela sabe que você pôs uma moeda errada?
+
+**Hide:**
+
+— Eu pus a certa. Ela que é uma filha da…
+
+Touka já estava de pé. Hide viu o anel da mãe dela sumir na mão fechada.
+
+**Touka:**
+
+— A gente pode procurar o anel do meu pai.
+
+Deu dois passos pelo corredor e voltou pra buscar Hide.
+
+**Touka:**
+
+— Vem comigo. Conta pra eles o que você fez na corrente.
 
 ### Laboratório
 
@@ -17797,17 +17845,41 @@ Kimi ainda discutia o mapa com Shockwave quando Touka entrou.
 
 — Qual seria a finalidade?
 
-Touka abriu a mão. Na palma, uma aliança antiga.
+Touka abriu a mão.
 
 **Touka:**
 
-— Eu dei o outro pro Ken. Ele sempre carrega no pescoço.
+— O Ken tá com o outro desse par no pescoço. Se eu passar um detector por cima de onde ele tá, dá pra ouvir?
 
-O olho de Shockwave ficou imóvel. A caneta de Kimi bateu no chão.
+Kimi largou a caneta. Ela rolou pela bancada e bateu no chão.
 
 **Kimi:**
 
-— Meu Deus… É isso! O detector pode encontrar o anel mesmo que a gente não consiga distinguir os sinais vitais dele dos do Dragão.
+— Meu Deus… A gente pode passar a noite inteira ouvindo o coração dele em cada pedaço dessa coisa. O anel só tá em um lugar.
+
+**Hide:**
+
+— Eu mesmo fechei a corrente. Tava bem presa quando ele entrou no salão.
+
+Shockwave estendeu a mão enorme. Touka pousou o anel na ponta de um dedo. Do outro lado da mesa, Slayer se levantou pra ver.
+
+**Shockwave:**
+
+— A essa distância, sim. A resposta vai variar com a espessura do tecido sobre o objeto. E há uma quantidade considerável de metal espalhada pela cidade.
+
+**Touka:**
+
+— Eu sei. Tinha um trem em cima da minha cabeça.
+
+**Kimi:**
+
+— Dá pra testar aqui. A gente ainda tem o material que veio da ponte.
+
+Shockwave devolveu o anel. Pediu a um dos engenheiros o aparelho que ele usara pra encontrar os cabos enterrados no terreno de exposições.
+
+Na primeira passagem, o detector apitou de uma ponta à outra da bancada. Tony, que acabava de entrar, pediu licença, puxou a gaveta cheia de ferramentas e levou a gaveta inteira pro pátio.
+
+Na segunda, Touka ouviu um apito curto. Mudou o anel de lugar debaixo da amostra enquanto Kimi estava de costas. Kimi voltou, passou o aparelho e parou com o dedo a dois centímetros do aro.
 
 **Slayer:**
 
@@ -17815,13 +17887,7 @@ O olho de Shockwave ficou imóvel. A caneta de Kimi bateu no chão.
 
 **Shockwave:**
 
-— Passamos horas procurando uma assinatura biológica numa estrutura inteira que compartilha essa assinatura.
-
-Ele estendeu a mão enorme. Touka pousou o anel na ponta de um dedo.
-
-**Shockwave:**
-
-— Uma abordagem extremamente simples. E lógica.
+— Funciona. Vamos precisar de gente pra conferir cada sinal.
 
 **Slayer:**
 
@@ -17841,19 +17907,63 @@ Ele estendeu a mão enorme. Touka pousou o anel na ponta de um dedo.
 
 ### Quatro e vinte
 
-O último detector da base saiu na garupa da moto de Ayato. Marude contemplou no mapa os bairros que continuavam sem cobertura e perguntou se aquele era um bom momento pra se aposentar também.
+O último detector da base saiu na garupa da moto de Ayato. Touka tinha insistido em levar o aparelho entre os dois, dentro da capa. Na primeira curva, a ponta do cabo deu uma pancada no capacete do irmão.
 
-Shuu pediu licença pra usar o telefone da sala.
+Marude acompanhou a luz vermelha da moto até a saída do terreno. Voltou ao mapa e perguntou se aquele era um bom momento pra se aposentar também.
+
+Tinham começado a distribuir os aparelhos pelas duas margens do rio ao mesmo tempo. A turma que saíra pela direita chegara à ponte. A da esquerda tinha parado no segundo quarteirão. Sobrava uma cidade inteira do lado de cá dos trilhos.
+
+**Price:**
+
+— Posso tirar um de cada dupla da avenida.
+
+**Marude:**
+
+— Quantos ficam em cada dupla?
+
+**Price:**
+
+— Um.
+
+**Marude:**
+
+— E quando esse um cair, quem é que vai me avisar?
+
+Shuu pediu licença pra usar o telefone da sala. Precisou afastar o aparelho do ouvido enquanto esperava atender. Tinha esquecido o volume em que o pai gostava de ouvir ópera de madrugada.
 
 **Shuu:**
 
 — Papa? Eu preciso de uma coisa que talvez o senhor não tenha em casa.
 
-Do outro lado da linha, Mirumo ouviu os números sem interromper. Pediu ao filho que desse um beijo em Karren por ele. Ligou pro primeiro-ministro.
+Do outro lado da linha, a soprano terminou uma nota comprida. Mirumo ouviu os números sem interromper.
+
+**Mirumo:**
+
+— E se eu conseguir metade?
+
+Shuu cobriu o bocal. Price estendeu a régua sobre o mapa. Deslocou uma ponta até a estação, manteve a outra no lugar com o polegar e fez a conta no verso de um recibo.
+
+**Shuu:**
+
+— Cobrimos os dois lados do rio. Os bairros atrás da estação vão ter que esperar a volta do primeiro turno.
+
+**Mirumo:**
+
+— E quanto tempo falta pra isso?
+
+Shuu olhou pra Price. O capitão virou o recibo outra vez. Ainda estava em branco o espaço onde devia entrar a hora de retorno da primeira dupla.
+
+**Shuu:**
+
+— Ninguém voltou ainda, papa.
+
+Mirumo pediu ao filho que desse um beijo em Karren por ele. Desligou e ligou pro primeiro-ministro.
 
 ### Seis e cinco
 
 O encarregado do primeiro caminhão exigiu recibo. O do segundo pediu café. O terceiro tinha vindo de um aeroporto com os aparelhos ainda etiquetados por terminal.
+
+Marude reconheceu a voz de Mirumo no telefone de Shuu e tomou o aparelho da mão dele.
 
 **Marude:**
 
@@ -17863,13 +17973,25 @@ O encarregado do primeiro caminhão exigiu recibo. O do segundo pediu café. O t
 
 — A oportunidade de continuar sendo primeiro-ministro de uma capital onde se possa morar.
 
-Karren entregou a prancheta a Shuu. O pulso que machucara ao empurrá-lo de volta pro heliponto ainda precisava de uma tala quando ela escrevia por muito tempo.
+Na traseira do terceiro caminhão, Karren discutia com um rapaz que queria levar os detectores do aeroporto pra ponte. Tinha recebido a ordem por escrito. Mostrou a ela a folha dobrada, com a assinatura de Marude bem embaixo.
+
+Karren virou a folha. No verso, o pessoal que aguardava equipamento atrás da estação tinha feito uma lista de nomes e endereços. O primeiro era o de uma escola onde as famílias do Distrito 24 esperavam desde a noite anterior.
+
+**Karren:**
+
+— Se você levar tudo pra ponte eu vou ter que telefonar pra essa gente. Me empresta seu telefone?
+
+O rapaz olhou em volta à procura de Marude. Achou o homem a tempo de vê-lo riscar a própria assinatura.
+
+Price mandou o primeiro caminhão completar a margem esquerda. O segundo foi descarregado ali mesmo pelas duplas da avenida. No terceiro, Karren arrumou lugar na cabine pra um investigador que conhecia os bairros atrás da estação e sabia quais ruas ainda davam passagem. Na escola, os moradores iam mostrar às equipes da Goat os caminhos a pé entre um abrigo e outro.
+
+Quando o caminhão saiu, Karren entregou a prancheta a Shuu. O pulso que machucara ao empurrá-lo de volta pro heliponto ainda precisava de uma tala quando ela escrevia por muito tempo. Shuu soltou a tira de cima, que tinha deixado uma marca funda.
 
 **Karren:**
 
 — Seu pai mandou alguma coisa pra mim?
 
-Shuu beijou a testa dela. Depois apontou o primeiro caminhão.
+Shuu beijou a testa dela. Depois tirou de trás da prancheta um copo com tampa.
 
 **Shuu:**
 
@@ -17891,9 +18013,57 @@ O detector apitou debaixo do pé de Touka. Ela caiu de joelhos e abriu a superf�
 
 Era uma fivela.
 
-Na segunda vez achou um fragmento preto do traje. Tony confirmou pelo rádio que pertencia ao ombro. Na terceira, a corrente de um relógio veio inteira, enrolada num tufo de tecido.
+Tinha uma tira de couro presa na ponta e, do outro lado, alguma coisa pesada que cedia um pouco a cada puxão. Touka pediu ao irmão que segurasse a abertura. Foi soltando a tira aos poucos, com medo do que ia encontrar dentro do sapato.
 
-Touka sentou sobre os calcanhares. As mãos já doíam.
+Saiu do buraco uma mala de viagem.
+
+Ayato abriu a mala ali mesmo. Entre duas camisas bem passadas havia uma nécessaire com um cortador de unha e um vidro de colônia quebrado. O cheiro ficou nas luvas de Touka pelo resto da manhã.
+
+**Ayato:**
+
+— Qual das duas cores?
+
+Touka tinha esquecido. Precisou chamar Hide pelo rádio.
+
+**Hide:**
+
+— Branca onde vocês terminaram. Amarela onde precisa voltar com mais gente. Escreve o que achou, senão daqui a pouco alguém abre tudo de novo.
+
+A caneta falhou no plástico molhado. Ayato secou a bandeira na barriga da camisa e escreveu *mala* em letras grandes.
+
+Na segunda vez acharam um fragmento preto. Cabia na concha da mão de Touka. Ela limpou a borda com a ponta do polegar até aparecer uma listra clara, funda o bastante pra prender a unha.
+
+Tony pediu que virasse a peça pra câmera.
+
+**Tony:**
+
+— É do ombro. Chega um pouco mais perto da parte quebrada.
+
+Touka obedeceu. Do outro lado ouviu uma cadeira arrastar.
+
+**Touka:**
+
+— Ele tava com isso quando caiu?
+
+**Tony:**
+
+— Tava. Eu vi a hora que fez esse risco.
+
+Ayato já tinha enfiado o braço até o cotovelo no lugar de onde saíra a placa. Os dois abriram a camada de cima até a beirada da ponte. Embaixo passava água. Touka viu uma embalagem de bala entrar por uma ponta, rodar perto da mão do irmão e sumir na direção da avenida.
+
+**Ayato:**
+
+— Pode ter vindo de qualquer lugar.
+
+**Touka:**
+
+— Eu vi.
+
+Deixaram uma bandeira amarela. Yomo prometeu voltar com gente pra acompanhar o caminho da água por baixo.
+
+Na terceira vez, a corrente veio inteira, enrolada num tufo de tecido. Touka chegou a chamar o irmão pelo nome antes de encontrar o relógio na outra ponta.
+
+Sentou sobre os calcanhares. Tinha apertado tanto o cabo do detector que os dedos ficaram curvos quando abriu a mão.
 
 **Ayato:**
 
@@ -17909,11 +18079,31 @@ Touka sentou sobre os calcanhares. As mãos já doíam.
 
 O aparelho mudou de mãos. Ayato deu dez passos, voltou dois, inclinou o sensor e arrancou da massa uma pequena chave de bicicleta.
 
-Na avenida, o investigador da cicatriz marcava os trechos examinados junto ao homem de uma orelha só. A cada apito um deles levantava a mão. O outro deixava uma bandeira no local.
+Olhou pra irmã.
 
-Touka pediu mais bandeiras.
+**Touka:**
 
-Ao olhar pra trás pela primeira vez, viu centenas delas, brancas e amarelas, tremulando da estação até o alto da ponte. Em cada uma alguém tinha parado, se ajoelhado e procurado o marido dela com as próprias mãos.
+— Idiota.
+
+Ele fez uma reverência curta e seguiu adiante.
+
+Na avenida, o investigador da cicatriz levantou a mão. O homem de uma orelha só se agachou ao lado dele. Touka viu os dois tirarem alguma coisa comprida do chão, discutirem um pouco e decidirem pela branca.
+
+Procurou uma bandeira pra marcar o lugar da chave. Só sobrava o elástico do maço no bolso de Ayato.
+
+**Touka:**
+
+— Hide, manda mais pra ponte.
+
+**Hide:**
+
+— Já foi um rapaz aí com dois maços. Consegue ver ele daí?
+
+Touka se levantou e olhou pra trás pela primeira vez desde que tinha descido da moto.
+
+Demorou pra encontrar o rapaz. Ele vinha da estação, parando de vez em quando pra entregar um punhado de bandeiras a alguém. Atrás dele, centenas delas, brancas e amarelas, tremulavam até o alto da ponte.
+
+Em cada uma alguém tinha parado, se ajoelhado e procurado o marido dela com as próprias mãos.
 
 <!-- fim do capítulo 83 -->
 
@@ -17921,15 +18111,49 @@ Ao olhar pra trás pela primeira vez, viu centenas delas, brancas e amarelas, tr
 
 ### Viaduto norte
 
-A primeira criatura atingiu o teto de um ônibus vazio. Dobrou o veículo ao meio e ficou agachada no vão, a cabeça virando de um lado pro outro à procura do som mais próximo.
+O investigador da cicatriz ouviu o estrondo pelo ouvido bom. Virou pra direita. O homem que estava daquele lado tinha sumido.
 
-O detector do investigador apitou.
+A primeira criatura atingira o teto de um ônibus vazio. Dobrou o veículo ao meio e ficou agachada no vão, a cabeça virando de um lado pro outro à procura do som mais próximo.
 
-O ghoul da orelha ferida o derrubou um instante antes de a criatura saltar. Os dois rolaram por baixo do ônibus e viram dezenas de formas se desprendendo da massa acima deles.
+O detector apitou.
+
+O ghoul da orelha ferida acertou o investigador na cintura um instante antes do salto. Os dois rolaram pra debaixo da frente do ônibus. A criatura caiu onde o homem estava de pé e levou o detector junto quando tornou a subir.
+
+Do chão dava pra ver a barriga da massa que cobria o viaduto. Dezenas de formas se desprendiam dela. Uma caiu tão perto que o ônibus andou um palmo pra trás.
+
+**Investigador:**
+
+— Vamos sair pelo outro lado.
+
+**Ghoul:**
+
+— Vai você. Meu pé tá debaixo da roda.
+
+O investigador se arrastou até o pneu. Só dava pra ver a biqueira da bota de borracha. Tentou puxar o companheiro pela perna e recebeu um chute da outra.
+
+**Ghoul:**
+
+— Quer levar o pé separado?
+
+**Investigador:**
+
+— Você consegue tirar a bota?
+
+**Ghoul:**
+
+— Se você parar de puxar!
+
+O investigador virou de costas, apoiou os pés no meio-fio e empurrou a lateral da carroceria com o ombro. O ônibus balançou nas molas. Na segunda tentativa sentiu o calcanhar do outro homem raspar nas costas dele.
+
+Saíram debaixo do ônibus juntos. A bota ficou.
+
+### Na avenida
 
 **Marude:**
 
 — Quantos são?
+
+Mabuchi tinha começado a contar pelo monitor do trânsito. Na terceira câmera reconheceu o mesmo ônibus que já tinha visto na primeira, dessa vez de frente. Perdeu a conta tentando descobrir quantos dos bichos tinham atravessado a rua.
 
 **Mabuchi:**
 
@@ -17939,9 +18163,23 @@ O ghoul da orelha ferida o derrubou um instante antes de a criatura saltar. Os d
 
 — Depois. Pessoal da sede, comigo na rua. Ghouls e Quinx, continuem procurando!
 
-A primeira linha de investigadores se organizou entre os aparelhos e as criaturas. Atrás dela, Lenka recolheu o motorista que voltara pra buscar a bolsa. Sakuya levou o homem até um posto montado na carroceria de um caminhão.
+A primeira linha de investigadores se formou entre as criaturas e o pessoal dos detectores. Atrás dela, Lenka alcançou um homem de camisa azul que corria na direção do ônibus amassado.
 
-No alto da ponte, o braço do Gipsy desceu formando uma cobertura sobre as bandeiras.
+**Motorista:**
+
+— Minha bolsa tá lá dentro!
+
+**Lenka:**
+
+— O que tem na bolsa?
+
+**Motorista:**
+
+— A chave de casa. Minha mulher tá lá fora com as crianças!
+
+Sakuya levou o homem até o posto montado na carroceria de um caminhão. Emprestou o telefone pra ele avisar à mulher que podia chamar o chaveiro. O motorista só lembrava o número de casa. Precisou começar três vezes a repetir de memória a musiquinha que os filhos tinham inventado pra decorar o celular da mãe.
+
+No alto da ponte, o braço do Gipsy desceu formando uma cobertura sobre as bandeiras. A primeira pancada na parte de cima da mão fez chover pedrinhas na cabeça de Ayato. Ele olhou pra irmã. Touka já tinha voltado a procurar.
 
 Mabuchi finalmente trouxe a estimativa. Marude leu, dobrou a folha e enfiou no bolso.
 
@@ -17949,7 +18187,27 @@ Mabuchi finalmente trouxe a estimativa. Marude leu, dobrou a folha e enfiou no b
 
 — Ainda bem que eu perguntei depois.
 
-Um dos homens que ele acabara de mandar pra rua era o funcionário que havia vinte anos cuidava da folha de pagamento. Na fotografia que saiu no jornal, foi ele quem apareceu salvando o ghoul de uma orelha só.
+### Junto ao ônibus
+
+Na fotografia que saiu no jornal, o homem que havia vinte anos cuidava da folha de pagamento da CCG aparecia carregando nas costas um ghoul de uma orelha só.
+
+O fotógrafo tinha chegado a tempo de pegar o instante em que os dois atravessavam a faixa de pedestres. Ficou de fora o investigador da cicatriz, sentado na guia, recuperando o fôlego. Ficou de fora também a discussão na calçada de lá, quando o funcionário quis levar o ferido até o caminhão e o ferido insistiu que precisava voltar.
+
+**Funcionário:**
+
+— Você não consegue nem pôr o pé no chão!
+
+**Ghoul:**
+
+— Eu sei. Por isso tô pedindo pra você me levar.
+
+Voltaram. O investigador da cicatriz ainda estava sentado no mesmo lugar. Recebeu das mãos do companheiro a bandeira branca que tinha caído perto da roda.
+
+**Ghoul:**
+
+— A gente marcou o lugar errado. O aparelho apitou outra vez antes daquele bicho levar.
+
+O investigador olhou o asfalto revolvido. Tirou uma amarela do bolso e chamou pelo rádio a dupla mais próxima.
 
 <!-- fim do capítulo 84 -->
 
@@ -17957,13 +18215,33 @@ Um dos homens que ele acabara de mandar pra rua era o funcionário que havia vin
 
 ### Debaixo da ponte
 
-Saiko viu a ponta de uma lâmina emergir pela lateral do detector. A lâmina sumiu. No lugar dela ficou o rosto de Mutsuki.
+Quando escureceu, Saiko ainda tinha a impressão de que faltava pouco. A luz que Urie segurava pra ela alcançava o próximo pilar. Toda vez que chegavam lá, aparecia mais um.
+
+Tinham descido pra ajudar Yomo a seguir o caminho da água. Na primeira hora acharam duas malas iguais à que Touka abrira de manhã. Na segunda, a mochila de um menino que, segundo a etiqueta costurada pela mãe, precisava tomar um remédio depois do almoço.
+
+Saiko já tinha ligado três vezes pro número da etiqueta. Tentava a quarta quando viu a ponta de uma lâmina emergir pela lateral do detector, rente aos dedos dela.
+
+Largou o aparelho. A lâmina sumiu. No lugar dela ficou o rosto de Mutsuki.
 
 **Mutsuki:**
 
 — Se vocês encontrarem ele, o que é que eu vou dizer?
 
-Urie entrou entre os dois. O golpe seguinte o acertou no ombro. Ele caiu sobre o aparelho e ficou ali, com um joelho no chão, até o amigo perceber o que tinha feito.
+Saiko recuou até bater as costas no pilar. Pelo telefone uma mulher dizia alô, cada vez mais alto.
+
+**Saiko:**
+
+— Mucchan, você quase pegou na minha mão.
+
+Ele olhou pra mão dela. Depois pro aparelho no chão. Quando Saiko se abaixou pra tirar o detector do alcance dele, Mutsuki tornou a levantar o braço.
+
+Urie entrou entre os dois. O golpe acertou o ombro dele e o derrubou sobre o aparelho. A luz rolou até a beira da água. Ficou apontada pra cima, iluminando por baixo o rosto dos três.
+
+**Urie:**
+
+— Saiko, chama o pessoal.
+
+Ela desligou o telefone pra pedir socorro pelo rádio. Mutsuki continuava olhando a mancha que se espalhava na camisa de Urie. A lâmina bateu no concreto.
 
 **Mutsuki:**
 
@@ -17973,21 +18251,57 @@ Urie entrou entre os dois. O golpe seguinte o acertou no ombro. Ele caiu sobre o
 
 — Eu quero ouvir o que você tem pra dizer. O Furuta eu ouvi a semana inteira.
 
-Mutsuki largou a arma. Disse que queria ter ficado naquela caverna. Que os únicos dias em que se lembrava de ter acordado sem medo eram os do Château e que tinha destruído até aquilo.
+Urie tentou se levantar. Acabou sentando, com o braço apoiado no joelho. Quando Mutsuki fez menção de ajudar, ele pediu que ficasse onde estava.
 
-Saiko segurou as mãos dele, como na água rasa da ilha.
+**Mutsuki:**
+
+— Eu ouvi a Touka chamar por ele na cozinha. Eu sabia que ele vinha se ouvisse ela gritar.
+
+Saiko esperou que ele terminasse. Mutsuki passou as mãos na calça. Tornou a passar.
+
+**Mutsuki:**
+
+— E eu queria que ele visse o que eu ia fazer com ela.
+
+Do telefone caído perto do pilar veio o toque de uma chamada. Saiko reconheceu o número da etiqueta. Pela primeira vez desde que tinha encontrado a mochila, deixou tocar até parar.
+
+**Mutsuki:**
+
+— Eu devia ter ficado naquela caverna.
+
+Sentou na beira da água. Disse que no Château às vezes acordava antes de todo mundo e ficava deitado esperando ouvir o professor abrir a torneira da cozinha. Era a única casa em que lembrava de ter acordado sem medo. Agora, quando tentava imaginar a volta pra lá, via Touka do outro lado da bancada, os dois segurando o mesmo menino pra ele não cair.
+
+Saiko sentou a uma distância que permitia ver Urie. Pousou as mãos na pedra fria entre os dois. Na ilha, tinha levado uma onda inteira até Mutsuki procurar os dedos dela por baixo da água.
+
+Dessa vez precisou esperar mais.
+
+**Mutsuki:**
+
+— Você tá com medo de mim?
+
+**Saiko:**
+
+— Tô.
+
+Ele começou a recolher a mão. Saiko segurou.
 
 **Saiko:**
 
 — Eu te amo, seu idiota. E tô com uma raiva de você que nem consigo falar direito. Me dá tempo pra ficar com menos raiva.
 
-O telefone de Urie vibrou. Uma mensagem de Shirazu, gravada no hospital. Saiko apertou o botão.
+A luz de Yomo apareceu no pilar anterior. Urie tentou avisar que os socorristas precisavam vir pela beirada e descobriu que ainda estava apertando o botão errado no telefone. A mensagem de voz de Shirazu começou no meio da frase.
 
 **Shirazu:**
 
-— Alguém lembra o número da tinta da cozinha? A Haru disse que compra no caminho.
+— …que eu já falei pra ela que não dá pra sair do hospital só pra ir olhar uma lata. Alguém lembra o número da tinta da cozinha? A Haru disse que compra no caminho.
 
-Mutsuki chorou até faltar ar. Saiko ficou contando a respiração com ele. Quando Urie pegou o telefone pra responder, ouviu uma voz rouca perto do ombro.
+Saiko pediu pra ouvir de novo.
+
+Mutsuki viu a faixa de amarelo mais claro atrás do fogão. O professor de pé num banquinho, espremendo o rolo contra a parede pra ver se a tinta chegava até o armário. As cinco marcas de polegar que ele contornava com o pano toda vez que alguém espirrava gordura ali.
+
+Começou a chorar. Na hora de puxar o ar a garganta fechou. Saiko contou baixinho com ele até que conseguisse acompanhar.
+
+Quando Urie pegou o telefone pra responder, ouviu uma voz rouca perto do ombro bom.
 
 **Mutsuki:**
 
@@ -17999,9 +18313,11 @@ Mutsuki chorou até faltar ar. Saiko ficou contando a respiração com ele. Quan
 
 ### Uma sala dentro da água
 
-Ken chegou ao café ensopado até a cintura. Havia uma cadeira pra cada pessoa que conhecera e todas estavam ocupadas por Rize.
+Ken chegou ao café ensopado até a cintura. A sineta tocou quando ele empurrou a porta e continuou tocando muito depois que tirou a mão.
 
-Uma lia. Outra dormia com o rosto entre os braços. A que estava no caixa tinha o cabelo embaraçado atrás da orelha.
+Havia uma cadeira pra cada pessoa que conhecera e todas estavam ocupadas por Rize.
+
+Uma lia. Outra dormia com o rosto entre os braços. A que estava no caixa tinha o cabelo embaraçado atrás da orelha e mordia a ponta de um lápis. Ken reconheceu aquela mania. Era dele, do tempo em que ainda fazia as contas do café no papel.
 
 **Rize:**
 
@@ -18015,7 +18331,43 @@ Uma lia. Outra dormia com o rosto entre os braços. A que estava no caixa tinha 
 
 — Você sempre pede uma mesa pra dois. Hoje eu queria saber quantas pessoas você trouxe.
 
-Ele olhou pra água. O cadarço de Hajime passava entre os pés de uma cadeira, arrastado por uma corrente que não chegava à porta.
+Ela molhou a ponta do lápis na língua e esperou.
+
+Ken olhou pra água. O cadarço de Hajime passava entre os pés de uma cadeira, arrastado por uma corrente que não chegava à porta. Abaixou a mão pra pegar. A ponta do cadarço já estava enrolada no indicador dele.
+
+**Kaneki:**
+
+— Hajime.
+
+O lápis correu no papel.
+
+**Kaneki:**
+
+— Tinha um menino com a perna machucada. O Hanbee tava tirando ele debaixo de uma placa.
+
+**Rize:**
+
+— Como ele chama?
+
+Ken tentou lembrar se alguém tinha chamado o menino pelo nome. Ouviu de novo a voz de Touka pedindo uma faca. Ouviu a água correndo na estação e Hajime dizendo *professor* bem perto do ouvido dele.
+
+**Kaneki:**
+
+— Deixa uma linha em branco. Eu vou perguntar pro Hanbee.
+
+A Rize do caixa virou a folha. A do banco da janela acordou e olhou pra rua.
+
+Ken acompanhou o olhar dela. No vidro, uma mulher tentava abrir a porta de casa. Enfiava a chave no buraco onde antes ficava a fechadura, dava uma volta inteira e tornava a tentar. Do outro lado da porta, a cozinha aparecia aberta pro céu.
+
+Ele conhecia aquela cozinha. Tinha sentido o piso frio dela na palma da mão quando tentou se levantar da plataforma.
+
+**Kaneki:**
+
+— Fui eu que fiz isso?
+
+A mulher guardou a chave na bolsa. Atravessou o vão onde devia estar a parede e sumiu da vista dele. Na janela seguinte, uma fileira de carros subia até o segundo andar de um prédio.
+
+Ken se virou pro caixa. Queria ver quantas linhas em branco Rize tinha deixado. A folha se estendia pelo balcão, descia pela lateral e continuava no chão debaixo da água.
 
 **Kaneki:**
 
@@ -18025,7 +18377,7 @@ Ele olhou pra água. O cadarço de Hajime passava entre os pés de uma cadeira, 
 
 — Você quer que eu te dê um recibo?
 
-As outras cadeiras esvaziaram. Ken viu o que tinha feito à cidade refletido nas janelas. Numa delas, uma mulher tentava abrir a porta de casa e só encontrava o buraco onde ficava a fechadura.
+Ele soltou o lápis. Ficou olhando a marca dos próprios dentes na madeira, sem conseguir lembrar em que hora tinha passado pro lado de dentro do balcão.
 
 **Kaneki:**
 
@@ -18035,9 +18387,41 @@ As outras cadeiras esvaziaram. Ken viu o que tinha feito à cidade refletido nas
 
 — Ela ia te dar licença pra fazer qualquer coisa?
 
-Ken sentou no chão. A água subiu até o queixo.
+**Kaneki:**
 
-No mundo lá fora, alguém batia metal contra metal. Um som pequeno, insistente. Rize tirou os pés da cadeira da frente e esperou que ele a ocupasse.
+— Não.
+
+A água subiu até a cintura. Ken teve que segurar na borda do caixa pra continuar de pé.
+
+**Kaneki:**
+
+— Eu conseguia parar. Duas vezes eu parei.
+
+A Rize da janela fechou os olhos. A que estava no caixa sumiu. Uma a uma as cadeiras foram ficando vazias até sobrar só a moça do livro, com os pés apoiados no assento da frente.
+
+**Kaneki:**
+
+— Na terceira eu sabia o que ia acontecer com ele. Eu queria respirar.
+
+Sentou no chão. A água chegou ao queixo. Ficou esperando que a moça do livro dissesse o que ele devia fazer agora. Ela virou uma página.
+
+Por um instante deu pra ouvir um som que vinha de muito longe, de fora daquela sala que a cabeça dele tinha arrumado com os móveis do café. Metal batendo em metal. Duas pancadinhas, uma pausa. Mais duas.
+
+Rize tirou os pés da cadeira da frente.
+
+Ken subiu nela com dificuldade. Do outro lado da mesa, um pouco acima da água, dava pra ler o primeiro nome na folha do caixa.
+
+### Na base, naquela noite
+
+A mulher sentada à mesa dobrável levantou os olhos do livro quando Annette veio buscar a caneca vazia.
+
+**Rize:**
+
+— Acharam o Kaneki?
+
+Annette balançou a cabeça. Recolheu a colher que Rize tinha deixado cair e perguntou se queria companhia.
+
+Rize puxou com o pé a cadeira da frente. Annette sentou.
 
 <!-- fim do capítulo 86 -->
 
@@ -18045,13 +18429,45 @@ No mundo lá fora, alguém batia metal contra metal. Um som pequeno, insistente.
 
 ### Comando de superfície
 
-Marude trouxe o gravador dentro de um saco de pão. Encontrara o aparelho no fundo falso da gaveta que Urie indicara. A gravação era de dois dias antes do casamento.
+Marude trouxe o gravador dentro de um saco de pão. Tinha pedido ao agente que ficara de guarda no gabinete alguma coisa limpa pra levar o aparelho. O rapaz tirara dois pães do saco e passara o resto do caminho com um em cada mão.
 
-Furuta explicava a um interlocutor como os Oggai reagiriam à presença de Ken. Falava da fome e do medo de perder a esposa. Ria ao imaginar o que o rapaz faria pra conseguir mais um minuto.
+Sobre a mesa, ao lado do mapa, Marude pôs uma fotografia da gaveta aberta. Na noite do ataque, Urie tinha apontado pra segunda via da ordem que estava ali dentro. Só quando voltaram pra recolher os outros papéis é que o agente percebeu como a gaveta era rasa por dentro em comparação com a de baixo.
 
-Shockwave conferiu o horário e comparou os dados com os sete segundos do traje.
+O gravador estava debaixo do fundo falso. A gravação era de dois dias antes do casamento.
 
-Slayer pediu que Marude voltasse até a risada.
+**Furuta, na gravação:**
+
+— Se o Mutsuki souber que é pra trazer o professor, ele vai querer saber o que a gente pretende fazer com o professor. Então você manda ele acompanhar as crianças. Dessa parte eu cuido.
+
+Uma voz abafada perguntou se os meninos iam obedecer à ordem de voltar.
+
+**Furuta, na gravação:**
+
+— Vão tentar. Quando o Kaneki chegar perto, presta atenção nos pés deles. Depois me conta se algum conseguiu sair do lugar.
+
+Marude adiantou o trecho em que os dois discutiam o horário da entrada. A voz voltou mais próxima. Furuta devia ter chegado perto da gaveta.
+
+**Furuta, na gravação:**
+
+— Você já passou fome? Fome mesmo, de doer pra puxar o ar? Agora imagina que você tá assim e ouve sua mulher gritando do outro lado. Quanto daqueles meninos você acha que ele vai deixar sobrar pra conseguir mais um minuto?
+
+A risada dele se misturou ao barulho da gaveta fechando.
+
+Shockwave conferiu a data e abriu os sete segundos do traje. Na imagem do ombro, atrás de Hanbee, o pé de um menino se movia dentro do sapato. A sola continuava presa no mesmo lugar.
+
+**Marude:**
+
+— Ontem eu tinha a hora em que ele mandou as equipes pra lá. Agora eu tenho ele explicando o que queria que acontecesse quando o Sasaki chegasse.
+
+**Arima:**
+
+— Dá pra saber com quem ele tava falando?
+
+**Marude:**
+
+— Ainda não. E até aqui ele não disse uma palavra sobre o tamanho que isso ia tomar.
+
+Slayer pediu que voltasse até a risada.
 
 Arima conhecia aquele silêncio. Fechou o livro que tentava ler.
 
@@ -18075,7 +18491,37 @@ Abriu o canal geral.
 
 ### No laboratório
 
-Urie acompanhava a busca pelo canal que Marude abrira em conjunto com a Baluarte. Entregou o rádio a Mutsuki. O aparelho tremia na mão do rapaz. Urie ficou perto o bastante pra ouvir quando ele respondeu, contando da farmácia, do ferimento no ombro e do carro que vira sair pela rua dos fundos.
+Urie tinha ido ao laboratório devolver o detector partido. O braço preso na tipoia atrapalhava na hora de tirar o rádio do cinto. Saiko ajudou com a presilha e voltou ao telefone. Dessa vez a mãe do menino da mochila tinha atendido.
+
+Mutsuki estava sentado no estrado das bancadas, com uma manta nos joelhos. A pedido de Urie, Marude acabava de tocar pra eles o começo da gravação pelo canal que dividia com a Baluarte.
+
+**Mutsuki:**
+
+— Volta um pouquinho.
+
+Urie pediu que repetissem. Quando Furuta disse *dessa parte eu cuido*, Mutsuki apertou as duas mãos contra os ouvidos.
+
+**Mutsuki:**
+
+— Ele sabia até o que eu ia perguntar.
+
+Urie desligou o som. Mutsuki levou um tempo pra baixar as mãos.
+
+**Mutsuki:**
+
+— O que eu fiz com a Touka foi ideia minha.
+
+**Urie:**
+
+— Eu ouvi você contar lá embaixo.
+
+O chamado de Slayer entrou de novo, agora no rádio de Saiko. Mutsuki estendeu a mão pro aparelho de Urie.
+
+Contou da farmácia, do ferimento no ombro e da porta de vaivém. Enquanto levava a menina até a ambulância, tinha visto um carro sair pela rua dos fundos. O vidro de trás estava aberto. Um homem de camisa clara apertava um pano contra o ombro.
+
+**Mutsuki:**
+
+— Eu vi ele na farmácia. No carro eu não vi o rosto.
 
 Do outro lado, a voz que ele esperava ouvir furiosa perguntou pela menina dos Oggai.
 
@@ -18087,7 +18533,19 @@ Do outro lado, a voz que ele esperava ouvir furiosa perguntou pela menina dos Og
 
 — Certo. Quando ela acordar, quero que ela reconheça alguém lá.
 
-Mutsuki pegou o caminho de volta ao hospital.
+Mutsuki devolveu o aparelho. No degrau de baixo, Saiko anotava o endereço onde podia deixar a mochila. Ele esperou que terminasse a ligação.
+
+**Mutsuki:**
+
+— Você pode ir comigo até a porta do hospital? Eu não sei se vão me deixar entrar de novo.
+
+Saiko guardou o telefone.
+
+**Saiko:**
+
+— Até a porta eu vou. Lá dentro você vai ter que contar pra doutora o que aconteceu com o Urie.
+
+Mutsuki assentiu. Na saída, pediu ao socorrista que tinha vindo da ponte que fosse junto.
 
 <!-- fim do capítulo 87 -->
 
@@ -18095,11 +18553,35 @@ Mutsuki pegou o caminho de volta ao hospital.
 
 ### Acima da linha do trem
 
-O sinal era tão fraco que Ayato o perdeu ao mudar o aparelho de mão. Touka tirou a luva e encostou o detector direto na superfície molhada.
+O sinal era tão fraco que Ayato o perdeu ao mudar o aparelho de mão.
+
+Ficou parado, um pé de cada lado de uma emenda na superfície da kagune. O lugar se mexia devagar por baixo dele. Através da abertura entre as duas pistas da ponte, dava pra ver os trilhos lá embaixo, brilhando à luz dos refletores.
+
+**Ayato:**
+
+— Touka, põe o dedo aqui.
+
+Ela marcou o lugar com a ponta do indicador. Ayato passou o detector outra vez. Nada. Pediu que ela tirasse o dedo. A emenda tinha andado a largura de uma unha na direção dos trilhos.
+
+Touka tirou a luva, pegou o aparelho e encostou o sensor direto na superfície molhada. Deixou que a pele vermelha carregasse a mão dela junto.
 
 Apitou.
 
-Abriu uma fenda. De início viu apenas uma coisa redonda, escura, lacrada na carne. Puxou até o aro girar. Por dentro, um arranhão de tesoura.
+Ayato abriu uma fenda ao longo da emenda. Touka afastou as bordas com os dedos. De início viu apenas uma coisa redonda, escura, lacrada na carne. O irmão chegou a luz mais perto e os dois viram um pedacinho de corrente preso debaixo do aro.
+
+**Ayato:**
+
+— Dá pra ler alguma coisa?
+
+Ela puxou até o aro girar. Por dentro, quase na altura da unha dela, um risco curto terminava num segundo, bem mais raso. Touka tinha passado a unha naquele mesmo risco na noite em que Arata contara a história da tesoura.
+
+Touka lembrou do pai contando como insistia em enfiar o anel errado depois de lavar a louça. Teve uma vontade absurda de chamar Arata ali pra mostrar que a marca ainda dava pra ver.
+
+**Touka:**
+
+— É o do pai.
+
+Puxou a corrente. Vieram três elos e a ponta aberta do quarto.
 
 A corrente estava partida.
 
@@ -18107,13 +18589,23 @@ A corrente estava partida.
 
 — Touka, espera.
 
-Ela mergulhou o braço na abertura. A unha tocou um fecho. Adiante encontrou cabelo. Depois, a curva de uma orelha que conhecia bem de tanto passar a ponta do dedo nela quando Ken lia deitado.
+Ela entregou o aro ao irmão e mergulhou o braço na abertura. Procurou em volta do lugar onde o metal tinha ficado preso. A fenda apertou o pulso dela. Ayato guardou o anel no bolso com zíper e enfiou as duas mãos no vão.
+
+**Ayato:**
+
+— Vai. Eu seguro.
+
+A unha de Touka raspou em alguma coisa fina. Ela voltou pelo mesmo caminho, devagar. Prendeu um elo entre os dedos e foi seguindo a corrente até sentir o fecho. A argolinha achatada pelo alicate de Hide continuava presa nele.
+
+Adiante encontrou cabelo.
+
+Tinha passado tantas noites deitada ao lado de Ken, esperando ele terminar um capítulo, que conhecia de cor a curva que a ponta da orelha fazia pra dentro. Costumava passar o dedo ali até ele perder a linha e reclamar que agora ia ter que começar a página toda de novo.
 
 **Touka:**
 
 — Achei.
 
-Ayato largou o aparelho e abriu espaço com as duas mãos.
+Ayato firmou um joelho na borda e abriu os braços. A fenda se alargou até a luz alcançar a lateral de um rosto.
 
 **Touka:**
 
@@ -18121,7 +18613,35 @@ Ayato largou o aparelho e abriu espaço com as duas mãos.
 
 ### O café
 
-Rize tinha voltado a ler. Ken se levantou da cadeira.
+A moça do livro tinha chegado ao fim da página. Ken viu os olhos dela voltarem pro alto da mesma folha.
+
+**Kaneki:**
+
+— Você também perdeu a linha?
+
+Ela levantou os olhos por cima dos óculos.
+
+A sineta bateu duas vezes. Ken olhou pra cadeira vazia ao lado da porta. O cadarço passava por baixo dela. Na folha do caixa, a tinta do nome de Hajime começava a borrar.
+
+**Kaneki:**
+
+— Se eu sair daqui, vou lembrar?
+
+**Rize:**
+
+— Do quê?
+
+**Kaneki:**
+
+— Dele me pedindo pra tentar outra vez. Ele achou que ia conseguir mexer o pé.
+
+**Rize:**
+
+— Você acabou de me contar.
+
+Ken repetiu o nome do menino em voz alta. Levantou da cadeira. A água pesava tanto na roupa que ele precisou se apoiar nas mesas pelo caminho.
+
+Na porta, olhou pra trás. Rize tinha voltado a ler, com um dedo embaixo da linha pra guardar o lugar.
 
 **Kaneki:**
 
@@ -18135,7 +18655,25 @@ Ele abriu a porta. A água se foi de uma vez.
 
 ### Na ponte
 
-Arima chamou Slayer antes que a equipe médica confirmasse o pulso. Touka ficou deitada ao lado de Ken enquanto cortavam o tecido que ainda o prendia. A primeira respiração dele saiu contra a bochecha dela.
+Yomo chegou pelo lado dos trilhos. Segurou a borda que Ayato já não conseguia manter aberta e deu espaço pra Annette descer até a altura do peito de Ken.
+
+Arima chamou Slayer assim que ouviu Touka dizer o nome do marido. Quando o comandante atendeu, Arima ainda não tinha resposta pra pergunta que ele fez.
+
+**Arima:**
+
+— Espera comigo.
+
+Annette pediu luz. Uma camada fina cobria a boca de Ken e afundava entre os dentes. Touka manteve a cabeça dele apoiada na dobra do braço enquanto a médica soltava o tecido. Do outro lado, Ayato tentava livrar o ombro do cunhado sem deixar a abertura fechar sobre os dois.
+
+**Annette:**
+
+— Touka, chega o rosto aqui. Me diz se sente alguma coisa.
+
+Touka encostou a bochecha nos lábios dele. Sentiu a água fria que escorria do próprio cabelo. Ouviu Annette pedir a maca, ouviu o irmão xingar quando a borda tornou a escapar e alguém lá em cima mandar desligar os detectores de uma vez.
+
+Ficou tão quieta que doeu o peito.
+
+A boca de Ken se abriu um pouco contra a pele dela. O ar entrou com um ruído áspero. Na saída, esquentou a bochecha de Touka.
 
 Foi assim que soube que o marido estava vivo.
 
@@ -18145,19 +18683,31 @@ Foi assim que soube que o marido estava vivo.
 
 ### Subsolo da CCG
 
-Furuta entrou no elevador segurando o ombro. A porta começou a fechar quando Slayer dobrou a esquina do corredor.
+Poucos minutos antes de Arima chamar pelo rádio, o guarda da garagem tinha reconhecido na tela o carro que saíra da rua dos fundos da farmácia. Faltava a calota da frente do lado direito. Na gravação da rua, dava pra ver a calota ainda girando junto ao meio-fio.
+
+O carro estava vazio. No banco de trás, em cima de um lenço ensopado de sangue, havia um cartão de acesso da diretoria.
+
+O guarda começou a procurar nas câmeras do térreo. Slayer viu a luz acesa no corredor dos gabinetes.
+
+Quando dobrou a esquina lá em cima, Furuta acabava de entrar no elevador segurando o ombro. Teve tempo de ver quem vinha atrás dele pelo espelho.
 
 **Furuta:**
 
 — Vai ter que pegar a escada.
 
-No andar de baixo ouviu uma porta bater.
+A porta fechou.
+
+No andar de baixo, Furuta ouviu uma porta bater.
 
 Depois outra.
 
 E outra.
 
-Furuta se afastou da parede. Os olhos acompanhavam a descida dos números. Faltavam dois andares quando o barulho parou.
+Furuta se afastou da parede. Os olhos acompanhavam a descida dos números. No espelho, a mão que apertava o lenço contra o ombro parecia pertencer a alguém bem mais velho.
+
+Faltavam dois andares quando o barulho parou.
+
+Furuta conhecia aquela parada no subsolo. Quando chovia, o pessoal da manutenção precisava entrar pela passagem do coletor pra tirar a água que subia no poço. Tinha assinado três vezes a mesma solicitação de reparo. Na última, um dos técnicos anexara uma fotografia dos pés dentro de um balde.
 
 O elevador chegou ao subsolo.
 
@@ -18167,21 +18717,63 @@ Furuta apertou o de fechar. Pela primeira vez desde menino, quando se escondia d
 
 A mão verde entrou na fresta.
 
+O rádio do outro lado da porta chamou por Slayer. Furuta reconheceu a voz de Arima.
+
+**Slayer:**
+
+— Ele tá vivo?
+
+**Arima:**
+
+— Espera comigo.
+
+A porta abriu o suficiente pra Furuta ver o capacete. Atrás de Slayer, no fim do corredor, uma placa de piso molhado avisava que tinha gente trabalhando no poço.
+
+Pelo rádio, alguém pediu luz. Um rapaz soltou um palavrão. Furuta tentou tirar o dedo do botão de fechar. Precisou olhar pra mão pra conseguir.
+
+Então ouviu um homem respirando com dificuldade.
+
 **Arima:**
 
 — Achei que fosse querer ouvir pessoalmente.
 
-O rádio de Slayer transmitiu o som de um homem respirando com dificuldade. Depois a voz de Touka pedindo aos socorristas que levantassem os dois ao mesmo tempo.
+A voz de Touka entrou por cima da dele, pedindo aos socorristas que levantassem os dois ao mesmo tempo. O braço dela ainda estava preso debaixo da cabeça de Ken.
 
-Furuta ouviu também.
+Furuta encostou a nuca no espelho.
 
 **Furuta:**
 
 — Ele vai gostar de saber o que vem depois.
 
-A parede do fundo cedeu sob a kagune dele. Slayer segurou a cabine pelo vão quando os cabos se soltaram. Dois técnicos que trabalhavam no poço se encolheram sob o piso.
+A parede do fundo cedeu sob a kagune dele. O espelho se partiu de cima a baixo. Através do buraco apareceu a parede do poço, com a faixa de luz que entrava pela abertura de serviço junto ao piso.
 
-Quando o último saiu, o túnel estava vazio. No concreto, uma trilha vermelha seguia em direção ao rio.
+De baixo veio um grito. A cabine deu um solavanco e afundou até a soleira chegar à altura do joelho de Slayer.
+
+Ele ainda alcançava o tornozelo de Furuta. Viu o sapato preto desaparecer pela abertura no mesmo instante em que, embaixo da cabine, um homem chamava pelo colega e o colega respondia que a perna tinha ficado presa.
+
+Os cabos se soltaram.
+
+Slayer agarrou o piso da cabine com as duas mãos. O peso o puxou até a beirada do poço. Atrás dele, o guarda da garagem largou o rádio e se deitou no corredor pra olhar por baixo.
+
+**Guarda:**
+
+— É o pessoal da manutenção. Tem dois!
+
+**Slayer:**
+
+— Pergunta quanto eu preciso levantar.
+
+**Técnico:**
+
+— Um palmo!
+
+A primeira vez que Slayer ergueu a cabine, o homem de baixo pediu mais um pouco. Na segunda, o guarda viu uma bota sair debaixo de uma escada dobrada. Os dois técnicos se arrastaram até a passagem do coletor. Um voltou pra buscar o outro quando a perna falhou.
+
+Slayer só largou a cabine depois que o guarda, já do lado de lá da passagem, chamou os dois pelo nome e recebeu duas respostas.
+
+Quando chegou ao túnel, a luz das lanternas alcançava a primeira curva. No concreto seco, uma trilha vermelha descia na direção do rio. Perto da curva, alguém tinha parado pra apertar uma mão ensanguentada contra a parede.
+
+Slayer pôs o rádio de volta no lugar. Antes de seguir a trilha, pediu a Arima que deixasse ele ouvir mais uma vez.
 
 <!-- fim do capítulo 89 -->
 
@@ -18191,19 +18783,63 @@ Quando o último saiu, o túnel estava vazio. No concreto, uma trilha vermelha s
 
 Ken acordou com uma coceira no nariz e duas mãos segurando a dele. Uma era de Touka. A outra, de um médico que contava os dedos pela terceira vez.
 
+Demorou um pouco pra entender que o homem esperava que ele mexesse cada dedo à medida que ia contando. Conseguiu dobrar o mínimo. O médico voltou ao polegar.
+
 **Kaneki:**
 
 — Faltou algum?
 
-O médico deu um pulo. Touka baixou a cabeça sobre o colchão. Ele sentiu o tremor dela pelo braço inteiro.
+O médico deu um pulo. Touka baixou a cabeça sobre o colchão. Ken sentiu o tremor dela pelo braço inteiro.
 
-A primeira coisa que Ken perguntou depois foi pela menina da estação.
+Tentou levantar a outra mão pra alcançar o cabelo da mulher. Uma porção de fios veio junto. Por um instante teve tanto medo de puxar alguma coisa do outro lado da sala que ficou com a mão suspensa no ar.
 
-Tony pôs sobre a mesa um pedaço do visor ligado por fios a uma bateria. Uma foto ocupava a parte da tela que ainda funcionava. A menina de vestido branco erguia um cartaz acima da cabeça.
+**Touka:**
+
+— É só o aparelho, Ken. Olha onde termina.
+
+Ela mostrou o fio preso ao dedo dele. Seguiu com a unha até a caixinha na cabeceira. Ken mexeu a mão de novo. A linha verde deu um salto na tela e voltou ao lugar.
+
+Tocou o cabelo de Touka.
+
+**Kaneki:**
+
+— A menina saiu?
+
+Touka levantou a cabeça. Tinha uma marca comprida na testa, da costura do lençol.
+
+**Touka:**
+
+— Saiu. O Ayato pegou ela do outro lado.
+
+**Kaneki:**
+
+— Eu perguntei…
+
+**Touka:**
+
+— Eu sei. Você vai ver a trabalheira que deu pra te responder.
+
+Ela chamou Tony, que tinha passado a última meia hora sentado no corredor com um pedaço do visor no colo. Ele entrou de lado pra não soltar os fios que ligavam a peça a uma bateria no bolso da camisa.
+
+**Tony:**
+
+— Antes de você reclamar, eu sei que prometi que dava pra ler isso até debaixo d’água. Na próxima vez eu quero escolher a piscina.
+
+Pôs o visor sobre a mesa e puxou a mesa até a cama. Na parte da tela que ainda funcionava havia um retângulo cinza. Tony apertou a ponta de um fio contra a bateria. O retângulo se encheu de luz, de uma vez só, e Ken precisou fechar os olhos.
+
+Quando tornou a abrir, viu uma menina de vestido branco no colo da mãe. Tinha uma tira de pano amarelo amarrada no pulso. As duas mãos seguravam um cartaz acima da cabeça.
 
 *EU SAÍ.*
 
 Ken conseguiu ler duas vezes antes de as letras sumirem atrás das lágrimas.
+
+Tony manteve o dedo no fio. Doía ficar naquela posição, com o braço torcido por cima da mesa. Quando tentou trocar de mão, Touka tomou o lugar dele.
+
+**Kaneki:**
+
+— Deixa mais um pouquinho.
+
+Ficaram assim até Ken soltar o ar e encostar a cabeça no travesseiro.
 
 **Touka:**
 
@@ -18217,11 +18853,95 @@ Ken conseguiu ler duas vezes antes de as letras sumirem atrás das lágrimas.
 
 — Eu disse isso. Ela falou que tem uma gaveta inteira de faca ruim e que a sua merece voltar pra casa.
 
-A porta abriu só um palmo. Hide perguntou se podia entrar. Ken viu a mão que segurava o batente, suja de tinta das bandeiras de busca.
+Tony recolheu o visor. Na saída, Ken chamou por ele.
 
-Pediu dez minutos.
+**Kaneki:**
 
-Hide se sentou no corredor. Quando completaram nove, a porta abriu de dentro pra fora. Era Touka, de anel no dedo e o outro preso na corrente remendada.
+— Você consegue mandar uma foto de volta?
+
+**Tony:**
+
+— Consigo.
+
+**Kaneki:**
+
+— Daqui a pouco. Deixa eu lavar a cara primeiro.
+
+Tony saiu atrás de uma toalha. Touka aproveitou pra se sentar na beirada da cama. Ken abriu espaço pra ela com o pouco que conseguia mover do quadril. A mão dele foi parar na barriga dela. Ficou ali, de leve, esperando.
+
+**Touka:**
+
+— A Annette já me examinou. E eu vou voltar na médica no dia que a gente marcou.
+
+**Kaneki:**
+
+— Posso ir junto?
+
+**Touka:**
+
+— Você já ia.
+
+Ele assentiu. Touka ajeitou o travesseiro. De tão perto, Ken viu a corrente remendada no pescoço dela e o anel de Arata pendurado por fora da gola.
+
+**Kaneki:**
+
+— Foi por aí que você me achou?
+
+Touka passou o polegar pelo aro.
+
+**Touka:**
+
+— Quase deixei o Ayato jogar fora uma mala inteira de roupa limpa antes de achar isso aqui.
+
+Ken tentou rir. A garganta doeu. Quando conseguiu engolir, a pergunta que tinha guardado desde que vira os fios saiu tão baixo que Touka precisou se inclinar.
+
+**Kaneki:**
+
+— E os meninos que tavam comigo?
+
+Ela segurou a mão dele outra vez.
+
+**Touka:**
+
+— O Juuzou ainda tá procurando. Eu não sei te dizer quem saiu de lá.
+
+**Kaneki:**
+
+— Um deles chama Hajime.
+
+**Touka:**
+
+— Eu sei.
+
+**Kaneki:**
+
+— Eu preciso te contar o que eu fiz.
+
+A porta abriu só um palmo. Hide perguntou se podia entrar. Ken viu a mão que segurava o batente, suja de tinta das bandeiras de busca. Atrás dela apareceu um pedaço da testa do amigo, o cabelo caído sobre os olhos.
+
+**Kaneki:**
+
+— Me dá dez minutos?
+
+**Hide:**
+
+— Vou buscar café.
+
+A porta fechou. Ken começou pelo cadarço. Precisou parar duas vezes pra beber água. Quando contou que da terceira vez tinha deixado o ar entrar, Touka apertou a mão dele com tanta força que a aliança nova deixou uma marca entre os dedos dos dois.
+
+### No corredor
+
+Hide voltou com dois copos e sentou no banco de frente pra porta. Tinha calculado mal o tempo que levaria pra achar uma máquina funcionando. Ainda faltavam seis minutos.
+
+Aos oito, experimentou o café dele. Aos oito e meio, experimentou o de Ken pra ver se dava pra trocar.
+
+Quando completaram nove, a porta abriu de dentro pra fora. Touka saiu ajeitando a corrente remendada. Sentou ao lado dele por um instante, encostou a cabeça na parede e fechou os olhos.
+
+**Hide:**
+
+— Quer que eu volte depois?
+
+Ela balançou a cabeça. Segurou um dos copos até ele ficar de pé e devolveu o copo.
 
 **Touka:**
 
