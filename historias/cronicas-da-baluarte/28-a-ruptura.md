@@ -16154,7 +16154,7 @@ Mas não insistiu. Olhou para o Kaneki. Ele olhou de volta. Nenhum dos dois diss
 
 **Slayer:**
 
-— A gente cobre. — Ele contou nos dedos. — Ghost e Kaneki com o Yoshimura. A 141 na superfície, tirando civil do caminho. Jin-Woo com sombra em cada esquina. Batman na rua. Tony e o Steve no complexo. Annette com o Amon, onde a CCG mandar. — Ele baixou a mão. — Ninguém de uniforme. Ninguém com símbolo. Ninguém diz o nosso nome.
+— A gente cobre. — Ele contou nos dedos. — Ghost e Kaneki com o Yoshimura. A 141 na superfície, tirando civil do caminho. Jin-Woo com sombra em cada esquina. Batman na rua. Tony e o Steve no complexo. Annette com o Amon, onde a CCG mandar. — Ele baixou a mão. — Na rua, ninguém de uniforme. Ninguém com símbolo. Ninguém diz o nosso nome.
 
 **Batman:**
 
@@ -16666,6 +16666,56 @@ Na tela grande, o JARVIS mostrava em câmera lenta o vídeo do Portão Sete que 
 
 — Por isso eu não vou brigar com ele. — O Batman vestiu a capa. — Eu vou fazer ele brigar com o relógio.
 
+### Sábado, antes do cordão
+
+Às seis da tarde, Price veio buscar a chave da oficina. O dono já tinha tirado os carros. Faltava um, suspenso no elevador, sem as quatro rodas.
+
+**Dono da oficina:**
+
+— Esse aí fica. Você disse que precisava do chão.
+
+Price olhou por baixo do carro. Dava pra passar uma maca com folga.
+
+**Price:**
+
+— E o senhor, vai pra onde?
+
+**Dono da oficina:**
+
+— Pra casa da minha filha. Se baixar o elevador, eu te mato.
+
+Às sete, um médico da Baluarte já atendia ali uma senhora que tinha torcido o pé na mudança. Ela foi a primeira a reclamar do cheiro de óleo.
+
+Price saiu pelos fundos. No estacionamento, os blindados esperavam debaixo da camuflagem. Do outro lado do rio, a equipe da estação acabava de avisar que o último abrigo estava pronto.
+
+Na tela que ele levava na mão, as doze quadras que a CCG ia fechar cabiam debaixo do polegar. Price diminuiu a imagem até enxergar o Distrito 20 inteiro. Da oficina até o terminal da outra ponta, cada setor tinha onde receber feridos, onde abrigar famílias e de onde tirar gente pelo ar. A Baluarte tinha passado a semana preparando o distrito pra uma guerra.
+
+**Price (no comunicador):**
+
+*Slayer. A CCG vem atrás da Coruja. A Aogiri vem em cima deles. E o palhaço?*
+
+**Slayer:**
+
+*Vem junto. O que ele quer fazer quando chegar é que eu queria saber.*
+
+**Price:**
+
+*Tem investigador que vai passar a noite a dez metros de um helicóptero nosso. Assim que o primeiro subir, acabou o segredo.*
+
+**Slayer:**
+
+*Eu sei.*
+
+**Price:**
+
+*E se a sede deles ligar perguntando de quem é?*
+
+**Slayer:**
+
+*Dá o telefone do Stark.*
+
+Price guardou a tela. O primeiro carro da polícia estava dobrando a esquina.
+
 <!-- fim do capítulo 101 -->
 
 ## Capítulo 102 — Vinte e duas horas
@@ -16702,7 +16752,7 @@ As lanternas varreram o salão. Mesas. Cadeiras viradas em cima das mesas. O bal
 
 **Juuzou:**
 
-— Ninguém em casa.
+— A cafeteria tá vazia, Shinohara. Não tem ninguém aqui.
 
 Eles entraram com cuidado. Cozinha: limpa. Depósito: sacos de café, caixas de guardanapo. O andar de cima: um quarto com uma cama feita, uma estante de livros, uma xícara lavada de boca para baixo no parapeito. Nada que cheirasse a ghoul. Nada que não cheirasse a café.
 
@@ -16754,9 +16804,177 @@ Marude pegou o próprio rádio.
 
 Ninguém respondeu no rádio. Ninguém precisava.
 
+### A janela
+
+Shinohara já estava com um pé na calçada quando ouviu Juuzou bater com os nós dos dedos no vidro.
+
+**Shinohara:**
+
+— Juuzou, vamos! Mandaram a gente pro leste.
+
+**Juuzou:**
+
+— Um pouquinho.
+
+Ele tinha soltado a pena em cima do balcão pra fechar a maleta. Agora ela corria pelo assoalho, aos pulinhos, na direção da porta. O vidro vibrava debaixo dos dedos dele.
+
+Juuzou encostou a testa na janela e olhou pra cima.
+
+No prédio baixo em frente, bem onde ele tinha visto duas caixas-d’água na chegada, acendeu um círculo de luzes verdes. Por um segundo ainda dava pra ver os azulejos azuis de uma das caixas atravessando a cabine do piloto. A imagem se desfez.
+
+No meio do heliponto, um helicóptero militar já estava com o trem de pouso a um palmo do chão.
+
+Juuzou apertou o rádio.
+
+**Juuzou:**
+
+— Contato em cima!
+
+Shinohara virou a tempo de ver Juuzou quebrar a janela com a maleta.
+
+**Shinohara:**
+
+— Juuzou, espe...
+
+Juuzou já tinha um pé no parapeito. Saltou pelo vão, a mão direita saiu do paletó e uma das facas quinque acertou o helicóptero em pleno voo.
+
+Lá dentro, o piloto ouviu uma pancada seca junto ao ouvido esquerdo. Virou o rosto. A lâmina atravessou a cabine, arrancou uma lasca da pintura do capacete dele e sumiu dentro do painel. As luzes se apagaram todas de uma vez.
+
+**Piloto:**
+
+— Comando, recebi um ataque na decolagem! Veio do café!
+
+A aeronave inclinou sobre a rua. Da porta lateral, um soldado de armadura cinza saltou em cima do teto de uma viatura. As quatro portas se abriram de uma vez.
+
+Juuzou caiu na calçada entre os cacos, já com outra faca na mão. O soldado pegou o pulso dele antes do segundo arremesso e o jogou de volta pra dentro do Anteiku.
+
+O sino tocou com o impacto das costas de Juuzou na porta, pelo lado de dentro.
+
+**Investigador:**
+
+— Derrubaram o Suzuya!
+
+Shinohara ainda tentou segurar o homem pelo colete. Ele escapou. A primeira quinque bateu no peito do soldado. A segunda veio de trás. Do prédio em frente, a Baluarte desceu pra buscar o companheiro.
+
+Quando Juuzou levantou a cabeça por cima do parapeito, tinha um investigador pendurado no toldo, dois de armadura atravessando a rua e Shinohara tentando tirar o motorista de dentro da viatura amassada.
+
+**Juuzou:**
+
+— Shinohara! Quer que eu tire ele daí?
+
+**Shinohara:**
+
+— Quero que você use a porta!
+
+*Posto, aqui é o nove! Tem outro subindo do estacionamento!*
+
+*Negativo, nove, esse aqui saiu do hospital!*
+
+**Juuzou:**
+
+— São três. Daqui dá pra ver os...
+
+O primeiro helicóptero bateu na borda do prédio de onde tinha saído. A cauda se partiu. A cabine rodou de lado, atravessou o círculo de luzes verdes e parou de barriga pra cima no concreto.
+
+Juuzou ficou com a segunda faca na mão até ver uma bota sair pelo buraco do para-brisa. Depois outra. O piloto se arrastou pra fora e voltou de joelhos por entre as chamas pra puxar o homem do banco ao lado.
+
+O fogo já subia pelo casco quando os dois conseguiram se afastar.
+
+Dessa vez Juuzou usou a porta. Ajudou Shinohara a tirar o motorista e, quando olhou pra cima de novo, perdeu a conta.
+
+De todos os helipontos do Distrito 20, as aeronaves levantaram voo. Os helicópteros subiam entre os prédios, sacudindo os toldos das lojas. Mais alto, jatos VTOL erguiam-se na vertical, de nariz apontado pro rio. O primeiro inclinou e passou sobre a avenida. O ronco engoliu o que Shinohara estava dizendo. Na esquina, o soldado de cinza arrancou do peito a lâmina quebrada de uma quinque e correu pro leste. Juuzou foi atrás.
+
+No rádio da CCG, a voz de Shinohara tentava explicar quem tinha atacado primeiro. Ninguém deixava ele terminar.
+
+### O visor
+
+Do telhado do prédio quatro, Kaneki tinha visto tudo, desde a janela estourando até os dois homens se afastarem do fogo. Ghost estava com o visor na mão, escutando.
+
+**Ghost:**
+
+— Recebido. Os três vivos. Perda total.
+
+**Kaneki:**
+
+— Três?
+
+**Ghost:**
+
+— O que pulou na viatura também conta.
+
+Ghost virou o visor pra ele. Na imagem da rua do café, o soldado de cinza corria atrás de um grupo de capas brancas. Kaneki soltou o ar.
+
+Por um instante, antes de Ghost fechar a transmissão, a tela voltou à vista geral da frota. Dezenas de imagens pequenas, de dentro dos transportes. Fileiras de gente de capacete, veículos presos ao piso, máquinas tão altas que Kaneki só via as pernas. O número de pessoas a bordo, somadas todas as aeronaves, já estava na casa dos milhares.
+
+Num dos compartimentos, uma mulher de armadura tinha se levantado. Estava de costas pra câmera, com uma mão na alça presa ao teto. Na outra, segurava um capacete igual ao do piloto que acabara de escapar do fogo.
+
+Ela esperava. Todos eles esperavam.
+
+**Kaneki:**
+
+— Ghost, essa gente toda vai descer aqui?
+
+Ghost guardou o visor.
+
+**Ghost:**
+
+— Até agora, a ordem é ficar a bordo.
+
+Lá embaixo, Yoshimura ainda esperava debaixo do poste. Kaneki ficou de olho nele, com aquelas duas palavras na cabeça.
+
+*Até agora.*
+
+### O mapa do pai
+
+No banco, Akira tirou o fone de um ouvido. O barulho continuou igual. Caiu pó do forro em cima da mesa.
+
+**Marude:**
+
+— Quem pediu apoio aéreo?
+
+**Akira:**
+
+— Eu liguei pra sede assim que o Suzuya avisou. Estão perguntando se foi o senhor.
+
+Do outro lado da linha, o operador da estação central pediu pra repetir. Atrás da voz dele, Marude ouviu o mesmo rugido que acabava de passar por cima do banco.
+
+**Marude:**
+
+— A estação fica a oito quilômetros daqui.
+
+Akira puxou o mapa do pai de debaixo dos outros. Era o único que pegava o distrito inteiro. Marcou a estação, o hospital, o estacionamento. O lápis foi parando cada vez mais longe do café.
+
+**Akira:**
+
+— O Shinohara falou isso lá na sede. — Ela passou o lápis por uma fileira de alfinetes do pai. — Tranquilo demais. Lembra?
+
+**Marude:**
+
+— A gente veio caçar a Coruja de um olho só e encontrou uma organização militar.
+
+Mais uma chamada. Akira fez outra cruz, dessa vez na margem do rio.
+
+**Marude:**
+
+— Então era por isso que o vigésimo era tão quieto.
+
+*Posto, aqui é o nove. Um deles tá descendo na minha frente. Tem um homem na porta. Ele tá...*
+
+**Marude:**
+
+— Tá o quê, nove?
+
+*Perguntando se o nosso ferido pode ir deitado.*
+
+Marude baixou a cabeça. Apertou a ponte do nariz com dois dedos.
+
+**Marude:**
+
+— Pode, nove. Manda alguém nosso junto e me avisa onde pousar.
+
 ### A rua do café
 
-Na rua do café, Amon estava na calçada oposta, do lado da Annette, com a maleta na mão. Ouviu o rádio inteiro sem se mexer.
+Na rua do café, Amon estava na calçada oposta, do lado da Annette, com a maleta na mão. Tinha acabado de descer o colega do toldo quando ouviu a ordem de Marude pro telhado nove.
 
 Do outro lado da rua, no sexto andar do prédio quatro do complexo, a janela de um apartamento estava com a luz apagada. Tinha uma caixa de transporte pendurada nela, com um passarinho amarelo dentro, olhando para a rua.
 
@@ -16802,9 +17020,79 @@ Annette passou do lado dele sem sacar a katana. Pegou o investigador ferido pelo
 
 — Koenig. Vigésimo. Pressiona.
 
+### A ordem de Shinohara
+
+Quando Shinohara alcançou Juuzou na saída leste, o homem que tinha ferido o investigador já estava de joelhos. O soldado da rua do café segurava a kagune dele contra o asfalto com a sola da bota. No peito da armadura cinza, a marca funda da lâmina quebrada.
+
+A uns dez metros dali, mais dois soldados faziam uma fila de moradores passar pela entrada da galeria. Entre eles ia uma menina de olho vermelho, sem máscara, carregando o pai nas costas.
+
+**Shinohara:**
+
+— Suzuya, pega o de capa. Eu vou atrás daqueles dois.
+
+Juuzou deu um passo. O soldado puxou o prisioneiro pra longe da lâmina de Juuzou.
+
+**Juuzou:**
+
+— Ah. Vocês querem ficar com ele?
+
+**Soldado:**
+
+— Quero. E tira o teu pessoal da porta.
+
+Na outra ponta da galeria, os investigadores do vigésimo terceiro tinham fechado a saída. A menina parou com o pai nos braços. Atrás dela a fila inteira parou junto.
+
+**Shinohara:**
+
+— Todo ghoul que passar por aqui fica sob custódia da CCG. Inclusive ela.
+
+O soldado ouviu alguma coisa dentro do capacete. Na mesma hora, os dois da galeria baixaram as viseiras.
+
+No complexo, Steve mantinha o dedo no comunicador.
+
+**Steve:**
+
+— Abre essa porta.
+
+O primeiro investigador atravessou a vitrine da sapataria de costas. O segundo acertou a quinque na junta do ombro de um dos soldados e fez o braço dele cair, frouxo. A menina passou correndo pelos dois.
+
+Juuzou já estava por baixo da guarda do homem de cinza. A lâmina pegou a junta do joelho esquerdo e riscou a placa do peito de baixo pra cima. O soldado perdeu o equilíbrio e o ghoul aproveitou pra soltar a kagune debaixo da bota.
+
+Os de capa desceram pra buscar o companheiro.
+
+Um acertou Shinohara nas costas. Outro pegou o soldado pelo pescoço e levou os dois contra a lateral de um ônibus. A chapa afundou até o corredor. Juuzou saltou pelo buraco atrás deles.
+
+Do lado de dentro, o ghoul puxou o amigo pela gola. O soldado agarrou os dois. Juuzou fechou a porta da frente na cara dos três.
+
+**Juuzou:**
+
+— Agora eu quero ver vocês saírem.
+
+A lateral inteira do ônibus caiu na rua.
+
+**Juuzou:**
+
+— Ah.
+
+No banco, Akira ouviu três chefes de equipe pedirem reforço ao mesmo tempo. Um tinha perdido a galeria pros soldados. Outro ainda brigava com a Aogiri na estação. O terceiro queria autorização pra avançar sobre os blindados que acabavam de aparecer na avenida.
+
+**Marude:**
+
+— Os mesmos que levaram o rapaz do nove?
+
+**Akira:**
+
+— O colega dele reconheceu a armadura. Tá enfrentando um deles agora.
+
+Marude olhou pra cadeira vazia do lado dele. Tinha reservado aquele lugar pro Shinohara.
+
+**Marude:**
+
+— Recuperem a galeria. Quero um desses soldados aqui, em condições de conversar.
+
 ### Os que não eram de ninguém
 
-Na rua de baixo, os palhaços.
+Na rua de baixo, os Palhaços da Roma tinham conseguido o ingresso que queriam.
 
 Eles não atacavam a linha. Passavam por ela. Uns dez, vinte, de máscaras pintadas com sorrisos enormes, rindo alto, correndo entre os investigadores e os de capa, derrubando lixeiras, quebrando vitrines, soltando fogos de artifício pequenos que estouravam no meio da rua e deixavam todo mundo virando a cabeça para o lado errado.
 
@@ -16848,7 +17136,13 @@ O homem de chapéu era o Price. Atrás da loja, no beco, ele recebeu a mulher e 
 
 *Leva os dois, Soap.*
 
-Ninguém da 141 usava uniforme. Ninguém usava símbolo. Para quem olhasse de longe, eram homens de jaqueta escura tirando gente de prédios, como faz qualquer bombeiro, só que mais rápido e sem sirene.
+Mesmo depois que a tropa de armadura entrou na briga, a 141 continuou de jaqueta e sem insígnia. Para quem olhasse de longe, eram homens tirando gente de prédios, como faz qualquer bombeiro, só que mais rápido e sem sirene.
+
+Na esquina da oficina, Gaz precisou parar. Um investigador atravessou a rua de costas, abrindo caminho pra uma maca. O homem na frente, de capacete e viseira escura, era o mesmo que, minutos antes, tinha perguntado pelo ferido na porta do helicóptero.
+
+O ferido levantou dois dedos pra agradecer a passagem. Gaz respondeu com dois no volante.
+
+Debaixo do carro sem rodas, o médico já esperava por ele.
 
 ### Ayato
 
@@ -17406,7 +17700,25 @@ Uma lanterna acendeu no alto, no palco de formatura da escola, no fundo da quadr
 
 **Coringa:**
 
-— Boa noite! — Ele acenou com o controle remoto. — Hoje a gente vai fazer um jogo. É bem simples. Tem ghouls entre vocês.
+— Boa noite! — Ele acenou com o controle remoto.
+
+Um helicóptero passou tão baixo que as tabelas de basquete tremeram. Um menino na primeira fila olhou pro teto.
+
+**Coringa:**
+
+— Eu também achei que eles iam entrar por aí.
+
+Esperou o barulho se afastar. O menino continuou olhando pra cima.
+
+**Coringa:**
+
+— Sabe qual é o problema de ter tanta gente lá fora brigando com a Aogiri? — Ele inclinou a cabeça até entrar no campo de visão do garoto. — Ninguém veio brincar aqui dentro.
+
+Puxou a cadeira pra beira do palco.
+
+**Coringa:**
+
+— Hoje a gente vai fazer um jogo. É bem simples. Tem ghouls entre vocês.
 
 Ninguém respirou.
 
@@ -17542,9 +17854,65 @@ Apertou todos os botões ao mesmo tempo. Não aconteceu nada.
 
 — ...Hm.
 
-O Batman bateu nele.
+O Batman acertou o primeiro soco. O Coringa caiu sentado, cuspiu no telhado e, lá embaixo, alguém gritou o nome dele.
 
-Não foi bonito. Não foi longo. Foi um homem cansado, com três costelas coladas e o joelho inchado, contra um homem que ria a cada golpe que levava, que mordia, que arranhava, que tentou duas vezes empurrar os dois da beirada, de propósito, rindo. O Batman não deixou. Na terceira vez, ele segurou o Coringa pela gola com as duas mãos e o prendeu contra o tubo de ventilação, e o Coringa parou de rir para recuperar o ar.
+### A gravata
+
+Juuzou tinha passado quase uma hora tentando prender o mesmo soldado. A essa altura conhecia o barulho que a perna esquerda da armadura fazia quando dobrava. Conhecia tão bem que, quando ouviu o estalo atrás dele, abaixou a cabeça.
+
+O punho de aço passou raspando pelo cabelo dele e acertou um sujeito de terno barato e gravata roxa que vinha correndo com uma barra de ferro.
+
+O homem caiu. Do bolso do paletó escapou um rádio de onde saía a voz de outro homem, quase sem fôlego.
+
+*O chefe tá no telhado com o morcego! Quem chegar primeiro sobe e tira ele de lá!*
+
+Juuzou apanhou o rádio.
+
+**Juuzou:**
+
+— Shinohara! Achei os amigos do Coringa!
+
+**Shinohara:**
+
+— Os de máscara?
+
+**Juuzou:**
+
+— Esses usam gravata.
+
+Na escadaria da escola, um bando deles já tinha derrubado dois investigadores. Outros vinham pela lateral do ginásio. Um ghoul da Aogiri tentou tomar a escada de volta e sumiu embaixo de meia dúzia de ternos baratos.
+
+O soldado de cinza correu pra porta da cozinha. Ainda saía gente de lá.
+
+Shinohara viu a abertura e foi atrás dele. Pegou a armadura na altura da cintura, virou o homem de lado e os dois rolaram escada abaixo. No alto, o último investigador de pé recebeu uma pancada na boca. A porta ficou livre.
+
+Por ela saíram a senhora Tanabe e o velho da farmácia, com o gato apertado contra o peito.
+
+Shinohara viu o que tinha feito.
+
+**Shinohara:**
+
+— Suzuya!
+
+Juuzou já ia. Saltou por cima dos dois, pôs um pé no corrimão e caiu entre o velho e os homens de gravata. O gato deu uma unhada na orelha dele de passagem.
+
+Abaixo da escada, a Aogiri avançou sobre a CCG outra vez. O soldado se soltou de Shinohara, arrancou um dos capangas de cima de um investigador e jogou o sujeito no meio dos de capa. Quando Shinohara tentou puxá-lo pelo ombro, levou uma cotovelada que fez o mundo apagar por um segundo.
+
+Voltou a enxergar a tempo de ver o velho atravessar a rua.
+
+No rádio que Juuzou tinha deixado cair, a mesma voz perguntava se alguém já tinha chegado ao telhado.
+
+### Lá em cima
+
+O Coringa ainda estava olhando pra escada quando o Batman o levantou pela lapela.
+
+**Batman:**
+
+— Tá esperando quem?
+
+O Coringa meteu o polegar na costela que o Bane tinha quebrado. O joelho do Batman cedeu. Os dois bateram na claraboia e o vidro trincou de ponta a ponta.
+
+O Coringa mordeu a luva que apertava a lapela dele. Duas vezes tentou jogar os dois da beirada. Na segunda, o Batman sentiu o calcanhar sair do telhado e ouviu o Coringa puxar o ar, feliz da vida. Na terceira vez, ele segurou o Coringa pela gola com as duas mãos e o prendeu contra o tubo de ventilação, e o Coringa parou de rir para recuperar o ar.
 
 ### Dois homens
 
@@ -17588,9 +17956,63 @@ Pela primeira vez, o Coringa não teve o que responder. Ficou olhando para o Kan
 
 ### Duas mãos
 
-O Batplano desceu sem luz por cima do ginásio às onze e vinte. Da rua, os bombeiros e a polícia comum, que tiravam as últimas pessoas pela porta da cozinha, viram uma sombra preta subir do telhado com duas silhuetas penduradas num cabo. Ninguém filmou direito. Estava escuro, e todo mundo estava ocupado demais contando crianças.
+O Batplano desceu sem luz por cima do ginásio às onze e vinte. Da rua, os bombeiros e a polícia comum, que distribuíam cobertores na saída da cozinha, viram uma sombra preta subir do telhado com duas silhuetas penduradas num cabo. Ninguém filmou direito. Estava escuro, e todo mundo estava ocupado demais contando crianças.
 
 Kaneki e o Ghost saíram pela cozinha por último, no meio dos bombeiros, sem ninguém prestar atenção num rapaz de capuz e num homem de jaqueta escura.
+
+### De volta à Infinity
+
+Às onze e meia, os de capa recuaram. Os últimos homens de gravata largaram a escadaria quando ouviram no rádio que o morcego já tinha levado o chefe. Na galeria, a CCG finalmente recuperou as duas entradas. Do outro lado só sobravam caixas de sapato espalhadas e um pé de chinelo infantil.
+
+Shinohara achou Juuzou sentado no meio-fio, com um curativo na orelha, olhando o último soldado de cinza subir pela rampa de um helicóptero. A perna esquerda estalou no alto da rampa.
+
+**Shinohara:**
+
+— Era esse?
+
+**Juuzou:**
+
+— Era. — Ele guardou a quinque. — Shinohara, se aquele piloto voltar procurando por mim, você avisa?
+
+**Shinohara:**
+
+— Pra quê?
+
+Juuzou olhou pro heliponto queimado.
+
+**Juuzou:**
+
+— Pra eu ter tempo de sumir.
+
+O helicóptero passou por cima do Anteiku. Juuzou acompanhou a curva, esperando ver as luzes verdes acenderem no prédio da frente.
+
+Continuou tudo escuro.
+
+Os helicópteros ganharam altura sobre o rio. Os jatos VTOL deram uma última volta sobre o distrito e subiram atrás deles. Um a um, os pontos no céu sumiram sob a camuflagem da Infinity.
+
+Na cabine do último helicóptero, o piloto enxergou a pista do hangar se abrir no meio das nuvens. Pousou entre duas fileiras de aeronaves com as turbinas ainda quentes.
+
+**Controle de voo:**
+
+— Infinity pro comando. Última aeronave a bordo. O helicóptero do café veio em pedaços no cargueiro. Tripulação completa.
+
+No fundo do hangar, um piloto de macacão chamuscado discutia com o encarregado da manutenção. Queria o capacete de volta.
+
+Lá embaixo, Juuzou ainda esperava. Shinohara sentou do lado dele.
+
+**Juuzou:**
+
+— Sabe o que eu queria ter perguntado praquele cara?
+
+**Shinohara:**
+
+— O quê?
+
+**Juuzou:**
+
+— Onde é que eles guardam tudo isso?
+
+### A cela
 
 À meia-noite, num corredor branco que não ficava em lugar nenhum que a CCG conhecesse, o Slayer estava esperando na frente de uma porta de metal sem maçaneta. Do lado da porta, um painel com o desenho de duas mãos.
 
@@ -17670,11 +18092,17 @@ Segunda Coruja: avistada pelo Arima, ferida, fugiu com cúmplices durante o apag
 
 Aogiri: ataque pela saída leste, nove capturados, número de mortos ainda em contagem. Os de capa recuaram às onze e meia, todos ao mesmo tempo, como se alguém tivesse mandado.
 
-Palhaços: entre vinte e trinta. Nenhum capturado. Danos a vitrines e a três carros.
+Palhaços de máscara: entre vinte e trinta. Nenhum capturado. Danos a vitrines e a três carros.
+
+Homens de gravata roxa: tentativa de resgate do Coringa. O rádio recolhido na escadaria do ginásio foi entregue à perícia. Suzuya insistiu em dois registros separados.
+
+Tropa de armadura sem identificação: confronto com a CCG e a Aogiri em vários pontos do distrito. Nenhum soldado sob custódia. Galeria retomada vazia.
 
 Investigadores: muitos feridos. Quatro mortos. Os nomes chegariam de manhã.
 
 Civis: dezessete retirados de prédios dentro do cordão por gente do próprio bairro, segundo os depoimentos. Nenhum morto.
+
+Aeronaves militares sobre o Distrito 20. Um helicóptero destruído no heliponto em frente ao Anteiku após o ataque de Suzuya. Destroços recolhidos por outra aeronave. Último contato visual sobre o rio. Origem e destino desconhecidos. O investigador do telhado nove acompanhou o colega ferido até uma oficina mecânica convertida em posto médico. Os dois voltaram de ambulância. O ferido conservou a perna.
 
 Indivíduo de grande porte, sem kagune, origem desconhecida: encontrado amarrado a um blindado na avenida e transferido para a Cochlea.
 
@@ -18310,7 +18738,63 @@ Marude falou primeiro, porque tinha que falar.
 
 — Não a nós. — Ele disse seco, de uma vez, para acabar logo. — A uma senhora de xale, a um bombeiro de folga, a um homem de capa e a alguém que cortou uma mangueira e não deixou nome.
 
-O diretor de óculos anotou alguma coisa.
+O diretor de óculos tirou da pasta duas imagens da câmera de uma viatura. Na primeira, um helicóptero refletido na vitrine do Anteiku. Na segunda, a vitrine em pedaços e o Suzuya no ar, com o braço direito estendido.
+
+**Diretor de óculos:**
+
+— Quem deu a ordem de atacar a aeronave?
+
+**Shinohara:**
+
+— Ninguém. O Juuzou atacou primeiro. Eu vi.
+
+**Diretor de óculos:**
+
+— Ele sabe que destruiu um helicóptero?
+
+**Shinohara:**
+
+— Sabe. Pediu que eu avisasse se o piloto voltasse atrás dele.
+
+**Arima:**
+
+— Ele me fez o mesmo pedido no elevador.
+
+O diretor virou a primeira fotografia de volta pra cima.
+
+**Diretor de óculos:**
+
+— E esses aqui? Também vamos agradecer?
+
+**Marude:**
+
+— O rapaz do nove já agradeceu. Eu quero saber a quem.
+
+Shinohara puxou a manga do paletó. O pulso ainda estava imobilizado.
+
+**Shinohara:**
+
+— Eu tentei prender um deles na escola. Quando eu derrubei o soldado, deixei a porta da cozinha aberta pros homens do Coringa. O Suzuya chegou a tempo. Quero isso na ata.
+
+O diretor de óculos esperou a caneta do colega parar de correr pelo papel. Bateu com o indicador na fotografia.
+
+**Diretor de óculos:**
+
+— E aquele civil que cedeu o imóvel pra eles? O dono da oficina?
+
+**Marude:**
+
+— Me trouxe uma conta de luz. Disse que, se eu descobrir quem alugou o lugar, é pra mandar pra eles. — Marude virou a foto de frente pro diretor. — Temos imagens de uma força militar operando no distrito inteiro. Se o senhor achar nessa foto alguma coisa que ligue o piloto ao dono do café, me mostra. Minha equipe tá procurando desde domingo.
+
+**Diretor de óculos:**
+
+— E vai continuar?
+
+**Marude:**
+
+— Vai. Abri uma investigação separada. O primeiro depoimento é do Suzuya. Ele desenhou até as caixas-d’água.
+
+O diretor de óculos virou a fotografia de lado, procurando as caixas.
 
 **Marude:**
 
@@ -18475,6 +18959,8 @@ Na segunda de manhã, antes de todo mundo chegar, Shinohara tirou da parede da s
 O Anteiku reabriu numa quinta-feira, doze dias depois da operação, às oito em ponto.
 
 Yoshimura virou a placa ele mesmo. Andava com um pouco mais de cuidado. Segurava no batente da porta um segundo a mais. Mas virou a placa, tirou o papel de *fechado para reforma* da porta, dobrou em quatro e guardou no bolso da camisa, do lado de um marcador de livro preto com um furo no meio.
+
+Koma tinha passado a manhã de quarta com o vidraceiro. Ainda assim, quando puxou a primeira cadeira junto à janela nova, achou um caquinho de vidro preso no feltro de um dos pés.
 
 Hetare voltou para a caixa de sapato ao lado do caixa e passou a primeira hora gritando o próprio nome para cada cliente que entrava, como quem conta presença.
 
@@ -19062,7 +19548,7 @@ Kaneki olhou para ele.
 
 **Kaneki:**
 
-— Vocês não existem. Pra CCG, nunca existiram. — Ele não hesitou. — Eu não vou dizer nome, não vou dizer prédio, não vou dizer o que tem embaixo dele. Nem pro Arima. Nem pros garotos, por mais que eu confie neles um dia. A quarta condição é sobre o que eu sou. Vocês não são meus pra contar.
+— A CCG viu os soldados. Viu as aeronaves. Vai ter que se contentar com isso. — Ele não hesitou. — Eu não vou dizer nome, não vou dizer prédio, não vou dizer o que tem embaixo dele. Nem pro Arima. Nem pros garotos, por mais que eu confie neles um dia. A quarta condição é sobre o que eu sou. Vocês não são meus pra contar.
 
 O Slayer assentiu uma vez.
 
@@ -19162,6 +19648,82 @@ Kaneki esperou.
 
 — A quarta, sim. — Arima ajeitou os óculos. — Eu não ia te pedir para mentir para eles. Eles vão ter que aprender a não mentir para si mesmos. Você não ensina isso mentindo.
 
+**Kaneki:**
+
+— Então eu aceito, senhor Arima. Vou ajudar o senhor com os garotos. Só tem uma coisa que eu preciso dizer antes.
+
+Kaneki passou o dedo por uma ranhura no balcão. Dali dava pra ver, pelo vidro novo, a beirada quebrada do prédio em frente.
+
+**Kaneki:**
+
+— O Juuzou começou uma guerra com gente que a CCG devia ter deixado em paz.
+
+Arima acompanhou o olhar dele.
+
+**Arima:**
+
+— Você viu o helicóptero cair?
+
+**Kaneki:**
+
+— Eu vi o Suzuya quebrar essa janela. Vi o piloto voltar no meio do fogo pra tirar o outro cara de lá. E logo depois eu vi o que tinha dentro das outras aeronaves.
+
+**Arima:**
+
+— O que você viu?
+
+**Kaneki:**
+
+— Milhares de pessoas. Soldados, veículos, umas coisas que eu nem sei dizer o que eram. E todo mundo lá dentro esperando a ordem pra descer.
+
+Uma colher caiu na cozinha. Kaneki ouviu o Koma pedir desculpa, ouviu a Irimi mandar ele sair da frente da gaveta.
+
+**Kaneki:**
+
+— Naquela hora eu fiquei pensando em quanto tempo eu ia levar pra tirar todo mundo daqui. Até hoje, quando ouço um helicóptero, eu faço essa conta.
+
+Arima deixou a xícara no balcão.
+
+**Kaneki:**
+
+— Eu tô sentindo que vem alguma coisa por aí. Se essa guerra chegar à porta da CCG, não me põe no meio dela. Eu não vou lutar contra aquela gente pelo senhor.
+
+**Arima:**
+
+— E se eu te chamar amanhã pra procurar os homens que atacaram a escola?
+
+**Kaneki:**
+
+— Aí o senhor vai ter que acordar cedo pra me alcançar. Eu não vou ficar parado até a gente prender os bandidos que atacaram este distrito. Todos eles.
+
+**Arima:**
+
+— Combinado.
+
+Arima pegou a colher que tinha vindo com o café e acertou o cabo na borda do pires.
+
+**Arima:**
+
+— Quanto ao Suzuya, ele já me disse o que pretende fazer se o pessoal daquele helicóptero voltar.
+
+**Kaneki:**
+
+— O quê?
+
+**Arima:**
+
+— Dar um jeito de sumir.
+
+Kaneki esperou. Arima tomou o resto do café.
+
+**Kaneki:**
+
+— Ele falou isso mesmo?
+
+**Arima:**
+
+— Pediu dois minutos de antecedência.
+
 ### O nome
 
 **Arima:**
@@ -19194,6 +19756,158 @@ Disse em voz alta. Uma vez. Soou como um casaco emprestado: grande nos ombros, m
 
 Pegou o relógio do balcão. Eram seis e cinquenta e oito. Às sete, estava na calçada, a pé, sem carro, indo para o metrô. Às sete e meia, a mesa do fundo se encheu, e ninguém que sentou nela cruzou com um casaco claro na rua. Antes de sair, ele e o Kaneki tinham combinado o resto: dali em diante, nas terças, das seis e meia às sete, um café na ponta do balcão, e a calçada às sete.
 
+### Domingo, a entrega
+
+No domingo, Arima apareceu na porta dos fundos com o crachá provisório. Kaneki abriu, viu a própria foto em cima do nome de outra pessoa e passou o polegar numa das pontas do plástico.
+
+**Arima:**
+
+— Se a foto ficou ruim, a culpa é sua. Foi você que escolheu.
+
+**Kaneki:**
+
+— Eu estava pensando que o Hide vai querer saber por que o meu tem uma faixa dourada.
+
+Guardou o crachá.
+
+**Kaneki:**
+
+— Te vejo lá na CCG amanhã, então. Só tenho que me despedir dos meus amigos. Ah, e pra nossa amiga de cabelo vermelho... — Tirou do bolso um estojo branco, do tamanho de uma caixa de óculos. — Entrega isso pra ela?
+
+**Arima:**
+
+— Pra Koenig?
+
+Kaneki assentiu. Arima abriu o estojo. Dentro, numa dobra de feltro, havia um bracelete branco com um risco violeta.
+
+**Arima:**
+
+— Ela vai me perguntar o que isso faz.
+
+Kaneki olhou para as duas pontas do beco. Puxou a manga esquerda e apertou o fecho de um bracelete preto.
+
+Na sexta, depois do treino, o Slayer tinha esperado o último homem sair do vestiário pra entregar aquilo a ele. Junto veio o estojo branco.
+
+**Slayer:**
+
+— O branco é da Annette. Entrega do teu jeito. E guarda pra você quem te deu o preto.
+
+**Kaneki:**
+
+— Nem pra ela?
+
+**Slayer:**
+
+— Principalmente pra ela. Eu disse que o dela ia ficar pronto primeiro.
+
+O traje tinha dois modos. Kaneki ativou o de patrulha.
+
+O tecido preto correu pelos braços até cobrir os dedos. Placas foscas se assentaram nos ombros e nos antebraços. Uma linha vermelha desceu pela lateral do casaco comprido. A gola ficou alta, aberta o suficiente pra ele virar a cabeça. Arima ainda via o rosto dele.
+
+**Kaneki:**
+
+— Assim eu consigo conversar com alguém na rua. Agora, se eu precisar da kagune...
+
+Ativou o modo de combate.
+
+O capacete se fechou sobre o rosto. Duas fendas vermelhas acenderam no visor. As placas das costas se separaram em quatro pontos e as abas do casaco se abriram. Uma das pontas da kagune saiu, passou pelo ombro de Kaneki e segurou a porta da cozinha antes que o vento batesse com ela.
+
+Lá dentro, o Koma continuou cantando enquanto lavava a louça.
+
+**Arima:**
+
+— E o dela?
+
+**Kaneki:**
+
+— Também tem dois modos. A parte das costas é diferente.
+
+**Arima:**
+
+— Espero que sim.
+
+Kaneki recolheu a kagune e desativou o traje. Ficou segurando a porta com a mão.
+
+**Kaneki:**
+
+— Ah, e fala pra ela não usar terno quando for fazer patrulha aqui. Aliás, em lugar nenhum. É estranho.
+
+Arima olhou para o próprio paletó.
+
+**Kaneki:**
+
+— O senhor também, mas eu ia esperar passar o primeiro dia pra falar.
+
+### O recado
+
+Annette recebeu o estojo na porta do vestiário do vigésimo, pouco antes de sair com o Amon. Arima entregou o recado inteiro, inclusive a parte do primeiro dia.
+
+Na tampa, por dentro, Kaneki tinha prendido um bilhete.
+
+*O bolso da esquerda é maior. Agora o pão doce cabe inteiro.*
+
+Ela abriu o armário. No fundo, pendurado num cabide de arame, estava o paletó com o forro que ela mesma tinha costurado duas vezes.
+
+Experimentou o bracelete.
+
+No espelho, viu a jaqueta branca curta, de gola alta, por cima do traje preto. Pequenas luzes violetas acompanhavam os fechos e as juntas das luvas. Ela soltou o cabelo vermelho que tinha ficado preso na gola e testou o segundo modo.
+
+A jaqueta se estendeu até abaixo dos joelhos, dividida em abas brancas sobre as pernas. O capuz subiu por cima de uma máscara lisa, de visor preto. Annette passou a bolsa comprida da katana pelo ombro, puxou a alça até onde gostava e voltou ao modo de patrulha.
+
+Amon esperava no corredor. Quando ela saiu, ele tirou os olhos do relógio.
+
+**Amon:**
+
+— Que foi?
+
+**Annette:**
+
+— Nada. Tô tentando decidir se te dou um recado agora ou se espero passar o primeiro dia do Sasaki.
+
+**Amon:**
+
+— Pode dar agora.
+
+**Annette:**
+
+— Você tem outra coisa pra vestir?
+
+### A despedida
+
+Naquela noite, depois de fechar o café, Kaneki encontrou os amigos em volta da mesa quatro. Tinha uma fatia de bolo pro Hide, café pra todo mundo e, no lugar dele, uma garrafa térmica.
+
+**Hide:**
+
+— Eu ia levar o da máquina até a sua sala, mas a Touka disse que, se eu fizesse isso, eu podia levar a máquina junto e enfiar...
+
+**Touka:**
+
+— Ele entendeu.
+
+Hinami tinha escrito *Haise Sasaki* numa tira de papel e prendido na garrafa com fita transparente. Virou a garrafa pra mostrar o outro lado.
+
+*Se esquecer no trabalho, devolver ao meu irmão.*
+
+**Kaneki:**
+
+— E como é que eles vão saber quem é seu irmão?
+
+**Hinami:**
+
+— Você vai saber. — Ela sorriu. — E é pra você que eu escrevi.
+
+Ele ficou um tempo alisando a fita com o polegar. Tinha ensaiado uma despedida inteira no caminho do vestiário até o café, dois dias antes. Só conseguiu dizer a última frase.
+
+**Kaneki:**
+
+— Guarda meu lugar amanhã à noite?
+
+Koma puxou a cadeira vazia pra ele sentar.
+
+**Koma:**
+
+— Se você continuar demorando desse jeito, eu vou cobrar reserva.
+
 ### Segunda-feira, sete da manhã
 
 Na segunda, às sete da manhã, uma hora antes de o Anteiku abrir, Kaneki entrou pela porta dos fundos do Anteiku de camisa branca, gravata emprestada do Koma e um sobretudo que o Steve tinha ajustado nos ombros na véspera.
@@ -19204,7 +19918,7 @@ Lembrava de tudo. Da clínica. Do primeiro café que tinha conseguido beber. Da 
 
 Yoshimura estava atrás do balcão, moendo grão. Pôs uma xícara na frente dele sem perguntar.
 
-Kaneki bebeu de pé.
+Kaneki bebeu de pé. Yoshimura encheu a garrafa da Hinami e apertou bem a tampa antes de entregar pra ele.
 
 Na porta, a Touka estava esperando, de avental, com a placa ainda virada para *Fechado*.
 
