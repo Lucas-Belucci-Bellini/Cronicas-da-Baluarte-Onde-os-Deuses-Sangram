@@ -256274,67 +256274,713 @@ Do lado de fora, na etiqueta do saco, ainda havia lugar pra ela.
 
 ## Capítulo 1 — O primeiro verso
 
-### Cochlea, quarta de manhã
+### Cochlea, quarta-feira, sete e vinte
 
-A mulher na cela ao lado já sabia o nome de Hinami. Pronunciou com uma pausa no meio, experimentando as sílabas, e perguntou se ela tinha vindo da parte velha do vigésimo.
+Na hora em que devia estar passando pela banca de jornal, Hinami viu o homem da recepção fechar a tampa da caneta com os dentes. Ele soprou a etiqueta até a tinta secar, guardou o saquinho com a borracha numa gaveta e se levantou pra atender alguém que ela não conseguia ver. Por mais um instante ainda deu pra acompanhar o movimento dele pelo reflexo no vidro de um relógio. Aí os pés dela começaram a doer e Hinami desceu da ponta dos sapatos.
+
+O chão dava uma impressão esquisita de estar afundando.
+
+Sentou. O banco de cimento era tão estreito que, pra dar lugar à mãe, precisou se espremer junto à pia. As duas ficaram com os braços colados do cotovelo até o ombro, do mesmo jeito que tinham vindo na van. Ryoko passou um dedo sob a alça do vestido da filha e puxou pra fora uma tira de tecido que dobrara durante a viagem. Havia uma marca na pele.
+
+**Ryoko:**
+
+— Tá machucando?
+
+Hinami disse que não. A mãe ficou alisando o lugar até ela pegar na mão dela.
 
 **Hinami:**
 
-— Como a senhora sabe?
+— A senhora tá com a unha quebrada.
+
+O polegar tinha lascado bem rente à carne. Ryoko examinou a mão com um ar de surpresa que deu à filha uma vontade absurda de chorar.
+
+**Ryoko:**
+
+— Deve ter sido na garagem. Eu prendi no cinto, lembra?
+
+Hinami lembrava de ter visto a mãe tentando achar o botão vermelho pra soltar o cinto de segurança de Koma. A porta do carro abrira antes que ele conseguisse desligar o motor. No tumulto, o rádio continuara tocando o anúncio de uma loja de móveis. Agora ela conseguia até cantar o telefone da loja, mas não tinha a menor ideia de qual dos homens levara a pasta de Irimi.
+
+Tinha prometido prestar atenção. Na noite anterior, quando a mãe fora até o caixa pedir o telefone emprestado, Ken lhe perguntara se ela conseguia fazer uma coisa difícil. Se alguém separasse as duas, queria que ela guardasse na memória o que acontecera logo antes. Quem estava por perto. Que nomes tinham sido chamados. Se chegasse a se assustar tanto que esquecesse tudo, tudo bem. Ele próprio já tinha esquecido coisas importantes.
+
+Na hora, Hinami achara que ele dizia aquilo pra tranquilizá-la.
+
+Agora fechou os olhos e tentou voltar à garagem. A música da loja de móveis começava do início toda vez que ela chegava perto da pasta.
+
+Do outro lado da pia, uma mulher chamou por ela.
 
 **Mulher:**
 
-— O rapaz da portaria falou no elevador. Quando a gente encosta aqui, escuta a conversa toda.
+— Hina… mi? É assim?
 
-Ryoko tirou o casaco e o pôs no banco de cimento. Fez sinal pra filha sentar. Hinami preferiu ficar de joelhos, o ouvido colado na parede junto à pia.
+A voz soou tão perto que Hinami puxou as pernas pra cima do banco. A manga do casaco de Ryoko passou pela água parada na cuba.
 
-Às sete e quarenta, ouviu a porta do elevador abrir. Koma reclamou que alguém pisara no sapato dele. Irimi chamou o homem de exagerado. Hinami avisou a mãe de que os dois estavam perto.
+**Mulher:**
 
-Às sete e cinquenta, o agente da recepção informou pelo telefone que os quatro tinham acabado de ir embora.
+— Desculpa, menina. Aqui do meu lado eu tenho que falar alto. Você é da parte velha do vigésimo?
+
+Ryoko fez um gesto pedindo silêncio. Levantou, deu a volta na pia e passou os dedos por baixo da borda de louça até encontrar o lugar onde o cano entrava na parede. Faltava um pedaço de reboco em volta. Quando a mulher respirou fundo, mãe e filha sentiram o cheiro amargo de remédio vindo do buraco.
+
+**Ryoko:**
+
+— Como a senhora sabe o nome dela?
+
+**Mulher:**
+
+— O moço perguntou pro outro como é que se escreve. Discutiram até a porta do elevador fechar.
+
+Hinami olhou pro homem que guardara a borracha. De volta à cadeira, ele empurrava uma gaveta com o joelho enquanto tentava puxar outra. Ia lhe dar um trabalhão se tivesse de procurar aquele saquinho de novo.
 
 **Hinami:**
 
-— Mãe?
+— Ele acertou.
 
-Ryoko tinha ouvido também. Pegou a caneca de metal, bateu de leve no cano. A mulher do outro lado pediu que parasse antes que o plantão ouvisse.
+**Mulher:**
 
-Na sala de espera do prédio três, Hinami descobrira que uma música ainda podia passar onde ninguém conseguia entrar. Nao respondera à voz de Soap corrigindo uma nota. Hinami lembrava de cada uma.
+— Que bom. Aqui me chamaram de senhor Hasegawa por quase uma semana.
 
-Começou bem baixinho. A mãe entrou na segunda estrofe.
+A risada terminou num gemido. A mulher pediu um instante. Houve um barulho de coisa pesada arrastada no piso e, em seguida, um estalo seco. Ryoko bateu com a palma da mão contra o cano.
 
-Quando terminaram, uma voz de muito longe pediu que cantassem de novo. Fazia tanto tempo que o homem não ouvia uma mulher cantar que já nem se lembrava do nome daquela música.
+**Ryoko:**
+
+— A senhora caiu?
+
+**Mulher:**
+
+— Tentei pôr a perna em cima da cama. Eu devia ter esperado o rapaz.
+
+**Ryoko:**
+
+— Onde chama?
+
+**Mulher:**
+
+— Tem uma chapa do lado da porta. Aperta o canto que tá sem tinta.
+
+Ryoko apertou. Por trás do vidro, uma luz amarela apareceu sobre o ombro do homem da recepção. Ele virou o rosto, leu alguma coisa na parede e levantou um dedo na direção delas. Um minuto.
+
+Hinami desceu do banco.
+
+**Hinami:**
+
+— A gente mora perto da ponte. Por quê?
+
+**Mulher:**
+
+— Tem uma loja que conserta sapato na subida pra escola?
+
+Ela conhecia. No primeiro ano, uma das solas do sapato novo se soltara no caminho de casa. O homem da loja deixara Hinami ficar de meias num banquinho de madeira, comendo com os olhos as fotos de uma revista de viagem, enquanto a cola secava. Quando Ryoko entrou correndo, preocupada com a demora da filha, os dois já tinham decidido que iam passar as férias numa ilha onde até o carteiro andava de barco.
+
+**Mulher:**
+
+— Ele ainda tem aquele bigode feio?
+
+**Hinami:**
+
+— Agora tá branco.
+
+**Mulher:**
+
+— Meu Deus. E eu aqui imaginando ele com vinte anos.
+
+A luz amarela se apagou. O agente passou diante da cela com um molho de chaves preso ao punho. Em vez de levantar a trava delas, abriu a porta ao lado.
+
+**Mulher:**
+
+— É meu menino.
+
+Hinami ouviu o agente perguntar onde doía. A voz que lhe respondera com tanta clareza se afastou da parede e ficou pequena, difícil de distinguir da conversa na recepção.
+
+Sentiu uma pressão no ouvido esquerdo, igual à de quando descia a serra de carro. O chão tornou a ceder debaixo dos pés. Dessa vez viu a água dentro da pia se inclinar toda pro mesmo lado.
+
+### A troca de andar
+
+A faixa de luz sob a porta subiu até o meio da parede.
+
+Ryoko agarrou a filha pela cintura. O retângulo de vidro se encheu de concreto, depois de cabos grossos, depois de concreto outra vez. O relógio e a mesa da recepção desapareceram acima da cabeça delas.
+
+Por um instante as duas ficaram no escuro. O ouvido de Hinami encheu de gente.
+
+Um homem cantava números. Uma mulher discutia o preço da gasolina. Em algum lugar bem embaixo, uma roda com um ponto achatado batia uma vez a cada volta. Quanto mais desciam, mais depressa as vozes trocavam de lugar. Hinami tentou seguir a da senhora da perna machucada até que uma sequência de pancadas lhe tirou o fôlego.
+
+A cela parou com um solavanco. Da torneira saiu um jato de água marrom que espirrou até o banco.
+
+**Ryoko:**
+
+— Hina, olha pra mim.
+
+A mãe mexia os lábios a um palmo do rosto dela. Era difícil ouvir o que dizia por causa da roda. Hinami apertou as mãos contra as orelhas e a batida veio mais forte, agora pelos ossos do maxilar.
+
+Ryoko tirou o casaco molhado, fez uma trouxa e enfiou entre a cabeça da filha e o cimento. Depois, de cócoras no espaço entre o banco e a parede, começou a abrir e fechar os dedos diante dos olhos dela.
+
+Uma vez, duas. Fez um coelho com a mão. Na terceira, o dedo da orelha machucada caiu.
+
+Hinami agarrou o polegar da mãe.
+
+**Hinami:**
+
+— Vai abrir mais.
+
+**Ryoko:**
+
+— Então segura pra mim.
+
+Ficou segurando. Aos poucos os ruídos começaram a se separar. A roda já ia longe, empurrada por alguém que assobiava pra disfarçar o esforço. O barulho da gasolina vinha de um rádio. O homem dos números lia os últimos algarismos das placas de umas portas.
+
+A primeira voz que reconheceu foi a de Koma.
+
+**Koma:**
+
+— Ô, amigo, eu tenho outro pé, se você quiser pisar nesse também.
+
+**Irimi:**
+
+— Até que você foi longe com esses sapatos.
+
+**Koma:**
+
+— Eu tô esperando um pedido de desculpa desde a garagem.
+
+**Irimi:**
+
+— Do jeito que você estacionou, devia agradecer por não terem rebocado.
+
+Hinami riu contra o casaco da mãe. O relógio do corredor novo marcava sete e quarenta. Pelo vidro, viu passar uma mancha cor de vinho da altura do paletó de Koma. Levantou tão depressa que bateu o joelho na pia.
+
+**Hinami:**
+
+— Koma!
+
+Os passos pararam. Alguém ordenou que continuassem andando.
+
+**Koma:**
+
+— Dona Ryoko, na hora que a senhora for embora, faz o favor de passar no café pra receber o leite? Eu tô achando que vou me atrasar um pouquinho!
+
+Uma pancada terminou com a graça. Hinami se agarrou à beirada do visor. O corredor fazia uma curva logo depois da porta delas. Viu o calcanhar de Irimi, uma mão fechada em torno do cotovelo dela e a ponta de um sapato sem salto.
+
+Ryoko se pôs de pé atrás da filha.
+
+**Ryoko:**
+
+— O Koma trocou o dia do leite.
+
+**Hinami:**
+
+— É hoje.
+
+**Ryoko:**
+
+— É amanhã.
+
+Quarta era o dia do pão de forma. Koma sempre comprava dois a mais porque Ken andava comendo as pontas com manteiga enquanto cortava as fatias pro salão. Hinami tinha ajudado a guardar a encomenda da semana passada.
+
+A mãe olhou outra vez pro corredor.
+
+**Ryoko:**
+
+— Ontem, quando a gente foi fechar o caixa, ele me fez ouvir a reclamação dele sobre o preço do leite. Disse que se chegasse atrasado na quinta era pra eu começar sem ele.
+
+**Hinami:**
+
+— Ele acha que amanhã a gente já vai estar em casa?
+
+A mãe molhou a ponta do casaco na água que enfim saía limpa. Passou o tecido pelo joelho que Hinami acabara de bater.
+
+**Ryoko:**
+
+— Eu acho que ele queria muito que você pensasse nisso.
+
+### Sete e cinquenta
+
+O homem que guardara a borracha reapareceu com a manga esquerda arregaçada e uma mancha de gesso na altura do cotovelo. Pôs uma pilha de papéis na bancada do posto, pegou o telefone e discou de memória.
+
+Hinami conhecia a voz do outro lado. Fraca, coberta pelo chiado da linha, mas era a voz que na véspera repetira pra elas o endereço do escritório onde estariam seguros pela manhã.
+
+**Amon:**
+
+— Quatro. A mãe, a filha e os dois que estavam no carro. Eu preciso ouvir do senhor se os quatro entraram.
+
+O agente consultou o papel de cima.
+
+**Agente:**
+
+— Entraram.
+
+A mão de Ryoko se fechou no ombro da filha.
+
+O homem virou a página. Um sujeito de risca branca no cabelo entrou no posto. O agente cobriu o fone com a mão e apontou duas vezes pra folha. Seki esticou o braço por cima dele, puxou o papel com a unha e tornou a pôr na mesa, bem debaixo do nariz do colega.
+
+**Agente:**
+
+— O senhor pode repetir o nome da menor, por gentileza?
+
+Amon repetiu. Deu até a data de aniversário dela. Hinami encostou a boca no vão da porta e puxou ar pra gritar.
+
+**Agente:**
+
+— Os quatro já saíram, investigador. Consta aqui que o senhor acompanhou o transporte.
+
+Ryoko tapou a boca da filha.
+
+Hinami se debateu. Enfiou as unhas na mão de Ryoko e chegou a sentir a pele ceder. Amon ainda estava ali. Se fizesse barulho suficiente pra ele escutar, se conseguisse dizer uma palavra que só os dois conhecessem, alguém ia saber onde procurar por elas.
+
+Seki pousou o dedo no gancho. O ruído da ligação acabou.
+
+Ryoko soltou a filha.
+
+Por um tempo, o único barulho perto das duas foi o da água caindo da manga do casaco. Hinami se encolheu junto à pia. Tinha gosto de sangue na língua. De costas pra mãe, passou a mão na boca e conferiu os dedos.
+
+**Ryoko:**
+
+— Me deixa ver.
+
+**Hinami:**
+
+— Não.
+
+**Ryoko:**
+
+— Você mordeu o lábio?
+
+**Hinami:**
+
+— Eu disse que não!
+
+O agente ergueu o rosto. Seki continuava virando as páginas. Hinami quis que ele viesse, abrisse a porta e perguntasse qual era o problema. Ia contar pra ele o que achava de gente que levava embora o papel de uma pessoa e depois dizia que ela tinha ido junto.
+
+Foi então que viu as marcas na mão da mãe.
+
+Ryoko já estava debaixo da torneira. A água descia rosada pelo ralo. A unha do polegar, aquela que Hinami tivera tanto cuidado em proteger, se soltara de vez numa pontinha.
+
+**Hinami:**
+
+— Desculpa.
+
+**Ryoko:**
+
+— Eu também te machuquei.
+
+**Hinami:**
+
+— Ele ia escutar.
+
+**Ryoko:**
+
+— Ia.
+
+A mãe se sentou na outra ponta do banco.
+
+**Ryoko:**
+
+— E o homem ali do lado dele também. Fiquei com medo do lugar pra onde ele ia levar a gente se descobrisse que você consegue ouvir até a outra pessoa no telefone.
+
+Hinami lembrava do elevador, da sensação da cela inteira despencando pelo prédio. Ainda assim, quando pensou no que teria dito a Amon, sentiu a raiva voltar.
+
+**Hinami:**
+
+— A senhora podia ter falado.
+
+**Ryoko:**
+
+— Podia. Eu vi você encher o peito e fiz a primeira coisa que me veio à cabeça.
+
+Tinha vontade de pedir que a mãe prometesse nunca mais fazer aquilo. Também queria que ela atravessasse os dois palmos de banco que as separavam e a deixasse deitar no colo. Era muito difícil conseguir as duas coisas na ordem certa.
+
+Do outro lado da pia, uma voz conhecida perguntou se elas tinham chegado bem.
+
+**Mulher:**
+
+— Mandaram a gente junto, pelo jeito. Ei, menina da ponte. Você tá aí?
+
+Ryoko esperou. Quando Hinami levantou os olhos, a mãe apontou pro cano e, dessa vez, perguntou.
+
+**Ryoko:**
+
+— Posso responder?
+
+Ela assentiu. Depois estendeu o braço e trouxe a mãe pro seu lado do banco.
+
+### O primeiro pedido
+
+Às cinco e meia da tarde, o agente do gesso passou de porta em porta recolhendo as canecas. A de Ryoko tinha a alça partida. Ele a separou das outras e usou a ponta quebrada pra raspar uma camada velha de fita adesiva na parede do posto.
+
+Hinami estava havia quase uma hora tentando descobrir de onde vinha uma tosse. Era de alguém com dificuldade de puxar o ar, que parecia se afastar cada vez que os elevadores entravam em movimento. A senhora da perna machucada também a ouvia. Achava que vinha da galeria antiga.
+
+**Mulher:**
+
+— Tinha um senhor que batia aí toda noite. Faz uns dias que parou.
+
+**Hinami:**
+
+— E ninguém foi ver?
+
+**Mulher:**
+
+— Quando chamei, vieram me perguntar como é que eu sabia que tinha gente lá.
+
+Ryoko pegou a caneca da filha, esquecida debaixo do banco. Bateu de leve no cano.
+
+**Mulher:**
+
+— Para, por favor. O outro plantão ainda tá aí.
+
+Esperaram. A tosse veio de novo. Hinami sentiu o ar frio no vão do reboco e se lembrou da sala de espera do prédio três, do telefone aberto no meio da mesa e da mãe de Nao dobrando e desdobrando o mesmo lenço. Tinham procurado a moça em todos os camarins do teatro. Quem a encontrara fora Soap, cantando tão mal o toque do telefone da mãe dela que Nao não resistira a corrigir a última nota.
+
+Hinami ainda lembrava o começo. Pra achar o resto, precisava de uma voz que entrasse um pouco antes da sua na segunda parte.
+
+**Hinami:**
+
+— Mãe, lembra daquela que a gente cantou na volta do hospital com a Nao?
+
+Ryoko se lembrava até da palavra em que a filha sempre perdia o fôlego.
+
+Começaram tão baixo que o primeiro verso mal alcançou a pia. Na segunda estrofe, a mãe adiantou a entrada, como Hinami esperava. A menina pôde respirar. Na última nota, as duas ficaram de boca aberta junto ao cano, à espera de uma resposta.
+
+A portinhola de inspeção se abriu.
+
+O agente trazia uma caneca nova. Olhou da boca de uma pra boca da outra e depois pro canto onde a câmera pendia do teto.
+
+**Agente:**
+
+— Minha filha tem uma apresentação disso na escola na sexta.
+
+Hinami tentou imaginar o tamanho que teria a filha dele. Pequena o suficiente pra ainda gostar que o pai fosse assistir. Grande o suficiente pra perceber o lugar vazio na plateia se ele faltasse.
+
+**Agente:**
+
+— Ela fica furiosa porque tem um menino que canta o tempo todo na frente dela. Disse que a professora vai pôr o menino na última fileira.
+
+Do posto, Seki chamou o agente pelo sobrenome. Mori.
+
+O homem passou a caneca nova pela abertura. Ryoko recebeu com as duas mãos. Um pedaço de sabão embrulhado em papel estava dentro.
+
+**Mori:**
+
+— O turno muda às seis. Depois das seis, quem fica no corredor sou eu.
+
+Ele fechou a portinhola.
+
+Às seis em ponto, a mulher do outro lado da pia pediu que esperassem mais cinco minutos. Às seis e cinco o rádio do posto começou a transmitir um jogo de beisebol com o volume tão alto que um colega veio reclamar da escada.
+
+Hinami deixou a mãe começar.
+
+Na primeira tentativa, ouviu um arrastar de pés. Na segunda, a mulher da perna machucada entrou fora do tempo e errou a letra de um jeito que fez Ryoko rir no meio do verso. Levaram um tempão pra voltar ao tom. Quando conseguiram, a tosse recomeçou tão perto que as três pararam de uma vez.
+
+O homem levou alguns segundos pra recuperar o ar.
+
+**Homem:**
+
+— Vocês podem cantar de novo?
+
+A voz era fraca. Hinami precisou encostar o ouvido bem no vão.
+
+**Homem:**
+
+— Faz tanto tempo que eu não ouço uma mulher cantar que eu esqueci como chama essa música.
+
+Hinami abriu a boca pra responder. Descobriu, com certo espanto, que também não sabia. Pra ela, aquela seria sempre a música da mãe da Nao.
+
+**Hinami:**
+
+— Eu posso perguntar quando eu sair. O senhor vai estar aqui amanhã?
+
+O homem demorou tanto que ela achou que ele tinha se afastado.
+
+**Homem:**
+
+— Se vocês vierem a essa hora, eu venho também.
+
+Ao se deitar no colo da mãe, naquela noite, Hinami tentou mais uma vez refazer o caminho da garagem até ali. Dessa vez conseguiu passar da loja de móveis. Viu a pasta de Irimi, lembrou do homem de risca branca guardando a folha de cima, do advogado correndo atrás da van com a de baixo.
+
+Adormeceu antes de chegar à ponte.
+
+Às seis da tarde do dia seguinte, já tinha quatro pessoas esperando pelo primeiro verso.
 
 <!-- fim do capítulo 1 -->
 
 ## Capítulo 2 — A rua no verso
 
-### A escola
+### Quarta-feira, sete e vinte
 
-A professora passou o dedo pela linha torta junto ao rio. Virou a folha, descobriu o nome da rua apertado no verso e sorriu.
+O menino de colete amarelo pediu a Ken que abrisse a mochila.
+
+Era um menino muito pequeno pra estar tomando conta de um portão daquele tamanho. Tinha uma prancheta quase da largura do peito e um dente da frente que balançava quando falava. Atrás dele, duas fileiras de alunos se dividiam, uma pra cada escada da escola. De vez em quando um dos pequenos errava de lado e o garoto corrigia o trânsito com um movimento do cotovelo.
+
+**Kaneki:**
+
+— Tem algum problema?
+
+**Menino:**
+
+— Tem que tirar o estojo e a régua. A professora pediu pra levar só a folha.
+
+Do outro lado do pátio, uma mulher de avental xadrez viu a cena e veio correndo. No meio do caminho teve de desviar de uma bola.
+
+**Professora:**
+
+— Sato, o que a gente combinou sobre receber os pais?
+
+O menino olhou outra vez pra Ken. Uma das coisas de que Ken mais gostava na convivência com crianças era poder ver a dúvida se instalar inteira na cara de alguém. Sato baixou os olhos até o chaveiro de passarinho amarelo pendurado no bolso da mochila. Apontou pra ele com o lápis.
+
+**Sato:**
+
+— É da Fueguchi. Ele vem buscar ela de vez em quando. Ele não é pai de ninguém.
+
+**Kaneki:**
+
+— É verdade.
+
+**Professora:**
+
+— Mesmo assim. Deixa o moço entrar.
+
+A mulher se apresentou como professora Ono, da turma de Hinami. Ken se inclinou pra cumprimentá-la e a régua, mal enfiada no compartimento de trás, deslizou por cima do ombro dele. Sato a recolheu com uma expressão de quem já esperava por aquilo desde o começo da manhã.
+
+**Sato:**
+
+— Agora só falta o estojo.
+
+Ken acabou deixando as duas coisas na portaria.
+
+A sala de Hinami ficava no fim de uma ala comprida que cheirava a madeira encerada. Nos ganchos da entrada pendiam sacolas de pano com desenhos de animais e nomes escritos a pincel. Tinha uma com um coelho tão torto que ele reconheceu a mão de Touka. Ela passara a madrugada de um sábado costurando aquilo em cima de uma fotografia de revista. De manhã, afirmara que a menina jamais seria capaz de distinguir o bicho de uma batata.
+
+Hinami tinha saído de casa de sacola no ombro até pra ir à banca de jornal.
+
+Ken parou no limiar. De todos os lugares em que procurara por ela nos últimos meses, aquele era o único que tinha o nome dela na porta. Era estranho só conhecer agora.
+
+A professora ligou as lâmpadas da fileira junto às janelas. Os alunos ainda estavam no pátio pra chamada. Na última carteira, um pacote de papéis coloridos esperava com o nome de Hinami e uma florzinha no lugar do ponto final.
+
+**Professora:**
+
+— Ela tá com febre?
+
+**Kaneki:**
+
+— Hoje ela precisou ir com a mãe resolver um problema. Pediu pra eu trazer o trabalho.
+
+**Professora:**
+
+— Ah, ainda bem. Ela ficou preocupadíssima com a entrega. Sabe que me pediu outra folha três vezes?
+
+O papel estava dobrado ao meio, com o caminho da praça pra dentro. Ken o abriu sobre a mesa da professora e, só quando ela puxou a cadeira, viu a anotação da véspera embaixo do nome da rua.
+
+O endereço do escritório do advogado. O andar. O sobrenome de Amon e o número particular dele.
+
+A primeira coisa que lhe ocorreu foi pedir uma borracha. Chegou a olhar na direção do estojo, dois andares abaixo, sob a guarda do pequeno Sato.
+
+**Professora:**
+
+— Quer que eu corte essa parte?
+
+Ono já tinha a tesoura na mão.
+
+**Kaneki:**
+
+— Desculpa. Eu devia ter conferido antes.
+
+**Professora:**
+
+— Acontece. Tem uma mãe aqui que faz lista de compras no verso de tudo. Semana passada eu mandei um recado na agenda do filho pra saber onde ela tinha achado uma dúzia de ovos por aquele preço.
+
+Ken segurou a folha. A professora fez um corte reto, rente à margem do desenho. Ele guardou a tira de papel no bolso em que, na noite anterior, trouxera a ordem de Arima.
+
+### As duas praças
+
+Ono passou o dedo pela linha torta junto ao rio. Virou a folha, descobriu o nome da rua apertado no verso e começou a rir.
 
 **Professora:**
 
 — Ela insistiu que dava pra fazer numa página só. Você é o irmão?
 
-Ken disse que sim. Era a primeira vez que alguém da escola perguntava. A mulher entregou um envelope com a lição da semana e um aviso de visita ao museu.
+Ken disse que sim.
+
+A palavra saiu tão depressa que em seguida ele se sentiu na obrigação de explicar. A professora já se levantara pra buscar um envelope no armário. Voltou com os exercícios da semana e um formulário de autorização pra visita ao museu.
 
 **Professora:**
 
-— Se ela melhorar até sexta, ainda dá tempo. Precisa da assinatura da mãe.
+— Se ela conseguir vir até sexta, ainda dá tempo. Precisa da assinatura da mãe.
 
-No portão, Ken tentou ligar pra Ryoko. A chamada caiu na caixa postal. Koma também não atendeu. O telefone de Irimi tocou até a ligação cair.
+Ele leu a primeira linha. A visita era a uma exposição de mapas de Tóquio, alguns tão antigos que o rio mudava de lugar de um desenho pro seguinte.
 
-A caminho do Anteiku, passou na banca de jornal. A placa da rua ficava escondida atrás de uma trepadeira. Hinami acertara até o hífen.
+**Professora:**
 
-### O café
+— Me dá um minuto? Quero te mostrar uma coisa.
 
-Quando Ken voltou da escola, a mesa estava posta pra quatro. Touka, sentada no chão, amarrava os sapatos.
+De dentro da pasta de atividades, Ono retirou duas folhas transparentes. Na primeira, o desenho de Hinami tinha só o trecho da escola até a banca, uma árvore e um banco com uma perna curta. Na outra, a praça estava depois da ponte. Quando ela sobrepôs as folhas, as duas praças coincidiram.
+
+**Professora:**
+
+— Eu achei que fossem duas crianças da mesma casa fazendo a atividade juntas. Perguntei quem era o outro aluno. Ela falou que dependia do dia.
+
+Ken ficou debruçado sobre os desenhos. No caminho mais comprido havia uma sequência de pequenos quadrados que ele tomara por janelas na noite anterior. Agora viu os títulos escritos dentro. Reconheceu cinco lombadas de uma coleção de histórias de detetive. Duas estavam de cabeça pra baixo.
+
+**Kaneki:**
+
+— É o sebo.
+
+**Professora:**
+
+— Eu quis saber por que vocês dão uma volta tão grande.
+
+**Kaneki:**
+
+— E o que ela disse?
+
+**Professora:**
+
+— Que você é uma pessoa fácil de levar pra escola, mas que dá um trabalho danado pra trazer de volta.
+
+Ken riu. Tinham um acordo com o dono da loja. Quando o caixote de promoções chegava, o velho esperava a hora da saída pra pôr na rua. Hinami podia escolher um livro primeiro se ajudasse a organizar os outros. Ken ia com ela sob o pretexto de carregar as caixas. Quase sempre era o último a sair.
+
+Do pátio chegou a cantoria da escola, seguida de uma bronca no microfone e um começo novo, dessa vez no mesmo tom. A professora guardou os desenhos. Marcou um nove a lápis na margem do trabalho e escreveu, em vermelho, que na próxima vez o nome da rua precisava caber na frente.
+
+**Professora:**
+
+— Pode levar. Se deixar aqui, ela vai me telefonar na hora do almoço pra perguntar a nota. A gente vai usar no museu.
+
+Ken pegou a folha pela pontinha pra não borrar a tinta.
+
+**Kaneki:**
+
+— Se a senhora falar com ela antes de mim, diz que eu trouxe direitinho.
+
+**Professora:**
+
+— Pode deixar.
+
+Na escada, teve de se espremer contra a parede pra deixar passar uma turma inteira do primeiro ano. A cada dois degraus um aluno se distraía com o chaveiro. Quando afinal chegou ao portão, a mochila estava mais pesada do que na ida.
+
+### Sete chamadas
+
+Às sete e quarenta e dois, Ken ligou pra Ryoko. Tinha dado a ela o próprio carregador naquela manhã porque a bateria do telefone estava pela metade. A última coisa que a vira fazer antes de entrar no carro fora ligar o cabo na tomada do painel e verificar se a luz acendia.
+
+Caixa postal.
+
+Ligou pra Koma, que só atendia depois de deixar tocar quase até o fim. Gostava da música que Irimi escolhera pra ele. Ken escutou a gravação pedir que deixasse um recado, esperou o sinal e descobriu que não tinha ideia do que podia dizer sem preocupar alguém que talvez estivesse a caminho de casa.
+
+**Kaneki:**
+
+— A professora deu nove. Avisa ela.
+
+Assim que desligou percebeu como a mensagem soava esquisita.
+
+O número de Irimi chamou até cair. Tentou o advogado. Ocupado. O telefone de Amon, escrito na letra apertadinha de Hinami, deu ocupado também.
+
+Na quarta tentativa de falar com a mãe, ele começou a correr.
+
+Passou pelo caminho que costumava fazer com a menina, percebeu o engano na esquina do sebo e voltou. A essa hora o portão de aço da loja ainda estava abaixado. Havia um caixote cheio de livros sob a marquise. A chuva fina entrava pelas laterais e ia escurecendo o papelão, de baixo pra cima.
+
+Ken voltou mais uma vez. Puxou o caixote pra dentro do recuo da porta. O telefone vibrou no bolso quando ainda estava agachado.
+
+**Kaneki:**
+
+— Ryoko?
+
+**Touka:**
+
+— Onde você tá?
+
+Ela falava baixo. No fundo da ligação Hetare se esgoelava com a insistência de quem já fizera um pedido perfeitamente razoável meia dúzia de vezes.
+
+**Kaneki:**
+
+— Perto do sebo. Conseguiu falar com eles?
+
+**Touka:**
+
+— Vem pela rua de baixo. Eu tô esperando.
+
+Quis perguntar o que acontecera, mas a linha ficou muda. Ken levantou e quase caiu de volta sobre os livros. O pé direito tinha adormecido enquanto ele tentava tirar o celular do bolso.
+
+Na rua de baixo a banca acabava de abrir. Um homem de boné verde descarregava os jornais de uma caminhonete e dividia os pacotes em duas pilhas sobre a calçada. Ken passou de lado entre o capô e a parede. A placa da rua ficava escondida atrás de uma trepadeira.
+
+Hinami acertara até o hífen.
+
+### Uma mesa pra quatro
+
+Touka estava sentada no chão do Anteiku, junto ao armário dos guarda-chuvas, amarrando os sapatos. Na mesa perto da janela, Koma deixara quatro xícaras de boca pra baixo sobre os pires. A de Irimi tinha uma marca de batom antigo que já sobrevivera a dois tipos de solvente e a uma aposta valendo uma semana de louça.
 
 **Touka:**
 
 — Levaram os dois que foram acompanhar também.
 
-O telefone tocou. Amon tinha conseguido falar com a recepção da Cochlea. Os quatro haviam entrado.
+Ken ficou parado com a mão na porta. A mola tentou empurrá-lo pra dentro.
+
+**Kaneki:**
+
+— O advogado?
+
+**Touka:**
+
+— Ficou. Foi ele que ligou. A Ryoko e a Hina entraram no carro da CCG. O Koma e a Irimi também. O Amon tava lá.
+
+**Kaneki:**
+
+— Como é que entraram no carro da CCG se o Amon tava lá?
+
+**Touka:**
+
+— Eu fiz a mesma pergunta.
+
+**Kaneki:**
+
+— E aí?
+
+**Touka:**
+
+— E aí o advogado me pediu pra soletrar o nome do Koma porque ele tava com medo de escrever errado no pedido de soltura.
+
+Ela apertou o nó do primeiro sapato com força. A ponta do cadarço escapou da mão e acertou a porta oca do armário.
+
+Ken soltou a maçaneta. O sino tocou às costas dele.
+
+No balcão, Yoshimura estava com um telefone junto ao ouvido e outro na mão, procurando um contato na tela. De frente pra janela, Yomo conferia o movimento do estabelecimento do outro lado da rua. Dali dava pra ver um rapaz de uniforme de oficina recolhendo um cavalete que avisava de um conserto na calçada. A chuva engrossara.
+
+**Kaneki:**
+
+— Cadê a chave do carro?
+
+Yomo apontou pra Touka.
+
+**Touka:**
+
+— A gente vai buscar o advogado. O Renji falou que a rua tá cheia de investigador. Se você entrar lá com essa cara, vai sobrar pra mim explicar por que fui de carro e voltei com metade da delegacia sentada no banco de trás.
+
+**Kaneki:**
+
+— Eu consigo ficar quieto.
+
+**Touka:**
+
+— Então tira a mão da chave.
+
+Ele baixou os olhos. Tinha prendido o pulso dela contra o joelho ao tentar apanhar a argola. No dorso da mão de Touka começavam a aparecer quatro manchas brancas.
+
+Soltou.
+
+**Kaneki:**
+
+— Eu te machuquei?
+
+Ela girou a mão duas vezes e experimentou fechar os dedos.
+
+**Touka:**
+
+— Surpreendeu. Da próxima vez avisa que eu devolvo.
+
+O telefone do balcão tocou antes que ela terminasse de amarrar o outro sapato. Yoshimura leu o número e estendeu o aparelho pra Ken.
+
+**Amon:**
+
+— Você consegue me ouvir?
+
+Vinha um ruído de vento da linha, como se o investigador falasse de dentro de um carro em movimento com os vidros abertos. Ken ouviu uma buzina, um palavrão do outro lado e a porta batendo.
+
+**Amon:**
+
+— Acabei de falar com a recepção da Cochlea. Ele confirmou a entrada dos quatro.
+
+Ken apertou o botão do viva-voz. Touka, ainda no chão, levantou o rosto pra ele.
 
 **Kaneki:**
 
@@ -256346,19 +256992,321 @@ O silêncio durou o tempo de Touka apertar o segundo nó.
 
 — Eles dizem que já saíram.
 
+### O homem na outra ponta
+
+Na semana em que entrara na CCG, Ken aprendera a contar o tempo de uma transferência acompanhando o carrinho de chá do terceiro andar. Quando o primeiro malote saía da sala de protocolo, a moça ainda estava distribuindo copos perto dos banheiros. Às vezes, na volta, depois de servir a ala inteira de atendimento, ela encontrava o mesmo funcionário parado no elevador, esperando confirmarem a vaga pra onde ia o prisioneiro.
+
+Quatro pessoas em menos de uma hora. Três autorizações além daquela que Arima deixara com ele. E ninguém do outro lado do telefone pra perguntar se o endereço de destino estava certo.
+
+**Kaneki:**
+
+— De qual setor ele falou?
+
+**Amon:**
+
+— Admissão. Deu o nome de Mori no começo da chamada. Depois ficou pedindo pra eu repetir o da Hinami.
+
+**Kaneki:**
+
+— E o senhor repetiu?
+
+**Amon:**
+
+— Repeti. Ele me perguntou de novo. Tinha alguém falando com ele ali perto, um sujeito que ficava dizendo pra ler o que tava escrito.
+
+**Touka:**
+
+— O senhor viu a Hinami entrar na van?
+
+**Amon:**
+
+— Eu vi ela pela janela. Tava tentando me mostrar um negócio. Achei que fosse a mão da Ryoko, porque a mãe dela tinha prendido o dedo. Agora não sei.
+
+Yomo largou a cortina. Um caminhão de entregas parou em frente à cafeteria. O homem de boné verde entrou na loja vizinha com uma pilha de jornal debaixo do braço.
+
+**Amon:**
+
+— Disseram que eu levei os quatro embora.
+
+A última palavra saiu baixa. Ken percebeu que ainda esperava ouvir o resto da frase quando Yoshimura puxou do bolso um bloquinho de comandas e anotou a hora da ligação.
+
+**Yoshimura:**
+
+— Amon, o senhor já comeu alguma coisa hoje?
+
+**Amon:**
+
+— Como?
+
+**Yoshimura:**
+
+— Tem um lugar do outro lado da rua onde o senhor pode sentar e nos contar isso pessoalmente. Temos pão fresco. O Ken pode descer pra encontrar o senhor.
+
+**Amon:**
+
+— Eu não sei se é uma boa ideia me verem entrando aí.
+
+**Yoshimura:**
+
+— Então venha pela frente. É o único lado que os investigadores deixaram sem carro.
+
+Amon cobriu o telefone. Ken escutou o que parecia ser uma consulta ao advogado. Depois o homem pediu o endereço e, enquanto anotava, repetiu o número em voz alta. Exatamente como na noite anterior.
+
+A ligação terminou. Touka finalmente ficou de pé.
+
+**Touka:**
+
+— Que negócio ela tava tentando mostrar?
+
+Ken abriu a mochila. Tirou o estojo que o menino da portaria fizera questão de guardar com o zíper pra cima, a régua, o envelope do museu. A tira de papel com o endereço do escritório continuava no bolso da camisa. Esticou sobre a mesa, alisou com a mão e releu a letra miúda.
+
+Na ponta do papel havia uma dobra pequena. Lembrou de Hinami insistindo em dobrar o mapa sozinha. Ela fazia uma orelha em toda página que queria ler de novo, pra desespero do dono do sebo.
+
+**Kaneki:**
+
+— A gente pode perguntar quando ele chegar. Você lembra se a Hinami ficou com a folha do Arima alguma hora?
+
+**Touka:**
+
+— Eu li com ela enquanto vocês falavam com o advogado. Por quê?
+
+**Kaneki:**
+
+— Quando eu não conheço uma palavra do livro dela, ela anota na margem. Às vezes marca alguma coisa pra me perguntar depois.
+
+**Touka:**
+
+— Você quer dizer quando ela não conhece.
+
+**Kaneki:**
+
+— Não. Tem uns dois meses que é o contrário.
+
+Yoshimura tirou a ordem de transferência do livro-caixa. Havia uma orelha na página do anexo. Bem na ponta da dobra, Hinami desenhara uma pequena interrogação junto ao título de uma coluna. *Acompanhantes.*
+
+Abaixo, três quadradinhos. Uma cruz no primeiro, duas letras impressas no segundo e, no terceiro, o algarismo três.
+
+**Touka:**
+
+— Isso é a idade? O número da sala?
+
+**Kaneki:**
+
+— É a quantidade de acompanhantes que a sede autorizou a levar junto.
+
+**Touka:**
+
+— E isso é normal?
+
+**Kaneki:**
+
+— Pra visita, às vezes. Pra levar uma criança de um lugar pro outro, nunca vi mais que um.
+
+Touka puxou uma cadeira e se sentou de novo, dessa vez devagar. Olhou pras quatro xícaras prontas na mesa. Na noite anterior, Koma se oferecera pra levar as duas no carro quando já passava das sete e meia. Irimi resolvera ir junto enquanto trancava a gaveta do caixa.
+
+Arima entregara a folha às seis e cinquenta e nove.
+
+**Touka:**
+
+— Ken, se eu tivesse ido no lugar dela?
+
+Ele dobrou o papel na marca antiga e guardou no bolso. Apanhou a mochila, com tudo dentro menos a autorização do museu. Essa ele deixou debaixo da xícara de Ryoko.
+
+**Kaneki:**
+
+— Eu vou perguntar pra quem escreveu.
+
+Do lado de fora, Amon atravessava a rua debaixo da chuva com o advogado e uma pasta azul protegida por dentro da camisa. Ken abriu a porta antes que eles chegassem à calçada.
+
+A primeira coisa que o investigador disse, quando viu as quatro xícaras, foi que Koma perdera o salto do sapato.
+
+E então, pra surpresa dos três, precisou se apoiar no batente.
+
 <!-- fim do capítulo 2 -->
 
 ## Capítulo 3 — Papel azul
 
 ### O posto em frente
 
-O comprimido escapou do blister, quicou no joelho de Ken e caiu dentro do copo de água. Ele bebeu antes que se dissolvesse. Annette riscou a quarta-feira no calendário de acompanhamento e abriu espaço na mesa pro papel azul do advogado.
+O advogado nunca tinha visto uma oficina tão limpa. No caminho entre a porta de enrolar e o gabinete envidraçado, parou duas vezes pra olhar as solas dos sapatos. Na segunda, o mecânico que vinha atrás dele desenrolou um pedaço de borracha no chão e, com toda a paciência do mundo, pediu que pisasse no meio.
+
+O piso desceu.
+
+O homem alcançou a manga de Amon com uma mão e a pasta que ele levava debaixo da camisa com a outra. Do lado de fora do quadrado de borracha, o mecânico continuou enxugando o cavalete com uma flanela. A última coisa que enxergaram dele foi a ponta de uma bota amarela de graxa.
+
+**Advogado:**
+
+— Faz oito anos que eu trago meu carro aqui.
+
+**Touka:**
+
+— Tem quanto tempo que o senhor não troca o óleo?
+
+**Advogado:**
+
+— Uns seis meses.
+
+**Touka:**
+
+— Então era outro sujeito.
+
+Amon teria rido em qualquer outro dia. Naquela manhã era a primeira vez que via o interior das instalações dos homens que fora encarregado de identificar no vigésimo. Em menos de dez segundos, o elevador passou por um pavimento com dois veículos de transporte que ele não saberia classificar e um segundo onde homens armados levantavam sacos de farinha de dentro de uma caçamba. Um deles parou pra cumprimentar Touka.
+
+Quando a plataforma parou, sentiu na nuca o ar quente da saída de uma máquina. O som dos ventiladores lhe trouxe à memória o dia em que visitara o laboratório onde guardavam Rize. Instintivamente procurou no teto as câmeras de segurança.
 
 **Annette:**
 
-— A gente vai precisar que você conte desde a hora em que entrou no prédio.
+— Tem uma atrás de você também.
 
-Amon contou. Na segunda vez em que chegou ao copo de café, a voz falhou. Ele pegou o pano que Annette usava pra limpar a bancada e esfregou uma gota seca na manga.
+Ele se virou. Annette trazia o cabelo preso com uma caneta, a gola da jaqueta branca dobrada de um lado e um pacote de guardanapos na mão. Tinha uma mancha de café perto da clavícula.
+
+**Annette:**
+
+— O Yoshimura mandou isso pra cá e o cara do elevador de carga jurou que dava pra mandar numa bandeja.
+
+Por trás dela, uma garrafa térmica e quatro xícaras viajavam numa bandeja equilibrada nas costas de um pequeno veículo de manutenção. Um soldado de joelhos secava o rastro marrom que vinha da curva do corredor.
+
+Amon pegou um guardanapo. A mão continuou estendida um instante depois de Annette soltar o papel.
+
+**Amon:**
+
+— Eu liguei pra você da garagem.
+
+**Annette:**
+
+— Eu vi.
+
+**Amon:**
+
+— Se eu soubesse que dava pra chegar aqui com essa facilidade, tinha vindo antes.
+
+**Annette:**
+
+— Hoje cedo você tava na frente da van?
+
+**Amon:**
+
+— Do lado.
+
+**Annette:**
+
+— Então eu também queria ter atendido.
+
+Ela abriu a porta de uma sala com uma mesa comprida e janelas de vidro fosco. Amon deixou entrar os outros. Antes de passar pela soleira, olhou pro relógio, fez uma conta de cabeça e soube que ainda ia passar muito tempo se perguntando se os quarenta segundos que gastara ligando pra ela teriam bastado pra chegar à rampa antes de Seki.
+
+### Quarta-feira
+
+Ken tinha se esquecido da dose.
+
+Lembrou na hora em que pegou o pão, ainda morno, que Touka partira pra dividir com ele. A manteiga já derretera nas beiradas. Eram quase nove. Na quarta anterior ele tomara o comprimido às oito e pouco, de pé junto à máquina de refrigerante da CCG, antes de uma reunião que o diretor cancelara sem avisar.
+
+Pousou a metade de volta no guardanapo. Procurou no bolso de dentro da jaqueta. Achou duas moedas, a chave do Château e um papel de bala. A cartela estava na mochila de Hinami, no compartimento com o zíper preso.
+
+Touka empurrou o prato pra longe da borda. Sem interromper a conversa com o advogado, meteu a ponta de um grampo entre os dentes do zíper, endireitou o tecido e conseguiu abrir o bolso na segunda tentativa.
+
+O comprimido escapou do blister, quicou no joelho de Ken e caiu no copo de água. Ele bebeu antes que se dissolvesse. Annette marcou o horário na ficha de acompanhamento e virou a prancheta pra baixo.
+
+**Kaneki:**
+
+— Obrigado.
+
+**Touka:**
+
+— Quando você devolver essa mochila, vai ter que explicar pra ela por que levou três livros de detetive pra uma reunião.
+
+Ken abriu a boca pra dizer que nunca vira aqueles livros. Touka mostrou a primeira página do de cima. O nome dele estava escrito a lápis num canto. No outro, Hinami já fizera a conta do atraso na devolução.
+
+Ele comeu o pão devagar enquanto o advogado tirava o paletó. Amon deixou o café onde estava.
+
+### Quatro lugares
+
+O doutor Sakai pusera o original de Arima à esquerda, a via azul no centro e a agenda de papel à direita. Tinha as mãos grossas de quem tocava algum instrumento de corda. Passou a ponta do indicador pela dobra que Hinami fizera e quis saber quem notara o campo de acompanhantes.
+
+**Kaneki:**
+
+— A Hinami. Eu trabalhei lá e deixei passar.
+
+**Sakai:**
+
+— Eu li isso três vezes no telefone ontem à noite e também não vi. Se o senhor me permite.
+
+Com a ponta da lapiseira, Sakai levantou a folha azul e a segurou contra o vidro. Na coluna marcada pela menina, o número três aparecia com as duas curvas no mesmo lugar. A diferença vinha na linha seguinte.
+
+**Sakai:**
+
+— Aqui na sua via é uma autorização de transporte. Na que me deram hoje também tem uma ordem pra manter os acompanhantes sob custódia até segunda determinação.
+
+**Touka:**
+
+— E qual das duas vale?
+
+**Sakai:**
+
+— Eu ia adorar ver um juiz responder isso com o inspetor Seki sentado na frente dele.
+
+Anotou os dois horários no canto da agenda. O grafite da lapiseira não pegava no papel molhado. Touka lhe deu um lápis.
+
+**Kaneki:**
+
+— Ontem às sete, só eu, a Touka e a Ryoko sabíamos que tinha uma ordem. A gente podia ter chamado o Yomo. Podia ter ido de táxi.
+
+Amon se lembrou do motorista da van esperando o porteiro levantar a cancela. Contara duas pessoas de uniforme na frente. Na traseira, além dos quatro amigos de Ken, vira um homem com uma maleta e outra pessoa que não chegara a identificar.
+
+**Amon:**
+
+— Se o senhor tivesse aparecido sozinho com as duas, o que ia acontecer com as vagas que sobraram?
+
+Sakai levantou os olhos.
+
+**Sakai:**
+
+— Meu sócio tava no elevador quando vocês chegaram. O rapaz que entrega os processos tinha vindo cedo porque hoje fecha o pagamento. Tinha eu.
+
+Touka virou o rosto pro vidro.
+
+Na oficina, um homem de barba grisalha apertava a ponte do nariz enquanto escutava um soldado. Na mesa ao lado, uma tela mostrava pela terceira vez a imagem do advogado correndo atrás de uma van, a pasta aberta, as folhas se espalhando pela rampa.
+
+**Sakai:**
+
+— Eu já representei gente levada por engano. A parte que me preocupa aqui é que o documento serve pra qualquer pessoa. Cada um de vocês que subir comigo até a sede vai precisar saber que existe uma possibilidade de ficar lá dentro.
+
+Amon estendeu a mão pro papel.
+
+**Amon:**
+
+— Deixa eu ver a assinatura outra vez.
+
+À primeira vista era dele. Até o pequeno defeito no começo do sobrenome, onde a ponta da caneta às vezes ficava sem tinta. Na segunda, notou uma imperfeição junto ao último traço. Uma rebarba redonda. Puxou a folha pra perto.
+
+Annette abriu um estojo com uma lente de aumento. Amon a usou por alguns instantes e pediu que ela olhasse também.
+
+**Annette:**
+
+— Parece um pedaço de círculo.
+
+**Amon:**
+
+— Daqueles carimbos de protocolo.
+
+**Sakai:**
+
+— A via de cima foi com o pessoal da CCG. Se eu der entrada com essa aqui, perco a única que tenho. Alguém pode me fazer uma cópia?
+
+A porta se abriu.
+
+**Slayer:**
+
+— Quantas o senhor quiser.
+
+### A versão de Amon
+
+O advogado saiu com Price pra telefonar ao escritório. Touka foi junto. Ken se dispunha a ir também quando Amon pediu que ficasse.
+
+Queria contar na frente dele. Sabia que, se deixasse pra depois, ia escolher palavras melhores e acabar fazendo parecer que não tivera escolha. E, agora que a raiva ia passando, conseguia lembrar com uma clareza terrível de todas as escolhas que fizera na garagem.
+
+Annette aproximou o gravador. Amon deu o nome, o número funcional e o horário em que recebera a ligação de Ryoko na noite anterior.
+
+Na primeira vez em que chegou ao copo de café, precisou parar. Na segunda, pegou o pano que Annette usava pra limpar a bancada e começou a esfregar uma gota seca na manga.
 
 **Amon:**
 
@@ -256374,7 +257322,89 @@ Annette tomou o pano da mão dele. Estava abrindo a costura.
 
 — Que eu ia estar lá.
 
-Do outro lado do vidro, Slayer escutava com o capacete debaixo do braço. Pediu a Price a gravação da portaria. Assistiram juntos à chegada de Seki. A imagem terminava com o advogado correndo atrás da van, a pasta aberta, folhas se espalhando pela rampa.
+Ken o viu abrir os dedos sobre a mesa como se precisasse de ajuda pra contar. Amon descreveu onde o carro parara. Mostrou com duas xícaras o corredor estreito entre a van e a parede. Uma colher virou a cancela. Com a ponta dela, indicou o lugar exato onde Koma mantivera a porta aberta com o calcanhar.
+
+**Amon:**
+
+— Eu conseguia puxar ele. Era o que eu ia fazer quando vi um dos homens com a quinque no colo.
+
+**Kaneki:**
+
+— Qual?
+
+**Amon:**
+
+— Um modelo antigo. O que o Houji usava antes da operação na China. Você deve ter visto na aula de armamento.
+
+Ken vira. Um único movimento dentro de uma cabine daquele tamanho e a lâmina atravessaria a fileira inteira.
+
+**Amon:**
+
+— Eu soltei a manga dele.
+
+O motor do carrinho da bandeja do outro lado da parede recomeçou a zumbir. Ken mexeu na posição da colher.
+
+**Kaneki:**
+
+— O senhor acha que o Koma viu?
+
+**Amon:**
+
+— Acho. Na hora ele olhou bem pra mim e recolheu o pé.
+
+Amon conseguia ver outra vez a expressão do homem. Um pouco de surpresa. A boca aberta, como se fosse dizer qualquer coisa. E então a porta fechando.
+
+**Amon:**
+
+— A Hinami levantou a mão. Eu devia ter perguntado o que ela tava querendo me mostrar.
+
+**Kaneki:**
+
+— Como ela levantou?
+
+Amon repetiu o gesto. Mão aberta junto ao rosto, polegar dobrado na palma, quatro dedos encostados no vidro.
+
+Ken se levantou pra olhar do outro lado da mesa. Fez o gesto de volta.
+
+**Kaneki:**
+
+— Quando alguém ligava perguntando pelas famílias desaparecidas, era ela que ficava do lado do telefone com o papel. Se eu esquecia de perguntar quantas pessoas faltavam, ela fazia isso pra mim.
+
+Ele se sentou de novo. Sentiu nos dedos o frio do vidro em que apoiara a mão sem perceber.
+
+**Kaneki:**
+
+— Pode ser que ela quisesse que o senhor contasse os quatro.
+
+Amon pediu a Annette que incluísse o gesto no depoimento. Enquanto ela voltava a gravação pra conferir o horário, Ken pôs diante do investigador o pão que sobrara. Amon comeu com o corpo inclinado sobre o prato, as migalhas caindo todas no mesmo lugar.
+
+### O primeiro pedido de Price
+
+Slayer assistiu à gravação da entrada da garagem até que um caminhão de lixo cobriu a vista da câmera externa. Price parou no instante em que o retrovisor do caminhão passava pela borda da tela.
+
+**Price:**
+
+— Aí.
+
+No espelho pequeno, as duas lanternas vermelhas da van que levava os quatro diminuíam de tamanho. No vidro grande do portão aparecia outra van, idêntica, virando na direção contrária.
+
+**Price:**
+
+— Chegaram juntas. O porteiro viu as duas na descida. Ele diz que uma saiu vazia.
+
+**Slayer:**
+
+— E a imagem lá de baixo?
+
+**Price:**
+
+— Pega o começo da rampa e a mesa do homem. A gente tem o Seki assinando o livro e o Amon chegando vinte minutos depois. Pra ver dentro dos carros, precisava de outra câmera.
+
+**Slayer:**
+
+— Você tem gente na prisão?
+
+Price olhou pro advogado, que já esperava no alto da plataforma com a pasta apertada contra o peito. Touka chamou o carro de Yomo.
 
 **Price:**
 
@@ -256382,33 +257412,55 @@ Do outro lado do vidro, Slayer escutava com o capacete debaixo do braço. Pediu 
 
 **Slayer:**
 
-— Onde eles estão agora?
+— Onde os quatro estão agora?
 
-Price voltou a gravação. No reflexo do portão apareciam duas vans iguais, tomando direções opostas.
+Price passou a mão sobre a barba. Na tela, um funcionário de limpeza saíra do prédio e recolhia as folhas que o advogado perdera. A primeira o homem ainda tentou alisar na perna. As outras foram direto pra lixeira.
 
 **Price:**
 
 — Me dá até a troca do turno.
 
-**Slayer:**
-
-— Os quatro voltam. Prepara o resgate.
-
-Ken levantou. Slayer lhe entregou o capacete, pegou a mochila escolar que ele continuava carregando e pendurou no encosto.
+Slayer atravessou a oficina. Ken se levantou tão depressa que bateu a mochila de Hinami contra o canto da mesa. O comandante lhe entregou o capacete, pegou a mochila e a pendurou pelo ombro no encosto de uma cadeira.
 
 **Slayer:**
 
-— Você sabe o caminho lá dentro?
+— Os quatro voltam. Price, prepara o resgate. Ken, você sabe o caminho lá dentro?
 
-Ken sabia. Na semana passada tinha ensinado aos Quinx como impedir uma fuga daquele prédio.
+Na semana anterior Ken ensinara aos Quinx como impedir uma fuga daquele prédio. Pediu a Annette o verso de uma cópia ruim e se pôs a desenhar.
+
+Começou pelo corredor principal. Fez o círculo do posto de observação e o recuo onde os funcionários jogavam os carrinhos vazios durante as visitas da direção. Chegou ao elevador. Deixou a ponta do lápis parada ali até quebrar.
+
+**Kaneki:**
+
+— Daqui pra baixo eu só vi na planta.
+
+**Slayer:**
+
+— Desenha o que viu. Onde começar a adivinhar, troca de cor.
+
+Quando terminou, havia mais vermelho do que preto no papel.
 
 ### Na troca do turno
 
-Price voltou com três recibos de transferência e uma fotografia de Koma dentro da van, tirada depois de o portão da Cochlea se fechar. No primeiro recibo os quatro constavam na enfermaria. O segundo mandava as mulheres pra outro distrito. O terceiro registrava a saída de dois sacos lacrados com o peso de dois homens.
+Às seis da tarde, o cheiro de sopa do refeitório já invadia a oficina. Amon voltara ao departamento pra conferir em quantas viagens tinha oficialmente servido de escolta naquela semana. Annette acompanhara o advogado até o fórum. Ken lavava pela segunda vez as quatro xícaras quando Price o chamou do outro lado da bancada.
+
+Trazia três recibos e uma fotografia de Koma dentro da van, feita na área de admissão depois de o portão da Cochlea se fechar. No primeiro recibo, os quatro constavam na enfermaria. O segundo mandava as mulheres pra outro distrito. O terceiro registrava a saída de dois sacos lacrados com o peso de dois adultos.
+
+Ken pousou a xícara tão devagar que ouviu o pires raspar na bancada antes que o fundo o tocasse.
 
 **Price:**
 
-— O funcionário que falou comigo diz que o elevador voltou vazio. Quando pedi pra ele abrir a porta do bloco, desligou.
+— O funcionário que falou comigo diz que o elevador voltou vazio. Quando pedi pra abrir a porta do bloco, desligou.
+
+**Kaneki:**
+
+— Mori?
+
+**Price:**
+
+— Ele não deu o nome.
+
+Ken pegou a fotografia. A porta da van estava aberta. Koma se curvava pra apanhar alguma coisa perto da roda. Na ponta do pé direito faltava o salto. Irimi aparecia de perfil, tão irritada que Ken sentiu um alívio tolo de ainda reconhecê-la daquele jeito.
 
 **Kaneki:**
 
@@ -256418,49 +257470,345 @@ Price voltou com três recibos de transferência e uma fotografia de Koma dentro
 
 — Eles vão ter tempo de sumir com as testemunhas que realmente estão lá.
 
-Naquela noite, da calçada em frente ao café, Ken viu Touka fechar as cortinas e deixar uma luz sobre a mesa da cozinha. Durante as três semanas seguintes ela faria isso toda noite. Do outro lado da rua, Sam Fisher e Ford Brody passariam as mesmas noites tentando convencer um guarda apavorado de que a filha dele estaria segura se voltasse a atender o telefone.
+**Kaneki:**
+
+— E se esses sacos…
+
+**Price:**
+
+— Eu mandei seguir o caminhão. Até me falarem o que tem dentro, o Koma e a Irimi continuam na minha conta.
+
+O telefone do posto tocou. Price atendeu, escutou em silêncio e passou o fone a Ken.
+
+Havia um chiado forte. Uma narração esportiva, o locutor empolgado com alguém que se preparava pra roubar uma base. Debaixo da voz dele, um homem falou tão baixo que Ken apertou o fone contra a orelha com as duas mãos.
+
+**Mori:**
+
+— Eu tenho uma filha. Hoje foram buscar ela na escola com uma autorização assinada por mim. A professora estranhou porque a mãe dela morreu faz tempo e tinha uma mulher lá dizendo que era a mãe.
+
+Ken procurou Price com os olhos. O capitão já tinha chamado Sam Fisher.
+
+**Mori:**
+
+— Diz pro inglês parar de ligar pra minha casa. Por favor.
+
+A partida recomeçou. Através do chiado, Ken ouviu alguma coisa que poderia ter sido uma melodia. Quatro notas, uma respiração. Fechou os olhos pra tentar separar as vozes.
+
+A ligação terminou.
+
+### Do outro lado da rua
+
+Ao voltar pro Anteiku, Ken encontrou Touka fechando as cortinas. O advogado conseguira uma audiência pra sexta. Ela tinha dirigido por duas horas com a pasta azul no colo dele porque toda vez que passavam perto de uma viatura Sakai pedia pra dobrar à esquerda.
+
+**Touka:**
+
+— E você? O que conseguiu?
+
+Ken deu a ela a notícia dos recibos. Contou da ligação e tentou cantar o trecho que ouvira. Na segunda tentativa, Touka pediu que parasse.
+
+**Touka:**
+
+— Se você cantar outra vez, eu vou querer muito que seja ela. Aí vou te dizer que reconheci mesmo sem ter certeza.
+
+Ficaram no escuro, olhando a janela acesa da oficina através de uma fresta da cortina. Sam Fisher se levantou pra receber um rapaz com um capacete de moto debaixo do braço. Ford Brody apontou pra fora e os três saíram juntos.
+
+Touka acendeu a luz sobre a mesa da cozinha.
+
+**Touka:**
+
+— É pro Koma. Se chegar e vir a luz, sabe que pode bater aqui atrás e não precisa acordar o gerente.
+
+Ken puxou um banco. Tinha no bolso o lápis de duas cores que Slayer lhe dera pra terminar a planta. Começou outra vez pelo corredor principal.
+
+Naquela noite, conseguiu pintar de preto o caminho até a mesa do agente que recebia os pertences dos presos.
+
+A lâmpada da cozinha ficaria acesa por mais vinte noites.
 
 <!-- fim do capítulo 3 -->
 
 ## Capítulo 4 — Domingo se paga em dobro
 
-### Departamento de despesas
+### Oito quilômetros a pé
 
-Durante quatro dias Amon procurou o homem que falsificara seu nome. No domingo achou o motorista que recebera duas vezes pela mesma viagem.
+Segundo o departamento de despesas da CCG, no domingo em que levara Akira ao enterro de um colega, Amon também fizera uma viagem a Rushima, trouxera de volta quatrocentos quilos de roupa de cama e pedira reembolso por dois cafés.
 
-O sujeito fazia bico com o carro da empresa. Queria saber se ia perder o emprego. Amon comprou dois bilhetes da balsa e os dois atravessaram a baía sem sair do banco de popa.
+Amon tinha certa consideração pelo trabalho que dava sustentar uma mentira dessas. Alguém tinha de se dar ao trabalho de conferir os horários, procurar os nomes de quem já estivesse longe, fazer a letra combinar com a que aparecia no papel de três meses antes. Esperava pelo menos algum capricho. Em vez disso, na primeira tarde com acesso aos livros da contabilidade, encontrou uma sequência de viagens em que nem se tinham dado ao trabalho de variar o valor do troco.
 
-**Motorista:**
+Na segunda tarde, a funcionária que carimbava as folhas trouxe de casa um par de sapatos baixos pra trocar com os saltos do uniforme. Era uma senhora perto da aposentadoria que conseguia ficar uma hora inteira sem dizer uma palavra e depois, no meio da soma, contar uma história que levava mais uma hora. Amon ficou sabendo do casamento das três filhas dela e do preço de alugar um salão com vista pro rio.
 
-— Eu levo caixa vazia pra ilha. Volto com roupa suja. Quer ver o recibo?
+Na sexta, o café chegou com um pires extra.
+
+**Funcionária:**
+
+— O senhor anda a pé?
 
 **Amon:**
 
-— Quero saber quem paga o domingo.
+— Sempre que dá.
 
-O motorista tirou da carteira um envelope com o timbre da lavanderia que aparecia nas contas de Senda. No verso, uma anotação a lápis indicava a coleta seguinte. Amon conhecia o endereço do consultório de Kanou desde o caso das gêmeas.
+**Funcionária:**
 
-Na ilha comprou uma passagem de volta e guardou o bilhete no bolso da camisa. Mandou a foto do envelope pra Akira e uma mensagem de voz pra Annette.
+— Daqui até o cais, dá quanto?
+
+**Amon:**
+
+— Oito quilômetros se passar pela avenida. Por quê?
+
+Ela pôs sobre a mesa a pasta pessoal dele. Dentro havia um pedido de reembolso pelo táxi que Amon supostamente tomara da sede até a balsa no domingo anterior.
+
+**Funcionária:**
+
+— Pelo menos um dos dois motoristas o senhor vai ter que dispensar. O sistema novo só aceitou pagar o primeiro. O outro já veio aqui três vezes. Hoje deixou o número de casa.
+
+Amon quis saber por que ela viera lhe mostrar a pasta. A senhora se abaixou com um pequeno esforço pra trocar os sapatos.
+
+**Funcionária:**
+
+— O homem ficou duas horas aqui na minha frente. Puxou uma foto da família e perguntou se eu achava que ele ia dar de comer pros filhos arrancando folha da pasta. Vai fazer trinta anos que eu recebo reclamação de motorista. Os que estão mentindo nunca lembram de trazer a fotografia.
+
+Naquela noite ele percorreu os oito quilômetros a pé. No cais comprou uma passagem pra primeira travessia de domingo. A segunda foi mais difícil. O motorista que atendera o telefone só aceitou acompanhá-lo depois que Amon concordou em preencher pessoalmente a folha de pagamento atrasada. O homem quis ouvir a promessa duas vezes, a segunda na frente da esposa.
+
+No caminho de volta, a sola da bota começou a soltar na ponta. Amon parou sob o toldo de uma banca fechada e ligou pra Annette.
+
+**Amon:**
+
+— Você sabe de alguém que conserte sapato?
+
+**Annette:**
+
+— Depende. Você consegue esperar até amanhã?
+
+**Amon:**
+
+— Consigo.
+
+**Annette:**
+
+— Vem aqui. Acabou de aparecer um sapateiro querendo saber se a gente tem notícia da mãe dele.
+
+### O freguês da ponte
+
+O homem tinha um bigode branco tão comprido que escondia o movimento dos lábios. Trabalhou na bota de Amon num banco do lado de fora do estabelecimento, com uma luminária a pilha presa ao encosto. Ken trouxera duas latas de café e esperava por perto, de braços cruzados por causa da chuva.
+
+Hasegawa soubera do advogado pela esposa do jornaleiro. Trazia um envelope pardo com os documentos da mãe, o recibo de entrega de uma mala de roupas na Cochlea e uma fotografia em que ela aparecia tentando se proteger do sol com a bolsa. Havia um par de muletas encostado na parede ao lado.
+
+**Hasegawa:**
+
+— Nessa ela já tinha se machucado. Escorregou no piso da estação. Uma moça ofereceu ajuda e ela, de nervoso, mostrou o olho. Foi assim que pegaram.
+
+**Amon:**
+
+— O senhor conseguiu visitar?
+
+**Hasegawa:**
+
+— Duas vezes. Na terceira disseram que chegou sem o pedido médico. Levei o pedido. Aí disseram que ela não queria me receber.
+
+Ele puxou a linha com tanta força que Ken largou a lata pra segurar o banco.
+
+**Hasegawa:**
+
+— Tem dia que eu acho que é verdade.
+
+Amon olhou a ficha. Mais de vinte anos de endereços diferentes separavam os dois. A mãe dera entrada na prisão com o sobrenome de solteira. O homem trouxera a certidão de nascimento com as bordas amareladas pra provar que tinham parentesco.
+
+**Hasegawa:**
+
+— A última vez que a gente conversou, ele tinha essa altura aqui.
+
+Indicou com a palma da mão o joelho de Amon.
+
+**Hasegawa:**
+
+— O meu filho. Hoje ele toca a loja comigo.
+
+Tinha voltado a procurar a mãe no dia em que um cliente lhe trouxera um sapato ortopédico feito na oficina. Na palmilha, que se descolara com a chuva, havia duas letras gravadas a ferro que o avô usava pra marcar o trabalho da família. O sapato viera de uma venda de pertences de presos. Hasegawa telefonara pra todos os lugares que aceitavam doações da CCG até achar quem guardara a mala.
+
+Annette bateu no vidro e mostrou o telefone. O advogado queria falar com ele.
+
+Amon ficou com a bota pela metade no colo, uma linha grossa saindo da ponta como uma antena. Ken se agachou pra recolher o envelope que o sapateiro deixara cair.
+
+**Kaneki:**
+
+— Quantos lugares o senhor acha que a gente vai ter que procurar?
+
+**Amon:**
+
+— Eu sei onde começar.
+
+Até então não tinha contado a ninguém sobre a balsa. Quando terminou de explicar, Ken lhe pediu que aguardasse o retorno de Akira. A investigadora passara a semana levantando as fichas de quem entrara na ilha desde o fim do leilão.
+
+**Amon:**
+
+— Vou encontrar o motorista na frente da bilheteria. Se ele trouxer os recibos que disse que tem, entrego pra ela no mesmo dia.
+
+**Kaneki:**
+
+— Eu posso ir?
+
+**Amon:**
+
+— Se você entrar na primeira balsa do dia e alguém reconhecer o Sasaki, o que você acha que vai acontecer com o motorista?
+
+Ken assentiu. Amon se arrependeu do tom assim que viu o rapaz se levantar e recolher as latas. Era a mesma resposta que dera a Ryoko quando ela perguntara se podia levar um dos homens da oficina ao escritório do advogado.
+
+Pegou o telefone. Mandou o horário da travessia pra Akira, o endereço do cais pra Annette e deixou por escrito no verso de um cartão de visita o número de quem deveria ser avisado na sede se não estivesse de volta até o meio-dia.
+
+**Amon:**
+
+— Você pode fazer isso por mim?
+
+Ken leu o nome de Marude. Pôs o cartão no bolso.
+
+Antes de ir embora, Amon tentou pagar o conserto. Hasegawa recusou. Cobrou em troca a promessa de que, se por acaso encontrasse a mãe dele, dissesse que o menino já tinha um bigode tão feio quanto o do pai.
+
+### Domingo, seis e dez
+
+O motorista fazia bico com o carro da empresa. Apresentou-se como Takeda e apareceu no cais com uma garrafa de chá, um gorro que cheirava a cigarro e a pasta de recibos numa sacola de mercado. Os dois passaram a primeira metade da travessia no banco de popa, segurando os comprovantes com o cotovelo pra não deixar o vento levar.
+
+Havia duas contas diferentes. A dos dias úteis, paga pela CCG, cobria o transporte de lençóis, uniformes e aventais. Aos domingos a mesma caminhonete, o mesmo motorista e o mesmo percurso davam direito a um valor dobrado. A segunda parcela vinha em dinheiro, dentro de um envelope com o timbre da lavanderia de Senda.
+
+**Takeda:**
+
+— Eles dizem que o domingo começa no sábado. O que conta é a hora que o carro entra no barco. Se eu chegar antes da meia-noite e a balsa atrasar, ganho a diferença.
+
+**Amon:**
+
+— Então por que o senhor pediu mais um pagamento na sede?
+
+**Takeda:**
+
+— Porque no último domingo eu deixei o carro na oficina. Entrei na balsa a pé, voltei a pé. E mesmo assim descontaram a gasolina.
+
+O recibo de combustível tinha o número da placa dele. Amon olhou na direção da fila de veículos presos ao convés. Contou até a primeira caminhonete branca de teto alto com a marca da lavanderia.
+
+**Amon:**
+
+— Aquela ali é a sua?
+
+Takeda teve de se levantar pra enxergar por cima de uma família que distribuía bolinhos de arroz entre os filhos.
+
+**Takeda:**
+
+— A placa é.
+
+Ficou de pé mais um pouco, com o chá esfriando na mão.
+
+**Takeda:**
+
+— A minha tem um amassado feio do lado do passageiro. Meus meninos fizeram o favor de jogar beisebol no estacionamento.
+
+A caminhonete no convés não tinha uma marca sequer.
+
+Amon tirou a primeira foto e enviou a Akira. A resposta veio curta, a mulher ainda pegando o turno no salão de operações. *Chego na das dez. Me espera na bilheteria.*
+
+Takeda lhe entregou o envelope dos domingos. No verso alguém anotara o endereço da coleta. Amon conhecia o nome do antigo consultório de Kanou desde o caso das irmãs Yasuhisa. Era uma das primeiras coisas que procurara na ilha quando encontraram os arquivos do leilão. Tinham respondido que o prédio já não existia.
+
+Um alto-falante anunciou a chegada ao porto. O motorista pôs o gorro, pegou a garrafa e pediu a Amon que não mencionasse à esposa a conversa sobre o amassado.
+
+**Takeda:**
+
+— Ela ainda acha que fui eu.
+
+Amon olhou pro homem, que protegera dois meninos de uma bronca e agora esperava havia semanas pra receber um dinheiro que talvez nunca viesse. Guardou a cópia do recibo no bolso do paletó e lhe devolveu o original.
+
+**Amon:**
+
+— Amanhã, antes de ir na sede, fala com a dona dos sapatos baixos. Ela vai saber o que fazer.
+
+### O terceiro passageiro
+
+Na ilha, Amon comprou uma passagem de volta e guardou o bilhete no bolso da camisa. Fotografou a conta de domingo pra Akira e deixou uma mensagem de voz pra Annette.
 
 **Amon:**
 
 — Procura a conta de domingo. Mesma pasta dos táxis. E atende a Akira, por favor. Ela tá convencida de que vocês duas não vão se entender.
 
-No fundo da gravação, alguém anunciou o desembarque em Rushima.
+Ao fundo uma mulher repetiu a palavra Rushima. Amon apertou enviar. Ia procurar onde serviam café quando viu um rapaz de uniforme saindo pela porta de passageiros com o braço enfiado sob o ombro de uma pessoa quase do tamanho dele.
 
-O motorista tinha dito que a coleta seria feita junto ao antigo ambulatório. Amon encontrou a porta aberta e dezenas de uniformes de investigador separados em sacos transparentes. A etiqueta de um deles trazia a data em que perdera Takizawa.
+A primeira coisa que reconheceu foi a gravata. Uma seda cor de vinho, com um fio dourado na diagonal. Na última vez em que Amon tomara café no Anteiku, Irimi tentara convencer Koma de que aquela gravata parecia uma faixa de campeão de boliche. Amon já ia atravessando a fila quando o homem levantou a cabeça.
 
-Reconheceu a voz do antigo colega além da divisória. Chamou por ele. Uma mão atravessou o tecido, arrancou o rádio do ombro de Amon e o esmagou. Do outro lado, um homem de cabelo branco tentava dizer alguma coisa.
+Era um desconhecido de meia-idade. Sangrava pelo nariz e pedia desculpa ao rapaz a cada passo por estar sujando o casaco dele.
+
+O alívio durou o tempo de chegarem à caminhonete. O motorista pôs a mão na nuca do homem, o empurrou pra dentro do compartimento e fechou a porta por fora. No vidro lateral, antes que o carro fizesse a curva, Amon viu a palma de outra pessoa espalmada contra a janela.
+
+Ligou pra polícia do porto. O atendente repetiu a placa, pediu um instante e informou que o veículo estava naquele momento numa oficina na capital. Poderia conferir os números de novo?
+
+Amon deixou o telefone ligado enquanto corria. A primeira rua subia até uma rotatória de onde se via o pátio de um prédio baixo, de telhas verdes. A caminhonete já estava lá. O portão tinha uma faixa de pano com a data de encerramento das atividades do antigo ambulatório.
+
+**Amon:**
+
+— Tem pelo menos duas pessoas dentro. Uma delas tá ferida. Eu sou investigador da CCG. Vou passar meu número de…
+
+Ao pé da escada que conduzia ao prédio, o homem da gravata apareceu sozinho. Desceu um degrau, tentou se apoiar num corrimão que terminava antes do último lance e caiu de lado.
+
+Amon o alcançou antes que a cabeça batesse na quina de concreto. Pôs o homem sentado contra a parede e entregou o telefone a ele.
+
+**Amon:**
+
+— O senhor consegue dizer seu nome pra moça que tá na linha?
+
+O homem respirou fundo. Respondeu primeiro com um número. Só na terceira tentativa conseguiu dizer que se chamava Ogata e que a mulher dele estava lá dentro.
+
+**Ogata:**
+
+— Eles vão levar ela pra outra ilha. Foi isso que me disseram ontem. Que eu podia ir embora e ela ia depois.
+
+O portão de entrada dos veículos voltou a subir. Amon teve uma visão breve da porta da caminhonete aberta, o interior vazio. No fundo do galpão, uma mulher com uma touca de hospital caminhava entre dois homens na direção de uma porta de aço. Um dos homens vestia o sobretudo que a CCG entregava aos investigadores no início do inverno.
+
+Amon podia esperar pela balsa das dez. Tinha prometido esperar.
+
+Disse a Ogata que continuasse falando com a polícia até alguém vir buscá-lo. Subiu.
+
+### O antigo ambulatório
+
+A porta de aço dava pra uma sala estreita de troca de roupa. Sobre o banco de madeira, dezenas de uniformes de investigador estavam separados em sacos transparentes. A mulher da touca tirava o casaco de costas pra ele. Os dois homens tinham desaparecido.
+
+Amon tocou o ombro dela. A mulher levou um susto e se agarrou à primeira coisa que encontrou, a lapela dele.
+
+**Amon:**
+
+— Seu marido tá na escada. Desce por onde eu entrei. Ele precisa de ajuda.
+
+**Mulher:**
+
+— O senhor ouviu ele lá fora?
+
+**Amon:**
+
+— O Ogata? Eu falei com ele.
+
+**Mulher:**
+
+— Não. O rapaz que fica ali. Foi ele que deixou meu marido sair.
+
+Uma divisória de lona separava o vestiário do corredor dos consultórios. Do outro lado alguém arrastava uma cadeira com uma das pernas frouxas, um ruído de madeira que Amon já conhecia, de longe, das reuniões de sexta-feira. Naquela época havia um único investigador que conseguia inclinar a cadeira até quase encostar a cabeça no ombro da pessoa sentada atrás.
+
+Ouviu o começo de uma frase. A mulher se esquivou por baixo do braço dele e correu pra porta.
+
+**Amon:**
+
+— Seidou?
+
+A perna da cadeira voltou ao chão.
+
+Ele viu na pilha de roupas um saco com a etiqueta do dia em que perdera o colega. O pano roçou na manga do paletó. Amon virou a cabeça.
+
+Uma mão atravessou a divisória, arrancou o rádio do ombro dele e o esmagou. Por trás da lona rasgada, um homem de cabelo branco mexia os lábios sem conseguir produzir som. Tinha lágrimas de raiva nos olhos.
 
 **Takizawa:**
 
 — Eu falei pra você correr.
 
-Amon ainda conseguiu agarrar o braço dele antes de o chão sumir. Ao acordar, viu Kanou conferindo o nome bordado no bolso de sua camisa. A passagem de volta estava presa a uma prancheta ao pé da cama.
+O piso cedeu sob os dois. Amon ainda conseguiu agarrar o braço do colega na queda.
+
+Quando acordou, o doutor Kanou estava conferindo o nome bordado na camisa dele. A passagem de volta, presa a uma prancheta ao pé da cama, balançava ao vento de um ventilador de teto.
 
 ### Segunda de manhã
 
-Annette encontrou Akira dormindo no banco duro do terminal, a mão fechada em torno de um bilhete sem uso. Sentou ao lado.
+Annette encontrou Akira dormindo no banco duro do terminal, a mão fechada em torno de um bilhete sem uso. Sentou ao lado. Dava pra ver a outra margem por entre as embarcações retidas no porto desde o fechamento da ilha.
+
+Sobre o joelho da investigadora, um saco de papel guardava uma bota com a sola costurada à mão.
 
 **Akira:**
 
@@ -256476,13 +257824,229 @@ Akira abriu os olhos e olhou pela primeira vez direito pra moça de branco.
 
 — Vai precisar. Ele é grande.
 
+O casal que a polícia recolhera no ambulatório passara a madrugada prestando depoimento. Falavam de um rapaz de cabelo branco e de um segundo investigador que entrara sozinho. Quando a equipe do porto conseguira autorização pra passar da divisória, só encontrara um vão de elevador e uma das botas no fundo.
+
+Annette colocou o saco entre os pés. Abriu a mensagem mais recente de Ken. Ele tinha falado com Marude ao meio-dia em ponto, conforme o combinado. A operação da CCG em Rushima já tinha data. Faltava saber se Amon podia esperar até lá.
+
+Akira estendeu a mão.
+
+**Akira:**
+
+— Deixa eu ouvir o áudio outra vez?
+
+Ouviram juntas. Quando a voz de Amon disse que as duas não iam se entender, Akira tirou a caneta do cabelo de Annette, virou o bilhete da balsa e começou a escrever nele tudo que tinham conseguido descobrir desde domingo.
+
+A primeira coisa que fez quando acabou foi ir até o balcão pedir uma cópia pra Annette.
+
 <!-- fim do capítulo 4 -->
 
 ## Capítulo 5 — O último exemplar
 
-### Três semanas depois
+### O pacote de Shiono
 
-Na fila de autógrafos, o homem à frente de Kaneki tinha marcado com papéis coloridos todas as vezes que a palavra jardim aparecia no romance novo de Sen Takatsuki. Quando chegou ao balcão, pediu à autora que dedicasse o livro à filha.
+Na décima oitava manhã sem Hinami, o carteiro deixou na porta do Anteiku um livro com a lombada virada pro lado errado.
+
+Yoshimura percebeu o defeito antes de cortar o barbante. O envelope de papel pardo tinha aberto numa quina e, no pedacinho de capa que se conseguia ver pelo buraco, o rosto da mulher desenhada a carvão olhava de cabeça pra baixo. Virou o pacote. A inscrição no dorso continuou invertida.
+
+A etiqueta dizia *Troca autorizada*. Abaixo do endereço da editora vinha, a caneta, uma pergunta.
+
+*O senhor se importou muito de esperar?*
+
+Na mesa do café, Ken separava fotografias dos funcionários que entravam e saíam da Cochlea. Sam Fisher mandara duas ampliações da área de desembarque. Numa delas dava pra ver o nó da gravata do homem que recebera a van e, atrás da cadeira dele, um quadro de horários. Ken passara a madrugada inteira tentando ler o nome do encarregado do turno da noite. Quando o gerente pôs o pacote sobre as fotos, levou um instante pra conseguir enxergar alguma coisa a mais de um palmo do próprio nariz.
+
+**Yoshimura:**
+
+— Eu faço o café. Você abre.
+
+Na parte de dentro do embrulho havia uma carta de Shiono, o editor de Sen Takatsuki. Pedia desculpas pelo tempo decorrido desde a reclamação a respeito da última página e informava que, devido à natureza do defeito, a autora preferia receber a devolução pessoalmente. Anexo, um convite pra coletiva de imprensa daquele sábado, no salão de uma livraria do primeiro distrito.
+
+Ken puxou o livro do envelope. Abriu pelo meio. As páginas estavam na posição certa em relação ao miolo, de cabeça pra baixo em relação à capa. No papel da última folha, em vez dos agradecimentos, havia uma declaração de responsabilidade datada de sexta-feira. Shiono assumia a decisão de imprimir e distribuir a obra sem revisão do departamento jurídico.
+
+O próprio editor tinha assinado a declaração à mão.
+
+**Kaneki:**
+
+— O senhor já viu uma coisa dessas?
+
+Yoshimura enxugou os dedos no avental, pegou o livro e o aproximou da janela. Demorou tanto na primeira página que Ken se levantou pra olhar por cima do ombro dele.
+
+Na dedicatória havia uma linha curta.
+
+*Ao homem que leu primeiro.*
+
+**Yoshimura:**
+
+— Eu achava que o primeiro era eu.
+
+Disse aquilo sorrindo, com uma ponta de ciúme que fez Ken se lembrar da fotografia autografada escondida na gaveta dos panos limpos.
+
+O velho escolheu uma das mesas perto da porta, sentou e virou a primeira página. Quando Ken voltou com as xícaras, ele já estava na quinta.
+
+### O caminho das crianças
+
+O novo romance tinha um mapa desenhado à mão na parte interna da capa. No alto de uma colina, uma casa de janelas estreitas. Nos fundos, uma estufa, os canteiros da horta e um sobrado comprido onde moravam os empregados. Ken copiou o desenho num guardanapo pra poder acompanhar o trajeto das personagens sem precisar voltar ao começo toda hora.
+
+No primeiro capítulo, uma filha da casa perdia o caminho da própria cama.
+
+Era uma menina que nunca dormira em outro lugar. Sabia quantos degraus havia entre a sala de música e o quarto. De olhos fechados, era capaz de se levantar no meio da noite pra buscar água, contornar o móvel que a mãe insistia em deixar na passagem e voltar sem encostar o pé em ninguém. Numa noite de verão, o pai recebera os jardineiros pra jantar. Na volta do banheiro, a menina encontrara uma parede.
+
+Ken leu até o fim do capítulo e virou o guardanapo.
+
+Tinha uma coisa errada com a casa. No desenho de Eto, a estufa ficava do outro lado do portão. Pra ir até lá, os jardineiros precisavam passar por dentro do quarto das crianças.
+
+O sino tocou. Dois homens de terno se acomodaram no balcão, perto o bastante pra observar a entrada do prédio em frente pelo espelho da prateleira de bebidas. Touka levou os cardápios e voltou à mesa com o telefone na mão.
+
+**Touka:**
+
+— A audiência mudou de dia outra vez. O Sakai tá indo atrás do juiz que assinou a primeira.
+
+**Kaneki:**
+
+— O que disseram agora?
+
+**Touka:**
+
+— Que a Ryoko precisa pedir a visita por escrito.
+
+Ken passou a mão pelo rosto.
+
+**Touka:**
+
+— A gente manda uma carta, eles devolvem porque ela não tá lá. O advogado pede pra ir até lá, eles mandam ela escrever. Faz duas semanas que eu acordo querendo pôr fogo num prédio diferente.
+
+Yoshimura terminou a página e passou o livro de volta ao rapaz.
+
+**Yoshimura:**
+
+— Hoje eu posso ir com o Sakai. A Touka dá conta daqui até a hora do almoço, se conseguir convencer o Yomo de que o salão é mais importante do que a moto.
+
+**Touka:**
+
+— Já convenci. Tô com a chave.
+
+Ela deixou a chave ao lado do guardanapo e leu o convite.
+
+**Touka:**
+
+— Você tem certeza de que quer ir lá?
+
+Ken virou o livro até mostrar a assinatura do editor. Ao lado dela, quase perdido na costura da página, havia um número de ramal. Era o mesmo que Eto escrevera no telhado dos Tsukiyama. O mesmo que acabara levando Amon a um departamento de despesas e, de lá, a uma ilha onde alguém encontrara a bota dele.
+
+**Kaneki:**
+
+— Eu quero conversar com o homem que mandou isso.
+
+No caminho até a estação, ligou pro número da editora. Uma voz jovem pediu que aguardasse, cobriu mal o microfone e perguntou a uma colega se já podiam avisar os autores.
+
+Shiono fora levado pra depor na tarde anterior. Até a manhã daquele sábado, ninguém conseguira falar com ele.
+
+### Antes da fila
+
+No primeiro distrito chovia de lado. A fila saía da livraria, virava na esquina de uma loja de discos e voltava pela outra calçada, sob uma marquise tão baixa que um funcionário da editora precisava passar encolhido pra distribuir senhas. A maioria das pessoas já trazia o romance dentro de uma sacola transparente. Ken pediu licença a uma moça de boina pra ver a lombada do dela.
+
+Posição normal. Abriu a última página. A autora agradecia à equipe da editora e, em especial, ao homem que todas as noites tinha o trabalho de telefonar pra lembrar que os prazos de entrega valiam inclusive pra quem tinha problemas com a passagem do tempo.
+
+Nenhuma declaração.
+
+**Moça:**
+
+— Você conseguiu uma prova?
+
+**Kaneki:**
+
+— Como assim?
+
+**Moça:**
+
+— Um desses que fazem antes da tiragem grande. Às vezes tem até parte que ela corta depois. Teve um sujeito que vendeu um pela internet e pagou o aluguel de três meses.
+
+Ken fechou o exemplar com cuidado redobrado. A moça lhe ofereceu uma das capas plásticas que trouxera de reserva.
+
+Foi com o livro embrulhado e o convite enfiado na primeira página que entrou no saguão da livraria. O livreiro que atendera a reclamação dele meses antes agora estava encarregado da fila de imprensa. Reconheceu Ken, largou o rolo de adesivos no balcão e veio recebê-lo sem guarda-chuva.
+
+**Livreiro:**
+
+— O senhor trouxe mesmo.
+
+**Kaneki:**
+
+— O Shiono pediu que eu devolvesse.
+
+**Livreiro:**
+
+— O senhor pode esperar um pouco? Tem uma pessoa que queria falar com quem recebesse as trocas.
+
+Levou Ken ao depósito dos livros escolares. Uma mulher de óculos, com dois lápis presos ao coque, organizava documentos em caixas de papelão no chão. Apresentou-se como a responsável por preparar os originais do romance pra gráfica.
+
+**Revisora:**
+
+— A gente mandou seis pacotes ontem de manhã. O senhor é o quarto que aparece. Posso ver o que tem no fim do seu?
+
+Ken abriu na declaração e viu a mulher conferir primeiro a assinatura, depois as bordas do papel. No rodapé do documento havia um pequeno corte feito a tesoura, junto ao número da página. Ela tocou o corte com a ponta de um dos lápis.
+
+**Revisora:**
+
+— Graças a Deus.
+
+Abriu a caixa menor. Lá dentro havia três folhas dobradas. A primeira era uma cópia do pedido de recolhimento de uma edição antiga. A segunda, uma carta devolvida com o carimbo de um endereço que deixara de existir. Na terceira, Ken reconheceu uma tabela. O cabeçalho era igual ao dos recibos de transferência da Cochlea que Price levara à oficina.
+
+A mulher viu o interesse dele.
+
+**Revisora:**
+
+— O Shiono trabalhou nesse livro muito antes de a gente saber que ia existir um livro. Toda vez que voltava uma carta, ele guardava o envelope. Tem autor aqui que a família procura desde quando eu era estagiária.
+
+**Kaneki:**
+
+— Por que ele mandou isso pra gente?
+
+**Revisora:**
+
+— Na quinta um investigador veio recolher os documentos do escritório. Disse que voltava na sexta pra buscar tudo que tivesse o nome da Takatsuki. Ontem de manhã o Shiono passou uma hora ao telefone com um advogado e depois pediu as provas que a gente tinha separado pra reciclagem. Queria saber se ainda dava pra colar uma página no fim de cada uma.
+
+Ken olhou outra vez a declaração. O corte no canto da página marcava o lugar em que a cola acabava. Com a ponta da unha, conseguiu separar a folha impressa da que estava por baixo.
+
+Seis nomes. Seis datas de entrada na Cochlea. Cinco assinaturas de recebimento pelo mesmo médico e uma linha em branco.
+
+A última pessoa a entrar tinha sido admitida na quarta-feira dezessete dias antes. Hinami Fueguchi. No campo de observações, alguém escrevera que a responsável legal se recusava a se separar da menor.
+
+Ken precisou sentar numa caixa de apostilas.
+
+**Revisora:**
+
+— A sua também tem alguém?
+
+Ele assentiu. Passou o dedo por cima do nome e sentiu a cola que ainda não secara no centro.
+
+**Kaneki:**
+
+— A senhora sabe em qual andar guardam esses documentos?
+
+**Revisora:**
+
+— Me desculpa. Eu nem sabia que tinha outra folha aí.
+
+A mulher tirou os três papéis da caixa. Na parte de trás do primeiro, bem na beirada, encontrou um pequeno corte de tesoura.
+
+Antes de voltar ao salão, Ken pediu que ela ligasse pro doutor Sakai. Fez uma fotografia do documento, enviou a Price e ficou com o livro no colo até que a confirmação de leitura aparecesse.
+
+O capitão lhe fez uma pergunta só.
+
+*Algum dos outros cinco saiu de lá?*
+
+Ken voltou os olhos pras caixas, pro monte de envelopes devolvidos e pro espaço onde devia haver uma assinatura confirmando que Hinami ainda estava sob os cuidados de alguém.
+
+*Vou descobrir.*
+
+### O homem dos marcadores
+
+A sessão tinha começado. Ainda faltavam muitas senhas pra de Ken. Ele sentou no degrau de uma escada rolante desligada e conseguiu ler as últimas quarenta páginas com uma criança apoiada no ombro dele, acompanhando as ilustrações.
+
+No fim do romance, a menina voltava à casa já adulta, contratada pra fazer o inventário depois da morte do pai. Descobria que as medidas por fora não correspondiam às medidas por dentro. Havia um quarto entre o dela e a sala de música. No mapa, o cômodo era da largura de uma linha de tinta. Na casa, cabiam doze camas.
+
+Quando Ken levantou os olhos, a criança já tinha ido embora. O funcionário da marquise chamava o número dele pela segunda vez.
+
+À frente, um homem de jaqueta de corrida tinha marcado com papéis coloridos todas as vezes que a palavra jardim aparecia no livro. Ao chegar ao balcão pediu à autora que dedicasse o exemplar à filha.
 
 **Eto:**
 
@@ -256494,9 +258058,31 @@ Na fila de autógrafos, o homem à frente de Kaneki tinha marcado com papéis co
 
 Eto riu. A câmera do jornal pegou o riso inteiro. À noite, a televisão passaria só os sete segundos seguintes, nos quais ela tomou o microfone e contou aos leitores que era ghoul.
 
-O homem não saiu da frente dela. Esperou que a tinta secasse, agradeceu e guardou o exemplar na sacola.
+De tão perto, Ken ouviu o plástico da tampa da caneta estalar entre os dedos dela.
 
-Ken olhou em volta procurando o editor. Furuta tinha levado Shiono pra depor na véspera. Na cadeira reservada a ele havia um pacote pequeno de pastilhas pra garganta.
+Uma mulher derrubou uma pilha de revistas na tentativa de afastar o carrinho de bebê do balcão. Um rapaz na escada se virou pra perguntar ao funcionário se aquilo fazia parte do lançamento. O segurança puxou do bolso um aparelho e ficou olhando pra tela, à espera de uma instrução que ninguém parecia disposto a lhe dar.
+
+Eto começou a falar outra vez. Quando pronunciou o nome de Shiono, o microfone cortou. Alguém na sala de som tinha baixado todos os canais de uma vez.
+
+O homem de jaqueta de corrida continuava diante da mesa.
+
+**Leitor:**
+
+— A letra é com dois enes.
+
+Eto olhou pra ele.
+
+**Leitor:**
+
+— A minha menina. Anna. O último ficou espremido aí no fim.
+
+Por um instante Ken achou que ela fosse chorar. A autora corrigiu o nome, desenhou um passarinho na ponta do último traço e virou o livro pra que o homem conferisse. O leitor esperou a tinta secar, agradeceu e guardou o exemplar na sacola.
+
+Agora havia um corredor inteiro de espaço vazio entre a mesa e a porta.
+
+### O último exemplar
+
+Ken pôs o livro diante dela com a capa de cabeça pra baixo. Na cadeira reservada ao editor havia um pacote pequeno de pastilhas pra garganta. Eto pegou uma, quebrou entre os dentes e empurrou o pacote pra ele.
 
 **Eto:**
 
@@ -256510,7 +258096,7 @@ Ken olhou em volta procurando o editor. Furuta tinha levado Shiono pra depor na 
 
 — Que pena. Queria alguém que tivesse lido até o fim.
 
-Furuta saiu detrás do painel publicitário com as algemas. Antes que ele chegasse, Ken pôs o próprio exemplar na mesa, aberto na última página.
+Furuta saiu detrás do painel publicitário com as algemas. Ken abriu a prova na última ilustração antes que ele chegasse.
 
 **Kaneki:**
 
@@ -256524,7 +258110,61 @@ A caneta dela parou.
 
 Escreveu dois sobrenomes na folha de guarda. Washuu e Kamishiro. Embaixo deles, um V tão fundo que rasgou o papel.
 
-Ao passar por Ken, Furuta lhe entregou o horário da execução de Hinami. Estava impresso no verso de um convite pra coletiva.
+**Kaneki:**
+
+— Ele fez seis pacotes. Já chegaram quatro.
+
+Eto tirou os óculos. Por trás das lentes redondas, os olhos se demoraram na porta do depósito de livros escolares.
+
+**Eto:**
+
+— Então quando o Shiono vier me visitar, eu vou ter que pedir desculpa. Disse a ele que ninguém ia querer atravessar a cidade nessa chuva pra devolver um livro.
+
+Furuta pediu à escritora que entregasse a bolsa. Um segundo investigador começou a ler a ordem. Quando precisou do nome civil dela, a mulher que até ali gravara o evento de cima da escada gritou que todos já sabiam quem ela era.
+
+**Eto:**
+
+— Ainda bem. Passei a manhã toda tentando me apresentar.
+
+Ken pegou o livro. A mão de Furuta pousou sobre a capa.
+
+**Furuta:**
+
+— O senhor conhece bem a autora, Sasaki?
+
+**Kaneki:**
+
+— Algumas das minhas cartas ela responde.
+
+**Furuta:**
+
+— Olha só. Hoje eu também tenho uma resposta pro senhor.
+
+Tirou do bolso outro convite da coletiva. O papel estava seco e tinha marcas de dobra em quatro partes iguais. Ken sentiu o perfume das pastilhas de garganta na mão da escritora quando ela tentou pegar o cartão primeiro.
+
+Furuta deixou que ele o virasse.
+
+No verso, acima de uma cópia do carimbo da direção da Cochlea, estavam o número do processo de Hinami e a data da execução. Terça-feira, seis da manhã.
+
+Ken leu duas vezes. Na segunda, conferiu quem assinara a execução. No lugar em que a folha de Shiono deixava uma linha em branco, agora estava o nome de Seki.
+
+**Kaneki:**
+
+— Quando o senhor soube?
+
+**Furuta:**
+
+— Eu tive uma semana cheia. Foi difícil arranjar um horário em que pudesse entregar isso pessoalmente.
+
+Eto olhou pro relógio da livraria. Antes de estender os pulsos ao investigador, pediu a Ken que levasse o romance quando fosse visitá-la.
+
+**Eto:**
+
+— A gente ficou de conversar sobre o último quarto.
+
+Do lado de fora, o livreiro tentava decidir o que fazer com a fila que recomeçava a se formar, apesar da chuva. Na frente dela estava o homem da jaqueta de corrida, agora de mãos dadas com a filha. A menina carregava um segundo livro.
+
+Ken abriu o guarda-chuva. No telefone, junto à fotografia do registro de Hinami, apareceu a resposta de Price. Uma das cinco famílias acabara de chegar à oficina com a correspondência devolvida. O nome do homem que viera entregar os envelopes era Hasegawa.
 
 <!-- fim do capítulo 5 -->
 
