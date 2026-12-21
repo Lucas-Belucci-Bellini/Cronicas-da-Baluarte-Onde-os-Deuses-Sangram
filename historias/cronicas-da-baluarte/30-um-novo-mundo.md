@@ -4417,6 +4417,44 @@ Hinami ouviu aquilo no meio do refrão e não parou de cantar. A menina da músi
 
 Quando terminou, os alto-falantes ficaram em silêncio. Depois, de muito longe, um único preso bateu palmas.
 
+Soma, que nunca tinha ouvido aquela música, percebeu que ainda estava acompanhando o ritmo com o pé. Ao lado dele, Lenka respondeu às palmas. Outras pessoas fizeram o mesmo. Por um instante, Cochlea pareceu menos uma prisão do que um teatro improvisado.
+
+— Você conhece a música? — perguntou Lenka.
+
+— Não.
+
+— Nem eu.
+
+Sakuya passou pelos dois e apontou para uma senhora que chorava de alívio. Lenka se aproximou dela.
+
+— Minha irmã canta assim — explicou a mulher. — Achei que nunca mais fosse ouvir alguém cantar.
+
+— Como ela se chama?
+
+A mulher contou. Lenka ouviu sem interromper.
+
+Em outro ponto da galeria, Mayura encontrou Kamui sentado ao lado de um homem que não parava de perguntar se aquilo era um sonho.
+
+— Ele quer saber se pode levar o casaco — disse Kamui.
+
+— Claro que pode.
+
+— Eu já falei isso três vezes.
+
+Mayura se abaixou diante do homem.
+
+— Pode levar. E, se estiver com frio, arranjamos outro.
+
+Ele finalmente soltou o tecido que apertava entre os dedos. Kamui sorriu para Mayura, que devolveu o sorriso antes de acompanhar o homem.
+
+Touka ouviu o final da música e reconheceu a voz de Ryoko. Ayato, ao seu lado, ficou quieto. Ela esperou que ele fizesse algum comentário sobre a cantoria, mas o irmão apenas perguntou:
+
+— Você acha que ela sabe que estamos aqui?
+
+— Agora sabe.
+
+Dessa vez, Touka não precisou esconder o alívio.
+
 Chris pegou o microfone de volta. Ficou olhando pra ele, depois pra folha de Mori.
 
 **Chris:**
@@ -4487,7 +4525,21 @@ O reboco caiu primeiro, em placas. Depois a parede inteira veio pra dentro, de c
 
 — Para mim.
 
-Annette passou pelo buraco antes que a poeira baixasse.
+Annette esperou a poeira baixar. Lindow olhou para o gigante e depois para o espaço estreito onde os humanos teriam de passar.
+
+— Você não tem uma versão de bolso?
+
+— Não necessito de uma — respondeu Shockwave.
+
+— Imaginei.
+
+Soma apareceu ao lado de Lenka. O rapaz trazia um cobertor que uma das pessoas resgatadas havia recusado, insistindo que outra precisava mais dele. Annette aceitou o tecido e explicou que havia pacientes do outro lado.
+
+O humor de Lindow desapareceu. Ele conhecia aquela mudança no rosto de Sakuya: a expressão de quem acabara de encontrar algo que não deveria existir.
+
+— Vamos conhecer essas pessoas — disse ele.
+
+Annette entrou com os demais.
 
 ### Os leitos
 
