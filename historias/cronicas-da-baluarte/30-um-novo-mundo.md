@@ -10927,11 +10927,13 @@ A resposta veio em dez segundos.
 
 ### O banco
 
-O parque ficava a quatro quadras da casa de chá, atrás de uma escola primária. Era pequeno: um gramado irregular, três árvores, uma caixa de areia com um muro baixo de concreto, um escorregador de metal descascado, dois balanços. Nas manhãs de dia de semana, ficava vazio. As mães do bairro levavam as crianças à tarde, depois da escola. De manhã, só tinha pombo.
+Akira descobrira um parque perto da casa de chá. Ogura recomendara caminhadas, Sakuya insistira no sol e Amon se oferecera para acompanhá-la.
 
-Akira tinha começado a ir lá na terceira manhã sem febre. Ogura tinha dito que ela precisava andar. Sakuya tinha dito que ela precisava de sol. Amon tinha dito que ia junto. Akira tinha dito que, se ele fosse junto, ela ia de táxi pra Osaka.
+**Akira:**
 
-Ia sozinha. Sentava no banco de madeira do lado dos balanços, de casaco comprido por cima do pijama, com o braço esquerdo preso numa tipoia, porque cada movimento do braço puxava os pontos nas costelas. Ficava uma hora. Depois voltava.
+— Se você vier junto, eu vou de táxi pra Osaka.
+
+Desde então, passava as manhãs sozinha perto dos balanços, ainda com o braço na tipoia.
 
 Naquela manhã, tentava acender um cigarro.
 
@@ -11147,6 +11149,20 @@ Akira apertou a mão fechada. O botão de osso deixou uma marca redonda na palma
 
 Ficaram assim. A investigadora e a menina, no banco do parque, de manhã, com o pombo ciscando na caixa de areia.
 
+Perto da saída do parque, Sakuya encontrou Mayura, que trazia uma sacola de compras para a casa de chá.
+
+**Mayura:**
+
+— A Akira ainda está aqui?
+
+Sakuya apontou discretamente para o banco.
+
+**Sakuya:**
+
+— Está conversando. Hoje não vou interromper.
+
+Mayura reconheceu Hinami e mudou de assunto. As duas seguiram para a casa de chá discutindo quem teria de explicar a Kota que comprar mantimentos para vinte pessoas não significava comprar vinte sobremesas.
+
 ### A volta
 
 Ryoko não saiu de perto do balanço.
@@ -11201,19 +11217,13 @@ Não acendeu o cigarro naquele dia.
 
 ### Diretoria
 
-Furuta mandou baixar a cadeira de Tsuneyoshi dois dedos.
-
-O homem da manutenção teve que deitar a cadeira no chão pra soltar o pistão. Furuta ficou do lado, de mãos no bolso, perguntando do filho dele, que ia prestar vestibular. Quando ficou pronto, sentou, testou, levantou.
+Os diretores encontraram Furuta na antiga sala de Tsuneyoshi. Kori Ui foi o último a entrar.
 
 **Furuta:**
 
-— Mais meio dedo.
+— Não precisa ficar de pé, Ui. A reunião é sobre Cochlea, não sobre etiqueta.
 
-Os diretores esperavam no corredor sem saber por quê. Às nove e quarenta, entraram.
-
-A cadeira mais baixa deixava os olhos de Furuta na altura exata dos olhos de quem sentava do outro lado. Não por cima. Na altura. Ele queria ver as mãos em cima da mesa. E queria ver, principalmente, a cara de Kori Ui.
-
-Ui sentou na terceira cadeira da direita, de olheiras fundas e terno passado às três da manhã. Nove dias antes, a Cochlea era responsabilidade dele.
+Ui sentou. Nove dias antes, a prisão estava sob sua responsabilidade. Agora precisava ouvir a versão dos acontecimentos que o novo diretor escolhera apresentar.
 
 Furuta apagou a luz e ligou a tela.
 
@@ -11349,7 +11359,7 @@ Ficou um tempo com a mão no telefone. Depois guardou o avião de papel e a past
 
 A primeira máscara caiu quando Juuzou tropeçou num carrinho de feira.
 
-Era terça-feira de manhã, dia de feira livre na rua principal do Distrito 9. As barracas de lona azul ocupavam três quarteirões, de calçada a calçada, com peixe, verdura, roupa barata, brinquedo de plástico, panela. Às dez e quinze, a central da CCG recebeu a primeira chamada: ghouls mascarados atacando a feira. Às dez e vinte e dois, Juuzou desceu da viatura no meio da rua, com a maleta numa mão e a bala de morango na boca, e viu sete figuras de máscara correndo entre as barracas, derrubando caixa, virando mesa, gritando.
+A feira do Distrito 9 estava lotada quando chegaram os primeiros pedidos de ajuda. Juuzou encontrou vendedores abandonando as barracas e famílias procurando as crianças. Sete figuras mascaradas atravessavam a confusão.
 
 Juuzou correu atrás da mais próxima. Pulou uma banca de tomate. Não viu o carrinho de feira, um desses carrinhos de duas rodas, de ferro, que as senhoras puxam com a compra, abandonado no meio da calçada. O pé dele bateu no ferro. Ele voou. Caiu rolando por cima de uma pilha de caixas de papelão vazias e foi parar de costas no asfalto, com o céu azul em cima, a maleta a dois metros.
 
@@ -11515,6 +11525,28 @@ Batman finalmente tirou os olhos da máscara. Olhou pra Price.
 
 — O terceiro ônibus ainda tá rodando.
 
+Em outra rua, Jack Cooper encontrou um comerciante tentando levantar sozinho a cobertura caída de sua barraca. BT-7274 ajudou a liberar o espaço, enquanto Jack recolhia as caixas espalhadas.
+
+**Comerciante:**
+
+— Vocês são da prefeitura?
+
+**Jack:**
+
+— Não exatamente.
+
+**BT:**
+
+— Cooper, não possuímos vínculo administrativo com a prefeitura.
+
+O comerciante olhou para o titã e depois para as caixas.
+
+**Comerciante:**
+
+— Desde que não me cobrem o conserto, tudo bem.
+
+Jack devolveu a última caixa. A feira ainda não tinha condições de reabrir, mas os vendedores começaram a reconhecer uns aos outros no meio da confusão.
+
 ### O ponto
 
 O terceiro ônibus era amarelo, de escola, com o nome de uma escola primária do Distrito 12 pintado na lateral em letras pretas.
@@ -11553,7 +11585,7 @@ Não eram professores de máscara de cartolina. Eram ghouls. Uns trinta, de más
 
 Urie estava na escadaria principal quando o vidro da fachada desabou.
 
-Era uma escadaria larga, de mármore branco, que subia do saguão até o mezanino do segundo andar em dois lances, com um corrimão de metal dourado e um tapete vermelho no meio dos degraus. Urie estava descendo. Tinha ido ao setor de pessoal entregar o formulário de transferência que Furuta tinha mandado preencher: o esquadrão Quinx estava sendo dissolvido, e Urie, como líder interino, ia ser realocado para a divisão de Ui. Estava com o formulário na mão quando o saguão encheu de vidro.
+Urie voltava do setor de pessoal com o formulário de transferência. A dissolução dos Quinx ainda não parecia real. Antes que pudesse pensar em como contaria a notícia a Saiko, o tumulto tomou o saguão.
 
 Largou o formulário. Abriu a maleta.
 
@@ -11783,7 +11815,7 @@ Juuzou parou a três metros dele.
 
 Olhou pro chão.
 
-No chão, entre Shinohara e ele, no meio dos cacos de vidro, havia uma flor de plástico. Uma margarida branca, de miolo amarelo, de plástico barato, do tipo que se compra em pacote de cem na loja de um real. Tinha caído de algum lugar. Do saguão, talvez. Da mesa da recepção, onde ficava um vaso com flores de plástico que ninguém trocava havia anos.
+Entre os dois havia uma margarida de plástico, provavelmente caída do vaso da recepção.
 
 Shinohara deu um passo na direção de Juuzou.
 
@@ -11943,9 +11975,7 @@ Depois pegou o casaco.
 
 ### Ala de observação
 
-A ala de observação do hospital da CCG ficava no sexto andar e tinha uma regra que ninguém escrevia em lugar nenhum: as luzes do corredor nunca apagavam. Diziam que era por segurança. Mutsuki achava que era pra que os pacientes soubessem que estavam sendo olhados.
-
-Ele estava ali fazia quatro dias. Tinha entrado com os formulários de reintegração preenchidos à mão, em letra de forma, e saído da sala do departamento de pessoal com um encaminhamento. O homem atrás da mesa tinha sido gentil. Tinha dito que era rotina, que todo investigador que pedia transferência depois de uma dissolução de esquadrão passava por uma avaliação, que três dias de observação não eram nada. Já eram quatro.
+Mutsuki já estava havia quatro dias na ala de observação da CCG. Tinham prometido três. A iluminação permanente do corredor tornava difícil distinguir a noite da manhã, e ninguém lhe explicava quando poderia voltar para casa.
 
 Na mesinha de cabeceira havia um copo de água, um controle remoto que não funcionava e a chave da porta da frente do Château, a mesma que tinha entrado pela metade e travado na fechadura do armário do quarto dele na noite dos envelopes. Mutsuki não lembrava de ter tirado a chave do bolso. Lembrava de acordar e ela estar ali, em cima do guardanapo de papel, alinhada com a borda da mesa.
 
