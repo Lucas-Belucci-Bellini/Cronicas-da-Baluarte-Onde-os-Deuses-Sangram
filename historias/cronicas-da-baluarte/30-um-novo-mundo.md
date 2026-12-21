@@ -6057,9 +6057,9 @@ O sistema dizia que a galeria B do sexto nível estava desativada fazia nove ano
 
 As folhas de Mori diziam que toda quinta, às dez, alguém descia à galeria B com material de curativo.
 
-Shockwave procurou nos registros de almoxarifado. Gaze. Esparadrapo. Soro. Uma pomada específica pra queimadura antiga, de uso contínuo. Tudo retirado às quintas, às nove e quarenta, por uma senha da enfermaria desativada. Tudo debitado na mesma conta que pagava a lavanderia Senda.
+Gaze. Esparadrapo. Pomada pra queimadura antiga. Toda quinta, às nove e quarenta, na mesma conta que pagava a lavanderia Senda.
 
-Procurou nos registros antigos, os de antes da desativação. A última cela ocupada da galeria B tinha sido a sete. Ocupada por um interno sem nome, registrado só por código. Zero-sete. Causa da baixa: óbito. Data: nove anos antes.
+Cela sete. Interno zero-sete. Óbito, nove anos atrás.
 
 Ninguém tinha retirado o corpo.
 
@@ -8017,11 +8017,17 @@ O que Slayer tinha vindo falar estava em cima do capô de um caminhão de entreg
 
 Ken tinha chegado antes e estava lendo. Eto também, de pé do outro lado do caminhão, com o livro debaixo do braço. Arima chegou por último, descendo a escada de ferro devagar, os óculos de volta no rosto, e parou atrás de Ken.
 
-A lista comprida tinha nomes de gente que estava presa em outros lugares. Não na Cochlea. Em delegacias, em centros de detenção da CCG espalhados pela cidade, em laboratórios que não apareciam em nenhuma planta, em porões de prédios comerciais que tinham sido alugados por empresas que não existiam. Ghouls, a maioria. Alguns humanos. Alguns que ninguém sabia direito o que eram.
+Na comprida, gente presa. Não na Cochlea: em delegacia, em porão, em laboratório que não aparecia em planta nenhuma. Na curta, gente esperando. Uma mãe no Distrito 6. Um irmão no 11. Do lado de cada endereço, alguém tinha escrito à mão uma frase só.
 
-A lista curta tinha nomes de quem estava esperando por eles. Mães, filhos, irmãos, vizinhos. Gente que tinha procurado a Baluarte, ou que a Baluarte tinha encontrado, nos últimos meses, perguntando por alguém que tinha sumido. Seis distritos. Cada nome tinha um endereço e, do lado, escrito à mão por alguém da equipe de inteligência, uma observação curta. "Não abre a porta pra desconhecido." "Mora com a sogra, que não sabe." "Só fala com mulher." "Tem medo de uniforme."
+*Não abre a porta pra desconhecido.*
 
-Ken leu a última observação duas vezes.
+*Mora com a sogra, que não sabe.*
+
+*Só fala com mulher.*
+
+*Tem medo de uniforme.*
+
+Ken leu a última duas vezes.
 
 **Slayer:**
 
@@ -8885,9 +8891,9 @@ Arima apontou as caixas com o queixo.
 
 A primeira caixa estava cheia de pastas. Pastas pardas, de cartolina, com elástico, do tipo que a CCG usava nos arquivos de pessoal. Cada uma tinha uma etiqueta com um nome e um número. Ken abriu a primeira. Era uma ficha. Foto três por quatro de uma criança de uns oito anos, de cabelo raspado, olhando pra câmera sem sorrir. Nome. Data de entrada no Jardim. Data de nascimento, com um ponto de interrogação do lado. Peso. Altura. Uma lista de exames. Uma estimativa, no fim da página, carimbada em vermelho, da idade em que o corpo ia começar a falhar.
 
-Ken fechou a pasta. Pegou outra. Outra criança. Outra estimativa.
+Ken fechou a pasta. Pegou outra. Outra criança. Outra estimativa. Na terceira, reconheceu o rosto: Hirako, com nove anos, a mesma cara de quem não vai responder.
 
-Eram todos os jovens do Jardim. Os que estavam vivos. Os que estavam na CCG, como Hirako, como Ui, como Itori, como os gêmeos Kuramoto. Os que tinham saído e ninguém sabia pra onde. Os que não tinham saído.
+Não abriu a quarta. Ficou passando o dedo nas etiquetas, nome por nome. Gente que ele conhecia. Gente que ninguém ia conhecer mais.
 
 **Arima:**
 
@@ -8999,11 +9005,19 @@ Uta tirou da sacola uma máscara. Era nova. Era branca, lisa, de porcelana, sem 
 
 — É um presente de boas-vindas. E tem uma notícia.
 
-Contou. Contou devagar, com o prazer de quem conta a fofoca mais suculenta da estação. O diretor-geral da CCG, Yoshitoki Washuu, estava morto. Tinha morrido num navio, na baía, na noite anterior, durante a operação de Rushima. A CCG estava dizendo que tinha sido um ataque de ghoul. Ninguém na CCG acreditava nisso. Ninguém na rua acreditava também.
+Encostou de novo no poste, sem pressa nenhuma.
 
 **Uta:**
 
-— E o filho dele, o Matsuri, não tá falando com ninguém. Tá trancado no navio. Dizem que achou o pai com a escotilha aberta.
+— O Yoshitoki morreu. Ontem à noite, num navio, no meio da baía. A CCG tá dizendo que foi ghoul.
+
+**Donato:**
+
+— E foi?
+
+**Uta:**
+
+— Ninguém lá dentro acredita. Ninguém aqui fora também. E o filho dele, o Matsuri, não tá falando com ninguém. Tá trancado no navio. Dizem que achou o pai com a escotilha aberta.
 
 Donato pôs a máscara no rosto. Ficou parado um tempo, olhando por ela, que não tinha buraco pra olho, e Uta sabia que ele estava vendo tudo mesmo assim.
 
@@ -9041,11 +9055,13 @@ A secretária não ouviu mais nada. Ninguém gritou. Ninguém pediu socorro. A p
 
 ### Duas cadeiras
 
-De manhã, havia duas cadeiras vagas na direção da CCG.
+A moça da limpeza entrou no gabinete às seis e dez, com o carrinho, e saiu às seis e onze, sem o carrinho, andando de costas.
 
-Uma era a de Yoshitoki Washuu, diretor-geral, morto no navio-comando durante a operação de Rushima. A outra era a de Tsuneyoshi Washuu, presidente, encontrado no gabinete, de manhã cedo, pela equipe de limpeza. A nota oficial falava em parada cardíaca. A nota oficial falava em luto. A nota oficial falava em continuidade institucional e informava que, até nova decisão do conselho, o comando interino da Comissão ficaria a cargo do investigador especial Nimura Furuta, por indicação do próprio presidente, em documento assinado na noite anterior.
+Às nove, o prédio inteiro já sabia. Pai e filho na mesma noite. Duas cadeiras vazias no último andar, e um corredor cheio de gente falando baixo, olhando o elevador privativo como se ele fosse abrir sozinho.
 
-A assinatura do presidente, no documento, estava perfeita. Ninguém conferiu a hora.
+Às dez, a nota chegou impressa em todas as mesas. Parada cardíaca. Luto. E, no último parágrafo, um nome: até o conselho decidir, quem mandava era Nimura Furuta, por pedido do próprio presidente, numa folha assinada na noite anterior.
+
+A assinatura estava perfeita. Ninguém perguntou a que horas.
 
 ### A carta de Haise
 
@@ -10473,47 +10489,41 @@ Não acendeu o cigarro naquele dia.
 
 ### Diretoria
 
-A sala de reunião da diretoria da CCG ficava no penúltimo andar da sede. Tinha uma mesa oval de madeira escura para dezoito lugares, uma parede inteira de vidro com vista para a baía e, na cabeceira, uma cadeira de espaldar alto, de couro preto, que tinha sido de Tsuneyoshi Washuu por vinte e dois anos.
+Furuta mandou baixar a cadeira de Tsuneyoshi dois dedos.
 
-Furuta mandou baixar a cadeira dois dedos.
+O homem da manutenção teve que deitar a cadeira no chão pra soltar o pistão. Furuta ficou do lado, de mãos no bolso, perguntando do filho dele, que ia prestar vestibular. Quando ficou pronto, sentou, testou, levantou.
 
-O funcionário da manutenção levou vinte minutos. Precisou deitar a cadeira no chão, soltar o pistão com uma chave, regular, apertar de novo. Furuta ficou de pé do lado, olhando, com as mãos nos bolsos do terno, conversando com o homem sobre o filho dele, que ia fazer vestibular. Quando a cadeira ficou pronta, Furuta sentou, testou, levantou, pediu mais meio dedo.
+**Furuta:**
 
-Os diretores de departamento esperavam no corredor. Não sabiam por que estavam esperando. Às nove e quarenta, a porta abriu e eles entraram.
+— Mais meio dedo.
 
-Furuta já estava sentado. A cadeira, agora mais baixa, deixava os olhos dele na altura exata dos olhos de quem sentava do outro lado da mesa. Não por cima. Na altura. Queria ver os rostos por inteiro. Queria ver as mãos em cima da mesa. Queria ver, especialmente, o rosto de Kori Ui quando ele lesse o relatório da fuga da Cochlea.
+Os diretores esperavam no corredor sem saber por quê. Às nove e quarenta, entraram.
 
-Ui sentou na terceira cadeira da direita. Era um homem de trinta e poucos anos, de cabelo escuro partido ao meio, com olheiras fundas e um terno cinza que parecia ter sido passado às três da manhã. Tinha sido aluno do Jardim. Tinha sido aluno de Arima. Tinha sido, até nove dias antes, o investigador especial responsável pela segurança da Cochlea.
+A cadeira mais baixa deixava os olhos de Furuta na altura exata dos olhos de quem sentava do outro lado. Não por cima. Na altura. Ele queria ver as mãos em cima da mesa. E queria ver, principalmente, a cara de Kori Ui.
 
-Furuta empurrou uma pasta pra ele.
+Ui sentou na terceira cadeira da direita, de olheiras fundas e terno passado às três da manhã. Nove dias antes, a Cochlea era responsabilidade dele.
+
+Furuta apagou a luz e ligou a tela.
 
 ### Os vídeos
 
-O relatório tinha quarenta páginas e dois vídeos.
+O primeiro vídeo tinha um minuto. Um corredor branco do oitavo nível. Kishou Arima entrando pela esquerda, de casaco branco, uma lança numa mão e uma maleta na outra. A lança se abriu. A porta de aço saiu da parede inteira, com batente e tudo.
 
-Ui abriu a pasta, leu a primeira página e parou. Furuta apertou um botão no controle remoto e a parede de vidro escureceu. Desceu do teto uma tela.
+Alguém na mesa prendeu a respiração.
 
-O primeiro vídeo tinha um minuto e doze segundos. Era de uma câmera do oitavo nível da Cochlea, a ala de isolamento. Mostrava um corredor vazio, branco, iluminado por lâmpadas fluorescentes. Depois mostrava Kishou Arima entrando no quadro pela esquerda, de casaco branco, com uma lança numa mão e uma maleta na outra. Ele parava na frente de uma porta de aço. A lança se abria em lâminas. As lâminas entravam na porta. A porta saía da parede, inteira, com o batente.
+O segundo tinha quarenta segundos. Da cela aberta saiu uma mulher pequena, de cabelo verde desgrenhado, com um livro debaixo do braço. Andou ao lado de Arima sem pressa nenhuma. Antes de sair do quadro, olhou pra câmera e acenou.
 
-Alguns diretores se mexeram nas cadeiras.
+A tela apagou.
 
-O segundo vídeo tinha quarenta segundos. Era da mesma câmera. Mostrava a cela aberta, e de dentro dela saía uma mulher pequena, de cabelo verde desgrenhado, com um livro debaixo do braço. Saía andando, sem pressa, do lado de Arima. Os dois sumiam pela direita do quadro. Antes de sumir, a mulher olhava direto pra câmera e acenava.
+Ui ficou olhando o escuro.
 
-O vídeo acabava ali.
+A invasão tinha durado quase duas horas. Ali havia menos de dois minutos. Faltavam os quarenta em que gente de armadura sem bandeira carregou investigador ferido pela escada de emergência enquanto o terceiro nível pegava fogo.
 
-Ui ficou olhando a tela escura.
-
-Depois folheou o relatório. Passou pelo resumo, pela cronologia, pela lista de internos desaparecidos. Chegou ao índice de anexos. Contou os vídeos listados. Contou de novo.
-
-A Cochlea tinha trezentas e doze câmeras. A invasão tinha durado, pelo relatório, uma hora e cinquenta minutos. O relatório tinha dois vídeos, que somavam menos de dois minutos.
-
-Faltavam os quarenta minutos em que gente de armadura, com capacete e sem bandeira, tinha carregado investigadores feridos pra fora do prédio, um por um, pela escada de emergência, enquanto o terceiro nível pegava fogo. Ui sabia daqueles quarenta minutos porque tinha estado lá. Tinha sido carregado. Um homem de armadura verde tinha tirado ele de baixo de uma viga caída no corredor da galeria C, posto no ombro e descido seis andares de escada com ele, e deixado ele no pátio de carga, do lado de uma ambulância, e voltado pra dentro.
-
-Nenhum daqueles minutos estava no relatório.
+Ui sabia, porque tinha sido carregado. Um homem de armadura verde tirou ele de baixo de uma viga caída, jogou no ombro, desceu seis andares e o deixou sentado do lado de uma ambulância. Depois voltou lá pra dentro.
 
 **Ui:**
 
-— Quem fez a seleção?
+— Quem escolheu os vídeos?
 
 Furuta sorriu.
 
@@ -10521,85 +10531,53 @@ Furuta sorriu.
 
 — Quem teve a bondade de arrumar os arquivos depois que meu pai morreu.
 
-A sala ficou quieta.
+Ninguém respirou. Ninguém sabia de qual morto ele falava. Ninguém sabia que ele chamava algum deles de pai.
 
-Ninguém sabia se ele estava falando de Yoshitoki, morto no navio, ou de Tsuneyoshi, morto no gabinete. Ninguém sabia, até aquela manhã, que Furuta chamava algum dos dois de pai. Ninguém ousou perguntar a qual dos mortos ele se referia.
-
-Ui fechou a pasta. Pôs as mãos em cima dela. Não disse mais nada.
+Ui pôs as mãos em cima da pasta fechada e não disse mais nada.
 
 ### A agenda
 
-Furuta passou ao próximo item.
+Furuta deslizou uma pasta preta pela mesa inteira, passando por cinco diretores, até a última cadeira. Juuzou estava sentado de pernas cruzadas em cima do assento, descalço, com uma bala de morango na boca.
 
-Era outra pasta, mais fina, de capa preta. Furuta não entregou na mão. Empurrou pela mesa, deslizando na madeira escura, passando na frente de cinco diretores, até parar na frente da cadeira da ponta, do outro lado, onde Juuzou Suzuya estava sentado de pernas cruzadas em cima do assento, descalço, com os sapatos no chão e uma bala de morango na boca.
+Juuzou abriu.
 
-Juuzou olhou a pasta. Abriu.
-
-Era a agenda de Arima. A agenda de verdade, não a oficial. Uma cópia da caderneta de capa de couro que Arima carregava no bolso de dentro do casaco havia quinze anos, com a letra miúda e reta dele. A primeira página trazia horários de treino. Segunda, quatro da manhã. Terça, quatro da manhã. Quarta, quatro da manhã. Todos os dias, quatro da manhã, no ginásio do subsolo, sozinho, por duas horas, antes de qualquer outra coisa.
-
-Juuzou virou a página. Mais horários. Reuniões. Visitas à Cochlea, às quintas, com uma anotação ao lado: *livros*. Café, às terças, sem endereço.
+Era a agenda de Arima. A de verdade. Cópia da caderneta de couro que ele carregava no bolso de dentro do casaco havia quinze anos. Segunda, quatro da manhã, ginásio. Terça, quatro da manhã. Quarta. Todos os dias, quatro da manhã, sozinho.
 
 **Furuta:**
 
-— Quero que assuma o lugar dele.
+— Quero que você fique com o lugar dele. A cidade tá com medo. Precisa de um rosto.
 
-Juuzou tirou a bala da boca. Olhou pra ela. Pôs de volta.
-
-**Juuzou:**
-
-— O lugar dele. O de Ceifador.
-
-**Furuta:**
-
-— O de investigador especial de classe máxima. O de referência. O de nome que os ghouls têm medo de ouvir. Alguém tem que ocupar. A cidade tá com medo. Precisa de um rosto.
-
-Juuzou ficou olhando a agenda. Os horários de quatro da manhã.
+Juuzou tirou a bala da boca, olhou pra ela e pôs de volta.
 
 **Juuzou:**
 
 — Vou precisar de aumento.
 
-Alguns diretores riram. Um riso nervoso, de alívio, de quem estava esperando o pior e recebeu uma piada. Furuta também riu. Riu alto, jogando a cabeça pra trás, batendo a mão na mesa.
+A mesa riu, aliviada. Furuta riu mais alto que todo mundo, batendo a mão no tampo.
 
-Juuzou não riu. Continuou com a mão estendida, por cima da mesa, aberta, com a palma pra cima, esperando.
+Juuzou não riu. Esticou a mão por cima da mesa, aberta, palma pra cima, e esperou.
 
-O riso parou.
+O riso foi morrendo.
 
-Furuta olhou pra mão estendida. Ficou olhando um segundo a mais do que devia. Depois tirou uma caneta do bolso do paletó, uma caneta-tinteiro preta, pesada, com detalhes dourados, que tinha sido de Tsuneyoshi, e pôs na palma de Juuzou.
+Furuta olhou pra mão um segundo a mais do que devia. Depois tirou do bolso uma caneta-tinteiro preta, pesada, com detalhes dourados, que tinha sido de Tsuneyoshi, e pôs na palma de Juuzou.
 
-Juuzou fechou a mão em volta da caneta. Assinou a nomeação na última página da pasta preta, com a letra torta dele, sem ler. Fechou a pasta. Guardou a caneta no bolso.
+Juuzou assinou a nomeação sem ler, com a letra torta dele. Fechou a pasta. Guardou a caneta no bolso.
 
 Não devolveu.
 
 ### O corredor
 
-Na saída da reunião, Ui alcançou Juuzou no corredor.
+Ui alcançou Juuzou na saída. Juuzou estava com os sapatos na mão, descalço no carpete.
 
 **Ui:**
 
-— Suzuya.
+— Lê a página das quintas.
 
-Juuzou parou. Estava com os sapatos na mão, descalço no carpete.
-
-**Ui:**
-
-— Você leu a agenda inteira?
-
-**Juuzou:**
-
-— Não.
+Juuzou abriu ali mesmo. Quintas-feiras. *Cochlea, nível 8. Livros.* E embaixo, toda semana desde que ela foi presa, um título. Romance. Poesia. Um livro de botânica. Um de receitas. Todos riscados, um por um, como entregues.
 
 **Ui:**
 
-— Lê. Lê a página das quintas.
-
-Juuzou abriu a pasta preta ali mesmo, no corredor. Achou a página. Quintas-feiras. *Cochlea, nível 8. Livros.* E embaixo, em todas as quintas desde que ela fora presa, uma lista de títulos. Romances. Poesia. Um livro de botânica. Um livro de receitas. Uma tradução de um autor russo. Todos riscados, um por um, como entregues.
-
-**Ui:**
-
-— Ele levava livro pra ela. Toda semana. Desde o primeiro dia dela lá dentro. Ninguém sabia.
-
-Juuzou ficou olhando a lista.
+— Ele levava livro pra ela. Toda semana. Ninguém sabia.
 
 **Juuzou:**
 
@@ -10609,45 +10587,31 @@ Juuzou ficou olhando a lista.
 
 — Agora o Furuta sabe.
 
-Os dois ficaram parados no corredor. Atrás deles, a porta da sala de reunião estava aberta, e lá dentro Furuta conversava com o funcionário da manutenção de novo, rindo, pedindo pra baixar a cadeira mais meio dedo.
+Atrás deles, pela porta aberta, dava pra ouvir Furuta rindo com o homem da manutenção. Pedindo pra baixar a cadeira mais meio dedo.
 
-### Arquivo
+### O avião de papel
 
-Três andares abaixo, no fim do corredor do arquivo geral, Marude abriu uma caixa.
+Três andares abaixo, Marude abriu uma caixa de papelão de supermercado, com logotipo de detergente, que alguém tinha deixado na porta do almoxarifado de madrugada com o nome dele escrito à mão.
 
-Não era uma caixa oficial. Não tinha protocolo nem carimbo. Era uma caixa de papelão de mudança, dessas de supermercado, com o logotipo de uma marca de detergente impresso no lado, fechada com fita adesiva marrom. Um rapaz da manutenção tinha deixado na mesa dele às sete da manhã, sem dizer nada. Marude perguntou quem tinha mandado. O rapaz disse que tinha achado na porta do almoxarifado, de madrugada, com o nome de Marude escrito em cima, à mão.
+Em cima da pasta lá dentro, preso com fita, havia um avião de papel.
 
-Marude cortou a fita com a chave do carro.
+Marude desdobrou. Era uma folha arrancada do livro de plantão da Cochlea. Nas costas, onde a dobra virava asa, alguém tinha desenhado com lápis de cor uma casa com chaminé e uma menina na janela.
 
-Dentro havia uma pasta. Uma só, grossa, de capa azul, de arquivo, com elástico. E presa na capa com fita adesiva transparente, um avião de papel.
+Ele dobrou de volta, seguindo as dobras, e pôs em cima da mesa com cuidado.
 
-Marude tirou o avião. Desdobrou. Era uma folha pautada de livro de registro, com o carimbo da Cochlea no canto superior direito. Uma folha do livro de plantão do quinto nível. Tinha uma data, de semanas antes, e uma lista de entradas e saídas, e nas costas, onde a folha tinha sido dobrada pra virar asa, alguém tinha desenhado, com lápis de cor, uma casa com chaminé e uma menina na janela.
+A pasta tinha quarenta e sete depoimentos escritos à mão. Guardas, enfermeiros, um cozinheiro, uma recepcionista. Gente que estava na Cochlea naquela noite e sobreviveu. Ninguém tinha protocolado aquilo. Alguém tinha ido de casa em casa.
 
-Marude dobrou o avião de volta, com cuidado, seguindo as dobras. Pôs em cima da mesa.
+O primeiro era de um guarda do terceiro nível, quarenta e um anos, dois filhos. Contava que ficou vinte minutos preso debaixo de uma estante de metal, sentindo cheiro de fumaça, até um homem de armadura levantar a estante sozinho e carregá-lo escada abaixo. Lembrava de um número branco pintado na ombreira.
 
-Abriu a pasta.
+Marude conhecia aquele número. Tinha visto naquela manhã, no relatório de baixas da diretoria. Ao lado dele, a frase: *responsável direto pela morte de um funcionário do terceiro nível.*
 
-Eram depoimentos. Quarenta e sete depoimentos, escritos à mão, assinados, com data, de funcionários da Cochlea. Guardas, enfermeiros, cozinheiros, técnicos de manutenção, uma recepcionista, um armeiro. Todos estavam no prédio na noite da invasão. Todos tinham sobrevivido. Nenhum depoimento tinha sido protocolado na CCG. Alguém tinha recolhido aquilo por fora. Alguém tinha ido de casa em casa.
+Pegou o relatório. Passou o dedo pela lista de mortos.
 
-Marude leu o primeiro.
+O nome do funcionário morto era o nome do guarda que assinava o depoimento.
 
-Era de um guarda do terceiro nível. Tinha quarenta e um anos, dois filhos, morava no Distrito 7. Contava que, na noite da invasão, tinha ficado preso debaixo de uma estante de metal na sala de controle do terceiro nível, quando a parede desabou. Que tinha ficado ali vinte minutos, com a perna presa, sentindo cheiro de fumaça. Que um homem de armadura tinha tirado a estante de cima dele, sozinho, com as duas mãos, e carregado ele pela escada de emergência até o pátio.
+Marude discou o telefone que estava no rodapé da folha.
 
-O guarda descrevia a armadura. Descrevia o capacete. Descrevia uma marca na ombreira esquerda, um número pintado em branco, de três dígitos.
-
-Marude parou de ler.
-
-Conhecia aquele número. Tinha visto aquele número naquela mesma manhã, num relatório preliminar que tinha passado pela mesa dele pra conferência, um relatório da diretoria sobre as baixas da Cochlea. No relatório, aquele número aparecia como identificação de um "invasor armado, responsável direto pela morte de pelo menos um funcionário do terceiro nível".
-
-O funcionário morto do terceiro nível tinha nome. Marude foi conferir. Pegou o relatório preliminar na pilha da esquerda, abriu na página das baixas, passou o dedo pela lista.
-
-Era o mesmo nome do guarda que tinha assinado o depoimento.
-
-Marude ficou olhando as duas folhas, uma do lado da outra. O relatório oficial dizendo que o homem estava morto, morto pelo soldado de número tal. O depoimento, com a letra do homem, com a assinatura dele, com o endereço dele no Distrito 7, dizendo que o soldado de número tal tinha salvado a vida dele.
-
-Marude pegou o telefone. Discou o número que estava no rodapé do depoimento.
-
-Tocou quatro vezes. Atendeu uma criança.
+Atendeu uma criança.
 
 **Criança:**
 
@@ -10655,17 +10619,15 @@ Tocou quatro vezes. Atendeu uma criança.
 
 **Marude:**
 
-— Oi. Seu pai tá em casa?
+— Seu pai tá em casa?
 
 **Criança:**
 
-— Tá. Ele tá com a perna engessada. Tá vendo televisão.
+— Tá. Ele tá de perna engessada vendo televisão.
 
-Marude desligou sem dizer mais nada.
+Marude desligou.
 
-Ficou um tempo parado, com a mão no telefone. Depois pegou o avião de papel em cima da mesa e guardou na gaveta, junto com a pasta azul, e trancou a gaveta, e pôs a chave no bolso.
-
-Depois foi até a máquina de café do corredor, comprou um café, voltou pra mesa, sentou e começou a ler o segundo depoimento.
+Ficou um tempo com a mão no telefone. Depois guardou o avião de papel e a pasta na gaveta, trancou, pôs a chave no bolso, foi buscar um café na máquina do corredor e voltou pra ler o segundo depoimento.
 
 <!-- fim do capítulo 36 -->
 
