@@ -3833,6 +3833,88 @@ A sirene mudou de tom. O subdiretor gritava no rádio pedindo o fechamento dos n
 
 A ligação caiu.
 
+### A manhã dos gigantes
+
+No pátio, Yomo ergueu o rosto. A figura de metal que acabara de surgir diante dele era maior do que qualquer coisa que esperava encontrar naquela manhã. As placas azuis e vermelhas de Optimus Prime refletiam a luz do amanhecer. Bumblebee apareceu ao lado dele, amarelo, com o rosto mecânico inclinado na direção dos três ghouls. Shockwave aproximou-se sem dizer nada.
+
+Touka ficou olhando para os gigantes.
+
+**Touka:**
+
+— Vocês conheciam esses três?
+
+**Ayato:**
+
+— Eu ia perguntar a mesma coisa.
+
+**Yomo:**
+
+— Conheço a organização. Não todos os integrantes.
+
+Optimus abaixou a cabeça.
+
+**Optimus Prime:**
+
+— Disseram-nos que há famílias esperando ajuda.
+
+**Touka:**
+
+— A Hinami e a mãe dela. Koma e Irimi também. E não sabemos quantos outros.
+
+Bumblebee respondeu com um breve som de rádio. Dante olhou para Vergil.
+
+**Dante:**
+
+— Finalmente alguém que fala menos que você.
+
+**Vergil:**
+
+— Aproveite o exemplo.
+
+Ford Brody aproximou-se de Sam Fisher, olhando para o edifício circular.
+
+**Ford:**
+
+— A garota parece conhecer metade das pessoas lá dentro.
+
+**Sam:**
+
+— Então escute o que ela tem a dizer.
+
+Mayura ofereceu água a Touka. Rokuro perguntou a Ayato se conhecia os demais presos. A resposta foi negativa. Benio permaneceu junto dos irmãos enquanto Yomo tentava explicar por que aquela prisão significava tanto para a família.
+
+A abertura fantástica que surgiu sobre a estrutura revelou um espaço que nenhum deles havia imaginado daquela perspectiva: galerias circulares, uma coluna central e níveis que desapareciam na penumbra. A luz do céu alcançou o interior. Rostos apareceram atrás das grades.
+
+Hinami ouviu vozes desconhecidas e, entre elas, uma que reconheceria em qualquer lugar.
+
+**Hinami:**
+
+— Mãe! A Touka!
+
+Ryoko levantou-se.
+
+No vasto espaço circular, soldados da Baluarte apareceram suspensos por cordas, enquanto Slayer, Katros, Dante e Vergil surgiram com a liberdade de movimento que suas capacidades extraordinárias permitiam. Lindow observou as galerias, impressionado apesar de si mesmo.
+
+**Lindow:**
+
+— Sakuya, tem gente acenando pra nós.
+
+**Sakuya:**
+
+— Estou vendo. Vamos ouvir o que precisam.
+
+Lenka respondeu ao aceno de um prisioneiro. Soma, ao lado dele, percebeu que o homem chamava por alguém de outro andar.
+
+Annette reconheceu a voz de Ryoko entre as demais. O traje branco destacava-se na penumbra.
+
+**Annette:**
+
+— Ryoko! Sou eu!
+
+Pela primeira vez naquela manhã, Hinami viu a mãe sorrir.
+
+Na central, Juuzou ainda segurava o telefone. O monitor mostrava o céu onde antes havia apenas concreto. Ele ficou alguns segundos sem encontrar uma piada.
+
 ### O outro telefone
 
 Juuzou tirou o celular do bolso. Tinha onze chamadas. Nove de Shinohara, uma de Hanbee e uma de um número que ele não conhecia e que depois descobriria ser da lanchonete do cais.
