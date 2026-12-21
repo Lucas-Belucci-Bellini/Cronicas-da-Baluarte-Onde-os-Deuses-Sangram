@@ -9785,19 +9785,21 @@ Depois dobrou o original em três, pôs num envelope de fornecedor de café, esc
 
 O alarme das seis e meia tocou na cozinha.
 
-Era um despertador de corda, de metal vermelho, com dois sinos em cima, que Haise tinha comprado numa loja de usados no primeiro mês do Château porque dizia que alarme de celular não tinha autoridade. Ficava em cima da geladeira. Tocava às seis e meia toda sexta-feira, desde o começo, e durante um mês aquele som tinha significado sempre a mesma coisa: que o professor já tinha saído pro plantão de fim de semana na sede, que o jantar de sexta era por conta deles, e que o primeiro a reclamar da comida ficava com a louça.
+Saiko desligou o despertador vermelho e serviu o curry. Às sextas, Haise costumava deixar o jantar por conta dos quatro. Shirazu reclamava da pimenta, Urie das batatas e Mutsuki tentava disfarçar a própria opinião.
 
-Saiko tirou a panela do fogo.
+Naquela noite, ninguém reclamou.
 
-Era curry. Tinha sido sempre curry, nas sextas, porque era a única coisa que Saiko sabia fazer sem queimar, e mesmo assim ela errava a pimenta toda semana, ora pra mais, ora pra menos, e toda semana alguém reclamava. Shirazu reclamava da pimenta. Urie reclamava da batata, que Saiko cortava em pedaços do tamanho de um punho. Mutsuki não reclamava nunca, mas comia devagar e bebia três copos de água, e todo mundo sabia que aquilo era uma reclamação também.
+**Saiko:**
 
-Saiko pôs a panela no meio da mesa. Sentou.
+— Vocês podem falar que ficou ruim. Eu não vou brigar.
 
-Dessa vez ninguém reclamou.
+Urie experimentou outra colherada.
 
-Os quatro ficaram olhando pra panela. O vapor subia, a cozinha cheirava a cebola e a cominho, o despertador em cima da geladeira tinha parado de tocar, e o silêncio que ficou depois era o tipo de silêncio que tem formato.
+**Urie:**
 
-A cadeira da ponta, a de Haise, estava vazia. Não era novidade. Nas sextas ela sempre estava vazia. Mas nas outras sextas estava vazia porque ele ia voltar no domingo. Nas outras sextas, Shirazu punha os pés nela.
+— Está bom.
+
+Saiko preferia que ele tivesse reclamado. Olhou para o lugar de Haise. Nas outras sextas, Shirazu ocupava a cadeira vazia com os pés, certo de que o professor voltaria no domingo.
 
 Shirazu estava sentado na cadeira de rodas, do lado da mesa, porque ainda não conseguia ficar muito tempo numa cadeira comum. Tinha voltado do hospital na quarta, com um dreno a menos e uma cicatriz a mais, atravessada nas costelas, que ele mostrava pra quem pedisse e pra quem não pedisse. Tinha posto os pés no estribo da cadeira de rodas. Não tinha esticado as pernas pra cadeira da ponta.
 
@@ -10029,9 +10031,7 @@ As portas abriram no andar da reunião. Mutsuki saiu. As portas fecharam atrás 
 
 O porão do Anteiku nunca tinha recebido tanta gente que queria matar uma à outra.
 
-Era uma sala comprida, de teto baixo, com paredes de tijolo pintadas de branco e uma lâmpada pendurada no meio que balançava quando alguém passava no salão de cima. Yoshimura usava aquele porão havia trinta anos pra reuniões que não podiam acontecer no salão. Tinha uma mesa de madeira maciça, comprida, com doze cadeiras, e um armário de louça onde ninguém guardava louça.
-
-Naquela noite havia vinte e três pessoas no porão. As doze cadeiras não davam.
+Yoshimura precisou abrir o salão de cima para acomodar parte dos visitantes. Vinte e três pessoas tinham chegado, e nenhuma parecia disposta a ficar de costas para a outra.
 
 De um lado da mesa estavam os homens de Hirako. Take Hirako, o subordinado mais antigo de Arima, de rosto comprido e olhos que pareciam sempre meio fechados de sono, sentado na cabeceira da esquerda com as mãos cruzadas em cima da mesa. Atrás dele, de pé, quatro investigadores que tinham saído da CCG na mesma semana que Arima, sem pedir desligamento, sem avisar, simplesmente não aparecendo mais no trabalho. Ainda usavam terno. Tinham tirado os distintivos da lapela. Dava pra ver o furinho no tecido, onde o alfinete costumava ficar.
 
@@ -10261,6 +10261,24 @@ Eto olhou o guardanapo de novo. Pôs os óculos escuros de volta. Dobrou o guard
 
 — Eu gostei.
 
+No salão, Itami ajudava Koma a receber os visitantes que ainda não tinham descido. Tuka levou água a uma família que aguardava notícias. Lelei, curiosa com a cidade, perguntou a Irimi por que os distritos tinham números em vez de nomes.
+
+**Irimi:**
+
+— Para muita gente, o número diz mais sobre o perigo do que sobre o endereço.
+
+**Itami:**
+
+— Então vamos precisar aprender os dois.
+
+Koma apontou para a escada.
+
+**Koma:**
+
+— E aprender a não trazer todo mundo de uma vez. Meu salão não é uma estação de trem.
+
+Itami pediu desculpas e começou a ajudar a organizar a espera. Quando Naki subiu, encontrou os visitantes conversando, em vez de discutindo sobre quem deveria entrar primeiro.
+
 ### A primeira decisão
 
 A reunião durou até as duas da manhã.
@@ -10319,7 +10337,7 @@ A febre de Akira voltava toda tarde.
 
 Começava às três, mais ou menos, com um tremor nas mãos que ela tentava esconder debaixo do lençol. Às quatro, a testa estava quente. Às cinco, o termômetro marcava trinta e nove e meio, e Akira começava a falar coisas que não faziam sentido, números de processo, nomes de ruas, a voz do pai.
 
-O quarto era emprestado. Ficava no segundo andar de uma casa de chá fechada, a duas quadras da oficina, que a Baluarte tinha alugado por intermédio de um advogado que não fazia pergunta. Tinha tatame no chão, uma janela redonda de papel e uma cama hospitalar que não combinava com nada, trazida da oficina em peças e montada ali por dois mecânicos que reclamaram da escada o tempo inteiro. Akira tinha pedido pra sair da oficina. Disse que não conseguia dormir com o barulho do compressor. Todo mundo sabia que não era o compressor. Era o cheiro. A oficina cheirava a ghoul.
+Akira estava numa antiga casa de chá, adaptada pela Baluarte para receber pacientes. Pedira para sair da oficina por causa do barulho. Sakuya suspeitava que o desconforto tinha mais a ver com os outros pacientes do que com o compressor, mas não insistiu.
 
 Sakuya conseguia baixar a febre. Era a médica de campo da QUEBEC, a equipe de Lindow, acostumada a atender gente ferida por coisas muito maiores que ghouls, no meio de ruínas, com a arma pendurada no ombro e a bolsa de atendimento no outro. Não se impressionava com quase nada. Baixava a febre com compressa, com remédio, com gelo nas axilas e na nuca. Baixava pelo tempo necessário pra trocar a roupa de cama, que estava sempre encharcada.
 
@@ -10547,6 +10565,18 @@ Akira, na cama, se mexeu no sono. Amon não virou a câmera. Mas Ken viu, no can
 
 — Hoje eu vou ficar na porta.
 
+Alisa chegou para substituir Sakuya durante o intervalo. Trazia uma refeição e uma notícia: Kota finalmente conseguira fazer funcionar o aquecedor da sala ao lado.
+
+**Sakuya:**
+
+— Ele não desmontou nada, né?
+
+**Alisa:**
+
+— Dessa vez chamou um técnico.
+
+Sakuya aceitou a refeição. Alisa percebeu que a colega estava exausta e ficou com ela até Ogura voltar. Não havia motivo para transformar aquele plantão numa prova de resistência.
+
 ### O plantão
 
 Ogura pegou a maleta.
@@ -10625,11 +10655,7 @@ Pela primeira vez em muitos anos, tinha alguma coisa pra contar que não podia d
 
 Amon apareceu na casa de chá com uma caixa de transporte de plástico azul na mão boa.
 
-Dentro dela, Maris Stella o odiava com toda a força que uma gata de seis quilos podia dedicar a um homem que errara o caminho três vezes, pegara dois ônibus errados, descera no ponto errado e passara vinte minutos parado numa esquina do Distrito 20 tentando lembrar se a casa de chá ficava à direita ou à esquerda da farmácia.
-
-A gata era cinza, de pelo longo, com uma mancha branca no peito que parecia uma gravata. Era de Akira desde os tempos da academia. Amon tinha ido buscar no apartamento dela, no Distrito 1, de madrugada, entrando pela escada de incêndio porque o porteiro do prédio conhecia ele e todo mundo achava que ele tinha morrido. A gata estava magra. Tinha comido a ração que Annette deixara num pote grande, duas semanas antes, e depois mais nada. Tinha arranhado o sofá inteiro. Quando Amon abriu a porta, ela olhou pra ele, olhou pro olho esquerdo dele, e se escondeu debaixo da cama.
-
-Ele demorou quarenta minutos pra pôr ela na caixa. Tinha três arranhões novos no antebraço que não estava enfaixado.
+Maris Stella protestava desde que Amon saíra do apartamento de Akira. Annette tinha ajudado a cuidar da gata, mas o animal não estava disposto a colaborar com a mudança. Depois de uma viagem cheia de enganos, Amon finalmente encontrou a casa de chá.
 
 Ken estava sentado no degrau da casa de chá quando Amon chegou. Tinha vindo trazer o relatório de Ogura pra Sakuya e estava esperando ela descer. Viu Amon dobrando a esquina, enorme, de moletom cinza, com a caixa azul batendo na perna e um miado furioso saindo de dentro dela a cada passo.
 
