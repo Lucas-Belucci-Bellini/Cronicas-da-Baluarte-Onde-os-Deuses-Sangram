@@ -4,9 +4,9 @@
       "id": "cronicas-da-baluarte",
       "titulo": "Crônicas da Baluarte: Onde os Deuses Sangram",
       "original": "originais/Crônicas de Baluarte_ Onde os Deuses Sangram.md.md",
-      "bytes": 12725167,
-      "linhas": 256175,
-      "sha256": "051cb49a67403728ed4a8195c71c4e106d0d32364ad298ca9c548d35d57f0d73",
+      "bytes": 13687479,
+      "linhas": 281865,
+      "sha256": "f88d3470d4b6e78af05273e64f5ff5d784f2294abc5d851c3f185642c47c6647",
       "partes": [
         {
           "arquivo": "01-a-chegada-do-caos.md",
@@ -9985,10 +9985,10 @@
         {
           "arquivo": "29-identidades-divididas.md",
           "titulo": "Identidades Divididas",
-          "bytes": 163561,
-          "linhas": 5599,
+          "bytes": 167311,
+          "linhas": 5695,
           "linha_inicial": 250577,
-          "sha256": "68e489251002397890298db78da641a1adca3e93b2149b60f6aadd3ed6ee6264",
+          "sha256": "f571f7660f2639c7d4f29f7ff2183229a77e92af7fc4ec6d4fbeb9ff4e3860c3",
           "extra": false,
           "capitulos": [
             {
@@ -10288,7 +10288,894 @@
             {
               "t": "Capítulo 50 — A outra chave",
               "n": "50",
-              "p": 809,
+              "p": 1473,
+              "x": false
+            }
+          ]
+        },
+        {
+          "arquivo": "30-um-novo-mundo.md",
+          "titulo": "Um Novo Mundo",
+          "bytes": 958562,
+          "linhas": 25594,
+          "linha_inicial": 256272,
+          "sha256": "85e912d9245459d8cc7a145d74e5baca522fd709418ac545bbeb9e88930ad5a6",
+          "extra": false,
+          "capitulos": [
+            {
+              "t": "Capítulo 1 — O primeiro verso",
+              "n": "1",
+              "p": 1441,
+              "x": false
+            },
+            {
+              "t": "Capítulo 2 — O primeiro pedido",
+              "n": "2",
+              "p": 983,
+              "x": false
+            },
+            {
+              "t": "Capítulo 3 — A rua no verso",
+              "n": "3",
+              "p": 1416,
+              "x": false
+            },
+            {
+              "t": "Capítulo 4 — Quatro lugares à mesa",
+              "n": "4",
+              "p": 1361,
+              "x": false
+            },
+            {
+              "t": "Capítulo 5 — Papel azul",
+              "n": "5",
+              "p": 1250,
+              "x": false
+            },
+            {
+              "t": "Capítulo 6 — Quantas cópias?",
+              "n": "6",
+              "p": 1568,
+              "x": false
+            },
+            {
+              "t": "Capítulo 7 — O freguês da ponte",
+              "n": "7",
+              "p": 1092,
+              "x": false
+            },
+            {
+              "t": "Capítulo 8 — Domingo se paga em dobro",
+              "n": "8",
+              "p": 1626,
+              "x": false
+            },
+            {
+              "t": "Capítulo 9 — O pacote de Shiono",
+              "n": "9",
+              "p": 1656,
+              "x": false
+            },
+            {
+              "t": "Capítulo 10 — O último exemplar",
+              "n": "10",
+              "p": 950,
+              "x": false
+            },
+            {
+              "t": "Capítulo 11 — O pedido de Kaiko",
+              "n": "11",
+              "p": 1365,
+              "x": false
+            },
+            {
+              "t": "Capítulo 12 — O pai da menina",
+              "n": "12",
+              "p": 1361,
+              "x": false
+            },
+            {
+              "t": "Capítulo 13 — O livro de visitas",
+              "n": "13",
+              "p": 1311,
+              "x": false
+            },
+            {
+              "t": "Capítulo 14 — O visitante seguinte",
+              "n": "14",
+              "p": 1443,
+              "x": false
+            },
+            {
+              "t": "Capítulo 15 — Um barco pra dona Sumi",
+              "n": "15",
+              "p": 1111,
+              "x": false
+            },
+            {
+              "t": "Capítulo 16 — O acordo de Ayato",
+              "n": "16",
+              "p": 1590,
+              "x": false
+            },
+            {
+              "t": "Capítulo 17 — O jantar do professor",
+              "n": "17",
+              "p": 1287,
+              "x": false
+            },
+            {
+              "t": "Capítulo 18 — Cinco bolinhos",
+              "n": "18",
+              "p": 1483,
+              "x": false
+            },
+            {
+              "t": "Capítulo 19 — A primeira chamada",
+              "n": "19",
+              "p": 1354,
+              "x": false
+            },
+            {
+              "t": "Capítulo 20 — Antes de clarear",
+              "n": "20",
+              "p": 1306,
+              "x": false
+            },
+            {
+              "t": "Capítulo 21 — A moeda",
+              "n": "21",
+              "p": 943,
+              "x": false
+            },
+            {
+              "t": "Capítulo 22 — A promessa",
+              "n": "22",
+              "p": 1010,
+              "x": false
+            },
+            {
+              "t": "Capítulo 23 — A caixa de morangos",
+              "n": "23",
+              "p": 1459,
+              "x": false
+            },
+            {
+              "t": "Capítulo 24 — A última lancha",
+              "n": "24",
+              "p": 1850,
+              "x": false
+            },
+            {
+              "t": "Capítulo 25 — Quem puder, responda",
+              "n": "25",
+              "p": 1012,
+              "x": false
+            },
+            {
+              "t": "Capítulo 26 — A voz do prédio três",
+              "n": "26",
+              "p": 1420,
+              "x": false
+            },
+            {
+              "t": "Capítulo 27 — A parede canta",
+              "n": "27",
+              "p": 1713,
+              "x": false
+            },
+            {
+              "t": "Capítulo 28 — A segunda via",
+              "n": "28",
+              "p": 1760,
+              "x": false
+            },
+            {
+              "t": "Capítulo 29 — O lugar de Mutsuki",
+              "n": "29",
+              "p": 2235,
+              "x": false
+            },
+            {
+              "t": "Capítulo 30 — O que a irmã ouve",
+              "n": "30",
+              "p": 2031,
+              "x": false
+            },
+            {
+              "t": "Capítulo 31 — Reconhecimento",
+              "n": "31",
+              "p": 2125,
+              "x": false
+            },
+            {
+              "t": "Capítulo 32 — O peso da carga",
+              "n": "32",
+              "p": 1366,
+              "x": false
+            },
+            {
+              "t": "Capítulo 33 — Uma luz no armazém quatro",
+              "n": "33",
+              "p": 1102,
+              "x": false
+            },
+            {
+              "t": "Capítulo 34 — Até a beira da água",
+              "n": "34",
+              "p": 1214,
+              "x": false
+            },
+            {
+              "t": "Capítulo 35 — Um lugar no barco",
+              "n": "35",
+              "p": 1288,
+              "x": false
+            },
+            {
+              "t": "Capítulo 36 — O homem que respondeu",
+              "n": "36",
+              "p": 1652,
+              "x": false
+            },
+            {
+              "t": "Capítulo 37 — O quinto nome",
+              "n": "37",
+              "p": 1216,
+              "x": false
+            },
+            {
+              "t": "Capítulo 38 — Os que não cantaram",
+              "n": "38",
+              "p": 1317,
+              "x": false
+            },
+            {
+              "t": "Capítulo 39 — O lado esquerdo",
+              "n": "39",
+              "p": 1743,
+              "x": false
+            },
+            {
+              "t": "Capítulo 40 — O jardim de baixo",
+              "n": "40",
+              "p": 1724,
+              "x": false
+            },
+            {
+              "t": "Capítulo 41 — A cadeira do Rei",
+              "n": "41",
+              "p": 2095,
+              "x": false
+            },
+            {
+              "t": "Capítulo 42 — Um emprego vago",
+              "n": "42",
+              "p": 1395,
+              "x": false
+            },
+            {
+              "t": "Capítulo 43 — A maleta",
+              "n": "43",
+              "p": 2048,
+              "x": false
+            },
+            {
+              "t": "Capítulo 44 — Trinta e uma macas",
+              "n": "44",
+              "p": 1285,
+              "x": false
+            },
+            {
+              "t": "Capítulo 45 — Por precaução",
+              "n": "45",
+              "p": 1833,
+              "x": false
+            },
+            {
+              "t": "Capítulo 46 — O café desceu",
+              "n": "46",
+              "p": 1124,
+              "x": false
+            },
+            {
+              "t": "Capítulo 47 — Onde vocês nos viram",
+              "n": "47",
+              "p": 1416,
+              "x": false
+            },
+            {
+              "t": "Capítulo 48 — A ligação das oito",
+              "n": "48",
+              "p": 1105,
+              "x": false
+            },
+            {
+              "t": "Capítulo 49 — Duas listas no capô",
+              "n": "49",
+              "p": 1243,
+              "x": false
+            },
+            {
+              "t": "Capítulo 50 — Uniform",
+              "n": "50",
+              "p": 1322,
+              "x": false
+            },
+            {
+              "t": "Capítulo 51 — A casca da maçã",
+              "n": "51",
+              "p": 2301,
+              "x": false
+            },
+            {
+              "t": "Capítulo 52 — Assunto de família",
+              "n": "52",
+              "p": 2119,
+              "x": false
+            },
+            {
+              "t": "Capítulo 53 — A primeira visita",
+              "n": "53",
+              "p": 2340,
+              "x": false
+            },
+            {
+              "t": "Capítulo 54 — A cadeira de Haise",
+              "n": "54",
+              "p": 1986,
+              "x": false
+            },
+            {
+              "t": "Capítulo 55 — A mesa dos inimigos",
+              "n": "55",
+              "p": 1320,
+              "x": false
+            },
+            {
+              "t": "Capítulo 56 — O nome no guardanapo",
+              "n": "56",
+              "p": 1130,
+              "x": false
+            },
+            {
+              "t": "Capítulo 57 — A dívida de Nico",
+              "n": "57",
+              "p": 2289,
+              "x": false
+            },
+            {
+              "t": "Capítulo 58 — A gata",
+              "n": "58",
+              "p": 1733,
+              "x": false
+            },
+            {
+              "t": "Capítulo 59 — As mães no parque",
+              "n": "59",
+              "p": 1865,
+              "x": false
+            },
+            {
+              "t": "Capítulo 60 — A cadeira maior",
+              "n": "60",
+              "p": 942,
+              "x": false
+            },
+            {
+              "t": "Capítulo 61 — O avesso da máscara",
+              "n": "61",
+              "p": 1798,
+              "x": false
+            },
+            {
+              "t": "Capítulo 62 — O filho do investigador",
+              "n": "62",
+              "p": 1680,
+              "x": false
+            },
+            {
+              "t": "Capítulo 63 — O homem sem rosto",
+              "n": "63",
+              "p": 1905,
+              "x": false
+            },
+            {
+              "t": "Capítulo 64 — A chave no bolso",
+              "n": "64",
+              "p": 1350,
+              "x": false
+            },
+            {
+              "t": "Capítulo 65 — A turma nova",
+              "n": "65",
+              "p": 1636,
+              "x": false
+            },
+            {
+              "t": "Capítulo 66 — A conta de um almoço",
+              "n": "66",
+              "p": 1093,
+              "x": false
+            },
+            {
+              "t": "Capítulo 67 — As quartas de Ken",
+              "n": "67",
+              "p": 1377,
+              "x": false
+            },
+            {
+              "t": "Capítulo 68 — O campo em branco",
+              "n": "68",
+              "p": 1870,
+              "x": false
+            },
+            {
+              "t": "Capítulo 69 — A luva",
+              "n": "69",
+              "p": 1107,
+              "x": false
+            },
+            {
+              "t": "Capítulo 70 — A primeira esquina",
+              "n": "70",
+              "p": 1863,
+              "x": false
+            },
+            {
+              "t": "Capítulo 71 — O aviso",
+              "n": "71",
+              "p": 1609,
+              "x": false
+            },
+            {
+              "t": "Capítulo 72 — Um piloto a pé",
+              "n": "72",
+              "p": 1668,
+              "x": false
+            },
+            {
+              "t": "Capítulo 73 — O menino da fileira",
+              "n": "73",
+              "p": 1924,
+              "x": false
+            },
+            {
+              "t": "Capítulo 74 — Quem filmou",
+              "n": "74",
+              "p": 1929,
+              "x": false
+            },
+            {
+              "t": "Capítulo 75 — A casa que ficou aberta",
+              "n": "75",
+              "p": 1193,
+              "x": false
+            },
+            {
+              "t": "Capítulo 76 — O sapato de Sota",
+              "n": "76",
+              "p": 1152,
+              "x": false
+            },
+            {
+              "t": "Capítulo 77 — Os donos da rua",
+              "n": "77",
+              "p": 1016,
+              "x": false
+            },
+            {
+              "t": "Capítulo 78 — Dois açúcares",
+              "n": "78",
+              "p": 842,
+              "x": false
+            },
+            {
+              "t": "Capítulo 79 — A chave ainda serve",
+              "n": "79",
+              "p": 739,
+              "x": false
+            },
+            {
+              "t": "Capítulo 80 — A mesa perto da porta",
+              "n": "80",
+              "p": 849,
+              "x": false
+            },
+            {
+              "t": "Capítulo 81 — A torre",
+              "n": "81",
+              "p": 885,
+              "x": false
+            },
+            {
+              "t": "Capítulo 82 — A testemunha da noiva",
+              "n": "82",
+              "p": 742,
+              "x": false
+            },
+            {
+              "t": "Capítulo 83 — O pedido",
+              "n": "83",
+              "p": 763,
+              "x": false
+            },
+            {
+              "t": "Capítulo 84 — Um risco por dentro",
+              "n": "84",
+              "p": 716,
+              "x": false
+            },
+            {
+              "t": "Capítulo 85 — Quantas cadeiras?",
+              "n": "85",
+              "p": 795,
+              "x": false
+            },
+            {
+              "t": "Capítulo 86 — À mesma mesa",
+              "n": "86",
+              "p": 1080,
+              "x": false
+            },
+            {
+              "t": "Capítulo 87 — O primeiro convidado a sair",
+              "n": "87",
+              "p": 765,
+              "x": false
+            },
+            {
+              "t": "Capítulo 88 — O convidado de branco",
+              "n": "88",
+              "p": 799,
+              "x": false
+            },
+            {
+              "t": "Capítulo 89 — A pasta de Kuroiwa",
+              "n": "89",
+              "p": 921,
+              "x": false
+            },
+            {
+              "t": "Capítulo 90 — A assinatura do diretor",
+              "n": "90",
+              "p": 703,
+              "x": false
+            },
+            {
+              "t": "Capítulo 91 — A mão de Hikari",
+              "n": "91",
+              "p": 803,
+              "x": false
+            },
+            {
+              "t": "Capítulo 92 — O peso do bairro",
+              "n": "92",
+              "p": 738,
+              "x": false
+            },
+            {
+              "t": "Capítulo 93 — A promessa de Juuzou",
+              "n": "93",
+              "p": 758,
+              "x": false
+            },
+            {
+              "t": "Capítulo 94 — Sete segundos",
+              "n": "94",
+              "p": 678,
+              "x": false
+            },
+            {
+              "t": "Capítulo 95 — O gosto de ferro",
+              "n": "95",
+              "p": 725,
+              "x": false
+            },
+            {
+              "t": "Capítulo 96 — O céu do vigésimo quarto",
+              "n": "96",
+              "p": 723,
+              "x": false
+            },
+            {
+              "t": "Capítulo 97 — O agradecimento",
+              "n": "97",
+              "p": 540,
+              "x": false
+            },
+            {
+              "t": "Capítulo 98 — A outra sombra",
+              "n": "98",
+              "p": 493,
+              "x": false
+            },
+            {
+              "t": "Capítulo 99 — A mão do Gipsy",
+              "n": "99",
+              "p": 617,
+              "x": false
+            },
+            {
+              "t": "Capítulo 100 — Os mortos do doutor",
+              "n": "100",
+              "p": 546,
+              "x": false
+            },
+            {
+              "t": "Capítulo 101 — A pesquisadora",
+              "n": "101",
+              "p": 640,
+              "x": false
+            },
+            {
+              "t": "Capítulo 102 — O menino na tela",
+              "n": "102",
+              "p": 609,
+              "x": false
+            },
+            {
+              "t": "Capítulo 103 — Uma xícara quente",
+              "n": "103",
+              "p": 571,
+              "x": false
+            },
+            {
+              "t": "Capítulo 104 — A porta principal",
+              "n": "104",
+              "p": 512,
+              "x": false
+            },
+            {
+              "t": "Capítulo 105 — A escolha de Suzuya",
+              "n": "105",
+              "p": 730,
+              "x": false
+            },
+            {
+              "t": "Capítulo 106 — Quarenta e três",
+              "n": "106",
+              "p": 700,
+              "x": false
+            },
+            {
+              "t": "Capítulo 107 — O que tinha na corrente",
+              "n": "107",
+              "p": 661,
+              "x": false
+            },
+            {
+              "t": "Capítulo 108 — O telefonema de Mirumo",
+              "n": "108",
+              "p": 696,
+              "x": false
+            },
+            {
+              "t": "Capítulo 109 — O primeiro apito",
+              "n": "109",
+              "p": 624,
+              "x": false
+            },
+            {
+              "t": "Capítulo 110 — O que caiu do alto",
+              "n": "110",
+              "p": 679,
+              "x": false
+            },
+            {
+              "t": "Capítulo 111 — A cozinha amarela",
+              "n": "111",
+              "p": 741,
+              "x": false
+            },
+            {
+              "t": "Capítulo 112 — Todas as cadeiras ocupadas",
+              "n": "112",
+              "p": 717,
+              "x": false
+            },
+            {
+              "t": "Capítulo 113 — A prova",
+              "n": "113",
+              "p": 785,
+              "x": false
+            },
+            {
+              "t": "Capítulo 114 — O risco por dentro",
+              "n": "114",
+              "p": 869,
+              "x": false
+            },
+            {
+              "t": "Capítulo 115 — O botão de fechar",
+              "n": "115",
+              "p": 729,
+              "x": false
+            },
+            {
+              "t": "Capítulo 116 — O recado da menina",
+              "n": "116",
+              "p": 942,
+              "x": false
+            },
+            {
+              "t": "Capítulo 117 — Perto da linha do cabelo",
+              "n": "117",
+              "p": 704,
+              "x": false
+            },
+            {
+              "t": "Capítulo 118 — Uma transmissão particular",
+              "n": "118",
+              "p": 738,
+              "x": false
+            },
+            {
+              "t": "Capítulo 119 — A pergunta de Saiko",
+              "n": "119",
+              "p": 628,
+              "x": false
+            },
+            {
+              "t": "Capítulo 120 — A caixa treze",
+              "n": "120",
+              "p": 787,
+              "x": false
+            },
+            {
+              "t": "Capítulo 121 — Dois corações",
+              "n": "121",
+              "p": 700,
+              "x": false
+            },
+            {
+              "t": "Capítulo 122 — As luvas de Ayato",
+              "n": "122",
+              "p": 698,
+              "x": false
+            },
+            {
+              "t": "Capítulo 123 — A primeira pedra",
+              "n": "123",
+              "p": 578,
+              "x": false
+            },
+            {
+              "t": "Capítulo 124 — O ouvido de Hinami",
+              "n": "124",
+              "p": 680,
+              "x": false
+            },
+            {
+              "t": "Capítulo 125 — O amigo do outro lado",
+              "n": "125",
+              "p": 832,
+              "x": false
+            },
+            {
+              "t": "Capítulo 126 — O órfão",
+              "n": "126",
+              "p": 1040,
+              "x": false
+            },
+            {
+              "t": "Capítulo 127 — Os homens que vieram de branco",
+              "n": "127",
+              "p": 745,
+              "x": false
+            },
+            {
+              "t": "Capítulo 128 — A voz de casa",
+              "n": "128",
+              "p": 712,
+              "x": false
+            },
+            {
+              "t": "Capítulo 129 — O homem da escada",
+              "n": "129",
+              "p": 633,
+              "x": false
+            },
+            {
+              "t": "Capítulo 130 — Os filhos do Jardim",
+              "n": "130",
+              "p": 617,
+              "x": false
+            },
+            {
+              "t": "Capítulo 131 — A vida que ele queria",
+              "n": "131",
+              "p": 702,
+              "x": false
+            },
+            {
+              "t": "Capítulo 132 — A última ordem de V",
+              "n": "132",
+              "p": 733,
+              "x": false
+            },
+            {
+              "t": "Capítulo 133 — Amanhã também",
+              "n": "133",
+              "p": 667,
+              "x": false
+            },
+            {
+              "t": "Capítulo 134 — A mulher da mesa dobrável",
+              "n": "134",
+              "p": 755,
+              "x": false
+            },
+            {
+              "t": "Capítulo 135 — O corte",
+              "n": "135",
+              "p": 745,
+              "x": false
+            },
+            {
+              "t": "Capítulo 136 — Os três que desceram",
+              "n": "136",
+              "p": 798,
+              "x": false
+            },
+            {
+              "t": "Capítulo 137 — A conta que faltou",
+              "n": "137",
+              "p": 621,
+              "x": false
+            },
+            {
+              "t": "Capítulo 138 — Uma janela pra Saiko",
+              "n": "138",
+              "p": 636,
+              "x": false
+            },
+            {
+              "t": "Capítulo 139 — O último plantão",
+              "n": "139",
+              "p": 761,
+              "x": false
+            },
+            {
+              "t": "Capítulo 140 — O café sem porta",
+              "n": "140",
+              "p": 887,
+              "x": false
+            },
+            {
+              "t": "Capítulo 141 — O dente do pente",
+              "n": "141",
+              "p": 632,
+              "x": false
+            },
+            {
+              "t": "Capítulo 142 — As chaves do Château",
+              "n": "142",
+              "p": 569,
+              "x": false
+            },
+            {
+              "t": "Capítulo 143 — A mesa de terça",
+              "n": "143",
+              "p": 717,
+              "x": false
+            },
+            {
+              "t": "Capítulo 144 — Quem fica",
+              "n": "144",
+              "p": 682,
+              "x": false
+            },
+            {
+              "t": "Capítulo 145 — O portão",
+              "n": "145",
+              "p": 622,
+              "x": false
+            },
+            {
+              "t": "Capítulo 146 — A rua no verso, seis anos depois",
+              "n": "146",
+              "p": 743,
               "x": false
             }
           ]
@@ -11605,15 +12492,15 @@
     }
   ],
   "verificacao": {
-    "quando": "2026-12-21T04:17:03.230Z",
+    "quando": "2026-12-21T20:39:06.127Z",
     "por": "site/scripts/preparar.ts",
     "historias": [
       {
         "id": "cronicas-da-baluarte",
         "ok": true,
-        "bytes": 12725167,
-        "sha256": "051cb49a67403728ed4a8195c71c4e106d0d32364ad298ca9c548d35d57f0d73",
-        "partes": 29
+        "bytes": 13687479,
+        "sha256": "f88d3470d4b6e78af05273e64f5ff5d784f2294abc5d851c3f185642c47c6647",
+        "partes": 30
       },
       {
         "id": "equipes-da-baluarte",
