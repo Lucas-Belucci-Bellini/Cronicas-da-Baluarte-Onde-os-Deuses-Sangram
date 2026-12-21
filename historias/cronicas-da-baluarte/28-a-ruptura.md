@@ -16838,7 +16838,7 @@ Shinohara virou a tempo de ver Juuzou quebrar a janela com a maleta.
 
 Juuzou já tinha um pé no parapeito. Saltou pelo vão, a mão direita saiu do paletó e uma das facas quinque acertou o helicóptero em pleno voo.
 
-Lá dentro, o piloto ouviu uma pancada seca junto ao ouvido esquerdo. Virou o rosto. A ponta da lâmina tinha atravessado o revestimento da cabine e arrancado uma lasca da pintura do capacete dele.
+Lá dentro, o piloto ouviu uma pancada seca junto ao ouvido esquerdo. Virou o rosto. A lâmina atravessou a cabine, arrancou uma lasca da pintura do capacete dele e sumiu dentro do painel. As luzes se apagaram todas de uma vez.
 
 **Piloto:**
 
@@ -16872,13 +16872,57 @@ Quando Juuzou levantou a cabeça por cima do parapeito, tinha um investigador pe
 
 **Juuzou:**
 
-— São três. Daqui dá pra ver os três.
+— São três. Daqui dá pra ver os...
 
-Dessa vez ele usou a porta. Ajudou Shinohara a tirar o motorista e, quando olhou pra cima de novo, perdeu a conta.
+O primeiro helicóptero bateu na borda do prédio de onde tinha saído. A cauda se partiu. A cabine rodou de lado, atravessou o círculo de luzes verdes e parou de barriga pra cima no concreto.
+
+Juuzou ficou com a segunda faca na mão até ver uma bota sair pelo buraco do para-brisa. Depois outra. O piloto se arrastou pra fora e voltou de joelhos por entre as chamas pra puxar o homem do banco ao lado.
+
+O fogo já subia pelo casco quando os dois conseguiram se afastar.
+
+Dessa vez Juuzou usou a porta. Ajudou Shinohara a tirar o motorista e, quando olhou pra cima de novo, perdeu a conta.
 
 De todos os helipontos do Distrito 20, as aeronaves levantaram voo. Os helicópteros subiam entre os prédios, sacudindo os toldos das lojas. Mais alto, jatos VTOL erguiam-se na vertical, de nariz apontado pro rio. O primeiro inclinou e passou sobre a avenida. O ronco engoliu o que Shinohara estava dizendo. Na esquina, o soldado de cinza arrancou do peito a lâmina quebrada de uma quinque e correu pro leste. Juuzou foi atrás.
 
 No rádio da CCG, a voz de Shinohara tentava explicar quem tinha atacado primeiro. Ninguém deixava ele terminar.
+
+### O visor
+
+Do telhado do prédio quatro, Kaneki tinha visto tudo, desde a janela estourando até os dois homens se afastarem do fogo. Ghost estava com o visor na mão, escutando.
+
+**Ghost:**
+
+— Recebido. Os três vivos. Perda total.
+
+**Kaneki:**
+
+— Três?
+
+**Ghost:**
+
+— O que pulou na viatura também conta.
+
+Ghost virou o visor pra ele. Na imagem da rua do café, o soldado de cinza corria atrás de um grupo de capas brancas. Kaneki soltou o ar.
+
+Por um instante, antes de Ghost fechar a transmissão, a tela voltou à vista geral da frota. Dezenas de imagens pequenas, de dentro dos transportes. Fileiras de gente de capacete, veículos presos ao piso, máquinas tão altas que Kaneki só via as pernas. O número de pessoas a bordo, somadas todas as aeronaves, já estava na casa dos milhares.
+
+Num dos compartimentos, uma mulher de armadura tinha se levantado. Estava de costas pra câmera, com uma mão na alça presa ao teto. Na outra, segurava um capacete igual ao do piloto que acabara de escapar do fogo.
+
+Ela esperava. Todos eles esperavam.
+
+**Kaneki:**
+
+— Ghost, essa gente toda vai descer aqui?
+
+Ghost guardou o visor.
+
+**Ghost:**
+
+— Até agora, a ordem é ficar a bordo.
+
+Lá embaixo, Yoshimura ainda esperava debaixo do poste. Kaneki ficou de olho nele, com aquelas duas palavras na cabeça.
+
+*Até agora.*
 
 ### O mapa do pai
 
@@ -17928,7 +17972,17 @@ Shinohara achou Juuzou sentado no meio-fio, com um curativo na orelha, olhando o
 
 **Juuzou:**
 
-— Era. — Ele guardou a quinque. — Da próxima vez eu pego.
+— Era. — Ele guardou a quinque. — Shinohara, se aquele piloto voltar procurando por mim, você avisa?
+
+**Shinohara:**
+
+— Pra quê?
+
+Juuzou olhou pro heliponto queimado.
+
+**Juuzou:**
+
+— Pra eu ter tempo de sumir.
 
 O helicóptero passou por cima do Anteiku. Juuzou acompanhou a curva, esperando ver as luzes verdes acenderem no prédio da frente.
 
@@ -17940,7 +17994,9 @@ Na cabine do último helicóptero, o piloto enxergou a pista do hangar se abrir 
 
 **Controle de voo:**
 
-— Infinity pro comando. Última aeronave a bordo. Voltaram todas.
+— Infinity pro comando. Última aeronave a bordo. O helicóptero do café veio em pedaços no cargueiro. Tripulação completa.
+
+No fundo do hangar, um piloto de macacão chamuscado discutia com o encarregado da manutenção. Queria o capacete de volta.
 
 Lá embaixo, Juuzou ainda esperava. Shinohara sentou do lado dele.
 
@@ -18046,7 +18102,7 @@ Investigadores: muitos feridos. Quatro mortos. Os nomes chegariam de manhã.
 
 Civis: dezessete retirados de prédios dentro do cordão por gente do próprio bairro, segundo os depoimentos. Nenhum morto.
 
-Aeronaves militares sobre o Distrito 20. Último contato visual sobre o rio. Origem e destino desconhecidos. O investigador do telhado nove acompanhou o colega ferido até uma oficina mecânica convertida em posto médico. Os dois voltaram de ambulância. O ferido conservou a perna.
+Aeronaves militares sobre o Distrito 20. Um helicóptero destruído no heliponto em frente ao Anteiku após o ataque de Suzuya. Destroços recolhidos por outra aeronave. Último contato visual sobre o rio. Origem e destino desconhecidos. O investigador do telhado nove acompanhou o colega ferido até uma oficina mecânica convertida em posto médico. Os dois voltaram de ambulância. O ferido conservou a perna.
 
 Indivíduo de grande porte, sem kagune, origem desconhecida: encontrado amarrado a um blindado na avenida e transferido para a Cochlea.
 
@@ -18691,6 +18747,18 @@ O diretor de óculos tirou da pasta duas imagens da câmera de uma viatura. Na p
 **Shinohara:**
 
 — Ninguém. O Juuzou atacou primeiro. Eu vi.
+
+**Diretor de óculos:**
+
+— Ele sabe que destruiu um helicóptero?
+
+**Shinohara:**
+
+— Sabe. Pediu que eu avisasse se o piloto voltasse atrás dele.
+
+**Arima:**
+
+— Ele me fez o mesmo pedido no elevador.
 
 O diretor virou a primeira fotografia de volta pra cima.
 
@@ -19480,7 +19548,7 @@ Kaneki olhou para ele.
 
 **Kaneki:**
 
-— Vocês não existem. Pra CCG, nunca existiram. — Ele não hesitou. — Eu não vou dizer nome, não vou dizer prédio, não vou dizer o que tem embaixo dele. Nem pro Arima. Nem pros garotos, por mais que eu confie neles um dia. A quarta condição é sobre o que eu sou. Vocês não são meus pra contar.
+— A CCG viu os soldados. Viu as aeronaves. Vai ter que se contentar com isso. — Ele não hesitou. — Eu não vou dizer nome, não vou dizer prédio, não vou dizer o que tem embaixo dele. Nem pro Arima. Nem pros garotos, por mais que eu confie neles um dia. A quarta condição é sobre o que eu sou. Vocês não são meus pra contar.
 
 O Slayer assentiu uma vez.
 
@@ -19579,6 +19647,82 @@ Kaneki esperou.
 **Arima:**
 
 — A quarta, sim. — Arima ajeitou os óculos. — Eu não ia te pedir para mentir para eles. Eles vão ter que aprender a não mentir para si mesmos. Você não ensina isso mentindo.
+
+**Kaneki:**
+
+— Então eu aceito, senhor Arima. Vou ajudar o senhor com os garotos. Só tem uma coisa que eu preciso dizer antes.
+
+Kaneki passou o dedo por uma ranhura no balcão. Dali dava pra ver, pelo vidro novo, a beirada quebrada do prédio em frente.
+
+**Kaneki:**
+
+— O Juuzou começou uma guerra com gente que a CCG devia ter deixado em paz.
+
+Arima acompanhou o olhar dele.
+
+**Arima:**
+
+— Você viu o helicóptero cair?
+
+**Kaneki:**
+
+— Eu vi o Suzuya quebrar essa janela. Vi o piloto voltar no meio do fogo pra tirar o outro cara de lá. E logo depois eu vi o que tinha dentro das outras aeronaves.
+
+**Arima:**
+
+— O que você viu?
+
+**Kaneki:**
+
+— Milhares de pessoas. Soldados, veículos, umas coisas que eu nem sei dizer o que eram. E todo mundo lá dentro esperando a ordem pra descer.
+
+Uma colher caiu na cozinha. Kaneki ouviu o Koma pedir desculpa, ouviu a Irimi mandar ele sair da frente da gaveta.
+
+**Kaneki:**
+
+— Naquela hora eu fiquei pensando em quanto tempo eu ia levar pra tirar todo mundo daqui. Até hoje, quando ouço um helicóptero, eu faço essa conta.
+
+Arima deixou a xícara no balcão.
+
+**Kaneki:**
+
+— Eu tô sentindo que vem alguma coisa por aí. Se essa guerra chegar à porta da CCG, não me põe no meio dela. Eu não vou lutar contra aquela gente pelo senhor.
+
+**Arima:**
+
+— E se eu te chamar amanhã pra procurar os homens que atacaram a escola?
+
+**Kaneki:**
+
+— Aí o senhor vai ter que acordar cedo pra me alcançar. Eu não vou ficar parado até a gente prender os bandidos que atacaram este distrito. Todos eles.
+
+**Arima:**
+
+— Combinado.
+
+Arima pegou a colher que tinha vindo com o café e acertou o cabo na borda do pires.
+
+**Arima:**
+
+— Quanto ao Suzuya, ele já me disse o que pretende fazer se o pessoal daquele helicóptero voltar.
+
+**Kaneki:**
+
+— O quê?
+
+**Arima:**
+
+— Dar um jeito de sumir.
+
+Kaneki esperou. Arima tomou o resto do café.
+
+**Kaneki:**
+
+— Ele falou isso mesmo?
+
+**Arima:**
+
+— Pediu dois minutos de antecedência.
 
 ### O nome
 
