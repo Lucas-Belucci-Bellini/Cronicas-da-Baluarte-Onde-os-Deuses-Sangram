@@ -1512,3 +1512,1267 @@ De manhã, havia duas cadeiras vagas na direção da CCG.
 No depósito do Anteiku, Ken usou a última página limpa do bloco de encomendas pra escrever o pedido de desligamento de Haise Sasaki. Fez quatro cópias antes de entregar o original.
 
 <!-- fim do capítulo 30 -->
+
+## Capítulo 31 — A cadeira de Haise
+
+### Château, sexta-feira
+
+O alarme das seis e meia tocou na cozinha. Saiko tirou a panela do fogo. Durante um mês aquele som significara que o professor já tinha saído, que o jantar de sexta era por conta deles e que o primeiro a reclamar da comida ficava com a louça.
+
+Dessa vez ninguém reclamou.
+
+Urie abriu os quatro envelopes. Cada um tinha uma cópia do desligamento e uma anotação diferente no verso. A dele dizia que o horário de visita da irmã de Shirazu tinha mudado.
+
+**Shirazu:**
+
+— No meu ele pôs o número do barbeiro. Que desgraçado.
+
+Saiko mostrou um desenho muito ruim de uma nave espacial. Mutsuki dobrou o papel antes que alguém pudesse ler.
+
+**Urie:**
+
+— Vai se apresentar amanhã?
+
+**Mutsuki:**
+
+— Vou.
+
+Ficou até o último talher secar. No quarto, trancou a porta e releu as duas linhas.
+
+*Eu ainda tenho a chave. Se um dia você quiser terminar aquela conversa, eu escuto.*
+
+Experimentou a própria chave na fechadura do armário, como se precisasse confirmar que só abria a porta da rua.
+
+Na manhã seguinte pediu ao setor de pessoal os formulários pra reintegração de um investigador.
+
+<!-- fim do capítulo 31 -->
+
+## Capítulo 32 — A mesa dos inimigos
+
+### Porão do café
+
+Naki chegou carregando a cadeira que Yamori usava. A madeira tinha um remendo tosco no assento e um dos pés curtos. Plantou a cadeira vazia entre ele e Ken.
+
+**Naki:**
+
+— Explica pra ele primeiro.
+
+Hirako, antigo subordinado de Arima, fez menção de mandar o rapaz sentar. Ken levantou a mão.
+
+**Kaneki:**
+
+— Se ele estivesse aqui, eu teria medo de ficar nesta sala.
+
+Naki abriu a boca. Esperava uma provocação, talvez um pedido de desculpa.
+
+**Kaneki:**
+
+— Eu sei o que ele fez comigo. Sei muito pouco do que ele fez por você.
+
+Naki contou. Na primeira semana na rua, Yamori tinha voltado quatro vezes pra mostrar qual ônibus passava perto da casa dele. Na quarta, entrou no ônibus junto.
+
+Quando acabou, Naki estava de pé havia quase meia hora.
+
+**Naki:**
+
+— E se eu disser que não quero você de rei?
+
+**Kaneki:**
+
+— Amanhã ainda tem quarenta pessoas precisando sair do nono. Você conhece o caminho?
+
+Naki sentou na cadeira de Yamori. Pegou um guardanapo e o dobrou até acertar a altura do pé.
+
+**Naki:**
+
+— Trinta por vez. Se tentar quarenta, o motorista abre o bico.
+
+A primeira decisão da Goat foi pagar uma segunda viagem.
+
+<!-- fim do capítulo 32 -->
+
+## Capítulo 33 — A dívida de Nico
+
+### Quarto emprestado
+
+A febre de Akira voltava toda tarde. Sakuya conseguia baixá-la pelo tempo necessário pra trocar a roupa de cama. Depois, até o lençol machucava.
+
+Nishiki foi comprar gelo e encontrou Nico esperando no freezer dos sorvetes com um endereço escrito no punho da camisa.
+
+**Nishiki:**
+
+— Você podia ter ligado.
+
+**Nico:**
+
+— E perder a oportunidade de ver você tentando decidir se me dá um soco ou um beijo?
+
+**Nishiki:**
+
+— Uma das opções tá ganhando de lavada.
+
+Ogura recebeu Nishiki, Ken e Shuu num consultório cheio de cartazes da Grande Roda. Antes de falar de Akira, quis garantia de que os médicos não sairiam dali numa viatura.
+
+Ken chamou Amon por vídeo. O investigador levou tempo pra conseguir ligar a câmera com a mão ainda deformada.
+
+**Amon:**
+
+— Se alguém vier buscar vocês, vai ter que passar por mim.
+
+**Ogura:**
+
+— Eu já ouvi essa promessa de um homem de sobretudo.
+
+**Amon:**
+
+— Eu também já fiz essa promessa e cheguei atrasado. Hoje vou ficar na porta.
+
+Ogura pegou a maleta. Naquela tarde, pela primeira vez, Sakuya deixou um médico da cidade assumir o plantão. Dormiu de sapatos na escada, o saco de gelo no colo.
+
+<!-- fim do capítulo 33 -->
+
+## Capítulo 34 — A gata
+
+### Do lado de fora
+
+Amon apareceu com uma caixa de transporte. Dentro, Maris Stella o odiava com toda a força que uma gata podia dedicar a um homem que errara o caminho três vezes.
+
+**Kaneki:**
+
+— Ela vai reconhecer você?
+
+**Amon:**
+
+— Eu espero que sim.
+
+Ken nem sabia mais de qual das duas estavam falando.
+
+Sentaram no degrau. Amon queria entender por que um homem que acabara de deixar a CCG se dispunha a mandar em outra organização.
+
+**Kaneki:**
+
+— Ontem o Naki me ligou porque o motorista queria receber em dinheiro. Se eu tiver que largar o cargo, quero que ainda tenha alguém pra atender esse telefone.
+
+Amon assentiu. A porta abriu atrás deles. Annette, com o cabelo preso por uma caneta, fez sinal pra ele entrar.
+
+Akira ignorou o pedido de desculpas. Pôs a caixa na cama, abriu a grade e deixou a gata subir pelo cobertor.
+
+**Akira:**
+
+— Você ficou com a chave do meu apartamento esse tempo todo?
+
+**Amon:**
+
+— Fiquei.
+
+**Akira:**
+
+— Então foi você que regou a samambaia.
+
+**Amon:**
+
+— Foi a Annette.
+
+Ela olhou pra moça à porta.
+
+**Akira:**
+
+— Obrigada.
+
+Quando ele se virou pra sair, Akira pegou a barra da manga vazia.
+
+**Akira:**
+
+— Amanhã traz a escova dela. E vem sem ensaiar o que vai me dizer.
+
+<!-- fim do capítulo 34 -->
+
+## Capítulo 35 — As mães no parque
+
+### O balanço
+
+Touka encontrou Akira tentando acender um cigarro com o braço imobilizado. Tirou o isqueiro da mão dela e o guardou no próprio bolso.
+
+**Akira:**
+
+— Se veio me dizer que faz mal, eu mesma já li o maço.
+
+**Touka:**
+
+— Vim devolver uma coisa do seu pai.
+
+Era um botão do sobretudo de Kureo. Ryoko o encontrara preso à roupa da filha depois do beco.
+
+**Touka:**
+
+— Eu quis matar seu pai. O Kratos chegou quando ele ia atingir a Hinami. Foi ele que impediu.
+
+**Akira:**
+
+— Eu li o laudo.
+
+**Touka:**
+
+— E o que você queria que tivesse acontecido?
+
+Akira olhou pra menina no balanço. Ryoko empurrava de leve, segurando as duas correntes sempre que a filha começava a subir demais.
+
+**Akira:**
+
+— Queria que alguém tivesse tirado a arma da mão dele dez anos antes.
+
+O balanço parou. Hinami veio devagar, como se estivesse se aproximando de um animal ferido.
+
+**Hinami:**
+
+— Posso sentar aí?
+
+Akira tirou a bolsa do banco. Quando a cabeça da menina encostou no peito dela, o botão deixou uma marca redonda na palma de sua mão.
+
+Ryoko ficou junto ao balanço. No caminho de volta disse a Touka que não conseguira dar um passo.
+
+**Touka:**
+
+— Você trouxe ela até aqui.
+
+Devolveu o isqueiro pela janela do carro. Akira ainda estava no banco com Hinami.
+
+<!-- fim do capítulo 35 -->
+
+## Capítulo 36 — A cadeira maior
+
+### Diretoria
+
+Furuta mandou baixar a cadeira dois dedos. Queria ver os rostos do outro lado da mesa por inteiro, especialmente o de Ui quando lesse o relatório da fuga.
+
+O primeiro vídeo mostrava Arima rompendo a porta de uma cela. O segundo terminava em Eto saindo com ele. Faltavam os quarenta minutos durante os quais gente de armadura carregara investigadores pra fora do prédio.
+
+**Ui:**
+
+— Quem fez a seleção?
+
+**Furuta:**
+
+— Quem teve a bondade de arrumar os arquivos depois que meu pai morreu.
+
+Ninguém ousou perguntar a qual dos mortos ele se referia.
+
+Furuta empurrou pra Juuzou uma pasta com a agenda de Arima. A primeira página trazia horários de treino às quatro da manhã.
+
+**Furuta:**
+
+— Quero que assuma o lugar dele.
+
+**Juuzou:**
+
+— Vou precisar de aumento.
+
+Alguns riram. Furuta também. Juuzou continuou com a mão estendida até receber a caneta.
+
+### Arquivo
+
+Marude abriu uma caixa entregue por um rapaz da manutenção. Dentro havia uma pasta inteira de depoimentos de funcionários salvos na Cochlea. Na capa, um avião de papel preso com fita.
+
+O primeiro depoente identificava o homem que o carregara. Marude reconheceu o nome. Era o mesmo soldado que a versão oficial acusava de tê-lo matado.
+
+<!-- fim do capítulo 36 -->
+
+## Capítulo 37 — O avesso da máscara
+
+### Distrito 9
+
+A primeira máscara caiu quando Juuzou tropeçou num carrinho de feira. Ao se levantar, viu que o homem caído diante dele mordia uma tira de couro com tanta força que mal conseguia respirar.
+
+Cortou a tira. O rapaz pediu por um menino de boné azul.
+
+**Juuzou:**
+
+— Seu filho?
+
+**Rapaz:**
+
+— Meu aluno. A gente veio de ônibus. Tem mais dois ônibus.
+
+A central relatava ocorrências iguais no segundo, no décimo oitavo e no décimo nono. Shinohara ouviu Juuzou pedir que ninguém golpeasse os mascarados antes de verificar as mãos.
+
+**Shinohara:**
+
+— O que você viu?
+
+**Juuzou:**
+
+— Prova de matemática. Esse aqui corrigiu vinte e três hoje.
+
+O professor tinha tinta vermelha nos dedos. No bolso do avental, a lista da excursão.
+
+### Distrito 20
+
+Batman colocou uma das máscaras na mesa da oficina. A câmera da cela do Coringa mostrava o prisioneiro tentando acertar uma bolinha de papel numa caneca.
+
+**Price:**
+
+— Algum conhecido?
+
+**Batman:**
+
+— A tinta é de uma loja de material escolar. Compraram junto com trezentas folhas de cartolina.
+
+Price fechou a mochila.
+
+**Price:**
+
+— Crianças?
+
+**Batman:**
+
+— Um ônibus ainda tá rodando.
+
+Dessa vez, quando o veículo dobrou a esquina, havia um homem de capa esperando no teto do ponto.
+
+<!-- fim do capítulo 37 -->
+
+## Capítulo 38 — O filho do investigador
+
+### Escadaria da sede
+
+Donato reconheceu Urie pela maneira de virar o queixo quando ouvia o nome do pai. Experimentou duas vezes antes de atacar.
+
+A escada virou uma sucessão de portas. Atrás de cada uma, Urie encontrava o mesmo corredor de hospital, o mesmo funcionário com uma pasta no colo e a mesma pergunta sobre quem viria buscá-lo.
+
+Na terceira porta, o funcionário tinha a voz de Shirazu.
+
+Urie arrebentou a parede.
+
+### Do outro lado
+
+Saiko se pendurou nas costas dele. O primeiro movimento a jogou contra o corrimão. O segundo arrancou o corrimão junto. Na rua, investigadores armavam quinques apontadas pro antigo colega.
+
+**Saiko:**
+
+— Desliga isso! Tá piorando!
+
+Viu o olho dele procurar uma saída entre as portas que só ele enxergava. Encostou a testa na dele.
+
+**Saiko:**
+
+— Kuki. Quem vem te buscar hoje sou eu.
+
+A boca dele continuou aberta num grito que perdera o som. Saiko repetiu a frase até sentir o peso do rapaz ceder. Os dois escorregaram pela parede.
+
+Quando Urie conseguiu falar, perguntou se alguém tinha visto Donato sair.
+
+**Saiko:**
+
+— Não.
+
+**Urie:**
+
+— A gente perdeu ele?
+
+**Saiko:**
+
+— Você vai ficar me devendo um corrimão. O resto eu resolvo amanhã.
+
+<!-- fim do capítulo 38 -->
+
+## Capítulo 39 — O homem sem rosto
+
+### Entrada principal
+
+Juuzou sabia que era Uta porque Shinohara jamais pisaria de propósito numa flor de plástico caída no chão. Tinha passado o último Natal recolhendo as que a equipe espalhara pelo escritório.
+
+O falso Shinohara esmagou a flor e sorriu.
+
+**Uta:**
+
+— Demorou.
+
+Juuzou cortou a manga do impostor. Uta trocou de rosto durante o giro. Quando tornou a se virar, tinha os óculos de Arima e uma expressão de tédio impecável.
+
+**Juuzou:**
+
+— Esse aí pediu aposentadoria. Tá fazendo hora extra?
+
+Uta riu. A quinque prendeu a gola dele à parede. O casaco ficou quando o corpo se desfez em sombras vermelhas.
+
+Lá fora, uma criança de boné azul desceu de um ônibus e correu pro professor. O motorista saiu de mãos levantadas, a capa de Batman caindo sobre os ombros pra cobrir o uniforme rasgado.
+
+Juuzou guardou a flor de plástico no bolso.
+
+Na transmissão daquela noite, o corte da câmera fez parecer que todos os passageiros tinham desembarcado de joelhos diante da CCG. Furuta agradeceu aos investigadores pela eliminação dos ghouls.
+
+O professor ligou pra redação. Passou quarenta minutos ouvindo uma gravação dizer que a opinião dele era importante.
+
+<!-- fim do capítulo 39 -->
+
+## Capítulo 40 — A turma nova
+
+### Ala de observação
+
+Furuta levou pêssegos ao hospital. Mutsuki não gostava de pêssegos, mas gostava menos ainda de explicar a uma visita por que não conseguia dormir de luz apagada.
+
+**Furuta:**
+
+— Seu professor ainda liga?
+
+**Mutsuki:**
+
+— Duas vezes essa semana.
+
+Uma chamada durara sete segundos. Na outra, Mutsuki ouvira o som de xícaras e desligara antes de Ken terminar o cumprimento.
+
+**Furuta:**
+
+— Tenho gente que pode ajudar você a descobrir onde ele anda.
+
+### Auditório
+
+Os Oggai entraram aos pares. Um deles perdeu o passo porque o cadarço se soltara. A menina de trás segurou o cotovelo dele e seguiu marchando sem olhar pra baixo.
+
+Na última fileira, Urie reconheceu a costura dos uniformes de treino do Château. Perguntou ao funcionário da porta onde estavam os responsáveis.
+
+**Funcionário:**
+
+— O diretor tá discursando.
+
+**Urie:**
+
+— Pelos meninos.
+
+O funcionário conferiu a folha e deu a mesma resposta.
+
+Furuta prometeu uma cidade sem ghouls. Quando a plateia se levantou, Mutsuki permaneceu sentado, olhando pro garoto do cadarço. O menino esperou os superiores saírem e fez um nó duplo, exatamente como Haise ensinava.
+
+Tinha o nome de Hajime costurado na manga.
+
+<!-- fim do capítulo 40 -->
+
+## Capítulo 41 — A conta de um almoço
+
+### O restaurante de esquina
+
+O dono do restaurante tinha aparecido na televisão três vezes desde o incidente com os Palhaços. Em todas, contava que um rapaz de cabelo branco tinha sentado ali na semana anterior e deixado uma gorjeta maior que a conta.
+
+Na quarta entrevista, perguntaram o que o rapaz comera.
+
+**Dono:**
+
+— Peixe. E roubou uma batata do prato da moça.
+
+Furuta pausou o vídeo. A imagem refletida na geladeira mostrava de perfil o rosto de Haise Sasaki. Sobre a mesa da diretoria havia um relato anônimo a respeito de um meio-ghoul que passava sete dias comendo como qualquer pessoa. A princípio Furuta pensara em mais um charlatão tentando vender à CCG a cura de todos os males.
+
+Pediu ao assessor a outra pasta.
+
+Eram fotos tremidas de uma fila de voluntários. Na última, um vento forte levantara o toldo da entrada. Via-se um braço de armadura segurando a cobertura e, atrás dele, uma mulher oferecendo a um rapaz um prato com duas fatias de pão.
+
+**Furuta:**
+
+— O que acontece com a gente quando esse moço puder ir à padaria?
+
+**Assessor:**
+
+— Podemos acompanhar os hábitos dele.
+
+Furuta soltou o vídeo. O dono enchia o copo de Ken e brigava com ele por ter deixado o rabo do peixe.
+
+**Furuta:**
+
+— Tenta convencer esse senhor a me pagar pra matar o melhor cliente dele.
+
+<!-- fim do capítulo 41 -->
+
+## Capítulo 42 — As quartas de Ken
+
+### Unidade de acompanhamento
+
+Uma semana antes de a foto do toldo chegar à CCG, o voluntário do pão devolvera o prato intacto. Sentia náusea já no cheiro. O responsável pela cozinha quis tirá-lo da lista de quinta.
+
+**Shockwave:**
+
+— Ele reservou o horário?
+
+**Cozinheiro:**
+
+— Sim.
+
+**Shockwave:**
+
+— Então terá o horário.
+
+Ken, sentado ao lado, terminou de mastigar devagar. Estava na quarta fatia. O rapaz olhava pro prato dele como quem espera o resultado de uma mágica.
+
+**Rapaz:**
+
+— Foi assim desde o começo?
+
+**Kaneki:**
+
+— Uma vez eu fiquei tão feliz que consegui engolir que passei mal porque não mastiguei direito.
+
+**Rapaz:**
+
+— Também melhora a fome?
+
+Ken pensou em dar a resposta que o rapaz tinha vindo buscar. Abriu o estojo no qual restavam dois comprimidos com datas escritas por Annette.
+
+**Kaneki:**
+
+— Na terça à noite eu ainda confiro se tem um pra amanhã. Às vezes levanto da cama pra olhar de novo.
+
+O rapaz marcou a quinta seguinte. Pediu que guardassem a outra metade da mesa pra irmã.
+
+Agora, com a foto no monitor do laboratório, Annette reconheceu o casaco dele na lista de procurados de Furuta. Ligou pra casa. Quem atendeu foi a irmã. Tinha gente da CCG tocando a campainha.
+
+<!-- fim do capítulo 42 -->
+
+## Capítulo 43 — O campo em branco
+
+### O gabinete
+
+A primeira versão da ordem tinha três páginas. Na segunda, uma relação de nomes repetia a lista das testemunhas que tinham deposto no caso Rose. Na terceira, uma linha em branco esperava a identificação da organização militar.
+
+**Ui:**
+
+— Como os meus homens vão reconhecer alguém que você nem sabe como se chama?
+
+**Furuta:**
+
+— Pelo que estiver fazendo.
+
+**Ui:**
+
+— Escoltar paciente agora dá pena de morte?
+
+Furuta empurrou a folha até a mão de Ui.
+
+**Furuta:**
+
+— Quer que eu escreva de um jeito que facilite a leitura?
+
+Ui guardou a cópia. Desceu pela escada dos fundos. No patamar do décimo, encostou a testa na janela fria e ligou pra um número que jurara apagar depois da deserção.
+
+### Oficina
+
+Hirako esperou até o ex-colega acabar. Quando desligou, entregou a Arima um guardanapo com cinco endereços. O último ficava no quarteirão da clínica.
+
+**Arima:**
+
+— Ele vai depor?
+
+**Hirako:**
+
+— Ele quer saber se ainda pode voltar a falar com o senhor.
+
+Arima virou o guardanapo e pediu a caneta.
+
+**Hirako:**
+
+— O que eu digo?
+
+**Arima:**
+
+— Que ainda lembro de como ele toma o café.
+
+No verso escreveu uma sexta rua. Era onde morava a mãe de Ui. Hirako entendeu que precisaria de mais um carro.
+
+<!-- fim do capítulo 43 -->
+
+## Capítulo 44 — A luva
+
+### Estacionamento do vigésimo
+
+Juuzou achou a fotografia engraçada. O piloto tinha sido apanhado num espirro e o analista desenhara um círculo vermelho em torno do nariz, como se a identidade inteira dependesse daquele instante.
+
+Shinohara leu a ordem de eliminação duas vezes.
+
+**Shinohara:**
+
+— Você lembra quem atirou primeiro?
+
+**Juuzou:**
+
+— Eu lembro até de onde caiu meu sapato.
+
+Abaixo da fotografia, a letra miúda dizia que o piloto não fizera tentativa de comunicação. Juuzou tirou do bolso a luva que o homem voltara pra buscar. A costura da palma já começava a soltar de tanto viajar entre a delegacia e a mochila.
+
+**Juuzou:**
+
+— Vou devolver hoje.
+
+**Shinohara:**
+
+— E se ele não quiser conversar?
+
+**Juuzou:**
+
+— Aí eu corro muito.
+
+Na rua de cima, uma viatura subiu na calçada. Um investigador arrancou de casa uma garota de chinelos. O irmão resistiu. A mão no colarinho dele largou de repente quando uma mulher de jaqueta branca entrou no meio.
+
+Juuzou guardou a foto, saiu do carro e reconheceu o som que ouvira uma vez através do vidro de uma cafeteria.
+
+As hélices giravam sobre o telhado da farmácia.
+
+<!-- fim do capítulo 44 -->
+
+## Capítulo 45 — A primeira esquina
+
+### Rua da clínica
+
+Annette confiava no traje. Não confiava no degrau que a irmã do voluntário tentou descer de costas. Agarrou a garota pelo cós da calça no momento em que a quinque de Seki acertou o ombro branco.
+
+A pancada as lançou dentro da vitrine. Entre caixas de óculos e vidro temperado, Annette ouviu um palavrão no rádio.
+
+**Slayer:**
+
+— Quem caiu?
+
+**Annette:**
+
+— Eu. Duas pessoas comigo. A menina cortou o pé.
+
+O segundo golpe não chegou. Um escudo azul atravessou a loja, desviou a quinque e voltou à mão de Steve Rogers. Seki procurou a arma de reserva. Steve pisou na alça.
+
+**Steve:**
+
+— Você tem ideia do tamanho da encrenca em que acabou de se meter?
+
+A resposta veio das viaturas. Três maletas se abriram ao mesmo tempo e a fachada inteira da ótica desabou sobre o escudo.
+
+Do outro lado da rua, Slayer atravessou a primeira viatura pelo capô. Agarrou a frente da segunda e a girou de lado, fechando a esquina atrás da família.
+
+**Slayer:**
+
+— Distrito 20, aqui é o comando. Podem aparecer.
+
+A camuflagem caiu de uma ponta à outra da rua. O motorista da primeira viatura descobriu que estacionara entre as pernas de um gigante de armadura azul.
+
+Titus se abaixou pra olhar pelo para-brisa.
+
+**Titus:**
+
+— Freio de mão.
+
+O carro ia descendo sozinho.
+
+<!-- fim do capítulo 45 -->
+
+## Capítulo 46 — O aviso
+
+### Fundos do Anteiku
+
+Arima achou Ken no beco, um joelho sobre as costas de um homem que ainda usava o crachá de transporte da Cochlea. Na outra mão, o rapaz segurava pelo cabo uma quinque que aprendera a manejar na sala dele.
+
+**Arima:**
+
+— A central mandou duas equipes pelo sul. Você conhece a formação.
+
+Ken ergueu os olhos. Arima se lembrou tarde demais de uma conversa no depósito, com o relógio batendo sete e o café por fechar.
+
+**Kaneki:**
+
+— Eu disse que não ia escolher pra vocês em quem atirar.
+
+**Arima:**
+
+— Disse.
+
+**Kaneki:**
+
+— Também disse que ia prender quem atacou este bairro.
+
+Virou o homem. Seki cuspiu no chão. Na gola dele ainda havia poeira da vitrine.
+
+**Kaneki:**
+
+— Quero ele vivo pra explicar por que usou o nome do Amon.
+
+Arima recolheu a quinque.
+
+**Arima:**
+
+— Então preciso que você me ajude a abrir uma porta.
+
+Dentro do prédio ao lado, três investigadores acuados seguravam um elevador parado entre andares. Pela fresta, uma criança chorava no colo da senhora Eda.
+
+Ken desfez o visor. Um dos homens o reconheceu.
+
+**Investigador:**
+
+— Professor Sasaki?
+
+**Kaneki:**
+
+— Ainda lembra da aula do macaco hidráulico?
+
+O rapaz assentiu, já procurando a caixa de ferramentas.
+
+No beco, Seki começou a gritar pelo advogado. Arima lhe emprestou o telefone.
+
+<!-- fim do capítulo 46 -->
+
+## Capítulo 47 — Um piloto a pé
+
+### O telhado
+
+O helicóptero estava sem a porta esquerda. O piloto, de joelhos junto à maca, tentava convencer um investigador de que a perda de sensibilidade na perna merecia mais atenção do que o regulamento de embarque.
+
+Juuzou surgiu com a maleta aberta. O artilheiro rodou a arma até a ponta da quinque. O piloto ergueu um dedo.
+
+**Piloto:**
+
+— Você subiu tudo isso pela escada?
+
+**Juuzou:**
+
+— O elevador tá ocupado.
+
+A luva voou por cima da maca. O homem a apanhou com a mão errada e quase a deixou escapar no vento.
+
+**Juuzou:**
+
+— Assina pra mim? O arquivo exige recibo de devolução.
+
+O piloto riu. Lá embaixo, o vidro do último andar se desfez num clarão. Uma rajada de projéteis passou um metro acima das pás.
+
+Juuzou se inclinou pra fora do parapeito. Reconheceu o uniforme dos Oggai no estacionamento elevado. Hajime já se preparava pra disparar de novo.
+
+**Juuzou:**
+
+— Levanta voo. Eu vou conversar com aquele menino.
+
+**Piloto:**
+
+— Você consegue descer daí?
+
+Juuzou sorriu. Pela primeira vez o homem viu de perto a expressão que precedera a perda da aeronave dele.
+
+**Piloto:**
+
+— Pela escada, pelo amor de Deus!
+
+<!-- fim do capítulo 47 -->
+
+## Capítulo 48 — O menino da fileira
+
+### Estacionamento elevado
+
+Hajime não acreditou quando Juuzou caiu sobre o teto do carro. Só viu um vulto na sombra do helicóptero. A quinque arrancou a fivela que prendia o equipamento ao ombro dele. O segundo tiro saiu pro céu.
+
+**Hajime:**
+
+— Você leu a ordem?
+
+**Juuzou:**
+
+— Li. Você viu o homem deitado lá dentro?
+
+**Hajime:**
+
+— Se ele entrou com eles, ele escolheu.
+
+Juuzou desceu do teto. O menino recuou até alcançar a linha amarela. Havia outros sete de uniforme escondidos entre os carros. A mais nova mal alcançava a janela do motorista.
+
+Uma placa de concreto estourou ao lado da cabeça de Hajime. Juuzou puxou o garoto pra baixo. No prédio vizinho, um investigador gritava ao rádio que tinha acertado o desertor.
+
+**Juuzou:**
+
+— Fala aí pra ele o que você escolheu.
+
+Hajime ficou deitado sob o braço de Juuzou até o atirador reconhecer a voz de Juuzou e cessar fogo.
+
+Na retirada, a menina do cadarço voltou pra buscar a fivela. Juuzou perguntou onde dormiam. A criança respondeu com o número de uma sala de aula.
+
+Naquela noite Shinohara conseguiu os nomes de nove instituições que tinham cedido alunos ao programa.
+
+<!-- fim do capítulo 48 -->
+
+## Capítulo 49 — Quem filmou
+
+### Jornal da noite
+
+Na imagem que foi ao ar, um homem enorme virava um carro da CCG em plena rua. O comentarista repetiu o movimento em câmera lenta. Atrás do carro, um borrão branco de três pixels era tudo que sobrara de Annette e das duas pessoas que ela tirara de lá.
+
+A irmã do rapaz do pão estava na enfermaria, o pé enfaixado, assistindo com o som desligado. Quando o repórter anunciou que não havia testemunhas, ela pediu o telefone de volta.
+
+**Annette:**
+
+— Você quer falar com a sua mãe?
+
+**Moça:**
+
+— Quero o número da loja de óculos.
+
+A dona da ótica tinha perdido a vitrine, duas prateleiras e trinta e oito armações. A câmera do caixa continuava transmitindo pro telefone do marido. Ele mandou o arquivo inteiro.
+
+### Na redação
+
+O professor da excursão apareceu às duas da manhã com uma caixa de provas por corrigir. A irmã do voluntário chegou de muletas pouco depois. A recepcionista avisou que ninguém desceria antes das oito.
+
+**Professor:**
+
+— Melhor. Tem uma questão de geometria aqui que tá acabando comigo.
+
+Às sete e meia, oito testemunhas esperavam no saguão. Às oito, o editor mandou ligar pra sede da CCG.
+
+Furuta mandou dizer que o jornal podia exibir o que quisesse. De madrugada ele já assinara as ordens de busca dos outros bairros.
+
+<!-- fim do capítulo 49 -->
+
+## Capítulo 50 — A casa que ficou aberta
+
+### Depois da sirene
+
+O terceiro endereço da lista de Hirako era uma pensão. Ken chegou com Nishiki e Shuu quando a água do chuveiro do andar de cima já escorria pela escadaria.
+
+No primeiro quarto, Nishiki achou uma panela ainda no fogo. No segundo, uma gaiola vazia balançava perto do ventilador. No terceiro, Shuu reconheceu o sapato que comprara pro filho da mulher que cuidava das roseiras do pai.
+
+Os três passaram quase uma hora abrindo portas.
+
+Do lado de fora, Naki esperava com os dois ônibus. Tinha feito o caminho duas vezes pra decorar onde precisava virar. Quando viu os três descerem sem ninguém, desligou os motores.
+
+Ken tirou o telefone. Touka atendera antes de ele conseguir pensar no que dizer.
+
+**Touka:**
+
+— Quantos?
+
+**Kaneki:**
+
+— Nenhum.
+
+Ela pediu que repetisse o endereço. A letra dela apareceu na lista compartilhada, ao lado do número da pensão. Depois, um horário.
+
+**Kaneki:**
+
+— O que é isso?
+
+**Touka:**
+
+— Hora em que eu vou chegar aí. Tem família esperando na porta do café. Você lembra quem ia dar a notícia?
+
+Ken sentou no meio-fio. Deixou que a água do chuveiro encharcasse a barra da calça.
+
+Quando a moto dobrou a esquina, já tinha conseguido decorar o nome do menino dos sapatos.
+
+<!-- fim do capítulo 50 -->
+
+## Capítulo 51 — Os donos da rua
+
+### Distrito 24
+
+A senhora da lanterna ouviu a proposta de Ken até o fim, pediu pra ver a planta que Slayer levava e rasgou o papel bem onde a linha azul atravessava a praça.
+
+**Moradora:**
+
+— Aqui tem gente enterrada.
+
+Slayer se agachou pra olhar o chão. Entre as pedras, no que o levantamento chamava de praça desocupada, havia datas e nomes riscados com ponta de faca.
+
+**Moradora:**
+
+— Os primeiros vieram trazer luz. Os segundos, água. Até hoje tenho dois recibos de mudança e nenhum endereço pra voltar.
+
+Touka pediu a lanterna emprestada. Seguiu com a mulher pelo túnel, anotando as curvas na palma da mão. Voltaram por uma galeria de teto baixo que cheirava a roupa secando.
+
+**Touka:**
+
+— Se a gente derrubar a parede da lavanderia, vocês perdem onde estender. Se abrir lá em cima, dá pra passar os canos pelo teto?
+
+**Moradora:**
+
+— Dá se o grandão subir pra segurar.
+
+Slayer olhou o vão. Tirou a ombreira esquerda e entregou a Ken.
+
+Ao fim da tarde a senhora levou o primeiro balde de água limpa até a praça. Lavou o nome do marido. Só então assinou, junto aos outros moradores, o convite pra que a Baluarte instalasse ali um posto permanente.
+
+<!-- fim do capítulo 51 -->
+
+## Capítulo 52 — Dois açúcares
+
+### Quatro meses depois
+
+A primeira manhã do :re começou com uma discussão sobre a altura dos pires. Arata colocara tudo na prateleira mais baixa, ao alcance de uma menina que já não precisava de banco pra chegar ao fogão.
+
+**Touka:**
+
+— Pai, eu tenho minha própria chave e pago metade do aluguel.
+
+**Arata:**
+
+— E vai continuar quebrando pires se guardar aí.
+
+Ela pegou três de uma vez. Quebrou um.
+
+Ken entrou pela porta da cozinha e, por sugestão de Arata, teve o bom senso de fingir que não vira nada. Terminou de pintar os dois pontos do letreiro. Da calçada, o reflexo do vidro permitia ver pai e filha trabalhando lado a lado.
+
+Yoshimura apareceu de terno, pediu um café com dois açúcares, mexeu por um minuto inteiro e entregou a xícara ao homem que tinha vindo com ele.
+
+**Arima:**
+
+— Eu não sabia que estava convidado.
+
+**Touka:**
+
+— Pra inauguração você tá. Pra jantar a gente ainda vai discutir.
+
+Da mesa junto à janela, Yomo olhou pro cunhado. Arata sustentou o olhar de Arima por um longo tempo. Depois tirou o pano do ombro.
+
+**Arata:**
+
+— Se ele ficar, vai me contar onde puseram o resto das coisas da Hikari.
+
+Arima se levantou pra puxar outra cadeira.
+
+<!-- fim do capítulo 52 -->
+
+## Capítulo 53 — A chave ainda serve
+
+### Depois do almoço
+
+Mutsuki encontrou o professor pela letra. Uma mulher do prédio da frente tinha publicado a foto de um cartão preso a um guarda-chuva esquecido. No canto, a correção minúscula de uma data. Haise também fazia aquele sete com dois riscos.
+
+Passou três tardes ensaiando como entraria. Na quarta choveu e um cliente segurou a porta aberta. Teve que entrar ou explicar por que estava ali.
+
+O lugar inteiro cheirava a ghoul.
+
+Ken estava atrás do balcão, tomando café com a moça de cabelo escuro. Ela cortou a ponta queimada de uma torrada, ficou com a parte crocante e entregou o miolo a ele.
+
+**Arata:**
+
+— Ken, você busca o pão amanhã?
+
+**Kaneki:**
+
+— Se o senhor me devolver a bicicleta.
+
+A naturalidade da resposta doeu mais que o cheiro. Mutsuki tinha preparado um discurso pra libertar o professor de alguém que o obrigava a se esconder. Naquela cozinha Ken discutia quem ia à padaria.
+
+**Kaneki:**
+
+— Mutsuki!
+
+Ele contornou o balcão, satisfeito de verdade. Era tão fácil acreditar naquele rosto.
+
+Mutsuki tirou a chave do Château do bolso e a colocou na mão estendida.
+
+**Mutsuki:**
+
+— Eu vim buscar o senhor. A gente pode ir agora?
+
+<!-- fim do capítulo 53 -->
+
+## Capítulo 54 — A mesa perto da porta
+
+### O último cliente
+
+Ken sentou na cadeira que deixava a entrada à vista do aluno. Fazia isso desde os primeiros depoimentos do caso Torso.
+
+**Kaneki:**
+
+— Me desculpa por ter ligado só duas vezes.
+
+**Mutsuki:**
+
+— Três. Na terceira eu não atendi.
+
+**Kaneki:**
+
+— Então por não ter ido.
+
+Mutsuki sentiu uma esperança tão súbita que quase deixou escapar um sorriso.
+
+**Mutsuki:**
+
+— Se eu conseguir a reintegração, o senhor larga tudo aqui?
+
+Ken fechou a mão em volta da chave.
+
+**Kaneki:**
+
+— Eu amo a Touka. Quero morar com ela. Ainda quero que você me conte como foi a sua semana, se quiser.
+
+**Mutsuki:**
+
+— Eu também amo você.
+
+Uma colher bateu no pires. Arata desligou o moedor.
+
+**Kaneki:**
+
+— Eu ouvi. E eu tenho que ser honesto com você sobre o que eu posso te dar.
+
+Mutsuki se levantou bruscamente. A lâmina passou junto ao rosto de Ken em direção a Touka. Ele segurou o pulso do aluno. Touka já estava saindo do alcance e conduzia a última cliente até os fundos.
+
+Lá fora, o reflexo de seis uniformes de Oggai apareceu no vidro.
+
+**Touka:**
+
+— Pai, leva todo mundo pra lavanderia. Ken, solta ele quando eu disser.
+
+Ela virou a placa pra fechado. Esperou o último passo na escada e derrubou a fileira de pires.
+
+**Touka:**
+
+— Agora!
+
+<!-- fim do capítulo 54 -->
+
+## Capítulo 55 — A torre
+
+### Acima dos trilhos
+
+A torre de manutenção tinha uma mesa, duas banquetas e uma janela que tremia à passagem de cada trem. Touka tirou uma lasca de louça do cabelo de Ken e a guardou no bolso.
+
+**Touka:**
+
+— Meu pai vai passar o resto da vida falando daquela prateleira.
+
+Ken começou a rir. A risada virou choro com uma facilidade que assustou os dois.
+
+Ele tinha deixado Mutsuki do outro lado da grade, chamando pelo professor. Queria voltar, explicar melhor, inventar uma frase que fizesse o rapaz querer viver sem precisar dele por perto.
+
+**Touka:**
+
+— Quando você foi pra CCG, o que achou que ia acontecer comigo se você morresse?
+
+**Kaneki:**
+
+— Eu deixei um…
+
+**Touka:**
+
+— Se for um envelope, escolhe bem como termina essa frase.
+
+Era um envelope. Tinha dinheiro, uma autorização e instruções pra devolver os livros.
+
+**Touka:**
+
+— Eu queria que você estivesse lá quando eu chegasse com o primeiro cliente. Você tava. Era isso que eu queria. Amanhã eu vou querer outra coisa. Você precisa estar vivo pra ouvir.
+
+O trem cobriu metade da resposta. Ela entendeu a outra metade e o beijou.
+
+Passaram aquela noite juntos. De manhã, Ken ligou pra Urie e contou o que acontecera. Pela primeira vez pediu ajuda antes de explicar o que pretendia fazer.
+
+<!-- fim do capítulo 55 -->
+
+## Capítulo 56 — A testemunha da noiva
+
+### Um envelope creme
+
+Yoriko tinha deixado dois lugares vagos no casamento. Um pra Touka. Outro pra qualquer desculpa esfarrapada que a amiga resolvesse levar de acompanhante.
+
+Takeomi riu quando ela explicou os cartões em branco. Guardou os dois no bolso interno do paletó.
+
+No dia seguinte, homens da CCG vieram buscá-la na padaria. Tinham uma fotografia das duas de uniforme escolar e uma pergunta sobre quem entregara as flores da cerimônia.
+
+**Yoriko:**
+
+— A floricultura. Querem o telefone?
+
+Só compreendeu a gravidade da situação quando viu o marido do outro lado do vidro e um investigador o impediu de entrar.
+
+### Distrito 24
+
+Touka recebeu a notícia de joelhos diante de uma bacia, com Nishiki segurando os cabelos dela. Tentou sair antes de enxaguar a boca.
+
+**Nishiki:**
+
+— Desde quando você não consegue sentir cheiro de café?
+
+**Touka:**
+
+— Desde que começaram a prender todo mundo que eu conheço.
+
+**Nishiki:**
+
+— E antes?
+
+Ela ficou quieta. Nishiki voltou com uma toalha. Entregou também o endereço de uma médica que trabalhava com Ogura.
+
+**Nishiki:**
+
+— A escolha de quem vai saber é sua.
+
+Touka pediu a Annette que levasse o pedido de habeas corpus a Takeomi. A consulta, marcou sozinha.
+
+<!-- fim do capítulo 56 -->
+
+## Capítulo 57 — O pedido
+
+### Uma notícia só dos dois
+
+Ken levou duas horas pra conseguir linha com o advogado. Quando voltou, encontrou Touka deitada no beliche de baixo, a mão enfiada entre as ripas de cima.
+
+**Touka:**
+
+— Tem um palavrão aqui que eu tenho certeza que foi o Ayato que escreveu.
+
+Ele se deitou ao lado dela. O colchão os empurrou pro meio.
+
+**Kaneki:**
+
+— O Takeomi conseguiu ver a Yoriko. Ela mandou perguntar se você gostou das flores.
+
+**Touka:**
+
+— Ken, eu tô grávida.
+
+Ele bateu a cabeça na cama de cima. Por uns segundos ela só conseguiu ver a nuca dele e a marca vermelha nascendo entre os cabelos.
+
+**Kaneki:**
+
+— E você? Como você tá?
+
+Touka apoiou a bochecha no ombro dele.
+
+**Touka:**
+
+— Assustada. Feliz. Com uma vontade absurda de contar pro meu pai. Ainda bem que você perguntou, porque eu tava pronta pra te bater se começasse a calcular quanto dinheiro tem no banco.
+
+**Kaneki:**
+
+— Já comecei.
+
+Ela deu um tapa leve no joelho dele.
+
+**Kaneki:**
+
+— Quer casar comigo?
+
+**Touka:**
+
+— Quero. E quero contar pra eles hoje.
+
+Mais tarde, na frente da Goat, ele repetiu o pedido. A resposta se perdeu quando Arata deixou cair uma pilha inteira de bandejas. Ayato precisou segurar o pai, que ria tanto que não conseguia ficar em pé.
+
+<!-- fim do capítulo 57 -->
+
+## Capítulo 58 — Um risco por dentro
+
+### A caixa de Hikari
+
+Arata guardava a caixa num daqueles lugares tão seguros que precisou chamar Yomo pra lembrar onde era. A madeira cheirava a sabão. Entre os anéis havia um retalho do vestido de Hikari.
+
+**Arata:**
+
+— Ela marcava o meu com a ponta de uma tesoura. Quando a gente tirava pra lavar louça, eu vivia tentando enfiar o dela.
+
+Touka encontrou o risco no aro maior. Arata estendeu a mão como se fosse vesti-lo mais uma vez. Fechou os dedos da filha sobre os dois.
+
+### Na volta
+
+Ken a esperava junto à tubulação que Slayer ajudara a instalar. Era o único lugar onde podiam falar sem que Hinami ouvisse do refeitório.
+
+**Touka:**
+
+— Esse aqui era do meu pai. Quero que você leve.
+
+Ken experimentou. O anel passou fácil demais pela junta do dedo. Quando baixou a mão, quase perdeu o presente pelo ralo.
+
+**Kaneki:**
+
+— Eu consigo mandar ajustar.
+
+**Touka:**
+
+— Deixa assim. Um dia a gente pode mostrar pro nosso filho o tamanho da mão do avô.
+
+Tirou do pescoço a corrente que usava e passou pelo aro. O fecho estava duro. Ken conseguiu abri-lo com a unha e o escondeu sob a camisa.
+
+Touka ficou com o anel da mãe. Na oficina, duas alianças novas esperavam pela cerimônia.
+
+<!-- fim do capítulo 58 -->
+
+## Capítulo 59 — Quantas cadeiras?
+
+### O pedido da cozinha
+
+O encarregado do refeitório recebeu três pedidos de extensão de mesas e nenhum de comida. Foi tirar satisfação pessoalmente. Encontrou Hinami medindo o corredor com uma trena e um livro de aritmética.
+
+**Encarregado:**
+
+— Quem tá dando essa festa?
+
+**Hinami:**
+
+— A Touka e o meu irmão. Eles vão casar sábado.
+
+O homem voltou pra cozinha. Tirou do bolso o rádio que usava pra pedir reposição de legumes.
+
+**Encarregado:**
+
+— Comando, o senhor tá sabendo do casamento?
+
+Houve uma pausa. Depois a voz de Slayer chegou a todos os cozinheiros do turno.
+
+**Slayer:**
+
+— Que casamento?
+
+### Uma hora depois
+
+Price trouxe a lista de ALFA. Sam entregou a de BRAVO. CHARLIE, DELTA, ECHO e FOXTROTT responderam no mesmo papel porque estavam usando a mesma mesa de oficina. GOLF pediu espaço pra uma cadeira de rodas. HOTEL e INDIA ofereceram os bancos. JULIETT, KILO e LIMA ficaram com os pratos. MIKE e NOVEMBER apareceram com músicos que discordavam sobre o repertório.
+
+Quando OSCAR, PAPA, QUEBEC, ROMEO, SIERRA e TANGO acabaram de confirmar, Hinami já precisava do verso.
+
+**Encarregado:**
+
+— Faltou UNIFORM.
+
+**Hinami:**
+
+— Eu sei contar até vinte e um. Esses cinco vão na mesa da família.
+
+Arima, que ajudava a carregar as cadeiras, parou tempo suficiente pra ler onde escreveram o nome dele.
+
+<!-- fim do capítulo 59 -->
+
+## Capítulo 60 — À mesma mesa
+
+### O casamento
+
+Touka descobriu que tinham contado as famílias dos alojamentos na comida, mas faltavam cadeiras pra elas no salão. Mandou abrir as divisórias. Quem chegou cedo passou a manhã montando uma mesa comprida até a lavanderia.
+
+Na entrada, Hide precisou fechar a corrente de Ken com um alicate emprestado de um mecânico.
+
+**Hide:**
+
+— Se você entregar isso pra qualquer outro padrinho, eu peço o divórcio.
+
+**Kaneki:**
+
+— Precisa casar comigo primeiro.
+
+Hide ajeitou a gola do traje cerimonial e deu um passo pra trás. A voz faltou na hora do último gracejo. Abraçou o amigo.
+
+Os dois noivos fizeram o gesto tradicional no ombro um do outro. Na troca das alianças, Touka pegou a mão errada de propósito pra ouvir Arata sussurrar a correção da primeira fila. Ayato ouviu também e começou a rir.
+
+Havia gente no corredor que vira os dois crescerem. Havia gente que os conhecia fazia uma noite. De onde Ken estava via as vinte e uma equipes, os amigos do Anteiku, os alunos do Château que tinham vindo, as famílias inteiras que a CCG empurrara até ali. Num canto, Mutsuki observava pela abertura da porta de serviço, a chave do professor na mão. Ninguém o vira chegar.
+
+### A primeira garfada
+
+Na quarta, Ken tinha tomado o comprimido de sempre. No sábado, pôde roubar do prato de Hide o pedaço de bolo com mais cobertura. Touka limpou o canto da boca dele com o polegar.
+
+**Touka:**
+
+— Sabe o que eu quero amanhã?
+
+**Kaneki:**
+
+— O quê?
+
+**Touka:**
+
+— Dormir até tarde. Você abre o café.
+
+Ken puxou a cadeira dela mais pra perto.
+
+**Kaneki:**
+
+— Combinado.
+
+Ficaram ali até que a última pessoa da mesa recebesse a sobremesa.
+
+<!-- fim do capítulo 60 -->

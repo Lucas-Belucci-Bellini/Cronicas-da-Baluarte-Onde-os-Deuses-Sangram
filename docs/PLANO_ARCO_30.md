@@ -12,7 +12,7 @@ No fim da operação contra os Tsukiyama, Eto confronta Haise com o nome Ken Kan
 
 A CCG abre a frente de Rushima contra a Aogiri. Furuta e Haise pressionam o editor de Sen Takatsuki. A própria escritora revela ao público que é ghoul. Presa, Eto orienta Kaneki a ler seu último livro como denúncia dos Washuu e da organização V. A investigação sobre Rize alcança Shachi, seu pai adotivo, morto por Arima ao se recusar a entregá-la. Furuta interroga Eto sobre o Rei de Um Olho e ela expõe sua posição na família. A execução iminente de Hinami aproxima os planos de Kaneki e de Ayato com Banjou.
 
-**Adaptação.** A prisão acontece agora. Ryoko, Koma e Irimi também são levados. Amon segue a ligação de Senda com Kanou antes de desaparecer. Dar a Shachi uma decisão sobre Rize e mostrar o custo da obediência de Arima. Antecipar a manobra de Furuta sem revelar aos personagens o que o leitor já sabe.
+**Adaptação.** No anime, Hinami já está na Cochlea desde a operação do leilão e o perigo imediato é a execução. Na fanfic ela ajudou os resgatados, voltou ao Anteiku e faz o dever com Ryoko no fim do capítulo 50 do arco 29. A ordem de transferência ligada ao leilão antecede a prisão na quarta-feira, no capítulo 2 do arco 30. Ryoko, Koma e Irimi também são levados. Amon segue a ligação de Senda com Kanou antes de desaparecer. Dar a Shachi uma decisão sobre Rize e mostrar o custo da obediência de Arima. Antecipar a manobra de Furuta sem revelar aos personagens o que o leitor já sabe.
 
 ## [14 · VOLT — Escuridão Branca](https://www.crunchyroll.com/pt-br/watch/G6MEX7QVR/white-darkness) · 11–25
 
