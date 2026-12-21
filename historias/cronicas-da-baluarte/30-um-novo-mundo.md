@@ -6895,6 +6895,24 @@ Ken nem viu de onde vinha. Sentiu. Uma pancada do lado direito, logo abaixo do b
 
 Ficou um tempo ali, deitado de lado, com terra no visor, ouvindo a chuva.
 
+Na galeria superior, Bumblebee encontrou uma flor branca caída entre os fragmentos do teto. Abaixou-se para observá-la. A pequena planta parecia completamente deslocada naquele edifício.
+
+Optimus acompanhava a saída dos últimos sobreviventes daquela galeria. Uma senhora parou diante dele, incapaz de decidir se devia agradecer ou correr.
+
+— Está tudo bem — disse Optimus, mantendo distância. — Seus acompanhantes estão esperando.
+
+Ela olhou para Bumblebee. O rádio do Autobot soltou algumas notas alegres, e a senhora finalmente seguiu os demais.
+
+Dante apareceu ao lado de Vergil.
+
+— Um jardim subterrâneo. Quem diria?
+
+Vergil observou as flores espalhadas.
+
+— Alguém cuidava dele.
+
+Dante perdeu a vontade de fazer outra piada. Aquele lugar tinha sido construído para esconder pessoas, mas alguém ainda encontrara tempo para cultivar flores.
+
 ### Uma luz verde
 
 Através da terra no visor, Ken viu uma luz no alto.
@@ -7090,6 +7108,22 @@ Yoshitoki olhou pra Marude por cima da asa. Não parecia zangado. Parecia triste
 A asa se abriu. Marude sentiu o golpe no peito antes de ver. Foi jogado contra a parede da cabine, bateu a nuca num extintor e escorregou pro chão.
 
 A última coisa que viu antes de apagar foi o diretor-geral de pé, com a asa recolhida pela metade, olhando pela janela redonda da cabine pros riscos brancos que começavam a descer sobre a Cochlea, do outro lado da baía.
+
+Na embarcação que deixava Rushima, Morales descobriu que uma das passageiras não sabia onde estava o restante da família. Ela repetia os nomes dos irmãos, tentando não esquecer nenhum.
+
+Hampton procurou uma cadeira para ela, mas a mulher preferiu ficar junto à janela. Ele permaneceu por perto enquanto os prédios da costa apareciam no horizonte.
+
+— Vocês são da CCG? — perguntou ela.
+
+— Não.
+
+— Então de onde vieram?
+
+Morales olhou para Hampton.
+
+— Essa explicação vai demorar um pouco.
+
+A mulher não insistiu. Quando outra passageira começou a chorar, foi ela quem se aproximou e ofereceu companhia. Hampton percebeu que, mesmo sem conhecer o destino da viagem, as duas já tinham começado a cuidar uma da outra.
 
 ### A janela
 
@@ -7349,6 +7383,24 @@ Arima não respondeu.
 
 O canto da boca de Arima subiu de novo. Dessa vez ficou mais tempo.
 
+Do outro lado da galeria, Benio encontrou Rokuro sentado junto aos sobreviventes. Ele estava tentando explicar a uma criança por que Bumblebee conseguia falar pelo rádio.
+
+— Mas ele é um carro? — perguntou o menino.
+
+— Também.
+
+— E você vira carro?
+
+— Não.
+
+— Então ele é melhor.
+
+Kamui soltou uma gargalhada. Rokuro ergueu as mãos, rendido.
+
+Shimon chegou acompanhado de Mayura. A médica que estava com eles informou que as famílias poderiam permanecer juntas durante o atendimento. A notícia percorreu o grupo com uma rapidez que nenhuma comunicação oficial conseguiria igualar.
+
+Benio observou a criança procurar a mãe e se levantar imediatamente quando a encontrou. Rokuro ficou em silêncio. Por alguns instantes, o barulho distante da prisão pareceu pertencer a outro lugar.
+
 ### O rádio
 
 O rádio no colarinho de Arima chamou.
@@ -7562,6 +7614,24 @@ Ken virou. Touka tinha tirado do bolso a folha de Hinami. Tinha mostrado a folha
 — A Annette já tem a foto. O original é teu. Você prometeu pra ela.
 
 Ken pegou a folha no ar.
+
+Sam Fisher encontrou Ford Brody junto a um grupo de funcionários da prisão que aguardavam atendimento. Um deles ainda vestia o uniforme da CCG e mantinha os olhos baixos sempre que algum ghoul passava.
+
+Ford ofereceu-lhe água.
+
+— Não vai perguntar o que eu fiz aqui?
+
+— O pessoal responsável por isso vai conversar com você depois. Agora você precisa de atendimento.
+
+O homem aceitou a garrafa, mas não bebeu imediatamente.
+
+Uma das pessoas libertadas reconheceu o funcionário. Parou, olhou para ele e seguiu em frente sem dizer nada. Ford percebeu a tensão e deu espaço aos dois.
+
+Sam acompanhou com os olhos a mulher até ela desaparecer entre os demais sobreviventes.
+
+— Vai levar tempo — disse Ford.
+
+Sam assentiu. Nenhum deles tentou transformar aquele encontro numa reconciliação que ainda não existia.
 
 ### Isolamento
 
