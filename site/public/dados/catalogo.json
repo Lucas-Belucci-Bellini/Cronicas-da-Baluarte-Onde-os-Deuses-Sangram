@@ -4,9 +4,9 @@
       "id": "cronicas-da-baluarte",
       "titulo": "Crônicas da Baluarte: Onde os Deuses Sangram",
       "original": "originais/Crônicas de Baluarte_ Onde os Deuses Sangram.md.md",
-      "bytes": 12535683,
-      "linhas": 249862,
-      "sha256": "31a30d08a7378aa62be21b2cb4c50375fe2c76a3a2ceb1b3a78b9226e73dc008",
+      "bytes": 12561606,
+      "linhas": 250576,
+      "sha256": "239477db963c40062a619712746a6c94f831e58996e249753a0f24e156b32283",
       "partes": [
         {
           "arquivo": "01-a-chegada-do-caos.md",
@@ -9272,10 +9272,10 @@
         {
           "arquivo": "28-a-ruptura.md",
           "titulo": "A Ruptura",
-          "bytes": 682124,
-          "linhas": 19241,
+          "bytes": 708047,
+          "linhas": 19955,
           "linha_inicial": 230622,
-          "sha256": "bd546396450236996a5a04ad9f5ad857cadd290a25e8721d155ee67a68bac7e8",
+          "sha256": "dbf5b841a3986a120c43d99e4dd9f6d954f840ecc8c69f0a50c6a968ee5021e3",
           "extra": false,
           "capitulos": [
             {
@@ -9857,7 +9857,7 @@
             {
               "t": "Capítulo 97 — A escolha da casa",
               "n": "97",
-              "p": 756,
+              "p": 758,
               "x": false
             },
             {
@@ -9881,19 +9881,19 @@
             {
               "t": "Capítulo 101 — A véspera da véspera",
               "n": "101",
-              "p": 746,
+              "p": 1041,
               "x": false
             },
             {
               "t": "Capítulo 102 — Vinte e duas horas",
               "n": "102",
-              "p": 742,
+              "p": 1867,
               "x": false
             },
             {
               "t": "Capítulo 103 — Gente na rua",
               "n": "103",
-              "p": 798,
+              "p": 1347,
               "x": false
             },
             {
@@ -9923,13 +9923,13 @@
             {
               "t": "Capítulo 108 — O último ato",
               "n": "108",
-              "p": 1966,
+              "p": 2767,
               "x": false
             },
             {
               "t": "Capítulo 109 — O laboratório",
               "n": "109",
-              "p": 731,
+              "p": 845,
               "x": false
             },
             {
@@ -9959,13 +9959,13 @@
             {
               "t": "Capítulo 114 — A assinatura",
               "n": "114",
-              "p": 1215,
+              "p": 1518,
               "x": false
             },
             {
               "t": "Capítulo 115 — Voltamos",
               "n": "115",
-              "p": 1151,
+              "p": 1184,
               "x": false
             },
             {
@@ -9977,7 +9977,7 @@
             {
               "t": "Capítulo 117 — Quatro condições",
               "n": "117",
-              "p": 1822,
+              "p": 3062,
               "x": false
             }
           ]
@@ -11294,14 +11294,14 @@
     }
   ],
   "verificacao": {
-    "quando": "2026-12-21T00:57:49.433Z",
+    "quando": "2026-12-21T02:31:32.038Z",
     "por": "site/scripts/preparar.ts",
     "historias": [
       {
         "id": "cronicas-da-baluarte",
         "ok": true,
-        "bytes": 12535683,
-        "sha256": "31a30d08a7378aa62be21b2cb4c50375fe2c76a3a2ceb1b3a78b9226e73dc008",
+        "bytes": 12561606,
+        "sha256": "239477db963c40062a619712746a6c94f831e58996e249753a0f24e156b32283",
         "partes": 28
       },
       {
