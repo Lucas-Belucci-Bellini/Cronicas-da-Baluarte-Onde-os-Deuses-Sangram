@@ -11678,9 +11678,9 @@
       "id": "equipes-da-baluarte",
       "titulo": "Equipes da Baluarte: ALFA a UNIFORM",
       "original": "originais/Equipes ALFA e BRAVO e CHARLIE e DELTA e ECHO e Foxtrott e Golf e Hotel e India e  Juliett e Kilo e Mike e November e Oscar e Papa e Quebec e Romeo e   Sierra.md",
-      "bytes": 11199639,
-      "linhas": 2776,
-      "sha256": "f76531f7fb3800c1352d41cf04f201ba2060528ab9f62a797f6268ea921feba6",
+      "bytes": 11199723,
+      "linhas": 2780,
+      "sha256": "869b76cd634c14e301b3237c50788e55e7e74515cd8c5e88056a2808c7f2924f",
       "partes": [
         {
           "arquivo": "01-nave-de-transporte.md",
@@ -11702,16 +11702,16 @@
         {
           "arquivo": "02-alfa.md",
           "titulo": "ALFA",
-          "bytes": 6275,
-          "linhas": 190,
+          "bytes": 6359,
+          "linhas": 194,
           "linha_inicial": 1487,
-          "sha256": "75a4d33a216d7687654f7cf90ee6e18dcfc36b4db3e7bbe9e1145648ba69f3f8",
+          "sha256": "ba38ebc526c1e952a56c31f92eef5ff010d83c86f8fba632a236b8f79e566315",
           "extra": false,
           "capitulos": [
             {
               "t": "ALFA",
               "n": null,
-              "p": 962,
+              "p": 973,
               "x": false
             }
           ]
@@ -11721,7 +11721,7 @@
           "titulo": "BRAVO",
           "bytes": 1157,
           "linhas": 58,
-          "linha_inicial": 1677,
+          "linha_inicial": 1681,
           "sha256": "2c1ffde5d3fe8e3a5897746c8acf33b28f92ef0ff36302063ca5f5ace17d6d25",
           "extra": false,
           "capitulos": [
@@ -11738,7 +11738,7 @@
           "titulo": "CHARLIE",
           "bytes": 2031,
           "linhas": 76,
-          "linha_inicial": 1735,
+          "linha_inicial": 1739,
           "sha256": "433a8a3a155a7ee1174c7609e4db0ed5eac8503752708de1eb380ef32132d048",
           "extra": false,
           "capitulos": [
@@ -11755,7 +11755,7 @@
           "titulo": "DELTA",
           "bytes": 1401,
           "linhas": 72,
-          "linha_inicial": 1811,
+          "linha_inicial": 1815,
           "sha256": "721a1c30ed8ef0386cc3ef79f6c52387a0e020653749c9b31af41cfcace13f3f",
           "extra": false,
           "capitulos": [
@@ -11772,7 +11772,7 @@
           "titulo": "ECHO",
           "bytes": 329,
           "linhas": 34,
-          "linha_inicial": 1883,
+          "linha_inicial": 1887,
           "sha256": "5f6013b324b3b78db8d8e2e70d61b5f674719a63703c23b00d86a01994adf416",
           "extra": false,
           "capitulos": [
@@ -11789,7 +11789,7 @@
           "titulo": "FOXTROTT",
           "bytes": 370,
           "linhas": 56,
-          "linha_inicial": 1917,
+          "linha_inicial": 1921,
           "sha256": "f26ccc8c60e87e75bbb72817c10a15706cb283955ab50f8ac12c65d9163be735",
           "extra": false,
           "capitulos": [
@@ -11806,7 +11806,7 @@
           "titulo": "GOLF",
           "bytes": 401,
           "linhas": 54,
-          "linha_inicial": 1973,
+          "linha_inicial": 1977,
           "sha256": "1f7d9dfee03382f80e84b07fab75d4579144030f58fc011847c627a5bd147214",
           "extra": false,
           "capitulos": [
@@ -11823,7 +11823,7 @@
           "titulo": "HOTEL",
           "bytes": 282,
           "linhas": 58,
-          "linha_inicial": 2027,
+          "linha_inicial": 2031,
           "sha256": "a8c4e3c7f99269b739ad724483a04763bd4bac1b480035d85c1bb3f80ceacfcc",
           "extra": false,
           "capitulos": [
@@ -11840,7 +11840,7 @@
           "titulo": "INDIA",
           "bytes": 995,
           "linhas": 10,
-          "linha_inicial": 2085,
+          "linha_inicial": 2089,
           "sha256": "3f93a883c827ec91a6cbcc7e9ef6fab4108d06096d31abecfdfcc5233d39bd3b",
           "extra": false,
           "capitulos": [
@@ -11857,7 +11857,7 @@
           "titulo": "JULIETT",
           "bytes": 1011,
           "linhas": 14,
-          "linha_inicial": 2095,
+          "linha_inicial": 2099,
           "sha256": "6fa5e9087de2f26df27588811abc447d954dee4425510e9efc63cf7b36220102",
           "extra": false,
           "capitulos": [
@@ -11874,7 +11874,7 @@
           "titulo": "KILO",
           "bytes": 929,
           "linhas": 14,
-          "linha_inicial": 2109,
+          "linha_inicial": 2113,
           "sha256": "ffb6a6c38c1bb82cc6c15828a225c8d0fb16f1d198e34273d8b879865a7abf39",
           "extra": false,
           "capitulos": [
@@ -11891,7 +11891,7 @@
           "titulo": "LIMA",
           "bytes": 581,
           "linhas": 17,
-          "linha_inicial": 2123,
+          "linha_inicial": 2127,
           "sha256": "b2666e44ddce8e5a5f65c4a55aa24d3b1895e925df467deba4ed5baceb1164e3",
           "extra": false,
           "capitulos": [
@@ -11908,7 +11908,7 @@
           "titulo": "MIKE",
           "bytes": 2278,
           "linhas": 146,
-          "linha_inicial": 2140,
+          "linha_inicial": 2144,
           "sha256": "a34b247de24800f1373489a6f0ccea6a941e9be7119e173979298c25098736bb",
           "extra": false,
           "capitulos": [
@@ -11925,7 +11925,7 @@
           "titulo": "NOVEMBER",
           "bytes": 81,
           "linhas": 10,
-          "linha_inicial": 2286,
+          "linha_inicial": 2290,
           "sha256": "fcfc89d96fd69fb8ac2cf6c68974b81d75b230291342d113860ce5680c149d8e",
           "extra": false,
           "capitulos": [
@@ -11942,7 +11942,7 @@
           "titulo": "OSCAR",
           "bytes": 6906,
           "linhas": 208,
-          "linha_inicial": 2296,
+          "linha_inicial": 2300,
           "sha256": "1dcdb0819fe30b7d0b2060926632db2565028bc363ca8449afdfaa1a94e3247d",
           "extra": false,
           "capitulos": [
@@ -11959,7 +11959,7 @@
           "titulo": "PAPA",
           "bytes": 366,
           "linhas": 20,
-          "linha_inicial": 2504,
+          "linha_inicial": 2508,
           "sha256": "45b5a0913e4b13bba2337a791b5f1cb2a0ba6d5472e38dcd8dd28aa90451c515",
           "extra": false,
           "capitulos": [
@@ -11976,7 +11976,7 @@
           "titulo": "QUEBEC",
           "bytes": 2644,
           "linhas": 36,
-          "linha_inicial": 2524,
+          "linha_inicial": 2528,
           "sha256": "e2b43575d9787733e2be7e6bf6258bb98dad39276408b130a8e88253f3c0707c",
           "extra": false,
           "capitulos": [
@@ -11993,7 +11993,7 @@
           "titulo": "ROMEO",
           "bytes": 3084,
           "linhas": 92,
-          "linha_inicial": 2560,
+          "linha_inicial": 2564,
           "sha256": "8a1435f08f53570ca1fd0f65e5e4440c111b8ff564599b376a365a606a853eb9",
           "extra": false,
           "capitulos": [
@@ -12010,7 +12010,7 @@
           "titulo": "SIERRA",
           "bytes": 335,
           "linhas": 48,
-          "linha_inicial": 2652,
+          "linha_inicial": 2656,
           "sha256": "1db3738c52cf0f8fd47b141e117aeacab478f2bde31e97215ba790f63a365e4a",
           "extra": false,
           "capitulos": [
@@ -12027,7 +12027,7 @@
           "titulo": "TANGO",
           "bytes": 1009,
           "linhas": 28,
-          "linha_inicial": 2700,
+          "linha_inicial": 2704,
           "sha256": "fafc7c636b71d21c44b0aa08ac571720b879ade3cb14713c2232f5bc93eb905f",
           "extra": false,
           "capitulos": [
@@ -12044,7 +12044,7 @@
           "titulo": "UNIFORM",
           "bytes": 722,
           "linhas": 16,
-          "linha_inicial": 2728,
+          "linha_inicial": 2732,
           "sha256": "180e9594a726ca7168163b35818f16e441ca37d4345c2af3f24f338f4ea1c2a0",
           "extra": false,
           "capitulos": [
@@ -13000,7 +13000,7 @@
     }
   ],
   "verificacao": {
-    "quando": "2026-12-22T18:29:03.251Z",
+    "quando": "2026-12-22T20:43:40.476Z",
     "por": "site/scripts/preparar.ts",
     "historias": [
       {
@@ -13013,8 +13013,8 @@
       {
         "id": "equipes-da-baluarte",
         "ok": true,
-        "bytes": 11199639,
-        "sha256": "f76531f7fb3800c1352d41cf04f201ba2060528ab9f62a797f6268ea921feba6",
+        "bytes": 11199723,
+        "sha256": "869b76cd634c14e301b3237c50788e55e7e74515cd8c5e88056a2808c7f2924f",
         "partes": 23
       },
       {
