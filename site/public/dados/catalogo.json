@@ -4,9 +4,9 @@
       "id": "cronicas-da-baluarte",
       "titulo": "Crônicas da Baluarte: Onde os Deuses Sangram",
       "original": "originais/Crônicas de Baluarte_ Onde os Deuses Sangram.md.md",
-      "bytes": 14578316,
-      "linhas": 310257,
-      "sha256": "4cccf877cfbd6dab065016a8237d84d61b224b64a551dcba84f0f9105c34e466",
+      "bytes": 14635022,
+      "linhas": 311839,
+      "sha256": "eb2a0ca9ddce6f6148254f03737d7570e372ee2f9959c86fd62fc63067d6bf78",
       "partes": [
         {
           "arquivo": "01-a-chegada-do-caos.md",
@@ -11674,10 +11674,10 @@
         {
           "arquivo": "32-herois-alem-das-individualidades-ii.md",
           "titulo": "Heróis Além das Individualidades II",
-          "bytes": 317533,
-          "linhas": 9903,
+          "bytes": 374239,
+          "linhas": 11485,
           "linha_inicial": 300355,
-          "sha256": "5a61fe9333e5d1b898ca51f25ae84feacba8d83b0097afc03ae7d80fdce05499",
+          "sha256": "7c0598ba31220ded804aa4dd6a60cc65124cbaed47d1ff09433c7d3c629e90ea",
           "extra": false,
           "capitulos": [
             {
@@ -11978,6 +11978,66 @@
               "t": "Capítulo 50 — Convicção",
               "n": "50",
               "p": 1013,
+              "x": false
+            },
+            {
+              "t": "Capítulo 51 — Uma pessoa só",
+              "n": "51",
+              "p": 1048,
+              "x": false
+            },
+            {
+              "t": "Capítulo 52 — Como a gente ensaiou",
+              "n": "52",
+              "p": 959,
+              "x": false
+            },
+            {
+              "t": "Capítulo 53 — Assento marcado",
+              "n": "53",
+              "p": 879,
+              "x": false
+            },
+            {
+              "t": "Capítulo 54 — O nome dele",
+              "n": "54",
+              "p": 926,
+              "x": false
+            },
+            {
+              "t": "Capítulo 55 — Uma porção de gente",
+              "n": "55",
+              "p": 999,
+              "x": false
+            },
+            {
+              "t": "Capítulo 56 — Espadachim",
+              "n": "56",
+              "p": 934,
+              "x": false
+            },
+            {
+              "t": "Capítulo 57 — O preço",
+              "n": "57",
+              "p": 954,
+              "x": false
+            },
+            {
+              "t": "Capítulo 58 — Sempre falta um",
+              "n": "58",
+              "p": 949,
+              "x": false
+            },
+            {
+              "t": "Capítulo 59 — Aberto até tarde",
+              "n": "59",
+              "p": 1050,
+              "x": false
+            },
+            {
+              "t": "Capítulo 60 — A última criança",
+              "n": "60",
+              "p": 1200,
               "x": false
             }
           ]
@@ -13311,14 +13371,14 @@
     }
   ],
   "verificacao": {
-    "quando": "2026-12-22T21:24:05.735Z",
+    "quando": "2026-12-22T21:29:14.182Z",
     "por": "site/scripts/preparar.ts",
     "historias": [
       {
         "id": "cronicas-da-baluarte",
         "ok": true,
-        "bytes": 14578316,
-        "sha256": "4cccf877cfbd6dab065016a8237d84d61b224b64a551dcba84f0f9105c34e466",
+        "bytes": 14635022,
+        "sha256": "eb2a0ca9ddce6f6148254f03737d7570e372ee2f9959c86fd62fc63067d6bf78",
         "partes": 32
       },
       {
