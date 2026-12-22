@@ -8887,9 +8887,9 @@ Os homens do Wolf levantaram as armas. Chris pôs o corpo na frente da cadeira d
 
 Hinami sentiu antes dele.
 
-Sentiu o ar se mover. Um deslocamento pequeno, uma mudança de pressão, como a que a cela fazia antes de começar a descer. Ela não pensou. A kagune dela saiu das costas, um leque de pétalas grossas, cor de ferrugem, e se abriu entre Furuta e Ken no momento exato em que Furuta, que ainda estava aplaudindo, deixou de estar no degrau.
+Sentiu o ar se mover. Um deslocamento pequeno, uma mudança de pressão, como a que a cela fazia antes de começar a descer. Ela não pensou. A kagune dela saiu das costas, duas asas largas, cor de ferrugem, e quatro espinhos compridos entre elas. As asas se fecharam entre Furuta e Ken no momento exato em que Furuta, que ainda estava aplaudindo, deixou de estar no degrau.
 
-Ele estava no ar, a meio caminho do pescoço de Ken, e então não estava mais. A kagune de Hinami o pegou de lado e o arremessou contra a parede do corredor com tanta força que o concreto rachou em estrela.
+Ele estava no ar, a meio caminho do pescoço de Ken, e então não estava mais. Os espinhos o pegaram de lado e o arremessaram contra a parede do corredor com tanta força que o concreto rachou em estrela.
 
 Furuta caiu sentado no chão.
 

@@ -6,9 +6,9 @@
       "titulo": "Crônicas da Baluarte: Onde os Deuses Sangram",
       "original": "originais/Crônicas de Baluarte_ Onde os Deuses Sangram.md.md",
       "pasta": "historias/cronicas-da-baluarte",
-      "bytes": 13731507,
-      "linhas": 282947,
-      "sha256": "adc521c55a46197ba106ff641b47476d0df885667bfcbc3ea72e2220fe868709",
+      "bytes": 13733476,
+      "linhas": 283015,
+      "sha256": "979ec041ab3343184c0f864f64362995d7a938ca7f5048769e1403da4fd960a5",
       "partes": [
         {
           "ordem": 0,
@@ -276,16 +276,16 @@
           "titulo": "Entre Humanos e Monstros",
           "tipo": "texto",
           "linha_inicial": 210101,
-          "linhas": 20841,
-          "bytes": 690966,
-          "sha256": "8ab5d01924aa526af3994fbbd9a3bc088b03ef41c3e9401616216ce5960b9cd4"
+          "linhas": 20909,
+          "bytes": 692901,
+          "sha256": "48a7ed7b726bf2690a966b6fe77a1aceddb2080cdcb47373b4c60cc7c8f2f4f2"
         },
         {
           "ordem": 27,
           "arquivo": "28-a-ruptura.md",
           "titulo": "A Ruptura",
           "tipo": "texto",
-          "linha_inicial": 230942,
+          "linha_inicial": 231010,
           "linhas": 19987,
           "bytes": 709792,
           "sha256": "a6d268a61909031b3d5ff66067b33f54d506db2a280b74e06cf4bc1b127afb9f"
@@ -295,7 +295,7 @@
           "arquivo": "29-identidades-divididas.md",
           "titulo": "Identidades Divididas",
           "tipo": "texto",
-          "linha_inicial": 250929,
+          "linha_inicial": 250997,
           "linhas": 5713,
           "bytes": 168107,
           "sha256": "e460480dde2f62cae76c3f188b87fd320f1f649c207f3e9f0bc20b979b9ba04e"
@@ -305,10 +305,10 @@
           "arquivo": "30-um-novo-mundo.md",
           "titulo": "Um Novo Mundo",
           "tipo": "texto",
-          "linha_inicial": 256642,
+          "linha_inicial": 256710,
           "linhas": 26306,
-          "bytes": 987777,
-          "sha256": "5bf5d191d359c072d2b469988030306352156951ecfd8a35e27daaecabd93113"
+          "bytes": 987811,
+          "sha256": "c32717c982fd5ca3438fc95b53f2981fea43b0827c97911219c448fb678dde07"
         }
       ]
     },

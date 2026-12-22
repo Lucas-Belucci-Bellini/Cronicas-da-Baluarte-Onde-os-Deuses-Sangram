@@ -26,6 +26,8 @@ Kaneki abre a cela de Hinami, disposto a ficar para trás. Yomo protege os sobri
 
 **A música.** Ryoko cantava costurando e fazia a segunda voz. Na cela, Hinami deixa um silêncio onde a mãe entrava. Os outros presos aprendem a preencher esse lugar, e no capítulo 27 o prédio inteiro faz isso.
 
+**A kagune de Hinami.** Duas asas da mãe, que protegem, e quatro espinhos do pai, que atacam (27/47 e 30/39). Ela não quer vingança.
+
 **A Cochlea.** Distrito 23. Por fora, prédio baixo e poligonal, paredes escuras inclinadas, água e árvores em volta, terraço com um grande ventilador redondo. Por dentro, um vão central aberto e profundo. Quatro pisos de detenção, cada um com dois níveis: comuns (1 e 2), S (3 e 4), SS (5 e 6, onde fica Hinami), SSS (7 e 8). Compactador no fundo. Paredes de aço quinque, supressor de Rc borrifado às cinco da manhã e às cinco da tarde, ensopado às onze, volta na passarela às duas.
 
 **Reforços da CCG.** No capítulo 25, a central da Cochlea pede apoio a Rushima e às demais operações. Arai acompanha os feridos da ilha até o hospital. Endo termina de evacuar a estação. Só chegam no capítulo 48, depois que o último barco da Baluarte saiu pelos dutos. Ajudam os feridos da prisão sem descobrir o destino dos fugitivos.

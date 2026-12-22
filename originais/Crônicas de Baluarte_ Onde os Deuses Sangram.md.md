@@ -222726,11 +222726,13 @@ E então alguma coisa o acertou de lado.
 
 Não era Touka. Era Hinami.
 
-Hinami, que não tinha corrido. Hinami, que tinha ficado parada no caminho da margem, com os sapatos na mão, olhando a lâmina do pai bater na única pessoa que tinha mandado ela fugir. Das costas dela tinha saído uma coisa que ninguém tinha ensinado a ela: um kagune largo, curvo, em forma de pétalas, que Amon, se estivesse olhando, teria reconhecido. Era parecido com a lâmina branca. Era do pai. E era da mãe. Era dela.
+Hinami, que não tinha corrido. Hinami, que tinha ficado parada no caminho da margem, com os sapatos na mão, olhando a lâmina do pai bater na única pessoa que tinha mandado ela fugir. Das costas dela tinha saído uma coisa que ninguém tinha ensinado a ela: duas pétalas largas, abertas como asas de borboleta, e entre elas quatro espinhos compridos que se mexiam de leve na ponta. Amon, se estivesse olhando, teria reconhecido os espinhos. Eram iguais à lâmina branca. Eram do pai.
+
+As asas eram da mãe. Mado reconheceu as duas coisas. Foi a última que ele reconheceu a tempo.
 
 Mado voou contra o pilar oposto. As duas quinques caíram da mão dele.
 
-Hinami ficou de pé, no meio do concreto, com as pétalas abertas atrás dela, ofegando. Olhava para Mado caído. Para o sangue que escorria da testa dele, da boca, do lado do corpo, onde as pétalas tinham entrado.
+Hinami ficou de pé, no meio do concreto, com as pétalas abertas atrás dela, ofegando. Olhava para Mado caído. Para o sangue que escorria da testa dele, da boca, do lado do corpo, onde os espinhos tinham entrado.
 
 Mado tentou levantar. Não conseguiu. Ficou de joelhos, as mãos no chão.
 
@@ -222746,7 +222748,7 @@ Ninguém tinha perguntado nada. Ela disse assim mesmo.
 
 — Eu não vou. Ela pediu. — A voz falhou e voltou. — Eu não sou o senhor.
 
-As pétalas recuaram para dentro das costas dela. Ela virou e correu até Touka, que estava encostada no pilar, e se ajoelhou do lado dela, chorando.
+As asas se fecharam, os espinhos recuaram para dentro das costas dela. Ela virou e correu até Touka, que estava encostada no pilar, e se ajoelhou do lado dela, chorando.
 
 ### O fim
 
@@ -223059,6 +223061,72 @@ Ghost ficou olhando para o homem sentado no bloco de concreto.
 **Ghost:**
 
 — Não está. Mas vai ficar de pé. Tem cara disso.
+
+### A página de cima
+
+No quarto pequeno em cima do Anteiku, o prato estava no chão, do lado do colchão, desde o meio-dia. O de ontem também tinha voltado cheio.
+
+Touka sentou no chão e empurrou o prato com um dedo.
+
+**Hinami:**
+
+— Eu comi.
+
+**Touka:**
+
+— Comeu nada.
+
+Hinami estava virada para a parede. Tinha tirado os óculos do pai e segurava uma das hastes. Do lado de fora, a chuva tinha parado, e a calha pingava devagar em cima do toldo.
+
+**Hinami:**
+
+— Ela foi lá por causa do meu caderno.
+
+**Touka:**
+
+— Ela foi porque quis.
+
+**Hinami:**
+
+— Se não tivesse caderno, ela não ia. Se não tivesse eu, ela não dava a comida dela para ninguém. O médico falou. Eu escutei do corredor.
+
+Touka procurou alguma coisa para dizer e não achou. A chuva pingou. Pingou de novo.
+
+**Hinami:**
+
+— Touka-san. Precisa ter eu?
+
+Perguntou baixinho, com educação, como quem pergunta se pode deixar o resto no prato.
+
+Touka tinha feito aquela mesma pergunta para um teto, anos antes, com o irmão dormindo do lado. Ninguém tinha respondido. Deitou no chão, porque sentada ficava alta demais, e encostou a testa nas costas dela.
+
+**Touka:**
+
+— Quando você pôs os óculos, o que foi que ela falou?
+
+Demorou.
+
+**Hinami:**
+
+— Que ficou grande não. Isso fui eu.
+
+**Touka:**
+
+— E ela?
+
+**Hinami:**
+
+— "Então cresce."
+
+**Touka:**
+
+— Então.
+
+As costas de Hinami começaram a tremer. Touka passou o braço por cima dela e segurou. Não mandou parar. Não disse que ia passar, porque não sabia se ia.
+
+Foi só muito depois, quando Touka já achava que ela tinha dormido, que a mão de Hinami saiu de baixo do cobertor, tateou o chão e puxou o prato.
+
+Comeu três bocados. Contou os três em voz alta, para Touka não precisar perguntar.
 
 ### No andar de cima do sebo
 
@@ -265528,9 +265596,9 @@ Os homens do Wolf levantaram as armas. Chris pôs o corpo na frente da cadeira d
 
 Hinami sentiu antes dele.
 
-Sentiu o ar se mover. Um deslocamento pequeno, uma mudança de pressão, como a que a cela fazia antes de começar a descer. Ela não pensou. A kagune dela saiu das costas, um leque de pétalas grossas, cor de ferrugem, e se abriu entre Furuta e Ken no momento exato em que Furuta, que ainda estava aplaudindo, deixou de estar no degrau.
+Sentiu o ar se mover. Um deslocamento pequeno, uma mudança de pressão, como a que a cela fazia antes de começar a descer. Ela não pensou. A kagune dela saiu das costas, duas asas largas, cor de ferrugem, e quatro espinhos compridos entre elas. As asas se fecharam entre Furuta e Ken no momento exato em que Furuta, que ainda estava aplaudindo, deixou de estar no degrau.
 
-Ele estava no ar, a meio caminho do pescoço de Ken, e então não estava mais. A kagune de Hinami o pegou de lado e o arremessou contra a parede do corredor com tanta força que o concreto rachou em estrela.
+Ele estava no ar, a meio caminho do pescoço de Ken, e então não estava mais. Os espinhos o pegaram de lado e o arremessaram contra a parede do corredor com tanta força que o concreto rachou em estrela.
 
 Furuta caiu sentado no chão.
 
