@@ -7650,11 +7650,11 @@ A metade esquerda da sala correu pra pegar as maletas. A metade direita ficou ol
 
 **Price:**
 
-— A gente resolveu que não ia chamar atenção.
+— A gente resolveu que não ia chamar atenção. — Price tinha uma pilha de agasalhos azuis em cima da carteira, dobrados, com etiqueta de tamanho.
 
 **Deadpool:**
 
-— *Vocês* resolveram. — Wade tirou da mochila rosa uma pilha de folhas. — Eu mandei. O rato respondeu com um carimbo de coração e a palavra "inviável".
+— *Vocês* resolveram. — Wade tirou da mochila rosa outra pilha, de folhas. — Eu mandei. O rato respondeu com um carimbo de coração e a palavra "inviável".
 
 Tinha desenhado todos eles, com giz de cera. Havia capas. Havia muitas capas. O Slayer tinha asas de borboleta, e o traje do Vergil era só um chapéu enorme.
 
@@ -7668,31 +7668,185 @@ Tinha desenhado todos eles, com giz de cera. Havia capas. Havia muitas capas. O 
 
 **All Might:**
 
-— Ah! Os senhores! — All Might ajeitou a gola, um pouco sem jeito. Segurava um papelzinho cheio de letras miúdas como quem segura um bicho vivo. — O diretor disse que os senhores usariam... o agasalho.
+— Ah! Os senhores! — All Might ajeitou a gola, um pouco sem jeito. Segurava um papelzinho cheio de letras miúdas como quem segura um bicho vivo. — O diretor disse que os senhores podem usar o agasalho. — Virou o papel. — "Ou a roupa de vocês, desde que a turma ache que é fantasia." — Ouviu o que tinha lido. — Acho que esta parte não era pra ler em voz alta.
 
-Ghost olhou o agasalho azul de listras brancas.
+E saiu depressa pela porta, com a capa presa no trinco.
 
-**Ghost:**
+Ninguém pegou um agasalho.
 
-— Entendido.
+**Rokuro:**
 
-Vestiu o agasalho. Ficou com a máscara. Ninguém ali achou que valesse a pena discutir.
+— Vinte moleques vestidos do que eles querem ser quando crescer — disse Rokuro. — E a gente do lado, de *listras*.
+
+**Benio:**
+
+— Vai ficar estranho.
+
+**Soap:**
+
+— Vai ficar *muito* estranho, capitão. Aí é que a gente chama atenção.
 
 **Tony Stark:**
 
-— Eu tenho uma objeção — disse Tony Stark. Segurava o agasalho com dois dedos, longe do corpo. — Poliéster. *Listras*. Eu fiz mais de quarenta trajes na vida, e o primeiro foi numa caverna. Com sucata. E era mais bonito que isto.
+— Poliéster — acrescentou Tony Stark. Segurava uma manga azul com dois dedos, longe do corpo. — Eu fiz mais de quarenta trajes na vida, e o primeiro foi numa caverna. Com sucata. E era mais bonito que isto.
+
+Price olhou a porta por onde os garotos tinham saído. Lá do vestiário vinha uma gritaria de aniversário. Ajeitou o chapéu.
+
+**Price:**
+
+— Roupa — disse. — *Só* roupa. O fuzil fica. Sombra com olho fica. Orelha de elfa, braço que vira bicho, tudo isso fica. Se perguntarem, foi uma costureira.
+
+**Deadpool:**
+
+— EU SOU A COSTUREIRA!
+
+Um por um, eles tocaram no pulso. As linhas azuis das luvas se apagaram pela sala, como quando alguém passa desligando as luzes de uma casa. Fez-se um barulho de couro, de fivela, de metal que se acomoda.
+
+Só o Slayer não tinha se mexido. Olhava a luva.
+
+**Slayer:**
+
+— Eles vão ter medo.
 
 **Annette:**
 
-— Eu gostei! — Annette já tinha vestido o dela e o do pai, um em cima do outro. — Tem bolso!
+— Vão nada. — Annette já tinha vestido o agasalho dela e o do pai, um em cima do outro, porque tinha bolso. Pegou o dedo enorme e o levou até o pulso. — Hoje é dia de fantasia, pai. Todo mundo vai de armadura.
 
-### Feito em casa
+Ele pensou naquilo.
 
-O túnel dava num campo com uma cidade inteira. Os vinte saíram do escuro em fila, contra a luz, e por um momento pareceram mesmo o que queriam ser.
+*Clic.*
 
-Dante assobiou. Tinha armadura, capa, botas de motor, granadas do tamanho de braços. O garoto do cabelo meio a meio trazia o lado esquerdo do corpo inteiro coberto de gelo, do rosto ao pé, como quem tapa uma mancha na parede. Dante parou de assobiar.
+**Kaneki:**
 
-Tony tinha se aproximado das granadas do Bakugo com a cara de quem encontra um cachorro na rua.
+— Eu vou de agasalho mesmo — disse Ken. Puxou a manga por cima de uma linha fininha que tinha no pulso.
+
+Touka já tinha pegado o dela. Arima também, e conferiu a etiqueta.
+
+### Dia de fantasia
+
+O túnel dava num campo com uma cidade inteira. Os vinte saíram do escuro quase em fila, contra a luz, e por um momento pareceram mesmo o que queriam ser.
+
+Tinha armadura, capa, botas de motor, granadas do tamanho de braços. O garoto do cabelo meio a meio trazia o lado esquerdo do corpo inteiro coberto de gelo, do rosto ao pé, como quem tapa uma mancha na parede.
+
+Ainda se admiravam uns aos outros quando o chão deu um tranco. Depois outro.
+
+**Kaminari:**
+
+— Isso são *passos*?
+
+Do túnel saiu primeiro um gigante verde de visor dourado, que se abaixou pra não bater a cabeça. Atrás dele veio uma moça de aço e azul. Vieram um casaco vermelho e um casaco azul, um ao lado do outro, com quatro passos de distância por exigência do azul. Uma jaqueta de couro. Um colete cheio de bolsos vazios, com um chapéu em cima. Uma máscara de raposa. Um homem de cinza com uma pele de lobo no ombro. Uma moça de verde, com o cabelo solto cobrindo bem as orelhas. Ghost, que estava igual, só que com joelheiras.
+
+**Ashido:**
+
+— ELES TÊM FANTASIA!
+
+**Kirishima:**
+
+— ELES TÊM FANTASIA *BOA*!
+
+Wade vinha de vermelho e preto, de braços abertos, agradecendo. Era a roupa de baixo dele. Tinha posto o casaco do agasalho por cima, porque o desenho era com capa.
+
+Kirishima já estava com o nariz em cima da bainha preta que o Vergil trazia na mão.
+
+**Kirishima:**
+
+— Que espada linda! É de verdade?
+
+**Price:**
+
+— Cenográfica.
+
+Vergil virou devagar a cabeça pro capitão. Era a pior coisa que já tinham dito daquela espada.
+
+Bakugo olhou o cabo. O couro estava gasto num lugar só, do tamanho exato de uma mão. *Cenográfica, uma ova.*
+
+Aí o chão tremeu mais forte, e o Slayer saiu do túnel.
+
+Por um instante, ninguém gritou nada.
+
+Era verde. Era maciça, e fosca, e riscada de um jeito que nenhuma loja saberia fazer. Não brilhava em lugar nenhum. O visor era escuro, e atrás dele não se via ninguém. Ele parou a três metros dos garotos, com as mãos pra baixo, muito quieto, como se fica diante de um passarinho.
+
+**Ashido:**
+
+— Tem até *arranhado*! — Ela suspirou. — Olha o capricho!
+
+Kirishima bateu nela com o nó do dedo. *Tum.* Não era o som que esperava.
+
+**Kirishima:**
+
+— Do que é que é feita?
+
+Slayer procurou uma resposta.
+
+**Slayer:**
+
+— É pesada.
+
+**Ashido:**
+
+— FOTO! Todo mundo! Senhor Slayer, abaixa!
+
+Ele se abaixou. Mesmo de joelhos, foi preciso que a Tsuyu subisse no ombro dele pra caber.
+
+**Kaminari:**
+
+— Falta um! Cadê o senhor Stark?
+
+### Abajur
+
+Ele vinha pelo túnel sozinho. Tinha esperado todo mundo sair. Tinha contado até vinte.
+
+Estava de calça social, camiseta escura e óculos de sol, dentro de um túnel. Andava com as mãos nos bolsos, sem pressa, como quem atravessa a rua pra buscar o jornal. No meio do peito, por baixo do pano, ardia a luz.
+
+**Kaminari:**
+
+— Ué. Ele veio sem?
+
+Tony bateu duas vezes na luz com a ponta dos dedos. Não parou de andar.
+
+E a luz *derramou*.
+
+Saiu de dentro do círculo como tinta que sabe pra onde vai, vermelha e dourada, em milhões de grãozinhos. Um passo, e já cobria os ombros. Outro, e descia pelos braços, com um chiado baixinho, placa por cima de placa, sem um parafuso. Mais um, e ele punha no chão uma bota de metal onde um instante antes havia um sapato. A mão esquerda ainda era de carne. Usou-a pra tirar os óculos. Dobrou-os. Só então deixou que os dedos se fechassem, um por um.
+
+Saiu do túnel no sol. A armadura subiu pelo pescoço e cobriu o cavanhaque. Dois olhos brancos se acenderam.
+
+Parou exatamente no meio do campo. Tinha medido.
+
+Não se ouvia nem o vento.
+
+**Kaminari:**
+
+— O SENHOR FALOU QUE ERA UM *ABAJUR*!
+
+**Tony Stark:**
+
+— É um abajur com ambição.
+
+**Aoyama:**
+
+— *Ela brilha* — sussurrou Aoyama, com lágrimas nos olhos. Olhava a armadura dourada. Olhava a própria.
+
+**Yaoyorozu:**
+
+— Onde é que ela *estava*? — Yaoyorozu dava voltas em torno dele. — Não há volume! De onde saiu a massa?
+
+**Tony Stark:**
+
+— Truque de palco. É só pra andar bonito, não faz mais nada.
+
+**Price:**
+
+— Stark. O que foi que eu falei?
+
+**Tony Stark:**
+
+— "Só roupa." — O capacete se desmanchou, e o sorriso embaixo dele era de menino. — Isto é a minha roupa.
+
+**Dante:**
+
+— Ele *ensaiou*. — Dante estava com inveja de verdade. — Ele esperou a gente sair e *ensaiou*.
+
+Bakugo bufou e virou a cara. Tinha gostado tanto que estava com raiva. Quando desvirou, o homem dourado se aproximava das granadas dele com a cara de quem encontra um cachorro na rua.
 
 **Tony Stark:**
 
@@ -7714,11 +7868,15 @@ Tony tinha se aproximado das granadas do Bakugo com a cara de quem encontra um c
 
 — Eu sei. Eu também fazia assim. — A voz perdeu um pouco da graça. — Depois eu fui pôr.
 
-O último saiu atrasado, ajeitando as orelhas.
+### Feito em casa
+
+O último dos vinte saiu atrasado, ajeitando as orelhas.
 
 Era um macacão verde. Tinha joelheiras de esporte, luvas grossas e uma máscara com duas pontas compridas, que caíam pros lados como as orelhas de um coelho. As costuras do ombro eram à mão. Uma delas tinha sido desmanchada e refeita.
 
 Os outros brilhavam. O dele, não.
+
+Ele nem tinha reparado nisso. Estava parado na boca do túnel, olhando a Baluarte inteira, com os dedos procurando um lápis que não havia no macacão.
 
 **Bakugo:**
 
@@ -7734,13 +7892,15 @@ Slayer chegou perto. Midoriya se endireitou, ansioso, com as mãos na barra da m
 
 — Foi a minha mãe. Ela me deu depois que chegou a carta. Ela viu os desenhos do meu caderno, e aí ela... Não é à prova de nada. Eu podia ter pedido um melhor. Mas eu quis esse.
 
-Um dedo enorme desceu e tocou, de leve, a costura refeita. Slayer olhou bastante tempo. O traje dele, o de verdade, estava ali, embaixo de um agasalho que não existia. Tinha sido forjado pra atravessar o inferno.
+Um dedo enorme desceu, verde, de metal, e tocou de leve a costura refeita. O visor escuro ficou bastante tempo inclinado sobre ela. A turma toda tinha passado cinco minutos em volta daquela armadura. Tinha sido forjada pra atravessar o inferno, e atravessara.
 
 Ninguém nunca tinha costurado nada nele.
 
 **Slayer:**
 
 — É o melhor daqui.
+
+Ninguém riu. Vindo de quem vinha, parecia uma medida.
 
 A máscara escondeu quase tudo. O queixo, não.
 
@@ -8044,7 +8204,7 @@ A tela ficou branca.
 
 O chão pulou. Um lado inteiro do prédio foi pra rua, janelas, parede e viga, numa língua de fogo que passou por cima de três quarteirões falsos. As telas voltaram uma por uma. Na do terceiro andar já não havia corredor.
 
-Tony tinha se levantado. Olhava a tela branca, e a mão dele estava fechada em cima da luz do peito.
+Tony tinha se levantado. Já guardara a armadura e estava outra vez de camiseta. Olhava a tela branca, e a mão dele estava fechada em cima da luz do peito.
 
 **Tony Stark:**
 
@@ -8500,7 +8660,7 @@ Vergil já tinha ouvido. Parecia que alguém lhe comunicara um falecimento.
 
 Os heróis eram Price e Ghost. A 1-A se amontoou diante das telas. Fazia dois dias que queria ver aquilo.
 
-Na tela do quinto andar, Vergil pegou uma cadeira, sentou-se ao lado da bomba e abriu o livro. Wade tinha amarrado o casaco do agasalho no pescoço, como capa. Andava de um lado pro outro, com os braços abertos.
+Na tela do quinto andar, Vergil pegou uma cadeira, sentou-se ao lado da bomba e abriu o livro. Wade tinha tirado o casaco do agasalho e o amarrado no pescoço, porque capa de verdade se amarra. Andava de um lado pro outro, com os braços abertos.
 
 **Ashido:**
 
@@ -8596,7 +8756,7 @@ Foi atropelado.
 
 — Eu, é, obrigado, eu...
 
-Eram quinze falando e um tentando responder. Dante estava sentado em cima da mesa de Tokoyami, que lhe pedia, com muita gravidade, que não fizesse isso. Jin-Woo dormia. A sombra dele e a do garoto de cabeça de pássaro se estudavam por baixo das carteiras, como dois cachorros na calçada. Wade tirou do cinto uma bala meio derretida e a pôs na boca do doente antes que ele pudesse recusar.
+Eram quinze falando e um tentando responder. As fantasias tinham voltado pras maletas, e a Baluarte, pro uniforme cinza. Dante estava sentado em cima da mesa de Tokoyami, que lhe pedia, com muita gravidade, que não fizesse isso. Jin-Woo dormia. A sombra dele e a do garoto de cabeça de pássaro se estudavam por baixo das carteiras, como dois cachorros na calçada. Wade tirou do cinto uma bala meio derretida e a pôs na boca do doente antes que ele pudesse recusar.
 
 **Uraraka:**
 
@@ -9086,7 +9246,7 @@ Na da Tessia havia uma folhinha seca, colada com fita. *O canteiro do conjunto d
 
 A do Arthur dizia: *Todo mundo fica mais calmo quando ele chega. Isso é um poder?* E, embaixo, um desenho muito caprichado da raposa, com o nome escrito em letra redonda.
 
-A do Tony era só a janela do quarto andar e uma tabela com os horários da luz. *Não dorme?* Seguia-se uma conta comprida sobre o consumo de um abajur daquele tamanho.
+A do Tony tinha a janela do quarto andar e uma tabela com os horários da luz. *Não dorme?* Ao lado vinha o traje do campo Beta, de frente e de costas. *Cabe TUDO no abajur. COMO??* Seguia-se uma conta comprida sobre o consumo de um abajur daquele tamanho.
 
 **Tony Stark:**
 
@@ -9126,7 +9286,7 @@ O desenho ocupava a folha dupla, feito com pressa, na véspera, com um lápis qu
 
 Embaixo, a letra vinha espremida:
 
-*A água não encosta na camiseta. Ela bate antes, no ar, e escorre por uma forma que não aparece. O barulho é de metal. Ele não está de camiseta. Ele está de ARMADURA. O tempo todo? Desde abril? Ele carregou as compras da minha mãe DE ARMADURA?*
+*A água não encosta na camiseta. Ela bate antes, no ar, e escorre por uma forma que não aparece. O barulho é de metal. É o MESMO contorno do traje do campo Beta. Mas ele não estava de traje. Ele estava de camiseta. Então não é fantasia. Ele está de ARMADURA. O tempo todo? Desde abril? Ele carregou as compras da minha mãe DE ARMADURA?*
 
 *Os outros também?*
 
@@ -10698,7 +10858,15 @@ Steve Rogers cuidava da portaria do conjunto desde que os outros tinham virado a
 
 **Price:**
 
-— De ônibus, Stark.
+— De ônibus, Stark. E de agasalho. Todo mundo.
+
+**Soap:**
+
+— Os garotos vão de traje. Eles adoraram os nossos.
+
+**Price:**
+
+— Eu sei. Mas quem levou aquele horário vai contar cabeça. Vai ver vinte alunos e um monte de gente de listras. — Price pegou a tangerina de cima do mapa. — Eu quero que ele conte errado.
 
 Slayer estava sentado no último degrau, com os cotovelos nos joelhos. Olhava o prédio da frente. Numa janela acesa, uma sombra magra fazia flexões.
 
@@ -10724,7 +10892,17 @@ Slayer não respondeu. Fechou a mão, e na escada escura, onde não havia luva n
 
 Iida era representante fazia dois dias e tinha um apito.
 
-A turma estava de traje de herói na frente do ônibus, no sol da quarta-feira. A Baluarte, de agasalho. O traje de Midoriya voltara do conserto com uma manga nova. Bakugo reclamava de uma tira. Aizawa contava cabeças. Contou duas vezes.
+A turma estava de traje de herói na frente do ônibus, no sol da quarta-feira. A Baluarte, de agasalho.
+
+**Ashido:**
+
+— Cadê as fantasias?!
+
+**Price:**
+
+— Lavando.
+
+O traje de Midoriya voltara do conserto com uma manga nova. Bakugo reclamava de uma tira. Aizawa contava cabeças. Contou duas vezes.
 
 **Aizawa:**
 
@@ -12280,7 +12458,7 @@ Tony não riu. Puxou a gola do agasalho uns quatro dedos. A luz azul encheu o de
 
 **Tony Stark:**
 
-— Sem isto eu passei mal por uns bons anos. Eu falo que é um abajur. — Soltou a gola. — Sabe o que é um cinto desses, garoto? É a parte que você *construiu*. O resto veio de fábrica.
+— Você tá pensando no traje. Todo mundo pensa no traje. — Bateu com a unha no vidro. — O traje veio depois. Sem *isto* eu passei mal por uns bons anos. Eu falo que é um abajur. — Soltou a gola. — Sabe o que é um cinto desses, garoto? É a parte que você *construiu*. O resto veio de fábrica.
 
 O rapaz olhou a fivela. Depois a limpou com a ponta da capa, devagar, até brilhar.
 
@@ -12736,6 +12914,8 @@ Depois olhou a praça. A coisa preta. O que havia debaixo dela.
 
 Aizawa tinha dito: *Obedecem a mim*. Slayer tinha cumprido. Ficou parado na escada quando tudo nele queria descer. Voltou de meio oceano pensando se o professor daria conta. Se desse, ele entraria pela porta da frente, pediria desculpas pelo atraso e sentaria no degrau.
 
+Fazia um ano que pisava devagar. Um ano segurando xícara com dois dedos, abrindo porta com a ponta da unha, sentando em cadeira como quem se senta em ovo. No dia da fantasia tinha deixado que vissem a roupa. O resto, não.
+
 Levantou o pulso esquerdo. Tinha uma luva ali, fina, com uma linha azul, que nenhum aluno jamais notara.
 
 **Slayer:**
@@ -12750,9 +12930,15 @@ Apagou-se de cima pra baixo.
 
 O cabelo castanho, o rosto cansado, o agasalho rasgado, a alga, tudo desmanchou numa faixa de luz azul que descia. O que ficava embaixo dela era verde.
 
-Era uma armadura. Era maciça, riscada, queimada de coisas que não deixam queimadura em metal. Tinha marcas nas ombreiras e dois olhos que não eram olhos, uma viseira escura, na qual se refletia, muito pequena, a praça toda. Parecia ter saído de um lugar que ainda pegava fogo. Cheirava a isso.
+Midoriya conhecia aquela armadura. A turma inteira conhecia. Kirishima tinha batido nela com o nó do dedo. No campo Beta ela era fosca, parada, quieta feito peça de museu, e todos tinham elogiado o capricho dos arranhões.
 
-Midoriya conhecia aquele tamanho. Conhecia o jeito de pisar. Na chuva, uma vez, tinha visto a água escorrer pelo contorno daquilo, por cima de uma camiseta que não se molhava.
+Agora estava acesa.
+
+Uma luz vermelha corria por dentro dos riscos, devagar, como brasa quando alguém sopra. O ar tremia em volta dos ombros. A água que escorria dela chiava. A viseira já não era só escura. Refletia, muito pequena, a praça toda, e atrás do reflexo havia dois olhos. Cheirava a um lugar que ainda pegava fogo.
+
+Slayer deu um passo e não o segurou.
+
+A beira do lago afundou um palmo. A rachadura atravessou a praça, passou por baixo da fonte e só parou no primeiro degrau da escada. Era o passo dele, o de verdade. Era aquilo que ele vinha carregando, com todo o cuidado, por corredores cheios de criança.
 
 *É pesada. Você acertou. O resto eu conto quando der.*
 
@@ -12764,11 +12950,11 @@ Mineta tinha parado de chorar de puro susto.
 
 **Mineta:**
 
-— QUEM É AQUELE CARA?!
+— AQUILO NÃO ERA FANTASIA?!
 
 **Midoriya:**
 
-— É o senhor Slayer. — O garoto estava rindo. As lágrimas escorriam, e ele não sabia que estava rindo. — Ele mora na frente da minha casa.
+— Nunca foi. É o senhor Slayer. — O garoto estava rindo. As lágrimas escorriam, e ele não sabia que estava rindo. — Ele mora na frente da minha casa.
 
 <!-- fim do capítulo 58 -->
 
@@ -12820,15 +13006,15 @@ Na escadaria, um homem de chapéu arregaçou a manga.
 
 — Vocês ouviram o homem — disse Price. — Pode apagar.
 
-Tocou no pulso. Sumiu o agasalho. Ficou um colete cheio de bolsos, um rádio e um fuzil atravessado no peito, com a bandoleira gasta de tantos anos. Só o chapéu era o mesmo.
+Tocou no pulso. Sumiu o agasalho. Voltou o colete do campo Beta, só que os bolsos agora estavam cheios. Tinha um rádio no ombro e um fuzil atravessado no peito, com a bandoleira gasta de tantos anos.
 
 **Ashido:**
 
-— O CHAPÉU ERA DE VERDADE?!
+— ERA TUDO *DE VERDADE*?!
 
 **Price:**
 
-— Sempre foi.
+— O chapéu também.
 
 Do lado dele, Soap continuava ajoelhado, segurando a compressa. Desligou a luva com o queixo. Ghost nem isso fez. Olhou pra Ashido.
 
@@ -12840,9 +13026,13 @@ Do lado dele, Soap continuava ajoelhado, segurando a compressa. Desligou a luva 
 
 — Não.
 
-No desmoronamento, no parapeito do sexto andar, o ar em volta de Vergil se dobrou em azul. Ficou um casaco comprido e uma espada fina numa bainha preta, exatamente onde a mão dele já estava.
+No desmoronamento, no parapeito do sexto andar, o ar em volta de Vergil se dobrou em azul. Voltou o casaco comprido, e a bainha preta estava exatamente onde a mão dele já estava. O polegar empurrou o cabo. Dois dedos de lâmina, um estalo, e ela já tinha voltado. Do outro lado da rua, a metade de cima de um poste escorregou da metade de baixo.
 
-Kirishima esqueceu de fechar a boca. Bakugo, não. Bakugo olhou a espada, olhou o homem, e a cara dele não era de surpresa. Era de raiva de ter demorado.
+**Vergil:**
+
+— Cenográfica — disse Vergil, com um rancor de dias.
+
+Kirishima esqueceu de fechar a boca. Bakugo, não. Bakugo olhou o poste, olhou o homem, e a cara dele não era de surpresa.
 
 **Bakugo:**
 
@@ -12868,7 +13058,7 @@ Na montanha, Leon ajeitou a jaqueta de couro que tinha acabado de aparecer.
 
 O arco da Yaoyorozu ganhou um irmão, preto, mais alto do que ele. Do nada. Yaoyorozu, que tinha precisado de meia hora de química orgânica e de um sanduíche pra fazer o dela, sentou-se numa pedra.
 
-E no gelo, um homem grisalho sentiu o casaco vermelho bater nas canelas. Tinha uma espada nas costas quase do tamanho do Todoroki.
+E no gelo, um homem grisalho sentiu o casaco vermelho bater nas canelas. No dia da fantasia, tinham mandado deixar a espada em casa. Agora ela estava nas costas dele e era quase do tamanho do Todoroki.
 
 **Dante:**
 
@@ -12892,25 +13082,25 @@ No depósito dos cones, Aoyama segurava meio cabo de esfregão com as duas mãos
 
 **Tony Stark:**
 
-— Lembra do abajur? — perguntou Tony. — Eu menti.
+— Lembra do meu traje? — perguntou Tony. — Eu falei que era só pra andar bonito. Eu menti.
 
 Bateu duas vezes no peito.
 
-A luz derramou. Saiu de dentro do círculo azul como tinta que sabe pra onde vai, vermelha e dourada, em milhões de grãozinhos. Correu pelos ombros, desceu pelos braços, fechou os dedos um por um. Não havia peças, nem mala, nem parafusos. A armadura *crescia*. Subiu pelo pescoço, cobriu o cavanhaque, e dois olhos brancos se acenderam.
+Desta vez não houve passeio. A luz derramou toda de uma vez, vermelha e dourada, e fechou em cima dele num estalo só.
 
 **JARVIS:**
 
-— *Bom dia, senhor. Senti falta disto.*
+— *Bom dia, senhor. Todos os sistemas liberados. Senti falta disto.*
 
 **Tony Stark:**
 
 — Mark 50. — A voz saiu metálica e satisfeita. — Nanotecnologia. Eu levei uns quarenta e tantos rascunhos pra chegar nela.
 
-Aoyama tinha deixado cair o esfregão. Olhava a armadura dourada. Olhava a própria.
+Nos ombros dele abriram-se fileiras de luzinhas que não estavam lá no campo Beta. Cada uma mirava uma coisa diferente. Aoyama deixou cair o esfregão.
 
 **Aoyama:**
 
-— *Ela brilha* — sussurrou, com lágrimas nos olhos.
+— *Ela brilha mais* — sussurrou.
 
 **Tony Stark:**
 
@@ -13014,15 +13204,15 @@ O homem do tubarão, que acabara de ser pescado do lago com uns vinte colegas gr
 
 Faltavam doze. Entraram pelo mato, por cima do que tinha sido a parede, meio despenteados. Um deles trazia uma pinha no cabelo.
 
-O gigante verde vinha na frente. Já estava de armadura. Tinha um visor dourado, e nele se via Koda, na borda da tempestade, acenando com os dois braços.
+O gigante verde vinha na frente. Já estava de armadura, e agora trazia um fuzil do tamanho do Mineta. No visor dourado se via Koda, na borda da tempestade, acenando com os dois braços.
 
 **Chief:**
 
 — Desculpem a demora — disse Chief. — Havia árvores.
 
-Saber deu mais um passo, e o agasalho virou aço e azul. Benio pôs a máscara de raposa. O braço do Lindow estalou, cresceu, ficou preto e dourado. Lenka estendeu a mão, e a foice já estava nela. Chris vestiu as luvas. Wesker pôs os óculos, que eram iguais aos outros.
+Saber deu mais um passo, e o agasalho virou aço e azul. Na mão dela havia um vento com forma de espada. Benio pôs a máscara de raposa. O braço do Lindow estalou, cresceu, ficou preto e dourado. Lenka estendeu a mão, e a foice já estava nela. Chris vestiu as luvas. Wesker pôs os óculos, que eram iguais aos outros.
 
-Tessia desligou a luva e soltou o cabelo. As orelhas dela ficaram compridas e finas. Onde ela pisava, o concreto rachava, e da rachadura saía grama.
+Tessia desligou a luva e prendeu o cabelo, que no dia da fantasia tinha ficado solto. As orelhas dela eram compridas e finas. Onde ela pisava, o concreto rachava, e da rachadura saía grama.
 
 **Mineta:**
 
@@ -13036,7 +13226,7 @@ Kratos não parou junto com os outros. Atravessou a borda da praça sem olhar pr
 
 Restaram três.
 
-Uraraka, lá do alto da escada, com as mãos sujas do sangue do professor, procurava uma pessoa. Achou. A moça do cabelo escuro, a que tomava conta do almoço dela, a que tinha uma bebê em casa. Estava de agasalho. Só de agasalho. Todos tinham virado alguma coisa, e ela continuava ali, tão comum, no meio daquilo.
+Uraraka, lá do alto da escada, com as mãos sujas do sangue do professor, procurava uma pessoa. Achou. A moça do cabelo escuro, a que tomava conta do almoço dela, a que tinha uma bebê em casa. Estava de agasalho. Só de agasalho, como no dia da fantasia. Todos tinham virado alguma coisa, e ela continuava ali, tão comum, no meio daquilo.
 
 **Uraraka:**
 
@@ -13150,7 +13340,7 @@ O senhor Chief passou andando, pegou um vilão do tamanho de uma garagem pela go
 
 *Sung Jin-Woo. Dorme.*
 
-*Sr. Stark. Não dorme. Abajur.*
+*Sr. Stark. Não dorme. Abajur que vira traje (decorativo).*
 
 O abajur do senhor Stark estava voando.
 
@@ -14186,7 +14376,7 @@ O Nomu não parava. Já não se viam os braços. O som deixou de ser de pancadas
 
 — Shockwave tomar nota.
 
-Bakugo não disse nada. Olhava o homem de armadura com as sobrancelhas tão juntas que quase se tocavam. Era o vizinho do Deku. O da barraca de praia, o da camiseta. Tinha gritado com aquele homem. Uma vez o tinha chamado de *figurante*.
+Bakugo não disse nada. Olhava o homem de armadura com as sobrancelhas tão juntas que quase se tocavam. Era o vizinho do Deku. O da barraca de praia, o da camiseta, o da fantasia de arranhado caprichado. Tinha gritado com aquele homem. Uma vez o tinha chamado de *figurante*.
 
 Olhou o Nomu, que batia mais forte do que qualquer explosão que ele já tivesse feito na vida. Olhou o homem levando aquilo de braços abertos.
 
@@ -14197,6 +14387,42 @@ Não sentiu medo. Sentiu uma coisa muito pior, que o Vergil, ao lado, reconhecer
 — O portão — disse, entre os dentes.
 
 No alto da escada, a preocupação era outra.
+
+### O que tinha dentro
+
+**Kaminari:**
+
+— A armadura aguenta — repetia Kaminari. — É isso, né? É equipamento. O cara tem um traje absurdo. O *traje* aguenta.
+
+Ninguém respondeu. Todos queriam muito que fosse isso.
+
+**Yaoyorozu:**
+
+— Não. — Yaoyorozu estava muito pálida. — Um traje pode não quebrar. Mas ele *para* a pancada, não some com ela. Ela passa pra quem está dentro. Um só desses quebrou o braço do professor. Dentro de uma caixa de metal, uma pessoa...
+
+Não terminou. Não precisava. Estavam todos olhando as botas.
+
+As botas não saíam do lugar. Os joelhos não dobravam. A cada pancada o chão descia, o lago pulava, a cúpula gemia, e o homem lá no meio nem jogava o peso pra trás. Estava em pé do jeito que se fica em pé na fila do mercado.
+
+Kirishima olhou o nó do próprio dedo. No campo Beta, tinha batido com ele naquele peito. *Do que é que é feita?*, perguntara. *É pesada*, respondera o senhor Slayer, com toda a educação.
+
+Tinha perguntado da coisa errada.
+
+**Kirishima:**
+
+— Não é a armadura — disse, bem baixo.
+
+**Vergil:**
+
+— Não. A armadura é o que ele veste. — Vergil não tirava os olhos da praça. — Vocês elogiaram a costura.
+
+Na escada, Midoriya tinha parado de murmurar. Aquilo quase nunca acontecia. Ele tinha descoberto a armadura. Tinha desenhado o contorno, tinha acertado, tinha ficado tão orgulhoso que dormira com o caderno embaixo do travesseiro. Achara que aquele era o segredo.
+
+**Midoriya:**
+
+— Eu desenhei a *casca* — disse Midoriya.
+
+Touka lhe apertou o ombro.
 
 **Uraraka:**
 
@@ -14344,6 +14570,8 @@ Um pouco de poeira caiu da cúpula. O Nomu puxou o braço. O braço não veio. Q
 
 A viseira virou pra ele. Virou de volta pro Nomu. Desceu do bico até os pés e subiu dos pés até o cérebro, sem nenhuma pressa.
 
+Na escada, vinte alunos tinham esquecido de respirar. Trinta segundos daquilo. Esperavam que ele cambaleasse. Que pusesse a mão num joelho. Que ao menos tossisse. A Ashido, que tinha achado os arranhões tão caprichados, procurou um novo e não encontrou.
+
 Slayer tinha uma opinião.
 
 **Slayer:**
@@ -14379,6 +14607,12 @@ Aí o som chegou.
 **Annette:**
 
 — É o meu pai — informou Annette, no alto da escada, a quem quisesse saber. Tinha aberto a lancheira e distribuía sanduíches.
+
+**Ashido:**
+
+— A gente pediu pra tirar *foto* com ele — disse Ashido, com o sanduíche na mão, sem morder. — No dia da fantasia. Ele se abaixou pra caber.
+
+Bakugo não disse nada. Olhava o buraco no teto. Depois olhou o homem que o tinha feito e que agora, com dois dedos, tirava uma lasca de vidro do ombro. As mãos do garoto tremiam. Fechou-as, com raiva. *Ele me deixou gritar com ele. Um ano. E nunca nem levantou a voz.*
 
 ### Estrela
 
@@ -14864,7 +15098,7 @@ Viu um buraco no teto com o formato de uma pessoa.
 
 — ...cheguei — terminou.
 
-No meio da praça, dentro de uma cratera, de costas pra ele, havia um homem de armadura verde. O homem virou a cabeça. All Might nunca tinha visto aquela armadura. Reconheceu o tamanho. Fazia uma semana e pouco que dava aula pra aquele tamanho. Ele se sentava na última fileira, com os joelhos no queixo, e quebrava os lápis.
+No meio da praça, dentro de uma cratera, de costas pra ele, havia um homem de armadura verde. O homem virou a cabeça. All Might já tinha visto aquela armadura, uma vez, no campo Beta. Tinha até elogiado o acabamento. Não a tinha visto acesa. Fazia uma semana e pouco que dava aula pra quem estava lá dentro. Ele se sentava na última fileira, com os joelhos no queixo, e quebrava os lápis.
 
 **Slayer:**
 
@@ -16146,7 +16380,7 @@ Ashido pediu antes. Depois pediram mais oito.
 
 **Yaoyorozu:**
 
-— Senhor Stark. A sua armadura sai de *onde*?
+— Senhor Stark. O senhor me disse que era truque de palco. A sua armadura sai de *onde*?
 
 **Tony Stark:**
 
