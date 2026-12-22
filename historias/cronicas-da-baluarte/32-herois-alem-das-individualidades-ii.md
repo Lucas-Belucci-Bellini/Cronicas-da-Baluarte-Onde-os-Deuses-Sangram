@@ -6419,3 +6419,1721 @@ Do outro lado da fumaça, Todoroki não comemorava. Tinha aberto a mão esquerda
 — Olha ali — disse Slayer. — Ele tirou *aquele* do prédio.
 
 <!-- fim do capítulo 30 -->
+
+## Capítulo 31 — O preço
+
+### Estilhaço
+
+A enfermaria cheirava a remédio e a grama queimada.
+
+**Recovery Girl:**
+
+— Fratura exposta no braço direito. Fragmentos nas articulações. — A velhinha nem subia na banqueta. Falava de costas pro homem magro, e cada palavra dela era uma martelada. — Se eu só acelerar a cura, cicatriza com caco dentro. Vou ter que abrir e tirar um por um. Você tá satisfeito, Toshinori?
+
+**All Might:**
+
+— Eu...
+
+**Recovery Girl:**
+
+— Você acendeu esse menino. Ele se queima, e vocês dois *gostam*. — Virou-se enfim. Tinha os olhos vermelhos. — Não elogie isto. Não ouse elogiar isto.
+
+A porta se abriu com um estrondo. Uraraka, Iida, Asui e Mineta, que ainda tinha uma marca de tuba no rosto, se empilharam na entrada.
+
+**Uraraka:**
+
+— DEKU!
+
+**Mineta:**
+
+— Aquilo dá *medo*! Assim nenhum profissional vai te querer!
+
+**Asui:**
+
+— Falar isso agora é esfregar sal na ferida, Mineta. Ribbit.
+
+**Recovery Girl:**
+
+— FORA! Eu vou operar!
+
+**Uraraka:**
+
+— OPERAR?!
+
+Uma mão imensa os pegou a todos, com muita delicadeza, e os pôs do lado de fora. A porta se fechou. Slayer ficou do lado de dentro. A Recovery Girl olhou pra ele, de baixo pra cima, com o bisturi na mão.
+
+**Recovery Girl:**
+
+— Você vai ajudar ou vai atrapalhar?
+
+**Slayer:**
+
+— Eu seguro a luz — disse Slayer.
+
+Segurou por duas horas. A luz não tremeu.
+
+### Desculpa
+
+Quando o Midoriya acordou, era quase noite na cabeça dele. Na verdade, era de tarde. Havia um rumor longe, como o do mar.
+
+**Midoriya:**
+
+— All Might — disse. A voz arranhava. — Desculpa.
+
+O homem magro estava sentado ao lado da cama, com os cotovelos nos joelhos.
+
+**Midoriya:**
+
+— Se eu tivesse ficado quieto... eu talvez ganhasse. Ele tava congelando. Era só esperar mais um pouco. — As lágrimas escorriam pros ouvidos. — O senhor me pediu pra eu me apresentar. Pro mundo saber que eu tava aqui. E eu não pensei no senhor. Eu não pensei em *nada*. Eu vi ele com aquela cara e aí... eu só queria...
+
+Toshinori não respondeu logo.
+
+**All Might:**
+
+— Se meter onde não é chamado — disse, por fim — é a base de ser herói.
+
+Do outro lado da cama, a lâmpada fez um barulhinho. O homem que a segurava tinha mexido a cabeça pra cima e pra baixo, uma vez.
+
+### A última vez
+
+A Recovery Girl enrolava a atadura no braço direito dele. Era uma atadura comprida.
+
+**Recovery Girl:**
+
+— Mexe os dedos.
+
+Mexeram. Um pouco. Midoriya olhava a própria mão. Já não era bem a mesma. Os nós tinham ficado tortos, e uma cicatriz clara subia pelo pulso.
+
+**Recovery Girl:**
+
+— Ela vai ficar assim. — A velhinha não adoçou. — Escuta bem, menino. Eu não vou mais curar machucado desse tipo. Do tipo em que você se quebra porque quer. Hoje foi a última vez.
+
+**Midoriya:**
+
+— Mas...
+
+**Recovery Girl:**
+
+— *Procure outro jeito.* Porque, se só existe esse, um dia você vai ter vinte anos e não vai conseguir segurar uma colher.
+
+Midoriya abriu a boca e tornou a fechá-la. Pensou, sem nenhum motivo, na cenoura em forma de flor. O homem magro tinha levado meia hora pra cortar.
+
+**Midoriya:**
+
+— Sim, senhora — disse.
+
+Ela juntou as coisas numa bandeja. Dentro da bandeja havia uns caquinhos brancos, miúdos. Tilintavam. Saiu arrastando a bengala, sem se despedir, e, quando passou pelo Slayer, deu-lhe um tapa no braço. Ninguém soube por quê. Ele pareceu achar justo.
+
+### Colher
+
+Ficaram os três. Toshinori olhava as próprias mãos.
+
+**All Might:**
+
+— Eu consegui usar o poder logo no primeiro dia — disse. — Não sei ensinar o que nunca precisei aprender. É a verdade, meu jovem. Eu sou um professor muito ruim.
+
+**Midoriya:**
+
+— Não é...
+
+**All Might:**
+
+— Sou. Mas conheço alguém que não é. — Um arrepio lhe correu a espinha, visível, dos pés ao cabelo. — Faz anos que não falo com ele. Ele me dava uns chutes. Tomara que ele não atenda.
+
+Midoriya se sentou devagar. O Slayer tinha finalmente apagado a lâmpada e procurava alguma coisa no bolso do avental. Achou. Era uma colher de sorvete, de plástico azul.
+
+Pôs na mão boa do garoto.
+
+**Midoriya:**
+
+— O que é que eu faço com ela?
+
+**Slayer:**
+
+— Nada — disse Slayer. — Só pra você não esquecer que tem uma.
+
+Midoriya fechou os dedos em volta da colher. Era muito leve. Doía um pouco segurar.
+
+**Slayer:**
+
+— Eu quebro coisa — disse o homem. Falava pro chão, procurando cada palavra. — Quando eu quero salvar alguém, eu quebro o que tá no caminho. Dá certo. — Ficou um tempo calado. — Hoje você quebrou *você*. Deu certo. Eu vi o menino. Ele ficou quente.
+
+**Midoriya:**
+
+— Então...
+
+**Slayer:**
+
+— Eu não gostei — disse Slayer.
+
+Só isso. Não estava bravo. Era só um homem de camiseta queimada que tinha segurado uma lâmpada durante duas horas, enquanto alguém tirava pedacinhos do braço de um garoto.
+
+Midoriya tinha levado bronca de médico, de professor e de mãe. Nenhuma tinha entrado tão fundo.
+
+**Midoriya:**
+
+— Desculpa — disse, bem baixinho.
+
+O homem assentiu. Então pôs um dedo na testa dele e o empurrou de volta pro travesseiro, sem pressa, como quem apaga uma vela sem querer que a cera respingue.
+
+**Slayer:**
+
+— Tem bolo — avisou. — A sua mãe fez a Dona Hanamura fazer dois.
+
+<!-- fim do capítulo 31 -->
+
+## Capítulo 32 — Quatro
+
+### Rápido
+
+Iida pegou a Shiozaki pelos ombros antes que a primeira trepadeira saísse do chão e a pôs do lado de fora com uma mesura. Tokoyami e a sombra empurraram a Ashido até a linha sem deixar que ela dançasse. Nenhuma das duas lutas durou o tempo de comprar um churro.
+
+A terceira durou.
+
+**Bakugo:**
+
+— EI, CABELO RUIM! NÃO DÓI NÃO?!
+
+**Kirishima:**
+
+— NÃO! — Kirishima vinha pra cima, todo pedra. — EU TÔ FORTE HOJE! VOCÊ NÃO PASSA, BAKUGO!
+
+As explosões batiam nele e morriam. Ele não parava. Socava. O Bakugo, pela primeira vez no dia, estava andando pra trás.
+
+**Benio:**
+
+— *ISSO!* — Benio pulava tanto que o colete tinha dado a volta no corpo. — *CONTINUA! NÃO DEIXA ELE RESPIRAR!*
+
+**Vergil:**
+
+— Está ganhando — disse Vergil — por enquanto. Observe a barriga.
+
+**Rokuro:**
+
+— Que é que tem a barriga?
+
+**Vergil:**
+
+— Está mole.
+
+No meio da arena, Bakugo desviou de um soco e pôs a palma no estômago do Kirishima. Foi um estouro pequeno. Kirishima se dobrou.
+
+**Bakugo:**
+
+— Você tá se segurando duro desde que a luta começou — disse Bakugo. — Uma hora afrouxa.
+
+**Kirishima:**
+
+— ...Droga — conseguiu dizer Kirishima, com um sorriso torto.
+
+**Bakugo:**
+
+— MORRE!
+
+Foram muitas de uma vez.
+
+Quando a fumaça baixou, o cara de pé olhava o cara no chão. Fez menção de ir embora. Voltou. Empurrou o ombro do outro com a ponta do tênis, até que ele ficasse de lado, pra não engolir a língua.
+
+**Benio:**
+
+— Eu ensino ele a respirar — disse Benio, com os olhos cheios. — Amanhã. Eu *juro*. Ele vai aprender a respirar.
+
+### Na hora
+
+**Iida:**
+
+— Irmão! — Iida estava no corredor, em posição de sentido, com o telefone na orelha. — Estou entre os quatro melhores! O senhor pediu que eu ligasse na hora!
+
+A ligação chamou. Chamou. Uma voz de mulher disse que o número não estava disponível.
+
+Iida olhou o visor.
+
+**Iida:**
+
+— Está em patrulha — informou à parede. — É natural.
+
+Guardou o telefone no bolso, do lado do peito, em cima do crachá. Pra sentir se tocasse.
+
+### Dez segundos
+
+**Present Mic:**
+
+— *PRIMEIRA SEMIFINAL! OS DOIS SÃO DA ELITE! TENYA IIDA CONTRA SHOTO TODOROKI!*
+
+Todoroki tinha trocado de agasalho. Andava olhando pra mão esquerda. Não parecia cansado. Parecia alguém que mudou de casa e ainda não sabe onde ficam os interruptores.
+
+**Iida:**
+
+— Todoroki! — Iida apontou, reto. — Usarei tudo, desde o início!
+
+**Todoroki:**
+
+— Certo.
+
+O gelo veio. Iida pulou por cima dele, por *cima*, cinco metros, com os joelhos no queixo. Os canos das pernas já assobiavam azul.
+
+**Iida:**
+
+— *RECIPRO BURST!*
+
+O chute pegou o Todoroki na nuca e o jogou de cara no chão. Iida o agarrou pelo cinto e correu. A linha branca vinha chegando. Seis metros. Quatro.
+
+*Irmão, o senhor vai ver. O senhor vai...*
+
+O motor tossiu. Parou.
+
+**Iida:**
+
+— O quê?!
+
+Dos escapamentos saíam dois pingentes de gelo.
+
+**Todoroki:**
+
+— Eu entupi quando você me chutou — disse Todoroki, pendurado pela cintura. — Você só pensou no chute. Desculpa.
+
+E congelou o resto.
+
+**Midnight:**
+
+— Iida não pode mais se mover! Todoroki vai pra final!
+
+**Kratos:**
+
+— Bom salto — disse Kratos, na linha de cal, quando o rapaz azul passou por ele, pingando. Era muito, vindo dele. Iida fez que sim com a cabeça. Não olhava pra ninguém.
+
+**Iida:**
+
+— Eu queria *tanto* ser o primeiro — disse, muito baixo e muito depressa. — Pra ele ver.
+
+### Luz
+
+Na segunda, Tokoyami não teve chance.
+
+O garoto que apanhava de espada às duas e meia da manhã já sabia, desde o começo do dia, o que havia com a sombra. Não a deixou respirar. *Bum. Bum. Bum.* Uma em cima da outra, com clarão, sem brecha, da esquerda, da direita, até a sombra virar um passarinho do tamanho de um punho, encolhido atrás do pescoço do dono.
+
+Uma palma na garganta. Uma luzinha estourando em cima do bico.
+
+**Bakugo:**
+
+— Xeque-mate.
+
+**Tokoyami:**
+
+— Eu me rendo — disse Tokoyami. — Que combinação infeliz.
+
+**Jin-Woo:**
+
+— Vou falar com ele — disse Jin-Woo, na boca do túnel. Tinha ficado incomodado de verdade. Atrás dele, a própria sombra se mexeu, e milhares de vozes que ninguém mais ouvia resmungaram, solidárias. — Ninguém devia ter medo de lanterna.
+
+**Present Mic:**
+
+— *ENTÃO TÁ DECIDIDA A FINAL! TODOROKI! CONTRA! BAKUGO!*
+
+O estádio urrava. Do alto do prédio da escola, deitado ao sol com o olho na luneta, Gaz sorriu, pegou a caneta e abriu o caderno verde pra anotar a hora.
+
+No ouvido esquerdo ele tinha o rádio da Baluarte. No direito, desde a manhã, a frequência da patrulha do Ingenium. Tinham passado o dia rindo. Eles comentavam as lutas entre uma esquina e outra. Fazia pouco, alguém tinha dito *vou dar uma olhada nesse beco e já ligo pro Tenya*.
+
+A caneta parou.
+
+Fazia pouco. Fazia *quanto*?
+
+Olhou o relógio. Quatro minutos.
+
+No ouvido direito não havia mais ninguém rindo.
+
+<!-- fim do capítulo 32 -->
+
+## Capítulo 33 — Beco
+
+### Hosu
+
+Ele andava.
+
+Era a primeira coisa que o Tensei tinha achado estranha. Corria atrás de gente havia doze anos. Bandido corre. Aquele andava, com um cachecol rasgado que o vento levava pro lado, e as facas dele batiam umas nas outras com um som de cozinha.
+
+Tensei estava caído de bruços. Conseguia mexer os olhos.
+
+**Stain:**
+
+— Uma equipe de sessenta e cinco — disse o homem. Tinha a voz rouca, de quem quase não a usa. — Um herói com *funcionários*.
+
+**Tensei:**
+
+— Eles... ajudam pessoas.
+
+**Stain:**
+
+— Quanto você cobra?
+
+Pelo rádio do capacete, no volume mínimo, ouvia-se um estádio inteiro cantando. Alguém dizia *a final, a final*.
+
+*Eu fiquei de atender*, pensou Tensei. *Até pendurado num prédio.* Tinha mandado os outros pra rua de baixo. Tinha entrado sozinho no beco, porque ouvira alguém gemer. Era só um herói que tinha chegado antes dele.
+
+**Stain:**
+
+— Você não luta nem por si. — O homem ergueu a lâmina. Era comprida e lascada feito um serrote. — Falso.
+
+**Tensei:**
+
+— Eu tenho um irmão — disse Tensei. Não era pra convencê-lo. É que era a última coisa que ele queria dizer em voz alta. — Ele amarra o sapato igual a mim.
+
+A sombra do Tensei, no chão do beco, abriu os olhos.
+
+### Quatro minutos
+
+**Gaz:**
+
+— *CONTATO PERDIDO EM HOSU! INGENIUM! JIN-WOO, AGORA!*
+
+Gaz não gritava. Em um ano de rádio, ninguém o tinha ouvido gritar. Price deixou cair o charuto.
+
+Jin-Woo já estava de joelhos, com a palma aberta no concreto do túnel. Na quarta-feira, em volta de um elefante, ele tinha apertado a mão de um rapaz de cabelo azul e deixado na sombra dele um presente, sem dizer nada, porque deixava em todo mundo que ria com a Ichika.
+
+**Jin-Woo:**
+
+— Ele tá vivo — disse. — Tem um homem em cima dele.
+
+**Price:**
+
+— Para esse homem.
+
+### O que a sombra fez
+
+Stain não chegou a baixar a espada.
+
+Do chão tinha subido uma coisa preta, de armadura, com dois pontos roxos no lugar dos olhos. Ficou de pé em cima do caído. Não disse nada. Pôs o braço no caminho da lâmina, e a lâmina entrou, e saiu fumaça em vez de sangue.
+
+O homem deu um salto pra trás. Passou a língua pelo gume, por costume, e franziu o rosto que quase não tinha.
+
+**Stain:**
+
+— Vazio — disse.
+
+Mediu a coisa por um momento. Ao longe já se ouvia sirene. Ele não estava ali pra brigar com um boneco. O que tinha vindo fazer estava feito.
+
+Subiu pela parede do beco com três impulsos e parou no parapeito, contra o sol. O cachecol estalava.
+
+**Stain:**
+
+— Esta sociedade está cheia de mentirosos — disse. — Diga ao seu dono que eu ainda não terminei nesta cidade.
+
+O soldado não foi atrás. Tinha recebido outra ordem. Ajoelhou-se. Pôs as duas mãos pretas nas costas do rapaz, onde a armadura branca estava aberta, e apertou, e ficou ali apertando, imóvel, com uma paciência de morto, até que vieram as luzes vermelhas.
+
+### Telefone
+
+**Iida:**
+
+— Está vibrando!
+
+Iida tinha voltado pra arquibancada da turma, com os sapatos encharcados e o agasalho pingando. Sentou-se ao lado do Midoriya. Midoriya estava enfaixado até o pescoço.
+
+**Midoriya:**
+
+— É o seu irmão?
+
+**Iida:**
+
+— Deve ser ele! Vai rir de mim! — Já se levantava. Tinha conseguido um sorriso. — Vou atender lá fora!
+
+Subiu os degraus até o corredor. No visor não estava escrito IRMÃO. Estava escrito MÃE.
+
+**Iida:**
+
+— Mamãe? Peço desculpas. Perdi. Fiquei entre os quatro...
+
+**Senhora Iida:**
+
+— *Tenya. Fica calmo. Me escuta.*
+
+Ele conhecia muitas vozes da mãe. Não conhecia aquela.
+
+**Senhora Iida:**
+
+— *O seu irmão... o Tensei... Um vilão pegou ele.*
+
+O telefone não caiu. Ele o segurou com muita força. Olhou os próprios sapatos, porque estavam ali. O cadarço do esquerdo tinha se desfeito.
+
+Alguém estava no fim do corredor. Price vinha andando na direção dele, de chapéu na mão. O carro já estava ligado lá embaixo. Era um caminhão, vermelho e azul.
+
+**Price:**
+
+— Ele tá vivo, filho — disse Price, antes de qualquer outra coisa. — Eu te levo.
+
+Iida tentou agradecer. Tinha a boca aberta e não havia ar.
+
+Abaixou-se. Fez um laço. Passou a ponta por baixo. Precisava dar dois puxões. Os dedos não acertavam, e tentou outra vez, e outra, e o velho capitão se ajoelhou no chão de concreto, afastou as mãos dele e amarrou o sapato, do jeitinho certo, com dois puxões curtos.
+
+Tinha reparado. Reparava em tudo, menos num.
+
+### Contagem
+
+A final ia começar em dez minutos.
+
+No telhado, Gaz continuava deitado, com o olho na luneta e o dedo na página. A letra era a mesma de sempre, redonda, miúda.
+
+*Quatro minutos.*
+
+Sublinhou.
+
+**Slayer:**
+
+— Você avisou — disse uma voz.
+
+Gaz não se virou.
+
+**Gaz:**
+
+— Eu tava rindo — disse. — Eles tavam contando da cara do irmão, e eu tava rindo. Aí o Bakugo ganhou, e eu fui anotar a hora. Eu só olhei o relógio porque fui *anotar a hora*.
+
+Slayer se sentou. Tinha um avental na mão.
+
+**Gaz:**
+
+— Se eu tivesse contado antes...
+
+**Slayer:**
+
+— O homem ia matar ele — disse Slayer. — Não matou.
+
+**Gaz:**
+
+— O médico falou da coluna.
+
+**Slayer:**
+
+— Eu ouvi.
+
+Lá embaixo, um caminhão saiu pelo portão, devagar, até a esquina. Depois da esquina, já não foi devagar.
+
+Gaz acompanhou com a luneta. Era o que fazia com todo mundo que saía. Procurou a caneta, viu que ela estava na mão dele, e escreveu.
+
+*Quinze e cinquenta e um. Um Iida.*
+
+<!-- fim do capítulo 33 -->
+
+## Capítulo 34 — De verdade
+
+### A porta errada
+
+Todoroki estava sentado na sala de espera, com a palma esquerda virada pra cima, no colo.
+
+A porta voou com um pontapé.
+
+**Bakugo:**
+
+— QUÊ?! O que você tá fazendo na MINHA... — Bakugo olhou a plaquinha. — Ah. Sala dois. Errei. — E então se lembrou de quem ele era. — E DAÍ QUE EU ERREI?! Olha pra mim quando eu falo, Meio a Meio!
+
+Todoroki ergueu os olhos sem pressa.
+
+**Todoroki:**
+
+— O Midoriya me disse a mesma coisa. — Voltou a olhar a mão. — Ele chega e sai derrubando o que a gente guardou. Ele sempre foi assim? Vocês se conhecem desde criança.
+
+Bakugo viu um menino de quatro anos, dentro de um riacho, com a mão estendida. *Kacchan, você tá bem?*
+
+A mesa explodiu. Só um canto.
+
+**Bakugo:**
+
+— Isso não me interessa! O nerd não me interessa! Nem a sua família! — Os olhos dele se desviaram por um segundo. — Nem o que você... sente ou deixa de sentir!
+
+Todoroki inclinou a cabeça. Não tinha contado aquilo a ele.
+
+**Bakugo:**
+
+— Você vai vir com o fogo — disse Bakugo. Falava baixo, e aquilo era raro. — Tudo. Aquilo que você usou nele. Eu quero ganhar *daquilo*. Porque, se não for daquilo, não vale NADA. Entendeu?
+
+E foi embora. A porta não fechava mais.
+
+### Conselho
+
+Havia dois homens de cabelo branco no corredor, cada um encostado numa parede, sem se olhar.
+
+**Vergil:**
+
+— O gelo dele sobe da direita — disse Vergil, quando o Bakugo passou. — Você já viu.
+
+**Bakugo:**
+
+— Eu já vi.
+
+**Vergil:**
+
+— Pode ser que ele não use o fogo.
+
+Bakugo parou.
+
+**Vergil:**
+
+— Ele o encontrou há duas horas, depois de dez anos. Não é uma arma. Ainda não. É uma... visita. — Vergil parecia medir cada palavra, com medo de que alguma saísse gentil. — Se ele não usar, não será por sua causa. Não será desprezo. Você vai achar que é.
+
+**Bakugo:**
+
+— E o que é que eu faço?
+
+**Vergil:**
+
+— Ganhe — disse Vergil. — E lide com isso.
+
+Na sala sem porta, o outro homem já tinha entrado. Sentou-se em cima do que restava da mesa.
+
+**Dante:**
+
+— Oi.
+
+**Todoroki:**
+
+— O senhor de novo. Trouxe pizza?
+
+**Dante:**
+
+— Acabou. — Dante coçou a nuca. Tinha brigado com demônios do tamanho de igrejas, e aquilo era mais difícil. — E aí? Como ele tá? O seu esquerdo.
+
+Todoroki fechou a mão. Abriu. Uma chamazinha apareceu, torta, e se apagou.
+
+**Todoroki:**
+
+— Não sei — disse. — Na hora eu esqueci do meu pai. Esqueci tudo. Agora eu lembrei de novo. Eu não sei se eu posso só... — Procurou a palavra. — Parece que tem uma coisa que eu tenho que resolver primeiro. Com outra pessoa.
+
+Dante prendeu a respiração.
+
+**Dante:**
+
+— Hum. E você sabe onde ela mora?
+
+**Todoroki:**
+
+— ...Sei.
+
+**Dante:**
+
+— Quando foi a última vez que alguém perguntou pra ela como é que ela tá?
+
+A chama não voltou. Mas Todoroki ficou olhando o lugar onde ela tinha estado.
+
+### Buraco no gelo
+
+**Present Mic:**
+
+— *É A FINAL! O MELHOR PRIMEIRANISTA DO ANO SAI DAQUI! TODOROKI CONTRA BAKUGO! COMEÇAR!*
+
+O gelo encheu metade da arena num piscar de olhos. Era menor que o do Sero. Ele estava guardando o corpo pra segunda. Durante três segundos não houve nada além de branco.
+
+*Bum*, fez o gelo, lá dentro. *Bum. Bum.*
+
+Saiu um punho.
+
+**Kaminari:**
+
+— Ele *cavou*?!
+
+Bakugo saiu voando do buraco. Todoroki estendeu a mão direita pra congelá-lo no ar, e ele, no meio do salto, mudou de lado com uma explosão, com o quadril primeiro, agarrou-o pelo cabelo e pelo colarinho, do lado esquerdo, e o arremessou.
+
+**Soap:**
+
+— Ele pegou pelo lado que queima! De *propósito*!
+
+**Vergil:**
+
+— Está pedindo — disse Vergil.
+
+Todoroki fez uma parede de gelo pra não sair da linha, deslizou por cima dela e voltou. Agarrou o braço do Bakugo com a mão esquerda. Era ali. Era agora. A palma estava em cima do punho dele.
+
+Não aconteceu nada.
+
+Bakugo viu a mão. Viu a cara. Alguma coisa desabou dentro dele.
+
+**Bakugo:**
+
+— VOCÊ TÁ ME FAZENDO DE IDIOTA?!
+
+*BUM.*
+
+### Mãe
+
+**Bakugo:**
+
+— EU VOU SER O NÚMERO UM! — Ia andando pra ele com os punhos fumegando. — E EU VOU SER *DE VERDADE*! Não adianta nada ganhar de um cara que não tá aqui! Se não é pra ganhar, NÃO FICA NA MINHA FRENTE! PRA QUE É QUE VOCÊ TÁ AÍ PARADO, SEU DESGRAÇADO?!
+
+Todoroki ofegava, com um joelho no chão.
+
+*Eu não sei*, queria dizer. *Desde a luta com o Midoriya. Eu não sei mais o que é o certo. Eu não sei se eu tenho o direito.*
+
+**Midoriya:**
+
+— TODOROKI!
+
+Lá em cima, na grade, havia uma coisa toda enfaixada, com um braço na tipoia. Tinha se levantado, e a Uraraka o segurava pela camisa pra ele não cair.
+
+**Midoriya:**
+
+— NÃO PERDE! DÁ TUDO!
+
+Bakugo já vinha pelo ar. Tinha se lançado pra cima e girava com uma mão pra cada lado, cada vez mais rápido, num parafuso de fogo e fumaça.
+
+**Bakugo:**
+
+— *HOWITZER*...
+
+A chama subiu no ombro do Todoroki. Subiu bonita, dourada. O estádio prendeu o fôlego.
+
+*Mamãe.*
+
+*Eu queria te perguntar primeiro.*
+
+Apagou.
+
+**Bakugo:**
+
+— ...*IMPACT!*
+
+### Vazio
+
+Caiu gelo por muito tempo.
+
+Bakugo se levantou no meio dos cacos. Não enxergava direito. O chão se mexia. Todoroki estava caído na pilha de gelo, do lado de fora da linha, com os olhos fechados. O ombro esquerdo dele estava seco e frio.
+
+**Midnight:**
+
+— Todoroki está fora da arena...
+
+**Bakugo:**
+
+— Ei — disse Bakugo.
+
+Foi até ele tropeçando. Segurou-o pela gola. Sacudiu.
+
+**Bakugo:**
+
+— Ei. *Ei!* Isso não... Não é assim! Não brinca comigo! ASSIM NÃO VALE NADA! LEVANTA! USA! USA AQUILO E...
+
+Um cheiro doce passou por ele. Midnight tinha rasgado a manga. Os joelhos do Bakugo cederam, e ele caiu por cima do outro, ainda com o punho fechado na gola.
+
+**Midnight:**
+
+— Todoroki está fora de combate — disse ela, em voz baixa. — O vencedor... é o Bakugo.
+
+O estádio explodiu em aplausos. Durou muito.
+
+Vergil não aplaudia. Tinha atravessado a linha de cal. O sapato direito dele estava em cima da grama da arena, um palmo inteiro, bem à vista de cento e tantas mil pessoas e de um professor enfaixado.
+
+**Aizawa:**
+
+— *Vergil* — disse a voz no alto-falante, cansada.
+
+**Vergil:**
+
+— Zero — respondeu Vergil. — Eu sei.
+
+Foi até lá. Abaixou-se, abriu com cuidado, um a um, os dedos do garoto que dormia, e soltou a gola do outro.
+
+<!-- fim do capítulo 34 -->
+
+## Capítulo 35 — Medalha
+
+### Corrente
+
+**Midnight:**
+
+— E agora... a entrega das medalhas!
+
+Fogos de artifício. O palanque subiu do chão no meio de uma nuvem de fumaça. Quando a fumaça baixou, cem mil pessoas fizeram *ah*, e em seguida fizeram *hã?*.
+
+Havia três degraus. No terceiro lugar estava Tokoyami, com a sombra acenando por ele. No segundo, Todoroki, quieto. No primeiro havia um pilar de concreto. Preso ao pilar, com algemas, correntes, um cinto na cintura e uma focinheira de ferro, estava o Bakugo.
+
+**Bakugo:**
+
+— *MMMMMMMMMF!* — dizia Bakugo.
+
+**Kirishima:**
+
+— Ele tá assim desde que acordou — explicou Kirishima.
+
+**Tokoyami:**
+
+— Para um campeão — observou Tokoyami —, ele é a encarnação do inferno.
+
+**Midnight:**
+
+— Tem mais um terceiro lugar, o Iida, mas ele precisou ir embora por um problema de família. — Midnight fez a cara boa que usava pra câmera. — Entendam, por favor!
+
+Midoriya olhou o lugar vazio no degrau. Tinha uma coisa apertada no peito. *Ele ia rir de mim*, tinha dito o Iida.
+
+**Midnight:**
+
+— E quem vai entregar as medalhas, é claro, é este homem!
+
+**All Might:**
+
+— HA! HA! HA! — Uma silhueta saltou do telhado do estádio e veio girando. — EU ESTOU AQUI...
+
+**Midnight:**
+
+— O NOSSO HERÓI, ALL MIGHT!
+
+**All Might:**
+
+— ...COM AS MEDALHAS!
+
+Tinham falado ao mesmo tempo. All Might ficou parado, com os braços no alto, tremendo um pouquinho.
+
+**Midnight:**
+
+— *Desculpa* — disse ela, sem som.
+
+### Bronze e prata
+
+**All Might:**
+
+— Jovem Tokoyami! Parabéns! Você é forte! — Pôs a medalha no pescoço dele e lhe deu um abraço que estalou. — Mas não dependa só da individualidade. Se treinar o corpo, vai ter mais saída quando a sombra não puder te ajudar.
+
+**Tokoyami:**
+
+— Suas palavras são sábias.
+
+**All Might:**
+
+— Jovem Todoroki.
+
+O rapaz ergueu a cabeça. Tinha um curativo na testa.
+
+**All Might:**
+
+— Você apagou o fogo na final. Teve algum motivo?
+
+**Todoroki:**
+
+— O Midoriya me deu a chance. — Olhava a palma da mão. — Só que depois eu fiquei sem saber. Acho que entendi por que o senhor gosta dele. — Levou um tempo. — Eu quero ser um herói igual ao senhor. Mas não basta *eu* me sentir livre. Tem uma coisa que eu tenho que acertar.
+
+All Might não perguntou. Conhecia aquele olho azul. Tinha visto o mesmo olho, ardendo de raiva, num homem de fogo, numa escada, naquela tarde. O do rapaz não tinha raiva nenhuma.
+
+**All Might:**
+
+— A sua cara tá muito diferente da de antes — disse. — Eu não vou me meter. Mas eu acho que você consegue.
+
+E o abraçou também. Todoroki não estava acostumado. Ficou com os braços esticados. Depois, com cuidado, encostou uma das mãos nas costas dele. Era a esquerda.
+
+### Ouro
+
+**All Might:**
+
+— E, jovem Bakugo! — All Might abriu a focinheira. — Você cumpriu o juramento! Parabéns!
+
+**Bakugo:**
+
+— Isso aí não vale NADA.
+
+Nunca ninguém tinha falado com o Símbolo da Paz daquele jeito. As pontas dos olhos dele chegavam até as orelhas.
+
+**Bakugo:**
+
+— Um primeiro lugar desses não presta! Mesmo que o mundo inteiro ache que é, se *eu* não acho, é LIXO!
+
+*Que cara*, pensou All Might.
+
+**All Might:**
+
+— Num mundo em que todo mundo é medido por alguém, tem pouca gente que não larga da própria régua. Fica com a medalha. Como uma cicatriz. Pra você não esquecer.
+
+**Bakugo:**
+
+— NÃO QUERO!
+
+**All Might:**
+
+— Vamos, vamos.
+
+**Bakugo:**
+
+— EU JÁ FALEI QUE NÃO QUERO!
+
+Seguiu-se uma luta breve e desigual. Acabou com a fita da medalha enganchada nos dentes do campeão. Ele parecia um cachorro que roubou uma salsicha.
+
+**All Might:**
+
+— Muito bem! — All Might se virou pro estádio. — São estes os vencedores! Mas, pessoal! Qualquer um ali embaixo podia ter subido aqui! Vocês viram! Eles competiram, se ajudaram a melhorar e foram sempre um pouco mais longe! A próxima geração de heróis está *brotando*! Então, todos comigo! Uma última vez!
+
+Cem mil pessoas se levantaram.
+
+**Público:**
+
+— *PLUS ULTR...*
+
+**All Might:**
+
+— PELO SEU ESFORÇO, OBRIGADO!
+
+Fez-se um silêncio terrível.
+
+**Present Mic:**
+
+— *ERA PRA DIZER "PLUS ULTRA", ALL MIGHT!*
+
+**All Might:**
+
+— É que... eu pensei que eles deviam estar cansados...
+
+A vaia foi a maior do dia.
+
+### Zero
+
+Aizawa esperava na sala de aula, embrulhado, atrás da mesa.
+
+**Aizawa:**
+
+— Bom trabalho. — Falava pra dezenove alunos enfaixados, chamuscados, mortos de sono e felizes, e pra uma carteira vazia. — Vocês têm dois dias de folga. Os profissionais que gostaram de vocês vão mandar propostas. Quando voltarem, eu falo delas. Descansem.
+
+Já ia saindo. Voltou.
+
+**Aizawa:**
+
+— Vergil. De pé.
+
+Vergil se levantou.
+
+**Aizawa:**
+
+— Qual era a regra?
+
+**Vergil:**
+
+— Não encostar o pé na arena.
+
+**Aizawa:**
+
+— Eu disse que dava zero pros vinte e sete.
+
+Vinte e seis pares de olhos se fixaram no Vergil. O Vergil olhava reto pra frente. Tinha as orelhas de um tom que o irmão só vira uma vez, em 1992.
+
+**Bakugo:**
+
+— Foi por MINHA causa! — A voz veio da segunda fila. Bakugo estava em pé. Ainda tinha uma algema no pulso e a medalha torta no pescoço. Olhava a janela, furioso, como se a janela tivesse falado. — A luta já tinha acabado! Quando acaba a luta não é mais arena! É... é *grama*! Então não vale! Seu professor idiota!
+
+Ninguém se mexeu.
+
+**Tony Stark:**
+
+— Isso é... — começou Tony, muito devagar.
+
+**Aizawa:**
+
+— Não fala. — O olho vermelho passou do Bakugo pro Vergil e do Vergil pro Bakugo. A múmia suspirou. — A lógica é péssima. Mas é uma lógica. — Riscou alguma coisa na lista. — Um ponto a menos. Só o Vergil. Os outros vendam o resto do limão.
+
+A turma saiu. Bakugo foi o primeiro, empurrando todo mundo. Na porta, esbarrou de propósito num homem de cabelo branco, com muita força, e foi como esbarrar numa parede.
+
+**Bakugo:**
+
+— Duas e meia — rosnou.
+
+**Vergil:**
+
+— Você precisa dormir.
+
+**Bakugo:**
+
+— *DUAS E MEIA!*
+
+E foi embora com a corrente tilintando.
+
+Midoriya ainda estava sentado. Olhava a carteira do Iida. Em cima dela, alinhado com a borda, em ângulo reto, havia um guardanapo.
+
+<!-- fim do capítulo 35 -->
+
+## Capítulo 36 — Emprestado
+
+### Vidro
+
+No hospital, eles não deixavam o Iida entrar.
+
+Ficou de pé diante do vidro. Do outro lado havia uma cama, e muitos tubos, e um aparelho que apitava devagar. Os tubos davam em alguém. Demorou a reconhecer o cabelo.
+
+A mãe segurava a mão dele. Tinha envelhecido desde o café da manhã.
+
+**Senhora Iida:**
+
+— Ele perdeu muito sangue. Os médicos disseram que, se tivessem apertado a ferida dois minutos mais tarde... — Não terminou. — Alguém apertou. Quando a ambulância chegou, não tinha mais ninguém lá. Só a marca de duas mãos.
+
+Price estava no fim do corredor, com o chapéu contra o peito. Atrás dele, encostado na máquina de café, Jin-Woo olhava o chão. Nenhum dos dois disse nada.
+
+**Médico:**
+
+— Ele acordou — avisou um homem de jaleco. — Só um pouquinho. Só a família.
+
+### Sessenta e cinco
+
+**Tensei:**
+
+— Tenya... — A voz saía por trás da máscara. — Mãe... Desculpa.
+
+**Iida:**
+
+— Irmão! — Iida se segurou na grade da cama. — Não fale! O senhor precisa poupar as forças!
+
+**Tensei:**
+
+— Você me ligou?
+
+**Iida:**
+
+— ...Liguei.
+
+**Tensei:**
+
+— Eu fiquei de atender. — Os olhos dele demoravam a achar as coisas. Acharam o irmão. — Você passou?
+
+**Iida:**
+
+— Cheguei à semifinal. Perdi pro Todoroki.
+
+**Tensei:**
+
+— Semifinal — repetiu Tensei. O plástico da máscara embaçou. Estava sorrindo. — E a menina dos robôs... a sua *cara*...
+
+Iida quis rir. Era pra rir. A boca dele não sabia mais.
+
+**Tensei:**
+
+— O nosso trabalho é proteger as pessoas — disse Tensei. Fazia uma pausa a cada três palavras. — Eu tenho um irmão que me admira... e perdi pro vilão. Que feio. Desculpa, Tenya.
+
+**Iida:**
+
+— O SENHOR NÃO FEZ NADA DE FEIO! — As lentes dele tinham embaçado também. — O senhor é o herói que ajuda todo mundo! O senhor me fez querer ser herói! O senhor não pode... o senhor não pode...
+
+Não sabia o que é que o irmão não podia. O médico olhou o relógio e levantou dois dedos.
+
+### Dentro da mochila
+
+O homem de jaleco que entrou depois não era do hospital. Tinha entrado com a Baluarte, falava pouco e tinha mãos muito leves. Passou meia hora com as chapas contra a luz.
+
+Contou pro Price no corredor, sem rodeio.
+
+**Médico da Baluarte:**
+
+— A lâmina rasgou a coluna aqui. Uma faca comum teria cortado, e corte a gente costura. Isto é serrote. Ele fica vivo. Da cintura pra baixo, não sente nada.
+
+**Price:**
+
+— Tem jeito?
+
+O médico tirou os óculos.
+
+**Médico da Baluarte:**
+
+— Tem o nosso jeito. O senhor sabe qual é.
+
+Price sabia. Tinha passado por aquilo. Ninguém voltava igual. Por fora, sim.
+
+Pediram licença, e foi o Price quem falou com o Tensei, sozinho, sentado numa cadeira que rangia. Explicou o que podia ser explicado. Que existia uma coisa que punha as pessoas de pé. Que ela não consertava a pessoa. Fazia outra no lugar, com a mesma cara e a mesma memória. Que quase todos os homens dele tinham escolhido aquilo, porque a alternativa era o fim. E que não havia volta.
+
+Tensei ouviu até o fim, de olhos fechados.
+
+**Tensei:**
+
+— Eu não envelheceria mais?
+
+**Price:**
+
+— Não.
+
+**Tensei:**
+
+— E a minha mãe? E o Tenya?
+
+Price olhou as próprias mãos. Eram mãos de um homem de quarenta e poucos, havia muito tempo.
+
+**Tensei:**
+
+— Então eu ia ver... — Não completou. Ficou um bom tempo quieto. A máquina apitava. — Capitão, eu te agradeço. De verdade. Mas eu acho que eu quero ficar velho junto com eles. Nem que seja sentado.
+
+Price fez que sim. Levantou-se. Já perto da porta, pôs o chapéu e tornou a tirá-lo.
+
+**Price:**
+
+— Se um dia mudar de ideia, a oferta não vence — disse. — E, filho, isso que você acabou de fazer? Eu não conheço quinze homens que teriam coragem.
+
+### Um capacete
+
+Chamaram o Iida outra vez no comecinho da noite. O rosto do irmão estava virado pra janela.
+
+**Tensei:**
+
+— Tenya. Não tem mais jeito. Eu não sinto as pernas. — Falou depressa, como quem arranca um curativo. — O Ingenium acaba aqui.
+
+**Iida:**
+
+— Não diga isso.
+
+**Tensei:**
+
+— Só que eu não queria que acabasse. — No sofá havia uma sacola do hospital, com um capacete branco dentro. A viseira tinha uma rachadura. — Se você quiser... fica com o nome. Eu queria que fosse você.
+
+Iida olhou o capacete.
+
+Aos seis anos ele tinha um desenho daquele capacete na parede do quarto. Aos oito, tinha feito um de papelão. Tinha certeza, desde sempre, do dia em que ia merecê-lo. Seria um dia de sol. O irmão ia estar de pé.
+
+**Iida:**
+
+— Eu não posso — disse. — Eu ainda não... Eu não posso aceitar.
+
+**Tensei:**
+
+— Não precisa ser hoje.
+
+**Iida:**
+
+— Eu ainda não *posso*.
+
+E, atrás dos óculos embaçados, uma coisa que nunca tinha estado ali se instalou bem quietinha, sentou-se e cruzou as pernas.
+
+### Banco de trás
+
+Voltaram de madrugada. A chuva batia no para-brisa do Optimus, e o caminhão ia devagar, com o aquecedor no máximo.
+
+**Iida:**
+
+— Senhor Price — disse Iida. Estava muito reto no banco. — O senhor tem muita experiência. O senhor sabe em que cidade ele costuma atacar mais de uma vez?
+
+Price dirigia, ou fingia dirigir. Não respondeu na hora.
+
+**Price:**
+
+— Ele quem?
+
+**Iida:**
+
+— Eu perguntei apenas por curiosidade acadêmica.
+
+O limpador ia e vinha.
+
+**Price:**
+
+— Uma vez, um homem matou um amigo meu — disse Price. — Eu fui atrás dele durante três anos. Eu achei. — A brasa do charuto se acendeu e se apagou. — Sabe o que eu descobri, no dia em que achei?
+
+**Iida:**
+
+— O quê?
+
+**Price:**
+
+— Que eu não lembrava mais da risada do meu amigo. Eu tinha usado aquele espaço pra outra coisa.
+
+Iida ficou olhando a janela. As luzes passavam no vidro, uma depois da outra.
+
+**Iida:**
+
+— Compreendo — disse. — Obrigado pelo conselho.
+
+Era a voz de sempre. Eram as palavras de sempre, muito bem dobradas.
+
+**Optimus Prime:**
+
+— *Ele não ouviu* — disse o caminhão, só no ouvido do Price.
+
+**Price:**
+
+— Eu sei — respondeu o velho, sem mexer os lábios. — Eu também não ouvi, quando me falaram.
+
+<!-- fim do capítulo 36 -->
+
+## Capítulo 37 — Visita
+
+### Corredor comprido
+
+**Fuyumi:**
+
+— Shoto? Você vai sair? — A irmã estava na cozinha, com a mão na xícara. — Você não tem folga hoje? Aonde é que você vai?
+
+Todoroki calçava os sapatos na entrada.
+
+**Todoroki:**
+
+— Ao hospital — disse. — Ver a mamãe.
+
+A xícara não caiu. Fuyumi a pôs na pia com muito cuidado, porque as mãos já não eram confiáveis.
+
+**Fuyumi:**
+
+— Por que... por que assim, de repente? O papai sabe?
+
+**Todoroki:**
+
+— Não é da conta dele.
+
+Do fundo da casa, alguém berrava o nome dele. O som vinha com cheiro de fumaça. Todoroki saiu e fechou a porta.
+
+### Muro
+
+O hospital ficava no alto de uma ladeira. Tinha árvores, um portão branco e um muro comprido. Em cima do muro, sentado com os pés pendurados, um homem de cabelo prateado comia um sorvete de morango.
+
+**Dante:**
+
+— Oi — disse Dante. — Que coincidência.
+
+**Todoroki:**
+
+— O senhor me seguiu.
+
+**Dante:**
+
+— Eu cheguei antes. — Lambeu a colher. — Isso não é seguir. É... torcer adiantado.
+
+Todoroki olhou o portão. Tinha ensaiado no ônibus. Tinha uma frase inteira. A frase não estava mais lá.
+
+**Todoroki:**
+
+— Ela me pôs a mão no rosto — disse. — E jogou a água. E eu nunca mais fui. Dez anos. — Os dedos dele foram até a borda da cicatriz. — Eu achava que, se ela me visse, ia lembrar *dele*. Que a minha cara ia machucar ela. Por isso eu não vinha.
+
+**Dante:**
+
+— E agora?
+
+**Todoroki:**
+
+— E agora eu acho que isso era uma desculpa.
+
+Dante olhou o sorvete por um tempo.
+
+**Dante:**
+
+— Eu só vi a minha mãe uma vez depois que ela morreu — disse. — É uma história comprida. Tinha um retrato. Eu tenho esse retrato até hoje. Fica em cima da mesa. — Encolheu os ombros. — Eu converso com ele às vezes. Ela nunca respondeu, sabe? Mas, se tivesse uma porta... se só tivesse uma *porta*, cara. Eu tinha entrado voando.
+
+Todoroki não disse nada. Fez uma reverência curta e passou pelo portão.
+
+Andou três metros. Voltou.
+
+**Todoroki:**
+
+— O senhor ainda vai estar aqui? Quando eu sair?
+
+**Dante:**
+
+— Eu tenho outro sorvete — disse Dante.
+
+### Quarto 315
+
+O corredor cheirava a flor e a desinfetante. Todoroki parou diante da porta. Ergueu a mão direita pra bater. Olhou-a. Baixou-a e ergueu a esquerda.
+
+*Pra eu ser quem eu quero ser, eu preciso me encontrar com ela. Preciso falar. A mamãe ainda tá presa em mim. Eu existi, e isso prendeu ela aqui.*
+
+*Então eu tenho que soltar.*
+
+Bateu.
+
+Havia uma cadeira, uma janela gradeada e muito sol. Uma mulher estava sentada de costas, com o cabelo branco comprido solto nos ombros. Olhava as árvores.
+
+**Todoroki:**
+
+— Mamãe — disse Todoroki.
+
+Ela não se virou de repente. Primeiro o ombro se mexeu. Depois a mão, no braço da cadeira, se fechou.
+
+**Rei:**
+
+— ...Shoto?
+
+### O que não se ouviu
+
+Fuyumi contou pra Uraraka, meses depois, que o irmão nunca disse em casa o que tinham conversado. Só soube do resultado. Depois daquele dia, chegaram cartas.
+
+Dante também não ouviu nada. Ficou em cima do muro. O sorvete derreteu.
+
+Mas a janela do 315 dava pro muro, e ele tinha olhos muito bons. Viu a mulher de cabelo branco com as duas mãos na boca. Viu o rapaz de pé no meio do quarto, com os braços colados ao corpo, falando, falando, como se lesse uma lista. Viu que ele se ajoelhou.
+
+Depois viu a mulher se levantar.
+
+Ela chegou perto devagar, do jeito que se chega perto de um bicho que a gente já assustou. Estendeu a mão. A mão parou no ar, tremendo, a um centímetro do lado esquerdo do rosto dele.
+
+O rapaz não recuou. Inclinou a cabeça até encostar.
+
+Dante olhou pro outro lado. Descobriu um formigueiro muito interessante no topo do muro e acompanhou o trabalho de uma formiga durante uns quarenta minutos.
+
+### Saída
+
+Todoroki saiu às cinco. Tinha a cara inchada e não parecia se importar.
+
+**Todoroki:**
+
+— Ela me perdoou — disse. Estava espantado. — Eu fui lá pra pedir desculpa e ela me *perdoou*. Rindo. Ela já tinha perdoado. — Olhou o céu, porque tinha acabado de reparar que havia um. — Ela falou que ficava feliz se eu fosse pra frente, sem ficar preso em nada. Que *isso* era a salvação dela.
+
+Dante pulou do muro. Pousou sem barulho.
+
+**Dante:**
+
+— E o que mais?
+
+**Todoroki:**
+
+— Que eu cresci — disse Todoroki. — Ela falou isso umas quatro vezes.
+
+Desceram a ladeira. O sol lhes batia nas costas, e a sombra de um ia bem ao lado da sombra do outro. No meio do caminho, o rapaz abriu a mão esquerda. Uma chama apareceu, pequena, redonda, quieta. Não se apagou.
+
+**Todoroki:**
+
+— Eu disse pra ela que apaguei na final — continuou. — Porque eu queria perguntar primeiro se podia. Ela ficou brava.
+
+**Dante:**
+
+— Brava?
+
+**Todoroki:**
+
+— Ela disse: "Então você deixou o seu amigo ganhar chateado? Vai pedir desculpa pra ele." — Franziu a testa. — Eu não sei se ele é meu amigo. E eu acho que ele vai me explodir.
+
+**Dante:**
+
+— Ah, com certeza. — Dante lhe passou o braço por cima dos ombros. Era o esquerdo dele. Estava quentinho. — Mas eu tenho um irmão desse tipo. Leva uma pizza.
+
+<!-- fim do capítulo 37 -->
+
+## Capítulo 38 — A barraca fecha
+
+### Troco
+
+Desmontaram a barraca no domingo.
+
+Leon contou o caixa três vezes. Deu a mesma coisa nas três, e nas três ele achou que estava errado.
+
+**Leon:**
+
+— Onze mil e quatrocentos copos — disse. — Pagamos a madeira, os limões e a multa do bueiro. E sobrou isto. — Mostrou.
+
+**Dante:**
+
+— Isso compra uma pizzaria.
+
+**Kaneki:**
+
+— Ou uma televisão nova pra casa da Uraraka — disse Ken.
+
+Todos se viraram. Ken ficou vermelho.
+
+**Kaneki:**
+
+— Ela me contou que eles não têm. Eles iam ouvir no rádio. — Mexeu no óculos que não estava usando. — Foi só uma ideia.
+
+Ninguém votou. O dinheiro já estava num envelope. Kratos escreveu em cima, com carvão: *Pagamento. Viga.* Porque sabia que, escrito de outro jeito, o homem não ia aceitar.
+
+Slayer lixava o balcão. Já não precisava, porque iam guardá-lo. O sol de óculos tinha umas marcas de dedinho no lugar em que um menino passara o dia sentado. Slayer lixou em volta delas.
+
+### Fotografia
+
+Price voltara do hospital às quatro da manhã e não tinha dormido. Ninguém perguntou. Estava em pé na sala de jogos do bloco A, com uma parede inteira coberta de papel.
+
+**Price:**
+
+— Stain — disse. — Tudo o que a polícia tem, o Tsukauchi mandou. Tudo o que nós temos tá aqui. Dezessete mortos. Vinte e quatro, contando o Tensei, que não voltam. Sete cidades. Ele fica numa até atingir pelo menos quatro heróis. Depois some.
+
+**Ghost:**
+
+— Em Hosu foi um.
+
+**Price:**
+
+— Em Hosu foi um. — Price espetou o alfinete com mais força do que precisava. — "Diga ao seu dono que ainda não terminei nesta cidade."
+
+**Tony Stark:**
+
+— Quem disse isso?
+
+**Jin-Woo:**
+
+— Ele disse. Pro meu soldado. — Jin-Woo estava sentado no parapeito, de olhos abertos havia dois dias. — Eu tava ouvindo. Podia ter mandado o Igris buscar. Mas se eu tirasse as mãos de lá, o rapaz sangrava.
+
+**Price:**
+
+— Você fez certo.
+
+**Jin-Woo:**
+
+— Eu sei. Não ajuda.
+
+Slayer tinha entrado por último e ocupava a porta. Olhou as fotos uma por uma. Não disse nada. O mapa da parede tremeu um pouco.
+
+**Soap:**
+
+— Então vamos lá. — Soap já estava com a jaqueta. — São sessenta quilômetros. A gente entra, acha o magrelo e volta pro almoço.
+
+**Price:**
+
+— Cento e vinte mil pessoas, MacTavish. Duas mil ruas sem saída. Um homem que consegue ficar um mês num telhado sem ninguém ver. A gente chega em trinta e ele some por meio ano. E vai aparecer em outra cidade, em cima de outro rapaz. — Balançou a cabeça. — Este a gente não caça. Este a gente *espera*.
+
+### Quem limpa a espada
+
+**Deadpool:**
+
+— Me dá essa.
+
+Wade estava no canto, de costas pra todo mundo. Ninguém tinha notado o silêncio dele, e deviam ter notado, porque já durava uns vinte minutos.
+
+Tinha tirado da parede a foto ampliada da armadura do Ingenium. Era só metal rasgado, com uma régua ao lado. Pôs a foto no chão. Desembainhou uma das próprias katanas e a deitou em cima.
+
+**Deadpool:**
+
+— Ó — disse. — O braço dele é comprido. O golpe vem de cima, mas para antes. Vê? O rasgo começa fundo e termina raso. Ele não corta pra matar no primeiro. Ele corta pra *molhar*.
+
+**Vergil:**
+
+— Pra ter o sangue na lâmina — disse Vergil. Tinha se agachado ao lado dele. — Depois lambe.
+
+**Deadpool:**
+
+— Eca. Mas é isso. — O dedo vermelho seguiu a linha. — E aqui ele torceu. Tá vendo o segundo risco? Todo dente dessa espada tá torto pra esquerda. Ele é destro, mas ele puxa pra esquerda, porque a mão esquerda tá sempre pegando a próxima faca. Ele não tem *guarda* desse lado. Ele acha que ninguém vai chegar tão perto.
+
+Fez-se um silêncio.
+
+**Dante:**
+
+— Cara — disse Dante. — Quando é que você ficou *bom* nisso?
+
+**Deadpool:**
+
+— Eu sou bom nisso desde sempre. — Wade não fez graça. Aquilo, sim, assustou o pessoal. — Só que ninguém pergunta, porque eu falo de burrito.
+
+Ergueu a espada contra a janela. Estava limpíssima. O fio era uma linha de luz.
+
+**Deadpool:**
+
+— Vocês sabem quanto tempo leva pra uma lâmina chegar nesse estado que ele deixou? *Anos*. Tem que querer. Toda noite, ele senta em algum lugar, olha pra espada dele, vê que ela tá se acabando e fala: "Isso aí. Assim." — A voz dele ficou esquisita. — Eu sei como é um cara que faz isso. Eu já fui esse cara. Só que, em vez da espada, era eu.
+
+Vergil o olhava com uma atenção que nunca lhe tinha dado.
+
+**Vergil:**
+
+— E o que mudou?
+
+**Deadpool:**
+
+— Um dia um gordo cego me emprestou uma escova de dente. — Embainhou a katana. *Clac.* — Capitão. Quando ele voltar, esse aí é meu.
+
+Era a primeira vez que Wade Wilson pedia alguma coisa sem gritar.
+
+**Price:**
+
+— Por quê? — perguntou Price.
+
+**Deadpool:**
+
+— Porque ele *cobra* — disse Wade. — Ele diz que não, mas cobra. Ele olha pra pessoa e decide quanto ela vale. E eu fiz isso por dinheiro a vida inteira. Eu quero ver ele falar na minha cara que o preço dele é mais limpo que o meu.
+
+### Uma chave
+
+Price ficou sozinho com a parede, no fim. Quase sozinho.
+
+**Gaz:**
+
+— Ele perguntou em que cidade o homem ataca mais de uma vez — disse Gaz, da janela.
+
+**Price:**
+
+— Eu sei. Pra mim também.
+
+**Gaz:**
+
+— Ele perguntou pra bibliotecária da escola. Perguntou pro guarda do portão. Falou que era pra um trabalho. — O caderno verde estava fechado em cima do joelho dele. — Quem é que impede um menino de ir aonde ele quer, senhor?
+
+**Price:**
+
+— Ninguém. — Price se sentou, enfim. Pareceu, de repente, ter a idade que tinha. — A gente só consegue estar lá quando ele chegar.
+
+Pegou um alfinete vermelho. Olhou bem pro mapa. Espetou-o em Hosu e pendurou nele uma chave.
+
+**Gaz:**
+
+— O que é isso?
+
+**Price:**
+
+— Aluguei um apartamento — disse Price. — Dois quartos. É em cima de uma lavanderia. O Soap vai odiar.
+
+<!-- fim do capítulo 38 -->
+
+## Capítulo 39 — Assinante
+
+### Bar
+
+A televisão do bar repetia o festival pela nona vez.
+
+Tomura Shigaraki estava sentado no balcão, com um pé descalço em cima do banco. As ataduras das mãos e das pernas já estavam encardidas. Tinha o controle remoto entre quatro dedos. O quinto ficava levantado, com muito cuidado.
+
+**Shigaraki:**
+
+— De novo — disse.
+
+A tela voltou. O garoto de cabelo verde rodava no ar com um pedaço de lata.
+
+**Kurogiri:**
+
+— Tomura Shigaraki. O senhor já assistiu a isto.
+
+**Shigaraki:**
+
+— Ele não usou o poder. — *Coçar.* As unhas iam e vinham no pescoço. — Olha. Ele só pegou uma lata do *chão*. Na corrida inteira ele não usou nada. Que droga de jogo é esse? — A tela voltou. — Aí, na luta com aquele do gelo, ele se arrebenta todo pra ajudar o cara. O *cara com quem ele tava lutando*. De graça. Olha a cara dele. Eu odeio essa cara.
+
+**Kurogiri:**
+
+— Por quê?
+
+Shigaraki não respondeu. A mão que costumava lhe cobrir o rosto não estava lá. O rosto dele, sem ela, parecia mais novo. Era o de alguém que tinha acordado no meio da noite e não achava a porta.
+
+*Pai*, tinha dito ele, na USJ. E um homem de armadura verde tinha pegado a mão do chão e *guardado*.
+
+**Shigaraki:**
+
+— Ele tava lá também — disse. — Pausa.
+
+Na imagem parada havia fumaça. No canto, quase fora do quadro, ajoelhado, um homem enorme de camiseta queimada segurava o garoto desmaiado com a ponta dos dedos. No outro braço tinha uma criança.
+
+**Shigaraki:**
+
+— O chefão final — disse Shigaraki. — Vendendo *limonada*.
+
+### A voz
+
+O monitor ao lado da garrafa de uísque se acendeu sozinho. Não mostrou imagem nenhuma.
+
+**All For One:**
+
+— *Está estudando, Tomura?*
+
+**Shigaraki:**
+
+— Mestre. — Ele se endireitou. As unhas pararam. — Eu tentei matar ele com o jogo errado. Eu mandei o Nomu bater no tanque. Bater no tanque não adianta.
+
+**All For One:**
+
+— *Não?*
+
+**Shigaraki:**
+
+— Não dá dano. Você só gasta. — Olhava o homem de camiseta cinza. — Mas ele *parou*. Na praça. Eu pus a mão no pescoço do professor, e ele parou no meio do passo. Ele podia ter me partido no meio e parou. — O dedo mindinho tremia no ar. — E, quando eu falei do meu pai, ele parou outra vez.
+
+A voz demorou um pouquinho. Parecia sorrir.
+
+**All For One:**
+
+— *E o que é que isso lhe ensina?*
+
+**Shigaraki:**
+
+— Que ele não é um chefão. Os chefões não param. — Shigaraki riu. Era um riso seco, de garganta machucada. — Ele tem uma lista de gente. É só ir atrás da lista.
+
+**All For One:**
+
+— *Muito bem* — disse a voz, com a satisfação de quem vê um menino amarrar o sapato sozinho. — *Muito bem, mesmo. Só não tenha pressa. O doutor me pediu uns dias. E tem um senhor em Hosu de que todos estão falando. Talvez vocês devam se conhecer.*
+
+**Shigaraki:**
+
+— O Matador de Heróis? — Shigaraki fez uma careta. — Eu odeio colecionador.
+
+**All For One:**
+
+— *Faça amigos, Tomura* — disse a voz. — *É o que o outro lado faz.*
+
+O monitor se apagou.
+
+### Os outros assinantes
+
+O país inteiro via a mesma televisão.
+
+Numa agência no quadragésimo andar, um homem de jeans penteava a franja e observava um rapaz louro, preso num pilar com uma focinheira. *Este precisa de um pente*, pensou, e escreveu um bilhete.
+
+Num dojo de concreto, um herói de máscara parou a esteira. A menina das pedras tinha caído pela décima segunda vez e tinha se levantado. Ele pegou o telefone.
+
+Num apartamento velhíssimo do interior, que rachava de cima até embaixo, um velhinho do tamanho de uma criança comia peixe assado no espeto diante de um aparelho de tubo. Tinha visto o garoto quebrar o primeiro dedo. Tinha visto o segundo. No terceiro, largou o peixe.
+
+**Velho:**
+
+— Toshinori, seu *imbecil* — disse o velho.
+
+Em cima de uma lavanderia, em Hosu, Soap MacTavish tentava abrir uma janela emperrada e fazia oito graus lá dentro.
+
+E numa sala muito fria, sem janela nenhuma, um homem de bigode comprido e óculos redondos desligava a televisão. Tinha um caderninho no bolso. Assobiou qualquer coisa. Não era de ninguém. Era só uma musiquinha que ele tinha ouvido, um dia, de um entregador, e não lhe saía da cabeça.
+
+### Lista
+
+Kurogiri lavava copos.
+
+Era um bom ouvinte. Tinha sido feito pra isso. Quando o rapaz ficava calado, era sinal de que alguma coisa andava naquela cabeça, e o melhor era polir.
+
+Shigaraki tinha pegado um guardanapo e uma caneta. Segurava a caneta com três dedos.
+
+**Shigaraki:**
+
+— Quem é essa? — perguntou.
+
+A tela mostrava uma mulher ruiva. Tinha os braços pra cima e um guarda-chuva cor de pêssego.
+
+**Kurogiri:**
+
+— Não sei dizer.
+
+**Shigaraki:**
+
+— Tava na estrada, aquele dia. Ela *ri* pra ele. — Escreveu alguma coisa. — E esse de chapéu, que manda. E a garota da cara redonda, ele bateu palma pra ela. E o nerd. — A caneta furou o papel. — O nerd é o primeiro. O nerd aparece *toda hora*.
+
+Levantou o guardanapo contra a luz da garrafa. Não era uma lista comprida.
+
+O mindinho desceu por distração. O papel virou cinza entre os dedos dele, letra por letra, do último nome até o primeiro.
+
+Shigaraki soprou.
+
+**Shigaraki:**
+
+— Tudo bem — disse. — Eu decorei.
+
+<!-- fim do capítulo 39 -->
+
+## Capítulo 40 — O joelho
+
+### Dois dias
+
+No primeiro dia de folga choveu.
+
+A cidade tinha descoberto a 1-A. No trem, um senhor apertou a mão do Midoriya até doer, e doeu em sete lugares. Duas colegiais gritaram. Alguém disse *não esquenta* pro Sero, e depois outra pessoa, e no fim o vagão inteiro cantava, e ele desceu três estações antes.
+
+No segundo dia fez sol, e metade da turma apareceu no pátio do conjunto sem ter combinado.
+
+**Benio:**
+
+— INSPIRA! — gritava Benio.
+
+**Kirishima:**
+
+— *Ffffff!* — fazia Kirishima, todo pedra, com os olhos esbugalhados.
+
+**Benio:**
+
+— ISSO É *PRENDER*! EU FALEI *INSPIRA*!
+
+Todoroki tinha vindo com uma caixa de pizza na mão. Estava parado diante de um rapaz louro que não olhava pra ele.
+
+**Todoroki:**
+
+— Desculpa ter apagado o fogo na final — disse Todoroki. — Não foi por sua causa. Da próxima vez eu uso.
+
+A caixa ficou no ar por um tempo longuíssimo. Uma das pontas começou a fumegar.
+
+**Bakugo:**
+
+— De que é? — perguntou Bakugo, com os dentes fechados.
+
+**Todoroki:**
+
+— Metade calabresa apimentada, metade de queijo.
+
+**Bakugo:**
+
+— ...MEIO A MEIO até na PIZZA?!
+
+Tomou-lhe a caixa e foi comer em cima do muro, de costas, sozinho. Ao fim de alguns minutos empurrou a outra metade pro lado, uns trinta centímetros.
+
+Todoroki se sentou lá.
+
+Dante assistia a tudo do outro lado do pátio, com as mãos juntas em cima do peito. Vergil teve que levá-lo embora.
+
+### Uma carteira
+
+**Midoriya:**
+
+— Ele não atende — disse Midoriya. Estava com o telefone na mão boa. — Eu mandei nove mensagens. Ele respondeu: "Agradeço a preocupação. Está tudo em ordem." Com ponto final.
+
+**Uraraka:**
+
+— Ele sempre põe ponto de exclamação — disse Uraraka.
+
+Os dois se olharam.
+
+Slayer consertava um balanço. Tinha uma chave inglesa na mão e a orelha virada pra eles.
+
+**Midoriya:**
+
+— Vocês... vocês estão procurando o homem que fez isso? — perguntou Midoriya. — O senhor pode me contar?
+
+**Slayer:**
+
+— Estamos — disse Slayer.
+
+**Midoriya:**
+
+— E vão achar?
+
+A porca girou. Uma volta. Outra.
+
+**Slayer:**
+
+— Fica perto dele — disse o homem. — Isso a gente não sabe fazer. A gente é grande. Ele vai falar que tá tudo em ordem.
+
+### Nomes primeiro
+
+O detetive Tsukauchi trouxe uma caixa de papelão às nove da noite e pediu café.
+
+A mesa da sala de jogos estava coberta com o caderno verde e os outros onze. Nezu tinha vindo também. Trouxera a cadeirinha.
+
+**Tsukauchi:**
+
+— Mulher — disse o detetive. — Vocês acham que é mulher.
+
+**Gaz:**
+
+— O quadril — explicou Gaz. — Mexeram muito, puseram as asas, mas o jeito de agachar não mudou. Entre trinta e cinco e cinquenta anos. Destra. Conta com o polegar encostando na ponta de cada dedo. Assim. — Mostrou. *Um, dois, três, quatro.* — E tem uma cicatriz no joelho esquerdo. Quando venta, ela tapa com a mão.
+
+Tsukauchi anotava. Parou.
+
+**Tsukauchi:**
+
+— Tapa?
+
+**Gaz:**
+
+— Feito quem tá de saia. Ou de uniforme.
+
+**Nezu:**
+
+— E conta crianças. Na entrada e na saída. — O diretor tinha as patas cruzadas em cima da mesa. — Fica aflita se falta uma. Sabe, detetive, a escola tem um regulamento pra isso. Todas têm. Só há um adulto que é *obrigado* a contar as crianças duas vezes por dia, uma quando elas sobem e outra quando elas descem.
+
+Houve um segundo em que ninguém falou.
+
+**Price:**
+
+— Ônibus — disse Price.
+
+**Tsukauchi:**
+
+— Motorista de ônibus escolar. — O detetive já tinha virado a caixa em cima da mesa. Eram pastas. Muitas. Tinham na capa a palavra *DESAPARECIDO*. — Cinco anos. Mulheres. Trinta e cinco a cinquenta. O país inteiro.
+
+Eram trezentas e doze.
+
+Slayer puxou uma cadeira, que rangeu, e depois puxou metade da pilha.
+
+**Tsukauchi:**
+
+— O senhor não precisa...
+
+**Slayer:**
+
+— Precisa — disse Slayer. Abriu a primeira. Havia a foto de uma moça rindo num aniversário. Ele leu tudo, até o fim, até o nome de quem tinha dado queixa. Só então passou pra outra.
+
+### Tanque
+
+Muito longe dali, numa sala sem janela, uma fileira de tanques brilhava com uma luz esverdeada.
+
+**Doutor:**
+
+— Você andou se comportando de um jeito engraçado — dizia o homem de bigode. Batia com a caneta no vidro. — Eu te pedi os turnos da guarda. Você me trouxe os turnos da guarda e mais *mil e cento e quarenta e duas crianças*. Pra que é que eu quero criança?
+
+A coisa boiava. As asas estavam abertas como as de uma borboleta num quadro. Tinha fios na cabeça. Os olhos não olhavam pra nada.
+
+**Doutor:**
+
+— Deve ter sobrado um resto. Sempre sobra um resto. — Virou uma folha. — Não faz mal. Mais uma semana aí dentro, e limpa. O mestre tem um serviço pra você. É uma cidade. Você só vai ter que agarrar e levar. Até um passarinho faz.
+
+Apagou a luz da sala. Os passos dele se foram, com aquele assobio que não lhe pertencia.
+
+No escuro, o líquido borbulhava.
+
+A mão da coisa desceu bem devagar. Encostou no vidro. Depois, no escuro, o polegar tocou a ponta do indicador. Tocou a ponta do dedo do meio. Tocou a do anelar.
+
+Parou antes da última. Ficou ali esperando, como se alguém estivesse atrasado.
+
+<!-- fim do capítulo 40 -->
