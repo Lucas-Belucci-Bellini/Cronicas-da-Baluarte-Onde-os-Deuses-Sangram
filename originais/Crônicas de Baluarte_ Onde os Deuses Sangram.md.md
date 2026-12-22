@@ -310255,3 +310255,1585 @@ Kurogiri limpou o sangue do balcão com um pano. Dobrou-o em quatro.
 Em Hosu eram dezessete horas e dez. O sol estava quase no chão. Numa lavanderia de esquina, alguém tinha escrito numa plaquinha, com caneta vermelha e um coração, *ABERTO ATÉ TARDE*.
 
 <!-- fim do capítulo 50 -->
+
+## Capítulo 51 — Uma pessoa só
+
+### Patrulha
+
+**Manual:**
+
+— Patrulha é chato assim mesmo — disse Manual. — Desculpa.
+
+Era um herói simpático, de capacete que parecia uma torneira. Cumprimentava os lojistas. Na segunda-feira, tinha mostrado ao estagiário o melhor lugar pra comer ramen. Na terça, o segundo melhor.
+
+**Iida:**
+
+— Não peça desculpa — disse Iida. — O patrulhamento preventivo tem grande valor estatístico.
+
+Dizia isso olhando os telhados.
+
+Fazia três dias. Manual via um rapaz esforçado, educado e muito quieto. Via que ele andava sempre do lado das ruas estreitas. Via que ele nunca olhava pras pessoas.
+
+**Manual:**
+
+— Iida — disse, na esquina da farmácia. Parou. — Eu vou ser direto, tá? Você veio atrás do Matador de Heróis.
+
+As lentes do capacete se viraram.
+
+**Iida:**
+
+— ...
+
+**Manual:**
+
+— Eu fiquei contente quando você aceitou o meu convite. De verdade. Mas eu sou o Manual. Ninguém escolhe o Manual. — Coçou o pescoço. — Olha. Herói não pode prender por conta própria, nem castigar. A gente só pode usar o poder porque o país deixou. Se você fizer isso por rancor, é crime. Ele merece ser preso. Mas não vá *você*.
+
+**Iida:**
+
+— O senhor tem toda a razão — disse Iida. — Agradeço a advertência.
+
+*E a raiva?*, pensou. *Onde é que eu ponho a raiva?*
+
+Ninguém tinha lhe dito.
+
+### Cem ienes
+
+Às cinco e meia, tinham quinze minutos de intervalo. Manual foi comprar café. Do outro lado da rua, uma placa com um coração dizia *ABERTO ATÉ TARDE*.
+
+Iida entrou sem saber por quê. Talvez porque houvesse uma luz.
+
+Seis máquinas de lavar faziam *tum, tum, tum*. Uma sétima, cor-de-rosa, tinha uma etiqueta com o nome dela. Atrás do balcão, um homem de avental e máscara vermelha passava uma fronha a ferro, com enorme seriedade.
+
+**Deadpool:**
+
+— Bem-vindo à Lavanderia Quatro Homens e Meio. Eu sou o meio. — Ergueu a cabeça. — Ah.
+
+**Iida:**
+
+— Boa tarde, senhor Wilson.
+
+Fazia muito tempo que ninguém o chamava daquilo. Desde a lousa, na verdade.
+
+**Deadpool:**
+
+— Vai lavar o quê?
+
+Iida olhou em volta. Tinha que lavar alguma coisa. Procurou na maleta e achou um lenço. Era branco. Estava bordado num canto com um *T*, que era a inicial de duas pessoas.
+
+**Deadpool:**
+
+— Tá limpo.
+
+**Iida:**
+
+— Por favor.
+
+Wade pegou o lenço. Pôs numa máquina, sozinho. Girou o botão. O paninho ficou dando voltas lá dentro, muito pequeno, batendo no vidro.
+
+**Iida:**
+
+— Quanto é? — perguntou Iida.
+
+**Deadpool:**
+
+— Pra você? Nada.
+
+**Iida:**
+
+— Não. — Já estava com a carteira na mão. Tirou uma moeda e a pôs no balcão, muito alinhada com a borda. — O senhor prestou um serviço. É justo que receba.
+
+Cem ienes. O homem de vermelho olhou a moeda durante um tempo que não se justificava.
+
+**Deadpool:**
+
+— Garoto — disse. A voz tinha perdido a festa. — Eu cobro. Sabia? A vida inteira. Cobrei pra bater em gente que merecia e em gente que eu nem perguntei. Aí um dia um cara fez uma coisa muito ruim comigo. E eu parei de cobrar. Só daquele. — O ferro soltou um chiado. — Eu matei todo mundo que tava no caminho. De graça. Sabe o que é que eu achei no fim?
+
+Iida esperava.
+
+**Deadpool:**
+
+— Nada, cara. Não tinha nada lá. Era só o fim.
+
+*Tum, tum, tum.*
+
+**Iida:**
+
+— E o senhor se arrepende?
+
+**Deadpool:**
+
+— Eu gostaria de te dar uma resposta bonita. — Wade tirou o lenço ainda úmido. Passou-o a ferro. Dobrou-o em quatro. — Eu conheço essa cara aí que você tá usando. Eu tenho uma igual, por baixo desta.
+
+O rapaz recebeu o lenço com as duas mãos. Ficou parado. Por um momento, pequeno, alguma coisa quase cedeu nos ombros dele.
+
+O sininho da porta tocou. Era Manual com os cafés.
+
+**Iida:**
+
+— Obrigado — disse Iida. — O serviço foi excelente.
+
+A armadura dele se afastou pela calçada. Wade pegou a moeda. Virou-a. Deu-lhe um beijo na testa e a enfiou por dentro da luva.
+
+### Dois quartos
+
+**Soap:**
+
+— Alguém comeu o meu iogurte — disse Soap, no andar de cima.
+
+O apartamento tinha dois quartos, um banheiro, um mapa que ocupava a cozinha e cinco homens que não dormiam. Ghost estava na janela. Estava na janela desde segunda.
+
+**Ghost:**
+
+— O garoto saiu daí. Tá indo pro norte com o torneira.
+
+**Price:**
+
+— Gaz?
+
+**Gaz:**
+
+— *Telhado da farmácia* — disse o rádio. — *Tô com ele.*
+
+Price tinha riscado o mapa em quadradinhos. Havia oitenta e dois becos em que cabia um homem com uma espada. Já os conhecia pelo cheiro.
+
+**Price:**
+
+— Ninguém chega perto do menino. Ninguém aparece. Se o Stain vier, a gente fecha a rua, e o Wade entra. — Tirou o charuto da boca. — Como a gente ensaiou.
+
+**Deadpool:**
+
+— Sozinho — disse Wade, da porta.
+
+**Price:**
+
+— Sozinho. — O velho o encarou. — Eu não gosto, mas é justo. Você é o melhor espadachim que eu tenho nesta cozinha.
+
+**Deadpool:**
+
+— Você só tem *eu* nesta cozinha.
+
+**Price:**
+
+— Não estraga.
+
+Eram dezoito horas e dois minutos. O sol já tinha acabado. As janelas de Hosu se acendiam, uma aqui, outra ali.
+
+**Ghost:**
+
+— Capitão — disse Ghost.
+
+Pela primeira vez em três dias, tinha se levantado.
+
+**Ghost:**
+
+— Tem um buraco preto em cima daquela caixa d'água.
+
+### Um copo que treme
+
+Primeiro o café tremeu no copo do Manual.
+
+Depois veio o barulho, muito longe, como uma porta de ferro que alguém fechasse no fim do mundo. No norte, um clarão cor de laranja subiu entre dois prédios. As pessoas pararam. Houve aquele segundo comprido em que todos esperam que outro diga o que é.
+
+**Manual:**
+
+— Vilão! — Manual largou os copos. — Iida, vem comigo! Fica colado em mim!
+
+**Iida:**
+
+— Sim!
+
+Correram. As pessoas vinham na direção contrária. Era uma onda de ombros. Manual ia na frente, abrindo caminho.
+
+Iida passou diante de uma ruazinha entre dois prédios. Não havia nenhum poste nela. Virou a cabeça, por hábito.
+
+Lá no fundo havia uma ponta de tecido vermelho.
+
+Seus motores fizeram um ruído baixo.
+
+Quando Manual olhou pra trás, só havia gente.
+
+<!-- fim do capítulo 51 -->
+
+## Capítulo 52 — Como a gente ensaiou
+
+### Vidro
+
+O plano durou onze segundos.
+
+Era um bom plano. Tinha linhas, tinha cores. Previa um homem, seis lâminas e um beco. Não previa que uma coisa de três metros, com o cérebro à mostra, atravessasse a parede da cozinha.
+
+**Soap:**
+
+— MEU IOGURTE! — berrou Soap, e a geladeira voou por cima dele.
+
+A coisa se ergueu no meio do mapa. Era cinza. Tinha braços demais pra pouca cabeça. Não olhou pra ninguém. Pegou a mesa e jogou, pegou a pia e jogou, sem raiva nenhuma, como uma máquina de separar batatas.
+
+**Ghost:**
+
+— Nomu — disse Ghost. Já tinha descarregado meio pente no joelho dela. O joelho se fechou.
+
+Price não disse nada. Olhava pela parede que faltava. Lá fora, a rua estava cheia. Mães. Um ônibus parado. Um velho com um carrinho de batata-doce. Um segundo clarão cresceu no leste.
+
+Depois olhou o rádio.
+
+**Gaz:**
+
+— *Capitão, eu perdi o menino!* — A voz do Gaz vinha entre estática e gritos. — *Veio a multidão inteira! Tem um com asas aqui em cima, ele tá pegando gente da rua! Eu tava com ele! Eu tava com ele e* perdi!
+
+**Deadpool:**
+
+— Eu vou — disse Wade.
+
+**Price:**
+
+— Você não sabe onde.
+
+**Deadpool:**
+
+— Eu acho.
+
+**Price:**
+
+— Wade. — Price não gritava. Nunca gritava quando era sério. — Tem duzentas pessoas nesta calçada.
+
+O homem de vermelho parou com um pé em cima da janela. A luva dele se fechou. Lá dentro, uma moeda lhe furava a palma.
+
+Olhou o norte. Tinha um garoto em algum lugar daquele escuro, com a cara que ele conhecia.
+
+Olhou pra baixo. A coisa cinza tinha saltado pra rua. A sombra dela cobria um carrinho de bebê.
+
+**Deadpool:**
+
+— *Que droga* — disse Wade Wilson, com uma voz bem pequena.
+
+E pulou na sombra.
+
+### Quatro homens e meio
+
+Uma vez, em Los Santos, tinham calculado que a 141 conseguia esvaziar um quarteirão em quatro minutos. Naquele dia ninguém calculou.
+
+**Price:**
+
+— SOAP, O ÔNIBUS! GHOST, OLHO!
+
+Soap entrou pela porta do motorista. Não havia motorista. Pisou, girou, encostou aquele trambolho atravessado na rua, com trinta passageiros gritando dentro, e fechou a passagem entre a coisa e a escola de balé.
+
+**Soap:**
+
+— Senhoras e senhores — disse no microfone, com o sotaque mais grosso do mundo —, próxima parada: *qualquer outro lugar*! Desçam pela traseira! Não precisa pagar!
+
+Ghost, de um poste, punha uma bala em cada olho que se abria. Os olhos cresciam de volta. Tudo bem. Enquanto cresciam, não viam.
+
+No meio da rua, Wade dançava.
+
+Não havia outra palavra. O punho do tamanho de um motor descia, ele já não estava ali. As katanas riscavam o ar baixinho, um tendão, outro tendão. A coisa caía de joelhos, os joelhos se consertavam, ela se levantava e tornava a cair.
+
+**Deadpool:**
+
+— Vem! Aqui! Ó o petisco! Vira pra cá, feiosa! — E, por baixo da gritaria, na mesma respiração: — Tirem o bebê. Tirem o bebê. *Tirem o bebê.*
+
+Price tirou o bebê. Deu-o à mãe, com o chapéu e tudo, porque estava em cima dele.
+
+**Price:**
+
+— Tem um hospital a três quadras. Corre pelo meio da rua. Não olha pra cima.
+
+Ela olhou pra cima.
+
+### A que voa
+
+Passou por cima dos telhados sem fazer ruído. As asas eram grandes, mal costuradas. Mergulhava, pegava uma pessoa pelo casaco, subia, largava-a no alto de um prédio. Mergulhava outra vez.
+
+Gaz corria de telhado em telhado, três andares abaixo dela.
+
+Estava errado. Demorou um tempo pra entender o que é que estava errado. Aquela coisa tinha garras como ganchos de açougue, e as pessoas que ela soltava estavam *inteiras*. Um rapaz tremia, agarrado a uma antena. Uma senhora abraçava a bolsa. Eram os do meio do fogo. Ela só pegava os que estavam no meio do fogo.
+
+*Ela não tá atacando*, pensou. *Mandaram ela agarrar. Ela tá agarrando. E tá pondo onde dá.*
+
+**Gaz:**
+
+— Ei! — gritou. — EI! MOÇA!
+
+A coisa virou a cabeça. Pairou um momento, batendo as asas devagar. Tinha a boca costurada de um lado.
+
+Uma mão desceu até o joelho e o cobriu.
+
+Alguém assobiou ao longe. Ou não foi um assobio. Foi um som agudo, fino, dentro do ouvido, que fez os cachorros da cidade inteira latirem ao mesmo tempo. A cabeça dela deu um tranco. Os olhos se apagaram, como quando se fecha uma cortina.
+
+Voou pro centro. Daquela vez, os que ela agarrava gritavam.
+
+Gaz já tinha começado a correr atrás. O telefone vibrou contra a costela dele.
+
+Quase não olhou.
+
+### Só o lugar
+
+Era uma mensagem de um número que ele conhecia. Não havia texto. Não havia nenhuma vírgula, e aquele garoto punha vírgula até em *oi*.
+
+Havia só um mapa, com um pontinho vermelho piscando num beco sem nome.
+
+**Gaz:**
+
+— Capitão! — Gaz derrapou na borda do telhado. — Rua Quatro, atrás do banco! O beco de trás! É o Midoriya! Ele mandou *só o lugar*!
+
+**Price:**
+
+— *Ele ACHOU o menino?!*
+
+**Gaz:**
+
+— Ele achou todo mundo!
+
+Embaixo, no meio da rua, o Nomu cinzento tinha acabado de levantar um táxi. Wade virou a cabeça ao ouvir.
+
+E um cometa amarelo desceu do céu e enterrou a coisa no asfalto até o pescoço.
+
+A poeira baixou. Em cima da cabeça dela havia um velhinho de capa, com uma bengala, furioso.
+
+**Gran Torino:**
+
+— Cadê aquele pirralho?! — esbravejou. — Eu mandei ele *ficar sentado* no trem!
+
+O homem de vermelho já não estava lá. Só ficaram as marcas das botas em cima do teto do táxi, e cada uma ia mais longe do que a anterior.
+
+<!-- fim do capítulo 52 -->
+
+## Capítulo 53 — Assento marcado
+
+### Dezoito horas
+
+Vinte minutos antes, Midoriya estava sentado num trem.
+
+Gran Torino dormitava na poltrona do lado, com a boca aberta. Um rapaz lia do outro lado do corredor. Era um trem comum, e lá fora tinha escurecido de vez, e as luzes de uma cidade começavam a passar.
+
+*Hosu*, disse a gravação.
+
+Midoriya apertou o rosto contra o vidro. Procurou um capacete branco entre milhões de janelas, o que era uma bobagem.
+
+*Lida*, continuava dizendo o telefone.
+
+**Condutor:**
+
+— Senhores passageiros, faremos uma parada de emergência. Por favor, segurem-se...
+
+A parede do vagão entrou.
+
+Foi assim que ele viu. Não quebrou, *entrou*, como um pão que alguém afunda com o dedo, e no buraco havia um herói desconhecido, sem ar, e por cima dele a mão que o tinha atirado. A mão se agarrou à borda do metal. Atrás da mão veio um cérebro.
+
+As pessoas gritaram. Midoriya não. O corpo dele tinha se esvaziado de repente, como na praça.
+
+*É um deles. Que nem aquele.*
+
+**Gran Torino:**
+
+— Senta aí, pirralho! — O velho já não estava dormindo. Era um raio amarelo. — SENTADO!
+
+Acertou a coisa no peito com os dois pés, e os dois sumiram pelo buraco, em cima da cidade.
+
+O vento uivava dentro do vagão. Uma senhora rezava. Midoriya olhou o assento. Olhou o buraco. Lá embaixo havia fogo.
+
+*Sentado.*
+
+Era uma ordem de um herói. Era uma ordem muito sensata.
+
+*Ele sempre responde em três minutos.*
+
+**Midoriya:**
+
+— Desculpa! — disse pro condutor, pra senhora e pro assento.
+
+E saltou.
+
+### Cinco por cento de medo
+
+As faíscas verdes estalaram antes que ele tocasse o chão.
+
+Hosu ardia em dois lugares. Um avião de brinquedo rodava sozinho na calçada. Havia bombeiros, sirenes, heróis correndo com mangueiras de água, e um capacete em forma de torneira que gritava por cima de tudo.
+
+**Manual:**
+
+— IIDA! IIDA, CADÊ VOCÊ?!
+
+Midoriya parou tão de repente que os sapatos riscaram o asfalto.
+
+*Cadê você*. O Nomu aqui. Os heróis todos ali. O Matador de Heróis tinha atacado um só naquela cidade. *Ainda faltam três.* O Iida tinha escolhido esta agência. O Iida tinha trezentos e um convites. *Uma experiência instrutiva.*
+
+As coisas se encaixaram com um barulho horrível.
+
+**Midoriya:**
+
+— Ele veio atrás dele — disse Midoriya. A boca já se mexia sozinha, muito depressa. — A maioria das vítimas foi achada longe do movimento, em lugar estreito, sem saída, um herói sozinho. Se tem confusão no centro, então é pro lado oposto, do centro pra fora, e daqui até a agência só tem... — Os olhos corriam pelas placas. — Os becos. Todos os becos, entre a farmácia e o banco. *Todos eles!*
+
+Correu.
+
+Subia por uma parede e descia por outra. Não pensava no pé direito nem no pé esquerdo. Um beco, nada. Um beco, um gato. Um beco, uma lixeira. O calor vinha pelas costas. *Se eu tivesse dito outra coisa. Se eu tivesse dito outra coisa na estação.*
+
+### Quarenta segundos
+
+Achou-o pelo som. Não era um grito. Era metal que se arrastava bem devagar no concreto.
+
+Antes de virar a última esquina, parou.
+
+Foram dois segundos. Depois lhe perguntariam, na escola, como tinha pensado naquilo. Não tinha pensado. Tinha escutado a voz de um homem numa estação, um homem que passara um ano dentro de um tubo esperando que alguém se lembrasse dele.
+
+*Se um dia não der tempo, manda só o lugar.*
+
+Arrancou o telefone do bolso. O pulso estava enfaixado, e os oito números continuavam ali, tremidos, na segunda cópia. Abriu o mapa. Marcou o ponto. Mandou-o pra Gaz. Depois mandou-o pra todo mundo. Pra todos os nomes da lista, sem exceção.
+
+Em trinta e quatro lugares do país, trinta e quatro telefones acenderam.
+
+Num dojo de concreto, Uraraka franziu a testa. *Deku? O que é isto?* Num navio, um aparelho vibrou dentro de um balde. Numa cozinha comunitária, Saber pousou a concha.
+
+Numa creche às escuras, um homem enorme, que esperava com um menino de toalha uma mãe que se atrasara, tirou o telefone do bolso com dois dedos. Leu. O mapa se refletia nos olhos dele. Ficava a sessenta quilômetros.
+
+**Haruki:**
+
+— Moço? — disse o menino. — O que foi?
+
+A rua Quatro inteira era aquele ponto vermelho.
+
+Slayer se virou pra porta. Virou-se pro menino. A mãozinha tinha encontrado o dedo dele.
+
+Em sessenta quilômetros havia muita gente boa. Naquela creche havia uma criança e um só adulto.
+
+Escreveu com um polegar que não errou nenhuma tecla.
+
+*Price. Vai.*
+
+E ficou.
+
+E, em Hosu, um rapaz de cabelo de duas cores, que caminhava dois passos atrás do pai, parou no meio da rua.
+
+**Endeavor:**
+
+— Shoto! O que está fazendo?! O vilão é por ali!
+
+**Todoroki:**
+
+— Rua Quatro, número dez, no beco de trás — disse Todoroki. Já estava correndo pro outro lado. — Quando você acabar aqui, ou algum dos profissionais tiver tempo, *manda pra lá*.
+
+**Endeavor:**
+
+— SHOTO!
+
+**Todoroki:**
+
+— Ele não é de mandar coisa sem motivo! — O garoto nem se virou. — Deve ser um amigo!
+
+Todos os fogos dos ombros de Endeavor tremeram ao mesmo tempo. O filho nunca tinha usado aquela palavra perto dele.
+
+<!-- fim do capítulo 53 -->
+
+## Capítulo 54 — O nome dele
+
+### Fundo
+
+O beco terminava numa parede.
+
+Havia um herói encostado nela, de franja comprida e peles nos ombros. Chamava-se Native. Tinha os olhos abertos, o braço caído e uma mão com luva vermelha em volta do rosto.
+
+**Native:**
+
+— O corpo... não se mexe... Desgraçado... morre...
+
+**Stain:**
+
+— Se você se diz herói — disse Stain —, escolha melhor as últimas palavras.
+
+A lâmina se ergueu. Estava toda lascada.
+
+Os motores rugiram.
+
+Stain nem se virou. Moveu o braço, e uma coisa branca passou por cima dele, bateu no chão, rolou. Um capacete se soltou e foi parar junto da sarjeta. Debaixo dele havia um rapaz de óculos.
+
+**Stain:**
+
+— Uma criança de traje. — Olhou-o de cima. — Isto aqui não é lugar pra criança. Vá embora.
+
+**Iida:**
+
+— Você atacou um homem de armadura branca — disse Iida. Estava de joelhos. As palavras lhe saíam uma por uma, como se cada uma tivesse que passar por um buraco pequeno. — Era o meu irmão. Era um herói maravilhoso. Eu vim no lugar dele, seu assassino. Aprenda o meu nome e carregue ele pra vida inteira. — Levantou-se. — INGENIUM! O herói que vai acabar com você!
+
+**Stain:**
+
+— Ah — disse Stain. — Entendi. Então morra.
+
+### Vinte segundos
+
+Ele era bom. O chute era o mesmo da pista, limpo, medido, o melhor chute do primeiro ano. Foi ao rosto.
+
+O homem se abaixou.
+
+Os pregos da bota dele entraram no ombro do Iida. A outra perna o varreu. O concreto veio depressa. Quando quis erguer a cabeça, havia um pé em cima dela, e uma lâmina no braço, até o fundo, até o chão.
+
+Gritou. Não reconheceu a própria voz.
+
+**Stain:**
+
+— Você é fraco — disse Stain. — Você e o seu irmão. Sabe por quê? Porque são *falsos*.
+
+**Iida:**
+
+— Cala a boca... Ele tá... ele não sente as pernas... Ele salvou tanta gente! Ele mostrava o caminho pras pessoas! *Ele era o meu herói!* — As lágrimas pingavam no chão sujo. — VOCÊ NÃO TINHA O DIREITO! EU VOU TE MATAR!
+
+O homem se agachou. Ficou com o rosto muito perto do dele. Não havia ódio nenhum naqueles olhos. Aquilo era pior.
+
+**Stain:**
+
+— Olha pra ele primeiro — disse.
+
+E, com a ponta da faca, apontou pra parede.
+
+Native estava ali. Continuava ali, com o braço caído. Olhava os dois. Tinha uma ferida no peito, e a ferida sangrava, e fazia três minutos que ele estava morrendo a quatro metros de um rapaz de armadura branca, que tinha entrado naquele beco e não tinha *visto*.
+
+**Stain:**
+
+— Ele estava aqui quando você chegou — disse Stain. — Você se apresentou *pra mim*. Um herói de verdade teria ido até ele. — A língua comprida passou pela lâmina. — Você se esqueceu de salvar. Usou o poder pra você. Pro seu ódio. É a coisa mais longe de um herói que existe.
+
+O corpo do Iida parou. Foi de uma vez, do pescoço pra baixo, como quando falta luz.
+
+*Ele tem razão.*
+
+*Ele tem razão, irmão.*
+
+**Stain:**
+
+— Adeus — disse o homem, erguendo a espada. — Você é uma oferenda pra um mundo mais correto.
+
+**Iida:**
+
+— Cala a boca — chorou o garoto. — Não importa o que você diga... você é só o criminoso que machucou o meu irmão...
+
+A lâmina desceu.
+
+### Punho
+
+Um relâmpago verde dobrou a esquina, usou a parede de um lado, usou a parede do outro, e o punho dele entrou inteiro na cara do Matador de Heróis.
+
+*Smash*, ouviu-se, depois.
+
+Stain deslizou cinco metros. Parou de pé, com uma mão no chão. O lábio sangrava. Pela primeira vez naquela noite, ergueu as sobrancelhas.
+
+**Midoriya:**
+
+— Eu vim te salvar, Iida! — disse Midoriya.
+
+As faíscas ainda lhe corriam pela roupa. Tinha as mãos fechadas, as duas. Inteiras.
+
+**Iida:**
+
+— Midoriya... — O rosto dele estava colado no chão. — Por quê... Vá embora! Isso não tem nada a ver com você!
+
+**Midoriya:**
+
+— Eu vi no jornal. Eles são sempre atacados num lugar assim. — Não tirava os olhos do homem. — Você consegue levantar? A gente tem que sair daqui, a gente tem que levar os dois...
+
+**Iida:**
+
+— Não consigo me mexer! Ele cortou, e eu... Eu já disse que não é problema *seu*! Vá embora! Ele é *meu*!
+
+As costas do garoto do macacão verde ficaram um instante sem se mover.
+
+**Midoriya:**
+
+— Se você pensa assim — disse Midoriya. A voz dele tremia, e o resto não. — O All Might disse uma vez que se meter onde ninguém chamou é o *princípio* de ser herói.
+
+Fez-se silêncio. Stain estava com a cabeça inclinada. Um sorriso ia lhe nascendo aos poucos, enorme, encantado.
+
+**Stain:**
+
+— Bom — disse. — *Isso* é bom.
+
+Midoriya engoliu em seco. Dois homens no chão. Ele sozinho. Não podia tirar os dois. Não podia largar nenhum.
+
+*Eu mandei o lugar. Eles vêm. Eu só tenho que ficar em pé até alguém chegar.* Lembrou-se de um homem que tinha ficado parado diante de uma parede, na praça, deixando que o batessem. *Eu só tenho que ficar aqui.*
+
+**Stain:**
+
+— Tenho um dever com esses dois — disse Stain. Puxou outra faca. — Se você se meter, os nossos deveres se chocam. O mais fraco é eliminado. O que é que você vai fazer?
+
+O frio na barriga subiu até os olhos.
+
+O garoto deu um passo. Era pra frente.
+
+<!-- fim do capítulo 54 -->
+
+## Capítulo 55 — Uma porção de gente
+
+### Tipo O
+
+O problema dele era o alcance. Midoriya já tinha pensado em tudo. *Espada comprida. Facas nas botas, nas costas, no peito. Se eu fico longe, ele joga. Se eu fico no meio, ele corta. Então perto. Muito perto.*
+
+Entrou por baixo da lâmina, entre as pernas dele. Stain girou, cortando atrás. Não havia ninguém lá. O garoto estava em cima, no ar, de punho fechado.
+
+*Detroit...*
+
+Acertou o alto da cabeça. Cinco por cento. O homem dobrou os joelhos.
+
+**Midoriya:**
+
+— Funciona — ofegou Midoriya. — Eu consigo me mexer! Eu consigo...
+
+Então não conseguiu mais.
+
+As pernas sumiram. Caiu de lado. Havia um risquinho no braço dele, fino, quase nada. Diante dele, Stain lambia uma faca.
+
+**Stain:**
+
+— Você tem força. E pensou. Só que ainda falta — disse, passando por cima dele. — Existe muito falso por aí. Gente que só fala. Você, não. Vale a pena deixar *você* vivo.
+
+Voltou pro Iida. Ergueu a espada. O garoto do chão berrava, com a boca encostada no cimento, e nada nele obedecia.
+
+Uma onda de fogo atravessou o beco pela altura do peito.
+
+**Todoroki:**
+
+— Midoriya, você precisa dar mais detalhes — disse uma voz na entrada. — Quase cheguei tarde.
+
+### Direita e esquerda
+
+O gelo ergueu o chão. Iida, Native e Midoriya escorregaram por uma rampa até os pés dele. O fogo manteve o homem do outro lado.
+
+**Iida:**
+
+— Todoroki... você também... — disse Iida.
+
+**Midoriya:**
+
+— O seu lado esquerdo! — disse Midoriya.
+
+**Todoroki:**
+
+— Custou um pouco pra entender a sua mensagem — respondeu Todoroki. — Você não é de mandar um endereço pra turma toda sem dizer o porquê. Aí eu pensei que era pra eu vir. — Olhou o homem. O gelo lhe subia pela bochecha. — Os profissionais chegam em poucos minutos. Você não vai matar esses dois, Matador de Heróis.
+
+**Midoriya:**
+
+— Cuidado com o sangue! — gritou Midoriya. — É pela lâmina! Ele lambe e a pessoa trava! Fica longe!
+
+Uma faca saiu da fumaça e abriu um corte no rosto do Todoroki. O homem veio logo atrás dela. A língua já estava estendida. Uma parede de gelo se ergueu no último centímetro.
+
+**Stain:**
+
+— Você tem bons amigos, Ingenium — disse Stain.
+
+Era rápido demais. Todoroki pôs mais gelo, e a espada o picou como quem fatia nabo. Jogou fogo e o homem já estava na parede, no cano, no ar. Tinha duas facas cravadas no braço esquerdo, e nem as tinha visto vir.
+
+*Eu ponho gelo, e tapo a minha própria visão. Ele* quer *que eu ponha gelo.*
+
+**Midoriya:**
+
+— Eu tô de volta! — Midoriya agarrou o homem pelo lenço e o arrancou da parede. — Passou! Deve ser pelo tipo de sangue! O meu é O! O do Iida é A!
+
+**Native:**
+
+— O meu... é B — gemeu o herói do canto.
+
+**Stain:**
+
+— Acertou — disse Stain, no chão, muito tranquilo. — De que é que te adianta?
+
+### Quem você quer ser
+
+Lutaram os dois.
+
+Era bonito, talvez. Um era gelo, fogo, muralha. O outro era um raio verde que não parava em lugar nenhum. Cobriam um as costas do outro sem precisar combinar. Mas o homem tinha dez anos de becos nos ossos, e a cada troca cobrava um risco. Um no joelho. Um no quadril. Faltavam dois minutos pra alguém chegar. Depois continuavam faltando dois minutos.
+
+**Iida:**
+
+— Parem! — A voz vinha de trás, rouca, do chão. — Por favor! Parem com isso! Eu não quero... eu não quero que vocês...
+
+**Todoroki:**
+
+— Se quer que a gente pare, *levanta*! — gritou Todoroki. — Eu só tenho uma coisa pra te dizer! Olha bem pra quem você quer ser!
+
+Iida ouviu.
+
+*Quem eu quero ser.* Seis anos. Um desenho na parede. *Se tem uma criança perdida e ela te segura a mão, você ajuda. É só isso, Tenya.*
+
+O desenho nunca tivera uma espada.
+
+**Stain:**
+
+— Vocês atacam sem pensar no que há em volta — dizia Stain, de algum lugar do escuro. — Já lhe disseram isso?
+
+Estava bem na frente do Todoroki. Já tinha passado pelo fogo, por baixo, com a barriga no chão. A lâmina vinha subindo.
+
+Todoroki viu. Midoriya, no ar, viu. Nenhum dos dois ia chegar.
+
+*Clang.*
+
+### O meio
+
+Foi um som muito limpo. Não parecia nada com o som daquela outra espada.
+
+A lâmina lascada tinha parado a um dedo da garganta do rapaz. Uma katana a segurava, deitada, sem nenhum tremor. Era fininha. A luz da lua corria por ela, de uma ponta até a outra, sem encontrar onde tropeçar.
+
+**Deadpool:**
+
+— Oi — disse Wade.
+
+Ele arfava. O traje estava rasgado em sete lugares e tinha um pedaço de táxi no ombro. Tinha vindo pelos telhados e tinha caído em dois deles.
+
+Midoriya nunca o tinha visto sem dizer nada depois do *oi*.
+
+**Stain:**
+
+— Quem é você? — perguntou Stain.
+
+O homem de vermelho virou um pouco a cabeça. Contou. Um na parede. Um no chão, de óculos quebrados. Os outros dois em pé, por teimosia.
+
+**Deadpool:**
+
+— Quatro — disse. — Ainda são quatro. *Beleza.* — Soltou o ar pela boca. — Duas Cores, leva o do cachecol de bicho pro fundo. Verdinho, sai da linha. Vocês mandaram bem pra caramba. Agora é adulto.
+
+**Midoriya:**
+
+— Senhor Wade, ele lambe o...
+
+**Deadpool:**
+
+— Eu sei, eu ouvi, a língua. Nojento. — Girou o pulso. A lâmina lascada foi empurrada pra trás, um passo, dois passos. — O carro quebrou na porta — disse, e os três levaram um segundo pra entender que era uma piada, porque ele não tinha feito a voz. — Desculpa a demora, Iida. Tinha um bebê.
+
+No fundo do beco, o rapaz fechou os olhos.
+
+Wade desembainhou a segunda.
+
+**Deadpool:**
+
+— Então — disse pro homem. — Você é o cara que não limpa a espada.
+
+<!-- fim do capítulo 55 -->
+
+## Capítulo 56 — Espadachim
+
+### Primeira troca
+
+Não se cumprimentaram. Os dois sabiam que espécie de luta era aquela.
+
+Stain veio por cima. Wade não aparou. Deu meio passo pra esquerda, e a lâmina lascada passou diante do nariz dele tão devagar que dava pra contar os dentes. Contou. *Onze. Todos pra esquerda.* A katana subiu por dentro e levou um botão.
+
+Pararam a três metros.
+
+**Stain:**
+
+— Você podia ter cortado — disse Stain.
+
+**Deadpool:**
+
+— Você também joga a primeira pra ver.
+
+O homem de lenço o olhou de outra maneira. Correu o dedo pelo fio quebrado. Mudou a posição dos pés.
+
+**Stain:**
+
+— Fazia muito tempo — disse — que ninguém me via errar de propósito.
+
+Midoriya tinha arrastado o Iida até a parede do fundo. Todoroki segurava a ferida do Native com um pano e um pouco de gelo. Nenhum dos três respirava direito.
+
+Conheciam o homem de vermelho. Era o que tinha posto uma peruca de cachinhos e um pompom em cada mão. Era o que tinha doze nomes.
+
+**Todoroki:**
+
+— Ele não tá falando — disse Todoroki, muito baixo.
+
+**Midoriya:**
+
+— Não — respondeu Midoriya.
+
+O segundo choque foi rápido demais. Eles só viram a luz.
+
+### O que ele via
+
+Havia pouco espaço. Dois metros e vinte de parede a parede. Um cano à direita, na altura do ombro. Uma escada de incêndio, terceiro degrau solto. Gelo no chão, do meio pro fundo.
+
+Wade Wilson lutava desde os dezenove anos. Tinha lutado em navio, em elevador, dentro de um freezer. Quase sempre deixava que o cortassem. Era mais rápido. Alguém lhe tirava um braço, ele aproveitava a distração. As pessoas riam, ele ria, crescia outro, e ninguém nunca notava uma coisa que o envergonhava um pouquinho, e era que ele não precisava daquilo.
+
+*Hoje não*, pensou. *Hoje ele lambe.*
+
+*Hoje eu tenho que ser bom.*
+
+Chuva de facas. Uma, duas, no peito. Rebateu com a chapa. A terceira era a mentira, e a quarta vinha atrás dela. Baixou-se. O sujeito já estava no ar, usando o cano. *Direita, em cima, e a mão esquerda já está nas costas pegando a próxima.* Conhecia aquilo. Tinha estudado aquilo deitado no chão de uma sala de jogos, com uma foto e uma régua.
+
+Aparou uma com cada espada e entrou. Ouviu o homem prender o ar.
+
+**Stain:**
+
+— Você cuida delas — disse Stain. As lâminas se cruzavam entre os rostos dos dois, rangendo. — Não há uma marca.
+
+**Deadpool:**
+
+— Toda noite. Uma horinha. Tem um óleo de cravo. — Wade empurrava. — E a sua, coitada?
+
+**Stain:**
+
+— A minha tem dezessete marcas. Cada uma foi um falso que acabou.
+
+**Deadpool:**
+
+— Cara, isso não é marca. Isso é *cárie*.
+
+Desfizeram o nó. As costas do Stain bateram na parede, e ele a usou, e veio girando por baixo. Era uma rasteira linda. Wade saltou. Viu, no ar, a língua.
+
+E viu a ponta da faca, a que não tinha contado.
+
+Foi só um risco. No pulso, entre a luva e a manga. Uma gotinha.
+
+O homem a pegou no ar, como quem apanha um floco de neve.
+
+### Onze
+
+O corpo dele caiu de cara no chão.
+
+*Opa*, pensou Wade.
+
+**Midoriya:**
+
+— SENHOR WADE!
+
+**Stain:**
+
+— Pena — disse Stain. Havia um pesar verdadeiro na voz dele. Cuspiu de lado. Fez uma careta. — Que sangue horrível. O que você *é*?
+
+Ninguém respondeu, porque a boca dele também não se mexia. Só os olhos, lá dentro da máscara. Viam um pedaço de gelo e uma bota.
+
+*Um. Dois.*
+
+A bota passou por ele. Ia pro fundo.
+
+*Três. Quatro. Garoto, levanta. Cinco.*
+
+Todoroki pôs uma parede de gelo inteira no caminho. O homem a subiu. Midoriya saltou de encontro a ele, com faíscas nos calcanhares, e levou o cabo da espada na boca do estômago.
+
+*Seis. Sete. Dentro do meu sangue tem um câncer que come tudo e outra coisa que conserta. Oito. Deve ser uma briga feia, aí dentro. Nove. Vamos lá, meninas. Comam o que ele pôs. Dez.*
+
+A sombra da lâmina caiu em cima do Iida.
+
+*Onze.*
+
+Um dedo se moveu.
+
+**Deadpool:**
+
+— Ô, DENTINHO!
+
+Stain se virou, e um joelho com reforço de cerâmica o tirou de cima do gelo, atravessou-o por uma caçamba de lixo e o largou na outra ponta do beco.
+
+Wade ficou de pé no lugar em que o homem estivera. Balançava um pouco. Uma mão ainda formigava.
+
+**Deadpool:**
+
+— Onze segundos — disse. Não parecia estar contente. Parecia estar arquivando aquilo. — Uma gota, onze segundos. Quem anota as coisas aqui é o Verdinho. Verdinho, anota.
+
+**Midoriya:**
+
+— Tá... tá anotado!
+
+**Stain:**
+
+— Oito minutos num homem de sangue B — disse Stain, levantando-se do meio do lixo. — Seis num A. Você, onze segundos. — A cabeça dele se inclinou. Tinha uma casca de banana no ombro e não se importava. — Você não é um herói.
+
+**Deadpool:**
+
+— Não.
+
+**Stain:**
+
+— Também não é um falso. Um falso não usa uma guarda dessas. — Os olhinhos brilhavam. — Eu passei dez anos querendo cruzar a lâmina com alguém que *soubesse*. Me diga quem é o seu dono.
+
+Lá fora, a dois quarteirões, alguma coisa explodiu. A luz correu pelas paredes. Mostrou, durante um segundo, o homem de vermelho por inteiro, os rasgões, os coldres com duas pistolas que ele não tinha tocado, a mão que se fechava em cima de uma coisa pequena e redonda.
+
+**Deadpool:**
+
+— Você quer saber o meu preço — disse Wade. — Todo mundo quer.
+
+<!-- fim do capítulo 56 -->
+
+## Capítulo 57 — O preço
+
+### Um mercenário
+
+**Stain:**
+
+— Então é isso — disse Stain. A luz que havia nos olhos dele se apagou. — Você *cobra*.
+
+**Deadpool:**
+
+— Cobro. Tenho tabela. Tem desconto na quarta.
+
+**Stain:**
+
+— Um mercenário. — A espada lascada subiu, bem devagar. Já não havia alegria nenhuma nela. — Uma técnica dessas a serviço de moedas. Você é pior que todos os que eu matei. Eles, ao menos, mentiam. — Cuspiu no chão. — O herói recebeu a recompensa e se vendeu. As ruas estão cheias de gente que salva por fama, por contrato, por uma foto no jornal. O herói é quem não pede *nada*. Só All Might. Só ele. O resto tem que ser cortado, até que a palavra volte a querer dizer alguma coisa!
+
+Vinha caminhando. Cada passo era mais pesado que o anterior. O beco parecia menor.
+
+**Stain:**
+
+— Quanto lhe pagaram pra salvar esses quatro?
+
+Era uma pergunta de verdade. No fundo do beco, um rapaz de óculos quebrados ergueu a cabeça.
+
+Wade abriu a mão esquerda.
+
+Em cima da luva havia uma moeda de cem ienes.
+
+**Deadpool:**
+
+— Isto aqui — disse.
+
+### Troco
+
+Durante alguns segundos só se ouviu o fogo.
+
+**Deadpool:**
+
+— Ele foi lavar um lenço que já tava limpo — continuou Wade. — Eu falei que não era nada. Ele quis pagar. Porque era *justo*. O irmão dele numa cama, o moleque com a cabeça desse tamanho, sem dormir... e ele quis pagar o tiozinho da lavanderia. — Fechou os dedos. — Você acha que o dinheiro suja. Cara, é o contrário. Eu recebi muito dinheiro sujo. Isto aqui é a coisa mais limpa que já me deram.
+
+**Stain:**
+
+— Cem ienes — repetiu Stain.
+
+**Deadpool:**
+
+— E sabe o bombeiro? Aquele que tá lá fora agora, torrando a sobrancelha? Ele *recebe*, cara. Todo dia cinco. O enfermeiro recebe. A tia da merenda recebe. Eles têm filho. Têm aluguel. E eles levantam *mesmo assim* e entram no fogo. — A voz dele subia. — E o Ingenium! O Ingenium tinha sessenta e cinco funcionários! Você sabe por que ele cobrava? Pra pagar *sessenta e cinco pessoas*! Pra que sessenta e cinco pessoas pudessem ajudar criancinha perdida e *jantar* depois!
+
+**Stain:**
+
+— Você não entende...
+
+**Deadpool:**
+
+— Eu entendo PRA CARAMBA! — A luva bateu no próprio peito. — Porque eu olhava pros outros e decidia quanto valiam! Era o meu *trabalho*! Você faz a mesma coisa que eu fazia! Você olha pro cara, dá uma nota e passa a faca! Só que eu mandava a conta, e você faz de graça e acha que por isso ficou *santo*!
+
+A última palavra ricocheteou por todas as paredes, até o céu.
+
+Stain estava parado. Por baixo das bandagens, um músculo tremia no rosto dele.
+
+**Deadpool:**
+
+— De graça — disse Wade, já sem gritar. — É a única coisa em que você acertou. Tem um pessoal lá em casa que não recebe nada. Você viu um deles. Ele segurou as tripas do Ingenium com as duas mãos e deixou você fatiar as costas dele. — Ergueu as duas espadas. Estavam retas como duas linhas num caderno. — E sabe o que ele *não* fez? Ele não te julgou.
+
+### Segunda troca
+
+O homem atacou.
+
+Não era mais teste. Era tudo o que ele tinha. O lenço vermelho estalava atrás dele. Espada, faca, bota, outra faca, e a parede, e o cano, e outra vez a espada. Havia dezessete heróis mortos em cada golpe. Era horrível, e era, Wade tinha de reconhecer, de uma beleza de doer.
+
+Midoriya parou de tentar anotar.
+
+Um passo. Meio. Não havia lugar pra um inteiro. As katanas faziam círculos muito pequenos. *Não encosta em mim. Não hoje. Nem uma gotinha.* A faca pro olho, inclinou a cabeça. A bota com pregos, encolheu a barriga. Contava a respiração do outro, *puxa, segura, solta*, e no solta aparecia a mão esquerda, procurando nas costas a lâmina seguinte.
+
+*Ele não tem guarda desse lado. Ele acha que ninguém chega tão perto.*
+
+Precisava de um passo a mais. Sempre lhe faltava um. Atrás dele, o chão terminava. Atrás dele havia gelo, e quatro pessoas.
+
+Se recuasse, ganhava o espaço. Bastava recuar.
+
+*Quatro.*
+
+Não recuou.
+
+Um golpe pegou no ombro. A armadura segurou. Outro lhe rasgou a máscara, da testa até a bochecha, e o frio entrou. O Matador de Heróis viu, debaixo do tecido, a pele que havia ali, toda queimada por dentro, como um mapa de um lugar em que não choveu nunca.
+
+Hesitou. Talvez tenha sido um quarto de segundo.
+
+**Stain:**
+
+— O que foi que fizeram com você? — perguntou.
+
+**Deadpool:**
+
+— Me deram uma nota — disse Wade.
+
+E lhe acertou uma cabeçada.
+
+### Dez passos
+
+Os dois caíram sentados, cada um de um lado, sem ar. O nariz do Stain sangrava em cima das bandagens. Uma das facas dele estava enfiada num tijolo.
+
+Wade limpou o fio da katana na manga, dos dois lados. Não tinha sangue nela. Limpou assim mesmo. As mãos lhe tremiam um pouco.
+
+Deviam estar ouvindo aquilo a um quarteirão. Os passos vinham de lá. Eram botas. Eram três pares.
+
+**Price:**
+
+— *Wade* — disse o rádio, no ouvido dele. — *Fechamos a rua. Temos a boca do beco. O Ghost tem a cabeça dele na mira.* — Uma pausa. — *Só que atrás dele estão os três garotos. É linha reta. Se a bala sair, ela não para.*
+
+**Deadpool:**
+
+— Não atira — disse Wade.
+
+**Price:**
+
+— *Eu não ia atirar.*
+
+**Deadpool:**
+
+— Capitão. — Usou uma mão pra se levantar. Do outro lado, o homem também se levantava. — Tá quase.
+
+<!-- fim do capítulo 57 -->
+
+## Capítulo 58 — Sempre falta um
+
+### Rua fechada
+
+A rua Quatro tinha oitenta metros. Em sete minutos, três homens a esvaziaram.
+
+Soap tinha posto o ônibus atravessado numa ponta. Na outra, Price tinha posto o próprio corpo e um carrinho de batata-doce. Ghost estava no terceiro andar de um prédio em obras, deitado, com o olho no vidro e o dedo fora do gatilho.
+
+**Ghost:**
+
+— Tenho a cabeça — repetiu.
+
+**Price:**
+
+— E atrás?
+
+**Ghost:**
+
+— Atrás tem um menino de óculos.
+
+A lente mostrava um corredor de dois metros de largura. Primeiro as costas do lenço vermelho. Depois Wade, de pé, com a máscara aberta. Depois, uma encostada na outra, quatro caras muito brancas. Ghost respirou pelo nariz. Tinha feito tiros mais difíceis. Nunca tinha *querido* tanto fazer um.
+
+**Soap:**
+
+— A gente fica *olhando*? — A voz de Soap vinha de trás do ônibus. Uma velhinha agarrada nele pedia notícias do gato dela. — Ele tá sozinho lá!
+
+**Price:**
+
+— Ele pediu.
+
+**Soap:**
+
+— Ele pede *cavalo* no Natal!
+
+Price não respondeu. Estava com a mão em cima do rádio. Quem o conhecesse diria que rezava.
+
+No norte, o fogo tinha ficado azul. Era Endeavor. No leste, um raio amarelo pregava uma coisa cinzenta no chão pela terceira vez. Alguém, no céu, continuava batendo as asas.
+
+**Price:**
+
+— Gaz — disse Price. — Cadê você?
+
+Só veio chiado.
+
+**Ghost:**
+
+— Sempre falta um — disse Ghost.
+
+### Paralelepípedo
+
+Stain tinha tirado a última faca comprida das costas. Eram duas agora, a boa e a velha, uma em cada mão.
+
+**Stain:**
+
+— Você luta bem demais pra viver como vive — disse. — Diga-me o seu nome.
+
+**Deadpool:**
+
+— Qual deles? São doze.
+
+**Stain:**
+
+— O último.
+
+Wade parou. O homem não podia saber daquilo. Era só um jeito de falar.
+
+**Deadpool:**
+
+— Wade Wilson — disse.
+
+O homem inclinou a cabeça. Era quase uma reverência.
+
+**Stain:**
+
+— Akaguro Chizome.
+
+E atacou, mas não a ele.
+
+Tinha entendido. Um homem que não recua tem uma parede atrás. Não valia a pena derrubá-lo de frente. Saltou, pôs um pé no cano, outro no ombro do próprio Wade, e já estava em cima, de cabeça pra baixo, com o beco inteiro debaixo dele. O braço esquerdo chicoteou.
+
+Três facas. Uma pro Todoroki. Uma pro Midoriya. A terceira ia mais baixa, sem pressa, pro herói encostado na parede, que não podia se mexer.
+
+Uma katana acertou a primeira. A outra saiu da mão do Wade, girando, e derrubou a segunda.
+
+Ele não tinha uma terceira mão. Tinha experimentado, uma vez. Não prestava.
+
+**Midoriya:**
+
+— NATIVE!
+
+*Toc.*
+
+### Ele estava lá
+
+Era um som de madeira oca. Ou de papelão.
+
+A faca estava cravada, até a metade, num caderno verde.
+
+O caderno estava na mão de um homem. O homem estava pendurado de ponta-cabeça numa escada de incêndio, no terceiro degrau, o solto, e o degrau fazia *nheeec*. Tinha o boné torto, a cara preta de fuligem e o nariz a vinte centímetros do nariz do Native.
+
+**Gaz:**
+
+— Boa noite — disse Gaz.
+
+Todo mundo olhou pra cima. Até o Matador de Heróis.
+
+**Stain:**
+
+— De onde você saiu?
+
+**Gaz:**
+
+— Eu tô aqui faz um minuto e meio — disse Gaz, com uma certa mágoa. — Ninguém nunca olha.
+
+O degrau quebrou.
+
+Ele caiu, rolou, pôs-se de pé entre a parede e o resto do mundo, tudo no mesmo movimento. Já tinha um braço embaixo do Native. Arrancou a faca do caderno, olhou o furo. Ia da página quarenta à cento e doze.
+
+**Gaz:**
+
+— Esse é o que tem as anotações do *prédio inteiro*, seu animal!
+
+**Price:**
+
+— *Gaz?* — disse o rádio.
+
+**Gaz:**
+
+— Tô no beco, capitão. Os quatro estão vivos. Vou tirar o Native pela janela do segundo andar, tem uma cozinha, tá destrancada. — Olhou pros rapazes. — Eu contei as janelas quando a gente chegou na cidade. Eu conto tudo. Quem vem?
+
+**Midoriya:**
+
+— O Iida não se mexe! — disse Midoriya.
+
+**Todoroki:**
+
+— Eu ajudo a subir. — Todoroki já tinha posto a mão no chão. Uma escada de gelo cresceu, degrau por degrau. — Pega o Native primeiro. Ele perdeu muito sangue.
+
+Stain fez um movimento.
+
+Um risco de luz passou diante do pescoço dele. Parou ali. Wade tinha recuperado uma das espadas, e a outra estava três metros pra trás, cravada na porta de um depósito.
+
+**Deadpool:**
+
+— Nananinanão — disse. — A nossa conversa não acabou.
+
+### Cozinha destrancada
+
+Gaz subia de costas, com um homem de oitenta quilos no ombro.
+
+Aquilo não ia aparecer em história nenhuma. Ele sabia. Contariam que o herói Native tinha sido salvo, e alguém perguntaria por quem, e ninguém ia se lembrar bem. Encaixou o calcanhar no último degrau. Empurrou a janela com a testa. Havia uma cozinha. Havia, em cima do fogão, uma panela de arroz ainda quente, porque as pessoas tinham saído correndo.
+
+Deitou o homem no chão, com a cabeça num pano de prato.
+
+**Native:**
+
+— Quem... é você? — murmurou Native.
+
+**Gaz:**
+
+— Gaz — disse ele. Rasgava uma toalha em tiras, com os dentes. — Kyle Garrick. Quadragésimo sétimo aluno. Aperta aqui. *Com força.*
+
+O homem apertou. Tinha lágrimas correndo pra dentro da orelha.
+
+**Native:**
+
+— Eu achei... que ninguém vinha.
+
+Gaz deu o nó. Um puxão, dois puxões curtos.
+
+**Gaz:**
+
+— Eu conheço a sensação — disse.
+
+Pela janela subiu o barulho das lâminas. Tirou o lápis de trás da orelha. O caderno não fechava mais direito. Folheou até uma página sem furo e anotou, porque alguém tinha que anotar.
+
+*18h41. Um Native.*
+
+Depois desceu pra buscar os outros.
+
+<!-- fim do capítulo 58 -->
+
+## Capítulo 59 — Aberto até tarde
+
+### Levanta
+
+O corpo voltou como tinha ido embora, sem avisar.
+
+Primeiro formigou o dedo mínimo. Depois a mão. Iida a olhou, espalmada no cimento, e se deu conta de que era a sua. O braço esquerdo não respondia. O direito, sim.
+
+**Gaz:**
+
+— Consegue andar? — Gaz lhe estendia a mão. — Vem. Eu te subo.
+
+A escada estava ali. Eram oito degraus de gelo. Em cima havia uma janela, uma luz amarela, um cheiro de arroz. Ele podia subir. Tinham vindo buscá-lo. Um garoto que não tinha nada com aquilo. Outro. Um homem com um furo no caderno. Um homem que cobrava cem ienes.
+
+*Olha bem pra quem você quer ser.*
+
+**Iida:**
+
+— Um momento, por favor — disse Iida.
+
+Pôs um joelho no chão. Pôs o outro pé.
+
+**Todoroki:**
+
+— Iida — disse Todoroki.
+
+**Iida:**
+
+— Eu fiz uma coisa vergonhosa. — Falava olhando o chão. — Aquele homem tem razão. Tinha uma pessoa morrendo, e eu passei por ela. Eu não sou digno. Talvez não seja nunca. — A perna tremia. Um dos escapamentos estava amassado, cuspia uma fumaça preta. — Mas, se eu ficar no chão porque não sou digno, quem é que vai proteger vocês três?
+
+**Midoriya:**
+
+— Você não precisa...
+
+**Iida:**
+
+— *PRECISO!* — E era a voz dele. Era a voz da sala, do corredor, de *SEM CORRER NA ESCADA*. — EU SOU O REPRESENTANTE DE CLASSE!
+
+Lá na frente, um homem de vermelho deu uma risada tão alta que quase perdeu a cabeça. Literalmente. A lâmina passou por cima.
+
+**Deadpool:**
+
+— ELE VOLTOU! — berrou Wade. — GENTE! O ROBOZINHO VOLTOU!
+
+### Lado esquerdo
+
+Então faltava um passo.
+
+As lâminas batiam. Wade só tinha uma. Aquilo não era ruim. Havia mais espaço. Cuidava do pé, do ombro, da respiração do outro. *Puxa. Segura.*
+
+O homem estava cansado. Não parecia, mas o fio falava. Aquele metal todo comido vibrava um pouquinho a cada choque, e a cada choque mais. *Coitada*, pensou Wade. *Ninguém te escuta.* Havia um dente, o quinto, a um palmo da guarda. Tinha uma rachadura fina, da grossura de um fio de cabelo, que descia até o meio. Já estava ali na foto.
+
+Tinha passado três noites na lavanderia pensando naquele dente.
+
+**Stain:**
+
+— Você não desiste — disse Stain. *Solta.*
+
+A mão esquerda foi às costas.
+
+**Deadpool:**
+
+— É que me pagaram — respondeu Wade.
+
+E entrou.
+
+Não foi grande. Não foi o passo de um herói de cinema. Foi um passinho, daqueles que se dão numa cozinha apertada pra passar por trás de alguém. Pôs a bota esquerda entre as botas do homem. Ficou tão perto que sentia o cheiro do lenço. Nenhuma pessoa em dez anos tinha chegado ali viva.
+
+O Matador de Heróis entendeu. Ainda teve tempo de admirar. Baixou a espada velha com tudo, pra cortá-lo ao meio.
+
+A katana subiu.
+
+*Tim.*
+
+Bateu num ponto do tamanho de um grão de arroz. No quinto dente.
+
+E dezessete marcas, dez anos de noites, uma porção de nomes que ninguém mais lia, tudo aquilo se abriu, muito quieto, e a lâmina do Stain se partiu em duas.
+
+A ponta saiu voando. Girava. Ia pro fundo do beco, pro garoto de cabelo de duas cores, que segurava a escada com as mãos no chão e não podia largá-la.
+
+### Recipro
+
+**Iida:**
+
+— RECIPRO...
+
+Foi um chute só. Com a perna boa, com o motor que restava. Subiu reto, azul, limpo, e pegou o pedaço de aço no ar, no meio do giro, a um palmo do rosto do Todoroki.
+
+**Iida:**
+
+— ...*BURST!*
+
+O caco se enterrou na parede, dois andares acima.
+
+O rapaz aterrissou. A fumaça saiu toda de uma vez, e o motor morreu. Não caiu. Estava de pé, com um braço pendurado, entre os amigos e o resto.
+
+Não tinha olhado pro Stain. Nem tinha se lembrado dele.
+
+O homem viu. De todas as coisas que viu naquela noite, foi a única que o fez abrir a mão.
+
+**Stain:**
+
+— Ah — disse. — *Agora*, sim.
+
+O cabo quebrado caiu no chão.
+
+**Deadpool:**
+
+— Ei — disse Wade, bem do lado dele, quase com doçura. — Olha pra cá.
+
+Virou o punho. Usou as costas da espada, a parte que não corta. Foi de baixo pra cima, com o quadril, com o ombro e com uma quantidade enorme de cansaço, exatamente no queixo.
+
+Akaguro Chizome saiu do chão. Subiu uns dois metros, com o lenço aberto em volta como uma flor. Ficou ali um segundo. Depois a noite acabou pra ele, e ele desceu.
+
+*Bum.*
+
+Uma tampa de lixeira rodou, rodou, foi rodando mais baixo e parou.
+
+### Limpar
+
+Ninguém disse nada por bastante tempo.
+
+Wade cutucou o homem com a ponta da bota. Cutucou outra vez. Então as pernas dele tomaram uma decisão sem consultá-lo, e ele se sentou.
+
+**Deadpool:**
+
+— Alguém filmou? — perguntou. — Não? *Ninguém?*
+
+Riu. Parou. Puxou a máscara rasgada, tentando fechá-la com os dedos. Não fechava. Três garotos olhavam o rosto dele. Virou-o pra parede.
+
+Alguma coisa branca apareceu na frente.
+
+Era um lenço, dobrado em quatro, com um *T* num canto. Tinha sido passado a ferro naquela tarde.
+
+**Iida:**
+
+— O senhor está sangrando — disse Iida.
+
+**Deadpool:**
+
+— Isso vai sujar.
+
+**Iida:**
+
+— Eu conheço uma lavanderia — respondeu o rapaz.
+
+Então a cara dele se desmanchou. Foi toda de uma vez, óculos e tudo, como a de uma criança. Dobrou-se no chão do beco, com a testa no joelho do homem de vermelho, e chorou o que não tinha chorado no hospital, nem no caminhão, nem durante nove dias de *está tudo em ordem*.
+
+Midoriya se sentou do lado. Todoroki também, depois de olhar em volta sem saber onde pôr as mãos. Pôs uma no ombro do Iida. Era a esquerda. Estava quentinha.
+
+Wade tinha o lenço contra a bochecha. Não tinha nenhuma piada. Procurou em todos os bolsos.
+
+**Deadpool:**
+
+— Tô aqui — disse, por fim. — Tô aqui, garoto.
+
+Na boca do beco, quatro homens tinham parado. Um deles estava com o chapéu na mão.
+
+**Soap:**
+
+— Só dessa vez — disse Soap. A voz lhe saiu esquisita.
+
+**Ghost:**
+
+— Só dessa vez — concordou Ghost. Olhava muito pro outro lado.
+
+<!-- fim do capítulo 59 -->
+
+## Capítulo 60 — A última criança
+
+### Corda
+
+Amarraram o homem com uma corda de varal. Era a única que tinham. Ainda havia dois pregadores nela.
+
+**Todoroki:**
+
+— Tem que tirar as facas — disse Todoroki. — Todas.
+
+Tiraram catorze. Quando pensaram que tinha acabado, Ghost o virou de ponta-cabeça, sacudiu e saíram mais três.
+
+**Native:**
+
+— Desculpa — disse Native. Já andava, apoiado em Gaz. — Eu sou o profissional. E fiquei lá parado, dando trabalho.
+
+**Midoriya:**
+
+— Imagina! O senhor ficou... O senhor ficou *vivo*! Já é muito!
+
+Saíram do beco todos juntos. Era uma procissão muito estranha, de três garotos remendados, um herói de cachecol de pele, quatro soldados com cheiro de amaciante e um homem de máscara rasgada, que mantinha a mão na cara e arrastava pela corda o criminoso mais procurado do país.
+
+**Gran Torino:**
+
+— Ô, PIRRALHO! — Uma bota pequenininha acertou o rosto do Midoriya. — Eu mandei ficar no TREM!
+
+**Midoriya:**
+
+— Gran Torino! Desculpa!
+
+**Gran Torino:**
+
+— Hum. — O velho olhou as mãos dele. Os dez dedos. Olhou outra vez, pra se certificar. — Bom. Você tá inteiro. Podia ser pior.
+
+Heróis chegavam correndo. Eram os que Endeavor tinha mandado. Paravam, viam a corda e perdiam a fala.
+
+**Heroína:**
+
+— Isso é... É o *Matador de Heróis*? Quem foi que...?
+
+Todo mundo olhou pro Wade. Ele olhou pra trás, pra ver quem era.
+
+Iida se pôs diante dos dois amigos. Inclinou-se até quase cair.
+
+**Iida:**
+
+— Eu machuquei vocês. Por minha causa. A raiva me cegou, e eu não vi mais nada. — As gotas caíam direto no asfalto. — Perdão!
+
+**Midoriya:**
+
+— Eu também — disse Midoriya. — Eu vi que você tava mal. Na estação. E eu não falei nada direito. A gente é *amigo*.
+
+**Todoroki:**
+
+— Se segura — disse Todoroki. — Você é o representante.
+
+Foi então que Gran Torino levantou a cabeça.
+
+**Gran Torino:**
+
+— ABAIXEM-SE!
+
+### Asas
+
+Ela veio de lado, muito baixa, sem um som. Um olho tinha sido queimado. Sangrava no ar.
+
+Havia onze pessoas naquela rua. As garras passaram por cima de todas e se fecharam no menor dos três garotos.
+
+**Midoriya:**
+
+— AH!
+
+**Price:**
+
+— MIDORIYA!
+
+Já estava a dez metros. A quinze. Ghost tinha o fuzil no ombro. *Se eu acerto, ele cai.* Todoroki ergueu a mão direita e não havia ângulo. Wade correu, e a perna direita não quis ir com ele.
+
+Midoriya via a rua diminuir. O vento lhe arrancava as lágrimas. As garras tinham atravessado a gola do traje, só a gola. Tentou acender o poder. Não havia mais nada pra acender. Agarrou-se ao pulso dela pra não cair e sentiu, debaixo da pele cinzenta, a coisa mais estranha do mundo.
+
+Um dedo. Um polegar. Batia de leve na manga dele.
+
+*Um.*
+
+Bateu outra vez.
+
+*Um. Um. Um.*
+
+Ela estava contando. Contava, contava e só chegava até ali. Virou a cara desfigurada pra ele. No olho que sobrava, muito no fundo, muito longe, alguém procurava alguma coisa no rosto do garoto.
+
+**Midoriya:**
+
+— Você... — A voz não saía. — Você tá me *contando*?
+
+As asas falharam uma batida.
+
+Daquilo Midoriya teria certeza, até o fim da vida. Ela não voava pra Liga. Tinha se virado. Descia. Descia em direção à calçada, ao poste, ao lugar iluminado onde havia gente.
+
+*Ela ia me pôr no chão*, diria, depois, muitas vezes, a pessoas de uniforme que tomavam nota e não levantavam a cabeça. *Ela já tava me pondo no chão.*
+
+### Convicção
+
+Uma língua passou pela bochecha de uma heroína. Havia ali uma gota do sangue que chovia do céu.
+
+O corpo da coisa travou no ar, inteiro.
+
+Ninguém o tinha visto cortar a corda. Havia uma lâmina escondida na dobra da luva, pequenina, a décima oitava. Stain corria. Tinha o queixo torto, um braço morto, as costelas partidas. Correu por cima de um carro, de um poste, pôs o pé no ar e subiu nas costas dela.
+
+**Midoriya:**
+
+— NÃO! — gritou Midoriya. — ESPERA! ELA NÃO TÁ...
+
+**Stain:**
+
+— Esta sociedade cheia de falsos — disse o homem, com a faquinha na mão. — Os criminosos que brincam com a própria força. Devem ser eliminados.
+
+**Midoriya:**
+
+— *ESPERA!*
+
+**Stain:**
+
+— Tudo... por uma sociedade mais justa.
+
+A lâmina entrou na nuca dela, até o cabo.
+
+Caíram os três. Ele segurou o garoto com o braço bom e bateu no asfalto com o ombro, de propósito, embaixo. Midoriya rolou. Não tinha um arranhão.
+
+Ela ficou deitada de lado, com as asas em cima, feito um lençol.
+
+**Heroína:**
+
+— Ele *salvou* o menino?
+
+**Endeavor:**
+
+— ENTÃO É VOCÊ! — A rua inteira ficou vermelha. Endeavor vinha da esquina, com fogo até os cotovelos. — O MATADOR DE HERÓIS!
+
+**Gran Torino:**
+
+— Espera, Endeavor!
+
+Porque o homem tinha se levantado.
+
+As bandagens caíram. Debaixo delas não havia nariz. Os olhos eram dois pontos brancos, e a lua estava atrás dele, e ele deu um passo.
+
+**Stain:**
+
+— *Falso* — disse.
+
+Heróis de vinte anos de carreira caíram sentados. Ninguém conseguia engolir. O fogo do Endeavor recuou por conta própria.
+
+**Stain:**
+
+— Eu tenho que consertar... Alguém tem que se sujar de sangue... Herói tem que voltar a ser *herói*! — Outro passo. Uma costela lhe furava o pulmão, e ele nem sabia. — VENHAM! TENTEM, SEUS FALSOS! SÓ EXISTE UM HOMEM QUE PODE ME MATAR! SÓ UM! ALL MIGHT!
+
+O silêncio pesava. Naquela rua inteira, só uma pessoa se mexeu.
+
+Wade tinha ido mancando até ele. Parou na frente. O homem não o via. Já não via coisa nenhuma. Tinha perdido os sentidos em pé, com os dentes à mostra.
+
+**Deadpool:**
+
+— Você matou ela — disse Wade, baixinho. — Ela tava pondo o menino no *chão*, cara.
+
+Pegou a faquinha da mão dele. Precisou abrir os dedos, um por um.
+
+**Deadpool:**
+
+— Você nem perguntou.
+
+### Quatro
+
+Alguém segurava a mão dela.
+
+Midoriya tinha ido de joelhos até lá. As pessoas gritavam que ele saísse. Ele não saía. A mão da coisa estava aberta na sarjeta, e era uma mão muito grande, com a pele emendada, e o polegar ainda se mexia.
+
+Gaz se ajoelhou do outro lado.
+
+**Midoriya:**
+
+— Ela tava contando — disse Midoriya. O nariz lhe escorria, e ele não limpou. — Ela conta e não chega. Falta gente. Ela tá esperando alguém.
+
+Gaz olhou o joelho. A saia que não existia. A cicatriz. Olhou, em volta, a rua cheia de garotos vivos.
+
+Pegou a mão dela. Com muito cuidado, dobrou-lhe o polegar até o indicador.
+
+**Gaz:**
+
+— Um — disse.
+
+Dobrou até o dedo médio.
+
+**Gaz:**
+
+— Dois. — O anelar. — Três.
+
+A boca costurada tremeu.
+
+O dedo mínimo era o último. Gaz encostou nele a ponta do polegar dela e o segurou ali.
+
+**Gaz:**
+
+— Quatro — disse. — Tão todos aqui, moça. Desceram todos. Pode ir pra casa.
+
+A mão apertou a dele, bem de leve. O outro braço se moveu pela última vez. Foi até o joelho. Ficou lá.
+
+Num telhado, longe, alguém com um binóculo começou a coçar o pescoço.
+
+**Shigaraki:**
+
+— Vamos embora — disse Shigaraki.
+
+O binóculo virou pó.
+
+<!-- fim do capítulo 60 -->
