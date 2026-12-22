@@ -6,9 +6,9 @@
       "titulo": "Crônicas da Baluarte: Onde os Deuses Sangram",
       "original": "originais/Crônicas de Baluarte_ Onde os Deuses Sangram.md.md",
       "pasta": "historias/cronicas-da-baluarte",
-      "bytes": 13751129,
-      "linhas": 283431,
-      "sha256": "64d80904735be708f6b83868d3ff55151f7f946687a91f9c83012e0bf661470b",
+      "bytes": 13806295,
+      "linhas": 285555,
+      "sha256": "83988d79609724a6a7c83150cc7c8b94995d3b2b7d1e899dddced16580632b25",
       "partes": [
         {
           "ordem": 0,
@@ -306,9 +306,19 @@
           "titulo": "Um Novo Mundo",
           "tipo": "texto",
           "linha_inicial": 256710,
-          "linhas": 26722,
-          "bytes": 1005460,
-          "sha256": "7512d300085d5f2d2764329c2cac7ebefae1f3e672820992a2cec3e61b8911e1"
+          "linhas": 26723,
+          "bytes": 1005461,
+          "sha256": "f1dc43907e13af16b56e8b54dfc80d4dc710197dbf9d993423e2b9750468e1b8"
+        },
+        {
+          "ordem": 30,
+          "arquivo": "31-herois-alem-das-individualidades.md",
+          "titulo": "Heróis Além das Individualidades",
+          "tipo": "texto",
+          "linha_inicial": 283433,
+          "linhas": 2123,
+          "bytes": 55165,
+          "sha256": "89bfc3112f68ddd09423259f3a9ce0b9592fdbeda348ec0004cebd90b9a1e9a2"
         }
       ]
     },
