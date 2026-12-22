@@ -6453,3 +6453,1951 @@ O professor tinha soltado o cachecol. As faixas flutuavam em volta dele como se 
 — Aquele exame foi mesmo irracional — disse ele. — Deixaram entrar até alguém como você.
 
 <!-- fim do capítulo 30 -->
+
+## Capítulo 31 — O dedo
+
+### Eraserhead
+
+Midoriya conhecia aqueles olhos. Tinha meia página sobre eles no caderno número sete, sem foto, porque ninguém tinha foto.
+
+**Midoriya:**
+
+— Eu sei quem é o senhor... O herói que apaga individualidades só de olhar. *Eraserhead!*
+
+A turma cochichou. Quase ninguém conhecia. Era um daqueles que trabalhavam no escuro e saíam antes das câmeras.
+
+**Aizawa:**
+
+— Eu vi o seu exame. Você deu um soco, quebrou três membros e ficou no chão, esperando que alguém viesse buscar. Era o plano de hoje também?
+
+**Midoriya:**
+
+— N-não! Eu não...
+
+A faixa do cachecol se enrolou no corpo dele e o puxou pra perto. O professor nem levantou a voz.
+
+**Aizawa:**
+
+— Não importa o que você queria. Importa quem fica em volta. Você salva uma pessoa, desaba, e aí são duas pra carregar. Existiu um homem que tirou mil pessoas de um desastre sozinho. Você tem a mesma coragem dele. Coragem, qualquer um que corre no fogo tem. — As faixas afrouxaram. — Com esse poder, do jeito que está, você não pode ser herói.
+
+O cabelo dele desceu. Os olhos voltaram a ser só vermelhos e cansados. Pingou colírio num, depois no outro.
+
+**Aizawa:**
+
+— Devolvi a sua individualidade. São duas bolas. Joga logo.
+
+### Atrás do prédio
+
+A quarenta metros dali, na quina do bloco de educação física, um homem de terno amarelo e dois metros e vinte se escondia atrás de uma parede. Quase tudo dele cabia. Os penachos, não.
+
+**Slayer:**
+
+— Você tá aparecendo.
+
+All Might não gritou. Fez um barulho pra dentro, como uma chaleira, e se virou com o punho fechado.
+
+**All Might:**
+
+— Senhor Slayer! Eu estava só... conferindo a pintura!
+
+**Slayer:**
+
+— E como é que ela tá?
+
+O número um olhou a parede.
+
+**All Might:**
+
+— Bege.
+
+Slayer se encostou do lado. Dali se via o círculo de giz inteiro. O garoto estava no meio dele, com a cabeça baixa, falando sozinho.
+
+**All Might:**
+
+— O senhor não deveria estar na aula?
+
+**Slayer:**
+
+— Já joguei. Quarenta e seis metros e meio.
+
+**All Might:**
+
+— É uma marca razoável.
+
+**Slayer:**
+
+— Treinei a semana toda.
+
+O garoto girava a bola na mão. Os lábios não paravam. All Might tinha posto a mão na quina da parede, e o reboco começava a rachar embaixo dos dedos.
+
+**Slayer:**
+
+— Você pode ir lá.
+
+**All Might:**
+
+— Não posso. — O sorriso continuava, mas a voz tinha saído sem ele. — Um professor não deve favorecer um aluno. E se eu for, ele vai olhar pra mim. Vai fazer o que *eu* faria.
+
+**Slayer:**
+
+— E o que você faria?
+
+**All Might:**
+
+— Jogaria com tudo.
+
+Os dois olharam pro garoto.
+
+**Slayer:**
+
+— Ele não aguenta tudo.
+
+**All Might:**
+
+— Não. — Um pedaço de reboco caiu. — Eu nunca precisei aprender a usar menos. Não sei ensinar isso a ele.
+
+Slayer se lembrou do próprio treino da semana, no pátio, com um ovo. Tinha gastado onze dúzias até conseguir devolver um inteiro à Dona Hanamura.
+
+**Slayer:**
+
+— Ninguém sabe. A gente vai quebrando.
+
+### Uma parte de cada vez
+
+*Se eu usar, eu me quebro. Se eu não usar, vou pra casa.*
+
+*A mãe vai abrir a porta. Vai dizer que tá tudo bem.*
+
+A bola estava úmida. Midoriya fechou os olhos. Ouvia, embaixo do próprio medo, uma voz baixa que tinha falado com ele fazia menos de dez minutos. *O corpo inteiro parece que tem que aguentar tudo de uma vez.*
+
+*Ele não tem.*
+
+Não era um conselho. O rapaz nem tinha terminado a frase. Mas os lábios de Midoriya já corriam atrás dela, do jeito que tinham corrido atrás do motor de uma geladeira. Onde fica o peso? Em que ponto a força sai? No soco, saía do braço inteiro. Então o braço quebrava inteiro. Mas uma bola não sai do braço. No último instante, no último mesmo, quando ela já está indo embora, só uma coisa ainda encosta nela.
+
+Abriu os olhos.
+
+**Aizawa:**
+
+— O tempo é limitado, Midoriya.
+
+Ele puxou o braço pra trás. Não chamou o rio. Deixou que corresse atrás da porta, pesado, e jogou a bola como um garoto qualquer jogaria. O ombro foi. O cotovelo foi. O pulso virou. A bola começou a sair da mão.
+
+*Agora.*
+
+Abriu a porta no tamanho da ponta de um dedo.
+
+**Midoriya:**
+
+— SMASH!
+
+O ar estalou. A terra em volta do círculo se levantou num anel, os cabelos da turma foram todos pro mesmo lado, e a bola já não estava ali. Era um risco. Depois era um assobio.
+
+Aizawa olhou o aparelho.
+
+Setecentos e cinco metros e trinta.
+
+O dedo indicador de Midoriya estava roxo, inchado, torto. Só ele. O garoto fechou a mão em volta e trincou os dentes. Tinha os olhos cheios d'água, os joelhos tremendo e a cara mais brava que já fizera na vida.
+
+**Midoriya:**
+
+— Professor... — Ergueu o punho. — Eu ainda consigo me mexer.
+
+Durante um momento, a boca de Shota Aizawa fez uma coisa que os alunos do ano anterior não teriam reconhecido.
+
+### Dez centímetros
+
+Atrás do prédio, All Might chorava com o punho no alto. Tinha arrancado, sem notar, um pedaço de parede do tamanho de uma melancia.
+
+**All Might:**
+
+— O senhor viu?! Um dedo! *Um dedo!* Quem ensinou isso a ele?
+
+**Slayer:**
+
+— Ele.
+
+Slayer procurou no meio da turma e achou Ken, de mãos nos bolsos, um pouco afastado dos outros. Ken não comemorava. Olhava o dedo roxo do garoto, e a mão dele, dentro do bolso, estava fechada.
+
+Bem mais à frente, Wade contava.
+
+**Deadpool:**
+
+— Setecentos e cinco *e trinta*. O loirinho fez setecentos e cinco *e vinte*. — Virou-se bem devagar, com as mãos no rosto. — Ele ganhou por *dez centímetros*, gente. Eu preciso me sentar. Alguém filmou? Eu quero isso no meu bolo de aniversário.
+
+Bakugo não tinha ouvido. Não ouvia nada. Estava parado, com o queixo caído, olhando o buraco que a bola tinha deixado numa nuvem.
+
+As palmas dele começaram a soltar fumaça.
+
+<!-- fim do capítulo 31 -->
+
+## Capítulo 32 — Isso não é individualidade
+
+### Cachecol
+
+**Bakugo:**
+
+— DEKU!
+
+Correu com as mãos pra trás, e cada passo explodia.
+
+**Bakugo:**
+
+— O QUE É ISSO? ME EXPLICA! SEU...
+
+Midoriya se encolheu com um grito. Conhecia aquela corrida desde os quatro anos.
+
+As explosões morreram. As faixas pegaram Bakugo no meio do salto, pelos braços e pela cintura, e ele parou com os pés no ar. Puxou. O tecido nem cedeu.
+
+**Aizawa:**
+
+— Fibra de carbono com liga de metal. Fica quieto. — O cabelo dele flutuava. — E não me façam usar isto toda hora. Eu tenho olho seco.
+
+Foi nesse momento que Aizawa reparou em Dante.
+
+Não era pra ele estar ali. Um segundo antes, estava deitado na grama, a uns quarenta metros, com o boné de alguém em cima do rosto. Agora estava de pé entre Midoriya e Bakugo, de mãos nos bolsos, bocejando. Lá atrás, o boné ainda não tinha acabado de cair no chão.
+
+Aizawa sentiu a nuca esfriar.
+
+Ele não tinha piscado. Os olhos continuavam abertos, acesos, e tudo o que havia diante deles estava apagado. Era assim que funcionava. Bakugo não soltava nem fumaça. O dedo de Midoriya não acenderia. O homem de cabelo prateado tinha atravessado quarenta metros *dentro do olhar dele*.
+
+**Aizawa:**
+
+— Você.
+
+Dante olhou pra trás, pra ver se era com outro.
+
+**Dante:**
+
+— Eu?
+
+Aizawa não disse nada. O cabelo dele continuava de pé.
+
+Dante olhou pro cabelo. Olhou pro Bakugo, pendurado feito roupa, sem faísca nenhuma. Fez a conta. Levou um pouco mais do que devia.
+
+**Dante:**
+
+— Ah — disse. — *Ah!* Nossa. — Apalpou o peito. — Puxa vida. O meu poder. Cadê?
+
+O silêncio foi imenso.
+
+**Dante:**
+
+— Tô me sentindo tão... comum.
+
+Do outro lado do campo, com o livro aberto na mão, Vergil fechou os olhos.
+
+### Teatro
+
+**Aizawa:**
+
+— Vocês. Em fila.
+
+**Price:**
+
+— Professor, isso é necessário?
+
+**Aizawa:**
+
+— É rápido.
+
+Ele soltou Bakugo, que caiu sentado, e mandou os convidados ficarem atrás de um risco no chão. Parou diante do primeiro. O cabelo subiu.
+
+Era o mais alto.
+
+**Aizawa:**
+
+— Sente alguma coisa?
+
+Chief pensou no que devia sentir. Ninguém o tinha preparado pra aquela pergunta.
+
+**Chief:**
+
+— Fome.
+
+O segundo era o rapaz sonolento. Aizawa o olhou por cinco segundos inteiros. Não aconteceu nada com o rapaz. Mas a sombra dele, no gramado, deu um passinho pra trás, viu que tinha sido a única e voltou depressa pro lugar.
+
+Aizawa olhou pra sombra. A sombra olhou pra outro lado.
+
+**Jin-Woo:**
+
+— Tá ventando.
+
+A loira pequena declarou, com toda a dignidade, que se sentia muito bem e perguntou a que horas abria o refeitório. Rokuro apertou o braço direito, revirou os olhos e soltou um gemido, até Benio lhe dar um beliscão. Lindow tossiu. Lenka deu tapinhas nas costas dele. Wesker nem fingiu. Estava com o rosto meio palmo pra frente, encarando os olhos vermelhos com verdadeiro encanto.
+
+**Wesker:**
+
+— Magnífico. É uma supressão do fator? Atua por contato visual ou por *intenção*? Eu poderia...
+
+**Chris:**
+
+— Não poderia.
+
+O último era o vermelho. Mal o cabelo de Aizawa subiu, ele caiu de joelhos.
+
+**Deadpool:**
+
+— MEUS PODERES! — Rolou de costas. — EU TÔ VENDO UMA LUZ! VOVÓ? É VOCÊ? POR QUE A SENHORA TÁ DE SKATE?
+
+Os vinte alunos assistiam da pista, em semicírculo, sem piscar.
+
+**Ashido:**
+
+— O que é que eles têm?
+
+**Asui:**
+
+— Vergonha é que não é.
+
+### O que faltava
+
+Aizawa pingou colírio.
+
+Já tinha apagado gente quatrocentas, quinhentas vezes. Vilão, colega, aluno. Era sempre igual. A pessoa nem precisava falar. Vinha antes de tudo, no rosto, uma coisa parecida com pisar num degrau que não está lá. Bakugo tinha feito aquela cara. Midoriya também. Era o susto de quem procura a própria mão no escuro e não encontra.
+
+Tinha acabado de olhar pra uma fila inteira. Um deles dissera que estava com fome.
+
+*Nenhum deles sabe qual é a cara. Por isso cada um inventou uma.*
+
+**Aizawa:**
+
+— Dispensados. Voltem pras provas.
+
+A fila se desfez com um alívio que se ouvia de longe. Ghost foi o último a sair. Parou do lado do professor, com os olhos na pista.
+
+**Ghost:**
+
+— O de cabelo prateado é um péssimo ator.
+
+**Aizawa:**
+
+— É.
+
+**Ghost:**
+
+— Ele se mexeu porque achou que o loiro fosse machucar o garoto.
+
+**Aizawa:**
+
+— Eu sei por que ele se mexeu.
+
+**Ghost:**
+
+— Então.
+
+Como se aquilo fechasse o assunto, foi embora.
+
+Aizawa ficou olhando o risco no chão. Lembrou da linha repetida em vinte e uma fichas. *Não tenho.*
+
+Pelo jeito, era a única coisa que eles tinham contado direito.
+
+### Críticas
+
+**Vergil:**
+
+— "Tô me sentindo tão comum."
+
+**Dante:**
+
+— Eu improvisei!
+
+**Vergil:**
+
+— Eu ouvi.
+
+**Dante:**
+
+— E você fez melhor?
+
+**Vergil:**
+
+— Ele me perguntou o que eu sentia. Respondi que sentia vergonha do meu irmão. Foi sincero.
+
+Sentaram-se na arquibancada. Embaixo, Midoriya fazia abdominais com um dedo a menos. Kirishima, o de cabelo vermelho, contava em voz alta por ele. Bakugo tinha ido pra ponta mais distante do campo e estava de costas pra todos.
+
+**Dante:**
+
+— Ele não foi só por raiva. — A voz de Dante tinha mudado. — O loirinho.
+
+Vergil virou a página, mas não respondeu, o que nele equivalia a uma pergunta.
+
+**Dante:**
+
+— Você viu a cara. É a de quem teve o mapa trocado. A vida inteira o outro tava atrás. Aí ele olha, e o outro tá... — Mediu um espaço no ar, bem pequeno. — Dez centímetros na frente.
+
+Uma nuvem passou por cima do campo. Tinha um furo no meio.
+
+**Vergil:**
+
+— Eu me lembro dessa sensação.
+
+**Dante:**
+
+— Eu sei. Você me espetou com a minha própria espada.
+
+**Vergil:**
+
+— Foi um período difícil.
+
+<!-- fim do capítulo 32 -->
+
+## Capítulo 33 — Relatório de uma linha
+
+### Classificação
+
+O quadro se acendeu no ar, com vinte nomes.
+
+Yaoyorozu era a primeira. Todoroki, o segundo. Bakugo, o terceiro, leu o próprio nome sem dizer nada, o que foi mais assustador do que se tivesse gritado. Midoriya começou por baixo. Não precisou ir longe.
+
+*20. Midoriya Izuku.*
+
+Tinha corrido com o dedo quebrado. Tinha pulado, sentado e levantado, e em cada prova a dor fizera a escolha antes dele. Abaixou a cabeça. *Eu sabia. Eu somei. Eu já sabia.*
+
+Alguém pôs a mão no ombro dele. Era Price.
+
+**Aizawa:**
+
+— Ah, sim. — Aizawa desligou o quadro. — A história da expulsão era mentira.
+
+Ninguém se mexeu.
+
+**Aizawa:**
+
+— Foi um ardil lógico, pra vocês darem o máximo.
+
+O grito acordou os pombos do telhado. Uraraka gritou, Iida gritou, um garoto com um raio no cabelo gritou por solidariedade. O mais alto de todos veio de Wade.
+
+**Deadpool:**
+
+— EU JÁ TINHA FEITO A MALA PRA IR EMBORA COM ELE!
+
+**Yaoyorozu:**
+
+— Mas é claro que era mentira. Bastava pensar um pouco. — A moça alta olhou em volta, surpresa. — Desculpem, eu devia ter avisado?
+
+Midoriya continuou de pé por mais três segundos. Depois os joelhos resolveram sozinhos, e Ken, que já tinha dado meio passo, segurou-o pelo cotovelo.
+
+**Kaneki:**
+
+— Enfermaria?
+
+**Midoriya:**
+
+— E-enfermaria.
+
+### Bege
+
+All Might esperava na quina do prédio, na sombra, de braços cruzados. O reboco que faltava fazia uma moldura em volta dele.
+
+**All Might:**
+
+— Mentiroso.
+
+Aizawa não parou de andar.
+
+**Aizawa:**
+
+— Você estava assistindo. É falta do que fazer?
+
+**All Might:**
+
+— "Ardil lógico"! No ano passado você mandou embora uma turma inteira. Você ia mesmo expulsar o garoto. E mudou de ideia, porque viu a mesma coisa que eu.
+
+**Aizawa:**
+
+— Você está muito interessado nesse aluno. — Os olhos secos passaram pelo buraco na parede. — É cedo pra um professor ter favorito.
+
+O sorriso do número um ficou parado, como um quadro torto.
+
+**Aizawa:**
+
+— O potencial dele não era zero. Foi só isso. Quando é, eu mando embora. Deixar alguém correr atrás de um sonho pela metade é mais cruel do que acabar com ele.
+
+Foi andando. A cinco metros, sem se virar:
+
+**Aizawa:**
+
+— O homem que estava ao seu lado. O grande. O que você sabe dele?
+
+All Might pensou num pé no ar, numa sala escura e num corpo que tapara a luz na hora certa.
+
+**All Might:**
+
+— Que ele não faz perguntas.
+
+**Aizawa:**
+
+— É. Isso é o que me preocupa.
+
+### O outro ganhou
+
+O diretor da U.A. estava sozinho diante de um tabuleiro de xadrez, com uma luva preta aberta em cima da mesa. Da luva saía um olho roxo, projetado, do tamanho de uma laranja. O olho sumiu no exato instante em que a porta se abriu.
+
+**Nezu:**
+
+— Aizawa! Que bom! Estou jogando contra mim mesmo!
+
+**Aizawa:**
+
+— Quem está ganhando?
+
+**Nezu:**
+
+— O outro!
+
+Aizawa ficou de pé. Pôs a pasta na mesa, entre um bispo e uma torre.
+
+**Aizawa:**
+
+— Eu olhei pra uma fila inteira hoje. Em plena aula, com testemunha. Não apaguei nada.
+
+**Nezu:**
+
+— Eles escreveram que não tinham o que apagar.
+
+**Aizawa:**
+
+— Um deles andou quarenta metros antes de um boné cair no chão. A sombra de outro tem opinião. — Falava devagar, sem raiva. Parecia ler em voz alta uma conta que não fechava. — Isso não é individualidade. É alguma coisa, e é *deles*, e eu não alcanço. O senhor entende o que eu estou dizendo? Eu sou a rede de segurança daquela sala. E metade da sala passa pelo buraco.
+
+O diretor desceu da cadeira, deu a volta na mesa e subiu na outra, pra ficar mais perto da altura dele. Não estava sorrindo muito.
+
+**Nezu:**
+
+— Quando aquele rapaz se mexeu, foi em que direção?
+
+Aizawa não respondeu logo.
+
+**Aizawa:**
+
+— Ficou na frente do Midoriya.
+
+**Nezu:**
+
+— Na frente de um aluno seu, com você olhando. Ele guarda um segredo há um ano, Aizawa, e gastou o segredo inteiro pra ninguém levar um soco.
+
+**Aizawa:**
+
+— Isso é uma resposta?
+
+**Nezu:**
+
+— É uma observação! — O rabo se mexeu. — Continue observando.
+
+O professor fechou os olhos com muita força. Odiava aquela frase. Usava-a com os alunos.
+
+Pegou de volta a pasta, destampou a caneta e escreveu ali mesmo, em pé. Quando saiu, a porta quase fez barulho.
+
+Nezu virou o papel pra luz. A luva acendeu.
+
+**Shockwave:**
+
+— O que diz o relatório?
+
+**Nezu:**
+
+— *"Apaguei. Nada apagou."* — O diretor suspirou, deliciado. — Ele devia ter sido poeta.
+
+**Shockwave:**
+
+— Dante será repreendido.
+
+**Nezu:**
+
+— Por ter se mexido?
+
+**Shockwave:**
+
+— Pela atuação.
+
+### Deku
+
+O sol já descia quando Midoriya saiu da enfermaria, com o dedo curado e o corpo pesando o dobro. Recovery Girl tinha feito a dor ir embora e levado junto tudo o que ele comera no café.
+
+**Iida:**
+
+— O dedo está bem?
+
+Deu um pulo. O rapaz de óculos vinha logo atrás, cortando o ar com o braço a cada palavra.
+
+**Iida:**
+
+— Eu o julguei mal no exame. Você enxergou o que a prova queria. Eu, não. Reconheço que foi superior a mim!
+
+*Ele não é assustador. É só muito sério.*
+
+**Uraraka:**
+
+— Esperem! Vão pra estação? Eu também!
+
+A garota chegou correndo, com a mochila batendo nas costas.
+
+**Uraraka:**
+
+— Iida e... Deku, né?
+
+**Midoriya:**
+
+— *Deku?!*
+
+**Uraraka:**
+
+— Não é? O Bakugo te chamou assim.
+
+**Midoriya:**
+
+— O meu nome é Izuku. "Deku" é... é o jeito dele de dizer que eu não sirvo pra nada.
+
+**Iida:**
+
+— É um insulto? Que falta de esportividade!
+
+**Uraraka:**
+
+— Ah, desculpa! — Ela pôs o dedo no queixo. — Mas sabe que eu gosto? Parece *dekiru*. "Eu consigo." Tem cara de quem não desiste.
+
+Midoriya ficou da cor do cabelo do Kirishima.
+
+**Midoriya:**
+
+— Pode me chamar de Deku.
+
+**Iida:**
+
+— Tão rápido? Você não disse que era um insulto?
+
+**Midoriya:**
+
+— O mundo virou de cabeça pra baixo...
+
+Foram os três pelo portão, com as sombras muito compridas na frente. Ele olhava de um lado pro outro, sem saber o que fazer com as mãos. Fazia muito tempo que não voltava da escola com alguém.
+
+Sentados no alto do muro, dividindo um saco de tangerinas, três colegas de turma os viram passar.
+
+**Soap:**
+
+— A gente mora em frente à casa dele. Dava pra ir junto.
+
+**Price:**
+
+— Hoje não.
+
+**Deadpool:**
+
+— *Hoje não.*
+
+A voz de Wade tinha saído embargada. Assoou o nariz na gravata do Soap.
+
+<!-- fim do capítulo 33 -->
+
+## Capítulo 34 — Almoço
+
+### A bandeja
+
+No segundo dia de aula, Ochaco Uraraka fez um cálculo errado.
+
+O refeitório da U.A. servia comida de primeira a preço de escola. O herói da cozinha, de chapéu alto, acreditava que tudo se resolvia com arroz. Ela pegou arroz. Pegou bastante. Virou-se com a bandeja, procurando o cabelo verde do Deku no meio de trezentas cabeças, viu uma mesa comprida com uma vaga e se sentou.
+
+Então olhou em volta.
+
+Havia um homem de máscara vermelha construindo um castelo de purê. Outro, de máscara de caveira, bebia chá por baixo dela. Os dois de cabelo prateado tinham dividido a mesa ao meio com uma linha de hashis. Na ponta, o maior ser humano que ela já tinha visto comia pudim com uma colherinha.
+
+*Mesa errada*, pensou Ochaco. *Mesa MUITO errada.*
+
+**Touka:**
+
+— Vai esfriar.
+
+A moça que elogiara o tapa estava bem na frente dela, com o queixo na mão.
+
+**Uraraka:**
+
+— Eu posso... eu acho que eu me enganei...
+
+**Touka:**
+
+— Tá guardando lugar pra alguém?
+
+**Uraraka:**
+
+— Não.
+
+**Touka:**
+
+— Então fica.
+
+Ela pegou os hashis.
+
+### Dez minutos
+
+No primeiro minuto, não abriu a boca. No segundo, a moça loira que atendia por Saber terminou a quarta tigela, olhou pro arroz dela e desviou os olhos com nobreza. Ochaco empurrou a tigela um pouquinho. Saber pôs a mão no peito e jurou, em voz baixa, que aquilo jamais seria esquecido.
+
+No quarto, o de vermelho perguntou se ela conseguia fazer o purê flutuar.
+
+No quinto, o purê flutuava.
+
+**Deadpool:**
+
+— Ela é uma *deusa*! Põe uma ervilha em órbita!
+
+**Dante:**
+
+— Tenta o Vergil.
+
+**Vergil:**
+
+— Não.
+
+**Uraraka:**
+
+— Eu preciso encostar...
+
+**Vergil:**
+
+— *Não.*
+
+No sétimo, ela riu tão alto que saiu chá pelo nariz, e um homem barbudo, de chapéu, estendeu-lhe um guardanapo sem interromper a conversa com o vizinho. No oitavo, já sabia que o grandão se chamava Chief, que o rapaz dormindo ao lado da salada era o Jin-Woo e que não convinha acordá-lo. A salada dele, aliás, estava diminuindo. Ela preferiu não olhar embaixo da mesa.
+
+No décimo minuto, Iida apareceu com a bandeja perfeitamente na horizontal.
+
+**Iida:**
+
+— Uraraka! Procuramos você em toda parte! Com licença, senhores, esta mesa é pra doze pessoas, e os senhores são quinze!
+
+**Uraraka:**
+
+— Iida, senta aqui! Chief, chega pra lá! Price, passa o Deku por trás? Dante, tira o pé!
+
+Dante tirou o pé.
+
+Price olhou pra Ghost. Ghost olhou pros dois lugares que a garota tinha arrumado em doze segundos, com um empurrão e um sorriso, numa mesa em que generais tinham fracassado.
+
+**Ghost:**
+
+— Recruta ela.
+
+**Price:**
+
+— Ela tem quinze anos.
+
+**Ghost:**
+
+— Eu espero.
+
+### Curry
+
+Touka estava com a colher parada na frente da boca.
+
+Era curry. O mais barato do cardápio, com cenoura cortada em cubinho. Ela tinha pedido sem pensar. Agora olhava a fumaça subir.
+
+Conhecia aquela cena de cor. O barulho das bandejas, as meninas falando de prova, alguém oferecendo um pedaço. Tinha sido boa naquilo. Punha na boca, mastigava dez vezes, sorria e dizia *que delícia*. Depois contava até trezentos, pra não sair correndo pro banheiro.
+
+Já fazia tempo que comia de tudo em casa. No balcão, na cozinha, no sofá. Em refeitório de escola, nunca mais tinha entrado.
+
+**Uraraka:**
+
+— Tá ruim?
+
+Touka pôs a colher na boca.
+
+Era doce demais. A cenoura estava mole. A batata grudava no céu da boca, e o arroz vinha por baixo, quente, simples, com gosto de arroz.
+
+Mastigou dez vezes, por hábito. Depois mastigou a décima primeira, só porque queria.
+
+Do outro lado da mesa, Ken tinha parado de falar com o garoto de cabelo verde. Não olhava diretamente. Ele nunca olhava diretamente quando era importante.
+
+**Touka:**
+
+— Tá uma delícia.
+
+A voz saiu esquisita. Ela pegou mais uma colherada, bem cheia.
+
+**Uraraka:**
+
+— Você tá chorando?
+
+**Touka:**
+
+— É pimenta.
+
+**Uraraka:**
+
+— É o curry *infantil*.
+
+**Touka:**
+
+— Come o seu arroz, Uraraka.
+
+### Motivo feio
+
+No pátio dos fundos batia sol. Touka se sentou na escada com a mochila no colo e olhou o relógio. Faltavam doze minutos pra ir até a passagem, dar de mamar e voltar. Uraraka tinha vindo atrás. Ninguém a convidara, e Touka percebeu que não se importava.
+
+**Uraraka:**
+
+— Como ela é? A sua filha?
+
+**Touka:**
+
+— Brava. — Touka mostrou o celular. — Tem seis meses. Já mordeu o tio.
+
+**Uraraka:**
+
+— Que *linda*! Olha o cabelo!
+
+Ficaram olhando a foto. Uraraka girava uma pedrinha entre os dedos. A pedrinha subia, parava, descia.
+
+**Uraraka:**
+
+— Posso perguntar uma coisa? Por que você quis entrar aqui? Já casada e tudo.
+
+**Touka:**
+
+— Eu larguei a escola no meio. Meu pai quer ver uma formatura. — Deu de ombros. — E você?
+
+As bochechas ficaram mais vermelhas do que de costume.
+
+**Uraraka:**
+
+— É por um motivo feio.
+
+**Touka:**
+
+— Eu já ouvi uns bem feios.
+
+**Uraraka:**
+
+— É dinheiro.
+
+Falou depressa, olhando pro chão.
+
+**Uraraka:**
+
+— Os meus pais têm uma construtora. Pequenininha. Não aparece trabalho nenhum. A gente não tem... a gente não tem um tostão, na verdade. Todo mundo aqui fala de justiça, de sonho. O Iida tem o irmão dele, e o Deku, então! Eu quero ganhar dinheiro. Pra eles poderem descansar. — A pedrinha caiu. — Fiquei com vergonha de falar na mesa.
+
+Touka guardou o celular. Lembrou de um menino pequeno, de mãos dadas com ela, com fome, e de tudo o que ela tinha aprendido a fazer por causa disso.
+
+**Touka:**
+
+— Você quer cuidar da sua família. Isso não é feio.
+
+**Uraraka:**
+
+— Não?
+
+**Touka:**
+
+— Feio é quem nunca precisou pensar em dinheiro achar que é.
+
+Uraraka levou um tempo. Depois encostou o ombro no dela, só um pouco, pra ver se podia.
+
+Podia.
+
+**Touka:**
+
+— Conheço um lugar que vive precisando de obra. — Touka se levantou e bateu o pó da saia. — São vários blocos. Eles arrebentam uma parede por semana. O seu pai faz orçamento?
+
+### Aula da tarde
+
+Quando Uraraka voltou à sala, a turma inteira falava ao mesmo tempo. O horário estava escrito no quadro: *Tarde. Estudos básicos de heroísmo.* Não dizia o nome do professor.
+
+Nem precisava. A porta de quatro metros tremeu com uma risada que todo mundo ali conhecia desde o berço.
+
+**All Might:**
+
+— EU ESTOU... ENTRANDO PELA PORTA, COMO UMA PESSOA NORMAL!
+
+Midoriya segurou a carteira com as duas mãos.
+
+Na última fileira, Slayer afrouxou a gravata.
+
+**Slayer:**
+
+— Agora sim.
+
+<!-- fim do capítulo 34 -->
+
+## Capítulo 35 — Heróis e vilões
+
+### Maletas
+
+Da parede saíram vinte maletas prateadas, numeradas, e a 1-A deu um grito que derrubou o giz.
+
+**All Might:**
+
+— Os seus trajes! Feitos de acordo com os pedidos que vocês mandaram! Vistam-se! Nos vemos no campo Beta!
+
+A metade esquerda da sala correu pra pegar as maletas. A metade direita ficou olhando a parede vazia.
+
+**Rokuro:**
+
+— A gente não mandou pedido nenhum?
+
+**Price:**
+
+— A gente resolveu que não ia chamar atenção.
+
+**Deadpool:**
+
+— *Vocês* resolveram. — Wade tirou da mochila rosa uma pilha de folhas. — Eu mandei. O rato respondeu com um carimbo de coração e a palavra "inviável".
+
+Tinha desenhado todos eles, com giz de cera. Havia capas. Havia muitas capas. O Slayer tinha asas de borboleta, e o traje do Vergil era só um chapéu enorme.
+
+**Vergil:**
+
+— Queime isso.
+
+**Dante:**
+
+— Eu quero o do Vergil num quadro.
+
+**All Might:**
+
+— Ah! Os senhores! — All Might ajeitou a gola, um pouco sem jeito. Segurava um papelzinho cheio de letras miúdas como quem segura um bicho vivo. — O diretor disse que os senhores usariam... o agasalho.
+
+Ghost olhou o agasalho azul de listras brancas.
+
+**Ghost:**
+
+— Entendido.
+
+Vestiu o agasalho. Ficou com a máscara. Ninguém ali achou que valesse a pena discutir.
+
+### Feito em casa
+
+O túnel dava num campo com uma cidade inteira. Os vinte saíram do escuro em fila, contra a luz, e por um momento pareceram mesmo o que queriam ser.
+
+Dante assobiou. Tinha armadura, capa, botas de motor, granadas do tamanho de braços. O garoto do cabelo meio a meio trazia o lado esquerdo do corpo inteiro coberto de gelo, do rosto ao pé, como quem tapa uma mancha na parede. Dante parou de assobiar.
+
+O último saiu atrasado, ajeitando as orelhas.
+
+Era um macacão verde. Tinha joelheiras de esporte, luvas grossas e uma máscara com duas pontas compridas, que caíam pros lados como as orelhas de um coelho. As costuras do ombro eram à mão. Uma delas tinha sido desmanchada e refeita.
+
+Os outros brilhavam. O dele, não.
+
+**Bakugo:**
+
+— Tsc.
+
+**Uraraka:**
+
+— Deku! Ficou ótimo! Bem pé no chão!
+
+Slayer chegou perto. Midoriya se endireitou, ansioso, com as mãos na barra da máscara.
+
+**Midoriya:**
+
+— Foi a minha mãe. Ela me deu depois que chegou a carta. Ela viu os desenhos do meu caderno, e aí ela... Não é à prova de nada. Eu podia ter pedido um melhor. Mas eu quis esse.
+
+Um dedo enorme desceu e tocou, de leve, a costura refeita. Slayer olhou bastante tempo. O traje dele, o de verdade, estava ali, embaixo de um agasalho que não existia. Tinha sido forjado pra atravessar o inferno.
+
+Ninguém nunca tinha costurado nada nele.
+
+**Slayer:**
+
+— É o melhor daqui.
+
+A máscara escondeu quase tudo. O queixo, não.
+
+**Deadpool:**
+
+— Ela pediu a minha opinião sobre as orelhas. — Wade chorava abertamente. — Eu falei: "Inko, mais *caídas*."
+
+### O papelzinho
+
+All Might leu as regras no papelzinho. Leu mal e gesticulou muito, pra compensar. Eram equipes de dois. Heróis contra vilões, dentro de um prédio. Os vilões guardavam uma bomba, de mentira. Os heróis tinham quinze minutos pra tocar nela ou pra prender todo mundo com uma fita.
+
+**Iida:**
+
+— Professor! As duplas serão formadas por qual critério?
+
+**All Might:**
+
+— SORTEIO!
+
+**Iida:**
+
+— Tão aleatório?
+
+**Midoriya:**
+
+— É que na rua a gente não escolhe com quem vai trabalhar. — Midoriya falava baixinho, quase pra ele mesmo. — Os heróis montam equipe na hora...
+
+**Price:**
+
+— Certo.
+
+Midoriya olhou pra trás, assustado por ter sido ouvido. O homem do chapéu lhe fez um sinal com a cabeça, de um profissional pra outro.
+
+As mãos entraram na caixa. Uraraka tirou um A. Midoriya tirou um A e quase engasgou. Todoroki caiu com o garoto dos seis braços. Iida olhou a letra D, depois olhou quem mais a segurava, e a armadura dele pareceu ficar mais pesada.
+
+**All Might:**
+
+— E os nossos convidados... — All Might virou o papelzinho. No verso havia uma letra redonda. — Os convidados só enfrentam os convidados. E ficam por último.
+
+**Dante:**
+
+— Por quê?
+
+**All Might:**
+
+— Diz aqui: "Porque eu gosto do prédio."
+
+A caixa deles era menor. Wade enfiou o braço até o ombro.
+
+**Deadpool:**
+
+— Letra... Z! Quem é Z? Quem é o meu par? Quem é o sortudo?
+
+Vergil olhava o papel na própria mão. Tinha a expressão de um homem que recebe um exame médico.
+
+**Vergil:**
+
+— Dante. Troque comigo.
+
+**Dante:**
+
+— *Nem por todo o dinheiro do mundo.*
+
+### Primeiro combate
+
+All Might enfiou as duas mãos em outras duas caixas. Preto pros vilões, branco pros heróis. Tirou uma bola de cada.
+
+**All Might:**
+
+— A primeira dupla de heróis será... a A!
+
+Midoriya parou de respirar.
+
+**All Might:**
+
+— Contra a dupla de vilões... D!
+
+Não ventava no campo Beta. Mesmo assim, todo mundo sentiu alguma coisa passar.
+
+Midoriya virou a cabeça devagar. Bakugo já estava olhando. Não gritou. Não riu. Só ficou ali, com uma granada em cada braço, encarando o garoto do macacão costurado em casa. Nos olhos dele não havia deboche. Havia dez centímetros.
+
+Midoriya sentiu a perna querer recuar. Era um hábito antigo dela.
+
+Não deixou.
+
+**Iida:**
+
+— Nós dois entramos primeiro. — A voz de Iida saiu abafada dentro do capacete. — Vamos, Bakugo.
+
+A turma desceu pra sala dos monitores. Vergil foi o último a entrar. Encontrou uma parede, encostou-se nela e abriu o livro na página marcada.
+
+**Dante:**
+
+— Não vai ver?
+
+**Vergil:**
+
+— É uma briga de crianças.
+
+Leu uma linha. Leu a mesma linha outra vez.
+
+<!-- fim do capítulo 35 -->
+
+## Capítulo 36 — Deku
+
+### Corredor
+
+O prédio tinha cinco andares, janelas sem vidro e corredores feitos por alguém que não gostava de visitas.
+
+**Uraraka:**
+
+— Ele vem direto em você, né?
+
+Midoriya segurava a planta com as duas mãos. O papel tremia. Dobrou-o, pra tremer menos.
+
+**Midoriya:**
+
+— Vem. O Iida fica com a bomba, porque é isso que faz sentido. O Kacchan não vai ficar parado do lado de uma bomba. Ele vai vir. Sozinho. Vai ser logo no começo, e vai ser de um canto fechado.
+
+**Uraraka:**
+
+— Você tá com medo?
+
+**Midoriya:**
+
+— Muito. — Ele nem pensou. — Ele é péssimo comigo. Mas ele é incrível, sabe? Tem mais objetivo, mais confiança, mais talento, mais tudo. — Ajeitou a luva grossa. — É por isso que eu... Hoje eu não quero perder pra ele.
+
+Uraraka olhou pro garoto de orelhas caídas. Fechou o punho na altura do queixo.
+
+**Uraraka:**
+
+— Então a gente ganha.
+
+Entraram pela janela do térreo. Primeiro corredor. Segundo. Midoriya andava encostado na parede e olhava cada esquina como quem lê uma página. *Um metro e vinte de largura. Teto baixo. Se fosse eu, seria aqui.*
+
+O canto explodiu.
+
+### Direita
+
+Ele já tinha se jogado pra cima de Uraraka quando a parede chegou. Os dois rolaram no meio da poeira. Metade da máscara de Midoriya não existia mais. Uma orelha queimava.
+
+**Bakugo:**
+
+— Não foge, Deku.
+
+Bakugo saiu da fumaça de lado, com a mão aberta. O sorriso não era de quem está contente.
+
+**Bakugo:**
+
+— Eu vou te quebrar só até o ponto em que eles não precisem parar a luta.
+
+Armou o golpe.
+
+O tempo, pra Midoriya, ficou comprido. Tinha visto aquilo na caixa de areia, aos quatro anos. Tinha visto no pátio, no campinho, atrás da escola. Tinha visto contra garotos maiores, contra dois ao mesmo tempo. Quando Kacchan começava uma briga, era sempre, sempre...
+
+*A direita.*
+
+Não recuou. Deu um passo *pra dentro*. Agarrou aquele braço com os dois dele, virou o quadril, encaixou o ombro e puxou.
+
+O teto e o chão trocaram de lugar pra Katsuki Bakugo.
+
+Bateu de costas no concreto. Ouviu o próprio ar indo embora.
+
+### Página marcada
+
+Na sala dos monitores, um livro se fechou.
+
+Dante olhou primeiro pro livro, depois pro irmão. Vergil não tinha marcado a página.
+
+**Kirishima:**
+
+— CARACA! Ele *arremessou* o Bakugo!
+
+**Ashido:**
+
+— Sem usar poder nenhum!
+
+**Lindow:**
+
+— Bonito quadril. Quem ensinou ele?
+
+**Slayer:**
+
+— Ninguém.
+
+Slayer pensava numa janela acesa e numa sombra magra contando flexões. Pensava em treze cadernos.
+
+**Price:**
+
+— Ele sabia onde o outro ia bater antes de o outro saber.
+
+**Vergil:**
+
+— Não. — Vergil tinha saído da parede. Estava agora na segunda fileira, entre a menina rosa e o garoto de seis braços, e não parecia ter notado. — O outro sabia. Só nunca tinha imaginado que alguém estivesse olhando.
+
+### O que eles não ouviam
+
+Não havia som nas telas. Só All Might, com um fone no ouvido, escutava o que se dizia lá dentro. Por isso só ele soube o que o garoto falou, de punhos levantados, com meia máscara e a perna bamba.
+
+**Midoriya:**
+
+— Você sempre começa com a direita. Eu sei, porque eu anoto. Todos os heróis que eu acho incríveis, eu analiso. Tem um monte de página sua. — A voz subiu e quebrou. — Naquele caderno que você queimou!
+
+Bakugo se levantava, devagar.
+
+**Midoriya:**
+
+— O Deku que não serve pra nada, esse que você chama... — Engoliu. — Pra mim, a partir de hoje, quer dizer *"eu consigo"*!
+
+As mãos de All Might apertaram a mesa. Ele não falou nada. O sorriso tremia nas pontas.
+
+**Deadpool:**
+
+— O que é que ele disse? Ele disse alguma coisa. Ele tá com cara de quem disse uma coisa *linda*. Grandão. Símbolo. O que é que ele disse?
+
+**All Might:**
+
+— É confidencial!
+
+**Deadpool:**
+
+— Você tá chorando.
+
+**All Might:**
+
+— É a ventilação!
+
+Na tela da esquerda, Bakugo tinha ficado de pé. As duas mãos estavam abertas, e entre os dedos corria uma luz laranja, miúda, sem barulho.
+
+Vergil inclinou a cabeça.
+
+**Vergil:**
+
+— Agora ele está com medo.
+
+**Kirishima:**
+
+— O Midoriya?
+
+**Vergil:**
+
+— O outro.
+
+<!-- fim do capítulo 36 -->
+
+## Capítulo 37 — Kacchan
+
+### Uma mão estendida
+
+Havia um riacho. Eles tinham quatro anos.
+
+Eram cinco garotos em fila, em cima de um tronco, e Kacchan ia na frente, porque sempre ia. Escorregou. Caiu na água, de costas, com um barulho ridículo. Não se machucou. Era rasinho.
+
+Os outros riram, disseram que ele era forte e continuaram em cima do tronco. Só um desceu. Entrou na água até o joelho, com sapato e tudo, e estendeu a mão. *Você consegue levantar? Podia ter batido a cabeça...*
+
+Katsuki Bakugo tinha quinze anos agora. Estava no terceiro andar de um prédio de mentira, com a boca cheia de poeira, e ainda via aquela mão.
+
+*Não olha pra mim assim. Você não tem nada. Você é o que ficou embaixo. Então por que é que é VOCÊ que me olha como se eu precisasse...*
+
+**Bakugo:**
+
+— Por que você não usa o poder em mim, Deku? — Andava pelo corredor. O braço esquerdo pesava, cheio. — Tá me poupando? Tá rindo de mim? Você escondeu isso esse tempo todo?
+
+Dobrou a esquina. O garoto estava no fim do corredor.
+
+**Bakugo:**
+
+— Você sabe como eu funciono, né? Então sabe o que é isto. É suor. Eu guardei o dia inteiro.
+
+Segurou o pino da granada.
+
+### O pino
+
+**All Might:**
+
+— Jovem Bakugo! Não faça isso! Você vai matá-lo!
+
+Todo mundo na sala dos monitores ouviu a voz mudar.
+
+**Bakugo:**
+
+— Se ele desviar, não morre!
+
+A tela ficou branca.
+
+O chão pulou. Um lado inteiro do prédio foi pra rua, janelas, parede e viga, numa língua de fogo que passou por cima de três quarteirões falsos. As telas voltaram uma por uma. Na do terceiro andar já não havia corredor.
+
+Wade tinha dado três passos na direção da porta. Uma mão segurou o capuz dele.
+
+**Deadpool:**
+
+— Me solta.
+
+Falou sem piada nenhuma. Era a voz de um homem que ninguém da 1-A conhecia.
+
+**Slayer:**
+
+— Ele tá vivo.
+
+**Deadpool:**
+
+— Eu como na casa dele. Eu conheço a *mãe* dele. Me solta, Slayer.
+
+**Slayer:**
+
+— Olha a tela.
+
+No meio da poeira, uma coisa verde se mexeu. Midoriya se levantou. Estava preto de fuligem, sem uma das luvas. Olhou o buraco. Pôs o dedo na orelha, onde ficava o radinho, e mexeu os lábios.
+
+Não estava pedindo socorro. Fazia uma pergunta à parceira.
+
+Slayer soltou o capuz.
+
+### Quem decide
+
+**Kirishima:**
+
+— Professor, para a luta! O Bakugo tá fora de si! Ele vai matar o cara!
+
+All Might tinha o microfone na mão. O dedo estava em cima do botão fazia tanto tempo que a unha tinha ficado branca.
+
+*Um professor pararia.* Era simples. Bastava uma palavra. O garoto ficaria inteiro, e a mãe dele não receberia telefonema nenhum. E ele olharia pro chão, outra vez, como tinha olhado naquela rua, com um adulto em pé na frente dele, explicando que não precisava ter corrido.
+
+Procurou, sem querer, o homem grande no fundo da sala.
+
+Slayer também o encarava. Não disse que sim nem que não. Tinha a mão fechada de quem queria a mesma coisa.
+
+**All Might:**
+
+— Bakugo. Mais um disparo desses e eu encerro a luta, e a sua equipe perde. — Respirou. — Continuem.
+
+**Touka:**
+
+— Vocês são todos doidos.
+
+Ela não tirava os olhos da tela da direita, que ninguém mais estava vendo. No quinto andar, Uraraka se escondia atrás de um pilar. Iida, sozinho diante da bomba, abriu os braços e gargalhou pra uma parede.
+
+**Touka:**
+
+— O que é que ele tá fazendo?
+
+**All Might:**
+
+— Ele está... — All Might apertou o fone. — Ele está ensaiando pra ser mau.
+
+Na tela, Uraraka tapou a boca. Os ombros dela tremeram. Iida se virou.
+
+**Touka:**
+
+— Ela *riu*. — Touka escondeu o rosto nas mãos. — Uraraka, eu vou te matar.
+
+### Terceiro andar
+
+Bakugo agora vinha pelo ar.
+
+Usava as explosões pra virar no meio do salto. Passou por cima de Midoriya, estourou nas costas dele, girou, acertou a direita. Sempre a direita. Só que agora ela chegava antes que os olhos pudessem ler. Pegou-o pelo braço, usou uma explosão pra girar, outra pra jogar. Midoriya bateu no chão com o corpo todo.
+
+**Vergil:**
+
+— Ele corrigiu. Em quatro minutos.
+
+Não havia admiração na voz. Havia uma coisa mais rara, que era atenção.
+
+Midoriya se arrastou até uma parede. Encostou-se. O chão estava rachado embaixo dele. O teto também.
+
+**Shirou:**
+
+— Ele não tá fugindo.
+
+**Yaoyorozu:**
+
+— Não. — A moça alta chegou mais perto da tela. — Ele contou as colunas. Contou duas vezes.
+
+Na outra ponta do corredor, Bakugo gritava. Na sala, ninguém ouvia. Mas dava pra ver a boca, e a boca fazia sempre a mesma pergunta, cada vez mais torta.
+
+**Bakugo:**
+
+— POR QUE VOCÊ NÃO USA?! ACHA QUE EU NÃO VALHO?
+
+Midoriya tinha lágrimas no rosto. Falou alto, com a garganta rasgada, e era tudo verdade.
+
+**Midoriya:**
+
+— É PORQUE VOCÊ É INCRÍVEL QUE EU QUERO GANHAR DE VOCÊ! EU QUERO GANHAR E PASSAR DE VOCÊ, SEU BOBÃO!
+
+Correram um pro outro. Um tinha a mão direita em chamas. O outro tinha uma luz vermelha subindo do cotovelo até o punho.
+
+### Agora
+
+**Kaneki:**
+
+— Ele tá olhando pra cima.
+
+Só Slayer ouviu. Era verdade. Os olhos do garoto não estavam em Bakugo.
+
+**Midoriya:**
+
+— URARAKA! AGORA!
+
+No quinto andar, ela já tinha abraçado uma coluna.
+
+O soco não foi pra frente. Foi pro teto. O vento atravessou o quarto andar, atravessou o quinto, arrancou pisos, canos e janelas e abriu um buraco no prédio até o céu. A explosão de Bakugo pegou Midoriya em cheio no braço esquerdo, que ele tinha posto na frente do rosto. Ele sabia que ia pegar. Tinha deixado.
+
+Diante de Iida, o chão virou chuva de concreto. Uraraka arrancou a coluna, leve como uma vassoura, e rebateu.
+
+**Uraraka:**
+
+— DESCULPA, IIDA!
+
+As pedras foram todas pra cima dele. Ela foi atrás delas, sem peso, no ar, com os braços abertos e os olhos quase fechados.
+
+Caiu de cara na bomba. Abraçou.
+
+Na sala, ninguém falava. A poeira descia devagar, bonita, na luz que agora entrava pelo telhado.
+
+**All Might:**
+
+— A dupla de HERÓIS... VENCEU!
+
+No terceiro andar, os dois garotos estavam de pé, a um metro um do outro. Um não tinha quase nenhum arranhão. O outro tinha um braço quebrado, um braço queimado e meia máscara, e balançava.
+
+**Bakugo:**
+
+— Você... desde o começo... — Bakugo olhava o buraco. — Era pra ela. Você nem tava lutando comigo.
+
+Midoriya tentou responder. Os olhos dele viraram, e ele caiu pra frente.
+
+Bakugo não o segurou. Nem saiu do lugar. Tinha as mãos abertas, a respiração curta, e olhava pra elas, uma depois da outra, como se alguém as tivesse trocado.
+
+<!-- fim do capítulo 37 -->
+
+## Capítulo 38 — Quem apanhou mais
+
+### Maca
+
+Dois robozinhos levaram a maca. Wade foi do lado até a porta da enfermaria, segurando a orelha que tinha sobrado da máscara.
+
+**Recovery Girl:**
+
+— O senhor é parente?
+
+**Deadpool:**
+
+— Vizinho.
+
+**Recovery Girl:**
+
+— Então fica aí fora.
+
+Ele ficou. Sentou no chão do corredor, com as costas na parede. Já tinha esperado em corredor com gente daquela família. Sabia como era.
+
+### A análise
+
+A sala dos monitores cheirava a poeira. All Might tinha trazido os outros três. Uraraka estava verde. Iida estava em posição de sentido. Bakugo estava onde o tinham posto, olhando pra um ponto no chão.
+
+**All Might:**
+
+— Muito bem! O melhor deste combate foi... o jovem Iida!
+
+**Asui:**
+
+— Não foram os que ganharam?
+
+**All Might:**
+
+— Boa pergunta! Alguém sabe por quê?
+
+**Yaoyorozu:**
+
+— Eu sei.
+
+A moça alta tinha a mão levantada. Falava com clareza, sem crueldade nenhuma, o que deixava pior.
+
+**Yaoyorozu:**
+
+— O Iida foi o único que aceitou a situação. Ele tratou a bomba como uma bomba. Tirou do andar tudo o que a Uraraka podia usar e se preparou pra ela. O Bakugo agiu por rancor e disparou uma arma daquele tamanho dentro de um prédio que devia proteger. O Midoriya também: derrubar o teto com o corpo naquele estado foi imprudente. A Uraraka se distraiu e, no fim, jogou pedras em cima de uma ogiva. Se a bomba fosse real, não teria sobrado bairro. Eles venceram porque era um exercício.
+
+Silêncio.
+
+All Might ainda estava com o dedo no ar. Tinha preparado três observações. Eram piores.
+
+**All Might:**
+
+— S-sim! Bem... o jovem Iida também estava um pouquinho tenso... mas é isso! Você acertou!
+
+Iida, comovido, mordeu o lábio.
+
+**Shirou:**
+
+— Tem mais uma coisa. — Shirou coçou o rosto, sem jeito por ter falado. — A coluna. Ela arrancou a única do canto que não segurava nada. Se fosse a do lado, o teto vinha inteiro. Alguém contou as colunas pra ela.
+
+Yaoyorozu olhou de novo pra tela, onde a gravação tinha parado. Aproximou o rosto. Contou.
+
+**Yaoyorozu:**
+
+— Disso eu não tinha me dado conta.
+
+**Shirou:**
+
+— Eu só reparei porque já derrubei um teto assim.
+
+**Yaoyorozu:**
+
+— De *propósito*?
+
+**Saber:**
+
+— Não.
+
+### O terceiro lugar
+
+Bakugo não tinha se mexido.
+
+Ouvira tudo. *Agiu por rancor.* A frase tinha entrado e ficado, porque era pequena, estava certa e fora dita na frente de todos. Ninguém nunca tinha falado dele daquele jeito. Batiam palmas pra ele. Tinham batido palmas a vida inteira. Os professores, a rua, até os heróis, com ele sentado no asfalto coberto de lodo.
+
+*Eu perdi. Numa luta de verdade, eu perdi pro Deku.*
+
+*E ela tem razão.*
+
+Sentiu que alguém o olhava. Levantou a cabeça, pronto pra morder.
+
+Era o velho que lia. Estava do outro lado da sala, encostado de novo na parede. Não tinha pena na cara, nem deboche, nem interesse em consolar. Olhava pra Bakugo do jeito que se olha um relógio pra saber que horas são.
+
+Não desviou os olhos.
+
+Quem desviou foi Bakugo.
+
+### Enfermaria
+
+Quando a porta da enfermaria se fechou, All Might já não era All Might. Era um homem magro dentro de um traje do tamanho de uma barraca.
+
+**Recovery Girl:**
+
+— De novo! São dois dias de aula, e com o exame já é a terceira vez! Por que você não parou aquilo?
+
+**All Might:**
+
+— Sinto muito...
+
+**Recovery Girl:**
+
+— Não peça desculpas a mim! Os dois braços! E ele já estava cansado, eu nem posso curar tudo de uma vez! Você deu o seu poder a ele, está bem, é problema seu. Mas isso não é motivo pra *mimar* o menino!
+
+O homem magro olhava a cama. Midoriya dormia de boca aberta, com um tubo num braço e o outro na tala.
+
+**All Might:**
+
+— Eu ia parar. Estava com o dedo no botão. — Falou baixo. — Mas eu entendi o que ele estava sentindo e quis deixar que ele fosse até o fim. Eu sei que não é desculpa.
+
+**Recovery Girl:**
+
+— Não é.
+
+**All Might:**
+
+— Não.
+
+Ela suspirou. Ajeitou o cobertor com a ponta da bengala.
+
+**Recovery Girl:**
+
+— Tem um homem de vermelho no meu corredor há uma hora. Eu ofereci uma bala. Ele disse que só aceita se o menino puder ganhar uma também.
+
+O homem magro sorriu. Não era o sorriso da televisão. Era menor e um pouco torto.
+
+**All Might:**
+
+— Dê duas.
+
+<!-- fim do capítulo 38 -->
+
+## Capítulo 39 — Gelo
+
+### O segundo combate
+
+O segundo combate durou menos do que a explicação dele.
+
+Os heróis eram Todoroki e Shoji, o garoto dos seis braços. Dentro do prédio novo estavam Ojiro, que tinha uma cauda, e Hagakure, que tinha um par de luvas e um par de botas. O resto dela ninguém via.
+
+**Hagakure:**
+
+— Eu vou falar sério, Ojiro! Vou tirar até a luva!
+
+Na entrada, Shoji abriu na ponta de um braço uma orelha.
+
+**Shoji:**
+
+— Um no quarto andar, lado norte. O outro tá no mesmo andar, descalço.
+
+**Todoroki:**
+
+— Sai do prédio. É perigoso.
+
+O garoto do cabelo meio a meio encostou a mão direita na parede.
+
+Não gritou o nome de golpe nenhum. Na sala dos monitores, as telas embaçaram uma atrás da outra. Quando limparam, o prédio era branco. Tudo. Escada, janela, corredor, bomba. No meio de um quarto vazio, uma voz dizia *ai, ai, ai, ai*.
+
+Todoroki subiu pela escada, sem pressa. Passou pelo garoto da cauda, congelado até os joelhos.
+
+**Todoroki:**
+
+— Se quiser se mexer, pode. Mas vai deixar a pele no chão.
+
+Tocou na bomba. Olhou-a um instante, como quem confere se desligou o gás.
+
+**All Might:**
+
+— Os heróis... v-v-venceram!
+
+Na sala, saía fumaça da boca de todo mundo. Kaminari batia os dentes.
+
+**Kirishima:**
+
+— Esse cara é de outro planeta.
+
+**Soap:**
+
+— Não, os de outro planeta são...
+
+**Price:**
+
+— *Soap.*
+
+### A esquerda
+
+Bakugo tinha recuado até o fundo da sala. Não respirava direito.
+
+*Eu não ganho disso.*
+
+Não tinha pensado aquilo com raiva. Tinha pensado como quem lê um termômetro. *O Deku. Ela. Ele.* Três, em dois dias. O mundo dele tinha sido do tamanho de um bairro, e alguém tinha aberto a porta.
+
+Mais perto das telas, Dante mastigava uma tangerina e franzia a testa. Aquilo não era comum nele.
+
+**Dante:**
+
+— Olha. Agora.
+
+Na tela, Todoroki pôs a outra mão na parede. A esquerda. O gelo chiou, escorreu, virou vapor. O prédio inteiro pingou. Em dez segundos, o rapaz da cauda sacudia as pernas, agradecendo.
+
+**Leon:**
+
+— Ele também faz calor.
+
+**Dante:**
+
+— É. Ganhou com uma e limpou com a outra. — Dante cuspiu o caroço num papel. — Você viu a cara dele na hora de usar a esquerda?
+
+**Leon:**
+
+— Não.
+
+**Dante:**
+
+— Ele olhou pro outro lado.
+
+O gelo do traje cobria só a metade esquerda do garoto, do cabelo ao pé. Passava até por cima do olho. Dante conhecia várias maneiras de alguém fingir que não tinha pai. Durante uns bons anos, tinha praticado todas.
+
+### Aquecedor
+
+Todoroki voltou sozinho. Shoji tinha ficado pra ajudar Hagakure a procurar a luva. O corredor da sala dos monitores estava vazio, a não ser por um homem de cabelo prateado que brigava com uma máquina de bebidas.
+
+**Dante:**
+
+— Bom trabalho.
+
+**Todoroki:**
+
+— Não foi difícil. Eles só tiveram azar.
+
+**Dante:**
+
+— E o aquecimento no final? Capricho?
+
+Todoroki parou.
+
+**Todoroki:**
+
+— Pra ninguém perder os pés.
+
+**Dante:**
+
+— Legal da sua parte. — Dante deu um tapinha na máquina. Nada. — Lá onde eu moro, a conta do aquecedor é uma loucura. Se eu fosse metade forno, dormia abraçado comigo.
+
+Era uma piada ruim. Dante sabia. Jogava as ruins primeiro, pra ver de que lado voltavam.
+
+Não voltou. O garoto olhou pra própria mão esquerda, coberta de gelo, com um desprezo tão velho que nem se dava ao trabalho de mudar o rosto.
+
+**Todoroki:**
+
+— Em combate eu não uso.
+
+**Dante:**
+
+— Por quê?
+
+**Todoroki:**
+
+— Não é minha.
+
+Foi embora. Os passos deixavam no chão pegadas brancas, só de um lado.
+
+Dante ficou olhando enquanto elas derretiam. Já tinha dito aquela frase sobre o próprio sangue, com mais palavrão. Tinha mais ou menos a idade dele.
+
+A máquina soltou três latas de uma vez.
+
+**Dante:**
+
+— *Agora*, né?
+
+### Letra Z
+
+No fim da tarde, faltavam cinco minutos pro sinal, e o céu já ficava amarelo.
+
+**All Might:**
+
+— Só temos tempo pra uma luta dos convidados! — All Might enfiou a mão na caixinha. — Os vilões serão a dupla... Z!
+
+Wade tinha voltado da enfermaria com duas balas, uma na boca e outra guardada no cinto.
+
+**Deadpool:**
+
+— *VOCÊ OUVIU, PARCEIRO?*
+
+Vergil já tinha ouvido. Parecia que alguém lhe comunicara um falecimento.
+
+Os heróis eram Price e Ghost. A 1-A se amontoou diante das telas. Fazia dois dias que queria ver aquilo.
+
+Na tela do quinto andar, Vergil pegou uma cadeira, sentou-se ao lado da bomba e abriu o livro. Wade tinha amarrado o casaco do agasalho no pescoço, como capa. Andava de um lado pro outro, com os braços abertos.
+
+**Ashido:**
+
+— O que é que ele tá falando?
+
+All Might apertou o fone.
+
+**All Might:**
+
+— Ele está... contando a infância do vilão. Os pais eram abacaxis.
+
+**Kaminari:**
+
+— E os outros dois? Cadê?
+
+Procuraram. Térreo, vazio. Segundo andar, vazio. Escada, vazia. A menina rosa jurou que tinha visto uma sombra na tela seis. Quando todo mundo olhou pra seis, uma porta se fechava sozinha na onze.
+
+**Jiro:**
+
+— Eu tô tentando escutar. — Uma garota de cabelo curto tinha ligado na parede o fio comprido que lhe saía da orelha. Franziu a testa. — Só tem o vermelho. Os outros dois não fazem *barulho*.
+
+**Hagakure:**
+
+— Eu sou invisível e eu nunca consegui isso!
+
+Um minuto e cinquenta. Dois minutos. Na tela do quinto andar, Wade tinha chegado à adolescência. Fez uma pausa dramática, virou-se pra bomba, com o dedo em riste, e parou.
+
+Ghost estava sentado nela.
+
+Ninguém tinha visto quando. Estava com a mão no queixo e, pelo jeito, escutava a história. Atrás de Wade, Price acabava de passar a fita no pulso dele. Deu um lacinho.
+
+**All Might:**
+
+— Os... heróis venceram?
+
+**Ashido:**
+
+— QUANDO? QUANDO FOI ISSO?
+
+**Kirishima:**
+
+— Qual é a individualidade deles?
+
+Slayer respondeu sem descruzar os braços.
+
+**Slayer:**
+
+— Prática.
+
+Na tela, Vergil virou uma página. Os lábios dele se mexeram. All Might traduziu, um pouco atordoado.
+
+**All Might:**
+
+— Ele diz que o senhor Ghost chegou há um minuto inteiro. E que não avisou porque... "Wilson ainda não havia terminado a frase, e interrompê-lo só prolonga."
+
+A turma riu. Quase toda. No fundo da sala, um garoto loiro não ria. Tinha visto dois homens sem poder nenhum atravessarem cinco andares, e não havia uma janela quebrada.
+
+O sinal tocou.
+
+<!-- fim do capítulo 39 -->
+
+## Capítulo 40 — O portão
+
+### Quinze falando
+
+Midoriya abriu a porta da sala com o cotovelo. Era a única parte que não doía.
+
+Tinha perdido a aula inteira. O sol entrava rasteiro pelas janelas, e ele esperava encontrar as carteiras vazias.
+
+**Kirishima:**
+
+— OLHA ELE AÍ!
+
+Foi atropelado.
+
+**Kirishima:**
+
+— Cara, eu não sei o que você falou lá dentro, mas foi *demais*! Eu sou o Kirishima! A gente ficou aqui discutindo a luta!
+
+**Ashido:**
+
+— Você desviou de tudo! Eu sou a Ashido!
+
+**Asui:**
+
+— Asui. Pode me chamar de Tsuyu.
+
+**Sato:**
+
+— Sato! Come um doce!
+
+**Midoriya:**
+
+— Eu, é, obrigado, eu...
+
+Eram quinze falando e um tentando responder. Dante estava sentado em cima da mesa de Tokoyami, que lhe pedia, com muita gravidade, que não fizesse isso. Jin-Woo dormia. A sombra dele e a do garoto de cabeça de pássaro se estudavam por baixo das carteiras, como dois cachorros na calçada. Wade tirou do cinto uma bala meio derretida e a pôs na boca do doente antes que ele pudesse recusar.
+
+**Uraraka:**
+
+— Deku! Ela não curou o seu braço?
+
+**Midoriya:**
+
+— Hã? É que... acabou a minha resistência. Ela termina amanhã.
+
+Ele falava com ela, mas os olhos andavam pela sala. Passaram pela janela, pelo quadro e por uma carteira vazia na frente da sua.
+
+**Midoriya:**
+
+— Cadê o Kacchan?
+
+O barulho diminuiu.
+
+**Uraraka:**
+
+— A gente tentou segurar. Ele foi embora agora mesmo, sem falar nada...
+
+Midoriya já estava no corredor. Corria torto, com um braço na tipoia e o outro enfaixado. No meio do caminho havia um colete cinza do tamanho de uma parede.
+
+**Kratos:**
+
+— Não corra.
+
+O garoto freou. Tinha a cara vermelha, os olhos aflitos e nenhum fôlego pra explicar.
+
+Kratos olhou a tipoia. Olhou, pela janela, um garoto loiro que atravessava o pátio de cabeça baixa.
+
+Deu um passo pro lado.
+
+**Kratos:**
+
+— Ande depressa.
+
+### Só dos dois
+
+**Midoriya:**
+
+— KACCHAN!
+
+Bakugo parou. Não se virou logo. Estava quase no portão, e a sombra em forma de H cobria os dois.
+
+**Bakugo:**
+
+— O quê?
+
+Midoriya tinha corrido sem preparar nada. Só sabia que havia uma coisa entalada desde o meio da luta. *Você escondeu isso esse tempo todo? Tá rindo de mim?* Não podia contar a ninguém. Não tinha contado nem à mãe. Tinha prometido.
+
+*Mas ele precisa saber que eu nunca ri.*
+
+**Midoriya:**
+
+— Tem uma coisa que eu tenho que te dizer. — O coração batia no braço quebrado. — O meu poder não é de nascença. Eu recebi de uma pessoa.
+
+Bakugo franziu a testa.
+
+**Midoriya:**
+
+— Eu não posso dizer de quem! E eu sei que parece história de gibi. Mas é isso. Ele ainda não é meu. É emprestado, e eu nem consigo controlar. Por isso eu não queria usar em você. Eu queria ganhar sem ele, e não deu, e no fim eu usei. — As lágrimas já vinham, e ele nem ligou. — Eu ainda tenho muito que aprender. Um dia eu vou fazer esse poder ser *meu*. E aí eu vou ganhar de você com ele!
+
+Tinha ido até ali pra explicar. Não sabia em que ponto aquilo virara uma declaração de guerra. Ficou parado, de boca aberta, horrorizado consigo mesmo.
+
+O vento empurrou umas folhas pelo portão.
+
+**Bakugo:**
+
+— Que história é essa? — A voz de Bakugo era baixa. — Poder emprestado? Você quer me fazer mais de idiota do que eu já fui?
+
+**Midoriya:**
+
+— N-não, eu...
+
+**Bakugo:**
+
+— Eu perdi pra você. — Os dentes trincaram. — Foi só isso que aconteceu hoje. Só isso! E aí eu vi o cara do gelo e pensei que não ganhava dele! Eu *pensei* isso! E aquela mulher falou o que falou, e ela tinha razão! Merda! *Merda!* E você também, Deku!
+
+Levou a mão ao rosto. Quando tirou, a mão estava molhada. Ele a olhou com ódio e esfregou os olhos com a manga, com força, como quem apaga um erro.
+
+**Bakugo:**
+
+— Eu vou começar daqui! Ouviu? É daqui! Eu vou ser o número um! E você nunca mais vai ganhar de mim!
+
+Virou as costas e foi. Os ombros iam altos.
+
+Midoriya ficou no meio do caminho, com o braço na tipoia. Kacchan continuava indo na frente. Nada tinha mudado, então.
+
+Alguma coisa tinha.
+
+**All Might:**
+
+— JOVEM BAKUGO!
+
+Uma ventania passou por Midoriya e parou com as duas mãos nos ombros do outro.
+
+**All Might:**
+
+— Orgulho é importante! Você tem tudo pra se tornar um profissional! Ainda está só...
+
+**Bakugo:**
+
+— Me larga. Assim eu não consigo andar. — Bakugo nem levantou a cabeça. — E não precisa me dizer. Eu vou ser um herói maior do que você.
+
+As mãos do número um ficaram no ar.
+
+**All Might:**
+
+— Ah. Sim. — Recolheu-as. O garoto já ia longe. — Ele se levantou sozinho... Ser professor é difícil. — Virou-se pro outro lado, com o sorriso duro. — Jovem Midoriya. Sobre o que vocês dois estavam conversando?
+
+Midoriya ficou da cor de uma folha de papel.
+
+### Depois da esquina
+
+A rua do lado de fora do muro era comprida, com postes que ainda não tinham acendido. Bakugo dobrou a esquina e só ali deixou de andar depressa.
+
+Encostou a testa num poste. Contou até cinco. Não adiantou. Contou de novo.
+
+**Bakugo:**
+
+— O que é que você quer?
+
+O velho do livro estava do outro lado da calçada, embaixo de uma cerejeira. Aquele era o caminho dele pra casa. Pelo jeito como marcava a página, tinha parado pra esperar o garoto passar, justamente pra não precisar falar com ninguém.
+
+**Vergil:**
+
+— Nada.
+
+**Bakugo:**
+
+— Você ouviu?
+
+**Vergil:**
+
+— A conversa, não. Ouvi você gritar que será o número um. Acredito que a cidade inteira tenha ouvido.
+
+As palmas de Bakugo estalaram.
+
+**Bakugo:**
+
+— Vai rir?
+
+**Vergil:**
+
+— Não.
+
+**Bakugo:**
+
+— Vai dizer que eu tenho talento? Que eu sou um prodígio? Que foi *só uma aula*?
+
+Vergil pensou na pergunta. Era uma das poucas pessoas naquela rua que realmente pensavam nas perguntas.
+
+**Vergil:**
+
+— Você perdeu.
+
+Bakugo abriu a boca. Não saiu nada.
+
+**Vergil:**
+
+— Perdeu porque estava olhando pra ele, e não pra luta. Corrigiu o ataque em quatro minutos, o que é bom, e esqueceu o objetivo, o que é imperdoável. O garoto foi melhor hoje. Amanhã ele também vai acordar e treinar. — Pôs o livro debaixo do braço. — Você disse que começa daqui.
+
+**Bakugo:**
+
+— Disse.
+
+**Vergil:**
+
+— Então treine.
+
+E foi embora. Não deu tapinha no ombro nem olhou pra trás. Ia pelo meio exato da calçada.
+
+Bakugo ficou olhando até ele sumir. Esperou a raiva. Ela veio, claro, vinha sempre. Mas por baixo dela, pela primeira vez no dia, havia um chão.
+
+O poste acendeu.
+
+**Bakugo:**
+
+— Velho maldito.
+
+Enfiou as mãos nos bolsos. Depois de três passos, começou a correr.
+
+<!-- fim do capítulo 40 -->
