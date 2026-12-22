@@ -291833,3 +291833,2243 @@ O poste acendeu.
 Enfiou as mãos nos bolsos. Depois de três passos, começou a correr.
 
 <!-- fim do capítulo 40 -->
+
+## Capítulo 41 — O pai
+
+### Chuva
+
+No terceiro dia de aula, choveu.
+
+Começou na última hora, sem aviso, e na saída o pátio já era um lago. A 1-A se amontoou embaixo da marquise. Kaminari quis saber se era perigoso ele se molhar. Ninguém sabia. Todos deram um passo pra longe dele.
+
+Shoto Todoroki estava na ponta, sozinho, com a mochila num ombro só. Do outro lado do portão havia um carro preto e comprido, com o motor ligado. Fazia dez minutos que estava ali. Fazia dez minutos que ele não olhava pra lá.
+
+**Dante:**
+
+— É seu?
+
+**Todoroki:**
+
+— Não.
+
+**Dante:**
+
+— O motorista tá segurando uma placa com o seu nome.
+
+**Todoroki:**
+
+— É do meu pai.
+
+Dante mastigou o canudo do suco e não disse nada, o que já era um começo.
+
+Foi então que uma barraca de praia entrou pelo portão da U.A.
+
+### Tamanho família
+
+Era listrada de verde e branco e tinha uns três metros de largura. Vinha pelo meio do pátio, firme contra o vento, com um par de galochas amarelas embaixo. Passou pelo carro preto e o obrigou a dar ré.
+
+**Annette:**
+
+— PAI!
+
+A barraca subiu. Tinha uma garota de cabelo vermelho segurando o cabo com uma mão só.
+
+**Annette:**
+
+— Você esqueceu o guarda-chuva!
+
+Slayer estava no meio da turma, uma cabeça e meia acima dela. Olhou a barraca.
+
+**Slayer:**
+
+— Isso não é um guarda-chuva.
+
+**Annette:**
+
+— O Toldo emprestou. O seu não cobre nem o ombro, eu medi. — Ela já tinha chegado à marquise e esticava o braço pra cobri-lo. Precisou subir num degrau. — Vem. A Dona Hanamura fez sopa, e ela disse que quem chegar molhado vai secar o chão.
+
+**Slayer:**
+
+— Eu não ia derreter.
+
+**Annette:**
+
+— Eu sei.
+
+**Slayer:**
+
+— Você veio de trem com isso?
+
+**Annette:**
+
+— Foi difícil. Abaixa a cabeça, pai.
+
+Slayer abaixou a cabeça.
+
+A 1-A inteira e um inspetor de pátio assistiram ao homem mais assustador da escola ajeitar o passo pra caber no passo dela. Ela ia contando alguma coisa e gesticulava com a mão livre. A barraca balançava. Ele pôs dois dedos no cabo, lá em cima, sem que ela percebesse, e a barraca parou de balançar.
+
+**Uraraka:**
+
+— Que fofo...
+
+**Deadpool:**
+
+— Eu ofereci uma capa minha e ele disse não. — Wade torcia a barra do casaco. — Pra *mim* ele disse não.
+
+Midoriya, de tipoia nova, foi o único que não sorriu. Estava com os olhos apertados. Seguia as gotas que escorriam da beirada da barraca e batiam no ombro do Slayer.
+
+Procurou o caderno com a mão boa.
+
+### Pergunta
+
+Todoroki também continuou olhando, até a barraca virar a esquina.
+
+**Todoroki:**
+
+— Ele é o mais forte de vocês.
+
+**Dante:**
+
+— Quem disse?
+
+**Todoroki:**
+
+— Todos vocês olham pra ele antes de fazer qualquer coisa.
+
+Dante deu mais uma mordida no canudo. O garoto era bom.
+
+**Todoroki:**
+
+— Ele não precisa de guarda-chuva.
+
+**Dante:**
+
+— Não.
+
+**Todoroki:**
+
+— Então por que ela veio?
+
+Não era ironia. Dante levou um instante pra entender que a pergunta era de verdade, feita no mesmo tom com que se pergunta como funciona uma máquina.
+
+Existiam várias respostas. Algumas eram bonitas. Dante olhou o rosto do garoto, a mancha escura em volta do olho esquerdo, o carro que tinha voltado pro lugar, e engoliu todas.
+
+**Dante:**
+
+— Porque tava chovendo.
+
+Todoroki baixou os olhos.
+
+A chuva batia na marquise. Os outros iam saindo de dois em dois, aos gritos, com as mochilas na cabeça. Iida corria em linha reta entre as poças, por princípio.
+
+**Dante:**
+
+— O meu pai também era famoso.
+
+O garoto não se virou. Mas parou de contar os segundos do limpador de para-brisa, coisa que vinha fazendo com o dedo na alça da mochila.
+
+**Dante:**
+
+— Tem estátua e tudo. Gente que eu nunca vi me para na rua pra dizer que eu tenho os olhos dele. Eu tenho os olhos da minha mãe.
+
+**Todoroki:**
+
+— O que você responde?
+
+**Dante:**
+
+— Que eu tô com fome.
+
+Dessa vez houve alguma coisa no canto da boca de Todoroki. Não chegou a acontecer.
+
+**Todoroki:**
+
+— Ele treinava você?
+
+**Dante:**
+
+— Não. Ele foi embora. — Dante amassou a caixinha do suco. — O seu ficou, né?
+
+O frio chegou primeiro. Uma camada fina de gelo tinha corrido pela alça da mochila, pelo lado direito. Todoroki olhou pra ela e a quebrou com o polegar.
+
+**Todoroki:**
+
+— Ficou.
+
+Dante não perguntou mais nada. Era a segunda vez na semana que aquele garoto fechava uma porta na cara dele, e da primeira tinha batido com mais força.
+
+### Pêssego
+
+A barraca voltou.
+
+Vinha correndo, na verdade, com a ponta raspando nos postes. Annette parou diante da marquise, sem fôlego, e tirou debaixo do braço um guarda-chuva pequeno, dobrável, com um pêssego sorridente estampado.
+
+**Annette:**
+
+— Oi. Desculpa. É que meu pai disse que tinha um menino sem guarda-chuva.
+
+Todoroki olhou pra trás, pra ver se havia outro.
+
+**Todoroki:**
+
+— Eu tenho carro.
+
+**Annette:**
+
+— Ah, tá. — Ela olhou o carro. Olhou o garoto, que claramente não estava dentro dele. — Mas você vai de carro?
+
+Ele abriu a boca. O motorista, lá na frente, levantou um pouco mais a placa.
+
+**Todoroki:**
+
+— Não.
+
+**Annette:**
+
+— Então toma. Ele emperra, tem que dar um tapinha. Pode devolver quando quiser, eu tenho três. Veio de brinde.
+
+Pôs o guarda-chuva na mão dele, disse tchau pro Dante e foi embora correndo. Lá na esquina, Slayer esperava no meio da chuva, parado, sem nada na cabeça.
+
+Todoroki olhou o cabo de plástico cor-de-rosa. Era a mão esquerda que o segurava. Trocou pra direita. Apertou o botão. Emperrou.
+
+Deu um tapinha.
+
+O pêssego se abriu em cima da cabeça dele, enorme, sorrindo.
+
+**Dante:**
+
+— Combina com você.
+
+O filho do herói número dois do país atravessou o portão da U.A. a pé, passou pelo carro preto sem diminuir o passo e seguiu pela calçada, muito sério, embaixo de um pêssego.
+
+Dante esperou que ele virasse a esquina pra poder rir. Quando chegou a hora, descobriu que não estava com vontade.
+
+A chuva já tinha encharcado os sapatos dele. Ninguém trouxera guarda-chuva pra Dante.
+
+**Vergil:**
+
+— Ande.
+
+Vergil estava ao lado dele com o livro embaixo do braço e um guarda-chuva preto aberto. Um pouco mais da metade estava em cima do Dante.
+
+**Dante:**
+
+— Você tá torto.
+
+**Vergil:**
+
+— É o vento.
+
+<!-- fim do capítulo 41 -->
+
+## Capítulo 42 — O caderno
+
+### Achado
+
+O caderno estava em cima do elefante.
+
+Soap o encontrou na quinta-feira, antes do café, embrulhado num saco plástico, com um pedregulho em cima. Alguém o tinha esquecido ali na véspera, ajudando a Dona Hanamura a recolher roupa. Na capa estava escrito, com capricho: *Análise de heróis para o futuro, nº 14.*
+
+**Soap:**
+
+— É do garoto.
+
+**Price:**
+
+— Devolve.
+
+**Soap:**
+
+— Claro. Vou devolver. Tô indo.
+
+Não saiu do lugar. Às sete e dez, havia nove pessoas em volta do elefante, todas olhando pro caderno e todas de acordo em que ninguém devia abri-lo.
+
+**Leon:**
+
+— O diretor falou que tem página da gente.
+
+**Price:**
+
+— É particular.
+
+**Leon:**
+
+— Eu sei. Só tô dizendo.
+
+**Chris:**
+
+— Vai ver nem é nada. Um desenho.
+
+**Soap:**
+
+— O meu deve ser bom.
+
+**Deadpool:**
+
+— BOM DIA! O que é isso? É um caderno? — Wade já tinha aberto. — Ah, é o caderno do Izuku! Eu tô na quarenta e dois, eu tenho a página com mais adesivo. *Escutem.* "Senhor Soap. Conhece sete jeitos de destrancar uma porta. Sempre deixa a mão esquerda livre. Pergunta: explosivos?"
+
+Soap olhou pra mão esquerda. Estava livre.
+
+Ninguém mais falou em devolver.
+
+### Quarenta páginas
+
+Dava pra rir das primeiras. Os desenhos eram ótimos. Titus aparecia de perfil, com o balde, e havia uma seta: *peso estimado pelos degraus: 400 kg???*. Saber tinha uma tabela com três dias de almoço. Do Leon, ele anotara o corte de cabelo em dois ângulos e, embaixo: *olha primeiro as janelas, depois as pessoas. Já foi policial?*
+
+**Leon:**
+
+— Eu nunca falei disso pra ele.
+
+Na página do Chief, Midoriya tinha medido o tamanho do passo com uma régua, na terra do canteiro. *A marca é de bota. Ele estava de tênis.*
+
+Na do Dante, só havia uma conta. Quarenta metros. O boné ainda no ar. No fim, um número sublinhado duas vezes, e a letra tremia.
+
+**Dante:**
+
+— Tá errado. — Dante devolveu a folha pra luz. — Foi *mais* rápido.
+
+**Price:**
+
+— Não é essa a questão.
+
+A do Price não tinha desenho. Tinha uma lista. *Conta as saídas. Senta de frente pra porta. Quando ele se levanta, outros quatro se levantam. Não é o mais forte. Acho que é ele que faz os outros voltarem pra casa.*
+
+Price leu até o fim. Tirou o chapéu, olhou o forro por um tempo e o pôs de volta.
+
+**Chris:**
+
+— E o Ghost?
+
+A página do Ghost estava em branco. No meio dela, pequenininho: *Ele estava no telhado, e eu só vi porque ele deixou.*
+
+**Ghost:**
+
+— Certo.
+
+**Soap:**
+
+— "Certo"? Você tá *comovido*.
+
+**Ghost:**
+
+— Vira a página.
+
+### Chuva, outra vez
+
+Wade virou. E parou de falar.
+
+Era a página do Slayer.
+
+O desenho ocupava a folha dupla, feito com pressa, na véspera, com um lápis que tinha pegado chuva. Era o homem de camiseta embaixo da barraca. Mas em volta dele, a um palmo do ombro, Midoriya traçara uma segunda linha. Era mais larga. Acompanhava o pescoço, os braços e o peito, com ângulos que ombro nenhum tem.
+
+Embaixo, a letra vinha espremida:
+
+*A água não encosta na camiseta. Ela bate antes, no ar, e escorre por uma forma que não aparece. O barulho é de metal. Ele não está de camiseta. Ele está de ARMADURA. O tempo todo? Desde abril? Ele carregou as compras da minha mãe DE ARMADURA?*
+
+*Os outros também?*
+
+O pátio ficou muito quieto. Uma toalha estalou no varal.
+
+**Shockwave:**
+
+— Chuva — disse a luva do Price.
+
+Ninguém respondeu.
+
+**Shockwave:**
+
+— Calculei suor. Calculei sombra, vapor e o reflexo de quatro tipos de vidro. — O olho roxo se acendeu e se apagou. — Fui vencido por *chuva*. E por um lápis.
+
+**Price:**
+
+— Dá pra corrigir?
+
+**Shockwave:**
+
+— Até o meio-dia. Quero uma cópia da página.
+
+**Leon:**
+
+— Ele vai longe, esse moleque.
+
+**Ghost:**
+
+— Ele já chegou. — Ghost pôs o dedo enluvado no fim da folha. — Lê.
+
+Havia uma última linha, com duas camadas de borracha por cima. Contra a luz, ainda se lia: *De onde eles vieram?*
+
+### Dono
+
+**Midoriya:**
+
+— Bom dia! Desculpa, alguém viu um cader...
+
+Tinha entrado pelo portão correndo, com a tipoia frouxa e a gravata na mão. Viu a roda em volta do elefante. Viu o caderno nas mãos do Wade e a página em que estava aberto.
+
+O sangue saiu do rosto dele de cima pra baixo.
+
+**Midoriya:**
+
+— Eu... Não é... Eu não ia mostrar pra ninguém. Eu faço isso com todo mundo, eu não consigo parar, eu vejo uma coisa e aí eu... Desculpa. Desculpa! Eu rasgo! Eu posso rasgar agora!
+
+**Slayer:**
+
+— Não.
+
+Ninguém o tinha visto descer. Estava na escada do bloco A, com o cabelo amassado e uma xícara na mão. A roda abriu espaço. Slayer foi até o elefante, tirou o caderno do Wade e ficou olhando o desenho.
+
+Olhou bastante tempo.
+
+**Slayer:**
+
+— Quem mais viu?
+
+**Midoriya:**
+
+— Ninguém. Eu juro. Nem a minha mãe.
+
+**Slayer:**
+
+— E o que você acha?
+
+**Midoriya:**
+
+— O quê?
+
+**Slayer:**
+
+— Você achou um monte de coisa. — Ele bateu com o dedo na folha. O dedo, na folha, fez um barulho que dedo não faz. — O que isso quer dizer?
+
+Midoriya apertava a gravata. Os lábios começaram a se mexer sem som. Olhou o Price, o Leon, o chinelo do Dante. Olhou o banquinho do piano, o portão pintado três vezes, a bicicleta de uma menina do quarteirão, que o Chief tinha deixado pronta de manhã.
+
+**Midoriya:**
+
+— Que vocês já lutaram muito — disse ele. — Mais do que os heróis daqui. E que não querem que a gente fique com medo.
+
+Soap pigarreou e foi ver se a toalha estava seca.
+
+**Slayer:**
+
+— Você tem medo?
+
+**Midoriya:**
+
+— Não. — Saiu tão depressa que ele mesmo se surpreendeu. — Eu durmo melhor desde que vocês chegaram.
+
+Slayer fechou o caderno. Estendeu a mão pro lado, sem olhar, e Price pôs nela uma caneta. Abriu na página da chuva e escreveu qualquer coisa num canto. Demorou, porque a caneta era pequena.
+
+**Slayer:**
+
+— Guarda isso direito. Não em cima de elefante.
+
+**Midoriya:**
+
+— Sim, senhor!
+
+**Slayer:**
+
+— E vai pra aula. O Kratos fecha o portão às oito.
+
+O garoto agarrou o caderno contra o peito, curvou-se pros nove, um de cada vez, e saiu correndo. Só teve coragem de olhar na estação, espremido entre duas mochilas, com o trem já andando.
+
+Embaixo do desenho da armadura, em letra de forma, funda, quase rasgando o papel, estava escrito:
+
+*É pesada. Você acertou.*
+
+E, mais embaixo:
+
+*O resto eu conto quando der.*
+
+<!-- fim do capítulo 42 -->
+
+## Capítulo 43 — Não é seu
+
+### Biblioteca
+
+A biblioteca da U.A. tinha três andares e uma mesa que ninguém usava, atrás da estante de geografia. Ken a encontrou no segundo dia. No quarto, quando chegou, Midoriya já estava lá.
+
+**Midoriya:**
+
+— Ah! Esse lugar é seu? Eu saio!
+
+**Kaneki:**
+
+— É uma mesa.
+
+Sentou-se do outro lado e abriu o livro. Leram uns vinte minutos. Ken lia. Midoriya virava as páginas de uma enciclopédia de anatomia, já sem a tipoia, e de vez em quando fechava a mão direita debaixo da mesa. Devagar. Um dedo de cada vez.
+
+Ken conhecia aquele movimento.
+
+**Kaneki:**
+
+— Você tá tentando achar onde ele fica.
+
+A mão parou.
+
+**Midoriya:**
+
+— O quê?
+
+**Kaneki:**
+
+— O poder. — Ken marcou a página. Falava baixo, e não só por causa da biblioteca. — Todo mundo na sala sabe onde fica o seu. A Uraraka nem olha pros dedos. O Todoroki gela o copo d'água com a direita e nem pensa. Eles nasceram com aquilo. Você procura.
+
+O garoto tinha ficado imóvel, com os olhos muito abertos.
+
+**Midoriya:**
+
+— É que apareceu tarde. É raro, mas acontece, às vezes a pessoa só...
+
+**Kaneki:**
+
+— Midoriya.
+
+Não falou com dureza. Mesmo assim o garoto se calou.
+
+**Kaneki:**
+
+— Eu acho que ele não é seu.
+
+### O barulho das páginas
+
+Em algum lugar, no andar de cima, alguém empurrava um carrinho de livros. Uma das rodas chiava.
+
+Midoriya não respondeu. Tinha as duas mãos em cima da mesa e olhava pra elas. Uma gota caiu na foto de um úmero.
+
+**Kaneki:**
+
+— Não precisa dizer nada. Se eu estiver errado, você ri de mim. — Esperou. O garoto não riu. — Eu não vou perguntar de quem era. Nem hoje nem depois. Nunca. Se um dia você quiser contar e não puder, eu também não vou perguntar por quê.
+
+**Midoriya:**
+
+— Como... — A voz não saiu. Tentou outra vez. — Como é que o senhor...
+
+**Kaneki:**
+
+— Você quebrou o braço no exame e olhou pra ele com *surpresa*. — Ken girou a caneta entre os dedos. — Eu já fiz essa cara.
+
+O carrinho parou.
+
+**Kaneki:**
+
+— O meu também não era meu.
+
+### O outro
+
+Fazia muito tempo que Ken não contava aquilo. Em Tóquio, quem precisava saber já sabia. Descobriu que não tinha uma versão pronta.
+
+**Kaneki:**
+
+— Eu tinha dezoito anos. Gostava de livro. Era só isso que dava pra dizer de mim. Aí houve um acidente, com uma moça. Ela morreu, e um médico pôs em mim uma parte do corpo dela. Ninguém me perguntou.
+
+**Midoriya:**
+
+— Pra salvar o senhor?
+
+**Kaneki:**
+
+— Foi o que saiu no jornal.
+
+Do lado de fora, no campo, a turma B corria. O sol da tarde passava por entre as lombadas e desenhava listras na mesa.
+
+**Kaneki:**
+
+— Eu acordei com uma coisa muito forte aqui dentro. Ela não me conhecia. Queria coisas que eu não queria. Eu tinha nojo dela e precisava dela no mesmo dia. — Tocou de leve o canto do olho esquerdo. — Durante um bom tempo, quando alguém me elogiava, eu pensava: *é dela. Não é meu. Se soubessem, iam embora.*
+
+Midoriya tinha parado de respirar pela boca.
+
+*É emprestado.* Dissera aquilo ao Kacchan, no portão, com as pernas tremendo. Ouvir a mesma coisa do outro lado de uma mesa, dita sem tremer, dava uma sensação esquisita. Parecia achar o próprio nome num livro velho.
+
+**Midoriya:**
+
+— E como passou?
+
+**Kaneki:**
+
+— Não passou de uma vez. — Ken sorriu um pouco. — Primeiro eu tentei não usar. Morreu gente. Depois usei tudo, com raiva, e quase não sobrou nada de mim. Eu fui muito ruim nisso, Midoriya. Não quero que você ache que eu tenho um método.
+
+**Midoriya:**
+
+— E depois?
+
+**Kaneki:**
+
+— Depois teve um dia em que eu precisei carregar uma pessoa. E carreguei. Só percebi à noite que não tinha pensado nenhuma vez de quem era a força.
+
+O garoto olhou a mão direita. O dedo indicador tinha uma cicatriz nova, fininha, do dia do arremesso.
+
+**Midoriya:**
+
+— A pessoa que me... Eu não posso...
+
+**Kaneki:**
+
+— Não precisa.
+
+**Midoriya:**
+
+— Ela me *escolheu*. — A frase explodiu num sussurro. — É a pessoa mais incrível do mundo, e ela podia ter escolhido qualquer um. O senhor não teve escolha. Eu tive. E eu quebro tudo, eu fico em último, a Recovery Girl briga com... Eu tô estragando uma coisa que nem é minha.
+
+Ken ficou um momento sem dizer nada. Viu-se do lado de fora de um café, na chuva, com o cabelo ainda preto. Tinha aparecido um velho e aberto a porta.
+
+**Kaneki:**
+
+— Essa pessoa viu você correr naquele dia? No lodo?
+
+**Midoriya:**
+
+— Viu...
+
+**Kaneki:**
+
+— Você tinha o poder?
+
+**Midoriya:**
+
+— Não.
+
+**Kaneki:**
+
+— Então ela não escolheu pelo braço.
+
+Midoriya abaixou a cabeça até encostar a testa na enciclopédia. Os ombros sacudiam. Os Midoriya choravam bem, mas aquele tentava não fazer barulho, por respeito aos livros.
+
+Ken esperou. Depois empurrou pela mesa um lenço dobrado. Tinha um coelhinho no canto. Era da Ichika.
+
+### Empréstimo
+
+A bibliotecária apagou metade das luzes. Midoriya devolveu a enciclopédia e assoou o nariz pela quarta vez.
+
+**Midoriya:**
+
+— Eu lavo e devolvo.
+
+**Kaneki:**
+
+— Ela tem trinta.
+
+Desceram a escada. O garoto ia um degrau atrás, com cara de quem carrega uma pergunta grande demais pro bolso.
+
+**Midoriya:**
+
+— Senhor Kaneki. A moça. Do acidente. Ela era boa?
+
+Ken parou com a mão no corrimão.
+
+Podia dizer que não. Era a verdade, ou o pedaço mais fácil dela.
+
+**Kaneki:**
+
+— Ela gostava dos mesmos livros que eu.
+
+Continuou descendo. Na porta, Touka esperava com as mochilas dos dois e uma fralda no ombro. Olhou o nariz vermelho do garoto, olhou o marido e estendeu ao garoto, sem uma palavra, um pão de melão.
+
+**Touka:**
+
+— Come. Chorar dá fome.
+
+**Midoriya:**
+
+— O-obrigado!
+
+**Touka:**
+
+— Contou pra ele?
+
+**Kaneki:**
+
+— Uma parte.
+
+**Touka:**
+
+— E ele?
+
+Midoriya já ia atravessando o pátio, com o pão na boca. De repente parou, sozinho, no meio do gramado. Fechou a mão direita. Abriu. Não procurava nada, dessa vez. Só olhou. E foi embora correndo, com os joelhos na direção certa.
+
+**Kaneki:**
+
+— Ele teve mais sorte do que eu — disse Ken. — Que bom.
+
+<!-- fim do capítulo 43 -->
+
+## Capítulo 44 — Sexta-feira
+
+### Grupo
+
+**Aizawa:**
+
+— Trabalho em grupo. Escolham um quarteirão de verdade. Quero um plano de evacuação. Quem sai primeiro, por onde e quem vai ficar pra trás. Entrega na segunda. — Ele já estava fechando o zíper do saco de dormir. — Misturem os alunos com os convidados. Se eu receber quarenta e uma cópias da mesma coisa, eu choro.
+
+**Kaminari:**
+
+— De quem é o quarteirão mais perto?
+
+Os vinte olharam pra direita.
+
+**Deadpool:**
+
+— *Não acredito* — sussurrou Wade, com as mãos no peito. — *Vão lá em casa.*
+
+### Sapatos
+
+Vieram onze. Midoriya, que morava em frente, vinha explicando tudo de costas e tropeçou no meio-fio.
+
+**Yaoyorozu:**
+
+— Que graça! — A moça alta parou diante do portão, com as mãos juntas. — E a casa principal, onde fica?
+
+**Midoriya:**
+
+— É... é isso. São todas. São apartamentos.
+
+**Yaoyorozu:**
+
+— Todas as famílias moram *juntas*? Que ideia maravilhosa!
+
+**Jiro:**
+
+— Ela é rica. Finge que não ouviu.
+
+No pátio, um elefante. Um piano de cauda debaixo de uma lona, com uma toalhinha em cima. Uma ambulância, que Asui jurou que tinha piscado. Kirishima tirou um tijolo solto do muro, comparou com o antebraço endurecido e o achou muito másculo. Tokoyami passou por Jin-Woo, que dormia num banco. As duas sombras se cumprimentaram com a formalidade de dois embaixadores.
+
+No terceiro andar do bloco A, Iida chegou ao patamar e viu sessenta e quatro pares de sapato alinhados com a ponta pra parede.
+
+Os olhos dele se encheram d'água.
+
+**Iida:**
+
+— Que *organização*.
+
+**Dona Hanamura:**
+
+— Você é o que fala alto? Pode entrar. Passa pelo cantinho.
+
+### Campo
+
+Price dividiu os grupos com três frases. Meia hora depois, havia estudantes medindo a rua inteira.
+
+Kaminari cronometrava. Yaoyorozu fazia cones de sinalização, que saíam do braço dela cheirando a novo. Shirou os carregava e perguntava da liga. Uraraka e Touka batiam de porta em porta com a Ichika no colo, e nenhuma porta resistia à Ichika. Aos seis meses, ela já tinha conseguido onze assinaturas e um biscoito.
+
+O problema era o mapa. Iida o abrira no capô de um carro amarelo. Tinha traçado as saídas em linha reta, muito bem traçadas.
+
+**Iida:**
+
+— Três minutos e vinte pra esvaziar o quarteirão!
+
+**Toldo:**
+
+— É... com licença. Posso?
+
+Era um senhor de bigode fino e uniforme listrado, com uma bicicleta. Tinha chegado sem que ninguém notasse. Kaminari cochichou pra Ashido se era fantasia.
+
+**Price:**
+
+— Turma, o Toldo. Herói profissional. Este bairro é dele.
+
+**Kaminari:**
+
+— Qual é o ranking?
+
+**Toldo:**
+
+— Três mil cento e quatro!
+
+Alguém riu. Foi um riso curto, sem maldade. Toldo riu junto, porque estava acostumado, e pôs o dedo no mapa.
+
+**Toldo:**
+
+— Aqui mora a dona Sachi. Ela não sai sem o gato, e o gato não sai. Tem que levar atum. Nessa rua não dá pra passar de tarde, é hora da feira. O muro da escola tem um portãozinho, mas a chave fica com o zelador, e o zelador é surdo do lado direito. E o seu Tamaru... — O dedo parou numa esquina. — O seu Tamaru vai estar aqui. Às quatro, todo dia. Se vocês gritarem, ele se assusta. Tem que perguntar as horas pra ele e ir andando junto.
+
+Ninguém estava rindo. Iida tinha tirado os óculos.
+
+**Iida:**
+
+— O senhor sabe isso... de todos?
+
+**Toldo:**
+
+— Ah, não. — Ele ficou vermelho. — Só dos dezoito quarteirões.
+
+Iida olhou as linhas retas. Pegou a borracha. Começou do zero, com o Toldo do lado, e dessa vez perguntou os nomes.
+
+Ficou em nove minutos e quarenta. Não sobrava ninguém pra trás.
+
+### O décimo segundo
+
+**Dona Hanamura:**
+
+— Falta um.
+
+A mesa ia de uma ponta à outra do pátio. Era feita de sete portas em cima de cavaletes. Dona Hanamura cozinhava desde o meio-dia, com Inko de um lado e Lenka do outro, e Kratos trazia panelas que normalmente se traz com guindaste. Era comida pra trinta. Já tinha gente disputando.
+
+**Midoriya:**
+
+— Acho que veio todo mundo, Dona Hanamura.
+
+**Dona Hanamura:**
+
+— Tem um menino do lado de fora do portão faz dez minutos. Tá brigando com a campainha.
+
+Bakugo tinha uma folha dobrada na mão e olhava o interfone com ódio. Vergil abriu a porta antes que ele decidisse em que botão bater.
+
+**Bakugo:**
+
+— Eu só vim entregar a minha parte.
+
+**Vergil:**
+
+— Estamos no mesmo grupo?
+
+**Bakugo:**
+
+— O sorteio pôs! Não fui eu! — Empurrou a folha. — Se for fazer, eu faço direito. Tá aí. Tchau.
+
+Vergil abriu. Era um corte do quarteirão, a lápis, com cada coluna, cada botijão de gás e cada parede que podia cair em cima da rua. No canto havia o tempo que o fogo levaria pra passar de um bloco ao outro. Ninguém tinha pedido aquilo. Ninguém tinha pensado naquilo.
+
+**Vergil:**
+
+— O tanque do bloco C está no lugar errado.
+
+**Bakugo:**
+
+— *Não tá.*
+
+**Vergil:**
+
+— Foi trocado na semana passada.
+
+**Bakugo:**
+
+— E como é que eu ia...! — Arrancou a folha de volta. — Cadê?
+
+Entrou batendo o pé. Olhou o tanque, xingou o tanque, apagou, refez. Quando levantou a cabeça, havia um prato na frente dele, e uma velhinha de um metro e quarenta e cinco esperando.
+
+**Bakugo:**
+
+— Não quero.
+
+**Dona Hanamura:**
+
+— Eu não perguntei.
+
+O silêncio foi se espalhando pela mesa. Midoriya tinha parado com os hashis no ar. Kratos cruzou os braços, atrás dela, por acaso.
+
+Bakugo puxou a cadeira da ponta. A mais longe do Midoriya. Comeu de cara fechada, em quatro minutos, e no fim lavou o próprio prato sem que ninguém mandasse.
+
+**Bakugo:**
+
+— Falta pimenta.
+
+**Dona Hanamura:**
+
+— Então na outra sexta você traz.
+
+**Bakugo:**
+
+— NÃO VAI TER OUTRA SEXTA!
+
+Bateu o portão. Dona Hanamura anotou *pimenta* num papelzinho e o prendeu no avental com o pregador.
+
+### Trinta
+
+Escureceu, e ninguém foi embora. Jiro descobriu o piano. Tinha cinco teclas boas agora, porque Chief consertara mais uma, e com cinco teclas ela fez uma música que Leon conhecia. Ashido ensinou Saber a dançar. Annette e Tsuyu disputaram quem pulava mais alto em cima do elefante, até o elefante pedir trégua.
+
+Kaminari, procurando o banheiro, pôs a mão na maçaneta de uma porta que dizia CASA DE BOMBAS.
+
+**Ghost:**
+
+— Não é aí.
+
+**Kaminari:**
+
+— CARAMBA! Desde quando o senhor tá aí?
+
+**Ghost:**
+
+— Desde quarta.
+
+Do alto da escada, Slayer olhava o pátio. Contou, porque sempre contava. Todos ali. Uma menina de rosto redondo dormia sentada no ombro da Touka. O garoto da mochila explicava alguma coisa ao Ken com as duas mãos. A senhora Midoriya ria de boca aberta.
+
+**Price:**
+
+— Tá com aquela cara.
+
+**Slayer:**
+
+— Que cara?
+
+**Price:**
+
+— A de quando tá tudo bem.
+
+Slayer se apoiou no corrimão.
+
+**Slayer:**
+
+— Eu nunca sei o que fazer com ela.
+
+<!-- fim do capítulo 44 -->
+
+## Capítulo 45 — O bar
+
+### Notícia velha
+
+Naquela mesma noite, noutra parte da cidade, um homem lia o jornal com quatro dedos.
+
+O bar não tinha nome na porta. Tinha uma janela fechada com tábuas, um balcão de madeira escura e garrafas demais pra um lugar onde nunca entrava ninguém. O jornal era de abril, do começo do mês. A foto pegava meia página: um sorriso, dois penachos, um polegar levantado. *ALL MIGHT É O NOVO PROFESSOR DA U.A.*
+
+O homem o segurava com cuidado. Mantinha o dedo mindinho sempre no ar, afastado, como uma senhora com uma xícara.
+
+**Shigaraki:**
+
+— Você viu isto, Kurogiri?
+
+**Kurogiri:**
+
+— O senhor me mostrou ontem.
+
+**Shigaraki:**
+
+— E anteontem.
+
+**Kurogiri:**
+
+— Sim.
+
+Atrás do balcão, uma névoa de colete e gravata enxugava um copo. Tinha dois olhos amarelos onde deveria haver um rosto. Pôs o copo na prateleira, alinhado com os outros.
+
+**Shigaraki:**
+
+— *Professor*. — Tomura Shigaraki raspou a unha no pescoço. A pele ali já estava aberta. — O Símbolo da Paz, corrigindo prova. O que será que aqueles moleques sentem? Devem se sentir tão seguros.
+
+O rosto dele não se via. Em cima dele havia uma mão cinzenta, cortada no pulso, com os dedos abertos sobre a testa e as bochechas. Havia outras. Uma em cada ombro. Duas no pescoço. Seguravam os braços dele como quem segura uma criança pra ela não sair correndo.
+
+**Shigaraki:**
+
+— O que você acha que acontece, Kurogiri, se ele morrer na frente dos alunos?
+
+**Kurogiri:**
+
+— Acredito que não haveria aula no dia seguinte.
+
+O homem ficou um segundo parado. Depois riu, uma risada fina, sem ar.
+
+O mindinho desceu.
+
+Encostou no papel como que por distração. A foto rachou. O sorriso escureceu, os penachos se soltaram, e o jornal inteiro escorreu por entre os dedos dele e caiu no balcão em forma de pó.
+
+Kurogiri foi buscar um pano.
+
+### A televisão
+
+No canto havia uma televisão antiga, de tubo. Estava ligada. Não mostrava imagem, só um chuvisco com uma frase no meio: APENAS ÁUDIO.
+
+**Voz:**
+
+— Você está impaciente, Tomura.
+
+Shigaraki se endireitou no banco. Foi um movimento pequeno, mas mudou a idade dele. Agora parecia ter uns dez anos.
+
+**Shigaraki:**
+
+— Professor. Eu tava pensando em voz alta.
+
+**Voz:**
+
+— Pense. Gosto de ouvir. — Era uma voz grave, macia, de homem que nunca precisou repetir uma ordem. Por trás dela soava, de tempos em tempos, um bipe de máquina. — O que falta a você?
+
+**Shigaraki:**
+
+— Saber *quando*. Ele não fica na sala o dia inteiro. Ele dá uma aula aqui, outra ali. Se eu entrar na hora errada, vou achar um monte de criança e nenhum chefão. É começar a fase sem o boss.
+
+**Voz:**
+
+— E como se descobre isso?
+
+**Shigaraki:**
+
+— Alguém tem que ter um papel com o horário. — Coçou o pescoço. Coçou mais depressa. — Mas eles têm aquele portão. Passa um sem crachá e a escola vira um cofre. Eu não quero brincar de cofre. Eu quero entrar pela porta, com todo mundo olhando pro outro lado.
+
+A voz não respondeu logo. Quando respondeu, estava satisfeita.
+
+**Voz:**
+
+— Quem é que passa a manhã inteira gritando na frente daquele portão?
+
+Shigaraki parou de se coçar.
+
+Por entre os dedos cinzentos, um olho vermelho se abriu mais um pouco. Kurogiri, sem que ninguém pedisse, foi à prateleira do fundo, encontrou outro jornal e o pôs no balcão. Na capa havia uma multidão de microfones, câmeras e antenas, espremida contra um muro.
+
+**Shigaraki:**
+
+— Ah — disse ele. — *Ah.* Que gentileza a deles.
+
+### Presente
+
+**Voz:**
+
+— O doutor manda lembranças. Diz que o seu brinquedo está pronto.
+
+**Shigaraki:**
+
+— O grandão?
+
+**Voz:**
+
+— Regula a força pela força do número um. Não sente dor. Não pergunta nada. Ele está muito orgulhoso. — O bipe soou duas vezes. — Só anda um pouco distraído. Conheceu uma mocinha, no ano passado, com um osso perfeito no pé, e ela não quis deixar a radiografia com ele. O doutor fala nisso até hoje.
+
+Shigaraki fez um som de tédio. Não gostava do doutor. O doutor cheirava a remédio e apertava a bochecha das pessoas.
+
+**Shigaraki:**
+
+— Quantos alunos têm na turma dele?
+
+**Voz:**
+
+— Vinte.
+
+**Shigaraki:**
+
+— Vinte. E o professor, e talvez mais um. — Levantou os dedos, contou, abaixou o mindinho por último e com cuidado. — Eu levo setenta. Levo o brinquedo. O Kurogiri separa as crianças em grupinhos. É fácil. É fase de tutorial.
+
+**Kurogiri:**
+
+— Setenta homens é uma quantidade considerável, Tomura Shigaraki.
+
+**Shigaraki:**
+
+— São figurantes. Ninguém conta figurante.
+
+**Voz:**
+
+— Você não está esquecendo nada?
+
+A pergunta veio no mesmo tom das outras. Mas Kurogiri, que servia aquela voz havia mais tempo, parou com o pano no meio do balcão.
+
+**Shigaraki:**
+
+— O quê?
+
+**Voz:**
+
+— Nada. Uma curiosidade de velho. Um conjunto habitacional perto da escola andou sossegado demais neste último ano. As brigas pararam de passar por ali. Os meus conhecidos do bairro mudaram de endereço, e nenhum quis me dizer por quê. — Houve uma pausa, preenchida pelo chuvisco. — Medo eu conheço. Eles não estavam com medo. Estavam com *vergonha*.
+
+**Shigaraki:**
+
+— E daí? São vizinhos. — O homem já tinha puxado o jornal novo pra perto e passava o dedo pela foto do portão. — Não tem vizinho no mapa.
+
+**Voz:**
+
+— Tem razão. — A voz sorria. — É o seu jogo. Eu só estou assistindo.
+
+A televisão se apagou.
+
+O bar ficou com a luz do balcão, que era pouca. Shigaraki tirou a mão do rosto, bem devagar, e a segurou no colo com quatro dedos. Sem ela, era só um rapaz de boca rachada e sono atrasado. Passou o polegar pelos nós dos dedos mortos, um a um, como quem confere um brinquedo de infância.
+
+**Shigaraki:**
+
+— Segunda-feira — disse pra mão. — A gente vai na segunda-feira.
+
+Kurogiri serviu a bebida. Ele não tocou no copo.
+
+Do lado de fora, um gato passou por cima do muro, olhou pra janela de tábuas e resolveu dar a volta.
+
+<!-- fim do capítulo 45 -->
+
+## Capítulo 46 — O representante
+
+### Microfones
+
+Na segunda-feira, a rua da U.A. tinha sumido.
+
+Onde ela ficava, havia vans. Entre as vans havia gente, e na frente da gente havia microfones, dezenas, todos apontados pra quem quer que tivesse mochila.
+
+**Repórter:**
+
+— Você! Garotinha! Como é ter aula com o All Might?
+
+**Uraraka:**
+
+— Hã? Ah! Ele é bem... musculoso!
+
+**Repórter:**
+
+— E você, de óculos?
+
+**Iida:**
+
+— É uma honra constatar diariamente que esta instituição reúne o mais alto nível de excelência pedagógica! Permitam-me enumerar...
+
+Enumerou até o sinal tocar. Bakugo foi reconhecido como o garoto do lodo e quase mordeu um cinegrafista. Aizawa saiu pra pedir silêncio e foi confundido com um mendigo.
+
+Então a multidão se abriu, sem saber direito por quê. Vinham da estação uns vinte adultos de uniforme cinza, andando sem pressa e sem desviar.
+
+O repórter cuja cabeça era um alto-falante levou o microfone até o maior de todos. Precisou esticar o braço inteiro.
+
+**Repórter:**
+
+— O senhor é professor? Como é trabalhar com o Símbolo da Paz?
+
+**Slayer:**
+
+— Sou aluno.
+
+O repórter olhou pra cima. Olhou mais pra cima.
+
+**Repórter:**
+
+— ...E como é a aula dele?
+
+Slayer pensou com honestidade.
+
+**Slayer:**
+
+— Ele lê tudo num papelzinho.
+
+**Repórter:**
+
+— Eu conheço o senhor. — O alto-falante estreitou os olhos. — Julho! O conjunto habitacional! A garota do pêssego!
+
+**Deadpool:**
+
+— BOM DIA, BRASIL! — Wade enfiou a cabeça entre os dois. — JAPÃO! Quem quer uma exclusiva? Eu tenho dezesseis minutos de material e uma dança!
+
+Quando o repórter conseguiu se livrar da dança, os outros já tinham passado.
+
+Uma mulher de tailleur correu atrás deles com a câmera ligada e pisou da linha do portão pra dentro. Alguma coisa apitou. Quatro chapas de aço subiram do chão, uma atrás da outra, com um barulho de fim de mundo, e se fecharam a dois palmos do nariz dela.
+
+**Kratos:**
+
+— Sem crachá, não entra.
+
+A imprensa inteira gritou.
+
+Do outro lado da rua, à sombra de um poste, um rapaz magro de moletom preto tinha parado pra ver. Usava o capuz bem baixo. Coçava o pescoço e olhava, muito interessado, pro lugar em que as chapas se encaixavam.
+
+### Democracia
+
+**Aizawa:**
+
+— Bom trabalho no combate da semana passada. Vi as gravações. Bakugo, você tem talento, então para de agir como criança. Midoriya, resolveu quebrando o braço *outra vez*. Aprende a controlar isso e vai longe. Só isso. — Virou a folha. — Hoje vocês vão escolher um representante de turma.
+
+*Uma coisa normal!*, pensaram vinte pessoas ao mesmo tempo. E levantaram a mão.
+
+**Kirishima:**
+
+— EU!
+
+**Kaminari:**
+
+— Eu também quero!
+
+**Ashido:**
+
+— Eu, eu, eu!
+
+**Bakugo:**
+
+— ME DEIXA SER!
+
+**Iida:**
+
+— SILÊNCIO! — A mão de Iida cortou o ar. — Liderar é um dever que exige confiança! Não se ganha por vontade própria! Proponho uma eleição!
+
+A outra mão dele estava levantada. Era a mais alta de todas.
+
+**Asui:**
+
+— A gente se conhece há uma semana. Todo mundo vai votar em si mesmo.
+
+**Iida:**
+
+— Por isso mesmo quem receber dois votos será, de fato, o mais digno!
+
+**Aizawa:**
+
+— Tanto faz. — O zíper do saco de dormir já ia pela metade. — Os convidados votam entre eles, pra não estragar a conta. Me acordem quando acabar.
+
+Foi o suficiente. Na metade direita da sala, alguma coisa rosa e cheia de purpurina se desdobrou da parede até o chão.
+
+Era um cartaz. Tinha a cara do Wade, com um olhar sonhador, sobre o nascer do sol. Embaixo vinha escrito: *WADE. PORQUE POR QUE NÃO?*
+
+**Price:**
+
+— Quando você fez isso?
+
+**Deadpool:**
+
+— Em *agosto*.
+
+### Campanha
+
+Teve jingle. Teve distribuição de adesivo. Wade beijou a cabeça de Jin-Woo, que não acordou, e a da Ichika numa foto. Prometeu recreio de quatro horas, tobogã no lugar da escada, taco às terças e a paz entre os irmãos Sparda.
+
+**Vergil:**
+
+— Improvável.
+
+**Deadpool:**
+
+— Eu não disse *qual* terça. Soap! Posso contar com você?
+
+**Soap:**
+
+— Claro, parceiro.
+
+**Deadpool:**
+
+— Leon?
+
+**Leon:**
+
+— Com certeza.
+
+**Deadpool:**
+
+— Chief?
+
+Chief olhou pra outro lado. Não sabia mentir.
+
+**Chief:**
+
+— O voto é secreto.
+
+Do lado esquerdo, a votação corria em papeizinhos dobrados. Midoriya escreveu, apagou e escreveu de novo. Iida demorou mais do que todos. Escreveu o nome com régua.
+
+Iida contou em voz alta no quadro. Um voto. Um voto. Um voto. A fila de risquinhos descia, um pra cada um, como a Asui dissera. Então apareceu o segundo papel com o mesmo nome. Depois o terceiro.
+
+*Midoriya: 3.*
+
+**Midoriya:**
+
+— TRÊS?! EU?!
+
+**Bakugo:**
+
+— QUEM FOI QUE VOTOU NELE?!
+
+Uraraka assobiou, olhando pro teto.
+
+*Yaoyorozu: 2.*
+
+No pé do quadro, em letra muito reta, o próprio Iida tinha escrito: *Iida: 0*.
+
+Ficou olhando o zero.
+
+**Iida:**
+
+— Eu já imaginava — disse, com a voz firme e os ombros não tanto.
+
+**Sato:**
+
+— Espera. Você queria ser e votou em *outro*?
+
+**Iida:**
+
+— Votei em quem me pareceu mais adequado. Não seria honesto fazer de outro modo.
+
+Na última fileira, Price levantou os olhos da prancheta e os deixou naquele rapaz por um tempo.
+
+### Apuração
+
+**Ghost:**
+
+— Convidados. — Ghost abria os papéis como quem desarma uma mina. — Price. Price. Price. Price.
+
+Wade estava em pé, de mãos dadas com o Rokuro, que não tinha pedido.
+
+**Ghost:**
+
+— Price. Price. "Que ganhe o melhor cozinheiro." Isso é da Saber. Anulo?
+
+**Saber:**
+
+— É um voto de princípio.
+
+**Ghost:**
+
+— Price. Um em branco, com justificativa de duas páginas.
+
+**Vergil:**
+
+— Leia a justificativa.
+
+**Ghost:**
+
+— Não. Price. Este diz "Iida". O Iida não é convidado.
+
+**Price:**
+
+— Eu sei — disse Price. — É o meu.
+
+O penúltimo papel era cor-de-rosa e tinha cheiro de morango.
+
+**Ghost:**
+
+— Wade.
+
+**Deadpool:**
+
+— *ISSO!* — Wade pulou na mesa. — ELES ACREDITAM! Quem foi? Quem foi o meu eleitor? Pode falar, não precisa ter vergonha!
+
+O silêncio durou bastante.
+
+**Benio:**
+
+— Wade. É a sua letra.
+
+**Deadpool:**
+
+— Mas podia ter sido *outra pessoa* com a minha letra. — Ele se sentou devagar. — Soap. Você disse *claro, parceiro*.
+
+**Soap:**
+
+— Eu disse.
+
+**Leon:**
+
+— Eu mantenho o meu "com certeza". Só não falei de quê.
+
+Slayer tirou o cartaz da parede, com cuidado pra não rasgar o nascer do sol. Enrolou-o e o pôs debaixo do braço.
+
+**Deadpool:**
+
+— Vai jogar fora?
+
+**Slayer:**
+
+— Vou pôr na porta do meu quarto. O pessoal bate menos.
+
+Wade não falou por onze segundos. Encostou a testa no ombro dele.
+
+Diante da turma, Midoriya e Yaoyorozu estavam de pé, lado a lado. Ela tinha a coluna reta. Ele tremia tanto que o giz caía da canaleta.
+
+**Midoriya:**
+
+— E-eu v-vou me esf-f-forçar...
+
+**Price:**
+
+— Deus o ajude — disse Price, que tinha dezesseis votos e nenhuma vontade.
+
+<!-- fim do capítulo 46 -->
+
+## Capítulo 47 — Saída
+
+### Macarrão
+
+**Midoriya:**
+
+— Eu não vou conseguir. Eu não sei nem pedir silêncio.
+
+**Uraraka:**
+
+— Vai, sim!
+
+**Iida:**
+
+— Vai, sim. A sua coragem e o seu discernimento na hora certa fazem de você um líder. Foi por isso que votei em você.
+
+Midoriya parou com o macarrão a meio caminho.
+
+**Midoriya:**
+
+— *Foi você?*
+
+**Uraraka:**
+
+— Mas você queria, né, Iida? Tem até óculos de representante.
+
+**Touka:**
+
+— Isso não é critério.
+
+**Uraraka:**
+
+— É um *pouco*.
+
+A mesa era a de sempre. O castelo de purê do Wade tinha ponte levadiça, a bandeira a meio mastro. Iida endireitou o guardanapo.
+
+**Iida:**
+
+— Querer e ser adequado são coisas diferentes. O meu irmão me ensinou isso. — As orelhas dele ficaram vermelhas. — O meu irmão é o Ingenium.
+
+**Midoriya:**
+
+— O INGENIUM?! O herói da agência de sessenta e cinco ajudantes em Tóquio?!
+
+**Iida:**
+
+— Vejo que está informado! Ele conduz os outros respeitando as regras, e todos o seguem. É esse o herói que eu admiro. Acho que ainda é cedo pra eu estar no lugar dele.
+
+Na cadeira ao lado, Price cortava a carne. Não interrompeu.
+
+A sirene cobriu todo o resto.
+
+### Nível três
+
+**Alto-falante:**
+
+— ATENÇÃO. SEGURANÇA DE NÍVEL TRÊS ROMPIDA. ALUNOS, EVACUEM O PRÉDIO DE FORMA ORDENADA.
+
+**Uraraka:**
+
+— Nível três? O que é isso?
+
+**Veterano:**
+
+— Alguém entrou na escola! Em três anos isso nunca aconteceu! Corram!
+
+Correram. Eram trezentos no refeitório, e havia duas portas.
+
+Slayer já estava de pé. Os outros também. Não fazia nem três segundos, e a mesa comprida tinha uma cadeira caída e vinte adultos espalhados pelo salão, cada um num ponto que ninguém lhe indicara. Chief tinha as costas numa janela. Jin-Woo estava acordado.
+
+**Slayer:**
+
+— Onde?
+
+**Ghost:**
+
+— Portão da frente. — Ghost olhava pela fresta da cortina. — Muita gente. Câmera. É a imprensa.
+
+**Slayer:**
+
+— Só?
+
+**Ghost:**
+
+— Só o que dá pra ver daqui.
+
+Ghost não estava olhando pra imprensa. Olhava pro lado oposto, o do prédio dos professores. Saiu pela porta da cozinha e ninguém o viu sair.
+
+No corredor, o problema era outro.
+
+Trezentas pessoas tinham tentado entrar ao mesmo tempo num espaço de quatro metros. A primeira fila chegara à porta e parara. A última não sabia disso. Alguém caiu. Alguém gritou que era vilão. Uma menina da turma B estava espremida contra a parede, com o braço dobrado, e já não conseguia puxar ar pra gritar.
+
+Price subiu num banco.
+
+Conhecia aquilo. Já vira gente morrer assim, num corredor, sem um tiro. A multidão não precisa de ordem. Precisa de uma voz, uma só, mais alta do que o medo, que diga uma coisa simples. Encheu o peito.
+
+E viu, no meio daquele mar de cabeças, um par de óculos virado pra janela.
+
+**Iida:**
+
+— É a imprensa — dizia Iida, prensado contra o vidro, sem que ninguém ouvisse. — É só a imprensa! Escutem! *Escutem!*
+
+Price soltou o ar devagar.
+
+**Soap:**
+
+— Capitão? Vai ou não vai?
+
+**Price:**
+
+— Dá um segundo.
+
+**Soap:**
+
+— Tem gente se machucando.
+
+**Price:**
+
+— Eu tô vendo. Tira a menina da parede. Chief, a porta da direita abre pra dentro, tira ela. Dez segundos. — Não desgrudava os olhos dos óculos. — Vai, garoto. Você sabe. *Vai.*
+
+### Em cima da placa
+
+Iida viu a mão da Uraraka no meio da multidão. Viu a placa verde em cima da porta principal, a que todos podiam enxergar. Fez uma conta.
+
+**Iida:**
+
+— URARAKA! ME FAÇA FLUTUAR!
+
+A ponta dos dedos dela encostou na manga dele. Os pés de Iida saíram do chão. As calças rasgaram nas panturrilhas, os motores tossiram, pegaram, e o herdeiro de uma família de heróis girou no ar feito um pião descontrolado, passou por cima de trezentas cabeças, bateu de corpo inteiro na parede e ficou.
+
+Ficou em cima da placa de SAÍDA. Na mesma posição do bonequinho da placa: um braço pra frente, outro pra trás, uma perna dobrada.
+
+**Iida:**
+
+— ESTÁ TUDO BEM!
+
+Trezentos rostos se levantaram.
+
+**Iida:**
+
+— É SÓ A IMPRENSA! NÃO HÁ NADA A TEMER! NÓS SOMOS A U.A.! COMPORTEM-SE À ALTURA!
+
+O som mudou primeiro. O grito virou murmúrio, e o murmúrio, vergonha. Os do fundo pararam de empurrar. Alguém estendeu a mão pra alguém no chão. A menina da turma B respirou fundo, sentada nos ombros do Soap, com uma vista ótima.
+
+Do outro lado, onde antes havia uma porta, havia um rapaz muito alto segurando uma porta.
+
+**Chief:**
+
+— Podem passar. Devagar.
+
+Price desceu do banco.
+
+**Leon:**
+
+— Você deixou *ele* fazer.
+
+**Price:**
+
+— Ele fez melhor. — Price tirou o chapéu e o sacudiu. — Eu não ia caber na placa.
+
+### Quem fica com o giz
+
+Na última aula, Midoriya estava de novo diante da turma. Tremia igual. Mas havia uma coisa nova no jeito como segurava o giz.
+
+**Midoriya:**
+
+— Antes de escolher os outros cargos, eu queria falar uma coisa. — Respirou. — Eu acho que o representante tem que ser o Iida.
+
+A cabeça de Iida se levantou com um estalo.
+
+**Midoriya:**
+
+— Ele conseguiu que todo mundo escutasse. Eu tava lá no meio, e só sabia que não dava pra sair. Ele foi *legal* naquela hora. Eu acho que é o certo.
+
+**Kirishima:**
+
+— Por mim, fechado! Ele parecia o bonequinho da saída!
+
+**Aizawa:**
+
+— Decidam logo. É hora do almoço de alguém em algum lugar.
+
+Iida se levantou. Ajeitou os óculos, que tinham uma rachadura nova. Precisou de duas tentativas.
+
+**Iida:**
+
+— Se o próprio representante me indica... eu, Tenya Iida, cumprirei este dever com todas as minhas forças!
+
+**Kaminari:**
+
+— Boa, Saída!
+
+**Uraraka:**
+
+— Capricha, Saída!
+
+Ninguém perguntou nada à Yaoyorozu, que ficou de vice com muita elegância e um suspiro.
+
+Depois do sinal, Price o esperava no corredor, com dois refrigerantes.
+
+**Price:**
+
+— Você fez uma coisa certa. Sabe qual?
+
+**Iida:**
+
+— Usar a placa! Todos já olhariam pra ela!
+
+**Price:**
+
+— Essa foi esperta. A certa foi outra. — Abriu uma lata e deu pra ele. — Você disse "está tudo bem" antes de dizer por quê. Gente com medo só escuta três palavras. Você acertou as três.
+
+Iida segurava a lata com as duas mãos, como um troféu. Já procurava um lugar pra anotar.
+
+**Price:**
+
+— Da próxima vez, as três seguintes são o que *fazer*. "Parem. Sentem. Esperem." Primeiro a calma, depois a tarefa. Quem tem tarefa não entra em pânico.
+
+**Iida:**
+
+— E se... — Baixou a voz. — E se *não* estiver tudo bem?
+
+Price bebeu um gole. No fim do corredor, a turma ria de alguma coisa. A luz da tarde entrava pela porta que não estava mais lá.
+
+**Price:**
+
+— Aí você diz do mesmo jeito. E corre pra virar verdade.
+
+Iida não anotou aquela. Ficou olhando a lata.
+
+**Price:**
+
+— Bom trabalho, representante.
+
+**Iida:**
+
+— CAPITÃO!
+
+**Price:**
+
+— Não grita.
+
+**Iida:**
+
+— Capitão.
+
+<!-- fim do capítulo 47 -->
+
+## Capítulo 48 — O portão virou pó
+
+### Quatro chapas
+
+Havia quatro chapas de aço no portão da U.A. Tinham vinte centímetros de espessura cada uma e fundação de seis metros. Agora eram um montinho cinza, até a altura do tornozelo, que o vento ia levando aos poucos.
+
+Nezu estava diante dele com as patas nas costas. Atrás vinham Recovery Girl, Cementoss, Midnight e Aizawa.
+
+**Midnight:**
+
+— Um repórter não faz isso.
+
+**Nezu:**
+
+— Não — disse o diretor. Não tinha ponto de exclamação. Os professores se entreolharam. — Alguém fez isso por eles. Abriu a porta e deixou que entrassem.
+
+Alguém se agachara do outro lado do montinho. Era Ghost. Ninguém o tinha chamado. Segurava um punhado de pó na palma da luva, e na luva havia uma luzinha roxa.
+
+**Shockwave:**
+
+— Isto não foi quebrado — disse uma voz que vinha da mão dele. — Não há fratura, calor ou impacto. O material *apodreceu*. Aço não apodrece.
+
+**Cementoss:**
+
+— Quem está falando?
+
+**Nezu:**
+
+— Um amigo do xadrez!
+
+Cementoss olhou pra luva, olhou pro diretor e decidiu que era cedo na semana.
+
+**Shockwave:**
+
+— Partiu de cinco pontos, juntos, na altura do peito de um adulto. — O olho roxo diminuiu, focando. — É o espaçamento de uma mão.
+
+O vento levou mais um pouco.
+
+### O que faltava na mesa
+
+Aizawa foi embora sem dizer nada. Ghost foi atrás, sem pedir. Os dois subiram pela escada de serviço, que rangia nos degraus três e oito. Nenhum pisou no três nem no oito.
+
+**Aizawa:**
+
+— Você saiu do refeitório antes da sirene parar.
+
+**Ghost:**
+
+— Alguém fez barulho na porta da frente. Eu fui ver a dos fundos.
+
+**Aizawa:**
+
+— E?
+
+**Ghost:**
+
+— Quando eu cheguei, já tinha acabado.
+
+Empurrou a porta da sala dos professores com um dedo. Estava encostada. Midnight jurava que a trancara. As mesas continuavam uma bagunça de provas, canecas e plantas mortas. Nada parecia fora do lugar.
+
+Ghost ficou no batente.
+
+**Ghost:**
+
+— A sua mesa é aquela.
+
+**Aizawa:**
+
+— É.
+
+**Ghost:**
+
+— Tem uma pilha de papel do lado esquerdo.
+
+**Aizawa:**
+
+— Sempre tem.
+
+**Ghost:**
+
+— Tem pó em cima dela. Menos ali.
+
+Aizawa chegou perto. Abaixou-se até ficar com os olhos na altura do tampo. Na folha de cima, cinzenta de uma semana de descuido, havia um retângulo limpo, do tamanho de um papel sulfite.
+
+Levou alguns segundos.
+
+**Aizawa:**
+
+— O horário da 1-A. — A voz saiu mais rouca. — Aulas, salas e professores. Do mês inteiro.
+
+**Ghost:**
+
+— Com os nomes?
+
+**Aizawa:**
+
+— Com o número de alunos. — Abriu a gaveta, tirou outra folha, comparou. — Este é o novo. Esse que levaram era o antigo. Foi impresso antes de derrubarem a parede. — Passou a mão no rosto. — Vinte.
+
+**Ghost:**
+
+— Então eles acham que são vinte.
+
+Os dois olharam a janela. Lá embaixo, no pátio, a polícia convencia a mulher de tailleur a descer de uma árvore.
+
+### A conversa
+
+Foi a primeira conversa de verdade entre os dois. Durou quatro minutos, e nenhum deles se sentou.
+
+**Aizawa:**
+
+— Você já trabalhou com isso.
+
+**Ghost:**
+
+— Já.
+
+**Aizawa:**
+
+— De que lado?
+
+**Ghost:**
+
+— Do lado de entrar pelos fundos.
+
+Aizawa assentiu. Pingou colírio. Parecia mais tranquilo do que cinco minutos antes, e só alguém muito parecido com ele entenderia o motivo.
+
+**Aizawa:**
+
+— Se fosse você. Com esse papel na mão.
+
+Ghost pegou a folha nova e correu o dedo pelas linhas. Inglês, matemática, educação física. Japonês clássico. O dedo parou no meio.
+
+**Ghost:**
+
+— Qual dessas é a mais longe daqui?
+
+Aizawa não precisou olhar.
+
+**Aizawa:**
+
+— Resgate. Quarta à tarde. Fica fora do campus principal. Vai de ônibus.
+
+**Ghost:**
+
+— Quantos professores?
+
+**Aizawa:**
+
+— Dois. Eu e o Treze. — Uma pausa. — E o All Might.
+
+**Ghost:**
+
+— Então é quarta.
+
+Lá fora, o vento virou uma página da prova de alguém.
+
+**Aizawa:**
+
+— Eu cancelo a aula.
+
+**Ghost:**
+
+— Aí ele escolhe outro dia. E nesse você não sabe.
+
+**Aizawa:**
+
+— Eu não uso aluno de isca.
+
+Não tinha levantado a voz, mas o cabelo dele se mexera, sem vento. Ghost não recuou. Também não discutiu. Olhou a folha na mão e a dobrou em quatro, com cuidado, na mesma dobra.
+
+**Ghost:**
+
+— Eu também não. Uma vez eu fui.
+
+Aizawa olhou a máscara. Não dava pra ver nada, claro. Mas ele passava a vida olhando gente nos olhos, e aqueles ele conhecia do espelho.
+
+O cabelo desceu.
+
+### Quarta à tarde
+
+**Nezu:**
+
+— Pode ter sido um repórter com um dom muito infeliz.
+
+**Aizawa:**
+
+— O senhor não acredita nisso.
+
+**Nezu:**
+
+— Não. — O diretor tinha subido na mesa, porque a situação pedia. — Pensei em cancelar. Pensei em mudar o dia. Mas quem abre um portão assim abre qualquer um, Aizawa. Pode ser aqui, amanhã, com novecentos alunos no corredor. Hoje nós vimos do que um corredor é capaz.
+
+**Aizawa:**
+
+— Continue.
+
+**Nezu:**
+
+— Na quarta, haverá naquele prédio o número um do país, você e o Treze. É o lugar mais protegido do Japão. E fica *longe* dos outros oitocentos e oitenta. — As patas se juntaram. — Eu avisei o detetive Tsukauchi. Se você disser que não, eu cancelo. A turma é sua.
+
+Aizawa olhou pela janela. A 1-A ia saindo. Um garoto de óculos organizava uma fila que ninguém queria formar. O do cabelo verde tropeçou, e três pessoas o seguraram.
+
+Demorou.
+
+**Aizawa:**
+
+— Três professores — disse. — O tempo inteiro. Eu entro primeiro e saio por último. Se uma lâmpada piscar, a gente volta.
+
+**Nezu:**
+
+— Fechado.
+
+**Ghost:**
+
+— E vinte e um.
+
+Os dois olharam pra porta. Ghost estava encostado nela, de braços cruzados. Aizawa podia jurar que a tinha fechado.
+
+**Aizawa:**
+
+— Vocês são alunos.
+
+**Ghost:**
+
+— Convidados.
+
+**Aizawa:**
+
+— Se acontecer alguma coisa, vocês protegem os meus e obedecem a mim.
+
+**Ghost:**
+
+— Era o que a gente ia fazer.
+
+Naquela noite, no pátio do conjunto, Price abriu um mapa em cima do elefante. Não falou muito. Mostrou a estrada, mostrou o domo na ponta dela e pôs uma tangerina no meio do caminho.
+
+**Price:**
+
+— Arthur. Quarta, à tarde, você, a BRAVO e quem estiver de folga vão tomar um ar por aqui.
+
+**Arthur:**
+
+— Por acaso?
+
+**Price:**
+
+— Por acaso. Com os Autobots.
+
+Slayer estava sentado no último degrau, com os cotovelos nos joelhos. Olhava o prédio da frente. Numa janela acesa, uma sombra magra fazia flexões.
+
+**Slayer:**
+
+— A gente não mostra nada — disse. — Eles têm professor. Se o professor der conta, a gente fica quieto.
+
+**Dante:**
+
+— E se não der?
+
+Slayer não respondeu. Fechou a mão, e na escada escura, onde não havia luva nenhuma à vista, alguma coisa rangeu feito metal.
+
+<!-- fim do capítulo 48 -->
+
+## Capítulo 49 — O ônibus
+
+### Fila
+
+**Iida:**
+
+— EM ORDEM NUMÉRICA! DUAS FILEIRAS! PRIMEIRO OS NÚMEROS ÍMPARES!
+
+Iida era representante fazia dois dias e tinha um apito.
+
+A turma estava de traje de herói na frente do ônibus, no sol da quarta-feira. A Baluarte, de agasalho. O traje de Midoriya voltara do conserto com uma manga nova. Bakugo reclamava de uma tira. Aizawa contava cabeças. Contou duas vezes.
+
+**Aizawa:**
+
+— Quarenta e um.
+
+**Ghost:**
+
+— Quarenta e um.
+
+Tinham falado ao mesmo tempo. Nenhum dos dois comentou.
+
+O ônibus era do tipo urbano, com bancos de lado, virados uns pros outros. Iida subiu, viu os bancos e a prancheta lhe caiu da mão.
+
+**Iida:**
+
+— O meu plano pressupunha bancos de *frente*...
+
+**Ashido:**
+
+— Senta aí, Saída.
+
+Chief foi o último. Pôs um pé no degrau. O ônibus se inclinou com um gemido, e do outro lado oito pessoas escorregaram pro colo de outras oito.
+
+**Chief:**
+
+— Posso ir correndo.
+
+**Aizawa:**
+
+— Senta no meio. Bem no *meio*.
+
+### Franqueza
+
+A cidade foi ficando pra trás. Vieram uns morros, uns túneis, muita árvore.
+
+**Asui:**
+
+— Eu costumo falar tudo o que penso, Midoriya.
+
+**Midoriya:**
+
+— Ah! S-sim, Asui!
+
+**Asui:**
+
+— Pode me chamar de Tsuyu. O seu poder parece o do All Might.
+
+Foi como se alguém tivesse puxado uma tomada. Midoriya ficou duro no banco, com o sorriso congelado e as orelhas brancas.
+
+**Midoriya:**
+
+— V-v-você acha? Nunca! Quer dizer! É? Que engraçado! Que coincidência! Não é nem coincidência, porque não tem nada a ver, porque...
+
+Ken estava sentado bem ao lado dele. Não se mexeu. Virou a cabeça devagar e ficou olhando pela janela, com enorme interesse, um barranco.
+
+Dois bancos adiante, Slayer descobriu uma mancha no teto.
+
+**Kirishima:**
+
+— Que é isso, Tsuyu! O All Might não se *arrebenta* quando soca! Tem semelhança, mas não é igual. — Kirishima endureceu o braço. Pareceu uma pedra. — Eu queria um poder assim, que aparecesse. O meu é bom de briga, mas é meio sem graça.
+
+**Midoriya:**
+
+— É incrível! Dá pra ser profissional com ele!
+
+**Kirishima:**
+
+— Mas herói também precisa ser popular, né?
+
+**Touka:**
+
+— Kirishima Um. O seu poder é ótimo.
+
+**Kirishima:**
+
+— OBRIGADO, KIRISHIMA DOIS!
+
+Midoriya encostou a cabeça no vidro, sem forças. Sentiu um cotovelo bem de leve no braço.
+
+**Kaneki:**
+
+— É um barranco muito bonito — disse Ken, baixinho.
+
+O garoto soltou o ar que vinha prendendo desde o quilômetro quatro.
+
+### Contra o ônibus
+
+**Kirishima:**
+
+— Quem chama atenção de verdade é o Todoroki. E o Bakugo.
+
+**Asui:**
+
+— O Bakugo vive irritado. Não vai ser popular.
+
+**Bakugo:**
+
+— O QUE É QUE VOCÊ DISSE?! EU SOU SUPERPOPULAR! VEM CÁ!
+
+**Asui:**
+
+— Viu?
+
+**Deadpool:**
+
+— SENHORAS E SENHORES! — Wade tinha se pendurado de cabeça pra baixo na barra e falava numa garrafinha de água, com a voz de um narrador de luta livre. — VOCÊS ESTÃO NO AR! NO CANTO DIREITO, COM CENTO E SETENTA E DOIS CENTÍMETROS DE PURO ÓDIO: KATSUKI "PÓLVORA" BAKUGO!
+
+**Bakugo:**
+
+— CALA A BOCA, PALHAÇO!
+
+**Deadpool:**
+
+— NO CANTO ESQUERDO: O ÔNIBUS!
+
+**Kaminari:**
+
+— É impressionante. A gente te conhece há uma semana e já sabe que a sua personalidade é um esgoto cozido em fogo baixo.
+
+**Deadpool:**
+
+— *OOOOH!* DIRETO NO QUEIXO! O Pólvora balança! Benio, você que é especialista, o que achou?
+
+**Benio:**
+
+— Eu não tô participando.
+
+**Deadpool:**
+
+— PALAVRAS FORTES DA NOSSA COMENTARISTA!
+
+**Bakugo:**
+
+— EU VOU MATAR TODO MUNDO! *TODO MUNDO!*
+
+**Deadpool:**
+
+— E ELE CONTRA-ATACA COM A AMEAÇA GERAL, UM CLÁSSICO, FAZ TEMPO QUE A GENTE NÃO VIA...
+
+**Midoriya:**
+
+— O Kacchan... tá sendo *zoado* — sussurrou Midoriya, em estado de choque. — É outro mundo. A U.A. é outro mundo.
+
+Yaoyorozu achava aquela conversa muito vulgar. Uraraka achava engraçadíssima. Vergil virou uma página.
+
+**Vergil:**
+
+— Bakugo.
+
+O garoto ainda estava com a boca aberta pro próximo grito. Virou a cabeça com raiva.
+
+**Bakugo:**
+
+— Que é?
+
+**Vergil:**
+
+— Eles estão rindo *com* você.
+
+**Bakugo:**
+
+— NÃO TÃO, NÃO!
+
+**Vergil:**
+
+— Está bem.
+
+E voltou a ler. Bakugo se jogou no banco, de braços cruzados, vermelho até o pescoço. Não gritou mais. De vez em quando olhava de canto de olho pra turma, como quem confere uma conta que deu um resultado esquisito.
+
+### Silêncio na barra
+
+Wade continuava de cabeça pra baixo. O ônibus fazia uma curva comprida, e a turma se inclinou inteira com ela, rindo. Tsuyu estava embaixo dele. Tinha os olhos muito redondos, que piscavam um de cada vez.
+
+**Asui:**
+
+— Senhor Wade.
+
+**Deadpool:**
+
+— Fala, sapinha linda da minha vida.
+
+**Asui:**
+
+— O senhor fala mais quando tá preocupado.
+
+A garrafinha parou.
+
+Ninguém mais tinha ouvido. Lá na frente, Aizawa mandou que se calassem, porque já estavam chegando. Entre as árvores apareceu uma cúpula de vidro, branca e enorme, que brilhava como um ovo ao sol.
+
+**Deadpool:**
+
+— Eu falo sempre — disse Wade.
+
+**Asui:**
+
+— Eu sei. Hoje tá mais.
+
+Ele ficou um tempo balançando com o movimento do ônibus. Depois desceu da barra. Sentou-se ao lado dela, direito, com os pés no chão e as mãos nos joelhos, e pôs o cinto.
+
+**Deadpool:**
+
+— Ô, Tsuyu.
+
+**Asui:**
+
+— Sim?
+
+**Deadpool:**
+
+— Se eu mandar você correr hoje, você corre. Tá? Não faz pergunta. Depois a gente ri.
+
+A menina o observou por alguns segundos com aqueles olhos que não erravam muito. Pôs um dedo no queixo.
+
+**Asui:**
+
+— Tá.
+
+O ônibus parou.
+
+<!-- fim do capítulo 49 -->
+
+## Capítulo 50 — Treze
+
+### Três dedos
+
+O homem magro estava deitado no sofá da sala dos professores e olhava o teto com vergonha.
+
+Tinha sido uma manhã cheia. Um atropelamento às sete. Um assalto às sete e vinte. Um prédio com fogo no quarto andar, um assalto outra vez e, na porta da escola, praticamente na *porta*, um gigante com refém. All Might não sabia passar reto. Nunca tinha aprendido.
+
+**All Might:**
+
+— Só mais um pouquinho — disse pro teto.
+
+Fechou o punho, puxou o ar, e o corpo dele cresceu até a altura do costume. Durou dois segundos. Uma fumaça saiu pelos ombros, e o que sobrou caiu de volta no sofá, tossindo num lenço.
+
+Pegou o telefone.
+
+**All Might:**
+
+— Alô? Treze? Sinto muito. Vou chegar um pouco atrasado. Talvez só dê tempo de ver o final. — Escutou. — Não, não aconteceu nada. — Olhou o lenço. — Nada fora do comum.
+
+### Desastres e simulações
+
+**Turma:**
+
+— UAU!
+
+A porta se abria no alto de uma escadaria. Lá embaixo havia o fim do mundo em seis pedaços. Tinha uma cidade desmoronada, uma montanha rachada, um deslizamento de terra. Um domo vermelho que rugia por dentro. Outro, preto, que chovia. E um lago com um navio de verdade, tombado pela metade. No centro ficava uma praça com uma fonte, muito limpa e inocente.
+
+**Uraraka:**
+
+— Parece um parque de diversões!
+
+**Treze:**
+
+— É a nossa instalação de treino pra inundações, deslizamentos, incêndios e tudo mais que dá errado. Fui eu que mandei fazer! — O astronauta juntou as luvas. — Unidade de Simulação de Desastres e Acidentes. Chamamos de USJ!
+
+**Deadpool:**
+
+— Mas isso é o nome do...
+
+**Price:**
+
+— Não.
+
+**Uraraka:**
+
+— É o Treze! O herói do espaço! — Uraraka pulava no lugar. — Eu adoro o Treze!
+
+**Leon:**
+
+— Olha só. O do coraçãozinho.
+
+Aizawa tinha se aproximado do astronauta. Falava sem mover os lábios.
+
+**Aizawa:**
+
+— O All Might?
+
+**Treze:**
+
+— Exagerou no caminho. — A luva grossa se levantou, discreta, com três dedos esticados. — Gastou tudo antes da aula. Está descansando.
+
+**Aizawa:**
+
+— Que falta de juízo. — Olhou o relógio. Olhou a turma, a porta, a fonte, a porta de novo. — Justo hoje.
+
+Nos fundos, Ghost tinha visto os três dedos. Não sabia o que significavam. Sabia contar professores.
+
+**Ghost:**
+
+— São dois — disse pra Slayer.
+
+**Slayer:**
+
+— Eu vi.
+
+**Ghost:**
+
+— Era pra ser três.
+
+Slayer se levantou nas pontas dos pés, olhou por cima de quarenta cabeças a cidade, o lago, a montanha e a pracinha no meio. O teto era uma casca de vidro. Era grande. Era bonito. Tinha uma porta só.
+
+**Slayer:**
+
+— Fica perto da escada.
+
+Aizawa hesitou por mais um instante. Pesou a coisa. Tinha prometido voltar se uma lâmpada piscasse. Nenhuma tinha piscado.
+
+**Aizawa:**
+
+— Vamos começar.
+
+### A aula
+
+**Treze:**
+
+— Antes, uma coisinha. Ou duas. Ou três. Quatro... — O astronauta ia contando nos dedos, e a turma riu. — Vocês devem saber que o meu poder se chama Buraco Negro. Ele puxa qualquer coisa e a desfaz em pó.
+
+**Midoriya:**
+
+— E o senhor usa pra tirar gente de desastre!
+
+Uraraka concordava tão depressa com a cabeça que o capacete dela sacudia.
+
+**Treze:**
+
+— Uso. — A voz continuou gentil. — E é um poder que mata com facilidade.
+
+Ninguém riu.
+
+**Treze:**
+
+— Aqui dentro tem mais gente assim. Não tem? Nós vivemos numa sociedade que registra os poderes, põe regra, dá licença. Parece tudo muito seguro. Aí a gente esquece que basta um passo em falso, um dia ruim, pra qualquer um de nós matar alguém. — Ele abriu a mão direita. A tampa da ponta do dedo estava fechada, com uma trava. Treze a mostrou como quem mostra um machucado. — Eu ponho essa trava toda manhã. Faz quinze anos. Ainda confiro duas vezes.
+
+O vento artificial da montanha soprou lá longe. Bakugo tinha descruzado os braços.
+
+**Treze:**
+
+— Com o Aizawa, vocês viram até onde podem chegar. Com o All Might, sentiram como é apontar isso pra uma pessoa. Hoje eu queria mostrar o resto. Os poderes de vocês não servem só pra machucar. Tem alguém lá embaixo dos escombros, no escuro, que está torcendo pra vocês chegarem. — O capacete se inclinou. — Eu queria que saíssem daqui hoje sabendo disso. Que vocês existem pra ajudar.
+
+Fez uma mesura funda, com os dois braços abertos.
+
+**Treze:**
+
+— É só isso. Obrigado por escutarem!
+
+### Os que ficaram quietos
+
+A 1-A aplaudiu de pé. Uraraka chorava. Iida gritou "bravo" três vezes.
+
+A Baluarte não aplaudiu logo.
+
+Price estava com o chapéu na mão. Lenka tinha segurado o pulso do Lindow. Touka olhava as próprias unhas, curtas, limpas, de mãe, e Ken pôs a mão em cima delas sem dizer nada. Chris encarava o chão. Do lado dele, Wesker, que tinha uma observação sobre buracos negros pronta desde o começo, achou melhor guardá-la. Arima chegara depois das dez, como sempre. Desta vez tinha escutado tudo, em pé, e o café esfriara na mão dele.
+
+Eram vinte e uma pessoas que sabiam exatamente com que facilidade. Algumas tinham perdido a conta. Nenhum professor, em mundo nenhum, começara uma aula dizendo a elas que serviam pra outra coisa.
+
+**Dante:**
+
+— Boa aula — disse Dante, baixo.
+
+**Vergil:**
+
+— Sim.
+
+Foi então que repararam na voz que faltava.
+
+Wade estava sentado no degrau mais alto, com os braços em volta dos joelhos. Não tinha feito uma única piada. Nem sobre o capacete. Nem sobre o nome do lugar. Os olhos brancos da máscara estavam no dedo travado do astronauta.
+
+**Soap:**
+
+— Wade? Tá tudo bem?
+
+**Deadpool:**
+
+— Tá. — Demorou um pouco mais. — É que eu nunca pus trava.
+
+Soap se sentou do lado dele.
+
+Um par de mãos começou a bater palmas, pesado, devagar. Era Slayer. Batia com cuidado, pra não quebrar nada. Os outros vieram atrás, um por um, até que a Baluarte aplaudia mais alto do que a 1-A inteira, e o pequeno astronauta, sem saber onde pôr as luvas, acenava pros dois lados.
+
+**Treze:**
+
+— Ai, gente! Assim eu fico sem jeito!
+
+**Aizawa:**
+
+— Muito bem. Primeiro...
+
+Uma lâmpada piscou.
+
+Foi uma só, lá no alto, num canto da cúpula. Piscou e voltou.
+
+Aizawa parou com a boca aberta.
+
+Slayer tinha parado de bater palmas.
+
+<!-- fim do capítulo 50 -->
