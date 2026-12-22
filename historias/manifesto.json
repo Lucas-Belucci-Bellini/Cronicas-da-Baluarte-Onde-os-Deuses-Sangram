@@ -6,9 +6,9 @@
       "titulo": "Crônicas da Baluarte: Onde os Deuses Sangram",
       "original": "originais/Crônicas de Baluarte_ Onde os Deuses Sangram.md.md",
       "pasta": "historias/cronicas-da-baluarte",
-      "bytes": 13751129,
-      "linhas": 283431,
-      "sha256": "64d80904735be708f6b83868d3ff55151f7f946687a91f9c83012e0bf661470b",
+      "bytes": 13806290,
+      "linhas": 285555,
+      "sha256": "d8984acc82d5365d6eb2f1e45bc4dbe3542ed42d7f37024e39f283fdee2bcfd8",
       "partes": [
         {
           "ordem": 0,
@@ -306,20 +306,30 @@
           "titulo": "Um Novo Mundo",
           "tipo": "texto",
           "linha_inicial": 256710,
-          "linhas": 26722,
-          "bytes": 1005460,
-          "sha256": "7512d300085d5f2d2764329c2cac7ebefae1f3e672820992a2cec3e61b8911e1"
+          "linhas": 26723,
+          "bytes": 1005461,
+          "sha256": "f1dc43907e13af16b56e8b54dfc80d4dc710197dbf9d993423e2b9750468e1b8"
+        },
+        {
+          "ordem": 30,
+          "arquivo": "31-herois-alem-das-individualidades.md",
+          "titulo": "Heróis Além das Individualidades",
+          "tipo": "texto",
+          "linha_inicial": 283433,
+          "linhas": 2123,
+          "bytes": 55160,
+          "sha256": "7210e72969d72844f4e9b8ae273c3d7f4ffbd285abc5710761e82040d91b466e"
         }
       ]
     },
     {
       "id": "equipes-da-baluarte",
-      "titulo": "Equipes da Baluarte: ALFA a TANGO",
+      "titulo": "Equipes da Baluarte: ALFA a UNIFORM",
       "original": "originais/Equipes ALFA e BRAVO e CHARLIE e DELTA e ECHO e Foxtrott e Golf e Hotel e India e  Juliett e Kilo e Mike e November e Oscar e Papa e Quebec e Romeo e   Sierra.md",
       "pasta": "historias/equipes-da-baluarte",
-      "bytes": 11198917,
-      "linhas": 2760,
-      "sha256": "c695b935b2aa5f38fe202590daf83af7ef13ea4f0feaaed6c0b32d0c70da317e",
+      "bytes": 11199639,
+      "linhas": 2776,
+      "sha256": "f76531f7fb3800c1352d41cf04f201ba2060528ab9f62a797f6268ea921feba6",
       "partes": [
         {
           "ordem": 0,
@@ -533,10 +543,20 @@
         },
         {
           "ordem": 21,
-          "arquivo": "22-imagens-dados-embutidos.md",
+          "arquivo": "22-uniform.md",
+          "titulo": "UNIFORM",
+          "tipo": "texto",
+          "linha_inicial": 2728,
+          "linhas": 16,
+          "bytes": 722,
+          "sha256": "180e9594a726ca7168163b35818f16e441ca37d4345c2af3f24f338f4ea1c2a0"
+        },
+        {
+          "ordem": 22,
+          "arquivo": "23-imagens-dados-embutidos.md",
           "titulo": "Imagens (dados embutidos)",
           "tipo": "imagens",
-          "linha_inicial": 2728,
+          "linha_inicial": 2744,
           "linhas": 33,
           "bytes": 11075490,
           "sha256": "4462ff875d14127747902e26b42d88387c221b18b53b0adf3954767edea1a3d3"
