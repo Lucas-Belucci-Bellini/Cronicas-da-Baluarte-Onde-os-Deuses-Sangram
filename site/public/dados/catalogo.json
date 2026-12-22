@@ -4,9 +4,9 @@
       "id": "cronicas-da-baluarte",
       "titulo": "Crônicas da Baluarte: Onde os Deuses Sangram",
       "original": "originais/Crônicas de Baluarte_ Onde os Deuses Sangram.md.md",
-      "bytes": 15100325,
-      "linhas": 325628,
-      "sha256": "e4835fcb1ae62a4c004070ff79d02214c496127baef41e4fcbea1cfc34127cdf",
+      "bytes": 15178202,
+      "linhas": 328055,
+      "sha256": "f061db6a2c861e849a121794781852b8ca783bfdbf1d0d6aae0c9f2ebf36d09a",
       "partes": [
         {
           "arquivo": "01-a-chegada-do-caos.md",
@@ -12195,10 +12195,10 @@
         {
           "arquivo": "33-herois-alem-das-individualidades-iii.md",
           "titulo": "Heróis Além das Individualidades III",
-          "bytes": 321080,
-          "linhas": 9688,
+          "bytes": 398957,
+          "linhas": 12115,
           "linha_inicial": 315941,
-          "sha256": "14db74f1b5552640e6466b2dfc239c59ddc6d7a2f8da215d180cdf2a71b09039",
+          "sha256": "5a68da41e356e3771be202710b49327b1dc101411056f8f2ac15a776743f808b",
           "extra": false,
           "capitulos": [
             {
@@ -12589,6 +12589,96 @@
               "t": "Capítulo 65 — O quarto que falta",
               "n": "65",
               "p": 938,
+              "x": false
+            },
+            {
+              "t": "Capítulo 66 — Ninguém responde",
+              "n": "66",
+              "p": 871,
+              "x": false
+            },
+            {
+              "t": "Capítulo 67 — Quanto tempo ia demorar",
+              "n": "67",
+              "p": 862,
+              "x": false
+            },
+            {
+              "t": "Capítulo 68 — A janela",
+              "n": "68",
+              "p": 834,
+              "x": false
+            },
+            {
+              "t": "Capítulo 69 — Quem já usou",
+              "n": "69",
+              "p": 978,
+              "x": false
+            },
+            {
+              "t": "Capítulo 70 — O planeta dentro do planeta",
+              "n": "70",
+              "p": 912,
+              "x": false
+            },
+            {
+              "t": "Capítulo 71 — Quem tiver coragem",
+              "n": "71",
+              "p": 986,
+              "x": false
+            },
+            {
+              "t": "Capítulo 72 — A proposta",
+              "n": "72",
+              "p": 849,
+              "x": false
+            },
+            {
+              "t": "Capítulo 73 — Golpe final",
+              "n": "73",
+              "p": 861,
+              "x": false
+            },
+            {
+              "t": "Capítulo 74 — Botas",
+              "n": "74",
+              "p": 866,
+              "x": false
+            },
+            {
+              "t": "Capítulo 75 — Mil quinhentos e quarenta",
+              "n": "75",
+              "p": 808,
+              "x": false
+            },
+            {
+              "t": "Capítulo 76 — Todos contra a U.A.",
+              "n": "76",
+              "p": 725,
+              "x": false
+            },
+            {
+              "t": "Capítulo 77 — Uma a mais",
+              "n": "77",
+              "p": 945,
+              "x": false
+            },
+            {
+              "t": "Capítulo 78 — Os últimos dez",
+              "n": "78",
+              "p": 918,
+              "x": false
+            },
+            {
+              "t": "Capítulo 79 — Setecentas e doze perguntas",
+              "n": "79",
+              "p": 919,
+              "x": false
+            },
+            {
+              "t": "Capítulo 80 — A porta fica aberta",
+              "n": "80",
+              "p": 924,
               "x": false
             }
           ]
@@ -13922,14 +14012,14 @@
     }
   ],
   "verificacao": {
-    "quando": "2026-12-22T23:21:19.662Z",
+    "quando": "2026-12-22T23:27:36.288Z",
     "por": "site/scripts/preparar.ts",
     "historias": [
       {
         "id": "cronicas-da-baluarte",
         "ok": true,
-        "bytes": 15100325,
-        "sha256": "e4835fcb1ae62a4c004070ff79d02214c496127baef41e4fcbea1cfc34127cdf",
+        "bytes": 15178202,
+        "sha256": "f061db6a2c861e849a121794781852b8ca783bfdbf1d0d6aae0c9f2ebf36d09a",
         "partes": 33
       },
       {
