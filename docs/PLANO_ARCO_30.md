@@ -24,6 +24,8 @@ Kaneki abre a cela de Hinami, disposto a ficar para trás. Yomo protege os sobri
 
 **A chegada.** A nave fica no espaço e a Baluarte cai de cápsula, já matando, com todas as sirenes tocando (caps. 22 e 23). Optimus Prime e Shockwave arrancam o teto e o jogam na baía. Pelo buraco, cada um entra do seu jeito: Slayer, Kratos, Dante e Vergil no pulo; Wolf, ALFA, QUEBEC e PAPA de rapel. Ayato, Yomo, Touka e Banjou saem do canal pela tampa do pátio e pulam junto. Quem larga a arma ou está ferido fica vivo.
 
+**Quem está onde.** Na Cochlea descem ALFA (Slayer, Annette, Dante, Vergil, Price), QUEBEC (Lindow, Sakuya, Soma, Lenka), PAPA (Rokuro, Benio, Mayura, Shimon, Kamui), BRAVO (Ford Brody), Chris com o Wolf, Kratos, Optimus, Shockwave, Bumblebee e BT-7274 com Jack Cooper. Sam Fisher fica no Distrito 20 com a filha de Mori, no rádio (cap. 36). Ninguém da Baluarte pisa em Rushima: Hampton e Morales, da BRAVO, esperam num barco de pesca (caps. 32 e 35). O cais da ilha é da CCG, com Shinohara (caps. 29 a 31).
+
 **Arima antes da invasão.** Às quatro e dez da quarta, retira a IXA consertada no almoxarifado da Cochlea, deixa o destino em branco e não avisa ninguém (cap. 20). Era esperado no navio-comando às cinco e meia. Hirako acha o canhoto do conserto e vai atrás com o Esquadrão Zero. A Coruja só entra no capítulo 43.
 
 **Hinami e Ken.** No capítulo 38, Hinami percebe que ele só prometeu levar a folha. A conversa se completa no 47. Ryoko morreu no arco 27, capítulo 46, do golpe de Mado. É por isso que Hinami não aceita tirar mais ninguém da conta antes de dormir. O capítulo 59 segue o arco 27, capítulos 45 a 47: Mado fere Ryoko de manhã, ela morre às 16h20, e à noite, debaixo da ponte, Hinami escolhe parar.

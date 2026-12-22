@@ -261870,7 +261870,11 @@ Slayer não usou corda. Pulou da borda com o fuzil já apontado e caiu de pé no
 
 Foi de cabeça, de braços abertos, atirando pra baixo a queda inteira. Vergil deu um passo pra fora do terraço como quem desce da calçada. Touka piscou e ele já estava dois anéis abaixo, do outro lado do vão, guardando a espada, no meio de uma correria de uniformes brancos que ainda não tinha entendido de onde ele viera.
 
-Em volta do buraco, os ganchos morderam o concreto. Trinta cordas caíram ao mesmo tempo. Chris foi na primeira, com o Wolf, descendo de costas e atirando por entre as próprias botas. A ALFA de Annette desceu ao lado. Lenka conferiu o mosquetão de Soma, Soma conferiu o de Sakuya, e Lindow, que não tinha conferido nada, já estava na metade do caminho com um cigarro apagado na boca.
+Em volta do buraco, os ganchos morderam o concreto. Trinta cordas caíram ao mesmo tempo. Chris foi na primeira, com o Wolf, descendo de costas e atirando por entre as próprias botas. A ALFA desceu ao lado, com Annette de branco na ponta e Price logo acima dela, o charuto apagado preso nos dentes.
+
+Na QUEBEC, Lenka conferiu o mosquetão de Soma, Soma conferiu o de Sakuya, e Lindow, que não tinha conferido nada, já estava na metade do caminho com um cigarro apagado na boca.
+
+A BRAVO tinha ficado com a corda mais perto da parede. Ford Brody desceu contando os andares em voz baixa. Trazia no colete o desenho que a filha de Mori tinha feito do pai, pra não errar de guarda.
 
 **Rokuro:**
 
@@ -264138,23 +264142,43 @@ Mutsuki tinha passado aquela hora inteira esfregando a fita das mãos contra uma
 
 Ele se virou.
 
-No cais, Ford Brody recebeu a notícia de que os Quinx ainda estavam procurando um companheiro. Sam Fisher estava sentado perto de uma embarcação, ajudando um funcionário da ilha a entender por que havia tanta gente desconhecida chegando.
+No cais, Shinohara tinha recebido pelo rádio a notícia de que os Quinx ainda procuravam um companheiro. O barqueiro que trouxera as maletas esperava na frente dele, de boné na mão, olhando um buraco do tamanho de uma melancia no casco do próprio barco.
 
-— Vocês são da CCG? — perguntou o funcionário.
+**Barqueiro:**
 
-— Não — respondeu Ford.
+— Quem é que vai pagar por isso?
 
-— Então quem vai pagar pelo barco?
+**Shinohara:**
 
-Sam olhou para Ford.
+— A CCG.
 
-— Finalmente alguém fazendo as perguntas importantes.
+**Barqueiro:**
 
-Ford deixou escapar uma risada. O funcionário, entretanto, continuava esperando uma resposta.
+— Da última vez vocês disseram a mesma coisa.
 
-— A gente resolve isso depois. Primeiro precisamos trazer as pessoas de volta.
+**Shinohara:**
 
-Uma médica da Baluarte apareceu com roupas secas e perguntou se havia notícias dos desaparecidos. Ford negou. Ela deixou as roupas perto da entrada e foi atender os demais passageiros.
+— E pagaram?
+
+**Barqueiro:**
+
+— Metade.
+
+Shinohara tirou a carteira do bolso molhado, olhou o que tinha dentro e entregou a carteira inteira.
+
+**Shinohara:**
+
+— Essa é a outra metade. Ele ainda flutua?
+
+**Barqueiro:**
+
+— Se alguém for tirando a água.
+
+**Shinohara:**
+
+— Então não vai embora. Tem três crianças minhas do outro lado da ilha e uma tá sumida.
+
+O barqueiro contou o dinheiro, devolveu a carteira e foi buscar um balde.
 
 Do outro lado da ilha, Urie ainda não sabia que havia gente esperando por eles.
 
@@ -264480,17 +264504,17 @@ Juuzou ajudou a deitar Hanbee em cima dela, com cuidado, segurando a cabeça.
 
 Ajeitou o saco de batatas em cima do peito de Hanbee, de novo, como se fosse uma coisa importante, e foi andando na frente da maca, em direção ao cais, sem olhar pra trás.
 
-No cais, Ford Brody recebeu a maca junto de uma médica. Juuzou acompanhou os dois até Hanbee estar acomodado.
+No cais, Shinohara segurou a lancha com o joelho bom enquanto subiam a maca. Um médico da CCG cortou a camisa de Hanbee e se debruçou em cima dele.
 
-**Ford:**
+**Shinohara:**
 
-— Você também precisa de atendimento?
+— E você, Juuzou? Tá machucado?
 
 **Juuzou:**
 
 — Preciso saber se ele vai ficar bem.
 
-A médica explicou que ainda estava avaliando Hanbee. Juuzou assentiu e permaneceu ao lado do companheiro. Ford ofereceu uma cadeira. Ele colocou o saco de batatas no assento.
+O médico respondeu que ainda estava vendo. Juuzou fez que sim e continuou onde estava. Shinohara virou uma caixa de maletas de lado pra ele se sentar. Juuzou pôs o saco de batatas em cima dela.
 
 **Hanbee:**
 
@@ -264500,7 +264524,7 @@ A médica explicou que ainda estava avaliando Hanbee. Juuzou assentiu e permanec
 
 — Depende de quanto tempo você demorar.
 
-Hanbee riu baixinho. Ford afastou-se para dar espaço à médica.
+Hanbee riu baixinho. Shinohara se afastou um pouco e ficou de costas, olhando o mar, até a garganta desapertar.
 
 <!-- fim do capítulo 30 -->
 
@@ -264664,31 +264688,27 @@ Akira chegou até ele de joelhos. Pôs a mão no pescoço dele, procurando o pul
 
 Ela tirou a mão.
 
-Perto da costa, uma investigadora da CCG reconheceu o uniforme de um colega entre os recém-chegados e correu para ajudá-lo. Só depois reparou em Sam Fisher, que vinha acompanhando o grupo.
+Na areia, uma investigadora reconheceu um colega entre os que voltavam do pátio e correu pra ajudar. Passou o braço dele pelo pescoço. Só então contou os que vinham atrás, e contou de novo.
 
-— Ele é um dos nossos — disse ela.
+**Investigadora:**
 
-— Eu imaginei.
+— Shinohara. A Mado não voltou.
 
-— E vocês?
+Shinohara olhou pro alto da ilha. Uma coluna de vapor subia de trás dos armazéns, reta, sem vento que a entortasse. Tinha conhecido o pai dela. Tinha visto aquela menina de uniforme de escola, esperando num corredor da CCG com uma pasta no colo.
 
-Sam apontou para Ford, que conversava com os responsáveis pelas embarcações.
+**Investigadora:**
 
-— Estamos ajudando quem precisa sair daqui.
+— Ontem a gente brigou por causa de uma vaga no barco. Eu queria ir na janela.
 
-A investigadora olhou para o interior da ilha. Ainda havia colegas por lá. Entre eles, pessoas com quem discutira na véspera por motivos que agora pareciam ridículos.
+**Shinohara:**
 
-— A Mado não voltou.
+— E quem ficou com a janela?
 
-Ford ouviu o nome quando se aproximou.
+**Investigadora:**
 
-— Akira Mado?
+— Eu.
 
-Ela assentiu, surpresa por ele reconhecer a investigadora.
-
-— Conhecemos o nome — explicou Ford. — Ainda não temos notícias dela.
-
-A mulher permaneceu olhando para a ilha. Sam não tentou preencher o silêncio com promessas. Ficou ao lado dela até que outro grupo chegasse ao cais.
+Ele não tinha o que dizer sobre aquilo. Ficou do lado dela até o grupo seguinte aparecer na curva dos armazéns, e os dois contaram juntos.
 
 ### Você viu
 
@@ -266956,7 +266976,7 @@ Ken virou. Touka tinha tirado do bolso a folha de Hinami. Tinha mostrado a folha
 
 Ken pegou a folha no ar.
 
-Sam Fisher encontrou Ford Brody junto a um grupo de funcionários da prisão que aguardavam atendimento. Um deles ainda vestia o uniforme da CCG e mantinha os olhos baixos sempre que algum ghoul passava.
+Price encontrou Ford Brody junto a um grupo de funcionários da prisão que aguardavam atendimento. Um deles ainda vestia o uniforme da CCG e mantinha os olhos baixos sempre que algum ghoul passava.
 
 Ford ofereceu-lhe água.
 
@@ -266968,11 +266988,11 @@ O homem aceitou a garrafa, mas não bebeu imediatamente.
 
 Uma das pessoas libertadas reconheceu o funcionário. Parou, olhou para ele e seguiu em frente sem dizer nada. Ford percebeu a tensão e deu espaço aos dois.
 
-Sam acompanhou com os olhos a mulher até ela desaparecer entre os demais sobreviventes.
+Price acompanhou com os olhos a mulher até ela desaparecer entre os demais sobreviventes.
 
 — Vai levar tempo — disse Ford.
 
-Sam assentiu. Nenhum deles tentou transformar aquele encontro numa reconciliação que ainda não existia.
+Price assentiu. Nenhum dos dois tentou transformar aquele encontro numa reconciliação que ainda não existia.
 
 ### Isolamento
 
