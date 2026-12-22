@@ -4,9 +4,9 @@
       "id": "cronicas-da-baluarte",
       "titulo": "Crônicas da Baluarte: Onde os Deuses Sangram",
       "original": "originais/Crônicas de Baluarte_ Onde os Deuses Sangram.md.md",
-      "bytes": 14993210,
-      "linhas": 322430,
-      "sha256": "2ac5e0f6a58de859f026cf22d196d19b4c8e81e8cab41a8adbbfc10e7bce24a0",
+      "bytes": 15045662,
+      "linhas": 323883,
+      "sha256": "04e3bc18ba34f5910a680c8d526eb2b073f3f8b5ca02f8456a9f9e476ee99e4f",
       "partes": [
         {
           "arquivo": "01-a-chegada-do-caos.md",
@@ -12195,10 +12195,10 @@
         {
           "arquivo": "33-herois-alem-das-individualidades-iii.md",
           "titulo": "Heróis Além das Individualidades III",
-          "bytes": 213965,
-          "linhas": 6490,
+          "bytes": 266417,
+          "linhas": 7943,
           "linha_inicial": 315941,
-          "sha256": "8ed301e99c728b643690adefa1637b9c9cd836b781465b916cdf186015f6bfb8",
+          "sha256": "c142a730a7133bad5d8cc6f5a84f11b6238d37cd3a9cd508dc5da96594f372e7",
           "extra": false,
           "capitulos": [
             {
@@ -12210,7 +12210,7 @@
             {
               "t": "Capítulo 2 — Artigo primeiro",
               "n": "2",
-              "p": 879,
+              "p": 876,
               "x": false
             },
             {
@@ -12234,7 +12234,7 @@
             {
               "t": "Capítulo 6 — Conta de luz",
               "n": "6",
-              "p": 864,
+              "p": 863,
               "x": false
             },
             {
@@ -12252,7 +12252,7 @@
             {
               "t": "Capítulo 9 — Dentro do ônibus",
               "n": "9",
-              "p": 1026,
+              "p": 1025,
               "x": false
             },
             {
@@ -12264,7 +12264,7 @@
             {
               "t": "Capítulo 11 — Cinco e vinte",
               "n": "11",
-              "p": 988,
+              "p": 987,
               "x": false
             },
             {
@@ -12318,7 +12318,7 @@
             {
               "t": "Capítulo 20 — A conta que não fecha",
               "n": "20",
-              "p": 847,
+              "p": 845,
               "x": false
             },
             {
@@ -12456,13 +12456,73 @@
             {
               "t": "Capítulo 43 — Não",
               "n": "43",
-              "p": 854,
+              "p": 883,
               "x": false
             },
             {
               "t": "Capítulo 44 — Entrega",
               "n": "44",
               "p": 845,
+              "x": false
+            },
+            {
+              "t": "Capítulo 45 — Onze minutos",
+              "n": "45",
+              "p": 776,
+              "x": false
+            },
+            {
+              "t": "Capítulo 46 — A outra mão",
+              "n": "46",
+              "p": 949,
+              "x": false
+            },
+            {
+              "t": "Capítulo 47 — Os dois velhos",
+              "n": "47",
+              "p": 1019,
+              "x": false
+            },
+            {
+              "t": "Capítulo 48 — Você vem?",
+              "n": "48",
+              "p": 852,
+              "x": false
+            },
+            {
+              "t": "Capítulo 49 — Embaixo",
+              "n": "49",
+              "p": 961,
+              "x": false
+            },
+            {
+              "t": "Capítulo 50 — Reflexo residual",
+              "n": "50",
+              "p": 902,
+              "x": false
+            },
+            {
+              "t": "Capítulo 51 — O homem magro",
+              "n": "51",
+              "p": 996,
+              "x": false
+            },
+            {
+              "t": "Capítulo 52 — Do fundo",
+              "n": "52",
+              "p": 870,
+              "x": false
+            },
+            {
+              "t": "Capítulo 53 — Lado a lado",
+              "n": "53",
+              "p": 913,
+              "x": false
+            },
+            {
+              "t": "Capítulo 54 — Agora é a sua vez",
+              "n": "54",
+              "p": 894,
               "x": false
             }
           ]
@@ -13796,14 +13856,14 @@
     }
   ],
   "verificacao": {
-    "quando": "2026-12-22T23:11:28.979Z",
+    "quando": "2026-12-22T23:16:07.710Z",
     "por": "site/scripts/preparar.ts",
     "historias": [
       {
         "id": "cronicas-da-baluarte",
         "ok": true,
-        "bytes": 14993210,
-        "sha256": "2ac5e0f6a58de859f026cf22d196d19b4c8e81e8cab41a8adbbfc10e7bce24a0",
+        "bytes": 15045662,
+        "sha256": "04e3bc18ba34f5910a680c8d526eb2b073f3f8b5ca02f8456a9f9e476ee99e4f",
         "partes": 33
       },
       {
