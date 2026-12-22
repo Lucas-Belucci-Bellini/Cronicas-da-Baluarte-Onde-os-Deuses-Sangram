@@ -4,9 +4,9 @@
       "id": "cronicas-da-baluarte",
       "titulo": "Crônicas da Baluarte: Onde os Deuses Sangram",
       "original": "originais/Crônicas de Baluarte_ Onde os Deuses Sangram.md.md",
-      "bytes": 14250320,
-      "linhas": 300115,
-      "sha256": "2158d1ed8932e5ac0e1a5101bd7d618658577be608ed74e7525d8007099e4995",
+      "bytes": 14250815,
+      "linhas": 300119,
+      "sha256": "b933f2bd2418d27f63cf8f2fdf184afc8e04811cf82cae225e5e2c046f5836ef",
       "partes": [
         {
           "arquivo": "01-a-chegada-do-caos.md",
@@ -11183,10 +11183,10 @@
         {
           "arquivo": "31-herois-alem-das-individualidades.md",
           "titulo": "Heróis Além das Individualidades",
-          "bytes": 499190,
-          "linhas": 16683,
+          "bytes": 499685,
+          "linhas": 16687,
           "linha_inicial": 283433,
-          "sha256": "f4ee77d08218ef582195e13e77945cb1250739c6cbd3a84bb0666643f6ec7779",
+          "sha256": "54bd2b031f81a7bdc91c77ba6115033493b7f8939888fbc35589bd7ed2b916c3",
           "extra": false,
           "capitulos": [
             {
@@ -11312,7 +11312,7 @@
             {
               "t": "Capítulo 21 — A luva de novo",
               "n": "21",
-              "p": 1057,
+              "p": 1102,
               "x": false
             },
             {
@@ -11348,7 +11348,7 @@
             {
               "t": "Capítulo 27 — A prova deles",
               "n": "27",
-              "p": 1270,
+              "p": 1295,
               "x": false
             },
             {
@@ -11366,7 +11366,7 @@
             {
               "t": "Capítulo 30 — O último é expulso",
               "n": "30",
-              "p": 1349,
+              "p": 1362,
               "x": false
             },
             {
@@ -13000,14 +13000,14 @@
     }
   ],
   "verificacao": {
-    "quando": "2026-12-22T18:01:13.677Z",
+    "quando": "2026-12-22T18:03:27.295Z",
     "por": "site/scripts/preparar.ts",
     "historias": [
       {
         "id": "cronicas-da-baluarte",
         "ok": true,
-        "bytes": 14250320,
-        "sha256": "2158d1ed8932e5ac0e1a5101bd7d618658577be608ed74e7525d8007099e4995",
+        "bytes": 14250815,
+        "sha256": "b933f2bd2418d27f63cf8f2fdf184afc8e04811cf82cae225e5e2c046f5836ef",
         "partes": 31
       },
       {
