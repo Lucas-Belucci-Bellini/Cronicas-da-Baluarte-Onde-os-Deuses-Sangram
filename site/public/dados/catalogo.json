@@ -4,9 +4,9 @@
       "id": "cronicas-da-baluarte",
       "titulo": "Crônicas da Baluarte: Onde os Deuses Sangram",
       "original": "originais/Crônicas de Baluarte_ Onde os Deuses Sangram.md.md",
-      "bytes": 14248418,
-      "linhas": 300079,
-      "sha256": "f39ddd990fe2e8656b1af7baec07716f9840a7a2bb0935826138cee6f62995e2",
+      "bytes": 14250320,
+      "linhas": 300115,
+      "sha256": "2158d1ed8932e5ac0e1a5101bd7d618658577be608ed74e7525d8007099e4995",
       "partes": [
         {
           "arquivo": "01-a-chegada-do-caos.md",
@@ -11183,10 +11183,10 @@
         {
           "arquivo": "31-herois-alem-das-individualidades.md",
           "titulo": "Heróis Além das Individualidades",
-          "bytes": 497288,
-          "linhas": 16647,
+          "bytes": 499190,
+          "linhas": 16683,
           "linha_inicial": 283433,
-          "sha256": "8c1b673dd350f9592ade5ca544078b9f505dcdcbb6bbc8c6ac6703e0e4f45bec",
+          "sha256": "f4ee77d08218ef582195e13e77945cb1250739c6cbd3a84bb0666643f6ec7779",
           "extra": false,
           "capitulos": [
             {
@@ -11216,7 +11216,7 @@
             {
               "t": "Capítulo 5 — Oito em cada dez",
               "n": "5",
-              "p": 975,
+              "p": 1193,
               "x": false
             },
             {
@@ -11378,7 +11378,7 @@
             {
               "t": "Capítulo 32 — Isso não é individualidade",
               "n": "32",
-              "p": 1155,
+              "p": 1207,
               "x": false
             },
             {
@@ -11420,7 +11420,7 @@
             {
               "t": "Capítulo 39 — Gelo",
               "n": "39",
-              "p": 1132,
+              "p": 1147,
               "x": false
             },
             {
@@ -11432,7 +11432,7 @@
             {
               "t": "Capítulo 41 — O pai",
               "n": "41",
-              "p": 1132,
+              "p": 1136,
               "x": false
             },
             {
@@ -11606,7 +11606,7 @@
             {
               "t": "Capítulo 70 — \"Bom, demorou demais, Símbolo da Paz\"",
               "n": "70",
-              "p": 944,
+              "p": 942,
               "x": false
             },
             {
@@ -11654,7 +11654,7 @@
             {
               "t": "Capítulo 78 — A 1-A pergunta",
               "n": "78",
-              "p": 1172,
+              "p": 1215,
               "x": false
             },
             {
@@ -13000,14 +13000,14 @@
     }
   ],
   "verificacao": {
-    "quando": "2026-12-22T17:46:17.282Z",
+    "quando": "2026-12-22T18:01:13.677Z",
     "por": "site/scripts/preparar.ts",
     "historias": [
       {
         "id": "cronicas-da-baluarte",
         "ok": true,
-        "bytes": 14248418,
-        "sha256": "f39ddd990fe2e8656b1af7baec07716f9840a7a2bb0935826138cee6f62995e2",
+        "bytes": 14250320,
+        "sha256": "2158d1ed8932e5ac0e1a5101bd7d618658577be608ed74e7525d8007099e4995",
         "partes": 31
       },
       {
