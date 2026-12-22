@@ -295973,3 +295973,1637 @@ E uma voz abafada, lá de dentro, disse:
 — ...e aí eu falei pra ele, "meu filho, isso não é uma *torneira*!" Alô? Gente? Tá escuro aqui. Eu tô falando sozinho há *vinte minutos*?
 
 <!-- fim do capítulo 60 -->
+
+## Capítulo 61 — Wade
+
+### Entrega especial
+
+O restinho de névoa se abriu por baixo, como um saco furado, e um homem de vermelho caiu na praça de costas.
+
+Caiu exatamente no meio. De um lado estavam as vinte equipes. Do outro, os capangas, o Nomu e o homem das mãos. Ele ficou deitado, olhando a cúpula, e depois virou a cabeça pra direita. Virou pra esquerda.
+
+**Deadpool:**
+
+— Puxa — disse Wade. — Vocês fizeram uma festa e ninguém avisou o cara preso no banheiro.
+
+Ninguém respondeu.
+
+**Shigaraki:**
+
+— Kurogiri. O que é *isso*?
+
+**Kurogiri:**
+
+— Não consegui retirá-lo — disse a névoa, com alguma vergonha. — Tentei várias vezes.
+
+**Deadpool:**
+
+— O senhor tem que ver essa sua umidade. Dá mofo. — Ele se levantou, batendo o pó. Foi aí que viu a mão preta, e o que havia dentro dela. A voz continuou igual, leve, alta. Só o corpo parou. — Ah. O professor.
+
+**Shigaraki:**
+
+— Mais um passo e ele morre.
+
+**Deadpool:**
+
+— Não, não, tá certíssimo! Nem precisa falar! Refém é refém, tem etiqueta. — Wade tinha levantado as duas mãos. Por cima do ombro do Shigaraki, dava pra ver o lago. No lago havia três cabeças. A do meio era verde. Não ficou olhando. — Posso só fazer uma pergunta? É rápida. É sobre a sua roupa.
+
+**Shigaraki:**
+
+— O quê?
+
+**Deadpool:**
+
+— As mãos.
+
+O homem coçou o pescoço.
+
+**Deadpool:**
+
+— São *quantas*? Eu contei quatorze. É número par, então acho que são pares. Mas aí a da cara é de quem? Porque, olha, eu também uso máscara, eu entendo o conceito. Mas eu não uso a mão de *outra pessoa*, entende? Você lava? Cada uma tem um creme?
+
+**Shigaraki:**
+
+— Cala a boca.
+
+**Deadpool:**
+
+— Quando você espirra, ela *sente*?
+
+**Shigaraki:**
+
+— CALA A BOCA!
+
+Shigaraki tinha virado o corpo inteiro pra ele.
+
+Era a primeira vez, em cinco minutos, que ele ficava de costas pra água.
+
+### Quinze contra um
+
+**Shigaraki:**
+
+— Matem esse — disse. — Vocês. Todos. *Matem esse aí.*
+
+Os quinze capangas se entreolharam. Em volta deles havia robôs, tanques, uma mulher com uma foice e um exército de sombras em fila. Mas o de vermelho estava sozinho, no meio, e era o único do tamanho deles. Dava até alívio.
+
+**Price:**
+
+— Ninguém entra — disse Price no rádio, muito baixo. — Deixa ele.
+
+**Lindow:**
+
+— *Ele dá conta?*
+
+**Price:**
+
+— Ele tá fazendo barulho. É disso que eu preciso.
+
+O primeiro veio com um porrete. Wade se abaixou, e o porrete acertou o segundo.
+
+**Deadpool:**
+
+— Senhoras e senhores, BOA TARDE! Falamos ao vivo da Unidade de Simulação de... como é mesmo que o Price não me deixou dizer? Temos aqui um rapaz com braço de lagosta! Qual é o seu nome, rapaz?
+
+**Vilão:**
+
+— Eu vou te *partir*...
+
+**Deadpool:**
+
+— Partir! Que nome forte! É de família?
+
+Não tinha tirado as espadas. Estavam cruzadas nas costas, e ele nem encostava nelas. Usava o cotovelo, o joelho, a testa. Usava os próprios vilões. Pegou um pelo cinto e o usou pra bater em outro, pedindo desculpas aos dois. Um sujeito de pele de pedra lhe deu um soco no queixo, e a cabeça dele girou bem mais do que uma cabeça deve girar.
+
+Ashido gritou, no alto da escada.
+
+Wade segurou a cabeça com as duas mãos e a girou de volta. *Clec.*
+
+**Deadpool:**
+
+— Agora sim. Eu tava com esse torcicolo desde o ônibus. — Deu um tapinha no rosto de pedra. — Meu caro, você devia cobrar.
+
+O de pedra se sentou no chão e pôs as mãos na nuca sem ninguém mandar.
+
+Shigaraki olhava aquilo tremendo. Coçava-se com as duas mãos. Atrás dele, na margem, a água se mexeu sem fazer barulho.
+
+*Isso, meu filho*, pensou Wade, com um pé no peito do homem-lagosta. *Devagarzinho. Continua assim.* E gritou mais alto.
+
+### Faltava um
+
+**Vilão:**
+
+— Todo mundo parado! PARADO! Ou eu frito a cabeça dele!
+
+Na montanha, tinha um homem que ninguém contara. Esperara debaixo da terra, embaixo da pedra onde a turma se sentara pra descansar. Agora estava de pé, com um braço em volta do pescoço de Kaminari. Da outra mão, colada na testa do garoto, saíam faíscas.
+
+**Kaminari:**
+
+— Uêêê... — disse Kaminari.
+
+Tinha usado todo o choque de uma vez, três minutos antes, com muito heroísmo, e agora estava com cara de quem viu um passarinho. Fazia joinha com as duas mãos.
+
+**Jiro:**
+
+— Ele tá *sem cérebro*! Solta ele!
+
+**Vilão:**
+
+— Eu também sou elétrico, menina. Não tenho prazer nisso. Vocês dois, joguem as armas. Você, o ruivo, esse arco. A de rabo de cavalo, mão na cabeça.
+
+Shirou baixou o arco. Yaoyorozu levantou as mãos devagar. Jiro tentava esticar o fio da orelha até a caixa de som da bota, um centímetro por vez, olhando pro lado e assobiando mal.
+
+**Vilão:**
+
+— Você também, a do fone! Acha que eu sou idiota?
+
+**Jiro:**
+
+— ...Valia tentar.
+
+**Vilão:**
+
+— Eu vou sair daqui andando. Vocês vão ficar quietinhos. E quando eu chegar lá embaixo... — O homem parou. Tinha contado de novo. — Vocês não eram cinco?
+
+**Leon:**
+
+— Éramos — disse uma voz atrás da orelha dele.
+
+O homem não chegou a se virar. Sentiu uma coisa fria encostar na nuca. Não era uma arma. Era o fundo de uma latinha de café, mas isso ele só descobriria muito mais tarde, pelo jornal.
+
+**Leon:**
+
+— Eu vou te contar uma coisa. — Leon falava baixo, quase com pena. — Eu já tive um primeiro dia assim. Tudo dando errado, monstro pra todo lado, e eu era da idade errada pra estar ali. Então eu tenho um carinho *enorme* por esses quatro. Tira a mão da testa do garoto.
+
+As faíscas sumiram.
+
+**Leon:**
+
+— Agora deita. Isso. Você viu como foi fácil?
+
+Kaminari escorregou pro chão e ficou sorrindo pro céu. Jiro o pegou pela gola, com o rosto escondido no cabelo.
+
+**Jiro:**
+
+— Idiota — disse ela. — *Idiota*. — Mas não soltou a gola.
+
+**Leon:**
+
+— *Montanha* — disse Leon no rádio. — *Agora são vinte e um.*
+
+<!-- fim do capítulo 61 -->
+
+## Capítulo 62 — Dante
+
+### Três dentro d'água
+
+O plano tinha quatro partes, e Midoriya só gostava de uma.
+
+**Midoriya:**
+
+— *O Nomu não pensa* — sussurrava. A água lhe chegava na boca. — *Ele falou isso. Ele só faz o que mandam. Mandaram segurar. Então ele vai segurar. Ele não vai apertar se a gente chegar, porque ninguém mandou apertar.*
+
+**Mineta:**
+
+— *E SE ELE APERTAR?!*
+
+**Midoriya:**
+
+— *Só se mandarem. A gente precisa que não mandem. Uns cinco segundos.* — Olhou as bolinhas na cabeça do Mineta. — *Você consegue acertar uma boca?*
+
+Mineta parou de tremer. Era tão pequeno que só os olhos e as bolinhas ficavam de fora. Olhou a nuca do homem das mãos, a uns dez metros, e engoliu um tanto de lago.
+
+**Mineta:**
+
+— *Eu acertava a lixeira do fundo da sala* — disse. — *Todo dia. No ginásio. Era a única coisa em que eu era bom.*
+
+**Asui:**
+
+— *Eu puxo o professor.*
+
+**Midoriya:**
+
+— *E eu seguro os dedos.*
+
+**Asui:**
+
+— *Os dedos do Nomu, Midoriya?*
+
+**Midoriya:**
+
+— *É a parte de que eu não gosto.*
+
+No meio da praça, Wade perguntava ao homem-lagosta se ele já tinha pensado em trabalhar com manteiga.
+
+**Midoriya:**
+
+— *Agora.*
+
+### Cinco segundos
+
+*Um.*
+
+Saíram da água agachados, pingando. Ninguém gritou. Duzentas pessoas viram, e as duzentas, num acordo que ninguém combinou, continuaram olhando pro outro lado. O robô de dez metros começou a examinar uma árvore.
+
+*Dois.*
+
+**Mineta:**
+
+— Ei — disse Mineta. A voz falhou. — EI! CARA DE MÃO!
+
+Shigaraki se virou. Mineta já tinha arrancado a bolinha, e a testa dele sangrava. Atirou como quem atira uma vida inteira de papel amassado.
+
+Entrou direto entre os dedos cinzentos. Grudou nos lábios. Grudou na palma. O homem levou a mão até a boca por instinto, com um dedo levantado, e a mão grudou também.
+
+**Shigaraki:**
+
+— MMMF!
+
+**Mineta:**
+
+— EU ACERTEI! — berrou Mineta. — EU ACERTEI A *CARA* DELE!
+
+*Três.*
+
+A língua da Tsuyu passou por cima do ombro do Midoriya e deu duas voltas no peito do professor.
+
+*Quatro.*
+
+Midoriya chegou ao Nomu.
+
+De perto, aquilo tinha cheiro de hospital. O olho amarelo não olhou pra ele. Não olhava pra nada. O garoto pôs as duas mãos no polegar preto, grosso como a perna dele, apoiou o pé, abriu a força só numa fresta, bem controlada, e puxou.
+
+O dedo não se mexeu.
+
+Puxou mais. Os dois dedos quebrados gritaram. *Abre. Abre, por favor.* Não se mexeu.
+
+*Cinco.*
+
+O homem das mãos tinha arrancado a bolinha junto com um pedaço do lábio. Abriu a boca.
+
+**Shigaraki:**
+
+— NOMU...
+
+**Dante:**
+
+— Com licença, grandão — disse Dante.
+
+### Entrada
+
+Estava em cima do Nomu.
+
+Estava *em pé* em cima dele, com uma bota em cada ombro, bem na frente daquele cérebro exposto. O casaco vermelho ainda balançava, da velocidade. Caíam uns floquinhos de gelo da barra.
+
+Tinha posto alguma coisa na cara do monstro. Era um boné. Cobria os dois olhos.
+
+**Dante:**
+
+— Eu tinha preparado uma frase — explicou pro Midoriya, lá do alto. — Era boa. Aí eu cheguei e vocês já estavam fazendo tudo. Fiquei até sem jeito. — Desceu pelo braço preto feito quem desce um escorregador e agarrou o polegar por cima das mãos do garoto. — No três?
+
+**Midoriya:**
+
+— S-senhor Dante!
+
+**Dante:**
+
+— Três.
+
+A mão se abriu.
+
+Rangeu como porta de igreja. Dante abria um dedo de cada vez, sorrindo, com uma veia saltada na testa, e Midoriya puxava junto, de olhos fechados, com tudo o que cabia naquela fresta. *Clac.* O indicador. *Clac.* O do meio.
+
+**Dante:**
+
+— Tsuyu!
+
+A língua recuou. Aizawa saiu pela mão aberta e voou, mole, até os braços dela.
+
+**Shigaraki:**
+
+— NOMU! MATA! MATA ELES!
+
+A mão se fechou no ar com um estrondo. Tinha apanhado a ponta do casaco do Dante. Rasgou.
+
+Dante olhou o rasgo. Olhou o Nomu.
+
+**Dante:**
+
+— Esse era o *novo* — disse ele, magoado.
+
+### Quem carrega
+
+Eram uns oitenta metros até a escada.
+
+Midoriya segurava por baixo dos braços. Tsuyu, pelas pernas. Mineta corria embaixo, no meio, com as duas mãos espalmadas nas costas do professor, pra que não arrastasse no chão. Aizawa pesava mais do que parecia. A cabeça dele balançava.
+
+**Midoriya:**
+
+— Professor. Professor, a gente tá te levando. Aguenta. É só até a escada.
+
+Quatro capangas tinham escapado do Wade e vieram pela esquerda. Dante não chegou a parar. Andava de costas na frente dos três, com as mãos nos bolsos, como um guia de museu.
+
+**Dante:**
+
+— À nossa esquerda, temos quatro cavalheiros de um gosto duvidoso. — Abaixou-se. Uma lâmina passou por cima dele. Esticou o pé pra trás, sem olhar. — Três. Atenção ao degrau.
+
+Um maior veio por cima, com pedras no lugar dos punhos. Dante tirou da cintura uma pistola preta comprida, mirou, pensou melhor, e arremessou a pistola na cabeça dele.
+
+**Dante:**
+
+— Dois. Ela volta.
+
+A pistola voltou.
+
+**Mineta:**
+
+— POR QUE VOCÊ NÃO ATIRA?!
+
+**Dante:**
+
+— Na frente de criança?
+
+**Mineta:**
+
+— EU TÔ PEDINDO!
+
+Dante riu alto, com a cabeça pra trás. Midoriya, que não conseguia respirar, que tinha a mão em fogo e um professor nos braços, percebeu que estava rindo também. Percebeu que Tsuyu ria. Era um riso feio, de soluço. Mas as pernas pararam de tremer com ele, e os três correram mais depressa.
+
+*Ele faz de propósito*, entendeu o garoto. *Ele sempre fez de propósito.*
+
+Dentro dos braços deles, Aizawa abriu a boca. Saiu sangue primeiro. Depois saiu voz.
+
+**Aizawa:**
+
+— ...Quantos?
+
+**Midoriya:**
+
+— O quê, professor?
+
+**Aizawa:**
+
+— Quantos... da turma.
+
+Os três se olharam. Foi Tsuyu quem respondeu, porque era a única que ainda sabia usar a voz.
+
+**Asui:**
+
+— Todos, professor. O senhor segurou todos.
+
+O olho dele se fechou. Não chegou a ser um sorriso. Aizawa não tinha esse costume.
+
+<!-- fim do capítulo 62 -->
+
+## Capítulo 63 — Kratos
+
+### Terceira porta
+
+No alto da escadaria estavam os alunos.
+
+As equipes iam trazendo de cada zona. Vinham enrolados em cobertores, com fuligem, com lama, molhados. Uma moça loira de uniforme cinza, muito parecida com uma professora, passava com uma prancheta. Koda chegou montado num cavaleiro de sombra. Ojiro veio andando, com Rokuro pendurado no ombro, que tinha desmaiado de emoção.
+
+**Ashido:**
+
+— Quem falta? Quem *falta*?
+
+**Yaoyorozu:**
+
+— Iida foi buscar ajuda. Bakugo, Kirishima e Todoroki não vieram. E... — Yaoyorozu contava nos dedos, e os dedos tremiam. — O Midoriya. A Tsuyu. O Mineta.
+
+**Shoji:**
+
+— Eles estão ali — disse Shoji.
+
+Foram todos pro corrimão. Lá embaixo, pequenininhos, três colegas corriam com o professor nos braços.
+
+E do outro lado, pela lateral, vinham os capangas.
+
+Tinham sobrado oito. Eram os últimos soltos em toda a USJ. Já não obedeciam a ninguém nem lutavam por causa nenhuma. Tinham visto o que havia na praça e queriam ir embora. Só havia uma porta sem um tanque atravessado, que era aquela, no alto, no fim da escada. No caminho só tinha uns estudantes.
+
+**Vilão:**
+
+— Pega um! — gritou o da frente. — Pega qualquer um deles e a gente passa!
+
+Subiram correndo.
+
+Sato pôs-se na frente da Uraraka. Jiro puxou os fios. Do primeiro degrau ao último, dava uns oito segundos.
+
+**Kratos:**
+
+— Não corra.
+
+### O inspetor
+
+Alguém tinha ficado sentado no banco ao lado da porta. Já devia estar lá fazia algum tempo. Ninguém o vira chegar. Vários dos alunos, na confusão, tinham até se encostado nele, achando que era uma pilastra.
+
+Levantou-se.
+
+Usava ainda o crachá da U.A. *Kratos. Inspetor de corredor.* Pendia de uma fita azul, no meio de um peito onde caberiam umas nove fitas. A luva dele já estava desligada, e a pele tinha a cor da cinza. Uma faixa vermelha descia por cima do olho e continuava pelo ombro. Havia um machado nas costas. Ele não tocou no machado.
+
+Passou no meio dos alunos, devagar, afastando-os com as costas da mão, com muito cuidado. Parou no último degrau. Cruzou os braços.
+
+E foi só o que fez.
+
+O primeiro vilão tinha chegado ao décimo degrau. Era grande e tinha chifres. Havia trabalhado como segurança, cobrador e, durante um verão péssimo, domador. Achava que conhecia gente perigosa. Levantou a cabeça.
+
+Parou.
+
+O de trás bateu nele. O de trás do de trás também.
+
+**Vilão:**
+
+— Anda! O que foi?!
+
+**Chifrudo:**
+
+— ...
+
+**Vilão:**
+
+— É *um* cara!
+
+O dos chifres não sabia explicar. O homem no alto da escada não tinha feito careta. Não estava com raiva. Olhava pra eles do jeito como se olha o tempo, pra saber se vai chover. E o homem dos chifres teve de repente uma certeza muito tranquila, que lhe subiu pelos pés. Aquele ali já tinha estado na frente de coisas que queriam passar. Eram maiores do que aquele prédio. Algumas tinham templo. E não tinham passado.
+
+**Kratos:**
+
+— Há crianças aqui — disse Kratos.
+
+Não levantou a voz. O corrimão vibrou.
+
+**Kratos:**
+
+— Elas estão cansadas. Tiveram um dia ruim. — Olhou um por um os oito, até o último. — Vocês também. Sentem-se.
+
+O chifrudo se sentou.
+
+Os outros sete ainda ficaram uns três segundos em pé, por orgulho. Um baixinho no fundo tentou pensar num plano. Uma faca escorregou da mão de alguém e desceu a escada, degrau por degrau. *Tlim. Tlim. Tlim.* Todos a acompanharam com os olhos até ela parar.
+
+Sentaram-se.
+
+**Kratos:**
+
+— Em fila.
+
+Eles se ajeitaram em fila.
+
+### Só um minutinho
+
+**Ashido:**
+
+— Ele nem... — Ashido estava com a boca aberta. — Ele nem *descruzou os braços*.
+
+**Shoji:**
+
+— O coração dele não acelerou — disse Shoji, que ouvia essas coisas. — Nem uma vez.
+
+Kratos continuava de costas pra eles. Uraraka tinha as mãos pegajosas e secas, do sangue do Treze. Não conseguia abri-las direito. Fazia dez minutos que olhava pra elas. Percebeu uma coisa grande parada na sua frente, e uma garrafa de água.
+
+**Kratos:**
+
+— As mãos.
+
+Ela estendeu. Ele derramou a água devagar. Aqueles dedos podiam dar a volta nos dois pulsos dela, e esfregaram as palmas com um lenço, um dedo por vez, até a água pingar limpa.
+
+**Kratos:**
+
+— Você pressionou o ferimento?
+
+**Uraraka:**
+
+— E-eu... O Soap mandou, eu só...
+
+**Kratos:**
+
+— Quanto tempo?
+
+**Uraraka:**
+
+— Não sei. Até levarem ele.
+
+Kratos assentiu. Guardou o lenço molhado no cinto.
+
+**Kratos:**
+
+— Então ele vive — disse. — Você fez bem.
+
+Uraraka abriu a boca, e o rosto dela se desmanchou inteiro. Chorou feito criança pequena, de pé, com as mãos limpas penduradas. O inspetor não disse mais nada. Mudou um pouco de lugar, meio passo pro lado, de modo que quem estivesse lá embaixo, na escada, não pudesse ver.
+
+Os três chegaram logo depois, com o professor. Os vilões sentados encolheram as pernas pra deixar passar.
+
+**Mineta:**
+
+— Com licença — disse Mineta a eles, por puro reflexo.
+
+**Chifrudo:**
+
+— Toda.
+
+Ford Brody e outros dois já vinham com a maca. Tiraram Aizawa dos braços deles com um cuidado imenso. E foi nessa hora, de mãos vazias, quando dava pra pensar que tinha acabado, que Midoriya cometeu o erro de olhar pra trás.
+
+O senhor Slayer estava andando na direção do Nomu. Já não tinha refém nenhum entre os dois.
+
+Mas o homem das mãos não olhava pro senhor Slayer. Tinha um pedaço do lábio pendurado. Apontava pra cima, pro alto da escada, com o braço todo esticado, e o dedo tremia de tanto ódio.
+
+**Shigaraki:**
+
+— Foram *eles* — disse. — Foram aqueles pirralhos.
+
+<!-- fim do capítulo 63 -->
+
+## Capítulo 64 — O brinquedo
+
+### Uma ordem
+
+**Shigaraki:**
+
+— Nomu. As crianças.
+
+O ar estalou.
+
+Midoriya piscou. Quando a pálpebra subiu de novo, o Nomu já não estava na praça. Estava na escada, vinte degraus abaixo. O concreto dos degraus de baixo ainda estava no ar.
+
+*É mais rápido que o All Might*, pensou. Pensou com muita calma, porque o tempo tinha ficado comprido. Viu os oito vilões rolando pros lados. Viu o Kratos descruzar os braços e uma mão dele ir pras costas. Viu o casaco vermelho do Dante aparecer pela metade, ali embaixo. Viu o Treze numa maca, o professor noutra. Viu a Uraraka, ainda chorando, com o cabelo molhado grudado na cara.
+
+Viu que o Nomu vinha reto. E que, no meio do caminho entre ele e todos os outros, quem estava era Midoriya.
+
+Era sem querer. Era só porque tinha ficado olhando pra trás.
+
+*Os senhores são rápidos. Eles chegam. Eles com certeza chegam.*
+
+*E se chegarem um segundo depois?*
+
+Já tinha pensado aquilo uma vez, naquele dia, dentro da água.
+
+Mexeu-se.
+
+### Quem estava longe
+
+Muita gente se mexeu naquele instante.
+
+Kratos já estava com o machado fora das costas. Dante tinha largado o chão. Jin-Woo trocou de lugar com uma sombra que estava no sétimo degrau, e chegou ao sétimo degrau, e o Nomu já tinha passado por ele. Arthur parou de respirar, e a poeira em volta dele parou também. Só que parar o tempo com vinte crianças no meio era coisa que se fazia com cuidado, e o cuidado custava um pedacinho de segundo.
+
+Slayer era o mais perto da praça e o mais longe da escada. Tinha ficado ali de propósito, pra que o monstro olhasse pra ele. Correu. O concreto se abriu em leque atrás das botas.
+
+Fez a conta, porque sempre fazia. Já tinha feito aquela mesma conta uma vez, há muito tempo, numa casa com um coelho no quintal. Daquela vez também tinha corrido.
+
+*Um segundo*, dizia a conta. *Falta um segundo.*
+
+Não havia nada no mundo que coubesse naquele segundo.
+
+Aí um garoto magro, com dois dedos quebrados, se virou de frente e pôs o pé no lugar.
+
+### Perfeito
+
+Existe um jeito certo de dar um soco. All Might tinha mostrado na praia, três mil vezes. Slayer tinha mostrado uma vez só, no pátio, sem dizer que estava mostrando. *O pé de trás é que bate. A mão só entrega.*
+
+Midoriya pôs o pé de trás. Sentiu o degrau.
+
+*O corpo inteiro parece que tem que aguentar tudo de uma vez. Ele não tem.*
+
+Abriu a porta. Não foi uma fresta. Abriu muito. E desta vez, pela primeira vez, a força não estourou pelo lado mais fraco. Desceu do ombro, passou pelo cotovelo, achou o pulso no lugar, achou os três dedos bons fechados em cima dos dois ruins. Passou *inteira*. Era quente. Era quase bonito.
+
+**Midoriya:**
+
+— SMAAASH!
+
+Acertou no meio do peito.
+
+O vento desceu a escada como uma avalanche. Arrancou os corrimões. Apagou uma lâmpada no outro lado da USJ. Na praça, o agasalho do Wade virou do avesso.
+
+E o braço dele estava inteiro.
+
+*Não quebrou.* Olhou o próprio punho sem acreditar. *Não quebrou! Eu fiz! Eu controlei! Eu consegui, eu fiz igual o senhor...*
+
+Levantou a cabeça.
+
+A fumaça se abria. O Nomu estava no mesmo lugar. No mesmo degrau. O peito preto não tinha uma marca.
+
+Os dois olhos amarelos, que não olhavam pra nada, estavam virados mais ou menos pra ele.
+
+### Feito pra isso
+
+**Shigaraki:**
+
+— "Smash" — disse a voz lá de baixo, já sem gritar. Estava quase carinhosa. — Você é fã do All Might? Que gracinha. Que soco bom! De verdade. Se fosse em outro, tinha matado.
+
+Mancava pela praça na direção da escada, com os braços abertos. As vinte equipes o deixaram andar. Ele não tinha reparado que ninguém ali olhava mais pra ele.
+
+**Shigaraki:**
+
+— Sabe por que não adianta? Porque ele foi *feito*. O Nomu engole pancada. Absorção de choque. Pode bater o dia inteiro. O meu professor fez este aqui de encomenda, pra aguentar o All Might a cem por cento. — Riu. — E você é o quê? Uns cinco? É um *brinquedo*, moleque. Você quebrou a mão batendo num brinquedo!
+
+*Não quebrei*, pensou Midoriya, bobamente. *Desta vez, não.*
+
+A mão do Nomu tinha subido. Era do tamanho de uma porta. Tapava a luz.
+
+Atrás dele alguém gritava o nome dele. Eram muitos. Reconheceu a voz da Tsuyu, que nunca gritava. As pernas do garoto não respondiam. Tinha posto tudo naquele soco, tudo o que era dele e tudo o que era do All Might, da maneira certa, com o pé no lugar. Tinha saído perfeito. Pensou na praia. Pensou na mãe, que fizera um traje com joelheiras.
+
+*Eu fiz tudo certo.*
+
+Doía mais do que se tivesse errado.
+
+A mão desceu.
+
+Ele não fechou os olhos. Foi a única coisa que ainda deu pra fazer. Por isso viu.
+
+<!-- fim do capítulo 64 -->
+
+## Capítulo 65 — Uma mão
+
+### O som
+
+Foi um som pequeno.
+
+Todos esperavam um estrondo. Uraraka tinha tapado os ouvidos. O que se ouviu foi *tac*, seco, como uma bola que alguém pega sem prestar atenção.
+
+O vento veio depois. Passou pelos dois lados do Midoriya, abriu-lhe o cabelo no meio e quebrou, trinta metros atrás, todas as vidraças que ainda havia na entrada.
+
+No garoto não encostou nada.
+
+Havia uma coisa verde na frente dele. Era larga. Tapava o Nomu quase todo. Lá em cima, à altura da cabeça, o punho preto estava parado no ar, dentro de uma manopla.
+
+Slayer o segurava com a mão esquerda.
+
+Não tinha posto nem a perna atrás.
+
+**Slayer:**
+
+— Bom soco — disse.
+
+Falava com o Midoriya. Tinha virado um pouco a cabeça, por cima do ombro, como fazia no pátio.
+
+**Midoriya:**
+
+— S... senhor Slayer.
+
+**Slayer:**
+
+— O pé tava certo.
+
+O Nomu empurrou. Os músculos do braço incharam, a pele preta se esticou, e dois degraus viraram farinha embaixo das botas do Slayer. A manopla continuou onde estava.
+
+**Midoriya:**
+
+— Não adiantou — disse Midoriya. Saiu junto com o choro, tudo de uma vez. — Eu fiz certo, e não adiantou *nada*!
+
+**Slayer:**
+
+— Olha pra trás.
+
+Olhou. Estavam todos lá. A Uraraka. A Tsuyu. O Koda atrás do cavaleiro de sombra. O professor na maca, com a mão da Yaoyorozu na dele. A maca do Treze já ia passando pela porta.
+
+**Slayer:**
+
+— Quanto tempo você acha que durou esse soco?
+
+**Midoriya:**
+
+— Um... um segundo?
+
+**Slayer:**
+
+— Eu tava a um segundo daqui.
+
+Midoriya não entendeu logo. Então entendeu, e ficou olhando aquela viseira escura sem conseguir dizer uma palavra.
+
+**Slayer:**
+
+— Eu não ia chegar — disse Slayer. — Você chegou.
+
+### Onde era o lugar dele
+
+O Nomu trouxe o outro punho.
+
+Slayer o pegou com a direita. *Tac.* Agora segurava os dois. Pareciam dois homens discutindo uma mesa de jantar pesada demais pra porta.
+
+**Slayer:**
+
+— Dói?
+
+**Midoriya:**
+
+— Os dedos. Só os dedos.
+
+**Slayer:**
+
+— Vai com a Tsuyu. Põe gelo. — Uma pausa. — O Todoroki tá lá embaixo. Ele tem.
+
+**Midoriya:**
+
+— E o senhor?
+
+**Slayer:**
+
+— Eu vou ficar aqui um pouco.
+
+O garoto recuou um degrau. Depois outro. Alguém o pegou pela manga, e era Touka, com aqueles olhos pretos e vermelhos que ele ainda não tinha visto de perto. Eram os olhos dela. Só tinham outra cor.
+
+**Touka:**
+
+— Vem, Izuku.
+
+**Midoriya:**
+
+— Ele falou que o Nomu aguenta o All Might. Ele falou que não adianta bater, que absorve, que...
+
+**Touka:**
+
+— Eu ouvi.
+
+**Midoriya:**
+
+— Então como é que o senhor Slayer vai...
+
+Touka olhou a escada. O Nomu fazia força com o corpo inteiro. As veias do cérebro exposto pulsavam. À frente dele, a armadura verde não tremia. Se alguém reparasse muito, veria que os ombros dela tinham até relaxado um pouquinho, como os de uma pessoa que, depois de um dia comprido entre louça fina, finalmente chega em casa e pode sentar com força no sofá.
+
+**Touka:**
+
+— Fazia dez meses que ele não encostava em nada direito — disse ela.
+
+### Da maca
+
+**Ford Brody:**
+
+— Senhor, não levanta a cabeça.
+
+**Aizawa:**
+
+— Tira a mão.
+
+Aizawa não enxergava quase nada. Um olho estava fechado de vez. O outro via manchas. Havia uma mancha verde pequena e uma verde grande. A preta estava parada.
+
+Ficou olhando pra ela sem piscar, por costume. Não apagava nada, claro. Já não tinha com quê.
+
+**Aizawa:**
+
+— Quem está segurando aquilo?
+
+**Yaoyorozu:**
+
+— O senhor Slayer, professor — disse Yaoyorozu. Tinha as duas mãos em volta da dele. — Com uma mão só.
+
+Aizawa ficou calado um bom tempo. Pensou em cinquenta quilos de papelada. Pensou em vinte e uma fichas, em todas o mesmo *Não tenho*, na mesma letra de quem está mentindo com educação. Pensou num homem enorme, parado numa escada, com o corrimão se dobrando debaixo dos dedos, que tinha dito *eu resolvo* e tinha ficado, porque ele pediu.
+
+**Aizawa:**
+
+— Ele esperou — disse.
+
+**Yaoyorozu:**
+
+— Professor?
+
+**Aizawa:**
+
+— Ele podia ter feito isso no começo. E esperou a minha ordem. — Deixou a cabeça cair na maca. O colírio tinha ficado em algum lugar da praça. — Eu vou ter que dar nota pra isso.
+
+**Ford Brody:**
+
+— Pronto. Agora *levanta*, devagar, vamos embora.
+
+### Um pedido
+
+**Kaneki:**
+
+— Slayer.
+
+Ken tinha subido pela lateral. Estava muito branco. O olho vermelho não saía do Nomu. Olhava os pontos na testa preta, um remendo de pele no pescoço, uma cicatriz ao lado do corpo. Era o mesmo lugar da dele.
+
+**Kaneki:**
+
+— Não mata.
+
+**Slayer:**
+
+— Por quê?
+
+**Kaneki:**
+
+— Tem mais de um cheiro aí dentro. — Demorou pra continuar. — E todos eles são de gente.
+
+Slayer não perguntou se tinha certeza. Conhecia o Ken. Olhou aquele rosto a meio metro do seu, com o bico cheio de dentes e os olhos amarelos que não paravam em nada. Olhou de verdade. Tinha visto muitos demônios. Demônio olhava de volta.
+
+**Slayer:**
+
+— Shockwave.
+
+**Shockwave:**
+
+— *Preciso de trinta segundos de amostra* — disse a voz, na orelha dele. — *Impactos, regeneração, tempo de resposta. Se possível, sem destruí-lo. Se possível, deixe que ele bata.*
+
+**Slayer:**
+
+— Trinta.
+
+**Shockwave:**
+
+— *É um inconveniente?*
+
+Slayer soltou os dois punhos.
+
+O Nomu, que estava empurrando com toda a força, caiu pra frente. Slayer o apanhou pela garganta, sem pressa, virou-se de costas pros alunos e desceu a escada com ele, degrau por degrau, segurando-o longe do corpo, como quem leva pra fora um gato que fez alguma coisa no tapete.
+
+Parou no centro da praça. Soltou-o.
+
+Abriu os braços.
+
+**Slayer:**
+
+— Vai — disse Slayer. — Pode bater.
+
+<!-- fim do capítulo 65 -->
+
+## Capítulo 66 — Trinta segundos
+
+### Um
+
+O primeiro soco pegou no meio do capacete.
+
+O lago inteiro pulou. A fonte, que já estava apagada, desistiu de ser fonte. No topo da escada, os alunos se agarraram uns nos outros, e a cúpula, lá no alto, deu um gemido comprido de vidro.
+
+Slayer estava no mesmo lugar, de braços abertos.
+
+**Shockwave:**
+
+— *Um* — contou Shockwave, encantado. — *Outro, por favor.*
+
+### Trinta
+
+**Shigaraki:**
+
+— Isso. ISSO! — Shigaraki pulava na ponta dos pés. — Bate! Bate! *Bate!* Não para!
+
+O Nomu não parava. Já não se viam os braços. O som deixou de ser de pancadas e virou um só, grosso, contínuo, de trovão que não acaba. Os vinte grupos em volta da praça davam um passo pra trás de tempos em tempos, juntos, como quem se afasta de uma fogueira.
+
+**Kirishima:**
+
+— Ele não tá se *defendendo* — disse Kirishima. Tinham acabado de chegar à borda da praça, ele, Bakugo e Vergil. — Por que ele não se defende?!
+
+**Vergil:**
+
+— Está esperando.
+
+**Kirishima:**
+
+— O quê?
+
+**Vergil:**
+
+— Shockwave tomar nota.
+
+Bakugo não disse nada. Olhava o homem de armadura com as sobrancelhas tão juntas que quase se tocavam. Era o vizinho do Deku. O da barraca de praia, o da camiseta. Tinha gritado com aquele homem. Uma vez o tinha chamado de *figurante*.
+
+Olhou o Nomu, que batia mais forte do que qualquer explosão que ele já tivesse feito na vida. Olhou o homem levando aquilo de braços abertos.
+
+Não sentiu medo. Sentiu uma coisa muito pior, que o Vergil, ao lado, reconheceria de longe. *Quanto falta pra mim?*
+
+**Bakugo:**
+
+— O portão — disse, entre os dentes.
+
+No alto da escada, a preocupação era outra.
+
+**Uraraka:**
+
+— Alguém tem que *ajudar* ele! Senhor Price! Ele tá só *apanhando*!
+
+Price tinha sentado no primeiro degrau. Desenroscou a tampa de uma garrafa térmica. O chão pulou, e ele esperou o chão parar de pular pra servir o chá.
+
+**Price:**
+
+— Você já viu gente grande entrar no mar, no inverno? — perguntou. — Uns gritam. Outros ficam ali na beira, molhando o pé. — Soprou a xícara. — Aquele ali, menina, tá molhando o pé.
+
+**Soap:**
+
+— Dez. Onze. — Soap tinha o relógio na mão. — Alguém quer apostar em quantos ele boceja?
+
+**Lindow:**
+
+— Vinte.
+
+**Dante:**
+
+— Ele não boceja. Ele estala o pescoço. Dezoito.
+
+**Ashido:**
+
+— Vocês estão APOSTANDO?!
+
+No dezoito, lá embaixo, por entre um milhão de socos, a armadura inclinou a cabeça pra um lado. *Crec.* Inclinou pro outro.
+
+Lindow tirou uma nota do bolso sem dizer nada.
+
+### Gola
+
+Kurogiri tinha se afastado devagar. Não fazia barulho nenhum. Juntava-se atrás do que sobrava da fonte, uma mechinha por vez, e com os olhos amarelos media a distância até o Tomura. Doze metros. Só precisava de dois segundos em que ninguém olhasse.
+
+Ninguém olhava. Todo mundo via o Nomu.
+
+**Vergil:**
+
+— Trinta e cinco metros — disse Vergil. — Você pediu perto.
+
+**Bakugo:**
+
+— Hã?
+
+Um risco azul atravessou a praça. Não fez nenhum som. O ar tinha sido cortado, só isso, muito direito, e a névoa se separou em duas metades como uma cortina. No meio dela, nua, brilhante, ficou uma gola de metal.
+
+**Vergil:**
+
+— Vá.
+
+Bakugo já estava no ar.
+
+**Bakugo:**
+
+— EU FALEI QUE TINHA CORPO! — As duas mãos explodiram pra trás. Atravessou os trinta e cinco metros feito um foguete, com o braço esticado, e enfiou a gola no chão com tanta força que o concreto afundou. Sentou em cima. — PARADO! Se mexer, eu explodo! Se eu *achar* que você mexeu, eu explodo!
+
+**Kurogiri:**
+
+— Ora — disse a névoa, embaixo dele. — Isso não é linguagem de herói.
+
+**Bakugo:**
+
+— EU EXPLODO POR CAUSA DISSO TAMBÉM!
+
+**Kirishima:**
+
+— CARA! VOCÊ PRENDEU ELE! VOCÊ PRENDEU O *CHEFE*!
+
+Shigaraki virou a cabeça. O sorriso dele falhou.
+
+**Shigaraki:**
+
+— Kurogiri?
+
+Uma camada fina de branco passou correndo pelo chão. Subiu nas pernas dos três capangas que ainda se arrastavam pela praça. Subiu no homem-lagosta, com quem Wade conversava, e no de pele de pedra, que estava sentado e não tinha feito nada.
+
+**Todoroki:**
+
+— Desculpe — disse Todoroki pro de pedra. Vinha andando, com o vapor saindo da boca, e pôs os pés com cuidado em volta da roda das pancadas. — É melhor garantir.
+
+**Shigaraki:**
+
+— Dezessete segundos... — Shigaraki contava também, sem saber por quê. Coçou. Não era mais de alegria. — Por que ele não *cai*?
+
+### Vinte e nove
+
+O chão rachou no vinte e oito.
+
+Eram pancadas demais num lugar só. A praça não tinha sido feita pra aquilo. Uma fenda saiu debaixo das botas do Slayer, correu torta por entre os pés de meia Baluarte e passou exatamente embaixo da gola de metal.
+
+O concreto afundou meio metro. Bakugo sentiu o chão sumir debaixo do joelho e botou a mão pra não cair.
+
+Uma das mãos.
+
+A névoa escorreu pelos dedos dele como água.
+
+**Bakugo:**
+
+— NÃO! VOLTA AQUI! *VOLTA AQUI, SEU...*
+
+Explodiu o chão, o ar, um pedaço de fonte. Não tinha mais nada ali. Vergil já estava ao lado dele, com a espada meio fora da bainha. Virou a cabeça pra um lado. Pro outro. Franziu a testa. A névoa sumira por completo, tão fina que se misturou à poeira.
+
+**Bakugo:**
+
+— Eu tinha ele. — A voz saiu rouca. — Eu *tinha* ele!
+
+**Vergil:**
+
+— Tinha — disse Vergil. — Vinte e um segundos. Nenhum profissional conseguiu hoje.
+
+**Bakugo:**
+
+— NÃO FOI O BASTANTE!
+
+**Vergil:**
+
+— Não.
+
+No centro da praça, no meio de um buraco que já dava pela cintura, a armadura verde abaixou os braços.
+
+**Shockwave:**
+
+— *Trinta* — disse Shockwave. — *Obrigado. Foi muito instrutivo. Pode devolver.*
+
+<!-- fim do capítulo 66 -->
+
+## Capítulo 67 — "Fraco"
+
+### Silêncio
+
+O Nomu bateu mais uma vez, e o som foi diferente. Foi *tac*.
+
+Slayer estava segurando o punho dele de novo.
+
+Um pouco de poeira caiu da cúpula. O Nomu puxou o braço. O braço não veio. Quem já teve um irmão mais velho conhece a cena.
+
+**Shigaraki:**
+
+— Não — disse Shigaraki. — Não, não, não. Ele absorve. Ele *absorve*! Pode bater o quanto quiser, ele foi feito pra isso, ele aguenta o All Might *inteiro*...
+
+A viseira virou pra ele. Virou de volta pro Nomu. Desceu do bico até os pés e subiu dos pés até o cérebro, sem nenhuma pressa.
+
+Slayer tinha uma opinião.
+
+**Slayer:**
+
+— Fraco — disse.
+
+### O que aconteceu
+
+Depois perguntariam a todos o que tinham visto, e cada um contou uma coisa.
+
+Sero disse que ele mal se mexeu. Ashido jurou que ele tinha dado um passo. Kirishima disse que não viu o braço, viu o *lugar* onde o braço tinha estado, e que chorou, e que não tinha vergonha disso. Todoroki reparou no gelo. Todo o gelo da praça, de uma ponta à outra, virou pó no mesmo instante, sem derreter.
+
+Midoriya viu o pé.
+
+O de trás. Virou no chão, só um pouquinho, uns dois centímetros, esmagando uma pedrinha.
+
+*O pé de trás é que bate*, lembrou o garoto. *A mão só entrega.*
+
+A mão entregou.
+
+Não houve som nenhum durante um tempo, porque o ar tinha saído dali. O Nomu dobrou em volta daquele punho. Absorvia, claro. Tinha sido feito pra isso. Absorveu cem por cento do All Might, porque era até aí que tinham medido. Absorveu mais um pouco. E então, por dentro daquela pele preta, uma coisa cara e complicada que um médico tinha levado anos pra acertar fez *clic* e desistiu.
+
+Ele subiu.
+
+Subiu reto, com os braços moles, sem parecer que tinha pressa, só que ficando muito pequeno. Atravessou a cúpula. Fez um buraco redondo, do tamanho dele, com os dois braços abertos, igual aos desenhos animados. Atravessou uma nuvem, e na nuvem também ficou o buraco. Brilhou lá em cima, uma vez, como uma estrela que alguém acende por engano à tarde.
+
+Aí o som chegou.
+
+**Kaminari:**
+
+— Uêêê — disse Kaminari, com um joinha pro céu.
+
+### Estrela
+
+A dois quilômetros dali, uma fila de professores corria pela estrada atrás de um garoto que não aguentava mais correr e não parava.
+
+**Iida:**
+
+— POR AQUI! — gritava Iida. — É logo depois da curva! POR FAVOR, MAIS DEPRESSA!
+
+Midnight foi a primeira a olhar pra cima. Alguma coisa subia do meio das árvores. Era preta, tinha braços e deixava um rastro branco muito reto.
+
+**Midnight:**
+
+— Isso é... um *vilão*?
+
+Snipe acompanhou aquilo com o cano da arma, por hábito. Desistiu na altura das nuvens.
+
+E a muitos quilômetros mais, no pátio de um conjunto habitacional, Dona Hanamura estendia um lençol. Viu uma luzinha acender no azul, bem no alto.
+
+**Dona Hanamura:**
+
+— Olha! Uma estrela. A esta hora!
+
+Annette olhou. Tinha um pregador na boca. Alguma coisa do jeito como aquilo subira, muito reto e sem nenhuma discussão, lhe era familiar.
+
+**Annette:**
+
+— É o meu pai — disse ela, e pendurou uma fronha.
+
+### Contas
+
+**Piloto:**
+
+— *Capitão, um objeto não identificado passou pelos jatos* — disse o rádio. — *Subindo.*
+
+**Price:**
+
+— Está identificado.
+
+**Piloto:**
+
+— *Ah. É dele? Tá certo.* — Chiado. — *Pela curva, cai a uns quarenta quilômetros, na mata. Não tem nada lá. Quer que a gente siga?*
+
+**Price:**
+
+— Siga. E avise a polícia. — Price empurrou o chapéu pra trás. — Ele tá vivo?
+
+**Shockwave:**
+
+— *Vivo. Foi um golpe extraordinariamente contido.* — Havia inveja naquela voz. — *Calculo que tenha usado menos de um por cento. O paciente vai regenerar o que perdeu em algumas horas. Peço que ninguém o toque antes de mim.*
+
+Na escada, um garoto de cabelo verde escutava aquilo pela luva do Price. Os lábios dele repetiam em silêncio. *Menos de um. Menos de um por cento.* Quis o caderno com tanta força que chegou a apalpar o bolso.
+
+**Touka:**
+
+— Respira, Izuku.
+
+**Midoriya:**
+
+— Eu tô respirando. — Não estava. — Eu pus *top 20*.
+
+Ken estava sentado no degrau ao lado, com os cotovelos nos joelhos. Olhava o buraco no teto. Já não dava pra ver nada lá.
+
+**Kaneki:**
+
+— Obrigado — disse ele, pra praça.
+
+Slayer não podia ter ouvido, daquela distância. Levantou dois dedos assim mesmo.
+
+### Sozinho
+
+A praça tinha ficado muito grande outra vez.
+
+Não havia mais capangas. Não havia o Nomu. A névoa, ninguém sabia. De todos os que tinham saído da fonte naquela tarde, sobrava em pé um só, magro, de camiseta preta, com catorze mãos que não eram dele.
+
+Estava olhando pra cima. Já não coçava o pescoço. Tinha até esquecido os braços.
+
+**Shigaraki:**
+
+— Era o meu — disse. — Ele era *meu*. O professor me deu.
+
+Alguém vinha andando. A cada passo, as pedrinhas do chão pulavam.
+
+**Shigaraki:**
+
+— Você roubou. Você tem *cheat*. — A voz foi afinando. — Quem é você? Você não é herói. Eu conheço todos. Eu *conheço* todos! Você nem tá na lista!
+
+Slayer parou na frente dele. A sombra da armadura cobriu o homem inteiro e ainda sobrou.
+
+Dentro dos dedos cinzentos, o olho vermelho foi subindo. Peito. Pescoço. A viseira. Viu o próprio reflexo, muito pequeno, com a mão do pai na cara.
+
+Alguma coisa mudou naquele olho. Ainda lhe restava um jeito. Era o único que sempre tinha funcionado, desde muito menino, com tudo o que ele já tinha amado ou detestado.
+
+Bastava encostar.
+
+<!-- fim do capítulo 67 -->
+
+## Capítulo 68 — Cinco dedos
+
+### Um, dois, três, quatro
+
+**Ghost:**
+
+— A MÃO! — gritou Ghost, da escada. — Slayer, a mão dele!
+
+Slayer viu a mão. Vinha do lado, aberta, bastante rápida. Viu os quatro capangas congelados na beira da praça fecharem os olhos. Sabia o que ela fazia. Tinha visto o cotovelo do Aizawa. Um portão de aço virara areia por causa daquilo.
+
+Deixou.
+
+A palma bateu no meio do peito da Praetor. *Paf.* Um dedo. Dois. Três. Quatro.
+
+Shigaraki sorriu, com o lábio rasgado.
+
+**Shigaraki:**
+
+— Game over — disse.
+
+Cinco.
+
+### Nada
+
+A praça segurou o fôlego.
+
+Shigaraki esperava. Era sempre rápido. Primeiro vinha aquela aspereza debaixo dos dedos, feito casca de ferida. Depois a rachadura, depois o pó. Com metal levava um segundo. Com gente, menos.
+
+Passou um segundo.
+
+Passaram três.
+
+Uma torneira pingava em algum lugar do que tinha sido a fonte.
+
+Shigaraki olhou a própria mão. Estava aberta, com os cinco dedos encostados, direitinho. Olhou a armadura em volta dela. Estava verde. Era o mesmo verde de antes. Tinha um arranhão velho do lado do polegar dele, e o arranhão também continuava ali.
+
+Apertou.
+
+Apertou mais. As pontas dos dedos ficaram brancas.
+
+**Shigaraki:**
+
+— Quebrou? — perguntou baixinho pra mão. — Você quebrou?
+
+Tirou-a do peito do Slayer e a encostou num pedaço da fonte. O mármore virou areia na hora. Funcionava.
+
+Botou a mão de volta no peito.
+
+Nada.
+
+**Deadpool:**
+
+— Já tentou desligar e ligar de novo? — gritou Wade.
+
+### As duas
+
+**Shigaraki:**
+
+— Desmancha. — Pôs a outra. Dez dedos. Fez força com o corpo todo, com os pés escorregando no concreto, como uma criança que empurra um caminhão. — Desmancha! Desmancha! DESMANCHA! Por que você não *DESMANCHA*?!
+
+Slayer olhava pra baixo. Deixou que ele tentasse no peito. Deixou que tentasse no braço, e na barriga, e outra vez no peito, um pouco mais pra esquerda. O homem ofegava. Um fio de baba lhe descia pelo queixo. Deu até uma cabeçada.
+
+O verde nem mudou de tom.
+
+**Shockwave:**
+
+— *Curioso* — disse a voz pela luva do Price, no alto da escada. — *Os senhores alunos querem saber por quê?*
+
+**Midoriya:**
+
+— *QUERO!* — gritaram Midoriya e mais uns seis.
+
+**Shockwave:**
+
+— *O poder dele acelera a ruína. Tudo o que existe está apodrecendo, meninos, só que devagar. Ele apressa. Aço dura mil anos, ele cobra os mil anos num segundo.* — O olho roxo tinha aparecido na palma do Price, e girava, feliz. — *Essa armadura foi forjada pra um lugar onde o próprio ar cobra essa conta. O tempo inteiro. Em todas as direções. Durante uma eternidade, e isso não é maneira de dizer. Ela passou por lá e saiu.*
+
+Ninguém respirava.
+
+**Shockwave:**
+
+— *É como cuspir no mar* — concluiu Shockwave.
+
+**Jin-Woo:**
+
+— Ele tá explicando pra criança? — perguntou Jin-Woo.
+
+**Price:**
+
+— Hoje eu deixo.
+
+### Agora a gente ri
+
+Wade tinha subido a escada, com uma perna pra trás e a máscara torta. Sentou-se ao lado da Tsuyu, dois degraus abaixo dos outros. A menina estava enrolada num cobertor. Tinha um dedo na bochecha, no mesmo ponto, e o passava ali como quem confere se fechou a torneira.
+
+**Deadpool:**
+
+— Você não correu — disse ele.
+
+**Asui:**
+
+— O senhor não mandou.
+
+**Deadpool:**
+
+— É. Eu tava dentro de um sujeito. — Ele cutucou o buraco da própria luva. — Mas você ia ter corrido?
+
+Tsuyu pensou. Era incapaz de não pensar.
+
+**Asui:**
+
+— Com o Midoriya e o Mineta, sim. Sem eles, não.
+
+**Deadpool:**
+
+— Foi o que eu achei. — Demorou um pouco. — Fiquei com medo, sabe? Lá dentro. Eu falo o tempo todo, e lá ninguém ouvia.
+
+A menina tirou a mão do rosto. Lá embaixo, o homem das mãos tentava empurrar a barriga da armadura com os pés escorregando, e tinha acabado de lhe dar uma cabeçada.
+
+**Asui:**
+
+— Senhor Wade. O senhor disse que depois a gente ria.
+
+Wade olhou. Shigaraki estava com um galo na testa.
+
+**Deadpool:**
+
+— Ele deu uma *cabeçada* — disse, com a voz já tremendo.
+
+**Asui:**
+
+— Deu.
+
+Riram até ela ficar com soluço.
+
+### A vez dele
+
+Shigaraki tinha parado. As mãos escorregaram do peito da armadura e ficaram penduradas.
+
+Já não havia raiva. Só um vazio espantado. Aconteceu aquilo que acontece muito raramente, e só com quem nunca teve de pensar no assunto. Pela primeira vez, ele tocou numa coisa e ela continuou lá.
+
+**Shigaraki:**
+
+— O que é você? — perguntou.
+
+Parecia querer mesmo saber.
+
+**Slayer:**
+
+— Acabou?
+
+O outro não respondeu.
+
+**Slayer:**
+
+— Eu vi o que você fez no braço do professor — disse Slayer. — E eu vi onde você pôs a mão. No rosto dela. Ela tem *quinze anos*.
+
+Não tinha levantado a voz. Lá na escada, Tsuyu encostou os dedos na bochecha.
+
+**Slayer:**
+
+— Minha vez.
+
+A manopla subiu. Foi devagar, dava pra acompanhar. Abriu-se na frente da cara do Shigaraki, enorme, e pousou por cima da mão de gesso, dedo por dedo.
+
+*Um. Dois. Três. Quatro.*
+
+*Cinco.*
+
+E se fechou.
+
+Só um pouco. O bastante pra os calcanhares do homem saírem do chão.
+
+O gesso estalou.
+
+**Shigaraki:**
+
+— Não — disse Shigaraki, abafado. Não falava de si. As mãos dele se agarraram ao pulso verde, em pânico. — Não, esse não! Esse não! *Pai!* Você vai quebrar o meu *pai*!
+
+Slayer parou de apertar.
+
+<!-- fim do capítulo 68 -->
+
+## Capítulo 69 — O que ficou
+
+### Pai
+
+Aquela palavra não era pra estar ali.
+
+Slayer ficou com o homem pendurado na ponta do braço e olhou melhor. A mão na cara dele não era de gesso. Tinha unha. Tinha uns pelinhos nas costas dos dedos, bem conservados. Uma aliança deixara a marca.
+
+Olhou as outras. Aquela no ombro era pequena, de mulher. Havia uma menor ainda, fechada em volta do braço. Era uma mão de criança.
+
+Tinha passado a tarde achando que conhecia aquele tipo de sujeito. Já havia matado muita coisa com aquela cara.
+
+**Slayer:**
+
+— Quem te deu isso? — perguntou.
+
+**Shigaraki:**
+
+— Solta!
+
+**Slayer:**
+
+— Quem *te deu* isso?
+
+O homem magro chorava. Não devia ter muito mais que vinte anos. De repente não parecia ter nem isso.
+
+**Shigaraki:**
+
+— O professor guardou pra mim! São *minhas*! Ele falou que era pra eu não esquecer! *SOLTA O MEU PAI!*
+
+Slayer pensou na Annette, que o chamava assim. Não sabia por que tinha pensado nela logo agora.
+
+Os dedos da manopla afrouxaram um centímetro.
+
+Foi só um centímetro. Ele nunca contaria a ninguém que tinha sido isso. Diria que foi a poeira.
+
+### Dois segundos
+
+**Ghost:**
+
+— Atrás — disse Ghost.
+
+A poeira atrás do Shigaraki tinha olhos.
+
+Kurogiri viera pelo chão, tão espalhado que não chegava a ser uma sombra. Não tentou o Slayer. Já tinha gastado quase tudo com ele uma vez, e o homem voltara em onze minutos. Fez uma coisa menor. Abriu um buraco do tamanho exato de um rapaz magro, colado nas costas dele.
+
+Vergil cortou. A lâmina passou por onde a gola tinha estado. Bakugo explodiu o outro lado. Uma flecha preta entrou no meio dos olhos amarelos e saiu na parede de trás. Arthur já estendia o braço, e o ar em volta começou a ficar roxo e parado.
+
+Lá em cima, a cúpula soltou um estalo.
+
+Foi um som diferente dos outros. Arthur levantou a cabeça. Do buraco que o Nomu tinha deixado saía uma rachadura, muito fina, que corria pelo vidro. Corria na direção da escada.
+
+Havia uma turma inteira na escada.
+
+**Sylvie:**
+
+— *Arthur!*
+
+**Arthur:**
+
+— *Eu vi.*
+
+O braço dele mudou de lado. O roxo saiu da praça e foi pro teto.
+
+E o homem das mãos caiu de costas dentro do escuro.
+
+Slayer ainda tinha a mão fechada. Sentiu a cara do outro escorregar por trás do que ele segurava. Sentiu uns dedos pequenos agarrarem, puxarem, puxarem outra vez.
+
+**Shigaraki:**
+
+— PAI! *PAI!* NÃO, KUROGIRI, ELE FICOU! ELE FICOU! VOLTA! *VOLTA*...
+
+O escuro se fechou em volta de um olho. Pela primeira vez no dia, não havia nada na frente dele. Era só um rosto. Tinha os lábios rachados e a pele em volta dos olhos em carne viva. Era muito mais novo do que devia.
+
+Olhava pro Slayer. Decorava.
+
+**Shigaraki:**
+
+— Eu vou matar você — disse, quase calmo. — Não o All Might. *Você*.
+
+E não havia mais ninguém ali.
+
+### O braço
+
+**Bakugo:**
+
+— MERDA! — A explosão levou outro pedaço da praça. — MERDA! MERDA! EU SOLTEI ELE! FUI EU QUE SOLTEI!
+
+**Todoroki:**
+
+— Foi o chão.
+
+**Bakugo:**
+
+— CALA A BOCA!
+
+Bakugo ficou olhando o lugar vazio.
+
+Tinha as palmas em carne viva. Vinte e um segundos. Se tivesse usado o joelho. Se tivesse deixado a outra mão. Se tivesse explodido a gola logo de uma vez, em vez de ficar *falando*. Repassou tudo três vezes, e nas três sabia o que fazer, e nas três já tinha acabado.
+
+Levantou a cabeça sem querer. No alto da escada, no meio dos cobertores, estava o Deku.
+
+Estava em pé.
+
+Bakugo tinha visto o soco. A USJ inteira tinha visto. Conhecia aquele soco, conhecia o vento que ele fazia e o que vinha depois, sempre, o braço roxo, a maca, a cara de choro. Contou os braços do Deku. Eram dois. Estavam retos.
+
+*Ele não quebrou.*
+
+Ninguém mais tinha reparado. Todos falavam do outro soco, do grande.
+
+**Vergil:**
+
+— Você viu — disse Vergil. Não era pergunta.
+
+**Bakugo:**
+
+— Vi o quê? Não vi nada. — A voz falhou no meio. — Cala a boca.
+
+Vergil calou. Guardou a espada até o fim, e o estalo da bainha foi baixinho.
+
+### Cinzenta
+
+Slayer abriu a manopla.
+
+No meio da palma verde, um pouco amassada, estava uma mão cinzenta. Tinha perdido um pedacinho do mindinho. Ficou de dedos meio dobrados pra cima, como a de alguém que dorme.
+
+Chegaram os outros, um por vez. Chief. Price, sem pressa. Kratos, que tinha descido a escada, olhou aquilo e desviou os olhos pro lado. Tinha sido pai duas vezes.
+
+**Dante:**
+
+— Troféu? — perguntou Dante. Mas perguntou baixo, e a graça não pegou.
+
+**Slayer:**
+
+— Não.
+
+**Wesker:**
+
+— Está embalsamada — disse Wesker. — É um trabalho muito fino. Quem fez isso tem instrução.
+
+**Kaneki:**
+
+— Médico — disse Ken.
+
+Wesker o olhou por cima dos óculos. Concordou com a cabeça.
+
+Slayer não tirava a viseira daquela palma. Um cotovelo podre, um professor no chão, a cara da menina. E agora isto. Queria muito que fosse mais simples. Havia um lugar em que era mais simples. Lá embaixo ninguém nunca tinha chamado pelo pai.
+
+**Price:**
+
+— A gente acha ele.
+
+**Slayer:**
+
+— Não é ele que eu quero achar.
+
+Fechou os dedos em volta da mão, desta vez de leve, e a guardou no compartimento da coxa, onde costumavam ficar as granadas. Tinha tirado as granadas antes.
+
+Um pedacinho de vidro caiu do teto. Bateu no capacete dele. *Tlim.*
+
+<!-- fim do capítulo 69 -->
+
+## Capítulo 70 — "Bom, demorou demais, Símbolo da Paz"
+
+### Porta da frente
+
+A porta da frente estava aberta. Era a única da USJ que ninguém tinha derrubado.
+
+Mesmo assim ela voou.
+
+Passou por cima da escada, das macas vazias e dos oito vilões sentados em fila, e foi cair no lago com um barulho de sino. Na abertura, contra a luz de fora, havia um homem enorme. Os ombros soltavam fumaça. Arrancava a gravata com uma das mãos.
+
+**All Might:**
+
+— Já está tudo bem — disse ele.
+
+Todos conheciam aquela frase. Estava nas canecas. Era pra vir com uma gargalhada, com os dentes, com os punhos na cintura.
+
+Ele não estava rindo.
+
+**All Might:**
+
+— Encontrei o jovem Iida no caminho. Ele me contou. — O pano da gravata rasgou entre os dedos dele. — Tive tanta raiva de mim. Enquanto eu tomava *chá*, os meus colegas... os meus alunos... — A voz tremia de um jeito que ninguém tinha ouvido na televisão. — Mas agora podem ficar tranquilos. Porque EU...
+
+Chegou ao alto da escada. Olhou pra baixo.
+
+A frase ficou ali.
+
+### Inventário
+
+O Símbolo da Paz viu os oito vilões sentados em fila, que levantaram as mãos ao mesmo tempo, sem que ele pedisse. Viu um robô de dez metros segurando no colo, com jeito, um navio. Viu tanques. Viu uma fila de cavaleiros feitos de sombra, e um deles brincava de adoleta com o Koda.
+
+Viu uns sessenta homens deitados na grama, algemados, por ordem de tamanho. Um rapaz loiro passava entre eles oferecendo água.
+
+Viu uma menina de vestido preto sentada num machado, balançando os pés, aborrecida.
+
+Viu a turma, no alto da escada, toda a turma, contou depressa, vinte menos um. Tinham curativos, cobertores, chocolate quente. Alguém tinha trazido *chocolate quente*.
+
+Viu um buraco no teto com o formato de uma pessoa.
+
+**All Might:**
+
+— ...cheguei — terminou.
+
+No meio da praça, dentro de uma cratera, de costas pra ele, havia um homem de armadura verde. O homem virou a cabeça. All Might nunca tinha visto aquela armadura. Reconheceu o tamanho. Fazia uma semana e pouco que dava aula pra aquele tamanho. Ele se sentava na última fileira, com os joelhos no queixo, e quebrava os lápis.
+
+**Slayer:**
+
+— Bom — disse Slayer. — Demorou demais, Símbolo da Paz.
+
+### O que estava no fundo
+
+Alguém deu uma risadinha nervosa. Foi o Mineta. Parou logo.
+
+Não era deboche, e o próprio All Might percebeu. Era um homem dizendo uma coisa que era verdade.
+
+Desceu a escada. Cada degrau parecia mais alto. Chegou à mancha grande que havia no concreto da praça e parou diante dela. Não perguntou de quem era.
+
+**All Might:**
+
+— O Aizawa?
+
+**Price:**
+
+— Vivo — disse Price. — Os dois braços, o rosto. Já saiu. Está com gente boa.
+
+**All Might:**
+
+— E o Treze?
+
+**Soap:**
+
+— Vivo também. Ele quer processar o senhorio.
+
+All Might fechou os olhos. Os ombros desceram uns bons cinco centímetros. A fumaça continuava saindo deles, fina, sem parar, e Slayer, que tinha saído da cratera e vinha limpando a manopla na coxa, reparou nela. Olhou pro relógio que o outro trazia no pulso. Olhou a fumaça de novo.
+
+**All Might:**
+
+— Vieram me matar — disse All Might. — Vieram por *minha* causa. E eu não estava aqui.
+
+**Slayer:**
+
+— Não.
+
+**All Might:**
+
+— Três ocorrências, de manhã. Se eu tivesse passado reto...
+
+**Slayer:**
+
+— Teria morrido alguém de manhã.
+
+O grandão loiro abriu os olhos. Os dois ficaram se encarando, se é que se pode chamar assim quando um deles usa viseira. Tinham quase a mesma altura.
+
+**Slayer:**
+
+— Demorou — repetiu Slayer. A voz era a mesma, rouca, sem enfeite. — E ele aguentou. O pirralho aguentou também. Então você não precisa estar em todo lugar. — Fez uma pausa, e pra ele foi um discurso. — Dói menos quando a gente aprende.
+
+All Might quis responder. Não achou como. Fazia trinta anos que ninguém lhe dizia uma coisa dessas a não ser um rato.
+
+Lá em cima, Midoriya apertava a mão enfaixada contra o peito. Os dois maiores homens que ele conhecia estavam de pé na mesma praça. Ele não sabia pra qual olhar.
+
+Por isso foi o primeiro a olhar pro teto.
+
+### Fina
+
+Era uma rachadura fina. Vinha do buraco. Tinha parado na metade do caminho, porque uma coisa roxa e quieta a segurava. Só que agora havia outra. E outra. Desciam pelos lados da cúpula, pra dentro da montanha, pra cidade desmoronada, pro lago. Duzentos metros de vidro e de ferro tinham levado na mesma tarde uma parede arrancada, um Nomu e trinta segundos de trovão.
+
+**Arthur:**
+
+— *Price* — disse Arthur. Tinha os dois braços levantados. Havia suor na testa dele. — *Eu tô com a parte da escada. Eu e a Lelei e o Anos pegamos as zonas. Tem gente em todas. Mas o centro...*
+
+**Price:**
+
+— Fala.
+
+**Arthur:**
+
+— *O centro é o maior pedaço. Eu não alcanço.*
+
+O centro ficava bem em cima da praça. Lá embaixo estavam sessenta homens algemados, oito em fila, meia Baluarte, Bakugo, Kirishima, Todoroki.
+
+E um viveiro inteiro de passarinhos, que tinham entrado pela parede quebrada e não sabiam sair.
+
+A cúpula cantou. Foi uma nota só, muito bonita, muito comprida.
+
+**Price:**
+
+— TODO MUNDO PRA FORA!
+
+O céu começou a cair.
+
+<!-- fim do capítulo 70 -->
