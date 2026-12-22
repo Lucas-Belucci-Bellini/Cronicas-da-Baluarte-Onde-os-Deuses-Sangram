@@ -283916,9 +283916,9 @@ Em dez minutos, um funcionário já aspirava pedaços de vilão pra dentro de ga
 
 Os dois garotos estavam sentados no asfalto molhado, a uns três metros um do outro.
 
-Em volta do loiro havia quatro adultos.
+Em volta do loiro havia três adultos.
 
-**Herói de punhos grandes:**
+**Herói dos hidrantes:**
 
 — Você aguentou firme! Que resistência!
 
