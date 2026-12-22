@@ -4,9 +4,9 @@
       "id": "cronicas-da-baluarte",
       "titulo": "Crônicas da Baluarte: Onde os Deuses Sangram",
       "original": "originais/Crônicas de Baluarte_ Onde os Deuses Sangram.md.md",
-      "bytes": 14111249,
-      "linhas": 295975,
-      "sha256": "df4046ef1c65f3564c73b6fc4d380dbeee517546cd13fd1d7079d92cc7cc9951",
+      "bytes": 14166118,
+      "linhas": 297609,
+      "sha256": "3ce7ce367183e89baac8d66ac8b999c072553c5d0040d2da9af251f312d08b74",
       "partes": [
         {
           "arquivo": "01-a-chegada-do-caos.md",
@@ -11183,10 +11183,10 @@
         {
           "arquivo": "31-herois-alem-das-individualidades.md",
           "titulo": "Heróis Além das Individualidades",
-          "bytes": 360119,
-          "linhas": 12543,
+          "bytes": 414988,
+          "linhas": 14177,
           "linha_inicial": 283433,
-          "sha256": "a84c8474fcda18b0ddb78407ab1d67be7d1ae3f141f04f8678ecf13945e053f0",
+          "sha256": "c27bd4d717846387b7328e34f108c9420c775c9475b85bee950cec21af8f751f",
           "extra": false,
           "capitulos": [
             {
@@ -11547,6 +11547,66 @@
               "t": "Capítulo 60 — A escala",
               "n": "60",
               "p": 1109,
+              "x": false
+            },
+            {
+              "t": "Capítulo 61 — Wade",
+              "n": "61",
+              "p": 1029,
+              "x": false
+            },
+            {
+              "t": "Capítulo 62 — Dante",
+              "n": "62",
+              "p": 987,
+              "x": false
+            },
+            {
+              "t": "Capítulo 63 — Kratos",
+              "n": "63",
+              "p": 946,
+              "x": false
+            },
+            {
+              "t": "Capítulo 64 — O brinquedo",
+              "n": "64",
+              "p": 837,
+              "x": false
+            },
+            {
+              "t": "Capítulo 65 — Uma mão",
+              "n": "65",
+              "p": 970,
+              "x": false
+            },
+            {
+              "t": "Capítulo 66 — Trinta segundos",
+              "n": "66",
+              "p": 969,
+              "x": false
+            },
+            {
+              "t": "Capítulo 67 — \"Fraco\"",
+              "n": "67",
+              "p": 947,
+              "x": false
+            },
+            {
+              "t": "Capítulo 68 — Cinco dedos",
+              "n": "68",
+              "p": 908,
+              "x": false
+            },
+            {
+              "t": "Capítulo 69 — O que ficou",
+              "n": "69",
+              "p": 931,
+              "x": false
+            },
+            {
+              "t": "Capítulo 70 — \"Bom, demorou demais, Símbolo da Paz\"",
+              "n": "70",
+              "p": 902,
               "x": false
             }
           ]
@@ -12880,14 +12940,14 @@
     }
   ],
   "verificacao": {
-    "quando": "2026-12-22T16:23:57.067Z",
+    "quando": "2026-12-22T16:31:35.937Z",
     "por": "site/scripts/preparar.ts",
     "historias": [
       {
         "id": "cronicas-da-baluarte",
         "ok": true,
-        "bytes": 14111249,
-        "sha256": "df4046ef1c65f3564c73b6fc4d380dbeee517546cd13fd1d7079d92cc7cc9951",
+        "bytes": 14166118,
+        "sha256": "3ce7ce367183e89baac8d66ac8b999c072553c5d0040d2da9af251f312d08b74",
         "partes": 31
       },
       {
