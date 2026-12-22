@@ -222732,7 +222732,7 @@ As asas eram da mãe. Mado reconheceu as duas coisas. Foi a última que ele reco
 
 Mado voou contra o pilar oposto. As duas quinques caíram da mão dele.
 
-Hinami ficou de pé, no meio do concreto, com as pétalas abertas atrás dela, ofegando. Olhava para Mado caído. Para o sangue que escorria da testa dele, da boca, do lado do corpo, onde os espinhos tinham entrado.
+Hinami ficou de pé, no meio do concreto, com as asas abertas atrás dela, ofegando. Olhava para Mado caído. Para o sangue que escorria da testa dele, da boca, do lado do corpo, onde os espinhos tinham entrado.
 
 Mado tentou levantar. Não conseguiu. Ficou de joelhos, as mãos no chão.
 
@@ -223088,7 +223088,7 @@ Hinami estava virada para a parede. Tinha tirado os óculos do pai e segurava um
 
 **Hinami:**
 
-— Se não tivesse caderno, ela não ia. Se não tivesse eu, ela não dava a comida dela para ninguém. O médico falou. Eu escutei do corredor.
+— Se não tivesse caderno, ela não ia. Se não tivesse eu, ela não dava a comida dela para ninguém. O médico falou para o outro. Eu escutei pela parede.
 
 Touka procurou alguma coisa para dizer e não achou. A chuva pingou. Pingou de novo.
 
@@ -223108,7 +223108,7 @@ Demorou.
 
 **Hinami:**
 
-— Que ficou grande não. Isso fui eu.
+— Eu falei que ficou grande.
 
 **Touka:**
 
