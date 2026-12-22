@@ -4,9 +4,9 @@
       "id": "cronicas-da-baluarte",
       "titulo": "Crônicas da Baluarte: Onde os Deuses Sangram",
       "original": "originais/Crônicas de Baluarte_ Onde os Deuses Sangram.md.md",
-      "bytes": 14049019,
-      "linhas": 294075,
-      "sha256": "62d597bc35afff66c9ea2de6b30a4f481910ad5d3a93228c23bdca1b63e2ca8f",
+      "bytes": 14111249,
+      "linhas": 295975,
+      "sha256": "df4046ef1c65f3564c73b6fc4d380dbeee517546cd13fd1d7079d92cc7cc9951",
       "partes": [
         {
           "arquivo": "01-a-chegada-do-caos.md",
@@ -11183,10 +11183,10 @@
         {
           "arquivo": "31-herois-alem-das-individualidades.md",
           "titulo": "Heróis Além das Individualidades",
-          "bytes": 297889,
-          "linhas": 10643,
+          "bytes": 360119,
+          "linhas": 12543,
           "linha_inicial": 283433,
-          "sha256": "6d4286319ecb389ce39ddc562684d75888fc6876610e01b60bb7f77ec1d121dd",
+          "sha256": "a84c8474fcda18b0ddb78407ab1d67be7d1ae3f141f04f8678ecf13945e053f0",
           "extra": false,
           "capitulos": [
             {
@@ -11487,6 +11487,66 @@
               "t": "Capítulo 50 — Treze",
               "n": "50",
               "p": 1070,
+              "x": false
+            },
+            {
+              "t": "Capítulo 51 — A névoa",
+              "n": "51",
+              "p": 945,
+              "x": false
+            },
+            {
+              "t": "Capítulo 52 — Aquele ali",
+              "n": "52",
+              "p": 937,
+              "x": false
+            },
+            {
+              "t": "Capítulo 53 — Espalhados",
+              "n": "53",
+              "p": 1002,
+              "x": false
+            },
+            {
+              "t": "Capítulo 54 — O naufrágio",
+              "n": "54",
+              "p": 1093,
+              "x": false
+            },
+            {
+              "t": "Capítulo 55 — Um professor contra todos",
+              "n": "55",
+              "p": 1002,
+              "x": false
+            },
+            {
+              "t": "Capítulo 56 — As outras zonas",
+              "n": "56",
+              "p": 1037,
+              "x": false
+            },
+            {
+              "t": "Capítulo 57 — O corredor",
+              "n": "57",
+              "p": 1246,
+              "x": false
+            },
+            {
+              "t": "Capítulo 58 — \"Bom, cansei de esconder\"",
+              "n": "58",
+              "p": 976,
+              "x": false
+            },
+            {
+              "t": "Capítulo 59 — De Alfa a Tango",
+              "n": "59",
+              "p": 1298,
+              "x": false
+            },
+            {
+              "t": "Capítulo 60 — A escala",
+              "n": "60",
+              "p": 1109,
               "x": false
             }
           ]
@@ -12820,14 +12880,14 @@
     }
   ],
   "verificacao": {
-    "quando": "2026-12-22T16:16:03.840Z",
+    "quando": "2026-12-22T16:23:57.067Z",
     "por": "site/scripts/preparar.ts",
     "historias": [
       {
         "id": "cronicas-da-baluarte",
         "ok": true,
-        "bytes": 14049019,
-        "sha256": "62d597bc35afff66c9ea2de6b30a4f481910ad5d3a93228c23bdca1b63e2ca8f",
+        "bytes": 14111249,
+        "sha256": "df4046ef1c65f3564c73b6fc4d380dbeee517546cd13fd1d7079d92cc7cc9951",
         "partes": 31
       },
       {
