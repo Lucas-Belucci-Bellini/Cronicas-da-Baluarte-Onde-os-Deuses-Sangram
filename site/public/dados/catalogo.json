@@ -4,9 +4,9 @@
       "id": "cronicas-da-baluarte",
       "titulo": "Crônicas da Baluarte: Onde os Deuses Sangram",
       "original": "originais/Crônicas de Baluarte_ Onde os Deuses Sangram.md.md",
-      "bytes": 14831593,
-      "linhas": 317489,
-      "sha256": "20f381ac85e2a511bd248d632df721458dc835da2c0e6c353c245e305b9a2f4f",
+      "bytes": 14880078,
+      "linhas": 319024,
+      "sha256": "f9d4f0b8d847241588c1ca59467ae2f55c6ce1515b7c19a1102ab807d0391c4a",
       "partes": [
         {
           "arquivo": "01-a-chegada-do-caos.md",
@@ -12195,10 +12195,10 @@
         {
           "arquivo": "33-herois-alem-das-individualidades-iii.md",
           "titulo": "Heróis Além das Individualidades III",
-          "bytes": 52348,
-          "linhas": 1549,
+          "bytes": 100833,
+          "linhas": 3084,
           "linha_inicial": 315941,
-          "sha256": "1e5188521b26e9d9e59228c0052fc1c1c6a9bf3fd3f4c1c3b9f84b0af6d1813a",
+          "sha256": "b6c4c706be220a6ae539f212a8f227affa36305c7053cfde8cbf98ef21159190",
           "extra": false,
           "capitulos": [
             {
@@ -12259,6 +12259,66 @@
               "t": "Capítulo 10 — Descida",
               "n": "10",
               "p": 941,
+              "x": false
+            },
+            {
+              "t": "Capítulo 11 — Cinco e vinte",
+              "n": "11",
+              "p": 988,
+              "x": false
+            },
+            {
+              "t": "Capítulo 12 — Kota",
+              "n": "12",
+              "p": 754,
+              "x": false
+            },
+            {
+              "t": "Capítulo 13 — Do amanhecer à noite",
+              "n": "13",
+              "p": 918,
+              "x": false
+            },
+            {
+              "t": "Capítulo 14 — A dança",
+              "n": "14",
+              "p": 768,
+              "x": false
+            },
+            {
+              "t": "Capítulo 15 — Vão com tudo",
+              "n": "15",
+              "p": 931,
+              "x": false
+            },
+            {
+              "t": "Capítulo 16 — A verdade, contada por palhaços",
+              "n": "16",
+              "p": 830,
+              "x": false
+            },
+            {
+              "t": "Capítulo 17 — Curry",
+              "n": "17",
+              "p": 849,
+              "x": false
+            },
+            {
+              "t": "Capítulo 18 — Gente que fica",
+              "n": "18",
+              "p": 776,
+              "x": false
+            },
+            {
+              "t": "Capítulo 19 — Prova de coragem",
+              "n": "19",
+              "p": 664,
+              "x": false
+            },
+            {
+              "t": "Capítulo 20 — A conta que não fecha",
+              "n": "20",
+              "p": 847,
               "x": false
             }
           ]
@@ -13592,14 +13652,14 @@
     }
   ],
   "verificacao": {
-    "quando": "2026-12-22T22:58:18.812Z",
+    "quando": "2026-12-22T23:02:54.921Z",
     "por": "site/scripts/preparar.ts",
     "historias": [
       {
         "id": "cronicas-da-baluarte",
         "ok": true,
-        "bytes": 14831593,
-        "sha256": "20f381ac85e2a511bd248d632df721458dc835da2c0e6c353c245e305b9a2f4f",
+        "bytes": 14880078,
+        "sha256": "f9d4f0b8d847241588c1ca59467ae2f55c6ce1515b7c19a1102ab807d0391c4a",
         "partes": 33
       },
       {
