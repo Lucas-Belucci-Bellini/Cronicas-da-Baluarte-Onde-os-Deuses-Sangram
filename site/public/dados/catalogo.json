@@ -4,9 +4,9 @@
       "id": "cronicas-da-baluarte",
       "titulo": "Crônicas da Baluarte: Onde os Deuses Sangram",
       "original": "originais/Crônicas de Baluarte_ Onde os Deuses Sangram.md.md",
-      "bytes": 14335701,
-      "linhas": 302697,
-      "sha256": "4474a824b49114d1041d610a918c11504d95ce32fe3c7e6a6664c91d9f2ac321",
+      "bytes": 14401736,
+      "linhas": 304773,
+      "sha256": "0dd1a6de7a3562f69328ab89ef4364fa15cd73a8c0b752b0d8325f242ba2443a",
       "partes": [
         {
           "arquivo": "01-a-chegada-do-caos.md",
@@ -11674,10 +11674,10 @@
         {
           "arquivo": "32-herois-alem-das-individualidades-ii.md",
           "titulo": "Heróis Além das Individualidades II",
-          "bytes": 74918,
-          "linhas": 2343,
+          "bytes": 140953,
+          "linhas": 4419,
           "linha_inicial": 300355,
-          "sha256": "f0271296647ce1399bdd07d0f28a704f45a60e2f64b21ec7058d005977e80122",
+          "sha256": "164bae857bae59025d8d34935a1f0ac46c0df2dd9c3a2ab6c76be832c1762803",
           "extra": false,
           "capitulos": [
             {
@@ -11738,6 +11738,66 @@
               "t": "Capítulo 10 — Sala de espera",
               "n": "10",
               "p": 1638,
+              "x": false
+            },
+            {
+              "t": "Capítulo 11 — Juramento",
+              "n": "11",
+              "p": 971,
+              "x": false
+            },
+            {
+              "t": "Capítulo 12 — O portão estreito",
+              "n": "12",
+              "p": 1123,
+              "x": false
+            },
+            {
+              "t": "Capítulo 13 — A queda",
+              "n": "13",
+              "p": 1085,
+              "x": false
+            },
+            {
+              "t": "Capítulo 14 — Uma ideia só",
+              "n": "14",
+              "p": 1140,
+              "x": false
+            },
+            {
+              "t": "Capítulo 15 — Dez milhões",
+              "n": "15",
+              "p": 1244,
+              "x": false
+            },
+            {
+              "t": "Capítulo 16 — Cavalaria",
+              "n": "16",
+              "p": 1049,
+              "x": false
+            },
+            {
+              "t": "Capítulo 17 — Figurantes",
+              "n": "17",
+              "p": 1010,
+              "x": false
+            },
+            {
+              "t": "Capítulo 18 — O lado esquerdo",
+              "n": "18",
+              "p": 1070,
+              "x": false
+            },
+            {
+              "t": "Capítulo 19 — Água fervendo",
+              "n": "19",
+              "p": 1126,
+              "x": false
+            },
+            {
+              "t": "Capítulo 20 — Intervalo",
+              "n": "20",
+              "p": 1480,
               "x": false
             }
           ]
@@ -13071,14 +13131,14 @@
     }
   ],
   "verificacao": {
-    "quando": "2026-12-22T21:01:04.087Z",
+    "quando": "2026-12-22T21:07:06.378Z",
     "por": "site/scripts/preparar.ts",
     "historias": [
       {
         "id": "cronicas-da-baluarte",
         "ok": true,
-        "bytes": 14335701,
-        "sha256": "4474a824b49114d1041d610a918c11504d95ce32fe3c7e6a6664c91d9f2ac321",
+        "bytes": 14401736,
+        "sha256": "0dd1a6de7a3562f69328ab89ef4364fa15cd73a8c0b752b0d8325f242ba2443a",
         "partes": 32
       },
       {
