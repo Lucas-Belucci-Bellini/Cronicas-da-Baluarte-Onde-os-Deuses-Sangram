@@ -1547,3 +1547,1538 @@ Levantou-se, passou por cima da cerca e desceu a ladeira andando, em linha reta.
 Kota ficou no mirante com a boca entreaberta. Depois se lembrou de que odiava todo mundo, puxou o boné e chutou uma pedra.
 
 <!-- fim do capítulo 10 -->
+
+
+## Capítulo 11 — Cinco e vinte
+
+### A primeira
+
+Mineta foi o primeiro a achar uma árvore. Também foi o primeiro a achar a fera.
+
+Tinha saído correndo, com as pernas apertadas, e parou diante de uma sombra. A sombra tinha quatro patas, dois dentes do tamanho de remos e terra escorrendo do focinho.
+
+**Mineta:**
+
+— ...Já não precisa mais — disse Mineta, bem baixinho.
+
+A fera levantou a pata.
+
+**Koda:**
+
+— *Recue, criatura! Volte pra sua toca!* — Era a voz do Koda, que quase nunca tinha voz.
+
+A coisa não escutou. Não era bicho. Era barro.
+
+Quatro borrões passaram pelo Koda ao mesmo tempo. Um era verde, um era azul, um deixou gelo no chão e um vinha xingando. A fera se desfez no ar. Choveu lama por meio minuto.
+
+**Kaminari:**
+
+— A GENTE CONSEGUIU! — gritou Kaminari.
+
+Entre as árvores, uns trinta metros à frente, abriram-se olhos. Depois mais. Depois mais.
+
+**Iida:**
+
+— Pessoal — disse Iida, ajustando os óculos com o dedo sujo. — Temos três horas.
+
+### Cem metros atrás
+
+A Baluarte vinha andando.
+
+Era a coisa mais difícil que faziam havia meses. Lindow contou onze aberturas que os meninos não viram. Saber torcia a barra do manto cada vez que o Ojiro deixava o flanco livre. Leon mordia o próprio punho.
+
+**Leon:**
+
+— Atrás dele — gemia. — *Atrás* dele. Olha pra trás, menino.
+
+**Price:**
+
+— Árvore não fala, Kennedy — disse Price.
+
+**Deadpool:**
+
+— Arbusto fala — disse uma moita. — Baixinho.
+
+Uma fera errou o caminho e veio dar com eles. Saiu do mato aos saltos e se viu diante de vinte e sete pessoas paradas.
+
+Houve um silêncio embaraçoso.
+
+Ninguém podia bater nela. Tinha sido uma ordem. Kratos olhou a fera. Não fez nada, só olhou. A fera era de barro, não tinha cérebro nem medo, e mesmo assim deu a volta.
+
+**Pixie-Bob:**
+
+— *Quem foi que assustou o meu bichinho?!* — reclamou uma voz no alto do morro.
+
+### Meio-dia
+
+Ao meio-dia tinham andado um terço.
+
+À uma hora, Kaminari esqueceu como se dizia o próprio nome. Às duas, Aoyama precisou sentar com a mão na barriga. Às duas e meia, Uraraka vomitou atrás de um tronco, enxugou a boca e voltou correndo pra briga. Ninguém comentou.
+
+Midoriya, no meio daquilo tudo, percebeu uma coisa.
+
+Tinham parado de gritar. Não era cansaço. É que já não precisavam. Jiro encostava o ouvido no chão e levantava dois dedos. Shoji apontava. Yaoyorozu já tinha a barra de ferro na mão, e a barra ia parar na de quem precisasse, sem que ninguém pedisse. Tokoyami segurava a esquerda. O gelo fechava a direita. Quem ia na frente voltava, quem estava atrás ia.
+
+*Parece com eles*, pensou. *Parece com a Baluarte.*
+
+Não tinha visto a Baluarte em lugar nenhum. Uma vez pensou ter visto um arbusto dar tchau.
+
+**Bakugo:**
+
+— DEKU! — berrou Bakugo, com os braços tremendo. — PARA DE PENSAR COM A BOCA! TEM TRÊS AÍ!
+
+Tinha quatro.
+
+### O portão
+
+O sol já estava vermelho quando a floresta acabou.
+
+Saíram um por um, apoiados uns nos outros. Traziam as roupas em tiras. Diante deles havia uma casa comprida de madeira, uma varanda, uma luz acesa e quatro mulheres com pata de gato. Uma delas era um homem enorme. A 1-B estava sentada nos degraus com cara de quem tinha chegado há uma hora e tinha apanhado o mesmo.
+
+**Sato:**
+
+— Meio-dia, é? — ofegou Sato. — Três horas, é?
+
+**Mandalay:**
+
+— Ah — disse Mandalay. — Isso é o que *nós* levaríamos.
+
+**Kirishima:**
+
+— QUE CRUELDADE!
+
+**Aizawa:**
+
+— Cinco e vinte — disse Aizawa, olhando o relógio.
+
+Pixie-Bob tinha as patas juntas e os olhos brilhando.
+
+**Pixie-Bob:**
+
+— Eu achei que ia ser de noite! Eles desmontaram os meus bichos! Vocês quatro! — Apontou. Eram o Midoriya, o Iida, o Todoroki e o Bakugo. — Vocês não hesitaram *nem uma vez*! Isso é experiência, não é? Eu vou *reservar* vocês!
+
+**Midoriya:**
+
+— Reservar?
+
+**Mandalay:**
+
+— Ela anda preocupada com a idade de casar — disse Mandalay. — Ignorem. São crianças, Ryuko.
+
+**Pixie-Bob:**
+
+— Três anos! Eu espero três anos!
+
+Foi então que o mato se mexeu, e a Baluarte saiu dele.
+
+Vinha limpa. Vinha descansada. Benio tinha colhido flores. Ninguém tinha uma folha no cabelo, menos o Wade, que tinha todas.
+
+Vinte alunos enlameados olharam pra eles sem dizer nada.
+
+**Bakugo:**
+
+— Vocês estavam *atrás da gente* — disse Bakugo. Falava bem devagar. — O. Dia. Inteiro.
+
+**Master Chief:**
+
+— Correto — disse Chief.
+
+**Uraraka:**
+
+— Vocês viram eu vomitar?!
+
+**Touka:**
+
+— Não — disse Touka, que tinha visto.
+
+Slayer passou pela turma e parou. Tinha uma coisa nas mãos, em concha. Eram dezenove botões de camisa, uma fivela, um tênis esquerdo e uma presilha da Yaoyorozu.
+
+**Slayer:**
+
+— Caiu — disse.
+
+Tinha vindo catando.
+
+### Janta
+
+**Aizawa:**
+
+— O almoço acabou ao meio-dia e meia — disse Aizawa. — Mas a janta é às seis. Tirem as malas do ônibus. Comam. Tomem banho. Durmam. Amanhã é que começa.
+
+**Kaminari:**
+
+— Amanhã é que *começa*? — A voz do Kaminari estava fininha.
+
+Ninguém ouviu. Tinham sentido o cheiro.
+
+Havia arroz, carne, sopa, peixe frito. Comeram sem conversar por oito minutos inteiros. Depois todo mundo falou ao mesmo tempo. Kirishima chorava de gratidão dentro de uma tigela. Sero e Kaminari tinham se abraçado e juravam que aquele era o melhor arroz do mundo, do tipo de panela de barro, e tinham razão, era.
+
+Na outra ponta da mesa, sozinho, um menino de boné carregava caixas de legumes duas vezes maiores que ele.
+
+Uma ia caindo. Midoriya se levantou.
+
+Não chegou a tempo. Ela tinha parado no ar, segura por baixo por um único dedo de metal verde. O dedo devolveu a caixa pros braços do garoto, sem tomá-la. Só esperou que ele firmasse as mãos.
+
+Kota não agradeceu.
+
+Mas também não chutou ninguém.
+
+<!-- fim do capítulo 11 -->
+
+## Capítulo 12 — Kota
+
+### O muro
+
+O banho era ao ar livre. Tinha pedras lisas, vapor, estrelas e, no meio, um muro alto de madeira que separava os dois lados.
+
+Mineta tinha a orelha encostada no muro.
+
+**Mineta:**
+
+— Vocês não entendem — dizia. — Os muros existem pra ser superados. É filosofia. *Plus Ultra*.
+
+**Iida:**
+
+— MINETA! VOCÊ ENVERGONHA ESTA INSTITUIÇÃO!
+
+**Mineta:**
+
+— Eu já subi — anunciou Mineta. E tinha mesmo. As bolinhas dele grudavam em qualquer coisa. Chegou ao alto em seis segundos, pôs a mão na beirada, levantou a cabeça.
+
+Encontrou uma caveira.
+
+Ghost estava sentado em cima do muro. Tinha as pernas cruzadas, uma toalha no ombro e a máscara no rosto. Devia estar ali fazia horas. Não disse uma palavra.
+
+**Mineta:**
+
+— ...Boa noite — disse Mineta.
+
+Ghost levantou um dedo. Virou-o, bem devagar, pra baixo.
+
+**Mineta:**
+
+— Sim, senhor — disse Mineta, e soltou as mãos.
+
+Do outro lado do muro, um garotinho de boné tinha subido também, por uma escada, com cara de poucos amigos. Era a guarda oficial. A Mandalay tinha pedido.
+
+**Kota:**
+
+— Era pra *eu* fazer isso — disse Kota.
+
+**Ghost:**
+
+— Desculpa — disse Ghost. — Turno?
+
+O menino pensou.
+
+**Kota:**
+
+— Você fica até as nove — decidiu. — Eu fico até as dez.
+
+Apertaram-se as mãos. E foi aí que a Ashido, lá embaixo, gritou:
+
+**Ashido:**
+
+— Kota! Você é demais! Obrigada!
+
+Ele se assustou, virou depressa a cabeça pro outro lado, e a escada não veio junto.
+
+### Três segundos
+
+Midoriya já estava no ar quando percebeu que tinha pulado.
+
+Foi a faísca verde que o levou. Era um muro de quatro metros e um menino de quinze quilos caindo de costas, e o corpo dele tinha feito a conta sem consultar ninguém. Pegou o garoto a um palmo da pedra.
+
+Ghost tinha a mão estendida, no vazio, na altura certa. Recolheu-a. Pareceu satisfeito.
+
+**Midoriya:**
+
+— Ele desmaiou! — Midoriya já corria, de calção e camiseta molhada, com o Kota no colo. — Senhorita Mandalay! *Senhorita Mandalay!*
+
+### Water Horse
+
+**Mandalay:**
+
+— Foi só o susto — disse Mandalay. Tinha posto o menino num sofá, com um pano na testa. — Obrigada. Você parece bem aflito.
+
+**Midoriya:**
+
+— É que... — Midoriya se sentou no chão. — Ele não gosta de herói. Eu nunca conheci uma criança que não gostasse.
+
+Ela arrumou a manta.
+
+**Mandalay:**
+
+— Se ele tivesse crescido com os pais, gostaria. Os pais dele eram heróis. Eram uma dupla. Water Horse. — A voz dela não mudou, mas a mão parou em cima da manta. — Dois anos atrás, um vilão apareceu numa cidade. Eles seguraram o homem até todo mundo sair. Salvaram a cidade inteira. Pros outros, foi uma morte maravilhosa. Saiu no jornal. "Mortos com honra."
+
+O relógio da sala fazia um barulho enorme.
+
+**Mandalay:**
+
+— Mas ele tinha três anos. Ele só entendeu uma parte. A mãe e o pai foram embora, deixaram ele sozinho, e todo mundo *bateu palma*.
+
+Midoriya abriu a boca. Teria gostado de dizer alguma coisa. Tinha passado a vida inteira batendo palma.
+
+Olhou o menininho. Dormia com o cenho franzido e o boné apertado no peito.
+
+Levantou-se, fez uma reverência e saiu.
+
+### Água
+
+Slayer estava do lado de fora, na varanda. Alguém lhe tinha dado um banquinho, e o banquinho tinha morrido. Estava sentado no chão, ao lado dos pedaços.
+
+Tinha ouvido. As paredes ali eram de madeira fina.
+
+**Midoriya:**
+
+— O senhor acha que ele vai odiar a gente pra sempre? — perguntou Midoriya. A água do cabelo lhe pingava no ombro.
+
+**Slayer:**
+
+— Não sei.
+
+**Midoriya:**
+
+— Eu queria falar pra ele que os pais dele foram incríveis. Que eles salvaram todo mundo. Mas eu fiquei pensando... se fosse a minha mãe. — Engoliu. — Se a minha mãe morresse e viesse uma pessoa me dizer "mas foi *incrível*"... acho que eu ia querer bater nessa pessoa.
+
+**Slayer:**
+
+— Eu bati — disse Slayer.
+
+Midoriya o olhou.
+
+Era sempre assim, com ele. Vinha uma frase daquelas e depois mais nada, como quem abre e fecha uma porta. O garoto já sabia que não adiantava empurrar. Sentou-se ao lado dele, na madeira. Lá dentro o relógio seguia batendo.
+
+**Midoriya:**
+
+— O que é que o senhor queria que tivessem dito? — perguntou enfim.
+
+Slayer procurou por muito tempo. Um grilo chegou a acabar uma música e começar outra.
+
+**Slayer:**
+
+— Nada — disse. — Eu queria que ficassem.
+
+<!-- fim do capítulo 12 -->
+
+## Capítulo 13 — Do amanhecer à noite
+
+### Cinco e meia
+
+Às cinco e meia da manhã, vinte alunos estavam em fila, com um olho aberto cada um.
+
+**Aizawa:**
+
+— Bom dia — disse Aizawa. — A partir de hoje a gente vai fortalecer vocês. O objetivo é a licença provisória. Bakugo. Joga isto.
+
+Era uma bola. Bakugo já a conhecia. No primeiro dia de aula tinha feito setecentos e cinco metros com uma igual.
+
+**Sero:**
+
+— Três meses! — disse Sero, animado. — Aposto em um quilômetro!
+
+Bakugo rodou o ombro, tomou distância e berrou uma coisa que começava com *MORRA*. A bola sumiu entre as nuvens.
+
+**Aizawa:**
+
+— Setecentos e nove — leu Aizawa.
+
+Todo mundo parou de sorrir.
+
+**Aizawa:**
+
+— Vocês cresceram. Mas cresceram na técnica, na cabeça, no fôlego. O poder é o mesmo do primeiro dia. — O cabelo dele começou a subir. Era o jeito dele de estar contente. — Ele é um músculo. Se você não rasga, ele não cresce. Então hoje a gente vai rasgar. Vai ser horrível. Tentem não morrer.
+
+### Um inferno bem organizado
+
+Era horrível.
+
+Quando a 1-B chegou, uma hora depois, parou no alto do barranco e não quis descer. O vale parecia uma daquelas pinturas de igreja velha.
+
+Bakugo enfiava as mãos em água fervendo e as tirava pra explodir o céu. Todoroki estava dentro de um tonel, fazendo gelo e fogo por turnos. Sero soltava fita até desmaiar. Kaminari abraçava uma bateria e gritava. Uraraka rolava morro abaixo numa bola de plástico. Sato e Yaoyorozu comiam bolo e choravam: ele fazendo força, ela fazendo bonequinhas. Numa caverna fechada, ouviam-se os lamentos do Tokoyami e um segundo lamento, bem mais grosso.
+
+**Tetsutetsu:**
+
+— A gente vai fazer *isso*? — perguntou Tetsutetsu.
+
+**Vlad King:**
+
+— A gente vai fazer *mais* — disse Vlad King.
+
+Quem cuidava daquilo tudo eram quatro mulheres-gato, sendo que uma era homem. Ragdoll tinha os olhos do tamanho de pires e uma risada que assustava pássaro. Bastava olhar uma pessoa pra saber onde ela estava, pra sempre, e qual era o ponto fraco dela.
+
+**Ragdoll:**
+
+— Você sua pelo pé esquerdo! — dizia à Ashido. — Você tem medo de altura! Você quer ir ao banheiro!
+
+Depois se virou pra Baluarte e parou de rir.
+
+**Ragdoll:**
+
+— ...Que é que eu tô olhando? — perguntou.
+
+**Dante:**
+
+— Um charme — disse Dante.
+
+Ela piscou. Olhou o Chief, o Arima, o Vergil. Olhou o Slayer e pôs a mão na testa, como quem olha o sol. Não disse mais nada pelo resto da manhã. Mandalay lhe levou um copo d'água.
+
+### Ajudantes
+
+Naquele dia podiam ajudar. O Aizawa tinha dado uma folha. A folha dizia *ajudar*, e embaixo, sublinhado: *não resolver*.
+
+Chris segurava uma rocha com as duas mãos, e o Kirishima, duro como pedra, deixava que o Ojiro lhe batesse com o rabo. De vez em quando era o Chris que batia.
+
+**Kirishima:**
+
+— MAIS FORTE, SENHOR CHRIS! ISSO É QUE É SER *HOMEM*!
+
+**Chris:**
+
+— Garoto — disse Chris —, eu já soquei uma pedra. Não recomendo.
+
+Jin-Woo tinha emprestado vinte sombras ao Shoji e ao Sero, que as perseguiam. Estava deitado. Rokuro corria com o Iida. Arthur mandava uma pedrinha pra Jiro adivinhar de onde vinha. Tessia fazia crescer cipós, e a Asui subia por eles.
+
+Shirou tinha descoberto a cozinha.
+
+Kaneki estava sentado numa pedra, em frente ao Koda, que tinha de gritar com um urso. O urso esperava. Koda abriu a boca, fechou, abriu.
+
+**Kaneki:**
+
+— Eu também falava baixo — contou Kaneki. — Eu levava uma hora pra pedir um café.
+
+**Koda:**
+
+— ...E... e como é que passou?
+
+**Kaneki:**
+
+— Eu precisei chamar uma pessoa que estava indo embora — disse Kaneki. — Aí saiu.
+
+Koda pensou. Encheu o peito. O berro que deu foi ouvido até na caverna. O urso se sentou, impressionadíssimo.
+
+### Tiger
+
+Midoriya ficou com o Tiger.
+
+Tiger era aquele que tinha dois metros, um rosto quadrado e uma sainha. Ensinava uma ginástica. Tinha nome de dança, mas era outra coisa.
+
+**Tiger:**
+
+— ISSO É O SEU *MÁXIMO*? — urrava. — ESTIQUE! VOCÊ É DO TIPO QUE REFORÇA O CORPO, ENTÃO *QUEBRE O CORPO*! PLUS ULTRA!
+
+**Midoriya:**
+
+— Plus... ultra...
+
+**Tiger:**
+
+— ISSO! AGORA ME BATE!
+
+Bateu. Tiger dobrou-se pra trás como uma folha, deixou o soco passar, voltou e o derrubou.
+
+**Tiger:**
+
+— *Ainda não quebrou nada!* DE NOVO!
+
+Na centésima vez, Midoriya ficou no chão. Via o céu. Pensou em três folhas de papel, escritas dos dois lados. Pensou: *rápido. Eu falei que ia ser rápido.*
+
+Levantou-se. Cento e uma. Cento e duas.
+
+Slayer observava de longe. Tinha ficado com a tarefa de carregar troncos, porque ninguém tinha pensado em outra. Carregava onze.
+
+**Price:**
+
+— Ele tá correndo de alguma coisa — disse Price, do lado dele.
+
+**Slayer:**
+
+— Tá correndo *pra* — disse Slayer.
+
+### Oito da noite
+
+Quando o sol se foi, estavam caídos por toda parte, como roupa que o vento levou do varal.
+
+**Mandalay:**
+
+— Pessoal! — gritou Mandalay. — Ontem a gente cozinhou pra vocês!
+
+**Ragdoll:**
+
+— Mas foi só ontem! — completou Ragdoll. — Hoje, quem quiser comer, FAZ!
+
+No varal, ninguém se mexeu.
+
+Na porta da cozinha apareceu Shirou. Tinha posto um avental. Tinha lavado e descascado quarenta e sete porções de batata. Os olhos dele brilhavam.
+
+**Shirou:**
+
+— Eu só *ajudei* — disse logo, mostrando a folha do Aizawa. — Está vendo? Eu não resolvi.
+
+<!-- fim do capítulo 13 -->
+
+## Capítulo 14 — A dança
+
+### A pedreira
+
+A dois quilômetros da casa havia uma pedreira velha.
+
+Era uma cratera cinzenta, funda, sem árvore nenhuma, que as Pussycats usavam pra guardar pedra. No terceiro dia, às quatro da tarde, Slayer pediu licença pra usar.
+
+**Mandalay:**
+
+— Usar como? — perguntou Mandalay.
+
+**Slayer:**
+
+— Treinar — disse ele. Apontou. — Com ele.
+
+Kratos esperava na beira do buraco, de braços cruzados. O vento mexia nas peles do ombro dele. Tinha deixado o machado encostado numa árvore, e a árvore estava torta.
+
+**Kratos:**
+
+— Seis dias sem uma luta — disse. — O corpo esquece.
+
+**Mandalay:**
+
+— Ah, um treininho! — Mandalay sorriu. — Claro! Só não quebrem nada!
+
+Os dois se olharam.
+
+**Slayer:**
+
+— A gente vai tentar — disse Slayer.
+
+### Plateia
+
+A notícia correu mais do que o Iida.
+
+Às quatro e dez, as duas turmas estavam sentadas na borda. Eram quarenta alunos com os braços moles. Aizawa tinha dado meia hora de descanso e ficou de pé, atrás de todos, enrolado na faixa.
+
+**Midoriya:**
+
+— Vocês já viram os dois lutando? — Midoriya já tinha o caderno aberto e o lápis na boca. — Eu nunca vi! No festival, o senhor Slayer nem usou as mãos! No exame, eles eram vinte e seis! Mas o Kratos sozinho...
+
+**Kirishima:**
+
+— Duelo de *homens*! — disse Kirishima, com os punhos cerrados. Tetsutetsu, ao lado dele, estava na mesma posição. Faziam aquilo sem combinar.
+
+**Deadpool:**
+
+— Pipoca? — Wade passava com um saco. — Pipoca? Protetor de ouvido? Os dois saem pelo preço de um. Eu recomendo os dois.
+
+Ninguém quis protetor. Só depois lembraram que toda a Baluarte estava usando.
+
+### Um passo, outro passo
+
+No fundo do buraco, os dois se cumprimentaram com a cabeça.
+
+E começaram.
+
+Slayer deu um passo. Kratos deu outro. Um punho passou devagar perto de um ombro. O ombro saiu da frente. Uma mão pousou num antebraço e o desviou. Giravam. Era lento e muito bonito. Pareciam dois homens mudando um piano de lugar.
+
+**Uraraka:**
+
+— É tipo... tai chi? — cochichou Uraraka.
+
+**Kendo:**
+
+— O equilíbrio deles é *perfeito* — disse Kendo, que entendia de luta. — Olha o pé. Não levanta nem pó.
+
+Era verdade. Não levantava pó nenhum. As botas do Slayer desciam no cascalho como em cima de vidro.
+
+Passaram-se cinco minutos. Passaram-se dez.
+
+**Monoma:**
+
+— Então é *isto*? — Monoma riu, abanando-se. — É isto o famoso Slayer da 1-A? Os meus avós fazem isso no parque! Aos domingos!
+
+**Kaminari:**
+
+— Pô, é meio... — Kaminari coçou a cabeça. — É legal, tá? Eu só achei que ia ter um *bum*.
+
+Bakugo não estava rindo. Tinha se inclinado pra frente. Olhava um lugar entre os dois, no ar, onde o punho de um passava rente ao rosto do outro.
+
+Tinha uma folha seca caindo ali. Ela vinha descendo, balançando, e, quando chegou perto do punho, mudou de ideia. Não encostou. Virou farinha.
+
+**Bakugo:**
+
+— ...Eles estão se *segurando* — disse Bakugo.
+
+Vergil estava atrás dele.
+
+**Vergil:**
+
+— Até que enfim você olhou pro lugar certo — disse.
+
+### Muito cuidado
+
+**Kratos:**
+
+— O chão — avisou Kratos, no fundo do buraco. Falava sem mexer a boca.
+
+**Slayer:**
+
+— Eu vi.
+
+**Kratos:**
+
+— Tem uma casa a dois mil passos. E um rio.
+
+**Slayer:**
+
+— Um ninho também — disse Slayer. — Na árvore da ponta. Quatro.
+
+Trocaram mais uma dúzia de golpes. Cada um saía com a força de quem fecha um livro. Fazia anos que treinavam assim: um olho no adversário e o outro em tudo o que podia quebrar.
+
+Era uma arte. Ninguém no mundo a praticava melhor do que os dois. E ninguém na borda daquele buraco fazia ideia.
+
+Ou quase ninguém.
+
+Aizawa tinha coçado a barba. Tinha pingado colírio. Tinha olhado dez minutos sem piscar, coisa que só ele conseguia. E nesses dez minutos tinha visto dois homens fazerem a maior força que já vira na vida. Só que não era um contra o outro. Era contra eles mesmos.
+
+Pensou nas crianças. Tinham cinco dias pra aprender a não ter medo do próprio poder.
+
+Deu dois passos até a beirada.
+
+**Aizawa:**
+
+— Ô — chamou.
+
+Os dois pararam. Uma mão ficou no meio do caminho.
+
+**Aizawa:**
+
+— Vocês vão ficar quanto tempo fazendo essa dança? — perguntou o professor, com um bocejo. — Vão com tudo.
+
+Dante, do outro lado do buraco, deixou cair a pipoca.
+
+**Dante:**
+
+— Professor — disse, com muito cuidado. — O senhor tem *certeza* do que o senhor acabou de falar?
+
+<!-- fim do capítulo 14 -->
+
+## Capítulo 15 — Vão com tudo
+
+### Duas perguntas
+
+Slayer olhou o Kratos. Kratos olhou o Slayer.
+
+**Slayer:**
+
+— Com tudo não dá — disse Slayer, lá do fundo.
+
+**Aizawa:**
+
+— Por quê?
+
+**Slayer:**
+
+— Tem gente.
+
+**Aizawa:**
+
+— Aqui em cima?
+
+Slayer pensou.
+
+**Slayer:**
+
+— No Japão — disse.
+
+Alguém deu uma risadinha. Ela morreu sozinha.
+
+**Kratos:**
+
+— Um golpe — propôs Kratos. Abriu e fechou os dedos. — Um meu. Um seu. Um décimo.
+
+**Slayer:**
+
+— Um décimo é muito.
+
+**Kratos:**
+
+— Um centésimo.
+
+O homem de verde olhou a árvore da ponta, com o ninho. Olhou a borda e contou. Tirou os olhos dali e os pôs no professor, bem reto, daquele jeito que fazia as pessoas conferirem se tinham trancado a casa.
+
+**Slayer:**
+
+— Segura eles — pediu.
+
+**Aizawa:**
+
+— Quem?
+
+Não precisou perguntar de novo. Em volta da borda, sem uma palavra, a Baluarte tinha se levantado. Chief desceu dois degraus na pedra e abriu um escudo de luz na frente da 1-B. Tessia tinha as mãos no chão. Raízes grossas subiam e passavam pela cintura de cada aluno, como cinto de cadeirinha. Arthur fechou os olhos, e o ar em volta deles ficou mais denso. Rokuro abraçou a árvore do ninho.
+
+**Dante:**
+
+— Turma! — disse Dante. — Boca aberta, mão no ouvido! Quem estiver de peruca, segura!
+
+**Mineta:**
+
+— A gente vai *morrer*? — perguntou Mineta.
+
+**Annette:**
+
+— Não! — disse Annette, contente. — É só o vento!
+
+### Um centésimo
+
+Midoriya viu tudo, e depois não conseguiu desenhar nada.
+
+Viu o Kratos recuar o pé. Era a primeira vez que o pé dele deixava marca. Viu os riscos vermelhos na pele daquele homem se acenderem, bem fraquinhos, como brasa que alguém sopra. Viu o Slayer baixar o queixo.
+
+Aí não viu mais.
+
+Houve um intervalo. Depois se discutiu muito sobre esse intervalo. Kendo jurava que tinha durado um segundo. Iida, que tinha contado, disse que nem isso.
+
+Nele, os dois homens estavam com os punhos encostados um no outro, no centro da pedreira. Estavam quietos. Não havia barulho nenhum. A luz tinha ficado estranha. O cascalho do fundo, todo ele, toneladas, flutuava a um palmo do chão, esperando.
+
+Todoroki pensou: *cadê o som?*
+
+E então o som chegou.
+
+### O bum
+
+Não foi um barulho. Foi uma parede.
+
+O escudo do Chief dobrou como uma vela de barco. As raízes da Tessia estalaram e aguentaram. O céu, que era azul, com três nuvens, ficou só azul: as nuvens se abriram num círculo perfeito, que foi crescendo e crescendo até sumir atrás das montanhas. A dois quilômetros dali, todas as janelas da casa disseram *pim*. Na cozinha, Shirou segurou a panela. No vale, o rio parou, pensou e continuou.
+
+O cabelo de quarenta alunos estava penteado pra trás.
+
+Ninguém falava. Kaminari tinha a boca aberta, com uma pipoca dentro. Monoma estava abraçado ao Tetsutetsu e não sabia.
+
+O pó foi descendo.
+
+No fundo da pedreira, que agora era uns três metros mais fundo, os dois homens baixaram os braços.
+
+**Kratos:**
+
+— O seu ombro está rígido — observou Kratos.
+
+**Slayer:**
+
+— Dormi torto — disse Slayer.
+
+No alto da árvore, dentro do ninho, dentro dos braços do Rokuro, quatro passarinhos piavam indignados.
+
+### O que um centésimo quer dizer
+
+Aizawa estava com a faixa enrolada no rosto. Tinha vindo parar na testa. Tirou-a devagar.
+
+**Aizawa:**
+
+— Um centésimo — repetiu.
+
+**Price:**
+
+— Mais ou menos — disse Price. Tinha perdido o chapéu e procurava por ele com os olhos. — O Kratos é meio empolgado.
+
+**Aizawa:**
+
+— Eu falei "vão com tudo".
+
+**Price:**
+
+— Falou.
+
+**Aizawa:**
+
+— Eu não vou mais falar isso.
+
+Não encerrou a sessão. Era o que esperavam dele. Midoriya viu o professor olhar o céu sem nuvens e depois olhar, um por um, os alunos. Viu-o reparar no Tokoyami, que tinha as duas mãos em volta de si mesmo. Tokoyami tinha pavor do que podia fazer de noite. Estava olhando pra pedreira como quem descobre que tem um parente.
+
+**Aizawa:**
+
+— Vocês viram uma pancada — disse Aizawa. A voz lhe saiu rouca. — Eu quero que vocês pensem nos dez minutos de *antes*.
+
+Kendo levantou os olhos.
+
+**Aizawa:**
+
+— Eles têm isso na mão o dia inteiro. Quando abrem uma porta. Quando seguram um copo. — Apontou o fundo do buraco com o queixo. — Força, qualquer idiota tem. Aquilo que vocês acharam que era dança é o que eu tô tentando ensinar.
+
+Midoriya se lembrou de um dedo de metal que tinha segurado uma caixa de legumes, sem tomá-la. Escreveu. A mão tremia tanto que só saiu uma palavra.
+
+### Uma questão
+
+Foi Bakugo quem falou primeiro. Estava de pé. As raízes ainda lhe seguravam a cintura.
+
+**Bakugo:**
+
+— Que *poder* é esse? — disse. Não era raiva. Era pior, era fome. — Isso aí não é força. Eu conheço força. Qual é a *individualidade* deles?
+
+O silêncio mudou de forma.
+
+Vergil examinava as próprias luvas. Leon tinha descoberto uma formiga. Kaneki tossiu. Price tinha achado o chapéu e dedicava a ele uma atenção tremenda.
+
+Todos os olhos da Baluarte foram parar em duas pessoas. Eram as duas piores pessoas do mundo pra uma situação daquelas.
+
+**Dante:**
+
+— Bom — disse Dante. — Já que perguntaram.
+
+**Deadpool:**
+
+— Finalmente — disse Wade. Estalou os dedos. — Senta, criançada.
+
+**Price:**
+
+— Dante — disse Price. — *Dante.*
+
+**Dante:**
+
+— O que foi? Eu vou falar a verdade! — O sorriso dele tinha três quilômetros. — Eles não vão acreditar em nenhuma palavra.
+
+<!-- fim do capítulo 15 -->
+
+## Capítulo 16 — A verdade, contada por palhaços
+
+### Fogueira
+
+Fizeram uma fogueira na beira da pedreira. O sol estava se pondo, e ninguém queria voltar.
+
+Aizawa tinha se deitado no saco de dormir, a dez metros dali, de costas. Todo mundo achou que ele dormia. Nunca dormia tanto quanto parecia.
+
+**Dante:**
+
+— Era uma vez — começou Dante.
+
+**Deadpool:**
+
+— Não, não, não. Começa com o *careca*. — Wade subiu num tronco e pôs um pé na frente do outro. — Senhoras! Senhores! Mineta! À minha direita, com cento e trinta quilos de mau humor, a única pessoa que eu conheço que já demitiu uma *religião*... Kratos! Deus. Da. *Guerra*!
+
+O deus da guerra descascava uma batata.
+
+**Kaminari:**
+
+— Tipo... é o nome de herói dele? — perguntou Kaminari.
+
+**Dante:**
+
+— Tipo é o emprego dele — disse Dante. — Era. Ele pediu as contas.
+
+**Ashido:**
+
+— "Deus da Guerra"! — Ashido bateu palmas. — Que nome *maneiro*! Por que é que você não usou no estágio?
+
+Kratos girou a batata.
+
+**Kratos:**
+
+— Eu não gosto desse nome — disse.
+
+Falava como sempre, baixo, pro chão. Uns riram. Kirishima não riu. Tinha visto a mão com a faca parar um pouquinho.
+
+### Quanto tempo
+
+**Midoriya:**
+
+— E o senhor Slayer? — perguntou Midoriya.
+
+Slayer estava do outro lado do fogo. Tinha uma espiga de milho num graveto e a virava de vez em quando.
+
+**Deadpool:**
+
+— Ah, esse aí. — Wade desceu do tronco. — Esse aí passou uma temporada no Inferno.
+
+**Iida:**
+
+— É modo de dizer? — quis saber Iida.
+
+**Dante:**
+
+— Não.
+
+**Iida:**
+
+— É uma cidade?
+
+**Dante:**
+
+— É quente, é embaixo, tem uns caras chifrudos. É o Inferno. Ele entrou, e os caras ficaram *trancados com ele*. — Dante jogou um galho no fogo. — Uns bilhões de anos. Mais ou menos. A gente não tem o recibo.
+
+Durante dois segundos só se ouviu a lenha.
+
+Aí a turma explodiu.
+
+**Sero:**
+
+— *BILHÕES!* — Sero caiu pra trás.
+
+**Kaminari:**
+
+— "Trancados com ele"! Cara, vocês são *muito* bons nisso!
+
+**Monoma:**
+
+— Ha! Que patético! Vocês da 1-A engolem *qualquer coisa*! — disse Monoma. Ainda estava com o cabelo penteado pra trás. Sentava-se o mais longe possível do Slayer.
+
+**Hagakure:**
+
+— E quem fazia a comida?
+
+**Deadpool:**
+
+— Boa pergunta! Slayer! Quem fazia a comida?
+
+O homem virou o milho.
+
+**Slayer:**
+
+— Não tinha — disse.
+
+Riram mais ainda. Dante ria. Wade fazia reverências. Era uma beleza de história, e eles a contavam muito bem, um tirando a frase da boca do outro. Contaram do elevador. Contaram do coelho. Quando chegaram na parte da motosserra, Mina já chorava e pedia pra parar.
+
+### Os que não riram
+
+Nem todo mundo riu.
+
+Asui tinha o dedo no queixo. Tokoyami estava muito sério. Shoji tinha aberto seis orelhas e, com todas elas, tinha ouvido o coração do Kratos na hora da palavra *guerra*.
+
+Todoroki olhava o Dante. Conhecia aquele sorriso. Fazia três meses que o conhecia, do alto de um muro de hospital. Era o que ele usava quando falava da própria mãe.
+
+E Uraraka, que ria com a mão na barriga, foi parando aos poucos. Tinha olhado pro lado. O Kaneki sorria educadamente, com os olhos no fogo. A Benio tinha pegado a mão do Rokuro. O senhor Price fumava e não tinha achado graça nenhuma.
+
+*Que estranho*, pensou. *Eles tão rindo que nem a gente ri em velório.*
+
+Midoriya tinha uma lista no caderno. Era velha. Estava escrita com três canetas diferentes. *Não tem individualidade: ele disse. "Lá embaixo não se ouve quase nada." Uma esposa. "Eu saí de casa uma vez e não consegui tirar."*
+
+Escreveu: *bilhões?*
+
+Olhou a palavra. Era ridícula. Pôs o lápis em cima pra riscar.
+
+Do outro lado do fogo, Slayer levantou a cabeça. As chamas entravam na viseira e não saíam. O homem o olhou uns segundos.
+
+Depois tirou o milho do fogo, soprou e o estendeu por cima das brasas.
+
+**Slayer:**
+
+— Tá bom de sal — disse.
+
+Midoriya pegou o milho. Fechou o caderno. Não riscou.
+
+### Dez metros dali
+
+A turma desceu cantando, com lanternas. A canção era sobre um urso.
+
+Quando já não se ouvia mais nada, o saco de dormir falou.
+
+**Aizawa:**
+
+— Quanto disso é mentira? — perguntou.
+
+Price batia a cinza na pedra. Tinha ficado pra apagar o fogo.
+
+**Price:**
+
+— O coelho morreu na versão dele — disse. — Na verdade, ficou bem. Mora numa fazenda.
+
+Aizawa esperou. Não veio mais nada.
+
+O saco de dormir ficou imóvel por um bom tempo. Uma nuvem, a primeira, tinha voltado e tapava uma estrela.
+
+**Aizawa:**
+
+— Eu pedi que eles fossem com tudo — disse enfim. — Um homem que passou... — Não conseguiu dizer o número. — E ele me perguntou do *ninho*.
+
+**Price:**
+
+— É — disse Price. — Ele é assim.
+
+Chutou terra em cima da brasa, com cuidado, até não sobrar nenhuma.
+
+<!-- fim do capítulo 16 -->
+
+## Capítulo 17 — Curry
+
+### Fogo
+
+**Iida:**
+
+— AVANTE! — bradava Iida, com um pepino na mão. — Num resgate, alimentar as pessoas é tão importante quanto salvá-las! Vamos fazer o MELHOR CURRY DO MUNDO!
+
+Eram quarenta alunos, vinte panelas e uma pilha de lenha. O carvão não queria pegar.
+
+**Uraraka:**
+
+— Todoroki! Um foguinho aqui, por favor!
+
+**Bakugo:**
+
+— EU ACENDO! — disse Bakugo. Explodiu o fogão.
+
+Dante já tinha estendido a mão pra ajudar, com os dedos acesos, quando um rolo de papel lhe bateu na cabeça. Era a folha do Aizawa. *Não resolver.*
+
+Todoroki se agachou na frente da grelha e pôs a palma esquerda perto do carvão. Olhou-a. Dois meses atrás, teria preferido comer cru.
+
+A chama saiu pequena e direitinha, da cor de laranja.
+
+**Ashido:**
+
+— Aeee! Obrigada, Todoroki!
+
+**Todoroki:**
+
+— De nada — disse ele. E ficou ali olhando o fogo, com um meio sorriso que não sabia que tinha.
+
+Na mesa das verduras, Vergil cortava cenouras. Usava uma faquinha de cozinha. Cada rodela tinha a mesma espessura da anterior. Kendo mediu três com uma régua e chamou os outros pra ver.
+
+**Bakugo:**
+
+— Tch. Exibido — disse Bakugo. Puxou outra tábua e pegou outra faca.
+
+Durante dez minutos ninguém falou naquela mesa. Só se ouvia *tac-tac-tac-tac*, cada vez mais depressa. No fim havia quarenta e uma cenouras fatiadas. A receita pedia oito.
+
+### O prato que sobrou
+
+Ficou bom. Não ficou o melhor do mundo. Tinha gosto de queimado, a batata estava dura e havia cenoura demais. Yaoyorozu repetiu quatro vezes.
+
+Midoriya já tinha sentado quando viu o boné. Ia longe, entre as árvores, subindo a encosta. Tinha as mãos no bolso.
+
+**Midoriya:**
+
+— Ele não comeu — disse.
+
+Kaneki, do lado dele, já estava enchendo um prato. Pôs mais batata das moles. Entregou.
+
+**Kaneki:**
+
+— Vai você — disse. — Se for muita gente, ele corre.
+
+### A toca
+
+A trilha era estreita. Subia em curva por trás da pedreira e ia dar numa plataforma de rocha, aberta pro vale. No fundo havia uma gruta pequena, com uma lanterna, uns gibis e uma manta.
+
+Kota estava sentado na beirada, com os pés no ar.
+
+**Midoriya:**
+
+— Você tava com fome, não tava? — disse Midoriya. — É curry.
+
+**Kota:**
+
+— Como é que você achou aqui?!
+
+**Midoriya:**
+
+— Eu segui as pegadas. Desculpa. — Pôs o prato no chão, a uma distância educada. — É a sua base secreta?
+
+**Kota:**
+
+— Não quero. Não quero ser amigo de vocês. — O garoto virou a cara. — Treinando poder... Que nojo. Querendo mostrar. Vocês ficam aí se achando com essas coisas.
+
+Midoriya não foi embora. Olhava a cidadezinha lá longe, no vale: umas cinquenta luzes, uma fumaça.
+
+**Midoriya:**
+
+— Seus pais... — disse, devagar. — Eram os Water Horse, não eram? Os heróis da água?
+
+Kota ficou de pé num pulo.
+
+**Kota:**
+
+— A Mandalay te *contou*?!
+
+**Midoriya:**
+
+— Desculpa! É que eu ouvi sem... Foi uma coisa muito triste. Eu lembro. Eu vi no jornal.
+
+**Kota:**
+
+— Cala a boca! — Os punhos do menino tremiam. — Todo mundo é *doido*! Ficam se chamando de herói, de vilão, ficam se *matando*, e falam de poder, e poder, e poder! Ficam se achando! É por isso que acontece! É por isso, seus *idiotas*!
+
+A voz dele rachou no fim. Era uma voz de cinco anos. Lá embaixo, uma coruja se calou pra ouvir.
+
+Midoriya tinha uma palestra inteira na cabeça. Tinha quinze cadernos.
+
+Pensou na varanda. *Eu queria que ficassem.*
+
+**Midoriya:**
+
+— Eu tenho um amigo — disse. — Que nasceu sem individualidade.
+
+Kota não disse nada.
+
+**Midoriya:**
+
+— Hoje isso é bem raro. Mas ele queria muito ser herói. Aí ele treinou pra ver se aparecia. Tentava puxar as coisas com a mão. Tentava cuspir fogo. — Riu, sem graça. — Não aparecia. As pessoas falavam mil coisas pra ele. Ele fingia que não ouvia, porque ele não queria aceitar. Eu acho que... quando a gente rejeita tudo assim, tudo de uma vez... só fica mais difícil. Pra gente mesmo.
+
+**Kota:**
+
+— E daí? — disse Kota. — Que é que eu tenho com isso?
+
+**Midoriya:**
+
+— Nada — admitiu Midoriya. — Eu sou péssimo falando. Desculpa.
+
+Fez uma reverência e foi embora.
+
+**Kota:**
+
+— Vai logo! — gritou o menino, atrás dele.
+
+### Cinco minutos
+
+Kota ficou sozinho. O vale ia escurecendo.
+
+Não ia comer. Tinha decidido. Sentou-se de costas pro prato e contou até cem, do jeito que o pai tinha ensinado, com os dedos.
+
+O cheiro era de queimado. A mãe dele também queimava o curry.
+
+No oitenta e sete, ele se virou.
+
+Uma pedra rolou na trilha. O menino se levantou, com a colher na mão e a boca cheia, pronto pra xingar o de cabelo verde outra vez.
+
+Mas não era o de cabelo verde. Era só verde.
+
+Slayer tinha parado na entrada da plataforma, meio de lado, porque de frente não passava. Tinha um copo d'água na mão. Parecia minúsculo.
+
+**Slayer:**
+
+— Ele esqueceu a água — disse.
+
+<!-- fim do capítulo 17 -->
+
+## Capítulo 18 — Gente que fica
+
+### Sem ser chamado
+
+**Kota:**
+
+— Você também me *seguiu*? — disse Kota.
+
+**Slayer:**
+
+— Segui ele — disse Slayer. — Ele deixa cair as coisas.
+
+Pousou o copo no chão. Não entrou. Ficou ali, na trilha, onde as pedras acabavam e o morro caía. Estava claro que, se o menino dissesse "vai embora", ele ia.
+
+Kota abriu a boca pra dizer.
+
+Tinha curry na boca. Engoliu. Precisou da água.
+
+**Kota:**
+
+— Pode ficar aí — disse, depois de beber. — Aí. Não aqui.
+
+**Slayer:**
+
+— Tá.
+
+O homem se sentou na trilha. A trilha reclamou. Os dois ficaram olhando pro mesmo lado, que era o do vale, a quatro metros um do outro.
+
+### O que ele não disse
+
+Kota comia e esperava.
+
+Sabia como era. Já tinham vindo muitos. Vinham de terno, de capa, de batina. Agachavam-se até a altura dele. Faziam uma cara. E então diziam: *Seus pais foram heróis de verdade.* Diziam: *Eles vivem no seu coração.* Tinha tido uma mulher que chorou no ombro dele, e ele nem sabia quem era.
+
+Esperou até raspar o prato. O verde não disse nada.
+
+Esperou mais. Um avião passou, piscando.
+
+**Kota:**
+
+— Você não vai falar? — perguntou enfim, irritado.
+
+**Slayer:**
+
+— Do quê?
+
+**Kota:**
+
+— Dos meus *pais*! Todo mundo fala! Que eles são incríveis! Que foi uma morte bonita!
+
+Slayer virou a cabeça.
+
+**Slayer:**
+
+— Não existe — disse.
+
+**Kota:**
+
+— O quê?
+
+**Slayer:**
+
+— Morte bonita. — Voltou a olhar o vale. — Eu já vi muita. Não tem nenhuma.
+
+Kota ficou com a colher no ar.
+
+Nunca ninguém tinha dito aquilo. Era a coisa mais feia que alguém já lhe tinha falado, e, não sabia por quê, uma coisa que ele tinha apertada no peito fazia dois anos afrouxou um dedo.
+
+### Uma pergunta ao contrário
+
+**Kota:**
+
+— Eles podiam ter corrido — disse. Falava pro prato. — Tinha outros heróis. Eles podiam ter corrido e voltado pra casa. Eu tava com *febre*.
+
+Aquilo ele não tinha contado nem pra Mandalay.
+
+Slayer ficou quieto por um tempo tão comprido que o menino achou que ele não tinha ouvido.
+
+**Slayer:**
+
+— Eu tinha um filho — disse.
+
+O vento passou na manta, dentro da gruta.
+
+**Slayer:**
+
+— Era do seu tamanho. Eu saí pra trabalhar. O trabalho era segurar uns monstros longe. — Fazia pausas compridas entre uma frase e outra. Pareciam vir de longe, a pé. — Eu segurei. Naquele dia eu segurei todos. Eu era bom nisso.
+
+Olhou as mãos.
+
+**Slayer:**
+
+— Eles entraram pelo outro lado.
+
+Kota não se mexia.
+
+**Slayer:**
+
+— Eu queria ter ficado em casa — disse o homem. — Todo dia. Eu acho que o seu pai também queria. Acho que ele olhou pra rua, e tinha uma porção de gente, e olhou pra sua casa. E não dava pra ir nos dois.
+
+**Kota:**
+
+— Ele escolheu *eles* — disse Kota. A voz saiu fininha e cheia de água.
+
+**Slayer:**
+
+— Foi.
+
+Não disse *mas*. Kota esperou o *mas*. Havia sempre um. Só vieram os grilos.
+
+Aí ele chorou. Não foi bonito. Foi de boca aberta, com o nariz escorrendo, com raiva, batendo a colher na pedra. Chorou como se chora com cinco anos, até ficar com soluço. O homem da trilha não chegou perto. Não fez *psiu*. Também não foi embora.
+
+Quando acabou, a lua tinha saído.
+
+### Serventia
+
+**Kota:**
+
+— O seu filho morreu? — perguntou Kota, com a manga no nariz.
+
+**Slayer:**
+
+— Morreu.
+
+**Kota:**
+
+— E você ficou com raiva dele?
+
+**Slayer:**
+
+— Dele não. — Slayer pensou. — De todo o resto.
+
+**Kota:**
+
+— E passou?
+
+O homem apontou. Lá embaixo, no terreiro, as luzes da casa estavam acesas. Quarenta alunos lavavam panela e jogavam água uns nos outros. Dava pra ouvir a voz do Iida protestando. Uma moça de cabelo vermelho girava com os braços abertos e ria, encharcada.
+
+**Slayer:**
+
+— Ela me deu um pêssego — disse Slayer.
+
+Kota não entendeu. Mas tinha cinco anos e já estava acostumado a guardar as coisas pra entender depois.
+
+**Kota:**
+
+— Eu não vou gostar de herói — avisou.
+
+**Slayer:**
+
+— Tá.
+
+**Kota:**
+
+— Nem de você.
+
+**Slayer:**
+
+— Tá.
+
+O menino recolheu o prato, o copo, a colher. Pôs o boné. Parou na boca da trilha, porque o homem ocupava a trilha toda.
+
+Slayer se encolheu contra a parede de pedra até quase entrar nela. Kota passou. Deu três passos. Voltou um.
+
+**Kota:**
+
+— Aqui é secreto — disse. — Se um dia você *precisar*... tem uma manta.
+
+E desceu correndo, antes que alguém pudesse agradecer.
+
+<!-- fim do capítulo 18 -->
+
+## Capítulo 19 — Prova de coragem
+
+### Os cinco condenados
+
+**Pixie-Bob:**
+
+— Terceiro dia de sofrimento! — anunciou Pixie-Bob, à noite. — E, depois do sofrimento, DIVERSÃO! É hora da PROVA DE CORAGEM!
+
+**Ashido:**
+
+— EU ESPEREI O DIA INTEIRO POR ISTO! — Ashido pulava.
+
+**Aizawa:**
+
+— Um momento. Sinto muito — disse Aizawa. — A turma da recuperação vai pra aula agora.
+
+Ashido parou no meio do pulo.
+
+**Ashido:**
+
+— O QUÊ?!
+
+A faixa já tinha enlaçado cinco pessoas. Lá se foram Ashido, Kaminari, Kirishima, Sero e Sato, arrastados de costas pela grama, com os braços esticados pra festa.
+
+**Kaminari:**
+
+— ME DEIXA TESTAR A MINHA CORAGEEEEEM!
+
+**Aizawa:**
+
+— Vai testar. É prova de matemática.
+
+A porta da casa se fechou. A festa fez um minuto de silêncio.
+
+### As regras
+
+Eram simples. A 1-B já estava na floresta, escondida, com ordem de assustar. A 1-A ia em duplas, uma a cada três minutos. O caminho era uma volta de quinze minutos. No meio dele estava a Ragdoll com umas plaquinhas. Era pegar a plaquinha e voltar.
+
+**Pixie-Bob:**
+
+— Quem assustar tem que ser criativo! Vence a turma que fizer mais gente *molhar as calças*!
+
+**Jiro:**
+
+— Que horror — disse Jiro. Já estava branca.
+
+Sortearam. Shoji e Tokoyami foram os primeiros. Bakugo tirou o Todoroki e quis trocar. Jiro ficou com a Hagakure, Yaoyorozu com o Aoyama, Uraraka com a Asui. O Ojiro pegou o Mineta e tentou devolver.
+
+Eram quinze. Midoriya ficou olhando o papelzinho.
+
+**Midoriya:**
+
+— Sou... sozinho — disse.
+
+**Uraraka:**
+
+— É que são quinze, Deku! Alguém sobra!
+
+**Midoriya:**
+
+— Alguém sobra — repetiu Midoriya, que estava acostumado.
+
+### Os que não podiam brincar
+
+**Annette:**
+
+— E a gente? — perguntou Annette. — A gente assusta ou é assustado?
+
+Pixie-Bob examinou a Baluarte: Ghost, Lindow, o elmo do Chief, os olhos vermelhos do Jin-Woo, um metro e meio de Kratos medido de lado.
+
+**Pixie-Bob:**
+
+— Se vocês assustarem, eles morrem — concluiu.
+
+**Dante:**
+
+— E se assustarem a gente?
+
+**Tiger:**
+
+— Aí quem morre é a 1-B — disse Tiger.
+
+Ficaram, pois, no gramado, tomando chá. Wade tinha se oferecido pra ser o fantasma e tinha sido recusado por escrito.
+
+Kota também estava ali, sentado na escada, com cara de quem não se importava. Midoriya viu quando ele se levantou, olhou em volta e foi se afastando em direção à trilha. Viu também que, antes de ir, o garoto parou um segundo perto do Slayer. Não falou com ele. Só parou, como quem marca o ponto.
+
+### Quinze minutos
+
+**Mandalay:**
+
+— Dupla número um... *vai*!
+
+Shoji e Tokoyami entraram no escuro.
+
+Três minutos depois foram Bakugo e Todoroki. Ouviu-se quase em seguida uma cabeça sair do chão. Era o Honenuki. Ouviu-se também o Bakugo dizer, sem emoção nenhuma:
+
+**Bakugo:**
+
+— Eu te enterro de novo.
+
+Foram Jiro e Hagakure. Jiro gritou no primeiro arbusto. Gritou no segundo. O terceiro não tinha ninguém, e ela gritou igual.
+
+Foram Yaoyorozu e Aoyama. Foram Uraraka e Asui, de mãos dadas.
+
+**Asui:**
+
+— Não tenha medo, Ochako. Se for assustador, eu te seguro, kero.
+
+**Uraraka:**
+
+— E se *você* tiver medo?
+
+**Asui:**
+
+— Aí a gente corre.
+
+O mato se fechou atrás delas. Lá dentro soou o berro de uma e a risada da outra.
+
+Midoriya riu também. O gramado cheirava a chá e a repelente. Iida fazia alongamento. Mineta rezava. Fazia uma noite linda.
+
+Eram oito e trinta e quatro.
+
+Atrás dele, em cima do telhado da casa, um homem de boné fazia o que sempre fazia. Tinha um caderno verde no joelho e um lápis curto. Não gostava de prova de coragem. Gostava de saber onde estava cada um.
+
+*Quinze da A*, escreveu. *Dez lá dentro. Vinte da B. Ragdoll.*
+
+Olhou a floresta pelo binóculo que via calor. Cada pessoa era um grãozinho branco. Foi passando o lápis por eles, um por um, movendo os lábios.
+
+Chegou ao fim e franziu a testa.
+
+Recomeçou.
+
+<!-- fim do capítulo 19 -->
+
+## Capítulo 20 — A conta que não fecha
+
+### Trinta e dois
+
+Eram trinta e dois.
+
+Gaz sabia que eram trinta e dois porque tinha escrito. Dez da 1-A, vinte da 1-B, a Ragdoll e um cervo. Tinha posto o cervo à parte, com um asterisco.
+
+Contou de novo. Quarenta e dois.
+
+**Gaz:**
+
+— Não — disse pro caderno.
+
+Pensou em esquilo, em coruja. Pensou em urso. O urso do Koda estava dormindo atrás da cozinha. Contou pela terceira vez, agora da direita pra esquerda, porque às vezes o olho aprende um erro e gosta dele.
+
+Quarenta e dois.
+
+Dez a mais. Não estavam escondidos pra assustar ninguém. Os da 1-B se mexiam, cochichavam, abafavam o riso, e o calor deles tremia de leve. Aqueles dez não tremiam. Um era grande demais. Um estava parado com uma coisa gelada em volta do rosto. Um andava em linha reta, devagarinho, direto pro barranco de trás.
+
+E então um dos trinta e dois se apagou.
+
+Era a Ragdoll. O pontinho branco estava lá, no meio do caminho, com as plaquinhas. Depois não estava mais. Não tinha saído andando. Tinha sumido como uma lâmpada.
+
+**Gaz:**
+
+— Price — disse Gaz. A mão já estava no rádio, e a voz era a mesma com que tinha contado o cervo. — Tem dez a mais na floresta. A Ragdoll caiu. Isto não é treino.
+
+### Faróis
+
+No gramado, Price pôs a xícara na mesa. Não a derrubou. Nunca derrubava.
+
+**Price:**
+
+— Todo mundo em pé — disse.
+
+Vinte e cinco pessoas já estavam.
+
+**Master Chief:**
+
+— Contato na estrada — disse Chief. Tinha virado o elmo pro outro lado, pro sul, onde a serra descia. — Veículos.
+
+**Price:**
+
+— Quantos?
+
+Chief demorou. Ele nunca demorava.
+
+**Master Chief:**
+
+— Todos — disse.
+
+Do alto do telhado via-se bem. A estrada era uma só. Subia em curvas pela encosta escura, e naquela noite não estava escura. Tinha uma fita de luz em cima dela. Eram faróis. Eram caminhões, ônibus velhos, carros amassados, motos, um atrás do outro, sem espaço no meio, curva depois de curva até o pé da montanha.
+
+E no pé da montanha havia uma vila. Eram cinquenta casas. Era de lá que vinha o arroz.
+
+**Leon:**
+
+— Eles pararam na vila — disse Leon. Tinha tirado o binóculo da mão do Soap. — Tão descendo. Eles tão *batendo nas portas*.
+
+**Gaz:**
+
+— *Dois mil* — disse o rádio. — *Mais ou menos duzentos.*
+
+### Dois lados
+
+Aizawa saiu da casa correndo. Tinha ouvido o tom, não as palavras. Atrás dele vinham o Vlad King e cinco carinhas na janela.
+
+Price lhe deu a conta em três frases.
+
+O professor não perguntou se ele tinha certeza. Olhou a floresta. Olhou a estrada. O cabelo já lhe subia, sozinho.
+
+**Aizawa:**
+
+— Quem fica com o quê? — disse.
+
+**Price:**
+
+— Me fala você. A escola é sua.
+
+Não havia tempo de pensar, e ele pensou mesmo assim. Uma vila sem um único herói. Dez vilões no mato e quarenta alunos treinados, com quatro profissionais, dois professores. Uma estrada com dois mil homens que, se subissem, iam passar por cima daquela casa como um rio.
+
+**Aizawa:**
+
+— A estrada — disse. — Segurem a estrada e tirem aquela gente das casas. Ninguém sobe. — Já ia enrolando a faixa no braço. — Dos meus alunos cuido eu.
+
+Era a decisão certa. Qualquer pessoa que entendesse um pouco daquilo teria dado a mesma ordem. Alguém tinha contado com isso.
+
+**Price:**
+
+— Alfa, Bravo, com o Chief. O resto comigo. *Vai!*
+
+Partiram. Não fizeram barulho nenhum. Num momento o gramado estava cheio de gente grande, de lâmina, de capa, e no momento seguinte havia vinte e tantas xícaras de chá soltando fumaça em cima da mesa.
+
+### O último
+
+Slayer não tinha ido ainda.
+
+Estava parado com um pé na direção da estrada e o rosto na da floresta. Iida, Ojiro, Mineta e Koda tinham se juntado em volta da Mandalay. O garoto de cabelo verde estava no meio do gramado e já tinha entendido tudo. Procurava uma coisa com os olhos.
+
+**Midoriya:**
+
+— O Kota — disse. — *Cadê o Kota?*
+
+Slayer olhou a escada vazia. Olhou o morro.
+
+*Se um dia você precisar.*
+
+**Price:**
+
+— *Slayer* — disse o rádio. — *Tem uma creche na ponta da vila. Eles tão chegando nela. Eu tô a dois minutos. Você tá a dez segundos.*
+
+Era assim. Sempre tinha sido. Uma rua cheia de gente de um lado e uma casa do outro.
+
+O homem deu um passo e parou diante do Midoriya. Pôs-lhe a mão no ombro. Foi muito rápido, e o garoto sentiu o peso daquela mão por anos.
+
+**Slayer:**
+
+— Eu prometi pra sua mãe — disse. — Vai. Eu volto.
+
+**Midoriya:**
+
+— Eu sei onde ele tá — disse Midoriya.
+
+**Slayer:**
+
+— Eu também — disse Slayer.
+
+Os dois correram, cada um pro seu lado.
+
+Atrás deles, por cima das copas, o céu começou a clarear. Era cedo demais pra lua, e a luz era azul.
+
+<!-- fim do capítulo 20 -->
