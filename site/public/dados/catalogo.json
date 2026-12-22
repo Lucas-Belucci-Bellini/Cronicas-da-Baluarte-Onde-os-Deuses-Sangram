@@ -4,9 +4,9 @@
       "id": "cronicas-da-baluarte",
       "titulo": "Crônicas da Baluarte: Onde os Deuses Sangram",
       "original": "originais/Crônicas de Baluarte_ Onde os Deuses Sangram.md.md",
-      "bytes": 14250815,
-      "linhas": 300119,
-      "sha256": "b933f2bd2418d27f63cf8f2fdf184afc8e04811cf82cae225e5e2c046f5836ef",
+      "bytes": 14260782,
+      "linhas": 300353,
+      "sha256": "be01c9832f53a97c0e1e131de14ec6c5578be8c5a2631eda6b4b009c443955f7",
       "partes": [
         {
           "arquivo": "01-a-chegada-do-caos.md",
@@ -11183,10 +11183,10 @@
         {
           "arquivo": "31-herois-alem-das-individualidades.md",
           "titulo": "Heróis Além das Individualidades",
-          "bytes": 499685,
-          "linhas": 16687,
+          "bytes": 509652,
+          "linhas": 16921,
           "linha_inicial": 283433,
-          "sha256": "54bd2b031f81a7bdc91c77ba6115033493b7f8939888fbc35589bd7ed2b916c3",
+          "sha256": "38a5c300ca62325bc2fc39f60ea9106f10396dab512b538ff3180e975bb2f38c",
           "extra": false,
           "capitulos": [
             {
@@ -11396,7 +11396,7 @@
             {
               "t": "Capítulo 35 — Heróis e vilões",
               "n": "35",
-              "p": 1171,
+              "p": 2179,
               "x": false
             },
             {
@@ -11408,7 +11408,7 @@
             {
               "t": "Capítulo 37 — Kacchan",
               "n": "37",
-              "p": 1167,
+              "p": 1177,
               "x": false
             },
             {
@@ -11420,13 +11420,13 @@
             {
               "t": "Capítulo 39 — Gelo",
               "n": "39",
-              "p": 1147,
+              "p": 1154,
               "x": false
             },
             {
               "t": "Capítulo 40 — O portão",
               "n": "40",
-              "p": 1153,
+              "p": 1165,
               "x": false
             },
             {
@@ -11438,7 +11438,7 @@
             {
               "t": "Capítulo 42 — O caderno",
               "n": "42",
-              "p": 1252,
+              "p": 1287,
               "x": false
             },
             {
@@ -11474,13 +11474,13 @@
             {
               "t": "Capítulo 48 — O portão virou pó",
               "n": "48",
-              "p": 1286,
+              "p": 1341,
               "x": false
             },
             {
               "t": "Capítulo 49 — O ônibus",
               "n": "49",
-              "p": 1031,
+              "p": 1039,
               "x": false
             },
             {
@@ -11522,7 +11522,7 @@
             {
               "t": "Capítulo 56 — As outras zonas",
               "n": "56",
-              "p": 1582,
+              "p": 1604,
               "x": false
             },
             {
@@ -11534,19 +11534,19 @@
             {
               "t": "Capítulo 58 — \"Bom, cansei de esconder\"",
               "n": "58",
-              "p": 979,
+              "p": 1092,
               "x": false
             },
             {
               "t": "Capítulo 59 — De Alfa a Tango",
               "n": "59",
-              "p": 2290,
+              "p": 2361,
               "x": false
             },
             {
               "t": "Capítulo 60 — A escala",
               "n": "60",
-              "p": 1195,
+              "p": 1199,
               "x": false
             },
             {
@@ -11582,13 +11582,13 @@
             {
               "t": "Capítulo 66 — Trinta segundos",
               "n": "66",
-              "p": 998,
+              "p": 1267,
               "x": false
             },
             {
               "t": "Capítulo 67 — \"Fraco\"",
               "n": "67",
-              "p": 997,
+              "p": 1119,
               "x": false
             },
             {
@@ -11606,7 +11606,7 @@
             {
               "t": "Capítulo 70 — \"Bom, demorou demais, Símbolo da Paz\"",
               "n": "70",
-              "p": 942,
+              "p": 956,
               "x": false
             },
             {
@@ -11654,7 +11654,7 @@
             {
               "t": "Capítulo 78 — A 1-A pergunta",
               "n": "78",
-              "p": 1215,
+              "p": 1224,
               "x": false
             },
             {
@@ -13000,14 +13000,14 @@
     }
   ],
   "verificacao": {
-    "quando": "2026-12-22T18:03:27.295Z",
+    "quando": "2026-12-22T18:29:03.251Z",
     "por": "site/scripts/preparar.ts",
     "historias": [
       {
         "id": "cronicas-da-baluarte",
         "ok": true,
-        "bytes": 14250815,
-        "sha256": "b933f2bd2418d27f63cf8f2fdf184afc8e04811cf82cae225e5e2c046f5836ef",
+        "bytes": 14260782,
+        "sha256": "be01c9832f53a97c0e1e131de14ec6c5578be8c5a2631eda6b4b009c443955f7",
         "partes": 31
       },
       {
