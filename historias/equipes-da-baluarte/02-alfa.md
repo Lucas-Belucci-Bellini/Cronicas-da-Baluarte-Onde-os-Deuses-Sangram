@@ -158,6 +158,10 @@
 
 # 
 
+# **Kyle "Gaz" Garrick: Sargento, atirador e especialista em reconhecimento.**
+
+# 
+
 **Annette (Devouring Apocalypse)**
 
 **Annette como o Devouring Apocalypse no seu documento de forma que não fique estranho (e mantenha o impacto emocional e técnico que você construiu), a chave é tratar a forma humana dela não como um "disfarce", mas como uma singularidade.**
