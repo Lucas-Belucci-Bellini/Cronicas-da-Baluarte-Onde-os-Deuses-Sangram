@@ -260334,15 +260334,21 @@ Slayer ficou de pé diante da projeção.
 
 **Slayer:**
 
-— ALFA comigo. BRAVO, traz o guarda e o depoimento se ele ainda quiser falar. PAPA e QUEBEC, vocês vão receber gente que passou anos lá dentro. Acabaram de ver quanto tempo leva pra tirar uma pessoa de uma cadeira. Chris, o Wolf é teu.
+— As quatro equipes descem inteiras. ALFA comigo. BRAVO, traz o guarda e o depoimento se ele ainda quiser falar. PAPA e QUEBEC, vocês vão receber gente que passou anos lá dentro. Acabaram de ver quanto tempo leva pra tirar uma pessoa de uma cadeira. Chris, o Wolf é teu.
 
 **Chris:**
 
-— E o pessoal do cais?
+— E a DELTA?
 
 **Slayer:**
 
-— Fica aqui. Se precisarem de mais barcos, a gente manda. Se precisarem de cama, tem dois andares livres no prédio três. Quem desce de cápsula tá nesta sala.
+— Fica no cais, com o Itami e o barco. O resto entra por cima e sai por baixo. Ninguém volta pra nave. Todo mundo desce pelo duto com os presos e vai direto pro 24.
+
+**Chris:**
+
+— Todo mundo cabe no duto?
+
+Os dois olharam pro pátio.
 
 Do pátio veio um estalo de metal. Uma parte do batente soltou uma chuva fina de ferrugem no chão.
 
@@ -261870,11 +261876,11 @@ Slayer não usou corda. Pulou da borda com o fuzil já apontado e caiu de pé no
 
 Foi de cabeça, de braços abertos, atirando pra baixo a queda inteira. Vergil deu um passo pra fora do terraço como quem desce da calçada. Touka piscou e ele já estava dois anéis abaixo, do outro lado do vão, guardando a espada, no meio de uma correria de uniformes brancos que ainda não tinha entendido de onde ele viera.
 
-Em volta do buraco, os ganchos morderam o concreto. Trinta cordas caíram ao mesmo tempo. Chris foi na primeira, com o Wolf, descendo de costas e atirando por entre as próprias botas. A ALFA desceu ao lado, com Annette de branco na ponta. No ouvido de todos eles, Price ia dizendo o que esperava em cada andar. Tinha ficado no Distrito 20, com a planta da prisão e a família de Mori.
+Em volta do buraco, os ganchos morderam o concreto. Trinta cordas caíram ao mesmo tempo. Chris foi na primeira, com o Wolf, descendo de costas e atirando por entre as próprias botas. A ALFA inteira desceu ao lado. Annette ia na ponta, de branco, e Price logo acima, com o charuto apagado preso nos dentes. Soap e Ghost dividiam a mesma corda, e Gaz pedia aos dois que decidissem quem ia na frente. Chief e Titus nem pegaram corda. Pularam juntos, e a passarela onde caíram deixou de ser passarela. A sombra de Jin-Woo já estava lá embaixo quando ele soltou a borda.
 
-Na QUEBEC, Lenka conferiu o mosquetão de Soma, Soma conferiu o de Sakuya, e Lindow, que não tinha conferido nada, já estava na metade do caminho com um cigarro apagado na boca.
+Na QUEBEC, Lenka conferiu o mosquetão de Soma, Soma conferiu o de Sakuya, Alisa conferiu duas vezes o de Kota, Iroha já descia calada, e Lindow, que não tinha conferido nada, já estava na metade do caminho com um cigarro apagado na boca.
 
-A BRAVO tinha ficado com a corda mais perto da parede. Sam Fisher desceu sem fazer barulho nenhum, e ninguém viu em que andar ele soltou a corda. Ford Brody desceu contando os andares em voz baixa. Trazia no colete o desenho que a filha de Mori tinha feito do pai, pra não errar de guarda.
+A BRAVO tinha ficado com as cordas mais perto da parede. Hampton contou os homens dele na borda, Morales contou de novo. Sam Fisher desceu sem fazer barulho nenhum, e ninguém viu em que andar ele soltou a corda. Ford Brody desceu contando os andares em voz baixa. Trazia no colete o desenho que a filha de Mori tinha feito do pai, pra não errar de guarda.
 
 **Rokuro:**
 
@@ -263426,7 +263432,7 @@ Vinha andando devagar, segurando a manga da camisa contra o corte. Um dos homens
 
 **Chris:**
 
-— O Price.
+— O Steve.
 
 **Mori:**
 
@@ -264930,7 +264936,7 @@ Ele tocou o ouvido. Falou num canal que ela não ouvia. Esperou a resposta. Falo
 
 **Slayer:**
 
-— O pessoal do cais tem um barco no canal leste. O Hampton e o Morales tão nele. Dá vinte minutos até a costa de Rushima sem que ninguém da CCG ache estranho um barco de pesca a mais. Eles vão ficar na água esperando. Não vão desembarcar.
+— A DELTA tem um barco no canal leste. O Itami e o Kurata tão nele, com a Kurokawa. Dá vinte minutos até a costa de Rushima sem que ninguém da CCG ache estranho um barco de pesca a mais. Eles vão ficar na água esperando. Não vão desembarcar.
 
 **Annette:**
 
@@ -264956,7 +264962,7 @@ Annette olhou pra escada. Olhou pras próprias mãos.
 
 **Slayer:**
 
-— Termina aqui. Quando a última maca subir, tem uma cápsula de retorno vazia no telhado. Eu te boto no barco do Hampton.
+— Termina aqui. Quando a última maca subir, tem uma cápsula de retorno vazia no telhado. Eu te boto no barco do Itami.
 
 **Annette:**
 
@@ -264970,7 +264976,7 @@ Ela fez que sim. Desceu de novo a escada, de dois em dois degraus. No meio do ca
 
 **Annette:**
 
-— Akira. Se você tiver me ouvindo, diz pra ele ir pra água. Costa leste. Tem um barco de pesca esperando, com dois homens que falam inglês. Fala pra ele ir pra água.
+— Akira. Se você tiver me ouvindo, diz pra ele ir pra água. Costa leste. Tem um barco de pesca branco esperando, com dois homens e uma médica. Fala pra ele ir pra água.
 
 Não houve resposta. Ela repetiu mais duas vezes, até chegar ao fim da escada. Depois deixou o canal aberto e foi segurar a máscara de um velho que não sabia o nome dela.
 
@@ -265324,7 +265330,7 @@ O colete caiu a dois metros de Amon e boiou. Amon agarrou.
 
 O Gourmet, na proa, riu tanto que deixou cair uma meia no mar.
 
-### Dois homens que falavam inglês
+### O barco branco
 
 Puxaram Amon pra dentro do barco entre os três, Naki, Shuu e o rapaz de cabelo branco, que usou o braço bom. Amon caiu no fundo do barco, em cima da lona, ao lado dos feridos, e ficou deitado de costas, respirando. As placas tinham recuado quase todas. Só a do rosto continuava.
 
@@ -265336,7 +265342,7 @@ Depois Shuu, na proa, apontou pra frente.
 
 Na água, a uns quinhentos metros, havia outro barco de pesca, branco, maior, com o motor desligado, balançando nas ondas. Dois homens estavam de pé no convés. Um deles tinha binóculo. Quando viu o barco azul, abaixou o binóculo e levantou a mão. Acenou devagar, de um lado pro outro.
 
-O outro gritou alguma coisa em inglês.
+O outro gritou alguma coisa que o vento levou.
 
 **Naki:**
 
@@ -265350,29 +265356,29 @@ Amon virou a cabeça, devagar, pra olhar. A boca dele mexeu antes da voz sair.
 
 Fechou os olhos.
 
-Hampton estendeu a mão a Naki, que hesitou antes de aceitar. Morales apareceu com cobertores e chamou a médica. Quando Amon chegou ao convés, Hampton percebeu que o homem procurava alguém entre os rostos desconhecidos.
+Itami estendeu a mão a Naki, que hesitou antes de aceitar. Kurata apareceu com cobertores e chamou Kurokawa. Quando Amon chegou ao convés, Itami percebeu que o homem procurava alguém entre os rostos desconhecidos.
 
-**Hampton:**
+**Itami:**
 
 — Annette sabe que vocês chegaram. Assim que puder, ela vem conversar.
 
 Amon assentiu. Naki, que até então não tinha largado a lateral do barco, finalmente se sentou.
 
-**Morales:**
+**Kurata:**
 
-— Primeira vez que alguém chega aqui e reclama menos do que o Hampton.
+— Primeira vez que alguém chega aqui e reclama menos do que o Itami.
 
-**Hampton:**
+**Itami:**
 
 — Eu ouvi.
 
-Naki soltou uma risada cansada. Morales entregou-lhe um cobertor e voltou para junto da médica.
+Naki soltou uma risada cansada. Kurata entregou-lhe um cobertor e voltou para junto da médica.
 
 Shuu subiu por último, segurando uma única meia.
 
 — Uma tragédia — anunciou.
 
-Morales olhou para o tecido encharcado.
+Kurata olhou para o tecido encharcado.
 
 — O que aconteceu?
 
@@ -265386,7 +265392,7 @@ Shuu guardou a peça no bolso e ajudou a médica a acomodar a investigadora. Tak
 
 — Ela precisa descansar — explicou a médica. — Você pode ficar aqui.
 
-Takizawa pareceu não acreditar. Olhou para Hampton, esperando que o homem contradissesse a mulher. Hampton apenas lhe ofereceu um cobertor.
+Takizawa pareceu não acreditar. Olhou para Itami, esperando que o homem contradissesse a mulher. Itami apenas lhe ofereceu um cobertor.
 
 O motor voltou a funcionar. Naki foi até a lateral da embarcação e observou a ilha se afastar. Pela primeira vez naquela manhã, ninguém lhe pedia que corresse.
 
@@ -265434,9 +265440,9 @@ Ford não discutiu. Já tinha desmontado muita bomba na vida e aprendera que dis
 
 **Ford:**
 
-— Price. Tá por aí?
+— Steve. Tá por aí?
 
-**Price:**
+**Steve:**
 
 — Sempre.
 
@@ -265444,27 +265450,27 @@ Ford não discutiu. Já tinha desmontado muita bomba na vida e aprendera que dis
 
 — A menina ainda tá com você?
 
-**Price:**
+**Steve:**
 
 — Tá no meu colo comendo o terceiro biscoito. A avó foi dormir no sofá da recepção. Ela disse que se alguém acordar ela antes das nove vai ter problema.
 
-Mori se inclinou pra frente, os dois cotovelos na mesa. A voz da filha veio pelo rádio, perguntando se aquele era o pai. Price disse que sim. A menina gritou um oi tão alto que o rádio chiou.
+Mori se inclinou pra frente, os dois cotovelos na mesa. A voz da filha veio pelo rádio, perguntando se aquele era o pai. Steve disse que sim. A menina gritou um oi tão alto que o rádio chiou.
 
-**Price:**
+**Steve:**
 
-— Moça, você lembra do avião de ontem? O que pegou na minha cabeça?
+— Moça, você lembra do avião de ontem? O que pegou o Price na cabeça?
 
 **Menina:**
 
 — Lembro. Tá aqui.
 
-**Price:**
+**Steve:**
 
 — Me mostra a asa. A de baixo.
 
-Barulho de papel. A menina explicando que a dobra de baixo era a mais difícil, que tinha que apertar com a unha. Price pedindo que ela segurasse perto da câmera. Silêncio. Depois a voz de Price, um tom mais baixo.
+Barulho de papel. A menina explicando que a dobra de baixo era a mais difícil, que tinha que apertar com a unha. Steve pedindo que ela segurasse perto da câmera. Silêncio. Depois a voz de Steve, um tom mais baixo.
 
-**Price:**
+**Steve:**
 
 — Ford. Na dobra da asa tem um pedaço de tabela. Linhas e colunas. Carimbo da Cochlea no canto. Parece escala de plantão.
 
@@ -265490,9 +265496,9 @@ Pegou a folha rasgada e passou o polegar por cima da linha de baixo, como quem t
 
 — Achei que um dia alguém ia pedir.
 
-Do rádio, Price ficou um tempo em silêncio. Depois falou com uma voz que Ford conhecia, a que ele usava quando estava com alguém muito perto de uma escolha difícil.
+Do rádio, Steve ficou um tempo em silêncio. Depois falou com uma voz que Ford conhecia, a que ele usava quando estava com alguém muito perto de uma escolha difícil.
 
-**Price:**
+**Steve:**
 
 — Você quer entregar?
 
@@ -265508,7 +265514,7 @@ Do outro lado da linha, a menina perguntou se podia desdobrar o avião. Disse qu
 
 Shockwave estava do lado de fora do prédio, no pátio de serviço, com o corpo encostado na parede leste da Cochlea e um cabo grosso saindo do antebraço dele e entrando num painel de manutenção arrancado da alvenaria. Não falava com ninguém. Recebia.
 
-A folha da asa chegou primeiro, pela câmera de Price, depois a folha do bolso de Mori, pela câmera do colete de Ford. Duas tabelas pela metade, de semanas diferentes. Shockwave as sobrepôs aos registros do sistema da prisão, que ele já tinha copiado inteiros no segundo minuto da invasão.
+A folha da asa chegou primeiro, pela câmera de Steve, depois a folha do bolso de Mori, pela câmera do colete de Ford. Duas tabelas pela metade, de semanas diferentes. Shockwave as sobrepôs aos registros do sistema da prisão, que ele já tinha copiado inteiros no segundo minuto da invasão.
 
 O sistema dizia que a galeria B do sexto nível estava desativada fazia nove anos. Nenhum interno. Nenhuma refeição. Nenhuma troca de roupa de cama.
 
@@ -266478,9 +266484,9 @@ A asa se abriu. Marude sentiu o golpe no peito antes de ver. Foi jogado contra a
 
 A última coisa que viu antes de apagar foi o diretor-geral de pé, com a asa recolhida pela metade, olhando pela janela redonda da cabine pros riscos brancos que começavam a descer sobre a Cochlea, do outro lado da baía.
 
-Na embarcação que deixava Rushima, Morales descobriu que uma das passageiras não sabia onde estava o restante da família. Ela repetia os nomes dos irmãos, tentando não esquecer nenhum.
+Na embarcação que deixava Rushima, Kurata descobriu que uma das passageiras não sabia onde estava o restante da família. Ela repetia os nomes dos irmãos, tentando não esquecer nenhum.
 
-Hampton procurou uma cadeira para ela, mas a mulher preferiu ficar junto à janela. Ele permaneceu por perto enquanto os prédios da costa apareciam no horizonte.
+Itami procurou uma cadeira para ela, mas a mulher preferiu ficar junto à janela. Ele permaneceu por perto enquanto os prédios da costa apareciam no horizonte.
 
 — Vocês são da CCG? — perguntou ela.
 
@@ -266488,11 +266494,11 @@ Hampton procurou uma cadeira para ela, mas a mulher preferiu ficar junto à jane
 
 — Então de onde vieram?
 
-Morales olhou para Hampton.
+Kurata olhou para Itami.
 
 — Essa explicação vai demorar um pouco.
 
-A mulher não insistiu. Quando outra passageira começou a chorar, foi ela quem se aproximou e ofereceu companhia. Hampton percebeu que, mesmo sem conhecer o destino da viagem, as duas já tinham começado a cuidar uma da outra.
+A mulher não insistiu. Quando outra passageira começou a chorar, foi ela quem se aproximou e ofereceu companhia. Itami percebeu que, mesmo sem conhecer o destino da viagem, as duas já tinham começado a cuidar uma da outra.
 
 ### A janela
 
@@ -267438,7 +267444,7 @@ Uma pausa. O chiado da água batendo no casco.
 
 — Só faltam vocês três.
 
-A galeria tinha esvaziado enquanto Arima segurava a grade. Os últimos feridos tinham descido. Koma e Irimi tinham descido. Touka tinha descido com a Narukami amarrada nas costas com o cinto de um soldado, e Yomo tinha descido logo atrás dela, sem tirar os olhos dela. Chris e Wolf tinham descido. Shockwave tinha descido, o que tinha exigido um cabo extra e um palavrão em inglês do pessoal da ALFA lá embaixo. Slayer estava na borda do poço, segurando o cabo, esperando.
+A galeria tinha esvaziado enquanto Arima segurava a grade. Os últimos feridos tinham descido. Koma e Irimi tinham descido. Touka tinha descido com a Narukami amarrada nas costas com o cinto de um soldado, e Yomo tinha descido logo atrás dela, sem tirar os olhos dela. Chris e Wolf tinham descido. A QUEBEC tinha descido, a PAPA tinha descido, e Hampton só pulou depois de contar a BRAVO inteira lá embaixo. Shockwave tinha alargado a boca do poço com o ombro e descido, o que tinha exigido um cabo extra e um palavrão em inglês do pessoal da ALFA. Optimus, Bumblebee e BT-7274 foram atrás dele pelo mesmo buraco, com Jack Cooper avisando de cada cano. Slayer estava na borda do poço, segurando o cabo, esperando.
 
 Eto abriu o livro. A lista dela estava na página marcada pela haste dos óculos de Shiono, com a folha de Hinami por cima. Dezessete nomes. Ela tinha riscado dezesseis, um por um, conforme cada maca passava pela borda, com uma caneta que pedira emprestada ao soldado da PAPA. Faltava um.
 
@@ -267534,7 +267540,7 @@ Annette fechou a porta. A van entrou na galeria de serviço ainda no 23. Quando 
 
 Arima sentiu o cheiro de ferro quente antes de ver qualquer coisa.
 
-A van tinha parado no alto de um poço de carga. Na parede, por baixo de uma seta recém-pintada pela Baluarte, alguém tinha escrito a carvão *24 — oficinas*. Um homem de macacão abriu a grade e mandou o motorista avançar até as rodas da frente encostarem no batente. Desceram na plataforma, uma van por vez, os barcos dobrados, os feridos, a equipe ALFA, Chris e Wolf. Arima contou os segundos e parou de contar no quarenta.
+A van tinha parado no alto de um poço de carga. Na parede, por baixo de uma seta recém-pintada pela Baluarte, alguém tinha escrito a carvão *24 — oficinas*. Um homem de macacão abriu a grade e mandou o motorista avançar até as rodas da frente encostarem no batente. Desceram na plataforma, uma van por vez, os barcos dobrados, os feridos, a ALFA, a BRAVO, a PAPA, a QUEBEC, Chris e Wolf. Arima contou os segundos e parou de contar no quarenta.
 
 Quando a plataforma parou e a grade se abriu, o cheiro de ferro quente ficou mais forte.
 
@@ -268758,7 +268764,7 @@ Annette e Amon estavam conversando havia meia hora e ainda não tinham falado so
 
 **Annette:**
 
-— A comida do barco do Hampton era horrível.
+— A comida do barco do Itami era horrível.
 
 **Amon:**
 

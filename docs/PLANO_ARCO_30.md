@@ -24,7 +24,7 @@ Kaneki abre a cela de Hinami, disposto a ficar para trás. Yomo protege os sobri
 
 **A chegada.** A nave fica no espaço e a Baluarte cai de cápsula, já matando, com todas as sirenes tocando (caps. 22 e 23). Optimus Prime e Shockwave arrancam o teto e o jogam na baía. Pelo buraco, cada um entra do seu jeito: Slayer, Kratos, Dante e Vergil no pulo; Wolf, ALFA, QUEBEC e PAPA de rapel. Ayato, Yomo, Touka e Banjou saem do canal pela tampa do pátio e pulam junto. Quem larga a arma ou está ferido fica vivo.
 
-**Quem está onde.** Na Cochlea descem ALFA (Slayer, Annette, Dante, Vergil), QUEBEC (Lindow, Sakuya, Soma, Lenka), PAPA (Rokuro, Benio, Mayura, Shimon, Kamui), BRAVO (Ford Brody, Sam Fisher), Chris com o Wolf, Kratos, Optimus, Shockwave, Bumblebee e BT-7274 com Jack Cooper. Price fica no Distrito 20 com a filha de Mori, no rádio (cap. 36). Ninguém da Baluarte pisa em Rushima: Hampton e Morales, da BRAVO, esperam num barco de pesca (caps. 32 e 35). Amon, já transformado, solta-se da mesa de Kanou e troca a fuga por ir atrás de Akira nas caldeiras (caps. 31 e 32). O cais da ilha é da CCG, com Shinohara (caps. 29 a 31).
+**Quem está onde.** ALFA, BRAVO, PAPA e QUEBEC descem inteiras na Cochlea, com Chris e o Wolf, Kratos, Optimus, Shockwave, Bumblebee e BT-7274 com Jack Cooper. Sem Jaegers. Depois, todos saem pelo poço de descarte: reservatório, barcos no canal, vans, galeria de serviço e elevador até a oficina do Distrito 24 (caps. 44 a 46). Steve Rogers fica no Distrito 20 com a filha de Mori, no rádio (caps. 27 e 36). A DELTA não desce: Itami, Kurata e Kurokawa esperam Amon e Akira num barco de pesca, sem desembarcar em Rushima (caps. 32, 34 e 35). O cais da ilha é da CCG, com Shinohara (caps. 29 a 31). Amon, já transformado, solta-se da mesa de Kanou e troca a fuga por ir atrás de Akira nas caldeiras (caps. 31 e 32).
 
 **Arima antes da invasão.** Às quatro e dez da quarta, retira a IXA consertada no almoxarifado da Cochlea, deixa o destino em branco e não avisa ninguém (cap. 20). Era esperado no navio-comando às cinco e meia. Hirako acha o canhoto do conserto e vai atrás com o Esquadrão Zero. A Coruja só entra no capítulo 43.
 
@@ -52,7 +52,7 @@ Em Rushima, Torso isola Mutsuki. Kurona confronta Juuzou e Hanbee por Nashiro, a
 | Yoshitoki Washuu | morre na operação | morre, tiro de Marude | morre no navio, por alguém que entrou pela janela (41) |
 | Nashiro | já morta | já morta | já morta (33) |
 | Akira | vive | vive, ferida por Urie | vive, ferida por Urie (34) |
-| Amon | vive, capturado pela CCG | vive, escapa | vive, escapa no barco da BRAVO (35) |
+| Amon | vive, capturado pela CCG | vive, escapa | vive, escapa no barco da DELTA (35) |
 | Takizawa, Kurona, Naki, Shousei, Hooguro | vivem | vivem | vivem (30, 34 e 35) |
 | Mutsuki, Urie, Saiko, Juuzou, Hanbee | vivem | vivem | vivem |
 | Marude, Matsuri | vivem | vivem | vivem (41) |
