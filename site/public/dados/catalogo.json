@@ -4,9 +4,9 @@
       "id": "cronicas-da-baluarte",
       "titulo": "Crônicas da Baluarte: Onde os Deuses Sangram",
       "original": "originais/Crônicas de Baluarte_ Onde os Deuses Sangram.md.md",
-      "bytes": 15045662,
-      "linhas": 323883,
-      "sha256": "04e3bc18ba34f5910a680c8d526eb2b073f3f8b5ca02f8456a9f9e476ee99e4f",
+      "bytes": 15100325,
+      "linhas": 325628,
+      "sha256": "e4835fcb1ae62a4c004070ff79d02214c496127baef41e4fcbea1cfc34127cdf",
       "partes": [
         {
           "arquivo": "01-a-chegada-do-caos.md",
@@ -12195,10 +12195,10 @@
         {
           "arquivo": "33-herois-alem-das-individualidades-iii.md",
           "titulo": "Heróis Além das Individualidades III",
-          "bytes": 266417,
-          "linhas": 7943,
+          "bytes": 321080,
+          "linhas": 9688,
           "linha_inicial": 315941,
-          "sha256": "c142a730a7133bad5d8cc6f5a84f11b6238d37cd3a9cd508dc5da96594f372e7",
+          "sha256": "14db74f1b5552640e6466b2dfc239c59ddc6d7a2f8da215d180cdf2a71b09039",
           "extra": false,
           "capitulos": [
             {
@@ -12523,6 +12523,72 @@
               "t": "Capítulo 54 — Agora é a sua vez",
               "n": "54",
               "p": 894,
+              "x": false
+            },
+            {
+              "t": "Capítulo 55 — O dia seguinte",
+              "n": "55",
+              "p": 838,
+              "x": false
+            },
+            {
+              "t": "Capítulo 56 — A praia",
+              "n": "56",
+              "p": 761,
+              "x": false
+            },
+            {
+              "t": "Capítulo 57 — Visitas",
+              "n": "57",
+              "p": 790,
+              "x": false
+            },
+            {
+              "t": "Capítulo 58 — Não",
+              "n": "58",
+              "p": 996,
+              "x": false
+            },
+            {
+              "t": "Capítulo 59 — Tá todo mundo aqui",
+              "n": "59",
+              "p": 913,
+              "x": false
+            },
+            {
+              "t": "Capítulo 60 — Conversa de churrasco",
+              "n": "60",
+              "p": 841,
+              "x": false
+            },
+            {
+              "t": "Capítulo 61 — Ninguém precisa",
+              "n": "61",
+              "p": 796,
+              "x": false
+            },
+            {
+              "t": "Capítulo 62 — Casa nova",
+              "n": "62",
+              "p": 892,
+              "x": false
+            },
+            {
+              "t": "Capítulo 63 — Um só",
+              "n": "63",
+              "p": 847,
+              "x": false
+            },
+            {
+              "t": "Capítulo 64 — O concurso",
+              "n": "64",
+              "p": 811,
+              "x": false
+            },
+            {
+              "t": "Capítulo 65 — O quarto que falta",
+              "n": "65",
+              "p": 938,
               "x": false
             }
           ]
@@ -13856,14 +13922,14 @@
     }
   ],
   "verificacao": {
-    "quando": "2026-12-22T23:16:07.710Z",
+    "quando": "2026-12-22T23:21:19.662Z",
     "por": "site/scripts/preparar.ts",
     "historias": [
       {
         "id": "cronicas-da-baluarte",
         "ok": true,
-        "bytes": 15045662,
-        "sha256": "04e3bc18ba34f5910a680c8d526eb2b073f3f8b5ca02f8456a9f9e476ee99e4f",
+        "bytes": 15100325,
+        "sha256": "e4835fcb1ae62a4c004070ff79d02214c496127baef41e4fcbea1cfc34127cdf",
         "partes": 33
       },
       {
