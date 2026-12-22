@@ -1024,7 +1024,7 @@ Tirou uma moeda de trás da orelha dele. Era o único truque que sabia, e nem o 
 
 ### O doutor
 
-O médico era um senhor redondo, de bigode farto e óculos grossos. Pôs a radiografia do pé de Soap contra a luz e assobiou.
+O médico era um senhor redondo, de bigode farto e óculos grossos. Pôs a radiografia do pé de Soap contra a luz e assobiou. Tinha saído branca demais, como se o osso fosse de chumbo. Resmungou qualquer coisa sobre o aparelho velho e chegou mais perto.
 
 **Médico:**
 
@@ -1146,9 +1146,33 @@ Shockwave voltou a andar no tampo do frigobar, quatro passos pra cada lado. Pedi
 
 — Quer ficar mais um pouco?
 
+**Soap:**
+
+— E o meu? — Soap tinha achado a própria chapa, a da clínica, e a segurava torta contra a janela. — O doutor falou que eu sou do modelo antigo.
+
 **Shockwave:**
 
-— Quero ver o dedo daquele homem.
+— O formato é antigo. — O olho roxo passou pelas chapas de Price, de Ghost, da BRAVO inteira. Todas brancas demais. — As articulações estão onde sempre estiveram. É a única coisa que está. O argent e a Máquina Divina não mexem na aparência. Mexem em todo o resto. Osso, sangue, célula. Nenhum médico deste planeta chamaria isso de humano, se soubesse o que está vendo.
+
+Ninguém se espantou. Já sabiam, do jeito que se sabe a própria idade. Mas não era sempre que alguém colava aquilo na janela.
+
+Price olhou o próprio pé contra a luz do dia. Parecia um pé.
+
+**Soap:**
+
+— Eu falei pro garoto que eu não tinha nada — disse Soap.
+
+**Shockwave:**
+
+— Individualidade, você não tem. A sua frase estava correta.
+
+**Soap:**
+
+— É. — Ele coçou a nuca. — Mas vai *parecer* que eu tenho.
+
+**Shockwave:**
+
+— Vai. Recomendo não chutar mais quinas. Pelas quinas. — Voltou-se outra vez pra janela, pra rua lá embaixo. — Agora, quero ver o dedo daquele homem.
 
 **Annette:**
 
@@ -7066,6 +7090,8 @@ Aizawa ficou olhando o risco no chão. Lembrou da linha repetida em vinte e seis
 
 Pelo jeito, era a única coisa que eles tinham contado direito.
 
+E era isso que não fechava. O olhar dele apagava individualidades, e ali não havia nenhuma pra apagar. Só que também não eram vinte e seis pessoas comuns. O que quer que houvesse naqueles corpos não estava ligado, como um poder. Era o corpo. Não se apaga um osso olhando pra ele.
+
 ### Críticas
 
 **Vergil:**
@@ -8526,7 +8552,7 @@ Na tela, Vergil virou uma página. Os lábios dele se mexeram. All Might traduzi
 
 — Ele diz que o senhor Ghost chegou há um minuto inteiro. E que não avisou porque... "Wilson ainda não havia terminado a frase, e interrompê-lo só prolonga."
 
-A turma riu. Quase toda. No fundo da sala, um garoto loiro não ria. Tinha visto dois homens sem poder nenhum atravessarem cinco andares, e não havia uma janela quebrada.
+A turma riu. Quase toda. No fundo da sala, um garoto loiro não ria. Tinha visto dois homens que juravam não ter poder nenhum subirem cinco andares em menos de dois minutos, sem barulho. No fim, nenhum dos dois respirava mais depressa. *Prática*, uma ova.
 
 O sinal tocou.
 
@@ -8922,7 +8948,7 @@ Dante não perguntou mais nada. Era a segunda vez na semana que aquele garoto fe
 
 A barraca voltou.
 
-Vinha correndo, na verdade, com a ponta raspando nos postes. Annette parou diante da marquise, sem fôlego, e tirou debaixo do braço um guarda-chuva pequeno, dobrável, com um pêssego sorridente estampado.
+Vinha correndo, na verdade, com a ponta raspando nos postes. Annette parou diante da marquise, com o cabelo grudado na testa, e tirou debaixo do braço um guarda-chuva pequeno, dobrável, com um pêssego sorridente estampado.
 
 **Annette:**
 
@@ -14900,7 +14926,7 @@ Era uma rachadura fina. Vinha do buraco. Tinha parado na metade do caminho, porq
 
 **Arthur:**
 
-— *Price* — disse Arthur no rádio. Tinha os dois braços levantados. Havia suor na testa dele. — *Eu tô com a parte da escada. Eu e a Lelei e o Anos pegamos as zonas. A Tessia tá segurando o lado do lago, e o Stark, o da entrada. Tem gente em todas. Mas o centro...*
+— *Price* — disse Arthur no rádio. Tinha os dois braços levantados e não piscava. — *Eu tô com a parte da escada. Eu e a Lelei e o Anos pegamos as zonas. A Tessia tá segurando o lado do lago, e o Stark, o da entrada. Tem gente em todas. Mas o centro...*
 
 **Price:**
 
@@ -16147,6 +16173,16 @@ Ninguém achou que faltasse alguma coisa.
 **Shirou:**
 
 — Não. — Shirou coçou a nuca. — A gente escreveu lá, na ficha. *Não tenho.*
+
+**Ojiro:**
+
+— Mas parece que têm — disse Ojiro, com cuidado. — Todos. Até os que não fazem nada de estranho.
+
+**Shirou:**
+
+— Parece — concordou Shirou.
+
+Esperaram o resto. Não veio. Price tinha achado alguma coisa muito interessante no forro do chapéu.
 
 **Todoroki:**
 
