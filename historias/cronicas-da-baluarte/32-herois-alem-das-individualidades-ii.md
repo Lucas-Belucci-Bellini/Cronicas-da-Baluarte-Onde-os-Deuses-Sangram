@@ -2341,3 +2341,2079 @@ O quadrado branco cresceu, e cresceu, e engoliu todo mundo.
 — *SÃO ELES, NÃO SÃO?! OS NOVATOS QUE ENFRENTARAM OS VILÕES E VOLTARAM! A TURMA MAIS FALADA DO ANO! DO CURSO DE HERÓIS! PRIMEIRO ANO! TURMA... A!*
 
 <!-- fim do capítulo 10 -->
+
+## Capítulo 11 — Juramento
+
+### Sol
+
+O barulho tinha peso.
+
+Caiu em cima deles quando saíram do túnel. Midoriya chegou a dobrar os joelhos. Havia gente até onde a vista alcançava, fileira sobre fileira, um mar de cabeças e bandeirinhas, e no meio do mar, verde e absurda, uma ilha de grama com vinte alunos em cima.
+
+**Present Mic:**
+
+— *A TURMA B TAMBÉM VEIO! NÃO TEM O MESMO TEMPO DE TELA, MAS É DO CURSO DE HERÓIS! CURSO GERAL, C, D E E! SUPORTE, F, G E H! E A ADMINISTRAÇÃO, I, J E K!*
+
+**Shinso:**
+
+— Figurantes — disse o rapaz de olheiras, na fila do lado. — A gente tá aqui pra eles brilharem mais.
+
+Ninguém da fila dele respondeu.
+
+**Kirishima:**
+
+— Todo mundo tá falando de nós, cara! Você não fica nervoso, Bakugo?
+
+**Bakugo:**
+
+— Fico animado.
+
+Na boca do túnel, vinte e sete pares de sapatos estavam enfileirados a um palmo de uma linha de cal. Aizawa não estava ali. Tinha sido arrastado pra cabine de locução pelo pescoço da múmia, por um amigo de óculos amarelos que achava que aquilo ia lhe fazer bem.
+
+**Aizawa:**
+
+— *Eu não concordei com isso* — ouviu-se no alto-falante, bem ao fundo.
+
+### A juíza
+
+No centro da ilha havia um palanque. Uma mulher subiu nele, estalou um chicote no ar, e a arquibancada inteira ficou em pé.
+
+**Midnight:**
+
+— Silêncio! — O chicote estalou de novo. — Vai começar o juramento dos atletas! Representando o primeiro ano... Katsuki Bakugo, da 1-A!
+
+Vinte alunos de azul se viraram ao mesmo tempo.
+
+**Midoriya:**
+
+— O *Kacchan*?!
+
+**Sero:**
+
+— É que ele ficou em primeiro no exame de admissão, né?
+
+**Aluna:**
+
+— No exame de admissão *do curso de heróis* — corrigiu uma menina do curso geral, seca.
+
+Bakugo já ia subindo a escadinha. Tinha as mãos nos bolsos. Não havia pressa nenhuma naquele andar. Parou diante do microfone como quem para diante de um ponto de ônibus.
+
+**Kaminari:**
+
+— Ele não vai — cochichou Kaminari. — Ele não teria coragem. Tem *televisão*.
+
+**Dante:**
+
+— Quanto você quer apostar? — cochichou Dante, da boca do túnel, a trinta metros dali.
+
+**Bakugo:**
+
+— Eu juro — disse Bakugo.
+
+A voz saiu monótona, enorme, por oitenta alto-falantes.
+
+**Bakugo:**
+
+— Que vou ficar em primeiro.
+
+Levou um segundo.
+
+**Kirishima:**
+
+— EU SABIA QUE ELE IA FAZER ISSO!
+
+A vaia desceu das outras dez turmas como água de represa. Voou um tênis. Tetsutetsu gritava coisas que o vento, por caridade, levou embora. Iida cortava o ar com os braços, vermelho até os óculos.
+
+**Iida:**
+
+— POR QUE VOCÊ DESONRA A CLASSE DESSA FORMA?!
+
+Bakugo passou o polegar pelo pescoço, de um lado ao outro, e o virou pra baixo.
+
+**Bakugo:**
+
+— Pelo menos sirvam de degrau. E tentem ser um degrau que quique.
+
+### Quem não riu
+
+**Deadpool:**
+
+— Ele me copiou — disse Wade, enxugando o olho da máscara. — Esse é o meu discurso de casamento.
+
+O túnel estava às gargalhadas. Soap batia na parede. Vergil era o único que não achava graça. Olhava o garoto descer os degraus, e olhava as mãos dele, ainda enfiadas nos bolsos.
+
+**Vergil:**
+
+— Ele não estava sorrindo.
+
+**Dante:**
+
+— O quê?
+
+**Vergil:**
+
+— Um ano atrás, ele teria dito isso sorrindo. — Vergil cruzou os braços. — Ele acaba de pôr o estádio inteiro contra si. De propósito. Agora, se perder, não há nenhum lugar no mundo onde possa se esconder. Queimou o barco.
+
+Midoriya tinha reparado também. Estava lá embaixo, no meio da vaia, e conhecia aquele rosto desde os quatro anos. O Kacchan que ele conhecia ria das pessoas. Aquele não ria. Aquele tinha acabado de empurrar a si próprio pra beirada, na frente do Japão.
+
+Bakugo lhe deu um encontrão com o ombro ao passar.
+
+*Ele também tá com medo* — pensou Midoriya. Era uma ideia tão nova que o deixou parado no lugar.
+
+### Quatro quilômetros
+
+**Midnight:**
+
+— Sem perder tempo! — Atrás da mulher, um telão desceu girando. — A primeira prova é a peneira! Todo ano muita gente chora aqui! E a prova fatídica deste ano é...
+
+As letras rolaram. Pararam.
+
+**Midnight:**
+
+— CORRIDA DE OBSTÁCULOS! Os onze times correm juntos! Uma volta por fora do estádio, quatro quilômetros! E a nossa escola se orgulha da liberdade! — Passou a língua nos lábios, com muito gosto. — Desde que ninguém saia da pista, vale *tudo*.
+
+Um portão se abriu do outro lado do gramado. Em cima dele havia três luzes, e a primeira se acendeu.
+
+Duzentas e tantas pessoas começaram a andar. Depois a trotar. Depois a empurrar.
+
+Price contou o portão com os olhos. Era alto. Era bonito. Tinha uns cinco metros de largura.
+
+**Price:**
+
+— Tensei falou — murmurou. — Vai todo mundo pra mesma porta.
+
+**Chief:**
+
+— Vazão estimada, doze pessoas por segundo. Demanda, duzentas e vinte. — Chief pensou. — Não é uma porta. É o primeiro obstáculo.
+
+**Kirishima:**
+
+— Ei, alguém podia ter falado isso pra eles! — disse uma voz esperançosa.
+
+Todos se viraram. Kirishima estava no túnel, tentando ver o que eles estavam olhando.
+
+**Price:**
+
+— Filho — disse Price, com carinho. — *A corrida*.
+
+**Kirishima:**
+
+— AH!
+
+E saiu correndo.
+
+A segunda luz se acendeu. No meio do bolo, amassado entre um sujeito com cabeça de abajur e as costas do Tokoyami, Midoriya procurou o ar. O portão ficava a vinte metros, e era pequeno demais, e estava todo mundo ali.
+
+*Uma pessoa*, tinha dito o Ken. *Só uma tá olhando.*
+
+Pensou na mãe com um lenço em cada mão.
+
+No portão, bem na frente, havia uma cabeça metade branca, metade vermelha. Não olhava pra trás. Um pouco de fumaça fria já lhe escorria do calcanhar direito.
+
+A terceira luz se acendeu.
+
+**Midnight:**
+
+— JÁ!
+
+<!-- fim do capítulo 11 -->
+
+## Capítulo 12 — O portão estreito
+
+### Gelo
+
+Foram três segundos de esmagamento. No quarto, o chão ficou branco.
+
+O frio correu por baixo de todo mundo. Prendeu um tênis, depois dez, depois a multidão inteira, num estalo comprido, e do outro lado do portão um rapaz sozinho seguiu correndo sem mudar de passo.
+
+**Present Mic:**
+
+— *E LÁ VAI A LARGADA! TÁ PRONTO PRA COMENTAR, MÚMIA?*
+
+**Aizawa:**
+
+— *Você me obrigou a vir.*
+
+**Present Mic:**
+
+— *PRIMEIRO COMENTÁRIO! O QUE A GENTE DEVE OLHAR NO COMEÇO?*
+
+**Aizawa:**
+
+— *Isto aqui.*
+
+O gelo do Todoroki tinha pegado a escola toda, menos uns vinte.
+
+Vinha um clarão, e o Bakugo passava por cima das cabeças. Vinha um chicote de luz, e o Aoyama passava de costas, sorrindo pra uma câmera. Yaoyorozu saltava com uma vara que não existia meio segundo antes. Ashido derretia um caminhinho e patinava nele. Kirishima quebrava o gelo dos próprios pés a socos e pedia desculpa a quem estava perto.
+
+**Yaoyorozu:**
+
+— Eu não vou deixar que você escape tão fácil, Todoroki!
+
+**Bakugo:**
+
+— NÃO VAI FUGIR, MEIO A MEIO!
+
+**Todoroki:**
+
+— Eu errei todos da turma — disse Todoroki pra si mesmo. Não tinha pressa de achar aquilo ruim. — Eles já conhecem o truque.
+
+No portão, Midoriya deslizava de lado, com os braços abertos, feito um caranguejo na chuva.
+
+*Eu sabia que ele ia fazer isso. Eu SABIA. Eu escrevi, caderno quinze, página nove.* O pé escapou. Agarrou-se no abajur. — DESCULPA!
+
+**Mineta:**
+
+— HÁ! — Uma coisinha redonda e roxa vinha quicando de bola em bola por cima do gelo. — Você caiu na minha, Todoroki! Toma! *GRAPE*...
+
+Um braço de metal, do tamanho de um ônibus, tirou o Mineta do ar.
+
+### Zero pontos
+
+**Present Mic:**
+
+— *INIMIGOS À VISTA! O PRIMEIRO OBSTÁCULO COMEÇA AGORA! ROBÔ... INFERNO!*
+
+Eles enchiam a estrada. Eram verdes, tinham três andares de altura e um olho vermelho cada um. Eram os mesmos do exame. Midoriya tinha quebrado um deles, e os dois braços, e as pernas. O joelho dele lembrava.
+
+**Yaoyorozu:**
+
+— Isso é... quanto a escola *gasta* com isso?
+
+**Kaminari:**
+
+— Aqueles são os de zero pontos?!
+
+Vinte passos à frente de todos, Todoroki já se abaixava. Encostou a mão direita no asfalto.
+
+**Todoroki:**
+
+— Podiam ter preparado coisa melhor. — O fôlego dele saía em nuvem. — O meu velho tá olhando.
+
+O gelo subiu pela perna, pelo peito, pela garganta do gigante mais próximo, e parou no olho. O robô ficou lá, com o braço no ar, no meio de um passo. Todoroki correu por baixo dele.
+
+**Aluno:**
+
+— ELE PAROU O ROBÔ! ABRIU CAMINHO! VAMOS POR BAIXO!
+
+**Todoroki:**
+
+— Eu não faria isso — disse Todoroki, já longe. — Congelei quando ele tava sem equilíbrio.
+
+O gigante começou a cair.
+
+### Na barraca
+
+Do lado de fora do estádio, a fila da limonada tinha parado de ser uma fila. Todo mundo olhava pra televisão que Tony Stark havia pendurado na trepadeira. Era *uma* televisão. Ele insistia naquilo. O fato de ela ter dois metros e meio era um detalhe.
+
+**Menino:**
+
+— Caiu em cima de alguém! — gritou o menino da capa de toalha. Tinha voltado três vezes. Agora estava sentado no balcão, com autorização, balançando as pernas. — GIGANTE! CAIU EM CIMA DE ALGUÉM!
+
+Slayer tinha um limão em cada mão. Os dois limões viraram suco.
+
+Já não estava atrás do balcão. Ninguém o vira sair. Tinha um pé na calçada e o corpo todo inclinado pro lado do estádio.
+
+**Annette:**
+
+— Pai.
+
+**Slayer:**
+
+— Caiu em cima dos meninos.
+
+**Annette:**
+
+— Pai. — Annette lhe segurava o avental com dois dedos. Só isso. — Olha.
+
+Na tela, a poeira baixava. Do peito do gigante de aço saiu um punho. Depois uma cabeça vermelha.
+
+**Kirishima:**
+
+— *TODOROKI, SEU DESGRAÇADO! SE NÃO FOSSE EU, TINHA MORRIDO!*
+
+Dois metros adiante saiu outra cabeça, prateada, com a boca escancarada.
+
+**Tetsutetsu:**
+
+— *A TURMA A É TODA RUIM MESMO! SE NÃO FOSSE EU, TINHA MORRIDO!*
+
+**Kirishima:**
+
+— *VOCÊ TAMBÉM É?! O MEU PODER JÁ É SEM GRAÇA E AINDA TEM OUTRO IGUAL!*
+
+O menino da toalha se dobrava de rir. Slayer ficou um momento sem se mexer. Depois recolheu o pé da calçada e voltou pra trás do balcão, um passo de cada vez, como quem sobe uma escada.
+
+**Leon:**
+
+— Você tá bem? — perguntou Leon.
+
+**Slayer:**
+
+— É difícil — disse Slayer.
+
+**Leon:**
+
+— Vender limonada?
+
+**Slayer:**
+
+— Ficar.
+
+Leon olhou o caixa. Tinha passado boa parte da vida entrando em lugares de onde os outros saíam. Pensou naquilo e achou que o homem tinha razão. Ninguém dava curso.
+
+Slayer pegou outro limão.
+
+### Uma chapa
+
+A estrada tinha virado uma briga. Bakugo não passou por baixo dos gigantes. Subiu. Foi de explosão em explosão, pelo braço, pelo ombro, e pulou por cima da cabeça, e Sero e Tokoyami, que não eram bobos, pegaram carona no mesmo caminho.
+
+**Aizawa:**
+
+— *Repara. O curso de suporte, o geral, a turma B. Nenhum deles é fraco* — dizia a voz arrastada nos alto-falantes. — *Mas a A viu o mundo de verdade. Eles perderam medo de perder tempo. Todo mundo ali decide mais rápido.*
+
+**Present Mic:**
+
+— *VOCÊ TÁ ELOGIANDO?!*
+
+**Aizawa:**
+
+— *Eu tô descrevendo.*
+
+Midoriya não estava decidindo coisa nenhuma. Estava atrás de uma roda, com o coração na boca, vendo a Yaoyorozu derrubar um robô com um canhão que ela tinha acabado de criar com a barriga. Era *uma* ideia. Tinha levado dois segundos. Ela mesma parecia espantada.
+
+Um dos pequenos, dos de um ponto, virou o olho pro garoto e veio.
+
+*Não usa. Se usar, quebra. Se quebrar, acabou, e ainda falta tudo.*
+
+No chão, perto do pé dele, havia um pedaço da casca do gigante. Era uma chapa verde, comprida, torta numa ponta, com um buraco onde dava pra enfiar os dedos.
+
+Midoriya enfiou os dedos. Girou o corpo inteiro. Não havia poder nenhum naquilo, só dez meses arrastando geladeira.
+
+*BLAM.*
+
+O robô caiu sentado. A chapa vibrava na mão dele como um sino.
+
+**Midoriya:**
+
+— Isto é... — Olhou a chapa. Pesava bem. Era larga. Cobria o corpo todo, se ele se encolhesse. Os lábios já tinham começado a se mexer sozinhos. — Isto é *muito* bom.
+
+E, em vez de largá-la, enfiou a chapa debaixo do braço e saiu correndo com ela.
+
+Na boca do túnel, diante de um monitorzinho do tamanho de um livro, vinte e sete pessoas inclinaram a cabeça pro mesmo lado.
+
+**Soap:**
+
+— Ele vai correr quatro quilômetros com *isso*?
+
+**Price:**
+
+— Um homem que acha uma coisa boa no chão e leva junto. — Price mordeu o charuto apagado. — Eu contrato.
+
+<!-- fim do capítulo 12 -->
+
+## Capítulo 13 — A queda
+
+### Cordas
+
+A estrada acabou de repente. Alguém tinha tirado o chão.
+
+No lugar dele havia um buraco tão fundo que não se via o fim, e do buraco saíam colunas de pedra, altas, espalhadas, ligadas umas às outras por cordas.
+
+**Present Mic:**
+
+— *E AÍ, ACHARAM O PRIMEIRO FÁCIL?! ENTÃO QUE TAL O SEGUNDO?! CAIU, TÁ FORA! SE NÃO QUER CAIR, RASTEJA! É A QUEDA!*
+
+**Uraraka:**
+
+— Quando foi que eles *construíram* isso? — disse Uraraka, espiando lá embaixo.
+
+**Asui:**
+
+— É só andar na corda. Ribbit.
+
+E foi, de quatro, com muita naturalidade, como se tivesse nascido numa.
+
+**Hatsume:**
+
+— HA! ENFIM! — Uma menina de cabelo cor-de-rosa parou na beirada, com os óculos na testa e um cinturão que fazia barulho de geladeira. — A HORA DOS EQUIPAMENTOS! VOCÊS TÃO VENDO, EMPRESAS?! OLHEM BEM! OS MEUS BEBÊS SÃO LINDOS!
+
+**Ashido:**
+
+— Ela pode levar isso?!
+
+**Hatsume:**
+
+— O curso de suporte pode usar o que inventou! É pra ficar igual! — Já disparava um gancho. — EU PROMETI QUE O ARMÁRIO NÃO VINHA! ELE ME DEU SÓ CONSELHO!
+
+Saltou. Voou por cima do abismo rindo feito uma sirene.
+
+No estacionamento, entre dois ônibus, um armário roxo acendeu o olho.
+
+**Shockwave:**
+
+— O regulador está correto — constatou.
+
+**Optimus Prime:**
+
+— Você está *orgulhoso*?
+
+**Shockwave:**
+
+— Estou verificando.
+
+### O que ficou pra trás
+
+Midoriya chegou à beirada com a chapa nas costas, amarrada com a própria jaqueta. Estava em vigésimo e poucos. Tinha as pernas em brasa.
+
+Olhou a corda. Olhou a chapa.
+
+*Pesa uns onze quilos. Sem ela eu passo mais rápido. Todo mundo vai passar mais rápido.*
+
+Um menino da turma C hesitava ao lado dele. Tinha os olhos fechados e o rosto verde.
+
+**Midoriya:**
+
+— É só não olhar pro fundo — disse Midoriya. Falava pros dois. — Olha pra outra pedra. A pedra não sai do lugar.
+
+**Aluno:**
+
+— Você é da A. Você não tem medo.
+
+**Midoriya:**
+
+— Eu tô com *tanto* medo que eu não sinto o meu nariz.
+
+O menino abriu um olho. Começou a rir, de puro nervoso. E se deitou na corda e foi, agarrado feito uma preguiça, ainda rindo.
+
+Midoriya foi atrás, com onze quilos de lata nas costas.
+
+### Lá na frente
+
+Todoroki não rastejava. Deslizava em cima das cordas, sobre uma lâmina de gelo do tamanho do pé. Fazia aquilo em linha reta.
+
+**Endeavor:**
+
+— Vá, Shoto.
+
+O homem de fogo estava em pé na última fileira da arquibancada, sozinho. Ninguém tinha se sentado nas cadeiras em volta. Tinham começado a amolecer.
+
+**Dante:**
+
+— Belo garoto — disse alguém ao lado dele. — É seu?
+
+Endeavor virou o rosto devagar. Havia um homem de cabelo branco, com um colete laranja, sentado de lado numa cadeira que já soltava cheiro de plástico. Tinha os pés em cima do encosto da frente. Parecia não notar o calor. Assava uma salsicha num espeto, esticando o braço na direção do ombro do herói número dois.
+
+**Endeavor:**
+
+— Quem é você?
+
+**Dante:**
+
+— Segurança. A saída é por ali, se precisar. — Girou o espeto. — Ele tá correndo com um lado só.
+
+As chamas subiram um palmo.
+
+**Endeavor:**
+
+— É uma fase. Rebeldia infantil. Ele vai entender o que é. — A voz parecia sair de uma fornalha. — Ele é a minha obra-prima. Foi feito pra passar por cima do All Might.
+
+Dante examinou a salsicha. Tinha ficado no ponto de um dos lados. Virou-a.
+
+**Dante:**
+
+— Engraçado — disse. — Eu perguntei se ele era seu. Você me respondeu pra que ele serve.
+
+Levantou-se e deixou o espeto encostado na cadeira. A cadeira já não tinha encosto.
+
+**Dante:**
+
+— Bom espetáculo.
+
+### Explosão
+
+Atrás do Todoroki, a menos de cem metros, vinha uma coisa berrando.
+
+**Present Mic:**
+
+— *BAKUGO, DA A, TÁ ESQUENTANDO! ELE É DO TIPO QUE ACORDA DEVAGAR!*
+
+**Aizawa:**
+
+— *Quanto mais ele se mexe, mais ele sua. O suor é que explode.*
+
+**Vergil:**
+
+— E ele dormiu quatro horas — disse Vergil, na boca do túnel. Não tirava os olhos do monitorzinho. — Está melhor do que quando dorme oito.
+
+**Saber:**
+
+— O senhor contou?
+
+**Vergil:**
+
+— Não.
+
+As explosões tinham mudado. Eram mais curtas do que um mês antes. Não havia nenhuma pra trás e nenhuma pro lado. Cada uma empurrava pra frente. O garoto passou por cima do abismo sem encostar numa corda, com o quadril decidindo e os ombros só obedecendo, e pousou correndo.
+
+**Vergil:**
+
+— Hum — disse Vergil.
+
+**Dante:**
+
+— Ele fez *hum*! — Dante tinha chegado com cheiro de salsicha. — Vocês ouviram? Ele não faz *hum* pra mim desde 1998!
+
+### O campo
+
+O terceiro obstáculo parecia não ser nada.
+
+Era só um descampado, plano, largo, com um caminho de terra no meio. No fim dele se via o estádio e se ouvia a gritaria. Faltavam quinhentos metros.
+
+Todoroki chegou à beira daquilo e parou.
+
+**Present Mic:**
+
+— *E O ÚLTIMO OBSTÁCULO É... CAMPO MINADO! OLHANDO BEM, DÁ PRA VER ONDE ELAS TÃO! ENTÃO USEM OS OLHOS E OS PÉS! E FIQUEM TRANQUILOS, É MINA DE BRINCADEIRA! NÃO MACHUCA! SÓ TEM BARULHO E CLARÃO SUFICIENTE PRA VOCÊ MOLHAR AS CALÇAS!*
+
+**Todoroki:**
+
+— Quem vai na frente tem que tomar mais cuidado — entendeu Todoroki. Pisava como quem anda numa casa com gente dormindo. — É pra dar espetáculo. Pra os de trás alcançarem.
+
+*BUM.*
+
+**Bakugo:**
+
+— PRA MIM ISSO NÃO TEM NADA A VER!
+
+Bakugo passou voando por cima das minas, a meio metro do chão. Alcançou-o. Os dois se olharam por um instante.
+
+**Bakugo:**
+
+— VOCÊ DECLAROU GUERRA PRA PESSOA ERRADA!
+
+Aí os dois se agarraram. Um puxava o braço do outro, um congelava, o outro explodia, e iam assim mesmo, sem parar de correr, tropeçando pra frente entre as bombas, e a arquibancada veio abaixo.
+
+**Present Mic:**
+
+— *TROCOU A LIDERANÇA! OS DE TRÁS TAMBÉM CHEGARAM! TÁ TODO MUNDO CORRENDO!*
+
+Lá atrás, muito atrás, na beirada do descampado, um garoto de cabelo verde chegou por último entre os da frente. Desamarrou das costas uma chapa de metal.
+
+Olhou os dois pontinhos lá adiante.
+
+*Não dá. Correndo, não dá. Nem se eu fosse o Iida.*
+
+Olhou o chão. Na entrada do campo ninguém tinha pisado em quase nada. As minas estavam todas ali, bem juntinhas, umas ao lado das outras, meio enterradas. Pareciam ovos numa caixa.
+
+Os lábios dele começaram a se mexer.
+
+Ajoelhou-se e se pôs a cavar.
+
+<!-- fim do capítulo 13 -->
+
+## Capítulo 14 — Uma ideia só
+
+### Ovos
+
+**Soap:**
+
+— O que é que ele tá fazendo?
+
+O monitorzinho mostrava o Todoroki e o Bakugo. No cantinho, muito pequeno, aparecia um garoto de joelhos.
+
+**Price:**
+
+— Aumenta ali.
+
+Tony tocou na tela com o dedo. O cantinho cresceu.
+
+Midoriya cavava com as duas mãos. Tirava uma mina, soprava a terra e a punha num montinho, com um cuidado infinito, segurando com a ponta dos dedos. Nem forte, nem fraco. Pegava a seguinte.
+
+**Kaneki:**
+
+— Ele tá segurando do jeito dos ovos — disse Ken.
+
+Ghost se descolou da parede.
+
+**Ghost:**
+
+— Capitão. Esse garoto tá montando uma carga dirigida.
+
+**Soap:**
+
+— Com quinze anos?
+
+**Ghost:**
+
+— Com uma *panela*.
+
+Price tirou o charuto da boca. Já não olhava a tela do jeito que se olha um neto. Contava as minas. Oito. Dez. Quinze.
+
+**Price:**
+
+— Vai ser forte demais — disse.
+
+**Tony Stark:**
+
+— Não vai. — Tony tinha os olhos semicerrados e movia os lábios igualzinho ao garoto. — Ângulo de trinta. Chapa curva, a curva pra baixo. Ele pesa o quê, cinquenta e cinco? Com o vento a favor... — Bateu na testa com a mão aberta. — Ah, seu *maluquinho*. Isso não é pra derrubar ninguém. Isso é um *foguete*.
+
+### Emprestado
+
+Midoriya se levantou. Tinha terra nos dentes. Diante dele havia uma pilha.
+
+Segurou a chapa com as duas mãos, com a curva pra baixo, na frente do peito, do jeito que uma criança segura um trenó.
+
+*Kacchan*, pensou. *Me empresta a sua explosão.*
+
+E se jogou em cima dela.
+
+O clarão foi cor-de-rosa. O barulho veio depois.
+
+No bairro ao lado, os cachorros latiram. Na guarita, o policial novo se abaixou atrás do balcão. No estádio, cem mil pessoas viram uma flor de fumaça se abrir do lado de fora dos muros, muito mais alta do que deveria, e da ponta da flor, como um caroço cuspido, sair um garoto agarrado a um pedaço de lata.
+
+**Present Mic:**
+
+— *NOSSA! UMA EXPLOSÃO ENORME LÁ ATRÁS! O QUE FOI ISSO?! FOI ACIDENTE?! OU FOI... FOI O IZUKU MIDORIYA, DA A! ELE TÁ VINDO COM O VENTO DA EXPLOSÃO!*
+
+**Midoriya:**
+
+— FOI DEMAAAAAAAIS! — gritava Midoriya.
+
+O vento lhe esticava a cara. Passou por cima de quinze pessoas. Passou por cima de trinta. Lá embaixo, dois rostos se viravam pra cima ao mesmo tempo, um de cada lado do caminho, com a boca aberta. Eram o rosto mais frio e o rosto mais bravo da turma, e tinham, naquele segundo, a mesma expressão.
+
+**Present Mic:**
+
+— *E ELE PASSOU!*
+
+### Dentro da cabine
+
+**Present Mic:**
+
+— *ERASER! VOCÊ ENSINOU ISSO PRA ELES?! QUE TIPO DE AULA VOCÊ DÁ?!*
+
+**Aizawa:**
+
+— *Eu não ensinei nada.* — A múmia tinha se inclinado pra frente. — *Eles se empurram uns aos outros. Sozinhos. Eu só fico no caminho.*
+
+**Present Mic:**
+
+— *E AGORA?!*
+
+**Aizawa:**
+
+— *Agora ele vai cair.*
+
+### Pouso
+
+Era verdade. Midoriya tinha pensado em tudo, menos nisso.
+
+A lata começou a virar. O chão vinha subindo. Atrás dele, o Todoroki tinha parado de se importar com quem viesse depois e congelava o caminho a passos largos. Bakugo tinha largado o braço dele e vinha com as duas mãos pra trás, explodindo sem parar.
+
+**Bakugo:**
+
+— DEKU! NÃO PASSA NA MINHA FRENTE, SEU DESGRAÇADO!
+
+*Eles vão me passar. Eu caio, eu rolo, e eles me passam. Eu não tenho outra dessas. É a única. Eu não posso sair da frente deles.*
+
+O tempo ficou esquisito, comprido. Viu a terra. Viu, na terra, as tampinhas das minas. Viu os dois chegando, um pela direita, outro pela esquerda.
+
+*Eu sei que a chapa ainda tá na minha mão.*
+
+*Não larga.*
+
+Girou no ar, com os braços por cima da cabeça, com toda a força das costas. Bateu a chapa no chão, entre os dois, em cima de seis minas de uma vez.
+
+O segundo clarão pegou o Todoroki de um lado e o Bakugo do outro. Empurrou os dois pra trás e jogou o Midoriya pra frente, de cara, de ombro, de joelho. Ele rolou, sentiu grama, sentiu asfalto. Tinha as pernas debaixo do corpo. Não sabia como.
+
+Correu.
+
+**Present Mic:**
+
+— *MIDORIYA DÁ UM JEITO DE SE LIVRAR DOS PERSEGUIDORES! ELE SAIU DO CAMPO MINADO! QUEM PODERIA IMAGINAR ISSO LÁ NO COMEÇO?!*
+
+O túnel. Escuro. Tênis no concreto. O fôlego dele batia nas paredes e voltava. Havia um quadrado branco no fim.
+
+De um lado e de outro, encostada na parede, havia uma fila de gente de colete laranja. Ninguém gritava. Tinham prometido.
+
+Mas Dante tinha se esquecido, e estava pulando. Soap mordia o próprio boné. Annette tinha aparecido de algum lugar, com um copo na mão, e tapava a boca com a outra. Um homem de charuto erguia devagar o chapéu.
+
+No fim da fila, com um avental que cheirava a limão e que não deveria estar ali, havia uma palma aberta.
+
+Midoriya bateu nela sem parar.
+
+**Present Mic:**
+
+— *O PRIMEIRO A VOLTAR PRO ESTÁDIO É ELE! IZUKU! MIDORIYA!*
+
+### Nove televisões
+
+O som veio de todos os lados. Ele parou no meio da grama e não sabia pra onde virar.
+
+Dobrou o corpo, com as mãos nos joelhos. Chorava, é claro. Procurou as arquibancadas, uma por uma, até achar, na área dos professores, um homem magro num terno largo demais. Toshinori não acenou. Tinha uma mão no peito, e a apertava ali.
+
+*Eu não usei*, queria dizer Midoriya. *Eu não usei nem uma vez. Fui só eu.*
+
+Pelo sorriso, o homem já sabia.
+
+Bakugo cruzou a linha em terceiro. Não gritou. Ficou parado, de costas pra todo mundo, com os braços moles, olhando as próprias mãos. Tinha sido a explosão. O outro não tinha poder pra aquilo. Não tinha *nada* pra aquilo, tinha uma lata, e fizera a coisa que ele, Katsuki, fazia desde os quatro anos. E tinha feito maior.
+
+**Bakugo:**
+
+— De novo — disse. — *De novo.*
+
+Todoroki tinha chegado em segundo. A respiração dele não fumegava mais. Olhava o próprio lado direito, coberto de gelo, com uma expressão de quem faz uma conta e não gosta do resultado.
+
+Num apartamento em frente ao conjunto habitacional, nove televisões mostravam o mesmo garoto de nove ângulos diferentes. Diante delas, Dona Hanamura segurava uma poça.
+
+**Inko:**
+
+— ELE TÁ BEM? — dizia a poça. — ELE TÁ *INTEIRO*?
+
+**Dona Hanamura:**
+
+— Tá inteirinho, querida. Olha. Dez dedos. — Dona Hanamura contou de novo, só pra garantir, e enxugou os próprios olhos no avental. — Quem é que vai comer esse bolo todo quando ele chegar?
+
+Do telhado da escola, Gaz riscou um número no caderno verde.
+
+**Gaz:**
+
+— *Saíram duzentos e vinte* — disse no rádio. Dava pra ouvir que estava sorrindo. — *Voltou o primeiro. Vou contando.*
+
+<!-- fim do capítulo 14 -->
+
+## Capítulo 15 — Dez milhões
+
+### Quarenta e dois
+
+Os outros foram chegando aos poucos, tortos, sujos de pó cor-de-rosa. Uraraka cruzou a linha em décimo sexto e foi direto abraçar o Midoriya. Lembrou-se do meio do caminho e lhe deu um tapa nas costas.
+
+**Uraraka:**
+
+— VOCÊ FOI INCRÍVEL! Que *inveja*! Que RAIVA!
+
+**Iida:**
+
+— Fui superado numa prova de *corrida* — dizia Iida, de quatro na grama. — Com *estas* pernas. Que vergonha pros meus antepassados.
+
+**Yaoyorozu:**
+
+— Eu teria chegado antes — disse Yaoyorozu, com dignidade —, se não estivesse carregando uma coisa.
+
+A coisa estava grudada nas costas dela. Tinha três bolas roxas na cabeça.
+
+**Mineta:**
+
+— Foi estratégia! Eu sou um *gênio*!
+
+Kratos vinha passando com o colete laranja e um saco de lixo. Parou. Despregou o Mineta da moça com dois dedos, como se tira um carrapicho, e o pôs no chão. Ficou olhando pra ele, de cima, sem dizer nada, durante cinco segundos inteiros.
+
+**Mineta:**
+
+— ...Eu vou pedir desculpa — disse Mineta.
+
+**Kratos:**
+
+— Sim — disse Kratos.
+
+**Midnight:**
+
+— Terminou! — O chicote estalou. — Os quarenta e dois primeiros passam! Quem ficou, não desanime! Ainda tem chance de aparecer! Agora é que começa de verdade! E a segunda prova é...
+
+O telão girou. Parou.
+
+**Midnight:**
+
+— BATALHA DE CAVALARIA!
+
+### A conta da Midnight
+
+As regras eram fáceis. Times de dois a quatro. Um em cima, os outros embaixo. O de cima usava uma faixa na testa com os pontos do time. Quinze minutos. Quem tivesse mais pontos no fim passava. Dava pra roubar a faixa dos outros quantas vezes quisesse.
+
+**Sato:**
+
+— Ah. Igual na escola.
+
+**Midnight:**
+
+— Só que cada um vale o que correu! — A mulher lambeu os lábios. Aquela era a parte de que ela gostava. — O quadragésimo segundo vale cinco pontos. O quadragésimo primeiro, dez. E vai subindo de cinco em cinco! E o primeiro lugar... vale...
+
+Midoriya já estava multiplicando. *Duzentos e dez. O máximo deve dar duzentos e dez.*
+
+**Midnight:**
+
+— *Dez milhões!*
+
+Foi como quando a luz acaba.
+
+Quarenta e uma cabeças se viraram, todas juntas, pro mesmo lado. Não havia raiva nenhuma nelas. Era pior. Olhavam pra ele como a Saber olhava pra uma bandeja.
+
+**Midoriya:**
+
+— Dez... milhões?
+
+**Midnight:**
+
+— Quem tá no topo é caçado por quem tá embaixo! Vocês vão ouvir isso muitas vezes enquanto estiverem na U.A.! É o que a gente chama de *Plus Ultra*! Izuku Midoriya, primeiro lugar! Dez milhões de pontos!
+
+Na boca do túnel, Vergil balançou a cabeça.
+
+**Vergil:**
+
+— Eu avisei. O casaco.
+
+### Quinze minutos
+
+Tinham quinze minutos pra fazer os times. Em trinta segundos, havia um deserto em volta do Midoriya.
+
+**Midoriya:**
+
+— Ojiro! Você e eu, a gente... Não? Tudo bem! Sato! Ah. Ah, já tem time. Claro!
+
+As pessoas desviavam os olhos. Não era por mal. Com aquela faixa na testa, o time dele ia ter que fugir do estádio inteiro. Qualquer um com juízo faria um time longe dali e roubaria depois.
+
+Em volta do Bakugo havia uma fila. Em volta do Todoroki, não. Ele já tinha escolhido.
+
+**Todoroki:**
+
+— Yaoyorozu faz isolante e me ajuda a me mover. Kaminari à esquerda, pra atordoar. Iida na frente. É a formação mais estável que eu consegui.
+
+**Yaoyorozu:**
+
+— E você vai atacar com o fogo e o gelo?
+
+**Todoroki:**
+
+— Não. — A voz não mudou. — Na batalha, eu não uso o esquerdo.
+
+Midoriya girava no mesmo lugar, com lágrimas nas pestanas. Olhou pro túnel sem querer. Vinte e sete pessoas o olhavam de volta. Viu que o Slayer tinha dado meio passo, e que o Price, sem virar a cabeça, tinha posto a mão no avental dele.
+
+Não podiam. *Ele* tinha que achar alguém.
+
+**Uraraka:**
+
+— DEKU!
+
+Estava vermelha, ofegante, com os punhos fechados na altura do peito.
+
+**Uraraka:**
+
+— Vamos fazer time!
+
+**Midoriya:**
+
+— *Uraraka!* — Os olhos dele se encheram de vez. — Mas... tem certeza? Eu tenho os dez milhões! Todo mundo vai vir pra cima!
+
+**Uraraka:**
+
+— É só fugir, aí a gente ganha! — Ela riu, como se aquilo fosse simples. — E é melhor fazer com quem a gente se dá bem!
+
+Midoriya teve que olhar pro outro lado por um instante. Era um sorriso muito forte pra quem estava desprotegido.
+
+### O amigo de óculos
+
+**Midoriya:**
+
+— Iida! — Correram juntos até ele. — Eu pensei numa coisa! Você na frente, com o motor. A Uraraka deixa a gente leve. A gente foge o tempo todo! Com você a gente...
+
+**Iida:**
+
+— Midoriya. — Iida tinha as mãos fechadas ao longo do corpo. — É uma excelente ideia. Eu vou recusar.
+
+O Midoriya parou no meio do gesto.
+
+**Iida:**
+
+— Desde o exame de admissão, eu perco pra você. — Escolhia as palavras uma por uma, como quem põe pratos numa prateleira. — Você é um ótimo amigo. Por isso mesmo eu não posso ficar atrás de você pra sempre. O Bakugo e o Todoroki não são os únicos que te consideram um rival.
+
+Tirou os óculos. Tinha os olhos parecidos com os do irmão.
+
+**Iida:**
+
+— Eu te desafio.
+
+E foi se pôr ao lado do Todoroki, com as costas muito retas.
+
+No alto do túnel, no colete de número um, Price sentiu uma coisa que já conhecia. Era quando um rapaz, pela primeira vez, discutia uma ordem e tinha razão.
+
+**Price:**
+
+— Bom garoto — disse. — O irmão tem que ver isso.
+
+**Gaz:**
+
+— *O irmão tá ouvindo, senhor* — disse o rádio. — *A agência dele abriu a frequência da patrulha. Ele tá em cima de um telhado, em Hosu. Acabou de gritar tanto que derrubou uma antena.*
+
+### Bebês
+
+Sobravam sete minutos. Midoriya batia com o dedo na testa.
+
+**Midoriya:**
+
+— Precisa de alguém com defesa. Alguém que cubra todos os lados. Que enxergue atrás. A gente vai ser atacado por *todos os lados*...
+
+**Hatsume:**
+
+— VOCÊ É ÓTIMO, PRIMEIRO LUGAR!
+
+Uma cara apareceu a dez centímetros da dele. Tinha óculos de lente em cruz e fuligem até as orelhas.
+
+**Hatsume:**
+
+— Eu não te conheço! Mas usa o seu lugar pra mim! Se eu ficar com você, *todo mundo* olha! E se todo mundo olha, as empresas olham os meus bebês! É bom pros dois! — Despejou no chão uma mala. Da mala saíram botas, molas, um par de braços de metal e uma mochila com dois bocais. — Escolhe! Este aqui foi inspirado num herói que voa! E este regulador foi revisado por um armário!
+
+**Uraraka:**
+
+— Eu conheço esse armário — disse Uraraka, comovida.
+
+**Midoriya:**
+
+— Isto aqui é igual ao do Buster Hero! O Air Jet!
+
+**Hatsume:**
+
+— VOCÊ CONHECE O AIR JET?!
+
+**Midoriya:**
+
+— EU TENHO O CARTÃO DE EDIÇÃO LIMITADA!
+
+**Uraraka:**
+
+— Gente. — Uraraka puxou os dois pelas orelhas. — *Cinco minutos.*
+
+Faltava um. Midoriya olhou em volta. Junto da parede, longe das filas e do barulho, havia alguém de braços cruzados e bico fechado. Não procurava time. Esperava, como quem está acostumado a não ser chamado primeiro.
+
+A sombra dele, porém, esticava o pescoço. Olhava pra todos os lados ao mesmo tempo.
+
+Midoriya parou de murmurar.
+
+**Midoriya:**
+
+— Tokoyami — disse. — Foi você que eu procurei esse tempo todo.
+
+A sombra bateu palmas.
+
+**Tokoyami:**
+
+— ...A escuridão aceita — respondeu Tokoyami. Tinha ficado um pouco corado, por baixo das penas.
+
+<!-- fim do capítulo 15 -->
+
+## Capítulo 16 — Cavalaria
+
+### Quatro partes
+
+A faixa era comprida e branca, e os números, vermelhos. Eram tantos zeros que davam a volta na cabeça.
+
+**Present Mic:**
+
+— *DOZE TIMES EM CAMPO! ACORDA, ERASER! OLHA QUE FORMAÇÕES!*
+
+**Aizawa:**
+
+— *Tem uns times estranhos.*
+
+Midoriya estava em cima. Com a mochila da Hatsume nas costas e a Uraraka tirando o peso de todo mundo, sentia-se um balão com medo de alfinete. Tokoyami ia na frente. A sombra tinha crescido por cima do ombro dele e olhava em volta com os olhos amarelos.
+
+**Midoriya:**
+
+— Uraraka!
+
+**Uraraka:**
+
+— Tô aqui!
+
+**Midoriya:**
+
+— Hatsume!
+
+**Hatsume:**
+
+— HA HA!
+
+**Midoriya:**
+
+— Tokoyami!
+
+**Tokoyami:**
+
+— Sim.
+
+**Midoriya:**
+
+— Conto com vocês!
+
+Lá na outra ponta, o Todoroki não disse nada pra ninguém. Só olhou. No canto oposto, Bakugo batia uma mão na outra em cima dos ombros do Kirishima, e cada batida soltava uma faísca.
+
+**Present Mic:**
+
+— *TRÊS! DOIS! UM!*
+
+**Midnight:**
+
+— COMEÇAR!
+
+O estádio inteiro correu na direção deles.
+
+### Fuga
+
+**Tetsutetsu:**
+
+— ISSO É PRATICAMENTE UMA CAÇADA AOS DEZ MILHÕES!
+
+**Hagakure:**
+
+— Midoriya, me dá *aqui*!
+
+**Tokoyami:**
+
+— Assediados logo de cara. É o destino dos perseguidos. — A sombra se abriu como uma capa. — O que você escolhe, Midoriya?
+
+**Midoriya:**
+
+— FUGIR!
+
+O chão amoleceu. Um rapaz da turma B, com cara de caveira, tinha posto os dedos na terra, e a terra virava pudim. As botas da Uraraka já afundavam até o tornozelo.
+
+**Midoriya:**
+
+— CABEÇA ABAIXADA!
+
+Apertou o botão. A mochila tossiu, engasgou e cumpriu o prometido. Os quatro saíram do buraco na vertical, com um barulho de rolha.
+
+**Hatsume:**
+
+— O MEU BEBÊ VOA! VOCÊS VIRAM?! O MEU BEBÊ!
+
+Lá embaixo, uma coisa comprida estalou. Era uma orelha. Jiro tinha lançado o plugue como um arpão, e ele vinha reto pras costas do Midoriya. A sombra o rebateu com a asa, sem precisar de ordem.
+
+**Midoriya:**
+
+— Que incrível! É *isso* que faltava! Os olhos nas costas! — Ele estava apavorado e radiante. — Tokoyami, você é demais!
+
+**Tokoyami:**
+
+— Foi você quem me escolheu — disse o outro. E, por dentro, a sombra ronronou.
+
+Pousaram do lado oposto. Uma das botas da Uraraka fumegava.
+
+**Hatsume:**
+
+— O BEBÊ QUEBROU!
+
+**Uraraka:**
+
+— DESCULPA!
+
+**Midoriya:**
+
+— Continua! Não para!
+
+### Coletes
+
+**Annette:**
+
+— Atrás! ATRÁS! — Annette pulava na boca do túnel. Kratos a segurava pela gola do colete, a um palmo da linha de cal. — Kratos, eles vão pegar ele!
+
+**Kratos:**
+
+— Observe — disse Kratos.
+
+**Annette:**
+
+— Eu tô observando! ELES VÃO PEGAR ELE!
+
+**Kratos:**
+
+— Observe *quem carrega*.
+
+Annette parou de pular. Olhou.
+
+Quem estava em cima ganhava a gritaria. Mas, embaixo, uma menina de rosto redondo respirava pela boca, com o suor pingando do queixo. Ela tinha deixado os outros três sem peso, e o enjoo já lhe subia pela garganta. Pisava num pé calçado e noutro descalço, na grama gelada, em cima de pedrinhas. Não tinha dito nada a ninguém.
+
+**Annette:**
+
+— Ela não falou que tá passando mal.
+
+**Kratos:**
+
+— Não.
+
+**Annette:**
+
+— A gente devia avisar?
+
+Kratos pensou no filho. Houve uma vez um cervo, e uma flecha torta, e a mão que ele não tinha posto no ombro do menino.
+
+**Kratos:**
+
+— Ela sabe — disse. — Está escolhendo.
+
+Mais adiante, Touka não estava olhando pro Midoriya fazia muito tempo.
+
+### Por cima
+
+**Bakugo:**
+
+— FICA SE ACHANDO, É?!
+
+Vinha do céu. Bakugo tinha *saltado* do próprio time. Não havia nada debaixo dele, só vento, e as duas mãos já se abriam.
+
+**Midoriya:**
+
+— TOKOYAMI!
+
+A sombra se meteu na frente. O clarão a encheu de luz por dentro, e ela gritou. Bakugo caiu pra trás, de cabeça pra baixo. Uma fita branca o apanhou pela cintura e o trouxe de volta pros ombros do Kirishima, feito um ioiô.
+
+**Tetsutetsu:**
+
+— ELE LARGOU O CAVALO! PODE ISSO?!
+
+**Midnight:**
+
+— Não encostou no chão, então pode! — respondeu Midnight, encantada.
+
+**Midoriya:**
+
+— Ele sai do cavalo — murmurava Midoriya, com os dedos no lábio. — O Sero puxa. O Kirishima aguenta o tranco. A Ashido derrete o gelo se o Todoroki vier. Não foi sorte, ele *montou* isso. Ele nunca monta nada com ninguém! Desde quando o Kacchan...
+
+**Uraraka:**
+
+— DEKU, MURMURA DEPOIS!
+
+Na boca do túnel, Vergil tinha descruzado os braços.
+
+**Vergil:**
+
+— Ele confiou que alguém o puxaria — disse.
+
+**Dante:**
+
+— Tá chorando?
+
+**Vergil:**
+
+— É o limão.
+
+### Telão
+
+Sete minutos.
+
+O telão se acendeu com os pontos de cada time. Midoriya no alto, com dez milhões trezentos e vinte e cinco. Abaixo dele vinha uma lista curta de números pequenos. Quase todos eram *zero*.
+
+**Present Mic:**
+
+— *VAMOS VER COMO TÁ O... ESPERA AÍ! TIRANDO O MIDORIYA, A TURMA A NÃO TÁ GRANDE COISA! O BAKUGO TÁ COM...*
+
+Bakugo levou a mão à testa.
+
+A testa estava lisa.
+
+**Monoma:**
+
+— Vocês são tão *simples*, turma A — disse uma voz educada atrás dele.
+
+Um rapaz louro passava devagar, montado nos ombros dos amigos. Fazia girar uma faixa branca na ponta do dedo. Sorria só com metade da boca.
+
+**Kirishima:**
+
+— MAS O QUÊ?!
+
+**Monoma:**
+
+— Desde a corrida — explicou o louro, como se conversasse com uma criança. — A Midnight disse "a primeira prova". Então era claro que não iam cortar muita gente nela. A turma B combinou de ficar no meio, pra ver bem os poderes de vocês pelas costas. Correr feito cavalo atrás de cenoura não vale a pena.
+
+**Bakugo:**
+
+— A turma toda combinou.
+
+**Monoma:**
+
+— Quase toda. E você é famoso, sabe? — O rapaz se inclinou. — A vítima do vilão de lodo. Me conta uma hora dessas como é. Ser atacado *todo ano*.
+
+Alguma coisa deixou de fazer barulho na cara do Bakugo.
+
+**Bakugo:**
+
+— Kirishima — disse. — Mudança de planos. Antes do Deku...
+
+A mão dele tremia, e saía fumaça entre os dedos.
+
+**Bakugo:**
+
+— A gente mata esses figurantes.
+
+No túnel, trinta metros adiante, Dante, Vergil e Slayer tinham dado um passo ao mesmo tempo. Os três pararam na linha de cal, com as pontas dos sapatos encostadas nela.
+
+**Price:**
+
+— *Zero* — lembrou Price, sem se virar.
+
+**Dante:**
+
+— Eu só ia pedir um autógrafo.
+
+<!-- fim do capítulo 16 -->
+
+## Capítulo 17 — Figurantes
+
+### Cópia
+
+**Kirishima:**
+
+— Bakugo, calma! Se você não se acalmar, a gente não passa!
+
+**Bakugo:**
+
+— VAI!
+
+Kirishima foi. Já tinha entendido que, com aquele sujeito, a calma era uma coisa que a gente levava pra ele, como quem leva água.
+
+O punho do Bakugo desceu. O louro o recebeu com um tapinha nas costas da mão, quase um carinho. No segundo seguinte, a palma do Monoma se abriu, e o clarão que saiu dela acertou o Bakugo em cheio na cara.
+
+**Ashido:**
+
+— ELE TEM O MESMO PODER?!
+
+**Monoma:**
+
+— Que individualidade boa — disse Monoma, olhando a própria mão, que fumegava. — A minha é melhor.
+
+Bakugo nem piscou. Atacou outra vez. O outro ergueu o antebraço, e o golpe bateu em pedra, ou em alguma coisa dura feito pedra.
+
+**Kirishima:**
+
+— Ei. *Essa é a MINHA!*
+
+**Bakugo:**
+
+— Ele copia — disse Bakugo. — O idiota copia.
+
+**Monoma:**
+
+— Qualquer um entenderia isso. — O louro já se afastava. — Com licença. Vou garantir a minha vaga.
+
+O ar endureceu na frente deles. Kirishima deu com os dentes numa parede que não se via, e quando conseguiu contornar, o time do Monoma já estava a dez metros, trotando, com três faixas no pescoço.
+
+### Quadril
+
+**Dante:**
+
+— Ele vai perder a cabeça — disse Dante.
+
+Vergil não respondeu.
+
+Conhecia aquela raiva. Tinha morado dentro dela por muito tempo. Era como uma casa onde todas as portas davam pro mesmo quarto. Quando alguém punha a mão na única coisa que a gente tem, não se pensa. Sai-se cortando, e só muito depois, no silêncio, percebe-se que o outro era pequeno e que se perdeu a guerra pra ganhar a rixa.
+
+*Pra quê*, tinha perguntado a ele, numa madrugada de chuva. *Eu sei o que você perguntou*, tinha gritado o garoto.
+
+No campo, Bakugo levantou o rosto. Tinha fuligem na bochecha. Respirou pelo nariz. Uma vez. Duas.
+
+E olhou o quadril do Monoma.
+
+**Vergil:**
+
+— Ah — disse Vergil, muito baixo.
+
+**Bakugo:**
+
+— Cara de Fita — disse Bakugo. — Quando eu gritar, me puxa. Olhos de Guaxinim, a sua coisa derrete. Joga na frente da gente, no chão, em linha. Cabelo Ruim...
+
+**Kirishima:**
+
+— É *Kirishima*!
+
+**Bakugo:**
+
+— Aguenta.
+
+**Kirishima:**
+
+— Isso eu sei fazer!
+
+**Bakugo:**
+
+— Eu não quero só passar. — Falava rápido, sem gritar, e aquilo era mais assustador. — Primeiro lugar *de verdade*. Sem desculpa. Pego os pontos dele. Pego todos. Depois pego os dez milhões. Vocês vêm?
+
+Os três se entreolharam. Nenhum deles tinha ouvido antes aquela pergunta, vinda daquela boca.
+
+**Ashido:**
+
+— Fala *por favor*! — arriscou Ashido.
+
+**Bakugo:**
+
+— MORRE!
+
+**Ashido:**
+
+— Serve!
+
+### Parede
+
+O ácido correu na grama como uma língua brilhante, e o time inteiro deslizou por cima dele. Kirishima abaixou a cabeça. Bakugo se jogou.
+
+A parede de ar apareceu. Ele não a via. Mas um rapaz calado, na frente do cavalo do Monoma, tinha acabado de prender o fôlego, e o peso dele fora pro calcanhar.
+
+*O ombro mente. O quadril decide.*
+
+**Bakugo:**
+
+— AÍ!
+
+Socou o nada. O nada se partiu com um barulho de vidraça. A mão dele atravessou, agarrou e puxou, e duas faixas vieram embora junto com um pedaço de gola.
+
+**Present Mic:**
+
+— *BAKUGO! DUAS DE UMA VEZ! ELE TÁ EM TERCEIRO! TERCEIRO LUGAR!*
+
+**Kirishima:**
+
+— PRONTO! PASSAMOS!
+
+**Bakugo:**
+
+— AINDA NÃO!
+
+Virou-se no ar. A fita do Sero o pegou, e ele a usou de estilingue. Explodiu uma vez só, pra trás, sem desperdício, e passou rente ao rosto do Monoma, tão perto que os dois se viram dentro dos olhos um do outro.
+
+O sorriso de meia boca tinha acabado.
+
+**Bakugo:**
+
+— Qual é o meu nome? — perguntou Bakugo.
+
+A última faixa estava na mão dele.
+
+**Monoma:**
+
+— Ba...
+
+**Bakugo:**
+
+— Decora.
+
+### Do outro lado do gelo
+
+Ninguém tinha visto o Midoriya nos últimos três minutos, porque ele estava numa caixa.
+
+Tinha ficado sozinho com o Todoroki numa metade da arena. Primeiro viera o choque do Kaminari, e doze pessoas se dobraram ao mesmo tempo. Depois o gelo do Todoroki, que as prendeu ali mesmo pelos pés. Agora uma parede branca separava os dois times do resto do mundo. Restava um corredor estreito, uma linha de cal e quatro rapazes que vinham andando sem pressa.
+
+**Todoroki:**
+
+— Vou levar isso — disse Todoroki.
+
+**Midoriya:**
+
+— A mochila?
+
+**Hatsume:**
+
+— O bebê tomou choque! O BEBÊ DESMAIOU!
+
+*Um minuto pro fim*, pensou. *Só um.*
+
+Ele tinha achado um truque. Era pequeno e valia ouro. Mantinha-se sempre do lado esquerdo do Todoroki. Se o gelo viesse por ali, pegava o próprio Iida pelas pernas. E o outro lado não congelava. O outro lado queimava, e o Todoroki não o usava.
+
+Tinham dançado assim durante cinco minutos inteiros, em círculos, com um metro e meio entre eles.
+
+**Iida:**
+
+— Todoroki. — Iida estava na frente do cavalo. O suor lhe escorria pelas lentes. — Depois disso eu não vou poder me mexer. Conto com você.
+
+**Todoroki:**
+
+— O que você vai fazer?
+
+**Iida:**
+
+— Segurem-se bem.
+
+Os canos das panturrilhas dele mudaram de som. Era um ronco. Virou um assobio. O fogo que saía deles passou de laranja pra azul.
+
+*Tenya, isso queima o motor*, dizia sempre o irmão. *Só usa quando não tiver outra pessoa pra chegar a tempo.*
+
+**Iida:**
+
+— TORQUE ACIMA DO LIMITE! *RECIPRO*...
+
+Midoriya ouviu a palavra. Não ouviu a segunda.
+
+Houve um risco. O ar lhe bateu na cara. Quando a grama parou de voar, o time do Todoroki estava *atrás* dele, a vinte metros, de costas.
+
+Levou a mão à testa.
+
+**Present Mic:**
+
+— *O QUE FOI ISSO?! O QUE ACABOU DE ACONTECER?! IIDA, SE VOCÊ TINHA ISSO, MOSTRA NAS ELIMINATÓRIAS, CARA! VIROU TUDO! O TODOROKI ESTÁ COM DEZ MILHÕES! E O MIDORIYA...*
+
+A testa estava lisa.
+
+**Present Mic:**
+
+— *...FICOU COM ZERO!*
+
+**Iida:**
+
+— Eu disse, Midoriya — falou Iida, ofegante. Saía fumaça preta das pernas dele. — Que te desafiava.
+
+<!-- fim do capítulo 17 -->
+
+## Capítulo 18 — O lado esquerdo
+
+### Zero
+
+**Midoriya:**
+
+— Pra cima dele! AGORA! PEGA DE VOLTA!
+
+A voz do Midoriya não parecia a dele. Uraraka nunca o ouvira gritar assim.
+
+**Tokoyami:**
+
+— O Kaminari ainda tem carga. A minha sombra é fraca com luz. É melhor pegarmos os pontos de outro time...
+
+**Midoriya:**
+
+— Não dá! A gente não sabe com quem estão os outros! Não dá *tempo*!
+
+Vinte e tantos segundos. Tinha a testa vazia e uma coisa parada na garganta. Não era por ele. A Hatsume queria que as empresas vissem os bebês. O Tokoyami tinha dito sim. E a Uraraka...
+
+**Uraraka:**
+
+— VAMOS LÁ, DEKU! — berrou Uraraka.
+
+E empurrou. Tinha um pé descalço, o estômago na boca e os olhos lacrimejando de enjoo, e empurrou o time todo pra frente, com o corpo inteiro. Midoriya sentiu aquilo nas costas como se fosse uma mão.
+
+*Todo mundo tá me emprestando a força. Todo mundo confiou em mim.*
+
+*Eu tô carregando isso também.*
+
+Olhou o Todoroki. O Todoroki olhou o Midoriya.
+
+O poder subiu.
+
+### Palma aberta
+
+Slayer tinha uma jarra na mão. Largou.
+
+**Annette:**
+
+— Pai?
+
+A televisão da trepadeira mostrava o garoto de pé em cima dos outros, com o braço direito pra trás. Tinha veias vermelhas acesas do ombro até o pulso.
+
+**Slayer:**
+
+— Ele abriu a mão — disse Slayer.
+
+Não era um punho. Era a palma. Aberta, mole, com os dedos separados, como se fosse receber alguma coisa.
+
+**Annette:**
+
+— O que é que tem?
+
+**Slayer:**
+
+— Não vai bater.
+
+### Fogo
+
+Todoroki viu aquilo vindo e não viu um garoto de quinze anos.
+
+Durante um segundo, o que vinha na direção dele, com o braço erguido, era muito maior. Era a pressão. Ele a conhecia. Tinha crescido embaixo dela. O estômago dele se fechou, e o corpo, que é mais velho do que qualquer promessa, se defendeu sozinho.
+
+O braço esquerdo subiu.
+
+Pegou fogo.
+
+A labareda foi só um sopro. Lambeu o ar entre os dois e já ia morrendo. Mas a mão do Midoriya passou por ela, e o vento que vinha com a mão a empurrou pro lado, limpou o caminho, e o braço do Todoroki foi junto, aberto. Por um instante ele não tinha defesa nenhuma.
+
+Midoriya fechou os dedos na faixa do pescoço dele.
+
+**Midoriya:**
+
+— PEGUEI! EU PEGUEI!
+
+Passaram um pelo outro. Todoroki não se virou. Olhava a manga esquerda, onde um pedacinho do pano ainda ardia, cor de laranja, muito quieto.
+
+*Eu usei*, pensou. *Pra me defender. Eu usei o dele.*
+
+**Yaoyorozu:**
+
+— Todoroki! Fica firme! Ele levou uma faixa!
+
+**Midoriya:**
+
+— EU PEGUEI, UR...
+
+**Hatsume:**
+
+— ERRADO! — Hatsume apontava pra mão dele. — NÃO É ESSA!
+
+Midoriya abriu a mão. A faixa dizia *70*.
+
+### Trinta segundos
+
+**Yaoyorozu:**
+
+— A gente trocou as faixas de lugar — explicou Yaoyorozu, tremendo. — Era só uma precaução.
+
+**Present Mic:**
+
+— *FALTA POUCO! CONTAGEM REGRESSIVA! DEZ!*
+
+**Midoriya:**
+
+— TOKOYAMI!
+
+**Tokoyami:**
+
+— DARK SHADOW!
+
+**Present Mic:**
+
+— *NOVE! OITO!*
+
+A parede de gelo explodiu. Bakugo veio atravessando os cacos, com o time inteiro correndo atrás dele e gritando pra ele esperar.
+
+**Bakugo:**
+
+— DEKUUU! MEIO A MEIO!
+
+**Present Mic:**
+
+— *SEIS! CINCO!*
+
+Kaminari soltou o que lhe restava, uma faísca triste, e ficou com cara de quem tinha esquecido o próprio nome. A sombra passou por dentro da faísca. Midoriya se esticou até o ombro estalar. Todoroki se inclinou pra trás. Bakugo vinha pelo ar.
+
+**Present Mic:**
+
+— *DOIS! UM!*
+
+Quatro mãos. Uma faixa.
+
+**Midnight:**
+
+— TEMPO ESGOTADO!
+
+Bakugo caiu de cara no chão.
+
+Ninguém se mexeu. A poeira ficou lá, dourada, sem saber pra onde ir.
+
+### Quatro times
+
+**Present Mic:**
+
+— *VAMOS AOS QUATRO MELHORES! EM PRIMEIRO, TIME TODOROKI! EM SEGUNDO, TIME BAKUGO! EM TERCEIRO, TIME TETSUTE... ESPERA! O QUÊ?! TIME SHINSO?! QUANDO FOI ISSO?!*
+
+No meio da arena, o rapaz de olheiras descia dos ombros de três pessoas com um monte de faixas penduradas no braço. Ninguém se lembrava de tê-lo visto fazer nada. As três pessoas piscavam muito, como quem acorda num ônibus. Uma delas tinha rabo.
+
+**Shinso:**
+
+— Obrigado pelo trabalho — disse Shinso.
+
+Ojiro olhou as próprias mãos.
+
+No túnel, Arima tinha ficado imóvel.
+
+**Arima:**
+
+— Eles não viram — disse. — Nenhum dos três estava aqui.
+
+**Price:**
+
+— Ele só falou com eles. — Price esfregou o queixo. — Pergunta e resposta. É isso. *É por isso* que ninguém responde.
+
+Midoriya tinha descido do cavalo. Estava de joelhos na grama, com a cabeça tão baixa que a franja encostava no chão.
+
+**Midoriya:**
+
+— Desculpa. Desculpa, gente. Eu perdi os... a gente tinha dez... Uraraka, me desculpa. Você confiou em mim...
+
+**Uraraka:**
+
+— Deku.
+
+**Midoriya:**
+
+— ...e o Tokoyami também, e eu...
+
+**Uraraka:**
+
+— *Deku.* Olha.
+
+Tokoyami estava de costas, com os braços cruzados. A sombra tinha se enrolado no ombro dele, muito satisfeita. Segurava uma coisa no bico.
+
+**Tokoyami:**
+
+— No instante em que você atacou o Todoroki — disse Tokoyami —, ele se abalou de verdade. Você queria os dez milhões. Mas havia uma na cabeça, sem ninguém olhando por ela. — A sombra abriu o bico. Uma faixa caiu na mão do Midoriya. — Seiscentos e quinze. Fomos nós quatro que a ganhamos. Mas foi você quem abriu a porta.
+
+**Present Mic:**
+
+— *E EM QUARTO LUGAR! TIME! MIDORIYAAA!*
+
+As lágrimas do Midoriya saíram na horizontal. Foram dois jatos. A Hatsume levou um deles no olho e quis saber qual era a pressão.
+
+### Contagem
+
+Uraraka ria. Riu até se curvar, até pôr as mãos nos joelhos. Depois parou de rir, foi andando com muita dignidade até o túnel, passou pela linha de cal e vomitou num balde.
+
+O balde já estava ali. Quem o segurava era a Touka.
+
+**Touka:**
+
+— Desde quando? — perguntou Touka.
+
+**Uraraka:**
+
+— Uns doze minutos.
+
+**Touka:**
+
+— E não falou pra ninguém.
+
+**Uraraka:**
+
+— Eles iam parar — disse Uraraka, com a cara dentro do balde.
+
+Touka lhe tirou o cabelo da testa. Embaixo, no pé descalço, havia um corte com terra dentro. Kratos já se ajoelhava com uma bacia, e a água estava morna.
+
+Lá fora, o Todoroki tinha ficado pra trás dos outros. Tinha vencido, e ninguém ia dar parabéns, porque a cara dele não deixava. Passou a mão direita na manga queimada. Esfregou. Esfregou de novo, com força.
+
+A mancha não saía.
+
+<!-- fim do capítulo 18 -->
+
+## Capítulo 19 — Água fervendo
+
+### Corredor
+
+O corredor dos fundos era frio e não passava ninguém. Do lado de fora, cento e tantas mil pessoas tinham ido almoçar todas ao mesmo tempo.
+
+**Midoriya:**
+
+— Você... queria falar comigo? — disse Midoriya. — É que, se a gente demorar, o refeitório vai estar cheio.
+
+Todoroki estava encostado na parede oposta. Fazia algum tempo que não dizia nada, e o silêncio dele pesava mais do que o de qualquer outro.
+
+**Todoroki:**
+
+— Você me pressionou — disse, enfim. — Tanto que eu quebrei a minha promessa. — Olhou a manga. — Naquela hora eu fui o único que sentiu. O Iida, a Yaoyorozu, o Kaminari, ninguém. Quando eu vi o poder do All Might de perto, na USJ, senti a mesma coisa. *Exatamente* a mesma.
+
+O estômago do Midoriya foi parar nos pés.
+
+**Todoroki:**
+
+— Midoriya. Você é filho escondido do All Might?
+
+**Midoriya:**
+
+— HÃ?!
+
+**Todoroki:**
+
+— Ou alguma coisa assim.
+
+**Midoriya:**
+
+— NÃO! Não é nada disso! Quer dizer, se fosse, eu ia falar que não, então você não tem como... mas NÃO É! — Os braços dele giravam. — Por que você acha isso *de mim*?!
+
+**Todoroki:**
+
+— "Nada disso". — Todoroki não deixava passar as palavras. — Então tem uma ligação que você não pode contar.
+
+Ao fundo do corredor, onde ele fazia uma curva, um rapaz louro que ia comprar um pão tinha parado. Estava encostado na quina, com as mãos nos bolsos. Tinha ficado absolutamente quieto.
+
+### Obra-prima
+
+**Todoroki:**
+
+— O meu pai é o Endeavor. Você sabe disso. Há anos ele é o número dois. — Falava pro chão, sem emoção, como se fosse a história de um conhecido. — Se você tem alguma coisa do número um, então eu preciso ganhar de você mais ainda.
+
+**Midoriya:**
+
+— Todoroki...
+
+**Todoroki:**
+
+— O velho é ambicioso. Ele queria ser o maior de todos. Só que existe o All Might, e o All Might estragava tudo só de existir. Então ele entendeu que *ele* não ia passar. E pensou em outro jeito.
+
+Um cano pingava em algum lugar.
+
+**Todoroki:**
+
+— Já ouviu falar em casamento de individualidade? Era comum na segunda, na terceira geração. A pessoa escolhe a outra pelo poder. Só pelo poder. Pra juntar com o dela e sair um filho mais forte. — Fez uma pausa. — Ele tinha dinheiro e fama. Convenceu a família da minha mãe. Ficou com o gelo dela.
+
+Midoriya não conseguia engolir.
+
+**Todoroki:**
+
+— Ele quer me criar pra passar por cima do All Might. É pra isso que eu existo. Pra ele se sentir realizado. — Pela primeira vez, a voz rangeu. — Que se dane. Eu não vou ser o brinquedo daquele lixo.
+
+Levou a mão esquerda ao rosto. Os dedos pararam na borda da cicatriz, sem encostar.
+
+**Todoroki:**
+
+— Nas lembranças que eu tenho da minha mãe, ela tá sempre chorando. "O seu lado esquerdo me dá nojo", ela falou.
+
+O cano pingou.
+
+**Todoroki:**
+
+— E jogou água fervendo em mim.
+
+### Os que ouvem
+
+Três pessoas tinham escutado aquilo sem que ninguém as convidasse.
+
+Uma era o louro da quina. Tinha os olhos muito abertos, fixos na parede em frente. O pão já não importava.
+
+As outras duas estavam do lado de dentro de uma porta de serviço, sentadas no chão, entre um balde e uma pilha de cones. Tinham vindo descansar os pés. Quando perceberam o que era, já não dava pra sair sem fazer barulho.
+
+Dante tinha os cotovelos nos joelhos. Kaneki estava ao lado dele.
+
+Nenhum dos dois se mexia. Ken tinha pegado a própria mão, no colo, e segurava o indicador, como se fosse estalá-lo. Não estalou. Fazia tempo que não estalava.
+
+*A minha também chorava*, pensou Ken. *Depois. Sempre depois.*
+
+**Todoroki:**
+
+— Eu te chamei aqui porque queria te dizer o motivo — continuava a voz, do outro lado da porta. — Eu vou ganhar tudo só com o lado da minha mãe. Sem usar o fogo dele nem uma vez. Aí eu vou ter dito não. Pra ele. Na frente de todo mundo.
+
+Os passos começaram a se afastar.
+
+**Todoroki:**
+
+— Se você não pode falar qual é a sua ligação com o All Might, tudo bem. Seja ela qual for, eu vou te vencer só com o direito. Desculpa ter tomado o seu tempo.
+
+### Com licença
+
+Midoriya ficou olhando as costas dele.
+
+Não era justo. Eram mundos diferentes. O Todoroki parecia sair de um quadrinho, de um daqueles com capa preta, em que o herói tem um passado. E ele, o que tinha? Uma mãe que gravava tudo em nove televisões.
+
+*Tenho gente*, pensou. *É só isso que eu tenho. Eu tenho gente.*
+
+Saiu correndo atrás.
+
+**Midoriya:**
+
+— Eu!
+
+Todoroki parou, já do lado de fora, no sol.
+
+**Midoriya:**
+
+— Eu sempre fui ajudado. — As palavras vinham tropeçando. — Agora mesmo, na cavalaria. Foi sempre assim. Eu só tô aqui porque alguém me deu a mão. O All Might... eu quero ser como ele. Que salva todo mundo sorrindo. Pra isso eu tenho que ser forte. Forte igual o número um.
+
+Apertou os punhos.
+
+**Midoriya:**
+
+— Perto do seu, o meu motivo parece uma coisinha. Mas eu também não posso perder. Tem gente demais que me trouxe até aqui. Eu preciso responder pra eles. Aquilo que você me disse antes, da declaração de guerra...
+
+Respirou.
+
+**Midoriya:**
+
+— Eu digo de volta. Eu também vou ganhar de você.
+
+Um vento morno passou pelas árvores. Todoroki não respondeu. Mas ficou olhando pro Midoriya mais tempo do que precisava, e foi embora mais devagar do que tinha chegado.
+
+Quando o Midoriya voltou pelo corredor, a quina estava vazia. No chão havia uma moedinha, dessas que alguém separa pra comprar pão. Estava meio derretida.
+
+### Cones
+
+A porta de serviço levou um bom tempo pra se abrir.
+
+**Kaneki:**
+
+— A gente conta pra ele que ouviu?
+
+**Dante:**
+
+— Não. — Dante se levantou e pôs o balde no lugar. — Conta pra ele *outra* coisa. Um dia. Quando der.
+
+**Kaneki:**
+
+— Que coisa?
+
+Dante pensou na espada. Pensou no irmão, com oito anos, do outro lado de um incêndio.
+
+**Dante:**
+
+— A minha mãe gritou o meu nome e me trancou num armário. Falou pra eu sair e virar outra pessoa. — Falava como se fosse sobre o tempo. — O meu irmão passou uns trinta anos achando que ela não tinha procurado por ele. *Trinta*, Ken. Ela tinha. Ela morreu procurando. Só que ninguém falou.
+
+Ken ergueu a cabeça.
+
+**Dante:**
+
+— Ele falou "nas lembranças que eu tenho". Falou como se ela tivesse morrido. — Dante ajeitou o colete laranja. — Será que alguém perguntou pra *ela*?
+
+<!-- fim do capítulo 19 -->
+
+## Capítulo 20 — Intervalo
+
+### Escada
+
+**Endeavor:**
+
+— Ora, ora. Há quanto tempo, All Might.
+
+All Might estava parado no patamar da escada, com um bentô de coelhinhos debaixo do braço. Tinha uma hora de almoço e trinta e oito minutos de músculo. Vinha gastando os dois.
+
+**All Might:**
+
+— ENDEAVOR! — Virou-se com o sorriso pronto. — Faz uns dez anos, não faz? Desde aquela conversa! Pensei em te dar um oi! Bom, oi!
+
+**Endeavor:**
+
+— Então já deu. Suma da minha frente.
+
+**All Might:**
+
+— Não seja assim! Vamos tomar um chá!
+
+**Endeavor:**
+
+— Você quer que eu tome *chá* com você? — As chamas dos ombros estalaram. — Não me faça rir.
+
+Já descia a escada. All Might pulou por cima dele, com uma pirueta que não era necessária, e pousou no degrau de baixo.
+
+**All Might:**
+
+— O seu filho é ótimo! O jovem Todoroki! Com metade do poder, ganhou a prova! Eu queria te perguntar uma coisa, de colega pra colega! — O sorriso ficou no lugar. Os olhos, não. — Como é que se educa a próxima geração?
+
+**Endeavor:**
+
+— Você acha que eu vou te ensinar alguma coisa? Continua com essa cara de despreocupado. Isso me irrita. — Endeavor se inclinou. O corrimão começou a brilhar. — Guarde só isto. Aquele moleque vai passar por cima de você. Eu o *fiz* pra isso.
+
+**All Might:**
+
+— ...O que você disse?
+
+**Endeavor:**
+
+— Agora ele tá numa fase besta de rebeldia. Não importa. Eu faço com que passe.
+
+E foi embora. Os degraus ficaram marcados, um a um.
+
+All Might não o seguiu. O bentô tinha esquentado do lado errado. Ficou ali, enorme, no meio da escada, e pela primeira vez em muito tempo não sabia o que fazer com o próprio tamanho.
+
+### Fila
+
+O estande da limonada estava no auge. Leon dava troco com as duas mãos. Shirou tinha improvisado um fogão, porque a Saber passara três vezes com cara de abandono, e agora havia também bolinho de arroz. Kirishima e Tetsutetsu dividiam um banco. Tinham descoberto que gostavam das mesmas coisas, com a mesma força, e choravam.
+
+**Tetsutetsu:**
+
+— VOCÊ TAMBÉM ACHA QUE ELE NÃO DEVIA TER MORRIDO NO SEGUNDO FILME?!
+
+**Kirishima:**
+
+— ELE ERA TÃO HOMEM!
+
+**Slayer:**
+
+— Bom dia — disse Slayer pro próximo.
+
+O próximo era magro, usava um terno largo e tossia num lenço.
+
+**All Might:**
+
+— Boa tarde, vizinho — disse Toshinori.
+
+Slayer olhou pra ele. Olhou pro relógio de sol que a Annette tinha pintado no balcão. Sem dizer nada, tirou da caixa o copo maior, encheu-o até em cima e pôs dentro dois canudos, porque sim.
+
+Toshinori bebeu tudo em silêncio.
+
+**All Might:**
+
+— Você tem uma filha — disse depois.
+
+**Slayer:**
+
+— Tenho.
+
+**All Might:**
+
+— Ela é forte?
+
+Annette estava atrás deles, no alto de uma escadinha, trocando uma lâmpada com o braço que podia parar um trem. Cantava desafinado.
+
+**Slayer:**
+
+— É.
+
+**All Might:**
+
+— E o que é que você quer que ela seja?
+
+Era uma pergunta grande demais pro balcão. Slayer tinha nas mãos metade de um limão. Pensou no que queria. Levou a sério. A fila esperou, porque ninguém tinha coragem de reclamar.
+
+**Slayer:**
+
+— Quero que ela ache o sapato — respondeu.
+
+**All Might:**
+
+— Desculpe?
+
+**Slayer:**
+
+— Ela perde um toda manhã. Fica brava. Aí acha e fica contente. — Espremeu o limão com muito cuidado. — Eu quero ver isso bastante.
+
+O homem magro ficou olhando o copo vazio. Alguma coisa no rosto dele, que estava apertada desde a escada, foi se soltando.
+
+**All Might:**
+
+— Obrigado — disse. — Era exatamente isso que eu queria perguntar pra outra pessoa.
+
+### Rapaz do tipo limpo
+
+Price tinha escolhido a mesa de trás, a que ninguém queria, ao lado das caixas vazias. Tomava chá. Quando a cadeira em frente rangeu, não levantou os olhos.
+
+**Shinso:**
+
+— Você disse pra eu vir — falou Shinso.
+
+**Price:**
+
+— Disse.
+
+**Shinso:**
+
+— Você já sabe, né? Vocês viram. — As olheiras dele, de perto, eram fundas. Tinha posto as mãos em cima da mesa, bem à vista, como quem se acostumou a que lhe peçam isso. — Eu faço uma pergunta. Se a pessoa responde, eu mando nela. Pronto. Pode parar de responder.
+
+**Price:**
+
+— Quer bolinho? — perguntou Price.
+
+Shinso ficou com a boca entreaberta.
+
+**Price:**
+
+— É de arroz. Tem ameixa. — Price empurrou o prato. — E respondendo à sua pergunta: sei, sim.
+
+Tinha *respondido*. Tinha feito aquilo de propósito, devagar, olhando na cara dele. O rapaz sentiu a coisa se abrir na cabeça, a fresta de sempre, a porta. Era só empurrar.
+
+Não empurrou. A orelha dele ficou quente.
+
+**Shinso:**
+
+— Você é idiota?
+
+**Price:**
+
+— Tem quem diga.
+
+**Shinso:**
+
+— Eu podia fazer você levantar e... e gritar que é uma galinha.
+
+**Price:**
+
+— Podia. — Price bebeu um gole. — E não fez.
+
+Lá na frente, o Kirishima e o outro choravam. Shinso pegou um bolinho, porque não sabia o que fazer com as mãos.
+
+**Shinso:**
+
+— Todo mundo fala a mesma coisa — disse, com a boca cheia, olhando pra ameixa. — "Que inveja, dá pra fazer tanta coisa ruim com isso." Desde o jardim de infância. "Não usa em mim, hein?" Brincando. Eles dão risada. Aí começam a responder com a cabeça. — Engoliu. — Eu quero ser herói. Eu queria tanto quanto qualquer um lá dentro. E o exame de vocês é com *robô*. Robô não responde.
+
+**Price:**
+
+— O exame não é meu. Se fosse, você tava dentro.
+
+**Shinso:**
+
+— Por quê?
+
+Price se virou e apontou com a colher. Embaixo da árvore, um sujeito de máscara de caveira jogava damas com um homem de cabelo branco. Nenhum dos dois falava.
+
+**Price:**
+
+— Aquele ali passou a vida ouvindo que era uma assombração. O outro foi criado pra matar gente. Criado *mesmo*, feito a gente cria cachorro. — Disse aquilo sem baixar a voz, e nenhum dos dois ergueu a cabeça. — Um dia, uma menina foi levada de casa por uns homens armados. Não dava pra entrar atirando. Sabe o que eu teria dado, naquele dia, por alguém que fizesse *uma pergunta*?
+
+O bolinho tinha parado no meio do caminho.
+
+**Price:**
+
+— Todo mundo te diz o que dá pra fazer de ruim. É porque é fácil de imaginar. O difícil é a outra lista. — Pôs a xícara no pires. — Então faz a lista. Escreve. E, na próxima vez que alguém rir, mostra.
+
+Shinso não disse nada durante um tempo. Os dedos dele ainda estavam em cima da mesa, mas já não estavam à vista. Tinham só ficado ali.
+
+**Shinso:**
+
+— Eu vou lutar com aquele garoto — avisou. — O de cabelo verde. Se cair pra mim, eu vou usar. Vou dizer coisa ruim pra ele responder. Vocês vão me odiar.
+
+**Price:**
+
+— Vou torcer por ele — concordou Price. — E vou prestar atenção em você.
+
+### Uniforme
+
+**Kaminari:**
+
+— MENINAS! — Kaminari vinha correndo, com o Mineta na garupa e uma inocência muito mal ensaiada. — Vocês ouviram o professor?! À tarde, todas as meninas da turma têm que fazer torcida organizada! De uniforme! O Aizawa mandou!
+
+**Yaoyorozu:**
+
+— O professor Aizawa disse *isso*?
+
+**Mineta:**
+
+— Palavras dele!
+
+**Yaoyorozu:**
+
+— Bom... se é uma ordem... — Yaoyorozu já calculava o tecido. — Sete uniformes. Com pompons.
+
+**Ghost:**
+
+— Curioso — disse uma voz.
+
+Kaminari sentiu uma sombra nas costas. Havia uma peça de dama preta entre dois dedos enluvados, bem ao lado da orelha dele.
+
+**Ghost:**
+
+— Eu busquei o copo do Aizawa às onze e meia. Ele não falou em torcida.
+
+**Touka:**
+
+— Não falou — confirmou Touka, do outro lado. Sorria.
+
+Mineta começou a rezar.
+
+**Yaoyorozu:**
+
+— Vocês *mentiram* pra mim?! — As bochechas de Yaoyorozu pegaram fogo. — Eu já ia fazer os pompons!
+
+**Annette:**
+
+— Ah, mas os pompons eram legais — disse Annette, com pena.
+
+Fez-se uma pausa. Muito devagar, todo mundo se virou pro Deadpool.
+
+Wade tinha juntado as mãos debaixo do queixo. Os olhos da máscara eram duas estrelas.
+
+**Deadpool:**
+
+— Ela já tem o *molde*? — sussurrou.
+
+Às duas em ponto, quando as portas se abriram e os cem mil voltaram aos lugares, a 1-A foi recebida, na boca do túnel, com as pontas dos sapatos a um palmo da linha de cal, por uma torcida organizada. Tinha saias plissadas laranja, da cor dos coletes. Tinha pompons amarelos. Tinha, da esquerda pra direita, Deadpool, Soap, Dante, Rokuro, Kaminari e Mineta. Os dois últimos choravam.
+
+**Deadpool:**
+
+— ME DÁ UM *A*!
+
+**Present Mic:**
+
+— *O QUE É ISSO?! QUE SERVIÇO É ESSE?!*
+
+**Aizawa:**
+
+— *Esses dois tão de detenção até se formarem* — disse a voz arrastada. Depois de um momento, acrescentou, com relutância: — *O MacTavish tem ritmo.*
+
+<!-- fim do capítulo 20 -->
