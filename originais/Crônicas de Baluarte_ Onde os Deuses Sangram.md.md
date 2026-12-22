@@ -261870,11 +261870,11 @@ Slayer não usou corda. Pulou da borda com o fuzil já apontado e caiu de pé no
 
 Foi de cabeça, de braços abertos, atirando pra baixo a queda inteira. Vergil deu um passo pra fora do terraço como quem desce da calçada. Touka piscou e ele já estava dois anéis abaixo, do outro lado do vão, guardando a espada, no meio de uma correria de uniformes brancos que ainda não tinha entendido de onde ele viera.
 
-Em volta do buraco, os ganchos morderam o concreto. Trinta cordas caíram ao mesmo tempo. Chris foi na primeira, com o Wolf, descendo de costas e atirando por entre as próprias botas. A ALFA desceu ao lado, com Annette de branco na ponta e Price logo acima dela, o charuto apagado preso nos dentes.
+Em volta do buraco, os ganchos morderam o concreto. Trinta cordas caíram ao mesmo tempo. Chris foi na primeira, com o Wolf, descendo de costas e atirando por entre as próprias botas. A ALFA desceu ao lado, com Annette de branco na ponta. No ouvido de todos eles, Price ia dizendo o que esperava em cada andar. Tinha ficado no Distrito 20, com a planta da prisão e a família de Mori.
 
 Na QUEBEC, Lenka conferiu o mosquetão de Soma, Soma conferiu o de Sakuya, e Lindow, que não tinha conferido nada, já estava na metade do caminho com um cigarro apagado na boca.
 
-A BRAVO tinha ficado com a corda mais perto da parede. Ford Brody desceu contando os andares em voz baixa. Trazia no colete o desenho que a filha de Mori tinha feito do pai, pra não errar de guarda.
+A BRAVO tinha ficado com a corda mais perto da parede. Sam Fisher desceu sem fazer barulho nenhum, e ninguém viu em que andar ele soltou a corda. Ford Brody desceu contando os andares em voz baixa. Trazia no colete o desenho que a filha de Mori tinha feito do pai, pra não errar de guarda.
 
 **Rokuro:**
 
@@ -263426,7 +263426,7 @@ Vinha andando devagar, segurando a manga da camisa contra o corte. Um dos homens
 
 **Chris:**
 
-— O Sam.
+— O Price.
 
 **Mori:**
 
@@ -264832,7 +264832,15 @@ Takizawa, do outro lado da passarela, riu baixinho ao ouvir o próprio nome.
 
 **Amon:**
 
-— Comigo o doutor disse que deu errado. Disse que eu rejeitei. Que meu corpo não aceitou direito. Me deixou numa mesa no armazém quatro pra ver se eu morria ou se melhorava. Eu não fiz nenhuma das duas coisas. Arrebentei a correia hoje de madrugada, quando começou o barulho.
+— Comigo o doutor disse que deu errado. Disse que eu rejeitei. Que meu corpo não aceitou direito. Me deixou numa mesa no armazém quatro pra ver se eu morria ou se melhorava. Eu não fiz nenhuma das duas coisas. Arrebentei a correia hoje de madrugada, quando começou o barulho. Eu ia pra água. Aí ouvi a voz da Mado num rádio caído no chão, dizendo que ia entrar no pátio das caldeiras.
+
+**Akira:**
+
+— Você podia ter ido embora.
+
+**Amon:**
+
+— Podia.
 
 **Annette:**
 
@@ -265426,9 +265434,9 @@ Ford não discutiu. Já tinha desmontado muita bomba na vida e aprendera que dis
 
 **Ford:**
 
-— Sam. Tá por aí?
+— Price. Tá por aí?
 
-**Sam:**
+**Price:**
 
 — Sempre.
 
@@ -265436,27 +265444,27 @@ Ford não discutiu. Já tinha desmontado muita bomba na vida e aprendera que dis
 
 — A menina ainda tá com você?
 
-**Sam:**
+**Price:**
 
 — Tá no meu colo comendo o terceiro biscoito. A avó foi dormir no sofá da recepção. Ela disse que se alguém acordar ela antes das nove vai ter problema.
 
-Mori se inclinou pra frente, os dois cotovelos na mesa. A voz da filha veio pelo rádio, perguntando se aquele era o pai. Sam disse que sim. A menina gritou um oi tão alto que o rádio chiou.
+Mori se inclinou pra frente, os dois cotovelos na mesa. A voz da filha veio pelo rádio, perguntando se aquele era o pai. Price disse que sim. A menina gritou um oi tão alto que o rádio chiou.
 
-**Sam:**
+**Price:**
 
-— Moça, você lembra do avião de ontem? O que pegou o inglês na cabeça?
+— Moça, você lembra do avião de ontem? O que pegou na minha cabeça?
 
 **Menina:**
 
 — Lembro. Tá aqui.
 
-**Sam:**
+**Price:**
 
 — Me mostra a asa. A de baixo.
 
-Barulho de papel. A menina explicando que a dobra de baixo era a mais difícil, que tinha que apertar com a unha. Sam pedindo que ela segurasse perto da câmera. Silêncio. Depois a voz de Sam, um tom mais baixo.
+Barulho de papel. A menina explicando que a dobra de baixo era a mais difícil, que tinha que apertar com a unha. Price pedindo que ela segurasse perto da câmera. Silêncio. Depois a voz de Price, um tom mais baixo.
 
-**Sam:**
+**Price:**
 
 — Ford. Na dobra da asa tem um pedaço de tabela. Linhas e colunas. Carimbo da Cochlea no canto. Parece escala de plantão.
 
@@ -265482,9 +265490,9 @@ Pegou a folha rasgada e passou o polegar por cima da linha de baixo, como quem t
 
 — Achei que um dia alguém ia pedir.
 
-Do rádio, Sam ficou um tempo em silêncio. Depois falou com uma voz que Ford conhecia, a que ele usava quando estava com alguém muito perto de uma escolha difícil.
+Do rádio, Price ficou um tempo em silêncio. Depois falou com uma voz que Ford conhecia, a que ele usava quando estava com alguém muito perto de uma escolha difícil.
 
-**Sam:**
+**Price:**
 
 — Você quer entregar?
 
@@ -265500,7 +265508,7 @@ Do outro lado da linha, a menina perguntou se podia desdobrar o avião. Disse qu
 
 Shockwave estava do lado de fora do prédio, no pátio de serviço, com o corpo encostado na parede leste da Cochlea e um cabo grosso saindo do antebraço dele e entrando num painel de manutenção arrancado da alvenaria. Não falava com ninguém. Recebia.
 
-A folha da asa chegou primeiro, pela câmera de Sam, depois a folha do bolso de Mori, pela câmera do colete de Ford. Duas tabelas pela metade, de semanas diferentes. Shockwave as sobrepôs aos registros do sistema da prisão, que ele já tinha copiado inteiros no segundo minuto da invasão.
+A folha da asa chegou primeiro, pela câmera de Price, depois a folha do bolso de Mori, pela câmera do colete de Ford. Duas tabelas pela metade, de semanas diferentes. Shockwave as sobrepôs aos registros do sistema da prisão, que ele já tinha copiado inteiros no segundo minuto da invasão.
 
 O sistema dizia que a galeria B do sexto nível estava desativada fazia nove anos. Nenhum interno. Nenhuma refeição. Nenhuma troca de roupa de cama.
 
@@ -266976,7 +266984,7 @@ Ken virou. Touka tinha tirado do bolso a folha de Hinami. Tinha mostrado a folha
 
 Ken pegou a folha no ar.
 
-Price encontrou Ford Brody junto a um grupo de funcionários da prisão que aguardavam atendimento. Um deles ainda vestia o uniforme da CCG e mantinha os olhos baixos sempre que algum ghoul passava.
+Sam Fisher encontrou Ford Brody junto a um grupo de funcionários da prisão que aguardavam atendimento. Um deles ainda vestia o uniforme da CCG e mantinha os olhos baixos sempre que algum ghoul passava.
 
 Ford ofereceu-lhe água.
 
@@ -266988,11 +266996,11 @@ O homem aceitou a garrafa, mas não bebeu imediatamente.
 
 Uma das pessoas libertadas reconheceu o funcionário. Parou, olhou para ele e seguiu em frente sem dizer nada. Ford percebeu a tensão e deu espaço aos dois.
 
-Price acompanhou com os olhos a mulher até ela desaparecer entre os demais sobreviventes.
+Sam acompanhou com os olhos a mulher até ela desaparecer entre os demais sobreviventes.
 
 — Vai levar tempo — disse Ford.
 
-Price assentiu. Nenhum dos dois tentou transformar aquele encontro numa reconciliação que ainda não existia.
+Sam assentiu. Nenhum dos dois tentou transformar aquele encontro numa reconciliação que ainda não existia.
 
 ### Isolamento
 
