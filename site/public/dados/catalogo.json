@@ -4,9 +4,9 @@
       "id": "cronicas-da-baluarte",
       "titulo": "Crônicas da Baluarte: Onde os Deuses Sangram",
       "original": "originais/Crônicas de Baluarte_ Onde os Deuses Sangram.md.md",
-      "bytes": 14466374,
-      "linhas": 306775,
-      "sha256": "bec06f40c4017f95c8c64770b11a21e0770174c4538c33651cf0b1bc2ed4192d",
+      "bytes": 14522517,
+      "linhas": 308493,
+      "sha256": "9ee00172434bf875dc0e611a387fdab01f62e98a083a5454d117e937faf5e4af",
       "partes": [
         {
           "arquivo": "01-a-chegada-do-caos.md",
@@ -11674,10 +11674,10 @@
         {
           "arquivo": "32-herois-alem-das-individualidades-ii.md",
           "titulo": "Heróis Além das Individualidades II",
-          "bytes": 205591,
-          "linhas": 6421,
+          "bytes": 261734,
+          "linhas": 8139,
           "linha_inicial": 300355,
-          "sha256": "e56ca66b09579368ba28fc68f0d2bfcbe44d0e1881df56087f6e19869436b912",
+          "sha256": "2ada0e26f93da146c13ae3ffe56f72a73b2c36695a4059f2065f04289d7384c9",
           "extra": false,
           "capitulos": [
             {
@@ -11858,6 +11858,66 @@
               "t": "Capítulo 30 — Fogo",
               "n": "30",
               "p": 1035,
+              "x": false
+            },
+            {
+              "t": "Capítulo 31 — O preço",
+              "n": "31",
+              "p": 912,
+              "x": false
+            },
+            {
+              "t": "Capítulo 32 — Quatro",
+              "n": "32",
+              "p": 849,
+              "x": false
+            },
+            {
+              "t": "Capítulo 33 — Beco",
+              "n": "33",
+              "p": 951,
+              "x": false
+            },
+            {
+              "t": "Capítulo 34 — De verdade",
+              "n": "34",
+              "p": 1125,
+              "x": false
+            },
+            {
+              "t": "Capítulo 35 — Medalha",
+              "n": "35",
+              "p": 1053,
+              "x": false
+            },
+            {
+              "t": "Capítulo 36 — Emprestado",
+              "n": "36",
+              "p": 1068,
+              "x": false
+            },
+            {
+              "t": "Capítulo 37 — Visita",
+              "n": "37",
+              "p": 916,
+              "x": false
+            },
+            {
+              "t": "Capítulo 38 — A barraca fecha",
+              "n": "38",
+              "p": 1048,
+              "x": false
+            },
+            {
+              "t": "Capítulo 39 — Assinante",
+              "n": "39",
+              "p": 926,
+              "x": false
+            },
+            {
+              "t": "Capítulo 40 — O joelho",
+              "n": "40",
+              "p": 896,
               "x": false
             }
           ]
@@ -13191,14 +13251,14 @@
     }
   ],
   "verificacao": {
-    "quando": "2026-12-22T21:12:44.036Z",
+    "quando": "2026-12-22T21:17:47.342Z",
     "por": "site/scripts/preparar.ts",
     "historias": [
       {
         "id": "cronicas-da-baluarte",
         "ok": true,
-        "bytes": 14466374,
-        "sha256": "bec06f40c4017f95c8c64770b11a21e0770174c4538c33651cf0b1bc2ed4192d",
+        "bytes": 14522517,
+        "sha256": "9ee00172434bf875dc0e611a387fdab01f62e98a083a5454d117e937faf5e4af",
         "partes": 32
       },
       {
