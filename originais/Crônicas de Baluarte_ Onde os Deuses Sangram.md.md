@@ -260528,9 +260528,133 @@ Mais adiante, na primeira janela de onde se avistava o canal, Ken parou pra aper
 
 Na água escura, uma coisa azul encostou debaixo da passarela. Um remo se ergueu, pingando, e sumiu na sombra do concreto. Ken teve vontade de bater no vidro. Continuou andando.
 
+### Sem destino
+
+Às quatro da manhã, Arima estava sempre no ginásio da sede. Quem precisava dele naquela hora nem telefonava. Descia.
+
+Naquela quarta-feira, o ginásio ficou com a luz apagada.
+
+O elevador o deixou no sétimo nível da Cochlea às quatro e dez. A lança estava ali desde a noite em que a maleta tinha rolado uma escada inteira no apartamento de Shachi. A trava ficara frouxa, e a oficina da prisão era a única que mexia em quinque daquela classe. O rapaz do almoxarifado de armas trouxe a maleta num carrinho, encostou no balcão e virou a prancheta pra ele.
+
+**Armeiro:**
+
+— Trocaram a trava. Agora ela solta se o senhor encostar o pé.
+
+**Arima:**
+
+— Encostar o pé?
+
+**Armeiro:**
+
+— Eu falei que tinha ficado sensível demais. O chefe disse que ninguém ia pisar numa quinque dessas.
+
+Arima abriu a maleta e pôs a mão no cabo. Fechou os dedos um pouco à esquerda dele, no ar.
+
+Na segunda vez, achou.
+
+O rapaz tinha ficado muito interessado na própria caneta.
+
+A IXA saiu da maleta branca e comprida, sem barulho. Arima a girou uma vez, no espaço apertado entre o balcão e a grade, conferiu o peso, conferiu a ponta e guardou. Na outra maleta, encostada na perna dele, a Narukami tinha passado a noite embaixo do banco de um café.
+
+**Armeiro:**
+
+— É pra ilha, né? Na escala o senhor tá no navio-comando, cinco e meia.
+
+**Arima:**
+
+— Tô.
+
+Assinou a retirada. O rapaz leu a folha de cima a baixo.
+
+**Armeiro:**
+
+— Faltou o destino.
+
+**Arima:**
+
+— Eu sei.
+
+A caneta ficou parada no ar, à espera do resto. O resto não veio.
+
+**Arima:**
+
+— Seu turno acaba às sete?
+
+**Armeiro:**
+
+— Às sete.
+
+**Arima:**
+
+— Fica com o rádio no meu canal. Se eu chamar, você sobe.
+
+**Armeiro:**
+
+— E se alguém perguntar pelo senhor?
+
+**Arima:**
+
+— Diz a verdade.
+
+**Armeiro:**
+
+— Que verdade?
+
+**Arima:**
+
+— Que você não sabe.
+
+Na copa do plantão, abriu a geladeira e deixou lá dentro o sanduíche de ovo que tinha comprado na estação. Não teve fome. Também não pôs o nome.
+
+Pra sair, precisava passar pela porta da central. Estava encostada. Do lado de dentro, Juuzou explicava a alguém que dava pra jogar uma moeda no corredor, voltar correndo e se ver pegando. Alguém respondia que aquilo já tinha custado uma testa.
+
+Arima pôs a mão na maçaneta.
+
+Tinha prometido dois minutos àquele menino. Se entrasse, Juuzou ia olhar pras duas maletas, ia olhar pra cara dele e ia fazer uma pergunta simples. Arima nunca tinha conseguido mentir pra ele. Conseguia só demorar.
+
+Tirou a mão. A porta continuou encostada.
+
+Saiu pela entrada de serviço, com uma maleta nas costas e a outra na mão, e atravessou o pátio pelo lado em que a câmera chegava dois segundos atrasada. Do lado de fora do muro, o canal estava baixo. Debaixo da passarela havia dois barcos encostados, um deles azul, e uma moça agachada na proa contando alguma coisa na parede.
+
+Ficou olhando até ter certeza de que ela não ia levantar a cabeça. Depois foi se sentar mais adiante, no escuro, onde o vento fazia barulho bastante.
+
+### O colete
+
+No píer da sede, às cinco e meia, chamaram Kishou Arima três vezes.
+
+O colete salva-vidas dele estava pendurado no gancho, com o nome escrito em fita crepe. Hirako olhou pro colete, pro lugar vazio no banco da lancha e pro investigador da prancheta, que já tinha ligado pro ginásio.
+
+**Investigador:**
+
+— Ele avisou alguma coisa pra vocês?
+
+**Hirako:**
+
+— Não.
+
+**Investigador:**
+
+— Deixou recado? Bilhete?
+
+**Hirako:**
+
+— Ele levou a chave do armário.
+
+O investigador foi procurar um telefone que funcionasse. Um dos rapazes do Esquadrão Zero esperou que ele se afastasse e abriu a mão. Tinha dentro um canhoto amarelo, desses de conserto, que alguém esquecera preso na porta do armário do professor. *IXA. Trava. Retirar na Cochlea.*
+
+**Rapaz:**
+
+— Ele nunca esquece nada.
+
+Hirako dobrou o canhoto e guardou na carteira. Tirou o colete com a fita crepe do gancho e pôs no banco, no lugar de Arima, pra que a conta de cabeças desse certo por mais uns minutos.
+
+**Hirako:**
+
+— Desce todo mundo. A gente vai de carro.
+
 ### A quarta argola
 
-Quatro horas depois, a água tinha descido até a quarta argola.
+Quatro horas depois de os barcos encostarem ali, a água tinha descido até a quarta argola.
 
 Touka contava argolas pra não contar minutos. Estava agachada na proa do barco azul, com os dedos enfiados na corrente da parede pra correnteza não levar a embarcação. Quando tinham encostado debaixo da passarela, só a primeira argola aparecia. Agora dava pra ver, entre a terceira e a quarta, a borda de cima de uma grade de ferro.
 
@@ -261026,6 +261150,8 @@ Juuzou olhou pra tela cinco. A mulher das sacolas acabava de sair do estacioname
 
 — Cadê o carro dela?
 
+As sirenes entraram todas juntas. Eram cinco, uma pra cada piso e uma pro pátio, cada qual num tom, e ninguém naquela sala tinha ouvido as cinco ao mesmo tempo. O alarme de incêndio achou que era com ele e começou também.
+
 Na tela quatro só tinha poeira. Juuzou agarrou o rapaz pela manga.
 
 **Juuzou:**
@@ -261087,6 +261213,16 @@ O subdiretor arrancou o microfone do suporte.
 — Eu tô sozinho com ele! A perna dele tá presa, eu não consigo…
 
 As outras cápsulas abriram. A Baluarte saiu atirando.
+
+O homem da torre caiu primeiro. Depois os dois do portão. Seis guardas tinham conseguido formar uma linha na frente da guarita, como mandava o cartaz da sala de treinamento, um joelho no chão, e a linha durou o tempo de Juuzou contar até quatro. Na tela cinco, dois segundos atrás, eles ainda estavam de pé. Juuzou viu os seis caírem outra vez.
+
+**Operador:**
+
+— Eles não mandaram ninguém se render.
+
+**Juuzou:**
+
+— Não.
 
 Só então veio a resposta da CCG. O clarão encheu a tela de branco. Por baixo da gritaria, Juuzou ouviu o som miúdo e insistente de uma buzina.
 
@@ -261352,6 +261488,92 @@ Juuzou sorriu. Na tela quatro o vapor saía pelas bordas da cápsula aberta. A b
 
 ## Capítulo 23 — A caixa de morangos
 
+### Quem caiu primeiro
+
+Chris viu o céu pela fresta antes de ver o chão.
+
+A cápsula tinha caído um pouco torta. Quando as quatro pétalas começaram a descer, a de cima mostrou uma tira de madrugada cortada de riscos brancos, um atrás do outro, até lá no alto, onde a nave tinha ficado e onde já não era alto, era espaço. Depois a pétala da frente bateu no asfalto e entrou o barulho.
+
+Alguém tinha ligado todas as sirenes da Cochlea.
+
+**Chris:**
+
+— Wolf, fora!
+
+O primeiro homem do Wolf já atirava de dentro. O da torre sumiu atrás do parapeito e o holofote ficou girando sozinho. Chris desceu, achou o portão na mira, achou os dois homens que corriam pra ele e disparou duas vezes. Uma bala da CCG bateu no peito da armadura e caiu amassada em cima da bota dele. Ele passou por cima. Atrás, os outros abriam em leque sem precisar que ninguém mandasse.
+
+A cápsula vizinha ainda soltava vapor quando uma pessoa saiu dela pela parte de cima, de casaco vermelho, em pé na pétala que descia, como quem desce de uma escada rolante.
+
+**Dante:**
+
+— Bom dia! A gente queria falar com o gerente!
+
+Oito fuzis responderam. Dante já não estava na pétala. As duas pistolas dele falaram por cima da sirene, tão depressa que pareciam uma só, e o carro atrás do qual os oito tinham se escondido passou a proteger ninguém.
+
+Vergil saiu pela porta. Andou em linha reta até o segundo grupo, no canto do muro, com a mão na bainha. Chris ouviu um clique. Os fuzis se dividiram ao meio, um depois do outro, e os homens que os seguravam caíram na mesma ordem.
+
+**Vergil:**
+
+— O gerente não deve estar no estacionamento.
+
+**Dante:**
+
+— Alguém aqui podia ter dado o recado.
+
+**Vergil:**
+
+— Você não perguntou com educação.
+
+Um guarda muito novo tinha largado a arma e se sentado no meio-fio, com as mãos na cabeça e os olhos fechados. Vergil passou por ele. Dante também. Chris chutou o fuzil pra longe e apontou o muro.
+
+**Chris:**
+
+— Fica ali. Não levanta até alguém te chamar.
+
+A porta da última cápsula atravessou o pátio inteiro, raspando.
+
+**Chris:**
+
+— Lá vai ele.
+
+### A tampa do pátio
+
+Debaixo da grade, Touka viu a bota do guarda dar um passo pra trás. O cigarro caiu e rolou até a beirada.
+
+Então o pedaço de céu que cabia entre as barras ficou branco.
+
+**Ayato:**
+
+— Agora.
+
+Ele nem subiu o último degrau. As asas abriram dentro do poço e a tampa voou, com parafuso, dobradiça e um palmo de concreto em volta. Touka saiu atrás, no meio do fogo dele, e deu de cara com a manhã caindo. As cápsulas batiam no asfalto uma depois da outra. A cada batida o chão subia e devolvia os joelhos dela.
+
+Uma coisa do tamanho de um prédio pousou onde antes ficava a garagem. Levantou-se. Tinha um olho só.
+
+**Banjou:**
+
+— Esse é nosso?
+
+**Yomo:**
+
+— Espero que sim.
+
+Três guardas vinham da porta de serviço. Eram os do passadiço. Touka reconheceu a luz presa no cano, e a luz a reconheceu também e parou no rosto dela. Dessa vez não havia ninguém pra acordar.
+
+Ela soltou o pulso do irmão.
+
+Os cristais de Ayato pegaram os dois da frente antes que os fuzis subissem. O terceiro tinha se ajoelhado atrás de uma pilha de caixotes e já fazia mira nela. Banjou jogou a única coisa que tinha na mão.
+
+O remo girou por cima do pátio, azul, fazendo um barulho de ventilador, e acertou o homem na testa.
+
+Ficaram os quatro olhando.
+
+**Banjou:**
+
+— Eu mirei no joelho.
+
+Outra cápsula caiu. A poeira engoliu os caixotes, o remo, o guarda e metade do pátio. Quando Touka procurou o irmão, só achou a tosse dele. Banjou já não estava em lugar nenhum.
+
 ### Tela seis
 
 **Operador:**
@@ -261572,9 +261794,53 @@ Banjou se virou.
 
 O rapaz olhou pra cima. Levantou a mão, meio sem jeito. Um polegar amarelo do tamanho dele se ergueu de volta.
 
-Do outro lado do pátio, Optimus Prime levantou uma parte do teto que tinha cedido sobre a galeria. Shockwave recebeu o peso na outra ponta. Uma tira de céu se abriu de uma extremidade à outra da Cochlea.
+### O teto
 
-Touka chegou à beirada. As passarelas davam voltas em torno de um precipício. A luz da manhã alcançou as primeiras portas e se perdeu no escuro.
+A Cochlea vista de fora era um prédio baixo, sem janela, com as paredes pretas inclinadas pra dentro. Tudo o que importava ficava pra baixo. Só havia uma porta, e atrás dela a CCG tinha posto todo mundo que ainda conseguia segurar uma arma. Os tiros saíam pela porta como água de mangueira.
+
+Shockwave olhou pra ela.
+
+**Shockwave:**
+
+— Largura de dois homens. Levaríamos nove minutos apenas para entrar.
+
+**Slayer:**
+
+— Quanto pra não usar a porta?
+
+Optimus Prime já estava com uma das mãos na beirada do terraço. As lâminas da ventilação, lá no meio, eram maiores que um ônibus e giravam devagar. Ele encostou a cabeça no metal e ficou escutando.
+
+**Optimus:**
+
+— Os prisioneiros do primeiro piso?
+
+**Shockwave:**
+
+— As celas estão descendo. Os próprios guardas acabam de retirá-las do caminho.
+
+**Optimus:**
+
+— Então puxe para fora. Nada cai lá dentro.
+
+A palma amarela de Bumblebee encostou no chão, aberta, na frente de Touka. Ela entendeu e subiu. Yomo, Ayato e Banjou subiram atrás. O pátio foi ficando pequeno, a parede preta passou inteira na frente dos quatro e a mão parou rente ao terraço bem na hora em que Optimus segurou o aro da ventilação com os dois braços.
+
+As pás bateram nos dedos dele. Entortaram e pararam.
+
+Shockwave enterrou o canhão na outra ponta e disparou. Uma linha roxa correu pela emenda do teto, de canto a canto, e o concreto ficou vermelho por baixo da tinta. Os dois gigantes se olharam por cima do prédio.
+
+**Optimus:**
+
+— Agora!
+
+O teto da Cochlea gritou.
+
+Foi um som comprido, de navio dobrando. As vigas saíram da parede uma por uma, com os parafusos estalando feito tiro. A tampa inteira levantou de um lado, com a ventilação no meio, as antenas, a caixa-d'água, um par de cadeiras de plástico onde alguém costumava almoçar. Optimus pôs o ombro embaixo. Shockwave puxou. Um pedaço de céu entrou, depois outro, e de repente era tudo céu, e os dois jogaram o teto por cima do muro como quem joga fora a tampa de uma lata.
+
+A baía levantou uma parede de água. Choveu sal no terraço.
+
+O alarme, que até ali vinha de dentro, abafado, saiu pelo buraco de uma vez só.
+
+Touka chegou à beirada. Embaixo dela as passarelas davam voltas e mais voltas em torno de uma torre, cada vez menores, como o lado de dentro de uma concha. A luz da manhã alcançou as primeiras portas e se perdeu no escuro. No anel de cima, uns quarenta guardas de branco olhavam pro lugar onde antes havia um teto. Nenhum deles atirava ainda. Um tinha tirado o quepe.
 
 **Touka:**
 
@@ -261582,7 +261848,7 @@ Touka chegou à beirada. As passarelas davam voltas em torno de um precipício. 
 
 **Yomo:**
 
-— Pelo lado de fora, no térreo.
+— Pelo lado de fora, no telhado.
 
 **Ayato:**
 
@@ -261594,7 +261860,61 @@ Uma fileira inteira de celas passou descendo na frente dos três.
 
 — Agora eu também queria saber.
 
-Soldados da Baluarte já desciam pelas cordas. Slayer sumiu no andar de baixo com Kratos. Dante e Vergil apareceram do outro lado do vão, no meio de uma correria de uniformes brancos.
+Uma sombra cinza-esverdeada passou por cima deles.
+
+Slayer não usou corda. Pulou da borda com o fuzil já apontado e caiu de pé no meio da passarela, entre os quarenta. O metal afundou debaixo das botas. Kratos caiu do outro lado dela, com o machado, e quem estava no meio não teve pra onde correr. Só então os guardas se lembraram de atirar. Os primeiros morreram com o dedo no gatilho. Os outros recuaram contra a parede, e a parede não ajudou.
+
+**Dante:**
+
+— Geronimo!
+
+Foi de cabeça, de braços abertos, atirando pra baixo a queda inteira. Vergil deu um passo pra fora do terraço como quem desce da calçada. Touka piscou e ele já estava dois anéis abaixo, do outro lado do vão, guardando a espada, no meio de uma correria de uniformes brancos que ainda não tinha entendido de onde ele viera.
+
+Em volta do buraco, os ganchos morderam o concreto. Trinta cordas caíram ao mesmo tempo. Chris foi na primeira, com o Wolf, descendo de costas e atirando por entre as próprias botas. A ALFA de Annette desceu ao lado. Lenka conferiu o mosquetão de Soma, Soma conferiu o de Sakuya, e Lindow, que não tinha conferido nada, já estava na metade do caminho com um cigarro apagado na boca.
+
+**Rokuro:**
+
+— É muito alto.
+
+**Benio:**
+
+— Então não olha.
+
+**Rokuro:**
+
+— Eu já olhei!
+
+Benio empurrou. O grito dele desceu quatro passarelas, e o cabo da PAPA esticou atrás.
+
+A primeira rajada da CCG que conseguiu subir do segundo anel varreu a borda. Jack Cooper se jogou no chão. BT-7274 enfiou o braço inteiro no vão, abriu a mão na frente dos que ainda estavam na corda e deixou as balas baterem nos dedos.
+
+**BT-7274:**
+
+— Prossigam. Estou segurando a porta.
+
+**Cooper:**
+
+— A gente acabou de arrancar a porta.
+
+**BT-7274:**
+
+— Correto. Estou segurando o lugar dela.
+
+Ayato olhou pra irmã. Tinha água do mar no cabelo e um sorriso que ela não via desde que ele tinha dez anos.
+
+**Ayato:**
+
+— Quem chegar por último carrega o remo.
+
+**Banjou:**
+
+— Eu já carrego o remo!
+
+Ayato já tinha pulado. As asas abriram no meio do vão, vermelhas, e todos os visores daquele lado da prisão se acenderam. Yomo passou um braço em volta de Touka e o outro em volta de Banjou, com remo e tudo, e deu um passo pra frente.
+
+Banjou reclamou até o chão.
+
+Caíram no primeiro anel, em cima de cartuchos vazios. A Baluarte já estava mais embaixo. Slayer tinha sumido no andar seguinte com Kratos, e as sirenes de lá iam parando de repente, uma de cada vez, como se alguém as estivesse desligando com a mão. Dos quarenta guardas, sete estavam sentados de costas pra parede, desarmados, vivos, sem saber por quê. Um socorrista já amarrava o braço de um deles.
 
 Os tiros davam a volta na galeria. Touka sentia a pancada nos dentes. Puxou a fotografia de dentro do casaco do irmão e mostrou ao primeiro homem que conseguiu alcançar entre as grades.
 
@@ -261656,9 +261976,71 @@ Ayato já estava na escada. Touka voltou um passo, só o suficiente pra que o ho
 
 — Eu dou o recado!
 
+### Na mesma hora, em Rushima
+
+Do outro lado da baía, Shinohara contou dezessete riscos no céu e perdeu a conta.
+
+Estava com água pela canela, segurando a segunda lancha pela borda pra que o pessoal descesse sem molhar as maletas. A operação só começava às seis e meia. Ainda tinha gente de colete aberto. Um rapaz que enjoara a viagem inteira se sentou na areia, feliz da vida, e deu dois tapinhas no chão.
+
+**Hanbee:**
+
+— Aquilo tá caindo na Cochlea.
+
+Hanbee não tinha descido. Continuava de pé na lancha, com os outros três do esquadrão atrás e a maleta de Juuzou abraçada no peito.
+
+**Shinohara:**
+
+— Tá.
+
+**Hanbee:**
+
+— O Suzuya tá na Cochlea.
+
+Shinohara já estava com o telefone na orelha. Chamou até cair. Pelo rádio, a equipe de Houji, que tinha desembarcado primeiro, avisava que estava tudo vazio, a praia, o porto, os armazéns, que ia seguir pro pátio das caldeiras.
+
+**Akira, pelo rádio:**
+
+— Houji, espera. As caldeiras estão quentes. Essa fábrica fechou faz vinte anos. Por que as caldeiras estão quentes?
+
+As portas dos armazéns se abriram.
+
+Abriram todas, de uma ponta à outra do cais, com um barulho só. Shinohara já tinha enfrentado a Aogiri no 11. Lá, eles gritavam, faziam bagunça, corriam quando apanhavam. Ali saíram calados. Capa preta, máscara vermelha, uma fileira, outra, mais outra, tantas que ele parou de ver a areia entre elas.
+
+**Shinohara:**
+
+— Pra trás! Pra trás da lancha!
+
+O rapaz enjoado ainda estava sentado. Levantou a cabeça pra ver com quem ele gritava. Foi o primeiro.
+
+Os barcos da CCG abriram fogo por cima da praia. A primeira fileira de capas caiu inteira. A segunda pisou nela. A terceira pisou nas duas. Shinohara abriu a quinque, segurou um, segurou o seguinte, sentiu o joelho ruim reclamar e entendeu uma coisa que não queria ter entendido. Nenhum deles olhava pra trás. Quando alguém não olha pra trás, é porque já contaram que não tem barco.
+
+Lá no alto, no telhado da fábrica, um homem de sobretudo branco assistia com as mãos nos bolsos. Tatara não estava defendendo a ilha. Estava esperando que Houji entrasse no pátio, e a Aogiri inteira era o que ele tinha posto no caminho pra ninguém ir atrás.
+
+**Shinohara:**
+
+— Houji! É armadilha! Sai daí!
+
+Só veio chiado.
+
+Dois homens da segunda equipe tentavam arrastar um terceiro pra água. Uma kagune pegou os dois. O terceiro ficou na areia, com a mão levantada, chamando.
+
+Hanbee olhou pra mão. Olhou pros riscos brancos, que continuavam descendo do outro lado do mar. Pôs a maleta de Juuzou no banco da lancha, com cuidado, e passou o cinto em volta dela.
+
+**Shinohara:**
+
+— Você só pula quando ele manda!
+
+**Hanbee:**
+
+— Diz que eu sinto muito! Não, deixa! Eu peço desculpa pessoalmente!
+
+E pulou, com os outros três atrás.
+
+Shinohara apertou o telefone de novo com o polegar sujo de areia. Chamou. Chamou. Do outro lado, Juuzou dava ocupado.
+
 ### Banjou, conto contigo
 
-Desceram dois lances antes que alguém mandasse parar.
+Desceram mais dois lances, pela escada, antes que alguém mandasse parar.
 
 A ordem veio de baixo, por um megafone que chiava. No patamar seguinte, onde a escada chegava à passarela, os guardas tinham formado uma parede. Duas filas, a da frente de joelhos, todos de branco, todos de máscara. Ayato contou dezoito canos. Alguns tremiam.
 
@@ -264704,7 +265086,7 @@ Agora estava com água até a cintura, na praia de pedras da costa leste, empurr
 
 O barco era de pesca, de madeira, pintado de azul descascado, com o nome de uma mulher escrito na proa em letras brancas que ninguém conseguia mais ler. Estava encalhado num banco de areia a dez metros da praia. A maré tinha começado a subir, mas não o bastante. Dentro dele, deitados no fundo, em cima de uma lona, estavam dois Ternos Brancos feridos. Um tinha a perna quebrada. O outro tinha um buraco no ombro que alguém tentara tapar com uma camisa e não tinha conseguido.
 
-Os outros tinham ido no primeiro barco, uma hora antes. Naki ficara pra trás pra buscar esses dois no pátio das redes. Quando voltou, o primeiro barco já estava longe e só tinha sobrado esse, encalhado.
+Os outros tinham ido no primeiro barco, uma hora antes, com Shousei no motor e Hooguro contando cabeças. Dos que Tatara tinha posto na praia, quase ninguém mais ia sair dali. Estavam na areia do porto, em fileiras, na mesma ordem em que ele mandara avançar. Naki ficara pra trás pra buscar esses dois no pátio das redes. Quando voltou, o primeiro barco já estava longe e só tinha sobrado esse, encalhado.
 
 Ele empurrava. O barco não se mexia. Ele empurrava mais. O terno vermelho, a única coisa elegante que tinha, estava encharcado até o peito e pesava como uma armadura.
 

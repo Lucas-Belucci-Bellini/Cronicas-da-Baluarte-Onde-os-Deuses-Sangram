@@ -22,6 +22,10 @@ Kaneki abre a cela de Hinami, disposto a ficar para trás. Yomo protege os sobri
 
 **Cronologia da invasão.** Ken entra na noite de terça e espera no terceiro nível. Ayato, Touka, Yomo e Banjou entram pela grade do canal na maré baixa e saem no pátio quando as cápsulas caem, às dez pras seis (cap. 20). Ayato rompe a linha da CCG na escada e Banjou fica com a solitária (cap. 23). O grupo se reencontra no terceiro nível, durante a música (cap. 27). Ken desce contra o fluxo e chega ao bloco inferior antes de Slayer (caps. 25 e 38). O último barco sai antes das sete e dez. A oficina do 24 recebe todos perto das oito.
 
+**A chegada.** A nave fica no espaço e a Baluarte cai de cápsula, já matando, com todas as sirenes tocando (caps. 22 e 23). Optimus Prime e Shockwave arrancam o teto e o jogam na baía. Pelo buraco, cada um entra do seu jeito: Slayer, Kratos, Dante e Vergil no pulo; Wolf, ALFA, QUEBEC e PAPA de rapel. Ayato, Yomo, Touka e Banjou saem do canal pela tampa do pátio e pulam junto. Quem larga a arma ou está ferido fica vivo.
+
+**Arima antes da invasão.** Às quatro e dez da quarta, retira a IXA consertada no almoxarifado da Cochlea, deixa o destino em branco e não avisa ninguém (cap. 20). Era esperado no navio-comando às cinco e meia. Hirako acha o canhoto do conserto e vai atrás com o Esquadrão Zero. A Coruja só entra no capítulo 43.
+
 **Hinami e Ken.** No capítulo 38, Hinami percebe que ele só prometeu levar a folha. A conversa se completa no 47. Ryoko morreu no arco 27, capítulo 46, do golpe de Mado. É por isso que Hinami não aceita tirar mais ninguém da conta antes de dormir. O capítulo 59 segue o arco 27, capítulos 45 a 47: Mado fere Ryoko de manhã, ela morre às 16h20, e à noite, debaixo da ponte, Hinami escolhe parar.
 
 **A música.** Ryoko cantava costurando e fazia a segunda voz. Na cela, Hinami deixa um silêncio onde a mãe entrava. Os outros presos aprendem a preencher esse lugar, e no capítulo 27 o prédio inteiro faz isso.
@@ -35,6 +39,27 @@ Kaneki abre a cela de Hinami, disposto a ficar para trás. Yomo protege os sobri
 ## [15 · Union — Jogo Equilibrado](https://www.crunchyroll.com/pt-br/watch/GD9UVW3N7/cross-game) · 28–39
 
 Em Rushima, Torso isola Mutsuki. Kurona confronta Juuzou e Hanbee por Nashiro, acreditando que Kanou ainda pode recuperá-la. Tatara enfrenta Houji. Takizawa se volta contra Tatara e espera que seus antigos colegas reconheçam o que fez. A tentativa de prendê-lo termina com a morte de Houji. Amon, também transformado por Kanou, reaparece para proteger Akira. Kurona descobre que perdeu a irmã. Nishiki alcança o laboratório. Shuu intervém pelos Ternos Brancos.
+
+**Quem vive e quem morre em Rushima.** O desembarque aparece no capítulo 23, na mesma hora da queda das cápsulas.
+
+| Personagem | Mangá | Anime | Fanfic |
+|---|---|---|---|
+| Kousuke Houji | morre, por Takizawa | morre, por Takizawa | morre no vapor das caldeiras (31) |
+| Tatara | morre, por Takizawa | morre, por Takizawa | morre, por Takizawa (31) |
+| Torso | morre, por Mutsuki | corpo não aparece, morte só depois | morre, por Mutsuki, na gruta (29) |
+| Yoshitoki Washuu | morre na operação | morre, tiro de Marude | morre no navio, por alguém que entrou pela janela (41) |
+| Nashiro | já morta | já morta | já morta (33) |
+| Akira | vive | vive, ferida por Urie | vive, ferida por Urie (34) |
+| Amon | vive, capturado pela CCG | vive, escapa | vive, escapa no barco da BRAVO (35) |
+| Takizawa, Kurona, Naki, Shousei, Hooguro | vivem | vivem | vivem (30, 34 e 35) |
+| Mutsuki, Urie, Saiko, Juuzou, Hanbee | vivem | vivem | vivem |
+| Marude, Matsuri | vivem | vivem | vivem (41) |
+| Kanou | foge | foge | foge (33) |
+| Mitsushita | morre, por Hanbee | morre, por Hanbee | não aparece |
+| Miza | vive | vive, ferida por Hanbee | não aparece |
+| Soldados da Aogiri | 98% morrem | morrem em massa | morrem em massa na praia (23 e 34) |
+
+Fontes: [Rushima Landing Operation](https://tokyoghoul.fandom.com/wiki/Rushima_Landing_Operation), [episódio 15](https://tokyoghoul.fandom.com/wiki/Re:_Episode_15), [episódio 16](https://tokyoghoul.fandom.com/wiki/Re:_Episode_16), [resumo do arco no mangá](https://tvtropes.org/pmwiki/pmwiki.php/Recap/TokyoGhoulReRushimaInvasionArc). A lista de baixas da CCG está vazia na wiki.
 
 **Adaptação.** Annette está na Cochlea. A ligação com a ilha passa pelo rádio de Akira. A transformação de Amon é posterior à investigação do arco 29. Não reescrever seu encontro anterior com Annette como se já fosse ghoul.
 
