@@ -4,9 +4,9 @@
       "id": "cronicas-da-baluarte",
       "titulo": "Crônicas da Baluarte: Onde os Deuses Sangram",
       "original": "originais/Crônicas de Baluarte_ Onde os Deuses Sangram.md.md",
-      "bytes": 14260782,
-      "linhas": 300353,
-      "sha256": "be01c9832f53a97c0e1e131de14ec6c5578be8c5a2631eda6b4b009c443955f7",
+      "bytes": 14335701,
+      "linhas": 302697,
+      "sha256": "4474a824b49114d1041d610a918c11504d95ce32fe3c7e6a6664c91d9f2ac321",
       "partes": [
         {
           "arquivo": "01-a-chegada-do-caos.md",
@@ -11183,10 +11183,10 @@
         {
           "arquivo": "31-herois-alem-das-individualidades.md",
           "titulo": "Heróis Além das Individualidades",
-          "bytes": 509652,
-          "linhas": 16921,
+          "bytes": 509653,
+          "linhas": 16922,
           "linha_inicial": 283433,
-          "sha256": "38a5c300ca62325bc2fc39f60ea9106f10396dab512b538ff3180e975bb2f38c",
+          "sha256": "2d39cc8589bba17faeb19333629cfa57136c4488c93843e1ffda5029b16a82f6",
           "extra": false,
           "capitulos": [
             {
@@ -11667,6 +11667,77 @@
               "t": "Capítulo 80 — O festival",
               "n": "80",
               "p": 1047,
+              "x": false
+            }
+          ]
+        },
+        {
+          "arquivo": "32-herois-alem-das-individualidades-ii.md",
+          "titulo": "Heróis Além das Individualidades II",
+          "bytes": 74918,
+          "linhas": 2343,
+          "linha_inicial": 300355,
+          "sha256": "f0271296647ce1399bdd07d0f28a704f45a60e2f64b21ec7058d005977e80122",
+          "extra": false,
+          "capitulos": [
+            {
+              "t": "Capítulo 1 — Contando gente",
+              "n": "1",
+              "p": 1128,
+              "x": false
+            },
+            {
+              "t": "Capítulo 2 — O quadragésimo sétimo",
+              "n": "2",
+              "p": 1235,
+              "x": false
+            },
+            {
+              "t": "Capítulo 3 — \"Eu estou aqui\"",
+              "n": "3",
+              "p": 1358,
+              "x": false
+            },
+            {
+              "t": "Capítulo 4 — Cerco",
+              "n": "4",
+              "p": 1200,
+              "x": false
+            },
+            {
+              "t": "Capítulo 5 — Um copo e um limão",
+              "n": "5",
+              "p": 1261,
+              "x": false
+            },
+            {
+              "t": "Capítulo 6 — Duas semanas",
+              "n": "6",
+              "p": 1351,
+              "x": false
+            },
+            {
+              "t": "Capítulo 7 — Orçamento",
+              "n": "7",
+              "p": 1270,
+              "x": false
+            },
+            {
+              "t": "Capítulo 8 — O irmão mais velho",
+              "n": "8",
+              "p": 1283,
+              "x": false
+            },
+            {
+              "t": "Capítulo 9 — O que ela contava",
+              "n": "9",
+              "p": 1218,
+              "x": false
+            },
+            {
+              "t": "Capítulo 10 — Sala de espera",
+              "n": "10",
+              "p": 1638,
               "x": false
             }
           ]
@@ -13000,15 +13071,15 @@
     }
   ],
   "verificacao": {
-    "quando": "2026-12-22T20:43:40.476Z",
+    "quando": "2026-12-22T21:01:04.087Z",
     "por": "site/scripts/preparar.ts",
     "historias": [
       {
         "id": "cronicas-da-baluarte",
         "ok": true,
-        "bytes": 14260782,
-        "sha256": "be01c9832f53a97c0e1e131de14ec6c5578be8c5a2631eda6b4b009c443955f7",
-        "partes": 31
+        "bytes": 14335701,
+        "sha256": "4474a824b49114d1041d610a918c11504d95ce32fe3c7e6a6664c91d9f2ac321",
+        "partes": 32
       },
       {
         "id": "equipes-da-baluarte",
