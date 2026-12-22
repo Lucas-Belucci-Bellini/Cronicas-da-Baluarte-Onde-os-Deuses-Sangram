@@ -313515,3 +313515,1555 @@ O anel puxou o braço dele, e uma laje afundou.
 — PRIMEIRA DUPLA! — O diretor ergueu a patinha. — Sato e Kirishima! AO CAMPO!
 
 <!-- fim do capítulo 70 -->
+
+## Capítulo 71 — Parede
+
+### Cimento
+
+**Kirishima:**
+
+— VAMO DE FRENTE! — berrou Kirishima.
+
+Era um plano. Era o único que tinham.
+
+O professor Cementoss estava parado no meio da rua, entre eles e o portão. Era quadrado, simpático e não parecia ter pressa. Sato mordeu dois torrões de açúcar. Os braços dele incharam. Kirishima ficou todo pedra.
+
+A primeira parede se ergueu do asfalto. Eles a quebraram. A segunda se ergueu atrás dela. Quebraram também. Riam.
+
+**Sato:**
+
+— É só ISSO?!
+
+Na sala de monitores, a Recovery Girl tomava chá diante de uma parede de telas. Midoriya e Uraraka tinham ido assistir. Havia mais gente em pé atrás deles, muita, e Kratos ocupava o lugar de três.
+
+**Kratos:**
+
+— Eles vão perder — disse Kratos.
+
+**Uraraka:**
+
+— Mas eles tão quebrando tudo!
+
+**Kratos:**
+
+— Sim.
+
+Foi na trigésima parede. O açúcar do Sato acabou, e com o açúcar foi embora o Sato. Ficou ali em pé, com sono, piscando. Kirishima ainda bateu mais seis vezes. A pele de pedra só durava enquanto ele prendia tudo com força, e já não tinha com que prender. Na sétima, o punho que chegou ao cimento era de carne.
+
+A rua inteira se fechou em cima deles, bem devagar, como uma flor.
+
+**Cementoss:**
+
+— Vocês usam a força muito bem — disse Cementoss, abaixando-se pra olhar os dois rostos que apareciam na parede. — Mas eu tenho cimento até o fim da cidade. Lutar onde vocês são fortes é bom. Lutar onde o *outro* é forte cansa.
+
+**Recovery Girl:**
+
+— *Dupla Sato e Kirishima: reprovada* — anunciou o alto-falante.
+
+Kirishima não chorou. Fechou a cara, bem apertada, e engoliu.
+
+Benio olhava a tela com os dedos cravados nos braços.
+
+**Benio:**
+
+— Eu ensinei ele a aguentar — disse. — Não ensinei a *parar*.
+
+**Rokuro:**
+
+— Você não sabe fazer isso — respondeu Rokuro.
+
+**Benio:**
+
+— ...Não. — Pegou um caderninho. Escreveu, muito contrariada: *Expira.*
+
+### Sapo e sombra
+
+O segundo prédio tinha colunas, escadarias e um homem de capa branca, sem lábios, com pernas de metal. Depois eram dois homens. Depois, trinta.
+
+**Tokoyami:**
+
+— Clones — disse Tokoyami. — Uma multidão profana.
+
+**Asui:**
+
+— Trinta é o máximo dele, ribbit — disse Asui. — Quando ele canta, faz até trinta e seis.
+
+**Tokoyami:**
+
+— Como sabe?
+
+**Asui:**
+
+— Eu perguntei. Ano passado, numa revista.
+
+Não conversaram muito. Não precisavam. O passarinho de sombra pegava o que vinha por cima, a língua pegava o que vinha por baixo. Subiram dois andares. De um lado, ela lançava o parceiro. Do outro, ele cobria a queda dela. Jin-Woo, em pé atrás da cadeira da enfermeira, inclinou-se pra frente. Dentro da sombra dele, alguns soldados fizeram o mesmo.
+
+**Jin-Woo:**
+
+— Ela não olha pra ele — disse. — Ela sabe onde ele está.
+
+Diante do portão, o verdadeiro Ectoplasm se inflou como um balão. O clone que saiu dele tinha seis metros. Engoliu os dois até o peito e parou, satisfeito, com um garoto de cada lado, presos feito passas num bolo.
+
+Só a sombra continuava solta, na ponta do fio, batendo contra a perna do professor. O professor a chutava pra longe. Ela voltava. Ele a chutava.
+
+**Asui:**
+
+— Tokoyami — chamou Asui. Tinha a cara um pouco verde. Mais do que o habitual. — Fica olhando pra frente, por favor. É uma coisa meio nojenta.
+
+**Tokoyami:**
+
+— Que coisa?
+
+**Asui:**
+
+— Eu guardei um negócio no estômago.
+
+Houve um ruído que na sala dos monitores ninguém comentou. Uma coisinha dourada, molhada, saiu do canto da boca dela, escorregou pela barriga do gigante e foi parar no bico da sombra.
+
+Ectoplasm chutou pela sétima vez. *Clic.*
+
+Olhou o próprio tornozelo. A perna era de metal. A algema também.
+
+**Ectoplasm:**
+
+— Ah — disse.
+
+**Recovery Girl:**
+
+— *Dupla Asui e Tokoyami: aprovada!*
+
+**Uraraka:**
+
+— TSUYU! — Uraraka pulou no pescoço do Midoriya, percebeu onde estava e pulou de volta.
+
+### Buraco
+
+**Iida:**
+
+— OJIRO! — O chão se abriu na frente do Iida. Ele freou com o calcanhar. — À DIREITA!
+
+**Ojiro:**
+
+— À direita também tem!
+
+O professor Power Loader não aparecia. Só se via um capacete amarelo que surgia de um buraco, dava uma risadinha e sumia. O campo era de terra batida e estava virando um queijo. O portão ficava do outro lado, bem à vista. Era aquilo que doía.
+
+Iida estava com o braço esquerdo enfaixado. O motor da perna direita ainda tossia. Dava voltas, media, recuava. Um mês antes teria corrido em linha reta.
+
+*Ele quer que a gente corra. Quem corre está sozinho.* Olhou pro lado. Ojiro estava com a cauda enrolada num poste. *Quem corre está sozinho.*
+
+**Iida:**
+
+— Ojiro — disse —, você confia em mim?
+
+**Ojiro:**
+
+— Confio, ué.
+
+Tinha respondido assim, sem nem pensar. Iida precisou ajeitar os óculos.
+
+**Iida:**
+
+— Suba nas minhas costas!
+
+Correu. Correu muito, com o peso do outro, em ziguezague, com a terra desabando atrás. Os buracos se abriam. Saltou um, saltou dois. O terceiro era do tamanho de uma casa, e não havia nada depois dele, e ele já sabia. Tinha contado com ele.
+
+**Iida:**
+
+— EU NÃO VOU CHEGAR! — gritou. — ENTÃO VAI VOCÊ! *RECIPRO!*
+
+E chutou. No ar, de costas, com o que restava do motor, acertou a sola dos pés do Ojiro. O garoto da cauda atravessou o céu como uma flecha meio espantada, bateu no chão, rolou, passou por baixo de um arco com uma carinha de rato desenhada que dizia *BOA SORTE!*.
+
+O outro caiu no buraco.
+
+Quando lhe estenderam a mão, estava deitado no fundo, coberto de terra dos pés à cabeça, com uma lente rachada. Ria. Nem tinha chegado ao portão.
+
+**Tensei:**
+
+— *Eu vi* — disse uma voz no celular. Alguém tinha deixado uma chamada aberta em cima da mesa da enfermeira. Era um homem numa cadeira de rodas, com um cobertor nos joelhos e o sorriso de sempre. — *Ô, Tenya. Que feio. Você caiu de cara.*
+
+**Iida:**
+
+— SIM! — gritou Iida, de dentro da terra, com o braço erguido. — EU CAÍ DE CARA, IRMÃO!
+
+<!-- fim do capítulo 71 -->
+
+## Capítulo 72 — Sala de guerra
+
+### Vinte e seis cabeças
+
+A escadaria tinha virado quartel.
+
+Price pusera um pedaço de papelão no chão, entre os joelhos. Nele havia um quadrado, que era a cidade falsa, um risco, que era o portão, e uma tampinha de garrafa bem no meio, verde, que era o Slayer.
+
+**Price:**
+
+— De novo — disse.
+
+**Chief:**
+
+— Vinte e seis contra um — recitou Chief. — Trinta minutos. Nenhuma arma letal. Vitória por algema ou por fuga. Peso adicional dele: duas toneladas e cem. — O lápis bateu no papel. — Rodei quatrocentas simulações.
+
+**Leon:**
+
+— E aí?
+
+**Chief:**
+
+— Em trezentas e noventa e oito, nós perdemos.
+
+**Leon:**
+
+— E nas outras duas?
+
+**Chief:**
+
+— Eu não gostei do estado do prédio.
+
+**Soap:**
+
+— E a gente tem que devolver — disse Soap, com tristeza.
+
+Dante estava deitado em dois degraus, com uma espada de madeira em cima da barriga. Vergil, em pé, tinha outra. Olhava a fibra dela com pesar.
+
+**Dante:**
+
+— Ele vai ficar na frente do portão — disse Dante. — É o que eu faria. Senta lá e espera.
+
+**Vergil:**
+
+— Ele não vai *esperar* — disse Vergil. — Não sabe fazer isso.
+
+**Saber:**
+
+— Um ataque direto, então — propôs Saber. — Com honra.
+
+**Shirou:**
+
+— Saber, ele uma vez usou um *tanque* como sapato.
+
+### O que cada um sabe
+
+Kratos ouvia. Tinha a barba apoiada no punho. Só falou depois de muito tempo.
+
+**Kratos:**
+
+— Vocês estudam a força dele — disse. — Não adianta. Estudem o que ele *não faz*.
+
+Todo mundo se calou.
+
+**Annette:**
+
+— Ele não corre perto de criança — disse Annette. Estava sentada no colo de ninguém, com o queixo nos joelhos. — Nem fecha a porta com força.
+
+**Kaneki:**
+
+— Ele não pisa em cima de quem caiu — disse Ken. — Nem de inimigo. Ele dá a volta.
+
+**Touka:**
+
+— Ele não come antes dos outros.
+
+**Tessia:**
+
+— Não arranca planta — disse Tessia. — Ele pediu desculpa pra um arbusto na semana passada.
+
+**Jin-Woo:**
+
+— Nunca deixa ninguém atrás dele sem saber quem é — falou Jin-Woo.
+
+**Deadpool:**
+
+— Ele nunca, *nunca* ri das minhas piadas. — Wade levantou a mão. — Mas ele respira pelo nariz. Assim. *Hm.* É uma risada. Eu tenho gravado.
+
+Gaz anotava tudo aquilo. O caderno verde tinha um furo no meio, tapado com um curativo de ursinho.
+
+**Price:**
+
+— Bom — disse o capitão. O bigode se mexeu. — Agora a gente tem alguma coisa.
+
+Falou por um quarto de hora, muito baixo. Não era um plano. Eram quatro. Os três primeiros iam falhar.
+
+**Rokuro:**
+
+— Peraí. — Rokuro ergueu um dedo. — Iam falhar *mesmo*? De propósito?
+
+**Price:**
+
+— Não. Vocês vão tentar com tudo. — Price empurrou a tampinha um dedo pra esquerda. — E vão falhar porque ele é ele. Mas, em cada um, ele vai mostrar uma coisa. A gente guarda. No quarto, a gente cobra.
+
+**Wesker:**
+
+— Estamos comprando informação com ossos — disse Wesker, com aprovação.
+
+**Chris:**
+
+— Tomara que com os seus.
+
+**Arthur:**
+
+— E quem carrega as algemas? — perguntou Arthur.
+
+O velho tirou do bolso um par douradinho. Passou os olhos por eles, um a um. Dante estendeu a mão. Vergil estendeu a mão. Arthur, por educação, não estendeu, mas se inclinou.
+
+Price balançou a cabeça.
+
+**Price:**
+
+— Ele sabe o jeito de lutar de cada um aqui. — Virou-se. — De *quase* cada um.
+
+Todos olharam pra trás. Não havia ninguém ali.
+
+**Gaz:**
+
+— Oi — disse Gaz, do outro lado.
+
+### Quarta dupla
+
+No pátio, os alunos iam e vinham. Kirishima passava com gelo no punho. Ojiro mancava, sorridente.
+
+Yaoyorozu estava em pé ao lado da entrada do campo quatro. Era uma cidadezinha de casas baixas, com muros e postes. Tinha as mãos na frente do corpo. Uma delas segurava a outra.
+
+**Todoroki:**
+
+— Eu pensei num jeito — dizia Todoroki. — O professor apaga o nosso poder se olhar. Então você fica fazendo qualquer coisa pequena, o tempo todo. Se parar de sair, é porque ele tá perto. Aí eu seguro ele e você corre pro portão.
+
+**Yaoyorozu:**
+
+— Certo — disse ela. — É um ótimo plano.
+
+**Todoroki:**
+
+— Tem alguma coisa?
+
+Ela tinha. Era uma objeção muito bem construída, com três argumentos.
+
+**Yaoyorozu:**
+
+— Não — disse. — Vamos com o seu.
+
+Touka passou por trás deles com uma garrafa de café pros da escadaria. Não parou. Não tinha nada que ver com aquilo.
+
+**Touka:**
+
+— *Xícara* — disse, como quem fala sozinha.
+
+Yaoyorozu apertou as mãos.
+
+**Recovery Girl:**
+
+— *Dupla Todoroki e Yaoyorozu* — disse o alto-falante. — *Prontos? Comecem!*
+
+<!-- fim do capítulo 72 -->
+
+## Capítulo 73 — Matrioska
+
+### Bonequinhas
+
+Elas saíam do braço dela, uma por uma. Eram bonequinhas russas, redondas, de lencinho. Iam caindo pela rua.
+
+**Todoroki:**
+
+— Por que boneca? — perguntou Todoroki.
+
+**Yaoyorozu:**
+
+— É... o que eu consigo fazer sem pensar — respondeu Yaoyorozu. *Plop.* — Eu fazia pra dormir, quando era pequena.
+
+Corriam entre muros baixos. Ele ia na frente. Olhava pros telhados. Ela olhava as costas dele.
+
+**Yaoyorozu:**
+
+— Você é incrível, Todoroki — disse.
+
+**Todoroki:**
+
+— Por quê?
+
+**Yaoyorozu:**
+
+— Você decide na hora. A gente entrou na escola do mesmo jeito, e olha a diferença. No festival eu não consegui fazer *nada*. — *Plop.* — Eu não...
+
+Parou. O braço dela estava liso. Não caía mais nenhuma.
+
+**Todoroki:**
+
+— ELE TÁ AQUI!
+
+**Aizawa:**
+
+— Se notou — disse uma voz, em cima deles — *devia ter corrido antes de falar*.
+
+O professor estava pendurado de cabeça pra baixo num fio de luz. A faixa cinzenta desceu como uma cobra.
+
+**Todoroki:**
+
+— Corre, Yaoyorozu! PRO PORTÃO!
+
+Ela correu. Era o plano. Deixou-o pra trás e correu. Atrás dela, Aizawa já o tinha enrolado inteiro, posto de cabeça pra baixo no poste e espalhado no chão, debaixo dele, uma porção de estrepes de ferro.
+
+**Aizawa:**
+
+— Você podia ter usado o fogo ou o gelo antes de eu chegar — disse. — Não perguntou nada pra ela. Ela tinha cara de quem queria falar. — Pingou um colírio. — Combine com o seu parceiro, Todoroki.
+
+O garoto de ponta-cabeça piscou.
+
+*Tem alguma coisa?*, tinha perguntado ele. Nem tinha esperado direito a resposta.
+
+### Onze segundos
+
+O portão ficava a dois quarteirões. Yaoyorozu ouvia só a própria respiração.
+
+*Ele vai ficar bem. Ele disse pra correr. É o plano dele, então está certo.* A faixa estalou no muro ao lado. *Está vindo. O que é que eu faço? Escudo. Não. Fumaça. Não. Lança...*
+
+Conhecia aquilo. Conhecia a sensação. Eram onze segundos numa arena, em que ela tinha pensado muito bem e nunca tinha chegado ao fim.
+
+As pernas pararam.
+
+Voltou. Não era o plano. Voltou correndo pra debaixo do poste, com lágrimas na cara, e ficou ali.
+
+**Yaoyorozu:**
+
+— O plano falhou! — A voz lhe saía esganiçada. — Ele tá vindo! Todoroki, o que é que a gente faz?! Eu não sei! O meu não serve pra nada! O *seu* não deu certo, então o meu...!
+
+**Todoroki:**
+
+— Yaoyorozu — disse ele.
+
+O rosto dele, ao contrário, estava bem na altura do dela. O cabelo branco e vermelho apontava pro chão.
+
+**Todoroki:**
+
+— Você tem um. Desde o começo.
+
+**Yaoyorozu:**
+
+— ...
+
+**Todoroki:**
+
+— Eu devia ter perguntado direito. Desculpa. — O sangue lhe descia pra cabeça. — Quando foi pra escolher representante, teve dois votos em você. Um era seu. O outro era meu. Eu votei em você porque achei que era a melhor pra isso.
+
+Ela não respirava.
+
+**Todoroki:**
+
+— Qual é o plano? — perguntou Todoroki.
+
+*Ninguém vai deixar. Você sabe faz tempo.*
+
+Yaoyorozu passou o braço pelos olhos. O professor já estava no alto do muro, com o cabelo eriçado e o olho vermelho. A faixa vinha.
+
+A mão dela entrou no bolso. Não precisou criar nada. Já estava pronta. Fazia um mês que estava pronta.
+
+**Yaoyorozu:**
+
+— TODOROKI! — berrou. — FECHA OS OLHOS!
+
+Não levou onze segundos. Não levou um.
+
+O pino voou.
+
+### Eu tenho um plano
+
+O clarão foi tão bonito que se viu do outro campo.
+
+**Yaoyorozu:**
+
+— EU TENHO UM PLANO! — gritava ela, no meio da luz, cortando a faixa com uma lâmina que lhe saíra da palma. — EU TENHO UM PLANO, SIM! A GENTE JÁ GANHOU! Só precisa de *tempo*! O professor não consegue apagar sem piscar!
+
+**Todoroki:**
+
+— O que eu faço?
+
+**Yaoyorozu:**
+
+— GELO! O MAIOR QUE VOCÊ TIVER!
+
+Quando Aizawa abriu os olhos, cheios de água, havia uma geleira onde antes havia uma rua. Atrás dela, os dois corriam. Reparou que iam lado a lado.
+
+*Bom*, pensou.
+
+Saltou sobre os telhados. A geleira tapava a visão. Já não sabia onde estavam. Viu, no fim da rua, duas figuras embrulhadas em panos escuros. Os panos tapavam tudo. *Pra eu não ver quem é quem. Pra eu gastar o olho.* Atirou a faixa. Uma delas tombou com um barulho oco.
+
+Era um manequim, em cima de um carrinho.
+
+A outra, por baixo do pano, tinha uma catapulta.
+
+**Yaoyorozu:**
+
+— *Agora!* — Bateu na alavanca. Errou. A mão lhe escorregou. *Não, não, não...* Bateu outra vez. Alguma coisa cinzenta, comprida, voou e envolveu o professor. Parecia a faixa dele. — TODOROKI! O CHÃO! FOGO!
+
+Uma chama rasteira passou por baixo.
+
+**Yaoyorozu:**
+
+— Uma liga de níquel e titânio! — disse ela, ofegante, com a franja no olho. — É igualzinha à arma do senhor, professor. Só que, quando esquenta, *volta à forma original*. O senhor já ouviu falar em metal com memória?
+
+A faixa falsa se apertou inteira de uma vez. Aizawa caiu sentado, com os braços colados no corpo.
+
+*Clic.*
+
+A algema se fechou. Era dourada. Era meio boba. Combinava com ele.
+
+Fez-se silêncio na cidadezinha. Uma bonequinha rolava, rolava, bateu na bota do professor.
+
+**Yaoyorozu:**
+
+— Foi... fácil demais — disse Yaoyorozu, desconfiada. — O senhor recuou de propósito. No começo da rua. O senhor podia...
+
+**Aizawa:**
+
+— Eu recuei porque tive medo do Todoroki — disse Aizawa. Olhava pro lado. — E porque vi que *você* tinha pensado em alguma coisa. Aí recuei mais um passo. Foi isso.
+
+A menina levou as duas mãos à boca. Dobrou-se. As lágrimas lhe escorriam entre os dedos.
+
+**Todoroki:**
+
+— Tá passando mal? — Todoroki se assustou. — Tem um ponto no pé que ajuda no enjoo...
+
+**Yaoyorozu:**
+
+— Não é *nada* — disse ela, rindo e soluçando.
+
+Na sala dos monitores, Touka enxugava a mesma xícara fazia uns bons cinco minutos.
+
+**Kaneki:**
+
+— Você tá chorando? — perguntou Ken.
+
+**Touka:**
+
+— É o vapor.
+
+**Kaneki:**
+
+— A xícara tá fria, Touka.
+
+<!-- fim do capítulo 73 -->
+
+## Capítulo 74 — Chá
+
+### Guindaste
+
+Ninguém ria mais do ratinho.
+
+**Kaminari:**
+
+— POR ALI! — gritou Kaminari.
+
+**Ashido:**
+
+— ALI CAIU!
+
+**Kaminari:**
+
+— ENTÃO POR ALI!
+
+**Ashido:**
+
+— ALI TÁ *CAINDO*!
+
+Um tanque de quarenta metros tombou bem devagar em cima da rua, bateu numa chaminé, que bateu num galpão, que bateu na única passagem que restava. Estavam correndo havia vinte minutos. Não tinham visto o professor uma única vez.
+
+A três quilômetros dali, sentado na cabine de um guindaste, com uma bola de demolição e uma xícara de porcelana, o diretor Nezu gargalhava.
+
+**Nezu:**
+
+— HAHAHAHA! — Bebeu um golinho. — O ângulo é de quarenta graus! Então eles vão pra esquerda! *NÃO TEM ESQUERDA!* HAHAHAHA!
+
+Na sala dos monitores, Uraraka tinha as mãos na boca.
+
+**Uraraka:**
+
+— Ele tá... se *divertindo*.
+
+**Recovery Girl:**
+
+— Humanos já fizeram muitas experiências com ele, antigamente — disse a Recovery Girl, mexendo o açúcar. — Às vezes escapa um pouquinho.
+
+Vergil observava a tela. O tanque, a chaminé, o galpão. Fazia muito tempo que não via uma coisa tão exata.
+
+**Vergil:**
+
+— Eu o subestimei — disse. — Vou tratá-lo por senhor.
+
+Quarto minuto pro fim. Os dois garotos se encolheram num canto. Não tinham mais nada. Só sabiam atirar. Um atirava raio, a outra atirava ácido, e em volta não havia *ninguém* em quem atirar.
+
+**Kaminari:**
+
+— Ele não tá nem *aqui* — disse Kaminari. — Como é que a gente ganha de alguém que não tá aqui?
+
+Era uma pergunta excelente. Tinha chegado vinte e seis minutos atrasada.
+
+**Recovery Girl:**
+
+— *Dupla Ashido e Kaminari: tempo esgotado.*
+
+Ashido chorou, com a boca toda aberta. Kaminari pôs a mão na cabeça dela e olhou pra cima. Só uma vez, bem depressa, passou o punho no nariz.
+
+Lá longe, o diretor pousou a xícara. O sorriso tinha acabado. Ajeitou o coletinho.
+
+**Nezu:**
+
+— Pobrezinhos — disse, com sinceridade. — Vou lhes mandar um bolo.
+
+### Voz
+
+Koda não falava.
+
+Fazia um ano que estavam na mesma sala, e Jiro nunca tinha ouvido a voz dele. Era enorme, de cabeça pontuda, e explicava as coisas com as mãos.
+
+**Present Mic:**
+
+— *YEEEEEAAAAAH!* — disse a floresta inteira.
+
+As árvores se dobraram. Jiro caiu de joelhos, com as mãos nas orelhas. Havia sangue numa delas. O portão estava logo atrás do professor. Os passarinhos que Koda chamava caíam dos galhos antes de chegar perto.
+
+**Jiro:**
+
+— Eu não consigo — disse ela, entredentes. — O meu som é menor que o dele. Bate e volta. Koda, você tem que mandar outro bicho. Um que não ouça.
+
+Ele fez que sim. Depois olhou o chão. Alguma coisa se mexia ali, na terra revirada. Era preta e tinha muitas patas.
+
+Koda ficou da cor de um queijo.
+
+**Jiro:**
+
+— Inseto? — Jiro olhou a cara dele. — Você tem medo de *inseto*?
+
+As mãos dele tremiam, muito depressa. *Todos. Os que têm antena. Os que têm asa. Os que têm*
+
+**Present Mic:**
+
+— *VOCÊS TÃO DEMORANDO MUITOOOOO!*
+
+Ela se jogou na frente. Não pensou. Enfiou os dois plugues nos alto-falantes das botas e soltou o que ainda tinha, e as duas ondas se bateram no ar com um estalo, e a segunda orelha dela começou a sangrar também.
+
+**Jiro:**
+
+— Tudo bem — disse, sem se virar. — Se não der, não deu. Eu... eu tô com um pouco de medo também.
+
+O garoto olhou as costas dela. Olhou a terra.
+
+Pensou na mãe, que o tinha posto naquela escola sorrindo de orelha a orelha. Pensou, por alguma razão, no homem gigante da última fileira, que um dia, no recreio, se sentara ao lado dele. Os dois tinham ficado quarenta minutos sem dizer nada, vendo um coelho. Foi a melhor conversa que Koda tivera naquele ano. No fim, o homem falou uma frase só. *Eu também não gosto de aranha.*
+
+Koda se ajoelhou. Aproximou a boca do chão. Tinha o rosto cheio de lágrimas.
+
+**Koda:**
+
+— Por favor — disse, numa voz miudinha, muito doce. — Vocês, aí embaixo. Vão até aquele homem barulhento. Vão até ele e façam-no parar.
+
+Jiro se virou de boca aberta.
+
+A terra começou a andar.
+
+### Ele também não gosta
+
+Present Mic estava diante do portão, de braços cruzados, cantarolando. Alguma coisa lhe fez cócegas no tornozelo. Olhou.
+
+**Present Mic:**
+
+— ...
+
+Eram uns oito mil.
+
+O grito não foi muito alto. Foi agudo. Foi como quando se pisa num brinquedo. O professor revirou os olhos por trás dos óculos amarelos, ficou duro e caiu de costas, com a mãozinha dobrada no peito.
+
+Ela e Koda passaram pelo portão de mãos dadas, na ponta dos pés, com o maior cuidado do mundo pra não pisar em ninguém.
+
+**Recovery Girl:**
+
+— *Dupla Jiro e Koda: aprovada.*
+
+**Jiro:**
+
+— Você *fala*! — dizia Jiro. Ela o sacudia pelo braço. — A sua voz é *linda*! Você canta? Você devia cantar! Koda! VOLTA A FALAR!
+
+Mas ele já tinha gastado tudo. Só balançava a cabeça, roxo, e sorria com os olhos.
+
+Na escadaria, ninguém tinha visto o Slayer levantar o rosto. Continuava sentado do outro lado da praça, sozinho, com os pulsos em cima dos joelhos e duas toneladas em cima dos pulsos.
+
+Olhava uma telinha que a Annette lhe tinha emprestado.
+
+Respirou pelo nariz. *Hm.*
+
+**Deadpool:**
+
+— VIRAM?! — Wade ficou em pé no degrau. — GENTE! ELE FEZ! *É UMA RISADA!*
+
+<!-- fim do capítulo 74 -->
+
+## Capítulo 75 — O que você quer
+
+### Pilar
+
+**Aoyama:**
+
+— Neste momento — disse Aoyama, pendurado na horizontal —, o que será que o Midoriya faria?
+
+**Uraraka:**
+
+— Eu tava pensando a *mesma* coisa! — Uraraka ofegava, agarrada num cano.
+
+O vento passava por eles rugindo. Não era vento. Do outro lado do salão, diante do portão, um astronauta gorducho tinha aberto a ponta do indicador, e dentro da ponta havia um buraco negro. Os escombros iam passando, pedacinho por pedacinho, e se desfaziam.
+
+**Treze:**
+
+— Vocês vão bem, hein! — animou Treze. — Mas eu tenho que levar vocês a sério! Desculpa!
+
+Faltavam doze minutos. Os braços dela já não obedeciam. O garoto brilhante tinha tentado o laser. O buraco tinha comido o laser.
+
+Aoyama a olhava com aqueles olhos enormes, que nunca piscavam.
+
+**Aoyama:**
+
+— Você também pensou nele — reparou. — *Você gosta dele?*
+
+Uraraka processou a frase.
+
+**Uraraka:**
+
+— ...*QUÊ?!*
+
+E soltou o cano com as duas mãos, pra tapar o rosto.
+
+Na sala dos monitores, Midoriya deu um grito.
+
+**Midoriya:**
+
+— Ela *soltou*! O que foi que ele disse?! O áudio falhou! Por que é que ela soltou?!
+
+Annette, do lado dele, tinha ouvido perfeitamente. Tinha as mãos na boca e uma cor de tomate por solidariedade. Touka olhava o teto.
+
+### Nariz no tapete
+
+Ela voava na direção do buraco, de costas, com os cabelos na cara. *Eu gosto do... Não! Não é hora! Eu vou virar PÓ!*
+
+Treze se assustou. Fechou a mão. Tinha que fechar. Estava contra dois alunos, não contra o nada.
+
+Foi menos de um segundo. Era justamente a parte mais legal. *Chegar.*
+
+*Todo mundo vai pra trás*, dizia uma voz de confeitaria. *Você entra. Um passinho.*
+
+Uraraka girou no ar. O pé tocou o chão. Entrou por dentro do braço do astronauta, pegou o pulso com uma das mãos, pegou o cangote com a outra e girou o quadril.
+
+**Uraraka:**
+
+— ARTE MARCIAL DO GUNHEAD!
+
+O chão tremeu. O professor estava deitado de barriga, com um joelho nas costas.
+
+**Aoyama:**
+
+— *Merveilleux* — disse Aoyama, que tinha vindo voando atrás e estava agarrado na bota do professor com as duas mãos, como um enfeite.
+
+*Clic.*
+
+**Recovery Girl:**
+
+— *Dupla Aoyama e Uraraka: aprovada!*
+
+Uraraka ficou de pé, vermelha até a raiz dos cabelos. Olhou pra câmera. Lembrou quem estava do outro lado. Cobriu a cara com o capacete do professor.
+
+**Touka:**
+
+— Ela caiu direitinho — disse Touka, na sala. Falava do golpe. Ou talvez não.
+
+### Mira
+
+**Snipe:**
+
+— Esse aí é o Shoji — resmungou Snipe, atrás de um pilar. O revólver soltava fumaça. — Tô ouvindo ele. Seis braços, um pulmão enorme. Mas são *dois* na dupla.
+
+O salão tinha pilares compridos e muita fumaça. Shoji estava encostado num deles, sem ar, com três orelhas abertas na ponta dos braços. As balas do professor faziam curva.
+
+**Shoji:**
+
+— Ele acerta de qualquer lugar — cochichou. — Eu chamo a atenção dele. Você vai.
+
+**Hagakure:**
+
+— Tá — disse o ar.
+
+Um par de luvas ficou em cima de uma pedra. Do lado delas, um par de botas. O traje novo, que a Hatsume tinha costurado com o cabelo da própria dona, sumia junto com ela.
+
+**Hagakure:**
+
+— Dá pra me ver? — disse o ar.
+
+**Shoji:**
+
+— Não.
+
+**Hagakure:**
+
+— *Finalmente!*
+
+Na sala dos monitores, todo mundo olhava o Shoji. Menos Gaz. Tinha se inclinado tanto pra frente que quase encostava o nariz no vidro. Olhava um canto vazio da tela.
+
+**Gaz:**
+
+— Ela pisa na ponta — murmurou. — Ela respira junto com ele. Quando ele carrega a arma, ela anda. Quando ele para, ela para.
+
+**Ghost:**
+
+— Tá aprendendo alguma coisa? — perguntou Ghost.
+
+**Gaz:**
+
+— Tô. — O lápis corria. — Eu sempre achei que o truque era ninguém me ver. — Ergueu o rosto. Parecia ter encontrado dinheiro no chão. — Não é. O truque é ter alguém *grande* fazendo barulho do outro lado.
+
+Lá no salão, Snipe apontou pro pilar do Shoji. Encostou o dedo no gatilho.
+
+Sentiu uma mãozinha gelada no pulso.
+
+*Clic.*
+
+**Hagakure:**
+
+— *Bu* — disse o ar.
+
+O melhor atirador da escola deu um pulo de meio metro e atirou no teto.
+
+**Recovery Girl:**
+
+— *Dupla Hagakure e Shoji: aprovada* — suspirou a enfermeira. — *Alguém leve uma água pro Snipe.*
+
+Gaz já tinha fechado o caderno. Desceu correndo pra escadaria.
+
+**Gaz:**
+
+— Capitão! — disse. — O quarto plano. Eu sei *onde* eu fico.
+
+<!-- fim do capítulo 75 -->
+
+## Capítulo 76 — A nona dupla
+
+### Névoa
+
+Sero dormia encostado numa pedra, com um fio de baba no queixo.
+
+Tinha durado um minuto e quarenta. A professora Midnight tinha rasgado a manga, e um perfume cor-de-rosa se espalhara pela rua entre os rochedos, e Sero, antes de cair, tinha feito uma única coisa. Tinha colado uma tira de fita na boca do Mineta.
+
+**Midnight:**
+
+— Um sacrifício. Gostei — disse Midnight. — E o outro?
+
+O outro estava fugindo. Corria pra longe dela e pra longe do portão. Corria com as duas mãos na cara, chorando sangue, berrando atrás da fita.
+
+**Mineta:**
+
+— *EU TAMBÉM QUERIA ESTAR DORMINDO!*
+
+Na sala dos monitores, a decepção foi profunda.
+
+**Yaoyorozu:**
+
+— Era o esperado — disse Yaoyorozu, que já tinha voltado, com uma toalha no pescoço.
+
+**Jiro:**
+
+— Nem me surpreende.
+
+**Rokuro:**
+
+— Ele tá indo pro lado errado — disse Rokuro.
+
+Ghost não tinha opinião. Encostado na parede do fundo, com os braços cruzados, observava.
+
+**Ghost:**
+
+— Não — falou.
+
+**Rokuro:**
+
+— Não o quê?
+
+**Ghost:**
+
+— Ele chora alto demais. — A máscara de caveira se inclinou. — Quem foge mesmo economiza ar.
+
+### Chicote
+
+**Midnight:**
+
+— Eu tenho o dia inteiro! — O chicote estalou na pedra. — *Você* tem oito minutos!
+
+Mineta estava encolhido atrás de um rochedo. Faltavam oito minutos. Tremia. Aquilo não era fingido. Ele era pequeno, e tinha medo, e tinha entrado naquela escola, segundo todo mundo sabia, porque queria que as meninas gostassem dele.
+
+Na USJ tinha chorado também. Tinha chorado dentro d'água, agarrado num garoto de cabelo verde que tremia tanto quanto ele e que, mesmo assim, foi. E uma menina-sapo foi. E ele tinha jogado umas bolinhas, umas bolinhas ridículas. E tinham servido.
+
+*O Midoriya tava com medo que nem eu*, pensou. *E ele ficou legal. Eu quero ser legal.*
+
+*E DEPOIS eu quero que as garotas gostem.*
+
+Saiu de trás da pedra aos berros. Jogou uma bolinha roxa. Jogou outra. Eram péssimas, tortas, não acertavam nada.
+
+**Midnight:**
+
+— Ora. Ele criou coragem? — Midnight abaixou-se. O chicote derrubou três delas no ar. — Só isso?
+
+O garoto continuava jogando. O sangue já lhe escorria da cabeça. A fita da boca estava encharcada de lágrimas, e ele puxava o ar pelo nariz com um ronco horroroso, porque não podia respirar *nem um pouquinho* daquele perfume. E se afastava. E ela vinha atrás. Um passo, mais um, longe do portão.
+
+**Midnight:**
+
+— Chega de brincadeira — disse Midnight.
+
+O chicote desceu. E grudou.
+
+**Midnight:**
+
+— Hm?
+
+Uma bolinha estava colada na ponta. A ponta estava colada no rochedo. Puxou. O salto do sapato não saiu do chão. Havia outra ali. Havia bolinhas no chão, em toda parte, exatamente em todos os lugares em que ela tinha posto os pés e no único em que ia pôr.
+
+*Ele não estava errando.*
+
+Mineta arrancou a fita da boca com um puxão. Prendeu a respiração. As bochechas inflaram feito um baiacu. Pôs o Sero nas costas, com colchão de fita e tudo, e o Sero era quase o dobro dele. E correu, agora sim, pro lado certo.
+
+O portão tinha um ratinho sorrindo no alto.
+
+**Mineta:**
+
+— MÃEEEEE! EU PASSEI! — soltou, com todo o ar que tinha, do lado de fora. — *EU SOU POPULAR!*
+
+**Recovery Girl:**
+
+— *Dupla Mineta e Sero: aprovada!*
+
+Ninguém falou durante três segundos.
+
+**Uraraka:**
+
+— Ele foi... *inteligente*? — disse Uraraka.
+
+**Yaoyorozu:**
+
+— Eu preciso me sentar — disse Yaoyorozu.
+
+Ghost se desencostou da parede. Passou pela porta no momento em que o garoto chegava, triunfante, arrastando o parceiro por um pé. Olhou-o de cima.
+
+Estendeu o punho fechado.
+
+Mineta olhou a caveira. Olhou o punho. Bateu, bem de leve, com o dele, e não disse uma palavra sobre garotas durante quase um minuto inteiro.
+
+### Corredor
+
+Só faltava uma dupla. Depois faltavam eles.
+
+No vestiário, Bakugo prendia as granadas nos braços. Midoriya fechava o zíper. Entre os dois havia um banco e catorze anos.
+
+**Midoriya:**
+
+— Kacchan — disse Midoriya. — Sobre o All Might. Eu acho que a gente devia combinar...
+
+**Bakugo:**
+
+— Não.
+
+**Midoriya:**
+
+— Se a gente correr pro portão, e um de nós...
+
+**Bakugo:**
+
+— Eu falei NÃO! — A porta do armário entortou. — Eu vou derrubar ele. Sozinho. Você fica quietinho num canto. Não preciso do poder de um cara que fica crescendo que nem mato, *fazendo pouco de mim*...
+
+**Midoriya:**
+
+— Eu não tô fazendo pouco de você! Eu só quero *passar*!
+
+Bakugo já estava na porta.
+
+Vergil se encontrava do lado de fora, de braços cruzados, com o ombro na parede. Fazia uma semana que não falava com ele fora do treino.
+
+**Vergil:**
+
+— Tenho uma pergunta — disse. — Você quer vencer o All Might ou quer que *ele* não o veja perder?
+
+Fez um gesto mínimo com o queixo na direção do vestiário. Os dentes do Bakugo rangeram.
+
+**Bakugo:**
+
+— Eu quero vencer.
+
+**Vergil:**
+
+— Então use o que houver. — Afastou-se da parede. — Eu tinha um irmão que me irritava pelo simples fato de respirar. Perdi trinta anos e uma torre provando que não precisava dele. — Já ia pelo corredor. — Era uma boa torre.
+
+<!-- fim do capítulo 76 -->
+
+## Capítulo 77 — Vilão
+
+### Vento
+
+O portão estava no fim da avenida. Dava pra ver as cores.
+
+**Midoriya:**
+
+— Ele vai estar na frente do portão — dizia Midoriya. Corria atrás do Bakugo. — Então, se a gente for pelos becos... Kacchan! Escuta! Não dá pra ganhar dele! Ele é o ALL MIGHT!
+
+**Bakugo:**
+
+— Por isso mesmo! — O garoto se virou, e as costas da mão dele, com luva de metal, acertaram a boca do Midoriya. Ele caiu sentado. — A gente vai cansar ele primeiro! Aí eu acabo com ele! *Eu!* E não me fala mais nada!
+
+**Midoriya:**
+
+— Mas...
+
+**Bakugo:**
+
+— É só porque o seu poder funcionou um pouquinho...!
+
+A avenida se foi.
+
+Não havia outra maneira de dizer aquilo. Alguém, a três quarteirões, tinha dado um soco no ar. As fachadas se levantaram, os postes, o asfalto, e tudo aquilo passou pelos dois garotos como um trem. Quando abriram os olhos, não restava uma única janela até o horizonte.
+
+Uma silhueta vinha caminhando na poeira. A capa se arrastava.
+
+**All Might:**
+
+— Quem se importa com a destruição da cidade? — disse All Might.
+
+O sorriso estava lá. A voz não era a dele.
+
+**All Might:**
+
+— Pensem que isto não é uma prova. Eu sou um vilão. — Os olhos se acenderam no fundo de duas covas escuras. — *Venham com tudo, heróis.*
+
+As pernas do Midoriya andaram pra trás. Conhecia aquele homem melhor do que ninguém no mundo. Tinha pôster dele em cima da cama. Nunca tinha estado do *outro lado*.
+
+### De frente
+
+**Bakugo:**
+
+— ERA O QUE EU QUERIA! — rugiu Bakugo.
+
+Foi de frente. As explosões estalavam no rosto do homem, uma, duas, vinte, tão depressa que pareciam uma só. All Might caminhava no meio delas. Segurou-o pela cara com uma das mãos. Ele continuou explodindo. O gigante o bateu no chão, com o mesmo cuidado que se tem com um tapete.
+
+**All Might:**
+
+— Isso dói — comentou. — Mas dói *pouco*.
+
+O Midoriya tinha saltado pra trás. Voltava. O Bakugo, cuspindo, saltava outra vez. Bateram um no outro em pleno ar.
+
+**Bakugo:**
+
+— SAI DA FRENTE!
+
+**Midoriya:**
+
+— FOI VOCÊ QUE...!
+
+**All Might:**
+
+— Que pena — disse All Might. Arrancou um pedaço de grade da calçada e prendeu o Midoriya no asfalto com ela, dobrada como um grampo. Virou-se. O punho afundou na barriga do outro. — Jovem Bakugo. Eu sei que você está nervoso. Ele subiu muito depressa. Mas o nível um e o nível cinquenta não crescem do mesmo jeito! Você também tem muito pra onde ir!
+
+Bakugo estava de quatro no chão, vomitando.
+
+**Bakugo:**
+
+— Cala a boca... — ofegava. — Se eu tiver que pedir ajuda pra ele... se for pra ganhar assim... eu prefiro *perder*...
+
+**All Might:**
+
+— Entendo — disse o homem. Ergueu o punho. O sorriso tinha sumido. — Então não reclame depois.
+
+### Soco
+
+O punho não chegou.
+
+Um outro chegou antes. Era verde. Bateu na bochecha do Bakugo com um estalo, e o Bakugo, de olhos arregalados, voou de lado três metros, e o golpe do Símbolo da Paz abriu uma cratera no lugar em que a cabeça dele estivera.
+
+**Midoriya:**
+
+— NÃO FALA ISSO! — gritava Midoriya. Tinha a cara molhada. Tinha arrancado a grade sozinho. — NÃO FALA QUE PREFERE PERDER! VOCÊ É A PESSOA QUE *NUNCA* DESISTE! É ISSO QUE VOCÊ É!
+
+Agarrou-o pela cintura e desapareceu num beco.
+
+Na sala dos monitores, todos os vinte rostos estavam colados no vidro.
+
+**Vergil:**
+
+— Ah — disse Vergil.
+
+Dante olhou pro irmão. Não fez piada nenhuma.
+
+**Midoriya:**
+
+— *Eu não consigo ganhar dele* — dizia a voz no alto-falante, baixinho, entre soluços de cansaço. Os dois estavam escondidos numa garagem. — *Eu não sei nem fugir dele. Eu não sei. Mas, antes de falar que prefere perder, me* usa*! Você sempre... você sempre soube ganhar! Eu passei a vida inteira vendo você ganhar!*
+
+Não houve resposta durante bastante tempo.
+
+O garoto louro estava encostado numa parede. O sangue lhe corria do nariz até o queixo. Via um menino de cinco anos, dentro de um riacho, que lhe estendia a mão. *Você tá bem? Consegue levantar?* Tinha odiado aquela mão durante dez anos.
+
+*Era uma boa torre.*
+
+**Bakugo:**
+
+— Ele é rápido demais — disse. Falava olhando pro chão. Cada palavra parecia lhe custar um dente. — Qualquer coisa que a gente faça, ele chega antes. Só tem um jeito. É dar um tiro de *zero* de distância. Com tudo. Pra ele sair voando. Aí a gente corre.
+
+**Midoriya:**
+
+— Tá — disse Midoriya. Nem se atrevia a respirar. — Como?
+
+Bakugo desencaixou a granada do braço esquerdo. Olhou-a. Havia uma trava nova, desenhada por um homem de barbicha que tinha empurrado uma folha por cima da mesa.
+
+Jogou-a no colo dele.
+
+**Bakugo:**
+
+— Esse pino — disse. — É só puxar. Até *você* consegue.
+
+<!-- fim do capítulo 77 -->
+
+## Capítulo 78 — Nível cinquenta
+
+### Zero de distância
+
+**All Might:**
+
+— Onde foi que vocês se meteram? — All Might andava pela avenida deserta. — Se eu fosse vocês, faria duas coisas: ou fugia, ou...
+
+**Bakugo:**
+
+— TÁ OLHANDO PRA ONDE?!
+
+A explosão veio pelas costas. O homem girou, com o braço erguido. Era de longe demais. Era uma distração. *Então o outro...*
+
+O outro já estava embaixo dele. Tinha no braço uma granada quase do tamanho do próprio tronco e a enfiava contra o estômago do maior herói do mundo. Tinha os olhos fechados.
+
+**Midoriya:**
+
+— Desculpa, All Might! — disse Midoriya.
+
+E puxou o pino.
+
+Viram a coluna de fogo da outra ponta do campus. Um pombo mudou de ideia sobre o rumo que tomava.
+
+**Bakugo:**
+
+— CORRE, SEU IDIOTA!
+
+Correram. Iam os dois lado a lado pela avenida, e nenhum dos dois olhava pro outro. Faísca verde, faísca laranja. As passadas batiam juntas.
+
+**Midoriya:**
+
+— Ele não veio atrás! Kacchan! A gente consegue!
+
+**Bakugo:**
+
+— Se ele aparecer, eu dou *outra*! Tenho mais uma!
+
+**All Might:**
+
+— Mas que rapidez — disse uma voz do lado deles. Também corria. Nem ofegava. — Do que é que vocês estavam falando?
+
+### Metade
+
+A granada direita virou caco. A esquerda já não existia. A joelhada mandou o Midoriya através de um ônibus. All Might segurou o Bakugo pelo braço, girou, e com o corpo dele derrubou o que o outro tentava ser.
+
+Depois lhe pôs a bota nas costas.
+
+**All Might:**
+
+— Vocês pararam de brigar um com o outro. Foi maravilhoso. — O tom era triste. — Mas isso, meus jovens, era só o *começo* da prova. Vocês cooperaram. E eu continuo aqui. Pesos pra compensar... que vergonha. Vocês dois foram muito bem. Durmam.
+
+O portão estava ali, a quarenta metros. Tinha listras cor-de-rosa. Tinha um ratinho.
+
+Midoriya estava de joelhos na boca do ônibus. O braço lhe pendia. *Quarenta metros. Se eu correr agora. Ele tá segurando o Kacchan. Só um precisa passar.* Era a regra. Era só correr.
+
+A explosão o pegou no peito.
+
+**Bakugo:**
+
+— SAI! — Bakugo tinha um braço livre, o direito, e o direito estava preto até o cotovelo. — VAI LOGO, DEKU! *VAI!* — Jogou outra, e outra, contra o próprio homem que o esmagava, e em cada uma os olhos se lhe reviravam um pouco mais. — ESSE CARA JÁ FALOU! PRA UM IDIOTA QUE NÃO SABE GANHAR DELE... SÓ TEM UM JEITO...!
+
+**All Might:**
+
+— Jovem Bakugo, pare! O seu corpo...
+
+**Bakugo:**
+
+— *CALA A BOCA!* — Enterrou os dentes na luva do Símbolo da Paz. — EU VOU... GANHAR... *DO MEU JEITO*...!
+
+A mão amarela lhe bateu a cabeça no chão. Os dedos dele ainda estalaram. *Poc. Poc.* Como velinhas de bolo.
+
+E não soltaram.
+
+O garoto verde já tinha disparado. Ia muito rápido, ia como nunca. Trinta metros. Vinte e cinco. Uraraka gritava na sala, mordendo o punho. *Só mais vinte, só mais vinte.*
+
+**Vergil:**
+
+— Não — disse Vergil, muito baixo.
+
+Midoriya parou.
+
+Os pés rasgaram dois sulcos no asfalto. O portão ficou atrás dele. Tinha se virado.
+
+*Ele parece que quer ser salvo.* Não tinha pensado aquilo. Não pensou nada. O corpo dele era o mesmo corpo de um ano antes, na rua do vilão de lodo. Só tinha aprendido umas coisas.
+
+As faíscas lhe cobriram o corpo inteiro. All Might levantou o rosto.
+
+E viu, vindo pra cima dele, uma cara conhecida. Era a cara de um garotinho sem poder, que tinha mochila amarela. Só que o garotinho não chorava.
+
+**Midoriya:**
+
+— SAI DA FRENTE... — O punho lhe acertou a mandíbula em cheio. — ...*ALL MIGHT!*
+
+### Portão
+
+O corpo do homem mais forte do mundo se dobrou pra trás. Caiu sentado. Uma gota escura correu do nariz.
+
+O garoto não olhou. Já tinha posto o outro nas costas. Dava passos bem pequenos, de joelhos frouxos. A cabeça loura balançava em cima do ombro dele. Vinte metros. Doze. Ninguém os seguia.
+
+All Might podia. Continuava sentado no meio da rua, com a mão no lado do corpo, onde faltava um pedaço. Tossia. *Que coisa*, pensou. Estava sorrindo, e não havia câmera nenhuma daquele lado. *Que coisa bonita. Ele voltou.*
+
+Lembrou-se do papel dobrado no bolso.
+
+*Um dia eu te conto. Eu prometi.*
+
+Cinco metros. Dois.
+
+**Recovery Girl:**
+
+— *Dupla Midoriya e Bakugo* — disse o alto-falante. A voz da velha tremia um bocadinho. — *Aprovada.*
+
+A sala dos monitores veio abaixo. Iida chorava em posição de sentido. Uraraka abraçava o Aoyama, a Tsuyu, uma cadeira.
+
+Vergil tinha saído.
+
+Dante o encontrou no corredor, de frente pra uma janela que não tinha vista.
+
+**Dante:**
+
+— E aí? — perguntou. — O seu moleque passou.
+
+**Vergil:**
+
+— Foi carregado — disse Vergil.
+
+**Dante:**
+
+— Foi.
+
+**Vergil:**
+
+— Ele vai odiar isso durante anos. — Não se virou. Pela primeira vez em muito tempo, as costas dele não estavam retas. — Ele nunca vai conseguir dizer obrigado.
+
+Dante encostou na parede do lado. Tirou do bolso meio bolinho amassado. Partiu-o, olhou qual das metades era maior e estendeu essa.
+
+**Dante:**
+
+— Tudo bem — disse. — O outro sabe.
+
+Vergil olhou o bolinho. Pegou.
+
+Lá embaixo, no pátio, o guindaste da Hatsume começou a apitar. As luzes do campo Beta se acenderam, uma por uma. Os alto-falantes chiaram.
+
+**Nezu:**
+
+— *E AGORA!* — disse a voz mais feliz da escola. — *Última prova do dia! Peço a todos os professores que venham à sala de monitores! E a quem estiver perto das janelas... que saia de perto das janelas!*
+
+<!-- fim do capítulo 78 -->
+
+## Capítulo 79 — Vinte e seis contra um
+
+### Regra
+
+O campo Beta era uma cidade inteira, de mentira, com ruas, prédios, semáforos e um portão no fim da avenida principal.
+
+No meio da avenida havia uma cadeira de plástico. Nela estava o Slayer, com as mãos nos joelhos. Usava um agasalho cinza da escola. Do cotovelo até quase o pulso, os anéis da Hatsume faziam o asfalto gemer.
+
+Na sala de monitores não cabia mais ninguém. Os vinte alunos estavam sentados no chão, com gelo, curativo e um pacote de batata que ninguém abria. Os professores estavam atrás. All Might tinha voltado do vestiário com um algodão no nariz.
+
+**Kaminari:**
+
+— Eu tenho um pouco de pena dele — disse Kaminari. — Ele é grandão, mas são *vinte e seis*.
+
+**Bakugo:**
+
+— Cala a boca — disse Bakugo. Tinha acordado fazia dez minutos. Estava enrolado numa manta e ameaçava de morte quem falasse da carona. Não tirava os olhos da tela. — Cala a boca e olha.
+
+**Nezu:**
+
+— *Trinta minutos!* — anunciou o diretor. — *Valendo!*
+
+Slayer se levantou. Pegou a cadeira, dobrou-a, encostou-a com cuidado num poste, pra que ninguém tropeçasse.
+
+Quando se virou, havia três espadas de madeira vindo na direção da cabeça dele.
+
+### Primeiro plano
+
+Dante pela direita. Vergil pela esquerda. Saber por cima, no meio do sol, com o cabelo solto. Tinham lutado juntos em doze mundos e nunca tinham sido tão rápidos, porque era a primeira vez que não precisavam se preocupar em matá-lo.
+
+Midoriya viu um clarão e perguntou *o que foi que aconteceu?*. Iida também não sabia. Passaram a gravação cem vezes mais lenta, dias depois, e aí se viu.
+
+Slayer pegou a espada do Vergil entre dois dedos. Pegou a do Dante com a boca. Deu um passinho pro lado, e Saber, que vinha com a força de um caminhão, passou direto, e no caminho ele lhe segurou a nuca, com a palma aberta, pra ela não bater o rosto no hidrante.
+
+Depois rodou.
+
+Dante entrou pela vitrine de uma padaria falsa. Vergil atravessou uma parede, um banheiro, outra parede, e parou de pé do lado de lá, com um rolo de papel higiênico no ombro.
+
+**Dante:**
+
+— *Tá* — disse a padaria.
+
+**Kirishima:**
+
+— ELE NEM SAIU DO LUGAR! — berrou Kirishima.
+
+**Aizawa:**
+
+— Olhem o chão — disse Aizawa. Não piscava. Tinha se inclinado pra frente. — Os três não vieram pra acertar. Olhem a *sombra*.
+
+Três sombras compridas ficaram no asfalto, onde os três tinham pisado. Correram pela avenida como manchas de óleo. Passaram pelas costas do homem. A dez passos do portão, uma delas se ergueu, e de dentro dela saiu Jin-Woo, já correndo.
+
+Cinco passos. Dois.
+
+Tinha a mão estendida. As pontas dos dedos tocaram na fita cor-de-rosa. E o corpo dele não foi mais pra frente.
+
+Alguém lhe segurava o capuz.
+
+**Slayer:**
+
+— Boa — disse Slayer.
+
+Ninguém o tinha visto atravessar cento e vinte metros. O asfalto entre um ponto e o outro estava aberto como um zíper.
+
+Jin-Woo suspirou. Foi posto no ombro, carregado de volta até a esquina, e sentado num banco de praça.
+
+**Price:**
+
+— *Primeiro* — disse Price no rádio. Estava no alto de um estacionamento, com um binóculo. — O que a gente aprendeu?
+
+**Vergil:**
+
+— *Ele deixou o portão livre pra vir me receber* — disse Vergil, tirando o papel do ombro. — *Ele não guarda o portão. Guarda a nós.*
+
+**Saber:**
+
+— *Ele me segurou a cabeça* — disse Saber. Parecia bastante ofendida.
+
+Gaz, em algum lugar, escreveu.
+
+### Segundo plano
+
+Vinte e quatro minutos.
+
+O silêncio durou tanto que Mineta perguntou se tinham desistido. Então a rua brotou.
+
+Raízes grossas como postes saíram dos bueiros. Tessia tinha as duas mãos na terra de um canteiro, quatro quarteirões atrás, e os olhos fechados. As raízes o pegaram pelos tornozelos. O gelo do Arthur subiu por cima delas, camada sobre camada. *Agora mais pesado*, disse a voz de dentro da cabeça dele, e o ar em volta do homem afundou, como se alguém tivesse posto uma montanha em cima.
+
+**Tony Stark:**
+
+— E com vocês, a cereja! — Um risco vermelho e dourado passou entre dois prédios. Uma nuvem de pontinhos se desprendeu dele, fechou-se em volta dos braços do Slayer e endureceu numa coisa só, até os ombros. — Nanotecnologia, camarada! Quanto mais você puxa, mais ela *abraça*!
+
+**Shirou:**
+
+— *Trace on* — disse Shirou.
+
+Oito correntes saíram do nada. Em cada ponta havia alguém. Lenka, Rokuro, Benio, Chris, Lindow, Soap, Leon, Chief. Cravaram os pés no chão.
+
+**Chief:**
+
+— PUXEM!
+
+O homem do meio desapareceu debaixo de raiz, gelo, metal, corrente e peso. Era um morro. Só se via, no alto, um tufo de cabelo castanho.
+
+A sala dos monitores estava em pé.
+
+**Uraraka:**
+
+— CONSEGUIRAM! ELES...
+
+**Midnight:**
+
+— Espera — disse Midnight.
+
+O morro deu um passo.
+
+Foi com muita calma. Levantou uma perna, e a raiz levantou, e com a raiz levantou o canteiro. Baixou a perna. Um quarteirão inteiro tremeu. Deu outro passo. Oito pessoas adultas deslizavam atrás dele com os sapatos fumegando, como meninos que tivessem laçado um trem.
+
+**Soap:**
+
+— ELE TÁ *ANDANDO*! CAPITÃO! ELE TÁ LEVANDO A *RUA*!
+
+**Rokuro:**
+
+— A minha perna! — Rokuro tinha pisado em falso. A corrente se enrolou na canela dele e o derrubou, bem na frente do gigante, no meio do caminho. — Ai, ai, ai! PERAÍ!
+
+O pé que descia parou no ar.
+
+Ficou ali. Eram duas toneladas de anel, um quarteirão de gelo, uma montanha de peso, tudo apoiado numa perna só. Um segundo. Dois. Três. Quatro.
+
+Rokuro rolou pra longe.
+
+O pé desceu. O morro explodiu.
+
+Foi pra cima, com cuidado, como quem sacode um guarda-chuva. O gelo virou chuva. As correntes voltaram pro nada. Tony Stark passou girando pela janela da sala dos monitores, do lado de fora, com um polegar levantado.
+
+**Price:**
+
+— *Segundo* — disse Price.
+
+Vinte minutos. Metade da equipe estava sentada na calçada, tentando se lembrar do próprio nome.
+
+**Tessia:**
+
+— *Quatro segundos* — disse Tessia, com terra no nariz. — *Ele parou quatro segundos. Pelo Rokuro.*
+
+**Price:**
+
+— *Quatro segundos* — repetiu o velho. Riscou alguma coisa no papelão. — *É mais do que a gente tinha.*
+
+<!-- fim do capítulo 79 -->
+
+## Capítulo 80 — O que ele não faz
+
+### Terceiro plano
+
+A avenida tinha acabado. Havia uma vala no lugar dela, e, dentro da vala, um homem de agasalho rasgado que sacudia o gelo do ombro.
+
+Kratos desceu até ele.
+
+Não trouxe nada. Nem machado, nem lâmina, nem escudo. Tinha tirado o agasalho e o dobrado. As cicatrizes dele apareciam todas, e a pintura vermelha, e a sala dos monitores ficou muito quieta.
+
+**Tokoyami:**
+
+— Que presença — murmurou Tokoyami. A sombra dele tinha se escondido.
+
+**Kratos:**
+
+— Irmão — disse Kratos.
+
+Slayer inclinou a cabeça. Pôs os pés na largura dos ombros. Estava contente. Ninguém ali saberia dizer como é que se via, mas se via.
+
+Quando os dois se encontraram, as janelas da escola se quebraram. As outras já tinham sido quebradas de manhã.
+
+Não era como as lutas dos garotos. Não havia raio nem fogo. Eram dois homens, agarrados pelos ombros, com as testas encostadas, e o chão descendo debaixo deles. Um metro. Dois. O esgoto falso apareceu. Kratos rugia. O outro não fazia barulho nenhum. Os músculos das costas de um eram uma cordilheira. As mangas do outro tinham acabado de deixar de existir.
+
+**All Might:**
+
+— Meu Deus — disse All Might. O algodão lhe caiu do nariz.
+
+**Endeavor:**
+
+— *Quem são essas pessoas?* — perguntou uma voz ao telefone. Ninguém se lembrava de tê-lo posto na linha. Todoroki guardou o celular no bolso, sem desligar.
+
+**Price:**
+
+— *Onze segundos* — contava Price. — *Doze. Leon, Chris, Wesker: AGORA!*
+
+### Uma mão
+
+Vieram pelo buraco do esgoto. Leon, de joelhos, deslizando na água. Chris, por trás, com um grito de urso. E Wesker, que não corria nunca e que, daquela vez, não estava em lugar nenhum e depois estava em todos.
+
+Slayer tinha os dois braços presos nos de Kratos. Sentiu alguém agarrar-lhe a perna. Sentiu outro nas costas. Virou o rosto pra ver quem era, porque ele sempre olhava quem era.
+
+*Clic.*
+
+Uma argola dourada tinha se fechado no pulso esquerdo.
+
+**Wesker:**
+
+— Bom dia — disse Wesker.
+
+O par era do Gaz. Ele o tinha emprestado, com muita pena, por quinze minutos.
+
+A sala dos monitores berrou tanto que o alto-falante de fora desligou sozinho.
+
+**Midoriya:**
+
+— UMA! FALTA UMA! — Midoriya tinha trepado no Iida. — FALTA UMA MÃO!
+
+Slayer olhou a argola. Olhou a outra, aberta, na mão do Wesker, a um palmo do seu punho direito.
+
+E fez uma coisa muito simples, que um menino de cinco anos faria. Levantou o braço direito bem alto, acima da cabeça, onde ninguém alcançava.
+
+**Leon:**
+
+— Ah, *não* — disse Leon.
+
+Subiram nele. Kratos, Chris, Leon, Wesker, um em cima do outro, com o braço esticado. Lindow veio. Benio veio, pulando no lugar e gritando *INSPIRA*. Ele rodava devagar, com o punho no céu, e a pilha rodava junto. Wade, no alto de todos, esticava os dedos.
+
+**Deadpool:**
+
+— Só... mais... um... *pouquinho*... Alguém me *empresta* um braço!
+
+O homem respirou pelo nariz. *Hm.*
+
+E se sacudiu, como um cachorro que sai da água. Choveu gente por três quarteirões.
+
+### Contagem
+
+Onze minutos.
+
+Slayer saiu do buraco com uma algema pendurada no pulso, balançando. Tirou com dois dedos um pedaço do uniforme do Chris do próprio cabelo. A cidade estava coberta de poeira. Não se ouvia nada.
+
+Fechou os olhos e contou.
+
+Era assim que fazia nas noites do conjunto. Em pé, no escuro, escutava. Dante, na padaria, comia alguma coisa. Vergil dava a volta pelo norte. Ken e Touka estavam no telhado do banco, respirando juntos. Arima mal respirava, mas o casaco dele roçava num tijolo. Ghost, no sétimo andar. Tony tentava religar um pé. Annette cantarolava. Annette sempre cantarolava quando se escondia.
+
+*Vinte e três. Vinte e quatro.* Price, no estacionamento. *Vinte e cinco.*
+
+Abriu os olhos.
+
+Faltava um.
+
+Contou outra vez. A testa dele se franziu devagar. Olhou o alto das caixas-d'água. Conhecia a história do reservatório. Não havia ninguém nelas. Olhou os bueiros. Olhou atrás de si.
+
+**Slayer:**
+
+— Cadê o Gaz? — perguntou pra rua.
+
+**Price:**
+
+— *Pois é* — disse o alto-falante de um semáforo. A voz era do velho e estava cheia de uma alegria muito, muito antiga. — *Todo mundo vive me perguntando isso.*
+
+### Sala
+
+**Midoriya:**
+
+— Onde ele *tá*? — Midoriya corria os olhos por todas as telas, uma a uma. — Eu também não vejo! Alguém tá vendo o Gaz?
+
+Dezenove cabeças se inclinaram.
+
+**Shoji:**
+
+— Não ouço — disse Shoji.
+
+**Jiro:**
+
+— Nem eu — disse Jiro, com um plugue enfiado na parede.
+
+**Hagakure:**
+
+— *Ele tava olhando pra mim* — disse Hagakure, devagar. — Na hora do Snipe. Todo mundo olhava pro Shoji. Ele ficou me olhando. E eu sou *invisível*.
+
+Aizawa levou a mão à boca. Quem não o conhecesse pensaria que ia tossir.
+
+**Aizawa:**
+
+— Eles não vão mais tentar segurar ele — disse. — Viram? Tentaram força, tentaram peso, tentaram gente. Cada vez, ele mostrou uma coisa. Ele não protege o portão. Ele não pisa em quem caiu. Ele vira a cabeça pra ver quem encostou. Ele levanta o braço pra não machucar quem está pendurado. — Contava nos dedos. — São todas a *mesma* coisa.
+
+**Uraraka:**
+
+— Que coisa, professor?
+
+Na tela, Slayer andava devagar, no meio da rua destruída. Um cachorrinho de pelúcia, de alguma vitrine, tinha caído no caminho. Desviou.
+
+**Aizawa:**
+
+— É um homem que passa o dia inteiro — disse Aizawa — tomando cuidado.
+
+O relógio marcava nove minutos.
+
+No alto do estacionamento, Price amassou o papelão. Tinha no bigode um pouco de reboco. Levou o rádio à boca.
+
+**Price:**
+
+— Quarto — disse. — Todo mundo. *Família.*
+
+<!-- fim do capítulo 80 -->
