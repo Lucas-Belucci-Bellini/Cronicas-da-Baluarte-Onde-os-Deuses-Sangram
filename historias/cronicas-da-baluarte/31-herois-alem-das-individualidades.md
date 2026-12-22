@@ -2121,3 +2121,2309 @@ Só que corria até o fim da rua sem parar.
 Arthur sentou e procurou os sapatos. Tinham ficado no terceiro andar, com as pontas pra parede.
 
 <!-- fim do capítulo 10 -->
+
+## Capítulo 11 — A geladeira na praia
+
+### Cinco e vinte
+
+A praia de Dagobah não tinha areia. Devia ter, em algum lugar embaixo.
+
+Arthur parou no alto da mureta, com Sylvie nos ombros, e procurou o mar. Encontrou uma montanha de pneus, um carro sem portas, meia dúzia de máquinas de lavar e um piano. O mar vinha depois, fazendo o barulho dele, como um vizinho que já desistiu de reclamar.
+
+*Isso tudo é lixo?*, perguntou Sylvie.
+
+*A corrente traz uma parte. O resto alguém vem jogar de noite.*
+
+*E ninguém tira?*
+
+Lá embaixo, uma geladeira se mexeu.
+
+Mexeu um palmo e parou. Atrás dela apareceram dois tênis gastos, cavando a areia. Depois veio um som comprido, entre um gemido e um pedido de desculpas. A geladeira andou mais meio palmo.
+
+*Acho que alguém está tentando*, disse Arthur.
+
+### Corda errada
+
+O garoto tinha amarrado a corda na porta. Era o pior lugar possível. Cada vez que ele puxava, a porta abria, a corda afrouxava e ele caía sentado.
+
+Arthur assistiu a três quedas. Na quarta, o garoto não levantou logo. Ficou de costas na areia, com os braços abertos, olhando o céu clarear.
+
+Então virou de lado, apoiou um joelho e pegou a corda outra vez.
+
+Arthur conhecia aquele gesto. Tinha passado boa parte de duas vidas repetindo o mesmo.
+
+*Você pode levantar essa geladeira com um dedo*, disse Sylvie.
+
+*Posso.*
+
+*E não vai.*
+
+*Olha a mão dele.*
+
+As palmas do garoto estavam em carne viva por baixo do curativo. Ele limpou na calça, cuspiu areia e puxou. A porta abriu. Ele caiu.
+
+*Se eu levantar, amanhã ela volta*, disse Arthur. *Tem outras quarenta.*
+
+Sylvie pensou um pouco.
+
+*Mas a corda você pode.*
+
+*A corda eu posso.*
+
+### Vizinho
+
+**Arthur:**
+
+— Bom dia.
+
+Midoriya deu um pulo, tropeçou na própria corda e se pendurou no puxador pra não cair. A porta abriu.
+
+**Midoriya:**
+
+— B-bom dia! Eu não tô roubando! É lixo, eu tô tirando o lixo! Quer dizer, é uma geladeira, mas ela não funciona, eu testei. — Respirou. — Você é do bloco A. O da raposa.
+
+**Arthur:**
+
+— Arthur. Ela é a Sylvie.
+
+Sylvie inclinou a cabeça. O garoto inclinou a dele, por educação, e ficou vermelho ao perceber.
+
+**Midoriya:**
+
+— Midoriya Izuku. Eu moro em frente. O senhor Wade almoça lá em casa.
+
+**Arthur:**
+
+— Eu soube.
+
+**Midoriya:**
+
+— Todos os dias.
+
+**Arthur:**
+
+— Eu sinto muito.
+
+**Midoriya:**
+
+— Não, a minha mãe gosta! Ela comprou uma panela maior.
+
+O garoto sorriu. Estava ofegante, com o cabelo cheio de areia e uma alga na gola do agasalho. Arthur se abaixou ao lado da geladeira e bateu com o nó do dedo na lateral, perto do chão.
+
+**Arthur:**
+
+— Onde fica o motor?
+
+**Midoriya:**
+
+— O motor? Embaixo, atrás. Por quê?
+
+Arthur esperou.
+
+Midoriya olhou a geladeira. Olhou a corda. Os lábios começaram a se mexer sem som, e em dois segundos já havia som também.
+
+**Midoriya:**
+
+— O peso tá embaixo. Eu tô puxando por cima, então ela tomba em vez de andar. E a porta abre porque a força vai toda pra dobradiça. Se eu deitar ela de costas, a área de contato aumenta, mas a parte de trás é lisa, e aí... aí dá pra pôr alguma coisa embaixo. Os canos! Tem uns canos ali perto do piano, se eu puser três e for trocando...
+
+Saiu correndo, ainda falando. Voltou com quatro canos, porque um deles era torto.
+
+Arthur não pôs a mão em nada. Só apontou, quando ele perguntou se a corda ia por cima ou por baixo.
+
+A geladeira andou dois metros. Midoriya olhou pra trás, viu o rastro na areia e soltou uma risada curta, sem fôlego, como se alguém tivesse lhe contado uma coisa boa.
+
+**Midoriya:**
+
+— Funcionou!
+
+**Arthur:**
+
+— Faltam trinta e nove.
+
+**Midoriya:**
+
+— É. — Ele olhou a montanha de pneus. O sorriso diminuiu um pouco, mas não foi embora. — Quarenta e sete, contando os fogões.
+
+### A pergunta
+
+Quando o sol subiu, a geladeira estava na beira da calçada. O caminhão da prefeitura passaria às sete. O garoto se sentou em cima dela com uma garrafa d'água e as pernas tremendo.
+
+Arthur se levantou pra ir embora.
+
+**Midoriya:**
+
+— Você não vai perguntar?
+
+**Arthur:**
+
+— O quê?
+
+**Midoriya:**
+
+— Por que eu tô fazendo isso. — Ele girava a tampa da garrafa. — Todo mundo ia perguntar.
+
+Fazia sentido. Um garoto magro, sozinho, às cinco da manhã, limpando uma praia que uma cidade inteira tinha desistido de limpar. Alguém devia ter dado aquela tarefa a ele. Dava pra ver nas folhas dobradas que saíam do bolso do agasalho, com horários, refeições e muitos pontos de exclamação.
+
+**Arthur:**
+
+— Você quer contar?
+
+Midoriya abriu a boca. Fechou. Era um péssimo mentiroso. O esforço aparecia até nas orelhas.
+
+**Midoriya:**
+
+— Eu não posso.
+
+**Arthur:**
+
+— Então não vou perguntar.
+
+O garoto ficou olhando pra ele. Depois abaixou a cabeça, tão depressa que bateu com a testa no joelho.
+
+**Midoriya:**
+
+— Obrigado!
+
+Arthur já estava na mureta quando Sylvie se virou nos ombros dele, pra olhar pra trás. O garoto tinha voltado pra areia. Amarrava a corda numa máquina de lavar. Dessa vez, por baixo.
+
+*Quinze anos*, disse ela.
+
+*Catorze, eu acho.*
+
+*Você com catorze já tinha derrubado uma montanha.*
+
+*Eu já tinha vivido uma vida inteira. Ele só tem essa.*
+
+Atrás deles, a máquina de lavar andou meio metro. Ouviu-se um grito de vitória e, logo em seguida, um tombo.
+
+Sylvie encostou o focinho na orelha dele.
+
+*Amanhã a gente vem de novo?*
+
+*Eu corro aqui todo dia*, disse Arthur.
+
+*Desde quando?*
+
+*Desde hoje.*
+
+<!-- fim do capítulo 11 -->
+
+## Capítulo 12 — O homem magro
+
+### O cone
+
+Na semana seguinte, a voz chegou antes da praia.
+
+**Voz:**
+
+— Mais força nas pernas, jovem! As costas são um presente que você dá pra você mesmo aos cinquenta anos!
+
+Arthur diminuiu o passo.
+
+Em cima do carro sem portas havia um homem sentado com um cone de trânsito na boca, fazendo as vezes de megafone. Era alto e magro de um jeito que preocupava. As roupas pareciam ter sido compradas pra outra pessoa, bem maior. O cabelo loiro caía em duas mechas compridas dos lados do rosto, e os olhos ficavam no fundo, com uma sombra em volta.
+
+Midoriya puxava um pneu de caminhão com um segundo pneu em cima.
+
+**Homem magro:**
+
+— Isso! Bonito! Agora com um sorriso!
+
+O garoto tentou. Ficou parecido com dor de dente.
+
+O homem riu. A risada virou tosse, e a tosse virou outra coisa. Ele se dobrou, tapou a boca com um lenço e esperou passar. Quando guardou o lenço no bolso, fez isso depressa, com a parte vermelha pra dentro.
+
+Então viu Arthur na mureta.
+
+O cone caiu.
+
+### Três versões
+
+**Midoriya:**
+
+— Arthur! Bom dia! Esse é... ele é... — O garoto olhou pro homem. O homem olhou pra ele. Ficou evidente que os dois não tinham combinado nada. — O meu tio!
+
+**Homem magro:**
+
+— O professor dele de educação física!
+
+As duas respostas saíram juntas.
+
+**Midoriya:**
+
+— Meu tio é professor.
+
+**Homem magro:**
+
+— De educação física. — O homem desceu do carro com cuidado, segurando o lado esquerdo. — Toshinori. Muito prazer. Eu também faço uns serviços de escritório.
+
+Sylvie enfiou o focinho no cabelo de Arthur, pra rir escondido.
+
+**Arthur:**
+
+— Arthur. Sou vizinho do seu sobrinho.
+
+**Toshinori:**
+
+— Ah! O da corda!
+
+Estendeu a mão. Arthur apertou.
+
+A mão era ossuda e fria, e não combinava com o resto. Tinha calos nos lugares certos. Não eram de escritório nem de pneu. Por baixo da pele fina havia uma coisa quieta e enorme, como o calor que fica no forno depois do pão. Arthur sentiu o tamanho por um instante e soltou.
+
+Não era mana. Não era nada que ele conhecesse.
+
+*Arthur*, disse Sylvie. Não ria mais. *Tem uma igualzinha no garoto?*
+
+*Não. O garoto não tem nada.* Ele olhou pra Midoriya, que alternava o peso entre os dois pés, quase morrendo. *Ainda.*
+
+**Toshinori:**
+
+— Algum problema, jovem?
+
+O homem magro sorria. Era um sorriso bom, largo, com prática. Só que a mão esquerda tinha voltado pras costelas, e ele não parecia saber que ela estava ali.
+
+Arthur já tinha guardado muita coisa que não podia contar. Sabia reconhecer uma porta que alguém segurava fechada com o corpo.
+
+**Arthur:**
+
+— Nenhum. Vocês já tomaram café?
+
+### Quatro copos
+
+Voltou em quinze minutos com uma garrafa térmica e um saco de papel. Tinha pegado o café do bule de Ken, que Slayer trouxera de Tóquio na véspera e trancara na geladeira com um bilhete: MEU.
+
+Os três se sentaram em cima do piano, porque era o único lugar seco. Sylvie ganhou o copo da tampa.
+
+**Midoriya:**
+
+— Isso é muito bom. Isso é *muito* bom! De onde é?
+
+**Arthur:**
+
+— De um amigo. Ele tem um café em Tóquio.
+
+**Toshinori:**
+
+— Tóquio não fica longe?
+
+**Arthur:**
+
+— Depende de por onde você vai.
+
+O homem segurava o copo com as duas mãos. Bebia de pouquinho, e entre um gole e outro parava, atento ao próprio corpo, esperando a resposta. Arthur tirou do saco um pão macio, sem recheio, e o deixou do lado dele sem comentar.
+
+**Toshinori:**
+
+— Você é observador.
+
+**Arthur:**
+
+— Meu pai diz que eu sou enxerido.
+
+**Toshinori:**
+
+— E o que foi que você observou?
+
+Tinha perguntado em tom de brincadeira. Midoriya parou de mastigar.
+
+Arthur olhou a praia. Havia um retângulo limpo perto da água, do tamanho de um quarto. Onde o lixo tinha saído, a areia era mais clara do que em volta. Uma gaivota andava em cima dela com ar de proprietária.
+
+**Arthur:**
+
+— Que na semana passada ali não tinha areia.
+
+Toshinori seguiu o olhar dele. Demorou um pouco pra falar, e quando falou a voz estava sem o cone, sem a brincadeira e sem prática nenhuma.
+
+**Toshinori:**
+
+— É. Não tinha.
+
+O garoto olhou de um pro outro e depois pro próprio pão. Deu uma fungada.
+
+**Toshinori:**
+
+— Jovem, você tá chorando?
+
+**Midoriya:**
+
+— É o café!
+
+### Regra
+
+No caminho de volta, Sylvie foi andando pela mureta, à frente, com o rabo levantado.
+
+*Você viu o lenço?*
+
+*Vi.*
+
+*E sentiu aquilo.*
+
+*Senti.*
+
+*O Slayer ia querer saber.*
+
+Arthur pensou no Slayer sentado no chão do 302, diante de uma televisão muda. Ghost contara a história numa frase só, como contava tudo: *ele disse pra não mexer*.
+
+*O Slayer já sabe a parte que ele quer saber.*
+
+*E você?*
+
+*Eu levo café.*
+
+Ao entrar no conjunto, encontraram Slayer de pé diante da geladeira aberta do salão, com o bilhete na mão.
+
+**Slayer:**
+
+— Quem foi?
+
+Arthur apontou, pela janela, pra Wade, que dormia no escorrega do elefante.
+
+*Arthur*, disse Sylvie, chocada.
+
+*Ele tomou o da semana passada.*
+
+A partir daquela manhã, a garrafa térmica passou a sair cheia, com quatro copos. Ninguém na praia perguntou de onde vinha. Era uma boa regra, e valia pros dois lados.
+
+<!-- fim do capítulo 12 -->
+
+## Capítulo 13 — O bairro
+
+### Terceiro telhado
+
+O herói do quarteirão se chamava Toldo.
+
+Chegou ao conjunto numa bicicleta com cestinha, numa tarde de maio, porque alguém tinha ligado avisando que havia um homem pendurado no telhado do bloco B. O homem era Price. Estava trocando telhas.
+
+**Toldo:**
+
+— Senhor! Fique calmo! Não olhe pra baixo!
+
+Price olhou pra baixo.
+
+Viu um sujeito de uns quarenta e cinco anos, de uniforme listrado de verde e branco, com barriga, bigode fino e joelheiras de gente que cai muito. Ele tinha aberto os braços. Entre os pulsos e a cintura se esticou uma membrana listrada, redonda, com babadinho na ponta.
+
+**Price:**
+
+— Você é uma barraca de praia?
+
+**Toldo:**
+
+— Eu sou um toldo! Pode pular, que eu seguro!
+
+**Price:**
+
+— Eu tô consertando o telhado.
+
+**Toldo:**
+
+— Ah. — Ele fechou os braços com um estalo. — O senhor tem uma telha sobrando? É que eu conheço uma senhora na rua de trás.
+
+### Três mil cento e oito
+
+Price foi com ele, por causa da telha. Acabou passando a tarde.
+
+Toldo atendia dezoito quarteirões. Atendia sozinho. As agências grandes ficavam na avenida, onde os vilões rendiam manchete. Pra dentro do bairro, sobravam os gatos, os canos, as brigas de sogra e o velho Tamaru, que todo dia saía pra comprar cigarro e esquecia o caminho de volta. Toldo o encontrava na mesma esquina, às quatro. Levava um cigarro no bolso, só pra ele.
+
+**Price:**
+
+— Isso conta como ocorrência?
+
+**Toldo:**
+
+— Conta como passeio. O governo paga por vilão preso e por resgate com testemunha. O seu Tamaru não se lembra de mim, então não dá testemunha.
+
+**Price:**
+
+— E você vive de quê?
+
+**Toldo:**
+
+— Eu vendo seguro no fim de semana.
+
+Disse aquilo sem amargura, empurrando a bicicleta na ladeira. A cada dez metros, alguém o cumprimentava. Ele sabia o nome de todos, o nome dos filhos e qual joelho estava doendo.
+
+**Price:**
+
+— E o ranking?
+
+**Toldo:**
+
+— Três mil cento e oito! Subi quatro posições. — Baixou a voz. — Quatro colegas se aposentaram.
+
+Price riu pelo nariz. Fazia tempo que ele não gostava de alguém tão depressa.
+
+### Ladeira
+
+O caminhão de bebidas estava estacionado no alto da rua. Depois não estava mais.
+
+Price ouviu o estalo do freio antes de ver. Oito toneladas de garrafa começaram a descer sem ninguém ao volante, devagar no primeiro metro, e no terceiro já não tão devagar. No fim da ladeira ficava o cruzamento. No cruzamento ficava a saída da escola primária, às três e quarenta.
+
+**Price:**
+
+— Toldo! Quanto você aguenta?
+
+**Toldo:**
+
+— Um carro! Pequeno!
+
+**Price:**
+
+— Então a gente precisa que ele fique pequeno. Quanto tempo você fica aberto?
+
+**Toldo:**
+
+— O quê?
+
+**Price:**
+
+— *Quanto tempo?*
+
+**Toldo:**
+
+— Dez segundos!
+
+**Price:**
+
+— Serve. No meio da rua. Abre quando eu gritar. Não tenta parar, só puxa ar.
+
+Price já corria ao lado do caminhão. Agarrou a porta, subiu no estribo e quebrou o vidro com o cotovelo. O volante estava travado. A alavanca de marcha, não. Ele a enfiou no lugar com as duas mãos, e a caixa inteira gritou.
+
+O caminhão deu um tranco. Perdeu um pouco de pressa. Não o bastante.
+
+**Price:**
+
+— AGORA!
+
+Toldo estava plantado no meio da ladeira, com os olhos fechados. Abriu os braços e a membrana encheu com um estouro, listrada, enorme, um paraquedas de feira. A grade da frente bateu no peito dele, e ele foi arrastado de costas. As solas dos sapatos fumegavam.
+
+**Toldo:**
+
+— Eu não gosto disso! Eu não gosto disso!
+
+**Price:**
+
+— Tá funcionando!
+
+**Toldo:**
+
+— EU SEI!
+
+Seis segundos. Sete. O caminhão ia mais devagar, mas ainda ia. Price olhou o cruzamento. As crianças atravessavam em fila, de mãos dadas, com chapeuzinhos amarelos. A professora tinha acabado de virar a cabeça.
+
+À esquerda, a calçada era alta. Havia um muro comprido e nenhuma pessoa.
+
+**Price:**
+
+— Toldo, fecha um braço! O direito!
+
+**Toldo:**
+
+— Eu vou girar!
+
+**Price:**
+
+— É pra girar!
+
+O direito fechou. O esquerdo continuou cheio, e o vento jogou a frente do caminhão pro lado. Os pneus bateram no meio-fio, subiram, rasparam o muro numa chuva de faísca e reboco. O caminhão andou mais doze metros, gemeu e parou com o para-choque encostado num poste.
+
+Uma garrafa caiu da carroceria. Rolou até o cruzamento.
+
+Um menino de chapeuzinho amarelo parou, pegou a garrafa e a entregou à professora.
+
+### Testemunha
+
+Toldo estava sentado no asfalto, sem sola nos sapatos. Olhava as próprias mãos.
+
+**Toldo:**
+
+— Eu parei um caminhão.
+
+**Price:**
+
+— Parou.
+
+**Toldo:**
+
+— Eu nunca parei um caminhão. Uma vez eu parei uma kombi, mas ela já ia parar.
+
+A professora vinha correndo, e atrás dela vinha a fila inteira. Vinte e seis crianças cercaram o homem listrado. Uma quis saber se ele era famoso.
+
+**Toldo:**
+
+— Eu? Não, eu sou...
+
+Olhou pra Price, com o pedido inteiro na cara. Price tinha tirado o chapéu e batia nele pra soltar os cacos.
+
+**Price:**
+
+— Eu só pus a marcha. Quem segurou foi ele.
+
+**Professora:**
+
+— Eu vi. A gente viu. O senhor quer que eu assine alguma coisa?
+
+O bigode de Toldo tremeu.
+
+Ele procurou o bloco de ocorrências. Estava novo. Havia um campo grande, no alto da página, onde se lia TESTEMUNHAS. Tinha espaço pra três. As crianças assinaram no verso, na capa e na joelheira dele.
+
+Às quatro e quinze, Toldo se levantou de repente.
+
+**Toldo:**
+
+— O seu Tamaru!
+
+Foi correndo de meia. Price foi atrás, empurrando a bicicleta.
+
+O velho estava na esquina, olhando pros dois lados. Toldo ajeitou o bigode, tirou o cigarro do bolso e chegou perto como se estivesse passando por acaso.
+
+**Toldo:**
+
+— Boa tarde, seu Tamaru! Que coincidência!
+
+**Tamaru:**
+
+— A gente se conhece?
+
+**Toldo:**
+
+— Ainda não.
+
+Na volta, Price parou no pátio e chamou Soap.
+
+**Price:**
+
+— Tem rádio sobrando?
+
+**Soap:**
+
+— Tem. Pra quem?
+
+**Price:**
+
+— Pro herói do bairro. Dá o canal da ALFA. — Pensou um pouco. — E um par de botas. Quarenta e dois.
+
+<!-- fim do capítulo 13 -->
+
+## Capítulo 14 — Ranking
+
+### Seção de periódicos
+
+A biblioteca do bairro fechava às oito. Vergil costumava sair às oito em ponto, com o livro marcado, e a bibliotecária costumava esperar às oito em ponto, com a chave na mão. Em dois meses, nenhum dos dois tinha dito mais de seis palavras ao outro. Era a melhor amizade que ele fizera naquele mundo.
+
+Numa terça de junho, ele chegou ao balcão com uma revista grossa. Na capa, dez heróis de braços cruzados.
+
+**Vergil:**
+
+— Quem escolhe?
+
+A bibliotecária baixou os óculos. Eram quatro lentes. Ela tinha quatro olhos.
+
+**Bibliotecária:**
+
+— O ranking? Uma comissão. Sai duas vezes por ano.
+
+**Vergil:**
+
+— Com que critério?
+
+**Bibliotecária:**
+
+— Casos resolvidos, contribuição social e aprovação do público. — Ela virou a revista e abriu na página doze. — Tem uma tabela.
+
+Vergil leu a tabela.
+
+Leu a nota de rodapé.
+
+**Vergil:**
+
+— "Inclui licenciamento e produtos derivados."
+
+**Bibliotecária:**
+
+— É.
+
+**Vergil:**
+
+— O que são produtos derivados?
+
+A bibliotecária procurou a palavra mais digna que havia.
+
+**Bibliotecária:**
+
+— Bonecos.
+
+### Terceiro andar, brinquedos
+
+**Dante:**
+
+— Eu esperei a minha vida inteira pra ver isso.
+
+**Vergil:**
+
+— Cale-se.
+
+**Dante:**
+
+— O meu irmão. Numa loja de brinquedos. Por vontade própria.
+
+A loja ocupava um quarteirão. No terceiro andar, uma parede de vinte metros sorria. Eram centenas de All Mights, em seis tamanhos, todos de punho no quadril. Um deles falava quando a gente apertava a barriga. Dante já tinha apertado onze vezes.
+
+**All Might de plástico:**
+
+— Está tudo bem! Por quê? Porque eu estou aqui!
+
+**Vergil:**
+
+— Dante.
+
+**Dante:**
+
+— Doze.
+
+**All Might de plástico:**
+
+— Está tudo bem!
+
+Vergil andava devagar entre as prateleiras, com a revista debaixo do braço. As duas primeiras paredes eram do número um. A terceira era de todos os outros. As caixas iam ficando menores conforme o número aumentava. Do cinquenta em diante, vinham em sachê. Do trezentos em diante, eram chaveiro.
+
+Ele procurou até o fim do corredor. Não havia nenhum com listras.
+
+**Vergil:**
+
+— O homem do caminhão. Qual é o número dele?
+
+**Dante:**
+
+— O Toldo? Três mil e alguma coisa. O Price deu uma festa quando ele passou dos três mil e cem.
+
+**Vergil:**
+
+— Ele segurou oito toneladas com a sola do sapato.
+
+**Dante:**
+
+— E não tem boneco.
+
+**Vergil:**
+
+— Portanto, não subirá.
+
+Dante parou de apertar a barriga do All Might. Deu uma olhada de lado pro irmão, que examinava um chaveiro contra a luz com a expressão de quem lê um tratado ruim.
+
+**Dante:**
+
+— Você ficou bravo.
+
+**Vergil:**
+
+— Fiquei interessado em um erro.
+
+**Dante:**
+
+— Você ficou *bravo* pelo barraca de praia.
+
+### O segundo
+
+No fundo da seção havia uma prateleira inteira, alta, bem iluminada, a que ninguém dava atenção. Os bonecos eram grandes, caros, muito bem-feitos. Tinham barba de fogo. Nenhum sorria.
+
+**Dante:**
+
+— Endeavor. Número dois. — Dante pegou uma caixa. — Credo. Parece você quando acaba o chá.
+
+Vergil abriu a revista. No fim, em letra miúda, vinha o histórico. Ele correu o dedo pela coluna. Dois. Dois. Dois. Dois.
+
+**Vergil:**
+
+— Este homem resolveu mais casos do que qualquer outro nesta lista.
+
+**Dante:**
+
+— Mais do que o grandão?
+
+**Vergil:**
+
+— Mais do que todos. Há vinte anos ele está em segundo lugar.
+
+Uma criança passou correndo por eles, direto pra parede do All Might.
+
+Dante conhecia o silêncio do irmão em todas as versões. Tinha o de desprezo, o de tédio e o que vinha antes de alguém perder um braço. Aquele era outro. Aparecia pouco. Era o silêncio de um menino numa casa grande, contando os degraus que faltavam.
+
+Devolveu a caixa à prateleira, com a frente pra fora.
+
+**Dante:**
+
+— Deve ser um saco ser filho desse cara.
+
+**Vergil:**
+
+— Ele tem filhos?
+
+**Dante:**
+
+— Sei lá. Mas, se tiver... — Dante coçou a nuca. — Vinte anos correndo atrás de alguém que nem olha pra trás? Isso respinga em quem tá em casa.
+
+Vergil fechou a revista.
+
+**Vergil:**
+
+— Às vezes, Dante, você diz alguma coisa.
+
+**Dante:**
+
+— Às vezes?
+
+**All Might de plástico:**
+
+— Está tudo bem!
+
+**Vergil:**
+
+— *Treze*, Dante.
+
+**Dante:**
+
+— Essa foi sem querer!
+
+### Edição limitada
+
+Soma tinha as mãos boas pra miudeza. Aprendera consertando a própria arma no escuro. Naquela noite, a mesa da QUEBEC estava coberta de biscuit, tinta verde e retalho de guarda-chuva. Lindow segurava a lanterna e dava palpite.
+
+**Lindow:**
+
+— A barriga tá pequena.
+
+**Soma:**
+
+— A barriga tá respeitosa.
+
+**Lindow:**
+
+— O homem merece a barriga inteira, Soma.
+
+Alguém pôs em cima da mesa uma revista aberta, uma foto de jornal com um quadradinho de dois centímetros e a medida exata do bigode, anotada a lápis numa letra impecável.
+
+Os dois olharam pra cima. Vergil já estava de saída.
+
+**Lindow:**
+
+— Tá querendo um também?
+
+**Vergil:**
+
+— Não brinco com bonecos.
+
+Na sexta-feira, Toldo parou a bicicleta diante da loja do quarteirão, a da esquina, pra comprar água. No balcão, entre os chicletes e os isqueiros, havia um boneco listrado de um palmo de altura. Quando a gente levantava os braços dele, abria um toldinho. Uma etiqueta dizia: HERÓI LOCAL.
+
+Restavam três. Uma menina de chapeuzinho amarelo saía com o quarto apertado contra o peito.
+
+Toldo ficou ali tanto tempo que a água esquentou.
+
+**Atendente:**
+
+— O senhor vai levar?
+
+**Toldo:**
+
+— Eu... — A voz falhou. — Tem desconto pra funcionário?
+
+Na biblioteca, às oito em ponto, a bibliotecária fechou a porta e encontrou no batente uma caixinha com um laço azul. Vinha sem cartão.
+
+Ela tinha quatro olhos. Os quatro se encheram d'água. Mas isso ela não contou pra ninguém, e nem ele perguntou.
+
+<!-- fim do capítulo 14 -->
+
+## Capítulo 15 — A loja da esquina
+
+### Pêssego em calda
+
+Annette só tinha descido pra comprar pêssego em calda.
+
+Era julho, fazia trinta e quatro graus às dez da noite, e a loja da esquina era o único lugar do bairro com ar-condicionado que prestava. Ela estava na frente da prateleira, de chinelo e short, com uma lata em cada mão. Uma era mais barata. A outra tinha um pêssego sorrindo no rótulo.
+
+**Homem de capuz:**
+
+— Ninguém se mexe!
+
+Annette pôs a mais barata de volta.
+
+No balcão, Kenta, o atendente, já estava com as duas mãos pra cima. Tinha dezessete anos e um crachá torto. Eram três na porta. O da frente tinha dedos compridos, com ventosas. O do meio, um capuz e uma faca. O de trás enchia o vão inteiro da porta. A pele dele parecia calçada.
+
+**Homem de capuz:**
+
+— O caixa. Tudo. Rápido!
+
+**Kenta:**
+
+— Tá emperrado! Ele emperra no calor, eu juro, eu já pedi pra trocar...
+
+O das ventosas grudou a mão no teto, balançou o corpo por cima do balcão e agarrou Kenta pelo colarinho.
+
+Annette suspirou. Escolheu a lata do pêssego sorrindo.
+
+### Onze segundos
+
+**Annette:**
+
+— Moço.
+
+O homem de capuz virou. Viu uma garota de chinelo.
+
+**Annette:**
+
+— Solta ele, por favor. Eu tô de folga.
+
+**Homem de capuz:**
+
+— Você não ouviu? Eu falei pra ninguém...
+
+A lata pegou no pulso dele. A faca voou, girou e se fincou num pacote de batata frita. Antes que o pacote terminasse de murchar, Annette já estava no lugar onde o homem estivera. Ele estava dentro do freezer de sorvetes. A tampa fechou sozinha.
+
+O das ventosas largou Kenta e fugiu pelo teto. Chegou até a lâmpada. Annette pulou, pegou o pé dele com dois dedos e puxou. As ventosas não soltaram. A placa do teto, sim. Desceram os dois juntos, ele e a placa, numa nuvem de poeira, em cima de uma pilha de papel higiênico em promoção.
+
+**Annette:**
+
+— Fica aí. É macio.
+
+Ele ficou.
+
+Sobrava o da porta. O homem de pedra tinha ficado olhando. Estalou o pescoço. Fez barulho de cascalho. Então abaixou a cabeça e veio.
+
+A loja tremeu. Garrafas dançaram nas prateleiras. Kenta fechou os olhos. Annette olhou pra trás, viu o garoto, viu a parede fina atrás dele e entendeu que não dava pra sair da frente.
+
+Firmou os chinelos e estendeu a mão.
+
+O som foi o de um carro batendo num poste. O homem parou de uma vez, com o peito contra a palma aberta dela. O piso debaixo dos chinelos rachou em estrela. O ar deslocado jogou a franja de Annette pra trás.
+
+O homem de pedra olhou a mão. Era pequena. Tinha esmalte azul, descascado no polegar.
+
+Empurrou outra vez. Nada.
+
+**Homem de pedra:**
+
+— O que é que você é?
+
+**Annette:**
+
+— Vizinha.
+
+Ela empurrou de volta, só um pouquinho.
+
+Ele atravessou a porta automática, que felizmente era rápida, e se sentou no meio da rua. Resolveu não levantar.
+
+### O herói de plantão
+
+Toldo chegou de bicicleta, sem fôlego, com o rádio de Price no ombro e as botas novas.
+
+**Toldo:**
+
+— Parados! Aqui é o... — Olhou o homem na rua, o freezer que batia por dentro e a pilha de papel higiênico, que gemia. — Já foi?
+
+**Annette:**
+
+— Já. Desculpa, eu não sabia que você tava vindo.
+
+**Toldo:**
+
+— Eu vim o mais rápido que pude. A ladeira...
+
+**Annette:**
+
+— Eu sei. Cuidado com o vidro.
+
+Kenta continuava de mãos pra cima. Annette foi até ele e as abaixou com delicadeza, primeiro uma, depois a outra. O garoto tremia inteiro.
+
+**Kenta:**
+
+— Ele ia me levar. Aquele. Ele ia me jogar pela...
+
+**Annette:**
+
+— Não ia, não.
+
+**Kenta:**
+
+— Você segurou ele com *uma mão*.
+
+**Annette:**
+
+— Você tava atrás. — Ela apertou o ombro dele. — Bebe uma água com açúcar. Quanto é o pêssego?
+
+A lata estava amassada no formato de um pulso. Ela pôs o dinheiro no balcão. Kenta empurrou de volta. Ela empurrou de volta outra vez, e nisso também era mais forte.
+
+A policial Inagaki entrou pisando nos cacos, de prancheta. Olhou o piso, o teto, o freezer. Olhou o chinelo.
+
+**Inagaki:**
+
+— Boa noite. Houve uso de individualidade?
+
+**Annette:**
+
+— Não.
+
+**Inagaki:**
+
+— Senhorita, ele pesa quatrocentos quilos.
+
+**Annette:**
+
+— Eu não tenho individualidade. Pode olhar o meu dedinho.
+
+Inagaki procurou o campo na prancheta. Virou a página. Fazia três meses que ela virava aquela página, e o campo nunca aparecia.
+
+**Inagaki:**
+
+— Vou pôr "o meliante escorregou".
+
+**Toldo:**
+
+— Os três?
+
+**Inagaki:**
+
+— O piso tá um horror.
+
+### Celular
+
+Podia ter acabado ali. Mas do outro lado da rua morava um estudante com insônia, celular bom e janela de frente.
+
+O vídeo tinha onze segundos. Não mostrava o rosto. Mostrava uma garota de cabelo vermelho e chinelo, de costas, parando um homem de pedra com a palma da mão. No fim, dava pra ouvir a voz dela perguntando o preço do pêssego.
+
+À meia-noite, tinha oito mil visualizações.
+
+Às seis da manhã, quando Soap desceu pra regar a samambaia de Chief, tinha dois milhões e meio.
+
+**Soap:**
+
+— Annette?
+
+Ela saiu na varanda, de pijama, com a tigela de pêssego na mão.
+
+Diante do portão havia sete vans, quatro antenas, trinta câmeras e um homem de microfone cuja cabeça era um alto-falante.
+
+**Repórter:**
+
+— ELA MORA AQUI!
+
+Todas as lentes subiram ao mesmo tempo.
+
+Annette se abaixou atrás do parapeito. Não derramou a calda.
+
+**Annette:**
+
+— Ô, pai?
+
+<!-- fim do capítulo 15 -->
+
+## Capítulo 16 — Sem nome
+
+### Portão
+
+Slayer saiu de casa às seis e dez, de camiseta verde, com uma caneca. Atravessou o pátio sem correr. Quando chegou ao portão, trinta câmeras deram um passo pra trás e fingiram que tinha sido o vento.
+
+**Repórter:**
+
+— Bom dia! O senhor conhece a jovem do vídeo?
+
+**Slayer:**
+
+— Que vídeo?
+
+O repórter esticou o celular. Slayer assistiu até o fim. Assistiu de novo. No instante em que o homem de pedra parava, a boca dele se mexeu um milímetro.
+
+**Slayer:**
+
+— Pé direito muito aberto.
+
+**Repórter:**
+
+— Perdão?
+
+**Slayer:**
+
+— Nada. Não conheço.
+
+**Repórter:**
+
+— O senhor entende que ela pode ser a maior revelação do ano? As agências querem saber o nome! Três patrocinadores já ligaram pra emissora! É uma marca de pêssego!
+
+**Slayer:**
+
+— Ela quer aparecer?
+
+O repórter abriu a boca. A cabeça de alto-falante chiou de leve.
+
+**Repórter:**
+
+— Todo mundo quer aparecer.
+
+**Slayer:**
+
+— Ela tava comprando sobremesa.
+
+Bebeu um gole. Olhou, por cima da caneca, as vans em cima da calçada, a antena enganchada no varal da vizinha e um cinegrafista que tentava filmar por baixo do portão.
+
+**Slayer:**
+
+— Vocês têm dez minutos. A escola abre às sete, e as crianças passam por aí.
+
+**Repórter:**
+
+— Senhor, a rua é pública.
+
+**Slayer:**
+
+— É. — Slayer encostou o ombro no portão. — Eu também posso ficar nela.
+
+### Entrevistas
+
+Não foram embora. Espalharam-se.
+
+Cercaram Chris na padaria.
+
+**Repórter:**
+
+— O senhor mora no conjunto? Conhece a garota?
+
+**Chris:**
+
+— Eu vim buscar pão.
+
+**Repórter:**
+
+— O senhor tem braços impressionantes. É herói?
+
+**Chris:**
+
+— É muito pão.
+
+Cercaram Titus, que varria a calçada com a seriedade de quem consagra um altar.
+
+**Repórter:**
+
+— Quem é ela?
+
+**Titus:**
+
+— Uma irmã.
+
+**Repórter:**
+
+— Sua irmã?
+
+**Titus:**
+
+— De todos.
+
+**Repórter:**
+
+— Então são quantos irmãos?
+
+Titus parou a vassoura e fez a conta com honestidade. O repórter foi embora antes do fim.
+
+Cercaram a senhora Oda, que falou por quarenta minutos e deu ao caso um tufão, um carro branco e um rapaz de cabelo prateado que ela gostaria que conhecesse a sua neta. Cercaram Rokuro, que respondeu tudo com muita boa vontade até Benio passar, segurá-lo pela gola e levá-lo pra casa.
+
+**Rokuro:**
+
+— Eu não ia contar!
+
+**Benio:**
+
+— Você já tinha dito "a Annette".
+
+**Rokuro:**
+
+— Eu ia dizer "a net". A internet!
+
+Cercaram Kenta, na loja, com o piso ainda rachado. Uma repórter lhe ofereceu um envelope. Era grosso. Kenta ganhava por hora.
+
+**Kenta:**
+
+— Era uma senhora. De uns setenta anos. Bem baixinha.
+
+**Repórter:**
+
+— No vídeo é uma jovem!
+
+**Kenta:**
+
+— Deve ser o ângulo.
+
+E cercaram Wade, o que foi um erro que a imprensa daquela cidade ainda levaria anos pra compreender.
+
+**Deadpool:**
+
+— Fui eu.
+
+**Repórter:**
+
+— O senhor?
+
+**Deadpool:**
+
+— De peruca. Eu tenho pernas lindas. Quer o nome? Anota aí: Doutor Pêssego. Com dois esses. Nasci numa lata. Meus pais eram abacaxis, foi um escândalo na família...
+
+Ao meio-dia, ele ainda estava na infância.
+
+### A garota do pêssego
+
+Annette passou a manhã sentada no chão da cozinha da Dona Hanamura, longe da janela, descascando pepino.
+
+**Annette:**
+
+— Eu podia ir lá e falar. "Oi, sou eu, não quero nada." Pronto.
+
+**Dona Hanamura:**
+
+— Aí perguntam outra coisa.
+
+**Annette:**
+
+— É.
+
+Kratos descascava também. Virou um pepino na mão, procurando o lado certo.
+
+**Kratos:**
+
+— Quando descobrem o que você pode fazer, esquecem de perguntar o que você quer.
+
+Ninguém disse nada por um tempo. A faca de Annette ia e vinha.
+
+**Annette:**
+
+— Toda vez que eu entrava num lugar, os outros paravam. Antes. Sabe? Olhavam pra mim como se eu fosse a arma que alguém deixou em cima da mesa. — Ela pôs a casca na tigela. — Aqui não. O Kenta me dá bronca porque eu abro o freezer e fico pensando. A menina do segundo andar me ensinou a pular elástico. Eu sou péssima! Eu perco pra uma criança de seis anos!
+
+**Dona Hanamura:**
+
+— Eu vi. É vergonhoso.
+
+Annette riu. Depois passou as costas da mão no olho, por causa do pepino.
+
+**Annette:**
+
+— Eu só queria continuar perdendo.
+
+A porta estava encostada. Do lado de fora, no terceiro andar, Slayer estava parado com a caneca vazia na mão e um pé no ar, em cima do banquinho dos sapatos. Tinha subido pra perguntar se ela queria almoçar.
+
+Desceu sem fazer barulho.
+
+### Cuidado, piso molhado
+
+À uma da tarde, o portão se abriu.
+
+Os repórteres correram. Encontraram o Slayer, sozinho, com uma cadeira de plástico. Ele a pôs no meio da entrada e se sentou.
+
+**Slayer:**
+
+— Vou falar uma vez.
+
+Trinta microfones avançaram.
+
+**Slayer:**
+
+— Entraram três caras numa loja. Um garoto ia se machucar. Alguém não deixou. — Ele olhou de lente em lente, sem pressa. — Essa pessoa mora na rua, compra na rua e volta pra casa a pé. Não tem agência. Não tem boneco. Não quer pêssego de graça. Quer descer de chinelo sem ter trinta câmeras no portão.
+
+**Repórter:**
+
+— Mas o público tem o direito de...
+
+**Slayer:**
+
+— Você tem filha?
+
+O alto-falante não respondeu na hora.
+
+**Repórter:**
+
+— Tenho.
+
+**Slayer:**
+
+— Quantos anos?
+
+**Repórter:**
+
+— Nove.
+
+Slayer não acrescentou nada. Ficou olhando pra ele. Era um olhar comum, de um homem cansado numa cadeira de plástico, e o repórter baixou o microfone um palmo sem ter decidido fazer isso.
+
+**Repórter:**
+
+— E se a gente não sair?
+
+Um jato de água suja passou por cima do muro e acertou a van da frente.
+
+No alto da escada, Dona Hanamura abaixou o balde.
+
+**Dona Hanamura:**
+
+— EU TÔ LAVANDO A CALÇADA!
+
+O segundo balde já vinha chegando. Quem o trazia era Kratos. Atrás dele havia uma fila, muito organizada, que subia até o terceiro andar.
+
+As vans foram embora em quatro minutos. A última levou o varal.
+
+Naquela noite, o telejornal passou o vídeo outra vez. O homem do alto-falante apareceu no fim, no estúdio, com uma mancha no paletó. Disse que a identidade da jovem não tinha sido confirmada. Fez uma pausa. Disse também que o bairro parecia bem cuidado, e mudou de assunto.
+
+A história correu do jeito que essas histórias correm. Ninguém sabia o nome da garota do pêssego. Sabiam só que existia um conjunto habitacional, três ruas pra dentro da avenida, em que era melhor não entrar de sapato.
+
+Desde aquele dia, não houve mais assalto na loja da esquina.
+
+No apartamento em frente, Midoriya tinha doze páginas de anotações, um esquema da posição dos pés e uma flecha apontando pro calcanhar direito: *muito aberto?*
+
+Olhou pela janela. No pátio, sob o poste, uma garota de cabelo vermelho perdia no elástico para uma menina de seis anos.
+
+Ele olhou pro caderno e olhou pro pátio.
+
+Arrancou as doze páginas, dobrou e guardou no fundo da gaveta.
+
+<!-- fim do capítulo 16 -->
+
+## Capítulo 17 — A visita do rato
+
+### Sapato pequeno
+
+Kratos foi o primeiro a notar o sapato.
+
+Estava no patamar do terceiro andar, na fila, com a ponta pra parede. Era de couro, bem engraxado, e cabia na palma da mão dele.
+
+Ele o examinou dos dois lados e o pôs de volta no lugar. Bateu na porta do 302 com um dedo.
+
+**Dona Hanamura:**
+
+— Tá aberta! Traz mais uma almofada, que esse aí não alcança a mesa!
+
+Na almofada do Kratos, em cima de duas listas telefônicas, havia um animal branco, de terno e gravata, tomando chá. Tinha focinho, patas redondas, uma cicatriz que descia pelo olho direito e uma postura impecável.
+
+**Nezu:**
+
+— Boa tarde! O senhor deve ser o que ajuda com o telhado. Eu sou um rato, um cachorro ou um urso? Quem sabe! O que importa é que eu sou o diretor!
+
+Kratos olhou pra Dona Hanamura.
+
+**Dona Hanamura:**
+
+— Ele trouxe biscoito.
+
+Kratos foi buscar a almofada.
+
+### Cento e dezenove
+
+Quando Slayer chegou, com Price e Ghost logo atrás, os biscoitos já estavam no fim. Wade estava deitado de bruços no tatame, com o queixo nas mãos, a trinta centímetros do diretor.
+
+**Deadpool:**
+
+— Ele tem gravatinha. Slayer, *ele tem gravatinha*. Eu posso segurar ele?
+
+**Nezu:**
+
+— Não pode!
+
+**Deadpool:**
+
+— Ele fala não com uma alegria!
+
+**Slayer:**
+
+— Quem é você?
+
+**Nezu:**
+
+— Nezu, diretor da U.A. Uma escola aqui perto. Formamos heróis. — Pousou a xícara. — Desculpe vir sem avisar. Fiquei com medo de que, se eu avisasse, os senhores arrumassem a casa.
+
+**Ghost:**
+
+— E isso seria ruim?
+
+**Nezu:**
+
+— Seria uma pena. Eu gosto muito de ver uma casa desarrumada. Por exemplo: moram aqui cento e dezenove pessoas.
+
+Price não mudou de cara. A mão dele, sim, mudou de lugar.
+
+**Nezu:**
+
+— Cento e dezenove, fora a dona da casa. A administração do prédio registrou três. O consumo de água é de quarenta. O de pão é de trezentos. Os senhores têm uma nascente? Não precisa responder! Nas quintas-feiras, cento e doze pares de sapato passam por esta escada, e nenhum foi comprado neste país.
+
+Tomou um golinho.
+
+**Nezu:**
+
+— O caminhão vermelho da garagem não tem motorista. Anteontem, um gato dormiu no capô dele, e ele esperou quatro horas pra ligar o motor.
+
+Lá embaixo, muito ao longe, uma buzina pediu desculpas.
+
+**Nezu:**
+
+— E nenhum dos cento e dezenove tem individualidade registrada. *Nenhum!* Num país em que oito em cada dez têm! É a estatística mais interessante que eu vejo desde que aprendi a ler.
+
+### O que ele não disse
+
+O silêncio demorou.
+
+Ghost calculava a distância até a janela. Price calculava quanto tempo levaria pra esvaziar o bloco A sem assustar a vizinhança. Kratos contava os biscoitos e separou dois pra Dona Hanamura.
+
+Slayer se sentou. O chão rangeu. Mesmo sentado, ele precisava olhar bem pra baixo.
+
+**Slayer:**
+
+— Desde quando você sabe?
+
+**Nezu:**
+
+— Desde julho. A mocinha do pêssego. Belíssima base! O pé direito, talvez, um pouco aberto demais.
+
+Um músculo mexeu no canto da boca de Slayer.
+
+**Slayer:**
+
+— Estamos em setembro.
+
+**Nezu:**
+
+— Pois é.
+
+**Slayer:**
+
+— Dois meses. Podia ter chamado a polícia. A comissão. Os heróis da avenida.
+
+**Nezu:**
+
+— Podia!
+
+**Slayer:**
+
+— Por que não chamou?
+
+O diretor da U.A. girou a xícara no pires. Os olhos dele eram pretos e muito brilhantes, e por um momento deixaram de fazer graça.
+
+**Nezu:**
+
+— Porque em maio um caminhão desceu a ladeira na hora da saída da escola. Em junho apareceu um boneco de um herói que ninguém conhecia. Em julho um atendente de dezessete anos voltou pra casa. Em agosto a escada desta senhora ganhou um corrimão. — Inclinou a cabeça. — Eu passei o verão procurando o plano dos senhores. Sou muito bom em achar planos. Procurei de trás pra frente e de baixo pra cima.
+
+**Price:**
+
+— E achou?
+
+**Nezu:**
+
+— Achei um elefante.
+
+Ninguém riu. Wade fez força, de olhos cheios d'água.
+
+**Nezu:**
+
+— Então resolvi vir perguntar. O que é que os senhores *são*?
+
+Dona Hanamura se levantou, pegou o prato vazio e olhou pro animal de terno do mesmo jeito que olhara pro capitão dos Ultramarines.
+
+**Dona Hanamura:**
+
+— São os meus vizinhos. Quer mais chá ou não quer?
+
+O rabo do diretor, que até ali tinha ficado bem-comportado, deu uma volta.
+
+**Nezu:**
+
+— Quero, sim, senhora.
+
+### Convite
+
+Na porta, ele calçou os sapatinhos sentado no banquinho. Precisou pular pra descer.
+
+**Nezu:**
+
+— O senhor com um olho só, que conversa pela luva dos outros. Ele joga xadrez?
+
+Slayer não perguntou como ele sabia da luva.
+
+**Slayer:**
+
+— Ele ganha.
+
+**Nezu:**
+
+— Que maravilha! Faz onze anos que ninguém me ganha. O senhor acha que ele me receberia agora?
+
+**Slayer:**
+
+— Ele tá na garagem.
+
+**Nezu:**
+
+— Eu sei!
+
+Desceu a escada pelo cantinho, encostado na parede, com as mãos nas costas. Não pisou uma única vez no chão molhado.
+
+Ghost esperou o barulhinho dos sapatos sumir.
+
+**Ghost:**
+
+— Não gostei.
+
+**Slayer:**
+
+— Dele?
+
+**Ghost:**
+
+— De ele ter contado cento e dezenove. — Ghost cruzou os braços. — São cento e vinte.
+
+Slayer olhou pra ele.
+
+**Ghost:**
+
+— Ele não me achou.
+
+Do pé da escada, três andares abaixo, subiu uma voz muito alegre.
+
+**Nezu:**
+
+— O SENHOR ESTAVA NO TELHADO DO BLOCO C! EU NÃO QUIS SER INDELICADO!
+
+<!-- fim do capítulo 17 -->
+
+## Capítulo 18 — Chá e xadrez
+
+### Subsolo dois
+
+Shockwave ocupava o fundo da garagem inteiro. Sentado no chão, com as costas na parede, ainda tocava o teto com a antena. O olho roxo iluminava as vagas numeradas, os canos e um tabuleiro de xadrez comum, posto em cima de um caixote de tangerinas.
+
+Annette estava sentada ao lado do caixote. Tinha sido convocada como mão. As dele eram maiores do que a mesa.
+
+**Nezu:**
+
+— Que belo subsolo!
+
+Subiu no capô da ambulância estacionada em frente, sentou e ajeitou a gravata. A ambulância acendeu os faróis baixos, por gentileza.
+
+**Nezu:**
+
+— Obrigado! Brancas ou pretas?
+
+**Shockwave:**
+
+— É irrelevante.
+
+**Nezu:**
+
+— Então eu começo. Quem começa costuma ser mais observado.
+
+Annette moveu o peão dele. Olhou de um pro outro. Um era do tamanho da mão dela, o outro mal cabia no prédio, e nenhum dos dois piscava.
+
+Ela se arrependeu de não ter trazido pipoca.
+
+### Mentiras educadas
+
+**Nezu:**
+
+— Os senhores vieram de longe?
+
+**Shockwave:**
+
+— Do interior. Peão, casa cinco.
+
+**Nezu:**
+
+— Qual interior?
+
+**Shockwave:**
+
+— Um bastante interno.
+
+O bispo de Nezu saiu.
+
+**Nezu:**
+
+— E o senhor trabalha com quê?
+
+**Shockwave:**
+
+— Manutenção predial.
+
+**Nezu:**
+
+— Ah! Então foi o senhor que consertou o elevador. Agora ele aguenta onze toneladas. É um prédio de quatro andares.
+
+**Shockwave:**
+
+— Os moradores possuem samambaias pesadas. Cavalo.
+
+Annette mordeu a parte de dentro da bochecha.
+
+**Shockwave:**
+
+— E a sua instituição? Li que forma quarenta heróis por ano.
+
+**Nezu:**
+
+— Modestamente!
+
+**Shockwave:**
+
+— Que possui muros de doze metros, sensores sísmicos, barreiras automáticas e um dos maiores orçamentos do país.
+
+**Nezu:**
+
+— As crianças correm muito no recreio. Bispo, por favor, minha querida.
+
+As peças foram caindo. Annette jogava razoavelmente bem, e na décima quinta jogada parou de entender o que estava acontecendo. Na vigésima, percebeu que os dois não olhavam mais pro tabuleiro. Continuavam ditando os lances, sem errar uma casa, com os olhos um no outro.
+
+### Dois fios soltos
+
+**Shockwave:**
+
+— Encontrei uma anomalia nos dados públicos deste país. Talvez o senhor possa esclarecer.
+
+**Nezu:**
+
+— Adoro anomalias!
+
+**Shockwave:**
+
+— O herói número um atuava em média onze horas por dia, há seis anos. Há três, atuava seis. Neste mês, a média foi inferior a quatro. As aparições são anunciadas como espontâneas. Contudo, terminam sempre antes do mesmo limite. Torre, casa sete.
+
+A xícara do diretor, que subia, não chegou à boca.
+
+Foi por menos de um segundo. Num rosto coberto de pelo, quase não dava pra ver. Mas a garagem inteira ouviu a porcelana encostar de volta no pires.
+
+**Nezu:**
+
+— Ele está ficando mais eficiente.
+
+**Shockwave:**
+
+— É uma hipótese.
+
+**Nezu:**
+
+— É, não é?
+
+O olho roxo diminuiu a luz. Shockwave ficou calado pelo tempo exato que Annette levava pra respirar três vezes. Ela o conhecia. Ele tinha a resposta inteira ali, com gráfico, legenda e margem de erro. Tinha tudo pra apertar.
+
+**Shockwave:**
+
+— Retiro a pergunta.
+
+Annette virou a cabeça.
+
+**Nezu:**
+
+— Por quê?
+
+**Shockwave:**
+
+— O comandante deu uma ordem a respeito desse homem. — A antena abaixou um pouco. — E a sua xícara me pareceu uma resposta sincera. Eu não havia oferecido nenhuma em troca.
+
+O diretor pousou o pires no capô. Demorou a escolher o lance seguinte. Era a primeira vez que demorava.
+
+**Nezu:**
+
+— Então vou retirar uma também. Eu ia perguntar de que *planeta* é o interior.
+
+### Laboratório
+
+O jogo já tinha poucas peças quando Nezu passou a pata pela cicatriz. Fez isso distraído, como quem confere se a porta está trancada.
+
+**Nezu:**
+
+— Sabe, a minha individualidade é a inteligência. É raro um animal ter uma. Quando descobriram, pessoas de jaleco ficaram muito interessadas.
+
+Continuava com a voz alegre. Só que agora ela parecia uma roupa que ele tinha vestido por cima.
+
+**Nezu:**
+
+— Elas também gostavam de tabuleiros. De labirintos. Anotavam tudo. Eram bastante educadas! Uma delas me chamava de "meu querido".
+
+Annette se lembrou de um médico redondo e de uma radiografia. Esfregou a palma da mão no joelho.
+
+**Shockwave:**
+
+— Quanto tempo?
+
+**Nezu:**
+
+— O suficiente pra eu aprender a abrir a gaiola.
+
+Na parede do fundo, um cano pingava. Shockwave inclinou o corpo pra frente, com muito cuidado, porque o teto era baixo. O olho enorme parou perto do diretor.
+
+**Shockwave:**
+
+— Eu já estive do outro lado dessa mesa. Com o jaleco. Por muitos séculos.
+
+Annette prendeu a respiração. Aquilo ele não contava. Nem pra ela, que sabia.
+
+**Shockwave:**
+
+— Informo porque o senhor chegaria à conclusão sozinho, e eu prefiro que ouça de mim. Não faço mais isso. Não fui obrigado a parar. Alguém me pediu ajuda numa tarde, e eu notei que gostava mais disso.
+
+Nezu olhou pro olho dele. Olhou por muito tempo.
+
+Depois estendeu a pata e, pela primeira vez, moveu uma peça ele mesmo.
+
+**Nezu:**
+
+— Xeque.
+
+**Shockwave:**
+
+— Inteligente.
+
+**Nezu:**
+
+— O senhor me deixou uma saída na jogada doze.
+
+**Shockwave:**
+
+— E o senhor não a usou.
+
+**Nezu:**
+
+— Fiquei curioso pra saber por quê!
+
+**Shockwave:**
+
+— Rei, casa um.
+
+Annette moveu o rei. Esperou. Os dois continuaram parados.
+
+**Annette:**
+
+— Quem ganhou?
+
+**Shockwave:**
+
+— Ninguém. Podemos repetir estes lances até o fim do universo.
+
+**Nezu:**
+
+— Empate! — O rabo dele dava voltas. — Onze anos! Eu tinha esquecido como é bom! Quinta-feira?
+
+**Shockwave:**
+
+— Quinta-feira é dia de peixe. Sexta.
+
+**Nezu:**
+
+— Sexta!
+
+Ao descer do capô, o diretor agradeceu à ambulância. Na rampa, voltou-se.
+
+**Nezu:**
+
+— O senhor mentiu dezessete vezes.
+
+**Shockwave:**
+
+— O senhor, dezenove.
+
+**Nezu:**
+
+— Que tarde agradável.
+
+<!-- fim do capítulo 18 -->
+
+## Capítulo 19 — O que cada um quer
+
+### Elefante
+
+O diretor não foi embora.
+
+Slayer o encontrou à noite, sentado na cabeça do elefante, com as pernas balançando. Dali se via o pátio inteiro. Alguém tinha estendido uma rede entre dois postes. Ninguém tinha avisado aos vizinhos que o vôlei era só da Baluarte, porque não era. Jogavam Dante, Lenka, a mãe do Kenta, três crianças e Toldo, que era imbatível no bloqueio.
+
+**Nezu:**
+
+— O senhor não veio pra me ganhar no xadrez.
+
+**Slayer:**
+
+— Não sei jogar.
+
+**Nezu:**
+
+— Que alívio.
+
+Slayer se encostou na tromba. Os dois ficaram com os olhos quase da mesma altura.
+
+**Slayer:**
+
+— O que você quer?
+
+**Nezu:**
+
+— Direto! Muito bem. — O diretor juntou as patas. — Em abril, uma galeria pegou fogo. Quatro heróis formados estavam diante de um garoto que sufocava. Eu li o relatório. Era correto. Cada um explicou por que o próprio poder não servia praquilo.
+
+Slayer não disse nada. A bola passou por cima da rede.
+
+**Nezu:**
+
+— Dois deles estudaram comigo.
+
+Falou com a mesma voz de sempre, só que mais baixo.
+
+**Nezu:**
+
+— Eram ótimos alunos. Eu ensinei os dois a vencer. Ensinei a calcular, a esperar reforço, a não atrapalhar o colega. Está tudo certo! Eu ensinaria de novo! E então um menino sem poder nenhum correu e jogou uma mochila.
+
+**Slayer:**
+
+— Eu vi.
+
+**Nezu:**
+
+— Eu sei que viu. O senhor aparece na foto. — Fez uma pausa. — O senhor estava com um pé no ar.
+
+### Os que já voltaram
+
+Lenka cortou a bola na linha. Uma das crianças gritou que tinha sido fora. Dante jurou que tinha sido dentro, embora fosse do time dela.
+
+**Nezu:**
+
+— Os meus alunos têm quinze anos. Querem ser o número um. Conhecem heróis pela televisão, onde a luta dura três minutos e o herói acena no fim. Nenhum deles nunca viu alguém voltar pra casa *depois*.
+
+Apontou com o focinho.
+
+**Nezu:**
+
+— Aquele rapaz de cabelo branco. Ele ri o tempo todo. De quinze em quinze minutos ele conta onde está cada pessoa do pátio. Aquele ali, de barba, com o chapéu, consertou o rádio de um herói em vez de ensinar o herói. A senhora do 302 me contou que o homem enorme de barba tira os sapatos.
+
+**Slayer:**
+
+— E daí?
+
+**Nezu:**
+
+— E daí que eu tenho uma escola cheia de professores que sabem lutar. O que eu não tenho é gente que esteve numa guerra e ainda joga vôlei.
+
+Slayer passou a língua por dentro da bochecha. Procurava a armadilha. Tinha passado o dia inteiro procurando.
+
+**Slayer:**
+
+— Você quer que a gente dê aula.
+
+**Nezu:**
+
+— Não! Que horror. — O diretor pareceu ofendido. — Eu quero que os senhores *assistam*. Sentados. De carteira, lápis e lição de casa. Quero que uma menina de quinze anos olhe pro lado, no pior dia da vida dela, e veja alguém que já teve um pior.
+
+### A outra metade
+
+**Slayer:**
+
+— E se eu disser não?
+
+**Nezu:**
+
+— Volto na sexta, pro xadrez.
+
+**Slayer:**
+
+— Só isso?
+
+**Nezu:**
+
+— Só isso. Eu passei a infância numa gaiola, senhor Slayer. Não ponho ninguém numa.
+
+A bola escapou da quadra, quicou duas vezes e veio parar no pé de Slayer. Ele a pegou. Ficou com ela na mão. Do outro lado da rede, três crianças pulavam, pedindo.
+
+Ele jogou de volta, devagarinho.
+
+**Slayer:**
+
+— Quinze anos.
+
+**Nezu:**
+
+— Alguns fazem dezesseis no primeiro semestre.
+
+**Slayer:**
+
+— E o que você ensina pra eles?
+
+**Nezu:**
+
+— Resgate, combate, legislação, matemática...
+
+**Slayer:**
+
+— Segurar um prédio.
+
+O diretor inclinou a cabeça.
+
+**Slayer:**
+
+— Um dia um prédio cai em cima de um desses moleques, e tem gente embaixo. Todo mundo vai olhar pra ele, porque ele tá de capa. — Slayer falava com os olhos na rede. — Quem ensina isso? Quem fica do lado quando ele não aguenta?
+
+**Nezu:**
+
+— Um homem chamado Aizawa. No ano passado, ele expulsou uma turma inteira.
+
+**Slayer:**
+
+— Por quê?
+
+**Nezu:**
+
+— Porque eles não aguentariam. Ele não dorme direito desde então. Acha que eu não percebi.
+
+Slayer ficou um bom tempo calado. A lua tinha subido por trás do bloco C. Na janela do prédio em frente, a luz do quarto do garoto continuava acesa, e uma sombra magra subia e descia, contando flexões. Parou na trinta e um. Caiu. Recomeçou.
+
+**Slayer:**
+
+— Aquele ali vai tentar entrar?
+
+**Nezu:**
+
+— Eu não comento sobre candidatos.
+
+**Slayer:**
+
+— Ele tem poder?
+
+**Nezu:**
+
+— No papel, não. — Os olhos pretos brilharam. — Mas eu li o relatório, e um papel não me impressiona.
+
+**Slayer:**
+
+— Eu quero ver esse Aizawa.
+
+**Nezu:**
+
+— Isso é um sim?
+
+De algum lugar atrás do escorrega, uma voz abafada sussurrou:
+
+**Deadpool:**
+
+— *É a cara do sim. É a cara do sim. Eu conheço essa cara.*
+
+### Condições
+
+Fecharam às onze da noite, de pé, no portão. Price anotava. Era obrigado a se curvar pra ouvir uma das partes.
+
+**Price:**
+
+— Nada de documento falso.
+
+**Nezu:**
+
+— De acordo! Vou criar um programa de formação tardia, pra adultos que nunca tiraram licença. Será verdade. Eu crio amanhã.
+
+**Price:**
+
+— Ninguém pergunta de onde a gente veio.
+
+**Nezu:**
+
+— *Eu* não pergunto. Os alunos têm quinze anos. Boa sorte.
+
+**Price:**
+
+— Vocês não gravam, não medem e não tiram sangue.
+
+O focinho do diretor ficou muito sério.
+
+**Nezu:**
+
+— Ninguém tira sangue de ninguém na minha escola sem que a pessoa queira. Escreva isso primeiro.
+
+Price riscou a linha e a escreveu no alto.
+
+**Slayer:**
+
+— E o Aizawa?
+
+**Nezu:**
+
+— O que tem ele?
+
+**Slayer:**
+
+— Você vai contar pra ele?
+
+**Nezu:**
+
+— Vou contar que são adultos e que são meus convidados. O resto eu gostaria que ele descobrisse. — O rabinho deu uma volta. — Faz um ano que nada tira aquele homem do saco de dormir.
+
+Slayer estendeu a mão. O diretor pôs a dele em cima. Parecia um botão de camisa.
+
+**Nezu:**
+
+— Quantos virão?
+
+**Slayer:**
+
+— Vou perguntar quem quer.
+
+**Nezu:**
+
+— E quem o senhor acha que vai querer?
+
+Slayer se virou.
+
+O vôlei tinha parado. Havia gente nas varandas, na escada, em cima do muro. Soap fingia regar uma planta de plástico. Chief segurava uma bicicleta que já tinha consertado na semana anterior. No telhado do bloco A, Vergil virou uma página no escuro.
+
+Atrás do elefante, uma mão vermelha estava levantada até onde o braço alcançava.
+
+**Slayer:**
+
+— Vai precisar de mais cadeira.
+
+<!-- fim do capítulo 19 -->
+
+## Capítulo 20 — Quarenta e uma carteiras
+
+### Parede
+
+Em janeiro, o Nezu mandou derrubar uma parede da U.A.
+
+Shota Aizawa soube disso às sete da manhã, dentro do saco de dormir, quando a parede caiu.
+
+Saiu pela metade. Uma nuvem de gesso atravessava o corredor. Dois operários carregavam o que tinha sido a divisória entre a sala 1-A e o depósito de mapas. No meio da poeira, de capacete amarelo do tamanho de uma tigela, estava o diretor.
+
+**Aizawa:**
+
+— Por quê?
+
+**Nezu:**
+
+— Acústica!
+
+Aizawa contou as carteiras empilhadas no corredor. Fez isso sem querer. Contava tudo.
+
+**Aizawa:**
+
+— São quarenta e uma.
+
+**Nezu:**
+
+— São!
+
+**Aizawa:**
+
+— A turma tem vinte alunos.
+
+**Nezu:**
+
+— Você recebeu o memorando sobre o programa de formação tardia?
+
+**Aizawa:**
+
+— Tem uma linha.
+
+**Nezu:**
+
+— É um bom resumo!
+
+**Aizawa:**
+
+— "Vinte e um adultos assistirão às aulas da 1-A." Quem são?
+
+**Nezu:**
+
+— Convidados meus.
+
+**Aizawa:**
+
+— Quais são as individualidades?
+
+O diretor da U.A. endireitou o capacetinho. Aizawa trabalhava com ele havia tempo suficiente pra reconhecer aquele sorriso. Era o mesmo do dia em que tinham trancado o corpo docente inteiro num labirinto, "pra aproximar o pessoal".
+
+**Nezu:**
+
+— O formulário está em branco. Achei que você ia gostar de preencher.
+
+Aizawa olhou a cadeira do canto. Era diferente das outras. Tinha pernas de viga e estava parafusada no chão.
+
+Voltou pra dentro do saco de dormir e fechou o zíper até o nariz. Não dormiu.
+
+### A lista
+
+Naquela noite, o conjunto inteiro estava no pátio, em volta do elefante. Fazia dois graus. Dona Hanamura tinha posto uma panela de sopa em cima de um tambor, e Kratos servia.
+
+Slayer desdobrou uma folha.
+
+**Slayer:**
+
+— Quem eu chamar vai. Quem mudar de ideia fala agora. São três anos de carteira, e eu não vou buscar ninguém na diretoria.
+
+**Soap:**
+
+— Isso foi pra mim?
+
+**Slayer:**
+
+— Chief.
+
+**Chief:**
+
+— Presente.
+
+**Slayer:**
+
+— Ainda não é a chamada.
+
+**Chief:**
+
+— Estou treinando.
+
+**Slayer:**
+
+— Jin-Woo. Shirou. Saber.
+
+Jin-Woo levantou a mão sem abrir os olhos. Saber ergueu a tigela de sopa vazia. Shirou, ao lado dela, já segurava a cheia.
+
+**Saber:**
+
+— A escola tem refeitório?
+
+**Slayer:**
+
+— Tem. O cozinheiro é herói.
+
+**Saber:**
+
+— Então está decidido.
+
+**Slayer:**
+
+— Dante. Vergil.
+
+**Dante:**
+
+— A gente vai sentar junto?
+
+**Vergil:**
+
+— Não.
+
+**Slayer:**
+
+— Price, Soap, Ghost. Chris. Leon. Wesker.
+
+Wesker ajustou os óculos escuros. Era noite fechada.
+
+**Wesker:**
+
+— Uma sala de aula com vinte mutações hereditárias distintas. Vou me comportar.
+
+**Chris:**
+
+— Vai mesmo. Eu sento atrás de você.
+
+**Slayer:**
+
+— Rokuro e Benio.
+
+**Rokuro:**
+
+— A gente é casado. Isso não é estranho? Numa turma de quinze anos?
+
+**Benio:**
+
+— Você repetiu o segundo ano.
+
+**Rokuro:**
+
+— Uma vez!
+
+**Slayer:**
+
+— Lindow. Lenka.
+
+**Lindow:**
+
+— Eu achei que ia só levar o moleque na porta.
+
+**Lenka:**
+
+— Eu tenho filho, Lindow.
+
+**Lindow:**
+
+— Moleque é estado de espírito.
+
+Slayer virou a folha. Annette, sentada na barriga do elefante com Arthur e Sylvie, tomava a sopa na tampa da panela.
+
+**Slayer:**
+
+— Vocês dois não pediram.
+
+**Arthur:**
+
+— Eu já fui à escola em três mundos.
+
+*E foi expulso de um*, lembrou Sylvie.
+
+*Aquilo foi política.*
+
+**Annette:**
+
+— Eu tenho um campeonato de elástico em março, pai.
+
+Slayer assentiu com a gravidade que o assunto merecia.
+
+### Meia colher de açúcar
+
+Os três nomes seguintes, ele tinha ido buscar em Tóquio na quarta-feira.
+
+O :re estava fechando. Uma neve fina derretia na calçada. Atrás do balcão, Arata cortava uma maçã em forma de coelho e a mostrava, muito sério, pra uma pessoa de três meses que dormia num cesto. A pessoa se chamava Ichika. Tinha uma quantidade absurda de cabelo.
+
+**Arata:**
+
+— Ela ainda não tem dente. Mas é bom ir acostumando a vista.
+
+Touka enxugava a mesma xícara fazia cinco minutos.
+
+**Touka:**
+
+— Eu larguei o colégio no meio. Eu tinha prova de japonês clássico na segunda.
+
+**Slayer:**
+
+— Não precisa ir.
+
+**Touka:**
+
+— Eu sei que não precisa. — Pôs a xícara no lugar. — Escola de herói. De uniforme. Eu passei a vida inteira aprendendo a não deixar ninguém reparar em mim numa sala de aula. Sabe como é? Fingir que o almoço tá gostoso. Ir vomitar no banheiro. Rir na hora certa.
+
+Ken estava sentado junto do cesto, com um livro aberto. Tinha parado de ler.
+
+**Touka:**
+
+— Lá metade da turma tem rabo.
+
+**Slayer:**
+
+— Uma delas é rosa. Inteira. Vi na lista do Nezu.
+
+Touka riu. Riu e em seguida pôs a mão na boca, porque não era só riso. Olhou pro cesto.
+
+**Touka:**
+
+— Ela mama de três em três horas.
+
+**Arata:**
+
+— E eu acordo às cinco desde antes de você nascer. A passagem fica nos fundos, do lado da geladeira. Você atravessa no intervalo. — O velho girou o coelho de maçã. — Eu perdi a sua formatura, Touka. Deixa eu ver uma.
+
+Ela não respondeu. Deu a volta no balcão e encostou a testa no ombro do pai. Ficou assim um tempo. O coelho escapou do prato, e Ken o pegou antes que caísse.
+
+**Slayer:**
+
+— E você?
+
+**Kaneki:**
+
+— O garoto vai estar lá?
+
+**Slayer:**
+
+— Vai tentar entrar.
+
+**Kaneki:**
+
+— Ele já sabe que é capaz?
+
+**Slayer:**
+
+— Não.
+
+Ken fechou o livro com o dedo dentro.
+
+**Kaneki:**
+
+— Então eu quero estar sentado quando ele chegar.
+
+No fundo da loja, Arima podava um bonsai com uma tesourinha. Não tinha se virado nenhuma vez.
+
+**Arima:**
+
+— A que horas começa a primeira aula?
+
+**Slayer:**
+
+— Oito e vinte e cinco.
+
+A tesoura parou.
+
+**Arima:**
+
+— Depois das dez.
+
+**Slayer:**
+
+— Já tá escrito.
+
+### O último nome
+
+De volta ao pátio, a sopa estava no fim. Slayer dobrou a folha.
+
+**Slayer:**
+
+— Kratos vai de inspetor. O diretor pediu. Vocês correm no corredor, vocês se entendem com ele.
+
+Kratos pôs a concha na panela. Metade da Baluarte resolveu, naquele momento, nunca correr num corredor.
+
+**Slayer:**
+
+— É isso.
+
+Guardou a folha no bolso.
+
+Ninguém se mexeu. Todos olharam pro lado do escorrega, onde Wade estava de pé, com uma mochila nas costas. Era rosa. Tinha um unicórnio, uma lancheira presa com mosquetão e três canetas de cheiro no bolso da frente. As alças estavam apertadas demais. Ele devia ter posto aquilo antes do jantar.
+
+Não tinha feito piada nenhuma na última meia hora. Vinha daí o silêncio.
+
+**Deadpool:**
+
+— Tudo bem. — A voz saiu fina. — Eu entendo. São crianças. Eu sou eu. Eu teria um pé atrás comigo também. Eu só... eu já tinha encapado os cadernos.
+
+Slayer coçou o queixo.
+
+**Slayer:**
+
+— Quantas pessoas eu chamei?
+
+**Price:**
+
+— Vinte. Com você.
+
+**Slayer:**
+
+— E quantas carteiras o rato comprou?
+
+Price não precisou olhar a prancheta.
+
+**Price:**
+
+— Vinte e uma. Fora as das crianças.
+
+Slayer tirou do bolso a folha dobrada e a entregou a Wade.
+
+Embaixo de tudo, no espaço que sobrara, havia uma linha escrita em outra letra, pequena e redonda, de quem segura a caneta com uma pata: *Wilson, Wade. Se ele prometer não segurar o diretor.*
+
+Wade leu. Leu de novo. O papel começou a tremer.
+
+**Deadpool:**
+
+— Eu... — Levantou a máscara até o nariz. Baixou. — Slayer, eu prometo. Eu prometo pela alma do Doutor Pêssego.
+
+**Slayer:**
+
+— Você senta do meu lado.
+
+**Deadpool:**
+
+— *EU SENTO DO LADO DELE!*
+
+As luzes do prédio em frente se acenderam, uma por uma. Numa das janelas, Inko Midoriya sorriu, balançou a cabeça e fechou a cortina.
+
+Na janela ao lado, não havia ninguém. A cama estava feita, com um caderno em cima, aberto no calendário de fevereiro. O dia vinte e seis tinha um círculo vermelho.
+
+Às nove da noite, com dois graus, o dono do quarto ainda estava na praia. Tinha parado de sentir os dedos por volta das oito. Restavam um carro sem portas, um fogão e o piano.
+
+Na ponta da areia clara, em cima de uma garrafa térmica que alguém deixara ali, havia um bilhete. A letra era do vizinho do bloco A.
+
+*O carro, puxa pela frente. O motor fica desse lado.*
+
+<!-- fim do capítulo 20 -->
