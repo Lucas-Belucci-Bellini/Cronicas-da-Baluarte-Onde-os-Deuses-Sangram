@@ -4,9 +4,9 @@
       "id": "cronicas-da-baluarte",
       "titulo": "Crônicas da Baluarte: Onde os Deuses Sangram",
       "original": "originais/Crônicas de Baluarte_ Onde os Deuses Sangram.md.md",
-      "bytes": 13687479,
-      "linhas": 281865,
-      "sha256": "f88d3470d4b6e78af05273e64f5ff5d784f2294abc5d851c3f185642c47c6647",
+      "bytes": 13751129,
+      "linhas": 283431,
+      "sha256": "64d80904735be708f6b83868d3ff55151f7f946687a91f9c83012e0bf661470b",
       "partes": [
         {
           "arquivo": "01-a-chegada-do-caos.md",
@@ -8751,10 +8751,10 @@
         {
           "arquivo": "27-entre-humanos-e-monstros.md",
           "titulo": "Entre Humanos e Monstros",
-          "bytes": 678694,
-          "linhas": 20521,
+          "bytes": 692901,
+          "linhas": 20909,
           "linha_inicial": 210101,
-          "sha256": "5c471fb134405c3e4a3365149a8642377ce57e3e528baa0812af94d25b701714",
+          "sha256": "e7e898630c9a2485c302e8b00df679ad433329be371e1f77772e2ebf95590822",
           "extra": false,
           "capitulos": [
             {
@@ -9024,37 +9024,37 @@
             {
               "t": "Capítulo 45 — Ryoko",
               "n": "45",
-              "p": 1197,
+              "p": 1375,
               "x": false
             },
             {
               "t": "Capítulo 46 — Kratos",
               "n": "46",
-              "p": 1401,
+              "p": 2792,
               "x": false
             },
             {
               "t": "Capítulo 47 — O fim de Kureo Mado",
               "n": "47",
-              "p": 1680,
+              "p": 1784,
               "x": false
             },
             {
               "t": "Capítulo 48 — O investigador solitário",
               "n": "48",
-              "p": 1308,
+              "p": 1977,
               "x": false
             },
             {
               "t": "Capítulo 49 — Uma conversa com Slayer",
               "n": "49",
-              "p": 1646,
+              "p": 1655,
               "x": false
             },
             {
               "t": "Capítulo 50 — Annette",
               "n": "50",
-              "p": 1755,
+              "p": 1766,
               "x": false
             },
             {
@@ -9102,7 +9102,7 @@
             {
               "t": "Capítulo 58 — A opinião de Touka",
               "n": "58",
-              "p": 1455,
+              "p": 1461,
               "x": false
             },
             {
@@ -9114,7 +9114,7 @@
             {
               "t": "Capítulo 60 — Aquilo que permanece",
               "n": "60",
-              "p": 1444,
+              "p": 1507,
               "x": false
             },
             {
@@ -9138,7 +9138,7 @@
             {
               "t": "Capítulo 64 — O nome Yamori",
               "n": "64",
-              "p": 848,
+              "p": 857,
               "x": false
             },
             {
@@ -9150,7 +9150,7 @@
             {
               "t": "Capítulo 66 — A cidade em tensão",
               "n": "66",
-              "p": 991,
+              "p": 999,
               "x": false
             },
             {
@@ -9168,7 +9168,7 @@
             {
               "t": "Capítulo 69 — A ausência",
               "n": "69",
-              "p": 891,
+              "p": 913,
               "x": false
             },
             {
@@ -9180,7 +9180,7 @@
             {
               "t": "Capítulo 71 — A crise interior",
               "n": "71",
-              "p": 925,
+              "p": 932,
               "x": false
             },
             {
@@ -9258,7 +9258,7 @@
             {
               "t": "Capítulo 84 — A casa permanece",
               "n": "84",
-              "p": 1002,
+              "p": 1017,
               "x": false
             },
             {
@@ -9272,10 +9272,10 @@
         {
           "arquivo": "28-a-ruptura.md",
           "titulo": "A Ruptura",
-          "bytes": 708047,
-          "linhas": 19955,
-          "linha_inicial": 230622,
-          "sha256": "dbf5b841a3986a120c43d99e4dd9f6d954f840ecc8c69f0a50c6a968ee5021e3",
+          "bytes": 709792,
+          "linhas": 19987,
+          "linha_inicial": 231010,
+          "sha256": "a6d268a61909031b3d5ff66067b33f54d506db2a280b74e06cf4bc1b127afb9f",
           "extra": false,
           "capitulos": [
             {
@@ -9311,7 +9311,7 @@
             {
               "t": "Capítulo 6 — O que a Hinami quer aprender",
               "n": "6",
-              "p": 684,
+              "p": 848,
               "x": false
             },
             {
@@ -9347,7 +9347,7 @@
             {
               "t": "Capítulo 12 — Os quatro",
               "n": "12",
-              "p": 924,
+              "p": 995,
               "x": false
             },
             {
@@ -9407,7 +9407,7 @@
             {
               "t": "Capítulo 22 — Hetare",
               "n": "22",
-              "p": 884,
+              "p": 889,
               "x": false
             },
             {
@@ -9767,13 +9767,13 @@
             {
               "t": "Capítulo 82 — A conversa longa",
               "n": "82",
-              "p": 666,
+              "p": 662,
               "x": false
             },
             {
               "t": "Capítulo 83 — Uma história velha, parte dois",
               "n": "83",
-              "p": 677,
+              "p": 690,
               "x": false
             },
             {
@@ -9791,7 +9791,7 @@
             {
               "t": "Capítulo 86 — O que o Amon contou",
               "n": "86",
-              "p": 678,
+              "p": 737,
               "x": false
             },
             {
@@ -9857,19 +9857,19 @@
             {
               "t": "Capítulo 97 — A escolha da casa",
               "n": "97",
-              "p": 758,
+              "p": 764,
               "x": false
             },
             {
               "t": "Capítulo 98 — Fechado para reforma",
               "n": "98",
-              "p": 643,
+              "p": 651,
               "x": false
             },
             {
               "t": "Capítulo 99 — Os palhaços querem ingresso",
               "n": "99",
-              "p": 391,
+              "p": 388,
               "x": false
             },
             {
@@ -9985,10 +9985,10 @@
         {
           "arquivo": "29-identidades-divididas.md",
           "titulo": "Identidades Divididas",
-          "bytes": 167311,
-          "linhas": 5695,
-          "linha_inicial": 250577,
-          "sha256": "f571f7660f2639c7d4f29f7ff2183229a77e92af7fc4ec6d4fbeb9ff4e3860c3",
+          "bytes": 168111,
+          "linhas": 5713,
+          "linha_inicial": 250997,
+          "sha256": "6dea5fd73ada6cd7fa2a3b9c3805304313745a6d9dbbde914c65ed48f9a3a932",
           "extra": false,
           "capitulos": [
             {
@@ -10120,7 +10120,7 @@
             {
               "t": "Capítulo 22 — Dezoito dias",
               "n": "22",
-              "p": 718,
+              "p": 719,
               "x": false
             },
             {
@@ -10156,7 +10156,7 @@
             {
               "t": "Capítulo 28 — Do outro lado da porta",
               "n": "28",
-              "p": 922,
+              "p": 1026,
               "x": false
             },
             {
@@ -10216,7 +10216,7 @@
             {
               "t": "Capítulo 38 — Uma mesa para dois",
               "n": "38",
-              "p": 525,
+              "p": 524,
               "x": false
             },
             {
@@ -10288,7 +10288,7 @@
             {
               "t": "Capítulo 50 — A outra chave",
               "n": "50",
-              "p": 1473,
+              "p": 1513,
               "x": false
             }
           ]
@@ -10296,46 +10296,46 @@
         {
           "arquivo": "30-um-novo-mundo.md",
           "titulo": "Um Novo Mundo",
-          "bytes": 958562,
-          "linhas": 25594,
-          "linha_inicial": 256272,
-          "sha256": "85e912d9245459d8cc7a145d74e5baca522fd709418ac545bbeb9e88930ad5a6",
+          "bytes": 1005460,
+          "linhas": 26722,
+          "linha_inicial": 256710,
+          "sha256": "7512d300085d5f2d2764329c2cac7ebefae1f3e672820992a2cec3e61b8911e1",
           "extra": false,
           "capitulos": [
             {
               "t": "Capítulo 1 — O primeiro verso",
               "n": "1",
-              "p": 1441,
+              "p": 1573,
               "x": false
             },
             {
               "t": "Capítulo 2 — O primeiro pedido",
               "n": "2",
-              "p": 983,
+              "p": 1304,
               "x": false
             },
             {
               "t": "Capítulo 3 — A rua no verso",
               "n": "3",
-              "p": 1416,
+              "p": 1409,
               "x": false
             },
             {
               "t": "Capítulo 4 — Quatro lugares à mesa",
               "n": "4",
-              "p": 1361,
+              "p": 1398,
               "x": false
             },
             {
               "t": "Capítulo 5 — Papel azul",
               "n": "5",
-              "p": 1250,
+              "p": 1249,
               "x": false
             },
             {
               "t": "Capítulo 6 — Quantas cópias?",
               "n": "6",
-              "p": 1568,
+              "p": 1775,
               "x": false
             },
             {
@@ -10353,7 +10353,7 @@
             {
               "t": "Capítulo 9 — O pacote de Shiono",
               "n": "9",
-              "p": 1656,
+              "p": 1666,
               "x": false
             },
             {
@@ -10383,7 +10383,7 @@
             {
               "t": "Capítulo 14 — O visitante seguinte",
               "n": "14",
-              "p": 1443,
+              "p": 1517,
               "x": false
             },
             {
@@ -10395,7 +10395,7 @@
             {
               "t": "Capítulo 16 — O acordo de Ayato",
               "n": "16",
-              "p": 1590,
+              "p": 1614,
               "x": false
             },
             {
@@ -10413,13 +10413,13 @@
             {
               "t": "Capítulo 19 — A primeira chamada",
               "n": "19",
-              "p": 1354,
+              "p": 1377,
               "x": false
             },
             {
               "t": "Capítulo 20 — Antes de clarear",
               "n": "20",
-              "p": 1306,
+              "p": 2966,
               "x": false
             },
             {
@@ -10431,13 +10431,13 @@
             {
               "t": "Capítulo 22 — A promessa",
               "n": "22",
-              "p": 1010,
+              "p": 1297,
               "x": false
             },
             {
               "t": "Capítulo 23 — A caixa de morangos",
               "n": "23",
-              "p": 1459,
+              "p": 4244,
               "x": false
             },
             {
@@ -10449,49 +10449,49 @@
             {
               "t": "Capítulo 25 — Quem puder, responda",
               "n": "25",
-              "p": 1012,
+              "p": 2196,
               "x": false
             },
             {
               "t": "Capítulo 26 — A voz do prédio três",
               "n": "26",
-              "p": 1420,
+              "p": 1581,
               "x": false
             },
             {
               "t": "Capítulo 27 — A parede canta",
               "n": "27",
-              "p": 1713,
+              "p": 1839,
               "x": false
             },
             {
               "t": "Capítulo 28 — A segunda via",
               "n": "28",
-              "p": 1760,
+              "p": 1748,
               "x": false
             },
             {
               "t": "Capítulo 29 — O lugar de Mutsuki",
               "n": "29",
-              "p": 2235,
+              "p": 2251,
               "x": false
             },
             {
               "t": "Capítulo 30 — O que a irmã ouve",
               "n": "30",
-              "p": 2031,
+              "p": 2058,
               "x": false
             },
             {
               "t": "Capítulo 31 — Reconhecimento",
               "n": "31",
-              "p": 2125,
+              "p": 2112,
               "x": false
             },
             {
               "t": "Capítulo 32 — O peso da carga",
               "n": "32",
-              "p": 1366,
+              "p": 1401,
               "x": false
             },
             {
@@ -10503,37 +10503,37 @@
             {
               "t": "Capítulo 34 — Até a beira da água",
               "n": "34",
-              "p": 1214,
+              "p": 1250,
               "x": false
             },
             {
               "t": "Capítulo 35 — Um lugar no barco",
               "n": "35",
-              "p": 1288,
+              "p": 1287,
               "x": false
             },
             {
               "t": "Capítulo 36 — O homem que respondeu",
               "n": "36",
-              "p": 1652,
+              "p": 1658,
               "x": false
             },
             {
               "t": "Capítulo 37 — O quinto nome",
               "n": "37",
-              "p": 1216,
+              "p": 1215,
               "x": false
             },
             {
               "t": "Capítulo 38 — Os que não cantaram",
               "n": "38",
-              "p": 1317,
+              "p": 1481,
               "x": false
             },
             {
               "t": "Capítulo 39 — O lado esquerdo",
               "n": "39",
-              "p": 1743,
+              "p": 1746,
               "x": false
             },
             {
@@ -10557,7 +10557,7 @@
             {
               "t": "Capítulo 43 — A maleta",
               "n": "43",
-              "p": 2048,
+              "p": 2049,
               "x": false
             },
             {
@@ -10569,19 +10569,19 @@
             {
               "t": "Capítulo 45 — Por precaução",
               "n": "45",
-              "p": 1833,
+              "p": 1877,
               "x": false
             },
             {
               "t": "Capítulo 46 — O café desceu",
               "n": "46",
-              "p": 1124,
+              "p": 1129,
               "x": false
             },
             {
               "t": "Capítulo 47 — Onde vocês nos viram",
               "n": "47",
-              "p": 1416,
+              "p": 2060,
               "x": false
             },
             {
@@ -10653,7 +10653,7 @@
             {
               "t": "Capítulo 59 — As mães no parque",
               "n": "59",
-              "p": 1865,
+              "p": 2143,
               "x": false
             },
             {
@@ -10725,7 +10725,7 @@
             {
               "t": "Capítulo 71 — O aviso",
               "n": "71",
-              "p": 1609,
+              "p": 1608,
               "x": false
             },
             {
@@ -11043,7 +11043,7 @@
             {
               "t": "Capítulo 124 — O ouvido de Hinami",
               "n": "124",
-              "p": 680,
+              "p": 688,
               "x": false
             },
             {
@@ -11133,7 +11133,7 @@
             {
               "t": "Capítulo 139 — O último plantão",
               "n": "139",
-              "p": 761,
+              "p": 774,
               "x": false
             },
             {
@@ -11175,7 +11175,7 @@
             {
               "t": "Capítulo 146 — A rua no verso, seis anos depois",
               "n": "146",
-              "p": 743,
+              "p": 741,
               "x": false
             }
           ]
@@ -12492,14 +12492,14 @@
     }
   ],
   "verificacao": {
-    "quando": "2026-12-21T20:39:06.127Z",
+    "quando": "2026-12-22T11:40:01.016Z",
     "por": "site/scripts/preparar.ts",
     "historias": [
       {
         "id": "cronicas-da-baluarte",
         "ok": true,
-        "bytes": 13687479,
-        "sha256": "f88d3470d4b6e78af05273e64f5ff5d784f2294abc5d851c3f185642c47c6647",
+        "bytes": 13751129,
+        "sha256": "64d80904735be708f6b83868d3ff55151f7f946687a91f9c83012e0bf661470b",
         "partes": 30
       },
       {
