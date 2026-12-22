@@ -4,9 +4,9 @@
       "id": "cronicas-da-baluarte",
       "titulo": "Crônicas da Baluarte: Onde os Deuses Sangram",
       "original": "originais/Crônicas de Baluarte_ Onde os Deuses Sangram.md.md",
-      "bytes": 13751129,
-      "linhas": 283431,
-      "sha256": "64d80904735be708f6b83868d3ff55151f7f946687a91f9c83012e0bf661470b",
+      "bytes": 13806290,
+      "linhas": 285555,
+      "sha256": "d8984acc82d5365d6eb2f1e45bc4dbe3542ed42d7f37024e39f283fdee2bcfd8",
       "partes": [
         {
           "arquivo": "01-a-chegada-do-caos.md",
@@ -10296,10 +10296,10 @@
         {
           "arquivo": "30-um-novo-mundo.md",
           "titulo": "Um Novo Mundo",
-          "bytes": 1005460,
-          "linhas": 26722,
+          "bytes": 1005461,
+          "linhas": 26723,
           "linha_inicial": 256710,
-          "sha256": "7512d300085d5f2d2764329c2cac7ebefae1f3e672820992a2cec3e61b8911e1",
+          "sha256": "f1dc43907e13af16b56e8b54dfc80d4dc710197dbf9d993423e2b9750468e1b8",
           "extra": false,
           "capitulos": [
             {
@@ -11179,17 +11179,88 @@
               "x": false
             }
           ]
+        },
+        {
+          "arquivo": "31-herois-alem-das-individualidades.md",
+          "titulo": "Heróis Além das Individualidades",
+          "bytes": 55160,
+          "linhas": 2123,
+          "linha_inicial": 283433,
+          "sha256": "7210e72969d72844f4e9b8ae273c3d7f4ffbd285abc5710761e82040d91b466e",
+          "extra": false,
+          "capitulos": [
+            {
+              "t": "Capítulo 1 — Duas semanas",
+              "n": "1",
+              "p": 1255,
+              "x": false
+            },
+            {
+              "t": "Capítulo 2 — O homem de lodo",
+              "n": "2",
+              "p": 853,
+              "x": false
+            },
+            {
+              "t": "Capítulo 3 — Fila pra autógrafo",
+              "n": "3",
+              "p": 869,
+              "x": false
+            },
+            {
+              "t": "Capítulo 4 — A multa",
+              "n": "4",
+              "p": 871,
+              "x": false
+            },
+            {
+              "t": "Capítulo 5 — Oito em cada dez",
+              "n": "5",
+              "p": 975,
+              "x": false
+            },
+            {
+              "t": "Capítulo 6 — O corretor",
+              "n": "6",
+              "p": 910,
+              "x": false
+            },
+            {
+              "t": "Capítulo 7 — Mudança",
+              "n": "7",
+              "p": 872,
+              "x": false
+            },
+            {
+              "t": "Capítulo 8 — Dona do 302",
+              "n": "8",
+              "p": 950,
+              "x": false
+            },
+            {
+              "t": "Capítulo 9 — O número um",
+              "n": "9",
+              "p": 710,
+              "x": false
+            },
+            {
+              "t": "Capítulo 10 — Ficam",
+              "n": "10",
+              "p": 1020,
+              "x": false
+            }
+          ]
         }
       ],
       "partesOcultas": []
     },
     {
       "id": "equipes-da-baluarte",
-      "titulo": "Equipes da Baluarte: ALFA a TANGO",
+      "titulo": "Equipes da Baluarte: ALFA a UNIFORM",
       "original": "originais/Equipes ALFA e BRAVO e CHARLIE e DELTA e ECHO e Foxtrott e Golf e Hotel e India e  Juliett e Kilo e Mike e November e Oscar e Papa e Quebec e Romeo e   Sierra.md",
-      "bytes": 11198917,
-      "linhas": 2760,
-      "sha256": "c695b935b2aa5f38fe202590daf83af7ef13ea4f0feaaed6c0b32d0c70da317e",
+      "bytes": 11199639,
+      "linhas": 2776,
+      "sha256": "f76531f7fb3800c1352d41cf04f201ba2060528ab9f62a797f6268ea921feba6",
       "partes": [
         {
           "arquivo": "01-nave-de-transporte.md",
@@ -11547,10 +11618,27 @@
               "x": false
             }
           ]
+        },
+        {
+          "arquivo": "22-uniform.md",
+          "titulo": "UNIFORM",
+          "bytes": 722,
+          "linhas": 16,
+          "linha_inicial": 2728,
+          "sha256": "180e9594a726ca7168163b35818f16e441ca37d4345c2af3f24f338f4ea1c2a0",
+          "extra": false,
+          "capitulos": [
+            {
+              "t": "UNIFORM",
+              "n": null,
+              "p": 122,
+              "x": false
+            }
+          ]
         }
       ],
       "partesOcultas": [
-        "22-imagens-dados-embutidos.md"
+        "23-imagens-dados-embutidos.md"
       ]
     },
     {
@@ -12492,22 +12580,22 @@
     }
   ],
   "verificacao": {
-    "quando": "2026-12-22T11:40:01.016Z",
+    "quando": "2026-12-22T14:27:55.453Z",
     "por": "site/scripts/preparar.ts",
     "historias": [
       {
         "id": "cronicas-da-baluarte",
         "ok": true,
-        "bytes": 13751129,
-        "sha256": "64d80904735be708f6b83868d3ff55151f7f946687a91f9c83012e0bf661470b",
-        "partes": 30
+        "bytes": 13806290,
+        "sha256": "d8984acc82d5365d6eb2f1e45bc4dbe3542ed42d7f37024e39f283fdee2bcfd8",
+        "partes": 31
       },
       {
         "id": "equipes-da-baluarte",
         "ok": true,
-        "bytes": 11198917,
-        "sha256": "c695b935b2aa5f38fe202590daf83af7ef13ea4f0feaaed6c0b32d0c70da317e",
-        "partes": 22
+        "bytes": 11199639,
+        "sha256": "f76531f7fb3800c1352d41cf04f201ba2060528ab9f62a797f6268ea921feba6",
+        "partes": 23
       },
       {
         "id": "roteiro",
