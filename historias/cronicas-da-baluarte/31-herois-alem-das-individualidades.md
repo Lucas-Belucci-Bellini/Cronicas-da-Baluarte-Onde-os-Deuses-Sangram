@@ -5716,7 +5716,7 @@ O ginásio estava em completo silêncio. Lindow tapava a boca de Lenka. Lenka ta
 
 **Arima:**
 
-— Então volto na segunda. — Pegou o vasinho. — Depois das dez.
+— Então volto em abril. — Pegou o vasinho. — Depois das dez.
 
 ### Uma linha
 
@@ -5930,7 +5930,7 @@ A figurinha juntou as patas nas costas.
 
 **Nezu:**
 
-— Há uma última coisa. Os senhores têm um vizinho que também vai estudar conosco. Vi, pelas câmeras, que ele carrega um caderno e que há uma página sobre cada um dos senhores. Acredito que ele ainda não sabe quem vai se sentar ao lado dele. — O rabo azul deu uma volta. — Eu peço, como diretor e como apreciador de bom teatro, que ninguém conte.
+— Há uma última coisa. Os senhores têm um vizinho que também vai estudar conosco. Vi, pelas câmeras, que ele carrega um caderno e que há uma página sobre quase todos os senhores. Acredito que ele ainda não sabe quem vai se sentar ao lado dele. — O rabo azul deu uma volta. — Eu peço, como diretor e como apreciador de bom teatro, que ninguém conte.
 
 A luz se apagou.
 
@@ -6404,7 +6404,7 @@ Ninguém tinha perguntado aquilo. Tinham perguntado como era forte, de onde vinh
 
 — É.
 
-Só isso. Mas Midoriya reparou que ele esfregava, sem perceber, a junta de um dos dedos. Fazia aquilo como quem confere se o dedo continua no lugar.
+Só isso. Mas Midoriya reparou que ele abria e fechava a mão, sem perceber, como quem confere se ela ainda obedece.
 
 **Kaneki:**
 
