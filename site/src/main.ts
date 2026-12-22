@@ -94,7 +94,7 @@ const META: Record<string, Meta> = {
   },
   'equipes-da-baluarte': {
     curto: 'Equipes da Baluarte',
-    subtitulo: 'ALFA a SIERRA',
+    subtitulo: 'ALFA a UNIFORM',
     desc: 'Quem está em cada equipe, os transportes e a estrutura militar da Baluarte.',
     cor: '#6aa5d8',
     sigla: 'EQ',

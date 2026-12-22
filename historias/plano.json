@@ -131,7 +131,7 @@
     },
     {
       "id": "equipes-da-baluarte",
-      "titulo": "Equipes da Baluarte: ALFA a TANGO",
+      "titulo": "Equipes da Baluarte: ALFA a UNIFORM",
       "original": "originais/Equipes ALFA e BRAVO e CHARLIE e DELTA e ECHO e Foxtrott e Golf e Hotel e India e  Juliett e Kilo e Mike e November e Oscar e Papa e Quebec e Romeo e   Sierra.md",
       "pasta": "historias/equipes-da-baluarte",
       "cortes": [
@@ -218,6 +218,10 @@
         {
           "linha": "# Tango",
           "titulo": "TANGO"
+        },
+        {
+          "linha": "# Uniform",
+          "titulo": "UNIFORM"
         },
         {
           "linha": "[image1]: <data:image/",

@@ -212,6 +212,16 @@ export const ELENCO: EquipeElenco[] = [
       p('Choi Jong-In', 'Solo Leveling', 'Com sua guilda'),
     ],
   },
+  {
+    arquivo: '22-uniform.md',
+    personagens: [
+      p('Ken Kaneki', 'Tokyo Ghoul', 'O Rei de Um Olho', 'kaneki'),
+      p('Touka Kirishima', 'Tokyo Ghoul', 'Dona do café :re'),
+      p('Kishou Arima', 'Tokyo Ghoul', 'O Ceifador da CCG, aposentado'),
+      p('Eto Yoshimura', 'Tokyo Ghoul', 'A Coruja de Um Olho'),
+      p('Ayato Kirishima', 'Tokyo Ghoul', 'Ex-comandante da Aogiri'),
+    ],
+  },
 ];
 
 const semAcento = (s: string) => normalizar(s.normalize('NFD').replace(/[̀-ͯ]/g, ''));
