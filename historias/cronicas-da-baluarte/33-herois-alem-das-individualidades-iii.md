@@ -262,7 +262,7 @@ Uma cadeira rangeu. Todo mundo sentiu uma vontade enorme de olhar pela janela.
 
 — O capacete do Chief! — Iida estava de pé. — Senhor Chief! Em cinco meses, eu jamais vi o senhor comer!
 
-**Master Chief:**
+**Chief:**
 
 — Correto — disse Chief.
 
@@ -270,7 +270,7 @@ Uma cadeira rangeu. Todo mundo sentiu uma vontade enorme de olhar pela janela.
 
 — Mas o senhor vai ao refeitório!
 
-**Master Chief:**
+**Chief:**
 
 — Correto.
 
@@ -278,7 +278,7 @@ Uma cadeira rangeu. Todo mundo sentiu uma vontade enorme de olhar pela janela.
 
 — E a bandeja volta *vazia*!
 
-**Master Chief:**
+**Chief:**
 
 — Correto.
 
@@ -790,7 +790,7 @@ A conta tinha catorze páginas. Tony a tinha conseguido de um jeito que o deteti
 
 A linha subia como uma escada.
 
-**Master Chief:**
+**Chief:**
 
 — Refrigeração — disse Chief.
 
@@ -1350,7 +1350,7 @@ A estrada era uma só. Subia a serra em curvas, com o barranco de um lado e o ab
 
 — Uma entrada — disse pro Chief, sem levantar a voz. — Uma saída. É a mesma.
 
-**Master Chief:**
+**Chief:**
 
 — Dois mil e duzentos metros sem acostamento — disse Chief. — Três pontos bons de emboscada.
 
@@ -1679,7 +1679,7 @@ Vinte alunos enlameados olharam pra eles sem dizer nada.
 
 — Vocês estavam *atrás da gente* — disse Bakugo. Falava bem devagar. — O. Dia. Inteiro.
 
-**Master Chief:**
+**Chief:**
 
 — Correto — disse Chief.
 
@@ -2987,7 +2987,7 @@ No gramado, Price pôs a xícara na mesa. Não a derrubou. Nunca derrubava.
 
 Vinte e cinco pessoas já estavam.
 
-**Master Chief:**
+**Chief:**
 
 — Contato na estrada — disse Chief. Tinha virado o elmo pro outro lado, pro sul, onde a serra descia. — Veículos.
 
@@ -2997,7 +2997,7 @@ Vinte e cinco pessoas já estavam.
 
 Chief demorou. Ele nunca demorava.
 
-**Master Chief:**
+**Chief:**
 
 — Todos — disse.
 
@@ -5593,7 +5593,7 @@ Naquela mesma tarde, um mapa ocupava a parede inteira do subsolo. Tinha duzentos
 
 — Um — disse Tsukauchi. — O bar. Foi um vizinho que me falou, semanas atrás, de um homem com a cara costurada que entrava num prédio vazio. Eu não dei importância. É ali que está a Liga. É ali que está o Bakugo. — Passou pro outro. — Dois. O armazém. É lá que estão os tanques. São três quilômetros entre um e outro.
 
-A sala estava cheia. Havia gente que não costumava caber na mesma sala: o Endeavor, de braços cruzados, soltando fumaça; o Best Jeanist, de gola até o nariz; um ninja magro chamado Edgeshot; o Kamui Woods; a Mt. Lady, sentada no chão, porque as cadeiras eram pequenas; a Gang Orca, que era um homem e era uma orca; o Tiger, sem a sainha, com um luto na cara. O Gran Torino comia um bolinho.
+A sala estava cheia. Havia gente que não costumava caber na mesma sala: o Endeavor, de braços cruzados, soltando fumaça; o Best Jeanist, de gola até o nariz; um ninja magro chamado Edgeshot; o Kamui Woods; a Mt. Lady, sentada no chão, porque as cadeiras eram pequenas; o Gang Orca, que era um homem e era uma orca; o Tiger, sem a sainha, com um luto na cara. O Gran Torino comia um bolinho.
 
 E, junto da parede, sem ocupar lugar, aquela gente estranha da 1-A.
 
@@ -5641,7 +5641,7 @@ Os maiores heróis do Japão esperaram em silêncio que ele acabasse o *e*.
 
 **Tsukauchi:**
 
-— Vai ser hoje. Os dois ao mesmo tempo, pra um não avisar o outro — disse. — No bar vão o All Might, o Edgeshot, o Kamui e o senhor Torino. Entram e tiram o garoto. O Endeavor fecha a rua. No armazém vão o Jeanist, a Mt. Lady, a Orca e o Tiger. Param o que se mexer.
+— Vai ser hoje. Os dois ao mesmo tempo, pra um não avisar o outro — disse. — No bar vão o All Might, o Edgeshot, o Kamui e o senhor Torino. Entram e tiram o garoto. O Endeavor fecha a rua. No armazém vão o Jeanist, a Mt. Lady, o Orca e o Tiger. Param o que se mexer.
 
 **Shockwave:**
 
@@ -6131,7 +6131,7 @@ Na tela, atrás de uma mesa comprida, de terno preto, estavam três pessoas curv
 
 **Aizawa:**
 
-— *Pedimos as mais sinceras desculpas* — dizia a voz do Aizawa, enorme, ecoando nas fachadas. — *Pela nossa falha, vinte e sete alunos do primeiro ano se feriram.*
+— *Pedimos as mais sinceras desculpas* — dizia a voz do Aizawa, enorme, ecoando nas fachadas. — *Pela nossa falha, vinte e seis alunos do primeiro ano se feriram.*
 
 **Homem na multidão:**
 
@@ -6213,7 +6213,7 @@ Bakugo não respondia. Olhava a tela.
 
 — Eu?! Nem morto! — disse Twice. — *Claro, chefe!*
 
-Os blocos caíram no chão com um baque. Compress falava de desculpas, de métodos lamentáveis, de como eram todos rejeitados, *como você*. Shigaraki tinha se levantado. Vinha com a mão no rosto dele, aquela mão grande e cinzenta que nunca tirava.
+Os blocos caíram no chão com um baque. Compress falava de desculpas, de métodos lamentáveis, de como eram todos rejeitados, *como você*. Shigaraki tinha se levantado. Tinha um pano dobrado em cima do rosto, preso com barbante, no lugar onde antes ficava a mão do pai. Só lhe sobrava uma das outras, cinzenta e seca, agarrada no ombro.
 
 **Shigaraki:**
 
@@ -6253,7 +6253,7 @@ E explodiu a cara do Shigaraki.
 
 ### Ideal
 
-A mão voou. Foi rodando pelo chão, bateu no pé de um banquinho e ficou lá, com os dedos pra cima.
+O pano pegou fogo. A mão do ombro voou, foi rodando pelo chão, bateu no pé de um banquinho e ficou lá, com os dedos pra cima.
 
 **Bakugo:**
 
@@ -6285,7 +6285,7 @@ Ele atravessou a sala. Pôs-se de cócoras. Recolheu a mão com quatro dedos, co
 
 **Shigaraki:**
 
-— Não toquem nele — disse. — Nenhum de vocês. Ele é uma peça importante. — Encaixou a mão no rosto. Por entre os dedos via-se um olho muito vermelho. — Eu queria que você tivesse me ouvido. Eu achei que a gente ia se *entender*.
+— Não toquem nele — disse. — Nenhum de vocês. Ele é uma peça importante. — Encaixou a mão no ombro. Sem o pano, via-se a cara toda, e no meio dela dois olhos muito vermelhos. — Eu queria que você tivesse me ouvido. Eu achei que a gente ia se *entender*.
 
 Bakugo sentiu um arrepio. Tinha esperado ódio. Aquilo era outra coisa. Era decepção.
 
@@ -6488,3 +6488,1456 @@ All Might se atirou. Os braços dele se fecharam em torno do garoto.
 Estavam vazios. No peito do Símbolo da Paz havia só uma mancha preta, que ia escorrendo.
 
 <!-- fim do capítulo 44 -->
+
+
+## Capítulo 45 — Onze minutos
+
+### A janela dos fundos
+
+Atrás do armazém havia um beco, um muro e, no alto do muro, uma janelinha gradeada.
+
+Kirishima estava em cima dos ombros do Midoriya. Midoriya estava em cima dos ombros do Iida. Tinham um óculos de visão noturna, comprado pelo Kirishima na internet por cinquenta mil ienes. Era pra ser presente de Natal.
+
+**Iida:**
+
+— O que é que vocês veem? — sussurrou Iida, lá embaixo.
+
+**Kirishima:**
+
+— Tá escuro. Tem umas... umas coisas compridas. — Kirishima parou. — Midoriya. Olha você. *Olha ali.*
+
+Midoriya olhou.
+
+Era uma igreja. Foi a primeira ideia que teve. Era alta, funda, e tinha uma nave com duas fileiras de colunas. As colunas eram verdes e brilhavam. Dentro de cada uma flutuava uma pessoa sem pálpebras.
+
+**Midoriya:**
+
+— São *trinta* — disse Midoriya.
+
+Então o portão da frente se abriu.
+
+Não caiu. Não explodiu. Uma mulher de vinte metros tinha recebido a ordem mais difícil da carreira. Ergueu a porta de ferro com dois dedos, com a língua de fora, e a deitou na rua sem fazer barulho.
+
+**Mt. Lady:**
+
+— Eu sou *ótima* nisso — cochichou, enxugando a testa.
+
+### Ordem certa
+
+**Shockwave:**
+
+— Primeiro o tubo azul — disse Shockwave. — Depois o vermelho. O terceiro respira sozinho. Dona Annette, a senhora fala com ele.
+
+Annette pôs a mão no vidro. Do outro lado, a coisa virou os olhos.
+
+**Annette:**
+
+— Oi! — disse ela. — A gente vai te tirar daí, tá? Vai fazer frio. Depois passa. Você gosta de música?
+
+Tony tinha oito braços de metal saindo das costas e uma lanterna na boca. Trabalhava na velocidade em que se desarma bomba. Best Jeanist, com um dedo levantado, amarrava os tanques uns nos outros com fios de brim, pra que nenhum tombasse. O Tiger ia de vidro em vidro, com a pata encostada, procurando um rosto.
+
+No fundo da nave, achou-o. Estava no chão, enrolado num pano. Estava viva.
+
+**Tiger:**
+
+— *Ragdoll* — disse Tiger. A voz dele não era de homem de dois metros. — Ragdoll, sou eu. Ragdoll. Fala comigo.
+
+Ela tinha os olhos abertos. Não olhava pra ele. Não olhava pra nada. Aqueles olhos sabiam onde estava qualquer pessoa do mundo, e não tinha sobrado ninguém dentro.
+
+**Tony Stark:**
+
+— Dois minutos e trinta — disse Tony. — Oito desligados.
+
+Slayer andava pelo corredor do meio, com os cartões. Parava em cada tanque. Um tinha uma aliança. Outro tinha a marca de uns óculos. *Alto. Aliança. Falta um dente na frente.* Ia escrevendo a lápis, encostado no vidro.
+
+Do outro lado da parede, Midoriya via a luz verde passar de um em um, como a de um guarda de museu.
+
+*Eles vieram pra isso*, pensou. *Era isso que o Vergil não podia contar.*
+
+### Sete minutos
+
+**Gaz:**
+
+— *Bar, limpo* — disse o rádio. — *Oito presos. O garoto tá bem. Ele chamou o All Might de velho.*
+
+No armazém, todo mundo respirou junto. Mt. Lady deu um pulinho, e uma lâmpada caiu.
+
+**Tony Stark:**
+
+— Sete e dez. Vinte e um.
+
+Price estava no telhado do prédio ao lado. Via os dois lados: o bar, lá longe, com as viaturas; o armazém, aqui, quieto. Entre um e outro ficava um bairro inteiro de casinhas, com a roupa no varal. A Baluarte tinha tirado mil e novecentas pessoas da cama. Faltavam duas mil e cem.
+
+Estava indo tudo certo.
+
+Era o que mais o incomodava.
+
+**Price:**
+
+— Chief — disse no rádio. — O que é que a gente não tá vendo?
+
+**Chief:**
+
+— *Ele* — disse Chief.
+
+### Onze minutos
+
+**Shockwave:**
+
+— Vinte e nove — disse Shockwave. — Falta um.
+
+A Annette cantava baixinho pro último. Era a música do comercial de tofu. Tinha aprendido com a Inko.
+
+O rádio estalou.
+
+**Gaz:**
+
+— *Price! PRICE! O garoto sumiu! Tem uma lama preta, saiu do NADA, levou todos! O Kurogiri tá apagado! Não é ele! Repito, não é ELE!*
+
+Slayer parou de escrever.
+
+Tinha ouvido outra coisa. Vinha do fundo do armazém, onde a parede fazia uma curva e a luz verde não chegava. Era um som de rodinhas. Era uma respiração, passando por muitos tubos.
+
+**???:**
+
+— Me perdoem — disse alguém, no escuro. Tinha uma voz bonita. — Eu não queria interromper. É que faz tanto tempo que eu não recebo visitas.
+
+Todos os pelos do corpo do Midoriya se levantaram. Não tinha visto nada ainda. Do outro lado do muro, os cinco tinham parado de respirar, exatamente no mesmo segundo.
+
+Eram cinco garotos com muito medo de morrer. Nem sabiam de quê.
+
+<!-- fim do capítulo 45 -->
+
+## Capítulo 46 — A outra mão
+
+### Um homem de terno
+
+Saiu do escuro andando. Usava um terno preto, muito bem cortado, e no lugar da cabeça um capacete de ferro e tubos, como a caldeira de um navio.
+
+**Tiger:**
+
+— Quem é você? — perguntou Tiger, com a Ragdoll no colo.
+
+**All For One:**
+
+— Ah. A senhorita do radar — disse All For One. — Um poder encantador. Eu andava querendo um desses. Muito obrigado.
+
+Best Jeanist não esperou. Fechou os cinco dedos. Mil fios saltaram do terno do próprio homem, cruzaram-se, apertaram, dobraram-lhe os braços pra trás.
+
+**Mt. Lady:**
+
+— Jeanist! E se for um *civil*?! — disse Mt. Lady.
+
+**Best Jeanist:**
+
+— Pense! — disse Best Jeanist. Tinha uma gota de suor na testa. — Um instante de dúvida pode custar...
+
+**All For One:**
+
+— O senhor é ótimo — disse All For One. — Número quatro, não é? É resultado de muito treino. — Parecia sincero. — Que pena. Não combina com o meu Tomura.
+
+Não estava olhando pro Jeanist. Não olhava pra ninguém, porque não tinha olhos. Mas o capacete estava virado, desde o primeiro passo, pra uma pessoa só.
+
+### Conversa
+
+Slayer tinha guardado os cartões no cinto, com cuidado. Pôs-se entre o homem e os tanques.
+
+**Slayer:**
+
+— Foi você — disse.
+
+**All For One:**
+
+— Fui eu o quê? Há tantas coisas. — O capacete se inclinou. — Eu queria muito conhecer o senhor. Soube que segura portas. Soube que cumprimenta gatos. O país inteiro dorme melhor por sua causa. E o senhor nem *percebeu*. Me diga uma coisa, por curiosidade de velho. O senhor quer o lugar dele?
+
+**Slayer:**
+
+— De quem?
+
+**All For One:**
+
+— Do All Might.
+
+**Slayer:**
+
+— Não.
+
+**All For One:**
+
+— Eu sabia — disse All For One, satisfeito. — É justamente por isso que o senhor é o problema. O senhor vai ficar no lugar dele sem *querer*. E de gente assim ninguém consegue se livrar.
+
+Slayer deu um passo. O piso rachou da parede ao portão.
+
+**All For One:**
+
+— Um momento. Eu estudei bastante. — O homem levantou um dedo. Os fios do Jeanist arrebentaram naquele pulso um por um. — Gastei vinte dos melhores Nomus que já se fizeram pra aprender uma coisa só. Não existe no mundo força que machuque o senhor. Eu procurei. Eu tenho umas cem aqui dentro. Mas eu lhe dei uma ponte, e o senhor ficou *parado*.
+
+Annette tinha agarrado o braço do Tony.
+
+**All For One:**
+
+— Então — disse a voz bonita — eu construí outra.
+
+### Trinta
+
+Estalou os dedos.
+
+A lama preta saiu dos trinta tanques ao mesmo tempo. Brotou por dentro dos vidros. Best Jeanist puxou os fios com toda a força, e eles vieram soltos, pingando. As colunas verdes se apagaram uma a uma, da porta pro fundo. *Tac. Tac. Tac.* Onde havia trinta pessoas ficaram trinta círculos molhados no chão.
+
+**Annette:**
+
+— *NÃO!* — gritou Annette.
+
+**Shockwave:**
+
+— Eles não têm bomba — disse Shockwave. A voz dele, por uma vez, não era de máquina. — Eles têm *quatro minutos*.
+
+Uma última poça ficou aberta. Estava no meio do piso, redonda como um poço, e borbulhava.
+
+**All For One:**
+
+— Estão numa câmara — explicou All For One. — Debaixo do mar. Sessenta metros abaixo do fundo da baía, pra ser exato. Não tem porta. As paredes estão programadas pra ceder. Não há luz, não há ar e não há como sair. — Afastou-se um pouco pro lado, como o dono de um restaurante que mostra a mesa. — Só há esta entrada. Ela se fecha em dez segundos.
+
+**Price:**
+
+— *Slayer* — disse o rádio. — *É uma armadilha.*
+
+**Slayer:**
+
+— Eu sei — disse Slayer.
+
+**Price:**
+
+— *Filho, é pra VOCÊ. É feita pra você. É pra você entrar e não SAIR.*
+
+**Slayer:**
+
+— Eu sei.
+
+Faltavam seis segundos. O homem de armadura olhou pra Annette. Tirou do cinto os cartões, os trinta, com aquelas anotações a lápis. Olhou-os. Guardou de novo. Ia precisar.
+
+**Slayer:**
+
+— Eu volto pra janta — disse a ela.
+
+A de hoje já tinha passado. Falava da de amanhã.
+
+**Annette:**
+
+— É lasanha! — disse Annette. Chorava e segurava a voz. — *É lasanha, tá?!*
+
+Slayer andou até a poça. Passou pelo homem de terno e não o tocou. Podia. Teria levado dois segundos.
+
+Não tinha dois segundos.
+
+**All For One:**
+
+— Adeus — disse All For One, com respeito verdadeiro. — O senhor é o melhor homem que eu já matei.
+
+O elmo se virou só um pouco.
+
+**Slayer:**
+
+— Ele vai chegar — disse. — O All Might. Ele vai ficar bravo.
+
+Pisou no poço e afundou como uma pedra. A lama se fechou sem nem uma bolha.
+
+### Agora, os outros
+
+All For One ajeitou os punhos da camisa. Suspirou, como quem termina a parte chata do dia.
+
+**All For One:**
+
+— Pronto — disse. — Agora, os outros.
+
+Levantou a mão.
+
+Tony viu o ar em volta daquela palma se *dobrar*. Já tinha visto uma coisa assim numa cidade, num outro mundo, da qual ele não falava. Jogou-se em cima da Annette e do Shockwave. As placas saíam dele aos milhares, douradas e vermelhas, e se fechavam em concha.
+
+**Tony Stark:**
+
+— TODO MUNDO PRO *CHÃO*!
+
+Do outro lado do muro, Iida tinha agarrado quatro pescoços e se deitado em cima.
+
+Não houve estrondo, a princípio. Só uma luz branca.
+
+E o bairro de Kamino, com as suas ruas, as suas casinhas e a roupa que ainda estava no varal, foi varrido até o horizonte como migalha de uma mesa.
+
+<!-- fim do capítulo 46 -->
+
+## Capítulo 47 — Os dois velhos
+
+### Quando a poeira baixou
+
+Midoriya não conseguia se mexer.
+
+Os cinco estavam agachados atrás do que tinha sobrado do muro. Tinha um metro de altura. Do outro lado não havia mais armazém. Não havia rua, nem prédio. Havia uma cratera, um horizonte de fogo e, bem no meio, sozinho, um homem de terno que batia palmas devagar.
+
+**All For One:**
+
+— Muito bem, senhor Jeanist! — dizia. — Percebeu num instante e puxou *todos* pelos fios da roupa. Que reflexo!
+
+Best Jeanist estava no chão, com a gola rasgada. Tinha jogado longe a Mt. Lady, o Orca, o Tiger e a Ragdoll. Só não tinha dado tempo de puxar a si mesmo. Ergueu um dedo, tremendo. Um fio só, fininho, saiu dele e avançou.
+
+O homem de terno não gostou. Fez um gesto pequeno.
+
+O fio caiu.
+
+*A gente vai morrer*, pensou Midoriya. *Não é medo. É uma informação. Se a gente respirar, ele ouve.*
+
+Do lado dele, os dentes do Kirishima batiam. Yaoyorozu tinha a mão na boca. Iida estava com os olhos abertos e não via. Todoroki, pela primeira vez na vida, tinha frio.
+
+E Midoriya pensou na poça. Tinha visto, pela janela, quem tinha pisado nela.
+
+*Ele falou pra gritar.*
+
+Mas ele não estava mais lá.
+
+### Filho
+
+A lama se abriu no ar. Caiu dela um garoto tossindo.
+
+**Bakugo:**
+
+— QUE FEDOR! — disse Bakugo. — Que porcaria é...
+
+Viu a cratera. Calou-se.
+
+Atrás dele foram caindo os outros, amontoados. Dabi e Kurogiri vinham desacordados. Shigaraki caiu de joelhos, com o rosto queimado à mostra.
+
+**All For One:**
+
+— Desculpe, Bakugo — disse All For One, com muita educação. E, virando-se, em outra voz, uma voz que doía de tão mansa: — Você errou de novo, Tomura. Não se desanime. Você tenta outra vez. Você trouxe os seus amigos de volta. Trouxe esse menino, porque achou que ele era uma peça importante. Tente quantas vezes quiser. — Estendeu-lhe a mão. — *Eu estou aqui pra isso. Tudo isto é pra você.*
+
+Shigaraki olhava a mão.
+
+Depois olhou em volta. Procurava uma coisa grande e verde.
+
+**Shigaraki:**
+
+— Cadê ele? — perguntou.
+
+**All For One:**
+
+— Quem? Ah. Morreu — disse All For One.
+
+Shigaraki não disse nada. A mão dele tinha ido ao bolso, sozinha, procurar um copo de papel que não estava lá.
+
+**All For One:**
+
+— E aí vem o outro — disse o mestre. Levantou a cabeça. — *Que pontualidade.*
+
+### Eu vim
+
+All Might caiu do céu com os dois punhos juntos.
+
+O chão se partiu até o mar. All For One tinha posto as mãos na frente e o tinha segurado. Os dois ficaram ali, testa contra testa, na nuvem de pó, como dois homens que se conhecem há muito tempo.
+
+**All Might:**
+
+— Você vai me devolver tudo, *All For One*! — disse All Might.
+
+**All For One:**
+
+— Veio me matar outra vez, All Might? — disse All For One. — Demorou. São cinco quilômetros, você saiu trinta segundos depois da minha lama. Está *velho*.
+
+**All Might:**
+
+— E você, com essa máscara de fábrica! Não está *forçando* demais?
+
+O empurrão que veio depois abriu uma avenida. All Might atravessou sete prédios de costas.
+
+### Quatro mil
+
+Na beira da cratera, o mundo era de outra gente.
+
+Era poeira e gritos abafados. Tinha uma mão pra fora de uma laje. Do lado de cá, as casas não tinham sumido. Tinham *desabado*. Havia duas mil e cem pessoas embaixo delas.
+
+**Price:**
+
+— POR QUADRA! — Price estava sem o chapéu. Um risco de sangue lhe descia da orelha. — Chris, Lindow, aquela parede! Jin-Woo, uma sombra em cada cômodo! Tessia, segura a encosta! *Ninguém larga o que tá segurando!*
+
+Vergil estava num cruzamento. Quando a luz branca veio, havia ali um edifício de nove andares caindo de lado, com sessenta e duas janelas acesas. Tinha cravado a Yamato na fundação até o cabo. A lâmina atravessava o prédio como um alfinete atravessa uma borboleta. Enquanto a segurasse, ele ficava de pé.
+
+De onde estava, via a cratera. Via um pontinho louro, cercado por seis pessoas.
+
+A mão no cabo apertou até o couro da luva estalar. Eram novecentos metros. Era um passo.
+
+Eram sessenta e duas janelas.
+
+**Vergil:**
+
+— *Dante* — disse no rádio. Nunca o tinha chamado naquele tom. — Quanto tempo?
+
+**Dante:**
+
+— *Dois minutos! Eu tô no quarto andar! Tem uma velhinha que não quer largar o GATO!*
+
+Kratos veio andando pelo meio da rua, com um ônibus em cima do ombro. Pousou o ônibus. Olhou a cratera. Olhou o homem de amarelo, que se levantava do sétimo prédio com a boca suja de vermelho.
+
+**Kratos:**
+
+— All Might — chamou. A voz dele atravessava qualquer coisa. — *Você quer ajuda?*
+
+O Símbolo da Paz virou o rosto. Tinha visto as lajes, as mãos, a gente estranha que escavava. Sentia o tempo escorrer por dentro dele. Eram minutos. Talvez nem isso.
+
+**All Might:**
+
+— TIREM AS PESSOAS! — gritou. — *TIREM TODO MUNDO!* Dele cuido eu!
+
+Kratos assentiu com a cabeça. Conhecia aquele pedido. Já tinha sido feito a ele por um homem que ia morrer.
+
+Pegou outro ônibus.
+
+### Seis
+
+**Compress:**
+
+— Vamos levar o rapaz enquanto o mestre distrai o velho — disse Compress. — É só um toque.
+
+Eram Toga, Twice, Spinner, Magne, Compress e Shigaraki. Vinham em círculo.
+
+Bakugo andava de costas. Suava. Podia explodir quem quisesse e não podia correr, porque onde quer que corresse ia dar numa briga que não era do tamanho dele. O All Might segurava os golpes. Bakugo via. O velho batia, olhava pra trás, media, e batia mais fraco.
+
+*É por minha causa*, pensou. *Ele não pode lutar direito porque eu tô AQUI.*
+
+Atrás do muro, os olhos do Midoriya voltaram a enxergar.
+
+Também tinha visto. Olhava o Bakugo, os seis vilões, o céu.
+
+O céu.
+
+**Midoriya:**
+
+— Iida — disse. Era um sopro. — Pessoal. Tem um jeito.
+
+**Iida:**
+
+— Midoriya, *não*...
+
+**Midoriya:**
+
+— Um jeito de a gente não *lutar*.
+
+<!-- fim do capítulo 47 -->
+
+## Capítulo 48 — Você vem?
+
+### O plano
+
+**Midoriya:**
+
+— Eles não esperam que venha ninguém daqui — cochichou Midoriya. As palavras se atropelavam. — O homem de máscara tá segurando o All Might. O All Might não pode sair por causa do Kacchan. A Liga tá olhando o Kacchan. *Ninguém tá olhando pra cima.* Se a gente passar por cima, bem alto, rápido, sem encostar em ninguém, aí não é luta. É só... passar.
+
+**Yaoyorozu:**
+
+— E o Bakugo? — perguntou Yaoyorozu. — Como é que a gente o pega?
+
+**Midoriya:**
+
+— A gente não pega. — Midoriya se virou pro Kirishima. — Ele tem que vir. Ele consegue subir com as explosões. Mas, se for eu que chamar, ele não vem. Nem se for o Todoroki, nem o Iida. — Engoliu. — *Eu* não posso. Ele falou pra eu não ir. Tem que ser alguém que ficou do lado dele o tempo todo. Que é igual a ele.
+
+Kirishima abriu a mão. Olhou a palma. Ainda sentia nela a chuva de um pátio.
+
+*Um igual só estende a mão e pergunta.*
+
+**Kirishima:**
+
+— Eu? — disse.
+
+**Midoriya:**
+
+— Só você.
+
+**Todoroki:**
+
+— Eu faço a rampa — disse Todoroki.
+
+Iida fechou os olhos. Contou até três. Pensou no irmão, numa cama. Pensou no irmão, correndo.
+
+**Iida:**
+
+— Isto *não é* um combate — disse. — Subam.
+
+### Rampa
+
+O gelo saiu do nada.
+
+Foi uma língua branca, imensa, que brotou atrás de um murinho e subiu, subiu, por cima da cratera, por cima das cabeças. E pela língua vinha um foguete de três pessoas. Embaixo ia Iida, com fogo nas pernas. No meio ia Midoriya, com faísca verde no corpo todo, empurrando. Na frente ia Kirishima, duro como pedra, de braços abertos, furando o ar.
+
+Passaram do fim da rampa. Voaram.
+
+Todo mundo levantou a cabeça. Por um segundo, a guerra parou pra olhar três garotos fantasiados: um de chifres, um de barbicha e um de bigode ao contrário.
+
+**All For One:**
+
+— Oh? — disse All For One.
+
+**All Might:**
+
+— *Jovens...!* — disse All Might.
+
+Lá no alto, Kirishima esticou o braço pra baixo. Pôs tudo o que tinha na garganta.
+
+**Kirishima:**
+
+— *VEM!*
+
+### Resposta
+
+Bakugo ouviu.
+
+Era uma palavra só. Não era *socorro*. Não era *a gente vai te salvar*. Não tinha pena nenhuma dentro. Era o que o Kirishima dizia todo santo dia, na porta da sala, na hora do almoço, com o braço estendido daquele mesmo jeito irritante.
+
+*Você vem?*
+
+Shigaraki já corria. Tinha os cinco dedos abertos.
+
+Bakugo sorriu com todos os dentes. Virou as palmas pro chão.
+
+**Bakugo:**
+
+— *HA!* — fez.
+
+A explosão jogou a Magne, o Compress e o Shigaraki cada um pra um lado. Subiu. Subiu direto, no meio da fumaça, sem olhar pra trás. A mão aberta vinha descendo, e ele ia subindo, e no céu de Kamino, na frente de quatro helicópteros de televisão, uma agarrou a outra.
+
+O estalo se ouviu na rua.
+
+**Bakugo:**
+
+— *Vocês são uns IDIOTAS!* — berrou Bakugo, pendurado.
+
+**Midoriya:**
+
+— Por sorte ele veio! — chorava Midoriya. — *Ele veio! Ele veio!*
+
+**Iida:**
+
+— BAKUGO! AJUDE NO EQUILÍBRIO COM AS EXPLOSÕES!
+
+**Kirishima:**
+
+— Isso, dá um jeito aí!
+
+**Bakugo:**
+
+— NÃO ME DÁ ORDEM!
+
+Já iam longe. Iam brigando.
+
+### Os que ficaram embaixo
+
+**Shigaraki:**
+
+— *Atrás deles!* — gritava Shigaraki. — Quem voa?! Quem é que ainda *VOA*?!
+
+**Magne:**
+
+— Eu jogo o Spinner! — disse Magne. — Compress! Juntos! Eu ímã, vocês...
+
+Uma parede com cabelo louro se levantou na frente deles. A Mt. Lady tinha uma costela quebrada e um dente a menos. Os dois vilões se esborracharam no nariz dela.
+
+**Mt. Lady:**
+
+— Resgate... em primeiro lugar — disse Mt. Lady, com os olhos girando. — *Vai, seus pirralhos!*
+
+E caiu pra trás.
+
+Um velhinho amarelo passou entre os que restavam como uma bola de fliperama. Um, dois, três.
+
+**Gran Torino:**
+
+— Toshinori! — berrou Gran Torino. — Aqueles pirralhos! É o *seu* garoto! É igualzinho a você!
+
+**All Might:**
+
+— É — disse All Might. Ria. Tinha sangue no queixo e ria. — *É, sim!*
+
+### O alfinete
+
+No cruzamento, a última velhinha saiu do edifício. Levava um gato.
+
+**Dante:**
+
+— VAZIO! — gritou Dante. — Tira!
+
+Vergil puxou a espada. Nove andares se deitaram na rua, com um suspiro. Ele não estava olhando.
+
+Tinha a cabeça levantada. Seguia no céu uma fumacinha que ia pra longe, aos trancos, xingando.
+
+Dante chegou limpando o pó. Seguiu o olhar do irmão. Ia falar.
+
+Viu uma coisa que não via desde os oito anos e achou melhor calar a boca. Era um sorriso. Era minúsculo e durou pouco.
+
+**Vergil:**
+
+— Ele não olhou pra trás — disse Vergil. — Eu ensinei isso.
+
+Embainhou. Olhou depois pra cratera. Agora não havia mais garoto nenhum no meio. All Might tinha estalado o pescoço e, pela primeira vez naquela noite, fechou o punho até o fim.
+
+**Dante:**
+
+— E o Slayer? — perguntou Dante.
+
+Ninguém respondeu no rádio. Fazia nove minutos que ninguém respondia.
+
+<!-- fim do capítulo 48 -->
+
+## Capítulo 49 — Embaixo
+
+### Quatro minutos
+
+Estava escuro, e a água lhe dava pela canela.
+
+Slayer acendeu a luz do peito. Viu uma caixa de concreto do tamanho de um ginásio. Viu trinta cilindros tombados uns em cima dos outros. Viu trinta pessoas de boca aberta dentro do líquido, sem bomba, sem ar. As mãos delas se mexiam devagarinho.
+
+As paredes gemeram. Um risco desceu do teto até o chão. Por ele entrava o mar.
+
+*Quatro minutos*, tinha dito o Shockwave. Tinha gastado vinte segundos pensando. Era muito.
+
+Não sabia consertar bomba. Quem sabia era o Tony. Mas toda bomba queria a mesma coisa, que era força, e força ele tinha.
+
+Abriu a placa do peito.
+
+A luz saiu dela vermelha. Era uma coisa velha e quente. Tinha vindo de um lugar muito ruim e fazia tempo que só servia pra carregar tronco. Arrancou os cabos do primeiro tanque, com os dentes e a mão, e os encostou ali.
+
+A bomba tossiu. Girou.
+
+Lá dentro, um homem de aliança respirou.
+
+**Slayer:**
+
+— Um — disse Slayer.
+
+### Trinta fios
+
+Aos três minutos e cinquenta tinha trinta cabos saindo do peito, como um pé de feijão. Trinta motorzinhos faziam *tum-tum, tum-tum*. Batiam no ritmo do coração dele. Não tinha sido de propósito.
+
+O teto cedeu.
+
+Recebeu-o nas costas. Pesava o fundo do mar. Ficou de quatro em cima dos tanques, com os braços esticados, e a água lhe subiu até a cintura e depois até o peito.
+
+Era uma boa armadilha. Se ficasse, afogavam-se. Se empurrasse, a caixa se partia. Se andasse, os fios arrebentavam. O homem de terno tinha pensado naquilo com carinho.
+
+Slayer pensou numa piscina.
+
+*Lá embaixo não se ouve quase nada.*
+
+Então ficou quieto e ouviu. *Tum-tum*, faziam os trinta. A água chiava. E, atrás da parede da esquerda, muito fraquinho, havia um zumbido de lâmpada.
+
+Alguém tinha deixado uma luz acesa.
+
+### Atrás da parede
+
+Era uma sala limpa. Tinha azulejo, um armário de vidro, uma poltrona. Nas paredes havia telas. Mostravam todas a mesma coisa: uma cratera, um homem de amarelo, um homem de terno.
+
+No meio da sala, no chão, havia um rapaz sentado.
+
+A lama o tinha cuspido ali fazia um minuto. O mestre tinha enfiado a mão na névoa do Kurogiri, à força, e aberto um buraco. Tinha dito: *Vá. Você ainda tem muito que aprender. Deixe o All Might comigo.* Os outros tinham caído no quarto do lado. Shigaraki estava sozinho com as telas.
+
+A parede entrou.
+
+Entrou devagar, como uma gaveta. Atrás dela vinha a água. Atrás da água vinha uma luz vermelha e, curvado, pingando, com trinta fios no peito e um teto nas costas, um homem.
+
+Shigaraki se arrastou pra trás até bater na poltrona.
+
+**Shigaraki:**
+
+— Você *morreu* — disse. — Ele falou que você morreu.
+
+**Slayer:**
+
+— Oi — disse Slayer.
+
+### O que é seu
+
+Apoiou o teto num ombro só. Ficou com uma mão livre. Olhou o rapaz por um momento. Olhou as telas.
+
+**Slayer:**
+
+— Ele te mandou embora — disse.
+
+**Shigaraki:**
+
+— Ele me *salvou*! — A voz do Shigaraki rachava. — Ele vai morrer lá em cima! Ele me mandou embora e ficou! Ele sempre... ele foi o único que... — Os dedos já iam pro pescoço. — O que é que você *quer*?!
+
+Slayer abriu a bolsa do cinto. Era difícil, com uma mão. Tirou um embrulho de pano. Pousou-o no chão, no seco, e o empurrou com um dedo até perto do pé do outro.
+
+**Slayer:**
+
+— É seu — disse. — Eu ia devolver.
+
+Shigaraki abriu o pano. Era uma mão cinzenta, meio fechada. Era a do pai.
+
+Procurou a armadilha. Virou-a, cheirou-a. Alguém tinha tirado a poeira dos vãos dos dedos com um pincel.
+
+**Shigaraki:**
+
+— Por quê? — perguntou.
+
+**Slayer:**
+
+— Era de alguém da sua família — disse Slayer. — Eu não ia ficar com ela.
+
+Tirou outra coisa. Era um copo de papel, amassado. Tinha um desenho dobrado dentro, que ele pegou e guardou. O copo, pôs no chão ao lado da mão.
+
+**Slayer:**
+
+— Isso também. Caiu na estação.
+
+O rapaz ficou olhando os dois. Uma mão morta e um copinho de limonada. Os olhos vermelhos iam de um pro outro. Tremia todo.
+
+### Vem
+
+O teto desceu um palmo. Slayer o aguentou. Atrás dele, trinta motores perderam uma batida.
+
+**Slayer:**
+
+— Isso aqui vai cair — disse. — Vem.
+
+**Shigaraki:**
+
+— ...O quê?
+
+**Slayer:**
+
+— Eu tô levando trinta. Dá pra levar mais um.
+
+Estendeu a mão que tinha livre. Era a direita. Estava aberta, com a palma pra cima. A água batia no cotovelo.
+
+Shigaraki a olhou.
+
+Tinha visto três mãos estendidas na vida. A primeira era a do pai. A segunda tinha vindo de um homem de terno, numa rua, quando ele tinha cinco anos. Tinha pegado a segunda.
+
+Levantou o braço. Nem percebeu. Os dedos subiram uns centímetros, quatro abertos, e o mindinho dobrado, com cuidado, do jeito que ele fazia quando não queria estragar uma coisa.
+
+Nas telas, atrás dele, alguém gritou. Era a voz do mestre.
+
+Os dedos pararam.
+
+**Shigaraki:**
+
+— Eu te *odeio* — disse Shigaraki. Os olhos dele estavam cheios d'água. — Você não podia ter chegado *antes*?!
+
+Slayer não teve resposta. Era a mesma pergunta que ele mesmo se fazia.
+
+A lama preta subiu pelo chão. Vinha de algum botão, de algum lugar, e não pediu licença. Subiu pelos joelhos do rapaz, pela barriga. Ele não lutou. No último instante agarrou o que estava no chão. Pegou uma coisa com cada mão.
+
+Sumiu.
+
+O homem ficou com o braço esticado, um tempo. Depois o recolheu.
+
+No azulejo molhado não tinha sobrado nada. Ele tinha levado as duas.
+
+<!-- fim do capítulo 49 -->
+
+## Capítulo 50 — Reflexo residual
+
+### O botão
+
+O botão estava na mão de um velhinho de bigode.
+
+Corria pelo corredor com uma maleta. Os chinelos dele batiam na água. Tinha apertado tudo o que havia pra apertar: o que mandava os meninos embora, o que apagava as fichas, o que soltava as comportas. Faltava um, o último, que abria uma porta pra ele próprio.
+
+Os óculos embaçavam. Virou a esquina.
+
+Deu de cara com uma placa de peito aberta, uma luz vermelha e um feixe de cabos.
+
+**Doutor:**
+
+— Ah — disse o doutor.
+
+O dedo procurou o botão. Um punho verde se fechou em volta do aparelho e, sem querer, em volta de um pedaço da mão dele. O aparelho virou farinha. A mão só ficou presa.
+
+**Slayer:**
+
+— Boa noite — disse Slayer.
+
+### Uma amostra
+
+Aconteceu então uma coisa esquisita. O doutor parou de ter medo.
+
+Tinha chegado muito perto. Estava a um palmo daquela luz. Os olhos dele, atrás das lentes, foram ficando redondos.
+
+**Doutor:**
+
+— Isto... — disse. — Isto não é um núcleo. Isto não é biologia. É... é energia *pura*, e o senhor a tem na *corrente sanguínea*? Quem fez? Há quanto tempo? O senhor me deixaria... só um pouquinho... Um dente! Um dente bastaria!
+
+Slayer enfiou a mão na outra bolsa do cinto. Tirou trinta cartões. Estavam molhados nas bordas. Pôs um lápis em cima e os estendeu.
+
+**Slayer:**
+
+— Escreve — disse.
+
+**Doutor:**
+
+— Perdão?
+
+**Slayer:**
+
+— Os nomes. Deles. — Mostrou com a cabeça. Pelo buraco da parede viam-se os tanques, em pilha, com as mãozinhas se mexendo. — Você escreve.
+
+O velho pegou o primeiro cartão. Leu: *Alto. Aliança. Falta um dente na frente.* Piscou.
+
+**Doutor:**
+
+— Este é o vinte e dois — disse.
+
+**Slayer:**
+
+— O nome.
+
+**Doutor:**
+
+— Vinte e dois. Força, regeneração parcial, absorção baixa. É dos mais dóceis. Foi um trabalho lindo, eu levei...
+
+**Slayer:**
+
+— O *nome*.
+
+O teto estalava. O mar vinha entrando, com paciência. O doutor olhou o cartão. Revirou a cabeça de verdade. Tinha uma memória prodigiosa. Lembrava-se do peso de cada um, do dia, da dose. Lembrava-se do que tinha almoçado.
+
+**Doutor:**
+
+— Eu... — disse. — Eu nunca *perguntei*.
+
+### Homem de avental
+
+Houve um tempo em que Slayer teria sabido o que fazer.
+
+Tinha feito aquilo muitas vezes, com coisas que riam. Os dedos dele se lembravam. O punho começou a fechar. O velhinho soltou um guincho.
+
+O homem olhou o próprio punho.
+
+Pensou num detetive de olheiras, com uma pasta. *É o caminho certo. É mais comprido, eu sei.* Pensou numa cozinheira canhota.
+
+Abriu a mão. Pegou o doutor pela gola do jaleco e o pôs dentro da câmara, sentado em cima do tanque vinte e dois.
+
+**Slayer:**
+
+— Tem uma bomba manual ali — disse. — Tá vendo a manivela?
+
+**Doutor:**
+
+— Mas... isso é de emergência! Precisa girar sem parar! São *trinta*!
+
+**Slayer:**
+
+— Eu vou precisar da minha luz pra andar — disse Slayer. — Então você gira.
+
+**Doutor:**
+
+— E se eu parar?
+
+Slayer não respondeu. Apontou os vidros. Trinta rostos sem pálpebra, a um palmo do dele, o olhavam. Era a primeira vez que o doutor ficava daquele lado.
+
+Pôs as mãos na manivela. Girou.
+
+### Caminhada
+
+O laboratório acabou às dez e cinquenta e oito.
+
+Os sismógrafos do porto acharam que era um terremoto. No fundo da baía de Kamino, o lodo afundou, deu um arroto, e uma torre de bolhas subiu até a superfície. Um pescador que passava jurou nunca mais beber.
+
+Embaixo, quando a lama assentou, uma luz se acendeu.
+
+O homem tinha uma caixa de concreto nas costas.
+
+Era do tamanho de um ginásio. Ele a tinha arrancado do chão. Tinha tapado as rachaduras com pedaços do armário, da poltrona e da própria placa do ombro, dobrada como massinha. Estava curvado debaixo dela, com os braços pra trás, igual àqueles carregadores que se veem em gravura antiga.
+
+Era muito escuro. Era frio. Eram quatro quilômetros até a praia.
+
+*Eu sei andar embaixo d'água*, pensou.
+
+Deu um passo.
+
+Os peixes saíam do caminho. A cada passada subia uma nuvem de lodo, e ela ficava lá atrás, dourada na luz, sem pressa de cair. Na piscina ouvia os meninos rindo. Ali ouvia, pela parede encostada nas costas, *tum-tum, tum-tum*. Às vezes ouvia o rangido da manivela e um velho que chorava e fungava e contava em voz alta.
+
+**Doutor:**
+
+— *...quatrocentos e um... quatrocentos e dois... não parem, por favor, não parem...*
+
+Era curioso. Não falava com a máquina.
+
+Slayer calculou. Com sorte, vinte minutos. O All Might não tinha vinte minutos.
+
+Andou mais depressa.
+
+### O vinte e dois
+
+Na câmara, no escuro, só havia a luzinha verde de cada bomba.
+
+O doutor já não sentia os braços. O tanque em que estava sentado era o vinte e dois. Olhava pra ele, porque não tinha mais pra onde olhar. A água lhe tinha tirado os óculos. Sem eles via tudo borrado, e naquele borrão a coisa cinzenta parecia um senhor de meia-idade.
+
+Uma mão subiu, do outro lado do vidro. Tinha uma aliança. Pousou bem na altura do rosto dele.
+
+O velho tinha escrito aquilo centenas de vezes. *Reflexo residual. Corrigir.*
+
+Não tinha lápis.
+
+**Doutor:**
+
+— ...Boa noite — disse, com a voz sumida.
+
+A mão continuou ali.
+
+Ele girou a manivela.
+
+<!-- fim do capítulo 50 -->
+
+## Capítulo 51 — O homem magro
+
+### Cara de ferro
+
+All Might batia com tudo.
+
+Não havia mais garoto pra atrapalhar. O punho direito entrou no capacete de ferro, e os tubos voaram. Atrás do capacete havia um rosto sem olhos, liso, com um sorriso.
+
+**All For One:**
+
+— Tão com raiva — disse All For One, caído na pedra. — Exatamente as mesmas palavras. Que nem da outra vez, há cinco anos. *"Não vou deixar você brincar com a vida das pessoas."* Eu gosto de ouvir. Lembra a sua mestra. A antiga dona desse poder. Nana Shimura.
+
+**All Might:**
+
+— Não ponha o nome dela na sua boca *suja*! — disse All Might.
+
+**All For One:**
+
+— Ela falava, falava. Tinha uns ideais tão bonitos. E morreu de um jeito tão sem graça. — O sorriso se alargou. — Quer que eu lhe conte?
+
+Uma onda de ar saiu da palma dele. All Might subiu como uma folha. Um helicóptero balançou, e a câmera pegou o rosto dele de perto: tinha uma metade grande e, na outra, um olho fundo e uma bochecha chupada.
+
+**Repórter do helicóptero:**
+
+— *O que é isso?* — disse a repórter. — *O que é que... Vocês estão vendo? O que é que houve com o ALL MIGHT?*
+
+Gran Torino o pegou no ar.
+
+**Gran Torino:**
+
+— Ele está te provocando! Não conversa, bate! — disse o velhinho.
+
+**All Might:**
+
+— Eu sei — ofegou All Might. — Eu sei. Eu estou bem.
+
+A fumaça lhe saía dos ombros. Não estava bem.
+
+### Atrás dele
+
+**All For One:**
+
+— Deixe-me ver — disse All For One. Levantou-se no ar, com calma, e cresceu-lhe o braço. — Um golpe do lado de lá, você desvia. Mas e *atrás* de você?
+
+All Might olhou por cima do ombro.
+
+Havia um monte de pedras, uma parede quebrada e, debaixo dela, uma mulher. Tinha o rosto branco de pó. Não gritava. Olhava pra ele, só, com os olhos muito abertos.
+
+A onda veio.
+
+Durou três segundos. A televisão mostrou tudo. A pedra virou areia, a areia virou vento. Abriu-se um corte no meio da cidade, e no fim dele, no único pedaço de chão que tinha ficado inteiro, havia um homem de pé, com os braços abertos.
+
+O uniforme lhe caía em dobras. Os ombros eram dois ossos. O cabelo não ficava mais em pé.
+
+**All For One:**
+
+— Pronto — disse All For One, encantado. — *Esse é o seu verdadeiro rosto*. Fraco. Raquítico. Que vergonha, All Might! Mostre pra eles!
+
+### O país inteiro
+
+Na praça de Kamino, embaixo do telão, dez mil pessoas pararam de respirar.
+
+**Homem na multidão:**
+
+— Quem é esse velho? — disse um homem de sacola.
+
+**Criança:**
+
+— Mãe — disse uma criança. — Cadê o All Might?
+
+No conjunto, o salão estava cheio. A Dona Hanamura tinha a mão na boca. Haruki apertava a toalha. Inko estava de pé, com um prato. Olhava aquele homem magro, que ela conhecia. Tinha comido três salsichinhas de polvo na cozinha dela.
+
+**Inko:**
+
+— *Toshinori?* — disse.
+
+Na sala dos professores ninguém falava. Na cama de um hospital, Tensei Iida tinha levantado a cabeça.
+
+E, do outro lado da praça, no meio da multidão, havia cinco garotos fantasiados e um garoto que tinha acabado de voltar. Midoriya tremia. Aquele rosto era o segredo mais bem guardado do mundo. Ele o tinha guardado por mais de um ano. Agora estava num telão de sete andares.
+
+### Uma coisa a mais
+
+**All Might:**
+
+— Meu corpo pode murchar — disse All Might. Quase não tinha voz. — Pode me expor quanto quiser. O meu coração continua sendo o do Símbolo da Paz. *Isso* você não me tira.
+
+**All For One:**
+
+— Admirável — disse All For One. — Teimoso. Eu tinha esquecido como você é teimoso. Então vou lhe dar uma informação. É só uma coisinha, mas talvez pese. — Baixou um pouco. Falava só pra ele. — Shigaraki Tomura é neto da Shimura Nana.
+
+Não houve estrondo nenhum. Só um homem magro, no meio de uma rua que não existia.
+
+**All For One:**
+
+— Eu fiquei pensando no que você ia detestar mais. Aí preparei um encontro. Você ganhou dele! Ganhou *sorrindo*, sem saber! — disse a voz bonita. — *Cadê o sorriso?* A sua mestra mandou: "Os que sorriem são os mais fortes." Cadê?
+
+Os dedos do All Might foram até a boca. Tentaram puxar os cantos pra cima. Não paravam lá.
+
+**All Might:**
+
+— Seu... — disse. — Seu *desgraçado*...
+
+**All For One:**
+
+— Ah, como é gostoso. Será que eu arranquei uma pontinha desse coração?
+
+A família da mestra. *A família dela. Eu nunca nem procurei. Eu soquei o garoto. Eu ri.* A luzinha que ele tinha no peito era do tamanho da chama de um fósforo, e tremeu, tremeu.
+
+**???:**
+
+— Não... — disse alguém.
+
+Era a mulher das pedras. Não conseguia gritar. Falava num fiozinho.
+
+**Mulher:**
+
+— Não perde, All Might — pedia ela. Chorava. — *Me salva.*
+
+### O telão
+
+Na praça ninguém ouviu a mulher. Mas alguém, embaixo do telão, pôs as mãos em volta da boca.
+
+**Criança:**
+
+— NÃO PERDE! — gritou a criança. — ALL MIGHT! *NÃO PERDE!*
+
+**Homem na multidão:**
+
+— Levanta! — berrou o homem da sacola. A voz dele tremia. — Você sempre deu um jeito! LEVANTA!
+
+**Todos:**
+
+— ALL MIGHT! ALL MIGHT!
+
+Midoriya gritou. Bakugo, do lado dele, gritou mais alto, com a cara vermelha:
+
+**Bakugo:**
+
+— *GANHA DELE! ALL MIGHT!*
+
+Num beco, uma dezena de sombras tinha posto no chão a última maca. Price enxugou a testa. Duas mil e cem. Todas.
+
+Levantou o rádio. Já nem esperava. Chamava a cada dois minutos, por teimosia.
+
+**Price:**
+
+— Slayer — disse. — Responde, filho.
+
+Chiado.
+
+Foi o Gaz quem viu. Olhava pro lado errado, como sempre. Olhava pro porto.
+
+**Gaz:**
+
+— Price — disse Gaz. — Tem uma luz na água.
+
+<!-- fim do capítulo 51 -->
+
+## Capítulo 52 — Do fundo
+
+### A praia
+
+O porto de Kamino tinha uma rampa de barcos.
+
+Primeiro apareceu a claridade. Vinha por baixo, verde, do tamanho de uma quadra. Os bombeiros que lavavam as mangueiras no cais deram um passo pra trás. A água estufou no meio, como se fosse um cobertor, escorreu pros lados, e saiu dela um canto de concreto coberto de mexilhões.
+
+Era uma casa. Não: era uma caixa. Subia a rampa. Subia aos poucos, meio metro de cada vez, e por baixo dela, quando a água baixou, viram duas botas.
+
+**Bombeiro:**
+
+— Mãe de Deus — disse o bombeiro.
+
+Slayer deu mais seis passos. Dobrou os joelhos e pousou o ginásio no cimento, com tanto jeito que um copo ali perto não caiu.
+
+Tinha algas no elmo. Faltava-lhe a placa de um ombro. Um caranguejo descia pelo braço dele, sem pressa nenhuma.
+
+Shockwave já estava ali. Tony aterrissou ao lado, com um chão de faíscas. Annette tinha vindo correndo os quatro quarteirões e não parou: bateu nele com o corpo inteiro e o abraçou onde pôde.
+
+**Slayer:**
+
+— Trinta — disse Slayer. — Respirando.
+
+A parede da câmara tinha uma porta feita de sofá. Tony a arrancou. A primeira coisa que viram foi um velhinho de jaleco, encharcado, sem óculos. Girava uma manivela. Já não tinha ninguém mandando. Continuava girando.
+
+**Doutor:**
+
+— ...novecentos e oitenta... novecentos e oitenta e um... — dizia ele.
+
+**Slayer:**
+
+— E um — acrescentou Slayer.
+
+Tsukauchi tinha chegado com a mão no coldre. Reconheceu o bigode de um retrato falado. Olhou a manivela, olhou os trinta tanques.
+
+**Tsukauchi:**
+
+— O senhor está preso — disse. — Mas não pare ainda.
+
+### Que horas são
+
+Slayer tinha virado o rosto pra cidade.
+
+Dava pra ver, dali, um corte enorme no meio das luzes. No fundo dele havia uma poeira vermelha. Um homem de terno flutuava. Outro homem, pequenininho, estava de pé.
+
+**Slayer:**
+
+— Quanto tempo? — perguntou.
+
+**Price:**
+
+— *Vinte e seis minutos* — disse o rádio. O velho falava grosso. Levou um segundo pra continuar. — *Bom ouvir você, filho. Tiramos todo mundo. As crianças pegaram o garoto. Ele tá na praça, xingando.*
+
+**Slayer:**
+
+— E o All Might?
+
+**Price:**
+
+— *Tá no fim.*
+
+Annette soltou os braços. Tirou uma alga da viseira. Olhou bem pra ele.
+
+**Annette:**
+
+— Vai — disse.
+
+### O que ele tinha dito
+
+All Might tinha juntado o que sobrava num punho só.
+
+Era ridículo de se ver. Tinha o corpo de um velho doente e, na ponta do braço direito, um punho de gigante. Era a última brasa. Quando a usasse, não ia ter mais nenhuma.
+
+Em volta dele, os que podiam ainda estavam ali. O Endeavor tinha vindo. Berrava, jogava fogo e chorava de raiva: *EU NÃO VIM PRA ISSO! LEVANTA! ESSE NÃO É O HOMEM QUE EU PASSEI A VIDA TENTANDO PASSAR!* O Edgeshot voava. O Kamui tinha salvado o Jeanist. O Tiger levava a mulher das pedras. Os heróis todos o cercavam pra lhe dar uns segundos.
+
+**All For One:**
+
+— Que barulho — disse All For One. E, com a palma, os varreu.
+
+Ficaram os dois sozinhos outra vez.
+
+**All For One:**
+
+— Vento não chega pra acabar com você — disse o homem de terno. — Vou usar tudo. *Molas nos ossos. Aumento de força, quatro vezes. Multiplicação. Hipertrofia. Rebite. Ossos em lança.* Vou bater com a certeza da morte. — O braço dele inchava, torcia-se, brotavam-lhe chifres, punhos, parafusos de osso. Ficou maior do que uma casa. — Eu tinha duas preocupações no mundo, sabia? Hoje resolvi a primeira. Está no fundo do mar.
+
+*Pof*, fez alguma coisa na poeira.
+
+*Pof.*
+
+Era um som abafado, regular. Eram passos de alguém com as botas cheias de água.
+
+### Educado
+
+Slayer veio andando pelo meio do corte. Deixava pegadas molhadas. O caranguejo ainda estava no ombro dele.
+
+Pela primeira vez em cem anos, All For One ficou sem frase.
+
+**All For One:**
+
+— ...Como? — disse.
+
+O homem de armadura não olhou pra ele. Foi direto até o All Might e parou do lado. Pegou o caranguejo e o pôs no chão, numa sombra.
+
+**Slayer:**
+
+— Desculpa — disse. — Era longe.
+
+**All Might:**
+
+— Trinta? — perguntou All Might. Mal se ouvia.
+
+**Slayer:**
+
+— Trinta.
+
+O homem magro fechou os olhos. Uma coisa dentro dele, que estava dobrada, se endireitou.
+
+**Slayer:**
+
+— Eu falei que não ia roubar — disse Slayer.
+
+**All Might:**
+
+— Falou.
+
+**Slayer:**
+
+— Eu falei também que, se ele tirasse alguém da minha lista, eu ia deixar de ser educado. — Tirou do cinto trinta cartões molhados e os mostrou. — Ele tirou trinta.
+
+All Might olhou os cartões. Olhou aquele homem encharcado, que tinha atravessado o fundo do mar e que agora, na hora, parava e *pedia licença*.
+
+Ia ser a última luta dele. Tinha imaginado aquilo mil vezes. Sempre estava sozinho. Os símbolos ficam sozinhos. Tinha achado que era o preço.
+
+**All Might:**
+
+— Slayer, meu garoto — disse. Os cantos da boca subiram, desta vez sem dedo nenhum. — Eu só tenho mais um soco.
+
+**Slayer:**
+
+— Eu te levo até lá — disse Slayer.
+
+<!-- fim do capítulo 52 -->
+
+## Capítulo 53 — Lado a lado
+
+### Andando
+
+Não correram. O All Might não conseguia correr.
+
+Andaram. Iam um do lado do outro, pelo meio da rua que não existia mais: um magro, com um punho enorme arrastando o ombro, e um largo, pingando.
+
+Os helicópteros desciam. No telão, na praça, no salão do conjunto, no país todo, viram a mesma imagem. Ninguém gritava agora.
+
+**Criança:**
+
+— É o moço da sopa — cochichou a criança. — Ele veio ajudar.
+
+**All For One:**
+
+— Vocês acham que isto é uma *amizade*? — disse All For One. Tinha recuperado a voz. — Acham que isso conta? Eu já esmaguei exércitos! Eu vou esmagar os dois e deixar esse povo sem *ninguém*!
+
+Soltou o vento primeiro. Era o mesmo que tinha varrido o bairro.
+
+Slayer se pôs meio passo à frente e inclinou o ombro, aquele que não tinha placa. O vento se abriu nele e passou pelos lados. Atrás, o cabelo do All Might mal se mexeu.
+
+**Slayer:**
+
+— Cuidado com o buraco — disse.
+
+**All Might:**
+
+— Obrigado — disse All Might. Desviou do buraco.
+
+Continuaram andando.
+
+### A mão no rosto
+
+Chegou, então, a vez do braço.
+
+Desceu do céu com tudo o que aquele homem tinha roubado em cem anos. O chão começou a rachar antes de ele chegar. A sombra cobriu os dois.
+
+Slayer levantou a mão esquerda.
+
+O som foi de um sino. A cratera afundou três metros. Quando a poeira passou, o punho monstruoso estava parado, tremendo, no meio do ar. Tinha uma palma aberta debaixo dele. Era a mesma palma. Um doutor teria reconhecido.
+
+**All For One:**
+
+— *Não* — disse All For One. O rosto liso estava a um metro da viseira. Estendeu a outra mão, a pequena. Era a mão de verdade, a primeira, com que tinha começado tudo. — Então eu vou *ver*. Alguma coisa você tem. Todo mundo tem! Todo mundo tem alguma coisa pra *tirar*!
+
+Encostou os dedos no elmo.
+
+Era como fazia. Entrava, procurava, puxava. Tinha entrado em milhares de pessoas. Cada uma era uma casa, com uma luzinha num quarto.
+
+Entrou.
+
+Não havia luzinha.
+
+Havia um corredor, e o corredor descia. Era quente. Descia e não acabava. Nas paredes havia marcas, das que os presos fazem pra contar os dias. Começou a contá-las. Era um homem paciente. Contou um ano, dez, cem, o tamanho da vida dele. As marcas continuavam. Contou mil. Mais embaixo, alguma coisa muito grande estava encolhida num canto, com as mãos na cabeça. Tremia. Eram os donos daquele lugar.
+
+Estavam se escondendo.
+
+E no fim, bem no fundo, sentado no chão, no escuro, no meio daquilo tudo, havia um homem com um coelhinho na mão. Levantou a cabeça e o viu.
+
+*Você tá perdido?*, perguntou.
+
+All For One arrancou a mão como quem a tira do fogo.
+
+Gritou. Não era um grito de raiva. Quem o ouviu, naquela noite, pela televisão, demorou a entender o que era, porque nunca ninguém tinha ouvido aquele homem com medo.
+
+### Agora
+
+**Slayer:**
+
+— Agora — disse Slayer.
+
+All Might já tinha posto o pé.
+
+Pensou na Nana. *Quando estiver difícil, rapaz, lembra de onde você começou.* Pensou num parceiro que via o futuro. *Você vai ter uma morte horrível.* Pensou num quarto cheio de pôsteres. *ENTÃO ELE VAI ERRAR! O senhor só tem que me esperar! O senhor consegue esperar?*
+
+*Eu consigo*, pensou All Might. *Hoje eu consigo.*
+
+Era uma brasa. Era a oitava de uma fogueira que tinha passado de mão em mão. Já a tinha dado embora. Só sobrava o calorzinho que fica na palma quando a gente solta a mão de alguém.
+
+Do lado dele, outro punho recuou. Era verde. Fechou-se com muito cuidado.
+
+**Slayer:**
+
+— Um centésimo — disse Slayer.
+
+**All Might:**
+
+— O seu centésimo vai me fazer parecer *fraco* — disse All Might.
+
+**Slayer:**
+
+— Meio.
+
+Riram os dois. Foi uma risadinha, dessas de vizinho. O microfone do helicóptero a pegou.
+
+E bateram.
+
+Foram dois braços ao mesmo tempo, ombro com ombro, um que não tinha mais nada e um que não podia usar o que tinha. Ninguém conseguiu separar os dois na gravação. Nem o Tony, que passou aquilo quadro por quadro.
+
+**All Might:**
+
+— *ADEUS, ALL FOR ONE!* — berrou All Might, e a voz era a de antes. — *UNITED... STATES... OF... SMASH!*
+
+### O vento
+
+O homem de terno entrou no chão.
+
+Primeiro foi o silêncio. Depois um círculo se abriu em volta deles, e o vento saiu de dentro dele, girando, e levou a poeira, a fumaça e as nuvens. Subiu feito uma coluna. Na praça, chapéus voaram. No porto, trinta tanques fizeram *tlim*. Na serra, a quatro províncias dali, um menino de boné pôs a mão na cabeça e olhou pro céu.
+
+Aí parou.
+
+No fundo do buraco estava um velho de terno rasgado, com os olhos que não tinha virados pra cima. Respirava. O braço gigante murchava como um balão de festa. Ainda mexia os lábios.
+
+**All For One:**
+
+— *...quantos...* — dizia, muito baixinho. — *...quantos anos... quem é que aguenta... quantos...*
+
+Não ia responder a mais ninguém por um bom tempo.
+
+Slayer se agachou na beirada. Olhou-o. Podia ter dito uma porção de coisas. Tinha pensado numa, durante a caminhada, por quatro quilômetros.
+
+**Slayer:**
+
+— Trinta — disse. — E vinte. E a Sayuri. E o Takeo. — Fez uma pausa. — Eu vou te ler todos.
+
+<!-- fim do capítulo 53 -->
+
+## Capítulo 54 — Agora é a sua vez
+
+### Um braço que pesa
+
+Ninguém fazia barulho.
+
+A poeira ia descendo, dourada pelos holofotes. No meio da cratera havia duas sombras. Uma estava de cócoras. A outra tentava se levantar.
+
+All Might sabia o que tinha que fazer. Tinha feito aquilo todas as vezes, por trinta anos. Quando acabava, tinha que levantar o braço. As pessoas estavam olhando. Enquanto o braço não subisse, não tinha acabado.
+
+Conseguiu ficar em pé. Conseguiu fechar a mão esquerda.
+
+O braço não subia.
+
+Era só osso. Tremia. Foi até a altura do peito e voltou. Ele apertou os dentes. Tentou de novo. Pensou nas crianças na frente da televisão. *Mais uma vez. Só mais uma. Por favor.*
+
+Alguém lhe segurou o cotovelo por trás.
+
+Era uma mão grande, molhada, fria. Não puxou nem levantou. Só ficou ali, embaixo, como fica a mão de quem ensina uma criança a andar de bicicleta.
+
+**Slayer:**
+
+— Pode ir — disse Slayer, bem baixo. — Eu tô segurando.
+
+E o braço subiu.
+
+### Todo mundo
+
+Foi essa a fotografia.
+
+Saiu em todos os jornais do mundo. Muita gente a recortou e pregou na parede. Tinha um homem esquelético, com uma roupa que não lhe servia mais, os olhos fundos e o punho erguido contra o céu limpo. Atrás dele, um pouco pro lado, meio fora do foco, tinha um vulto verde de cabeça baixa. Olhava o chão. Parecia muito preocupado com o cotovelo do outro.
+
+**Repórter do helicóptero:**
+
+— *...de pé* — dizia a repórter, chorando. — *Ele está de PÉ! ALL MIGHT! O VILÃO... NÃO SE LEVANTA! VITÓRIA! É A VITÓRIA DO ALL MIGHT E... E DAQUELE SENHOR!*
+
+A praça veio abaixo. Gente que nunca tinha se visto se abraçava. O homem da sacola tinha a criança dos outros no colo. No conjunto, o Haruki corria em volta da mesa com a toalha nas costas, e a Dona Hanamura tinha caído sentada, rindo, com a mão no peito.
+
+Inko não gritava. Tinha pousado o prato. Olhava aquele braço levantado e, principalmente, o que havia embaixo dele.
+
+**Inko:**
+
+— Ele não comeu — disse. — Nenhum dos dois comeu.
+
+Foi pra cozinha.
+
+### O número um
+
+Já era quase dia.
+
+Os bombeiros trabalhavam. Passavam macas. Puseram o velho de terno dentro de uma coisa que parecia um cofre, com vinte armas apontadas. O Tsukauchi cobriu os trinta tanques com cobertores. Slayer tinha ficado no porto. Ia de um em um, com os cartões.
+
+All Might estava sentado numa pedra. Tinha uma manta nas costas. Os repórteres vieram correndo, com o cordão da polícia atrás, e pararam a uns metros, sem jeito. Não sabiam falar com aquele homem.
+
+**Repórter:**
+
+— All Might! — disse um deles, enfim. — Uma palavra! Alguma coisa pras pessoas!
+
+O homem magro se levantou. Virou-se devagar. Não olhou pro repórter. Procurou a câmera e, dentro da câmera, alguém.
+
+Ergueu o braço. Desta vez era pra frente. Esticou um dedo.
+
+**All Might:**
+
+— *Agora* — disse — *é a sua vez.*
+
+### Na praça
+
+**Homem na multidão:**
+
+— É isso aí! — gritou alguém. — Ouviram? Pros vilões! Ele tá avisando! Vocês são os próximos! *ALL MIGHT!*
+
+**Todos:**
+
+— ALL MIGHT! ALL MIGHT! ALL MIGHT!
+
+Era um aviso. Era um grito de guerra. Dez mil pessoas urravam, com o punho no ar.
+
+Uma só não urrava.
+
+Tinha uma barbicha torta e os dois braços engessados. Olhava aquele dedo, do tamanho de um andar de prédio, que apontava bem pra ela.
+
+Midoriya entendeu.
+
+*Eu já usei tudo. Não tem mais. Agora é você.*
+
+Abriu a boca. Não saiu som. As lágrimas desceram pelo queixo, molharam a barbicha, a barbicha caiu. Dobrou-se pra frente até a testa encostar nos gessos, no meio daquela festa toda, e chorou como se chora em estação de trem.
+
+Do lado dele, um garoto louro não olhava o telão. Olhava-o. Tinha os olhos muito abertos.
+
+*O dedo*, pensou Bakugo. *Ele não tá apontando pra vilão nenhum.*
+
+Não disse nada. Pela primeira vez na vida, tinha achado uma resposta e queria não ter achado.
+
+### Conta
+
+Iida entregou o Bakugo à polícia às cinco da manhã. Bakugo disse que não precisava de babá. Disse que aquilo não tinha sido resgate nenhum. *Eu só usei vocês pra fugir. Que fique claro.* Kirishima concordou com tudo. Estava segurando a manga dele desde a meia-noite e não tinha percebido.
+
+Na estação de Kamino, o primeiro trem estava parado.
+
+No último vagão, ocupando três lugares, havia um homem de armadura verde. Estava sem um ombro. Tinha uma pilha de cartões no colo e olheiras que ninguém podia ver.
+
+Os garotos pararam na porta.
+
+Slayer levantou a cabeça. Contou. O dedo foi andando no ar, de um em um. Todoroki, com a peruca na mão. Yaoyorozu. Iida, sem bigode. Kirishima. Midoriya.
+
+**Slayer:**
+
+— Cinco — disse.
+
+O dedo não parou. Atrás dos cinco, na plataforma, com as mãos nos bolsos e uma manta da polícia nas costas, vinha mais um. Um guarda e os pais dele vinham atrás.
+
+**Bakugo:**
+
+— O que é que você tá olhando? — disse Bakugo.
+
+**Slayer:**
+
+— Seis — disse Slayer.
+
+E, bem devagar, como quem fecha um livro que ficou aberto muitos dias, escreveu alguma coisa num papelzinho. Tinha a letra do Gaz e só duas palavras. *Falta um.*
+
+Riscou.
+
+<!-- fim do capítulo 54 -->
