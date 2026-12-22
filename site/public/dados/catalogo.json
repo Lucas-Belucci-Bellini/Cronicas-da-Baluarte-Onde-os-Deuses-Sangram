@@ -4,9 +4,9 @@
       "id": "cronicas-da-baluarte",
       "titulo": "Crônicas da Baluarte: Onde os Deuses Sangram",
       "original": "originais/Crônicas de Baluarte_ Onde os Deuses Sangram.md.md",
-      "bytes": 14522517,
-      "linhas": 308493,
-      "sha256": "9ee00172434bf875dc0e611a387fdab01f62e98a083a5454d117e937faf5e4af",
+      "bytes": 14578316,
+      "linhas": 310257,
+      "sha256": "4cccf877cfbd6dab065016a8237d84d61b224b64a551dcba84f0f9105c34e466",
       "partes": [
         {
           "arquivo": "01-a-chegada-do-caos.md",
@@ -11674,10 +11674,10 @@
         {
           "arquivo": "32-herois-alem-das-individualidades-ii.md",
           "titulo": "Heróis Além das Individualidades II",
-          "bytes": 261734,
-          "linhas": 8139,
+          "bytes": 317533,
+          "linhas": 9903,
           "linha_inicial": 300355,
-          "sha256": "2ada0e26f93da146c13ae3ffe56f72a73b2c36695a4059f2065f04289d7384c9",
+          "sha256": "5a61fe9333e5d1b898ca51f25ae84feacba8d83b0097afc03ae7d80fdce05499",
           "extra": false,
           "capitulos": [
             {
@@ -11918,6 +11918,66 @@
               "t": "Capítulo 40 — O joelho",
               "n": "40",
               "p": 896,
+              "x": false
+            },
+            {
+              "t": "Capítulo 41 — Lousa branca",
+              "n": "41",
+              "p": 892,
+              "x": false
+            },
+            {
+              "t": "Capítulo 42 — Doze",
+              "n": "42",
+              "p": 1088,
+              "x": false
+            },
+            {
+              "t": "Capítulo 43 — Agência Girassol",
+              "n": "43",
+              "p": 1018,
+              "x": false
+            },
+            {
+              "t": "Capítulo 44 — Plataforma",
+              "n": "44",
+              "p": 932,
+              "x": false
+            },
+            {
+              "t": "Capítulo 45 — Um metro e vinte",
+              "n": "45",
+              "p": 922,
+              "x": false
+            },
+            {
+              "t": "Capítulo 46 — Micro-ondas",
+              "n": "46",
+              "p": 940,
+              "x": false
+            },
+            {
+              "t": "Capítulo 47 — Pente",
+              "n": "47",
+              "p": 860,
+              "x": false
+            },
+            {
+              "t": "Capítulo 48 — Terra, mar e avó",
+              "n": "48",
+              "p": 1042,
+              "x": false
+            },
+            {
+              "t": "Capítulo 49 — Número dois",
+              "n": "49",
+              "p": 799,
+              "x": false
+            },
+            {
+              "t": "Capítulo 50 — Convicção",
+              "n": "50",
+              "p": 1013,
               "x": false
             }
           ]
@@ -13251,14 +13311,14 @@
     }
   ],
   "verificacao": {
-    "quando": "2026-12-22T21:17:47.342Z",
+    "quando": "2026-12-22T21:24:05.735Z",
     "por": "site/scripts/preparar.ts",
     "historias": [
       {
         "id": "cronicas-da-baluarte",
         "ok": true,
-        "bytes": 14522517,
-        "sha256": "9ee00172434bf875dc0e611a387fdab01f62e98a083a5454d117e937faf5e4af",
+        "bytes": 14578316,
+        "sha256": "4cccf877cfbd6dab065016a8237d84d61b224b64a551dcba84f0f9105c34e466",
         "partes": 32
       },
       {
