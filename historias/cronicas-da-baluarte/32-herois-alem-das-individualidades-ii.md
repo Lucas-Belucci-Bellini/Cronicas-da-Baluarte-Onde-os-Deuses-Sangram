@@ -15324,11 +15324,11 @@ Slayer olhou a cidade.
 
 Ninguém no distrito Kiyashi se esqueceu daquele sábado.
 
-Primeiro chegou um caminhão vermelho e azul, e era só um. Depois os ônibus começaram a parar. Eram ônibus comuns, da linha do conjunto. Desciam deles homens e mulheres de agasalho cinza, em silêncio, em fila de dois. Cinquenta. Duzentos. Eles não gritavam, não empurravam. Tinham todos a mesma luva.
+Primeiro chegou um caminhão vermelho e azul, e era só um. Depois os ônibus começaram a parar. Eram ônibus comuns, da linha do conjunto. Desciam deles homens e mulheres em silêncio, em fila de dois. Cinquenta. Duzentos. Ninguém vinha de agasalho cinza. Vinham de colete, de capacete, de placa fosca, com o equipamento que era deles e que aquela cidade nunca tinha visto. Eles não gritavam, não empurravam. Tinham todos a mesma luva, e em todas as luvas as linhas azuis estavam apagadas.
 
 **Steve Rogers:**
 
-— Quadras de um a quarenta, comigo — dizia um homem louro, de boné, com um mapa no capô. — Batam nas portas. Digam bom dia. Se alguém estiver com medo, fiquem até passar.
+— Quadras de um a quarenta, comigo — dizia um homem louro, de azul, com uma estrela no peito e um mapa no capô. — Batam nas portas. Digam bom dia. Se alguém estiver com medo, fiquem até passar.
 
 **Titus:**
 
@@ -15358,7 +15358,9 @@ Ghost ia por cima. Wade ia pelo meio, com a máscara nova, chutando caixas. Não
 
 Os túneis eram dele.
 
-Sob o distrito passavam o metrô, dois rios canalizados, as galerias da chuva, os cabos, e, por baixo de tudo aquilo, os corredores de uma estação que nunca tinha sido inaugurada. Slayer desceu pela tampa de um bueiro. Atrás dele vieram Jin-Woo, Ken, Touka, Arima, Vergil e Dante.
+Sob o distrito passavam o metrô, dois rios canalizados, as galerias da chuva, os cabos, e, por baixo de tudo aquilo, os corredores de uma estação que nunca tinha sido inaugurada. Slayer parou na beira de um bueiro e tocou no pulso. Onde havia um homem com cimento nos cotovelos ficou a armadura verde, fosca, larga como a rua. Do outro lado da fita, uma criança perguntou à mãe se era fantasia. A mãe não respondeu.
+
+Ele desceu. Atrás dele vieram Jin-Woo, Ken, Touka, Arima, Vergil e Dante, cada um com a roupa em que sabia lutar.
 
 **Dante:**
 
@@ -15482,7 +15484,7 @@ Subiu por último. Lá em cima, na entrada do metrô, havia uma viatura com as l
 
 — Ele descobriu do que tem raiva — disse Slayer.
 
-O detetive lhe lançou um olhar. O homem grande olhava o próprio copo de café. Num bolso da calça estava o copinho de papel. No outro, havia meses que levava uma coisa embrulhada num pano limpo. Tinha a forma de uma mão.
+O detetive lhe lançou um olhar. O homem grande tinha o capacete debaixo do braço e olhava o próprio copo de café. Numa bolsa do cinto estava o copinho de papel. Na outra, havia meses que levava uma coisa embrulhada num pano limpo. Tinha a forma de uma mão.
 
 **Tsukauchi:**
 
@@ -15536,6 +15538,8 @@ Midoriya ficou de boca aberta durante quase a aula toda.
 
 — Mais uma coisa. — O professor já estava com a mão na porta. — Os convidados também vão. O diretor acha que quarenta e sete é mais seguro do que vinte. — Seu olho passou pela última fileira. — Tragam repelente. E, por favor, não tragam mais *nada*.
 
+Naquela fileira não havia mais nenhum uniforme cinza. Desde sábado, ninguém ali ligava a camuflagem. Havia um casaco vermelho e um casaco azul. Havia uma pele de lobo, um colete cheio de bolsos e uma armadura verde que ocupava três lugares. Aizawa tinha visto aquilo às sete e meia, ao abrir a porta. Tinha respirado fundo e feito a chamada.
+
 Vinte e sete rostos muito inocentes se voltaram pra ele. Atrás das costas, Tony Stark fechou devagar uma maleta.
 
 ### Janela
@@ -15579,3 +15583,4 @@ No fim fez um risquinho separado, bem na margem, a lápis, fraquinho, do tipo qu
 *Falta um.*
 
 <!-- fim do capítulo 85 -->
+
