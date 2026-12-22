@@ -4,9 +4,9 @@
       "id": "cronicas-da-baluarte",
       "titulo": "Crônicas da Baluarte: Onde os Deuses Sangram",
       "original": "originais/Crônicas de Baluarte_ Onde os Deuses Sangram.md.md",
-      "bytes": 14217180,
-      "linhas": 299231,
-      "sha256": "67f0dc320a38305948f5cb1a87201249fd91358edeca17327a00b13f344a8085",
+      "bytes": 14243847,
+      "linhas": 299955,
+      "sha256": "a6dc71891354cdf24bba29b6ac1dd11a0efab27651ef23108acd56ee9d51b563",
       "partes": [
         {
           "arquivo": "01-a-chegada-do-caos.md",
@@ -11183,10 +11183,10 @@
         {
           "arquivo": "31-herois-alem-das-individualidades.md",
           "titulo": "Heróis Além das Individualidades",
-          "bytes": 466050,
-          "linhas": 15799,
+          "bytes": 492717,
+          "linhas": 16523,
           "linha_inicial": 283433,
-          "sha256": "eb793fce92ee2c9b46821a3f2702f43b816f9e7c29d2703fb73df8e41216e016",
+          "sha256": "afce1ef03b06ab55c206cdca07583284edce5c50cced276fb831d8b8a62d1ac1",
           "extra": false,
           "capitulos": [
             {
@@ -11304,15 +11304,15 @@
               "x": false
             },
             {
-              "t": "Capítulo 20 — Quarenta e uma carteiras",
+              "t": "Capítulo 20 — Quarenta e seis carteiras",
               "n": "20",
-              "p": 1366,
+              "p": 1894,
               "x": false
             },
             {
               "t": "Capítulo 21 — A luva de novo",
               "n": "21",
-              "p": 860,
+              "p": 1057,
               "x": false
             },
             {
@@ -11324,7 +11324,7 @@
             {
               "t": "Capítulo 23 — O portão da U.A.",
               "n": "23",
-              "p": 923,
+              "p": 940,
               "x": false
             },
             {
@@ -11348,7 +11348,7 @@
             {
               "t": "Capítulo 27 — A prova deles",
               "n": "27",
-              "p": 1166,
+              "p": 1270,
               "x": false
             },
             {
@@ -11360,13 +11360,13 @@
             {
               "t": "Capítulo 29 — Primeiro dia",
               "n": "29",
-              "p": 1168,
+              "p": 1435,
               "x": false
             },
             {
               "t": "Capítulo 30 — O último é expulso",
               "n": "30",
-              "p": 1188,
+              "p": 1349,
               "x": false
             },
             {
@@ -11378,7 +11378,7 @@
             {
               "t": "Capítulo 32 — Isso não é individualidade",
               "n": "32",
-              "p": 974,
+              "p": 1155,
               "x": false
             },
             {
@@ -11390,37 +11390,37 @@
             {
               "t": "Capítulo 34 — Almoço",
               "n": "34",
-              "p": 1095,
+              "p": 1235,
               "x": false
             },
             {
               "t": "Capítulo 35 — Heróis e vilões",
               "n": "35",
-              "p": 951,
+              "p": 1171,
               "x": false
             },
             {
               "t": "Capítulo 36 — Deku",
               "n": "36",
-              "p": 711,
+              "p": 728,
               "x": false
             },
             {
               "t": "Capítulo 37 — Kacchan",
               "n": "37",
-              "p": 1138,
+              "p": 1167,
               "x": false
             },
             {
               "t": "Capítulo 38 — Quem apanhou mais",
               "n": "38",
-              "p": 757,
+              "p": 798,
               "x": false
             },
             {
               "t": "Capítulo 39 — Gelo",
               "n": "39",
-              "p": 1073,
+              "p": 1132,
               "x": false
             },
             {
@@ -11432,13 +11432,13 @@
             {
               "t": "Capítulo 41 — O pai",
               "n": "41",
-              "p": 1080,
+              "p": 1132,
               "x": false
             },
             {
               "t": "Capítulo 42 — O caderno",
               "n": "42",
-              "p": 1124,
+              "p": 1252,
               "x": false
             },
             {
@@ -11450,7 +11450,7 @@
             {
               "t": "Capítulo 44 — Sexta-feira",
               "n": "44",
-              "p": 1156,
+              "p": 1348,
               "x": false
             },
             {
@@ -11462,31 +11462,31 @@
             {
               "t": "Capítulo 46 — O representante",
               "n": "46",
-              "p": 1147,
+              "p": 1259,
               "x": false
             },
             {
               "t": "Capítulo 47 — Saída",
               "n": "47",
-              "p": 1162,
+              "p": 1202,
               "x": false
             },
             {
               "t": "Capítulo 48 — O portão virou pó",
               "n": "48",
-              "p": 1137,
+              "p": 1286,
               "x": false
             },
             {
               "t": "Capítulo 49 — O ônibus",
               "n": "49",
-              "p": 918,
+              "p": 1031,
               "x": false
             },
             {
               "t": "Capítulo 50 — Treze",
               "n": "50",
-              "p": 1070,
+              "p": 1141,
               "x": false
             },
             {
@@ -11498,13 +11498,13 @@
             {
               "t": "Capítulo 52 — Aquele ali",
               "n": "52",
-              "p": 937,
+              "p": 1031,
               "x": false
             },
             {
               "t": "Capítulo 53 — Espalhados",
               "n": "53",
-              "p": 1002,
+              "p": 1115,
               "x": false
             },
             {
@@ -11522,31 +11522,31 @@
             {
               "t": "Capítulo 56 — As outras zonas",
               "n": "56",
-              "p": 1037,
+              "p": 1582,
               "x": false
             },
             {
               "t": "Capítulo 57 — O corredor",
               "n": "57",
-              "p": 1246,
+              "p": 1274,
               "x": false
             },
             {
               "t": "Capítulo 58 — \"Bom, cansei de esconder\"",
               "n": "58",
-              "p": 976,
+              "p": 979,
               "x": false
             },
             {
               "t": "Capítulo 59 — De Alfa a Tango",
               "n": "59",
-              "p": 1298,
+              "p": 1744,
               "x": false
             },
             {
               "t": "Capítulo 60 — A escala",
               "n": "60",
-              "p": 1109,
+              "p": 1146,
               "x": false
             },
             {
@@ -11564,13 +11564,13 @@
             {
               "t": "Capítulo 63 — Kratos",
               "n": "63",
-              "p": 946,
+              "p": 1012,
               "x": false
             },
             {
               "t": "Capítulo 64 — O brinquedo",
               "n": "64",
-              "p": 837,
+              "p": 883,
               "x": false
             },
             {
@@ -11582,13 +11582,13 @@
             {
               "t": "Capítulo 66 — Trinta segundos",
               "n": "66",
-              "p": 969,
+              "p": 998,
               "x": false
             },
             {
               "t": "Capítulo 67 — \"Fraco\"",
               "n": "67",
-              "p": 947,
+              "p": 977,
               "x": false
             },
             {
@@ -11600,19 +11600,19 @@
             {
               "t": "Capítulo 69 — O que ficou",
               "n": "69",
-              "p": 931,
+              "p": 949,
               "x": false
             },
             {
               "t": "Capítulo 70 — \"Bom, demorou demais, Símbolo da Paz\"",
               "n": "70",
-              "p": 902,
+              "p": 944,
               "x": false
             },
             {
               "t": "Capítulo 71 — O teto",
               "n": "71",
-              "p": 922,
+              "p": 1015,
               "x": false
             },
             {
@@ -11654,7 +11654,7 @@
             {
               "t": "Capítulo 78 — A 1-A pergunta",
               "n": "78",
-              "p": 814,
+              "p": 991,
               "x": false
             },
             {
@@ -11666,7 +11666,7 @@
             {
               "t": "Capítulo 80 — O festival",
               "n": "80",
-              "p": 1022,
+              "p": 1047,
               "x": false
             }
           ]
@@ -13000,14 +13000,14 @@
     }
   ],
   "verificacao": {
-    "quando": "2026-12-22T16:36:50.830Z",
+    "quando": "2026-12-22T17:31:52.730Z",
     "por": "site/scripts/preparar.ts",
     "historias": [
       {
         "id": "cronicas-da-baluarte",
         "ok": true,
-        "bytes": 14217180,
-        "sha256": "67f0dc320a38305948f5cb1a87201249fd91358edeca17327a00b13f344a8085",
+        "bytes": 14243847,
+        "sha256": "a6dc71891354cdf24bba29b6ac1dd11a0efab27651ef23108acd56ee9d51b563",
         "partes": 31
       },
       {
