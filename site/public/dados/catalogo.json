@@ -4,9 +4,9 @@
       "id": "cronicas-da-baluarte",
       "titulo": "Crônicas da Baluarte: Onde os Deuses Sangram",
       "original": "originais/Crônicas de Baluarte_ Onde os Deuses Sangram.md.md",
-      "bytes": 14166118,
-      "linhas": 297609,
-      "sha256": "3ce7ce367183e89baac8d66ac8b999c072553c5d0040d2da9af251f312d08b74",
+      "bytes": 14217180,
+      "linhas": 299231,
+      "sha256": "67f0dc320a38305948f5cb1a87201249fd91358edeca17327a00b13f344a8085",
       "partes": [
         {
           "arquivo": "01-a-chegada-do-caos.md",
@@ -11183,10 +11183,10 @@
         {
           "arquivo": "31-herois-alem-das-individualidades.md",
           "titulo": "Heróis Além das Individualidades",
-          "bytes": 414988,
-          "linhas": 14177,
+          "bytes": 466050,
+          "linhas": 15799,
           "linha_inicial": 283433,
-          "sha256": "c27bd4d717846387b7328e34f108c9420c775c9475b85bee950cec21af8f751f",
+          "sha256": "eb793fce92ee2c9b46821a3f2702f43b816f9e7c29d2703fb73df8e41216e016",
           "extra": false,
           "capitulos": [
             {
@@ -11607,6 +11607,66 @@
               "t": "Capítulo 70 — \"Bom, demorou demais, Símbolo da Paz\"",
               "n": "70",
               "p": 902,
+              "x": false
+            },
+            {
+              "t": "Capítulo 71 — O teto",
+              "n": "71",
+              "p": 922,
+              "x": false
+            },
+            {
+              "t": "Capítulo 72 — Fumaça",
+              "n": "72",
+              "p": 886,
+              "x": false
+            },
+            {
+              "t": "Capítulo 73 — Duas camas",
+              "n": "73",
+              "p": 911,
+              "x": false
+            },
+            {
+              "t": "Capítulo 74 — A polícia quer o Nomu",
+              "n": "74",
+              "p": 717,
+              "x": false
+            },
+            {
+              "t": "Capítulo 75 — Tinha nome",
+              "n": "75",
+              "p": 895,
+              "x": false
+            },
+            {
+              "t": "Capítulo 76 — \"Eu quero o médico\"",
+              "n": "76",
+              "p": 865,
+              "x": false
+            },
+            {
+              "t": "Capítulo 77 — A mão",
+              "n": "77",
+              "p": 883,
+              "x": false
+            },
+            {
+              "t": "Capítulo 78 — A 1-A pergunta",
+              "n": "78",
+              "p": 814,
+              "x": false
+            },
+            {
+              "t": "Capítulo 79 — Bakugo não dorme",
+              "n": "79",
+              "p": 803,
+              "x": false
+            },
+            {
+              "t": "Capítulo 80 — O festival",
+              "n": "80",
+              "p": 1022,
               "x": false
             }
           ]
@@ -12940,14 +13000,14 @@
     }
   ],
   "verificacao": {
-    "quando": "2026-12-22T16:31:35.937Z",
+    "quando": "2026-12-22T16:36:50.830Z",
     "por": "site/scripts/preparar.ts",
     "historias": [
       {
         "id": "cronicas-da-baluarte",
         "ok": true,
-        "bytes": 14166118,
-        "sha256": "3ce7ce367183e89baac8d66ac8b999c072553c5d0040d2da9af251f312d08b74",
+        "bytes": 14217180,
+        "sha256": "67f0dc320a38305948f5cb1a87201249fd91358edeca17327a00b13f344a8085",
         "partes": 31
       },
       {
