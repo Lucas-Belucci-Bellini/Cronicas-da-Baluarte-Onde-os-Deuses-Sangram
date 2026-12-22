@@ -4,9 +4,9 @@
       "id": "cronicas-da-baluarte",
       "titulo": "Crônicas da Baluarte: Onde os Deuses Sangram",
       "original": "originais/Crônicas de Baluarte_ Onde os Deuses Sangram.md.md",
-      "bytes": 13926971,
-      "linhas": 289887,
-      "sha256": "ec92376cc9d5f153acad3da315bbe627fc8238d040aa3f97d5fe20defea0ffe1",
+      "bytes": 13985007,
+      "linhas": 291835,
+      "sha256": "4c0624d262fc4fe124c1a02ea970d7a0cac36f545f815bb033dc8db3df93e8d3",
       "partes": [
         {
           "arquivo": "01-a-chegada-do-caos.md",
@@ -11183,10 +11183,10 @@
         {
           "arquivo": "31-herois-alem-das-individualidades.md",
           "titulo": "Heróis Além das Individualidades",
-          "bytes": 175841,
-          "linhas": 6455,
+          "bytes": 233877,
+          "linhas": 8403,
           "linha_inicial": 283433,
-          "sha256": "dcb966be7d85485bbcb80cad3576974a6781bdacc1838758ddcb0eec5e873160",
+          "sha256": "535762b2c21c22f9a084f6e25551945e6ea7c80d27381d440420cf8846af91e7",
           "extra": false,
           "capitulos": [
             {
@@ -11367,6 +11367,66 @@
               "t": "Capítulo 30 — O último é expulso",
               "n": "30",
               "p": 1188,
+              "x": false
+            },
+            {
+              "t": "Capítulo 31 — O dedo",
+              "n": "31",
+              "p": 1019,
+              "x": false
+            },
+            {
+              "t": "Capítulo 32 — Isso não é individualidade",
+              "n": "32",
+              "p": 974,
+              "x": false
+            },
+            {
+              "t": "Capítulo 33 — Relatório de uma linha",
+              "n": "33",
+              "p": 1110,
+              "x": false
+            },
+            {
+              "t": "Capítulo 34 — Almoço",
+              "n": "34",
+              "p": 1095,
+              "x": false
+            },
+            {
+              "t": "Capítulo 35 — Heróis e vilões",
+              "n": "35",
+              "p": 951,
+              "x": false
+            },
+            {
+              "t": "Capítulo 36 — Deku",
+              "n": "36",
+              "p": 711,
+              "x": false
+            },
+            {
+              "t": "Capítulo 37 — Kacchan",
+              "n": "37",
+              "p": 1138,
+              "x": false
+            },
+            {
+              "t": "Capítulo 38 — Quem apanhou mais",
+              "n": "38",
+              "p": 757,
+              "x": false
+            },
+            {
+              "t": "Capítulo 39 — Gelo",
+              "n": "39",
+              "p": 1073,
+              "x": false
+            },
+            {
+              "t": "Capítulo 40 — O portão",
+              "n": "40",
+              "p": 1153,
               "x": false
             }
           ]
@@ -12700,14 +12760,14 @@
     }
   ],
   "verificacao": {
-    "quando": "2026-12-22T15:57:14.769Z",
+    "quando": "2026-12-22T16:07:34.829Z",
     "por": "site/scripts/preparar.ts",
     "historias": [
       {
         "id": "cronicas-da-baluarte",
         "ok": true,
-        "bytes": 13926971,
-        "sha256": "ec92376cc9d5f153acad3da315bbe627fc8238d040aa3f97d5fe20defea0ffe1",
+        "bytes": 13985007,
+        "sha256": "4c0624d262fc4fe124c1a02ea970d7a0cac36f545f815bb033dc8db3df93e8d3",
         "partes": 31
       },
       {
