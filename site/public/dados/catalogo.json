@@ -4,9 +4,9 @@
       "id": "cronicas-da-baluarte",
       "titulo": "Crônicas da Baluarte: Onde os Deuses Sangram",
       "original": "originais/Crônicas de Baluarte_ Onde os Deuses Sangram.md.md",
-      "bytes": 14243847,
-      "linhas": 299955,
-      "sha256": "a6dc71891354cdf24bba29b6ac1dd11a0efab27651ef23108acd56ee9d51b563",
+      "bytes": 14248418,
+      "linhas": 300079,
+      "sha256": "f39ddd990fe2e8656b1af7baec07716f9840a7a2bb0935826138cee6f62995e2",
       "partes": [
         {
           "arquivo": "01-a-chegada-do-caos.md",
@@ -11183,10 +11183,10 @@
         {
           "arquivo": "31-herois-alem-das-individualidades.md",
           "titulo": "Heróis Além das Individualidades",
-          "bytes": 492717,
-          "linhas": 16523,
+          "bytes": 497288,
+          "linhas": 16647,
           "linha_inicial": 283433,
-          "sha256": "afce1ef03b06ab55c206cdca07583284edce5c50cced276fb831d8b8a62d1ac1",
+          "sha256": "8c1b673dd350f9592ade5ca544078b9f505dcdcbb6bbc8c6ac6703e0e4f45bec",
           "extra": false,
           "capitulos": [
             {
@@ -11540,13 +11540,13 @@
             {
               "t": "Capítulo 59 — De Alfa a Tango",
               "n": "59",
-              "p": 1744,
+              "p": 2290,
               "x": false
             },
             {
               "t": "Capítulo 60 — A escala",
               "n": "60",
-              "p": 1146,
+              "p": 1195,
               "x": false
             },
             {
@@ -11588,7 +11588,7 @@
             {
               "t": "Capítulo 67 — \"Fraco\"",
               "n": "67",
-              "p": 977,
+              "p": 997,
               "x": false
             },
             {
@@ -11654,7 +11654,7 @@
             {
               "t": "Capítulo 78 — A 1-A pergunta",
               "n": "78",
-              "p": 991,
+              "p": 1172,
               "x": false
             },
             {
@@ -13000,14 +13000,14 @@
     }
   ],
   "verificacao": {
-    "quando": "2026-12-22T17:31:52.730Z",
+    "quando": "2026-12-22T17:46:17.282Z",
     "por": "site/scripts/preparar.ts",
     "historias": [
       {
         "id": "cronicas-da-baluarte",
         "ok": true,
-        "bytes": 14243847,
-        "sha256": "a6dc71891354cdf24bba29b6ac1dd11a0efab27651ef23108acd56ee9d51b563",
+        "bytes": 14248418,
+        "sha256": "f39ddd990fe2e8656b1af7baec07716f9840a7a2bb0935826138cee6f62995e2",
         "partes": 31
       },
       {
