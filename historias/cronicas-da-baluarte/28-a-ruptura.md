@@ -824,7 +824,7 @@ Tatara fechou a pasta. Na capa, à mão, uma palavra só, que ele ainda não tin
 
 Hinami viu o hematoma antes de ver o livro.
 
-Kaneki tinha subido a escada do apartamento do pátio às cinco, como toda sexta, e tinha tirado o casaco ao entrar, porque o aquecedor da Ryoko era forte. A gola da camiseta escorregou meio centímetro. Foi o suficiente.
+Kaneki tinha subido a escada do apartamento do pátio às cinco, como toda sexta, e tinha tirado o casaco ao entrar, porque Touka deixava o aquecedor no máximo para a Hinami. A gola da camiseta escorregou meio centímetro. Foi o suficiente.
 
 **Hinami:**
 
@@ -860,7 +860,7 @@ Hinami não abriu o caderno.
 
 — Eu quero aprender também.
 
-Na janela, a agulha da Ryoko parou.
+Na janela, a agulha da Touka parou.
 
 **Kaneki:**
 
@@ -868,45 +868,65 @@ Na janela, a agulha da Ryoko parou.
 
 **Hinami:**
 
-— Não. O que o Ghost ensina. — Ela falou depressa, como quem tinha ensaiado. — O homem de terno branco falou de mim. Você me contou que ele falou de mim. Se ele tinha falado de mim e você não estivesse lá...
+— Não. O que o Ghost ensina. — Ela falou depressa, como quem tinha ensaiado. — O homem de terno branco falou de mim. Você me contou que ele falou de mim. Se ele tinha falado de mim e você não estivesse lá... — Ela puxou a manga do casaco até cobrir a mão. — Na ponte eu fiquei parada. A Touka mandou correr e eu fiquei parada com o sapato na mão.
 
 Ela parou. Não terminou a frase. Ninguém na cozinha precisou que ela terminasse.
 
-Kaneki olhou para a Ryoko. Não era ele quem decidia aquilo. Sabia disso do mesmo jeito que sabia que o Anteiku abria às oito.
+Kaneki olhou para a Touka. Não era ele quem decidia aquilo. Sabia disso do mesmo jeito que sabia que o Anteiku abria às oito.
 
-Ryoko deixou a costura no colo.
+Touka deixou a costura no colo. Tinha furado o dedo três vezes naquela bainha e ia furar a quarta.
 
-**Ryoko:**
+**Touka:**
 
 — Hinami.
 
 **Hinami:**
 
-— Mãe, eu tenho treze anos.
+— Eu tenho treze anos.
 
-**Ryoko:**
+**Touka:**
 
-— Eu sei quantos anos você tem. Eu estava lá quando você fez cada um deles.
+— Eu sei quantos anos você tem. A sua mãe me disse o dia, a hora e o peso.
 
 Hinami ficou vermelha e olhou para o caderno fechado.
 
 ### O que a Ryoko disse
 
-Ryoko levantou da cadeira da janela. Sentou à mesa da cozinha, do lado da filha. Pegou a mão dela.
+Touka levantou da cadeira da janela. Sentou à mesa da cozinha, do lado da menina. Não era boa naquilo. Fez assim mesmo.
 
-**Ryoko:**
+**Touka:**
 
-— Seu pai lutava bem. Ele também achava que, se lutasse bem o suficiente, nada ia acontecer com a gente. — Ela não chorou. Já tinha chorado o que tinha para chorar sobre aquilo. — Lutar bem não salvou ele. O que salvou a gente, depois, foi correr. Foi se esconder. Foi alguém abrir uma porta.
+— Na semana em que vocês ficaram lá em cima do café, a sua mãe não dormia. Eu também não. A gente conversava na escada. — Ela esfregou o dedo furado. — Ela disse que o seu pai lutava bem. Que ele achava que, se lutasse bem o suficiente, nada ia acontecer com vocês. E que não foi isso que salvou vocês depois. Foi correr. Foi se esconder. Foi alguém abrir uma porta.
+
+**Hinami:**
+
+— Ela voltou lá.
+
+**Touka:**
+
+— Voltou.
+
+**Hinami:**
+
+— Por causa do caderno.
+
+Touka demorou. O caderno verde estava no lugar de sempre, aberto ao lado do outro.
+
+**Touka:**
+
+— Por sua causa. Não é a mesma coisa que por culpa sua. Eu vou repetir isso até você cansar.
+
+Hinami passou o dedo na capa verde.
 
 **Hinami:**
 
 — Então eu não posso.
 
-**Ryoko:**
+**Touka:**
 
-— Lutar, não. Ainda não. — Ryoko olhou para Kaneki. — Mas correr, sim. Se esconder, sim. Saber quando alguém está te seguindo, sim. Isso eu quero que você aprenda. Isso eu não consegui te ensinar.
+— Lutar, não. Ainda não. — Touka olhou para Kaneki, e voltou para ela. — Correr, sim. Se esconder, sim. Saber quando alguém está te seguindo, sim. Era isso que ela queria que você aprendesse. Ela me disse que não tinha conseguido te ensinar. E eu também não sei. Eu só sei bater.
 
-Hinami ficou quieta um tempo. Depois apertou a mão da mãe de volta.
+Hinami ficou quieta um tempo. Depois encostou a cabeça no braço da Touka. Touka ficou dura feito uma tábua por dois segundos e deixou.
 
 **Hinami:**
 
@@ -942,17 +962,19 @@ Depois, Hinami abriu o caderno. Escreveu 山, três montanhas lado a lado, a do 
 
 — Porque você é o mais alto. — Ela pensou. — E porque você é o que está mais longe do chão. Precisa de um de cada lado pra não cair.
 
-Kaneki não soube o que responder. Ryoko, já de volta à janela, voltou para a costura e sorriu para a agulha.
+Kaneki não soube o que responder. Touka, já de volta à janela, xingou a agulha baixinho e sorriu para ela.
 
 ### Segunda-feira
 
-Na segunda, Kratos subiu a escada às cinco, como toda segunda. Hinami contou a ele o que a mãe tinha dito, palavra por palavra, sem esquecer nenhuma.
+Na segunda, Kratos subiu a escada às cinco, como toda segunda. Hinami contou a ele o que a mãe tinha dito para a Touka, palavra por palavra, sem esquecer nenhuma.
 
 Kratos ouviu tudo, sentado no chão da cozinha que ficava pequena com ele dentro.
 
+Demorou para responder. Quando respondeu, olhava para o pátio.
+
 **Kratos:**
 
-— Sua mãe está certa.
+— Sua mãe estava certa.
 
 **Hinami:**
 
@@ -2026,27 +2048,29 @@ Ezio levantou os olhos da xícara.
 
 **Kaneki:**
 
-— Tem uma menina aqui. Hinami. Ela tem treze anos. Ela quer aprender a se defender, e a mãe dela disse que lutar ainda não. Mas correr, se esconder, perceber quando alguém está seguindo... isso ela pode.
+— Tem uma menina aqui. Hinami. Ela tem treze anos. A mãe dela morreu há pouco tempo. Ela quer aprender a se defender, e a Touka, que mora com ela, disse que lutar ainda não. Mas correr, se esconder, perceber quando alguém está seguindo... isso ela pode.
 
 Os quatro ficaram em silêncio. Altaïr pôs a xícara no pires.
 
 **Altaïr:**
 
-— A mãe precisa concordar. Na frente dela.
+— Quem cuida dela precisa concordar. Em voz alta.
 
-**Kaneki:**
+Os quatro olharam para a Touka. Ela estava com um pano de prato na mão e pareceu, por um instante, procurar atrás de si a pessoa com quem eles estavam falando.
 
-— Ela concorda. Foi ela que falou.
+**Touka:**
+
+— Eu concordo.
 
 **Connor:**
 
-— Então a mãe vem junto. Na primeira vez.
+— Então você vem junto. Na primeira vez.
 
 **Ezio:**
 
-— Na primeira vez e em todas que quiser. — Ele sorriu. — Ninguém ensina uma criança a sumir sem a mãe saber onde ela está.
+— Na primeira vez e em todas que quiser. — Ele tinha perdido o sorriso, e a voz ficou mais baixa. — Eu também aprendi a sumir depois de perder os meus. Aprendi tarde e com raiva. Não é o melhor jeito. Ninguém ensina uma criança a sumir sem a família saber onde ela está.
 
-Touka olhou para Kaneki. Ele esperou uma bronca. Ela não deu bronca nenhuma. Só disse, baixo, sem olhar para os assassinos:
+Touka olhou para Kaneki. Ele esperou uma bronca. Ela não deu bronca nenhuma. Torceu o pano de prato e disse, baixo, sem olhar para os assassinos:
 
 **Touka:**
 
@@ -3550,7 +3574,7 @@ Price se virou da janela, pela primeira vez, e olhou para ele com o canto da boc
 
 ### A varanda
 
-No domingo à noite, Hinami foi ao apartamento da Touka levar o caderno de kanji, porque tinha aprendido onze palavras novas na semana e queria mostrar para alguém que não fosse a mãe. Às oito e meia, Hinami foi buscar água na cozinha, ouviu um barulho na varanda e abriu a porta de vidro.
+No domingo à noite, Hinami pôs o caderno de kanji em cima da apostila da Touka, porque tinha aprendido onze palavras novas na semana e achava que biologia podia esperar. Touka deu nota nas onze. Às oito e meia, Hinami foi buscar água na cozinha, ouviu um barulho na varanda e abriu a porta de vidro.
 
 No chão da varanda, encolhido no canto, entre o vaso seco e a parede, havia um passarinho.
 
@@ -3674,15 +3698,15 @@ Yomo foi embora. Voltou no dia seguinte e tentou de novo. Não deu certo.
 
 ### Sumir
 
-Às quatro da tarde de segunda, no pátio do prédio onze, Hinami estava de tênis e de agasalho, com o cabelo preso, ao lado da Ryoko. Do outro lado do pátio, encostados na parede, Ezio e Connor, de luva desligada porque ali dentro não havia ninguém de fora. Ezio tinha tirado o capuz. Connor, não.
+Às quatro da tarde de segunda, no pátio do prédio onze, Hinami estava de tênis e de agasalho, com o cabelo preso, ao lado da Touka. Do outro lado do pátio, encostados na parede, Ezio e Connor, de luva desligada porque ali dentro não havia ninguém de fora. Ezio tinha tirado o capuz. Connor, não.
 
 **Ezio:**
 
-— Senhora Fueguchi. — Ele fez uma reverência para Ryoko, curta e verdadeira. — A senhora fica onde quiser, interrompe quando quiser, e leva a menina embora quando achar que deve. Nós não ensinamos nada que a senhora não veja.
+— Signorina Kirishima. — Ele fez uma reverência para Touka, curta e verdadeira. — A senhorita fica onde quiser, interrompe quando quiser, e leva a menina embora quando achar que deve. Nós não ensinamos nada que a senhorita não veja.
 
-**Ryoko:**
+**Touka:**
 
-— Obrigada.
+— ...Tá. Obrigada.
 
 **Ezio:**
 
@@ -3722,7 +3746,7 @@ Passaram uma hora assim. Contar saídas. Lembrar rostos. Andar no meio de um gru
 
 — Na primeira aula? — Ele pensou. — Sim.
 
-Ryoko, no degrau, apertou as mãos no colo. Não era medo. Kaneki, que tinha chegado para o treino das cinco e estava parado na porta, reconheceu a cara dela. Era a cara do Yoshimura quando a Touka acertava um kanji difícil.
+Touka, no degrau, apertou as mãos no colo. Não era medo. Kaneki, que tinha chegado para o treino das cinco e estava parado na porta, reconheceu a cara dela. Era a cara que o Yoshimura fazia quando ela mesma acertava um kanji difícil.
 
 <!-- fim do capítulo 22 -->
 
@@ -13970,7 +13994,7 @@ Yoshimura fechou os olhos.
 
 **Slayer:**
 
-— Agora a porta. — Ele contou nos dedos da luva. — Abrigo no complexo pra quem quiser. Saída pela Infinity, se a coisa ficar grande. A Terra Oca, se precisar sumir de vez. Pra você, pro Koma, pro Irimi, pra Touka, pra Hinami e pra mãe dela, pro Kaneki. — Ele baixou a mão. — Ninguém precisa aceitar. Ninguém precisa decidir hoje.
+— Agora a porta. — Ele contou nos dedos da luva. — Abrigo no complexo pra quem quiser. Saída pela Infinity, se a coisa ficar grande. A Terra Oca, se precisar sumir de vez. Pra você, pro Koma, pro Irimi, pra Touka, pra Hinami, pro Kaneki. — Ele baixou a mão. — Ninguém precisa aceitar. Ninguém precisa decidir hoje.
 
 **Yoshimura:**
 
@@ -14006,7 +14030,7 @@ Tocou a luva. A camuflagem voltou. Na porta, segurou o sino com dois dedos de no
 
 No sábado, às seis da manhã, duas horas antes de abrir, Yoshimura chamou todos para o Anteiku.
 
-Não era noite reservada. Não tinha ninguém da Baluarte. Só a casa: Touka, Kaneki, Koma, Irimi, e o Yomo, que chegou por último e ficou de pé encostado na porta, de braços cruzados. Hinami não veio. Yoshimura tinha pedido à Ryoko que não trouxesse.
+Não era noite reservada. Não tinha ninguém da Baluarte. Só a casa: Touka, Kaneki, Koma, Irimi, e o Yomo, que chegou por último e ficou de pé encostado na porta, de braços cruzados. Hinami não veio. Yoshimura tinha pedido que a deixassem dormir, e o Ghost estava no degrau do prédio dela sem que ninguém tivesse pedido.
 
 Ele serviu café para todos. Depois falou.
 
@@ -14476,7 +14500,15 @@ Akira olhou para o mapa. Para os alfinetes verdes, um por um, que o pai tinha es
 
 **Amon:**
 
-— Está viva. A mãe dela também.
+— Está viva. A mãe dela, não.
+
+**Akira:**
+
+— A ficha diz foragida.
+
+**Amon:**
+
+— Eu escrevi *morta*. Riscaram. — Ele olhou para as próprias mãos. — Foi naquele dia, antes da ponte. Ela tinha voltado em casa pra buscar os óculos do marido. O seu pai acertou ela nas costas. Quando eu cheguei só tinha sangue na parede. Ela durou até as quatro da tarde.
 
 **Akira:**
 
@@ -15062,7 +15094,7 @@ A terceira coluna era a maior.
 
 ### A terceira sessão
 
-Desta vez, os voluntários eram dois. Kaneki e Touka, lado a lado em duas cadeiras, com quatro copinhos cada: três de prova e um de controle. Hinami assistia do canto, com o caderno de kanji, porque tinha pedido e a mãe tinha deixado, com a condição de ela não provar nada.
+Desta vez, os voluntários eram dois. Kaneki e Touka, lado a lado em duas cadeiras, com quatro copinhos cada: três de prova e um de controle. Hinami assistia do canto, com o caderno de kanji, porque tinha pedido e a Touka tinha deixado, com a condição de ela não provar nada.
 
 **Shockwave:**
 
@@ -16070,7 +16102,7 @@ Todos olharam para ele.
 
 **Yoshimura:**
 
-— Na quinta antes da operação, o Anteiku fecha. Uma placa na porta: *fechado para reforma*. A Touka, o Koma, a Irimi, a Hinami e a Ryoko vão para o complexo, como o senhor Slayer ofereceu. O Hetare também. — Ele olhou para a caixa de sapato no canto do balcão. — Quando a CCG entrar no sábado, vai encontrar um café vazio, limpo, com as cadeiras em cima das mesas e o grão no pote. Nada mais.
+— Na quinta antes da operação, o Anteiku fecha. Uma placa na porta: *fechado para reforma*. A Touka, o Koma, a Irimi e a Hinami vão para o complexo, como o senhor Slayer ofereceu. O Hetare também. — Ele olhou para a caixa de sapato no canto do balcão. — Quando a CCG entrar no sábado, vai encontrar um café vazio, limpo, com as cadeiras em cima das mesas e o grão no pote. Nada mais.
 
 **Touka:**
 
@@ -16142,13 +16174,13 @@ Price tirou o cachimbo da boca. Ghost, encostado na parede, olhou para o Price e
 
 **Hinami:**
 
-— Eu fico com a mamãe, onee-chan.
+— Eu sei ficar sozinha, onee-chan.
 
 **Touka:**
 
-— Fica quieta, Hinami.
+— Não sabe, não. Fica quieta, Hinami.
 
-Mas não insistiu. Olhou para o Kaneki. Ele olhou de volta. Nenhum dos dois disse a coisa que os dois estavam pensando.
+Mas a voz tinha perdido a dureza no meio. Olhou para o Kaneki. Ele olhou de volta. Nenhum dos dois disse a coisa que os dois estavam pensando.
 
 ### A Baluarte
 
@@ -16288,7 +16320,7 @@ Ela foi embora. Andou até a esquina, virou à direita, como sempre. Ninguém vi
 
 ### O complexo
 
-À tarde, o prédio quatro do complexo ganhou moradores novos no sexto andar. Dois apartamentos vizinhos. Num, Touka, Hinami e Ryoko. No outro, Koma e Irimi, que iam dormir pouco ali, mas tinham deixado as mochilas.
+À tarde, o prédio quatro do complexo ganhou moradores novos no sexto andar. Dois apartamentos vizinhos. Num, Touka e Hinami, que tinha trazido o caderno verde dentro da blusa. No outro, Koma e Irimi, que iam dormir pouco ali, mas tinham deixado as mochilas.
 
 Steve passou com uma lista de coisas da portaria. Tony passou com um tablet e uma explicação longa sobre o sistema de segurança do prédio que ninguém entendeu, mas todo mundo agradeceu.
 
@@ -16298,9 +16330,9 @@ Do outro lado da rua, dava para ver o Anteiku. A placa. As cadeiras viradas.
 
 Touka ficou na janela muito tempo, olhando para lá, com os braços cruzados.
 
-**Ryoko:**
+**Hinami:**
 
-— Touka-chan. Vem jantar.
+— Onee-chan. Vem comer.
 
 **Touka:**
 
@@ -16324,7 +16356,7 @@ Do outro lado, uma pergunta.
 
 **Roma:**
 
-— Saíram de mochila. A menina brava, a pequena, a mãe dela, o macaco e a moça do caixa. Levaram até o passarinho, numa caixinha. — Ela chutou uma pedrinha. — Pra onde, eu não sei. Não fui atrás. Sei que o menino de cabelo branco não estava de mochila. E que o velho mentiu olhando pra mim. Quem não leva mochila não vai pra longe.
+— Saíram de mochila. A menina brava, a pequena, o macaco e a moça do caixa. Levaram até o passarinho, numa caixinha. — Ela chutou uma pedrinha. — Pra onde, eu não sei. Não fui atrás. Sei que o menino de cabelo branco não estava de mochila. E que o velho mentiu olhando pra mim. Quem não leva mochila não vai pra longe.
 
 Outra pergunta, mais longa.
 

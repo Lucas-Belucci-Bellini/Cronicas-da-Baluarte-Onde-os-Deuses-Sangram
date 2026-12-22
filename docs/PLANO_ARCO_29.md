@@ -18,11 +18,11 @@ No capítulo 5, Shockwave entrega a Kaneki o comprimido modificado. Uma dose por
 | 31–33 | O pedido de abertura do envelope não prospera. Juuzou confirma a sobrevivência dos tripulantes. A falsa notícia das mortes revela o uso da assinatura de um investigador morto. |
 | 34–40 | Shuu entrega a cópia do recibo e Yuta aceita depor. O vídeo de Kijima foi editado. Rize registra a recusa por escrito. Amon e Annette encontram as fichas antigas. |
 | 41–46 | Mirumo se entrega. Urie deixa Senda fugir para salvar Shirazu. Kaneki se recusa a identificar a força de resgate. Shuu ouve o nome de Karren. Ela e Eto sobrevivem. O original do recibo se perde, mas há cópia e testemunha. |
-| 47–50 | Shirazu em recuperação. Os quatro recebem acesso aos prontuários. Kaneki mantém o nome civil lacrado, fica fora das operações e recebe a chave do Château. Senda e o comprador são presos. Seki prende Hinami, Ryoko, Koma e Irimi e os leva à Cochlea. |
+| 47–50 | Shirazu em recuperação. Os quatro recebem acesso aos prontuários. Kaneki mantém o nome civil lacrado, fica fora das operações e recebe a chave do Château. Senda e o comprador são presos. Seki prende Hinami, Koma e Irimi (responsável legal da menina) e os leva à Cochlea. |
 
 ## Passagem para o Arco 30
 
-Na terça, às 19h, Hinami ainda está no Anteiku com Ryoko. A ordem existe e o campo do investigador está vazio. Na quarta de manhã, ainda no capítulo 50, Seki usa uma cópia da assinatura de Amon. Hinami entra na Cochlea antes do encerramento. O arco 30 começa na cela. Seguir a [issue #258](https://github.com/Lucas-Belucci-Bellini/Cronicas-da-Baluarte-Onde-os-Deuses-Sangram/issues/258) para o ataque à Cochlea. Eto permanece viva. Preservar a autonomia de Kaneki no confronto com Arima.
+Na terça, às 19h, Hinami ainda está no Anteiku com Touka e Irimi. A ordem existe e o campo do investigador está vazio. Na quarta de manhã, ainda no capítulo 50, Seki usa uma cópia da assinatura de Amon. Hinami entra na Cochlea antes do encerramento. O arco 30 começa na cela. Seguir a [issue #258](https://github.com/Lucas-Belucci-Bellini/Cronicas-da-Baluarte-Onde-os-Deuses-Sangram/issues/258) para o ataque à Cochlea. Eto permanece viva. Preservar a autonomia de Kaneki no confronto com Arima.
 
 Marude possui indícios contra uma subsidiária dos Washuu. A autoria das ordens permanece em aberto. A CCG tem o rosto de um piloto, imagens dos dois trajes e o depoimento restrito de Haise. Não conhece a localização da Infinity, a escala da Baluarte ou o vínculo de Batman com ela. Há uma diferença entre o que Arima viu e o que a sede pode provar.
 

@@ -322,7 +322,7 @@ A senhora Eda costumava vir de mãos dadas com o filho. Tinham perdido o pai no 
 
 — Se alguém perguntar, eu vim por causa do meu marido. Meu filho ainda tá vivo.
 
-Ryoko puxou a cadeira ao lado dela. Por um tempo ficaram escutando a água ferver atrás do balcão.
+Irimi puxou a cadeira ao lado dela. Por um tempo ficaram escutando a água ferver atrás do balcão.
 
 Ele trabalhava num bar do décimo primeiro, morava sozinho no prédio nove. Tinha combinado de buscar a mãe na estação na noite anterior. À uma e dezoito, mandara uma mensagem perguntando se ela precisava de alguma coisa da farmácia.
 
@@ -502,7 +502,7 @@ Kaneki entrou e o barulho diminuiu um pouco. Não muito. O suficiente para ele p
 
 ### Hinami
 
-Hinami estava na mesa da janela com a Ryoko, fazendo dever. Levantou quando viu ele e correu, e parou a meio metro, sem saber se podia abraçar alguém de terno.
+Hinami estava na mesa da janela com a Touka, fazendo dever. Levantou quando viu ele e correu, e parou a meio metro, sem saber se podia abraçar alguém de terno.
 
 Kaneki abriu os braços. Ela abraçou.
 
@@ -2598,7 +2598,7 @@ Ouviram a gravação na cozinha do Anteiku. Quase no fim, quando a voz do rapaz 
 
 — Tem certeza?
 
-Hinami lembrou da voz pedindo um café pra viagem na mesma manhã em que a mãe dela fora à delegacia agradecer por terem encontrado a filha. Lembrou também que só a mãe tinha entrado no café.
+Hinami lembrou da voz pedindo um café pra viagem na mesma manhã em que a mãe da moça fora à delegacia agradecer por terem encontrado a filha. Lembrou também que só a mãe tinha entrado no café.
 
 **Hinami:**
 
@@ -2706,9 +2706,9 @@ Kaneki pensou no que Touka tinha contado sobre Ayato barrando os de capa na rua 
 
 ### A lista dos que voltaram
 
-A mãe da Nao recebeu Hinami e Ryoko de chinelos, com o casaco por cima do pijama. Trouxe uma carta timbrada. O papel dizia que a filha tinha sido localizada e dispensara o contato da família.
+A mãe da Nao recebeu Hinami e Irimi de chinelos, com o casaco por cima do pijama. Trouxe uma carta timbrada. O papel dizia que a filha tinha sido localizada e dispensara o contato da família.
 
-**Ryoko:**
+**Irimi:**
 
 — A senhora falou com ela depois disso?
 
@@ -3256,7 +3256,7 @@ A Aogiri tinha vindo, como o Marude tinha dito. Uns vinte, de capa branca, pela 
 
 O Ayato.
 
-Tinha acompanhado de longe o carro em que a irmã chegara com as Fueguchi. Esperou até ver as três saírem.
+Tinha acompanhado de longe o carro em que a irmã chegara com a Irimi e a menina. Esperou até ver as três saírem.
 
 Annette soltou a katana da bolsa. A jaqueta branca se estendeu em duas abas, o capuz subiu e o visor preto fechou sobre o rosto. O Amon, do lado dela, com a quinque. Atrás deles, dois investigadores do décimo primeiro feridos no chão.
 
@@ -3338,7 +3338,7 @@ Annette recolheu o visor. Respirou fundo duas vezes até conseguir soltar a kata
 
 ### A décima sexta pessoa
 
-Às duas, Kaneki ligou para Touka da ambulância. Ela já estava no hospital com Ryoko e Hinami. O rapaz do nove esperava a mãe. Kaneki avisou que a perícia ainda queria ouvi-lo. Voltaria assim que pudesse.
+Às duas, Kaneki ligou para Touka da ambulância. Ela já estava no hospital com Irimi e Hinami. O rapaz do nove esperava a mãe. Kaneki avisou que a perícia ainda queria ouvi-lo. Voltaria assim que pudesse.
 
 No pronto-socorro do décimo segundo, um investigador segurava um saco com um uniforme de funcionária do teatro. Nao estava de camisola, os pés descalços no piso frio. A enfermeira tinha ido procurar chinelos.
 
@@ -3350,7 +3350,7 @@ No pronto-socorro do décimo segundo, um investigador segurava um saco com um un
 
 — Eu sei. Fui eu que pedi pra procurarem ela.
 
-Ryoko estava ao lado da filha. Quando Kaneki chegou com Akira, Hinami já tinha escrito o nome inteiro no termo de declaração. A mão tremia um pouco. A letra, não.
+Irimi estava ao lado da menina. Quando Kaneki chegou com Akira, Hinami já tinha escrito o nome inteiro no termo de declaração. A mão tremia um pouco. A letra, não.
 
 **Hinami:**
 
@@ -3376,11 +3376,23 @@ Kaneki reconheceu a pergunta. Tinha ensinado aquilo a ela quando a menina saiu s
 
 ### O responsável
 
-O plantonista queria levar Hinami à sede para esclarecer como tinha encontrado uma mulher num subsolo em outro distrito. Kaneki pediu que ela prestasse depoimento ali, com a mãe. Assinou embaixo como responsável por apresentá-la se fosse necessário novo contato.
+O plantonista queria levar Hinami à sede para esclarecer como tinha encontrado uma mulher num subsolo em outro distrito. O homem perguntou pela mãe.
 
-Akira escreveu *testemunha* por extenso nas duas vias. Entregou uma a Ryoko.
+**Hinami:**
 
-Às três e meia, Hinami saiu do hospital de mãos dadas com a mãe. Nao, de chinelos verdes, foi com a dela.
+— Morreu.
+
+Disse no tom de quem já tinha respondido aquilo na escola, na biblioteca e no dentista. Irimi abriu a bolsa e pôs um papel no balcão antes que viesse a pergunta seguinte. Desde o começo do ano letivo era ela quem assinava. Touka não tinha idade, Kaneki não podia, e Koma tinha preenchido o campo *parentesco* com a palavra *simpatizante*.
+
+**Irimi:**
+
+— Kaya Irimi. Sou a responsável.
+
+Kaneki pediu que a menina prestasse depoimento ali, com ela do lado. Assinou embaixo como responsável por apresentá-la se fosse necessário novo contato.
+
+Akira escreveu *testemunha* por extenso nas duas vias. Entregou uma a Irimi.
+
+Às três e meia, Nao saiu do hospital de chinelos verdes, de mãos dadas com a mãe. Hinami ficou olhando as duas até o carro virar a esquina. Touka ofereceu a mão sem dizer nada. Do outro lado, Irimi fez a mesma coisa.
 
 Na cópia que seguiu pra sede, o nome de Hinami aparecia imediatamente acima da assinatura de Haise Sasaki.
 
@@ -3390,7 +3402,7 @@ Na cópia que seguiu pra sede, o nome de Hinami aparecia imediatamente acima da 
 
 O Ayato.
 
-Tinha acompanhado de longe o carro em que a irmã chegara com as Fueguchi. Esperou até ver as três saírem.
+Tinha acompanhado de longe o carro em que a irmã chegara com a Irimi e a menina. Esperou até ver as três saírem.
 
 Os dois se olharam por cima da rua vazia. O Ayato não se mexeu. O Kaneki também não.
 
@@ -4372,13 +4384,13 @@ Annette passou a cadeira pro outro lado da mesa. Levou vinte minutos. Na saída,
 
 — Bastante. Ela conseguiu escolher duas coisas hoje.
 
-### O prato da Ryoko
+### O prato da Irimi
 
-No prédio três, Shockwave anotou a hora em que Ryoko afastou o prato. Era a segunda vez que ela tentava provar uma fatia de maçã. Na primeira, só o cheiro tinha bastado pra encerrar a sessão.
+No prédio três, Shockwave anotou a hora em que Irimi afastou o prato. Era a segunda vez que ela tentava provar uma fatia de maçã. Na primeira, só o cheiro tinha bastado pra encerrar a sessão.
 
 Dessa vez ela segurou a fatia até a borda ficar marrom.
 
-**Ryoko:**
+**Irimi:**
 
 — Por hoje chega.
 
@@ -4406,9 +4418,9 @@ Ele empurrou o caderno na direção dela. Hinami escreveu a frase e desenhou uma
 
 — Eu ainda não sei.
 
-Ryoko puxou a cadeira pro lado da filha.
+Irimi puxou a cadeira pro lado dela.
 
-**Ryoko:**
+**Irimi:**
 
 — Se você me der mais cinco minutos eu acho que consigo fazer essa conta com você.
 
@@ -4416,7 +4428,7 @@ Ryoko puxou a cadeira pro lado da filha.
 
 — A da maçã?
 
-**Ryoko:**
+**Irimi:**
 
 — A de fração. Você somou os números de baixo de novo.
 
@@ -5388,7 +5400,7 @@ Annette deu a volta no balcão.
 
 — Eu tenho um que o senhor vai querer ver.
 
-Era a cópia que Ryoko emprestara a Akira naquela manhã. Em cima do nome de Hinami, na via da mãe, a palavra *testemunha*. Na via recuperada da caixa, a mesma linha coberta por uma etiqueta branca.
+Era a cópia que Irimi emprestara a Akira naquela manhã. Em cima do nome de Hinami, na via da responsável, a palavra *testemunha*. Na via recuperada da caixa, a mesma linha coberta por uma etiqueta branca.
 
 Senda largou a caneta. Pediu um advogado.
 
@@ -5548,7 +5560,7 @@ Faltando um minuto pras sete, tirou do bolso uma folha dobrada.
 
 **Arima:**
 
-— Chegou hoje. A via da mãe dela ainda diz testemunha?
+— Chegou hoje. A via da responsável dela ainda diz testemunha?
 
 **Kaneki:**
 
@@ -5570,7 +5582,7 @@ O número do processo era o do leilão. A ordem tinha sido assinada naquela manh
 
 — Quando entrei aqui, estava fazendo o dever na mesa do fundo.
 
-Kaneki olhou pelo vão entre as prateleiras. Hinami tinha espalhado livros, uma régua e três borrachas em volta do caderno. Ryoko tentava convencer a filha de que as famílias iam precisar de espaço.
+Kaneki olhou pelo vão entre as prateleiras. Hinami tinha espalhado livros, uma régua e três borrachas em volta do caderno. Irimi tentava convencê-la de que as famílias iam precisar de espaço.
 
 **Kaneki:**
 
@@ -5606,11 +5618,11 @@ Hinami tinha desenhado uma praça no lugar errado. Era isso que ela queria que K
 
 **Hinami:**
 
-— Com você. De manhã eu vou com a mamãe.
+— Com você. De manhã eu vou com a Irimi-san, que a Touka abre o café.
 
-Ryoko, que já recolhia os livros pra dar lugar à senhora Eda, empurrou uma borracha até ele.
+Irimi, que já recolhia os livros pra dar lugar à senhora Eda, empurrou uma borracha até ele.
 
-**Ryoko:**
+**Irimi:**
 
 — Vai lá. Mostra pra ele onde a gente compra o jornal.
 
@@ -5636,7 +5648,13 @@ Ela examinou o rosto dele. Depois tirou uma quarta borracha do estojo e, em vez 
 
 Era exatamente o que ele tinha pensado em fazer. Puxou a outra cadeira.
 
-Quando terminou de ler a ordem em voz alta, uma das famílias já tinha ido embora. Ryoko pediu o telefone. Ligou pra Amon. Combinaram de se encontrar no escritório do advogado e seguir juntos até a sede. Koma ofereceu o carro e Irimi ficou de levar os papéis do leilão. Fez o investigador repetir o endereço diante de Hinami.
+Quando terminou de ler a ordem em voz alta, uma das famílias já tinha ido embora. Touka já estava com a chave do carro na mão. Irimi tirou a chave dela e a entregou a Koma.
+
+**Irimi:**
+
+— O nome no papel é o meu. Se for você, eles têm duas pra prender e nenhuma pra assinar. Abre o café às oito.
+
+Ligou pra Amon. Combinaram de se encontrar no escritório do advogado e seguir juntos até a sede, com os papéis do leilão. Fez o investigador repetir o endereço diante de Hinami.
 
 A menina virou o mapa e escreveu embaixo da rua do jornal.
 
@@ -5654,7 +5672,7 @@ Três linhas acima, o nome de Amon constava em letra de forma, ao lado de uma au
 
 O café caiu no livro.
 
-Na rua de trás, Koma tinha conseguido manter a porta da van aberta com o salto do sapato. Irimi lia em voz alta a placa e o número do agente. Ryoko segurava o braço da filha. Da calçada, o advogado discutia com um homem que Amon reconheceu pela risca branca no cabelo.
+Na rua de trás, Koma tinha conseguido manter a porta da van aberta com o salto do sapato. Irimi lia em voz alta a placa e o número do agente, com Hinami segura pelo braço contra o corpo. Da calçada, o advogado discutia com um homem que Amon reconheceu pela risca branca no cabelo.
 
 **Amon:**
 

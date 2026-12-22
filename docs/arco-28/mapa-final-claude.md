@@ -200,6 +200,6 @@ Fonte: os comentários colados do TXT na issue #256, não os resumos nem os docu
 - O Arima já fez a oferta e ela foi aceita. O Arco 29 não deve repeti-la. O confronto futuro com o Arima e o Dragão continuam possíveis.
 - Os quatro Quinx são voluntários e o Kaneki não mente para eles sobre o que é. A confiança deles não dá acesso à Baluarte.
 - O Pinguim segue livre. O Coringa segue na cela de duas mãos.
-- Rize viva sob custódia da CCG; Kanou foragido; Eto viva e ferida; Yoshimura, Hide, Ryoko, Koma e Irimi vivos.
+- Rize viva sob custódia da CCG; Kanou foragido; Eto viva e ferida; Yoshimura, Hide, Koma e Irimi vivos. Ryoko morreu no arco 27, capítulo 46.
 - Amon e Annette continuam próximos; o relatório do Arima sobre a Koenig foi favorável.
 - O primeiro beijo fica para o Arco 29.

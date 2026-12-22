@@ -1,5 +1,7 @@
 # Auditoria editorial — Arco 28: A ruptura
 
+> Nota de 22/12/2026: documento histórico. Onde ele trata Ryoko como viva, vale a decisão posterior do autor: ela morre no arco 27, capítulo 46.
+
 Issue de referência: #256. Estado: em andamento. Não constitui autorização para reescrever ou realizar merge.
 Fonte narrativa: historias/cronicas-da-baluarte/28-a-ruptura.md, main, blob d29ba03206b6b2f76a64871b98dd91b2563ad049 (último trecho consultado).
 
