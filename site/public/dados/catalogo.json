@@ -4,9 +4,9 @@
       "id": "cronicas-da-baluarte",
       "titulo": "Crônicas da Baluarte: Onde os Deuses Sangram",
       "original": "originais/Crônicas de Baluarte_ Onde os Deuses Sangram.md.md",
-      "bytes": 13985007,
-      "linhas": 291835,
-      "sha256": "4c0624d262fc4fe124c1a02ea970d7a0cac36f545f815bb033dc8db3df93e8d3",
+      "bytes": 14049019,
+      "linhas": 294075,
+      "sha256": "62d597bc35afff66c9ea2de6b30a4f481910ad5d3a93228c23bdca1b63e2ca8f",
       "partes": [
         {
           "arquivo": "01-a-chegada-do-caos.md",
@@ -11183,10 +11183,10 @@
         {
           "arquivo": "31-herois-alem-das-individualidades.md",
           "titulo": "Heróis Além das Individualidades",
-          "bytes": 233877,
-          "linhas": 8403,
+          "bytes": 297889,
+          "linhas": 10643,
           "linha_inicial": 283433,
-          "sha256": "535762b2c21c22f9a084f6e25551945e6ea7c80d27381d440420cf8846af91e7",
+          "sha256": "6d4286319ecb389ce39ddc562684d75888fc6876610e01b60bb7f77ec1d121dd",
           "extra": false,
           "capitulos": [
             {
@@ -11427,6 +11427,66 @@
               "t": "Capítulo 40 — O portão",
               "n": "40",
               "p": 1153,
+              "x": false
+            },
+            {
+              "t": "Capítulo 41 — O pai",
+              "n": "41",
+              "p": 1080,
+              "x": false
+            },
+            {
+              "t": "Capítulo 42 — O caderno",
+              "n": "42",
+              "p": 1124,
+              "x": false
+            },
+            {
+              "t": "Capítulo 43 — Não é seu",
+              "n": "43",
+              "p": 1065,
+              "x": false
+            },
+            {
+              "t": "Capítulo 44 — Sexta-feira",
+              "n": "44",
+              "p": 1156,
+              "x": false
+            },
+            {
+              "t": "Capítulo 45 — O bar",
+              "n": "45",
+              "p": 1026,
+              "x": false
+            },
+            {
+              "t": "Capítulo 46 — O representante",
+              "n": "46",
+              "p": 1147,
+              "x": false
+            },
+            {
+              "t": "Capítulo 47 — Saída",
+              "n": "47",
+              "p": 1162,
+              "x": false
+            },
+            {
+              "t": "Capítulo 48 — O portão virou pó",
+              "n": "48",
+              "p": 1137,
+              "x": false
+            },
+            {
+              "t": "Capítulo 49 — O ônibus",
+              "n": "49",
+              "p": 918,
+              "x": false
+            },
+            {
+              "t": "Capítulo 50 — Treze",
+              "n": "50",
+              "p": 1070,
               "x": false
             }
           ]
@@ -12760,14 +12820,14 @@
     }
   ],
   "verificacao": {
-    "quando": "2026-12-22T16:07:34.829Z",
+    "quando": "2026-12-22T16:16:03.840Z",
     "por": "site/scripts/preparar.ts",
     "historias": [
       {
         "id": "cronicas-da-baluarte",
         "ok": true,
-        "bytes": 13985007,
-        "sha256": "4c0624d262fc4fe124c1a02ea970d7a0cac36f545f815bb033dc8db3df93e8d3",
+        "bytes": 14049019,
+        "sha256": "62d597bc35afff66c9ea2de6b30a4f481910ad5d3a93228c23bdca1b63e2ca8f",
         "partes": 31
       },
       {
