@@ -13026,6 +13026,80 @@ Foi um olho, no caso de Ken. Os dois, no dela. O branco ficou preto como tinta. 
 
 Midoriya não conseguiu responder. Mas balançou a cabeça. *Não tem problema*, dizia a cabeça. Balançou-a muitas vezes.
 
+### O que saiu das costas
+
+Ken apertou alguma coisa debaixo do punho do agasalho.
+
+Uma linha vermelha acendeu no pulso dele. Da manga, da gola e da barra escorreu um tecido preto, sem pressa nenhuma, e foi se fechando por cima do azul. Vieram as placas, foscas, nos ombros e nos antebraços. Veio um casaco comprido. Levou menos de um segundo e fez o barulho de um zíper.
+
+**Ashido:**
+
+— ELE TAVA COM ISSO *EMBAIXO DA ROUPA*?!
+
+Apertou de novo. O capacete subiu, com duas fendas vermelhas, e as costas do traje se abriram em quatro pontos.
+
+Saíram por ali.
+
+Eram quatro, grossos como a perna de um homem, de um vermelho escuro e molhado, cobertos de escamas. Desenrolaram-se no ar sem nenhuma pressa. Um deles apalpou o chão, como quem experimenta a água com o pé.
+
+Um vilão de braços de serra largou as serras. Não havia como, porque eram os braços dele, mas ele tentou.
+
+No alto da escada ninguém falou. Sato deu um passo pra trás. Ken viu. O capacete tornou a se abrir, e embaixo dele estava a cara de sempre, a que segurava a porta do refeitório pros outros, com um olho de cada cor.
+
+Touka não tinha traje. Torceu o nariz, porque o agasalho era da escola, e os ombros dele rasgaram assim mesmo. O que se abriu atrás dela era uma asa. Uma só, enorme, que não parava quieta, metade fogo e metade vidro. Clareou o rosto de todo mundo até o último degrau.
+
+Uraraka tinha a mão estendida, pra chamá-la. Ficou com a mão no ar.
+
+**Sero:**
+
+— O que... o que é aquilo?
+
+Shoji abriu devagar os seis braços. Olhou os quatro do Ken. Fez a conta.
+
+**Shoji:**
+
+— São braços — disse. Conhecia bem aquele silêncio, o que as pessoas fazem quando alguém tem braços demais. Falou mais alto, pra acabar com ele. — É uma individualidade. Parecida com a minha.
+
+**Ashido:**
+
+— *AH!* — O alívio passou pela escada inteira como um copo d'água. — É INDIVIDUALIDADE! Por que é que eles não falaram?! É a mais legal de todas!
+
+**Uraraka:**
+
+— Ela tem *asa* — disse Uraraka, sem ar. — Ela tem uma asa e me deixou reclamar de enjoo!
+
+Soap, ajoelhado com a compressa, levantou a cabeça. Abriu a boca.
+
+**Ghost:**
+
+— Segura isso direito.
+
+Soap fechou a boca e segurou aquilo direito.
+
+Lá embaixo, Arima passou no meio dos quatro sem se desviar. Estava de agasalho, com um guarda-chuva preto que tinha trazido de casa porque a previsão dava chuva. Um dos tentáculos passou a dois dedos da orelha dele. Ele não olhou. Sabia onde aquilo ia estar, e sabia onde ia estar depois. Tinha levado a vida inteira aprendendo, do lado errado.
+
+**Arima:**
+
+— Eles acham que é individualidade.
+
+**Kaneki:**
+
+— Eu ouvi.
+
+**Arima:**
+
+— Quer que eu corrija?
+
+Ken olhou a escada. A menina cor-de-rosa acenava pra ele com os dois braços.
+
+**Kaneki:**
+
+— Hoje não.
+
+Dentro do lago, Midoriya também tinha chegado a uma conclusão. *O meu também não era meu*, dissera aquele rapaz na biblioteca. Um acidente, uma moça, um médico. *Então a individualidade era dela*, pensou. *Puseram nele a individualidade dela.* Fazia todo o sentido. Encaixava em tudo.
+
+Estava errado, e ninguém ali ia lhe dizer.
+
 <!-- fim do capítulo 59 -->
 
 ## Capítulo 60 — A escala
@@ -13077,6 +13151,8 @@ E viu.
 A menina do machado tinha doze homens na frente. Podia ter acabado com eles num giro. Usava o cabo. Eles saíam voando, um por um, e caíam do lado de fora gemendo, todos vivos, em cima de um colchão que uma elfa de cabelo claro ia fazendo de vento.
 
 O homem de cabelo branco, o Arima, andava por um corredor de facas e lâminas. Nenhuma o tocava. Ele tinha a ponta de um guarda-chuva fechado. Onde o guarda-chuva encostava, alguém se deitava.
+
+Ken vinha atrás, com um homem pendurado em cada tentáculo. Punha-os sentados no canteiro, em fila, e ajeitava o último pra que não caísse de lado. Da asa da Touka saíam umas lascas de cristal, fininhas, que pregavam mangas e barras de calça no chão. Nenhuma tinha furado ninguém.
 
 Leon algemava.
 
@@ -14334,7 +14410,7 @@ Na escada, um garoto de cabelo verde escutava aquilo pela luva do Price. Os láb
 
 — Eu tô respirando. — Não estava. — Eu pus *top 20*.
 
-Ken estava sentado no degrau ao lado, com os cotovelos nos joelhos. Olhava o buraco no teto. Já não dava pra ver nada lá.
+Ken estava sentado no degrau ao lado, com os cotovelos nos joelhos. O preto do traje tinha voltado pra dentro das mangas, e sobrava o agasalho azul, com quatro furos nas costas. Olhava o buraco no teto. Já não dava pra ver nada lá.
 
 **Kaneki:**
 
@@ -16086,15 +16162,57 @@ Ninguém achou que faltasse alguma coisa.
 
 **Kirishima:**
 
-— E o senhor, Kaneki? — Kirishima perguntou com jeito, porque tinha visto a cara dele. — Aquele olho...
+— Menos o Kaneki e a Touka, né? — disse Kirishima.
 
-Ken respondeu com simplicidade. Já tinha contado aquilo uma vez, pra um garoto só. Disse que existiam pessoas que nasciam precisando comer uma coisa horrível. Que ele tinha virado uma delas sem querer. Que durante muito tempo não houve outro jeito, e que agora havia, porque uns amigos teimosos tinham achado um.
+Vinte e seis convidados pararam de se mexer.
+
+**Kaneki:**
+
+— Como assim?
+
+**Kirishima:**
+
+— Ué. Vocês dois têm. Os tentáculos, a asa, o olho. — Contava nos dedos, muito contente. — Aquilo é individualidade. E das boas!
+
+**Ashido:**
+
+— A do Kaneki é tipo polvo.
+
+**Tokoyami:**
+
+— Polvo das trevas.
+
+**Shoji:**
+
+— São braços — disse Shoji, com firmeza.
+
+Ken abriu a boca. Olhou o Arima, duas carteiras adiante. Arima tinha perseguido aquilo durante anos, sabia os quatro tipos de cor e podia ter dado uma aula. Estava apontando um lápis.
+
+**Kaneki:**
+
+— Não é bem uma...
+
+**Kaminari:**
+
+— E por que é que vocês puseram *Não tenho* na ficha?
+
+Ken fechou a boca. A resposta comprida começava com um hospital e passava por coisas que ele não queria dentro daquela sala, às nove da manhã, perto de gente de quinze anos. A curta era a que estava na ficha. Tinha escrito a verdade, e ninguém acreditava.
+
+**Uraraka:**
+
+— Vocês acharam que a gente ia ter medo — disse Uraraka.
+
+Não era a resposta certa. Touka foi dizer que não, e não conseguiu, porque também não era a errada.
 
 **Touka:**
 
-— A gente come curry — resumiu Touka. — A minha filha come papinha.
+— Tem gente que tem — respondeu.
 
-O silêncio durou uns bons cinco segundos. Uraraka se levantou. Atravessou a sala. Sentou-se do lado da Touka, na mesma cadeira, empurrando-a com o quadril, e abriu o caderno de inglês.
+**Mineta:**
+
+— Eu tive! — disse Mineta. — Mas eu tive medo de todo mundo!
+
+Uraraka se levantou. Atravessou a sala. Sentou-se do lado da Touka, na mesma cadeira, empurrando-a com o quadril, e abriu o caderno de inglês.
 
 **Uraraka:**
 
@@ -16105,6 +16223,12 @@ Touka virou a cara pra janela por uns instantes.
 **Touka:**
 
 — Página trinta — respondeu.
+
+Midoriya não tinha dito nada. Olhava pro Ken com a cara de quem guarda um segredo, e apertava os lábios pra mostrar que estava bem guardado. Era o segredo errado. Ken lhe agradeceu com a cabeça assim mesmo.
+
+**Arima:**
+
+— Polvo — repetiu Arima, baixinho, e soprou a ponta do lápis.
 
 ### Quase
 
