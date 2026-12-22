@@ -4,9 +4,9 @@
       "id": "cronicas-da-baluarte",
       "titulo": "Crônicas da Baluarte: Onde os Deuses Sangram",
       "original": "originais/Crônicas de Baluarte_ Onde os Deuses Sangram.md.md",
-      "bytes": 13866952,
-      "linhas": 287861,
-      "sha256": "f05bc1f722f985fcfb034611a73b2cca4e5b8e6733935d95820db7e3adf8de35",
+      "bytes": 13926971,
+      "linhas": 289887,
+      "sha256": "ec92376cc9d5f153acad3da315bbe627fc8238d040aa3f97d5fe20defea0ffe1",
       "partes": [
         {
           "arquivo": "01-a-chegada-do-caos.md",
@@ -11183,10 +11183,10 @@
         {
           "arquivo": "31-herois-alem-das-individualidades.md",
           "titulo": "Heróis Além das Individualidades",
-          "bytes": 115822,
-          "linhas": 4429,
+          "bytes": 175841,
+          "linhas": 6455,
           "linha_inicial": 283433,
-          "sha256": "c7001948776e266d9ecba221a739fad503e5cac69f5ed3a8714873b0d375b5f4",
+          "sha256": "dcb966be7d85485bbcb80cad3576974a6781bdacc1838758ddcb0eec5e873160",
           "extra": false,
           "capitulos": [
             {
@@ -11307,6 +11307,66 @@
               "t": "Capítulo 20 — Quarenta e uma carteiras",
               "n": "20",
               "p": 1366,
+              "x": false
+            },
+            {
+              "t": "Capítulo 21 — A luva de novo",
+              "n": "21",
+              "p": 860,
+              "x": false
+            },
+            {
+              "t": "Capítulo 22 — 26 de fevereiro",
+              "n": "22",
+              "p": 944,
+              "x": false
+            },
+            {
+              "t": "Capítulo 23 — O portão da U.A.",
+              "n": "23",
+              "p": 923,
+              "x": false
+            },
+            {
+              "t": "Capítulo 24 — A sala dos monitores",
+              "n": "24",
+              "p": 957,
+              "x": false
+            },
+            {
+              "t": "Capítulo 25 — O robô grande",
+              "n": "25",
+              "p": 959,
+              "x": false
+            },
+            {
+              "t": "Capítulo 26 — Um soco",
+              "n": "26",
+              "p": 999,
+              "x": false
+            },
+            {
+              "t": "Capítulo 27 — A prova deles",
+              "n": "27",
+              "p": 1166,
+              "x": false
+            },
+            {
+              "t": "Capítulo 28 — Duas cartas",
+              "n": "28",
+              "p": 1032,
+              "x": false
+            },
+            {
+              "t": "Capítulo 29 — Primeiro dia",
+              "n": "29",
+              "p": 1168,
+              "x": false
+            },
+            {
+              "t": "Capítulo 30 — O último é expulso",
+              "n": "30",
+              "p": 1188,
               "x": false
             }
           ]
@@ -12640,14 +12700,14 @@
     }
   ],
   "verificacao": {
-    "quando": "2026-12-22T14:37:58.772Z",
+    "quando": "2026-12-22T15:57:14.769Z",
     "por": "site/scripts/preparar.ts",
     "historias": [
       {
         "id": "cronicas-da-baluarte",
         "ok": true,
-        "bytes": 13866952,
-        "sha256": "f05bc1f722f985fcfb034611a73b2cca4e5b8e6733935d95820db7e3adf8de35",
+        "bytes": 13926971,
+        "sha256": "ec92376cc9d5f153acad3da315bbe627fc8238d040aa3f97d5fe20defea0ffe1",
         "partes": 31
       },
       {
