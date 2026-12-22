@@ -4,9 +4,9 @@
       "id": "cronicas-da-baluarte",
       "titulo": "Crônicas da Baluarte: Onde os Deuses Sangram",
       "original": "originais/Crônicas de Baluarte_ Onde os Deuses Sangram.md.md",
-      "bytes": 14692519,
-      "linhas": 313517,
-      "sha256": "f3c6a7725c7061aafef7fdb1a782aabefd1efa955974312bb4cca8c0168bdb85",
+      "bytes": 14746123,
+      "linhas": 315069,
+      "sha256": "0bceb39bf7bae89b65a8e4869a828abbd20951ee06a94112659235ff54a85d94",
       "partes": [
         {
           "arquivo": "01-a-chegada-do-caos.md",
@@ -11674,10 +11674,10 @@
         {
           "arquivo": "32-herois-alem-das-individualidades-ii.md",
           "titulo": "Heróis Além das Individualidades II",
-          "bytes": 431736,
-          "linhas": 13163,
+          "bytes": 485340,
+          "linhas": 14715,
           "linha_inicial": 300355,
-          "sha256": "05043940c1afd66140416f3c375cd26e7c0d45017989975d21a67b12f7617c2e",
+          "sha256": "a1a7648048ec41a3386190716d59de0492267099c83a4977445a954354e6ad15",
           "extra": false,
           "capitulos": [
             {
@@ -12098,6 +12098,66 @@
               "t": "Capítulo 70 — Algemas",
               "n": "70",
               "p": 848,
+              "x": false
+            },
+            {
+              "t": "Capítulo 71 — Parede",
+              "n": "71",
+              "p": 1023,
+              "x": false
+            },
+            {
+              "t": "Capítulo 72 — Sala de guerra",
+              "n": "72",
+              "p": 790,
+              "x": false
+            },
+            {
+              "t": "Capítulo 73 — Matrioska",
+              "n": "73",
+              "p": 1004,
+              "x": false
+            },
+            {
+              "t": "Capítulo 74 — Chá",
+              "n": "74",
+              "p": 908,
+              "x": false
+            },
+            {
+              "t": "Capítulo 75 — O que você quer",
+              "n": "75",
+              "p": 756,
+              "x": false
+            },
+            {
+              "t": "Capítulo 76 — A nona dupla",
+              "n": "76",
+              "p": 876,
+              "x": false
+            },
+            {
+              "t": "Capítulo 77 — Vilão",
+              "n": "77",
+              "p": 827,
+              "x": false
+            },
+            {
+              "t": "Capítulo 78 — Nível cinquenta",
+              "n": "78",
+              "p": 941,
+              "x": false
+            },
+            {
+              "t": "Capítulo 79 — Vinte e seis contra um",
+              "n": "79",
+              "p": 1051,
+              "x": false
+            },
+            {
+              "t": "Capítulo 80 — O que ele não faz",
+              "n": "80",
+              "p": 953,
               "x": false
             }
           ]
@@ -13431,14 +13491,14 @@
     }
   ],
   "verificacao": {
-    "quando": "2026-12-22T21:34:25.342Z",
+    "quando": "2026-12-22T21:43:53.462Z",
     "por": "site/scripts/preparar.ts",
     "historias": [
       {
         "id": "cronicas-da-baluarte",
         "ok": true,
-        "bytes": 14692519,
-        "sha256": "f3c6a7725c7061aafef7fdb1a782aabefd1efa955974312bb4cca8c0168bdb85",
+        "bytes": 14746123,
+        "sha256": "0bceb39bf7bae89b65a8e4869a828abbd20951ee06a94112659235ff54a85d94",
         "partes": 32
       },
       {
