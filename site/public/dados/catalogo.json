@@ -4,9 +4,9 @@
       "id": "cronicas-da-baluarte",
       "titulo": "Crônicas da Baluarte: Onde os Deuses Sangram",
       "original": "originais/Crônicas de Baluarte_ Onde os Deuses Sangram.md.md",
-      "bytes": 14401736,
-      "linhas": 304773,
-      "sha256": "0dd1a6de7a3562f69328ab89ef4364fa15cd73a8c0b752b0d8325f242ba2443a",
+      "bytes": 14466374,
+      "linhas": 306775,
+      "sha256": "bec06f40c4017f95c8c64770b11a21e0770174c4538c33651cf0b1bc2ed4192d",
       "partes": [
         {
           "arquivo": "01-a-chegada-do-caos.md",
@@ -11674,10 +11674,10 @@
         {
           "arquivo": "32-herois-alem-das-individualidades-ii.md",
           "titulo": "Heróis Além das Individualidades II",
-          "bytes": 140953,
-          "linhas": 4419,
+          "bytes": 205591,
+          "linhas": 6421,
           "linha_inicial": 300355,
-          "sha256": "164bae857bae59025d8d34935a1f0ac46c0df2dd9c3a2ab6c76be832c1762803",
+          "sha256": "e56ca66b09579368ba28fc68f0d2bfcbe44d0e1881df56087f6e19869436b912",
           "extra": false,
           "capitulos": [
             {
@@ -11798,6 +11798,66 @@
               "t": "Capítulo 20 — Intervalo",
               "n": "20",
               "p": 1480,
+              "x": false
+            },
+            {
+              "t": "Capítulo 21 — Dois a menos",
+              "n": "21",
+              "p": 976,
+              "x": false
+            },
+            {
+              "t": "Capítulo 22 — A resposta",
+              "n": "22",
+              "p": 961,
+              "x": false
+            },
+            {
+              "t": "Capítulo 23 — A outra lista",
+              "n": "23",
+              "p": 1298,
+              "x": false
+            },
+            {
+              "t": "Capítulo 24 — Propaganda",
+              "n": "24",
+              "p": 1130,
+              "x": false
+            },
+            {
+              "t": "Capítulo 25 — Mais duro",
+              "n": "25",
+              "p": 1078,
+              "x": false
+            },
+            {
+              "t": "Capítulo 26 — O que caiu no chão",
+              "n": "26",
+              "p": 1124,
+              "x": false
+            },
+            {
+              "t": "Capítulo 27 — Pilha",
+              "n": "27",
+              "p": 1363,
+              "x": false
+            },
+            {
+              "t": "Capítulo 28 — Oito tiros",
+              "n": "28",
+              "p": 1066,
+              "x": false
+            },
+            {
+              "t": "Capítulo 29 — De quem é",
+              "n": "29",
+              "p": 1076,
+              "x": false
+            },
+            {
+              "t": "Capítulo 30 — Fogo",
+              "n": "30",
+              "p": 1035,
               "x": false
             }
           ]
@@ -13131,14 +13191,14 @@
     }
   ],
   "verificacao": {
-    "quando": "2026-12-22T21:07:06.378Z",
+    "quando": "2026-12-22T21:12:44.036Z",
     "por": "site/scripts/preparar.ts",
     "historias": [
       {
         "id": "cronicas-da-baluarte",
         "ok": true,
-        "bytes": 14401736,
-        "sha256": "0dd1a6de7a3562f69328ab89ef4364fa15cd73a8c0b752b0d8325f242ba2443a",
+        "bytes": 14466374,
+        "sha256": "bec06f40c4017f95c8c64770b11a21e0770174c4538c33651cf0b1bc2ed4192d",
         "partes": 32
       },
       {
