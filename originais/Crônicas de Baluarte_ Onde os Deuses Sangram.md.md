@@ -288132,7 +288132,11 @@ Kratos segurou o travesseiro contra o peito. O peito não se mexeu, nem o traves
 
 **Tony Stark:**
 
-— Eu não preciso de treino — disse Tony, que nunca tinha posto os pés numa academia por vontade própria. — Sem o abajur, eu sou mediano de verdade. Aliás, abaixo. Anota aí, é a primeira vez que isso é vantagem.
+— Eu fui mediano a vida inteira — disse Tony, que nunca tinha posto os pés numa academia por vontade própria. — Abaixo, até. Aí me puseram naquela máquina, eu e o Steve, e no dia seguinte eu arranquei a porta da geladeira. — Encostou no travesseiro com um dedo. O travesseiro nem balançou. — Eu só tenho que lembrar como era. Dói aqui, falta ar ali. É atuação de método.
+
+**Steve Rogers:**
+
+— Ele arrancou duas portas — disse Steve, que passava com a correspondência.
 
 **Deadpool:**
 
@@ -289234,13 +289238,13 @@ A loira pequena, sete e quarenta e nove. O irmão de azul, o irmão de vermelho.
 
 Sete e quarenta e nove.
 
-O de cavanhaque chegou por último, roxo, com as mãos nos joelhos. Sete e cinquenta e um.
+O de cavanhaque chegou por último, bufando, com as mãos nos joelhos. Sete e cinquenta e um.
 
 **Tony Stark:**
 
 — Esse... — Tony levantou um dedo, pedindo tempo. — Esse foi *honesto*.
 
-Aizawa fez uma marca ao lado do nome. Era o único da fila que tinha errado.
+Aizawa fez uma marca ao lado do nome. Era o único da fila que tinha errado. Três segundos depois, quando achou que ninguém olhava, o homem parou de bufar de uma vez, como quem desliga um ventilador. Aizawa fez outra marca.
 
 Salto em distância: três metros e noventa e um. Vinte e cinco vezes. Preensão manual: quarenta e um quilos e meio. O aparelho apitava a cada um deles com a mesma nota. Na terceira prova, o homem alto segurou o medidor entre dois dedos, muito compenetrado, e suava. Fazia força pra *não* fazer força. Aizawa reconheceu o esforço. Tinha visto um homem suar assim ao segurar uma granada sem pino.
 
@@ -289992,7 +289996,7 @@ Então foi a vez dos convidados. O primeiro fez sete segundos e vinte. O segundo
 
 **Tony Stark:**
 
-— Eu fiz oito e dois — disse Tony, estirado na grama. — Fui o único autêntico aqui. Eu queria que isso ficasse registrado.
+— Eu fiz oito e dois — disse Tony, estirado na grama, abanando-se com uma folha. Não havia uma gota de suor nele. — Fui o único que *estudou o personagem*. Eu queria que isso ficasse registrado.
 
 No salto lateral, Annette e a Asui se olharam, e as duas entenderam no mesmo instante que tinham encontrado alguém. Annette se conteve. Foi horrível. Mordeu o lábio, contou os pulos e parou quando faltavam três pra média.
 

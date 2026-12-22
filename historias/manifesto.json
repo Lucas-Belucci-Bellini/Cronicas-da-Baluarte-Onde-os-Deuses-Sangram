@@ -6,9 +6,9 @@
       "titulo": "Crônicas da Baluarte: Onde os Deuses Sangram",
       "original": "originais/Crônicas de Baluarte_ Onde os Deuses Sangram.md.md",
       "pasta": "historias/cronicas-da-baluarte",
-      "bytes": 14250320,
-      "linhas": 300115,
-      "sha256": "2158d1ed8932e5ac0e1a5101bd7d618658577be608ed74e7525d8007099e4995",
+      "bytes": 14250815,
+      "linhas": 300119,
+      "sha256": "b933f2bd2418d27f63cf8f2fdf184afc8e04811cf82cae225e5e2c046f5836ef",
       "partes": [
         {
           "ordem": 0,
@@ -316,9 +316,9 @@
           "titulo": "Heróis Além das Individualidades",
           "tipo": "texto",
           "linha_inicial": 283433,
-          "linhas": 16683,
-          "bytes": 499190,
-          "sha256": "f4ee77d08218ef582195e13e77945cb1250739c6cbd3a84bb0666643f6ec7779"
+          "linhas": 16687,
+          "bytes": 499685,
+          "sha256": "54bd2b031f81a7bdc91c77ba6115033493b7f8939888fbc35589bd7ed2b916c3"
         }
       ]
     },
