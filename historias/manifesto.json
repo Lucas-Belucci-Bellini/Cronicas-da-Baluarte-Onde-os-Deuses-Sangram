@@ -6,9 +6,9 @@
       "titulo": "Crônicas da Baluarte: Onde os Deuses Sangram",
       "original": "originais/Crônicas de Baluarte_ Onde os Deuses Sangram.md.md",
       "pasta": "historias/cronicas-da-baluarte",
-      "bytes": 13710498,
-      "linhas": 282527,
-      "sha256": "74f4b255d5e64fd80744f41aade9307c520bd1dbfd594c63bd8d4da03eabe92e",
+      "bytes": 13731507,
+      "linhas": 282947,
+      "sha256": "adc521c55a46197ba106ff641b47476d0df885667bfcbc3ea72e2220fe868709",
       "partes": [
         {
           "ordem": 0,
@@ -276,39 +276,39 @@
           "titulo": "Entre Humanos e Monstros",
           "tipo": "texto",
           "linha_inicial": 210101,
-          "linhas": 20521,
-          "bytes": 678694,
-          "sha256": "5c471fb134405c3e4a3365149a8642377ce57e3e528baa0812af94d25b701714"
+          "linhas": 20841,
+          "bytes": 690966,
+          "sha256": "8ab5d01924aa526af3994fbbd9a3bc088b03ef41c3e9401616216ce5960b9cd4"
         },
         {
           "ordem": 27,
           "arquivo": "28-a-ruptura.md",
           "titulo": "A Ruptura",
           "tipo": "texto",
-          "linha_inicial": 230622,
-          "linhas": 19955,
-          "bytes": 708047,
-          "sha256": "dbf5b841a3986a120c43d99e4dd9f6d954f840ecc8c69f0a50c6a968ee5021e3"
+          "linha_inicial": 230942,
+          "linhas": 19987,
+          "bytes": 709792,
+          "sha256": "a6d268a61909031b3d5ff66067b33f54d506db2a280b74e06cf4bc1b127afb9f"
         },
         {
           "ordem": 28,
           "arquivo": "29-identidades-divididas.md",
           "titulo": "Identidades Divididas",
           "tipo": "texto",
-          "linha_inicial": 250577,
-          "linhas": 5695,
-          "bytes": 167311,
-          "sha256": "f571f7660f2639c7d4f29f7ff2183229a77e92af7fc4ec6d4fbeb9ff4e3860c3"
+          "linha_inicial": 250929,
+          "linhas": 5713,
+          "bytes": 168107,
+          "sha256": "e460480dde2f62cae76c3f188b87fd320f1f649c207f3e9f0bc20b979b9ba04e"
         },
         {
           "ordem": 29,
           "arquivo": "30-um-novo-mundo.md",
           "titulo": "Um Novo Mundo",
           "tipo": "texto",
-          "linha_inicial": 256272,
-          "linhas": 26256,
-          "bytes": 981581,
-          "sha256": "e54f4859da16e847394a6647a5c44b9ba1744286cca88f3294e583b1e322379a"
+          "linha_inicial": 256642,
+          "linhas": 26306,
+          "bytes": 987777,
+          "sha256": "5bf5d191d359c072d2b469988030306352156951ecfd8a35e27daaecabd93113"
         }
       ]
     },

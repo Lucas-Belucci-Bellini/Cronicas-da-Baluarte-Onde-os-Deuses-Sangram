@@ -11914,6 +11914,22 @@ Ergueu a lâmina.
 
 — A senhora vai ver que é melhor assim. Ela vai crescer sem ter que fazer o que a senhora fez. Sem ter que pedir.
 
+Ryoko olhou para a sacola no chão, entre os dois. Os óculos. O caderno verde. Se a lâmina passasse por ali, não ia sobrar nem a letra dele.
+
+Jogou-se em cima da sacola, e a cadeira da cozinha caiu com ela.
+
+A lâmina desceu nas costas.
+
+Desceu no ponto exato onde o kagune dela dormia. Mado sabia onde ficava. Tinha trinta anos de saber. O nome da filha subiu até a boca de Ryoko e ela fechou os dentes em cima dele, porque chamar por alguém, naquela hora, era ensinar o caminho.
+
+Ficou de joelhos, dobrada sobre a sacola, esperando a ferida começar a fechar. As feridas sempre fechavam. Essa não fechou.
+
+**Mado:**
+
+— É o kakuhou. — Ele falava como quem corrige um aluno. — Quando se abre ali, o resto esquece como se conserta. Levei anos para acertar de primeira.
+
+Ergueu a lâmina outra vez.
+
 ### A porta
 
 A porta do apartamento não abriu. Saiu do batente.
@@ -11958,7 +11974,9 @@ Kratos entrou na sala. O piso rangeu sob o peso dele. Parou entre Mado e Ryoko, 
 
 — Sou quem está entre vocês dois.
 
-Atrás dele, Ryoko caiu de joelhos, a sacola com os óculos e o caderno apertada contra o peito.
+Atrás dele, Ryoko continuava de joelhos, a sacola com os óculos e o caderno apertada contra o peito. A mancha escura no casaco já tinha chegado à cintura.
+
+O segundo golpe não ia descer. O primeiro já tinha descido, e Kratos sentiu o cheiro do sangue antes de olhar.
 
 E Mado sorriu, com todos os dentes, e apertou o cabo da quinque.
 
@@ -11996,7 +12014,7 @@ Ryoko não se mexeu.
 
 **Kratos:**
 
-— Pegue o que veio buscar e vá. Desça pela escada de trás. Tem um homem de máscara lá embaixo. Ele leva a senhora de volta.
+— Pegue o que veio buscar e vá. Desça pela escada de trás. Tem um homem de máscara subindo. Ele leva a senhora a um médico.
 
 **Ryoko:**
 
@@ -12006,13 +12024,13 @@ Ryoko não se mexeu.
 
 — Eu conheço o caminho.
 
-Ryoko levantou. Abraçou a sacola. Passou por trás de Kratos, rente à parede, sem olhar para a lâmina que tinha o cheiro do marido. Na porta arrancada, parou um segundo.
+Ryoko levantou na segunda tentativa. Abraçou a sacola. Passou por trás de Kratos com o ombro apoiado na parede, sem olhar para a lâmina que tinha o cheiro do marido, e o ombro foi deixando um risco vermelho no papel desbotado. Na porta arrancada, parou um segundo.
 
 **Ryoko:**
 
 — Obrigada.
 
-E desceu.
+E desceu, um degrau de cada vez. No segundo lance, Ghost a pegou no colo.
 
 ### Dois homens
 
@@ -12030,7 +12048,7 @@ Mado foi o primeiro a falar. A voz tinha voltado ao tom de antes, educado, curio
 
 **Mado:**
 
-— Ah, mas eu preciso. Você sabe o que acabou de fazer? Você deixou uma ghoul adulta fugir. Ela vai voltar para a filha. A filha vai crescer. Um dia, vai comer alguém. Talvez alguém que você ama. E você vai lembrar deste dia.
+— Ah, mas eu preciso. Você sabe o que acabou de fazer? Nada. Aquela não vai longe. Eu sei onde cortei. Mas agora ela morre em algum lugar que eu não conheço, e a filha fica. A filha vai crescer. Um dia, vai comer alguém. Talvez alguém que você ama. E você vai lembrar deste dia.
 
 **Kratos:**
 
@@ -12118,7 +12136,7 @@ Kratos soltou a lâmina.
 
 Ela voltou para Mado como um elástico, e ele cambaleou um passo para trás, a lâmina se dobrando de volta para dentro do cabo. Kratos não aproveitou. Não avançou. Só ficou onde estava, com a mão ferida aberta ao lado do corpo, pingando no chão do apartamento dos Fueguchi.
 
-Amon apareceu no vão da porta arrancada. Alto, moreno, de casaco, com a própria maleta na mão e o rosto suado. Viu Mado. Viu o homem enorme. Viu a porta no chão da cozinha. Ficou parado.
+Amon apareceu no vão da porta arrancada. Alto, moreno, de casaco, com a própria maleta na mão e o rosto suado. Viu Mado. Viu o homem enorme. Viu a porta no chão da cozinha. Viu o risco vermelho na parede, na altura do ombro de uma mulher pequena, que ia da sala até a escada de trás. Ficou parado.
 
 **Amon:**
 
@@ -12140,17 +12158,247 @@ E passou por Amon, no vão da porta, sem encostar nele, sem pressa. Desceu a esc
 
 Amon não o seguiu. Depois, no relatório, não soube explicar por quê.
 
-### Na rua
+### No carro
 
-Ghost estava no beco atrás do prédio, com Ryoko. Ela segurava a sacola com as duas mãos e tremia inteira. Quando Kratos apareceu na esquina, Ghost viu o sangue na mão dele.
+Ghost tinha deitado Ryoko de lado no banco de trás e apertava uma toalha dobrada contra as costas dela. Já era a segunda toalha. Ela continuava abraçada à sacola.
+
+Kratos entrou pela outra porta e se ajoelhou no assoalho, porque sentado não cabia. Ghost viu o sangue na mão dele e não perguntou da mão.
 
 **Ghost:**
 
-— Feio?
+— Não está fechando. No garoto fecha em segundos.
 
 **Kratos:**
 
+— Dirija.
+
+Ghost passou para a frente. Kratos pôs a mão boa em cima da toalha e apertou. A mão dele cobria as costas dela de um lado ao outro.
+
+Ryoko abriu os olhos quando o carro virou a esquina.
+
+**Ryoko:**
+
+— O senhor ouviu.
+
+**Kratos:**
+
+— Ouvi uma cadeira cair. Eu disse que ficava perto o bastante para ouvir a senhora chamar. A senhora não chamou.
+
+**Ryoko:**
+
+— Se eu abrisse a boca, ia sair o nome dela.
+
+Ele não respondeu. O prédio baixo de escada enferrujada diminuiu no vidro de trás até sumir. Kratos continuou olhando para o vidro.
+
+### O prédio três
+
+O consultório do prédio três tinha sido montado para tirar sangue de um rapaz e ouvir queixa de dor nas costas de vizinho. Em quinze minutos, virou sala de cirurgia. O que faltava subiu do complexo pelo elevador, com quem sabia usar. Dois cirurgiões. Uma enfermeira. Duas pessoas da base que fechavam feridas sem precisar de linha, só com as mãos, e que nunca tinham voltado de um chamado de cabeça baixa.
+
+A primeira agulha entortou na pele dela. A segunda também. Shockwave trouxe as que tinha mandado fazer para Kaneki e elas entraram.
+
+Fecharam a ferida pela primeira vez às dez e quarenta. A pele juntou, limpa, sem marca nenhuma. A enfermeira soltou o ar. Ryoko, deitada de lado, mexeu os dedos.
+
+Às dez e quarenta e um, abriu de novo. Abriu de dentro para fora, pelo mesmo caminho.
+
+**Ratchet:**
+
+— De novo.
+
+Fecharam de novo. Durou menos.
+
+**Ratchet:**
+
+— Por quê? Shockwave. Por quê?
+
+Shockwave estava com o olho a um palmo da imagem na tela. Não tinha se mexido desde que ela entrara.
+
+**Shockwave:**
+
+— O órgão que fecha está partido em dois. Quando fechamos a pele, o corpo procura o órgão para continuar o trabalho. Não encontra. Gasta o que resta procurando.
+
+**Ratchet:**
+
+— E quanto resta?
+
+**Shockwave:**
+
+— Pouco. Ela comeu menos do que precisava durante semanas. — A mão dele parou em cima do teclado. — Dava a parte dela a alguém.
+
+Yoshimura mandou o que tinha na geladeira do porão. Ryoko engoliu, porque pediram, e o corpo não soube o que fazer com aquilo. Ratchet tentou juntar as duas metades do kakuhou com fio, com calor, com as mãos dos outros. As metades não se reconheciam. A lâmina que tinha passado entre elas era feita de um igual.
+
+Bateram na porta. Era Kaneki, de avental do Anteiku, com o casaco já fora de um braço.
+
+**Kaneki:**
+
+— Usa o meu. Eu tenho um. Corta um pedaço, ele cresce de novo, vocês viram na imagem.
+
+**Ratchet:**
+
+— Kaneki...
+
+**Kaneki:**
+
+— Eu nem uso direito! Pode tirar!
+
+Ratchet foi até ele. Queria dizer que não bem depressa. Demorou porque tinha pensado naquilo antes do rapaz, às onze horas, e tinha feito a conta três vezes.
+
+**Ratchet:**
+
+— O seu veio de outra pessoa e quase te matou quando entrou. Foi num corpo de dezoito anos, bem alimentado. O dela não aguenta a primeira hora. Eu ia abrir você e ia matar ela mais depressa.
+
+**Kaneki:**
+
+— Então o que mais tem?
+
+Ratchet abriu a boca. Olhou para trás, para a maca, para os dois que tinham as mãos paradas no ar.
+
+**Ratchet:**
+
+— Eu conheço vocês faz poucas semanas, garoto. Conheço o corpo de um. Se eu tivesse um ano, eu te dava outra resposta.
+
+### O corredor
+
+Tentaram até uma e meia.
+
+No corredor estreito do segundo andar esperavam Touka, Yoshimura, Kaneki e Kratos. Ghost ficou na escada. Quando a porta abriu, Ratchet vinha limpando as mãos num pano. As mãos não estavam sujas. Eram de luz, não se sujavam. Ele limpava assim mesmo.
+
+**Touka:**
+
 — Não.
+
+Ratchet continuou com o pano.
+
+**Touka:**
+
+— Não. Vocês têm cinquenta prédios. Vocês têm máquina que ninguém nunca viu. Vocês fizeram ele comer ensopado! Volta lá pra dentro.
+
+**Ratchet:**
+
+— Ela está acordada. A dor eu consegui tirar. Foi a única coisa que eu consegui.
+
+**Touka:**
+
+— Volta lá pra dentro!
+
+Yoshimura pôs a mão no ombro dela. Touka tirou o ombro. Depois encostou a testa na parede e ficou, com os dois punhos fechados na altura do rosto.
+
+**Yoshimura:**
+
+— Quanto tempo?
+
+**Ratchet:**
+
+— Umas horas. Ela perguntou se dava para ver a filha.
+
+Ninguém queria ser quem atravessava a rua. Touka desencostou da parede, passou a manga no rosto com força e desceu a escada.
+
+### Palavras da Hinami
+
+Hinami soube antes da porta. Parou no meio do corredor, de nariz levantado, e a mão dela apertou a de Touka até doer.
+
+Ryoko estava deitada de lado, de frente para a entrada. Tinham posto nela uma camisa limpa e penteado o cabelo. A sacola estava na cadeira, perto da mão.
+
+**Hinami:**
+
+— Você disse antes do almoço.
+
+**Ryoko:**
+
+— Eu me atrasei. Desculpa.
+
+Hinami subiu na maca. Ninguém disse que não podia. Encaixou-se no espaço que tinha entre os braços da mãe, com cuidado, como quem deita ao lado de uma coisa que está dormindo.
+
+**Ryoko:**
+
+— Olha na sacola.
+
+Hinami viu os óculos do pai e o caderno verde com a letra dele. Passou o dedo pela capa um tempo enorme. Depois abriu. Encontrou *borboleta*, escrita três vezes errado, e riu e chorou ao mesmo tempo. Ryoko pegou os óculos e pôs no rosto dela. Escorregaram até a ponta do nariz.
+
+**Hinami:**
+
+— Ficou grande.
+
+**Ryoko:**
+
+— Então cresce.
+
+Hinami levantou os óculos com um dedo. Olhou para Ratchet, que estava no canto e que tinha achado que o canto bastava para não ser visto.
+
+**Hinami:**
+
+— O senhor é médico. Conserta ela.
+
+Ratchet se abaixou até ficar da altura da maca.
+
+**Ratchet:**
+
+— Eu tentei. Todo mundo aqui tentou. Eu sou o melhor que eles têm e eu não consegui. — A voz de Ratchet, que reclamava de tudo, não tinha nada para reclamar. — Não foi ela que não lutou. Fui eu que não soube.
+
+Hinami escondeu o rosto. Ryoko passou os dedos no cabelo dela, devagar, desfazendo um nó que não existia.
+
+**Ryoko:**
+
+— Touka-chan. Ela diz que comeu quando não comeu.
+
+**Touka:**
+
+— Eu sei.
+
+**Ryoko:**
+
+— E acorda de noite.
+
+**Touka:**
+
+— Eu durmo mal mesmo. Eu fico com ela. — Touka engoliu. — Eu fico.
+
+**Ryoko:**
+
+— O seu pai anotou até a metade, filha. Tem folha sobrando. Quando a palavra for difícil, você pede ao Kaneki-kun. Ele sabe as compridas.
+
+Kaneki, na porta, fez que sim. Não conseguiu fazer mais nada. Tinha dez anos outra vez, num corredor igual àquele, e daquela vez ninguém tinha ido buscá-lo a tempo.
+
+Ryoko procurou Kratos por cima da cabeça da filha. Ele estava no corredor, porque tinha prometido que ela não precisaria vê-lo.
+
+**Ryoko:**
+
+— O senhor pode chegar perto.
+
+Kratos abaixou a cabeça para passar na porta e chegou perto.
+
+**Ryoko:**
+
+— Ela não pode ficar igual a eles. Nem ao que veio hoje, nem ao que perdeu alguém e saiu caçando.
+
+**Kratos:**
+
+— Não vai ficar.
+
+**Ryoko:**
+
+— O senhor sabe disso ou o senhor promete?
+
+**Kratos:**
+
+— Eu prometo.
+
+Ela pareceu gostar mais dessa.
+
+**Ryoko:**
+
+— Lê para mim, Hinami. Uma página. Eu quero ouvir a página inteira.
+
+Hinami limpou o rosto na manga, ajeitou os óculos grandes e leu. *Chuva. Gato. Escada. Vaga-lume*, que o pai tinha anotado com um desenho do lado. A mão da mãe ia e voltava no cabelo dela. *Guarda-chuva. Cozinha.* Ia mais devagar.
+
+Hinami ouvia melhor do que qualquer um naquele quarto. Ouviu antes da máquina, antes de Touka, antes de todo mundo.
+
+Leu a palavra seguinte assim mesmo. E a outra. Leu até embaixo, até a última, porque a mãe tinha pedido a página inteira.
+
+Eram quatro e vinte da tarde.
+
+### A mão
+
+Ratchet enfaixou a mão de Kratos na escada, sem reclamar de nada. Ghost, encostado no corrimão, esperou ele terminar e ir embora.
 
 **Ghost:**
 
@@ -12158,37 +12406,39 @@ Ghost estava no beco atrás do prédio, com Ryoko. Ela segurava a sacola com as 
 
 **Kratos:**
 
-— Ele estava com a lâmina em cima da mãe. Agora não está. Hoje, é suficiente.
+— Ele estava com a lâmina em cima da mãe. Eu segurei a lâmina. Achei que tinha chegado a tempo.
 
 **Ghost:**
 
-— E amanhã?
+— Você chegou. Ela viu a filha.
 
-Kratos não respondeu. Olhou para trás, para o prédio baixo de escada enferrujada.
+Kratos fechou a mão enfaixada. O pano ficou vermelho no meio.
+
+**Ghost:**
+
+— E agora?
 
 **Kratos:**
 
-— Amanhã ele vai atrás da menina. Ele não sabe fazer outra coisa.
+— Agora ele vai atrás da menina. Ele não sabe fazer outra coisa.
 
 ### A noite
 
-Ryoko voltou ao Anteiku pela porta dos fundos às duas da tarde. Subiu a escada. Abraçou a filha. Abriu a sacola. Hinami viu os óculos do pai e o caderno verde com a letra dele, *Palavras da Hinami*, e ficou um tempo enorme sem dizer nada, passando o dedo pela capa. Depois abriu. Encontrou *borboleta*, escrita três vezes errado, e riu e chorou ao mesmo tempo.
+Hinami não quis o apartamento novo. Quis o quarto pequeno em cima do Anteiku, onde o casaco reserva da mãe ainda estava pendurado na cadeira. Não falou mais naquele dia. Ficou no colchão com o caderno verde aberto na página que tinha lido.
 
-Kratos voltou para o degrau do sebo. A mão já tinha sido enfaixada por Ratchet, que reclamou durante quinze minutos sobre deuses que seguravam armas com a mão como se fosse um esporte. Sentou e ficou olhando para a janela do andar de cima do Anteiku.
+Touka sentou no chão, de costas para a porta, de pijama, decidida a não dormir. Embaixo, no salão, Kaneki não tinha ido para casa. Em cima do balcão havia um pacote de Uta, entregue naquela tarde, que ninguém tinha aberto.
 
-O apartamento novo, da Baluarte, ficou para depois, quando a rua esfriasse. Ryoko estava cansada demais. Hinami não queria largar o caderno.
+Kratos voltou para o degrau do sebo e ficou olhando para a janela.
 
-Às onze e meia da noite, Hinami acordou.
+Às onze e meia da noite, Hinami abriu os olhos.
 
-Não sabia o que a tinha acordado. Ficou deitada no escuro, ao lado da mãe, que dormia de casaco, com a respiração pesada de quem não dormia havia dias.
+Touka tinha dormido sentada, com a cabeça caída no ombro, o rosto inchado.
 
-E então sentiu.
+O cheiro entrava pela fresta da janela. Fraco, distante, vindo de algum lugar da cidade, perto da água. O pai. Chamando.
 
-O cheiro do pai. Entrando pela fresta da janela. Fraco, distante, vindo de algum lugar da cidade, perto da água. Chamando.
+Hinami olhou para o casaco da mãe na cadeira. Sabia que o pai estava morto. Sabia desde a rua, dois dias antes. Mas o cheiro estava lá, inteiro, e ela não tinha mais ninguém daquele cheiro no mundo, e não podia deixar que ele ficasse sozinho. Não de novo. Não naquela noite.
 
-Hinami olhou para a mãe dormindo. Olhou para o caderno verde no travesseiro. Pensou que, se o pai estava lá fora, em algum lugar, ela não podia deixar que ele ficasse sozinho. Não de novo.
-
-Levantou sem fazer barulho. Calçou os sapatos. Abriu a janela.
+Pôs o caderno verde no travesseiro. Calçou os sapatos sem fazer barulho. Abriu a janela.
 
 ### Do outro lado da rua
 
@@ -12206,7 +12456,7 @@ Kratos levantou.
 
 — Já estou, senhor. A senhorita Kirishima está atendendo o telefone agora.
 
-Do quarto de cima do Anteiku, um grito. Ryoko. Depois passos na escada, a porta da frente abrindo com força. Touka saiu para a rua de pijama, os olhos já pretos e vermelhos. Kaneki, logo atrás, de casaco por cima da camiseta, com uma coisa preta na mão: a máscara de couro que Uta tinha entregado naquela tarde, com o olho único e o zíper na boca.
+Do quarto de cima do Anteiku, um grito. Touka, chamando o nome da menina. Depois passos na escada, a porta da frente abrindo com força. Touka saiu para a rua de pijama, os olhos já pretos e vermelhos. Kaneki, logo atrás, de casaco por cima da camiseta, com uma coisa preta na mão: a máscara de couro que Uta tinha entregado naquela tarde, tirada do pacote na corrida, com o olho único e o zíper na boca.
 
 Os três se olharam no meio da rua: o homem enorme, a moça de pijama, o rapaz com a máscara na mão.
 
@@ -12280,13 +12530,23 @@ O rosto dela mudou de uma vez. Não foi medo. Foi uma coisa pior que medo, que A
 
 — Eu fiz.
 
-Puxou a lâmina do chão. Ela se dobrou na mão dele, obediente.
+**Hinami:**
+
+— E com a minha mãe.
+
+**Mado:**
+
+— Ah. Então já foi. — Ele pareceu fazer uma anotação mental. — Achei que durasse até a noite.
+
+Na sombra do pilar, Amon pensou no risco vermelho na parede e deu um passo. Só um. Não soube em que direção.
+
+Mado puxou a lâmina do chão. Ela se dobrou na mão dele, obediente.
 
 **Mado:**
 
 — Não precisa ter medo. Vai ser rápido. Muito mais rápido do que a vida que você teria.
 
-Hinami não correu. Ficou parada, os sapatos na mão, olhando para a lâmina que tinha sido o pai.
+Hinami não correu. Ficou parada, os sapatos na mão, olhando para a lâmina que tinha sido o pai e que tinha cheiro, na ponta, da mãe.
 
 ### Touka
 
@@ -12384,7 +12644,7 @@ Ninguém tinha perguntado nada. Ela disse assim mesmo.
 
 **Hinami:**
 
-— Eu não vou. Eu não sou o senhor.
+— Eu não vou. Ela pediu. — A voz falhou e voltou. — Eu não sou o senhor.
 
 As pétalas recuaram para dentro das costas dela. Ela virou e correu até Touka, que estava encostada no pilar, e se ajoelhou do lado dela, chorando.
 
@@ -12472,7 +12732,7 @@ O homem não se mexeu.
 
 **Kratos:**
 
-— Ele ia matar uma criança.
+— Ele ia matar uma criança. A mãe dela morreu às quatro da tarde.
 
 Amon não respondeu. O bastão tremia na mão dele.
 
@@ -12496,7 +12756,7 @@ Ficou ali, de joelhos, debaixo da ponte, até as sirenes chegarem.
 
 Amon escreveu o relatório três vezes.
 
-A primeira versão tinha onze páginas. Descrevia tudo: o apartamento do setor norte, a porta arrancada do batente, o homem enorme segurando a quinque de Mado com a mão nua. A ponte. A menina. A moça das asas de fogo e a máscara de coelho. O rapaz da máscara de couro, de olho único, que o tinha derrubado e poupado. E o homem enorme outra vez, de pé no concreto, dizendo que Mado ia matar uma criança.
+A primeira versão tinha onze páginas. Descrevia tudo: o apartamento do setor norte, a porta arrancada do batente, o homem enorme segurando a quinque de Mado com a mão nua. A ponte. A menina. A moça das asas de fogo e a máscara de coelho. O rapaz da máscara de couro, de olho único, que o tinha derrubado e poupado. E o homem enorme outra vez, de pé no concreto, dizendo que Mado ia matar uma criança, e a que horas a mãe dela tinha morrido.
 
 O chefe do escritório leu, disse "bem" três vezes, e devolveu.
 
@@ -12524,7 +12784,7 @@ O chefe ficou olhando para ele por cima dos óculos.
 
 A segunda versão tinha seis páginas. Amon tirou as frases que o chefe tinha sublinhado em vermelho, mas não mudou nenhum fato. O chefe devolveu de novo.
 
-A terceira versão foi aceita. Classificava o assassino de Mado como "indivíduo de grande porte, não identificado, possível ghoul de classe A com controle avançado de sinais externos". Classificava o rapaz da máscara de couro como "ghoul juvenil, kagune do tipo rinkaku, codinome provisório Olho Único". A menina e a moça das asas entravam como "fêmea juvenil do caso Fueguchi" e "ghoul do tipo ukaku, máscara de coelho". Não havia nada sobre o apartamento. Não havia nada sobre a frase do homem enorme.
+A terceira versão foi aceita. Classificava o assassino de Mado como "indivíduo de grande porte, não identificado, possível ghoul de classe A com controle avançado de sinais externos". Classificava o rapaz da máscara de couro como "ghoul juvenil, kagune do tipo rinkaku, codinome provisório Olho Único". A menina e a moça das asas entravam como "fêmea juvenil do caso Fueguchi" e "ghoul do tipo ukaku, máscara de coelho". Não havia nada sobre o apartamento. Não havia nada sobre a frase do homem enorme. Ryoko Fueguchi constava como foragida. Amon tinha escrito *morta*. O chefe tinha riscado, porque sem corpo ninguém morria.
 
 Amon assinou. Depois foi ao banheiro do escritório e ficou cinco minutos com as mãos apoiadas na pia, olhando para a água escorrendo.
 
@@ -12597,6 +12857,64 @@ E agora o parceiro estava morto, e quem tinha matado era um homem que defendia g
 Amon não mudou de ideia naquela noite. Continuava acreditando que a CCG existia por um motivo. Que havia ghouls que matavam e precisavam ser parados. Que o trabalho dele era bom.
 
 Mas pela primeira vez desde o orfanato, não sabia mais exatamente onde passava a linha.
+
+### A árvore
+
+Naquela mesma quinta-feira, de manhã, antes de a chuva apertar, houve outro enterro. Não saiu em jornal nenhum.
+
+O prédio da Baluarte a duas quadras do sebo tinha um pátio, e o pátio tinha uma árvore. Steve a tinha mostrado numa foto de telefone, uma semana antes, para duas pessoas. Agora segurava o guarda-chuva em cima de uma.
+
+Kratos cavou com as mãos. Ninguém ofereceu a pá. A caixa era pequena, de madeira clara, e Hinami a carregava com os dois braços desde o carro, sem deixar ninguém ajudar. Usava os óculos do pai. A cada dez passos, empurrava para cima com o ombro.
+
+Yoshimura tinha trazido café numa garrafa. Serviu uma xícara, a que Ryoko usava, e deixou na raiz. Touka e Kaneki ficaram atrás. Ghost ficou no portão, de costas para eles, olhando a rua.
+
+Hinami não soltava a caixa.
+
+**Hinami:**
+
+— Onde o senhor deixou a sua?
+
+Kratos parou com as mãos na terra. Touka tinha contado, ou ela tinha ouvido. Ela ouvia tudo.
+
+**Kratos:**
+
+— No lugar mais alto que existe. Ela pediu. Eu e o meu filho andamos muito para chegar lá.
+
+**Hinami:**
+
+— Aqui não é alto.
+
+**Kratos:**
+
+— O que a sua mãe pediu?
+
+Hinami pensou. Olhou para a janela do apartamento onde ninguém tinha morado ainda. Dela dava para ver a árvore. Da árvore dava para ver a janela.
+
+**Hinami:**
+
+— Ela perguntou se tinha luz para costurar.
+
+**Kratos:**
+
+— Tem?
+
+**Hinami:**
+
+— Tem.
+
+Ajoelhou e pôs a caixa no buraco. Ela mesma empurrou a terra. Depois abriu o caderno verde, na primeira folha em branco, debaixo do guarda-chuva do Steve, e ficou com o lápis parado.
+
+**Hinami:**
+
+— Kaneki-san. Como se escreve *saudade*?
+
+Kaneki se ajoelhou na lama, ao lado dela. Demorou para responder.
+
+**Kaneki:**
+
+— Essa não tem um kanji só. A gente vai ter que juntar.
+
+Juntaram. Ficou torto, e um pingo de chuva caiu em cima de um dos traços. Ela não apagou.
 
 ### O que a Baluarte viu
 
@@ -12676,7 +12994,7 @@ Pôs o relatório na mesa.
 
 — Eu sei. Estou dizendo pra ficar dito.
 
-Olhou pela janela. Do outro lado da rua, o Anteiku estava fechado, com a luz do andar de cima acesa. Ryoko e Hinami ainda estavam lá. Com o Mado enterrado e a rua mais calma, iam para o apartamento novo no dia seguinte.
+Olhou pela janela. Do outro lado da rua, o Anteiku estava fechado, com a luz do andar de cima acesa. Touka e Hinami ainda estavam lá. Com a rua mais calma, iam para o apartamento do pátio no dia seguinte, as duas. Touka já tinha encaixotado as coisas dela sem avisar ninguém.
 
 **Slayer:**
 
@@ -12870,7 +13188,7 @@ O vento mexeu a névoa. Lá do outro lado do parque, uma bicicleta passou com um
 
 **Slayer:**
 
-— Que você pense numa coisa. Só uma. — Levantou um dedo. — Tem diferença entre proteger alguém e condenar todo mundo que se parece com quem te machucou. O Mado não via essa diferença. Ele tinha motivo para não ver, eu não estou dizendo que não tinha. Mas não via. A mulher que ele encurralou na semana passada, naquele apartamento, estava pedindo para ele poupar a filha. É uma costureira. Faz bainha de calça três manhãs por semana. Nunca caçou ninguém.
+— Que você pense numa coisa. Só uma. — Levantou um dedo. — Tem diferença entre proteger alguém e condenar todo mundo que se parece com quem te machucou. O Mado não via essa diferença. Ele tinha motivo para não ver, eu não estou dizendo que não tinha. Mas não via. A mulher que ele encurralou na semana passada, naquele apartamento, estava pedindo para ele poupar a filha. Era uma costureira. Fazia bainha de calça três manhãs por semana. Nunca caçou ninguém. Morreu naquela tarde, com a menina lendo para ela.
 
 **Amon:**
 
@@ -13118,7 +13436,7 @@ Price fechou os olhos por um segundo.
 
 ### A proposta
 
-Sentaram na beirada do tatame. Slayer contou tudo. Não resumiu e não suavizou: a família Fueguchi, a costureira que pediu pela filha, Mado, a ponte, Kratos, a menina que se recusou a matar, o homem que perdeu o parceiro. O relatório reescrito três vezes. O banco do parque.
+Sentaram na beirada do tatame. Slayer contou tudo. Não resumiu e não suavizou: a família Fueguchi, a costureira que pediu pela filha, a mesa de Ratchet e as horas em que nada fechou, Mado, a ponte, Kratos, a menina que se recusou a matar, o homem que perdeu o parceiro. O relatório reescrito três vezes. O banco do parque.
 
 Annette ouviu calada. Quando Slayer terminou, ela ficou um tempo olhando para a katana atravessada no colo.
 
@@ -15504,7 +15822,7 @@ Touka não olhou para ele. Olhou para Kratos.
 
 **Kratos:**
 
-— Está viva porque parou. A parte que eu fiz foi menor.
+— Está viva porque parou. A parte que eu fiz foi menor. E a mãe dela não está.
 
 **Touka:**
 
@@ -16166,7 +16484,7 @@ Ele quase sorriu. Ela viu. Não comentou, o que, para ela, ainda era um esforço
 
 ### O apartamento do pátio
 
-No prédio da Baluarte a duas quadras do sebo, no apartamento com a janela para o pátio, Ryoko costurava a bainha de uma calça do Soap, que tinha descoberto que ela costurava e agora trazia uma calça por semana, sentada perto da luz. Na mesa da cozinha, Hinami escrevia kanji num caderno novo, ao lado do verde, o das *Palavras da Hinami*, que agora ficava sempre aberto ao lado do outro, como um irmão mais velho.
+No prédio da Baluarte a duas quadras do sebo, no apartamento com a janela para o pátio, Touka brigava com a bainha de uma calça do Soap, sentada perto da luz. A cesta de costura tinha vindo do quarto pequeno em cima do café, com a linha ainda enfiada na agulha do jeito que Ryoko deixara. Soap tinha dito que não precisava. Touka tinha dito que ele calasse a boca e trouxesse a calça. Já tinha desmanchado duas vezes. Na mesa da cozinha, Hinami escrevia kanji num caderno novo, ao lado do verde, o das *Palavras da Hinami*, que agora ficava sempre aberto ao lado do outro, como um irmão mais velho.
 
 A lâmina branca que tinha sido do pai dela estava enrolada num pano, no alto do armário do quarto. Ela ainda não tinha decidido o que fazer com ela. Ninguém tinha perguntado. Kratos tinha dito que a decisão era dela, quando pudesse decidir, e ninguém naquela casa tinha pressa.
 
@@ -16192,7 +16510,9 @@ Kratos ficou parado na porta.
 
 — Mostre.
 
-Ela mostrou. Ele sentou no chão da cozinha, porque as cadeiras eram pequenas demais, e olhou os três kanji um por um, com a mesma atenção com que olhava qualquer coisa que importasse. Ryoko, na janela, não levantou os olhos da costura, mas parou a agulha por um momento.
+Ela mostrou. Ele sentou no chão da cozinha, porque as cadeiras eram pequenas demais, e olhou os três kanji um por um, com a mesma atenção com que olhava qualquer coisa que importasse. Embaixo de "pai" havia outro, feito com mais força, que ela não tinha contado na porta. "Mãe". Ele olhou esse também, o mesmo tempo que os outros.
+
+Touka, na janela, não levantou os olhos da costura, mas parou a agulha por um momento.
 
 ### O que permanece
 
@@ -17008,9 +17328,9 @@ Hinami abriu a porta antes de ele bater. Tinha ouvido os passos na escada.
 
 **Hinami:**
 
-— Um pouco. Igual a mamãe quando o telefone toca de noite.
+— Um pouco. Igual à Touka quando o telefone toca de noite.
 
-Ele entrou. Ryoko, na janela, levantou os olhos da costura e cumprimentou com a cabeça. Hinami sentou na mesa da cozinha e abriu o caderno novo, o de kanji.
+Ele entrou. Touka estava no turno do café. Na cadeira da janela, a cesta de costura esperava com a agulha espetada num pano torto. Hinami sentou na mesa da cozinha e abriu o caderno novo, o de kanji.
 
 **Hinami:**
 
@@ -17396,7 +17716,7 @@ Amon levantou a cabeça. Annette, ao lado dele, já estava de pé, antes de o ch
 
 Naquela noite, nos telhados dos cinquenta prédios, havia mais gente do que nunca. Não se via. A camuflagem da luva cobria tudo. Mas, de vez em quando, um morador que olhava pela janela via uma sombra se mexer num parapeito e achava que era um gato.
 
-Ghost estava no telhado do prédio três, em cima do sebo, olhando para o Anteiku. Na janela de cima do café, a luz de Touka ficou acesa até as duas. Na janela de baixo, a do salão, Kaneki ficou sentado numa mesa até a uma, com um livro aberto e a folha dobrada da Hinami em cima da página.
+Ghost estava no telhado do prédio três, em cima do sebo, olhando para o Anteiku. Na janela de cima do café, onde ela e Hinami dormiam quando a rua parecia errada, a luz ficou acesa até as duas. Na janela de baixo, a do salão, Kaneki ficou sentado numa mesa até a uma, com um livro aberto e a folha dobrada da Hinami em cima da página.
 
 **Gaz (rádio):**
 
@@ -17894,9 +18214,9 @@ No domingo, às cinco, Kratos foi ao apartamento do pátio com um livro. Hinami 
 
 **Hinami:**
 
-— A mamãe disse que ele está ocupado. Mas a mamãe faz a cara do telefone de noite quando fala isso.
+— A Touka disse que ele está ocupado. Mas ela faz a cara do telefone de noite quando fala isso.
 
-Kratos olhou para Ryoko, na janela. Ryoko olhou de volta. Ela não pediu nada. Deixou para ele.
+Kratos olhou para Touka, na janela. Tinha a mesma roupa da véspera e a cesta de costura fechada no colo. Ela não pediu nada. Deixou para ele.
 
 **Kratos:**
 
@@ -17906,7 +18226,7 @@ Hinami apertou a maçaneta.
 
 **Hinami:**
 
-— Vocês vão achar?
+— A mamãe também ia voltar logo. — Ele não desviou os olhos. — Vocês vão achar?
 
 **Kratos:**
 
@@ -18214,7 +18534,7 @@ No terceiro dia, Kaneki tinha descoberto uma coisa. Quando a dor ficava grande d
 
 *Hinami.*
 
-*A senhora Ryoko.*
+*A senhora Ryoko, que disse que ele sabia as palavras compridas.*
 
 *O Ghost.*
 
@@ -18258,7 +18578,7 @@ O Anteiku abria às oito. Touka servia sem falar. Hide passava às quatro e não
 
 Na sala de escuta, o JARVIS ouvia todos os rádios da cidade, vinte e quatro horas por dia, procurando um nome que não aparecia em nenhum.
 
-No apartamento do pátio, Hinami escrevia kanji. Tinha parado de escrever palavras novas. Escrevia a mesma, de novo e de novo, uma página inteira, depois outra, até a mãe tirar o lápis da mão dela com cuidado e dizer que estava tarde.
+No apartamento do pátio, Hinami escrevia kanji. Tinha parado de escrever palavras novas. Escrevia a mesma, de novo e de novo, uma página inteira, depois outra, até Touka tirar o lápis da mão dela com cuidado e dizer que estava tarde.
 
 ### A cadeira
 
@@ -18572,7 +18892,7 @@ Ele foi até a mesa e pegou a folha da Hinami. Não desdobrou. Ficou passando en
 
 **Yamori:**
 
-— Essa letra. É de uma menina pequena. Ghoul, aposto. Porque um ghoul só dá uma coisa dessas pra outro ghoul. — Ele sorriu mais. — O Ayato disse que tem uma menina no vigésimo. A filha daquela costureira que o investigador famoso caçou. Ela agora mora perto do seu café, num prédio dos vizinhos novos. Ele viu ela na janela.
+— Essa letra. É de uma menina pequena. Ghoul, aposto. Porque um ghoul só dá uma coisa dessas pra outro ghoul. — Ele sorriu mais. — O Ayato disse que tem uma menina no vigésimo. A filha daquela costureira que o investigador famoso matou. Ela agora mora perto do seu café, num prédio dos vizinhos novos. Ele viu ela na janela.
 
 Kaneki levantou a cabeça.
 
@@ -20158,7 +20478,7 @@ Kaneki pensou em mentir. Não mentiu.
 
 Ela fez que sim com a cabeça, séria, como quem recebe um dado importante. Depois deu um passo para trás e deixou ele entrar.
 
-Ryoko, na janela, levantou os olhos da costura. Olhou para ele por um tempo um pouco maior do que o de sempre. Depois cumprimentou com a cabeça, do mesmo jeito de toda sexta, e voltou para a agulha. Kaneki entendeu que aquilo era de propósito. Que "do mesmo jeito de toda sexta" era o presente que ela estava dando.
+Touka, na janela, levantou os olhos da costura. Olhou para ele por um tempo um pouco maior do que o de sempre. Depois disse que ele estava atrasado, do mesmo jeito de toda sexta, e voltou para a agulha. Kaneki entendeu que aquilo era de propósito. Que "do mesmo jeito de toda sexta" era o presente que ela estava dando.
 
 ### As duas folhas
 
@@ -20212,7 +20532,7 @@ Ela abriu o caderno e escreveu, devagar, conferindo a ordem dos traços no livro
 
 — Casa. — Ela apontou para o telhado. — Eu gosto que tem um teto em cima. E que embaixo tem alguém dentro.
 
-Na janela, a agulha de Ryoko parou.
+Na janela, a agulha de Touka parou. Lá embaixo, no pátio, alguém tinha deixado uma xícara nova na raiz da árvore.
 
 ### O visitante de sexta
 

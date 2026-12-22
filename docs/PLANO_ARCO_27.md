@@ -33,7 +33,7 @@ Lucas escolheu (19/12) reescrever do 1 ao 30, substituindo a versão inicial de 
 1 Uma nova travessia · 2 Uma cidade aparentemente normal · 3 Os novos proprietários · 4 Do outro lado da rua · 5 A cidade sob a cidade · 6 Aparências · 7 Uma xícara de café · 8 O significado de ghoul · 9 O estudante universitário · 10 Rostos conhecidos · 11 Rize · 12 O acidente · 13 O despertar · 14 A fome · 15 O retorno à universidade · 16 Uma amizade ameaçada · 17 O refúgio · 18 A primeira escolha · 19 Informações contraditórias · 20 Um lugar à mesa · 21 Aprendendo a trabalhar · 22 Hinami · 23 Os investigadores · 24 Os vizinhos misteriosos · 25 Duas versões da mesma cidade · 26 O convite · 27 Além das aparências · 28 Baluarte · 29 Doom Slayer · 30 Uma humanidade diferente
 
 ## Estado ao fim do cap 30
-Infinity camuflada; Baluarte no Distrito 20 com o complexo embaixo; Anteiku intacto; Kaneki transformado e com memórias; Hide, Yoshimura, Hinami, Ryoko vivos; Touka começando a confiar; Amon parceiro de Mado; Annette na ALFA (fora de cena); Shockwave e Ratchet com uma hipótese não confirmada; CCG não sabe o que é a Baluarte.
+Infinity camuflada; Baluarte no Distrito 20 com o complexo embaixo; Anteiku intacto; Kaneki transformado e com memórias; Hide, Yoshimura, Hinami, Ryoko vivos até o cap 45; Touka começando a confiar; Amon parceiro de Mado; Annette na ALFA (fora de cena); Shockwave e Ratchet com uma hipótese não confirmada; CCG não sabe o que é a Baluarte.
 
 ## Continuidade
 - Amon: cresceu no orfanato do Donato Porpora e descobriu o que ele era (cap 23). Mado: viúvo de Kasuka, pai de Akira (cap 23).
@@ -64,13 +64,13 @@ Infinity camuflada; Baluarte no Distrito 20 com o complexo embaixo; Anteiku inta
 - Cap 35: cerca de uma semana depois (Hide no refeitório; Kanou some dos registros).
 - Caps 36–39: Tsukiyama, Nishiki e Kimi, igreja.
 - Cap 40: primeira tentativa do comprimido (falha útil).
-- Caps 41–48: Fueguchi, Mado e Amon, Kratos salva a Ryoko (45–46), ponte (47), funeral numa quinta (48). Ryoko e Hinami vão para um apartamento da Baluarte a duas quadras do sebo no dia seguinte ao cap 48.
+- Caps 41–48: Fueguchi, Mado e Amon, Mado abre o kakuhou da Ryoko e Kratos impede o golpe final (45); os médicos da Baluarte tentam e não conseguem, e ela morre às 16h20 no prédio três, com a Hinami (46); ponte (47); enterro do Mado numa quinta e cinzas da Ryoko na árvore do pátio (48). Hinami vai morar com a Touka no apartamento do pátio.
 - Caps 49–51: dois dias seguidos no parque do 19º distrito, às 5h30. Cap 50 de madrugada na Infinity.
 - Caps 52–55: noite antes e primeiro dia da Annette no escritório do 20º distrito; Akira no dia seguinte (56); caso do entregador em dois dias (57).
 - Caps 58–60: semanas depois da primeira tentativa (59 não fixa data exata); cap 60 em dois dias seguidos.
 
 ## Decisões aplicadas nos caps 31–60
-- Kaneki mantém as memórias; Hide, Yoshimura, Hinami e Ryoko vivos; Anteiku preservado.
+- Kaneki mantém as memórias; Hide, Yoshimura e Hinami vivos; Ryoko morre no cap 46 (decisão do autor); Anteiku preservado.
 - Comprimido do Shockwave: temporário, não é cura, não alimenta as células Rc, preserva kagune, olhos e regeneração. Cap 40 falha; cap 59 funciona por algum tempo no Kaneki e na Touka e parcialmente no Nishiki. Duração e frequência não fixadas (o Shockwave anota e não lê os números).
 - Mado morto pelo Kratos no cap 47 (sem detalhe gráfico). Amon sobrevive, poupado pelo Kaneki.
 - Annette: filha do Slayer, continua na ALFA, parceira do Amon a partir do cap 51/53. Katana própria forjada na Infinity (onze tentativas), sem poderes da Yamato; a God Arc continua sendo dela. Falas do cap 54 conforme a #255; investigador da demonstração sem nome e tempo em aberto ("cada um contou um tempo diferente").
@@ -78,7 +78,7 @@ Infinity camuflada; Baluarte no Distrito 20 com o complexo embaixo; Anteiku inta
 - Slayer não exige que o Amon saia da CCG; revelação ao Amon só de que o Kratos é da Baluarte e de que são "de longe".
 
 ## Estado ao fim do cap 60
-Anteiku intacto; Kaneki com memórias e amizade com Hide; Yoshimura vivo e mantendo o café como refúgio; Mado morto; Akira sabe que o Amon esconde algo; Amon e Annette parceiros; Ryoko e Hinami num apartamento da Baluarte, com a quinque do pai guardada e a decisão em aberto; pesquisa do Shockwave com avanço temporário; Aogiri aparece como nome (Yomo, rádio da CCG, força-tarefa para o 11º distrito). Nada de √A antecipado.
+Anteiku intacto; Kaneki com memórias e amizade com Hide; Yoshimura vivo e mantendo o café como refúgio; Mado morto; Akira sabe que o Amon esconde algo; Amon e Annette parceiros; Hinami e Touka num apartamento da Baluarte, com a quinque do pai guardada e a decisão em aberto; pesquisa do Shockwave com avanço temporário; Aogiri aparece como nome (Yomo, rádio da CCG, força-tarefa para o 11º distrito). Nada de √A antecipado.
 
 ## Revisão final dos caps 31–60 (PR #293)
 - Entrada da Annette na CCG: procedimento institucional. Quando um investigador perde o parceiro, o escritório central designa outro, em geral recém-formado pela academia. A ficha dela chega por esse caminho (JARVIS cuida, sem detalhe técnico). Investigadora de segunda classe, recém-formada (caps 51, 53, 54, 55, 56).
@@ -96,7 +96,7 @@ Anteiku intacto; Kaneki com memórias e amizade com Hide; Yoshimura vivo e mante
 - Assassino do Mado classificado pela CCG como classe A (caps 48 e 56).
 - Cap 34: fala da Touka sobre invadir o órgão que caça a espécie; Shockwave diz que é projeção remota.
 - Caps 34 e 40: três partes do problema, sempre iguais: o gosto, a rejeição do estômago (as duas são a "recusa") e a necessidade das células Rc. O comprimido mexe só na recusa.
-- Caps 46 e 48: a mudança da Ryoko e da Hinami para o apartamento é no dia seguinte ao cap 48, depois do enterro.
+- Caps 46 e 48: a mudança da Hinami e da Touka para o apartamento é depois do cap 48.
 
 - Ajustes finais (nota 9,5): cap 22 com a Hinami "aparentava ter uns treze anos"; cap 40 com a alteração do paladar na segunda porta (a da recusa), e a primeira porta (células Rc) intocada.
 
@@ -126,7 +126,7 @@ Escritos na branch `claude/arco-27-caps-61-85` (autorização do autor de 20/12)
 ## Decisões aplicadas nos caps 61–85
 - Kaneki mantém todas as memórias, volta ao Anteiku e recusa a Aogiri (bilhete do Ayato no cap 85, entregue ao Price como prometido).
 - Yamori morre no confronto com o Kaneki (cap 76), sem descrição gráfica. A CCG registra "confronto com outro ghoul".
-- Hide, Yoshimura, Hinami e Ryoko vivos. Anteiku intacto e funcionando o tempo todo.
+- Hide, Yoshimura e Hinami vivos; Ryoko morta no cap 46. Anteiku intacto e funcionando o tempo todo.
 - Amon e Annette: parceria e confiança, sem romance. Os dois omitem do relatório o passo para o lado; combinam contar um ao outro "quando souber". Catraca Rc continua verde para a Annette.
 - Cap 83: terceira formulação reproduzível (nove sessões, três por voluntário, nenhuma falha), início previsível, fim gradual. Continua temporária, não é cura; primeira porta (células Rc) intocada; kagune, olhos e regeneração conferidos pelo Ratchet. Duração, frequência e composição não fixadas.
 - Cabelo e unhas do Kaneki sem explicação (Ratchet e Shockwave dizem que não sabem).
@@ -134,7 +134,7 @@ Escritos na branch `claude/arco-27-caps-61-85` (autorização do autor de 20/12)
 - Gancho do Arco II: Kaneki diz ao Price que quer ficar mais forte, sem decisão definitiva; o Price manda ele falar com o comandante. A conversa com o Slayer ("Se você quer ficar mais forte, pode esquecer. A Aogiri nunca vai conseguir te oferecer isso.") fica reservada para o início do Arco 28. CCG com reclassificação pendente do Olho Único e pasta aberta sobre o "grupo sem insígnia"; Aogiri recuada para o oeste do 11º.
 
 ## Estado ao fim do cap 85
-Kaneki de cabelo branco, com memórias, no Anteiku (abre às oito); continua nas manhãs de pátio com o Ghost, e a Touka vai junto. O treinamento da Baluarte no Arco II depende da conversa com o Slayer. Hinami (13) e Ryoko no apartamento do pátio; aulas de sexta continuam. Amon e Annette na força-tarefa contra a Aogiri, no 20º. Pesquisa do Shockwave na etapa "entender por quê". Nada de √A, Quinx, Dragão ou Marvel antecipado.
+Kaneki de cabelo branco, com memórias, no Anteiku (abre às oito); continua nas manhãs de pátio com o Ghost, e a Touka vai junto. O treinamento da Baluarte no Arco II depende da conversa com o Slayer. Hinami (13) e Touka no apartamento do pátio; aulas de sexta continuam. Amon e Annette na força-tarefa contra a Aogiri, no 20º. Pesquisa do Shockwave na etapa "entender por quê". Nada de √A, Quinx, Dragão ou Marvel antecipado.
 
 ## Pendentes de aprovação do autor (caps 61–85)
 - Como o Kaneki é levado (cap 68): bilhete falso com o prendedor da Touka, ele vai sozinho e não liga para o Price; sangue de nove ghouls espalhado para despistar. A #255 deixava a justificativa em aberto.

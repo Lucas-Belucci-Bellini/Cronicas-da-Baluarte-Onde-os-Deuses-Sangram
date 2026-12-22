@@ -17,7 +17,7 @@ Arquivo: `historias/cronicas-da-baluarte/28-a-ruptura.md`. Numeração própria 
 | 3 | A primeira manhã | Primeiro treino no pátio do prédio onze: Ghost ("morto"), Kratos segurando tentáculos, Soap e "o da esquerda é o mais lento". |
 | 4 | Depois do Jason | Força-tarefa da CCG: Olho Único vira Classe S ("não matou ninguém"). Shinohara, Juuzou e Akira entram em cena. |
 | 5 | A árvore sem o Jason | Aogiri: Naki de luto, Tatara proíbe o café ("gente nos telhados"), Eto observa; pasta secreta com a planta de uma prisão. |
-| 6 | O que a Hinami quer aprender | Hinami quer aprender a se defender; Ryoko só permite correr, esconder e perceber perseguição. Kratos: "conheço quem sabe". |
+| 6 | O que a Hinami quer aprender | Hinami quer aprender a se defender; Touka, lembrando o que a Ryoko dizia, só permite correr, esconder e perceber perseguição. Kratos: "conheço quem sabe". |
 | 7 | O porquê | Quadro de perguntas do Shockwave (incluindo "Por que o café passa?"); as duas portas; dados da CCG apontam "A. Kanou" em pesquisa de 15 a 20 anos atrás. |
 | 8 | O estagiário do arquivo | V entra no arquivo da CCG como digitalizador; caixa da prateleira 17: projeto de transplante de tecido Rc, responsável A. Kanou. Juuzou come o pão doce dele. |
 | 9 | A abordagem discreta | Anteiku reservado: primeira vez que a Baluarte desliga a camuflagem no café como costume. Cena da "operação discreta". Kanou fazia isso com cobaias. |

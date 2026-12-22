@@ -1,5 +1,7 @@
 # Handoff editorial — Arco 28
 
+> Nota de 22/12/2026: documento histórico. Onde ele trata Ryoko como viva, vale a decisão posterior do autor: ela morre no arco 27, capítulo 46.
+
 ## Estado de retomada (20/12/2026)
 Leitura de 114/114 capítulos concluída. Auditoria em docs/AUDITORIA_ARCO_28.md nesta branch. Commit de conclusão 46f60322f37f318f5f71b2e81f587eedb60cf4c2. Referência narrativa: PR #305, merge f8acaef65594f4696080d407512476dbe3ca4aab; conferir main antes de editar. Nenhuma reescrita ou merge realizado por esta auditoria.
 
