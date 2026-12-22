@@ -287502,7 +287502,7 @@ Atrás do elefante, uma mão vermelha estava levantada até onde o braço alcan�
 
 <!-- fim do capítulo 19 -->
 
-## Capítulo 20 — Quarenta e uma carteiras
+## Capítulo 20 — Quarenta e seis carteiras
 
 ### Parede
 
@@ -287524,7 +287524,7 @@ Aizawa contou as carteiras empilhadas no corredor. Fez isso sem querer. Contava 
 
 **Aizawa:**
 
-— São quarenta e uma.
+— São quarenta e seis.
 
 **Nezu:**
 
@@ -287548,7 +287548,7 @@ Aizawa contou as carteiras empilhadas no corredor. Fez isso sem querer. Contava 
 
 **Aizawa:**
 
-— "Vinte e um adultos assistirão às aulas da 1-A." Quem são?
+— "Vinte e seis adultos assistirão às aulas da 1-A." Quem são?
 
 **Nezu:**
 
@@ -287674,11 +287674,11 @@ Wesker ajustou os óculos escuros. Era noite fechada.
 
 — Moleque é estado de espírito.
 
-Slayer virou a folha. Annette, sentada na barriga do elefante com Arthur e Sylvie, tomava a sopa na tampa da panela.
+Slayer virou a folha. Annette, sentada na barriga do elefante com Arthur, Tessia e Sylvie, tomava a sopa na tampa da panela.
 
 **Slayer:**
 
-— Vocês dois não pediram.
+— Arthur. Tessia.
 
 **Arthur:**
 
@@ -287688,11 +287688,49 @@ Slayer virou a folha. Annette, sentada na barriga do elefante com Arthur e Sylvi
 
 *Aquilo foi política.*
 
+**Tessia:**
+
+— Eu vou — disse Tessia, antes que ele achasse uma desculpa. Tinha acabado de descobrir que a U.A. possuía uma estufa. — E ele também. Da última vez que a gente estudou junto, a escola foi atacada, Arthur. Eu queria terminar um ano inteiro. Um só. Com prova, com trabalho em grupo e com gente reclamando do almoço.
+
+Arthur olhou pra ela. Não tinha desculpa nenhuma pra aquilo.
+
+**Arthur:**
+
+— Presente — disse.
+
+**Chief:**
+
+— Ainda não é a chamada — informou Chief, baixinho.
+
+**Slayer:**
+
+— Annette.
+
 **Annette:**
 
-— Eu tenho um campeonato de elástico em março, pai.
+— Eu? — A tampa da panela parou no ar. — Mas eu tenho um campeonato de elástico em março, pai.
 
-Slayer assentiu com a gravidade que o assunto merecia.
+**Slayer:**
+
+— A aula é em abril.
+
+**Annette:**
+
+— De uniforme? Com carteira? Com *lição de casa*?
+
+**Slayer:**
+
+— Você nunca foi.
+
+Falou aquilo sem levantar os olhos da folha. Era verdade. Do lugar onde ela tinha nascido, ninguém ia à escola. Annette olhou o fundo da tampa por um tempo. Depois desceu do elefante, atravessou o pátio e abraçou o pai com tanta força que a armadura, debaixo da camiseta que não existia, estalou.
+
+**Annette:**
+
+— Eu posso levar a minha lancheira?
+
+**Slayer:**
+
+— Pode.
 
 ### Meia colher de açúcar
 
@@ -287786,21 +287824,105 @@ A tesoura parou.
 
 — Já tá escrito.
 
+### Um par
+
+De volta ao pátio, a sopa estava no fim.
+
+**Slayer:**
+
+— Kratos. O diretor quer você de inspetor.
+
+**Kratos:**
+
+— Eu sei.
+
+**Slayer:**
+
+— E eu quero você na sala.
+
+Kratos pôs a concha na panela. Pensou no assunto como pensava em tudo, inteiro e sem pressa.
+
+**Kratos:**
+
+— O que se aprende lá?
+
+**Slayer:**
+
+— História. Japonês. A dobrar mapa.
+
+**Kratos:**
+
+— O meu filho lia pra mim. — Pegou a concha de novo. — Aluno, na aula. Inspetor, na entrada e no recreio. Quem correr no corredor se entende comigo.
+
+Metade da Baluarte resolveu, naquele momento, nunca correr num corredor.
+
+**Price:**
+
+— Isso dá ímpar — disse Price. Tinha a prancheta no joelho. — Naquela escola tudo é em dupla. Combate, laboratório, faxina. Vai sobrar um sem par.
+
+Todos olharam pra cima, na mesma hora, sem combinar.
+
+No quarto andar do bloco A, numa janela acesa, um homem de cavanhaque tomava café com os pés no parapeito.
+
+**Tony Stark:**
+
+— Não. — Tony Stark nem baixou a xícara. — Nem pensem. Eu entrei no MIT com catorze anos.
+
+**Tessia:**
+
+— Então você nunca fez o primeiro ano direito?
+
+**Tony Stark:**
+
+— Eu pulei o primeiro ano. É diferente. É *melhor*.
+
+**Slayer:**
+
+— Você tem com quem sentar no almoço?
+
+A xícara parou. Do lugar onde Tony trabalhava, dava pra ouvir o pátio inteiro rindo todas as noites. Ele vinha trabalhando com a janela aberta. Fazia dois graus.
+
+**JARVIS:**
+
+— A matrícula já está preenchida, senhor — disse uma voz educada, lá de dentro. — Tomei a liberdade em novembro.
+
+**Tony Stark:**
+
+— Traidor.
+
+Desceu de elevador, que era pra ninguém achar que tinha pressa. Debaixo da camiseta preta, no meio do peito, brilhava um círculo de luz azul.
+
+**Slayer:**
+
+— E isso?
+
+**Tony Stark:**
+
+— Mark 50. — Tony bateu nele com a unha. — A armadura inteira mora aqui dentro, em grãozinhos. É a única que eu trouxe pra este mundo. Pros outros a gente diz que é um abajur.
+
+**Slayer:**
+
+— Fica apagado.
+
+**Tony Stark:**
+
+— Eu fico *discreto*, Terno Verde. Apagado, nunca.
+
+**Soap:**
+
+— Espera. — Soap contava nos dedos. — Se os moleques são vinte, com o Stark é que fica *ímpar*.
+
+**Price:**
+
+— Toma a sopa, Soap.
+
 ### O último nome
 
-De volta ao pátio, a sopa estava no fim. Slayer dobrou a folha.
-
 **Slayer:**
 
-— Kratos vai de inspetor. O diretor pediu. Vocês correm no corredor, vocês se entendem com ele.
+— É isso — disse Slayer.
 
-Kratos pôs a concha na panela. Metade da Baluarte resolveu, naquele momento, nunca correr num corredor.
-
-**Slayer:**
-
-— É isso.
-
-Guardou a folha no bolso.
+Dobrou a folha e a guardou no bolso.
 
 Ninguém se mexeu. Todos olharam pro lado do escorrega, onde Wade estava de pé, com uma mochila nas costas. Era rosa. Tinha um unicórnio, uma lancheira presa com mosquetão e três canetas de cheiro no bolso da frente. As alças estavam apertadas demais. Ele devia ter posto aquilo antes do jantar.
 
@@ -287818,7 +287940,7 @@ Slayer coçou o queixo.
 
 **Price:**
 
-— Vinte. Com você.
+— Vinte e cinco. Com você.
 
 **Slayer:**
 
@@ -287828,7 +287950,11 @@ Price não precisou olhar a prancheta.
 
 **Price:**
 
-— Vinte e uma. Fora as das crianças.
+— Vinte e seis. Fora as das crianças.
+
+**Soap:**
+
+— Ah — disse Soap, olhando os próprios dedos. — *Agora* deu par.
 
 Slayer tirou do bolso a folha dobrada e a entregou a Wade.
 
@@ -287972,6 +288098,18 @@ Jin-Woo passou no teste porque estava com sono. Kaneki passou de primeira, e a r
 
 — Não vi motivo pra agredi-lo.
 
+Annette deu um tapinha no travesseiro, com dois dedos, do jeito que se acorda um gato. O varal inteiro foi parar no bloco C.
+
+**Annette:**
+
+— Foi *carinho*!
+
+Kratos segurou o travesseiro contra o peito. O peito não se mexeu, nem o travesseiro, e depois de um minuto Price o marcou como aprovado, porque ninguém ali queria pedir uma demonstração.
+
+**Tony Stark:**
+
+— Eu não preciso de treino — disse Tony, que nunca tinha posto os pés numa academia por vontade própria. — Sem o abajur, eu sou mediano de verdade. Aliás, abaixo. Anota aí, é a primeira vez que isso é vantagem.
+
 **Deadpool:**
 
 — Minha vez! Minha vez! Eu vou ser *tão* mediano!
@@ -287988,7 +288126,7 @@ Price olhou por muito tempo.
 
 Sobrava o formulário.
 
-Nezu tinha mandado vinte e uma folhas iguais. Nome, contato de emergência, alergias. No meio da página, um campo com moldura dupla: INDIVIDUALIDADE. Eles se sentaram em volta da mesa de pingue-pongue, com vinte e um lápis, e por alguns minutos só se ouviu Soap apagando.
+Nezu tinha mandado vinte e seis folhas iguais. Nome, contato de emergência, alergias. No meio da página, um campo com moldura dupla: INDIVIDUALIDADE. Eles se sentaram em volta da mesa de pingue-pongue, com vinte e seis lápis, e por alguns minutos só se ouviu Soap apagando.
 
 **Soap:**
 
@@ -288001,6 +288139,18 @@ Nezu tinha mandado vinte e uma folhas iguais. Nome, contato de emergência, aler
 **Leon:**
 
 — Eu pus "pontaria".
+
+**Tony Stark:**
+
+— Eu pus "gênio". Tem limite de caracteres?
+
+**Tessia:**
+
+— Eu pus "jardinagem" — disse Tessia. — O Arthur ainda está na data de nascimento.
+
+**Arthur:**
+
+— Qual das duas? — perguntou Arthur, sinceramente perdido.
 
 **Rokuro:**
 
@@ -288052,6 +288202,8 @@ Ele deu de ombros.
 
 A letra era grande, de forma, e afundava no papel. Nome: *Slayer*. Contato de emergência: *Annette*. Alergias: *demônio*. No campo de moldura dupla havia duas palavras.
 
+Annette, que lia por cima do ombro dele, tinha posto na dela: *Pai*. Os dois iam estar na mesma sala. Ninguém teve coragem de comentar.
+
 *Não tenho.*
 
 **Slayer:**
@@ -288064,9 +288216,11 @@ Touka leu outra vez. Depois puxou a própria folha. Escreveu depressa, sem parar
 
 Um por um, os lápis voltaram a riscar. Dante apagou "charme" com alguma dor. Wesker rasgou quatro páginas em silêncio. Chief consultou Shirou sobre a grafia de "tenho".
 
-Quando Price juntou as folhas, eram vinte e uma, todas iguais no meio.
+Tony riscou "gênio" três vezes, pra que ainda desse pra ler. Kratos já tinha acabado. Fora o primeiro a escrever, com letra de quem talha pedra, e ninguém tinha perguntado.
 
-Bom, vinte.
+Quando Price juntou as folhas, eram vinte e seis, todas iguais no meio.
+
+Bom, vinte e cinco.
 
 *Não tenho*, dizia a última. *Mas o joelho é bonito mesmo.*
 
@@ -288378,7 +288532,7 @@ Numa janela do segundo andar, dentro de um saco de dormir amarelo, um homem de o
 
 **Nezu:**
 
-— Esse é contratado!
+— Esse é as duas coisas! Na entrada e no recreio, é inspetor. Na aula, vai sentar na sua penúltima fileira!
 
 **Aizawa:**
 
@@ -288912,7 +289066,7 @@ Na sala dos monitores, as luzes estavam acesas. O homem de cimento somava.
 
 **Cementoss:**
 
-— Uraraka Ochako: vinte e oito de vilão. Quarenta e cinco de resgate.
+— Uraraka Ochaco: vinte e oito de vilão. Quarenta e cinco de resgate.
 
 **Price:**
 
@@ -288980,11 +289134,11 @@ Atrás deles, a porta fez um clique. O canto da sala estava vazio. Sobrava no ar
 
 **Aizawa:**
 
-— São vinte.
+— São vinte e cinco.
 
 **Price:**
 
-— Vinte e um. Um vem depois das dez.
+— Vinte e seis. Um vem depois das dez.
 
 **Aizawa:**
 
@@ -288994,9 +289148,9 @@ Atrás deles, a porta fez um clique. O canto da sala estava vazio. Sobrava no ar
 
 — Ele sabe.
 
-Era sábado. O ginásio Gama estava vazio, gelado, e cheirava a borracha. Diante de Shota Aizawa havia uma fila de vinte adultos de agasalho da U.A. Azul, com listras brancas. O do mais alto rangia nos ombros. A do cabelo escuro e franja no olho tinha um pano de bebê esquecido no ombro. O de máscara vermelha usava a máscara vermelha.
+Era sábado. O ginásio Gama estava vazio, gelado, e cheirava a borracha. Diante de Shota Aizawa havia uma fila de vinte e cinco adultos de agasalho da U.A. Azul, com listras brancas. O do mais alto rangia nos ombros. A do cabelo escuro e franja no olho tinha um pano de bebê esquecido no ombro. O inspetor de corredor tinha posto o agasalho por cima do colete de inspetor. Uma moça de cabelo prateado trançava o cabelo de uma ruiva. E o de máscara vermelha usava a máscara vermelha.
 
-Na prancheta dele havia vinte e uma fichas. Passara a noite lendo. Não tinha demorado. Todas diziam a mesma coisa.
+Na prancheta dele havia vinte e seis fichas. Passara a noite lendo. Não tinha demorado. Todas diziam a mesma coisa.
 
 **Aizawa:**
 
@@ -289016,7 +289170,7 @@ Na prancheta dele havia vinte e uma fichas. Passara a noite lendo. Não tinha de
 
 **Aizawa:**
 
-— O diretor quer pôr na minha turma vinte e um adultos sem individualidade. Num curso de heróis.
+— O diretor quer pôr na minha turma vinte e seis adultos sem individualidade. Num curso de heróis.
 
 **Slayer:**
 
@@ -289056,15 +289210,25 @@ A loira pequena, sete e quarenta e nove. O irmão de azul, o irmão de vermelho.
 
 Sete e quarenta e nove.
 
-Salto em distância: três metros e noventa e um. Vinte vezes. Preensão manual: quarenta e um quilos e meio. O aparelho apitava a cada um deles com a mesma nota. Na terceira prova, o homem alto segurou o medidor entre dois dedos, muito compenetrado, e suava. Fazia força pra *não* fazer força. Aizawa reconheceu o esforço. Tinha visto um homem suar assim ao segurar uma granada sem pino.
+O de cavanhaque chegou por último, roxo, com as mãos nos joelhos. Sete e cinquenta e um.
+
+**Tony Stark:**
+
+— Esse... — Tony levantou um dedo, pedindo tempo. — Esse foi *honesto*.
+
+Aizawa fez uma marca ao lado do nome. Era o único da fila que tinha errado.
+
+Salto em distância: três metros e noventa e um. Vinte e cinco vezes. Preensão manual: quarenta e um quilos e meio. O aparelho apitava a cada um deles com a mesma nota. Na terceira prova, o homem alto segurou o medidor entre dois dedos, muito compenetrado, e suava. Fazia força pra *não* fazer força. Aizawa reconheceu o esforço. Tinha visto um homem suar assim ao segurar uma granada sem pino.
+
+A ruiva, logo depois, segurou o aparelho na palma aberta, como quem carrega um pintinho, e pediu desculpas a ele.
 
 **Aizawa:**
 
 — Descanso.
 
-Sentou-se na arquibancada e olhou a folha. Vinte linhas. Três colunas. Era o documento mais comum que ele já segurara. Cada número, sozinho, não dizia nada. Todos juntos gritavam.
+Sentou-se na arquibancada e olhou a folha. Vinte e cinco linhas. Três colunas. Era o documento mais comum que ele já segurara. Cada número, sozinho, não dizia nada. Todos juntos gritavam.
 
-*Quem não sabe uma resposta erra. Erra pra um lado ou pro outro. Pra acertar o meio exato, vinte vezes seguidas, é preciso saber muito bem onde fica a ponta.*
+*Quem não sabe uma resposta erra. Erra pra um lado ou pro outro. Pra acertar o meio exato, tantas vezes seguidas, é preciso saber muito bem onde fica a ponta.*
 
 ### O que não se mede
 
@@ -289128,7 +289292,7 @@ Não havia desafio na voz dele, nem desculpa. Era só uma informação. Pôs o v
 
 Era verdade. Aizawa tinha ficado de olho nos outros. Ninguém se aproximara. Ninguém cochichara. Kaneki abriu a boca, preocupado, e Touka pisou no pé dele.
 
-Arima tirou o sobretudo e o dobrou. Olhou a pista. Olhou a fila de vinte pessoas, uma por uma, do jeito que se olha um texto conhecido. Depois olhou a folha na mão de Aizawa, de longe, de cabeça pra baixo, por menos de um segundo.
+Arima tirou o sobretudo e o dobrou. Olhou a pista. Olhou a fila de vinte e cinco pessoas, uma por uma, do jeito que se olha um texto conhecido. Depois olhou a folha na mão de Aizawa, de longe, de cabeça pra baixo, por menos de um segundo.
 
 Correu.
 
@@ -289176,7 +289340,7 @@ A folha caiu em cima da mesa. Nezu a examinou com gosto.
 
 — Sei o que alguns deles tomam no café da manhã.
 
-Aizawa pôs as mãos nos bolsos. Lá embaixo, os vinte e um atravessavam o pátio. O maior carregava no colo, sem notar o peso, um banco de concreto em que alguém tropeçara. O de vermelho ia sentado nele.
+Aizawa pôs as mãos nos bolsos. Lá embaixo, os vinte e seis atravessavam o pátio. O maior carregava no colo, sem notar o peso, um banco de concreto em que alguém tropeçara. O de vermelho ia sentado nele.
 
 **Aizawa:**
 
@@ -289340,7 +289504,7 @@ Slayer o abriu no pátio. A moeda caiu na palma dele e se acendeu, e o diretor d
 
 **Nezu:**
 
-— Bom dia a todos! Olá, senhora Hanamura! O chá estava excelente! Escrevo pra informar que os vinte e um candidatos do programa de formação tardia foram aprovados. O professor responsável escreveu um parecer muito comovente. As aulas começam em abril. O uniforme é cinza.
+— Bom dia a todos! Olá, senhora Hanamura! O chá estava excelente! Escrevo pra informar que os vinte e seis candidatos do programa de formação tardia foram aprovados. O professor responsável escreveu um parecer muito comovente. As aulas começam em abril. O uniforme é cinza.
 
 **Dante:**
 
@@ -289380,7 +289544,7 @@ Todos olharam pra Wade.
 
 A porta da sala 1-A tinha quatro metros de altura.
 
-Midoriya ficou parado diante dela, ajeitando a gravata, que já estava torta. O uniforme era grande nos ombros. A mãe o fotografara dezenove vezes. Tinha chegado cedo. Pelo caminho, estranhara o conjunto da frente, porque ninguém estava no pátio. Nem o senhor Wade, que nunca perdia o café da manhã. Só a Annette, na janela, com a mão na boca, como se estivesse prendendo um espirro.
+Midoriya ficou parado diante dela, ajeitando a gravata, que já estava torta. O uniforme era grande nos ombros. A mãe o fotografara dezenove vezes. Tinha chegado cedo. Pelo caminho, estranhara o conjunto da frente, porque ninguém estava no pátio. Nem o senhor Wade, que nunca perdia o café da manhã. Nem a Annette, que lhe dava tchau da janela todas as manhãs. Só a Dona Hanamura, na varanda, com a mão na boca, como se estivesse prendendo um espirro.
 
 *Trezentos por vaga. Os melhores do país estão atrás desta porta.* Engoliu em seco. *Tomara que não seja o Kacchan. Nem o cara dos óculos.*
 
@@ -289439,6 +289603,28 @@ O homem de camiseta verde estava na última fileira, de gravata. A gravata parec
 **Chief:**
 
 — A cadeira é confortável — informou o rapaz muito alto do canto, que Midoriya só conhecia por consertar bicicletas.
+
+**Midoriya:**
+
+— *Annette?!* Arthur?!
+
+**Annette:**
+
+— Oi, Izuku! Olha a minha lancheira! — Era de lata, com um pêssego. Annette a segurava com as duas mãos, e os olhos dela brilhavam mais que os dele. — É o meu primeiro dia! Da vida!
+
+**Arthur:**
+
+— Eu falei "boa sorte" — disse Arthur. Estava sentado ao lado da janela, com uma raposinha branca dormindo dentro do capuz. Teve a decência de parecer culpado. — Não falei onde eu ia estar.
+
+A moça de cabelo prateado, ao lado dele, já tinha posto uma mudinha num copo em cima da carteira. Kratos, na penúltima fileira, ocupava duas cadeiras. Tinha o uniforme cinza, o crachá de inspetor e um lápis, que na mão dele parecia um palito.
+
+**Kratos:**
+
+— Sente-se — disse a Midoriya. — Vai começar.
+
+**Tony Stark:**
+
+— Alguém me explica por que a carteira não tem tomada? — perguntou um homem de cavanhaque. Midoriya só o conhecia como a janela do quarto andar que nunca apagava. — Eu fui pro espaço com menos papel do que isto.
 
 Bakugo tinha tirado o pé da mesa. Olhava praquela metade da sala com o cenho franzido. Parou no de casaco azul, duas fileiras atrás, que lia um livro e não o tinha olhado uma vez sequer.
 
@@ -289510,6 +289696,30 @@ Levantou-se dentro do saco, abriu o zíper e saiu, como um inseto que não gosto
 
 — Shota Aizawa. Sou o responsável por esta turma. Prazer.
 
+Olhou a sala. Parou no capuz do Arthur.
+
+**Aizawa:**
+
+— Isso é uma raposa.
+
+**Arthur:**
+
+— É.
+
+**Aizawa:**
+
+— Ela tem matrícula?
+
+Sylvie levantou a cabeça e o encarou com muita dignidade. Aizawa a encarou de volta. Foi ele quem piscou.
+
+**Aizawa:**
+
+— Se ela fizer barulho, ela sai.
+
+*Ele fala com você como se você fosse a problemática*, reclamou Sylvie.
+
+*Ele fala assim com todo mundo.*
+
 *Um herói profissional*, pensou Midoriya. *Mas eu nunca vi... ele parece tão cansado...*
 
 Na penúltima fileira, um homem de máscara de caveira fez um movimento de cabeça. Tinha um milímetro. Aizawa o devolveu com outro milímetro. Ninguém mais percebeu.
@@ -289518,7 +289728,7 @@ Na penúltima fileira, um homem de máscara de caveira fez um movimento de cabe�
 
 — Chamada.
 
-Foi por ordem de sobrenome. Aoyama. Ashido. Asui. Os da direita respondiam no meio dos outros, com vozes que faziam os vidros tremer. Bakugo não disse "presente", disse "tsc". Wesker se levantou pra responder. Saber também, e fez uma reverência.
+Foi por ordem de sobrenome. Aoyama. Ashido. Asui. Os da direita respondiam no meio dos outros, com vozes que faziam os vidros tremer. Bakugo não disse "presente", disse "tsc". Wesker se levantou pra responder. Saber também, e fez uma reverência. Annette respondeu "presente" duas vezes, porque da primeira tinha gostado muito.
 
 **Aizawa:**
 
@@ -289636,7 +289846,7 @@ Aizawa escreveu uma letra na folha. Fechou os olhos e os abriu.
 
 — Quem quer ser herói não tem tempo pra isso.
 
-No ginásio, o diretor começava a falar pra uma escola inteira com quarenta e uma cadeiras vazias na primeira fila.
+No ginásio, o diretor começava a falar pra uma escola inteira com quarenta e seis cadeiras vazias na primeira fila.
 
 **Nezu:**
 
@@ -289756,6 +289966,30 @@ Então foi a vez dos convidados. O primeiro fez sete segundos e vinte. O segundo
 
 — Não — disse Shirou, que tinha feito sete e trinta e quatro, e parecia sinceramente arrasado.
 
+**Tony Stark:**
+
+— Eu fiz oito e dois — disse Tony, estirado na grama. — Fui o único autêntico aqui. Eu queria que isso ficasse registrado.
+
+No salto lateral, Annette e a Asui se olharam, e as duas entenderam no mesmo instante que tinham encontrado alguém. Annette se conteve. Foi horrível. Mordeu o lábio, contou os pulos e parou quando faltavam três pra média.
+
+**Asui:**
+
+— Você tá segurando — disse Tsuyu.
+
+**Annette:**
+
+— Eu? Não! Eu tô *cansada*! — E bocejou, muito mal.
+
+**Asui:**
+
+— Depois da aula, então. Sem ninguém marcando.
+
+Annette olhou pros lados.
+
+**Annette:**
+
+— Lá em casa tem um elefante — cochichou.
+
 Na preensão, um garoto de seis braços fez quinhentos e quarenta quilos, e a turma o cercou, aos gritos. Chief esperou todo mundo se distrair pra pegar o aparelho. Segurou-o com três dedos. Prendeu a respiração. O ponteiro subiu até trinta e oito e ficou.
 
 Ele o devolveu à mesa, aliviado.
@@ -289807,6 +290041,14 @@ Midoriya nem o viu.
 Corrida: sete segundos e dois. Preensão: cinquenta e seis quilos. Salto em distância, salto lateral. Em cada prova, alguém se destacava. Todo mundo tinha um lugar em que brilhava, nem que fosse por um instante. E em cada prova ele olhava a mão, chamava aquela coisa e sentia, no fundo do braço, a resposta. Vinha inteira. Cem por cento ou nada. Era como ter um rio atrás de uma porta e não saber abrir só uma fresta.
 
 *Se eu usar, eu quebro o braço. Se eu quebrar, não faço a próxima. Se eu não usar...*
+
+Arthur passou por ele no fim da pista. Tinha feito tudo aquilo sem se destacar em nada, e sem parecer triste com isso. Diminuiu o passo.
+
+**Arthur:**
+
+— Onde fica o motor? — perguntou, e seguiu em frente.
+
+Midoriya se lembrou da geladeira, na areia. Sabia a resposta, com geladeira. Com ele mesmo, não.
 
 Faltavam três provas. Ele somou de cabeça. Era bom nisso. Queria não ser.
 
@@ -290154,7 +290396,41 @@ Aizawa olhou pra sombra. A sombra olhou pra outro lado.
 
 — Tá ventando.
 
-A loira pequena declarou, com toda a dignidade, que se sentia muito bem e perguntou a que horas abria o refeitório. Rokuro apertou o braço direito, revirou os olhos e soltou um gemido, até Benio lhe dar um beliscão. Lindow tossiu. Lenka deu tapinhas nas costas dele. Wesker nem fingiu. Estava com o rosto meio palmo pra frente, encarando os olhos vermelhos com verdadeiro encanto.
+A loira pequena declarou, com toda a dignidade, que se sentia muito bem e perguntou a que horas abria o refeitório. Rokuro apertou o braço direito, revirou os olhos e soltou um gemido, até Benio lhe dar um beliscão. Lindow tossiu. Lenka deu tapinhas nas costas dele. Quanto a Wesker, nem fingiu. Estava com o rosto meio palmo pra frente, encarando os olhos vermelhos com verdadeiro encanto.
+
+A moça de cabelo prateado disse que sentia um vento gostoso. O rapaz da raposa, ao lado dela, disse que sentia o mesmo que ela. A raposa bocejou. A ruiva fez a força de quem quer muito ajudar.
+
+**Annette:**
+
+— Eu senti uma cosquinha? — arriscou. — Era pra sentir cosquinha?
+
+O inspetor de corredor olhou pra baixo. Aizawa olhou pra cima. Durou tanto que um pássaro pousou no ombro do inspetor.
+
+**Kratos:**
+
+— Nada — disse Kratos. — Você devia dormir mais.
+
+O de cavanhaque tinha uma luz no meio do peito, por baixo do agasalho. Aizawa apontou com o queixo.
+
+**Aizawa:**
+
+— Isso não apagou.
+
+Tony olhou pra luz. Deu um tapinha nela. Ela apagou.
+
+**Tony Stark:**
+
+— Uau. Que poder o seu, hein? — Esperou uns dois segundos. A luz acendeu de novo. — E passou. Impressionante.
+
+**Aizawa:**
+
+— O que é?
+
+**Tony Stark:**
+
+— Um abajur. Eu tenho medo do escuro.
+
+Tinha dito aquilo rindo. Os olhos não riram junto, e foi por isso que Aizawa demorou pra passar ao próximo.
 
 **Wesker:**
 
@@ -290186,7 +290462,7 @@ Aizawa pingou colírio.
 
 Já tinha apagado gente quatrocentas, quinhentas vezes. Vilão, colega, aluno. Era sempre igual. A pessoa nem precisava falar. Vinha antes de tudo, no rosto, uma coisa parecida com pisar num degrau que não está lá. Bakugo tinha feito aquela cara. Midoriya também. Era o susto de quem procura a própria mão no escuro e não encontra.
 
-Tinha acabado de olhar pra uma fila inteira. Um deles dissera que estava com fome.
+Tinha acabado de olhar pra uma fila inteira. Um deles dissera que estava com fome. Outro o mandara dormir.
 
 *Nenhum deles sabe qual é a cara. Por isso cada um inventou uma.*
 
@@ -290218,7 +290494,7 @@ A fila se desfez com um alívio que se ouvia de longe. Ghost foi o último a sai
 
 Como se aquilo fechasse o assunto, foi embora.
 
-Aizawa ficou olhando o risco no chão. Lembrou da linha repetida em vinte e uma fichas. *Não tenho.*
+Aizawa ficou olhando o risco no chão. Lembrou da linha repetida em vinte e seis fichas. *Não tenho.*
 
 Pelo jeito, era a única coisa que eles tinham contado direito.
 
@@ -290532,6 +290808,8 @@ Então olhou em volta.
 
 Havia um homem de máscara vermelha construindo um castelo de purê. Outro, de máscara de caveira, bebia chá por baixo dela. Os dois de cabelo prateado tinham dividido a mesa ao meio com uma linha de hashis. Na ponta, o maior ser humano que ela já tinha visto comia pudim com uma colherinha.
 
+Ao lado dele, um gigante de barba descascava uma laranja numa tira só, e uma ruiva torcia por ele em silêncio.
+
 *Mesa errada*, pensou Ochaco. *Mesa MUITO errada.*
 
 **Touka:**
@@ -290564,6 +290842,8 @@ No primeiro minuto, não abriu a boca. No segundo, a moça loira que atendia por
 
 No quarto, o de vermelho perguntou se ela conseguia fazer o purê flutuar.
 
+No quarto e meio, a de cabelo prateado, que se chamava Tessia, passou-lhe um pedaço de torta de maçã por baixo da mesa. O rapaz da raposa fingiu que não viu o próprio pedaço ir embora.
+
 No quinto, o purê flutuava.
 
 **Deadpool:**
@@ -290592,7 +290872,7 @@ No décimo minuto, Iida apareceu com a bandeja perfeitamente na horizontal.
 
 **Iida:**
 
-— Uraraka! Procuramos você em toda parte! Com licença, senhores, esta mesa é pra doze pessoas, e os senhores são quinze!
+— Uraraka! Procuramos você em toda parte! Com licença, senhores, esta mesa é pra doze pessoas, e os senhores são *vinte*!
 
 **Uraraka:**
 
@@ -290613,6 +290893,14 @@ Price olhou pra Ghost. Ghost olhou pros dois lugares que a garota tinha arrumado
 **Ghost:**
 
 — Eu espero.
+
+**Tony Stark:**
+
+— Alguém tá sentado aqui? — perguntou um homem de cavanhaque, em pé, com a bandeja na mão. Falou como quem não liga pra resposta.
+
+Slayer empurrou a cadeira do lado dele com o pé.
+
+Tony se sentou. Levou uns três minutos pra parar de olhar o celular e uns cinco pra roubar uma batata do prato do Leon. Quando a mesa inteira riu de alguma coisa que o Wade disse, ele riu também, atrasado, e pareceu surpreso com o som.
 
 ### Curry
 
@@ -290792,11 +291080,41 @@ Ghost olhou o agasalho azul de listras brancas.
 
 Vestiu o agasalho. Ficou com a máscara. Ninguém ali achou que valesse a pena discutir.
 
+**Tony Stark:**
+
+— Eu tenho uma objeção — disse Tony Stark. Segurava o agasalho com dois dedos, longe do corpo. — Poliéster. *Listras*. Eu fiz mais de quarenta trajes na vida, e o primeiro foi numa caverna. Com sucata. E era mais bonito que isto.
+
+**Annette:**
+
+— Eu gostei! — Annette já tinha vestido o dela e o do pai, um em cima do outro. — Tem bolso!
+
 ### Feito em casa
 
 O túnel dava num campo com uma cidade inteira. Os vinte saíram do escuro em fila, contra a luz, e por um momento pareceram mesmo o que queriam ser.
 
 Dante assobiou. Tinha armadura, capa, botas de motor, granadas do tamanho de braços. O garoto do cabelo meio a meio trazia o lado esquerdo do corpo inteiro coberto de gelo, do rosto ao pé, como quem tapa uma mancha na parede. Dante parou de assobiar.
+
+Tony tinha se aproximado das granadas do Bakugo com a cara de quem encontra um cachorro na rua.
+
+**Tony Stark:**
+
+— Quem desenhou isso?
+
+**Bakugo:**
+
+— EU.
+
+**Tony Stark:**
+
+— Junta o suor num tanque e solta tudo num pino só. É bom. — Deu a volta nele. — É muito bom, na verdade. E não tem trava de segurança.
+
+**Bakugo:**
+
+— É DE PROPÓSITO!
+
+**Tony Stark:**
+
+— Eu sei. Eu também fazia assim. — A voz perdeu um pouco da graça. — Depois eu fui pôr.
 
 O último saiu atrasado, ajeitando as orelhas.
 
@@ -290873,6 +291191,18 @@ As mãos entraram na caixa. Uraraka tirou um A. Midoriya tirou um A e quase enga
 — Diz aqui: "Porque eu gosto do prédio."
 
 A caixa deles era menor. Wade enfiou o braço até o ombro.
+
+Tessia tirou um H. Arthur tirou um H, e Sylvie cobriu os olhos com a cauda. Annette caiu com Kratos e levantou os dois polegares. Tony abriu o dele, olhou em volta e deu com o maior de todos olhando pra ele.
+
+**Tony Stark:**
+
+— Terno Verde. Diz que você não é M.
+
+Slayer mostrou o papelzinho.
+
+**Slayer:**
+
+— Agora você tem par — disse.
 
 **Deadpool:**
 
@@ -291006,6 +291336,10 @@ Dante olhou primeiro pro livro, depois pro irmão. Vergil não tinha marcado a p
 
 — Bonito quadril. Quem ensinou ele?
 
+**Arthur:**
+
+— Ele entrou — disse Arthur, baixo. — Todo mundo recua do primeiro golpe. Ele entrou.
+
 **Slayer:**
 
 — Ninguém.
@@ -291111,6 +291445,12 @@ Todo mundo na sala dos monitores ouviu a voz mudar.
 A tela ficou branca.
 
 O chão pulou. Um lado inteiro do prédio foi pra rua, janelas, parede e viga, numa língua de fogo que passou por cima de três quarteirões falsos. As telas voltaram uma por uma. Na do terceiro andar já não havia corredor.
+
+Tony tinha se levantado. Olhava a tela branca, e a mão dele estava fechada em cima da luz do peito.
+
+**Tony Stark:**
+
+— Sem trava — disse, pra ninguém.
 
 Wade tinha dado três passos na direção da porta. Uma mão segurou o capuz dele.
 
@@ -291352,6 +291692,10 @@ Não desviou os olhos.
 
 Quem desviou foi Bakugo.
 
+Ao passar por ele, na saída, o homem de cavanhaque deixou cair um guardanapo. Era um desenho a caneta, rápido, da granada. Tinha uma seta apontando o pino e quatro palavras: *Trava aqui. Você decide.*
+
+Bakugo o amassou. Pôs no bolso.
+
 ### Enfermaria
 
 Quando a porta da enfermaria se fechou, All Might já não era All Might. Era um homem magro dentro de um traje do tamanho de uma barraca.
@@ -291448,6 +291792,12 @@ Na sala, saía fumaça da boca de todo mundo. Kaminari batia os dentes.
 
 — *Soap.*
 
+Tessia tinha posto o casaco do Arthur por cima do dela e a mudinha por baixo dos dois. Kratos era o único que não soltava fumaça pela boca. Olhava o gelo na tela com alguma coisa parecida com saudade.
+
+**Kratos:**
+
+— É gelo bom — disse.
+
 ### A esquerda
 
 Bakugo tinha recuado até o fundo da sala. Não respirava direito.
@@ -291540,7 +291890,7 @@ No fim da tarde, faltavam cinco minutos pro sinal, e o céu já ficava amarelo.
 
 **All Might:**
 
-— Só temos tempo pra uma luta dos convidados! — All Might enfiou a mão na caixinha. — Os vilões serão a dupla... Z!
+— Só temos tempo pra uma luta dos convidados! — Ouviram-se onze ou doze suspiros, e o da Annette foi o mais comprido. All Might enfiou a mão na caixinha. — Os vilões serão a dupla... Z!
 
 Wade tinha voltado da enfermaria com duas balas, uma na boca e outra guardada no cinto.
 
@@ -291842,6 +292192,8 @@ No terceiro dia de aula, choveu.
 
 Começou na última hora, sem aviso, e na saída o pátio já era um lago. A 1-A se amontoou embaixo da marquise. Kaminari quis saber se era perigoso ele se molhar. Ninguém sabia. Todos deram um passo pra longe dele.
 
+Annette tinha sumido no primeiro trovão. Dissera ao inspetor de pátio que era urgente. O inspetor, que era o Kratos, olhou pro céu, olhou pra ela e abriu o portão.
+
 Shoto Todoroki estava na ponta, sozinho, com a mochila num ombro só. Do outro lado do portão havia um carro preto e comprido, com o motor ligado. Fazia dez minutos que estava ali. Fazia dez minutos que ele não olhava pra lá.
 
 **Dante:**
@@ -291872,7 +292224,7 @@ Era listrada de verde e branco e tinha uns três metros de largura. Vinha pelo m
 
 — PAI!
 
-A barraca subiu. Tinha uma garota de cabelo vermelho segurando o cabo com uma mão só.
+A barraca subiu. Embaixo dela, de uniforme cinza e galocha, a colega ruiva da segunda fileira segurava o cabo com uma mão só.
 
 **Annette:**
 
@@ -291898,15 +292250,15 @@ Slayer estava no meio da turma, uma cabeça e meia acima dela. Olhou a barraca.
 
 **Slayer:**
 
-— Você veio de trem com isso?
+— Você foi até em casa buscar isso?
 
 **Annette:**
 
-— Foi difícil. Abaixa a cabeça, pai.
+— Fui e voltei. O trem é que foi difícil. Abaixa a cabeça, pai.
 
 Slayer abaixou a cabeça.
 
-A 1-A inteira e um inspetor de pátio assistiram ao homem mais assustador da escola ajeitar o passo pra caber no passo dela. Ela ia contando alguma coisa e gesticulava com a mão livre. A barraca balançava. Ele pôs dois dedos no cabo, lá em cima, sem que ela percebesse, e a barraca parou de balançar.
+A 1-A inteira e um inspetor de pátio, que fingia conferir a tranca, assistiram ao homem mais assustador da escola ajeitar o passo pra caber no passo dela. Ela ia contando alguma coisa e gesticulava com a mão livre. A barraca balançava. Ele pôs dois dedos no cabo, lá em cima, sem que ela percebesse, e a barraca parou de balançar.
 
 **Uraraka:**
 
@@ -291948,7 +292300,7 @@ Dante deu mais uma mordida no canudo. O garoto era bom.
 
 **Todoroki:**
 
-— Então por que ela veio?
+— Então por que ela foi buscar?
 
 Não era ironia. Dante levou um instante pra entender que a pergunta era de verdade, feita no mesmo tom com que se pergunta como funciona uma máquina.
 
@@ -292006,9 +292358,9 @@ Vinha correndo, na verdade, com a ponta raspando nos postes. Annette parou diant
 
 **Annette:**
 
-— Oi. Desculpa. É que meu pai disse que tinha um menino sem guarda-chuva.
+— Oi, Todoroki. Desculpa. É que meu pai viu que você tava sem guarda-chuva.
 
-Todoroki olhou pra trás, pra ver se havia outro.
+Todoroki olhou pra trás, pra ver se havia outro Todoroki.
 
 **Todoroki:**
 
@@ -292131,6 +292483,18 @@ Na do Dante, só havia uma conta. Quarenta metros. O boné ainda no ar. No fim, 
 **Price:**
 
 — Não é essa a questão.
+
+Na da Tessia havia uma folhinha seca, colada com fita. *O canteiro do conjunto dá tomate em janeiro. Perguntar como.* Tessia passou o dedo na folha e sorriu.
+
+A do Arthur dizia: *Todo mundo fica mais calmo quando ele chega. Isso é um poder?* E, embaixo, um desenho muito caprichado da raposa, com o nome escrito em letra redonda.
+
+A do Tony era só a janela do quarto andar e uma tabela com os horários da luz. *Não dorme?* Seguia-se uma conta comprida sobre o consumo de um abajur daquele tamanho.
+
+**Tony Stark:**
+
+— Errou uma casa decimal. — Tony já tinha tirado a tampa da caneta. — O resto tá certo. O resto tá *assustadoramente* certo. Quantos anos ele tem?
+
+Price tomou a caneta da mão dele.
 
 A do Price não tinha desenho. Tinha uma lista. *Conta as saídas. Senta de frente pra porta. Quando ele se levanta, outros quatro se levantam. Não é o mais forte. Acho que é ele que faz os outros voltarem pra casa.*
 
@@ -292498,13 +292862,13 @@ Midoriya já ia atravessando o pátio, com o pão na boca. De repente parou, soz
 
 **Aizawa:**
 
-— Trabalho em grupo. Escolham um quarteirão de verdade. Quero um plano de evacuação. Quem sai primeiro, por onde e quem vai ficar pra trás. Entrega na segunda. — Ele já estava fechando o zíper do saco de dormir. — Misturem os alunos com os convidados. Se eu receber quarenta e uma cópias da mesma coisa, eu choro.
+— Trabalho em grupo. Escolham um quarteirão de verdade. Quero um plano de evacuação. Quem sai primeiro, por onde e quem vai ficar pra trás. Entrega na segunda. — Ele já estava fechando o zíper do saco de dormir. — Misturem os alunos com os convidados. Se eu receber quarenta e seis cópias da mesma coisa, eu choro.
 
 **Kaminari:**
 
 — De quem é o quarteirão mais perto?
 
-Os vinte olharam pra direita.
+Os vinte olharam pros convidados.
 
 **Deadpool:**
 
@@ -292549,6 +292913,34 @@ Os olhos dele se encheram d'água.
 Price dividiu os grupos com três frases. Meia hora depois, havia estudantes medindo a rua inteira.
 
 Kaminari cronometrava. Yaoyorozu fazia cones de sinalização, que saíam do braço dela cheirando a novo. Shirou os carregava e perguntava da liga. Uraraka e Touka batiam de porta em porta com a Ichika no colo, e nenhuma porta resistia à Ichika. Aos seis meses, ela já tinha conseguido onze assinaturas e um biscoito.
+
+Tony Stark tinha arrumado uma cadeira de praia e um cronômetro melhor. Kaminari foi ver o cronômetro e acabou contando a história da própria vida.
+
+**Tony Stark:**
+
+— Deixa eu ver se eu entendi. Você solta um milhão de volts e ainda paga conta de luz?
+
+**Kaminari:**
+
+— A minha mãe paga.
+
+**Tony Stark:**
+
+— Onde você descarrega?
+
+**Kaminari:**
+
+— Em todo mundo. — Kaminari abaixou a voz. — É meio que o problema.
+
+Tony olhou pra ele por cima dos óculos escuros. Puxou uma folha do caderno do garoto e desenhou um fio, uma ponta e uma seta.
+
+**Tony Stark:**
+
+— Eletricidade é preguiçosa. Ela vai por onde for mais fácil. Não aprende a empurrar, aprende a deixar a porta aberta. Lição de casa.
+
+Kaminari dobrou a folha com um respeito que nunca tinha tido por uma lição de casa.
+
+Na esquina, Tessia aprendia com a dona da quitanda o nome de todas as mudas do quarteirão. Arthur ia atrás, carregando as mudas.
 
 O problema era o mapa. Iida o abrira no capô de um carro amarelo. Tinha traçado as saídas em linha reta, muito bem traçadas.
 
@@ -292601,6 +292993,8 @@ Ficou em nove minutos e quarenta. Não sobrava ninguém pra trás.
 — Falta um.
 
 A mesa ia de uma ponta à outra do pátio. Era feita de sete portas em cima de cavaletes. Dona Hanamura cozinhava desde o meio-dia, com Inko de um lado e Lenka do outro, e Kratos trazia panelas que normalmente se traz com guindaste. Era comida pra trinta. Já tinha gente disputando.
+
+Na ponta, Tessia cortava uma torta de maçã em trinta fatias rigorosamente iguais. Koda, que não falava com ninguém, foi o primeiro da fila. Sylvie foi a segunda.
 
 **Midoriya:**
 
@@ -292902,7 +293296,7 @@ Onde ela ficava, havia vans. Entre as vans havia gente, e na frente da gente hav
 
 Enumerou até o sinal tocar. Bakugo foi reconhecido como o garoto do lodo e quase mordeu um cinegrafista. Aizawa saiu pra pedir silêncio e foi confundido com um mendigo.
 
-Então a multidão se abriu, sem saber direito por quê. Vinham da estação uns vinte adultos de uniforme cinza, andando sem pressa e sem desviar.
+Então a multidão se abriu, sem saber direito por quê. Vinham da estação uns vinte e tantos adultos de uniforme cinza, andando sem pressa e sem desviar.
 
 O repórter cuja cabeça era um alto-falante levou o microfone até o maior de todos. Precisou esticar o braço inteiro.
 
@@ -292930,11 +293324,13 @@ Slayer pensou com honestidade.
 
 — Eu conheço o senhor. — O alto-falante estreitou os olhos. — Julho! O conjunto habitacional! A garota do pêssego!
 
+Um cabelo muito vermelho desapareceu atrás das costas do Slayer. Eram costas grandes. Coube a Annette inteira e a lancheira.
+
 **Deadpool:**
 
 — BOM DIA, BRASIL! — Wade enfiou a cabeça entre os dois. — JAPÃO! Quem quer uma exclusiva? Eu tenho dezesseis minutos de material e uma dança!
 
-Quando o repórter conseguiu se livrar da dança, os outros já tinham passado.
+Quando o repórter conseguiu se livrar da dança, os outros já tinham passado, com um par de galochas amarelas andando de lado no meio deles.
 
 Uma mulher de tailleur correu atrás deles com a câmera ligada e pisou da linha do portão pra dentro. Alguma coisa apitou. Quatro chapas de aço subiram do chão, uma atrás da outra, com um barulho de fim de mundo, e se fecharam a dois palmos do nariz dela.
 
@@ -293096,7 +293492,27 @@ Wade estava em pé, de mãos dadas com o Rokuro, que não tinha pedido.
 
 **Ghost:**
 
-— Não. Price. Este diz "Iida". O Iida não é convidado.
+— Não. Price. Um "Tessia". Um "Arthur". — Ghost pôs os dois lado a lado. A dobra era a mesma. — Vocês dois combinaram?
+
+Arthur e Tessia olharam pra lados opostos. Sylvie bocejou, com cara de quem podia contar tudo.
+
+**Ghost:**
+
+— Este diz "Stark" e tem um logotipo.
+
+**Tony Stark:**
+
+— Eu acredito em mim. Alguém tem que dar o exemplo.
+
+**Ghost:**
+
+— Este diz "Pai".
+
+Slayer ficou muito interessado na janela. Annette deu um tchauzinho.
+
+**Ghost:**
+
+— Price. Price. Este diz "Iida". O Iida não é convidado.
 
 **Price:**
 
@@ -293150,7 +293566,7 @@ Diante da turma, Midoriya e Yaoyorozu estavam de pé, lado a lado. Ela tinha a c
 
 **Price:**
 
-— Deus o ajude — disse Price, que tinha dezesseis votos e nenhuma vontade.
+— Deus o ajude — disse Price, que tinha dezoito votos e nenhuma vontade.
 
 <!-- fim do capítulo 46 -->
 
@@ -293222,7 +293638,7 @@ A sirene cobriu todo o resto.
 
 Correram. Eram trezentos no refeitório, e havia duas portas.
 
-Slayer já estava de pé. Os outros também. Não fazia nem três segundos, e a mesa comprida tinha uma cadeira caída e vinte adultos espalhados pelo salão, cada um num ponto que ninguém lhe indicara. Chief tinha as costas numa janela. Jin-Woo estava acordado.
+Slayer já estava de pé. Os outros também. Não fazia nem três segundos, e a mesa comprida tinha uma cadeira caída e vinte e tantos adultos espalhados pelo salão, cada um num ponto que ninguém lhe indicara. Chief tinha as costas numa janela. Jin-Woo estava acordado.
 
 **Slayer:**
 
@@ -293245,6 +293661,8 @@ Ghost não estava olhando pra imprensa. Olhava pro lado oposto, o do prédio dos
 No corredor, o problema era outro.
 
 Trezentas pessoas tinham tentado entrar ao mesmo tempo num espaço de quatro metros. A primeira fila chegara à porta e parara. A última não sabia disso. Alguém caiu. Alguém gritou que era vilão. Uma menina da turma B estava espremida contra a parede, com o braço dobrado, e já não conseguia puxar ar pra gritar.
+
+Atrás, na boca da escada, a coisa só não era pior porque havia um inspetor sentado no primeiro degrau. Kratos não dizia nada. As pessoas chegavam correndo, viam o crachá, viam o tamanho e desciam a escada andando.
 
 Price subiu num banco.
 
@@ -293438,6 +293856,22 @@ Cementoss olhou pra luva, olhou pro diretor e decidiu que era cedo na semana.
 
 — Partiu de cinco pontos, juntos, na altura do peito de um adulto. — O olho roxo diminuiu, focando. — É o espaçamento de uma mão.
 
+Kratos estava ao lado do montinho desde antes de todos. Era ele quem abria aquele portão às sete e o fechava às oito. Abaixou-se, pegou um pouco do pó e o deixou escorrer entre os dedos.
+
+**Kratos:**
+
+— Era um bom portão — disse.
+
+Limpou a mão no crachá.
+
+**Kratos:**
+
+— Eu devia ter ficado nele.
+
+**Nezu:**
+
+— O senhor estava segurando uma escada com cento e vinte crianças em cima. — O diretor pôs a pata no sapato dele, que era o que alcançava. — Escolheu certo.
+
 O vento levou mais um pouco.
 
 ### O que faltava na mesa
@@ -293616,7 +294050,7 @@ Demorou.
 
 **Ghost:**
 
-— E vinte e um.
+— E vinte e seis.
 
 Os dois olharam pra porta. Ghost estava encostado nela, de braços cruzados. Aizawa podia jurar que a tinha fechado.
 
@@ -293640,15 +294074,33 @@ Naquela noite, no pátio do conjunto, Price abriu um mapa em cima do elefante. N
 
 **Price:**
 
-— Arthur. Quarta, à tarde, você, a BRAVO e quem estiver de folga vão tomar um ar por aqui.
+— Steve. Quarta, à tarde, você, a BRAVO e quem estiver de folga vão tomar um ar por aqui.
 
-**Arthur:**
+Steve Rogers cuidava da portaria do conjunto desde que os outros tinham virado alunos. Era loiro, muito educado, e o carteiro o adorava. Olhou a tangerina.
+
+**Steve Rogers:**
 
 — Por acaso?
 
 **Price:**
 
 — Por acaso. Com os Autobots.
+
+**Arthur:**
+
+— E eu?
+
+**Price:**
+
+— Você é aluno. Vai de ônibus.
+
+**Tony Stark:**
+
+— Eu também sou aluno, e eu *voo* — lembrou Tony, do meio da escada.
+
+**Price:**
+
+— De ônibus, Stark.
 
 Slayer estava sentado no último degrau, com os cotovelos nos joelhos. Olhava o prédio da frente. Numa janela acesa, uma sombra magra fazia flexões.
 
@@ -293678,13 +294130,21 @@ A turma estava de traje de herói na frente do ônibus, no sol da quarta-feira. 
 
 **Aizawa:**
 
-— Quarenta e um.
+— Quarenta e seis.
 
 **Ghost:**
 
-— Quarenta e um.
+— Quarenta e seis.
 
 Tinham falado ao mesmo tempo. Nenhum dos dois comentou.
+
+**Annette:**
+
+— É a minha primeira excursão! — Annette apertava a lancheira do pêssego contra o peito. — Eu trouxe sanduíche pra todo mundo. São noventa e dois. É dois pra cada.
+
+**Hagakure:**
+
+— Eu te amo — disse um par de luvas.
 
 O ônibus era do tipo urbano, com bancos de lado, virados uns pros outros. Iida subiu, viu os bancos e a prancheta lhe caiu da mão.
 
@@ -293696,7 +294156,7 @@ O ônibus era do tipo urbano, com bancos de lado, virados uns pros outros. Iida 
 
 — Senta aí, Saída.
 
-Chief foi o último. Pôs um pé no degrau. O ônibus se inclinou com um gemido, e do outro lado oito pessoas escorregaram pro colo de outras oito.
+Chief foi o penúltimo. Pôs um pé no degrau. O ônibus se inclinou com um gemido, e do outro lado oito pessoas escorregaram pro colo de outras oito.
 
 **Chief:**
 
@@ -293706,9 +294166,21 @@ Chief foi o último. Pôs um pé no degrau. O ônibus se inclinou com um gemido,
 
 — Senta no meio. Bem no *meio*.
 
+O último foi Kratos. Avaliou a situação, sentou-se do lado oposto, e o ônibus voltou ao prumo com um suspiro.
+
+**Tony Stark:**
+
+— Não tem ar-condicionado — observou Tony, encostando a testa no vidro. — Eu tenho três aviões.
+
+**Slayer:**
+
+— Come o sanduíche.
+
 ### Franqueza
 
 A cidade foi ficando pra trás. Vieram uns morros, uns túneis, muita árvore.
+
+Tessia dizia o nome das árvores conforme elas passavam. Arthur não olhava as árvores. Sylvie, dentro do capuz dele, reparou e não comentou, nem em pensamento.
 
 **Asui:**
 
@@ -294030,7 +294502,11 @@ A Baluarte não aplaudiu logo.
 
 Price estava com o chapéu na mão. Lenka tinha segurado o pulso do Lindow. Touka olhava as próprias unhas, curtas, limpas, de mãe, e Ken pôs a mão em cima delas sem dizer nada. Chris encarava o chão. Do lado dele, Wesker, que tinha uma observação sobre buracos negros pronta desde o começo, achou melhor guardá-la. Arima chegara depois das dez, como sempre. Desta vez tinha escutado tudo, em pé, e o café esfriara na mão dele.
 
-Eram vinte e uma pessoas que sabiam exatamente com que facilidade. Algumas tinham perdido a conta. Nenhum professor, em mundo nenhum, começara uma aula dizendo a elas que serviam pra outra coisa.
+Kratos tinha os olhos fechados. Os pulsos dele estavam enfaixados, como sempre, e uma das mãos cobria a faixa da outra.
+
+E Tony, que tinha uma piada pra tudo, tapava com a palma a luz do próprio peito. Durante metade da vida, vendera coisas que matavam com facilidade. Vendia bem. Vendia no atacado. A trava só lhe ocorreu depois que uma delas caiu do lado dele, com o nome dele escrito.
+
+Eram vinte e seis pessoas que sabiam exatamente com que facilidade. Algumas tinham perdido a conta. Nenhum professor, em mundo nenhum, começara uma aula dizendo a elas que serviam pra outra coisa.
 
 **Dante:**
 
@@ -294324,7 +294800,7 @@ Kurogiri não era um homem impulsivo. Servia bebidas. Observava.
 
 Naquele meio segundo antes de se abrir, observou.
 
-Havia dois professores. Havia vinte crianças assustadas, como era de se esperar. E havia vinte e um adultos que não constavam em papel nenhum. Nenhum deles tinha gritado. Nenhum olhava pra porta. O de chapéu contava as distâncias. O de cabelo prateado, o de vermelho, tinha *bocejado*. Uma sombra, no chão, olhava pra ele por conta própria.
+Havia dois professores. Havia vinte crianças assustadas, como era de se esperar. E havia vinte e seis adultos que não constavam em papel nenhum. Nenhum deles tinha gritado. Nenhum olhava pra porta. O de chapéu contava as distâncias. O de cabelo prateado, o de vermelho, tinha *bocejado*. Uma sombra, no chão, olhava pra ele por conta própria.
 
 Aquilo estava errado. Tomura diria que eram figurantes.
 
@@ -294362,6 +294838,14 @@ Já tinha com o que se preocupar. O grandão vinha vindo.
 
 Veio de todos os lados. Engoliu o corredor, o teto, as vozes. Iida agarrou Uraraka e Sato e correu. Shoji abriu os seis braços em cima de quem alcançou. Dante viu o garoto do cabelo meio a meio sumir no preto e pulou atrás, de cabeça, com as mãos nos bolsos. Vergil estendeu a mão e fechou os dedos na gola de um traje laranja. Shirou não pegou ninguém. Foi *pego*, pela Yaoyorozu, que o segurou achando que o salvava.
 
+Annette segurava uma luva. Tinha prometido à Hagakure que não soltava, e não soltou. Aoyama, de capa e armadura brilhante, olhou em volta, escolheu o homem que parecia mais caro e pulou no pescoço do Tony Stark.
+
+Tessia só procurou uma mão, e a mão do Arthur já estava lá. Ele podia ter aberto aquela névoa de cima a baixo. Chegou a levantar o braço. Mas havia criança dentro dela, em cada dobra, e ele não sabia onde. Baixou o braço e deixou que o levassem.
+
+*Odeio isto*, disse Sylvie.
+
+*Eu também.*
+
 **Asui:**
 
 — Midoriya!
@@ -294394,9 +294878,9 @@ Chiado.
 
 **Slayer:**
 
-— Arthur.
+— Steve.
 
-**Arthur:**
+**Steve Rogers:**
 
 — *Na escuta. O que aconteceu? Todas as luvas da ALFA mudaram de lugar no mapa.*
 
@@ -294404,7 +294888,7 @@ Chiado.
 
 — Vai.
 
-**Arthur:**
+**Steve Rogers:**
 
 — *A gente já tá na estrada.*
 
@@ -294532,7 +295016,7 @@ Vieram Sato, Sero. Shoji tinha criado bocas nas pontas de dois braços e respond
 
 — São dez.
 
-Tinham entrado quarenta e duas pessoas naquele corredor. Uraraka se virava pra um lado, pro outro. Procurava um cabelo verde. Tinha sentido a manga da Touka na mão e agora na mão dela só havia o frio.
+Tinham entrado quarenta e sete pessoas naquele corredor. Uraraka se virava pra um lado, pro outro. Procurava um cabelo verde. Tinha sentido a manga da Touka na mão e agora na mão dela só havia o frio.
 
 **Uraraka:**
 
@@ -294558,7 +295042,7 @@ Os alunos olharam pro Price. Ele estava com dois dedos no pulso, como quem mede 
 
 — Ele tá voltando — disse. — Demora um pouquinho. Está longe.
 
-### Dez no mato
+### Treze no mato
 
 **Lindow:**
 
@@ -294566,7 +295050,7 @@ Os alunos olharam pro Price. Ele estava com dois dedos no pulso, como quem mede 
 
 Tinha muita árvore. Tinha morro e, lá embaixo, um rio. Não tinha domo.
 
-Eram dez. A névoa os tinha juntado feito migalha e jogado fora: Chief, Saber, Chris, Wesker, Benio, Lindow, Lenka, Ken, Touka e Arima. Chief escalou um pinheiro. O pinheiro aguentou até a metade.
+Eram treze. A névoa os tinha juntado feito migalha e jogado fora: Chief, Saber, Chris, Wesker, Benio, Lindow, Lenka, Ken, Touka, Arima, Arthur, Tessia e Kratos. Kratos ainda segurava o crachá, pra não perder. Chief escalou um pinheiro. O pinheiro aguentou até a metade.
 
 **Chief:**
 
@@ -294575,6 +295059,8 @@ Eram dez. A névoa os tinha juntado feito migalha e jogado fora: Chief, Saber, C
 **Wesker:**
 
 — Ele nos descartou. Todos os adultos que não estavam segurando uma criança. — Wesker endireitou os óculos, quase ofendido. — Triagem por utilidade. É um homem prático.
+
+Kratos olhou pra ele. Wesker achou que podia parar por ali.
 
 **Lenka:**
 
@@ -294585,6 +295071,10 @@ Eram dez. A névoa os tinha juntado feito migalha e jogado fora: Chief, Saber, C
 — Sem sinal visual. O transmissor indica... — Chief conferiu outra vez. — Oceano Pacífico.
 
 Houve um segundo de silêncio respeitoso pelo oceano.
+
+**Arthur:**
+
+— Faltam o Stark e a Annette — disse Arthur. Tinha os olhos fechados. — Estão lá dentro. Os dois agarrados em alguém.
 
 **Benio:**
 
@@ -294620,17 +295110,27 @@ Touka amarrou o cabelo. Não disse que ia ficar tudo bem. Conferiu os cadarços.
 
 — Então por que ainda estamos parados?
 
+**Tessia:**
+
+— Eu ia fazer a mesma pergunta — disse Tessia. Já tinha prendido o cabelo.
+
 **Chief:**
 
 — Regra do disfarce. Correr no máximo a trinta quilômetros por hora.
 
-Os nove olharam pra ele.
+Os doze olharam pra ele.
 
 **Chief:**
 
 — ...No bosque não tem ninguém — decidiu Chief.
 
-As árvores se dobraram todas pro mesmo lado, e na clareira ficou só um copo de café, pousado com cuidado em cima de um toco.
+Tessia encostou a palma no tronco mais velho e lhe pediu licença, baixinho, numa língua que não era daquele mundo. O bosque ouviu. Galho por galho, pinheiro por pinheiro, foi se abrindo na direção da cúpula, até haver uma estrada onde nunca houvera nenhuma.
+
+**Tessia:**
+
+— Eles são muito gentis — disse ela.
+
+Um vento só passou por ali, e na clareira ficou só um copo de café, pousado com cuidado em cima de um toco.
 
 <!-- fim do capítulo 53 -->
 
@@ -294866,7 +295366,7 @@ A mão o pegou pelo braço ruim. O barulho foi o de um galho. Depois o chão vei
 
 — Este é o Nomu. É o *anti-Símbolo da Paz*. — A voz chegava de longe, por baixo de um zumbido. — Você apaga poder, né? Que irritante. Mas diante de força de verdade você é só um cara sem nada.
 
-*Sem nada.* Aizawa tinha a bochecha no concreto. Um olho estava cheio de sangue. Lembrou-se, sem saber por quê, de vinte e uma fichas. *Você tem algum problema com quem não tem?*
+*Sem nada.* Aizawa tinha a bochecha no concreto. Um olho estava cheio de sangue. Lembrou-se, sem saber por quê, de vinte e seis fichas. *Você tem algum problema com quem não tem?*
 
 *Não. Tenho problema com quem morre.*
 
@@ -295016,6 +295516,26 @@ Os dois se viraram. Falava com eles um par de luvas, muito indignado, trinta met
 
 — DESDE O COMEÇO!
 
+Ao lado das luvas, uma ruiva batia a neve do agasalho. Tinha os dois pés presos num bloco de gelo do tamanho de uma geladeira. Andou. O bloco veio junto por uns passos, desistiu e rachou no meio.
+
+**Annette:**
+
+— Era fininho! — explicou Annette, depressa.
+
+**Todoroki:**
+
+— Tinha um metro.
+
+**Annette:**
+
+— Um metro *fininho*. — Ela bateu os dentes, com um pouco de atraso. — Oi, Todoroki. Você ainda tem o meu guarda-chuva?
+
+**Todoroki:**
+
+— Está na mochila.
+
+Falou aquilo sem pensar, no meio de doze homens congelados, e pareceu ele mesmo achar estranho.
+
 **Dante:**
 
 — Eu sabia — disse Dante. — Eu falei "cuidado, moça" quando a gente caiu.
@@ -295032,7 +295552,7 @@ O homem não sabia. Dante olhou pro lado da praça. Dali não se via nada, só a
 
 **Dante:**
 
-— Gelinho. Leva a moça das luvas pela borda e não entra na praça.
+— Gelinho. Leva a Hagakure pela borda, a Annette cuida de vocês dois, e ninguém entra na praça.
 
 **Todoroki:**
 
@@ -295121,6 +295641,74 @@ Contou até três. *Protegem os meus e obedecem a mim.* Tinham dado a palavra.
 **Bakugo:**
 
 — Me põe perto e eu te digo.
+
+### Cones
+
+A zona menos perigosa da USJ não estava no mapa. Era o depósito da manutenção, atrás do deslizamento. Tinha cones, mangueiras, um esfregão e uma lâmpada.
+
+**Aoyama:**
+
+— *Mon Dieu* — disse uma voz de dentro de uma pilha de cones. — Eles já foram?
+
+**Tony Stark:**
+
+— Eles nem vieram. — Tony Stark tinha arrancado a tampa do painel de alarme e estava com a cabeça lá dentro. — Ele jogou a gente no armário de vassouras. Eu já fui sequestrado por gente mais séria.
+
+Um rapaz loiro, de capa e armadura prateada, saiu engatinhando, com um cone na cabeça. Tremia tanto que a armadura tilintava.
+
+**Aoyama:**
+
+— Eu não estou com medo. Eu brilho. É outra coisa.
+
+**Tony Stark:**
+
+— Claro. — A chave de fenda era uma colher do refeitório. — Me passa aquele fio. Yuga, né?
+
+**Aoyama:**
+
+— O senhor sabe o meu nome?
+
+**Tony Stark:**
+
+— Você se apresentou pro espelho do banheiro. — Tony parou. Olhou a fivela enorme na barriga do garoto. Era boa engenharia, com um defeito só. — Isso aí não é enfeite. É pra segurar. O laser escapa sem o cinto?
+
+Aoyama pôs as duas mãos na fivela. O sorriso continuou no rosto, sozinho.
+
+**Aoyama:**
+
+— O meu corpo não combina com o meu poder — disse, muito baixo. — Desde pequeno. Sem isto eu passo mal. Eu não conto pra ninguém. Não é elegante.
+
+Tony não riu. Puxou a gola do agasalho uns quatro dedos. A luz azul encheu o depósito, e os cones todos ganharam sombra.
+
+**Tony Stark:**
+
+— Sem isto eu passei mal por uns bons anos. Eu falo que é um abajur. — Soltou a gola. — Sabe o que é um cinto desses, garoto? É a parte que você *construiu*. O resto veio de fábrica.
+
+O rapaz olhou a fivela. Depois a limpou com a ponta da capa, devagar, até brilhar.
+
+O painel soltou uma faísca. Tony tirou a cabeça lá de dentro com uma cara diferente.
+
+**Tony Stark:**
+
+— O alarme tá inteiro. Não cortaram nada. — Encostou dois dedos no pulso, onde não se via luva nenhuma. — Price. Tem alguém *sentado* em cima do sinal. É uma pessoa, não é uma máquina. Vem do lado da montanha.
+
+**Price:**
+
+— *Consegue calar?*
+
+**Tony Stark:**
+
+— Com uma colher e um esfregão, não. — A outra mão pairou por um segundo em cima do peito. Baixou. — Com permissão, sim.
+
+**Price:**
+
+— *Ainda não.*
+
+Tony olhou o garoto. Pegou o esfregão, quebrou o cabo no joelho e lhe deu a metade maior.
+
+**Tony Stark:**
+
+— Fica atrás de mim. Se alguém entrar, você brilha na cara dele.
 
 ### Incêndio
 
@@ -295374,7 +295962,7 @@ Primeiro era um brilho na curva. Depois um caminhão, vermelho e azul, com chama
 
 O caminhão freou. Escreveu quarenta metros de borracha no asfalto e parou exatamente ao lado dele.
 
-A porta do passageiro se abriu. Desceu a escadinha um homem de cabelo castanho, que Iida nunca tinha visto. Devia ter a idade do irmão dele. Tinha uns olhos dourados e muito calmos.
+A porta do passageiro se abriu. Desceu a escadinha um homem loiro, de ombros largos, que Iida só tinha visto de longe, varrendo a portaria do conjunto. Devia ter a idade do irmão dele. Tinha uns olhos azuis e muito calmos.
 
 **Iida:**
 
@@ -295382,15 +295970,15 @@ A porta do passageiro se abriu. Desceu a escadinha um homem de cabelo castanho, 
 
 O homem pôs a mão no ombro dele. Só isso. O tremor passou.
 
-**Arthur:**
+**Steve Rogers:**
 
 — Tem quantos lá dentro?
 
 **Iida:**
 
-— Dezenove! Mais dois professores! E vinte e um... E os da Baluarte!
+— Dezenove! Mais dois professores! E vinte e seis... E os da Baluarte!
 
-**Arthur:**
+**Steve Rogers:**
 
 — Você correu daquele prédio até aqui sozinho?
 
@@ -295398,35 +295986,35 @@ O homem pôs a mão no ombro dele. Só isso. O tremor passou.
 
 — Eu os deixei lá, senhor!
 
-**Arthur:**
+**Steve Rogers:**
 
 — Não. — O homem olhou a estrada, na direção da escola, comprida e vazia. — Você tá indo buscar. É diferente. Falta um quilômetro e meio, reto. Eles precisam saber, e ninguém chega antes de você.
 
 Iida limpou a viseira com as costas da luva. Atrás do para-brisa do caminhão não havia motorista. Decidiu que não tinha visto aquilo.
 
-**Arthur:**
+**Steve Rogers:**
 
-— Continua — disse Arthur. — A gente assume daqui.
+— Continua — disse Steve. — A gente assume daqui.
 
 O garoto se curvou em noventa graus, exatos, no meio da pista. Depois os canos rugiram e ele sumiu na curva.
 
-**Sylvie:**
+**Optimus Prime:**
 
-— *Ele é bom.*
+— Ele é bom — disse o caminhão.
 
-**Arthur:**
+**Steve Rogers:**
 
-— *É.*
+— Ele é dos melhores.
 
-Arthur ficou um segundo a mais com o pé no estribo. Um vento forte tinha começado a soprar do lado do mar. Olhou pra cima. Lá no alto, cruzando o céu de ponta a ponta, vinha um risco branco que não era de avião nenhum.
+Steve ficou um segundo a mais com o pé no estribo. Um vento forte tinha começado a soprar do lado do mar. Olhou pra cima. Lá no alto, cruzando o céu de ponta a ponta, vinha um risco branco que não era de avião nenhum.
 
 **Optimus Prime:**
 
-— Ele está atrasado — disse o caminhão.
+— O Slayer está atrasado.
 
-**Arthur:**
+**Steve Rogers:**
 
-— Não — disse Arthur, entrando. — Ele tá *bravo*.
+— Não. — Steve pegou o escudo que estava no banco e fechou a porta. — Ele tá *bravo*.
 
 <!-- fim do capítulo 57 -->
 
@@ -295474,7 +296062,7 @@ Muito longe dali, uma traineira de atum tinha visto passar uma coisa.
 
 O capitão descreveria aquilo pro resto da vida, e ninguém acreditaria. Vinha rente à água, do lado do sol. Não era avião. Abria o mar no meio, e o mar demorava a se lembrar de fechar. Quando passou, todas as gaivotas pararam de gritar. E o rádio do barco, que só pegava música, pegou durante três segundos a voz de um homem.
 
-**Arthur:**
+**Steve Rogers:**
 
 — *...o Price disse que o professor desceu sozinho.*
 
@@ -295482,7 +296070,7 @@ O capitão descreveria aquilo pro resto da vida, e ninguém acreditaria. Vinha r
 
 — *Ele tá de pé?*
 
-**Arthur:**
+**Steve Rogers:**
 
 — *A gente ainda não tá vendo.*
 
@@ -295492,7 +296080,7 @@ Chiado.
 
 — *E o garoto?*
 
-**Arthur:**
+**Steve Rogers:**
 
 — *Não sei.*
 
@@ -295688,6 +296276,50 @@ E no gelo, um homem grisalho sentiu o casaco vermelho bater nas canelas. Tinha u
 
 — Tá — disse Dante. — *Agora* eu vou fazer a minha entrada.
 
+**Hagakure:**
+
+— E você? — perguntou a Hagakure à ruiva ao lado dela. — Você vai virar o quê?
+
+Annette olhou as próprias mãos.
+
+**Annette:**
+
+— Eu? Nada. Eu sou assim mesmo.
+
+Ficou com pena de decepcionar. Então se abaixou, pegou pela base o bloco de gelo onde estavam presos quatro vilões, levantou-o por cima da cabeça e o pôs na sombra, pra que não derretesse depressa demais.
+
+Todoroki viu. Pensou no guarda-chuva que emperrava. *Tem que dar um tapinha*, ela dissera. Devia ser um tapinha muito, muito cuidadoso.
+
+No depósito dos cones, Aoyama segurava meio cabo de esfregão com as duas mãos.
+
+**Tony Stark:**
+
+— Lembra do abajur? — perguntou Tony. — Eu menti.
+
+Bateu duas vezes no peito.
+
+A luz derramou. Saiu de dentro do círculo azul como tinta que sabe pra onde vai, vermelha e dourada, em milhões de grãozinhos. Correu pelos ombros, desceu pelos braços, fechou os dedos um por um. Não havia peças, nem mala, nem parafusos. A armadura *crescia*. Subiu pelo pescoço, cobriu o cavanhaque, e dois olhos brancos se acenderam.
+
+**JARVIS:**
+
+— *Bom dia, senhor. Senti falta disto.*
+
+**Tony Stark:**
+
+— Mark 50. — A voz saiu metálica e satisfeita. — Nanotecnologia. Eu levei uns quarenta e tantos rascunhos pra chegar nela.
+
+Aoyama tinha deixado cair o esfregão. Olhava a armadura dourada. Olhava a própria.
+
+**Aoyama:**
+
+— *Ela brilha* — sussurrou, com lágrimas nos olhos.
+
+**Tony Stark:**
+
+— Eu sei. Sobe nas minhas botas e segura firme.
+
+A palma da luva se abriu, os grãozinhos se juntaram na forma de um canhão, e a parede do depósito deixou de ser um problema.
+
 ### O alfabeto
 
 Chegaram pelo buraco da parede.
@@ -295750,6 +296382,10 @@ Passaram quatro sombras rasantes por cima do vidro. A cúpula inteira cantou.
 
 Lá fora, por trás das árvores, havia uma coisa de oitenta metros com as mãos na cintura.
 
+**Tony Stark:**
+
+— *Montanha, vinte metros pra baixo, gordinho, de fone* — disse outra voz. Um risco dourado passou por cima da praça, com um garoto de capa pendurado, gritando em francês. — *Tatsuya, tô te mandando o ponto. É esse que tá sentado no sinal.*
+
 **Price:**
 
 — NOVEMBER, OSCAR, PAPA...
@@ -295766,7 +296402,9 @@ Lá fora, por trás das árvores, havia uma coisa de oitenta metros com as mãos
 
 — *Já tô do teu lado.*
 
-E estava. Price nem o tinha visto chegar. Uma raposinha branca, no ombro dele, bocejou. Ao redor dos dois, o ar parecia ter ficado mais nítido, como depois da chuva.
+E estava. Tinha saído da clareira um segundo depois da ordem e deixado os outros correndo. Price nem o vira chegar. O uniforme cinza tinha virado um casaco escuro, com uma espada na bainha. Uma raposinha branca, no ombro dele, bocejou. Ao redor dos dois, o ar parecia ter ficado mais nítido, como depois da chuva.
+
+Asui o conhecia da carteira ao lado da janela. Emprestava a borracha e nunca pedia de volta.
 
 O homem do tubarão, que acabara de ser pescado do lago com uns vinte colegas grudados, olhou aquilo tudo. Olhou o robô. Olhou a menina do machado. Olhou a sombra com olhos.
 
@@ -295776,7 +296414,7 @@ O homem do tubarão, que acabara de ser pescado do lago com uns vinte colegas gr
 
 ### Os que não tinham luva
 
-Faltavam dez. Entraram pelo mato, por cima do que tinha sido a parede, meio despenteados. Um deles trazia uma pinha no cabelo.
+Faltavam doze. Entraram pelo mato, por cima do que tinha sido a parede, meio despenteados. Um deles trazia uma pinha no cabelo.
 
 O gigante verde vinha na frente. Já estava de armadura. Tinha um visor dourado, e nele se via Koda, na borda da tempestade, acenando com os dois braços.
 
@@ -295785,6 +296423,18 @@ O gigante verde vinha na frente. Já estava de armadura. Tinha um visor dourado,
 — Desculpem a demora — disse Chief. — Havia árvores.
 
 Saber deu mais um passo, e o agasalho virou aço e azul. Benio pôs a máscara de raposa. O braço do Lindow estalou, cresceu, ficou preto e dourado. Lenka estendeu a mão, e a foice já estava nela. Chris vestiu as luvas. Wesker pôs os óculos, que eram iguais aos outros.
+
+Tessia desligou a luva e soltou o cabelo. As orelhas dela ficaram compridas e finas. Onde ela pisava, o concreto rachava, e da rachadura saía grama.
+
+**Mineta:**
+
+— UMA ELFA?! — gritou uma voz fina, do lago.
+
+**Tessia:**
+
+— Princesa — corrigiu Tessia, com muita educação, e uma raiz da grossura de um poste pegou dois vilões pelo tornozelo.
+
+Kratos não parou junto com os outros. Atravessou a borda da praça sem olhar pra ninguém. Tinha visto crianças no alto da escada. A luva se apagou no caminho.
 
 Restaram três.
 
@@ -295827,6 +296477,14 @@ O senhor Slayer estava parado na praça. Tinha voltado do meio do Pacífico em o
 O senhor Chief passou andando, pegou um vilão do tamanho de uma garagem pela gola e o pôs no lugar onde ele não atrapalhava.
 
 *Sung Jin-Woo. Dorme.*
+
+*Sr. Stark. Não dorme. Abajur.*
+
+O abajur do senhor Stark estava voando.
+
+*Annette. Forte?? (Levanta sacos de cimento com UMA mão. Perguntar o tipo de treino.)*
+
+Lá na encosta, Annette carregava um iceberg.
 
 A tempestade tinha parado. Pela porta do domo preto saía, em fila, com educação, um exército. Eram cavaleiros feitos de sombra. Um deles, enorme, de capa, segurava um guarda-chuva em cima do Koda.
 
@@ -295894,7 +296552,7 @@ Midoriya já sabia que eles não queriam meter medo em ninguém. Tinha dito isso
 
 **Tatsuya:**
 
-— *O bloqueio de sinal estava com um homem no subsolo da montanha. Não está mais. Telefones voltaram.*
+— *O bloqueio de sinal estava onde o Stark disse, com um homem no subsolo da montanha. Não está mais. Telefones voltaram.*
 
 Por toda a U.A., naquele segundo, tocaram juntos quarenta alarmes.
 
@@ -296362,6 +297020,8 @@ No alto da escadaria estavam os alunos.
 
 As equipes iam trazendo de cada zona. Vinham enrolados em cobertores, com fuligem, com lama, molhados. Uma moça loira de uniforme cinza, muito parecida com uma professora, passava com uma prancheta. Koda chegou montado num cavaleiro de sombra. Ojiro veio andando, com Rokuro pendurado no ombro, que tinha desmaiado de emoção.
 
+Annette trouxe a Hagakure de cavalinho, ou pelo menos um par de luvas. Aoyama desceu do céu nos braços de uma armadura vermelha e dourada, e tinha os olhos fechados e o cabelo perfeito. A armadura o pôs no chão, disse "cinto afivelado, tá?" e foi embora voando.
+
 **Ashido:**
 
 — Quem falta? Quem *falta*?
@@ -296394,11 +297054,11 @@ Sato pôs-se na frente da Uraraka. Jiro puxou os fios. Do primeiro degrau ao úl
 
 ### O inspetor
 
-Alguém tinha ficado sentado no banco ao lado da porta. Já devia estar lá fazia algum tempo. Ninguém o vira chegar. Vários dos alunos, na confusão, tinham até se encostado nele, achando que era uma pilastra.
+Alguém tinha se sentado no banco ao lado da porta. Já devia estar lá fazia alguns minutos. Ninguém o vira chegar. Vários dos alunos, na confusão, tinham até se encostado nele, achando que era uma pilastra.
 
 Levantou-se.
 
-Usava ainda o crachá da U.A. *Kratos. Inspetor de corredor.* Pendia de uma fita azul, no meio de um peito onde caberiam umas nove fitas. A luva dele já estava desligada, e a pele tinha a cor da cinza. Uma faixa vermelha descia por cima do olho e continuava pelo ombro. Havia um machado nas costas. Ele não tocou no machado.
+Era o colega da penúltima fileira, aquele que ocupava duas cadeiras e pedia licença pra apontar o lápis. Usava ainda o crachá da U.A. *Kratos. Inspetor de corredor.* Pendia de uma fita azul, no meio de um peito onde caberiam umas nove fitas. A luva dele já estava desligada, e a pele tinha a cor da cinza. Uma faixa vermelha descia por cima do olho e continuava pelo ombro. Havia um machado nas costas. Ele não tocou no machado.
 
 Passou no meio dos alunos, devagar, afastando-os com as costas da mão, com muito cuidado. Parou no último degrau. Cruzou os braços.
 
@@ -296541,6 +297201,8 @@ Mexeu-se.
 Muita gente se mexeu naquele instante.
 
 Kratos já estava com o machado fora das costas. Dante tinha largado o chão. Jin-Woo trocou de lugar com uma sombra que estava no sétimo degrau, e chegou ao sétimo degrau, e o Nomu já tinha passado por ele. Arthur parou de respirar, e a poeira em volta dele parou também. Só que parar o tempo com vinte crianças no meio era coisa que se fazia com cuidado, e o cuidado custava um pedacinho de segundo.
+
+Annette, no alto, tinha pulado por cima de duas macas. Tony vinha do outro lado da cúpula com os propulsores no máximo, e o JARVIS lhe dizia em voz calma quantos centésimos iam faltar. As raízes da Tessia já subiam pelos degraus. Subiam depressa, pra raízes.
 
 Slayer era o mais perto da praça e o mais longe da escada. Tinha ficado ali de propósito, pra que o monstro olhasse pra ele. Correu. O concreto se abriu em leque atrás das botas.
 
@@ -296742,7 +297404,7 @@ Ficou olhando pra ela sem piscar, por costume. Não apagava nada, claro. Já nã
 
 — O senhor Slayer, professor — disse Yaoyorozu. Tinha as duas mãos em volta da dele. — Com uma mão só.
 
-Aizawa ficou calado um bom tempo. Pensou em cinquenta quilos de papelada. Pensou em vinte e uma fichas, em todas o mesmo *Não tenho*, na mesma letra de quem está mentindo com educação. Pensou num homem enorme, parado numa escada, com o corrimão se dobrando debaixo dos dedos, que tinha dito *eu resolvo* e tinha ficado, porque ele pediu.
+Aizawa ficou calado um bom tempo. Pensou em cinquenta quilos de papelada. Pensou em vinte e seis fichas, em todas o mesmo *Não tenho*, na mesma letra de quem está mentindo com educação. Pensou num homem enorme, parado numa escada, com o corrimão se dobrando debaixo dos dedos, que tinha dito *eu resolvo* e tinha ficado, porque ele pediu.
 
 **Aizawa:**
 
@@ -296884,13 +297546,17 @@ Price tinha sentado no primeiro degrau. Desenroscou a tampa de uma garrafa térm
 
 — Ele não boceja. Ele estala o pescoço. Dezoito.
 
+**Tony Stark:**
+
+— Dezoito também. — Tony pairava ao lado da escada, com o capacete recolhido e um copinho do chá do Price. — O JARVIS tem uma planilha.
+
 **Ashido:**
 
 — Vocês estão APOSTANDO?!
 
 No dezoito, lá embaixo, por entre um milhão de socos, a armadura inclinou a cabeça pra um lado. *Crec.* Inclinou pro outro.
 
-Lindow tirou uma nota do bolso sem dizer nada.
+Lindow tirou duas notas do bolso sem dizer nada.
 
 ### Gola
 
@@ -297036,6 +297702,10 @@ Aí o som chegou.
 
 — Uêêê — disse Kaminari, com um joinha pro céu.
 
+**Annette:**
+
+— É o meu pai — informou Annette, no alto da escada, a quem quisesse saber. Tinha aberto a lancheira e distribuía sanduíches.
+
 ### Estrela
 
 A dois quilômetros dali, uma fila de professores corria pela estrada atrás de um garoto que não aguentava mais correr e não parava.
@@ -297058,11 +297728,11 @@ E a muitos quilômetros mais, no pátio de um conjunto habitacional, Dona Hanamu
 
 — Olha! Uma estrela. A esta hora!
 
-Annette olhou. Tinha um pregador na boca. Alguma coisa do jeito como aquilo subira, muito reto e sem nenhuma discussão, lhe era familiar.
+**Inko:**
 
-**Annette:**
+— Então faz um pedido — disse Inko, do outro lado do lençol, com um pregador na boca.
 
-— É o meu pai — disse ela, e pendurou uma fronha.
+Fecharam os olhos as duas. O pedido da Inko era o mesmo de todas as tardes: que o menino voltasse inteiro pra casa.
 
 ### Contas
 
@@ -297344,7 +298014,7 @@ O homem magro chorava. Não devia ter muito mais que vinte anos. De repente não
 
 — O professor guardou pra mim! São *minhas*! Ele falou que era pra eu não esquecer! *SOLTA O MEU PAI!*
 
-Slayer pensou na Annette, que o chamava assim. Não sabia por que tinha pensado nela logo agora.
+Slayer olhou pra cima. Não devia ter olhado. No alto da escada, no meio dos cobertores, havia uma cabeça vermelha debruçada pra ver melhor. Era a única pessoa em mundo nenhum que o chamava assim.
 
 Os dedos da manopla afrouxaram um centímetro.
 
@@ -297506,6 +298176,8 @@ A frase ficou ali.
 
 O Símbolo da Paz viu os oito vilões sentados em fila, que levantaram as mãos ao mesmo tempo, sem que ele pedisse. Viu um robô de dez metros segurando no colo, com jeito, um navio. Viu tanques. Viu uma fila de cavaleiros feitos de sombra, e um deles brincava de adoleta com o Koda.
 
+Viu um homem numa armadura vermelha e dourada soldando uma pilastra com a ponta do dedo e reclamando, em voz alta, de quem a tinha construído.
+
 Viu uns sessenta homens deitados na grama, algemados, por ordem de tamanho. Um rapaz loiro passava entre eles oferecendo água.
 
 Viu uma menina de vestido preto sentada num machado, balançando os pés, aborrecida.
@@ -297584,7 +298256,7 @@ Era uma rachadura fina. Vinha do buraco. Tinha parado na metade do caminho, porq
 
 **Arthur:**
 
-— *Price* — disse Arthur. Tinha os dois braços levantados. Havia suor na testa dele. — *Eu tô com a parte da escada. Eu e a Lelei e o Anos pegamos as zonas. Tem gente em todas. Mas o centro...*
+— *Price* — disse Arthur no rádio. Tinha os dois braços levantados. Havia suor na testa dele. — *Eu tô com a parte da escada. Eu e a Lelei e o Anos pegamos as zonas. A Tessia tá segurando o lado do lago, e o Stark, o da entrada. Tem gente em todas. Mas o centro...*
 
 **Price:**
 
@@ -297615,6 +298287,14 @@ O céu começou a cair.
 A Baluarte se mexeu toda ao mesmo tempo, e não deu.
 
 Não era falta de força. Era falta de mãos. Havia gente deitada em seis zonas, algemada, com a perna presa no gelo, dormindo. Chief carregava quatro vilões em cada braço. Os cavaleiros de Jin-Woo faziam uma corrente. Optimus tinha aberto os braços em cima do lago, e um pedaço de vidro do tamanho de um ônibus quebrou nas costas dele. Anos apontou um dedo pro teto da cidade desmoronada, e aquele quarto da cúpula ficou parado no ar, esperando a vez.
+
+Do lado do lago, raízes grossas como carros tinham subido pelas pilastras e se trançado lá em cima. Tessia estava de joelhos, com as duas mãos no chão, os dentes apertados. Na entrada, a Mark 50 tinha feito quatro braços a mais, saídos das costas, fincados no concreto, e segurava um arco de ferro inteiro.
+
+**Tony Stark:**
+
+— Quem calculou esta carga *não terminou a faculdade*!
+
+Annette passou correndo com seis homens empilhados, como quem leva roupa pra lavar. Kratos vinha atrás com uma viga no ombro e nove em cima da viga.
 
 O centro desceu.
 
@@ -298710,11 +299390,11 @@ Não era a mesma coisa.
 
 No dia seguinte não houve aula.
 
-No outro houve, e às oito em ponto as quarenta e uma carteiras estavam ocupadas. Midoriya entrou de muleta. Touka lhe puxou a cadeira.
+No outro houve, e às oito em ponto as quarenta e seis carteiras estavam ocupadas. Midoriya entrou de muleta. Touka lhe puxou a cadeira.
 
 Ninguém falou.
 
-Vinte alunos olhavam pra trás. Vinte e um convidados olhavam pra frente. Alguns fingiam procurar lápis. Slayer, na última fileira, com os joelhos no queixo e uma camiseta cinza que todos agora sabiam que não era uma camiseta, estudava um ponto no quadro.
+Vinte alunos olhavam pra trás. Vinte e seis convidados olhavam pra frente. Alguns fingiam procurar lápis. Slayer, na última fileira, com os joelhos no queixo e uma camiseta cinza que todos agora sabiam que não era uma camiseta, estudava um ponto no quadro.
 
 Kaminari levantou a mão.
 
@@ -298777,6 +299457,44 @@ Demorou a manhã inteira. O professor substituto, que era o Cementoss, sentou-se
 Responderam quase tudo.
 
 O robô se chamava Optimus, era uma pessoa e gostava de rock. O outro também. A espada do Vergil era uma lembrança do pai. O escuro atrás do Jin-Woo tinha nomes, e o que segurava o guarda-chuva se chamava Igris e tinha pedido pra dizer ao Koda que ele era muito educado. Saber tinha sido rei. Ninguém soube o que fazer com essa informação.
+
+Arthur também. Os dois já tinham conversado sobre isso e concordado em que dava um trabalho enorme.
+
+**Ashido:**
+
+— E essas orelhas? São de verdade?
+
+**Tessia:**
+
+— São. — Tessia, que tinha vindo sem a camuflagem naquele dia, ficou um pouco vermelha. — Pode encostar, se pedir antes.
+
+Ashido pediu antes. Depois pediram mais oito.
+
+**Yaoyorozu:**
+
+— Senhor Stark. A sua armadura sai de *onde*?
+
+**Tony Stark:**
+
+— Daqui. — Um fio vermelho e dourado escorreu do peito dele até a palma e virou, um depois do outro, uma luva, uma chave inglesa e um canudo. — Eu passei anos desenhando pra ela saber fazer isso. Você come um sanduíche e faz de cabeça. Adivinha qual dos dois eu acho mais impressionante.
+
+Yaoyorozu abriu a boca e não achou nenhuma palavra adequada. Anotou *canudo*.
+
+**Asui:**
+
+— Annette. No salto lateral, você tava segurando.
+
+**Annette:**
+
+— *Muito* — confessou Annette. Parecia que tinha tirado uma mochila das costas.
+
+Perguntaram ao Kratos o que ele era. Ele pensou.
+
+**Kratos:**
+
+— Pai — respondeu.
+
+Ninguém achou que faltasse alguma coisa.
 
 **Shoji:**
 
@@ -299068,7 +299786,7 @@ Ghost entrou atrás dele, com uma pasta, um copo com canudo e a cara de quem tin
 
 — A minha saúde não interessa. — A múmia chegou à mesa. Ghost abriu a pasta na frente dela. — Uma coisa antes. Os convidados.
 
-Vinte e uma pessoas endireitaram as costas.
+Vinte e seis pessoas endireitaram as costas.
 
 O olho vermelho passou por elas, uma por uma, como tinha passado no primeiro dia. Demorou no rosto da Touka. Demorou no Jin-Woo, que por respeito estava acordado. Chegou à última fileira.
 
@@ -299098,7 +299816,7 @@ Ninguém respirou. A múmia continuou olhando pro fundo da sala. Aí, com enorme
 
 — Obrigado — disse. — Pelos meus.
 
-Slayer se levantou. Bateu os joelhos na carteira, e a carteira caiu. Não sabia o que fazer com aquilo. Inclinou-se também, um pouco mais, e atrás dele, com um arrastar de cadeiras, os outros vinte fizeram igual.
+Slayer se levantou. Bateu os joelhos na carteira, e a carteira caiu. Não sabia o que fazer com aquilo. Inclinou-se também, um pouco mais, e atrás dele, com um arrastar de cadeiras, os outros vinte e cinco fizeram igual.
 
 **Deadpool:**
 
@@ -299176,9 +299894,9 @@ Uma mão enluvada de vermelho se levantou nos fundos. Balançava de um lado pro 
 
 **Aizawa:**
 
-— Os convidados não competem. — Um suspiro atravessou as faixas. — Convidado assiste. Vende limonada. Segura cartaz. Se eu vir um de vocês, qualquer um, encostar o pé naquela arena, eu dou zero pros vinte e um.
+— Os convidados não competem. — Um suspiro atravessou as faixas. — Convidado assiste. Vende limonada. Segura cartaz. Se eu vir um de vocês, qualquer um, encostar o pé naquela arena, eu dou zero pros vinte e seis.
 
-Vinte e uma caras caíram. Chief fechou devagar um caderno em que já havia desenhado um diagrama.
+Vinte e seis caras caíram. Chief fechou devagar um caderno em que já havia desenhado um diagrama.
 
 **Dante:**
 
@@ -299194,9 +299912,15 @@ Vinte e uma caras caíram. Chief fechou devagar um caderno em que já havia dese
 
 **Annette:**
 
-— *Eu faço as placas!* — gritou uma voz do lado de fora da janela.
+— Eu faço as placas! — Annette já estava em pé, com o braço esticado e quatro lápis de cor na mão. Ninguém tinha visto de onde saíram os lápis.
 
-Estavam no terceiro andar. Todos acharam melhor não olhar.
+**Tony Stark:**
+
+— Eu faço a máquina de limonada.
+
+**Aizawa:**
+
+— Um *copo* e um *limão*, Stark.
 
 ### Depois do sinal
 
