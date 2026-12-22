@@ -20,6 +20,10 @@ Kaneki abre a cela de Hinami, disposto a ficar para trás. Yomo protege os sobri
 
 **Adaptação.** A descida orbital preserva a iniciativa de Ayato e a decisão de Ken. A maleta da Coruja permanece fechada. Arima escolhe viver, entrega Narukami a Touka e abre a cela de Eto com IXA. Shockwave inutiliza o compactador. Furuta vê o último salto.
 
+**Cronologia da invasão.** Ken entra na noite de terça e espera no terceiro nível. Ayato, Touka, Yomo e Banjou entram pela grade do canal na maré baixa e saem no pátio quando as cápsulas caem, às dez pras seis (cap. 20). Ayato rompe a linha da CCG na escada e Banjou fica com a solitária (cap. 23). O grupo se reencontra no terceiro nível, durante a música (cap. 27). Ken desce contra o fluxo e chega ao bloco inferior antes de Slayer (caps. 25 e 38). O último barco sai antes das sete e dez. A oficina do 24 recebe todos perto das oito.
+
+**Hinami e Ken.** No capítulo 38, Hinami percebe que ele só prometeu levar a folha. A conversa se completa no 47. Ryoko está viva. O capítulo 59 segue a morte de Kureo Mado como contada no arco 27, capítulos 46 e 47: debaixo da ponte, sem Ryoko, com Hinami escolhendo parar.
+
 **Reforços da CCG.** No capítulo 25, a central da Cochlea pede apoio a Rushima e às demais operações. Arai acompanha os feridos da ilha até o hospital. Endo termina de evacuar a estação. Só chegam no capítulo 48, depois que o último barco da Baluarte saiu pelos dutos. Ajudam os feridos da prisão sem descobrir o destino dos fugitivos.
 
 ## [15 · Union — Jogo Equilibrado](https://www.crunchyroll.com/pt-br/watch/GD9UVW3N7/cross-game) · 28–39
