@@ -101,7 +101,7 @@ Do outro lado da parede, a mulher ficou um tempo sem dizer nada. Quando voltou a
 
 — Tem uma loja que conserta sapato na subida pra escola?
 
-Ela conhecia. No primeiro ano, uma das solas do sapato novo se soltara no caminho de casa. O homem da loja deixara Hinami ficar de meias num banquinho de madeira, comendo com os olhos as fotos de uma revista de viagem, enquanto a cola secava. Quando a mãe entrou correndo, preocupada com a demora, os dois já tinham decidido que iam passar as férias numa ilha onde até o carteiro andava de barco. A mãe dissera que ia pensar.
+Ela conhecia. Quando ela tinha sete anos, uma das solas do sapato novo se soltara no meio da rua. O homem da loja deixara Hinami ficar de meias num banquinho de madeira, comendo com os olhos as fotos de uma revista de viagem, enquanto a cola secava. Quando a mãe entrou correndo, preocupada com a demora, os dois já tinham decidido que iam passar as férias numa ilha onde até o carteiro andava de barco. A mãe dissera que ia pensar.
 
 **Mulher:**
 

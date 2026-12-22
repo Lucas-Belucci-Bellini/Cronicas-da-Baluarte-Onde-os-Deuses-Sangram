@@ -2598,7 +2598,7 @@ Ouviram a gravação na cozinha do Anteiku. Quase no fim, quando a voz do rapaz 
 
 — Tem certeza?
 
-Hinami lembrou da voz pedindo um café pra viagem na mesma manhã em que a mãe dela fora à delegacia agradecer por terem encontrado a filha. Lembrou também que só a mãe tinha entrado no café.
+Hinami lembrou da voz pedindo um café pra viagem na mesma manhã em que a mãe da moça fora à delegacia agradecer por terem encontrado a filha. Lembrou também que só a mãe tinha entrado no café.
 
 **Hinami:**
 
