@@ -4,9 +4,9 @@
       "id": "cronicas-da-baluarte",
       "titulo": "Crônicas da Baluarte: Onde os Deuses Sangram",
       "original": "originais/Crônicas de Baluarte_ Onde os Deuses Sangram.md.md",
-      "bytes": 17008053,
-      "linhas": 381426,
-      "sha256": "b471133a043480626ae28fe0d926a1bd9a843d98f51ce93a978a1cf84e045ae5",
+      "bytes": 17013870,
+      "linhas": 381552,
+      "sha256": "91038ee1a34d0d20d83134cd80915ed6094934a19e56d0f43058dc329a37ba51",
       "partes": [
         {
           "arquivo": "01-a-chegada-do-caos.md",
@@ -13608,10 +13608,10 @@
         {
           "arquivo": "36-era-de-ultron.md",
           "titulo": "Era de Ultron",
-          "bytes": 433836,
-          "linhas": 12907,
+          "bytes": 439098,
+          "linhas": 13017,
           "linha_inicial": 346060,
-          "sha256": "be13eb59d4d9643c06d170f6be8a779a9c81d7def17b7f2b17e4a4b289d5f27a",
+          "sha256": "52e85a1af65bb5b48ddc4b2da8489d386a649f041fa551688ef8f4354c88f3b8",
           "extra": false,
           "capitulos": [
             {
@@ -13875,13 +13875,13 @@
             {
               "t": "Capítulo 44 — JARVIS retorna",
               "n": "44",
-              "p": 727,
+              "p": 1251,
               "x": false
             },
             {
               "t": "Capítulo 45 — Uma decisão contestada",
               "n": "45",
-              "p": 762,
+              "p": 778,
               "x": false
             },
             {
@@ -13899,7 +13899,7 @@
             {
               "t": "Capítulo 48 — Quem sou eu?",
               "n": "48",
-              "p": 712,
+              "p": 1060,
               "x": false
             },
             {
@@ -14031,7 +14031,7 @@
             {
               "t": "Capítulo 70 — A promessa de Steve",
               "n": "70",
-              "p": 509,
+              "p": 532,
               "x": false
             },
             {
@@ -14163,7 +14163,7 @@
             {
               "t": "Capítulo 92 — A dúvida de VEGA",
               "n": "92",
-              "p": 594,
+              "p": 623,
               "x": false
             },
             {
@@ -14339,10 +14339,10 @@
         {
           "arquivo": "37-guerra-civil.md",
           "titulo": "Guerra Civil",
-          "bytes": 305359,
-          "linhas": 8279,
-          "linha_inicial": 358967,
-          "sha256": "0c26526cf107b0c24fad090ff2b27b82e44fc05d6bcde3296c8215891c86ff30",
+          "bytes": 305637,
+          "linhas": 8285,
+          "linha_inicial": 359077,
+          "sha256": "b70253db90422b22423559a017f9630466ba4b26371feda80e882d1f7db596e0",
           "extra": false,
           "capitulos": [
             {
@@ -14636,7 +14636,7 @@
             {
               "t": "Capítulo 49 — Tony retorna",
               "n": "49",
-              "p": 673,
+              "p": 720,
               "x": false
             },
             {
@@ -14830,10 +14830,10 @@
         {
           "arquivo": "38-guerra-infinita.md",
           "titulo": "Guerra Infinita",
-          "bytes": 494136,
-          "linhas": 14181,
-          "linha_inicial": 367246,
-          "sha256": "e01f76d6ddad81bc5cc3eed162f6cf7e4e8ecdbc67e9f4e9401dc9d93f0d2f44",
+          "bytes": 494413,
+          "linhas": 14191,
+          "linha_inicial": 367362,
+          "sha256": "c0f0bd6d316f91feebec848de6967e93c61ebf03fa574499ddd5aac86cb52da0",
           "extra": false,
           "capitulos": [
             {
@@ -15823,7 +15823,7 @@
             {
               "t": "Capítulo 165 — O sonho",
               "n": "165",
-              "p": 588,
+              "p": 634,
               "x": false
             },
             {
@@ -17187,14 +17187,14 @@
     }
   ],
   "verificacao": {
-    "quando": "2026-12-23T16:29:02.435Z",
+    "quando": "2026-12-23T16:35:00.359Z",
     "por": "site/scripts/preparar.ts",
     "historias": [
       {
         "id": "cronicas-da-baluarte",
         "ok": true,
-        "bytes": 17008053,
-        "sha256": "b471133a043480626ae28fe0d926a1bd9a843d98f51ce93a978a1cf84e045ae5",
+        "bytes": 17013870,
+        "sha256": "91038ee1a34d0d20d83134cd80915ed6094934a19e56d0f43058dc329a37ba51",
         "partes": 38
       },
       {
