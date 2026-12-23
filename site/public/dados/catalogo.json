@@ -4,9 +4,9 @@
       "id": "cronicas-da-baluarte",
       "titulo": "Crônicas da Baluarte: Onde os Deuses Sangram",
       "original": "originais/Crônicas de Baluarte_ Onde os Deuses Sangram.md.md",
-      "bytes": 17023230,
-      "linhas": 381774,
-      "sha256": "5b7cbb70c003665a545046d8481705734760a7e93ff47d93edf4dcb47033e290",
+      "bytes": 17024036,
+      "linhas": 381788,
+      "sha256": "6c50c9c91395b4d0a9490529502fae3f8880d6344669de77978bf00851fa095c",
       "partes": [
         {
           "arquivo": "01-a-chegada-do-caos.md",
@@ -14830,10 +14830,10 @@
         {
           "arquivo": "38-guerra-infinita.md",
           "titulo": "Guerra Infinita",
-          "bytes": 503411,
-          "linhas": 14413,
+          "bytes": 504217,
+          "linhas": 14427,
           "linha_inicial": 367362,
-          "sha256": "0c82a73571924393ba5f9ac3035641cca10b45209b05534e71ae7b286bf5c74e",
+          "sha256": "32030948fc5b8deeb1459ba72d1cf56ff8266a1d813633fc0d76501a58f17801",
           "extra": false,
           "capitulos": [
             {
@@ -15241,7 +15241,7 @@
             {
               "t": "Capítulo 68 — A defesa",
               "n": "68",
-              "p": 709,
+              "p": 733,
               "x": false
             },
             {
@@ -15481,7 +15481,7 @@
             {
               "t": "Capítulo 108 — A corrida",
               "n": "108",
-              "p": 542,
+              "p": 611,
               "x": false
             },
             {
@@ -15601,7 +15601,7 @@
             {
               "t": "Capítulo 128 — Quanto ele pode soltar",
               "n": "128",
-              "p": 583,
+              "p": 597,
               "x": false
             },
             {
@@ -15655,7 +15655,7 @@
             {
               "t": "Capítulo 137 — O céu em pedaços",
               "n": "137",
-              "p": 804,
+              "p": 843,
               "x": false
             },
             {
@@ -17187,14 +17187,14 @@
     }
   ],
   "verificacao": {
-    "quando": "2026-12-23T16:39:30.033Z",
+    "quando": "2026-12-23T16:46:48.033Z",
     "por": "site/scripts/preparar.ts",
     "historias": [
       {
         "id": "cronicas-da-baluarte",
         "ok": true,
-        "bytes": 17023230,
-        "sha256": "5b7cbb70c003665a545046d8481705734760a7e93ff47d93edf4dcb47033e290",
+        "bytes": 17024036,
+        "sha256": "6c50c9c91395b4d0a9490529502fae3f8880d6344669de77978bf00851fa095c",
         "partes": 38
       },
       {
