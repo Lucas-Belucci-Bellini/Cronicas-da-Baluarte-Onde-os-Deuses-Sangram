@@ -4,9 +4,9 @@
       "id": "cronicas-da-baluarte",
       "titulo": "Crônicas da Baluarte: Onde os Deuses Sangram",
       "original": "originais/Crônicas de Baluarte_ Onde os Deuses Sangram.md.md",
-      "bytes": 16169559,
-      "linhas": 358284,
-      "sha256": "0d9bf840bcbb2fe6db0b840cd452aa67b76ddbff3db2e80069bfd8595c91fe59",
+      "bytes": 16466411,
+      "linhas": 366563,
+      "sha256": "8222755a9a7304d922bbbf669d76132d1ed7be9feddaa8a880be3bc5262a3a6d",
       "partes": [
         {
           "arquivo": "01-a-chegada-do-caos.md",
@@ -14335,6 +14335,497 @@
               "x": false
             }
           ]
+        },
+        {
+          "arquivo": "37-guerra-civil.md",
+          "titulo": "Guerra Civil",
+          "bytes": 296852,
+          "linhas": 8279,
+          "linha_inicial": 358285,
+          "sha256": "6e2dd121c702f3d9f52b7fb806671bcf9bf473216ed0e71f22e639765c893a9a",
+          "extra": false,
+          "capitulos": [
+            {
+              "t": "Capítulo 1 — A base compartilhada",
+              "n": "1",
+              "p": 616,
+              "x": false
+            },
+            {
+              "t": "Capítulo 2 — O legado de Ultron",
+              "n": "2",
+              "p": 672,
+              "x": false
+            },
+            {
+              "t": "Capítulo 3 — Uma missão em Lagos",
+              "n": "3",
+              "p": 618,
+              "x": false
+            },
+            {
+              "t": "Capítulo 4 — O dia seguinte",
+              "n": "4",
+              "p": 634,
+              "x": false
+            },
+            {
+              "t": "Capítulo 5 — As famílias",
+              "n": "5",
+              "p": 606,
+              "x": false
+            },
+            {
+              "t": "Capítulo 6 — O relatório",
+              "n": "6",
+              "p": 620,
+              "x": false
+            },
+            {
+              "t": "Capítulo 7 — A pressão internacional",
+              "n": "7",
+              "p": 681,
+              "x": false
+            },
+            {
+              "t": "Capítulo 8 — O convite",
+              "n": "8",
+              "p": 682,
+              "x": false
+            },
+            {
+              "t": "Capítulo 9 — A posição da Baluarte",
+              "n": "9",
+              "p": 664,
+              "x": false
+            },
+            {
+              "t": "Capítulo 10 — Os acordos",
+              "n": "10",
+              "p": 587,
+              "x": false
+            },
+            {
+              "t": "Capítulo 11 — O documento",
+              "n": "11",
+              "p": 572,
+              "x": false
+            },
+            {
+              "t": "Capítulo 12 — A voz de Tony",
+              "n": "12",
+              "p": 625,
+              "x": false
+            },
+            {
+              "t": "Capítulo 13 — A voz de Steve",
+              "n": "13",
+              "p": 575,
+              "x": false
+            },
+            {
+              "t": "Capítulo 14 — A posição de Natasha",
+              "n": "14",
+              "p": 614,
+              "x": false
+            },
+            {
+              "t": "Capítulo 15 — O dilema de Rhodey",
+              "n": "15",
+              "p": 607,
+              "x": false
+            },
+            {
+              "t": "Capítulo 16 — Visão e a responsabilidade",
+              "n": "16",
+              "p": 649,
+              "x": false
+            },
+            {
+              "t": "Capítulo 17 — Wanda não é um objeto",
+              "n": "17",
+              "p": 689,
+              "x": false
+            },
+            {
+              "t": "Capítulo 18 — A recusa de Slayer",
+              "n": "18",
+              "p": 631,
+              "x": false
+            },
+            {
+              "t": "Capítulo 19 — Uma alternativa",
+              "n": "19",
+              "p": 681,
+              "x": false
+            },
+            {
+              "t": "Capítulo 20 — A mesa permanece aberta",
+              "n": "20",
+              "p": 711,
+              "x": false
+            },
+            {
+              "t": "Capítulo 21 — O encontro em Viena",
+              "n": "21",
+              "p": 599,
+              "x": false
+            },
+            {
+              "t": "Capítulo 22 — A tragédia",
+              "n": "22",
+              "p": 502,
+              "x": false
+            },
+            {
+              "t": "Capítulo 23 — O suspeito",
+              "n": "23",
+              "p": 568,
+              "x": false
+            },
+            {
+              "t": "Capítulo 24 — T'Challa",
+              "n": "24",
+              "p": 586,
+              "x": false
+            },
+            {
+              "t": "Capítulo 25 — Steve recebe a notícia",
+              "n": "25",
+              "p": 659,
+              "x": false
+            },
+            {
+              "t": "Capítulo 26 — A busca pela verdade",
+              "n": "26",
+              "p": 670,
+              "x": false
+            },
+            {
+              "t": "Capítulo 27 — O reencontro",
+              "n": "27",
+              "p": 773,
+              "x": false
+            },
+            {
+              "t": "Capítulo 28 — O soldado que voltou",
+              "n": "28",
+              "p": 802,
+              "x": false
+            },
+            {
+              "t": "Capítulo 29 — A explicação de Slayer",
+              "n": "29",
+              "p": 771,
+              "x": false
+            },
+            {
+              "t": "Capítulo 30 — Uma decisão",
+              "n": "30",
+              "p": 1126,
+              "x": false
+            },
+            {
+              "t": "Capítulo 31 — O arquivo",
+              "n": "31",
+              "p": 608,
+              "x": false
+            },
+            {
+              "t": "Capítulo 32 — Uma testemunha",
+              "n": "32",
+              "p": 664,
+              "x": false
+            },
+            {
+              "t": "Capítulo 33 — O nome de Zemo",
+              "n": "33",
+              "p": 679,
+              "x": false
+            },
+            {
+              "t": "Capítulo 34 — O peso de uma família",
+              "n": "34",
+              "p": 595,
+              "x": false
+            },
+            {
+              "t": "Capítulo 35 — O segredo de Steve",
+              "n": "35",
+              "p": 713,
+              "x": false
+            },
+            {
+              "t": "Capítulo 36 — A verdade",
+              "n": "36",
+              "p": 697,
+              "x": false
+            },
+            {
+              "t": "Capítulo 37 — A reação de Tony",
+              "n": "37",
+              "p": 693,
+              "x": false
+            },
+            {
+              "t": "Capítulo 38 — A conversa difícil",
+              "n": "38",
+              "p": 690,
+              "x": false
+            },
+            {
+              "t": "Capítulo 39 — O silêncio",
+              "n": "39",
+              "p": 571,
+              "x": false
+            },
+            {
+              "t": "Capítulo 40 — A responsabilidade",
+              "n": "40",
+              "p": 763,
+              "x": false
+            },
+            {
+              "t": "Capítulo 41 — Sem perdão obrigatório",
+              "n": "41",
+              "p": 642,
+              "x": false
+            },
+            {
+              "t": "Capítulo 42 — O tratamento",
+              "n": "42",
+              "p": 678,
+              "x": false
+            },
+            {
+              "t": "Capítulo 43 — Wakanda",
+              "n": "43",
+              "p": 640,
+              "x": false
+            },
+            {
+              "t": "Capítulo 44 — O rei e o homem",
+              "n": "44",
+              "p": 681,
+              "x": false
+            },
+            {
+              "t": "Capítulo 45 — Zemo e sua perda",
+              "n": "45",
+              "p": 759,
+              "x": false
+            },
+            {
+              "t": "Capítulo 46 — A verdade pública",
+              "n": "46",
+              "p": 586,
+              "x": false
+            },
+            {
+              "t": "Capítulo 47 — A justiça",
+              "n": "47",
+              "p": 621,
+              "x": false
+            },
+            {
+              "t": "Capítulo 48 — O futuro de Bucky",
+              "n": "48",
+              "p": 679,
+              "x": false
+            },
+            {
+              "t": "Capítulo 49 — Tony retorna",
+              "n": "49",
+              "p": 659,
+              "x": false
+            },
+            {
+              "t": "Capítulo 50 — O acordo entre amigos",
+              "n": "50",
+              "p": 758,
+              "x": false
+            },
+            {
+              "t": "Capítulo 51 — Uma sugestão",
+              "n": "51",
+              "p": 649,
+              "x": false
+            },
+            {
+              "t": "Capítulo 52 — Queens",
+              "n": "52",
+              "p": 488,
+              "x": false
+            },
+            {
+              "t": "Capítulo 53 — A tia May",
+              "n": "53",
+              "p": 678,
+              "x": false
+            },
+            {
+              "t": "Capítulo 54 — O primeiro encontro",
+              "n": "54",
+              "p": 592,
+              "x": false
+            },
+            {
+              "t": "Capítulo 55 — O segredo",
+              "n": "55",
+              "p": 575,
+              "x": false
+            },
+            {
+              "t": "Capítulo 56 — O motivo de ajudar",
+              "n": "56",
+              "p": 699,
+              "x": false
+            },
+            {
+              "t": "Capítulo 57 — A proposta",
+              "n": "57",
+              "p": 699,
+              "x": false
+            },
+            {
+              "t": "Capítulo 58 — O laboratório",
+              "n": "58",
+              "p": 690,
+              "x": false
+            },
+            {
+              "t": "Capítulo 59 — Uma lição de responsabilidade",
+              "n": "59",
+              "p": 683,
+              "x": false
+            },
+            {
+              "t": "Capítulo 60 — O Homem-Aranha",
+              "n": "60",
+              "p": 761,
+              "x": false
+            },
+            {
+              "t": "Capítulo 61 — O retorno de Ross",
+              "n": "61",
+              "p": 645,
+              "x": false
+            },
+            {
+              "t": "Capítulo 62 — A posição comum",
+              "n": "62",
+              "p": 584,
+              "x": false
+            },
+            {
+              "t": "Capítulo 63 — As vítimas falam",
+              "n": "63",
+              "p": 641,
+              "x": false
+            },
+            {
+              "t": "Capítulo 64 — A transparência",
+              "n": "64",
+              "p": 654,
+              "x": false
+            },
+            {
+              "t": "Capítulo 65 — A soberania",
+              "n": "65",
+              "p": 646,
+              "x": false
+            },
+            {
+              "t": "Capítulo 66 — O papel da Baluarte",
+              "n": "66",
+              "p": 567,
+              "x": false
+            },
+            {
+              "t": "Capítulo 67 — O impasse",
+              "n": "67",
+              "p": 562,
+              "x": false
+            },
+            {
+              "t": "Capítulo 68 — O compromisso provisório",
+              "n": "68",
+              "p": 620,
+              "x": false
+            },
+            {
+              "t": "Capítulo 69 — A opinião pública",
+              "n": "69",
+              "p": 557,
+              "x": false
+            },
+            {
+              "t": "Capítulo 70 — A equipe permanece",
+              "n": "70",
+              "p": 750,
+              "x": false
+            },
+            {
+              "t": "Capítulo 71 — O cotidiano de Bucky",
+              "n": "71",
+              "p": 595,
+              "x": false
+            },
+            {
+              "t": "Capítulo 72 — Tony e Steve",
+              "n": "72",
+              "p": 694,
+              "x": false
+            },
+            {
+              "t": "Capítulo 73 — Wanda e Visão",
+              "n": "73",
+              "p": 677,
+              "x": false
+            },
+            {
+              "t": "Capítulo 74 — Peter e Tony",
+              "n": "74",
+              "p": 690,
+              "x": false
+            },
+            {
+              "t": "Capítulo 75 — O legado de T'Chaka",
+              "n": "75",
+              "p": 681,
+              "x": false
+            },
+            {
+              "t": "Capítulo 76 — A ausência de Thor",
+              "n": "76",
+              "p": 600,
+              "x": false
+            },
+            {
+              "t": "Capítulo 77 — O arquivo de Ultron",
+              "n": "77",
+              "p": 657,
+              "x": false
+            },
+            {
+              "t": "Capítulo 78 — Uma notícia distante",
+              "n": "78",
+              "p": 632,
+              "x": false
+            },
+            {
+              "t": "Capítulo 79 — A base unida",
+              "n": "79",
+              "p": 759,
+              "x": false
+            },
+            {
+              "t": "Capítulo 80 — Antes da tempestade",
+              "n": "80",
+              "p": 670,
+              "x": false
+            }
+          ]
         }
       ],
       "partesOcultas": []
@@ -15665,15 +16156,15 @@
     }
   ],
   "verificacao": {
-    "quando": "2026-12-23T05:31:58.204Z",
+    "quando": "2026-12-23T14:17:42.113Z",
     "por": "site/scripts/preparar.ts",
     "historias": [
       {
         "id": "cronicas-da-baluarte",
         "ok": true,
-        "bytes": 16169559,
-        "sha256": "0d9bf840bcbb2fe6db0b840cd452aa67b76ddbff3db2e80069bfd8595c91fe59",
-        "partes": 36
+        "bytes": 16466411,
+        "sha256": "8222755a9a7304d922bbbf669d76132d1ed7be9feddaa8a880be3bc5262a3a6d",
+        "partes": 37
       },
       {
         "id": "equipes-da-baluarte",
