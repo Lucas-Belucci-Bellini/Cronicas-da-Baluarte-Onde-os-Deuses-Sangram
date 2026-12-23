@@ -6,9 +6,9 @@
       "titulo": "Crônicas da Baluarte: Onde os Deuses Sangram",
       "original": "originais/Crônicas de Baluarte_ Onde os Deuses Sangram.md.md",
       "pasta": "historias/cronicas-da-baluarte",
-      "bytes": 17008053,
-      "linhas": 381426,
-      "sha256": "b471133a043480626ae28fe0d926a1bd9a843d98f51ce93a978a1cf84e045ae5",
+      "bytes": 17013870,
+      "linhas": 381552,
+      "sha256": "91038ee1a34d0d20d83134cd80915ed6094934a19e56d0f43058dc329a37ba51",
       "partes": [
         {
           "ordem": 0,
@@ -366,29 +366,29 @@
           "titulo": "Era de Ultron",
           "tipo": "texto",
           "linha_inicial": 346060,
-          "linhas": 12907,
-          "bytes": 433836,
-          "sha256": "be13eb59d4d9643c06d170f6be8a779a9c81d7def17b7f2b17e4a4b289d5f27a"
+          "linhas": 13017,
+          "bytes": 439098,
+          "sha256": "52e85a1af65bb5b48ddc4b2da8489d386a649f041fa551688ef8f4354c88f3b8"
         },
         {
           "ordem": 36,
           "arquivo": "37-guerra-civil.md",
           "titulo": "Guerra Civil",
           "tipo": "texto",
-          "linha_inicial": 358967,
-          "linhas": 8279,
-          "bytes": 305359,
-          "sha256": "0c26526cf107b0c24fad090ff2b27b82e44fc05d6bcde3296c8215891c86ff30"
+          "linha_inicial": 359077,
+          "linhas": 8285,
+          "bytes": 305637,
+          "sha256": "b70253db90422b22423559a017f9630466ba4b26371feda80e882d1f7db596e0"
         },
         {
           "ordem": 37,
           "arquivo": "38-guerra-infinita.md",
           "titulo": "Guerra Infinita",
           "tipo": "texto",
-          "linha_inicial": 367246,
-          "linhas": 14181,
-          "bytes": 494136,
-          "sha256": "e01f76d6ddad81bc5cc3eed162f6cf7e4e8ecdbc67e9f4e9401dc9d93f0d2f44"
+          "linha_inicial": 367362,
+          "linhas": 14191,
+          "bytes": 494413,
+          "sha256": "c0f0bd6d316f91feebec848de6967e93c61ebf03fa574499ddd5aac86cb52da0"
         }
       ]
     },

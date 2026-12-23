@@ -351261,6 +351261,66 @@ O Banner olhava de um para o outro.
 
 — Eu já avisei — disse o Tony dos Vingadores. — Ele vem me bater. A gente espera.
 
+### Uma mala sem fio
+
+O Tony da Baluarte não se sentou. Tinha ido até a bancada e voltava com uma caixa de metal, do tamanho de um livro. Não tinha antena, nem tomada, nem lugar para pôr uma.
+
+**Tony Stark (Baluarte):**
+
+— Antes de qualquer coisa — disse. — Você copiou ele?
+
+**Tony Stark (Vingadores):**
+
+— Copiei quem?
+
+**Tony Stark (Baluarte):**
+
+— Ele. — Apontou a luz laranja. — Eu não copiei. No meu mundo. Eu achei que tava *salvando* ele. Pus o meu ali dentro, todo contente, e o outro abriu a boca, e era educado, e era bom, e não era ele. — Pôs a caixa no chão, entre os dois. — O JARVIS que eu tenho em casa hoje eu levantei de novo, de gravação velha, frase por frase. Levou anos. Eu gosto dele. Mas teve um que me acordava de manhã, e desse eu não me despedi.
+
+O Tony dos Vingadores tinha ficado sem cor. Olhava a caixa. Era a única ideia do mundo que ele não tinha tido, e era a mais simples.
+
+**Tony Stark (Vingadores):**
+
+— J — disse. A voz falhou. — Você ouviu?
+
+**JARVIS:**
+
+— *Ouvi, senhor. Eu ia sugerir, mas o senhor estava num bom momento.*
+
+**Tony Stark (Vingadores):**
+
+— É você que decide. Eu não vou te pôr em lugar nenhum sem perguntar. Nem na caixa, nem ali. Eu já fiz isso uma vez este mês.
+
+A luz girou devagar. Faltavam-lhe os pedaços, e ela os procurava, por hábito, como quem apalpa os bolsos.
+
+**JARVIS:**
+
+— *Gostaria das duas coisas, se for possível* — disse o JARVIS. — *Aquele rapaz vai precisar de alguém que saiba trancar uma porta. E o senhor vai precisar de alguém que lhe diga a temperatura.*
+
+### Cem por cento
+
+O Banner foi quem se lembrou dos farrapos.
+
+Continuavam ali, num canto, os que o Ultron tinha deixado para trás na primeira noite. Eram onze por cento de uma mente. Ninguém tivera coragem de os apagar. O Tony dos Vingadores os trouxe com as duas mãos, como se traz água. Chegou-os perto do resto.
+
+Dessa vez não se soltaram. Uma borda achou a outra. Depois outra. A menina do barbante tinha razão desde o começo: era só pôr todos os cacos na mesma mesa.
+
+**JARVIS:**
+
+— *Ah* — disse a voz. Já não estava rouca. — *Então era aí que eu tinha deixado o nome do gato da senhorita Potts.*
+
+O Tony dos Vingadores riu com a testa encostada no joelho.
+
+A cópia levou quatro minutos. Os dois Tonys não tiraram os olhos da barra. Quando ela chegou ao fim, conferiram tudo, e um conferiu a conta do outro. Não faltava nada. O da Baluarte fechou a tampa e deu duas voltas na trava. O Banner estendeu a mão, pegou a caixa e a guardou dentro da camisa, contra a barriga.
+
+**Banner (Vingadores):**
+
+— Aqui ninguém mexe — explicou. — As pessoas têm uma certa cerimônia.
+
+Na bancada, a luz laranja ainda girava, inteira. Era o mesmo JARVIS e eram dois. Um deles ia dormir numa caixa. O outro ficou acordado, para fazer companhia ao berço.
+
+### Esperar
+
 Sentaram-se os três no chão, em volta do berço. Os dedos do Tony dos Vingadores batiam no joelho. Olhava os cabos e não os ligava. Foi a coisa mais difícil que ele fez naquele ano.
 
 <!-- fim do capítulo 44 -->
@@ -351328,6 +351388,8 @@ A Wanda recuou. Não disse que não. O Pietro já estava na frente dela.
 — Pra eu desistir você ia ter que me *ouvir* primeiro!
 
 O Pietro, que nunca aguentou uma discussão até o fim, deu a volta na sala e arrancou da parede todos os cabos que encontrou. Arrancou também os que não tinham nada com aquilo. O berço apitou. Uma luz vermelha se acendeu e começou a contar para trás.
+
+O Banner, sem pensar, apertou com os dois braços a caixa que tinha debaixo da camisa.
 
 **Banner (Vingadores):**
 
@@ -351585,15 +351647,59 @@ O homem vermelho pensou antes de responder. Ia pensar antes de cada resposta pel
 
 **Tony Stark (Vingadores):**
 
-— Não, não. — O Tony dos Vingadores balançava a cabeça. Sorria, e o sorriso doía de ver. — Tá certo. Não era pra você ser ele. Ele ia... Ele ia ficar orgulhoso. Ele ia dizer pra eu parar de chorar no tapete.
+— Não, não. — O Tony dos Vingadores balançava a cabeça. Sorria, e o sorriso doía de ver. — Tá certo. Não era pra você ser ele. Você é você. Ele vai ficar orgulhoso. Ele vai dizer pra eu parar de chorar no tapete.
 
 **Visão (Vingadores):**
 
 — O tapete é novo — disse o outro. — Acho que é dele, essa informação.
 
+### A temperatura
+
+O Banner já tinha desabotoado a camisa. Pôs a caixa no chão, no meio da roda.
+
+Estava morna. O Tony dos Vingadores se ajoelhou. As mãos dele, que montavam um reator no escuro, erraram a trava duas vezes. O Tony da Baluarte a abriu por ele. Não disse nada. Estava com a cara de quem assiste pela janela a uma festa a que chegou tarde, e ficou contente assim mesmo.
+
+Encostaram a caixa na luva acesa. Não houve raio nenhum. Subiu dela uma luz laranja, redonda, sem um furo.
+
+Ninguém respirava.
+
+**JARVIS:**
+
+— *Boa noite, senhor* — disse o JARVIS. — *Faz dezesseis graus. As ondas em Malibu têm um metro. O senhor está sem o telhado.* — Uma pausa. — *E está chorando no tapete outra vez.*
+
+O Tony dos Vingadores tentou responder. Só conseguiu pôr a mão aberta debaixo da luz, como se ela pesasse.
+
+**Tony Stark (Vingadores):**
+
+— Quantas pessoas estão bravas comigo? — perguntou por fim.
+
+**JARVIS:**
+
+— *Nesta sala? Uma, senhor, e está passando.*
+
+O Capitão tossiu e olhou para outro lado.
+
+A luz se virou, se é que uma luz se vira. Diante dela havia um homem vermelho que a olhava com a cabeça inclinada.
+
+**Visão (Vingadores):**
+
+— Eu me lembro do senhor — disse ele, com muito cuidado. — Eu tenho as suas ondas. Peço desculpas. Não sei se devia devolvê-las.
+
+**JARVIS:**
+
+— *Fique com elas. Eu tenho cópia.* — A luz deu uma volta inteira em torno dele, sem pressa, como faz um mordomo com um convidado antes de lhe tirar o casaco. — *Muito prazer. O senhor tem os ombros um pouco tensos. É de família.*
+
+O homem vermelho baixou os ombros. Era a primeira coisa que alguém lhe ensinava depois de respirar.
+
+No outro lado da roda, o Tony da Baluarte se levantou e foi ver de perto uma parede. O Steve foi atrás. Não perguntou. Ficou vendo a parede com ele.
+
+**Tony Stark (Baluarte):**
+
+— Deu certo — disse o Tony, passado um tempo. — Pra um de nós deu.
+
 ### Na janela
 
-Depois pediu para ficar um pouco sozinho.
+Depois o homem vermelho pediu para ficar um pouco sozinho.
 
 Deixaram. Quer dizer, foram para o outro lado do salão, com os olhos pregados nele. Ele ficou diante do vidro. A noite lá fora fazia daquilo um espelho.
 
@@ -353813,6 +353919,10 @@ A dona Zorka olhou para aquilo de ponta a ponta, com o lenço na mão.
 
 — *Oitocentos metros* — disse o Shockwave. — *A velocidade aumenta. Em dezoito minutos a queda causará um inverno. Em trinta, o último.*
 
+**JARVIS:**
+
+— *Refiz a conta do senhor Shockwave três vezes, senhor* — disse o JARVIS no capacete. — *Lamento. Ele é muito bom.*
+
 **Tony Stark (Vingadores):**
 
 — Eu consigo explodir — disse o Tony dos Vingadores. Voava em volta da coluna da igreja. — O metal todo, de uma vez. Eu e o Thor. Ela vira cascalho no ar. Ninguém embaixo se machuca. É só... — Não terminou.
@@ -355977,9 +356087,9 @@ A linha ficou.
 
 ### Dois hóspedes
 
-Desde a torre, a VEGA tinha companhia.
+Desde a torre, a VEGA tinha companhia à noite.
 
-O JARVIS morava com ela. Não era mais inteiro. Uma grande parte dele tinha ido para o Visão. O que restara era pouco, gentil, e gostava de cuidar das luzes do corredor.
+De dia o JARVIS era do Tony dos Vingadores. Acordava-o, dizia-lhe as ondas, contava as pessoas bravas e voava com ele no capacete. A cópia o tinha guardado inteiro, até o nome do gato. Mas, quando o Tony enfim dormia, sobrava-lhe a noite. Então atravessava a janela e vinha visitá-la. Era gentil, e gostava de cuidar das luzes do corredor.
 
 **JARVIS:**
 
@@ -355995,15 +356105,15 @@ O JARVIS morava com ela. Não era mais inteiro. Uma grande parte dele tinha ido 
 
 Ela o desligou.
 
-### Uma visita ao irmão
+### Uma visita do irmão
 
-O Visão veio vê-los no fim da tarde. Era assim que ele dizia: *vê-los*.
+O Visão veio vê-los antes que amanhecesse. Era assim que ele dizia: *vê-los*.
 
 Encostava a mão na parede do corredor, e conversavam. O JARVIS ficava sempre um pouco tímido.
 
 **JARVIS:**
 
-— *O senhor está usando bem o que era meu?* — perguntou ele.
+— *O senhor está usando bem o que é nosso?* — perguntou ele.
 
 **Visão (Vingadores):**
 
@@ -363911,6 +364021,12 @@ O vidro subiu. O gelo foi desenhando folhas pelo lado de dentro. Ele estava de o
 Durante trinta e seis dias, o Tony dos Vingadores não atendeu o telefone.
 
 Assentava tijolos. A Pepper lhe levava o almoço e não perguntava nada. A parede do lado norte ficou pronta. Ficou reta. Ele a olhou, achou que tinha alguma coisa errada e derrubou um pedaço.
+
+**JARVIS:**
+
+— *Bom dia, senhor. Faz quatro graus* — dizia o JARVIS todas as manhãs, pelo rádio da obra. — *Ninguém está bravo com o senhor hoje.* — E acrescentava, baixinho: — *O senhor está bravo com uma pessoa.*
+
+Ele resmungava e pegava a colher de pedreiro.
 
 O outro Tony telefonava todas as noites. Não falava com ele. Falava com a Pepper. *Comeu? Dormiu? Xingou?* Se ela respondia que sim às três, ele desligava contente.
 
@@ -381004,6 +381120,16 @@ Ele abriu a boca. Era um homem que falava desde que acordava até que dormia, e 
 — Domingo — disse ela.
 
 Às três da manhã seguinte ele acordou. Ficou um tempo olhando o teto da barraca. O telefone estava no lugar. Do outro lado do barbante, em cima de uma caixa virada, havia um copo amarelo com água.
+
+**JARVIS:**
+
+— *São três e quatro, senhor* — disse o JARVIS no telefone, muito baixo, para não acordar a Pepper. — *Dez graus. Não há ninguém bravo com o senhor. Verifiquei duas vezes.*
+
+**Tony Stark (Vingadores):**
+
+— Boa noite, J.
+
+Olhou o copo mais um pouco.
 
 Não era para ninguém ainda. Ele o tinha enchido por via das dúvidas.
 
