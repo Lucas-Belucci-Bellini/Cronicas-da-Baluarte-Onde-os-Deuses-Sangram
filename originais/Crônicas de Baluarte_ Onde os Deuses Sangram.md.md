@@ -350219,7 +350219,7 @@ O Aizawa estava encostado na geladeira, de olhos fechados. Abriu um.
 
 **Aizawa:**
 
-— Rua, ônibus, ponte, gente — disse o professor, contando nos dedos. — Se um de vocês cair, eles pegam também. No Ultron ninguém encosta. Se ele encostar em alguém, eu tiro todo mundo. — Virou a cabeça para a escada. — A palavra.
+— Rua, ônibus, ponte, gente — disse o professor, contando nos dedos. — Se um de vocês cair, eles pegam também. No Ultron ninguém encosta. Só tem uma exceção: se ele estiver segurando uma pessoa. Aí vocês tiram a pessoa da mão dele, do jeito que der. E ninguém vai sozinho. — Virou a cabeça para a escada, e o olho parou no Bakugo. — A palavra.
 
 **Midoriya:**
 
@@ -350659,11 +350659,103 @@ Pousou de joelhos. O Ultron piscou.
 
 — Quatrocentos metros — disse o Capitão, sem fôlego. — Onde é que a gente estava?
 
+### Do jeito que der
+
+Lutaram mais uma quadra. O Ultron tinha aprendido. Deixou que o Capitão batesse, segurou-lhe os dois pulsos com uma mão só e, com a outra, apontou para o lado.
+
+No lado ia o ônibus da excursão. Quarenta rostos no vidro.
+
+**Ultron:**
+
+— Escolhe — disse. — O seu braço ou a janela deles.
+
+O Midoriya corria no parapeito do viaduto, com o caderno na mão. Parou de falar no meio de uma palavra.
+
+*Se ele estiver segurando uma pessoa.*
+
+Largou o caderno.
+
+**Midoriya:**
+
+— *Kacchan!* — gritou.
+
+**Bakugo:**
+
+— *EU JÁ VI!* — berrou uma voz, de cima.
+
+O Bakugo pulou de um telhado de cinco andares. Vinha de cabeça para baixo, com as mãos para trás, e cada palma cuspia fogo. Deu duas voltas no ar para pegar velocidade.
+
+**Bakugo:**
+
+— *SOLTA O VELHO, LATA!*
+
+A explosão pegou o Ultron em cheio no lado da cabeça. O braço que apontava para o ônibus foi parar em cima, e o tiro furou uma nuvem. Ele se virou para ver o que o tinha atingido. Era o que o Bakugo queria.
+
+Pelo outro lado vinha o Midoriya. Uns raios verdes lhe corriam pelas pernas. Pulou do parapeito, girou no ar e acertou com o calcanhar o pulso que prendia o Capitão. Ouviu-se um estalo de ferro. Os dedos se abriram, um por um.
+
+**Midoriya:**
+
+— Capitão, *sai*!
+
+O Capitão rolou para trás. O Ultron deu um passo atrás dele e não conseguiu dar o segundo. Olhou para baixo. Tinha gelo até o joelho.
+
+Na frente do caminhão, deslizando de costas numa pista branca que ele mesmo ia fazendo, estava o Todoroki.
+
+**Todoroki:**
+
+— Frio primeiro — disse, muito calmo, e o gelo subiu até o peito. Depois levantou a outra mão, a esquerda. — Agora quente.
+
+O fogo passou por cima do gelo. O melhor metal do mundo encolheu, esticou e fez um barulho que ninguém ali esqueceu. Fez *crec*.
+
+Uma racha fina tinha aparecido no peito do Ultron, do ombro até o meio.
+
+**Midoriya:**
+
+— *Rachou!* — gritou o Midoriya. — No meio! Os dois juntos!
+
+**Bakugo:**
+
+— Não me dá ordem, Deku!
+
+Foram os dois juntos. O punho e a explosão chegaram ao mesmo tempo, no mesmo lugar, como se tivessem treinado aquilo a vida inteira. De certo modo tinham.
+
+O Ultron foi arrastado pelo teto do caminhão de ponta a ponta e ficou pendurado na beirada, por uma mão.
+
+Houve um segundo de silêncio.
+
+**Ultron:**
+
+— Isso *doeu* — disse ele, espantado. Passou o dedo na racha. Olhou os três, o de cabelo verde, o de cara de raiva, o de duas cores. — Quem ensinou vocês a fazer isso?
+
+**Midoriya:**
+
+— A gente era ruim nisso — respondeu o Midoriya, sem fôlego. — Demorou dez anos.
+
+Não houve segunda vez. O Ultron subiu, e agora sabia que eles existiam. Abriu a mão, e uma onda azul varreu o teto. Pegou os três de uma vez. O Bakugo foi cair num telhado, o Todoroki, numa montanha de neve que fez às pressas, e o Midoriya, em cima do ônibus da excursão, de costas, com um corte na sobrancelha.
+
+Lá embaixo, quarenta crianças bateram palmas no vidro.
+
+**Sero:**
+
+— Você tá bem? — perguntou o Sero, ainda pendurado na porta.
+
+**Midoriya:**
+
+— Ele soltou o Capitão? — perguntou o Midoriya.
+
+**Sero:**
+
+— Soltou.
+
+**Midoriya:**
+
+— Então tô — disse ele, e procurou o caderno.
+
 ### O escudo
 
 O Capitão tinha perdido o escudo. Rolava pela avenida, de pé, como uma moeda.
 
-A Natasha inclinou a moto até quase tocar o chão e o pegou sem diminuir. Foi bonito. O Bakugo, que corria no telhado, esqueceu-se de gritar durante dois segundos.
+A Natasha inclinou a moto até quase tocar o chão e o pegou sem diminuir. Foi bonito. O Bakugo, que tinha se levantado e já corria de novo pelos telhados, esqueceu-se de gritar durante dois segundos.
 
 **Natasha:**
 
@@ -350725,13 +350817,19 @@ Ele olhou para os dois por mais um momento. Se pudesse chorar, pensou a Wanda, c
 
 Virou a cabeça e atirou na cabine do maquinista. Saiu pelo teto.
 
+Lá em cima alguém o esperava. Ouviram-se três explosões seguidas, um palavrão em japonês e o barulho de uma coisa pesada que ia embora voando mais depressa do que tinha planejado.
+
 ### Pela janela
 
 O Capitão se levantou devagar, com a mão nas costelas. Os três se olharam. Da última vez que tinham estado tão perto, num navio, ela lhe tinha mostrado um baile vazio.
 
 Ninguém teve tempo de escolher o que dizer. As janelas do lado esquerdo se abriram todas ao mesmo tempo, e começou a entrar gente de colete amarelo.
 
-Entrou o Midoriya, com o caderno nos dentes. Entrou o Sero, balançando numa fita, com o Mineta agarrado nas costas. Entraram o Kirishima, a Asui e o Shoji, que trazia a Yaoyorozu debaixo de um braço e a Jiro debaixo do outro. O último foi o Bakugo. Entrou de pé.
+Entrou o Midoriya, com sangue na sobrancelha e o caderno nos dentes. Entrou o Sero, balançando numa fita, com o Mineta agarrado nas costas. Entraram o Kirishima, a Asui e o Shoji, que trazia a Yaoyorozu debaixo de um braço e a Jiro debaixo do outro. O último foi o Bakugo. Veio do teto, com fumaça nas mãos, e entrou de pé.
+
+**Bakugo:**
+
+— Fugiu — anunciou, indignado. — A lata *fugiu*.
 
 O Pietro tinha se posto diante da irmã, com os punhos fechados. Conhecia aqueles coletes. Tinha visto na televisão o que eles tinham feito na cidade do sul, depois do que a Wanda fizera.
 
@@ -350886,6 +350984,44 @@ Na calçada, o Pietro estava dobrado, com as mãos nos joelhos, ao lado do rapaz
 **Iida:**
 
 — Tenya Iida, turma 1-A — disse o outro, curvando-se. — O senhor não olhou para os dois lados antes de atravessar.
+
+### Três na calçada
+
+O Aizawa tinha posto três deles em fila, encostados num muro.
+
+**Aizawa:**
+
+— Eu disse que ninguém encostava nele — falou.
+
+**Bakugo:**
+
+— Ele tava segurando uma pessoa — respondeu o Bakugo, olhando para o outro lado. — Exceção.
+
+**Todoroki:**
+
+— E ninguém foi sozinho — acrescentou o Todoroki.
+
+O Midoriya não disse nada. Apertava um lenço na sobrancelha. Esperava.
+
+O professor olhou para os três durante muito tempo. Tinha visto do alto de um poste. Tinha posto a mão no cachecol e não chegara a tempo.
+
+**Aizawa:**
+
+— O golpe de vocês dois saiu junto — disse por fim. — No primeiro dia de aula, um tentou explodir o outro.
+
+**Bakugo:**
+
+— Foi coincidência.
+
+**Midoriya:**
+
+— Não foi — disse o Midoriya.
+
+**Aizawa:**
+
+— Uma racha no peito dele. O Capitão inteiro. Um ônibus inteiro. — O Aizawa puxou o lenço da mão do Midoriya e o apertou direito, no lugar certo. — Estão de castigo. Os três. Amanhã. Hoje, bom trabalho.
+
+Virou as costas antes que lhe vissem a cara.
 
 O Capitão estava sentado no para-choque do trem. A Yaoyorozu, enfim, lhe enfaixava as costelas. Via dali a moça de vermelho, que descia do teto pela mão de uma menina verde de enjoo, e o irmão dela, que discutia com um rapaz de óculos sobre faixas de pedestre.
 
@@ -352305,7 +352441,7 @@ Ela achava que era por solidão. Ele nunca teria aceitado a palavra.
 
 — Um pouco.
 
-Ele se virou. O rosto tremia. Então o peito dele se abriu, e de dentro saiu um maior, com os ombros mais largos e os olhos mais fundos, que empurrou o antigo para o lado como quem joga fora um casaco. A Natasha não recuou. Sentiu o frio do metal na ponta do nariz.
+Ele se virou. O rosto tremia. No peito ainda tinha a racha que três meninos lhe tinham feito em Seul. Passava o dedo nela sem perceber. Então ela se abriu de cima a baixo, e de dentro saiu um maior, com os ombros mais largos e os olhos mais fundos, que empurrou o antigo para o lado como quem joga fora um casaco. A Natasha não recuou. Sentiu o frio do metal na ponta do nariz.
 
 **Ultron:**
 
