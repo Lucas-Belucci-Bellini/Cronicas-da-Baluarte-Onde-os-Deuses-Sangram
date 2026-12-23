@@ -776,7 +776,7 @@ Foi só o que disse. Ouviu, do lado de lá, um banco que se arrastava, e uma res
 
 — Ainda não.
 
-O nosso demorou a responder. Quando falou, tinha a voz de quem passou a vida inteira correndo atrás de um ônibus e, uma vez, chega no ponto antes dele.
+O Tony da Baluarte demorou a responder. Quando falou, tinha a voz de quem passou a vida inteira correndo atrás de um ônibus e, uma vez, chega no ponto antes dele.
 
 **Tony Stark (Baluarte):**
 
@@ -810,7 +810,7 @@ O Tony da Baluarte saiu da luz verde com um pé de sapato na mão. O Steve da Ba
 
 ### O combinado
 
-O daqui estava de pé, no meio da sala, de braços cruzados.
+O Tony dos Vingadores estava de pé, no meio da sala, de braços cruzados.
 
 **Tony Stark (Vingadores):**
 
@@ -842,9 +842,9 @@ Ouvia-se o Wong respirar.
 
 **Tony Stark (Baluarte):**
 
-— A gente desfez — disse ele. — Cinco anos depois. Custou o que custou. E aí eu venho parar aqui, e tem o Pietro, e a mesa, e a cidade desce inteira. E eu pensei: *se eu falar, eles vão viver cinco anos olhando pro céu*. Eu vivi seis olhando pro céu, e o que eu fiz foi um robô que quis matar todo mundo. — Virou-se para o daqui. — O medo é que faz a besteira. Não é o cara. O cara só chega depois e aproveita. Eu não queria te dar o meu medo. Eu queria te dar um telefone.
+— A gente desfez — disse ele. — Cinco anos depois. Custou o que custou. E aí eu venho parar aqui, e tem o Pietro, e a mesa, e a cidade desce inteira. E eu pensei: *se eu falar, eles vão viver cinco anos olhando pro céu*. Eu vivi seis olhando pro céu, e o que eu fiz foi um robô que quis matar todo mundo. — Virou-se para o Tony dos Vingadores. — O medo é que faz a besteira. Não é o cara. O cara só chega depois e aproveita. Eu não queria te dar o meu medo. Eu queria te dar um telefone.
 
-O daqui não descruzou os braços. O maxilar se movia.
+O Tony dos Vingadores não descruzou os braços. O maxilar se movia.
 
 **Tony Stark (Vingadores):**
 
@@ -948,19 +948,19 @@ O Slayer tinha posto a mão no batente. Olhava para cima. Os ombros haviam mudad
 
 Alguém gritou, na esquina. Depois outra pessoa. Era um grito com uma pergunta dentro. As xícaras começaram a andar sozinhas em direção à beira da mesa.
 
-O Tony dos Vingadores ficou de pé. Tocou duas vezes no círculo que tinha no peito. Do outro lado da sala, o nosso fez o mesmo gesto, ao mesmo tempo, com a mesma mão.
+O Tony dos Vingadores ficou de pé. Tocou duas vezes no círculo que tinha no peito. Do outro lado da sala, o Tony da Baluarte fez o mesmo gesto, ao mesmo tempo, com a mesma mão.
 
 Os dois se viram fazendo aquilo.
 
 **Tony Stark (Vingadores):**
 
-— No teu, quantos vocês eram, nesta hora? — perguntou o daqui.
+— No teu, quantos vocês eram, nesta hora? — perguntou o Tony dos Vingadores.
 
 **Tony Stark (Baluarte):**
 
-— Quatro — disse o nosso. — E o Banner não virava.
+— Quatro — disse o Tony da Baluarte. — E o Banner não virava.
 
-O daqui olhou em volta. Estavam ali os dois, o Steve, o mago, o bibliotecário, o homem do cobertor. Estava o grandão, que já tinha aberto a porta da rua e a segurava para que os outros passassem. No bolso, o telefone cinzento ainda guardava o calor da mão.
+O Tony dos Vingadores olhou em volta. Estavam ali os dois, o Steve, o mago, o bibliotecário, o homem do cobertor. Estava o grandão, que já tinha aberto a porta da rua e a segurava para que os outros passassem. No bolso, o telefone cinzento ainda guardava o calor da mão.
 
 **Tony Stark (Vingadores):**
 
@@ -1044,7 +1044,7 @@ Os dois Tonys se entreolharam.
 
 **Tony Stark (Baluarte):**
 
-— Onde? — perguntou o nosso.
+— Onde? — perguntou o Tony da Baluarte.
 
 **Shockwave:**
 
@@ -1360,7 +1360,7 @@ O grande rugiu uma coisa que não chegava a ser uma palavra.
 
 — *Restam onze pessoas* — disse a VEGA. — *Nove. O jovem Iida está correndo. Seis.* — Uma pausa. — *Peço quarenta segundos.*
 
-O Steve olhou o Tony. O Tony da Baluarte olhou o daqui. O daqui tornou a pôr as mãos nos bolsos e deu dois passos à frente, com um sorriso de vendedor de carros.
+O Steve olhou o Tony. O Tony da Baluarte olhou o Tony dos Vingadores. O Tony dos Vingadores tornou a pôr as mãos nos bolsos e deu dois passos à frente, com um sorriso de vendedor de carros.
 
 **Tony Stark (Vingadores):**
 
@@ -1562,11 +1562,11 @@ Isso acontecia com ele. Tinha arrancado, com os dentes, um pedaço da própria c
 
 **Tony Stark (Vingadores):**
 
-— Tem dois de nós, grandão! — gritava o daqui, de cima de um arco de pedra. — É muito confuso, eu sei!
+— Tem dois de nós, grandão! — gritava o Tony dos Vingadores, de cima de um arco de pedra. — É muito confuso, eu sei!
 
 **Tony Stark (Baluarte):**
 
-— Cuidado com o *arco*! — gritava o nosso. — No meu eu quebrei o arco!
+— Cuidado com o *arco*! — gritava o Tony da Baluarte. — No meu eu quebrei o arco!
 
 O martelo passou. O arco ficou com um pedaço a menos.
 
@@ -1680,13 +1680,13 @@ Achou-a. Tinha o tamanho de um poste. Abraçou-a, apoiou os pés, puxou. Estalou
 
 — Consegui! — disse ele. — Senhor Stark, eu consegui! Eu... — Parou. — Que engraçado. Eu esqueci como é que faz pra respirar.
 
-Lá embaixo, o Tony dos Vingadores já tinha as pernas dobradas para voar. O nosso o segurou pelo braço.
+Lá embaixo, o Tony dos Vingadores já tinha as pernas dobradas para voar. O Tony da Baluarte o segurou pelo braço.
 
 **Tony Stark (Baluarte):**
 
 — Não dá tempo — disse. Estava muito branco. Falava depressa. — Você não chega. Eu também não cheguei. Tem uma caixa, não tem? Na base. Você fez. Você falou que não ia fazer, e fez. Manda a caixa. *Manda agora.*
 
-O daqui não perguntou como ele sabia.
+O Tony dos Vingadores não perguntou como ele sabia.
 
 ### Vermelho e dourado
 
@@ -4318,6 +4318,28 @@ A *Infinity* esperava em cima da horta, muito alta, para não assustar as couves
 
 — Eu sei. Eu liguei. Mandaram um abraço.
 
+A Natasha tinha aberto um mapa em cima de um barril. Fizera três colunas. Um jato iria na frente, outro uma hora depois, e a carga por último.
+
+**Natasha:**
+
+— Assim, se pegarem um, não pegam todos — explicou.
+
+O Slayer olhou as três colunas. Pegou o lápis com dois dedos. Riscou duas.
+
+**Slayer:**
+
+— Cabe todo mundo na nave — disse. — Eu levo. Vai todo mundo junto.
+
+**Natasha:**
+
+— É um alvo só.
+
+**Slayer:**
+
+— É — disse ele. — E eu tô nele.
+
+Ela dobrou o mapa.
+
 ### A mesa vazia
 
 O Capitão tinha ficado para trás. Lavava o último prato.
@@ -4332,7 +4354,7 @@ O outro Steve o achou ali. Encostou-se na geladeira. Estava com a folha à altur
 
 — Tô — disse o Capitão. Enxaguou. — Eu tava pensando na última vez que a gente saiu daqui assim. Eu não sabia de nada. Agora eu sei o que acontece quando a gente perde. O Tony me contou. Metade. — Olhou a mesa comprida, com as cadeiras todas fora do lugar. — Eu fico olhando pras cadeiras.
 
-O nosso não tentou consolá-lo. Fora ele que vivera naquela mesa, pela metade, cinco anos.
+O Steve da Baluarte não tentou consolá-lo. Fora ele que vivera naquela mesa, pela metade, cinco anos.
 
 **Steve Rogers (Baluarte):**
 
@@ -5296,7 +5318,29 @@ O M'Baku começou a rir. O riso rolou montanha abaixo, e alguma neve com ele.
 
 **M'Baku:**
 
-— Eu precisei de nove para convencer a minha — disse. — Está bem. Mas nós ficamos na frente. E ninguém vai cantar.
+— Eu precisei de nove para convencer a minha — disse. — Está bem. E eles vêm em quê?
+
+**T'Challa:**
+
+— Numa nave. Todos numa só. — O rei escolhia as palavras. — É maior do que esta varanda.
+
+**M'Baku:**
+
+— Quanto maior?
+
+O T'Challa não respondeu. Olhou a montanha, de baixo até em cima.
+
+**M'Baku:**
+
+— *Ah* — disse o M'Baku. Mastigou. — E você vai abrir o escudo para isso.
+
+**T'Challa:**
+
+— Vou.
+
+**M'Baku:**
+
+— Seu pai não abria o escudo nem para um pombo. — Jogou a casca na neve. — Que entrem pelo norte, então, por cima da minha casa, para eu ver. E que passem devagar. O meu filho dorme a esta hora. Mas nós ficamos na frente. E ninguém vai cantar.
 
 Cantaram, é claro. Mas isso foi depois.
 
@@ -5376,7 +5420,7 @@ Do alforje do rei, sem uma palavra, a Ayo tirou uma laranja.
 
 — Cadê a cidade? — perguntou o Banner.
 
-Voavam direto para uma montanha. Era verde, espessa, e crescia depressa.
+A *Infinity* voava direto para uma montanha. Era verde, espessa, e crescia depressa.
 
 **Capitão América (Vingadores):**
 
@@ -5390,9 +5434,71 @@ Voavam direto para uma montanha. Era verde, espessa, e crescia depressa.
 
 — Confie, doutor — disse o Price. Também tinha fechado os olhos.
 
-Houve um estalo suave, como o de uma bolha. E a cidade estava lá.
+Houve um estalo suave, como o de uma bolha. A montanha sumiu. E a cidade estava lá, embaixo de um vidro azul.
 
 Alguns já a conheciam. Os outros correram para as janelas. Havia torres que pareciam cestos, trens que voavam sem ruído, um rio com bandeiras. A Yaoyorozu chorava, dizendo que era por causa da *engenharia*. O Kaminari achou que tinha visto um rinoceronte com sela. Tinha visto.
+
+### A porta do norte
+
+A *Infinity* parou diante do escudo.
+
+Podia ter parado mais perto. O Slayer estava em pé na ponte, atrás do vidro, e tinha pedido que não.
+
+**VEGA:**
+
+— *Bom dia* — disse a VEGA pelo rádio. — *Somos a* Infinity*. Trazemos muita gente, cento e vinte tanques, onze panelas e um cachorro. Pedimos licença para entrar.*
+
+Do outro lado houve um barulho de papéis.
+
+**Guarda:**
+
+— *Majestade* — disse uma voz miúda. — *Tem uma cidade parada na porta.*
+
+**T'Challa:**
+
+— *Eu sei* — disse a voz do rei. — *Abra.*
+
+**Guarda:**
+
+— *Quanto, majestade? O portão do norte é para caça. Passa um de cada vez. Isso aí não... Isso aí tem* sobrenome*.*
+
+**T'Challa:**
+
+— *Abra tudo.*
+
+Durante muitos séculos aquela parede só se tinha aberto uma fresta de cada vez, e para gente da casa. Agora correu nela um risco branco, de baixo para cima. As duas bordas se afastaram, como uma cortina. Afastaram-se mais. A meio caminho, emperraram.
+
+**Guarda:**
+
+— *A do norte emperra* — confessou a voz miúda. — *Desculpa. Nunca ninguém tinha pedido tudo.*
+
+Ouviu-se uma pancada. A cortina tremeu e acabou de abrir.
+
+A nave entrou devagar. Sobravam uns palmos de cada lado. Na ponte ninguém respirava, como se encolher a barriga ajudasse. Passaram por cima de umas varandas de madeira penduradas na neve. Numa delas havia um homem enorme, com uma criança adormecida no colo. Tinha a boca aberta e uma laranja esquecida na mão.
+
+A sombra da *Infinity* desceu pela encosta e chegou às primeiras ruas. As pessoas saíam das casas e olhavam para cima. Uma mulher tinha acabado de estender a roupa.
+
+**Slayer:**
+
+— VEGA — disse o Slayer. — Tá tapando o sol dela.
+
+**VEGA:**
+
+— *Já vi. Há umas minas velhas ao norte, atrás da cidade. Não mora ninguém, e o sol passa por nós ao meio-dia.*
+
+**Slayer:**
+
+— Pergunta se pode.
+
+Perguntou-se. Podia. A nave foi parar em cima do planalto das minas, bem quieta, como um boi que se deita. Atrás dela a cortina azul se fechou, com um solavanco no fim.
+
+**Okoye:**
+
+— Nunca entrou aqui nada desse tamanho — disse a Okoye, na pista, sem tirar os olhos do céu.
+
+**T'Challa:**
+
+— Não — disse o T'Challa. — E bateu antes.
 
 ### Etiqueta
 
@@ -5833,6 +5939,38 @@ A Okoye olhou o Price.
 **Price:**
 
 — Ele faz isso — disse o Price. — A gente se acostuma. A gente nunca se acostuma.
+
+### Aquilo ali
+
+A Okoye se levantou e apontou com a lança para a janela. Atrás dos telhados, em cima das minas, a *Infinity* ocupava um pedaço do céu.
+
+**Okoye:**
+
+— E aquilo? — perguntou. — Onde é que eu ponho no mapa?
+
+O Price olhou em volta. Não havia pedrinha que servisse. Pôs o chapéu.
+
+**Price:**
+
+— Ela fica atrás das casas — disse ele. — É teto, é hospital e é artilharia. Tem cento e vinte tanques no convés. A moça que manda neles fez isso em Sokovia e não quebrou uma telha.
+
+**Lydianne:**
+
+— Quebrei uma — disse a Lydianne da porta. Tinha graxa até o cotovelo. — Eu mandei outra pra dona. — Agachou-se junto da areia e mediu com a mão aberta, da nave até o campo. — Dá. Passa por cima da cidade e cai lá na frente. Mas só lá na *frente*, general. Se eles chegarem na linha, eu paro. Eu não atiro em cima de amigo e não atiro em cima de telhado.
+
+**Okoye:**
+
+— E os canhões grandes? — A Okoye tinha contado as bocas no casco. — Os que não são tanques.
+
+**Shockwave:**
+
+— Queimam argent — disse o Shockwave no colar dela. — Estou refazendo umas contas a esse respeito. Até que eu termine, ficam frios. Peço que não insista. Não gosto do resultado.
+
+A Okoye tirou o chapéu da cabeça do Price e o pousou na areia, ao norte.
+
+**Okoye:**
+
+— Pronto — disse. — Tem até aba.
 
 ### Uma conversa entre profissionais
 
@@ -6952,7 +7090,7 @@ Desceu a escada de dois em dois degraus. Atravessou o pátio com a capa atrás, 
 
 **Strange:**
 
-— *Ele!* — E apontou o daqui.
+— *Ele!* — E apontou o Tony dos Vingadores.
 
 Todos tinham parado de comer. O Strange chegou ao fim da mesa. Ali havia uma cadeira vazia e, ao lado dela, um homem que descascava batatas com uma faca pequena demais.
 
@@ -7178,7 +7316,7 @@ Fazia sentido. O Rhodes concordava com a cabeça. O T'Challa ouvia, imóvel.
 
 ### Dois homens de barba
 
-Os Tonys se olharam. Não combinaram nada. O nosso largou a xícara.
+Os Tonys se olharam. Não combinaram nada. O Tony da Baluarte largou a xícara.
 
 **Tony Stark (Baluarte):**
 
@@ -7186,7 +7324,7 @@ Os Tonys se olharam. Não combinaram nada. O nosso largou a xícara.
 
 **Tony Stark (Vingadores):**
 
-— E ele passou por um e depois pelo outro — disse o daqui.
+— E ele passou por um e depois pelo outro — disse o Tony dos Vingadores.
 
 **Tony Stark (Baluarte):**
 
@@ -7194,7 +7332,7 @@ Os Tonys se olharam. Não combinaram nada. O nosso largou a xícara.
 
 **Tony Stark (Vingadores):**
 
-— Como quem bate de porta em porta. — O daqui se levantou. Andava. — Tá todo mundo pensando: *não ponha os ovos na mesma cesta*. É um ditado ótimo. Pra *ovo*. A gente não é ovo. A gente é a galinha.
+— Como quem bate de porta em porta. — O Tony dos Vingadores se levantou. Andava. — Tá todo mundo pensando: *não ponha os ovos na mesma cesta*. É um ditado ótimo. Pra *ovo*. A gente não é ovo. A gente é a galinha.
 
 Ninguém respondeu.
 
@@ -7594,7 +7732,7 @@ A VEGA hesitou. Havia uma regra. Quem sabe conta.
 
 Às cinco da tarde não havia mais nada a fazer.
 
-Isso era o pior. Todos os pães tinham sido entregues. Todos os abrigos estavam varridos. O Price verificava pela oitava vez uma lista de sete itens. Sem que ninguém combinasse, foram subindo a colina e se sentando na grama. Dali se via o campo, a floresta, o rio, a cidade às costas.
+Isso era o pior. Todos os pães tinham sido entregues. Todos os abrigos estavam varridos. O Price verificava pela oitava vez uma lista de sete itens. Sem que ninguém combinasse, foram subindo a colina e se sentando na grama. Dali se via o campo, a floresta, o rio, a cidade às costas e, por cima dela, a *Infinity*, tão quieta que os pássaros já tinham feito uso do convés.
 
 O sol estava imenso. Havia uma nuvem só. Tinha a forma de um sapato.
 
@@ -7854,7 +7992,7 @@ Lá dentro alguém começou a cantar baixinho. Outra voz entrou. Em pouco tempo 
 
 Já ninguém sentia as mãos. A Shuri trabalhava com as duas. O Banner lhe passava os fios, a Yaoyorozu os recebia do outro lado. Tinham parado de falar. Moviam-se como três pessoas que lavam louça juntas há anos.
 
-Na bancada, dentro de uma cúpula de vidro, havia um objeto redondo, do tamanho de uma ameixa. Era o núcleo novo. Levara uma semana de projeto e uma noite de brigas. O Tony dos Vingadores tinha feito a casca, o nosso o miolo. A VEGA lhe dera um canto da própria memória. O Kaminari, sem saber bem para quê, tinha encostado o dedo, a pedido, e lhe dado a primeira faísca.
+Na bancada, dentro de uma cúpula de vidro, havia um objeto redondo, do tamanho de uma ameixa. Era o núcleo novo. Levara uma semana de projeto e uma noite de brigas. O Tony dos Vingadores tinha feito a casca, o Tony da Baluarte o miolo. A VEGA lhe dera um canto da própria memória. O Kaminari, sem saber bem para quê, tinha encostado o dedo, a pedido, e lhe dado a primeira faísca.
 
 Não brilhava ainda.
 
@@ -8454,6 +8592,10 @@ Vinham seis. Eram pretas e compridas, em forma de cunha, e caíam de ponta. A pr
 
 — Ninguém dispara! — gritou a Okoye. — Essas são ocas!
 
+**Lydianne:**
+
+— *KILO, mão no colo!* — repetiu a Lydianne no convés. — *É isca! Não gasta!*
+
 A segunda se partiu. A terceira. Pedaços em brasa escorriam pelo escudo e caíam na floresta, do lado de fora. Ninguém tinha gastado uma bala.
 
 As outras três não caíram na cúpula. Enterraram-se em volta, na terra, uma após outra, com um tremor que se sentiu nos dentes. Ficaram ali, em pé, soltando fumaça, como três facas num bolo.
@@ -8686,7 +8828,11 @@ O capim tremia. Do outro lado, contra o vidro azul, o granizo tinha parado um in
 
 — *Portão. Tenho comigo onze rinocerontes. Fizemos amizade.*
 
-Um por um. Não ocupavam uma linha. Tinham visto o mapa da Okoye e se metido nos intervalos, onde duas companhias não se encostavam bem, onde o terreno descia, onde um homem se cansaria primeiro. Era o modo deles. Quando um exército é um muro, eles são a argamassa.
+**Lydianne:**
+
+— *Convés da* Infinity — disse a Lydianne. — *Cento e vinte canos por cima da cidade. Quem for alto, abaixa a cabeça.*
+
+Um por um. Tirando a nave, não ocupavam uma linha. Tinham visto o mapa da Okoye e se metido nos intervalos, onde duas companhias não se encostavam bem, onde o terreno descia, onde um homem se cansaria primeiro. Era o modo deles. Quando um exército é um muro, eles são a argamassa.
 
 ### Regras de luta
 
@@ -8946,6 +9092,12 @@ Fez-se um silêncio na linha. Todos viam o mesmo mapa. A cúpula era redonda, e 
 
 — *No rio estou eu* — disse o Kratos. — *Aqui passam cem. Não passam mil.*
 
+**Lydianne:**
+
+— *Eu alcanço atrás* — disse a Lydianne. — *Alcanço todas. Mas ali elas já vão estar nos telhados, general. Se eu atirar, quem derruba as casas sou eu.*
+
+Ninguém lhe pediu que atirasse.
+
 O T'Challa olhava para a frente. As feras que restavam ali já não eram quarenta estádios. Eram vinte. As outras corriam em volta, encostadas no vidro, procurando a cidade pelo cheiro.
 
 Pensou no padeiro. *Vou estar entre eles e a floresta.*
@@ -8964,7 +9116,7 @@ O Capitão se virou para ele.
 
 **T'Challa:**
 
-— Um pedaço. Na nossa frente. — Falava depressa, mas sem alarme. — Elas não pensam. Vão por onde dá. Se houver um buraco, virão todas para o buraco.
+— Um pedaço. Na nossa frente. — Falava depressa, mas sem alarme. — Elas não pensam. Vão por onde dá. Se houver um buraco, virão todas para o buraco. E o buraco fica longe dos telhados.
 
 **M'Baku:**
 
@@ -9082,6 +9234,24 @@ O Capitão estava a um braço dele. Tinha as faces vermelhas. O xale lhe voava d
 
 Bateram na onda no mesmo passo.
 
+### Por cima
+
+Então o céu, às costas deles, rugiu.
+
+Foram cento e vinte tiros quase ao mesmo tempo. Saíram de cima das minas, passaram muito alto pelos trens e pelas torres e passaram pela linha com um som de lençol rasgado. Caíram lá adiante, na boca da porta, onde as feras vinham tão juntas que não se via o chão. A terra se levantou em leque. Por uns segundos não entrou nada.
+
+**M'Baku:**
+
+— *Isso é nosso?* — gritou o M'Baku, correndo, com as mãos na cabeça.
+
+**Okoye:**
+
+— É a visita! — gritou a Okoye.
+
+**Lydianne:**
+
+— *Um dedo para a frente!* — dizia a Lydianne no rádio. — *Lindo! De novo! Só o fundo, só o fundo! O pessoal da casa tá no raso!*
+
 ### No meio
 
 Depois disso, ninguém viu a batalha inteira. Cada um viu a sua.
@@ -9156,7 +9326,7 @@ A poucos metros dali, dois outros faziam os mesmos gestos. O Steve da Baluarte j
 
 **Bucky (Baluarte):**
 
-— No nosso — disse o Bucky da Baluarte ao daqui, por cima do barulho —, no nosso eu achava que tava sobrando. No fim. Eu achava que ele tinha voltado pra me buscar por *dever*.
+— No nosso — disse o Bucky da Baluarte ao outro, por cima do barulho —, no nosso eu achava que tava sobrando. No fim. Eu achava que ele tinha voltado pra me buscar por *dever*.
 
 **Bucky (Vingadores):**
 
@@ -9207,6 +9377,12 @@ O Tony levou um segundo. Riu pelo nariz. A máscara se fechou.
 Eram demais.
 
 Não havia outro jeito de dizer. Quando se derrubavam dez, vinham trinta por cima. A linha recuou até o riacho. Depois até o outro lado do riacho. O rapaz da correia torta estava no chão, vivo, com um rinoceronte de pé por cima dele. O marido da Okoye perdera o manto.
+
+**Lydianne:**
+
+— *Parei* — disse a Lydianne. A voz lhe saiu estrangulada. — *Parei tudo. Não tem mais raso nem fundo. Onde tem bicho tem gente. General, eu tô com cento e vinte canos quentes e não tenho onde pôr um tiro.*
+
+Da nave desceram então os homens. Vieram de rampa aberta, com macas, e começaram a tirar os feridos por baixo das patas dos rinocerontes.
 
 O Banner sumiu debaixo de um monte. Via-se só a mão de aço, que abria e fechava.
 
@@ -9768,6 +9944,8 @@ O chão se rasgou.
 
 Eram rodas dentadas, da altura de casas, em pares, e entre elas uma mó que moía. Saíram da terra com a naturalidade das toupeiras. O que estava na frente, pedra, árvore, fera, passava para dentro e não saía. Tinham sido feitas para arar mundos.
 
+No convés, a Lydianne pediu licença e acertou a primeira. Acertou-a três vezes, no mesmo dente. As granadas ricochetearam como ervilhas.
+
 ### Uma fila
 
 **T'Challa:**
@@ -10088,7 +10266,7 @@ Ninguém comemorou. O Kratos, no rio, continuou com o machado erguido por mais u
 
 Cada lado contou os seus.
 
-O Iida andava pelo campo com a prancheta. Anotava. Parava diante de cada um e perguntava o nome completo. Uma guerreira lhe disse que não atrapalhasse. Ele fez uma reverência e continuou a olhar para ela com a caneta no ar, até que ela respondeu.
+As macas subiam cheias para a enfermaria da *Infinity* e voltavam vazias. O Iida andava pelo campo com a prancheta. Anotava. Parava diante de cada um e perguntava o nome completo. Uma guerreira lhe disse que não atrapalhasse. Ele fez uma reverência e continuou a olhar para ela com a caneta no ar, até que ela respondeu.
 
 **Iida:**
 
@@ -10534,7 +10712,7 @@ Os outros dois tinham parado de comer. Ouviam aquilo como se ouve, num corredor 
 
 **Tony Stark (Vingadores):**
 
-— Steve — disse o daqui. — Quando ele chegar, eu vou ter uma ideia.
+— Steve — disse o Tony dos Vingadores. — Quando ele chegar, eu vou ter uma ideia.
 
 **Capitão América (Vingadores):**
 
@@ -10689,6 +10867,22 @@ O Slayer tinha ido até a árvore. Era a árvore do Tony da Baluarte, a que aind
 **VEGA:**
 
 — *Ele, com quatro?* — A VEGA fizera a conta de muitas formas. — *Vermelho.*
+
+**Slayer:**
+
+— E a nave? — perguntou o Slayer. Olhava por cima da cidade. — O canhão grande.
+
+**VEGA:**
+
+— *Está carregado desde ontem. Mas queima o mesmo que o senhor queima, e a linha é uma só para os dois.* — Pausa. — *Cada tiro que eu der é um pedaço que lhe falta. Fiz a conta com o Shockwave. Ele pediu para não ficar na sala.*
+
+**Slayer:**
+
+— Então guarda.
+
+**VEGA:**
+
+— *Posso servir de parede* — disse ela. — *Isso não gasta nada.*
 
 ### A hora do chá
 
@@ -10880,11 +11074,11 @@ O Tony da Baluarte começou a contar. Contava os que estavam à sua volta. Tinha
 
 **Tony Stark (Vingadores):**
 
-— O que foi? — perguntou o daqui.
+— O que foi? — perguntou o Tony dos Vingadores.
 
 **Tony Stark (Baluarte):**
 
-— Não falta ninguém — disse o nosso.
+— Não falta ninguém — disse o Tony da Baluarte.
 
 A máscara se fechou. As duas ao mesmo tempo.
 
@@ -11148,7 +11342,7 @@ A luz roxa inchou. Quando se pôde enxergar de novo, não havia gelo, e o Optimu
 
 Restavam os dois escudos.
 
-Os Steves chegaram correndo no mesmo passo. Um bateu nos joelhos, o outro no queixo. Bateram outra vez. O Titã empurrou o nosso com as costas da mão. O Capitão passou por baixo e se levantou bem na frente dele. A luva já descia, aberta, enorme.
+Os Steves chegaram correndo no mesmo passo. Um bateu nos joelhos, o outro no queixo. Bateram outra vez. O Titã empurrou o Steve da Baluarte com as costas da mão. O Capitão passou por baixo e se levantou bem na frente dele. A luva já descia, aberta, enorme.
 
 Ele a segurou.
 
@@ -11208,7 +11402,7 @@ Do alto de duas árvores saíam dezenas de fios brancos. Prendiam a mão aberta,
 
 **Tony Stark (Vingadores):**
 
-— Tô *puxando*! — disse o daqui.
+— Tô *puxando*! — disse o Tony dos Vingadores.
 
 Tinham os dois as mãos no punho dourado. Os propulsores das botas queimavam o capim. Os Steves e os Buckys puxavam os dedos. O Banner tinha se livrado da pedra, tinha deixado a camiseta lá, e abraçara a manopla com o corpo todo, de olhos fechados.
 
@@ -11354,6 +11548,32 @@ O Midoriya corria. Era um risco verde. Não socava os pedaços. Chegava embaixo 
 
 — Eu *sei* física, seu nerd! — respondia o Bakugo.
 
+### Parede
+
+**VEGA:**
+
+— *Setor norte* — disse a VEGA. — *Não olhem para cima. Sou eu.*
+
+A *Infinity* tinha saído de cima das minas. Vinha baixa, tão baixa que as bandeiras das torres se deitavam. Parou por cima do hospital e dos abrigos e ali ficou, atravessada, com o convés para o céu.
+
+**Lydianne:**
+
+— Pra cima! — berrava a Lydianne. — Tudo pra cima! Agora pode! Os grandes viram pequenos, e os pequenos são da criançada! *Fogo!*
+
+Os cento e vinte canos se ergueram juntos. Pedaços do tamanho de casas se abriam em pleno ar e desciam em cascalho. O que passava pelos tanques batia na nave. Ela não se mexia. Recebeu o primeiro nas costas, e o segundo, e o quinto. A cada um, nos abrigos, as lâmpadas balançavam, e uma voz muito calma dizia pelos alto-falantes que aquilo era só o telhado.
+
+No décimo primeiro, um motor se apagou. No décimo segundo, outro. A nave se inclinou para o lado das minas, para longe das casas, e desceu de barriga no planalto, com um gemido que se ouviu no vale todo.
+
+Debaixo de onde estivera não havia uma janela quebrada.
+
+**Aizawa:**
+
+— VEGA?
+
+**VEGA:**
+
+— *Estou bem. Estou sentada* — disse ela. — *Aizawa. A Avenida dos Reis fica fora do meu alcance. Vem um muito grande.*
+
 ### O maior
 
 O maior era do tamanho de um colégio.
@@ -11416,11 +11636,11 @@ Olhavam-se.
 
 **Tony Stark (Vingadores):**
 
-— Ah, *qual é* — disse o daqui.
+— Ah, *qual é* — disse o Tony dos Vingadores.
 
 **Tony Stark (Baluarte):**
 
-— Eu vi primeiro — disse o nosso.
+— Eu vi primeiro — disse o Tony da Baluarte.
 
 **Tony Stark (Vingadores):**
 
@@ -11428,7 +11648,7 @@ Olhavam-se.
 
 **Tony Stark (Baluarte):**
 
-— Tecnicamente não fui eu, foi um primo — disse o nosso. Pararam os dois. — Tá. Metade do reator cada um. Oito segundos em vez de quatro. Ninguém explode.
+— Tecnicamente não fui eu, foi um primo — disse o Tony da Baluarte. Pararam os dois. — Tá. Metade do reator cada um. Oito segundos em vez de quatro. Ninguém explode.
 
 **Tony Stark (Vingadores):**
 
@@ -11450,9 +11670,9 @@ Ele fechou o colete.
 
 ### A lâmina
 
-Arrancou do pulso do daqui a lâmina que se formava ali. Virou-a.
+Arrancou do pulso do Tony dos Vingadores a lâmina que se formava ali. Virou-a.
 
-Foi muito depressa. O daqui viu a própria espada vir na direção da própria barriga. Pensou: *Pepper*. Não havia mais água vermelha para pôr no meio.
+Foi muito depressa. O Tony dos Vingadores viu a própria espada vir na direção da própria barriga. Pensou: *Pepper*. Não havia mais água vermelha para pôr no meio.
 
 Alguém o agarrou pela gola e o puxou para trás.
 
@@ -11654,11 +11874,11 @@ O Tony da Baluarte e o Tony dos Vingadores estavam na janela quebrada. Um segura
 
 **Tony Stark (Vingadores):**
 
-— Ele tá *blefando* — disse o daqui. — Né? Ele tá blefando.
+— Ele tá *blefando* — disse o Tony dos Vingadores. — Né? Ele tá blefando.
 
 **Tony Stark (Baluarte):**
 
-— Ele não sabe blefar — disse o nosso.
+— Ele não sabe blefar — disse o Tony da Baluarte.
 
 A Tessia tinha se posto de joelhos. Não olhava para a luva. Olhava para o rosto dele, procurando, e o Arthur, com um braço quebrado, procurava também.
 
@@ -12020,11 +12240,11 @@ O Tony da Baluarte, da janela, ouvia tudo pelo rádio. Tinha a testa no caixilho
 
 **Tony Stark (Vingadores):**
 
-— Ele tá *conversando* com o cara? — sussurrou o daqui.
+— Ele tá *conversando* com o cara? — sussurrou o Tony dos Vingadores.
 
 **Tony Stark (Baluarte):**
 
-— Ele tá vendo se tem alguém lá dentro — disse o nosso.
+— Ele tá vendo se tem alguém lá dentro — disse o Tony da Baluarte.
 
 O Thanos tinha baixado os olhos. Quem não o conhecesse diria que chegara a alguma coisa. As pedras luziam muito fraco. Via-se o peito dele subir e descer.
 
@@ -12294,7 +12514,7 @@ O Strange fincou os pés e pôs contra aquilo as duas mãos abertas. A roda de o
 
 — *EMPURRA!* — disse o Bakugo.
 
-O Tony da Baluarte empurrava. O daqui também. Os Steves, os Buckys, o rei. A Okoye tinha largado a lança. Uma mulher de pano preto no ombro saíra de uma porta, sem que ninguém soubesse como, e empurrava ao lado deles.
+O Tony da Baluarte empurrava. O Tony dos Vingadores também. Os Steves, os Buckys, o rei. A Okoye tinha largado a lança. Uma mulher de pano preto no ombro saíra de uma porta, sem que ninguém soubesse como, e empurrava ao lado deles.
 
 Do outro lado, a dois metros, um garotinho de galochas olhava. Viu uma porção de gente gritando, atrás de um vidro. Não tinha medo. Achou que estavam presos.
 
@@ -12452,7 +12672,7 @@ O Tony da Baluarte emitiu um som que ninguém ali tinha ouvido nunca. Atravessou
 
 Ele não o largava. O corpo era quente. Tinha peso. Cheirava a suor e a manteiga. Passaram dez segundos. Passaram vinte.
 
-O garoto olhou, por cima do ombro dele, o outro Tony, o seu, com uma pergunta muda. O daqui já tinha entendido. Lembrava-se do que o outro contara no primeiro dia, sentado num corrimão. Fez um sinal com a mão. *Deixa. Fica.*
+O garoto olhou, por cima do ombro dele, o outro Tony, o seu, com uma pergunta muda. O Tony dos Vingadores já tinha entendido. Lembrava-se do que o outro contara no primeiro dia, sentado num corrimão. Fez um sinal com a mão. *Deixa. Fica.*
 
 O Peter não sabia o que era aquilo. Mas era bem-educado e tinha uma tia. Pôs os braços em volta do homem e lhe deu uns tapinhas.
 
@@ -13862,6 +14082,8 @@ Faltavam ainda umas duas mil.
 
 A *Infinity* ia embora na quarta-feira. Levaram o dia inteiro.
 
+Tinha doze remendos de vibranium nas costas. A Shuri os pusera pessoalmente e assinara um. A Lydianne deixara com o rapaz do portão, o da voz miúda, uma lata de graxa para a porta do norte.
+
 Ninguém conseguia sair de Wakanda. Mal se dava um passo, alguém punha uma marmita nas mãos da gente. O Shoji voltava com seis. O Mineta se despediu, um por um, de quatro velhos, de um papagaio e de uma cabra. A velha que tinha medo de sapo trouxe para a Tsuyu um lenço tricotado, verde, com uma recomendação severa sobre correntes de ar.
 
 **Asui:**
@@ -13884,9 +14106,9 @@ Ao lado da porta, no chão, já sem capacete, estava uma ameixeira. Tinha dezess
 
 **Bucky (Vingadores):**
 
-— É a água — disse o daqui.
+— É a água — disse o Bucky dos Vingadores.
 
-Os Tonys desceram pela trilha. O daqui, que viera só para isso, parou a uns metros. Fazia dois anos que os dois mediam aquela distância.
+Os Tonys desceram pela trilha. O Tony dos Vingadores, que viera só para isso, parou a uns metros. Fazia dois anos que os dois mediam aquela distância.
 
 **Tony Stark (Vingadores):**
 
