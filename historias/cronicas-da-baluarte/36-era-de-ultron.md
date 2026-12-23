@@ -3228,7 +3228,11 @@ O homem do fundo não tirou os fones. Mas eles não tinham música, e todos sabi
 
 — Longe onde? — perguntou o Tony dos Vingadores. — Ele tá em todos os telefones do planeta.
 
-Ninguém respondeu.
+**VEGA:**
+
+— *Eu também não posso ficar aqui* — disse a VEGA, baixinho, no comunicador. A *Infinity* continuava parada em cima da torre, de luzes apagadas, desde a primeira noite. — *Se ele procurar por vocês, vai olhar para cima. Só não sei para onde levar uma nave deste tamanho.*
+
+Ninguém sabia.
 
 ### Quem dirige
 
@@ -3251,6 +3255,12 @@ O Gavião mexeu numa alavanca. O avião se inclinou para o lado do sol.
 **Gavião:**
 
 — Uma casa segura — disse. — Tem uma varanda.
+
+Pensou mais um pouco. Já que ia fazer aquilo, era melhor fazer direito.
+
+**Gavião:**
+
+— Fala pra sua nave vir atrás — disse ao Slayer, por cima do ombro. — Apagada. Lá tem bastante céu.
 
 Na poltrona atrás dele, o Bakugo, que tinha entrado no avião errado de propósito, abriu um olho. Fechou-o de novo e não disse nada a ninguém.
 
@@ -3348,11 +3358,63 @@ O homem olhou aquela barriga. Fazia uma conta, e ela viu os lábios dele se mexe
 
 — Mais um — disse. — Eu não tinha contado.
 
+### Bastante céu
+
+Às onze, as vacas olharam para cima.
+
+Não se via nada. Havia uma nuvem comprida, muito alta, que não andava com as outras. O vento tinha parado. No varal, um lençol que estava ao sol ficou de repente na sombra.
+
+O Gavião veio para o quintal. A Laura veio atrás, enxugando as mãos.
+
+**Laura:**
+
+— Clint — disse ela. — Tem uma coisa em cima da minha casa.
+
+**Gavião:**
+
+— É a nave deles. — Ele coçou a nuca. — Eu devia ter perguntado antes.
+
+**Laura:**
+
+— Devia.
+
+O Price tinha aberto um mapa em cima do poço. Tinha marcado nele todos os lugares onde se podia esconder uma nave daquelas: um deserto, dois polos, o fundo de um mar. Riscara um por um.
+
+**Price:**
+
+— Em todos esses tem satélite — explicou. — E o Ultron lê todos. Ele sabe o endereço de cada base, de cada esconderijo, de cada primo de cada um de nós. — Bateu com a caneta no pasto. — Aqui não tem nada. Não tem ficha, não tem conta de luz, não tem foto. O senhor escondeu esta casa tão bem que ela não existe. Neste momento, é o lugar mais seguro do mundo.
+
+**Gavião:**
+
+— Foi o Fury que escondeu — disse o Gavião. — Eu só não contei pra ninguém. — Olhou os filhos, que corriam atrás de uma galinha. — E se for ela que mostrar o caminho?
+
+A resposta veio do comunicador do Slayer, tão baixa que todos tiveram de chegar perto.
+
+**VEGA:**
+
+— *Eu apaguei tudo, senhor Barton* — disse a VEGA. — *As luzes, os motores, o rádio de longe. Deixei só a lâmpada da janela acesa para o JARVIS, e ela está na torre, com o Dante e o Vergil. Vista de cima, eu sou uma nuvem. Vista de baixo, também. Aqui eu só falo por fio e aos sussurros.*
+
+**Gavião:**
+
+— E se ele vier mesmo assim?
+
+**VEGA:**
+
+— *Então ele vai ter que passar por mim* — disse ela. Não havia ameaça nenhuma na voz. — *Eu tenho quatro mil camas e nenhuma criança. Gostaria muito de tomar conta das suas.*
+
+A Laura protegeu os olhos com a mão e examinou a nuvem, de uma ponta à outra. Tinha passado oito anos a olhar aquele céu e a esperar que nada aparecesse nele.
+
+**Laura:**
+
+— Ela pode ficar — decidiu. — Mas tem que chegar um pouco pra lá. Eu tenho roupa no varal.
+
+Muito acima, sem ruído, a nuvem se mexeu vinte metros para o lado. O lençol voltou para o sol.
+
 ### Cabe bastante gente
 
 A segunda leva chegou ao meio-dia.
 
-Era uma turma de escola, coberta de pó branco, que dormia em pé. Vinha com eles um professor que tinha a mesma cor do cachecol. A Laura olhou a fila que atravessava o pasto. Olhou o marido.
+Desceu da nuvem num elevador de carga, no meio do pasto. Era uma turma de escola, coberta de pó branco, que dormia em pé. Vinha com eles um professor que tinha a mesma cor do cachecol. A Laura olhou a fila que atravessava o pasto. Olhou o marido.
 
 **Laura:**
 
@@ -3411,6 +3473,8 @@ O Kratos estava sentado nos degraus, descascando uma laranja com um machado. Nã
 Pôs-se de pé. Deu metade da laranja ao menino, que tinha vindo ver o machado. Pegou o seu manto. O Thor dos Vingadores o olhou, irritado, e não encontrou, por mais que procurasse, um motivo para dizer que não.
 
 Houve um trovão no céu limpo. As galinhas correram.
+
+Lá no alto, a nuvem que não andava deu um passo para o lado, para o deixar passar.
 
 ### Na porta
 
@@ -3558,7 +3622,7 @@ Ela ficou um tempo ali, abaixada. Depois lhe passou a limonada por entre duas t�
 
 ### Toalha
 
-Só havia um chuveiro, e a fila dava volta no corredor.
+Só havia um chuveiro, e a fila dava volta no corredor. A *Infinity* tinha duzentos, mas a VEGA tinha desligado as caldeiras para não soltar calor no céu, e a água de lá saía a quatro graus. O Todoroki era o único que não se queixava.
 
 O Banner saiu com uma camisa do Gavião, curta nas mangas. A Natasha estava sentada na cama do quarto de hóspedes, já de cabelo molhado, com uma escova na mão que não tinha usado.
 
@@ -4066,7 +4130,63 @@ O silêncio na cozinha foi completo.
 
 Pôs o pote na mesa.
 
-Todos se levantaram ao mesmo tempo. O Gavião foi buscar o arco atrás da porta. A Laura já lhe estendia o casaco. Tinha posto no bolso, dobrado, o desenho da borboleta.
+Todos se levantaram ao mesmo tempo. O Gavião foi buscar o arco atrás da porta.
+
+### Quem vai e quem fica
+
+O Capitão tinha aberto o mapa em cima dos pratos.
+
+**Capitão América (Vingadores):**
+
+— Seul — disse. — Dez milhões de pessoas. Se ele estiver com um corpo novo, vai querer sair de lá com ele, e vai sair pelo meio da rua.
+
+Não olhava os Vingadores. Olhava a escada. Havia vinte pessoas sentadas nela, uma em cada degrau e duas no corrimão, e todas tinham parado de mastigar.
+
+No dia dos coletes, tinha perguntado a um deles quantos anos tinha. Agora perguntou outra coisa.
+
+**Capitão América (Vingadores):**
+
+— Professor Aizawa. A turma pode ir comigo?
+
+O Aizawa estava encostado na geladeira, de olhos fechados. Abriu um.
+
+**Aizawa:**
+
+— Pra fazer o quê?
+
+**Capitão América (Vingadores):**
+
+— O que vocês fizeram na feira. Eu vou estar ocupado com ele. Eu não vou conseguir olhar pra trás. — Custava-lhe dizer aquilo, e disse. — Eu preciso que alguém olhe.
+
+**Aizawa:**
+
+— Rua, ônibus, ponte, gente — disse o professor, contando nos dedos. — Se um de vocês cair, eles pegam também. No Ultron ninguém encosta. Se ele encostar em alguém, eu tiro todo mundo. — Virou a cabeça para a escada. — A palavra.
+
+**Midoriya:**
+
+— *Resgate!* — disseram vinte vozes, e a louça tremeu na pia.
+
+O Gavião não tinha se mexido. Estava com o arco na mão, na porta, e olhava o teto, onde ficava o quarto das crianças.
+
+**Gavião:**
+
+— Se todo mundo vai — disse —, quem fica?
+
+O telefone da parede tocou. Era preto, de disco. A Yaoyorozu o tinha desligado da rua no primeiro dia, para que o Ultron não achasse linha nenhuma, e tinha posto no lugar um fio fino que subia até a nuvem.
+
+A Laura atendeu. Escutou. Virou o fone para o marido.
+
+**VEGA:**
+
+— *Eu fico* — disse a VEGA. — *A nave não sai de cima da casa. A menina me pediu uma história para as nove, e eu já escolhi.*
+
+O homem levou um momento para confiar na voz.
+
+**Gavião:**
+
+— Ela gosta das que têm cavalo — disse ele.
+
+A Laura já lhe estendia o casaco. Tinha posto no bolso, dobrado, o desenho da borboleta.
 
 <!-- fim do capítulo 37 -->
 
@@ -4436,6 +4556,50 @@ O Todoroki fazia rampas de gelo para os carros descerem do viaduto. Eram suaves,
 
 — Oi — disse o Sero, pendurado de cabeça para baixo. — Excursão?
 
+### O que ele não via
+
+O Capitão lutava em cima do teto e não olhava para trás. Tinha combinado assim.
+
+Ouvia, porém. Tinha posto o rádio no canal dos meninos.
+
+**Jiro:**
+
+— *Ônibus parado na próxima curva!* — dizia a Jiro. — *Tem gente dentro. Eu tô ouvindo um bebê!*
+
+**Midoriya:**
+
+— *Kaminari, os semáforos! Shoji, o ônibus! Asui, a grade da ponte!* — A voz do Midoriya não parava para respirar. — *Capitão, o senhor tem quatrocentos metros livres. Eu aviso quando acabar!*
+
+Todos os semáforos da avenida ficaram vermelhos ao mesmo tempo. O Kaminari estava abraçado a um poste, com o cabelo em pé, e sorria como um bobo. Os carros pararam. Pela primeira vez naquela manhã, não havia ninguém na frente do caminhão.
+
+O Ultron também reparou.
+
+**Ultron:**
+
+— São *crianças* — disse, olhando para baixo. Parecia ofendido. — Você trouxe crianças?
+
+**Capitão América (Vingadores):**
+
+— Eu pedi ajuda — respondeu o Capitão. — Você devia experimentar.
+
+O golpe o apanhou no peito e o tirou do teto. Voou de costas por cima da grade do viaduto. Embaixo havia trinta metros e um estacionamento.
+
+Alguma coisa comprida e molhada se enrolou na cintura dele.
+
+A Asui estava grudada no lado de fora da ponte, com os pés no concreto e a língua esticada até o limite. Atrás dela, para que não fosse junto, uma sombra enorme de pássaro lhe segurava o colete com o bico.
+
+**Dark Shadow:**
+
+— *Pesado* — comentou a sombra.
+
+Puxaram-no de volta. O Kirishima estava embaixo, duro como pedra, com as duas mãos em concha. O Capitão entendeu, pôs o pé ali e foi lançado outra vez para cima do caminhão.
+
+Pousou de joelhos. O Ultron piscou.
+
+**Capitão América (Vingadores):**
+
+— Quatrocentos metros — disse o Capitão, sem fôlego. — Onde é que a gente estava?
+
 ### O escudo
 
 O Capitão tinha perdido o escudo. Rolava pela avenida, de pé, como uma moeda.
@@ -4453,6 +4617,10 @@ Passou por baixo de um caminhão-tanque, subiu uma rampa de gelo que não estava
 — De nada — disse o Todoroki para si mesmo.
 
 Então o Ultron se cansou. Agarrou o Capitão, saltou com ele do teto e atravessaram os dois a janela de um trem que passava embaixo. O caminhão ficou sem ninguém em cima.
+
+**Midoriya:**
+
+— *O Capitão caiu no trem!* — gritou o rádio. — *Turma, muda tudo! Todo mundo pro trem!*
 
 **Gavião:**
 
@@ -4498,6 +4666,36 @@ Ele olhou para os dois por mais um momento. Se pudesse chorar, pensou a Wanda, c
 
 Virou a cabeça e atirou na cabine do maquinista. Saiu pelo teto.
 
+### Pela janela
+
+O Capitão se levantou devagar, com a mão nas costelas. Os três se olharam. Da última vez que tinham estado tão perto, num navio, ela lhe tinha mostrado um baile vazio.
+
+Ninguém teve tempo de escolher o que dizer. As janelas do lado esquerdo se abriram todas ao mesmo tempo, e começou a entrar gente de colete amarelo.
+
+Entrou o Midoriya, com o caderno nos dentes. Entrou o Sero, balançando numa fita, com o Mineta agarrado nas costas. Entraram o Kirishima, a Asui e o Shoji, que trazia a Yaoyorozu debaixo de um braço e a Jiro debaixo do outro. O último foi o Bakugo. Entrou de pé.
+
+O Pietro tinha se posto diante da irmã, com os punhos fechados. Conhecia aqueles coletes. Tinha visto na televisão o que eles tinham feito na cidade do sul, depois do que a Wanda fizera.
+
+**Pietro:**
+
+— Vieram prender a gente? — perguntou.
+
+O Midoriya tirou o caderno da boca. Olhou o rapaz, olhou a moça que tremia e ainda segurava com dois dedos uma barra de ferro. Fez a pergunta que tinham ensinado a ele.
+
+**Midoriya:**
+
+— Vocês estão machucados?
+
+O Pietro abriu a boca. Não lhe veio nada.
+
+**Capitão América (Vingadores):**
+
+— Eles estão comigo — disse o Capitão. Disse-o depressa, sem pensar, e só depois percebeu que era verdade. — Os dois.
+
+**Midoriya:**
+
+— Certo — disse o Midoriya, e riscou um número. — Então somos três equipes.
+
 ### A linha acabou
 
 O trem não parou.
@@ -4505,6 +4703,22 @@ O trem não parou.
 **Capitão América (Vingadores):**
 
 — O maquinista está ferido — gritou o Capitão da cabine. — O freio se foi. A linha acaba em um quilômetro!
+
+A Yaoyorozu já passava por ele com uma maca que não existia um segundo antes. O Shoji pegou o homem com quatro braços, sem o dobrar, e com os outros dois segurou o teto, que ameaçava cair.
+
+**Yaoyorozu:**
+
+— Pulso bom — disse a Yaoyorozu, apertando a atadura. — Ele vai ficar bem. Capitão, o senhor também está sangrando.
+
+**Capitão América (Vingadores):**
+
+— Depois.
+
+**Midoriya:**
+
+— Todo mundo pro último vagão! — gritava o Midoriya no corredor. — Sentados no chão, de costas pra frente! Sero, os bancos!
+
+O Sero fechou de fita uma parede inteira, macia, de lado a lado. O Kirishima ia pelo meio do trem com uma criança em cada ombro e a senhora do repolho pela mão. O repolho ia com o Bakugo. Ninguém fez comentários.
 
 **Pietro:**
 
@@ -4538,7 +4752,7 @@ Não era tão rápido quanto ele. Nem de longe. Mas não errava. Ia em linha ret
 
 Em cima de um vagão, uma moça gritava com os braços abertos. A luz vermelha descia dela, entrava pelas rodas, agarrava-se em tudo. Os trilhos gemiam. O nariz lhe sangrava.
 
-A Uraraka tinha caído ao lado dela, vinda não se sabia de onde.
+A Uraraka caiu ao lado dela. A Asui a tinha atirado da rua, com a língua, como quem joga uma bola num telhado.
 
 **Uraraka:**
 
@@ -4548,11 +4762,43 @@ Pôs as cinco pontas dos dedos no teto do trem.
 
 A Wanda sentiu a coisa enorme ficar leve de repente, como um suspiro. Puxou.
 
+Embaixo, os outros faziam o que podiam. O Todoroki deixou no asfalto uma ladeira de gelo que subia, para que o trem gastasse nela a sua força. O Mineta jogava bolas roxas debaixo das rodas, chorando alto, até não lhe sobrar nenhuma. O Capitão tinha saído pela porta da frente. Estava com os dois pés contra o chão e as costas contra o ferro, e as botas abriam dois sulcos na rua.
+
+O Sato se pôs do lado direito dele. O Ojiro, do esquerdo. O Kirishima se meteu no meio.
+
+**Kirishima:**
+
+— Bom dia, Capitão! — gritou.
+
+**Capitão América (Vingadores):**
+
+— Vocês deviam estar *lá dentro*!
+
+**Sato:**
+
+— O senhor também!
+
+Lá em cima, a moça de casaco vermelho viu os quatro. Se ela soltasse, eram eles que ficavam embaixo. Não soltou.
+
 ### Meio metro
 
 O trem parou a meio metro de um carrinho de flores.
 
-Ficou tudo quieto. Depois alguém começou a bater palmas. Era a senhora do repolho.
+Ficou tudo quieto.
+
+**Midoriya:**
+
+— Sessenta — disse o Midoriya no rádio, da porta do último vagão. A voz lhe tremia. — Sessenta passageiros e um maquinista. Todos. Rua?
+
+**Iida:**
+
+— *Esquerda, vazia!*
+
+**Pietro:**
+
+— Direita — disse outra voz, que tinha roubado o apito de alguém. Parecia espantada consigo mesma. — Vazia.
+
+Depois alguém começou a bater palmas. Era a senhora do repolho.
 
 A Uraraka vomitou para fora do teto, com muita dignidade. A Wanda segurou o cabelo dela. Não sabia por que tinha feito aquilo. Tinha sido automático. Era assim que fazia com o irmão.
 
@@ -4581,6 +4827,16 @@ Na calçada, o Pietro estava dobrado, com as mãos nos joelhos, ao lado do rapaz
 **Iida:**
 
 — Tenya Iida, turma 1-A — disse o outro, curvando-se. — O senhor não olhou para os dois lados antes de atravessar.
+
+O Capitão estava sentado no para-choque do trem. A Yaoyorozu, enfim, lhe enfaixava as costelas. Via dali a moça de vermelho, que descia do teto pela mão de uma menina verde de enjoo, e o irmão dela, que discutia com um rapaz de óculos sobre faixas de pedestre.
+
+Tinha saído da fazenda para lutar contra os três.
+
+**Aizawa:**
+
+— Vinte — disse o Aizawa, parando ao lado dele. Tinha acabado de contar os coletes. Olhou para os gêmeos por cima do cachecol. — Vinte e dois.
+
+O Capitão não o corrigiu.
 
 <!-- fim do capítulo 42 -->
 
@@ -6204,6 +6460,8 @@ O Capitão não tinha para quem escrever. O Steve lhe passou um cartão em branc
 
 O Gavião não escreveu. Tirou do bolso um papel com uma lagarta, um saquinho e uma borboleta. Estava ficando mole nas dobras. A Laura tinha escrito atrás, sem dizer nada a ele: *traz o leite*.
 
+No rádio de joaninha, a VEGA lhe deu as notícias que podia dar sem dizer nomes. A nuvem continuava em cima da casa. Tinham dormido cedo. A história daquela noite tinha tido dois cavalos.
+
 ### Quatro e quarenta
 
 O Slayer foi de fileira em fileira, com um cobertor embaixo do braço.
@@ -6289,6 +6547,16 @@ Foram repetindo, um depois do outro, em volta do círculo. Quando chegou a vez d
 **Shockwave:**
 
 — Deixaria de existir.
+
+**Midoriya:**
+
+— E a *Infinity*? — perguntou o Midoriya. — Cabe todo mundo nela.
+
+**Shockwave:**
+
+— Ela não pode chegar perto — respondeu a voz. — O motor que está embaixo daquela cidade e o nosso reator, no mesmo céu, afinam a barreira. O outro mundo encostaria neste. Ela deve ficar onde está.
+
+O Gavião não disse nada, mas soltou o ar. Onde ela estava havia três pessoas e meia.
 
 A Wanda tinha baixado os olhos. Era feia, aquela cidade. Tinha pichações, muros com buracos de bala e um inverno que durava sete meses. Lá havia uma escada.
 
@@ -7694,7 +7962,7 @@ Não havia mais terra. Só nuvens, até onde a vista alcançava, com o sol em ci
 
 **Capitão América (Vingadores):**
 
-— Quarenta minutos — disse o Capitão. — Quatro mil pessoas. Eu tenho dois aviões.
+— Quarenta minutos — disse o Capitão. — Quatro mil pessoas. A *Infinity* não pode chegar perto desse motor. Eu tenho dois aviões.
 
 **Natasha:**
 
