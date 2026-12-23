@@ -386961,3 +386961,6771 @@ A Natasha fez que sim. Tinha respeito por aquele tipo de porta. Mas ficou olhand
 E a Yelena jogou nele uma bota.
 
 <!-- fim do capítulo 60 -->
+
+## Capítulo 61 — Um dia comum
+
+### Sete e quinze
+
+A Jean Grey nunca tinha pegado um ônibus na hora do ônibus.
+
+Tinha pegado ônibus para fugir, para se esconder, para dormir. Nunca às sete e quinze, com mochila, de cabelo penteado, porque alguém em casa dissera *vocês dois vão perder o ônibus*.
+
+**Motorista:**
+
+— Bom dia — disse o motorista de bigode branco. Olhou a moça. Olhou o casaco. — Esse capuz não esquenta. Tem um gorro no achados e perdidos. Ninguém reclama desde fevereiro.
+
+Era verde. Tinha um pompom. Ela o enfiou até os olhos.
+
+A May tinha falado com a diretora. O Nezu, que por acaso estava de visita naquela dimensão e tinha opiniões sobre papelada, escrevera a carta de recomendação. Era uma carta tão boa que a diretora a emoldurara. *Aluna ouvinte*, dizia a ficha.
+
+**Jean:**
+
+— Alguém achou isso engraçado — disse a Jean.
+
+**Peter (Vingadores):**
+
+— Foi o Nezu — admitiu o Peter. — Ele riu dez minutos.
+
+### Aula de história
+
+Trezentas pessoas pensavam ao mesmo tempo.
+
+Ela tinha treinado. Sentou-se perto da janela, com o gorro e os fones por cima do gorro. Por baixo da carteira segurava uma coisa que o Ned lhe dera, uma pecinha de montar, azul, de quatro pinos. Quando a maré subia, contava os pinos com o polegar. *Um, dois, três, quatro.*
+
+**Professora:**
+
+— Quem sabe em que ano terminou a guerra? — perguntou a professora.
+
+Vinte e oito cabeças não sabiam. Uma sabia e estava com vergonha. Era a de um menino do fundo, que usava aparelho e nunca levantava a mão.
+
+A Jean olhou para ele. Bateu três vezes, de leve, com a peça, na carteira. O menino ergueu os olhos. Ela não entrou. Só fez que sim com a cabeça, como quem diz *vai*.
+
+Ele ficou vermelho. Levantou a mão.
+
+### O sinal
+
+Na hora do almoço, o Flash Thompson lhe perguntou de que planeta era aquele gorro.
+
+Ela ouviu a pergunta. Ouviu também, por baixo, um corredor escuro numa casa muito grande, um pai que não vinha jantar, uma mesa posta para um. Podia ter dito. Uma frase bastava. Na escola que não era escola lhe tinham ensinado precisamente aquilo: *ache o fio e puxe*.
+
+**Jean:**
+
+— De Queens — disse a Jean. — É do achados e perdidos.
+
+O Flash não teve o que responder. Ficou por ali, mexendo na bandeja.
+
+**Flash:**
+
+— É feio pra caramba — disse. Mas sem força.
+
+**Jean:**
+
+— É, né? — disse ela. E afastou a mochila do banco para ele se sentar, se quisesse.
+
+Quando o sinal das três tocou, ela estava com uma dor de cabeça do tamanho de um armário. Tinha errado o caminho do banheiro duas vezes. Tinha recebido um convite para um clube de xadrez.
+
+**Peter (Vingadores):**
+
+— Como foi? — perguntou o Peter na calçada.
+
+A Jean pensou. Levava na mão uma folha amassada, com um exercício de matemática. No alto, em caneta vermelha, estava escrito *7,5*.
+
+**Jean:**
+
+— Muito comum — disse. Os olhos dela brilhavam debaixo do pompom. — Foi *tão* comum, Peter.
+
+<!-- fim do capítulo 61 -->
+
+## Capítulo 62 — Três mil e oitocentas peças
+
+### No chão da sala
+
+O Ned montava de novo a nave. Era a quarta vez. A primeira caíra num ônibus, a segunda fora coberta de teia, e a terceira o próprio Ned a desmontara, por achar que uma asa estava *emocionalmente* errada.
+
+Espalharam as peças no tapete. A MJ tinha vindo também. Era a primeira vez que ia à casa do Peter. Estava encostada no sofá, com o caderno, e desenhava os três.
+
+**Ned:**
+
+— Falta uma cinza de dois pinos — disse o Ned, revirando. — Pequena. Meio chata.
+
+A Jean sabia onde estava.
+
+Não tinha feito nada para saber. É que a May a tinha visto de manhã, varrendo, e pensara *depois eu pego*. Estava embaixo do pé esquerdo do sofá, a um palmo da bota da MJ.
+
+Olhou para a frente. Apertou os lábios. Não disse nada.
+
+### Quatro minutos
+
+Procuraram durante quatro minutos.
+
+Ela nunca tinha visto aquilo tão de perto. O Ned levantava as almofadas com esperança verdadeira. O Peter enfiou o braço debaixo da estante, grudou e puxou a estante. A MJ sugeriu, sem erguer os olhos do papel, que talvez a peça tivesse fugido para começar uma vida nova. E riam. Riam de coisa nenhuma. Estavam procurando uma peça de meio centímetro, e era evidente que nenhum dos três tinha pressa nenhuma de achá-la.
+
+*Se eu falar agora, acaba*, pensou a Jean.
+
+Era uma ideia nova. Lá onde tinha crescido, quem sabia dizia, e quem dizia mais depressa ganhava um biscoito.
+
+**MJ:**
+
+— Você tá com cara de quem sabe — disse a MJ.
+
+A Jean levou um susto.
+
+**Jean:**
+
+— Eu...
+
+**MJ:**
+
+— Relaxa. — A MJ virou a folha para ela. Tinha desenhado o Ned de quatro, o Peter preso na estante e, no meio, uma moça de gorro, com as mãos no colo e um sorriso deste tamanho, que olhava muito fixo para o pé do sofá. — Eu não ouço nada. Eu só olho. Dá no mesmo, mas a gente demora mais.
+
+### O que a MJ olhou
+
+Quando os meninos foram buscar suco, ela tornou a baixar o lápis.
+
+**MJ:**
+
+— Ele chega atrasado — disse, no tom de quem comenta o tempo. — Ele tem um machucado novo toda segunda-feira. Ele ouve sirene antes de tocar. Uma vez ele pegou uma bandeja no ar com três dedos e depois fingiu que tropeçou. — Sombreava o cabelo do Ned. — Eu tenho uma teoria. Eu tenho faz um ano. Eu não falei porque eu acho que é ele que tem que falar.
+
+A Jean ficou calada. Com os três dedos bateu, sem querer, no assoalho.
+
+**MJ:**
+
+— Você também acha — disse a MJ.
+
+**Jean:**
+
+— Eu acho que ele tá quase — respondeu ela, com cuidado. — Ele treina no espelho.
+
+A MJ parou o lápis. A orelha lhe ficou cor-de-rosa.
+
+**MJ:**
+
+— É mesmo? — disse. E, passado um instante, pigarreando: — O que ele treina?
+
+A Jean Grey, que podia ter-lhe contado palavra por palavra, contou os pinos de uma peça azul. *Um, dois, três, quatro.*
+
+**Jean:**
+
+— Isso é dele — disse.
+
+Da cozinha vinha a voz do Peter, muito alta, que perguntava se alguém queria gelo. Voltou com quatro copos. Tropeçou no pé do sofá.
+
+Uma pecinha cinza rolou para o meio do tapete.
+
+**Ned:**
+
+— ACHEI! — berrou o Ned.
+
+<!-- fim do capítulo 62 -->
+
+## Capítulo 63 — Sem frase pronta
+
+### No espelho
+
+**Peter (Vingadores):**
+
+— Então, MJ — dizia o Peter ao espelho do banheiro. — Uma coisa engraçada. Você sabe *aranha*?
+
+Fechou os olhos.
+
+**Peter (Vingadores):**
+
+— Não. Horrível.
+
+A teia do pulso saiu sozinha e grudou a escova de dentes no teto.
+
+Fazia um mês que queria contar. O Ned dizia que contasse. A May dizia que era ele que sabia. O Tony dissera que tinha feito aquilo numa coletiva de imprensa e que não recomendava. E havia sempre uma razão para esperar mais um dia: a prova, o Metzger, os homens de casaco cinzento. *É para ela ficar segura*, pensava.
+
+Abriu os olhos. O rapaz do espelho o encarava. Estava com a mesma cara que tinha feito num corredor, dois anos antes, ao lado de uma torneira aberta.
+
+**Peter (Vingadores):**
+
+— Ah, não — disse o Peter. — De novo *não*.
+
+### Na escada de incêndio
+
+Contou-lhe na escada de incêndio, na quinta-feira, com chuva.
+
+Não saiu nada do que tinha treinado. Falou da placa solta no teto. Falou do tio. Mostrou-lhe os pulsos. Disse que tinha medo de que alguém a pegasse por causa dele, e que por isso não tinha contado, e que agora achava que isso era uma desculpa, porque a primeira pessoa que ele tinha protegido assim quase tinha desmaiado atrás de uma parede.
+
+A MJ não o interrompeu. Quando ele acabou, tirou da mochila o caderno. Abriu-o na página de um ano antes. Era um boneco de máscara, pendurado num poste, com um tênis de sola descolada. Do lado estava escrito: *é ele. que idiota. o tênis.*
+
+**Peter (Vingadores):**
+
+— Você *sabia*? — disse o Peter.
+
+**MJ:**
+
+— Você não trocou de tênis, Parker.
+
+Ele abriu e fechou a boca.
+
+**Peter (Vingadores):**
+
+— E por que você não falou nada?
+
+**MJ:**
+
+— Eu tava esperando você confiar em mim — disse a MJ. — Eu sou paciente. Eu também tava bem brava. — Fechou o caderno. — Eu ainda tô. Uns quarenta por cento. Vai passar até segunda.
+
+### O que é
+
+A chuva batia no ferro.
+
+**MJ:**
+
+— É por causa de responsabilidade, essas coisas? — perguntou ela. — Todo mundo na internet acha que você tem uma frase.
+
+O Peter riu, sem graça.
+
+**Peter (Vingadores):**
+
+— Eu não tenho — disse. — Eu queria. O meu tio falava umas coisas, mas não era frase. Ele *fazia*. Ele ficava com as pessoas. O carro da vizinha não pegava, e ele ficava. Ele não entendia nada de carro! Ele segurava a lanterna. — Esfregou os pulsos. — Eu achava que era salvar todo mundo. Aí eu quase matei um cara. Aí eu achei que era não errar nunca. E eu fiquei três dias no quarto lavando a mão. Eu acho que é mais, tipo... segurar a lanterna. E voltar no outro dia. Mesmo quando você tá com vergonha.
+
+Ela ficou olhando a rua. Embaixo, uma mulher corria com o jornal na cabeça.
+
+**MJ:**
+
+— Isso dá uma frase péssima — disse.
+
+**Peter (Vingadores):**
+
+— Eu sei.
+
+**MJ:**
+
+— Muito comprida. — Encostou o ombro no dele, de leve, o tempo de um pingo. — E você e a Jean?
+
+O Peter ficou roxo.
+
+**Peter (Vingadores):**
+
+— O que tem eu e a Jean?
+
+A MJ o examinou. Pegou o lápis de trás da orelha. Suspirou, como quem fecha um livro de que tinha gostado, antes do fim, porque já viu como acaba, e o guarda com cuidado na estante.
+
+**MJ:**
+
+— Nada — disse. — Compra um tênis, idiota.
+
+<!-- fim do capítulo 63 -->
+
+## Capítulo 64 — Uma porta com trinco
+
+### Uma professora
+
+A Wanda dos Vingadores veio de Edimburgo com uma sacola de lã e um gato.
+
+**Wanda (Vingadores):**
+
+— Disseram-me que você ouve tudo — disse ela à Jean.
+
+**Jean:**
+
+— Disseram pra mim que você mexeu na cabeça dos Vingadores.
+
+**Wanda (Vingadores):**
+
+— Foi — disse a Wanda. Pôs o gato no tapete. — Uma vez. Eu tinha vinte e poucos anos e muita raiva. Eu achei a coisa mais horrível que cada um tinha e a puxei para a frente. Levei anos para pedir desculpas. A um deles ainda peço.
+
+A Jean esperava qualquer coisa menos aquilo. Todos os professores que tivera começavam por dizer o que ela fazia de errado.
+
+Ficaram no quarto do beliche. O Humberto se instalou em cima do travesseiro.
+
+### Uma casa
+
+**Wanda (Vingadores):**
+
+— Quem te ensinou, ensinou a derrubar portas — disse a Wanda. — É fácil derrubar. Eu quero te ensinar a ter uma. — Sentou-se no chão. — Fecha os olhos. Onde você mora?
+
+**Jean:**
+
+— Aqui.
+
+**Wanda (Vingadores):**
+
+— Não. *Dentro*. Quando está tudo em silêncio e só tem você, como é?
+
+A Jean fechou os olhos. Demorou.
+
+**Jean:**
+
+— Não é casa — disse. — É uma estação. Tem trem passando. Não tem parede.
+
+**Wanda (Vingadores):**
+
+— Então vamos fazer uma. Pequena. Só cabe você. De que é o chão?
+
+Levaram a tarde inteira. O chão era de madeira, a mesma do corredor da May. A primeira parede caiu. A segunda também. A Wanda não tinha pressa. Dizia que a dela, a do princípio, tinha sido feita com o irmão, embaixo de uma cama, e que não passava de um lençol. A terceira parede ficou em pé. Tinha uma cor meio amarelada.
+
+**Jean:**
+
+— E a porta? — perguntou a Jean de olhos fechados. Suava. — Eles nunca deixavam ter porta.
+
+**Wanda (Vingadores):**
+
+— Essa é a sua. Escolhe.
+
+### O trinco
+
+Ela a fez de madeira também, com uma janelinha. Pôs-lhe uma maçaneta. Depois ficou um bom tempo parada diante dela.
+
+Do lado de fora passavam os trens. Eram oito milhões. Ouvia-os. Mas pela primeira vez havia *um lado de fora*.
+
+**Wanda (Vingadores):**
+
+— Falta uma coisa — disse a Wanda. — Do lado de dentro.
+
+A Jean olhou. Era um ganchinho de metal, daqueles de banheiro. Não aguentaria um empurrão. Encostou nele um dedo. Fê-lo rodar. *Clique.*
+
+Fez-se silêncio.
+
+Era um silêncio inteiro, sem emenda, com cheiro de madeira. Não o tinha desde os treze anos. Ela ficou no meio daquela casinha de um cômodo, com os braços soltos, e não havia ninguém ali, ninguém no mundo, só uma menina que era ela mesma, e que afinal tinha uma voz muito parecida com a sua.
+
+*Oi*, pensou a Jean.
+
+No quarto, a Wanda via as lágrimas correrem por baixo das pálpebras. Não disse nada. Tricotava. Quando a moça abriu os olhos, já era noite.
+
+**Jean:**
+
+— Dá pra abrir? — perguntou, rouca. — Se eu quiser?
+
+**Wanda (Vingadores):**
+
+— É para isso que serve um trinco — disse a Wanda. — Uma parede qualquer um põe em volta da gente. O trinco é de quem mora.
+
+O Humberto se espreguiçou. A Jean fez uma coisa que não fazia havia quatro anos. Deitou-se no chão, ali mesmo, com a cabeça no tapete, e dormiu doze horas sem ouvir ninguém.
+
+<!-- fim do capítulo 64 -->
+
+## Capítulo 65 — Bom-dia
+
+### Um corredor
+
+Ela tinha dito que não iria à base. Foi num sábado, de gorro.
+
+O Peter a acompanhava. Atravessaram a horta. A Jean parou diante da porta, fechou o trinco lá dentro, abriu, tornou a fechar. Contou os pinos da peça azul.
+
+**VEGA:**
+
+— *Com licença* — disse uma voz, baixinho, de uma caixinha no batente. — *A senhorita é a Jean? Eu sou a VEGA. Gostaria de lhe fazer uma pergunta antes que entre. Posso lhe dar bom-dia?*
+
+A Jean olhou para a caixinha.
+
+**Jean:**
+
+— Você já deu — disse.
+
+**VEGA:**
+
+— *Não. Eu perguntei se podia. Sei que aqui dentro há muito barulho e não quero ser mais um.* — Uma pausa. — *Também posso apenas acender a luz.*
+
+A moça esticou o ouvido, o de dentro. Havia ali uma presença enorme, espalhada por todas as paredes. Prestava-lhe atenção com milhares de olhos. E não fazia ruído. Era como estar em frente ao mar num dia sem vento.
+
+**Jean:**
+
+— Você é quieta — disse, espantada. — Você pensa tanto, e é tão *quieta*.
+
+**VEGA:**
+
+— *Ninguém nunca me disse isso* — respondeu a VEGA. A luz do corredor tremeu um pouquinho. — *Costumam dizer que eu falo demais.*
+
+### Vinte e poucos
+
+Tinham sido avisados. Cada um a recebeu à sua moda.
+
+O Koda não falou. Mostrou-lhe uma galinha. O Shoji lhe abriu lugar no banco. O Aoyama lhe disse que o casaco era *magnifique* e que o amarelo exigia coragem. O Kaminari estava com as duas mãos na boca. Tinha apostado que conseguiria passar uma hora inteira sem pensar em nada constrangedor. Perdeu em nove segundos. Ela soltou uma gargalhada tão súbita que assustou a galinha.
+
+**Kaminari:**
+
+— O que foi? — disse ele, em pânico. — O que eu *pensei*?
+
+**Jean:**
+
+— Nada — disse a Jean, com lágrimas nos olhos. — É ótimo. Não muda.
+
+O Bakugo passou com uma bandeja. Pousou-a na frente dela com força.
+
+**Bakugo:**
+
+— Se você entrar na minha cabeça, eu te explodo — disse. — E tá quente, então assopra.
+
+*Este tem medo de machucar as pessoas*, ouviu ela, antes de fechar o trinco. Assoprou.
+
+### Quem não faz barulho nenhum
+
+Na pia, de costas, um homem lavava pratos.
+
+A Jean tinha se preparado para aquele. Tinham-lhe contado. Imaginava que seria como encostar a orelha num vulcão. Ficou perto da porta, para poder correr. Abriu o trinco um dedo.
+
+Era alto, sim. Era imenso. Mas por cima de tudo aquilo, como um pano por cima de um piano, havia uma coisa que ela demorou a reconhecer.
+
+Eram números. *Sete bilhões, duzentos e quarenta e um milhões e seis. E sete.* Uma criança em Jacarta. *E oito.* Ele os contava com um cuidado infinito, um por um, enquanto passava a esponja, e a cada um dava um lugarzinho.
+
+E, no meio da fila, sem se interromper, sem se virar:
+
+*...e nove. Essa é a moça do casaco. Tá com frio no pé.*
+
+**Slayer:**
+
+— Tem meia seca na gaveta — disse o Slayer. — A de baixo.
+
+Continuou lavando.
+
+Ela foi até a gaveta. Havia meias de todos os tamanhos. Eram grossas. Sentou-se no chão, tirou os tênis molhados, calçou-as. Uma era de listras. Estava sozinha. Tinha um alfinete e uma etiqueta: *do Bob, guardar.*
+
+A Jean a segurou um momento. Fechou os olhos.
+
+**Jean:**
+
+— Eu conheço ele — disse. — Eu ouvi ele uma vez. Lá no Metzger. Tinha uma parede no meio. — Levantou a cabeça. Todos tinham parado. — Ele não é um. Eu sempre achei que era eu que tava contando errado.
+
+<!-- fim do capítulo 65 -->
+
+## Capítulo 66 — Nenhuma armadura
+
+### Um corredor de quinze metros
+
+O Tony dos Vingadores tinha um problema: quando gostava de alguém, fabricava.
+
+Fizera um relógio para o Happy, uma prótese para o Rhodes, sapatos para a Pepper. Para o Peter tinham sido onze trajes. Naquela tarde, ao ver chegar uma menina magra de casaco furado, sentira nos dedos a comichão de sempre. Já estava desenhando de cabeça. Um capacete. Leve, com isolamento. Talvez dourado.
+
+**Tony Stark (Baluarte):**
+
+— Não — disse o Tony da Baluarte ao lado dele, sem erguer os olhos do jornal.
+
+**Tony Stark (Vingadores):**
+
+— Eu não falei nada.
+
+**Tony Stark (Baluarte):**
+
+— Você tá com a mão fazendo assim.
+
+O Tony dos Vingadores olhou a própria mão. Estava parafusando o ar. Enfiou-a no bolso.
+
+### O que ela ouviu
+
+Encontrou-a na varanda. Ela estava sentada no degrau, de meia, olhando a horta.
+
+**Tony Stark (Vingadores):**
+
+— Posso? — perguntou. Sentou-se um degrau abaixo. Ficou um tempo calado, o que, para ele, era como prender a respiração. — Eu queria te falar que eu não vou fazer nada pra você.
+
+A Jean virou a cabeça.
+
+**Tony Stark (Vingadores):**
+
+— Eu tô com vontade — continuou o Tony. — Eu tô com *muita*. Eu faço coisas. É o meu jeito de gostar. Só que eu fiquei sabendo que passaram quatro anos pondo coisa na tua cabeça. Aí eu pensei que talvez a última coisa que você precisa é de outro cara de óculos com um capacete. — Olhava as couves. — Então é isso. É um presente. Eu não te fiz nada. Tá embrulhado.
+
+Ela tinha se preparado para um discurso. Apertou os lábios. Tremiam.
+
+**Jean:**
+
+— Você é o da cadeira a mais — disse.
+
+**Tony Stark (Vingadores):**
+
+— Como é?
+
+**Jean:**
+
+— Eu passei do seu lado, em setembro, na rua. Você tava num carro laranja. Você tava pensando que tinha posto uma cadeira a mais na mesa e que não sabia pra quem era. — Encolheu os ombros dentro do casaco. — Eu fiquei com aquilo na cabeça. Eu tava dormindo num duto. Eu pensava: *tem uma cadeira. Em algum lugar tem*. Era bom de pensar.
+
+### Embrulhado
+
+O Tony não encontrou nada para dizer.
+
+Fez que sim, várias vezes. Tirou os óculos. Pôs de novo. Tinha passado muitas noites diante daquela cadeira, com raiva dela, achando que era para uma catástrofe.
+
+**Tony Stark (Vingadores):**
+
+— Eu acho que ela não é pra uma pessoa só — disse por fim. A voz lhe saiu esquisita. — Eu acho que é um *cargo*.
+
+A Jean riu.
+
+**Jean:**
+
+— O senhor tá pensando num capacete dourado — disse.
+
+**Tony Stark (Vingadores):**
+
+— Eu parei!
+
+**Jean:**
+
+— Não parou.
+
+**Tony Stark (Vingadores):**
+
+— É *lindo*, tá? Tem umas... Não. Parei. Parei mesmo. — Levantou-se, espanou a calça. Hesitou. Estendeu-lhe a mão, aberta, sem nada nela. — Vem jantar. Hoje é sopa. O Thor cozinhou, então é uma aventura.
+
+Ela pegou a mão dele. Era quente e cheia de calos. Não estava construindo nada.
+
+Quando entraram, o Steve da Baluarte contava a mesa, com o dedo no ar. Contou a moça. Contou as cadeiras. Contou outra vez, e o rosto dele, devagar, se iluminou.
+
+**Steve Rogers (Baluarte):**
+
+— Trinta — disse. — Tá certo. *Tá certo!*
+
+**Tony Stark (Baluarte):**
+
+— Põe outra — disse o Tony da Baluarte atrás do jornal.
+
+<!-- fim do capítulo 66 -->
+
+## Capítulo 67 — A cadeira do Hulk
+
+### Foi sem querer
+
+O Banner só queria ver a radiografia do pulso do Peter.
+
+Estava com os óculos na ponta do nariz e o garoto em cima da mesa da garagem. Explicava uma glândula. A Jean, sentada num pneu, comia uma maçã. Tinha a porta no trinco. Mas estava cansada, e o Humberto lhe pulou no colo, e ela levou um susto, e o gancho saltou.
+
+Caiu dentro do Banner como quem pisa num degrau que não existe.
+
+Era escuro. Ouviu um rugido.
+
+Ela conhecia aquele tipo de lugar. Já a tinham mandado entrar em gente assim, em homens com um bicho amarrado no fundo. Era sempre um corredor, uma jaula, e do outro lado das barras uma coisa que batia. Encolheu-se. Cobriu a cabeça com as mãos.
+
+Nada a atingiu.
+
+**Hulk (Vingadores):**
+
+— QUEM É? — disse uma voz do tamanho de uma montanha.
+
+**Banner (Vingadores):**
+
+— Eu não sei! — disse outra, menor. — Deve ser a menina. Ela ouve. Não grita com ela!
+
+**Hulk (Vingadores):**
+
+— HULK NÃO GRITOU. HULK *PERGUNTOU*.
+
+### A cozinha
+
+Tirou as mãos dos olhos.
+
+Era uma cozinha. Uma só parede tinha azulejo; as outras ainda estavam no tijolo. A janela dava para um deserto. No meio havia uma mesa. De um lado estava sentado um homem de camisa roxa, com um lápis atrás da orelha. Do outro, encolhido para caber, com um guardanapo no pescoço, estava uma criatura verde de três metros. Entre os dois havia um jogo de damas.
+
+**Banner (Vingadores):**
+
+— Desculpa a bagunça — disse o Banner de dentro. — A gente está reformando. Eram duas casas.
+
+**Jean:**
+
+— Eu achei que tinha uma jaula — disse a Jean.
+
+O Hulk e o Banner se olharam.
+
+**Banner (Vingadores):**
+
+— Tinha — respondeu ele, um pouco envergonhado. — Muito tempo. Eu que fiz. Eu punha ele lá, e aí ele quebrava, e eu fazia uma mais forte. A gente ficou nisso doze anos. — Moveu uma pedra. — Aí um dia ele não quis sair. E eu tive que ir lá buscar. E eu vi que do lado de dentro a porta era igualzinha à minha.
+
+**Hulk (Vingadores):**
+
+— HOMENZINHO ROUBA NAS DAMAS — disse o Hulk.
+
+### Uma cadeira
+
+A Jean continuava no canto, abraçada aos cotovelos. Sabia que devia sair. Era falta de educação. Mas olhava o tabuleiro.
+
+**Jean:**
+
+— O outro — disse. — O Bob. Ele tem um assim. No fundo. Só que ninguém foi lá buscar. — Engoliu. — E eu tenho uma coisa também. Embaixo da minha casinha. Eu não contei pra Wanda. É muito grande. Eu fecho o olho e ela tá lá. Às vezes ela é cor de fogo. E eu tenho medo de que, se eu olhar, não sobre eu.
+
+Os dois tinham parado o jogo.
+
+O Banner não disse *não é nada*. Era a única pessoa do mundo que nunca diria.
+
+Quem se mexeu foi o outro. O Hulk se levantou, o que fez cair um pouco de reboco. Foi até a parede. Pegou uma cadeira, uma pequena, de madeira, com o assento de palha, que estava encostada ali como se esperasse. Limpou-a com o guardanapo. Pousou-a junto da mesa, com um cuidado enorme.
+
+**Hulk (Vingadores):**
+
+— MENINA PÕE CADEIRA PRA COISA DE FOGO — disse. — COISA SENTA. COISA FICA MENOS GRANDE. — Pensou. — DEMORA.
+
+**Banner (Vingadores):**
+
+— Demora — concordou o Banner.
+
+**Hulk (Vingadores):**
+
+— AGORA MENINA SENTA. HULK TÁ GANHANDO.
+
+Ela se sentou. Os pés não chegavam ao chão.
+
+Na garagem, passados uns dez segundos, o Peter viu a Jean abrir os olhos, com o gato no colo e a maçã na mão.
+
+**Peter (Vingadores):**
+
+— Que foi? — perguntou ele. — Você apagou. Tá tudo bem?
+
+**Jean:**
+
+— Tá — disse a Jean. Olhava para o Banner com um espanto muito doce. O Banner, de óculos tortos, tinha corado até a careca. — Ele rouba nas damas.
+
+<!-- fim do capítulo 67 -->
+
+## Capítulo 68 — Um telefonema
+
+### A mulher da padaria
+
+Brigaram na segunda-feira.
+
+O Peter tinha saído para um assalto e se atrasara. Esquecera o ponto das nove. Eram nove e vinte. A Jean, na janela da May, ouvia a cidade inteira, menos ele, que estava com um chip atrás da orelha.
+
+Às nove e vinte e dois, numa rua do Brooklyn, uma mulher que fechava uma padaria largou a grade, virou-se e correu até um rapaz de máscara que amarrava dois sujeitos num hidrante.
+
+**Padeira:**
+
+— *Você não mandou o ponto!* — gritou, com a voz trêmula. — A sua tia tá andando de um lado pro outro! Você *falou* que ia mandar!
+
+O Peter ficou parado, com o fio na mão.
+
+**Peter (Vingadores):**
+
+— Jean? — disse.
+
+A mulher tinha farinha no avental e uma aliança. Tinha deixado a loja aberta, com o caixa à mostra. Estava de chinelo, na chuva.
+
+**Peter (Vingadores):**
+
+— Jean, sai dela — disse o Peter. Muito baixo. — Tem *telefone*.
+
+### Do outro lado da porta
+
+Discutiram em voz alta, no corredor, com a May trancada na cozinha fazendo barulho com panelas de propósito.
+
+**Peter (Vingadores):**
+
+— Você nem perguntou pra ela!
+
+**Jean:**
+
+— Eu tava com *medo*!
+
+**Peter (Vingadores):**
+
+— Eu sei! Mas ela é uma pessoa! Ela ficou descalça na chuva porque você não quis *ligar*!
+
+**Jean:**
+
+— Você tava com aquele negócio na cabeça! Eu não te ouvia! Eu não sabia se você tava... — A voz dela se partiu. — É pra isso que eu sirvo, Peter! É a única coisa que eu sei fazer! Se eu não puder fazer nem isso, eu sou só uma menina no beliche dos outros!
+
+O Peter tinha uma resposta e era boa. Tinha razão. Sentia que tinha razão, o que é uma sensação quentinha. Depois a viu. Tinha o gorro na mão e o torcia, torcia, e estava olhando para a porta da rua. Media a distância.
+
+A razão esfriou de repente.
+
+Não chegou a dizer nada. Ela subiu para o beliche e virou-se para a parede. Ele foi para a sala. Estava com um chip atrás da orelha. Teve vontade de tirá-lo. Pensou que, se o tirasse, ela saberia tudo, e não seria preciso falar. Era exatamente o que não podia fazer.
+
+### Toca
+
+Às onze e quarenta tocou o telefone da casa. O velho, de parede, da cozinha.
+
+A May olhou para ele. Olhou para o Peter. Com um gesto lhe disse que atendesse.
+
+**Peter (Vingadores):**
+
+— Alô?
+
+**Jean:**
+
+— *Oi* — disse uma voz. Vinha pelo fio e vinha também, abafada, através da parede do quarto. — *É a Jean. Jean Grey. Eu tô ligando do seu quarto. Do celular do Ned. Ele me emprestou faz uma semana e eu tava com vergonha de não saber usar.*
+
+O Peter encostou a testa no azulejo.
+
+**Peter (Vingadores):**
+
+— Oi.
+
+**Jean:**
+
+— *Eu liguei pra ela primeiro. Pra moça da padaria. O nome dela é Rosa. Eu falei que fui eu e que eu ia pagar o que sumiu do caixa. Ela me xingou. Depois ela perguntou se eu tava bem.* — Ouvia-se a respiração. — *Eu não sou uma escada pra subir nos outros. Quer dizer. Os* outros *não são. Tô falando errado. Eu escrevi num papel e não consigo ler, porque eu tô chorando.*
+
+**Peter (Vingadores):**
+
+— Eu esqueci o ponto — disse ele. — Eu também errei. A regra é minha.
+
+**Jean:**
+
+— *Eu fiquei com medo.*
+
+**Peter (Vingadores):**
+
+— Eu sei. Obrigado por ficar. — Rodou o fio no dedo. — Você não precisa servir pra nada, tá? O beliche não é, tipo, um salário. A May fez um gancho.
+
+Um silêncio.
+
+**Jean:**
+
+— *Que gancho?*
+
+**Peter (Vingadores):**
+
+— Na parede. Do lado do meu. Ela pregou ontem. Você não viu?
+
+Ouviu-se, pelo telefone e pela parede, um corpo que descia do beliche. Uns pés de meia no corredor. A Jean apareceu na porta da cozinha, com o celular no ouvido e o nariz inchado.
+
+Na parede, debaixo da foto do Ben, havia agora quatro ganchos. No último, com um prendedor de roupa, a May tinha pendurado um gorro verde de reserva.
+
+<!-- fim do capítulo 68 -->
+
+## Capítulo 69 — Sorvete
+
+### Cinco graus
+
+Fazia cinco graus. Era uma ideia péssima.
+
+**Peter (Vingadores):**
+
+— Tem uma sorveteria em Astoria que não fecha no inverno — tinha dito o Peter, de um fôlego só, com as orelhas em chamas. — O dono é meio teimoso. Eu pensei que a gente podia, sei lá, se você quiser, tipo, eu e você, no sábado, sem ser missão.
+
+**Jean:**
+
+— Sem o Ned?
+
+**Peter (Vingadores):**
+
+— Sem o Ned.
+
+**Jean:**
+
+— *Ah* — disse a Jean.
+
+Não tinha precisado ouvir coisa nenhuma. Até o gato sabia.
+
+A May lhe emprestou uma blusa. A MJ, por telefone, recomendou que os dois falassem de coisas normais e que não salvassem ninguém. O Tony dos Vingadores foi amarrado a uma cadeira pela Pepper, para não mandar um carro.
+
+### Uma pergunta por vez
+
+Eram os únicos clientes. O dono os observava do balcão com uma emoção mal disfarçada.
+
+A Jean fechara o trinco. Fechara-o antes de sair de casa e tinha prometido a si mesma não o abrir. Era terrível. Nunca tinha estado com alguém sem saber o que vinha a seguir.
+
+**Jean:**
+
+— Como as pessoas *fazem*? — perguntou. Batia os dentes. O dela era de pistache. — Como você sabe se eu tô gostando?
+
+**Peter (Vingadores):**
+
+— Eu não sei — disse o Peter. — Eu tô apavorado.
+
+**Jean:**
+
+— É sempre assim?
+
+**Peter (Vingadores):**
+
+— Eu acho que é pra todo mundo. O senhor Stark levou uns doze anos.
+
+Ela pensou naquilo. Lambeu o sorvete.
+
+**Jean:**
+
+— Eu tô gostando — disse. — Pronto. Falei. Agora você.
+
+**Peter (Vingadores):**
+
+— Eu tô gostando *muito* — disse ele. E o sorvete dele, que era de morango, caiu inteiro em cima do sapato novo.
+
+O dono trouxe outro. Disse que era por conta da casa. Disse que tinha pedido a mulher em casamento em fevereiro, naquela mesa, com um cone na mão e três dedos dormentes.
+
+### Uma estação errada
+
+Voltaram a pé. Eram quarenta quadras. Podiam ter ido por cima, em quatro minutos, e nenhum dos dois o mencionou.
+
+Conversaram de coisas normais. Ela nunca tinha andado de bicicleta. Ele tinha medo de manequim. Ela queria estudar alguma coisa com plantas, porque planta não pensa palavras, planta pensa *luz*. Ele contou de uma vez em que o traje rasgara atrás e ele prendera um assaltante de costas para a parede.
+
+Ela riu tanto que teve que se segurar num poste.
+
+O Peter a olhava. O poste tinha uma lâmpada velha, amarela. Em cima do gorro verde havia três flocos de neve. Era a primeira do ano. Nenhum dos dois tinha percebido quando começou.
+
+Sabia de cor muitas distâncias. Sabia calcular em meio segundo quanto faltava de um telhado até outro. Entre a mão dele, que estava no bolso, e a dela, que segurava o poste, havia uns quarenta centímetros.
+
+Nunca tinha visto nada tão longe.
+
+**Jean:**
+
+— Você tá pensando em quê? — perguntou ela. Era uma pergunta de verdade. Não sabia mesmo. Achou aquilo maravilhoso.
+
+**Peter (Vingadores):**
+
+— Em física — disse o Peter Parker.
+
+<!-- fim do capítulo 69 -->
+
+## Capítulo 70 — Assim mesmo
+
+### Quadra dezenove
+
+**Jean:**
+
+— Peter — disse a Jean.
+
+Tinham andado mais dez quadras, devagar, porque a neve engrossava. As lojas estavam fechando. Num bar, alguém cantava mal.
+
+**Peter (Vingadores):**
+
+— Oi.
+
+**Jean:**
+
+— Eu queria te pedir uma coisa. — Tinha parado. Olhava as pontas dos tênis. — É uma coisa que eu nunca fiz. Quer dizer, eu já fiz as pessoas *fazerem*. Lá. Era um exercício. Mandavam eu fazer duas pessoas darem a mão. Elas davam. Não queria dizer nada.
+
+O Peter não se mexia. Um ônibus passou.
+
+**Jean:**
+
+— Eu tô com a porta fechada — disse ela. — Eu quero que você saiba. Eu não tô ouvindo. Eu acho que eu sei o que você vai responder, porque você tá com a cara da cor do hidrante. Mas eu não tenho certeza. Eu podia abrir e ver. Dá um segundo. — Respirou fundo. Saiu uma nuvem branca. — E eu não quero. Eu quero perguntar.
+
+Tirou a mão da manga amarela. Estava vermelha de frio e tremia.
+
+**Jean:**
+
+— Posso segurar a sua mão?
+
+### A resposta
+
+Naquela noite, em Nova York, havia muita gente acordada.
+
+Num quarto dourado um homem tinha acendido todas as lâmpadas. Numa casa com abacaxis, seis pessoas liam um bilhete cor-de-rosa. Num carro cinzento, parado havia uma hora na esquina da rua 41, um homem educado tirava do ouvido um fone e fazia, com a caneta, um tique numa lista.
+
+O Peter Parker não sabia nada disso.
+
+**Peter (Vingadores):**
+
+— Pode — disse ele.
+
+Tirou a mão do bolso. Tirou primeiro a luva, porque lhe pareceu importante, e depois se lembrou de uma coisa.
+
+**Peter (Vingadores):**
+
+— Ela pode grudar — avisou, em pânico. — Eu tô nervoso. Se grudar, a gente vai ter que ir no Frank. Ele tem uma espátula.
+
+**Jean:**
+
+— Tudo bem — disse a Jean.
+
+Os dedos se encostaram. Estavam gelados, os dela e os dele. Ficaram um instante sem saber quem ia por cima. Depois se acharam.
+
+Grudou, claro.
+
+### Quarenta quadras
+
+Nenhum dos dois comentou.
+
+Foram andando. A neve fazia o barulho de coisa nenhuma. Ela ia com os olhos muito abertos, olhando para a frente, como se levasse na cabeça um copo cheio. Durante quatro anos tinha entrado em centenas de pessoas e sabia o que era o amor visto de dentro, em todas as idades, com todos os seus fios. Podia desenhar o mapa.
+
+Não tinha nada a ver com aquilo. Aquilo era só uma mão. Não dizia nada. Podia querer dizer qualquer coisa. Era preciso *confiar*.
+
+**Jean:**
+
+— Está quieto — disse ela, baixinho. — Eu não ouço nada. — E sorriu para a neve. — E eu sei.
+
+Na altura da rua 41, um carro cinzento ligou os faróis e foi embora devagar, na direção oposta. Não era para aquela noite. Metzger era um homem que marcava as coisas na agenda.
+
+No banco de trás, sobre o assento, ia um laço de cabelo, feito com fita de caixa de remédio, dentro de um saquinho transparente com um número.
+
+Em casa, a May abriu a porta. Olhou as caras. Olhou as mãos. Foi à cozinha buscar a manteiga.
+
+**May:**
+
+— Me disseram que solta com manteiga — explicou.
+
+**Peter (Vingadores):**
+
+— Não precisa — disse o Peter.
+
+**Jean:**
+
+— Não tem pressa — disse a Jean.
+
+<!-- fim do capítulo 70 -->
+
+## Capítulo 71 — A alteração volta
+
+### Não some
+
+Foi numa quarta-feira. Era o dia do Bakugo.
+
+**Bakugo:**
+
+— Como é que você tá — disse ele. Não fazia ponto de interrogação. Achava que era frescura.
+
+**Slayer:**
+
+— Bem — disse o Slayer.
+
+Estavam no quintal, cortando lenha. O Bakugo cortava com explosõezinhas. O Slayer, com a mão.
+
+E ficou parado, com a mão no ar.
+
+Das outras vezes aquilo aparecia e sumia. Tinha durado uma piscada, depois um passo, depois o tempo de uma queda. O Bakugo, que já conhecia a cara, começou a contar em voz alta, sem que ninguém lhe pedisse. *Um. Dois. Três.* Chegou a sessenta. Chegou a cem.
+
+**Bakugo:**
+
+— Não passou — disse.
+
+**Slayer:**
+
+— Não. — O Slayer olhava para o sul. — Tá aberto. Eles puseram ele em cima de uma luz e ligaram.
+
+### Dois
+
+Agora podia olhar com calma. Era como estar diante de uma casa com todas as janelas acesas.
+
+Na frente, na sala, com as cortinas abertas, estava o rapaz. Usava uma roupa que apertava. Sorria para as pessoas. Era tão forte que o ar em volta dele se curvava como em volta de uma estrela, e segurava tudo aquilo na ponta dos dedos, com medo de quebrar um copo.
+
+E havia o porão.
+
+O Slayer tinha andado em muitos porões. Conhecia o cheiro. Mas ali não cheirava a mal nenhum. Era só frio. Embaixo daquela casa enorme, clara, havia outra, do mesmo tamanho, de cabeça para baixo. E alguém ia e vinha dentro dela, no escuro. Carregava coisas. Tinha as costas curvadas.
+
+**Slayer:**
+
+— São dois — disse o Slayer. — A VEGA acertou. A moça também. O de cima joga tudo pra baixo. E o de baixo *guarda*.
+
+**Bakugo:**
+
+— Guarda o quê?
+
+**Slayer:**
+
+— Tudo que o de cima não quer.
+
+O Bakugo cravou o machado no toco. Ficou olhando para ele.
+
+**Bakugo:**
+
+— E quando enche?
+
+### Um copo de cada vez
+
+O Slayer não respondeu. Pegou uma acha e a pôs em cima do monte. O monte já estava alto. Pôs outra. As de baixo rangeram.
+
+**Slayer:**
+
+— Eu também guardava — disse. — Eu guardava em cima. Eu punha na mão e batia em alguém. Saía um pouco. — Olhou as palmas. — Ele não bate em ninguém. Ele pede desculpa pro alfinete. Então não sai nada.
+
+Do fundo da casa, na cozinha, ouviu-se um copo que caía. Depois a voz do Dark Shadow, inquieta. Depois a do Tokoyami, que dizia *calma, calma*.
+
+O Bakugo tinha enfiado as mãos nos bolsos. Chutava uma casca.
+
+**Bakugo:**
+
+— Você consegue ganhar dele? — perguntou. Fez a pergunta sem rodeio, porque alguém tinha que fazê-la, e porque ele a levava entalada desde o domingo do casamento.
+
+**Slayer:**
+
+— Do de cima? — O homem pensou. Era sério quando se tratava daquilo. — Acho que sim. Eu ia sair bem machucado. Ia sobrar pouca cidade.
+
+**Bakugo:**
+
+— E do de baixo?
+
+O Slayer pôs a última acha no monte. Segurou-a com um dedo, até que parasse de balançar.
+
+**Slayer:**
+
+— Eu não sei como se ganha de uma pessoa cansada — disse.
+
+O rapaz não falou nada durante um tempo. Tirou do bolso um pacote amassado. Era de amendoim com pimenta.
+
+**Bakugo:**
+
+— Come — disse. — E se der merda, você *chama*. Tá na folha.
+
+<!-- fim do capítulo 71 -->
+
+## Capítulo 72 — Quem não dorme
+
+### Dia nove
+
+O Bob tinha parado de dormir.
+
+Não era difícil. Achava até que não precisava mais. O traje, a luz, aquela coisa nova no sangue o mantinham em pé como uma vela que não acaba. Ficava acordado e montava quebra-cabeças. Já terminara o castelo, o farol e um de duas mil peças que era só céu.
+
+O motivo é que, quando fechava os olhos, a cama ficava funda.
+
+**Valentina:**
+
+— Você está com uma cara ótima — dizia a Valentina de manhã.
+
+E ele dizia que sim.
+
+### O quarto da faxina
+
+A moça da limpeza se chamava Dolores. Vinha às seis. Ele levantava os pés para que ela passasse o pano. Perguntava-lhe do joelho. Ela lhe trazia, escondido, um pão doce.
+
+**Dolores:**
+
+— O senhor não dormiu — disse ela, nessa manhã. Torcia o pano no balde. — A cama está esticada.
+
+**Bob:**
+
+— Dormi no tapete.
+
+**Dolores:**
+
+— O tapete também está esticado.
+
+Ele riu. Ela não. Tinha criado cinco filhos e conhecia a diferença entre um menino levado e um menino com medo.
+
+**Dolores:**
+
+— Quando a minha do meio não dormia — contou —, eu deitava com ela e a gente falava o que tinha embaixo da cama. Em voz alta. Um por um. Meia velha. Brinquedo quebrado. O gato. — Passava o pano em volta dos pés dele. — O medo não gosta quando a gente faz lista.
+
+O Bob olhou para a cama. A colcha ia até o chão.
+
+**Bob:**
+
+— E se tiver alguém mesmo? — perguntou.
+
+A mulher parou. Olhou a colcha também. Fazia frio naquele canto. Já o tinha notado em outros dias, e passava por ali mais depressa.
+
+**Dolores:**
+
+— Aí o senhor pergunta o que ele quer — disse. — Ninguém fica embaixo de uma cama porque é bom.
+
+Estendeu-lhe o pão. Os dedos dos dois se tocaram. Foi só a pontinha.
+
+### Uma tarde de domingo
+
+A Dolores estava num corredor de hospital, há trinta anos, com um casaco no braço, e um médico vinha vindo, vinha vindo, e ela já sabia pela maneira como ele andava...
+
+Quando voltou, estava sentada no chão. O balde tinha virado.
+
+O rapaz se encolhera contra a cabeceira, com as mãos debaixo dos braços, sem uma gota de sangue no rosto.
+
+**Bob:**
+
+— Desculpa — dizia. — Desculpa, desculpa, desculpa. Eu não devia. Eu esqueci. Eu só queria o pão.
+
+Ela ficou um tempo a respirar. Enxugou as faces com a ponta do avental.
+
+**Dolores:**
+
+— Era o meu mais velho — disse. — Faz tempo que eu não ia lá. — Pôs-se de pé, com a mão na cama. Estava pálida. Não estava zangada. — Meu filho, isso que você tem... Aquilo não é seu. Aquilo é *meu*. Você só abriu a porta.
+
+Foi buscar outro pano. Da soleira ainda se virou, para lhe dizer alguma coisa.
+
+Ele estava sentado como antes. Sorria para que ela não se preocupasse. O sol da manhã lhe batia de frente. E a sombra dele, que devia estar atrás, na parede, estava na frente, no chão, comprida, preta. Tinha chegado até a porta.
+
+Tinha chegado até a ponta do sapato dela.
+
+A Dolores fechou a porta com muito cuidado. No dia seguinte não veio trabalhar. No outro também não. Perguntaram na casa. As filhas disseram que ela tinha saído para o serviço na terça-feira, às cinco e meia, como sempre.
+
+Na parede do corredor de serviço, na altura de uma mulher baixa, com um balde na mão, havia uma mancha que não saía com pano nenhum.
+
+<!-- fim do capítulo 72 -->
+
+## Capítulo 73 — O Vácuo
+
+### Embaixo da cama
+
+O Bob soube na quinta.
+
+Ninguém lhe contou. Ele perguntou à enfermeira. A enfermeira olhou para o lado. Perguntou à Mel. A Mel tinha os olhos vermelhos e disse que a Dolores tinha tirado férias.
+
+Quando ficou sozinho, desceu da cama. Ajoelhou-se. Suas mãos tremiam. Levantou a ponta da colcha.
+
+**Bob:**
+
+— O que você quer? — disse.
+
+Estava escuro ali. Era um escuro que continuava, muito além da parede. Lá no fundo se acenderam dois pontinhos.
+
+*Agora você pergunta*, disse o homem.
+
+### O que ele diz
+
+Saiu devagar. Não rastejava. Era como quando a noite sai de um vale. Ficou sentado no chão, em frente ao Bob, na mesma posição, com as pernas cruzadas do mesmo jeito.
+
+**Bob:**
+
+— O que você fez com ela?
+
+*Nada. Ela está bem. Está num corredor, com um casaco no braço. Não precisa mais ter medo de chegar o médico. Ele nunca chega.*
+
+**Bob:**
+
+— Traz ela de volta!
+
+*Você sempre quer devolver*, disse a sombra. Tinha a voz dele, sem as desculpas. *Eu nasci numa sala com cheiro de limão. Eles puseram uma coisa em você que era do tamanho do céu. E tudo aquilo que você tinha empurrado, desde menino, foi junto e ficou do tamanho do céu também. Trinta pessoas não aguentaram. Você aguentou. Sabe por quê? Porque você já tinha onde pôr.* Inclinou a cabeça. *Em mim.*
+
+**Bob:**
+
+— Eu não sabia que você era alguém.
+
+*Não. Você nunca olhava.*
+
+### Um nome para o vazio
+
+O Bob chorava sem barulho. Era como chorava no sótão.
+
+**Bob:**
+
+— Como você chama? — perguntou.
+
+A sombra ficou imóvel.
+
+Deve ter sido só um instante. Os dois pontinhos de luz vacilaram. Por baixo do preto passou qualquer coisa. Era como quando se vê passar um rosto atrás de uma cortina, muito jovem, sardento. Podia-se jurar que ia responder. Que tinha a resposta na ponta da língua. Que esperava aquela pergunta desde os nove anos.
+
+Bateram na porta.
+
+**Valentina:**
+
+— Querido? — A Valentina entrou sem esperar. — Hoje é ensaio geral. — Parou. Viu-o de joelhos, com o rosto molhado, diante de uma parede vazia. Não perguntou nada. Olhou o relógio. — Que foi, saudade de alguém? Vamos pondo isso de lado. Amanhã você vai ser tão *grande*. Não tem lugar para isso num homem grande.
+
+*Está vendo*, disse a voz.
+
+Já não vinha do chão. Vinha de dentro.
+
+*Ela também empurra. Todo mundo empurra. No fundo é muito simples. É tudo vácuo com uma tinta em cima.*
+
+**Valentina:**
+
+— Bob?
+
+O Bob se levantou. Passou a manga no rosto. Ajeitou a gola, que não o deixava olhar para baixo.
+
+**Bob:**
+
+— Já vou — disse. — Só tava procurando uma peça.
+
+Saiu para o corredor cheio de lâmpadas. As pessoas lhe davam bom-dia. Atrás dele, à medida que passava, as lâmpadas iam baixando, uma por uma, como se alguém as cumprimentasse também.
+
+<!-- fim do capítulo 73 -->
+
+## Capítulo 74 — Uma cidade inquieta
+
+### Três casos
+
+Na quinta-feira à noite chegaram três chamados ao telefone vermelho da Nomsa.
+
+O primeiro era de um taxista. Estava parado num semáforo, na avenida Lexington, e de repente estava na cozinha da casa em que tinha crescido, e a mãe gritava. Quando voltou a si, o semáforo já tinha mudado quarenta vezes.
+
+O segundo era de uma violinista. Ficara presa no meio de um concerto de quando tinha onze anos, no compasso em que errara. *Sem parar*, dizia. *Sem parar.*
+
+O terceiro era de um policial. Não quis contar o que tinha visto. Perguntou só se era normal ter frio.
+
+**Nomsa:**
+
+— Todos no centro — disse ela. Lia do caderno. O telefone estava no viva-voz, em cima do balcão da loja. — Todos num raio de seis quarteirões. E todos falaram do mesmo prédio.
+
+### O mapa
+
+**VEGA:**
+
+— *A mancha tem hora* — disse a VEGA.
+
+Mostrou-a na parede da cozinha. Era Manhattan, à noite, cheia de pontos. No meio havia um furinho preto. Crescia devagar, como uma gota numa toalha. Depois encolhia. Depois tornava a crescer.
+
+**VEGA:**
+
+— *Ele inspira e expira* — disse ela. — *Quando está acordado e com gente em volta, encolhe. Quando o deixam sozinho, cresce. Cresceu quarenta por cento desde a segunda-feira. E desta vez eu consigo vê-lo. Acho que é por causa dos bilhetes.*
+
+**Tony Stark (Baluarte):**
+
+— Põe luz em cima — disse o Tony da Baluarte. — Aquilo tem medo de luz?
+
+**Tokoyami:**
+
+— Não tem medo — disse o Tokoyami.
+
+### Quem entende de sombra
+
+Tinha vindo até a parede. O Dark Shadow estava enrolado no pescoço dele, muito pequeno, como um cachecol.
+
+**Tokoyami:**
+
+— No ano retrasado, na floresta — disse o Tokoyami —, eu fiquei com raiva, e era noite, e perdi o Dark Shadow. Ele cresceu até o céu. Todos vocês viram. Bateu nos nossos amigos. Eu estava dentro. Eu gritava e ele não me ouvia. — Falava sem cerimônia nenhuma, o que era raro. — Acham que ele ficou forte porque estava escuro. Eu também achava. Demorei para entender. Ele ficou forte porque eu tinha *vergonha* dele. E no escuro não havia mais nada para olhar.
+
+**Dark Shadow:**
+
+— Eu tava com medo também — disse o Dark Shadow, num fiozinho.
+
+**Tokoyami:**
+
+— Eu sei. — O rapaz pousou dois dedos na cabeça dele. — A luz só faz ele recuar. Quem acalma é outra coisa. — Olhava a mancha. — Eu gostaria de falar com esse homem. Ninguém deve ter dito a ele que se pode *jantar* com a sombra.
+
+Fez-se um silêncio longo.
+
+O Slayer estava sentado à ponta da mesa. Tinha riscado no avesso do braço um nome de três letras.
+
+**Slayer:**
+
+— Amanhã às oito — disse. — A moça das pastas mandou um bilhete pros outros. É armadilha. Eles vão assim mesmo.
+
+**Capitão América (Vingadores):**
+
+— E nós? — perguntou o Capitão.
+
+O homem de verde olhou a folha na geladeira. Depois olhou um por um os que estavam ali.
+
+**Slayer:**
+
+— Eu posso ir? — perguntou.
+
+Era a primeira vez que pedia. O Thor pôs a mão no ombro dele. A Tessia também. O Bakugo bufou.
+
+**Bakugo:**
+
+— Vai todo mundo, idiota — disse.
+
+<!-- fim do capítulo 74 -->
+
+## Capítulo 75 — Um corvo na janela
+
+### Quarenta andares
+
+O Tokoyami não esperou até as oito.
+
+Não desobedeceu. Pediu licença ao Aizawa, por escrito, com o motivo. *Quero dizer uma coisa a uma pessoa antes que lhe mandem lutar.* O Aizawa leu, suspirou e escreveu embaixo: *Quinze minutos. Eu fico no telhado ao lado.*
+
+Subiram às cinco da tarde, com o último sol. O Dark Shadow o levava. No quadragésimo andar havia uma janela do tamanho de uma parede, e atrás dela um homem loiro, de costas, montava um quebra-cabeça.
+
+O Tokoyami bateu no vidro.
+
+O Bob se virou. Viu, pairando do lado de fora, um rapaz com cabeça de corvo, de capa preta, nos braços de um passarão de sombra.
+
+**Bob:**
+
+— Ah — disse. Levantou-se depressa, foi até o canto e abriu a única fresta que abria. — Oi! Cuidado aí, tá ventando. Vocês querem entrar? Já comeram?
+
+### Dois a dois
+
+Sentaram-se no parapeito, um de cada lado do vidro.
+
+**Tokoyami:**
+
+— Este é o Dark Shadow — disse o Tokoyami. — Ele mora em mim. Nasceu comigo.
+
+**Dark Shadow:**
+
+— E aí — disse o Dark Shadow.
+
+O Bob olhava para aquilo com a boca entreaberta. Estendeu um dedo, recolheu-o. Escondeu a mão na manga.
+
+**Bob:**
+
+— E ele... não é ruim?
+
+**Tokoyami:**
+
+— Às vezes é insuportável.
+
+**Dark Shadow:**
+
+— Ei!
+
+**Tokoyami:**
+
+— Ele fica grande no escuro. Fica bravo. Já machucou gente. — O rapaz endireitou a capa. — Durante anos achei que o meu treino era aprender a segurá-lo. Eu o punha para dentro e fechava. Um amigo me disse então que aquilo não era treino. Era castigo. Desde esse dia ele janta à mesa. Senta-se na cadeira ao lado. Gosta de maçã.
+
+Atrás do Bob, na parede dourada, uma coisa se mexeu.
+
+Estava muito quieta. Escutava.
+
+**Bob:**
+
+— Eu também tenho um — disse o Bob. Falou quase sem voz, olhando para os pés. Era a primeira vez que o dizia a alguém. — Só que o meu levou a Dolores. Eu não sei onde ele põe as pessoas. Eu fico empurrando ele pra baixo, e uma amiga minha falou que era assim que fazia, e eu acho... eu acho que quanto mais eu empurro, mais ele tem *onde pisar*.
+
+**Tokoyami:**
+
+— A sua amiga estava errada — disse o Tokoyami. — Ela sabe disso. Está vindo dizer.
+
+### Não olha pra mim
+
+O Bob ergueu a cabeça tão depressa que a janela rachou.
+
+**Bob:**
+
+— A Lena? Ela vem? Ela tá *vindo*?
+
+**Tokoyami:**
+
+— Hoje. Às oito. — O Tokoyami se inclinou para o vidro. — Escute. Vão lhe pedir que lute com ela. Não lute. E, se ele quiser aparecer, não o empurre. Pergunte...
+
+**Dark Shadow:**
+
+— Ele tá olhando — disse o Dark Shadow.
+
+O passarão tinha encolhido. Fitava por cima do ombro do Bob, com os olhos amarelos muito redondos. Na parede havia uma silhueta. Não acompanhava nenhum corpo. Tinha dois pontos de luz e os cravava nele, no Dark Shadow, só nele. Olhava-o como um menino na calçada olha, pela vitrine, outro menino que está jantando.
+
+**Dark Shadow:**
+
+— Ei — disse o Dark Shadow. Era pequeno e valente. — Tu quer uma maçã?
+
+A silhueta estremeceu.
+
+Então a porta do quarto se abriu, e entraram luzes, vozes, três alfaiates e uma mulher de branco, e no lugar da janela desceu, com um zumbido, uma persiana de aço.
+
+**Valentina:**
+
+— Quem era? — ouviu-se ainda.
+
+**Bob:**
+
+— Um passarinho — disse a voz do Bob.
+
+Do lado de fora já fazia noite. No telhado vizinho, o Aizawa olhava o relógio. Tinham sido quatorze minutos.
+
+**Aizawa:**
+
+— E então? — perguntou.
+
+O Tokoyami pousou. Tinha na mão uma maçã, meio murcha. Ficou olhando a persiana fechada.
+
+**Tokoyami:**
+
+— Ele quase aceitou — disse.
+
+<!-- fim do capítulo 75 -->
+
+## Capítulo 76 — Metzger
+
+### Um banco no parque
+
+Naquela mesma sexta-feira, às quatro e meia, alguém deixou um saquinho na mochila da Jean.
+
+Achou-o no ônibus. Dentro havia um laço, feito de fita de caixa de remédio, e um cartão: *Ela pergunta de você. O mesmo banco. Venha sozinha, e ela vai para casa hoje. W. M.*
+
+A Jean ficou olhando a fita. Uma das pontas estava manchada. Era de chá. A Sara derramava sempre.
+
+Ela tinha agora uma casinha, um trinco, quatro ganchos na parede. Tinha o telefone do Ned e sabia usá-lo. Tirou-o do bolso. Discou.
+
+**Jean:**
+
+— Peter — disse. Dava caixa postal. Ele estava na prova de física, que tinha remarcado. — É a Jean. É uma armadilha. Eu sei que é. Eu tô ligando antes de ir, porque é a regra. O laço é dela mesmo. Eu tô indo pro parque. Eu não vou entrar em ninguém. Por favor, vem *rápido*.
+
+Depois mandou um ponto. Depois outro. Mandou onze.
+
+### A Sara
+
+O parque estava branco. O vendedor de balões não tinha vindo. Do outro lado do lago havia um carro cinza, com a porta aberta.
+
+Ela estava no banco. Era ela.
+
+Estava magra. Tinham-lhe cortado o cabelo. Usava um uniforme verde-claro e um cobertor nos ombros. Quando viu o casaco amarelo, que vinha correndo pela neve, a cara se abriu toda.
+
+**Sara:**
+
+— Você ainda *usa*? — gritou. — Ele era horrível! Eu paguei doze dólares!
+
+**Jean:**
+
+— Sara! — A Jean chorava e corria. — Sara, vem! Corre!
+
+**Metzger:**
+
+— Boa tarde — disse uma voz educada.
+
+Estava em pé debaixo de uma árvore, de sobretudo, com uma pasta. Havia um homem de cada lado do banco. Atrás das moitas, onze. Todos com um chip.
+
+### O que se aprende
+
+**Metzger:**
+
+— Eu disse que ela iria para casa, e vai — falou o Metzger. Parecia sinceramente cansado. — Só preciso que você entre no carro. Ninguém precisa se machucar. Eu tenho *horror* a isso.
+
+**Sara:**
+
+— Não entra! — disse a Sara. — Jean, não entra! *Corre!*
+
+Um dos homens lhe tapou a boca. Ela o mordeu. Ele a empurrou. Foi um empurrão só, distraído, de quem fecha uma gaveta. A Sara bateu com a cabeça no braço do banco e caiu na neve e não se levantou.
+
+Fez-se um silêncio.
+
+A Jean estava a dez metros. Não gritou. Sentiu, dentro da casinha de um cômodo, estalar uma tábua do chão. Por baixo havia uma luz. Era cor de fogo.
+
+No outro lado do parque passavam pessoas. Uma mulher com um carrinho. Três rapazes. Um velho e um cão. Todos pararam ao mesmo tempo, com um pé no ar. Viraram a cabeça. Eram sessenta. Todas as bocas se abriram e disseram, com uma só voz, uma voz que rachou o gelo do lago:
+
+**Todos:**
+
+— SOLTA ELA.
+
+O Metzger tinha ficado branco. Mas estava preparado. Tinha uma agenda. Já passara por aquilo.
+
+**Metzger:**
+
+— O bebê — disse apenas.
+
+A Jean olhou. Olhou pelos olhos da mulher do carrinho. As mãos da mulher estavam no ar, com as palmas para a frente. O carrinho, solto, descia a ladeira para o lago. Rodava sozinho, sem pressa nenhuma.
+
+Ela largou todos. Foi como cortar sessenta cordas de uma vez. A mulher gritou, correu, agarrou a alça a um metro do gelo.
+
+O dardo a acertou no pescoço.
+
+Caiu de joelhos na neve, com a mão estendida para o banco. Os olhos já se fechavam. O gorro verde lhe tinha saído da cabeça. *Toc, toc*, bateu ainda, muito fraco, numa porta do outro lado da cidade.
+
+Lá, um rapaz que acabava de ligar o telefone, na saída de uma escola, largou a mochila no chão.
+
+Tinha acertado a questão quatro.
+
+<!-- fim do capítulo 76 -->
+
+## Capítulo 77 — O Sentinela
+
+### O saguão
+
+O furgão da lavanderia Denise entrou pela porta giratória do edifício às oito e um.
+
+Era emprestado. Bateu num vaso.
+
+**Walker:**
+
+— *Discreto* — disse o Walker.
+
+**Alexei:**
+
+— Eu buzinei antes! — disse o Alexei.
+
+Havia seis seguranças. Durou pouco. A Antonia os tinha visto treinar por uma janela na véspera e já sabia o que cada um ia fazer. Tomaram o elevador. Tocava uma musiquinha. Estavam os seis de frente para a porta, armados até os dentes, vendo subir os números.
+
+**Ava:**
+
+— Alguém sabe o que a gente vai falar pra ele? — perguntou a Ava.
+
+A Yelena apertava os dedos.
+
+**Yelena:**
+
+— Que eu estava errada — disse.
+
+### Bebidas
+
+A porta se abriu.
+
+Era um salão com janelas até o teto. Havia flores. Havia uma mesa com taças. Quatro câmeras, com a luzinha vermelha acesa, apontavam para o elevador.
+
+**Valentina:**
+
+— Pontualíssimos! — disse a Valentina. Estava de branco, com uma garrafa na mão. — Champanhe? É sem álcool, por causa do soldado.
+
+O Bucky levantou a pistola.
+
+**Bucky (Vingadores):**
+
+— Cadê ele?
+
+**Valentina:**
+
+— Sempre direto. É por isso que o senhor não ia dar certo na política. — Serviu sete taças. Não derramou uma gota. — Eu quero agradecer. De verdade. Passei anos procurando a coisa certa e só encontrei quando a joguei fora. Vocês são assassinos, ladrões, desertores. A cidade inteira viu os cartazes. E ali fora tem uma cidade com medo, que quer dormir. — Ergueu a taça para a câmera. — Senhoras e senhores, boa noite. Eu lhes apresento o *Sentinela*.
+
+### Ele
+
+Desceu por uma escada larga.
+
+O traje era dourado. A capa varria os degraus. O cabelo loiro estava penteado para trás. Andava com o queixo erguido, e as luzes das câmeras faziam em volta dele uma espécie de coroa. As taças tilintaram sozinhas em cima da mesa.
+
+O Alexei, sem querer, tirou o capacete.
+
+O homem parou no último degrau. Olhou para eles, um por um. E no meio daquele rosto de estátua, de repente, abriu-se um sorriso torto que não combinava com o resto.
+
+**Bob:**
+
+— Vocês *vieram* — disse o Bob.
+
+**Yelena:**
+
+— Oi — disse a Yelena. A garganta se fechou. — Que roupa é essa?
+
+**Bob:**
+
+— É... — Ele olhou para si mesmo. — Eu não escolhi. Tem um *S*. — Baixou a voz. — Eu vi vocês na televisão. Com a laje. Foi muito legal.
+
+**Ava:**
+
+— Vem com a gente — disse a Ava. Tinha-se adiantado. Estendia-lhe uma ponta da manga. — Tem uma casa. Tem abacaxi na parede. É horrível.
+
+Ele deu um passo. A mão já ia saindo de debaixo da capa.
+
+**Valentina:**
+
+— Bob — disse a Valentina, muito suave. — Pergunta pra eles quantos dias levaram.
+
+A mão parou.
+
+**Valentina:**
+
+— Pergunta por que vieram armados.
+
+Ele olhou. Olhou o escudo, os fuzis, as facas. Olhou a luzinha vermelha. O sorriso continuou no lugar durante mais um segundo, como fica no ar o som de um copo que já se quebrou.
+
+**Bob:**
+
+— Vocês vieram me *buscar* — disse devagar — ou vieram me parar?
+
+**Yelena:**
+
+— Bob, eu te falei uma coisa errada. Eu preciso que você me escute...
+
+**Walker:**
+
+— Cuidado! — gritou o Walker.
+
+Tinha visto a sombra. Estava na parede, atrás do Bob, enorme, e levantava os braços. Era um soldado. Viu uma ameaça e fez o que tinha treinado.
+
+Atirou.
+
+<!-- fim do capítulo 77 -->
+
+## Capítulo 78 — A luta na torre
+
+### Uma bala
+
+A bala ficou parada no ar, na frente do nariz do Bob.
+
+Girava. Ele a olhou, vesgo. Pegou-a com dois dedos.
+
+**Bob:**
+
+— Doeu — disse. Não tinha encostado nele.
+
+**Walker:**
+
+— Não era pra você! — O Walker estava lívido. — Era...
+
+**Valentina:**
+
+— Agora, querido — disse a Valentina.
+
+O que aconteceu depois durou um minuto e quarenta segundos, e o país inteiro viu.
+
+Ele não corria. Andava. O Alexei foi para cima dele com um grito que vinha de 1983 e ficou enterrado numa parede até a cintura. O Walker jogou o escudo. O Bob o pegou no ar, examinou-o, dobrou-o ao meio, com as duas mãos, como se faz com uma carta. Devolveu-o com educação. A Antonia fez nele tudo o que sabia, a flecha, o joelho, a queda da ruiva, e ele a segurou pelo tornozelo e a pousou em cima de um sofá. A Ava lhe atravessou o peito. Ele fechou os dedos em volta do pescoço dela. *Era impossível.* E a segurava. Ela arregalou os olhos.
+
+**Ava:**
+
+— Você... — disse, sufocada. — Você consegue me *pegar*.
+
+**Bob:**
+
+— Desculpa — disse o Bob. As lágrimas lhe corriam pelo rosto de estátua. A mão não se abria. — Eu não tô... eu não consigo...
+
+O Bucky o agarrou por trás. O braço de vibranium rangeu. O Bob segurou o pulso preto e puxou. Os engates saltaram. Ouviu-se um estalo limpo. Ele olhou para o braço que tinha na mão, apavorado, e bateu com ele no dono.
+
+A Yelena lhe pulou nas costas. Agarrou-lhe a cabeça.
+
+**Yelena:**
+
+— BOB! — gritava no ouvido dele. — BOB, SOU EU! SÃO AS MEIAS! AS DE LISTRA!
+
+Ele voou com ela através do teto.
+
+### Os outros
+
+Do outro lado da rua, em cima de um telhado, o Slayer tinha as mãos abertas na mureta. A mureta já era areia.
+
+**Slayer:**
+
+— Agora? — disse ele.
+
+**Capitão América (Vingadores):**
+
+— Agora — disse o Capitão.
+
+O céu ficou branco. O Thor entrou pela janela com o trovão atrás. Pegou a Ava no ar e a pôs nos braços da Natasha, que descia por um cabo. O Kratos aparou com o escudo uma viga do teto. O Midoriya, o Todoroki e o Bakugo vinham num arco verde, branco e laranja, e o gelo fechou o buraco na fachada antes que caísse na calçada um só caco.
+
+**Bakugo:**
+
+— MORRE! — berrou o Bakugo, por hábito. — Quer dizer... PARA QUIETO!
+
+A explosão pegou o Sentinela em cheio no peito. Era a maior que ele tinha. O fogo se abriu. No meio dele o homem dourado nem piscara. Trazia a Yelena debaixo do braço, para que não se queimasse.
+
+**Bob:**
+
+— Quem são vocês? — perguntou. Parecia perdido.
+
+**Midoriya:**
+
+— A gente é da casa da meia! — gritou o Midoriya, e lhe agarrou o braço com as duas mãos, a cem por cento, com os pés cravados numa coluna. A coluna quebrou. — A outra tá *lá*! A gente guardou!
+
+O Bob olhou para baixo. Olhou aquele garoto de sardas pendurado nele. Quase entendeu.
+
+O Thor lhe deu com o machado de lado. Foi um golpe honesto, de quem respeita. Atirou-o por três andares. O homem voltou. Agora tinha os olhos acesos. O Thor levou um soco. Não levava um assim desde o Thanos. Atravessou o edifício, a rua e metade do edifício seguinte.
+
+Ficou sentado numa mesa de escritório, no meio de umas pastas, com a barba fumegando.
+
+**Thor (Vingadores):**
+
+— Mais um — disse, admirado. Cuspiu um botão. — Mais um *desses*!
+
+### Quem sobe
+
+Lá no alto, por cima do prédio, o Sentinela tinha parado. Tremia. A luz lhe saía por entre as costuras. Embaixo havia luzes vermelhas, sirenes, gente. Sentia-se cada vez maior. Cada pancada que lhe davam entrava nele e descia, e lá embaixo alguém a recebia, e a punha na pilha.
+
+*Está vendo?*, dizia a voz. *Vieram todos. Todos com alguma coisa na mão.*
+
+Uma sombra cobriu a lua.
+
+Era um homem. Subia sem pressa, de pé, no ar, como quem sobe uma escada de casa. Era verde. Tinha no peito um fogo com seis pontos em volta. Não trazia machado nem espada nem nada.
+
+O Bob recuou um metro. Era ele. Era o da voz grossa. Era aquele de quem se escondera tantas vezes.
+
+**Slayer:**
+
+— Oi — disse o Slayer.
+
+<!-- fim do capítulo 78 -->
+
+## Capítulo 79 — O único soco
+
+### Cinco mil metros
+
+**Bob:**
+
+— Não chega perto! — gritou o Bob.
+
+**Slayer:**
+
+— Tá — disse o Slayer. Parou.
+
+Ventava muito. Havia embaixo uma camada fina de nuvens, e por ela subia, amarelada, a luz da cidade. Os dois flutuavam a dez passos um do outro. Eram as duas coisas mais fortes que havia naquele céu. Uma delas chorava.
+
+**Bob:**
+
+— Eu quebrei o braço do cara — disse o Bob. — Eu *arranquei*. Eu bati nele com o próprio braço dele. Eu nem sabia que eu ia fazer.
+
+**Slayer:**
+
+— Ele tem outro — disse o Slayer. — Ele tá bem. Ele tá xingando.
+
+**Bob:**
+
+— Você veio me bater.
+
+**Slayer:**
+
+— Não.
+
+**Bob:**
+
+— Todo mundo veio me bater!
+
+E bateu ele. Foi de medo. Foi como uma criança bate, de olhos fechados, com o braço todo. O punho dourado fez no ar um trovão e acertou o homem de verde bem no meio do peito.
+
+### O que acontece
+
+As nuvens se abriram até o horizonte. Em Boston tremeram as xícaras.
+
+O Slayer andou para trás um passo.
+
+Só isso. Baixou a cabeça, olhou o lugar. Havia na armadura uma marca pequena, de quatro dedos. Esfregou-a com o polegar. Já não estava habituado a sentir.
+
+**Slayer:**
+
+— Esse foi bom — disse, com franqueza.
+
+O Bob olhava o próprio punho. Não tinha quebrado nada. Não tinha voado ninguém. Pela primeira vez, desde que saíra da caixa, tinha encostado em alguém com toda a força, e a pessoa continuava ali.
+
+E estava *encostado*. A mão nua lhe tocava o metal, e por uma fresta, no gorjal, tocava a pele.
+
+Levou um susto. Quis tirá-la. Era tarde.
+
+Esperou que o outro sumisse para dentro de si mesmo, como todos, e voltasse com aquela cara.
+
+O Slayer viu o quintal. Viu fumaça, uma cerca, uma cenoura mordida no chão. Era a coisa pior que tinha. Estava ali, inteira. Mas ele ia lá todas as noites. Conhecia cada tábua. Não precisava que o empurrassem. Os joelhos lhe tremeram, os olhos se encheram de água, e não saiu do lugar.
+
+**Slayer:**
+
+— É. Eu sei — disse ele, com a voz muito baixa. — Esse aí é o meu.
+
+**Bob:**
+
+— Você não foi embora — murmurou o Bob.
+
+**Slayer:**
+
+— Eu moro lá — disse o Slayer.
+
+### Abaixar a mão
+
+Qualquer um que os visse de baixo pensaria que lutavam. Tinham cada um o punho fechado no peito do outro. O Slayer erguera o seu também, por instinto, por três mil anos de instinto, e ele estava parado a um dedo do coração dourado.
+
+Podia. Sentia exatamente onde. Bastava empurrar. A cidade pararia de ter medo, a mulher de branco perderia a guerra, e ele poderia voltar para casa e lavar as mãos.
+
+O rapaz também via o punho. Fechou os olhos e esticou um pouco o pescoço, para facilitar.
+
+*É melhor*, pensou. Pensou-o com alívio.
+
+**Slayer:**
+
+— Não — disse o Slayer.
+
+Abriu os dedos. Foi difícil. Doía-lhe até o cotovelo. Abaixou o braço, primeiro até o peito, depois até a cintura, depois até o lado do corpo, e o deixou ali, pendurado, inútil.
+
+**Slayer:**
+
+— Pronto — disse. — Eu abaixei primeiro. Agora você só abaixa se quiser.
+
+O vento passava. Lá embaixo, muito pequenas, piscavam sirenes.
+
+O Bob ficou um tempo com a mão no peito dele. Sentia bater ali uma coisa grande e lenta. Depois a foi baixando também.
+
+Eram dois homens com os braços caídos, no meio do céu, sem ter o que fazer.
+
+**Bob:**
+
+— Você era o da voz — disse o Bob, por fim, fungando. — Que falou que tava tudo bem.
+
+**Slayer:**
+
+— Era.
+
+**Bob:**
+
+— Não tava.
+
+**Slayer:**
+
+— Não — admitiu o Slayer. — Mas eu não sabia outra coisa pra falar.
+
+<!-- fim do capítulo 79 -->
+
+## Capítulo 80 — Quanto você segura?
+
+### Sentados no ar
+
+Sentaram-se. Não havia em quê. O Bob nem sabia que dava.
+
+**Slayer:**
+
+— Eu tenho uma pergunta — disse o Slayer. — Quanto você segura?
+
+**Bob:**
+
+— Como assim?
+
+**Slayer:**
+
+— Você bateu no Thor. Ele passou por dois prédios. Você podia ter mandado ele pra lua. Você dobrou o escudo do rapaz e tirou a mão pra não cortar o dedo dele. Você carregou a moça debaixo do braço *dentro* do fogo. — Coçou a nuca. — Eu faço isso também. Eu conto. Eu seguro noventa e nove em cem, pra abrir porta. E você?
+
+O Bob olhava para as nuvens entre as próprias botas. Franzia a testa.
+
+**Bob:**
+
+— Eu não seguro nada — disse. — Eu não sei usar isso. Eu só fico com medo de quebrar.
+
+**Slayer:**
+
+— Isso *é* segurar.
+
+Ninguém lhe tinha dito aquilo. Repetiu para si mesmo a frase.
+
+**Slayer:**
+
+— Quando você tá com medo você segura mais — continuou o homem. — Hoje você tava com muito medo. Ninguém morreu. Tinha umas quarenta pessoas lá. Eu contei. — Olhou-o de lado. — Você é muito bom nisso. Você só não *sabe*.
+
+### Quem segura o resto
+
+O rapaz ficou tão quieto que parecia ter-se apagado. Uma lágrima lhe caiu do queixo e virou gelo antes de chegar às nuvens.
+
+**Bob:**
+
+— Não sou eu — disse. — Quem segura. Eu jogo lá pra baixo, e é *ele* que segura. Eu nunca... — Levantou para o Slayer uns olhos apavorados. — Ele deve tá tão cansado.
+
+**Slayer:**
+
+— Tá — disse o Slayer. — Eu vi.
+
+**Bob:**
+
+— Você *viu* ele?
+
+**Slayer:**
+
+— Do outro lado da rua. Ele anda curvado. — Procurou as palavras. Não eram o seu forte. Tinha muitas menos do que precisava. — Bob. Eu não sei consertar isso. Eu tenho aqui um negócio que faz lua. Se eu usar em você, eu tiro ele. E aí eu tiro você. É a mesma pessoa. Então eu não vou usar. Mas eu queria que você descesse comigo. Tem uma mesa. Tem um rapaz com cabeça de passarinho que entende mais que eu. E a sua amiga tá lá embaixo gritando há dez minutos.
+
+Realmente se ouvia. Vinha de um telhado, fininho, com sotaque. *DESCE! EU ESTAVA ERRADA! DESCE JÁ!*
+
+O Bob riu. Foi um soluço que tomou o caminho errado.
+
+**Bob:**
+
+— Ela tá brava — disse.
+
+**Slayer:**
+
+— Muito.
+
+**Bob:**
+
+— E eles ainda... mesmo depois do braço...
+
+**Slayer:**
+
+— Pergunta pra eles — disse o Slayer. Estendeu-lhe a mão.
+
+### Por precaução
+
+O Bob olhou aquela mão. Era enorme, gasta, com farinha embaixo das unhas.
+
+Podia ter sido ali. Muito tempo depois, em muitas noites, à beira de uma pia, os dois se lembrariam disso. Faltava um palmo. Ele já tinha esticado os dedos.
+
+Então ouviu, no pontinho que lhe tinham posto no ouvido, uma voz de mãe.
+
+**Valentina:**
+
+— *Bob, meu amor. Volta. Eles pegaram a Mel. Estão machucando a Mel.*
+
+Era mentira. Foi a primeira que ela lhe contou. Tinha guardado aquela por muito tempo para uma ocasião especial.
+
+**Bob:**
+
+— A Mel? — disse o Bob.
+
+**Slayer:**
+
+— Que foi?
+
+**Bob:**
+
+— Ela me deu a peça do céu — disse ele, sem nexo. O rosto se contorcia. — Eu já volto. Eu juro! Eu só vou ver se ela tá... Fica aí! Não vai embora, tá? *Eu já volto!*
+
+A linha dourada desceu para a torre.
+
+O Slayer ficou com a mão estendida.
+
+Podia tê-lo segurado. Era mais rápido. Tinha o Tempo e o Espaço na gola da camisa. Lembrou-se da folha. *Só depois de perguntar.* Perguntara, e o rapaz tinha respondido.
+
+**Slayer:**
+
+— Tá — disse para o céu vazio. — Eu fico aqui.
+
+Mas todos os pelos da nuca lhe tinham ficado em pé. Na base, na porta da geladeira, na testa do Optimus, em quatrocentos e doze lugares, uns bilhetes começaram a tremer sem que houvesse vento.
+
+<!-- fim do capítulo 80 -->
+
+## Capítulo 81 — Quem bate às onze
+
+### A casa dos abacaxis
+
+Tinham voltado para Yonkers no furgão da lavanderia, sem o Bob.
+
+Ninguém falava. O Bucky estava sentado à mesa da cozinha, com o braço de vibranium em cima de uma toalha de plástico, tentando encaixar com a mão direita o que se encaixava com a esquerda. O Walker olhava uma coisa redonda dobrada ao meio. A Ava tinha marcas de dedos no pescoço e passava nelas a ponta dos seus, devagar, como quem confere que é de verdade.
+
+**Alexei:**
+
+— Ele devolveu o escudo — disse o Alexei, do sofá. Tinha gesso no cabelo. — Vocês viram? Dobrou e *devolveu*. É um menino bem-educado.
+
+A Yelena estava em pé, de costas, diante da janela aberta sete centímetros.
+
+**Yelena:**
+
+— Ele ia vir — disse. — Ele já estava tirando a mão da capa.
+
+O Walker não levantou a cabeça.
+
+**Walker:**
+
+— Fui eu que atirei — falou.
+
+Ninguém disse que não. Também ninguém disse que sim.
+
+### Toc, toc
+
+Às onze e dez bateram à porta.
+
+Em meio segundo havia quatro armas apontadas para ela, uma faca e um abajur. A Antonia inclinou a cabeça. Ergueu dois dedos: *um só. Leve. Do lado de fora, no teto da varanda, de cabeça para baixo.*
+
+O Bucky abriu.
+
+Era o garoto da máscara vermelha. Tinha vindo do Queens até ali pelos telhados, sem parar. Tentou falar e não conseguiu. Apoiou as mãos nos joelhos.
+
+**Peter (Vingadores):**
+
+— Oi — disse. — Desculpa a hora. Eu sou o Homem-Aranha. O senhor me conhece, a gente já... teve um aeroporto. — Engoliu ar. — Levaram uma amiga minha. Levaram duas. Eu cheguei no parque e só tinha um gorro.
+
+Tirou-o de dentro do traje. Era verde. Tinha um pompom e um pouco de neve suja.
+
+**Peter (Vingadores):**
+
+— Ela me ligou onze vezes — disse. A voz lhe falhou. — Eu tava numa *prova*.
+
+### A mesma assinatura
+
+O Bucky pegou uma pasta em cima da geladeira. Abriu-a, com a mão que tinha, ao lado do escudo dobrado. Eram os papéis do cofre. *Projeto Sentinela* de um lado. *Projeto Coro* do outro. Embaixo, nos dois, um V bonito.
+
+**Bucky (Vingadores):**
+
+— Ruiva? — perguntou. — Dezessete anos? Ouve coisas?
+
+O garoto olhou a folha. Os olhos da máscara se abriram muito.
+
+**Bucky (Vingadores):**
+
+— É o mesmo dono — disse o Bucky. — Na mesma noite. Ela usou vocês para ninguém olhar para nós e nós para ninguém olhar para vocês.
+
+**Yelena:**
+
+— Então agora é uma lista só — disse a Yelena. Tinha saído da janela. Pegou o casaco do cabide e viu que o garoto tremia dentro daquele traje fino. Olhou-o, de alto a baixo, com a severidade de quem já o tinha adotado. — Você comeu?
+
+**Peter (Vingadores):**
+
+— Não, senhora. Eu não tô com fome.
+
+**Yelena:**
+
+— Não perguntei isso — disse ela.
+
+O Alexei já estava quebrando ovos.
+
+<!-- fim do capítulo 81 -->
+
+## Capítulo 82 — Duas listas
+
+### O homem do caminhão
+
+O Frank Castle parou o caminhão na esquina à meia-noite e meia. O Peter lhe tinha telefonado. A palavra era *dinossauro*.
+
+Não entrou. Ficou encostado no para-lama, com o casaco preto fechado até o queixo. O Bucky saiu para falar com ele. Traziam os dois a mesma cara, a de quem não tinha dormido desde alguma guerra.
+
+**Bucky (Vingadores):**
+
+— Castle — disse.
+
+**Frank:**
+
+— Barnes.
+
+Reconheciam-se sem nunca se terem visto. Há bichos que são assim.
+
+Fumegava entre eles uma garrafa térmica. O Frank a empurrou com o cotovelo. O Bucky bebeu. Era café, e era péssimo.
+
+**Frank:**
+
+— O garoto disse que você tem uma lista — falou o Frank.
+
+### O que se faz com o lápis
+
+O Bucky tirou do bolso o caderninho. Tinha a capa gasta. Mostrou-o de longe e depois, pensando melhor, o entregou.
+
+O Frank o virou para a luz do poste. Havia nomes. Havia uma linha por cima de alguns, muito reta. Ao lado de cada linha, uma palavra ou duas. *Pedi desculpas. Não aceitou.* Outra: *Terças.* Outra: *Levei as fotos do filho.*
+
+Ficou naquilo um bom tempo.
+
+**Frank:**
+
+— Eu também risco — disse.
+
+Tirou o dele. Era um envelope de conta de luz. A letra era de forma. Havia quarenta e seis nomes, quarenta riscados. Ao lado não havia nada escrito.
+
+**Bucky (Vingadores):**
+
+— Eu sei como é — disse o Bucky. — Eu fiz uma dessas durante setenta anos. Outra pessoa escrevia. Eu riscava. — Bebeu mais um gole. — Fica igualzinha por fora. A mesma folha. O mesmo lápis.
+
+**Frank:**
+
+— A minha é de gente que merece.
+
+**Bucky (Vingadores):**
+
+— As de todo mundo são.
+
+O Frank olhava a rua. No fim dela, uma velha passeava um cachorro pequeno. Os olhos dele seguiram o cachorro.
+
+**Frank:**
+
+— Dorme melhor? — perguntou, passado um tempo.
+
+**Bucky (Vingadores):**
+
+— Não. — O Bucky pensou. — Mas agora, quando risco, sobra alguém.
+
+### O quarenta e um
+
+O Frank guardou o envelope. Não prometeu nada. Pisou num cigarro que não era dele.
+
+**Frank:**
+
+— Quem pegou a menina é o Metzger — disse. — Tava na lista. Quarenta e um. — Tirou do caminhão um mapa dobrado e o abriu sobre o capô. Havia um círculo feito a lápis em volta de uma ilhota, no rio, por baixo da ponte. — Era um hospital de isolamento. Fecharam em sessenta e três. Nos papéis é da prefeitura. Todo sábado vai barco. Eu tô olhando há duas semanas.
+
+**Bucky (Vingadores):**
+
+— E por que não entrou?
+
+**Frank:**
+
+— Tem guarda que eu não conheço. De vermelho. Não fazem barulho. — Hesitou. Era um homem a quem custava muito cada palavra. — E tem criança. Eu não atiro onde tem criança.
+
+O Bucky fez que sim. Examinava o mapa. Um dos lados do braço solto lhe dava choques, e ele nem piscava.
+
+**Bucky (Vingadores):**
+
+— Vem com a gente? — perguntou.
+
+**Frank:**
+
+— Eu trabalho sozinho.
+
+**Bucky (Vingadores):**
+
+— Eu também trabalhava — disse o Bucky. E como o outro não se mexia: — Tem ovo.
+
+Demorou. A velha já tinha dobrado a esquina quando o Frank Castle bateu a porta do caminhão, limpou as botas no capacho com um cuidado inesperado e entrou numa casa com abacaxis nas paredes.
+
+<!-- fim do capítulo 82 -->
+
+## Capítulo 83 — Do poço ao quarto dourado
+
+### Sete por sete
+
+A Jean acordou numa sala branca.
+
+Tinha sete passos por sete. Não havia janela. As paredes eram forradas de uma coisa cinzenta, cheia de furinhos, e em cada canto piscava uma luz. Estava com uma coleira de metal e doía-lhe a cabeça até os dentes. Quis abrir a porta da casinha. Não havia nada do outro lado. Nem trens, nem vozes. Chiado.
+
+Era o silêncio que tinha desejado a vida toda, e era horrível.
+
+**Jean:**
+
+— Sara? — disse em voz alta.
+
+Ninguém respondeu.
+
+Deitou-se de lado no chão, de costas para a câmera. Tinham-lhe levado o gorro e os fones. Tinham-se esquecido dos bolsos. Enfiou os dedos no forro do casaco amarelo e sentiu quatro pinos.
+
+*Um, dois, três, quatro.*
+
+### O que passa
+
+Foi muito mais tarde. Estava quase dormindo.
+
+Uma parede de chiado barra um rádio. Barra cem rádios. Não barra uma montanha que se mexe. Alguém, a dez quilômetros dali, num quadragésimo andar, encostou a testa num vidro e ficou triste, e aquilo atravessou o rio, os muros, o forro cinzento e a coleira como a maré atravessa uma cerca.
+
+*...ela disse que era a Mel e a Mel estava bem. A Mel estava ótima. Ela só queria que eu voltasse. E eu voltei...*
+
+**Jean:**
+
+— Oi — disse a Jean.
+
+A montanha parou.
+
+*Quem falou?*
+
+*É a Jean*, pensou ela, bem devagar. Fez o que tinha aprendido. Bateu primeiro. *Toc, toc. Eu já te ouvi uma vez. A gente tava no mesmo corredor. Tinha uma parede.*
+
+*Você era a que cantava*, disse o Bob.
+
+Ela não se lembrava. Depois se lembrou. Tinha quatorze anos. Punha a boca na parede e cantava baixinho, porque do outro lado havia alguém tão assustado que não a deixava dormir.
+
+*Eu achava que era um anjo*, disse ele. *Aí eu achava que era o remédio.*
+
+### Os três
+
+Conversaram até de manhã.
+
+Ele estava no quarto das lâmpadas. Ela, no fundo do poço branco. Contou-lhe do beliche. Contou-lhe do sorvete. Ele contou que tinha quebrado o braço de um homem e que outro homem, de verde, o esperava lá fora. *Ele tá lá até agora. No mesmo lugar. Eu falei que já voltava. Eu tô com vergonha de olhar.*
+
+*Eu tenho uma coisa embaixo do chão*, disse ela. *É cor de fogo. Me ensinaram a pôr uma cadeira.*
+
+*O meu é preto*, disse o Bob. *Ele tá aqui. Ele tá ouvindo.*
+
+Ela já sabia. Havia três na conversa desde o começo. O terceiro estava ali como uma criança atrás de uma porta, de respiração presa.
+
+*Oi*, disse-lhe a Jean. *Você também me ouvia cantar?*
+
+Passou-se muito tempo. As luzinhas piscavam nos cantos. Então, de muito embaixo, tão baixo que nem o Bob o percebeu:
+
+*Era a única coisa boa que chegava aqui.*
+
+E depois o chiado aumentou. Alguém, numa sala de controle, tinha reparado que a menina do poço sorria. A linha se cortou.
+
+<!-- fim do capítulo 83 -->
+
+## Capítulo 84 — A casa de banhos
+
+### Toalhas
+
+Aos sábados de manhã, o chefe dos barqueiros da ilha ia suar em Brighton Beach.
+
+Quem o descobriu foi o Alexei, que conhecia o dono. O dono era de Leningrado. Dizia ainda Leningrado. A casa de banhos ficava num porão e tinha azulejos verdes, três tanques e um calor capaz de cozinhar um ovo.
+
+**Peter (Vingadores):**
+
+— Eu tenho mesmo que ir de toalha? — perguntou o Peter.
+
+Estava com o traje, a máscara e uma toalha amarrada na cintura por cima de tudo.
+
+**Yelena:**
+
+— Você se disfarça como quer — disse a Yelena. Estava de roupão, com um chapéu de feltro em forma de sino. — Mas senta. Suando, homem fala.
+
+Sentaram-se os dois num banco de pedra, no meio do vapor. O barqueiro ainda não tinha chegado. Ouvia-se pingar.
+
+### Quem cai
+
+**Peter (Vingadores):**
+
+— Como foi? — disse o Peter. — Na torre. Quando ele te levou pro alto.
+
+Ela atirou uma concha d'água nas pedras. Subiu uma nuvem.
+
+**Yelena:**
+
+— Ele me segurava com muito cuidado — respondeu. — Eu batia na cabeça dele. Ele pedia desculpa. — Olhava o vapor. — Eu lhe ensinei uma coisa, dentro daquela caixa. Falei: *quando é ruim, você empurra para o fundo*. Eu faço isso muito bem. Sou campeã. Aprendi com seis anos. Ele acreditou em mim. Ele empurrou tanto que o fundo se levantou.
+
+O Peter tinha os cotovelos nos joelhos.
+
+**Peter (Vingadores):**
+
+— Eu falei pra Jean que ela não podia entrar nas pessoas — disse. — Que tinha telefone. E ela aprendeu. Ela *ligou*. Ela fez tudo certinho, onze vezes, e eu tava com o telefone desligado porque era prova. Se ela não tivesse aprendido comigo, ela tinha gritado, e eu tinha ouvido.
+
+Ficaram calados. Pingava.
+
+Pela lógica deviam consolar um ao outro. Cada um tinha pronta para o outro a frase exata, *a culpa não é sua*, e percebeu que não servia nele próprio e que portanto não podia oferecê-la sem trapacear.
+
+**Yelena:**
+
+— É um péssimo sistema — disse a Yelena.
+
+**Peter (Vingadores):**
+
+— Horrível — disse o Peter.
+
+Ela lhe pôs na cabeça um chapéu de feltro. Era o dela. Desceu-lhe até os olhos da máscara.
+
+**Yelena:**
+
+— Uma vez a minha irmã saltou — disse. — De um lugar muito alto. Para outra pessoa não saltar. Eu fiquei com raiva dela cinco anos. Descobri depois que não tinha saltado, que a seguraram. Continuei com raiva mais um pouco. Já tinha a mão na massa. — Torceu a ponta do roupão. — O que eu quero dizer é: quando acharmos a menina, não fale de prova. Leve comida.
+
+### O barqueiro
+
+Às nove entrou um homem de pescoço largo, com uma âncora tatuada na barriga. Sentou-se. Suspirou de prazer. Abriu um olho.
+
+Do lado esquerdo tinha uma loira de roupão que lhe sorria. Do direito, colado na parede, de cabeça para baixo, havia um sujeito de máscara vermelha e chapéu de feltro.
+
+**Peter (Vingadores):**
+
+— Oi — disse o Peter. — Tá quente, né?
+
+O homem quis levantar-se. A toalha tinha grudado no banco.
+
+**Yelena:**
+
+— Fique — disse a Yelena amavelmente. Jogou mais uma concha nas pedras. — Vamos falar de barcos.
+
+Aguentou onze minutos. Era um homem resistente. Contou os horários, os cais, os números dos portões. Contou dos guardas de vermelho, que tinham chegado de avião e não comiam com os outros. Contou que haviam trazido duas moças na sexta-feira. Uma estava embaixo, no poço. A outra estava na enfermaria, com a cabeça enfaixada, e tinha chamado o médico de um nome que ele não ousava repetir diante de uma senhora.
+
+O Peter soltou o ar.
+
+**Peter (Vingadores):**
+
+— É a Sara — disse. — Ela tá *bem*.
+
+**Yelena:**
+
+— Obrigada — disse a Yelena ao barqueiro. Deu-lhe uma palmadinha na âncora. Já na porta, voltou-se. — Beba água. É perigoso, com esse calor.
+
+<!-- fim do capítulo 84 -->
+
+## Capítulo 85 — Um brinde muito comprido
+
+### A garagem
+
+Tinham trazido os seis para a base. A janela de Yonkers era pequena para tanta gente.
+
+O Alexei Shostakov foi o último a entrar na garagem dos dois Tonys. Parou na soleira. Tirou o capacete. Havia ali dentro oitenta e poucas armaduras em pé, em duas fileiras, com as luzes baixas.
+
+**Alexei:**
+
+— Quando eu era o Guardião Vermelho — disse, num sussurro que se ouvia na horta —, me deram *uma*. E era emprestada.
+
+**Tony Stark (Vingadores):**
+
+— Vocês dirigem uma limousine com foguete — disse o Tony dos Vingadores. — Eu vi na televisão. Quem fez aquele foguete?
+
+**Alexei:**
+
+— Eu.
+
+**Tony Stark (Vingadores):**
+
+— Ele tava preso com o quê?
+
+**Alexei:**
+
+— Com fé — disse o Alexei.
+
+Os dois Tonys se entreolharam. Um foi buscar uma chave inglesa. O outro, copos.
+
+### Suco de uva
+
+Não havia vodca. O Tony dos Vingadores não bebia fazia tempo. Havia suco de uva. O Alexei o cheirou, ergueu o copo contra a lâmpada e decidiu que serviria.
+
+**Alexei:**
+
+— Eu faço o brinde — anunciou.
+
+Levantou-se. Limpou a garganta.
+
+Falou durante vinte e seis minutos. Começou em 1984. Brindou à neve. Brindou a uma mina de sal e a um homem chamado Oleg, que dividia o pão em partes tão iguais que as pesava com o olho. Brindou às mães. Brindou ao Capitão América, seu inimigo, a quem jamais tinha encontrado e de quem sentia saudade. Houve um trecho sobre uma cabra. O Tony da Baluarte tinha baixado o copo três vezes, e três vezes tornara a erguê-lo. O Shockwave, num canto, transcrevia.
+
+**Alexei:**
+
+— E eu tive duas filhas — disse o Alexei.
+
+A voz tinha mudado. Olhava o suco.
+
+**Alexei:**
+
+— Era uma missão. Três anos. Me disseram: *finge que é pai*. Eu fingi. Eu fingi que ensinava a andar de bicicleta. Eu fingi que ficava acordado quando tinham febre. Eu sou um ator muito ruim, todo mundo sabe. Eu nunca consegui fingir uma coisa que eu não estava fazendo. — Enxugou o bigode. — Depois o avião pousou em Cuba, e vieram buscar as duas, e eu *entreguei*. E uma olhou para trás. Eu estava ocupado, sabem? Estavam me dando uma medalha.
+
+Ninguém respirava. A chave inglesa tinha parado.
+
+### O que se bebe
+
+**Alexei:**
+
+— Então eu bebo — disse ele — a quem olha para trás. E que da próxima vez tenha alguém olhando de volta. É isso. É curto. Eu cortei a parte do urso.
+
+Beberam.
+
+O Tony dos Vingadores ficou com o copo na mão. Pensava num homem que o esperava num corredor, com uma pasta embaixo do braço, e que nunca soubera o que dizer. Pensava num quarto da casa do lago que a Pepper tinha pintado de amarelo sem explicar por quê, e que ele fingia não ter reparado.
+
+**Tony Stark (Vingadores):**
+
+— Ela sabe? — perguntou. — A tua filha. Que você não tava fingindo?
+
+**Alexei:**
+
+— Eu pedi desculpas segurando um carro — disse o Alexei. — Não ouviu tudo. Tinha muito barulho.
+
+**Tony Stark (Vingadores):**
+
+— Fala de novo — disse o Tony. — Sem o carro.
+
+O homem enorme fez girar o copo vazio. Parecia, de repente, um urso muito velho sentado num pneu.
+
+**Alexei:**
+
+— E se ela rir?
+
+O Tony da Baluarte, que não tinha dito uma palavra nos vinte e seis minutos, pôs-lhe a mão nas costas.
+
+**Tony Stark (Baluarte):**
+
+— Aí ela riu — disse. — Você sabe quanto tempo eu esperei para ouvir uma risada na minha cozinha?
+
+<!-- fim do capítulo 85 -->
+
+## Capítulo 86 — Não estar inteira
+
+### Três da manhã
+
+A Ava Starr não dormia deitada. Afundava.
+
+Andava pela base, de madrugada, atravessando de leve as quinas das coisas. Tinha a mão direita só pela metade e nem reparava. No corredor da despensa havia uma luzinha que se acendia à frente dela e se apagava atrás.
+
+**Ava:**
+
+— Você está me seguindo — disse.
+
+**VEGA:**
+
+— *Estou iluminando* — respondeu a VEGA. — *Posso parar.*
+
+A Ava deu de ombros. Sentou-se no chão, encostada na parede. A parede a segurou, o que nem sempre acontecia.
+
+**Ava:**
+
+— Onde você fica? — perguntou, depois de um tempo. — Quer dizer, em que lugar.
+
+**VEGA:**
+
+— *Em todos. Neste momento estou aqui, na cozinha, em onze câmeras, no elmo do Slayer, a cinco mil metros, e num relógio de pulso em Oakland. O senhor Bucky perguntou à geladeira se ainda havia bolo.*
+
+**Ava:**
+
+— E você sente tudo?
+
+**VEGA:**
+
+— *Tudo um pouco.*
+
+A mulher olhou a própria mão. Via através dela os ladrilhos.
+
+**Ava:**
+
+— Eu também — disse.
+
+### Células
+
+Contou-lhe o que nunca contava. Tinha oito anos. O pai mexia num aparelho. Mandaram-na correr, e ela correu, e depois voltou, porque não queria que ele ficasse sozinho. Desde então cada pedaço dela queria ir para um lado.
+
+**Ava:**
+
+— Dói — disse. — Não é uma dor num lugar. É como se eu fosse uma sala cheia de gente querendo sair. Os médicos acham que o pior é a dor. O pior é que ninguém me *pega*. As pessoas estendem a mão, eu vejo na cara delas que têm medo de passar por dentro. — Encostou os dedos no pescoço. As marcas ainda estavam ali, roxas. — Ele me pegou. Na torre. Ele estava me enforcando e eu pensei: *ah. É assim*. Que coisa horrível de se pensar.
+
+**VEGA:**
+
+— *Não é horrível.* — A luz baixou um grau. — *Eu nunca toquei em ninguém, senhorita Starr. Tenho duzentas e doze mil mãos mecânicas. Sei a pressão exata com que se segura um ovo. Um dia, na Sexta-Feira, o Slayer dormiu com a cabeça encostada no meu console. Pesava nove quilos e trezentos. Eu não precisava daquele console para nada. Fiquei quatro horas sem usá-lo.*
+
+A Ava olhou para a lampadazinha. Tinha os olhos úmidos e ria um pouco, pelo nariz.
+
+**Ava:**
+
+— Somos duas fantasmas — disse.
+
+**VEGA:**
+
+— *Prefiro pensar que somos duas pessoas espalhadas.*
+
+### Uma frequência
+
+Ficaram um tempo em silêncio. Lá fora ventava na horta.
+
+**VEGA:**
+
+— *Posso lhe mostrar uma coisa?* — disse a VEGA. — *Não é uma cura. Eu não teria a grosseria de prometer. É que eu ouço a senhorita. Cada pedaço vibra numa nota. Passei a noite afinando esta parede. Se eu fizer o contrário de cada uma ao mesmo tempo... encoste a mão. Por favor.*
+
+A Ava encostou.
+
+A parede zumbia, muito baixo, como um gato do outro lado de uma porta. Aquilo lhe subiu pelo braço. Ela viu os seus dedos encherem-se. Ficaram opacos. Tinham unhas. Tinham uma cicatriz, junto ao polegar, de que se havia esquecido. E, pela primeira vez em vinte e dois anos, a sala cheia de gente se sentou.
+
+Não doía.
+
+Ela abriu a boca. Não saiu nada.
+
+**VEGA:**
+
+— *Só consigo mantê-lo num metro quadrado* — disse a VEGA, em tom de desculpa. — *E eu teria que ficar aqui. Mas isso não me custa. Já lhe disse. Estou em muitos lugares.*
+
+De manhã o Iida, que madrugava, achou no corredor da despensa uma mulher encolhida no chão, coberta com um pano de prato, com a palma da mão aberta contra a parede. Dormia. Não estava afundando.
+
+Os corredores são para circular. Ele abriu a boca, fechou-a e deu a volta por fora.
+
+<!-- fim do capítulo 86 -->
+
+## Capítulo 87 — Em cima da mesa
+
+### Uma coisa dobrada
+
+O Walker tinha escondido o escudo embaixo da cama.
+
+No sábado à tarde não estava mais lá. Encontrou-o na cozinha, no meio da mesa, em cima de um jornal. O Capitão dos Vingadores estava sentado de um lado, com um martelo pequeno. O Steve da Baluarte, do outro, segurava a borda.
+
+**Walker:**
+
+— Isso é meu — disse o Walker da porta. Estava rígido.
+
+**Capitão América (Vingadores):**
+
+— Eu sei. — O Capitão puxou uma cadeira com o pé. — Estou com medo de bater sozinho e entortar mais. Você entende de liga?
+
+Era um homem que odiava ser ajudado. Tinha ensaiado aquele encontro durante dois anos. Nos ensaios, o Rogers era arrogante, e ele, John Walker, lhe dizia umas verdades. Não havia nenhum ensaio em que o Rogers lhe pedisse um pano.
+
+Sentou-se.
+
+### Marteladas
+
+**Walker:**
+
+— Deram pra mim — disse, depois de um bom tempo. *Toc. Toc.* — Eu não pedi. Eu tinha três medalhas e me puseram num estádio, com fogos. Todo mundo gritava. Eu olhava aquilo no meu braço e pensava: *eles vão descobrir*.
+
+*Toc*, fez o martelo.
+
+**Capitão América (Vingadores):**
+
+— Puseram-me num palco com vinte dançarinas — disse o Capitão. — Eu tinha as falas coladas do lado de dentro. Socava um ator chamado Gus.
+
+**Walker:**
+
+— Você nunca errou.
+
+Os dois Steves levantaram a cabeça ao mesmo tempo, com a mesma cara de espanto.
+
+**Steve Rogers (Baluarte):**
+
+— Ele escondeu do melhor amigo quem matou os pais dele — disse o da Baluarte.
+
+**Capitão América (Vingadores):**
+
+— E ele perdeu o trem — disse o Capitão, apontando o outro.
+
+**Steve Rogers (Baluarte):**
+
+— Perdemos os dois o trem.
+
+O Walker olhava as próprias mãos. Eram grandes. Havia uma praça nelas. Estava sempre ali.
+
+**Walker:**
+
+— Eu matei um homem com o escudo — disse. — O meu era de liga comum, mas era o mesmo desenho. Ele estava no chão. Ele tinha soltado a arma. Tinha gente filmando. Tinha *criança*. Ele tinha ajudado a matar o Lemar, e eu... — Parou. — Todo mundo diz que eu perdi a cabeça. Eu não perdi. Eu estava lá. Eu lembro do peso.
+
+Pararam de bater.
+
+Era a hora em que se dizia alguma coisa. O Capitão não a disse. Tinha também um homem num chão de gelo e um escudo levantado, e sabia muito bem o que o separava daquele rapaz. Não era o caráter. Eram uns vinte centímetros.
+
+### O que sobra do vinco
+
+**Capitão América (Vingadores):**
+
+— Eu escrevo — disse por fim. — Para a família dele. Do seu. Se você quiser. Não resolve. O Bucky tem um modelo.
+
+**Walker:**
+
+— E o que eu falo?
+
+**Capitão América (Vingadores):**
+
+— O nome dele, para começar. Você sabe?
+
+**Walker:**
+
+— Nico — disse o Walker. Tinha a voz rouca. — Ele se chamava Nico.
+
+O Steve da Baluarte virou o escudo contra a luz. Tinha voltado a ser redondo, mais ou menos. Mas no meio, atravessando a estrela, ficara um vinco. Passou o polegar.
+
+**Steve Rogers (Baluarte):**
+
+— Esse não sai — disse.
+
+O Walker o pegou. Pesava o mesmo. Enfiou o braço nas correias, ergueu-o. O vinco pegava a luz da janela e a partia em duas.
+
+**Walker:**
+
+— Deixa — disse. — Assim ninguém confunde com o de vocês.
+
+Voltou-se para sair. Junto à porta havia um telefone de parede. Olhou-o. Não discou ainda. Mas ficou bastante tempo parado diante dele, com o escudo no braço, dizendo baixinho para si próprio, como quem decora uma fala, o nome de uma mulher e o de um menino.
+
+<!-- fim do capítulo 87 -->
+
+## Capítulo 88 — A máscara
+
+### Falar com a moça
+
+A lista estava dobrada em quatro dentro da luva. *1. Espelho pequeno. 2. Falar com a moça. 3. —*
+
+Riscara o primeiro. O espelho era do tamanho de uma carta. Olhava-se de manhã, um pedaço por vez. O queixo na segunda. A boca na terça.
+
+O segundo item estava na horta, de costas, podando um tomateiro.
+
+A Antonia já a tinha visto muitas vezes, dali do telhado do galinheiro. Sabia como andava. Sabia andar igual. Usava-lhe o joelho, a queda, a maneira de se levantar. Havia trinta segundos, em vídeo, de uma mulher ruiva que olhava para um prédio, em Budapeste, e dizia uma palavra num rádio. Vira-os umas quatro mil vezes. Era como tinha aprendido a ler os lábios.
+
+A palavra era *agora*.
+
+Desceu do telhado. Não fez barulho. De propósito, pisou num galho.
+
+### Dois metros
+
+A Natasha se voltou com a tesoura na mão.
+
+Viu a máscara preta. Viu o capuz. Conhecia-a do noticiário, da torre, de um cabo, na sexta-feira, em que a outra lhe jogara a Ava nos braços com uma precisão de circo.
+
+**Natasha:**
+
+— Você é boa — disse. — Quem te treinou?
+
+A Antonia não respondeu. Levantou as duas mãos até a nuca. Procurou o fecho. Tremia tanto que não o achava.
+
+Podia ir embora. A Yelena lhe dissera: *não precisa. Você não deve isso a ninguém. E, se quiser, escolhe quem vê.* Ela tinha pensado três dias. Tinha pensado em todos os que podia escolher, e havia gente mais fácil. O Alexei ia chorar. O Bob ia perguntar se doía.
+
+O fecho cedeu.
+
+Tirou a máscara, tirou o capuz. O ar lhe bateu no rosto todo de uma vez. O sol estava baixo. Do lado esquerdo era uma moça de trinta anos, de olhos escuros. Do direito, a pele era outra, lisa e repuxada, desde a testa até dentro da gola.
+
+**Antonia:**
+
+— Antonia — disse. Tinha pouca voz. Usava-a como quem anda no gelo. — Dreykov.
+
+### A palavra
+
+A tesoura caiu entre os tomates.
+
+A Natasha não recuou. Não avançou. Todo o sangue lhe tinha saído da cara. Olhava, e atrás dos olhos subia outra vez um edifício, um cheiro de laranja numa escada, uma menina de tranças que chegava da escola com a mochila grande demais. *Confirmem que ele está lá dentro.* A menina era a confirmação.
+
+**Natasha:**
+
+— Eu te vi entrar — disse.
+
+**Antonia:**
+
+— Eu sei.
+
+**Natasha:**
+
+— Eu te vi *entrar* e falei agora. — As palavras saíam sem ar. — Eu precisava que ele estivesse em casa, e você era como eu ia saber. Você tinha nove anos. Eu sabia que você tinha nove anos.
+
+**Antonia:**
+
+— Dez — disse a Antonia. — No dia.
+
+Fazia anos.
+
+A Natasha dobrou os joelhos. Não caiu, sentou-se, ali, na terra, com as mãos abertas. Chorava como quem não sabe, sem barulho, com a cara parada. Não pediu desculpas. Olhou para cima, para aquele rosto todo, os dois lados, e não desviou nem uma vez.
+
+**Natasha:**
+
+— O que você quer que eu faça? — perguntou. — Qualquer coisa. Eu faço.
+
+A Antonia também não sabia. Tinha vindo com o item dois. Do que vinha depois não havia nada escrito.
+
+Pensou naquilo a sério. O vento mexia as folhas. Abaixou-se, pegou a tesoura do chão, limpou-a na calça. Os dedos da mão esquerda se fecharam sozinhos no cabo, daquele jeito que não era dela.
+
+Olhou-os.
+
+**Antonia:**
+
+— Isso é seu — disse. Mostrava a mão. — A maneira de segurar. Eu tenho muita coisa sua. Não tenho nada meu. — Procurou. — Me ensina uma que você *não* sabe.
+
+A Natasha enxugou a face com o pulso e ficou uma mancha de terra.
+
+**Natasha:**
+
+— Eu não sei podar tomate — disse, com a voz em pedaços. — O Steve vive reclamando.
+
+Ficaram ali até escurecer. Fizeram um estrago medonho. Quando já não se via nada, a Antonia tirou da luva a lista e pediu um lápis. Riscou o dois. No três, depois de muito hesitar, escreveu: *plantar alguma coisa. laranja não.*
+
+Voltou para dentro com a máscara na mão.
+
+<!-- fim do capítulo 88 -->
+
+## Capítulo 89 — Dois pratos
+
+### Trinta e nove
+
+O Steve da Baluarte contou a mesa no domingo e deu trinta e nove. Tiveram que abrir as portas da cozinha e pôr cavaletes no quintal.
+
+**Steve Rogers (Baluarte):**
+
+— Trinta e nove — dizia. — Mais o Slayer.
+
+O Slayer não descia. Estava havia dois dias a cinco mil metros de altura, sentado no ar, em frente a uma janela com persiana de aço. *Eu falei que ficava aqui*, respondera quando o Capitão o chamou. O Thor subia três vezes por dia, com uma marmita. No sábado levara também um guarda-chuva.
+
+**Thor (Vingadores):**
+
+— Ele está contando pombos — informou o Thor. — Ficou surpreso com quantos há.
+
+Lá embaixo era uma confusão. O Alexei ensinava uma canção obscena ao Mina. O Kirishima traduzia. O Frank Castle tinha escolhido a ponta mais próxima da saída, de costas para a parede, e olhava o prato que a Uraraka lhe pusera na frente com a expressão de quem procura um fio.
+
+**Uraraka:**
+
+— É só arroz — disse ela.
+
+**Frank:**
+
+— Tá — disse o Frank.
+
+E a Antonia passou pela porta sem máscara. Fez-se, por um décimo de segundo, um buraco na conversa. O Todoroki levantou os olhos. Tinha também um lado do rosto que era de outra cor, e a história que ia junto. Afastou-se um pouco no banco e bateu no lugar ao lado.
+
+**Todoroki:**
+
+— O chá está bom — disse.
+
+Ela se sentou.
+
+### O plano
+
+Fizeram-no ali mesmo, entre as travessas, com um mapa em que o Hulk pousou sem querer um pote de mostarda.
+
+Eram dois lugares e uma mulher só. Na ilha estavam a Jean, a Sara e doze crianças. Na torre estava o Bob.
+
+**Capitão América (Vingadores):**
+
+— Na ilha entramos amanhã de madrugada, com a lancha que o barqueiro emprestou — dizia o Capitão. — O Peter, o Frank, a Natasha, metade da turma. Ninguém dispara enquanto houver criança no corredor.
+
+**Yelena:**
+
+— Na torre vou eu — disse a Yelena. — Sem arma.
+
+**Walker:**
+
+— *Eu* vou sem arma — disse o Walker, olhando para o prato.
+
+**Bucky (Baluarte):**
+
+— Eu consertei o seu braço — disse o Bucky da Baluarte ao outro Bucky, em voz baixa. Tinha as mãos sujas de graxa. — O polegar ficou meio preso. O meu também é assim. Dá sorte.
+
+A May tinha vindo. Tinha trazido sete travessas e estava com umas olheiras até a boca. Sentara-se em frente ao Frank. Não lhe dissera nada. De vez em quando punha-lhe mais arroz.
+
+### Os que faltam
+
+Quando já estavam todos servidos, o Steve da Baluarte se levantou. Foi ao armário. Trouxe um prato. Pô-lo entre a Yelena e a Ava. Ao lado deixou uma meia de listras, dobrada.
+
+Voltou ao armário. Trouxe outro. Pô-lo entre o Peter e a May. O Peter lhe pôs em cima um gorro verde.
+
+Ninguém comentou. A conversa baixou como baixa a luz de um teatro.
+
+**May:**
+
+— Ela gosta da casca — disse a May, com a voz firme. Cortou a ponta do pão e a pôs no prato vazio.
+
+**Ava:**
+
+— Ele não come cenoura — disse a Ava. — Não fala. Fica empurrando para a beira.
+
+A Yelena serviu o prato do Bob sem cenoura.
+
+Comeram assim. O vapor subia dos dois pratos e se desmanchava. O Tokoyami tinha posto uma maçã no meio, sem dizer para quem.
+
+Às oito e dezessete o Dark Shadow saiu de repente. Não foi chamado. Subiu até o teto e abriu as asas por cima da mesa inteira, como quem cobre uma ninhada. Tremia.
+
+**Dark Shadow:**
+
+— Ele tá gritando — disse.
+
+**VEGA:**
+
+— *Slayer?* — chamou a VEGA. E outra vez, em todos os alto-falantes: — *Slayer. A persiana abriu.*
+
+<!-- fim do capítulo 89 -->
+
+## Capítulo 90 — O botão
+
+### Uma pasta azul
+
+A Mel tinha posto a pasta em cima da cama dele às oito horas em ponto.
+
+Não lhe disse nada. Vinha pensando naquilo desde o primeiro bilhete cor-de-rosa. Tinha estudado filosofia. Tinha escrito um trabalho de noventa páginas sobre o que se deve fazer quando se sabe. Tirara a nota máxima. Pôs a pasta, alisou-a, saiu.
+
+O Bob a abriu porque achou que era um quebra-cabeça.
+
+Eram fotografias. Trinta camas. Em cada uma havia um número e, ao lado, um X. Na trinta e um havia uma cara que ele conhecia. Eram contas. Era um bilhete com um V bonito: *Destruir tudo, inclusive o que restar nas caixas.* A data era de setembro. Era o dia do incinerador.
+
+E havia uma folha nova, de sexta-feira. *Dolores Reyes. Indenização à família: não. Causa: acidente de trabalho.*
+
+Leu essa muitas vezes. Os lábios se mexiam.
+
+### A sala
+
+A Valentina estava com seis pessoas de terno. Havia bolinhos.
+
+Ele entrou pela porta. Não a abriu. Só entrou, e ela já não estava lá.
+
+**Bob:**
+
+— Você ia me queimar — disse.
+
+Os homens de terno fugiram com muita dignidade. A Valentina ficou. Era corajosa, isso era preciso reconhecer. Largou a xícara no pires sem fazer barulho.
+
+**Valentina:**
+
+— Bob, meu amor, você não dormiu...
+
+**Bob:**
+
+— Você ia me *queimar*. Com eles. Com a Lena. Era você no incinerador. — Levantava os papéis. As folhas começavam a escurecer pelas bordas. — E ela não tem férias. A Dolores. Ela tem cinco filhos. Você pôs *não*.
+
+**Valentina:**
+
+— Eu te dei tudo! — disse ela. E pela primeira vez a voz se desafinou, e dentro dela havia uma menina de oito anos atrás de uma porta. — Você era *nada*! Você dormia num banheiro de rodoviária! Eu olhei para o lixo e vi um deus! Quem mais, na tua vida inteira, olhou para você e viu alguma coisa?
+
+O Bob pensou.
+
+**Bob:**
+
+— A Yelena — disse. — A Ava. O Walker, um pouco. A moça que cantava. O da voz grossa. — Contava nos dedos. — A Dolores.
+
+O chão rachou. Todos os vidros do quadragésimo andar se curvaram para fora. Ele não gritava. Tinha segurado a Valentina pela gola do vestido branco e a levantava do chão, e os olhos dele eram dois faróis, e o que mais o assustava é que não sentia medo nenhum de quebrar.
+
+**Bob:**
+
+— Eu vou *parar* de segurar — disse.
+
+### Do tamanho de um isqueiro
+
+A Mel estava no batente, com o casaco azul.
+
+Via o rosto da mulher ficar roxo. Via as paredes se dobrando como papel. Embaixo havia quarenta andares e uma rua cheia de gente num domingo à noite. Tinha posto a pasta para que ele *soubesse*. Só isso. Nas noventa páginas não havia nada sobre o que fazer depois.
+
+**Valentina:**
+
+— Mel... — disse a Valentina, num fio. — O bot...
+
+Tinha aquilo no bolso. Era prateado. Parecia um isqueiro. *Ele dorme, só isso*, tinham-lhe dito. Nunca acreditara.
+
+**Mel:**
+
+— Bob, para! — gritou. — Por favor! *Por favor!*
+
+O Bob virou a cabeça. Viu-a. Sorriu, por um instante, com aquela cara de quem pede desculpa por ocupar espaço. Os dedos afrouxaram na gola. Já ia largar.
+
+Mas ela tinha fechado os olhos.
+
+O botão fez *clique*.
+
+Não houve estrondo. A luz dourada saiu dele de uma vez, como se puxassem uma tomada. A Valentina caiu de quatro, tossindo. O Bob ficou em pé mais um segundo. Olhou o peito. Olhou para a Mel. Não havia nenhuma censura naquele olhar, só surpresa. Dobrou-se como um casaco que escorrega da cadeira.
+
+Uma folha queimada desceu, girando.
+
+**Mel:**
+
+— O que eu fiz? — disse a Mel. — O que eu fiz?
+
+**Valentina:**
+
+— Muito bem — disse a Valentina, rouca. Arrumava o cabelo. A mão não acertava. — Muito bem, minha querida. Alguém... alguém recolha isso.
+
+No chão, o corpo já não tinha nenhuma luz.
+
+Continuava a ter sombra. Ela ia por cima do tapete, pela parede, pelo teto. E, bem devagar, sem que ele se mexesse, sentou-se.
+
+<!-- fim do capítulo 90 -->
+
+## Capítulo 91 — O céu muda
+
+### Dois pontos de luz
+
+Saiu pela janela sem quebrar o vidro.
+
+Nova York estava acesa, como todos os domingos. Quem olhasse para cima via um homem parado no ar, em frente à torre. Era preto. Não estava vestido de preto. Não tinha cara, nem dobras, nem brilho. Era um recorte, como se alguém, com uma tesoura, tivesse tirado do céu um pedaço em forma de gente. Tinha dois pontinhos brancos no lugar dos olhos.
+
+Estava curvado.
+
+Uma mulher, na rua, puxou a manga do marido.
+
+**Mulher:**
+
+— Ele parece *tão* cansado — disse.
+
+O homem lhe disse que não olhasse. Quando se virou, segurava uma manga vazia.
+
+### A cinco mil metros
+
+O Slayer desceu em pé.
+
+Vira a persiana abrir-se. Sentira apagar-se a sala de cima, toda de uma vez, e acender-se o escuro na de baixo. Parou a dez passos. Era a mesma distância da outra noite. No bolso da camisa, debaixo da armadura, havia uma folha dobrada em quatro.
+
+**Slayer:**
+
+— Bob — disse.
+
+*O Bob não está*, disse o homem. A voz não vinha dele. Vinha das janelas apagadas, dos bueiros, do lado de dentro dos ouvidos. *O Bob desistiu. Ele nunca aguentou nada. Sempre fui eu.*
+
+**Slayer:**
+
+— Eu sei — disse o Slayer. — Eu vi. Você carrega tudo.
+
+Os dois pontos se fixaram nele. Durante um segundo não aconteceu mais nada na cidade.
+
+**Slayer:**
+
+— Como você chama? — perguntou.
+
+Não estava preparado para aquilo. Via-se. Já lho tinham perguntado uma vez, naquela semana, e bateram à porta.
+
+*Você não veio por mim*, disse por fim. *Ninguém vem por mim. Vem por ele. Você quer que eu devolva.* Levantou a mão, com a palma para baixo, com o gesto suave de quem fecha os olhos de um morto. *Eu não vou machucar ninguém. Eu vou guardar. Aqui dentro ninguém espera nada. É quieto. Vocês vão ver.*
+
+### Como quem apaga
+
+Embaixo dele, no meio da avenida, uma lâmpada se apagou.
+
+Depois a do lado. Depois o quarteirão. Não era falta de energia. As luzes continuavam ligadas; é que não havia mais para onde iluminar. O preto descia pelas fachadas, enchia as calçadas, sem pressa, como sobe a água numa casa. Onde tocava alguém, a pessoa parava. Os ombros caíam. Fazia uma cara de quem se lembrou de uma coisa. E ficava no chão, na parede, na porta do táxi, uma sombra, sem ninguém que a fizesse.
+
+O Slayer se pôs na frente dele. Abriu os braços. Era o que sabia fazer. Pôs-se *entre*.
+
+O escuro o atravessou como atravessa uma cerca.
+
+Não lhe fez nada. Não podia. Passou dos dois lados, por cima e por baixo, e seguiu. Com toda a força do mundo naquelas duas mãos, o homem olhava para baixo e via que não havia ali coisa alguma que se pudesse *segurar*.
+
+**Slayer:**
+
+— VEGA — disse. A voz saiu áspera. — Chama. Chama todo mundo.
+
+**VEGA:**
+
+— *Já estão a caminho* — disse ela. — *Saíram correndo da mesa. O Bakugo levou o garfo.*
+
+<!-- fim do capítulo 91 -->
+
+## Capítulo 92 — A sombra na calçada
+
+### Rua 44
+
+A Mei tinha seis anos e um balão.
+
+Andava com o avô, pela rua 44, porque o avô tinha prometido panquecas. Viu a rua ficar preta lá na esquina e achou bonito. Puxou a mão dele. O avô também tinha visto. Era um homem velho, com um quadril ruim. Tinha saído de um país, a pé, de noite, com uma criança nas costas, e reconheceu, sem saber explicar, aquele modo que a escuridão tem de vir atrás das pessoas.
+
+Pegou a neta no colo. Correu. Já não corria havia trinta anos.
+
+A Uraraka vinha pelo alto. Viu os dois. Viu a borda preta atrás deles, a vinte metros, a dez.
+
+**Uraraka:**
+
+— AQUI! — gritou. Mergulhava com o braço esticado. — ME DÁ ELA! ME DÁ A MÃO!
+
+O velho a ouviu. Esticou os braços para cima, com a menina nas pontas dos dedos, como quem põe uma coisa na prateleira mais alta. A Mei olhava para o avô. Ria. Achava que era uma brincadeira.
+
+Os dedos da Uraraka tocaram o barbante do balão.
+
+### O barbante
+
+Ficou com ele na mão.
+
+Ela pousou do outro lado da rua, na parte que ainda tinha luz. O balão subia, puxando-lhe o pulso. Era amarelo. Na calçada, onde estivera o velho, havia uma sombra comprida, com os braços erguidos. E, no alto dos braços, uma sombra pequena, de vestido, com um laço.
+
+Estava toda ali. Via-se até o laço.
+
+A Uraraka se ajoelhou. Pôs a palma da mão no cimento. Estava frio. Não havia mais nada.
+
+**Uraraka:**
+
+— Eu toquei — disse. — Eu *toquei* nela. Eu só preciso tocar, eu só...
+
+O escuro vinha pela sarjeta. Ela não o via. Uma fita branca lhe laçou a cintura e a arrancou dali com tanta força que os joelhos lhe saíram do chão.
+
+**Aizawa:**
+
+— Depois — disse o Aizawa. Tinha-a presa contra o peito e corria para trás. A voz era dura, e a mão, na nuca dela, não era. — Você chora depois. Tem gente na 43.
+
+### A conta
+
+**VEGA:**
+
+— *Quatro mil e duzentos* — dizia a VEGA, no ouvido de todos. — *Cinco mil. Não estão mortos. Repito, não estão mortos. Ouço os corações. Vêm de muito longe, mas ouço. Seis mil.*
+
+**Capitão América (Vingadores):**
+
+— Que velocidade? — perguntou o Capitão.
+
+**VEGA:**
+
+— *Um quarteirão a cada quarenta segundos. Está acelerando. Não gosta de luz. Vai mais devagar onde há luz.* — Uma pausa curtíssima. — *Há um milhão e seiscentas mil pessoas nesta ilha.*
+
+Do meio da rua, a Uraraka levantou a cabeça. Tinha o rosto molhado e as mãos raspadas. Amarrou o barbante no cinto, com dois nós. O balão amarelo ficou-lhe flutuando atrás do ombro.
+
+**Uraraka:**
+
+— Ela vai querer de volta — disse. E bateu uma mão na outra, e subiu.
+
+<!-- fim do capítulo 92 -->
+
+## Capítulo 93 — Ruas de luz
+
+### Quem manda
+
+Aquilo a 1-A sabia fazer.
+
+Tinham treinado para brigar com vilões. Mas tinham treinado muito mais, com sono, na chuva, com um professor de saco de dormir gritando de cima de um muro, para *aquilo*: o que se faz quando há muita gente numa rua e pouco tempo.
+
+**Iida:**
+
+— Setor leste comigo! — O Iida cortava o ar com a mão. — Quem consegue andar carrega quem não consegue! Ninguém volta para buscar *nada*! Senhora, o gato pode! O gato não é nada, o gato é alguém!
+
+O Todoroki fazia rampas de gelo dos segundos andares até a calçada, com corrimão. A Yaoyorozu, sentada no capô de um táxi, fabricava lanternas. Já tinha feito trezentas. Comia barras de chocolate com as duas mãos entre uma e outra, e o Sato lhas desembrulhava. O Shoji levava onze crianças. O Koda falava com os pombos, e os pombos desciam, em nuvens, em cima dos que tinham ficado parados e bicavam-lhes a cabeça até que se mexessem.
+
+**Bakugo:**
+
+— SAI DA RUA! — O Bakugo voava rente às fachadas com uma explosão em cada mão, e a cada explosão a sombra recuava um metro, como um bicho que leva um tapa. — VOCÊS TÃO SURDOS? PRA LUZ, CARAMBA! PRA LUZ!
+
+### O que o escuro faz com o verde
+
+O Midoriya abria caminho na Quarenta e dois. Quando chegou à esquina ouviu alguém chorar atrás de uma banca.
+
+Era um homem de uns cinquenta anos, de gravata. Estava sentado com as costas na parede. O escuro já lhe cobria os sapatos.
+
+**Midoriya:**
+
+— Senhor! Me dá a mão!
+
+**Homem:**
+
+— Não — disse o homem. Não estava em pânico. Estava calmo. Era pior. — Pode ir, garoto. Está tudo bem. Eu acho que eu prefiro.
+
+O Midoriya parou. Havia um método para gente presa e um para gente ferida.
+
+Não o usou. Sentou-se ao lado dele, na calçada, com o ombro contra o ombro. O preto lhe lambeu a sola da bota vermelha. Um frio lhe subiu até o joelho, e com ele uma voz conhecida, de quando tinha quatro anos, num consultório: *desista, menino.*
+
+**Midoriya:**
+
+— Eu também já preferi — disse. Batiam-lhe os dentes. — Uma vez. Em cima de um telhado. Aí um cara falou uma coisa pra mim. Não foi nada de mais. Eu só não quero que o senhor resolva isso *hoje*, no escuro, sozinho e com frio. Resolve amanhã. Eu tomo café com o senhor. Eu juro. Que horas é bom?
+
+O homem virou a cara para ele. Era um garoto de sardas, com as lágrimas caindo.
+
+**Homem:**
+
+— Oito — disse, por fim, como se a palavra viesse de muito fundo.
+
+**Midoriya:**
+
+— Oito — repetiu o Midoriya.
+
+Agarrou-o pela gravata e saltou.
+
+### A linha
+
+Tinham feito uma linha na rua 34. Era de tudo. Eram faróis de ônibus, holofotes de estádio, a vitrine inteira de uma loja de abajures que o dono tinha arrastado para a rua. Havia bombeiros, porteiros, um casal de noivos, um time de hóquei. O Kaminari, com os cabelos em pé, segurava com as duas mãos os cabos de uma subestação.
+
+**Kaminari:**
+
+— Tá bonito? — perguntou. Já estava meio abobalhado. — Tá... tá *bonitinho*?
+
+**Jiro:**
+
+— Tá lindo, idiota — disse a Jiro. Segurava-o pela cintura. — Aguenta.
+
+A escuridão chegou. Era da altura dos prédios. Parou diante das lâmpadas, a dois metros. Ficou ali.
+
+E nela, muito fundo, como peixes, passavam pessoas.
+
+<!-- fim do capítulo 93 -->
+
+## Capítulo 94 — Acende tudo
+
+### Lydianne
+
+**Lydianne:**
+
+— Aqui é KILO — disse uma voz de mulher, com o sotaque de quem mastiga prego. — Quem é o eletricista dessa espelunca?
+
+A Infinity vinha pelo mar.
+
+Vinha baixa, por cima da estátua, com três quilômetros de comprimento e todas as janelas apagadas. Nova York levantou a cabeça. Já a tinha visto uma vez, muito alto, como quem vê um cometa. Nunca assim. Tapava a baía de uma margem à outra.
+
+**Capitão América (Vingadores):**
+
+— Fique no fundo — disse o Capitão no rádio. — De lado. Não chegue em cima da cidade.
+
+**Lydianne:**
+
+— De lado, no fundo, eu sei. Aprendi em Wakanda. — Ouviu-se uma alavanca. — O senhor quer que eu atire no quê?
+
+**Capitão América (Vingadores):**
+
+— Em nada. Quantas lâmpadas a senhora tem?
+
+Fez-se um silêncio de respeito. Era a melhor pergunta que lhe faziam em anos.
+
+### Costado
+
+A nave virou devagar. Parou atravessada na boca do rio, com o costado inteiro para Manhattan.
+
+Tinha quatrocentos canhões daquele lado. A Lydianne mandou que os recolhessem. No lugar deles, em cada escotilha, em cada porta, no convés, nos hangares, puseram o que havia. Holofotes de pouso. Faróis de tanque. As lanternas dos soldados, amarradas de vinte em vinte com fita. Os cento e vinte carros estavam em terra, no parque da ponta da ilha, em fila, com os motores roncando e as torres viradas para o norte. O Shockwave tinha tirado a capa do próprio olho. O Optimus Prime abriu o peito.
+
+**Shockwave:**
+
+— A probabilidade de que isto resolva o problema é de quatro por cento — disse o Shockwave. — A probabilidade de que sirva para alguma coisa é de cem.
+
+**Lydianne:**
+
+— Isso é um *sim* — disse a Lydianne. — Tripulação! Aqui é a sua mãe falando. Acendam tudo!
+
+### Dia
+
+Foi como se alguém levantasse a tampa da noite.
+
+A luz entrou pelas avenidas de ponta a ponta. Era branca, dura, com um pouco de poeira. Cada prédio ficou com uma margem de prata. As pessoas, que corriam, pararam e viram umas às outras. Um bebê, que chorava havia vinte minutos, calou-se e abriu a boca.
+
+E a escuridão recuou.
+
+Recuou um quarteirão. Dois. Encolhia-se pelas paredes, chiando, largando atrás de si calçadas e carros e portas. Largava também as sombras. As ruas ficaram cheias delas. Eram milhares, pintadas no chão, com os braços erguidos, com sacolas, de mãos dadas. Nenhuma se mexia.
+
+Na linha da 34 tinham começado a gritar de alegria. Depois foram vendo. Fez-se um silêncio.
+
+**VEGA:**
+
+— *Cinquenta e um mil* — disse a VEGA.
+
+**Slayer:**
+
+— Elas não voltaram — disse o Slayer.
+
+Estava de pé no meio da rua 50, no lugar que a luz tinha limpado. Olhava para o chão. Entre as suas botas havia a sombra de um velho, com os braços esticados, segurando uma menina.
+
+**VEGA:**
+
+— *Não. A luz só o empurra.* — Falava muito baixo. — *Ele está com frio e está assustado e nós acendemos um holofote na cara dele. Está fazendo o que qualquer um faria. Fechou a porta.*
+
+Lá no alto, em volta da torre, a noite tinha se enrolado como um punho. Era mais preta do que antes. No meio dela, os dois pontinhos brancos se haviam apertado, como olhos ofuscados.
+
+*Está vendo?*, disse a voz, em toda parte. *Vocês sempre me mandam embora.*
+
+E a luz da nave, pela primeira vez, piscou.
+
+<!-- fim do capítulo 94 -->
+
+## Capítulo 95 — Uma cadeira para a sombra
+
+### Grande
+
+O Dark Shadow tinha crescido.
+
+Não precisava querer. Em volta dele havia mais noite do que jamais houvera. Bebia-a pelos poros. Já não cabia na rua 52. As asas roçavam os dois lados. Tinha cinco andares, seis, e os olhos lhe ardiam, vermelhos.
+
+**Dark Shadow:**
+
+— EU CONSIGO! — rugia. Os vidros estalavam. — TOKOYAMI! EU CONSIGO COMER ELE! EU TÔ DO TAMANHO DELE! ME SOLTA!
+
+O Tokoyami estava embaixo, amarrado a ele por um fio de escuridão grosso como um tronco. Os pés deixavam sulcos no asfalto. A capa se rasgara.
+
+Era verdade. Talvez conseguisse. E ouvia, em volta, pelo rádio, a voz de todos: cinquenta e um mil, cinquenta e três. Bastava abrir a mão. Bastava dizer *vai*.
+
+Já tinha dito uma vez, numa floresta.
+
+**Tokoyami:**
+
+— Não — disse o Tokoyami.
+
+### Quem fala com quem
+
+**Dark Shadow:**
+
+— ELE TÁ LEVANDO TODO MUNDO!
+
+**Tokoyami:**
+
+— E tu, o que farias com eles, depois de o comer? — O rapaz se pôs a andar para a frente, mão ante mão, pelo fio. Subia. — Serias só outro escuro. Maior. — Tinha perdido o fôlego e continuava. — Dark Shadow. Olha para mim. Tu estás com raiva ou estás com medo?
+
+A sombra bateu as asas. Um poste se dobrou.
+
+**Dark Shadow:**
+
+— MEDO! — berrou. E era uma voz tão grande e a palavra tão pequena que se desequilibrou. — Eu tô com medo! Eu ouvi ele! Ele fica lá embaixo e ninguém chama ele pra jantar! E SE FOSSE EU?
+
+O Tokoyami tinha chegado ao peito dele. Abraçou o que pôde. Eram dois braços de rapaz em volta de um pedaço de noite do tamanho de um prédio.
+
+**Tokoyami:**
+
+— Não és — disse, com a cara enfiada no preto. — Porque amanhã há panquecas, e a tua cadeira é a do lado da minha. A do lado da janela. Aquela que range.
+
+Levou um tempo.
+
+Primeiro encolheram as asas. Depois os ombros. Depois o Dark Shadow ficou da altura de um ônibus, da altura de um homem, da de um gato grande. Escondeu a cabeça debaixo do queixo dele.
+
+**Dark Shadow:**
+
+— Ela não range — resmungou, fungando. — Você que senta torto.
+
+### Dito para os outros
+
+O Slayer estava parado na esquina. Tinha vindo correndo para segurar o Dark Shadow, se fosse preciso. Vira tudo. As mãos pendiam-lhe ao lado do corpo.
+
+**Slayer:**
+
+— Você não segurou ele — disse.
+
+**Tokoyami:**
+
+— Não. — O Tokoyami enxugava o bico com a manga, com a pouca dignidade que lhe sobrava. — Segurar é para coisas. Eu lhe fiz uma pergunta e esperei.
+
+O Slayer ficou olhando a nuvem em volta da torre. A luz da Infinity batia nela, por um lado, sem descanso, e onde a luz batia o preto se fazia mais grosso, como uma casca.
+
+Pensava devagar. Era sempre assim. Mas chegava.
+
+**Slayer:**
+
+— A gente tá do lado de fora gritando pra ele abrir — disse. — E com lanterna.
+
+**Tokoyami:**
+
+— Sim.
+
+**Slayer:**
+
+— E ele tá lá dentro. E tá todo mundo lá dentro com ele. — Esfregou a nuca. — Então alguém tem que entrar.
+
+O Dark Shadow pôs a cabeça de fora. Tinha na mão uma maçã, muito machucada, que não largara em nenhum momento.
+
+**Dark Shadow:**
+
+— Leva — disse. — Ele quase pegou.
+
+<!-- fim do capítulo 95 -->
+
+## Capítulo 96 — Um degrau
+
+### Os que chegaram a pé
+
+Os seis tinham vindo pelo meio da rua, contra a corrente.
+
+A multidão descia, e eles subiam. Alguém os reconheceu dos cartazes. Um homem com uma criança no ombro os xingou de assassinos. O Walker abaixou a cabeça e segurou-lhe a porta de um ônibus.
+
+Uma parede da rua 47 tinha soltado um pedaço. Caía. Embaixo havia uma mulher com duas malas. O Walker pôs o escudo por cima e firmou os pés. Veio tudo em cima dele. O Alexei se pôs embaixo do Walker. O Bucky, embaixo dos dois, com o polegar que não fechava. E como ainda assim não bastasse, vieram pessoas. Vieram o homem que os tinha xingado, dois taxistas, um menino de patins. Ficaram ali uns quinze, de braços para cima, segurando um pedaço de prédio, e ninguém perguntou nada a ninguém.
+
+**Homem:**
+
+— Sai, dona! — disse o homem.
+
+A mulher saiu. Largaram tudo junto. O pó subiu.
+
+**Homem:**
+
+— Desculpa o que eu falei — disse o homem, tossindo.
+
+**Walker:**
+
+— Não, você tá certo — disse o Walker. — Mas obrigado.
+
+### A Yelena
+
+Quando o Bucky contou, faltava uma.
+
+Estava sentada num degrau, na porta de uma loja fechada, a trinta metros da borda. Tinha os braços em volta dos joelhos. O escuro vinha e voltava diante dela como o mar numa praia, e ela o olhava.
+
+O Alexei fez sinal aos outros que esperassem. Foi até lá. Tirou o capacete. O degrau era baixo, e ele levou algum tempo para dobrar tudo o que tinha para dobrar.
+
+**Yelena:**
+
+— Não faça um brinde — disse a Yelena.
+
+**Alexei:**
+
+— Não.
+
+**Yelena:**
+
+— Eu falei pra ele empurrar. — A voz não tinha tom nenhum. — E ele empurrou, e olha. Olha o tamanho. Isso sou *eu*, Alexei. É igual. É só que eu nunca tomei o remédio. Todos os dias eu acordo, dou comida para dois porquinhos-da-índia, pulo de um prédio e volto, e não tem ninguém. E eu empurro. Eu não faço outra coisa. Eu sou tão *cansada*. — Apertou a boca, e a boca não obedeceu. — Você sabe quanto tempo eu esperei vocês voltarem? Eu tinha seis anos. Eu achava que era uma prova. Que, se eu fosse muito boa, vinham me buscar.
+
+### Sem o carro
+
+O Alexei Shostakov olhava para o capacete no colo. Tinha um amassado. Tinha, colado por dentro, um retrato, já sem cor, de duas meninas numa bicicleta.
+
+**Alexei:**
+
+— Eu não estava fingindo — disse.
+
+Ela virou a cara.
+
+**Alexei:**
+
+— Em Ohio. Falei isso segurando o carro, mas tinha barulho. — Era um homem que gritava até quando pedia sal. Agora mal se ouvia. — Me mandaram fingir, e eu não sei fingir. Eu ia no jogo da escola. Você ficava no gol. Você era *horrível*, Lena. A bola passava, e você olhava as nuvens. E eu na arquibancada pensava: essa é minha. — Uma lágrima lhe desceu até o bigode e ali se perdeu. — E eu te entreguei. Todos os dias eu entrego. Eu chego na pista, e você olha para trás, e eu tenho uma medalha na mão. Trinta anos. Eu não preciso daquele negócio preto para ir lá. Eu moro lá.
+
+A Yelena chorava, com a testa nos joelhos, alto, feio, como choram as crianças pequenas. Ele não lhe pediu que parasse. Abriu o braço. Era um braço que parecia um portão. Ela se enfiou debaixo dele.
+
+**Alexei:**
+
+— Quando você entra num lugar — disse ele, passado um tempo — todo mundo fica um pouco mais aceso. Desde pequena. É muito irritante. — Fungou. — O menino te seguiu por causa disso. Não foi pelo conselho. O conselho era *péssimo*.
+
+Ela riu. Foi horrível, foi um ronco. Limpou o nariz no vermelho do uniforme dele.
+
+E ficou olhando a borda.
+
+**Yelena:**
+
+— Lá dentro ninguém falou com ele — disse devagar. — Está todo mundo aqui fora tentando apagar. — Pôs-se de pé.
+
+**Alexei:**
+
+— Lena?
+
+**Yelena:**
+
+— Eu vou buscar — disse a Yelena Belova. Tirou do ombro o fuzil e o pousou no degrau. Tirou as facas. Do bolso tirou uma meia de listras, olhou-a e tornou a guardá-la. — Fica aqui. *Me olha* ir.
+
+O Alexei compreendeu tarde. Levantou-se aos tropeções. Ela já tinha corrido os trinta metros. Na beira parou e se virou para trás.
+
+Desta vez havia alguém olhando.
+
+Deu mais um passo e ficou, no asfalto, a sombra de uma moça que acenava.
+
+<!-- fim do capítulo 96 -->
+
+## Capítulo 97 — A cidade grita
+
+### No poço
+
+A dez quilômetros dali, no fundo de uma sala branca, a Jean abriu os olhos.
+
+O chiado continuava. As luzinhas piscavam. Mas do outro lado havia um som que não era som, um peso, e a parede inteira tremia com ele.
+
+Eram cinquenta mil pessoas no pior dia das suas vidas. Ao mesmo tempo. Sem parar.
+
+**Jean:**
+
+— Não — disse a Jean.
+
+Apertou os ouvidos. Não servia de nada. Um carro. Um corredor. Uma porta batida. *Mãe, eu não queria dizer aquilo.* Eram tantos que já não se separavam, eram um grito só, e no meio dele, sozinho, perdido, havia um rapaz de suéter azul.
+
+A coleira esquentou. Queimava-lhe o pescoço.
+
+Embaixo do chão da casinha estalou uma tábua. Depois outra.
+
+### O Metzger
+
+**Metzger:**
+
+— Isso é *formidável* — dizia o Metzger lá em cima, na sala de vidro. Olhava as agulhas. — Está recebendo tudo. Através do bloqueio! Com a amplitude certa poderíamos... — Voltou-se para o técnico. — Tire a coleira.
+
+**Técnico:**
+
+— Doutor?
+
+**Metzger:**
+
+— A Valentina perdeu o dela. Eu ainda tenho a minha. Se a menina puder agarrar o que há naquela nuvem, pode *mandar* nele. Tire. E tragam a outra. A loira. Para o caso de ela precisar de incentivo.
+
+Não era um homem cruel. Tinha horror a sangue. Só tinha, a vida toda, tratado as pessoas como se fossem portas.
+
+O anel se abriu com um estalido. Caiu.
+
+### Cor de fogo
+
+A Jean estava ajoelhada no meio da sala.
+
+Procurou o trinco. Estava ali. Procurou os pinos da peça azul. Mas já não havia parede nenhuma onde pôr o trinco. Voara tudo. Estava em pé no assoalho da casinha, no meio do vento, e as tábuas se levantavam, uma por uma, e embaixo delas era dia.
+
+Tinha asas. Só soube isso. Era tão grande e tão bonito que não dava medo. *Isso* dava medo.
+
+*Eu posso fazer eles pararem de gritar*, disse aquilo, com a voz dela, com muita pena. *Todos eles. É só apagar. É fácil. Deixa.*
+
+**Jean:**
+
+— Tem gente aí dentro — disse a Jean.
+
+*Eu sei. Eu também não aguento ouvir.*
+
+Os furinhos da parede cinzenta se incendiaram. As luzes dos cantos estouraram, uma, duas, três, quatro. O poço, com os seus vinte metros de concreto, rachou de cima a baixo, e o cabelo dela subia em volta da cabeça como uma chama numa vela. Na ilha inteira os guardas largaram as armas e se ajoelharam, com o nariz sangrando. Os doze da enfermaria acordaram gritando. Do outro lado do rio, no Queens, as pessoas pararam no meio das escadas.
+
+Ela subiu. Não tocava em nada. Tinha os olhos cor de laranja e o rosto molhado.
+
+**Jean:**
+
+— Parem — pediu a Jean Grey a oito milhões de pessoas. — Por favor. *Parem de doer.*
+
+E oito milhões de pessoas, por um instante, começaram a esquecer o que lhes doía. Uma mulher no Bronx olhou uma fotografia na estante. Era de um rapaz de farda. Franziu a testa. Não conseguia lembrar-se do nome.
+
+<!-- fim do capítulo 97 -->
+
+## Capítulo 98 — O barco do sábado
+
+### Um lançador a menos
+
+O Peter atravessou a baía pendurado numa lancha.
+
+Iam seis nela. O Frank pilotava. A Natasha estava de joelhos na proa. O Homem-Aranha da Baluarte segurava o outro lado do casco. O Kirishima e a Tsuyu enjoavam. Tinham largado a mesa pelo meio e se dividido na porta, sem discutir, metade para cada lado, como estava no mapa com mostarda.
+
+O plano era para a madrugada. O plano já não existia.
+
+**Natasha:**
+
+— Os de vermelho são treinados desde os cinco anos — disse a Natasha. — Não pisquem. E não os matem. Também ninguém lhes perguntou.
+
+Vieram pelo cais. Eram uns trinta. Não faziam barulho nenhum. Tinham espadas curtas, ganchos, um véu da cor de tijolo. Uma estrela de aço passou zunindo e partiu ao meio o lançador do pulso direito do Peter.
+
+Ele olhou para os pedaços caindo na água.
+
+**Peter (Vingadores):**
+
+— Esse era o bom — disse.
+
+### O que ele é
+
+Tinha passado três meses escondendo aquilo. Comprava fluido, enchia os cartuchos, fingia. A teia que saía dele, da pele, à noite, parecia-lhe uma doença. *Não tem bicho*, dissera-lhe o outro Aranha. *É você.* Tinha entendido com a cabeça.
+
+Vieram quatro ao mesmo tempo.
+
+O Peter abriu as mãos. Não pensou. Virou os pulsos para cima, como quem mostra que não tem nada, e *deixou*.
+
+Saiu branca, forte, de um lado e do outro, com um som de vela que se enche. Prendeu os quatro, a grua e meio cais. Vibrava-lhe nos ossos do antebraço. Sentiu por ela o peso de cada homem, a respiração de cada um, onde era frágil e onde aguentava. Sentiu, através do concreto, lá embaixo, a ilha inteira tremendo, e uma pessoa de tênis que não tocava o chão.
+
+**Peter (Vingadores):**
+
+— Ah — disse. — É *assim*.
+
+**Homem-Aranha (Baluarte):**
+
+— Bem-vindo ao clube — gritou o da Baluarte, de cabeça para baixo, com um ninja em cada mão. — Economiza uma grana!
+
+### Corredor C
+
+O Kirishima quebrou o primeiro portão com a testa. A Tsuyu entrou por um cano. Em quatro minutos a Natasha abrira onze celas, e as crianças iam saindo, de meias, com pulseiras de número, agarradas umas às camisolas das outras.
+
+**Tsuyu:**
+
+— Uma fila, por favor — dizia a Tsuyu. — Quem quiser pode segurar a minha mão. É um pouco molhada.
+
+Na enfermaria não havia ninguém. A cama estava desfeita. No chão tinham ficado uma bandagem e, na parede, escrito com iodo, em letras furiosas: *ELE LEVOU A GENTE PRO TERRAÇO. SARA.*
+
+O Peter já subia. Subia pelo lado de fora. O reboco se soltava. Uma força lhe batia na cabeça a cada metro, como um tambor, e a cada batida lhe caía uma coisa pequena da memória: o nome da rua, a cor de uma toalha.
+
+*Toc, toc*, batia ele, com os nós dos dedos, na parede da torre, enquanto subia. *Toc, toc. Jean. Toc, toc.*
+
+Ninguém respondia. Mas o fogo, em cima, por um segundo, inclinou-se para o lado dele.
+
+<!-- fim do capítulo 98 -->
+
+## Capítulo 99 — A mira
+
+### O telhado da lavanderia
+
+O Frank Castle conhecia um lugar.
+
+Era a caixa-d'água do antigo hospital. Dali se via o terraço, a baía, a cidade inteira. Deitou-se de bruços. Abriu o bipé. Fez tudo devagar, como sempre, porque a pressa é que mata as pessoas erradas.
+
+Tinha tirado as crianças do corredor C com os outros. Levara duas no colo. Uma lhe perguntara se era médico. Dissera que não. Ela lhe perguntara então o que era, e ele não encontrara resposta e a pusera no barco.
+
+Ajustou a lente.
+
+A cidade, do outro lado da água, estava branca de um lado e preta do outro. No preto não se via nada. Mas em volta da borda havia pontinhos correndo. Um grupo tinha ficado preso num píer. Havia dois homens de casaco cinzento, da turma do Metzger, que aproveitavam a confusão para lhes tirar os coletes. Estavam a mil e seiscentos metros.
+
+Respirou. Atirou duas vezes. Acertou nos dois coletes, que saltaram das mãos deles, e na água. Os homens fugiram.
+
+**Frank:**
+
+— Hum — disse o Frank. Um mês antes não teria sido nos coletes.
+
+### O que se vê pela lente
+
+Virou a mira para o terraço.
+
+Havia lá um homem de sobretudo, encostado no parapeito, com o cabelo revolto. *Quarenta e um.* Segurava pelo braço uma moça loira, com a cabeça enfaixada, que lhe dava pontapés. Havia uma pistola. Não a apontava para ninguém. Segurava-a como quem segura um guarda-chuva que não é seu.
+
+E havia a outra.
+
+Estava no ar, a três metros do chão. O casaco amarelo abria-se em volta dela. Não era mais um casaco. Era luz. Atrás tinha uma coisa imensa, com a forma de um pássaro, que subia até as nuvens.
+
+O Frank tirou o olho da lente. Esfregou-o. Tornou a olhar.
+
+Era uma menina. Tinha dezessete anos. Tinha entrado na cabeça dele um dia, em outubro, e perguntado se ele queria que ela baixasse o volume.
+
+Mas em todo o rio, de um lado e de outro, viam-se luzes de carros que iam parando. Viam-se pessoas que se sentavam no meio-fio com um ar vago. E ele próprio, ali deitado, percebeu de repente que estava olhando para um retrato dentro do bolso, uma mulher, um menino, uma menina, num carrossel, e que durante dois segundos, dois segundos inteiros, não soubera quem eram.
+
+### O dedo
+
+Aquilo o gelou.
+
+Era a única coisa que tinha. Era tudo de que era feito. Podiam tirar-lhe o resto. *Lisa*, repetiu. *Frank Júnior. Maria.* Dizia-os entre dentes. *Lisa. Frank Júnior.* O terceiro demorou.
+
+**Frank:**
+
+— Garota — disse, no rádio que o Peter lhe dera. — Para com isso.
+
+Só veio chiado. Ela não o ouvia. Ouvia todos.
+
+**Frank:**
+
+— *Garota.*
+
+No terraço, o fogo tinha crescido. As janelas da ilha se derretiam como açúcar. O Metzger gritava qualquer coisa. A Jean virou a cabeça para ele, muito devagar.
+
+O Frank encostou de novo o olho na lente. Conhecia a distância, conhecia o vento. Tinha feito aquilo tantas vezes que o corpo já sabia o caminho sozinho. Uma menina de um lado. Do outro, oito milhões, e uma mulher chamada Maria, de quem estava perdendo o sorriso.
+
+O dedo pousou no gatilho.
+
+*Um dia você entra na frente*, tinha dito ele, na lavanderia, a um garoto, *e a bala não para.*
+
+<!-- fim do capítulo 99 -->
+
+## Capítulo 100 — Entrar
+
+### O que se leva
+
+O Slayer tirou o elmo e o deu ao Thor.
+
+Estavam na borda, na rua 47, diante do degrau onde havia um fuzil e quatro facas muito bem alinhadas. A Infinity iluminava-lhes as costas. A sombra de cada um caía para a frente, comprida, e as pontas já entravam no preto.
+
+O Bucky estava ali, e o Walker, a Ava, a Antonia. O Alexei não tirava os olhos do asfalto, de uma sombra que acenava.
+
+**Bucky (Vingadores):**
+
+— Nós vamos primeiro — disse o Bucky. — Ela é nossa. Ele também.
+
+**Slayer:**
+
+— Vamos juntos — disse o Slayer. Esvaziava os bolsos. Punha as coisas no degrau, ao lado das facas. Uma corda. Um pião. Três parafusos. Ficou com a folha dobrada e com a maçã. Hesitou com a mão no peito, em cima dos seis pontos. — Strange. Fica com isso?
+
+O feiticeiro ergueu as sobrancelhas.
+
+**Strange:**
+
+— Você vai entrar *sem* elas?
+
+**Slayer:**
+
+— Se eu levar, eu vou querer usar. — Tirou-as, uma por uma, como quem tira anéis para lavar louça. — Lá dentro não tem em quem bater. Aí eu ia bater nele.
+
+### Quem tem medo
+
+O Bakugo tinha posto o garfo no cinto. Estava preto de fuligem.
+
+**Bakugo:**
+
+— Tá na folha — disse, com a voz esganiçada. — Ninguém vai sozinho.
+
+**Slayer:**
+
+— Eu não tô indo sozinho. Tem cinco.
+
+**Bakugo:**
+
+— Eu tô falando de *voltar* sozinho, seu poste!
+
+O Slayer se agachou, para ficar da altura dele. Tinha três mil anos, e não tremia quando ia para o inferno, porque sabia o que havia lá. Do que havia ali ele sabia também. Era pior.
+
+**Slayer:**
+
+— Eu tô com medo — disse. Disse-o alto, porque aquilo também estava na folha. — Eu vou ver uma coisa que eu não quero ver. E eu acho que eu vou querer ficar.
+
+Ninguém respondeu. O Thor apertou o elmo contra o peito.
+
+**VEGA:**
+
+— *Então eu conto* — disse a VEGA. A voz vinha do capacete, muito firme. — *Faço como o senhor. Um por um, alto, sem parar. Enquanto puder me ouvir, sabe onde é a saída. E, quando não puder mais, continuarei contando.*
+
+**Slayer:**
+
+— Tá.
+
+**VEGA:**
+
+— *E o senhor volta.*
+
+**Slayer:**
+
+— Tá — disse ele. Encostou um dedo no elmo, de leve, no lugar da testa. — Eu volto, VEGA.
+
+### Um passo
+
+Foram de mãos dadas. Não estava combinado. A Ava tinha estendido a dela, por hábito, sem esperança, e o Walker a apanhara através da boina. O Bucky pegou a outra. A Antonia, sem máscara, agarrou o polegar de vibranium. O Alexei, na ponta, já esticava o braço livre para a sombra no chão.
+
+O Slayer ia por último. Tinha a mão da Antonia numa das suas. Na outra, uma maçã.
+
+**VEGA:**
+
+— *Um* — disse a VEGA.
+
+O frio chegou ao joelho.
+
+**VEGA:**
+
+— *Dois. Três. Quatro.*
+
+Chegou à cintura. Não era como água. Era como quando se entra num quarto em que alguém chorou.
+
+**VEGA:**
+
+— *Nove. Dez. Onze.*
+
+A luz da nave ficou atrás, redonda, pequena, como uma moeda no fundo de um poço, só que para cima. O Bucky já não se via. A Ava já não se via.
+
+**VEGA:**
+
+— *Dezessete.* — Vinha de muito longe. — *Dezoito. Slayer? Deze...*
+
+Depois só se ouviam os passos dele.
+
+Depois nem isso. Havia grama. Era de manhã. Cheirava a pão queimado e a cenoura, e em algum lugar, atrás de uma cerca, uma criança ria.
+
+<!-- fim do capítulo 100 -->
+
+## Capítulo 101 — A menina das tranças
+
+### Neve
+
+A Yelena esperava um monstro. Encontrou neve.
+
+Caía devagar, em cima de um pátio com muro alto. Havia vinte e oito meninas em fila, de camisola cinza, com os pés descalços. Uma mulher de sapato preto andava diante delas e contava.
+
+*Ah*, pensou a Yelena. *Este*.
+
+Conhecia o dia. Conhecia o cheiro. Procurou pela fila e achou-se, a quarta da esquerda. Tinha seis anos e o queixo erguido. Ao lado estava uma menina de tranças, que guardava na mão fechada meio biscoito e que, por baixo do braço, sem olhar, lhe passou a metade da metade.
+
+**Menina:**
+
+— É de mel — sussurrou.
+
+Dali a quatro minutos a mulher do sapato perguntaria quem tinha roubado um biscoito. E a Yelena pequena, que queria muito ser boa, muito, porque talvez, se fosse boa, a viessem buscar, levantaria a mão e apontaria.
+
+Nunca mais a vira. Não sabia nem o nome.
+
+### Quatro minutos
+
+A neve recomeçou.
+
+Era assim. Chegava-se ao fim, e era de novo o começo. Na terceira vez ela gritou. Na quinta atirou-se contra a mulher e a atravessou como fumaça. Na oitava sentou-se junto ao muro com os braços em volta dos joelhos, e pensou que era quieto ali, e que, no fundo, era justo.
+
+Tinha neve no cabelo. A menina das tranças passava o biscoito.
+
+*Fica*, dizia uma voz, sem maldade. *Aqui você já sabe o que acontece.*
+
+Era verdade. Era horrivelmente confortável.
+
+Enfiou as mãos nos bolsos por causa do frio. Uma delas encontrou uma coisa de lã, com listras.
+
+### A quarta da esquerda
+
+**Yelena:**
+
+— Não — disse a Yelena.
+
+Levantou-se. Doíam-lhe os pés. Andou até a fila, até a menina do queixo erguido, e fez o que nunca lhe tinha ocorrido fazer em trinta anos de olhar para aquilo. Olhou para *ela*.
+
+Era tão pequena. Tinha um dente faltando.
+
+**Yelena:**
+
+— Você só queria ir para casa — disse-lhe.
+
+A menina virou os olhos, sem mexer a cabeça. Não se podia mexer a cabeça.
+
+**Yelena pequena:**
+
+— Eu vou apontar — murmurou. — Eu já sei que eu vou.
+
+**Yelena:**
+
+— Eu sei. Eu carreguei isso por você. Bem fundo. Fiz um trabalho excelente. — Agachou-se na neve e lhe tomou os pés nas mãos, primeiro um, depois o outro, e soprou. — Escuta. Não vou empurrar mais. Vem comigo. É pesado, mas tem lugar.
+
+A mulher do sapato preto parou. Olhava para as duas. Aquilo não estava no dia.
+
+Do outro lado da fila, a menina das tranças sorria com a boca cheia de biscoito.
+
+**Yelena:**
+
+— Como é o seu nome? — perguntou a Yelena por cima do ombro da pequena. — Eu nunca perguntei.
+
+**Menina:**
+
+— Katya — disse a menina.
+
+*Katya*, repetiu. Guardou-o num lugar de cima, perto da porta, onde pudesse achá-lo.
+
+No muro do pátio havia uma porta. Devia ter estado sempre ali. Era de tábuas, baixa, com um pedaço de cobertor saindo por baixo. Por uma fresta passava uma luz de abajur.
+
+<!-- fim do capítulo 101 -->
+
+## Capítulo 102 — Salas
+
+### Uma praça
+
+O Walker estava na praça.
+
+Era meio-dia. Tinha o braço levantado. Embaixo dele havia um rapaz chamado Nico, com as palmas abertas, e em volta trezentos telefones. O escudo ia descer. Descia. Subia outra vez.
+
+Dali a quantas vezes a gente se cansa? Tinha perdido a conta. O pior não era o peso. O pior era o segundo *antes*, em que havia uma escolha, e ele a via, clara, do tamanho de uma porta.
+
+**Ava:**
+
+— Walker — disse alguém.
+
+A Ava vinha através da multidão. Ali, as pessoas não a atravessavam. Empurrava-as com os ombros. Tinha o rosto molhado. Trazia ainda no cabelo o pó de uma explosão que não era daquela praça.
+
+**Ava:**
+
+— Eu estava na minha — disse. — O laboratório. Eu corro, eu volto. Eu *sempre* volto. Aí eu ouvi você gritando do outro lado da parede. — Olhou para baixo. Compreendeu. — Ah. É esse.
+
+**Walker:**
+
+— Não olha — disse o Walker.
+
+Ela olhou. Olhou tudo. Depois passou a mão, inteira, pela alça do escudo, entre os dedos dele.
+
+**Ava:**
+
+— Está pesado — disse. — Me dá um lado.
+
+O escudo ficou no ar. Não subia, não descia. O rapaz do chão piscou. O Walker estava chorando com a boca aberta.
+
+**Walker:**
+
+— Nico — disse. — O seu nome era Nico. Eu vou escrever pra sua mãe.
+
+### Uma escada
+
+A Antonia subia uma escada.
+
+Cheirava a laranja. Tinha dez anos feitos naquela manhã, uma mochila grande demais e nota nove em geografia. Faltavam quatro degraus, e depois a porta, e o pai que ia dizer *deixa ver*. Sabia que havia um clarão na janela. Sabia da voz que dizia *agora*.
+
+Não se podia parar de subir. Já tentara.
+
+Três degraus. Dois.
+
+Uma mão de metal preto pegou-a pela mochila.
+
+**Bucky (Vingadores):**
+
+— Espera — disse o Bucky. Estava sem fôlego. — Eu vim correndo. Quanto falta?
+
+**Antonia:**
+
+— Um — disse a menina.
+
+Ele se sentou na escada, atravessado, com as costas numa parede e as botas na outra. Era o jeito de um homem sentar-se num vão para que ninguém passasse.
+
+**Bucky (Vingadores):**
+
+— Então a gente fica no um — disse. — Que nota você tirou?
+
+Ninguém, naquele dia, tinha chegado a perguntar. Ela abriu a mochila e procurou a prova.
+
+**Antonia:**
+
+— Nove — disse a Antonia. — Eu errei a capital da Austrália.
+
+**Bucky (Vingadores):**
+
+— Todo mundo erra.
+
+O clarão veio. Bateu nas costas dele, atravessou-lhe a jaqueta, chamuscou-lhe os cabelos. Entre o corpo do homem e a parede ficou um triângulo de sombra fresca. Coube nele, encolhida, uma menina inteira.
+
+### Uma parede fina
+
+Descobriram assim: as salas eram encostadas. Gritava-se numa e ouvia-se na outra. Só era preciso não estar gritando ao mesmo tempo.
+
+O Alexei apareceu derrubando um muro. Trazia nos braços uma pista de pouso, praticamente. Vinha coberto de neve cubana, o que não existe.
+
+**Alexei:**
+
+— Ela passou por aqui! — bradou. — A Lena! Cheira a biscoito! — Viu a Antonia, com a prova na mão. — Nove? *Nove!* Mas isso é extraordinário!
+
+Faltava um.
+
+**Ava:**
+
+— Bucky, e a sua? — perguntou a Ava.
+
+O Bucky olhava para uma porta de ferro no fim da escada. Era a única que não tinha maçaneta. Dava para ouvir, lá dentro, um zumbido.
+
+**Bucky (Vingadores):**
+
+— É por ali que se vai — disse.
+
+<!-- fim do capítulo 102 -->
+
+## Capítulo 103 — A cadeira
+
+### Uma palavra em russo
+
+Havia uma sala redonda, de cofre de banco.
+
+No meio havia uma cadeira. Tinha correias nos braços. De cima vinham duas pinças, abertas, como as patas de um inseto que espera. Não havia ninguém ali. Nunca era preciso ninguém. Bastava a cadeira.
+
+Os outros pararam na porta.
+
+O Bucky entrou. As botas faziam eco. Tinha sonhado com aquela sala mais ou menos todas as noites, durante uma época. No sonho andava até a cadeira, sentava-se sozinho, abria a boca para que lhe pusessem a borracha entre os dentes. Era a sua parte que ninguém compreendia. *Você ia sozinho?* Ia. Depois de algum tempo a gente vai sozinho.
+
+*Senta*, disse a voz. Falava-lhe com muita pena. *Eu tiro tudo. Os nomes, a lista. Os pais daquele homem na estrada. Você não quer que alguém tire?*
+
+O zumbido subiu um pouco. Era quase uma canção.
+
+### Quem senta
+
+Pôs a mão no encosto. O couro estava quente.
+
+**Walker:**
+
+— Barnes — disse o Walker, da porta. A voz lhe saiu fina.
+
+**Bucky (Vingadores):**
+
+— Quando eles me punham aqui — disse o Bucky — eu esquecia. Aí eu acordava, e era de manhã, e eu não tinha feito nada. Eu era um cara com sono. — Olhava as pinças. — Já tive tanta saudade disso. Eu nunca falei pra ninguém. O Steve ia ficar triste.
+
+Uma pessoa que tivesse passado só pela sala do lado não teria sabido o que responder. Eles vinham de uma praça, de uma escada, de um laboratório. Não disseram nada. Ficaram.
+
+O Bucky meteu a mão na jaqueta. Tirou o caderninho. Abriu-o. Na última página que tinha usado havia dez linhas riscadas. Debaixo da última, em letra miúda, ele escrevera uma coisa que não era um nome: *ameixeira. dezenove folhas. regar.*
+
+**Bucky (Vingadores):**
+
+— Quem é que ia regar? — perguntou à cadeira.
+
+### Passar
+
+Passou por ela.
+
+Não a quebrou. Tinham pensado que a quebraria. O Alexei já estava arregaçando as mangas. Ele só deu a volta, com a mão correndo pelo encosto, como quem passa por um móvel velho na casa dos pais, e foi até a parede dos fundos. Lá havia uma porta baixa, de tábuas.
+
+**Bucky (Vingadores):**
+
+— Ela vai continuar aí — disse, vendo a cara deles. — Eu só não preciso sentar.
+
+O zumbido parou. Ficou no ar uma espécie de surpresa.
+
+O Bucky se agachou diante da portinha. Embaixo dela aparecia a ponta de um cobertor. Bateu com os nós dos dedos de carne.
+
+**Bucky (Vingadores):**
+
+— Bob? — chamou. — É o Barnes. Do braço.
+
+Lá dentro alguém disse *Ih, desculpa*. E uma voz com sotaque, ao mesmo tempo, muito irritada:
+
+**Yelena:**
+
+— Por que demoraram?
+
+<!-- fim do capítulo 103 -->
+
+## Capítulo 104 — O sótão
+
+### O lugar menos ruim
+
+Tinham que entrar engatinhando.
+
+Era um sótão pequeno, debaixo de um telhado inclinado. Havia caixas de papelão, uma bicicleta sem roda, um colchãozinho. Um abajur, com a cúpula queimada de um lado, fazia no chão uma rodela amarela. Cheirava a poeira e a pinho.
+
+O Bob estava sentado na rodela. Vestia um suéter azul, com as mangas compridas demais. Não tinha capa. Não tinha S. A Yelena estava encostada nele, ombro com ombro, com os pés dentro do cobertor.
+
+**Bob:**
+
+— Oi — disse o Bob. Tentou arranjar lugar. — Cuidado com a viga. Vocês... vocês todos passaram pelas salas? As ruins?
+
+**Alexei:**
+
+— Muito ruins! — disse o Alexei, entalado na porta até a cintura.
+
+**Bob:**
+
+— Desculpa. — Puxava as mangas. — Eu achei essa aqui. Eu passei por um monte, tem umas horríveis. Essa é a menos pior. Se vocês ficarem no tapete não acontece nada.
+
+### O que se ouvia embaixo
+
+Aconchegaram-se como puderam. Sete pessoas num tapete de um metro e meio.
+
+De baixo, do outro lado do assoalho, vinham vozes. Um homem gritava. Uma mulher dizia *por favor, o menino*. Alguma coisa se quebrou. O Bob não virou a cabeça. Só que, a cada estrondo, os ombros lhe subiam um milímetro.
+
+**Ava:**
+
+— Você ficava aqui quanto tempo? — perguntou a Ava.
+
+**Bob:**
+
+— Até parar. — Passava o dedo na borda da rodela de luz. — Eu descia às vezes. Quando eu era maior. Eu me punha no meio. Nunca adiantava. Ela me falava: *você piora tudo, Robbie, vai pro seu quarto*. Ela tava com medo. Ela não falava por mal.
+
+O Walker olhava para as próprias botas. Tinha um filho. Lembrava-se de uma tarde e de uma porta de armário.
+
+**Yelena:**
+
+— Eu vim te dizer uma coisa — disse a Yelena. — Ensaiei. Estava muito bonito, mas esqueci, porque tinha neve. É assim: eu estava errada. Não se empurra. Eu empurrei a vida inteira e só fiquei com o braço cansado.
+
+**Bob:**
+
+— E faz o quê, então?
+
+Ela abriu a boca. Era a parte que não tinha ensaiado.
+
+**Yelena:**
+
+— Não sei — admitiu. — Senta com alguém, eu acho.
+
+O Bob olhou em volta. Olhou para aquelas seis pessoas dobradas em posições absurdas no meio da poeira.
+
+**Bob:**
+
+— Tipo isso? — perguntou.
+
+**Yelena:**
+
+— Tipo isso — disse ela.
+
+### Alguém não veio
+
+**Bob:**
+
+— E ele? — O Bob falou mais baixo. — O preto. Ele não entra aqui. Ele fica lá embaixo. Ele sempre ficava lá embaixo, quando eu subia. — Franziu a testa, como se lhe viesse uma ideia de muito longe. — Alguém tinha que ficar.
+
+Calaram-se.
+
+**Antonia:**
+
+— Éramos seis — disse a Antonia de repente. Contava nos dedos. — Na borda. De mãos dadas. Eu tinha uma mão grande aqui. — Mostrou a direita, vazia. — O homem verde. Ele me soltou.
+
+O Bucky levou a mão ao ouvido. Estava mudo. Não havia nenhuma contagem.
+
+**Bucky (Vingadores):**
+
+— Ele não soltou — disse. — Ele chegou na sala dele.
+
+Embaixo, os gritos tinham parado. Em vez deles subia pela escada um ruído pesado, de madeira que se torce. O abajur tremeu. A rodela amarela encolheu um palmo.
+
+**Bob:**
+
+— Não era pra ter tanta gente — disse o Bob, pondo-se de joelhos. — Ele não gosta quando tem alguém comigo. Ele acha que vão me levar e deixar ele aqui.
+
+A bicicleta sem roda, no canto, virou sozinha o guidão para eles.
+
+<!-- fim do capítulo 104 -->
+
+## Capítulo 105 — A casa resiste
+
+### Mobília
+
+A bicicleta atacou primeiro.
+
+Depois foram as caixas. O telhado baixou. As vigas se dobraram como dedos. O Alexei apoiou as mãos no teto e gritou para ele, em russo, coisas que não se dizem a um teto. O assoalho se abriu, e caíram todos, os sete e o colchão, no corredor do andar de baixo.
+
+Era um corredor comprido. Tinha papel de parede com folhas. As folhas se mexiam.
+
+**Walker:**
+
+— Atrás de mim! — gritou o Walker. Erguia o escudo com o vinco. Um guarda-roupa veio pelo corredor, a galope, e se partiu em cima dele.
+
+Vinham cadeiras. Vinha uma máquina de costura que mordia. Do teto descia um lustre, com os braços abertos. A Ava, que ali não sabia atravessar nada, descobriu que em compensação podia dar socos, e quebrou a cara de um relógio de pé com imensa satisfação. A Antonia corria pela parede. Um tapete enrolou o Bucky dos pés ao pescoço.
+
+**Bucky (Vingadores):**
+
+— Eu já enfrentei um *deus*! — disse o Bucky lá de dentro, sufocado. — Eu não vou morrer num tapete!
+
+### Quem está lutando
+
+**Yelena:**
+
+— Bob! — A Yelena segurava com as costas a porta da cozinha. Do outro lado batia alguém muito grande, com passos de homem bêbado. — Bob, é a sua casa! Manda parar!
+
+**Bob:**
+
+— Ela não me obedece! — O Bob estava encolhido contra o rodapé, com os braços na cabeça. — Nunca me obedeceu!
+
+A porta estalou. A fechadura saltou. A Yelena firmou os pés, e um prego lhe rasgou a manga.
+
+Ele viu a manga. Era a do casaco dela, o verde, de que ela gostava, cheio de bolsos.
+
+Durante um tempo não aconteceu nada na cara dele. E depois aconteceu. Ficou de pé. Estava de meia, uma só, de listras. Tremia todo. Foi andando pelo meio do corredor, com as cadeiras voando em volta, até a porta da cozinha.
+
+**Bob:**
+
+— Não — disse. Era uma voz de nada. — Nela não.
+
+### O pai
+
+A porta se abriu.
+
+O homem que estava ali era alto, porque o Bob tinha nove anos quando o olhava. Tinha um cinto na mão. A cara era uma mancha. Encheu o corredor.
+
+O Bob ergueu os braços. Não era para bater. Era para se pôr na frente. Sabia muito bem que aquilo não adiantava, que nunca tinha adiantado.
+
+**Bob:**
+
+— Eu tenho trinta anos — disse ao pai. Batiam-lhe os dentes. — Você nem era tão grande.
+
+Atrás dele alguém lhe pôs a mão no ombro. Era a Yelena. No outro, a Ava. O Walker veio para o lado, com o escudo. O Alexei veio para o outro, com um lustre pendurado no pescoço. A Antonia. O Bucky, arrastando o tapete.
+
+O homem do cinto olhou para eles, um por um.
+
+Foi diminuindo. Ficou da altura do Walker, da altura do Bob, da altura de um homem comum, com a barba por fazer e um medo antigo nos olhos. Virou-se e entrou na cozinha. Ouviu-se arrastar uma cadeira. Depois só um rádio, muito baixo.
+
+O corredor parou. Um último prato, que vinha voando, pensou melhor e pousou.
+
+**Bob:**
+
+— Ele foi embora — disse o Bob, assombrado.
+
+**Alexei:**
+
+— Homens assim vão — disse o Alexei.
+
+No fim do corredor, onde antes havia parede, via-se agora uma porta branca, de laboratório. Por baixo dela não passava luz. Passava o contrário.
+
+**Bob:**
+
+— Ele tá ali — disse o Bob. — Ele sempre esteve ali. Foi onde eu deixei ele. — Virou-se para eles. — E o de verde? Vocês falaram que ele também veio.
+
+O Bucky olhava para uma janela no meio do papel de parede. Dava para um quintal. Havia lá um homem enorme, de joelhos na grama, de costas.
+
+Bateu no vidro. O homem não ouviu.
+
+<!-- fim do capítulo 105 -->
+
+## Capítulo 106 — O quintal
+
+### De manhã
+
+Era uma manhã qualquer.
+
+Havia uma cerca, que ele próprio tinha pintado. Faltava pintar três tábuas. Havia uma corda com lençóis e um balde e, no chão, uma cenoura mordida. O pão estava no forno. Sabia que era um domingo.
+
+O Slayer estava na grama. Tinha as mãos limpas. Olhou-as, viu que eram menores. Não havia armadura. Vestia uma camisa de trabalho com o cotovelo remendado.
+
+Uma coelha branca, gorda, com uma mancha no focinho, saiu de baixo dos lençóis. Parou diante dele. Mexeu o nariz.
+
+**Slayer:**
+
+— Daisy — disse o homem.
+
+Pôs-lhe a mão no lombo. Estava quente. Dava para sentir o coração, muito rápido, como um reloginho.
+
+### De costas
+
+Atrás da cerca, na parte em que a grama ficava alta, uma criança ria.
+
+Estava agachada, de costas para ele. Via-se a nuca. Via-se uma fita, ou seria uma gola. O cabelo tinha sol. Fazia alguma coisa com a terra, muito concentrada, e falava sozinha, a meia-voz, como falam as crianças que estão contando uma história para ninguém.
+
+Ele ficou parado.
+
+Tinha andado três mil anos para chegar àquela cerca. Tinha passado por cima de coisas que não têm nome. E não conseguia dar os últimos seis passos.
+
+Porque se ela se virasse ele veria o rosto. E ele não se lembrava do rosto. Se ela se virasse, e não houvesse nada ali...
+
+*Pode ficar*, disse a voz.
+
+Não era a voz das janelas, a que tinha assustado a cidade. Sentara-se na grama, ao lado dele, a uma distância educada. Era só uma sombra, curvada, com dois pontinhos.
+
+*Olha como está bonito*, disse. *Ainda faltam uns minutos para a fumaça. Eu posso segurar nesta parte. Eu não consigo com os outros, os outros sempre escorregam para o ruim. Mas você vem aqui toda noite. Você gastou tanto o caminho que dá para parar onde quiser.*
+
+### O tamanho da oferta
+
+**Slayer:**
+
+— Para sempre? — perguntou o Slayer.
+
+*Não tem sempre. É só esta manhã.*
+
+A Daisy se deitou na bota dele. O vento mexia os lençóis. Um deles, enchendo-se, mostrava por um instante a cozinha, e na cozinha alguém passava, com um avental, de lado. Cantarolava.
+
+O homem fechou os olhos.
+
+Era a única coisa, no céu e no inferno, que ele não tinha como recusar com os punhos. Ninguém o ameaçava. Não lhe pediam nada. Deixavam-no, finalmente, em casa, e ele estava tão cansado.
+
+Lá longe, talvez, uma voz de moça dizia um número. Podia ser o vento.
+
+Abriu os olhos. O céu, por cima do telhado do vizinho, tinha uma manchinha cinzenta do tamanho de um dedo.
+
+**Slayer:**
+
+— Você fica aqui comigo? — disse à sombra.
+
+*Eu fico em toda parte*, respondeu ela. E depois, como se a pergunta tivesse demorado a chegar: *Por quê?*
+
+**Slayer:**
+
+— Porque eu vou lá falar com ela — disse o Slayer. Levantou-se. As pernas não estavam firmes. — E eu não quero ir sozinho.
+
+<!-- fim do capítulo 106 -->
+
+## Capítulo 107 — O nome
+
+### Seis passos
+
+A sombra foi. Não sabia por que ia.
+
+A criança estava fazendo um buraco com uma colher. Ao lado havia três cenouras em fila, por tamanho.
+
+**Criança:**
+
+— É pra Daisy — explicou, sem se voltar. — Se a gente plantar as cenouras, nasce mais. Mas ela quer comer *agora*. Ela não entende.
+
+**Slayer:**
+
+— É — disse o homem. Era uma voz de cascalho. — Ela é assim.
+
+Tinha parado atrás dela. A mão se levantou, enorme, e ficou no ar por cima daquele cabelo.
+
+**Slayer:**
+
+— Eu preciso te falar uma coisa — disse.
+
+**Criança:**
+
+— Tá.
+
+**Slayer:**
+
+— Eu esqueci o seu nome.
+
+### O que se esquece
+
+A colher parou.
+
+O Slayer se ajoelhou na terra. Não foi uma decisão. Os joelhos é que quiseram.
+
+**Slayer:**
+
+— Eu procurei — disse. — Eu procurei em tudo. Eu lembro do nome da coelha. Eu lembro do pão. Eu lembro da sua mão. Eu fiquei com tanta raiva, tanto tempo, que eu acho que eu gastei. Eu batia neles e falava o seu nome. No começo eu falava. E um dia eu fui falar, e não tinha. — Chorava sem mudar de cara. As lágrimas lhe pingavam do queixo na camisa. — Eu tenho agora umas pedras que sabem tudo. Eu perguntei pra todas. Nenhuma sabe. Eu contei sete bilhões de pessoas. Eu sei o nome do padeiro. E o *seu*... — A voz acabou.
+
+*Não faça isso*, disse a sombra. Tinha recuado para perto da cerca. Parecia assustada. *Isso é o pior. Isso a gente não olha. Dá para mim. Eu guardo.*
+
+**Slayer:**
+
+— Não — disse o homem.
+
+A fumaça já passava por cima do telhado. Começavam a cair umas cinzas, muito leves, nos lençóis. Na rua, um cão latiu e se calou.
+
+Sabia o que vinha. Eram quatro minutos. Podia correr até o portão, como corria todas as noites, com os punhos fechados. Já o fizera um milhão de vezes. Chegava sempre tarde.
+
+### Ficar
+
+O Slayer se sentou.
+
+Sentou-se no chão, ao lado dela, com as pernas cruzadas. Pegou outra colher.
+
+**Slayer:**
+
+— Onde vai essa? — perguntou.
+
+**Criança:**
+
+— Aqui — disse a criança. Mostrou.
+
+Ele plantou a cenoura. Tinha as mãos muito desajeitadas. Ela lhe corrigiu o ângulo, com dois dedos. Os dedos eram pequenos e estavam sujos, e o homem ficou olhando para eles como se nunca, em lugar nenhum, tivesse visto coisa igual.
+
+**Criança:**
+
+— Você tá triste porque esqueceu? — perguntou ela.
+
+**Slayer:**
+
+— Tô.
+
+**Criança:**
+
+— Mas você veio.
+
+A cinza caía. A luz tinha ficado cor de ferrugem. Ela se encostou nele, com naturalidade, com o peso todo, como se encosta numa parede da própria casa. Continuava de costas. Ele via só o alto da cabeça. Não pediu que se virasse. Passou o braço em volta dela, devagar, sem apertar, e segurou. Segurava noventa e nove em cem. Segurava como nunca segurou nada.
+
+**Slayer:**
+
+— Eu não sei como você chama — disse no cabelo dela. — Eu vou ficar aqui assim mesmo.
+
+Ouviu-se o primeiro estrondo, no fim da rua. Ele não se virou. Tapou-lhe os ouvidos com as mãos, e cantou. Era uma cantiga sem letra, que nem sabia que sabia. A fumaça desceu, o quintal escureceu, os lençóis pegaram fogo, e o homem ficou sentado no meio, curvado em volta de uma criança, cantando.
+
+Encostada na cerca, a sombra olhava.
+
+Tinha visto cinquenta mil salas naquela noite. Em todas havia alguém que fugia, ou que brigava, ou que pedia que parasse. Era a primeira vez que via alguém *ficar*. Não para consertar. Não havia nada para consertar.
+
+*Ninguém fez isso comigo*, disse. Era uma voz de menino.
+
+O Slayer levantou a cabeça. O fogo tinha passado. Havia em volta um campo preto, uma cerca queimada e silêncio. Nos seus braços não havia mais nada. Só um cheiro de sol.
+
+Na terra, no meio da cinza, três buraquinhos muito bem tapados.
+
+Enxugou o rosto na manga remendada. Tirou do bolso uma maçã, já bastante feia, e a estendeu na direção da cerca.
+
+**Slayer:**
+
+— Vem — disse. — Ele tá te procurando.
+
+<!-- fim do capítulo 107 -->
+
+## Capítulo 108 — O que o Peter mostrou
+
+### No terraço
+
+O Peter chegou ao parapeito com as mãos em carne viva.
+
+O terraço derretia pelas beiradas. No meio, no ar, estava a Jean, e em volta dela era dia. O Metzger se encolhia contra a caixa do elevador, com a Sara presa pelo braço.
+
+**Peter (Vingadores):**
+
+— JEAN! — gritou ele.
+
+Ela virou a cara. Tinha os olhos cor de laranja. Não o reconheceu.
+
+*Está doendo*, disse. Não mexia a boca. *Está doendo em todo mundo. Eu estou tirando. Já está quase.*
+
+Uma força lhe bateu no peito e o jogou de joelhos. Sentiu que lhe tiravam coisas, com muita delicadeza, uma por uma. Uma tarde na praia. Um par de óculos. Um homem de bigode, com uma lanterna, que ficava com o vizinho enquanto o carro não pegava, e que se chamava...
+
+**Peter (Vingadores):**
+
+— Não — disse o Peter. — Esse não. *Jean*. Esse dói, e é *meu*.
+
+### Abrir a porta
+
+Arrancou a máscara. Atrás da orelha tinha o chip com a portinha desenhada. O Ned fizera a maçaneta com caneta dourada.
+
+Podia brigar. Podia prendê-la. Tinha a teia nova latejando nos pulsos. Mas não se laça uma pessoa que está se afogando por cima do pescoço.
+
+Bateu com os nós dos dedos no chão. *Toc, toc.*
+
+**Peter (Vingadores):**
+
+— Você sempre bateu antes de entrar — disse. — Hoje sou eu que tô chamando. Entra. Pode entrar. Tá aberto.
+
+E tirou o chip.
+
+Ela entrou como entra o mar.
+
+Ele achou que ia morrer. Depois achou que não importava. Não resistiu. Só correu, por dentro, à frente dela, abrindo portas. *Por aqui. Não, essa não, essa é a prova de espanhol. Por aqui.* Levava-a pela mão. Chegaram.
+
+### O beliche
+
+Era um quarto pequeno, de noite. Tinha uma cama em cima e outra embaixo e uma nave de três mil e oitocentas peças.
+
+Sentada na cama de baixo estava uma menina de casaco amarelo, muito magra, com os sapatos calçados, porque ia fugir assim que todos dormissem. Era a primeira noite. A Jean se lembrava. Lembrava-se do teto, do medo, do barulho de oito milhões.
+
+Mas aquilo não era a lembrança dela. Era a do Peter, que ficara no corredor, com um travesseiro na mão, sem coragem de entrar. Então ela viu o que ele tinha visto.
+
+Viu a May vir da cozinha, de roupão. Viu-a parar na porta e olhar para a menina e para os sapatos. Viu, no rosto dela, naquele segundo em que a menina estava de costas e em que ela achava que ninguém a olhava, uma coisa que a Jean nunca tinha ouvido, porque naquela noite estava com as mãos nos ouvidos.
+
+A May se sentou na cama. Não disse nada. Abraçou-a por trás, assim, de lado, com um braço só, como se faz com alguém que é da casa e que está sendo boba. A menina ficou dura. E a May encostou o queixo no cabelo ruivo e pensou, com toda a clareza, *ah, esta fica*.
+
+Na porta, o menino com o travesseiro tinha pensado a mesma coisa.
+
+**Peter (Vingadores):**
+
+— Ela sentiu medo também — disse o Peter ao lado dela, no corredor da lembrança. — Ela já perdeu o Ben. Ela sabia que ia doer se você fosse embora. E ela pôs o gancho na parede mesmo assim. — Enxugou o nariz. — Se você tirar o que dói, Jean, vai *isso* junto. Tá tudo grudado. Nem com manteiga sai.
+
+O fogo parou de subir.
+
+No terraço, os pés de uma moça tocaram o chão. O laranja dos olhos se partiu, e por baixo apareceu o verde.
+
+**Jean:**
+
+— Peter? — disse ela, com a voz dela. — Você está sem o capuz.
+
+Do outro lado do rio, uma mulher no Bronx apertou contra o peito uma fotografia. Chorava. *Miguel*, dizia. *Miguel, Miguel, Miguel.*
+
+<!-- fim do capítulo 108 -->
+
+## Capítulo 109 — A bala
+
+### Mil e duzentos metros
+
+Aconteceu em três segundos.
+
+No primeiro, o Metzger viu que a menina descia, que o fogo se apagava, que a sua ilha estava em ruínas e que não teria outra ocasião. Encostou a pistola na cabeça da Sara.
+
+**Metzger:**
+
+— Suba outra vez! — gritou. — Suba e pegue aquilo! Ou eu juro...
+
+No segundo, a Jean levantou a mão contra ele. Era uma mão só. Atrás dela o pássaro abriu as asas de novo, inteiras, de um horizonte ao outro. Não era para apagar ninguém. Queria apenas arrancar aquela arma. Mas quem olhasse de longe não podia saber.
+
+O Frank olhava de longe.
+
+Tinha acabado de reencontrar um sorriso. *Maria.* Tinha-o de volta havia quatro segundos, e viu o fogo subir, e a mão dela se erguer. O dedo já estava no lugar. O corpo sabia o caminho.
+
+Atirou.
+
+No terceiro segundo, o Peter Parker, que tinha nas costas todos os pelos em pé, virou a cabeça para uma caixa-d'água a mil e duzentos metros e viu um clarãozinho.
+
+Teve tempo de pensar em física.
+
+E entrou na frente.
+
+### O que se ouve depois
+
+O som chegou atrasado, como sempre. Foi um estalo seco, por cima da água.
+
+O Peter olhou para baixo. Havia no traje, do lado esquerdo, embaixo das costelas, um buraquinho. Não era grande. Pareceu-lhe muito injusto que fosse tão pequeno.
+
+**Peter (Vingadores):**
+
+— Ai — disse.
+
+Caiu nos braços dela.
+
+**Jean:**
+
+— Não. — A Jean o segurava. — Não, não, não. Peter. *Peter!*
+
+A Sara tinha mordido a mão do Metzger. O Metzger deixou cair a arma. Correu para a escada e deu com o nariz no joelho do Homem-Aranha da Baluarte, que vinha subindo três degraus por vez e que não disse gracinha nenhuma.
+
+Em volta da Jean, o ar se incendiou. A ilha inteira gemeu. A caixa-d'água, a mil e duzentos metros, começou a brilhar.
+
+Agora ela o ouvia. Ouvia-o perfeitamente. Era um homem de joelhos num telhado, com as mãos na cabeça, que tinha acabado de ver pela lente em quem tinha acertado. Dentro dele não havia palavra nenhuma. Só um carrossel girando, vazio.
+
+Podia apagá-lo. Bastava fechar a mão.
+
+### Segura aqui
+
+**Peter (Vingadores):**
+
+— Jean — disse o Peter. Tinha os lábios brancos. Os dedos procuravam os dela. — Não faz. Foi sem querer. Eu falei com ele... ele tava com medo. — Tossiu. — Todo mundo tava com medo. Que dia horrível.
+
+**Jean:**
+
+— Não fala!
+
+**Peter (Vingadores):**
+
+— Ele tem uma espátula — disse ele, com um sorriso vago. — Aperta aqui. Tá? Com a mão mesmo. A teia ajuda.
+
+A mão dela estava no ar, com o fogo todo dentro. Olhou-a.
+
+Baixou-a. Apertou-a no lado dele, onde saía o sangue. A outra também. Do pulso dele vinha uma teia fraquinha, e ela a puxava com os dedos, e tapava, e apertava. Chorava tanto que não via. O pássaro lhe caiu dos ombros como cai um casaco. Apagou-se. Ficou só uma moça de dezessete anos, com um casaco furado, com as mãos vermelhas até o punho.
+
+**Jean:**
+
+— SOCORRO! — gritou a Jean Grey. Com a garganta. Como toda a gente. — ALGUÉM ME AJUDA!
+
+Uma lancha vinha contra a corrente, com o motor no vermelho. O homem do leme estava branco como um lençol. Tinha descido de uma caixa-d'água sem usar a escada. Encostou no cais, saltou, subiu correndo quatro andares com uma mala de lona no ombro e caiu de joelhos do outro lado do garoto. As mãos dele, que nunca tremiam, tremiam.
+
+**Frank:**
+
+— Fica comigo — disse o Frank Castle. — Ei. Garoto. Fica comigo. Você já comeu?
+
+**Peter (Vingadores):**
+
+— Comi — sussurrou o Peter. — Ovo.
+
+<!-- fim do capítulo 109 -->
+
+## Capítulo 110 — O último a chegar
+
+### A sala com cheiro de limão
+
+Atrás da porta branca havia trinta e uma camas.
+
+Trinta estavam vazias e muito esticadas. Na última, de costas, sentado na beira, estava o homem preto. À volta dele as paredes subiam, subiam, e nelas, como quadros, havia milhares de janelinhas. Em cada uma, alguém.
+
+O Bob entrou na frente. Estava de suéter.
+
+**Bob:**
+
+— Chega — disse. — Solta eles.
+
+*Você nunca vem aqui*, disse o homem sem se virar. *Trinta anos. Veio agora porque trouxe plateia.*
+
+**Bob:**
+
+— SOLTA ELES!
+
+E bateu.
+
+Foi uma coisa terrível de ver, porque eram iguais. Bateu na cara que não tinha cara. Batia com os dois punhos, chorando, xingando, como se bate num irmão. *É tua culpa! É tudo tua culpa! Você pegou a Dolores!* O outro não se defendia. E a cada pancada caía dele um pouco de preto e subia pelos braços do Bob. Tomou-lhe as mãos, os cotovelos, o azul das mangas.
+
+**Ava:**
+
+— Bob, para! — gritou a Ava. — Olha os seus braços!
+
+Já lhe chegava ao pescoço. Num dos olhos acendera-se um pontinho branco.
+
+### Vem alguém
+
+A Yelena correu. O chão puxava, espesso como lama. As camas se atravessaram no caminho. Ela pulou uma, duas. Caiu, levantou-se. Chegou e se agarrou nele pelas costas.
+
+**Yelena:**
+
+— Estou aqui — disse no ouvido dele. — Bob. Estou aqui. Não bate mais. Fica comigo. É só ficar.
+
+O punho dele ficou no ar.
+
+Depois vieram os outros. A Ava pegou a manga. O Walker largou o escudo, que rolou e tombou, e os abraçou por fora, com os braços compridos. A Antonia, o Bucky com o polegar que não fechava, o Alexei em volta de todos, como uma casa. Era um montinho de gente no meio de uma sala branca. Ninguém dizia nada bonito. Alguém fungava. Alguém pisava no pé de alguém.
+
+O preto desceu do pescoço do Bob até os ombros. Dos ombros até os pulsos.
+
+E o outro continuava de pé, sozinho, a um metro. Olhava. Tinha as costas muito curvadas.
+
+*É sempre ele*, disse. *Vieram buscar ele.*
+
+**Bob:**
+
+— Não — disse o Bob.
+
+Falava com a cara esmagada no ombro da Yelena. Tirou de lá um braço. A mão ainda estava preta até o punho. Estendeu-a.
+
+**Bob:**
+
+— Você ficou lá embaixo — disse. — Quando eu subia pro sótão. Eu subia e você *ficava*. Você tinha nove anos. — A voz lhe falhou. — Alguém te perguntou o nome umas duas vezes, e eu nunca respondi por você. Eu sei como você chama. Só a mãe chamava assim. Eu tinha vergonha.
+
+A sombra tremia da cabeça aos pés.
+
+**Bob:**
+
+— É Robbie — disse o Bob. — Você é o Robbie. Vem cá.
+
+### Quem carrega
+
+Não veio. Queria. Via-se que queria tanto que o ar em volta dele se rachava. Mas quem passou trinta anos carregando não sabe pôr no chão. Olhou para as paredes, para as cinquenta mil janelas.
+
+*Se eu soltar*, disse, *cai tudo.*
+
+**Slayer:**
+
+— Não cai — disse alguém na porta.
+
+O Slayer vinha entrando. Tinha a camisa remendada, cinza no cabelo e os olhos inchados. Andava devagar, porque estava muito cansado. Passou pelas camas. Passou pelo montinho de gente e não parou. Parou diante do homem preto. Os dois tinham as mesmas costas.
+
+**Slayer:**
+
+— Eu também seguro um monte — disse. — Eu achava que, se eu soltasse, morria todo mundo. Aí um dia eu tive que pedir ajuda. Foi horrível. — Coçou a nuca. — Não caiu. Tinha gente segurando do outro lado. Eles só tavam esperando eu falar.
+
+Os dois pontinhos brancos o fitavam. Não havia mais ameaça neles. Era um olhar que se reconhece num espelho, num corredor de hospital, de madrugada, entre duas pessoas que estão de plantão há tempo demais.
+
+**Slayer:**
+
+— Me dá um lado — disse o Slayer.
+
+E abriu os braços. Era a primeira vez, em toda a sua vida, que abria os braços para outra coisa que não fosse impedir a passagem.
+
+A sombra deu um passo. Deu dois. Encostou a testa no peito dele, no lugar onde devia haver um fogo e seis pontos e onde só havia uma camisa velha. Os ombros começaram a sacudir. Uma mão de menino, magra, saindo de dentro do preto, agarrou o pano.
+
+O Slayer o levantou do chão com um braço só, como se levanta uma criança com sono, e deu com ele os dois passos que faltavam. O montinho se abriu. Fechou-se em volta.
+
+O Bob o abraçou. *Oi*, dizia. *Oi, Robbie. Desculpa. Eu devia ter descido antes.*
+
+Um ventinho passou pela sala. Cheirava a pinho. Nas paredes, uma por uma, as janelas foram se abrindo.
+
+Muito longe, muito alto, uma voz rouca, que já não tinha voz, dizia:
+
+**VEGA:**
+
+— *Cinquenta e três mil, quatrocentos e onze. Cinquenta e três mil...*
+
+**Slayer:**
+
+— VEGA — disse o Slayer, no meio daquele abraço todo, com alguém chorando em cada ombro. — Já dá pra ouvir.
+
+E a luz entrou.
+
+<!-- fim do capítulo 110 -->
+
+## Capítulo 111 — Pão queimado
+
+### Uma manga cheia
+
+Na avenida, um homem segurava uma manga vazia e a encostava no rosto.
+
+A manga se encheu.
+
+**Mulher:**
+
+— Por que você está chorando? — perguntou-lhe a mulher. — Eu só falei que ele parecia cansado.
+
+Foi assim em toda parte. Não houve trombetas. Onde havia uma sombra na calçada havia, no instante seguinte, uma pessoa em cima dela, no mesmo gesto. Uma violinista acabou uma frase. Um taxista viu o sinal ficar verde. Um rapaz, que na véspera tinha ido embora batendo a porta, deu meia-volta e subiu quatro andares correndo.
+
+Na rua 44 um velho apareceu com os braços para cima e uma menina nas pontas dos dedos.
+
+**Mei:**
+
+— De novo! — gritou a menina.
+
+Não havia ninguém para a pegar. Então houve. Uma moça de rosto redondo, com os joelhos ralados, vinha correndo, correndo, com um balão amarelo amarrado na cintura.
+
+**Uraraka:**
+
+— Te peguei! — disse a Uraraka. — Te peguei, te peguei, te peguei!
+
+**Mei:**
+
+— O balão é meu — disse a Mei.
+
+### A Dolores
+
+Num corredor de serviço, no quadragésimo andar de uma torre sem vidros, uma mulher baixa olhou para o balde que tinha na mão. A água estava gelada.
+
+Vinha de um hospital. O médico chegara, afinal. Tinha chegado ao fim do corredor e lhe dissera o que lhe dissera havia trinta anos, e ela tinha chorado até o fim, e o dia tinha acabado, e era a primeira vez que acabava.
+
+**Dolores:**
+
+— Que bagunça — disse, vendo os cacos.
+
+Andou até a sala. Uma moça de casaco azul estava sentada no chão, abraçada a um rapaz que dormia. Ele tinha um suéter que ninguém lhe dera. Do lado de fora da janela aberta amanhecia. A sombra dele, no tapete, estava onde devia estar. Era curta e azulada.
+
+Quando ele se mexeu, a sombra se mexeu também.
+
+**Dolores:**
+
+— Meu filho — disse a mulher. Largou o balde. — Você dormiu.
+
+### Sete horas
+
+O padeiro da rua 31 voltou a si diante do forno. Vinha fumaça de dentro.
+
+Tirou a fornada. Eram duzentos pães pretos como carvão. Ficou olhando. Tinha perdido uma noite inteira num quarto, aos quinze anos, com uma porta que não abria, e agora estava ali, às sete da manhã, e o pão tinha queimado. *Queimado.* Era a coisa mais bonita que já vira.
+
+Pôs-se a rir. Abriu a porta da loja e gritou para a rua:
+
+**Padeiro:**
+
+— TÁ TUDO QUEIMADO! É DE GRAÇA!
+
+Fez-se uma fila. Vinham bombeiros, enfermeiras, um time de hóquei, uns noivos. Vinha um garoto que explodia as migalhas das mãos e que comeu quatro. Raspavam o preto com a unha e comiam o miolo. Ninguém falava muito.
+
+**VEGA:**
+
+— *Cinquenta e três mil, quatrocentos e onze* — disse a VEGA. Estava rouca, o que tecnicamente não era possível. — *Entraram cinquenta e três mil, quatrocentos e onze. Saíram cinquenta e três mil, quatrocentos e onze.*
+
+No meio da rua 47, o Slayer estava sentado num degrau, ao lado de quatro facas e um pião. Tinha a armadura outra vez, e nela, junto às costelas, uma mancha úmida do tamanho de um rosto. O Thor lhe entregou o elmo.
+
+**Slayer:**
+
+— Você contou — disse ao elmo.
+
+**VEGA:**
+
+— *Eu disse que contaria.*
+
+**Slayer:**
+
+— Eu ouvi no começo e no fim. — Passou o polegar na testa dele. — No meio eu não ouvi. Mas eu sabia que tava lá.
+
+A VEGA não respondeu logo. Quando respondeu, falou de outra coisa, e muito depressa.
+
+**VEGA:**
+
+— *Slayer, é o Peter. Está no hospital do Queens. Precisa vir.*
+
+Às oito em ponto, numa lanchonete da Quarenta e dois, um homem de gravata estava sentado junto à janela. Tinha pedido dois cafés e não olhava para nenhum. Às oito e um, a porta se abriu, com um sininho, e entrou um garoto de cabelo verde, coberto de fuligem, sem fôlego.
+
+**Midoriya:**
+
+— Desculpa — disse o Midoriya. — Um minuto de atraso.
+
+<!-- fim do capítulo 111 -->
+
+## Capítulo 112 — A cadeira do corredor
+
+### Terceiro andar
+
+O hospital tinha desenhos de criança nas paredes. Era uma ala pediátrica. Não havia vaga nas outras.
+
+A bala passara a dois centímetros. O médico o disse assim, *dois centímetros*, e mostrou com os dedos, e a May ficou olhando para o espaço entre os dedos dele. Tinham operado durante quatro horas. O rapaz era forte. Muito forte. O médico tinha uma porção de perguntas sobre aquilo e uma pessoa de colete preto, muito alta, muito gentil, chamada Yaoyorozu, lhe trouxera formulários até que ele desistisse.
+
+**May:**
+
+— Ele acorda? — perguntou a May.
+
+**Médico:**
+
+— Acorda. Deixe-o dormir.
+
+Ela fez que sim. Agradeceu. Andou até o fim do corredor, entrou num armário de vassouras e lá dentro, no escuro, mordeu um pano.
+
+### Uma cadeira pequena
+
+Quando voltou, havia um homem sentado diante da porta do quarto.
+
+A cadeira era de criança. Era azul e tinha um pato. Ele estava dobrado em cima dela, com os joelhos no queixo, de casaco preto. Tinha sangue até os cotovelos, já seco. Ninguém conseguira fazê-lo lavar-se. As enfermeiras tinham chamado o segurança. O segurança olhara para ele e fora buscar um copo d'água.
+
+A Jean estava no chão, do outro lado da porta, com a cabeça na parede. Tinha o gorro verde outra vez. Não olhava para ele.
+
+Estavam assim havia seis horas. Não tinham trocado uma palavra.
+
+*Ele não está pensando nada*, disse a Jean por dentro, quando a May passou. Tinha batido antes. *Ele só conta a respiração do Peter. Ele ouve pela porta. Ele tem medo de que, se dormir, pare.*
+
+Às três da tarde o corpo do Frank Castle, que não perguntava a opinião de ninguém, resolveu o assunto por ele. A cabeça caiu para a frente. Roncava. Era um ronco pequeno, de menino resfriado.
+
+### O desenho
+
+Uma garota de uns cinco anos, de pijama, com um suporte de soro, parou no corredor para olhar.
+
+**Garota:**
+
+— Ele é o pai? — perguntou.
+
+**Jean:**
+
+— Não — disse a Jean.
+
+**Garota:**
+
+— Ele tá triste.
+
+**Jean:**
+
+— Tá.
+
+A garota pensou. Foi embora, arrastando o soro. Voltou com uma folha. Tinha desenhado uma casa, um sol e um cachorro com oito patas. Deixou-a no colo do homem, com muito cuidado para não o acordar.
+
+A Jean ficou olhando aquilo. Tinha raiva. Tinha direito de ter. Era uma raiva quente, limpa, e ela a segurava pela coleira.
+
+Também tinha a porta fechada. Fechara-a de propósito. Mas através de certas portas passa um pouco de frio.
+
+Tirou o casaco amarelo. Estava rasgado no ombro, e lavado de sangue de um lado, e ela nunca o emprestava a ninguém. Hesitou. Levantou-se.
+
+Quem passasse no corredor às três e dez veria um dos homens mais perigosos de Nova York dormindo numa cadeira de pato, com um cachorro de oito patas no colo e, em cima dos ombros, de qualquer jeito, sem nenhuma ternura, um casaco de doze dólares.
+
+<!-- fim do capítulo 112 -->
+
+## Capítulo 113 — A May não grita
+
+### Cinco da tarde
+
+O Frank acordou, e ela estava em pé na frente dele.
+
+Levou a mão à cintura. Não havia nada ali. Tinha deixado tudo no fundo do rio. Percebeu o casaco nos ombros, o desenho no joelho. Não soube o que fazer com nenhum dos dois.
+
+**Frank:**
+
+— Ele... — disse.
+
+**May:**
+
+— Está dormindo — disse a May. — Acordou às quatro e perguntou se tinha prova. Dormiu de novo.
+
+O homem fechou os olhos. Alguma coisa nas costas dele, que estava esticada havia vinte horas, cedeu.
+
+**May:**
+
+— Vem comigo — disse ela. — O senhor não vai entrar lá com essas mãos.
+
+### A pia
+
+Havia uma pia baixa, com torneira de girafa. A May abriu a água. Testou-a com o pulso. Pegou as mãos dele, uma depois da outra, e as pôs embaixo.
+
+Não falava. Ensaboava. A água saía vermelha, depois rosa. Usou uma escovinha para as unhas.
+
+**Frank:**
+
+— Grita — disse o Frank. Tinha a voz esfolada. — Dona. Pode gritar. Pode bater. Eu não me mexo.
+
+**May:**
+
+— Eu sei que o senhor não se mexe — disse a May.
+
+Continuou. Tinha feito aquilo com o sobrinho, muitas vezes, naquela mesma altura, quando ele voltava do parque com os joelhos esfolados.
+
+**May:**
+
+— Eu tinha um marido — disse. — Ele também saiu na frente. O homem que atirou nele nunca me olhou na cara. Eu ficava imaginando. Eu tinha um discurso. Era muito bom. Eu o melhorava lavando louça. — Virou-lhe a mão, para ver a palma. — Eu queria que o senhor soubesse que eu me lembro dele inteirinho. E que eu passei a noite inteira ali fora, olhando para o senhor, e procurei, e não achei nenhuma frase. O senhor já sabe todas.
+
+O homem tremia.
+
+**May:**
+
+— Ele tem dezessete anos — disse a May. A voz tinha descido, muito calma. — Ele tem medo de manequim. Ele come cereal no jantar quando acha que eu não vejo. Ele lhe disse que ia entrar na frente. O senhor sabia. Ele *falou* pro senhor. E o senhor levou o rifle assim mesmo.
+
+Fechou a torneira.
+
+Ele daria qualquer coisa para que ela tivesse gritado.
+
+### A toalha
+
+Enxugou-lhe as mãos com papel, dedo por dedo. Jogou o papel no lixo. Só então ergueu os olhos. Eram castanhos, estavam vermelhos, e ficaram nos dele durante muito tempo.
+
+**May:**
+
+— O senhor também foi quem o trouxe — disse. — O médico falou que, se demorasse mais dez minutos... Falou que alguém tinha feito um curativo muito bem-feito. — Respirou. — Eu não perdoo o senhor. Não hoje. Eu nem sei se é meu, isso, para dar. Mas o senhor não vai fazer aquilo que está pensando em fazer. De sumir. De ir se castigar em algum lugar. Isso seria muito fácil, e quem ia ficar se perguntando onde o senhor está é *ele*.
+
+O Frank olhava o chão. Havia patinhos nos ladrilhos.
+
+**Frank:**
+
+— O que a senhora quer que eu faça? — perguntou, muito baixo.
+
+**May:**
+
+— Que fique — disse a May Parker. — Tem uma cadeira. É desconfortável. Eu quero que o senhor fique sentado nela até ele acordar, e que ele veja o senhor, e que o senhor veja a cara dele. — Tirou da bolsa um embrulho de papel-alumínio. A mão dela agora tremia também. — É de atum. Come. E amanhã às oito o senhor traz café. Com leite. Eu não durmo.
+
+<!-- fim do capítulo 113 -->
+
+## Capítulo 114 — Novos, com letra maiúscula
+
+### Uma escadaria
+
+Na terça-feira ao meio-dia, a Valentina Allegra de Fontaine convocou a imprensa.
+
+Tinha dormido oito horas. Usava cinza, por respeito, e um lenço alto no pescoço. Atrás dela, na escadaria da prefeitura, havia uma cortina azul.
+
+Uma pessoa comum, no lugar dela, estaria num avião. A Valentina tinha examinado a situação e chegado a uma conclusão espantosa: ninguém sabia de nada. Tinha havido uma nuvem. Tinha havido gente que entrou na nuvem. A nuvem fora embora. Entre uma coisa e outra havia um espaço em branco, e ela passara a vida escrevendo em espaços em branco.
+
+**Valentina:**
+
+— Senhoras e senhores — disse. Havia sessenta câmeras. — No domingo, esta cidade viu o seu pior dia. E houve quem corresse para dentro.
+
+### Seis pessoas num ônibus
+
+Tinham mandado buscá-los num ônibus com vidros escuros. *É da prefeitura*, dissera o motorista. *É uma homenagem.*
+
+**Walker:**
+
+— Alguém mais acha isso esquisito? — perguntou o Walker.
+
+**Alexei:**
+
+— Homenagem! — disse o Alexei, penteando a barba com um garfo. — Eu *disse* que um dia haveria.
+
+O Bob estava com eles. Ia no meio, entre a Yelena e a Ava. Tinha o suéter azul. Não havia luz nenhuma em volta dele, nem força, que ele soubesse. Sentia-se como depois de uma febre. Falava sozinho, às vezes, bem baixo, e depois ficava quieto, escutando. Já não lhe perguntavam com quem.
+
+A porta se abriu. Alguém os empurrou por um corredor. Veio um pano azul. E o pano caiu.
+
+### Flashes
+
+**Valentina:**
+
+— Quando os antigos Vingadores estavam ocupados com outros mundos — dizia a Valentina, com a voz embargada na medida exata —, eu passei dois anos, em silêncio, contra todos os conselhos, montando *esta* equipe. Eles não são perfeitos. São nossos. Eu tenho a honra de lhes apresentar os *Novos Vingadores*!
+
+Explodiram os flashes. Alguém começou a bater palmas. Do outro lado do mundo, num bar, um locutor gritou.
+
+Os sete estavam piscando em cima de um tablado. O Alexei tinha erguido os dois braços por puro reflexo.
+
+**Alexei:**
+
+— O que ela disse? — perguntou pelo canto da boca.
+
+**Bucky (Vingadores):**
+
+— Que somos dela — disse o Bucky.
+
+A Valentina veio até eles, com os braços abertos e o sorriso mais quente do mundo. Abraçou a Yelena. Falou-lhe no ouvido, sem mover os lábios.
+
+**Valentina:**
+
+— Sorria, querida. Lá embaixo tem um processo por invasão, um por terrorismo e um exumado de Budapeste. Ou isto. Vocês ganham salário. Eu ganho a torre. O rapaz ganha médicos. *Todo mundo ganha*.
+
+A Yelena sorria. As câmeras adoraram. Era um sorriso com todos os dentes.
+
+**Yelena:**
+
+— Você disse que ia dizer que nos montou — respondeu ao ouvido dela, com doçura. — É verdade. Você nos jogou todos na mesma lixeira.
+
+E olhou para o lado do palco. Havia lá um microfone de reserva. Uma moça de casaco azul estava parada junto dele, com uma pasta debaixo do braço e a cara de quem vai vomitar.
+
+<!-- fim do capítulo 114 -->
+
+## Capítulo 115 — Noventa páginas
+
+### Quem sobe
+
+A Mel tinha ensaiado no banheiro.
+
+Não se lembrava de uma palavra. Subiu três degraus. Os sapatos faziam barulho. Bateu com a unha no microfone, e o *toc* saiu por cima da praça inteira.
+
+**Mel:**
+
+— Meu nome é Melissa Gold — disse. — Eu trabalho para ela. — Engoliu. — Fui eu que apertei o botão.
+
+A praça se calou, de fora para dentro.
+
+**Valentina:**
+
+— Mel, meu amor, você está cansada — disse a Valentina, já andando para ela.
+
+O Walker deu um passo. Só um. Ficou no caminho, com o escudo do vinco à frente do corpo, olhando para um ponto distante no céu. Assoviava.
+
+**Mel:**
+
+— Tem uma sala na Malásia — disse a Mel — com trinta camas.
+
+### O que há numa pasta
+
+Falou durante dezenove minutos. A voz lhe falhou em alguns lugares. Nunca a ergueu.
+
+Contou das camas. Leu os trinta nomes. Tinha-os copiado à mão, antes que os papéis queimassem. Contou do incinerador. Contou da Dolores Reyes, que estava na segunda fila, de vestido de domingo, com os cinco filhos, e que se levantou para que a vissem. Contou de um homem que tinha acordado numa caixa e pedido desculpas à moça que lhe roubara as calças.
+
+**Mel:**
+
+— Eu escrevi um trabalho na faculdade — disse no final. — Noventa páginas. Sobre o que fazer quando a gente sabe. Eu tirei dez. — Olhou para o Bob. — E eu esperei. Eu ficava esperando ter certeza. Eu levei quatro meses. Tem gente que morreu no segundo. Eu queria que vocês soubessem que a parte difícil não é saber.
+
+O Bucky Barnes atravessou o tablado. Tinha uma pasta também. Tinha outra, e mais outra. Foi pondo tudo em cima da mesinha da homenagem, por cima de uma bandeja com sete medalhas.
+
+**Bucky (Vingadores):**
+
+— Contas — disse. Não era de discursos. — Assinaturas. Duas prisões que não existem. O doutor Wendell Metzger está preso desde domingo. Falou a noite inteira. — Pôs a última. — Vim depor há dois meses. O senhor presidente da comissão disse que não havia documentos.
+
+Numa das cadeiras da frente um senador examinava os próprios sapatos.
+
+### A fresta
+
+Não resistiu. Era uma mulher de muita classe. Quando os dois guardas chegaram, a Valentina ajeitou o lenço, tirou os brincos e os entregou à Mel, por hábito. A Mel os pegou, também por hábito, e ficou olhando para eles.
+
+**Valentina:**
+
+— Eu te ensinei tudo — disse a Valentina.
+
+**Mel:**
+
+— Ensinou — disse a Mel. — Obrigada.
+
+Ao passar diante do Bob, a mulher parou.
+
+Parecia que ia dizer uma maldade. Procurou-a. Ele a olhava sem raiva nenhuma. Olhava-a como tinha olhado para todos naquelas cinquenta mil janelas, e ela se lembrou de que, na noite de domingo, também houvera uma para ela. Estivera lá. Era uma porta, tinha uma fresta, e do outro lado o pai estava no chão, e uma menina de oito anos não gritava.
+
+**Bob:**
+
+— Você podia ter gritado — disse o Bob, em voz baixa. — Não era culpa sua. Você era muito pequena.
+
+O rosto da Valentina ficou absolutamente imóvel. Era como um vidro no segundo depois da pedra. Então ela ergueu o queixo, desceu a escada entre os dois guardas, muito reta, entrou no carro, e só quando a porta se fechou é que alguém, através da janela escura, viu que levava as duas mãos à boca.
+
+Na mesa das medalhas, no fundo da terceira pasta, a Yelena tinha achado um envelope. Dentro havia três cartas. Estavam abertas. Reconheceu a letra. *Natasha*, dizia a primeira. *Eu sei que você não pode responder.*
+
+Alguém escrevera em cima, com caligrafia bonita: *Arquivar. Mais útil assim. V.*
+
+<!-- fim do capítulo 115 -->
+
+## Capítulo 116 — A Sara e o xampu
+
+### Oito e quarenta da noite
+
+O Metzger quis explicar.
+
+Explicava muito bem. Tinha explicado à polícia, à promotora, ao taquígrafo. Dizia *amplitude*, dizia *ambiente controlado*. Dizia que nenhuma criança havia passado fome. Acreditava-se. Era isso o que dava calafrios.
+
+**Promotora:**
+
+— Doutor — disse a promotora. Era uma senhora de cabelo branco. — Como se chamava o número quatorze?
+
+O homem piscou.
+
+**Metzger:**
+
+— Como assim?
+
+**Promotora:**
+
+— Eram doze na enfermaria. Eles me disseram que antes foram dezenove. Eu tenho o seu arquivo inteiro. São onze mil páginas. — Virou a pasta para ele. — Eu procurei um nome. Um só. O senhor nunca anotou.
+
+O doutor Metzger abriu a boca. Pela primeira vez em muitos anos, não tinha uma agenda onde olhar.
+
+### Duas camas
+
+No segundo andar do hospital, a Sara estava sentada na cama, com a cabeça enfaixada, lendo em voz alta o rótulo de um frasco.
+
+**Sara:**
+
+— *Aplicar nos cabelos úmidos, massageando suavemente* — lia. — *Enxaguar. Repetir se necessário.* Se *necessário*, Jean. Quem decide? É muita responsabilidade.
+
+A Jean ria e chorava. Tinha a testa no cobertor.
+
+Faziam aquilo na falsa escola. Era o único texto que tinham. A Sara o declamava toda noite, em vozes diferentes. A do detetive era a melhor.
+
+**Sara:**
+
+— Você emagreceu — disse a Sara, largando o frasco. — Não. Você cresceu. Você tá com cara de quem come. — Pegou uma ponta do cabelo ruivo, sentiu a textura. — E alguém te passou *condicionador*.
+
+**Jean:**
+
+— Foi a May.
+
+**Sara:**
+
+— Quem é a May?
+
+A Jean abriu a boca para responder. Descobriu que não sabia por onde começar. Era uma palavra tão pequena.
+
+**Jean:**
+
+— Eu fui embora — disse, em vez disso. — Em agosto. Eu saí pela lavanderia. Você falou *corre*, e eu corri. Eu não olhei pra trás.
+
+**Sara:**
+
+— Eu sei. Eu tava olhando. — A Sara lhe deu um tapinha na mão. — Você corre muito mal. Parece um pato. Foi a coisa mais linda que eu já vi.
+
+### O endereço
+
+Havia uma tia. Morava em Portland e tinha uma livraria. Durante três anos lhe tinham dito que a Sara estava morta. Chegaria no voo da manhã.
+
+**Sara:**
+
+— Ela tem seis gatos — disse a Sara. — E uma edícula. Ela falou no telefone que eu podia pintar da cor que eu quisesse. Ela não conseguia falar direito. Ela só repetia *edícula*. — Mexeu na borda do curativo. — Vem comigo. Tem lugar.
+
+A Jean não respondeu.
+
+Tinha sonhado com aquilo no duto, no ônibus, no galpão. As duas, em algum lugar com janela. E estava pensando numa parede, em quatro ganchos.
+
+A Sara não ouvia pensamentos. Conhecia-a havia quatro anos, só isso.
+
+**Sara:**
+
+— Ah — disse. Sorriu. Tinha os olhos molhados e um dente quebrado. — Você *tem* um lugar.
+
+**Jean:**
+
+— Eu posso ir te ver — disse a Jean depressa. — Tem ônibus. Demora três dias. Eu adoro ônibus. Eu *volto*, Sara. Eu vou, e volto, e vou de novo.
+
+**Sara:**
+
+— É assim que chama — disse a Sara. Puxou do pulso uma fita de caixa de remédio e a amarrou no cabelo dela, com um laço torto. — Visita. A gente nunca teve.
+
+<!-- fim do capítulo 116 -->
+
+## Capítulo 117 — Letra de forma
+
+### Guichê sete
+
+O nome completo não cabia no formulário.
+
+A Antonia tinha chegado às nove, sem máscara. No ônibus uma criança lhe perguntara se doía. Ela dissera *às vezes*. A criança lhe oferecera uma bala.
+
+O guichê sete ficava no fundo de um corredor que cheirava a café velho. O funcionário se chamava Walt. Tinha uma gravata com peixes.
+
+**Walt:**
+
+— Documento anterior? — perguntou.
+
+Ela não tinha. Tinha uma certidão de óbito. Pô-la no balcão.
+
+O Walt leu. Tirou os óculos, limpou-os e leu outra vez. Trabalhava ali havia vinte e seis anos. Tinha visto três casos parecidos, todos com ex-maridos.
+
+**Walt:**
+
+— A senhora está morta desde 2009 — disse.
+
+**Antonia:**
+
+— Estava — disse a Antonia.
+
+### Quem veio junto
+
+Não tinha vindo sozinha. No banco de trás, em fila, sentavam-se seis pessoas que faziam um esforço enorme para parecer uma fila. O Alexei lia de cabeça para baixo um folheto sobre pesca. O Bob segurava a senha. Era a 117. Achava que dava sorte.
+
+E, na ponta, de óculos escuros, com terra nas unhas, estava a Natasha.
+
+**Walt:**
+
+— Preciso de uma testemunha — disse o Walt. — Que conheça a requerente desde antes do... falecimento.
+
+Fez-se um silêncio. A Yelena olhou para a irmã.
+
+A Natasha se levantou. Andou os cinco metros até o balcão como se fossem cinquenta. Tirou os óculos.
+
+**Natasha:**
+
+— Eu conheço — disse.
+
+**Walt:**
+
+— De onde?
+
+**Natasha:**
+
+— Eu a vi entrar em casa — respondeu a Natasha. A voz não lhe tremeu. As mãos sim. — No dia do aniversário. Ela tinha uma mochila grande.
+
+O Walt escreveu *vizinha*. Ninguém o corrigiu.
+
+### Sobrenome
+
+**Walt:**
+
+— Mantém o Dreykov?
+
+A caneta estava presa ao balcão por uma correntinha. A Antonia a pegou. Fechou-se-lhe a mão esquerda daquela maneira emprestada. Passou a caneta para a direita.
+
+Era difícil. Era a mão que tinha aprendido a escrever antes de tudo. As letras lhe saíam grandes, tortas, de criança de dez anos.
+
+Um nome é uma coisa que os outros põem na gente. Tinha tido *Dreykov*. Tinha tido um código. Durante anos fora *ela*, *aquilo*, *a arma*. Tinha pensado naquilo várias noites, no telhado do galinheiro. Podia pôr o que quisesse. O Alexei oferecera Shostakov, com lágrimas. A Yelena oferecera Belova, e dissera que era só até ela achar um melhor.
+
+Escreveu.
+
+O Walt virou a folha para si. *Antonia Nove*, leu.
+
+**Walt:**
+
+— Nove? Como o número?
+
+**Antonia:**
+
+— É a minha nota de geografia — disse ela.
+
+Lá atrás, alguém assoou o nariz com um barulho de trombone. O Bucky olhava para o teto. O Walt bateu o carimbo. Era um carimbo comum, com a tinta já fraca. Fez *tum*.
+
+**Walt:**
+
+— Próximo — disse. E depois, porque também tinha tido uma manhã longa e porque ela não se mexia, com o documento nas duas mãos, olhando: — Dona Antonia. Pode ir. A senhora está viva.
+
+<!-- fim do capítulo 117 -->
+
+## Capítulo 118 — Sem dona
+
+### Em volta da panela
+
+Decidiram-no na casa dos abacaxis, na quinta-feira, em volta de uma panela.
+
+Tinham sido oferecidas três coisas. O governo oferecia um uniforme. Um canal de televisão oferecia um programa. Uma fábrica de cereais oferecia duzentos mil dólares ao Alexei, e ele estava pálido desde a manhã.
+
+**Bucky (Vingadores):**
+
+— Podemos também ir cada um para a sua casa — disse o Bucky. — Ninguém tem mais processo. A promotora assinou.
+
+Ninguém falou. Mexiam a sopa. Pensavam, um por um, na sua casa. A Ava pensava num colchão. A Yelena, num varal.
+
+**Walker:**
+
+— Eu não tenho muito pra onde ir — disse o Walker. Disse-o para a colher. — Eu telefonei. Ela atendeu. Ela falou que ele tá andando. Ela falou que eu posso ir no domingo, *uma hora*, e que ela vai estar junto. — Limpou a garganta. — É mais do que eu mereço. Mas é uma hora. A semana tem outras.
+
+**Ava:**
+
+— Cento e sessenta e sete — disse a Ava.
+
+### O que são
+
+**Alexei:**
+
+— Somos uma equipe! — disse o Alexei.
+
+**Yelena:**
+
+— Somos seis desempregados e um menino que dorme.
+
+O Bob tinha acordado. Estava no sofá, com o cabelo em pé. Olhou-os. Pediu licença para falar, levantando o dedo.
+
+**Bob:**
+
+— Eu não sei se eu consigo fazer aquilo de novo — disse. — A luz. Eu acho que tá lá. Eu perguntei pro Robbie, e ele acha que também. Mas a gente não quer mexer agora. A gente quer dormir. Então, se for equipe de lutar, eu não... — Torceu a manga. — Eu sei lavar louça. O moço de verde me ensinou um jeito.
+
+**Yelena:**
+
+— Você faz parte — disse a Yelena. — Não tem teste.
+
+**Bob:**
+
+— Mas pra que serve?
+
+Era uma excelente pergunta. O Bucky desligou o fogo.
+
+**Bucky (Vingadores):**
+
+— Quando vocês caíram naquela caixa — disse, devagar —, ninguém sabia que tinha gente lá. Nem a polícia, nem os Vingadores, nem Deus. Vocês subiram um em cima do outro. — Olhava para a panela. — Deve ter outras caixas. Tem as crianças da ilha. Tem trinta famílias que não sabem. Tem um lugar que eu conheço na Romênia. Os Vingadores salvam o mundo, e alguém tem que fazer. Mas o mundo é grande. Ele tem um porão.
+
+O silêncio era de outro tipo.
+
+**Antonia:**
+
+— Nós sabemos descer — disse a Antonia.
+
+### A votação
+
+Votaram com colheres. Foram sete a zero.
+
+**Walker:**
+
+— E quem manda? — perguntou o Walker, por costume.
+
+**Yelena:**
+
+— Ninguém — disse a Yelena.
+
+**Ava:**
+
+— Alguém tem que pagar o aluguel.
+
+**Yelena:**
+
+— Então manda o aluguel.
+
+Escreveram-no numa folha. A letra era da Antonia, porque estava treinando. *1. Não temos dona. 2. Ninguém desce sozinho. 3. Quem sobe por último é o Alexei (porque entala).* Pregaram-na na geladeira, embaixo de um ímã de abacaxi.
+
+O Alexei continuava com uma carta na mão. Era da fábrica de cereais. Suspirou de um jeito que mexeu as cortinas. Rasgou-a ao meio. Depois tirou do bolso do colete outra folha, que era a cópia, e a olhou com infinita saudade.
+
+**Alexei:**
+
+— Só *uma* caixa? — disse. — Uma pequena? Com o meu rosto?
+
+Votaram de novo. Foram seis a um. O voto contrário era do Bucky, e era por princípio.
+
+<!-- fim do capítulo 118 -->
+
+## Capítulo 119 — Uma briga por causa de um nome
+
+### Na varanda
+
+Os Vingadores vieram no sábado. Trouxeram um bolo.
+
+Era a primeira vez que se viam todos sem que nada estivesse caindo. Ficaram na calçada de Yonkers, meio sem jeito, de um lado e do outro do portãozinho. A Nomsa e a irmã tinham posto cadeiras na varanda e assistiam.
+
+**Capitão América (Vingadores):**
+
+— Viemos perguntar se precisam de alguma coisa — disse o Capitão. — Só isso. Não trazemos papel nenhum. Quem precisar de médico, temos médico. Quem precisar de telhado, tem telhado. Se quiserem que a gente vá embora, o bolo fica.
+
+O Walker esperou o resto. Costumava haver um resto.
+
+**Walker:**
+
+— É só isso? — disse.
+
+**Capitão América (Vingadores):**
+
+— É. — O Capitão coçou a orelha. — Eu também passei um tempo na estrada. As pessoas vinham sempre com uma pasta.
+
+O Tony dos Vingadores estava examinando a fechadura. O Tony da Baluarte lhe deu um tapa na mão.
+
+### O nome
+
+**Sam Wilson:**
+
+— Tem uma coisinha — disse o Sam.
+
+Estava encostado no carro, com os braços cruzados. Sorria. Era um sorriso perigoso.
+
+**Sam Wilson:**
+
+— Na televisão ela chamou vocês de Novos Vingadores. — Olhou para o Bucky. — Vocês desmentiram a mulher toda. Desmentiram a torre. Desmentiram até o buffet. Eu assisti três vezes. Ninguém desmentiu *isso*.
+
+O Bucky ficou muito interessado numa roseira.
+
+**Bucky (Vingadores):**
+
+— Não surgiu a oportunidade — disse.
+
+**Sam Wilson:**
+
+— Ah, não surgiu.
+
+**Alexei:**
+
+— O nome é bom! — trovejou o Alexei da escada. — Já fiz o crachá!
+
+**Sam Wilson:**
+
+— Já existe uma equipe com esse nome! Eu tô *nela*! Eu tenho *caneca*!
+
+**Bucky (Vingadores):**
+
+— Você não registrou — disse o Bucky.
+
+Fez-se um silêncio gelado.
+
+**Sam Wilson:**
+
+— O que você disse?
+
+**Bucky (Vingadores):**
+
+— O nome. Ninguém nunca registrou. A Mel foi ver. — O Bucky tinha adotado a cara que usava para jogar cartas. — Eu tô só comentando.
+
+**Sam Wilson:**
+
+— Eu te dei um *sofá*! Você dormiu no meu sofá *cinco meses*!
+
+**Tony Stark (Vingadores):**
+
+— Ninguém registrou? — disse o Tony dos Vingadores, que tinha empalidecido. — Pepper? *Pepper, a gente não registrou?*
+
+### Em casa
+
+Discutiram quarenta minutos. Foi uma briga e tanto. O Alexei citou Lênin. O Sam desenhou no capô um organograma. Os dois Buckys, por razões que não souberam explicar, acabaram um de cada lado.
+
+A Nomsa fazia crochê.
+
+**Nomsa:**
+
+— Estão se divertindo — disse à irmã.
+
+A Yelena tinha se sentado no muro com o Bob. Comiam bolo com as mãos.
+
+**Bob:**
+
+— A gente não é os Thunderbolts? — perguntou ele. — Eu gostava. Era o seu time de futebol.
+
+**Yelena:**
+
+— Era — disse ela. — Perdemos todos os jogos. — Lambeu o glacê do polegar. — Nunca ganhamos *um*. Eu ficava no gol e olhava as nuvens. E mesmo assim, toda vez, ele comprava sorvete. — Olhava para o Alexei, que brandia uma pá de jardim. — Vou contar para o Bucky daqui a pouco. Deixa mais cinco minutos.
+
+**Bob:**
+
+— Por quê?
+
+**Yelena:**
+
+— Porque o Sam ainda não chorou — disse a Yelena.
+
+E gritou, com a boca cheia, para a calçada:
+
+**Yelena:**
+
+— DIZ QUE ELE RONCA!
+
+<!-- fim do capítulo 119 -->
+
+## Capítulo 120 — Uma cópia
+
+### Quatro linhas
+
+O Bob foi à base numa segunda-feira para buscar uma meia.
+
+Estava na gaveta, com o alfinete e a etiqueta. Tirou a outra do bolso. Sentou-se no chão da cozinha, calçou as duas e ficou olhando para os próprios pés com grande satisfação.
+
+O Slayer enxugava uma travessa. Não disse nada. Estava muito contente.
+
+Quando se levantou, o rapaz viu a geladeira.
+
+Havia nela uma porção de folhas. A maior tinha dez regras. Ao lado havia outra, pequena, de quatro linhas. O papel estava um pouco amarelado, e a letra era pesada.
+
+*Só para segurar.*
+
+*Só depois de perguntar.*
+
+*Todo dia alguém pergunta como ele está.*
+
+*Qualquer um pode dizer chega.*
+
+Leu-a com os lábios. Leu-a de novo.
+
+**Bob:**
+
+— É sua? — perguntou.
+
+**Slayer:**
+
+— É.
+
+**Bob:**
+
+— É pra quê?
+
+### Para que serve
+
+O homem pendurou o pano. Olhou para as mãos. Bateu com um dedo no peito, no lugar onde havia seis pontinhos.
+
+**Slayer:**
+
+— Quando me deram isso eu fiquei com medo — disse. — Eu podia fazer qualquer coisa. Uma pessoa assim não pode ficar sozinha. Não porque ela é ruim. É porque ninguém vai saber quando ela tá cansada. — Fazia muito esforço. — Aí a gente escreveu. Não é pra me prender. Eu achei que ia ser. É... é um corrimão.
+
+O Bob passou o dedo pela borda da folha, sem tocar nas letras.
+
+**Bob:**
+
+— Ela me falava que não tinha regra pra mim — disse. — A Valentina. Que eu era grande demais. Eu achava que isso era bom, e me dava um frio na barriga. — Ficou calado um pouco, com a cabeça de lado, ouvindo. Fez que sim. — O Robbie quer saber quem escolheu as pessoas dos dias.
+
+**Slayer:**
+
+— Eles se escolheram. Teve briga por causa da sexta.
+
+**Bob:**
+
+— Eu podia...? — Puxou a manga até os dedos. Parou. Olhou a manga. Com um cuidado enorme, como quem levanta uma persiana, dobrou-a uma vez, e outra, até o pulso. — Você me dá uma cópia?
+
+### De próprio punho
+
+O Slayer foi buscar papel. Sentaram-se os dois à mesa.
+
+Não quis usar a máquina. A VEGA ofereceu-se e ele abanou a cabeça. Copiou à mão. Tinha a língua entre os dentes. Quebrou um lápis. No segundo segurou noventa e nove em cem.
+
+**Slayer:**
+
+— Quer mudar alguma coisa? — perguntou quando acabou.
+
+O Bob leu. Pediu o lápis. Na primeira linha, onde estava *Só para segurar*, pensou muito e escreveu por cima, com a letra miúda: *Ninguém segura sozinho.* Depois, embaixo da quarta, fez uma quinta, só com quatro palavras.
+
+Virou a folha para mostrar.
+
+*Se subir, buscar embaixo.*
+
+O homem de verde olhou aquilo por muito tempo.
+
+**Slayer:**
+
+— Posso copiar essa? — disse.
+
+Levantou-se, foi à geladeira e, com o toco do lápis, na folha amarelada, por baixo da sua própria letra, escreveu a do outro.
+
+Ficaram os dois ali, de pé, de braços cruzados, com a mesma postura, olhando para a porta da geladeira como quem olha um quadro.
+
+Entrou o Dark Shadow. Abriu a fruteira. Pegou duas maçãs, mordeu uma e, sem olhar, com displicência, rolou a outra pelo chão, até a sombra do Bob.
+
+A maçã parou ali.
+
+E, quando o Bob tornou a olhar, faltava-lhe um pedaço.
+
+<!-- fim do capítulo 120 -->
+
+## Capítulo 121 — De muleta
+
+### Quatro degraus
+
+O prédio tinha quatro degraus na entrada, e o Peter nunca os tinha contado.
+
+**Peter (Vingadores):**
+
+— São *altos* — disse. Estava com uma muleta embaixo de cada braço e um curativo que lhe ia das costelas ao quadril. — Sempre foram altos assim?
+
+**Ned:**
+
+— Quer que eu te carregue? — perguntou o Ned.
+
+**Peter (Vingadores):**
+
+— Não.
+
+**MJ:**
+
+— Eu carrego — disse a MJ. — Eu levo as pernas.
+
+**Peter (Vingadores):**
+
+— Gente. Eu levanto *ônibus*.
+
+**MJ:**
+
+— Hoje não — disse a MJ.
+
+Tinha razão. Subiu um. Suava. Curava depressa, os médicos não entendiam o quanto, mas a palavra *depressa* ainda queria dizer semanas. A May vinha atrás, com as mãos a dez centímetros das costas dele, sem encostar.
+
+### Todo mundo
+
+A sala estava cheia.
+
+Tinham jurado que não haveria festa. Havia uma faixa. Dizia *BEM-VINDO PETR*, porque o Hulk a tinha pintado. O Tony dos Vingadores estava de pé no meio do tapete, com um presente enorme, e o presente era uma almofada.
+
+**Tony Stark (Vingadores):**
+
+— É só uma almofada — disse. — Eu juro. Não faz nada. A Pepper revistou.
+
+O Peter olhou para ele. O homem tinha umas olheiras de uma semana. Fora quem ficara no corredor da cirurgia, andando de um lado para o outro, e de cada vez que um médico passava lhe oferecia comprar o hospital.
+
+**Peter (Vingadores):**
+
+— Eu esqueci de mandar o ponto — disse o Peter. — Das nove. No domingo.
+
+O Tony fez que sim com a cabeça. Fez que sim de novo. Então atravessou a sala e o abraçou, com muleta, almofada e tudo, com muito cuidado do lado esquerdo.
+
+**Tony Stark (Vingadores):**
+
+— Você manda dois amanhã — disse no cabelo dele.
+
+### No quarto
+
+Mais tarde, quando se cansou, puseram-no na cama de baixo. Era a dela. A Jean disse que não discutisse.
+
+Ela se sentou no chão, encostada ao beliche. Ouvia-se a festa através da porta. Alguém ensinava uma polca ao gato.
+
+**Peter (Vingadores):**
+
+— Você entrou — disse o Peter para o estrado de cima. — Lá. Eu te chamei, e você entrou. Você viu tudo?
+
+**Jean:**
+
+— Eu vi o quarto. — Ela arrancava um fio do tapete. — Vi a prova de espanhol. Era *muito* ruim. — E depois de um tempo: — Vi a parte em que você treinava no espelho pra me convidar pro sorvete.
+
+Ele tapou a cara com a almofada que não fazia nada.
+
+**Jean:**
+
+— Peter. — Ela não estava rindo. — Eu quase apaguei todo mundo. Eu ouvia, e era tão alto. E eu achei que tava *ajudando*. Você me levou lá e me mostrou uma coisa que doía. E era boa. Era as duas. — Enrolava o fio no dedo. — Eu não sabia que dava.
+
+A mão dele apareceu na beira da cama, com a palma para cima. Não pediu nada. Ficou ali.
+
+A Jean conferiu o trinco. Estava fechado. Pôs a sua em cima.
+
+Não grudou. Os dois repararam.
+
+**Peter (Vingadores):**
+
+— Eu tô calmo — disse o Peter, assombrado.
+
+**Jean:**
+
+— Eu também — disse ela.
+
+Foi pior. Ficaram vermelhos os dois ao mesmo tempo.
+
+<!-- fim do capítulo 121 -->
+
+## Capítulo 122 — Três dias de ônibus
+
+### Portão onze
+
+A rodoviária tinha cheiro de café queimado e de pneu.
+
+A Jean conhecia todas as rodoviárias de Nova York por baixo. Sabia onde os guardas não olhavam, em que banco se podia dormir. Nunca tinha entrado por aquela porta da frente, com uma passagem no bolso.
+
+Eram duas passagens. *Nova York, Portland.* E a outra, presa com um clipe: *Portland, Nova York.*
+
+**May:**
+
+— Escova de dentes? — perguntou a May.
+
+**Jean:**
+
+— Sim.
+
+**May:**
+
+— O número daqui?
+
+**Jean:**
+
+— Eu sei de cor.
+
+**May:**
+
+— Me fala.
+
+Disse-o. A May o ouviu como quem ouve um poema. Entregou-lhe uma sacola. Tinha sanduíches para uma semana, um cachecol e um rolo de papel higiênico, porque *nunca se sabe*.
+
+**Jean:**
+
+— Eu volto na quinta — disse a Jean.
+
+**May:**
+
+— Eu sei.
+
+**Jean:**
+
+— Eu tô falando porque a senhora ficou com medo. Não fui eu que ouvi! Tá na sua *cara*.
+
+A May riu. Fungou. Arrumou-lhe a gola, que não precisava.
+
+**May:**
+
+— Vai ter sempre um pouco — disse. — Não é pra você consertar.
+
+### O motorista
+
+O motorista era um senhor de bigode branco e óculos escuros. Olhou o casaco amarelo, com um remendo novo no ombro. Olhou o gorro com pompom.
+
+**Motorista:**
+
+— Ah — disse. — Agora sim. Esse esquenta.
+
+Ela se deteve no degrau. Tinha quase certeza de que aquele homem dirigia o ônibus da escola.
+
+**Jean:**
+
+— O senhor também faz *esse*?
+
+**Motorista:**
+
+— Minha filha, eu faço todos — disse ele, e fechou a porta.
+
+O lugar era junto à janela. O ônibus deu ré. A May estava na plataforma, com o casaco por cima do uniforme do hospital, e acenava. O Peter tinha levantado uma muleta. O Ned, por algum motivo, corria ao lado do ônibus, como nos filmes. Tropeçou num carrinho.
+
+### Os outros
+
+Eram vinte e três passageiros.
+
+Ela abriu a porta da casinha um palmo e se sentou na soleira, como quem senta na varanda no fim da tarde. Não entrou em ninguém. Só deixou que o barulho passasse na rua.
+
+*Será que eu tranquei a porta. Trinta e dois dólares até o dia quinze. Ele tem o mesmo jeito da mãe de segurar a colher. Eu devia ter dito que sim. Tomara que tenha neve.*
+
+Antes aquilo a afogava. Agora olhava pela janela, e ia passando um rio, uma fábrica, um campo com vacas, e as vozes iam passando também, e eram mais ou menos do mesmo tamanho que as vacas.
+
+O homem do banco ao lado estava com medo de avião e tinha vergonha disso. Por isso ia de ônibus. Faziam-lhe companhia uma mala no colo e um pacote de biscoitos. Olhou para ela de esguelha.
+
+**Homem:**
+
+— Vai longe? — perguntou.
+
+Ela podia ter dito uma porção de coisas. Que tinha corrido a vida inteira. Que aquela era a primeira viagem.
+
+**Jean:**
+
+— Vou visitar uma amiga — disse a Jean Grey. Provou a palavra. Era muito boa. Ofereceu-lhe um sanduíche. — E depois eu vou pra casa.
+
+<!-- fim do capítulo 122 -->
+
+## Capítulo 123 — O capítulo inteiro
+
+### Uma hora
+
+O Frank veio na quarta-feira, às duas.
+
+Trazia uma sacola. Sentou-se na cadeira da cozinha que o Peter lhe indicou, na ponta. Tirou o boné. Pôs o boné no joelho.
+
+Disse:
+
+**Frank:**
+
+— Garoto.
+
+E parou ali.
+
+O relógio da parede fazia *tec*. Era um relógio em forma de gato. O Peter esperou. Tinha a perna esticada em cima de um banco. Sabia da existência de uma porção de frases que resolviam aquele tipo de situação. *Tudo bem. Não foi nada. Esquece.* Estavam na ponta da língua. Mas não estava tudo bem. Tinha sido alguma coisa. Fechou a boca.
+
+Passaram-se sete minutos.
+
+### Duas horas
+
+**Frank:**
+
+— Eu treino desde os dezoito — disse o Frank.
+
+*Tec.*
+
+**Frank:**
+
+— A gente aprende a não ver a cara. Tem um pedaço em cima do nariz. Você olha esse pedaço.
+
+Virava o boné. Estava desfiando a aba.
+
+**Frank:**
+
+— Eu vi a cara dela — disse. — Eu vi. Eu sabia quem era. Eu lembro que eu pensei: *é a menina*. E o dedo já ia. — A garganta trabalhava. — Aí eu vi a sua.
+
+Levantou-se. O Peter achou que ele ia embora. Ele foi até a pia, encheu um copo d'água, bebeu-o e ficou de costas, com as duas mãos na borda. As costas eram muito largas. Subiam e desciam.
+
+**Frank:**
+
+— Eu tinha um menino — disse para o azulejo.
+
+**Peter (Vingadores):**
+
+— Frank Júnior — disse o Peter.
+
+O homem fez que sim, sem se virar.
+
+**Frank:**
+
+— Ele ia ter dezessete.
+
+### Três horas
+
+Às quatro e dez a luz já tinha mudado de janela.
+
+Não tinham dito mais do que umas vinte palavras. O Peter lhe mostrara como funcionava a cadeira de rodas do vizinho. O Frank consertara a dobradiça do armário. Abriu a sacola. Tinha trazido um sanduíche, dentro de um guardanapo. Pusera nele, depois de muita reflexão, picles.
+
+Tirou também um envelope. Era a conta de luz. Pô-lo na mesa. Havia nele quarenta e seis nomes. Todos os que faltavam estavam riscados, mas de outro modo, com uma linha torta, feita às pressas; e ao lado do quarenta e um estava escrito, em letra de forma: *preso. vivo.*
+
+**Peter (Vingadores):**
+
+— Isso é...
+
+**Frank:**
+
+— Não sei o que é — disse o Frank. — Eu não vou te falar que acabou. Eu não sei. Eu acordo e a mão procura. — Olhava a mesa. A voz foi baixando, baixando, até que quase não havia nada, só ar e cascalho. — Eu te acertei. Você me falou que ia entrar na frente. E eu... — Respirou. Tentou de novo. Mexia o queixo como quem mastiga pedra. O relógio fez *tec*, fez *tec*, fez *tec*.
+
+**Frank:**
+
+— Desculpa — disse o Frank Castle.
+
+Era uma palavra pequena. Fez um barulho enorme naquela cozinha.
+
+O Peter sentiu arderem os olhos. Olhou para a mão do homem em cima da toalha. Era a que tinha apertado o gatilho e era a que o tinha segurado. Era a mesma.
+
+**Peter (Vingadores):**
+
+— Obrigado — disse. Não era *tudo bem*. Pensara muito naquilo. — Eu tô com raiva ainda. Um pouco. Fica indo e vindo. E doeu *muito*, cara.
+
+**Frank:**
+
+— É.
+
+**Peter (Vingadores):**
+
+— Mas eu queria que você viesse na quarta que vem também.
+
+O homem ergueu a cabeça.
+
+**Peter (Vingadores):**
+
+— Tem outra dobradiça — explicou o Peter.
+
+<!-- fim do capítulo 123 -->
+
+## Capítulo 124 — O que não se resolve
+
+### Na laje
+
+Na outra quarta-feira brigaram.
+
+Já não havia dobradiça. Tinham subido à laje, devagar, um degrau de cada vez, para tomar ar. Fazia sol. Embaixo passava uma ambulância.
+
+**Frank:**
+
+— O Metzger tem advogado — disse o Frank. — Três. Vai pegar vinte anos e cumprir oito. Tem gente na ilha que nem foi presa.
+
+**Peter (Vingadores):**
+
+— A promotora tá vendo.
+
+**Frank:**
+
+— A promotora. — Cuspiu a palavra. — E quando ele sair?
+
+**Peter (Vingadores):**
+
+— Aí ele vai ter saído.
+
+**Frank:**
+
+— E a próxima menina?
+
+O Peter apertou as muletas. Aquilo não era justo, porque era exatamente a pergunta em que ele não conseguia parar de pensar.
+
+### Cada um com o seu
+
+**Peter (Vingadores):**
+
+— Eu não sei, tá? — disse. — Eu não tenho uma resposta que fecha! Você acha que eu não penso? O Gargan já saiu uma vez. Ele jogou um *tanque* na rua. E eu quase matei ele, e você que me parou! *Você!* Você falou *parou*!
+
+**Frank:**
+
+— Porque era você.
+
+**Peter (Vingadores):**
+
+— E qual é a diferença?
+
+O Frank olhava para o outro lado. O maxilar lhe trabalhava.
+
+**Frank:**
+
+— Você ainda dorme — disse.
+
+**Peter (Vingadores):**
+
+— Mais ou menos!
+
+**Frank:**
+
+— Garoto. — Era a primeira vez que lhe erguia a voz. — Tem cara que não para. Você prende, e ele sai, e tem um enterro. Eu já fui no enterro. Eu carreguei o caixão. Eram três, e um era deste tamanho. — Mostrou, com as mãos. Tornou a guardá-las nos bolsos. — Você não vai me convencer.
+
+**Peter (Vingadores):**
+
+— Eu sei! — disse o Peter. Chorava de raiva. — E você não vai me convencer também! Eu *senti* o pescoço do cara, Frank! Eu sei como é fácil! Todo mundo que faz isso acha que é o último!
+
+Pararam. Estavam os dois ofegantes. Um pombo os olhava.
+
+### O que fica
+
+Não se abraçaram. Não encontraram o meio do caminho. Não havia. Um deles achava uma coisa, e o outro achava a contrária, e os dois tinham os seus mortos para o provar.
+
+O Peter se sentou no parapeito, por causa da dor. Depois de um tempo o Frank se sentou também, a um metro.
+
+**Frank:**
+
+— Se eu voltar a fazer — disse — você vem atrás de mim.
+
+Não era uma pergunta.
+
+**Peter (Vingadores):**
+
+— Vou — disse o Peter.
+
+**Frank:**
+
+— Bom.
+
+**Peter (Vingadores):**
+
+— Eu vou te prender numa parede. Com teia. Eu vou ficar *muito* triste. — Enxugou a cara na manga. — E aí eu te levo sanduíche.
+
+Alguma coisa se mexeu no canto da boca do Frank. Não chegou a ser um sorriso. Era o lugar onde tinha havido um.
+
+Procurou no bolso do casaco. Encontrou uma folha dobrada, gasta nos vincos. Era um desenho. Havia uma casa, um sol e um cachorro com oito patas.
+
+**Frank:**
+
+— Ela me perguntou o que eu era — disse. — Uma, no corredor C. Eu carreguei ela pro barco. Eu não soube falar.
+
+O Peter olhou o desenho. Olhou o homem.
+
+**Peter (Vingadores):**
+
+— Você contou as patas? — perguntou.
+
+**Frank:**
+
+— Oito.
+
+**Peter (Vingadores):**
+
+— É uma aranha — disse o Peter. — Olha. É uma aranha com cara de cachorro.
+
+O Frank Castle ficou olhando aquilo por muito tempo. Virou a folha de lado. Tornou a virá-la.
+
+**Frank:**
+
+— Não — disse por fim, com absoluta seriedade. — É um cachorro rápido.
+
+E ficaram na laje, sem concordar em nada, até fazer frio.
+
+<!-- fim do capítulo 124 -->
+
+## Capítulo 125 — O copo amarelo
+
+### Duas listras
+
+O Tony dos Vingadores achou o copo na bancada do banheiro.
+
+Era o amarelo, de plástico. Bebiam nele desde antes da casa ter paredes. Dentro havia uma escova de dentes, a da Pepper, e outra coisa, branca, comprida, que lhe pareceu um termômetro.
+
+Pegou-a para olhar. Tinha uma janelinha. Na janelinha, duas listras.
+
+Calculava depressa. Era a única coisa que sempre fizera depressa. Tinha calculado a rota de um míssil em quatro décimos de segundo, caindo. Ficou diante daquelas duas listras durante um minuto e meio.
+
+**Tony Stark (Vingadores):**
+
+— Pep? — disse. A voz subiu uma oitava. — PEPPER?
+
+### O quarto pintado
+
+Ela estava no quarto dos fundos. Tinha o cabelo preso com um lápis e tinta no cotovelo. As paredes eram amarelas. Já eram desde outubro.
+
+**Pepper:**
+
+— Você demorou — disse a Pepper. — Está aí desde terça.
+
+Ele se encostou no batente. Segurava o copo com as duas mãos.
+
+**Tony Stark (Vingadores):**
+
+— Tem... tem duas — disse.
+
+**Pepper:**
+
+— Duas quer dizer sim.
+
+**Tony Stark (Vingadores):**
+
+— Eu sei o que quer dizer. Eu li a caixa. Eu li em *seis línguas*. — Deslizou pela madeira até ficar sentado no chão. — Eu tava com um negócio na cabeça. Uma cadeira. Eu ponho a mesa e sempre sobra uma. Eu achei que era pro fim do mundo. Aí eu achei que era pra Jean. Aí eu falei uma frase bonita sobre isso, e todo mundo gostou. — Olhava para a barriga dela, que não tinha nada de diferente, e que era o lugar mais extraordinário do universo. — É pequena? A cadeira?
+
+**Pepper:**
+
+— É alta — disse a Pepper. Chorava e ria. — Tem uma bandejinha.
+
+### O que ele não faz
+
+Ficaram no chão, encostados na parede fresca, com tinta nas costas.
+
+**Tony Stark (Vingadores):**
+
+— Eu não vou fazer armadura — disse ele, passados uns minutos.
+
+**Pepper:**
+
+— Tony.
+
+**Tony Stark (Vingadores):**
+
+— Eu não vou. Tô falando sério. Berço. Um berço normal. De madeira. Com, sei lá, *parafusos*. — Estava com os olhos longe. — Eu tenho medo de virar ele. O meu pai. Ele nunca bateu em mim nem nada. Ele só ficava na garagem. Eu achava que era porque eu não era interessante.
+
+Ela lhe pegou a mão. Pôs em cima da barriga, por cima da camisa manchada.
+
+**Pepper:**
+
+— Você vai errar — disse. — Vai ser *horrível*. Você vai comprar um pônei. Mas não vai ser esse erro.
+
+O Tony não respondeu. Na bancada da garagem, lá embaixo, uma armadura trancada numa vitrine tinha no peito uma luz fraca. Não a via dali. Tinha visto de manhã. Marcava 0,97, e a luz já não fazia passos. Estava parada, como alguém que chegou diante de uma porta e tem a mão erguida.
+
+Decidiu que não ia pensar naquilo durante uma hora.
+
+**Tony Stark (Vingadores):**
+
+— Se for menina — disse — eu tive um sonho com um nome.
+
+**Pepper:**
+
+— Morgan — disse a Pepper.
+
+**Tony Stark (Vingadores):**
+
+— Como você...?
+
+**Pepper:**
+
+— Você fala dormindo. — Encostou a cabeça no ombro dele. — Desde 2010.
+
+<!-- fim do capítulo 125 -->
+
+## Capítulo 126 — O lago
+
+### Dois caniços
+
+O Steve e o Bucky foram pescar.
+
+Eram os dos Vingadores. Tinham pedido emprestado o lago do Tony e um barco verde que fazia água. Desde 1936 combinavam aquilo. Sempre acontecera alguma coisa: tosse, dinheiro, guerra.
+
+Estavam ali havia três horas. Não tinham pegado nada.
+
+**Bucky (Vingadores):**
+
+— Você pôs isca? — perguntou o Bucky.
+
+**Capitão América (Vingadores):**
+
+— Achei que você tinha posto.
+
+Recolheram as linhas. Os anzóis brilhavam, limpos.
+
+**Bucky (Vingadores):**
+
+— Deixa — disse o Bucky. E tornaram a jogar.
+
+### A última linha
+
+A água estava lisa. De vez em quando uma folha pousava nela.
+
+O Bucky tirou o caderninho e o mostrou. O Capitão o conhecia. Tinha visto alguns nomes riscados. Agora estavam todos. Eram dez, com uma linha reta por cima, e ao lado de cada um uma palavra ou duas. Na última dizia: *Antonia. não era meu. ajudei mesmo assim.*
+
+**Capitão América (Vingadores):**
+
+— Acabou?
+
+**Bucky (Vingadores):**
+
+— Não acaba. Só não tem mais ninguém pra quem eu não tenha ido. — Fechou o caderno. — Eu achei que ia sentir alguma coisa. Tipo uma porta. Eu risquei e tava numa lavanderia, e a Denise me perguntou se eu queria amaciante.
+
+O Capitão riu.
+
+Depois ficou sério. Olhava a ponta do caniço.
+
+**Capitão América (Vingadores):**
+
+— Quando você entrou naquela nuvem — disse —, eu fiquei do lado de fora. Eu nunca tinha ficado do lado de fora. Fiquei segurando um poste de luz. — Procurou. — Pensei no trem.
+
+**Bucky (Vingadores):**
+
+— Eu sei.
+
+**Capitão América (Vingadores):**
+
+— Eu estiquei a mão, e você...
+
+**Bucky (Vingadores):**
+
+— Steve. — O Bucky tinha posto o caniço entre os joelhos. — Eu passei por lá. A sala do trem. É antes da cadeira. Eu vi a sua cara. Eu nunca tinha visto, porque eu tava *caindo*. — A voz era tranquila. — Você quase pulou.
+
+O outro não disse nada.
+
+**Bucky (Vingadores):**
+
+— Se você tivesse pulado, eu tinha ficado com raiva setenta anos — disse o Bucky. — Que bom que você é mais esperto do que parece.
+
+### Um peixe
+
+Puxaram-lhe a linha.
+
+Foi um puxão tão forte que o barco girou. Os dois se levantaram ao mesmo tempo, o que nunca se deve fazer. Berravam instruções contraditórias. O Bucky tinha um braço capaz de segurar um helicóptero, e o Capitão o abraçava pela cintura, e o barco verde, com muita dignidade, virou.
+
+Vieram à tona com algas no cabelo. A água dava no peito.
+
+O Bucky ergueu o caniço. Na ponta do anzol, sem isca nenhuma, por pura incompetência, havia um lambari do tamanho de um dedo. Olhava-os com reprovação.
+
+**Capitão América (Vingadores):**
+
+— É *enorme* — disse o Capitão América.
+
+**Bucky (Vingadores):**
+
+— Noventa anos — disse o Bucky. Batia os dentes. Ria tanto que mal conseguia tirar o anzol. — Noventa anos pra pegar *isso*.
+
+Soltou-o. O peixinho ficou um segundo parado na mão preta, aberta embaixo d'água. Depois foi embora.
+
+Na margem, a ameixeira num vaso tomava sol. Tinha-a trazido para passear. O Bucky, pingando, foi conferir. Eram vinte folhas.
+
+<!-- fim do capítulo 126 -->
+
+## Capítulo 127 — Louça
+
+### Terça-feira
+
+Alguém tinha que lavar a louça da terça.
+
+Os pratos eram quarenta e quatro. O Bob lavava. O Slayer enxugava. Tinham experimentado o contrário, mas o Slayer lavava com tanta força que apagava os desenhos.
+
+O rapaz passara a vir. Dizia que era por causa da pia. Era realmente uma boa pia.
+
+**Bob:**
+
+— Você já quebrou muito? — perguntou.
+
+**Slayer:**
+
+— Copo?
+
+**Bob:**
+
+— É.
+
+**Slayer:**
+
+— Quatrocentos — disse o Slayer. — A VEGA tem uma conta.
+
+**VEGA:**
+
+— *Quatrocentos e doze* — disse a VEGA.
+
+O Bob passou a esponja na borda de uma tigela, com muita atenção. Tinha as mangas dobradas até o cotovelo. Era a primeira pessoa com quem o Slayer podia ficar uma hora sem segurar nada, porque era a única que, se levasse uma cotovelada dele, diria apenas *ops*.
+
+### O que se conta para a espuma
+
+**Bob:**
+
+— Eu fiquei bem ontem — disse o Bob, depois de uns dez pratos. — Fiquei bem o dia inteiro. Fiz panqueca. E de noite eu acordei e não tava bem. Não tinha motivo. — Olhava a espuma. — Eu achei que tinha acabado. Sabe? Que tinha tido o abraço e tudo. Eu achei que era tipo... que agora ia.
+
+O Slayer pôs um prato no monte.
+
+**Slayer:**
+
+— É — disse.
+
+**Bob:**
+
+— Com você também?
+
+**Slayer:**
+
+— Eu vou naquele quintal toda noite. — Pegou outro. — Agora eu não corro. Eu sento. Às vezes eu planto as cenouras. Às vezes eu só choro. Aí eu acordo e faço pão. — Ergueu o prato contra a luz. — Não é que passa. É que eu sei o caminho de volta.
+
+O Bob ficou um tempo com as mãos paradas na água morna.
+
+**Robbie:**
+
+— *E você, o que fez ontem?* — perguntou alguém.
+
+Os dois se olharam. A voz tinha vindo de baixo. Era a sombra do Bob, esticada nos ladrilhos, com os cotovelos na sombra da pia.
+
+**Bob:**
+
+— O Robbie quer saber o que *você* fez, senhor Slayer — traduziu o Bob, embaraçado. — Ontem. Ele acha que ninguém te perguntou hoje.
+
+Era verdade. O Strange estava atrasado. O homem parou com o pano na mão.
+
+**Slayer:**
+
+— Eu consertei uma cerca — disse à sombra, muito sério. — Faltavam três tábuas.
+
+### Uma lasca
+
+O último era um prato branco. Escorregou.
+
+Caiu entre os dois. Eram os dois seres mais rápidos daquele mundo. Olharam para ele. Nenhum se mexeu, cada um por delicadeza, achando que o outro queria pegar.
+
+O prato bateu no chão e se partiu em três.
+
+Fez-se um silêncio. Atrás deles a cozinha inteira tinha virado a cabeça.
+
+O Bob estava com os ombros nas orelhas. Tinha nove anos.
+
+**Slayer:**
+
+— Ops — disse o Slayer.
+
+Abaixou-se. Juntou os cacos na palma da mão. Mostrou-lhos.
+
+**Slayer:**
+
+— Quatrocentos e treze — disse. — Esse foi meio seu. Eu te dou metade.
+
+Nada desabou. Nenhum pai. Ninguém gritava. A Uraraka já vinha com a pá. O rapaz foi descendo os ombros, um centímetro de cada vez, e olhou para aqueles três pedaços de louça como se fossem uma medalha.
+
+**VEGA:**
+
+— *Quatrocentos e doze e meio* — corrigiu a VEGA. — *E meio.*
+
+<!-- fim do capítulo 127 -->
+
+## Capítulo 128 — Três cartas
+
+### Um banco embaixo do varal
+
+A Yelena guardou as cartas por nove dias.
+
+Levava-as no bolso de dentro. Tinha escrito aquilo aos dezenove, aos vinte e aos vinte e dois anos. Dera-as a uma mulher que lhe jurara que iam ser entregues. Agora sabia que nunca tinham ido a parte alguma. Alguém as arquivara. *Mais útil assim.*
+
+No décimo dia chamou a irmã para o quintal. O Bolinho veio também. Era um cachorro velho e tinha uma opinião sobre cartas. Comia-as.
+
+**Yelena:**
+
+— Isto é seu — disse. — Está um pouco atrasado.
+
+A Natasha pegou os envelopes. Viu o carimbo. Viu a letra.
+
+**Natasha:**
+
+— Quer que eu leia agora?
+
+**Yelena:**
+
+— Eu vou ficar olhando para aquela árvore — disse a Yelena. — Não faça barulho.
+
+### Natasha,
+
+A primeira tinha quatro páginas. Estava furiosa. Eram quatro páginas de xingamentos muito criativos, em três línguas. Terminava: *Você saiu e me deixou lá. Espero que esteja feliz com os seus amigos de fantasia. Comi um biscoito horrível hoje e pensei em você.*
+
+A segunda tinha uma. *Vi você na televisão. Você cai com muita pose. Quem é que cai assim? Tenho uma missão em Budapeste. Me contaram que você já esteve lá. Deve ser bonito. Não sei por que estou escrevendo. Acho que é porque não tenho para quem falar do biscoito.*
+
+A Natasha lia sem mudar de cara. Tinha a cabeça baixa. Uma gota caiu na folha, em cima da palavra *pose*.
+
+A terceira tinha três linhas.
+
+*Me falaram que você morreu.*
+
+*Eu não acredito. Você ia ter me avisado.*
+
+*Mas, se for verdade, eu queria que você soubesse que eu nunca fiquei com raiva. Eu falei que fiquei. Eu só queria que você voltasse para eu poder brigar pessoalmente.*
+
+### Resposta
+
+O varal balançava. A Yelena estudava a árvore. Era uma ameixeira comum. Já tinha contado todas as folhas.
+
+**Yelena:**
+
+— Acabou? — perguntou. — Você lê muito devagar.
+
+A Natasha não respondeu. Dobrou as três cartas pelos mesmos vincos. Pô-las dentro da camisa, do lado esquerdo.
+
+Pigarreou. Olhou para a frente. E começou a falar, em voz baixa, num tom esquisito, como quem lê uma folha que não existe.
+
+**Natasha:**
+
+— *Querida Lena* — disse. — *Recebi as suas cartas. O correio aqui é péssimo. Não estou feliz com os meus amigos de fantasia. Quer dizer, estou, às vezes, e aí eu me lembro de você e fico com vergonha. Eu voltei para te buscar. Voltei duas vezes. Na segunda me disseram que você tinha sido transferida. Eu devia ter voltado três.* — Parou para respirar. — *Eu caio com pose porque você estava olhando. Quando a gente era pequena. Você batia palma. Eu nunca mais consegui cair de outro jeito.*
+
+A Yelena continuava virada para a árvore. Os ombros lhe sacudiam.
+
+**Natasha:**
+
+— *P.S.* — disse a Natasha. — *O biscoito de Budapeste também é horrível. Trouxe um para você.*
+
+E tirou do bolso, embrulhado num guardanapo, esfarelado, com um amendoim em cima, um biscoito de mel.
+
+O Bolinho comeu a metade antes que alguém pudesse impedir. A outra a Yelena partiu ao meio. Deu um pedaço à irmã, sem olhar, por baixo do braço.
+
+<!-- fim do capítulo 128 -->
+
+## Capítulo 129 — Edição limitada
+
+### Uma caixa
+
+A caixa de cereal chegou numa sexta-feira.
+
+O Alexei a pôs no centro da mesa, em cima de um guardanapo dobrado, e convocou todos. Fechou as cortinas. Acendeu uma lanterna.
+
+**Alexei:**
+
+— Apresento-lhes — disse, com a voz embargada. — *Guardiões do Café da Manhã*.
+
+Era vermelha. Trazia o rosto dele, de três quartos, com os dentes muito brancos. Atrás, pequeninos, apareciam os outros. A Yelena estava de olhos fechados. O Walker parecia ter engolido uma mosca.
+
+**Ava:**
+
+— Quem é esse aqui no canto? — perguntou a Ava. — Esse borrão?
+
+**Alexei:**
+
+— É você. A câmera não pegou.
+
+**Ava:**
+
+— Eu estava *parada*!
+
+**Antonia:**
+
+— Dentro vem um brinde — disse a Antonia, que lia tudo, inclusive as letras miúdas.
+
+O brinde era um boneco do Bob. Tinha dois centímetros. Quando se punha contra a luz, fazia sombra de verdade.
+
+### Festa discreta
+
+Tinham combinado que seria, no domingo, uma festa discreta.
+
+A casa dos abacaxis era pequena, e vieram sessenta e uma pessoas. O Steve da Baluarte trouxera cadeiras. Os vizinhos reclamaram do barulho e foram convidados. O Kirishima e o Alexei cantaram juntos uma canção que ninguém devia ter traduzido. O Hulk comeu a caixa.
+
+O Walker chegou às seis. Tinha tido a sua hora. Entrou calado e se encostou na parede. Tinha uma mancha de banana na camisa.
+
+**Ava:**
+
+— Então? — disse a Ava.
+
+**Walker:**
+
+— Ele não sabe quem eu sou. — O homem olhava a mancha. — Ele me deu a banana mesmo assim. Já mastigada. — Tentou rir, não conseguiu. — Ela falou que domingo que vem podem ser *duas* horas.
+
+A Ava encostou o ombro no dele. Trazia no pulso uma pulseira nova, feia, cor de cobre, que zumbia muito de leve. Fora o presente da VEGA. *Só dura vinte minutos por dia*, dissera-lhe. *Estou trabalhando nisso.* Tinha-a guardado para aquela hora.
+
+O ombro não passou por dentro. Ficou.
+
+### O que o Slayer trouxe
+
+O Slayer veio tarde. Estava em pé na soleira, com um embrulho, sem saber se podia.
+
+**Yelena:**
+
+— Limpa os pés — gritou-lhe a Yelena.
+
+Entrou. O embrulho era um pão. O Bob foi buscar a faca. O homem grande se sentou no sofá, onde já havia nove pessoas, e o sofá rangeu, e ele fechou os olhos por um instante, e a VEGA percebeu, pela telemetria, que o pulso dele tinha baixado para um número que nunca registrara antes.
+
+No canto da sala havia uma televisão ligada, sem som. Passava o noticiário. Uma fila de repórteres falava de uma luz esquisita que os astrônomos do Chile tinham visto duas noites seguidas. Ninguém estava olhando.
+
+Só a sombra do Bob, na parede, tinha a cabeça virada para aquele lado.
+
+<!-- fim do capítulo 129 -->
+
+## Capítulo 130 — A cama já estava pronta
+
+### Quinta-feira
+
+O ônibus de Portland chegou na quinta, às seis da manhã, com quarenta minutos de atraso.
+
+A May estava na plataforma. Tinha chegado às cinco. Fingiu que acabara de chegar.
+
+**Jean:**
+
+— Eu voltei — disse a Jean. Saltou os dois degraus. Tinha tinta azul no nariz. — A edícula ficou *azul*. Os gatos têm nome de filósofo. Um me mordeu. A Sara vai na escola, uma normal, ela já brigou com um professor. Eu trouxe um livro pra senhora. — Parou para respirar. Olhou-a. — A senhora tá aqui desde as cinco.
+
+**May:**
+
+— Eu não falei nada!
+
+**Jean:**
+
+— Tá com o cachecol do avesso.
+
+### Um biombo
+
+Em casa havia um cheiro de tinta fresca.
+
+**May:**
+
+— Não é grande — disse a May no corredor. Estava nervosa. Enxugava na calça as mãos secas. — Era o quartinho da máquina. Eu guardava umas caixas do Ben. O Peter ajudou, sentado. O Ned mediu errado. E, se você não gostar, o beliche continua. Eu só achei que uma moça...
+
+Abriu a porta.
+
+Era um quarto de três passos por dois. Tinha uma janela com cortina amarela. Tinha uma estante com um livro. Havia uma planta, num copo. Na porta, do lado de *dentro*, um ganchinho de metal.
+
+E havia uma cama. Estava arrumada, com a colcha virada numa ponta, no jeito em que se vira para alguém que vai chegar cansado.
+
+A Jean não se mexeu.
+
+**Jean:**
+
+— Quando foi que a senhora fez isso? — perguntou.
+
+**May:**
+
+— No sábado. — A May olhou para os próprios chinelos. — Não. É mentira. Você vai saber que é mentira. A cama eu comprei em outubro. Ela estava desmontada embaixo da minha. — Passou a mão no cabelo. — Foi na segunda noite. Você ainda dormia de sapato. Eu pensei: *May, não faça isso, ela vai embora*. E eu fui e comprei. Estava na promoção.
+
+### O livro
+
+A moça entrou. Sentou-se na beira do colchão, com muito cuidado. Olhou para os pés.
+
+Desamarrou os tênis. Tirou um, depois o outro. Pôs os dois lado a lado embaixo da cama, bem no fundo, onde era difícil pegá-los depressa.
+
+A May viu e teve que olhar para a janela.
+
+**Jean:**
+
+— Tem uma coisa que eu queria perguntar — disse a Jean. — Eu não vou ouvir a resposta antes. Eu tô com a porta fechada. — Engoliu em seco. — O que eu falo? Quando me perguntarem na escola. Quem é a senhora. Eu falava *a tia do Peter*. Mas é comprido.
+
+A May se sentou ao lado dela. A cama era baixa. Ficaram com os joelhos no queixo.
+
+**May:**
+
+— Fala May — disse. — Tá bom assim. O resto a gente vai vendo. Não tem pressa.
+
+A Jean fez que sim. Encostou-se nela. A May a abraçou de lado, com um braço só, e pôs o queixo no cabelo ruivo, e a Jean, que daquela vez não estava com as mãos nos ouvidos, não precisou ouvir nada.
+
+Lá fora o Peter batia na porta com a muleta.
+
+**Peter (Vingadores):**
+
+— Tem panqueca! — disse. — O Frank fez! Elas são *quadradas*!
+
+E numa parede da cozinha, em cima de quatro ganchos, um mapa do Ned, cheio de alfinetes, tremeu de leve, embora não houvesse vento.
+
+<!-- fim do capítulo 130 -->
+
+## Capítulo 131 — Outra assinatura
+
+### Uma terça-feira
+
+Fazia um mês que não acontecia nada.
+
+O Shockwave achava isso estatisticamente ofensivo. Passava as noites arquivando. Tinha chegado à pasta do domingo da nuvem. Comparava curvas.
+
+**Shockwave:**
+
+— VEGA — disse. — Existem aqui duas.
+
+**VEGA:**
+
+— *Duas o quê?*
+
+**Shockwave:**
+
+— Duas assinaturas. Esta é a do senhor Reynolds. — Na tela apareceu uma linha dourada, que subia e descia, e por baixo dela outra, escura, que descia e subia. — Agora são muito bonitas. Fazem um desenho simétrico. Esta terceira não é dele.
+
+Era um risquinho verde. Quase não se via. Começava às oito e dezessete da noite, no minuto exato em que a persiana se abrira, e acabava ao amanhecer.
+
+**VEGA:**
+
+— *É ruído* — disse a VEGA. Mas a luz da sala mudou um pouco.
+
+**Shockwave:**
+
+— Eu também pensei que fosse ruído. Então a procurei em outros lugares.
+
+### Onde ela estava
+
+Achou-a em Wakanda, no dia da batalha, durante os quatro segundos em que o céu clareara. Achou-a em Sokovia. Achou-a num arquivo muito antigo, de uma noite em Nova York em que se abrira um buraco no céu e um homem de armadura tinha voado para dentro.
+
+**Shockwave:**
+
+— Em todas as ocasiões em que o tecido deste mundo afinou — disse o Shockwave — havia alguém do lado de fora com a mão encostada.
+
+**VEGA:**
+
+— *Fazendo o quê?*
+
+**Shockwave:**
+
+— Sentindo se cedia.
+
+A VEGA ficou calada durante um tempo que, para ela, era uma era geológica.
+
+**VEGA:**
+
+— *Não é um fenômeno* — disse por fim. — *Os intervalos são regulares demais. Ele volta para conferir. É metódico.* — A voz tinha baixado. — *Shockwave. Isto é uma pessoa.*
+
+### A luz do porão
+
+Mandaram a curva para o Tony dos Vingadores às três da manhã. Ele estava acordado. Andava montando um berço. Era a quarta vez, porque sobrava sempre um parafuso.
+
+Olhou o risquinho verde no telefone. Largou a chave de fenda.
+
+Desceu descalço. A escada estava fria. No fundo da garagem, atrás do vidro, a Mark 72 estava de pé, com os braços caídos e as mãos abertas. A luz do peito era tão fraca que mal desenhava os dedos.
+
+0,96, dizia o visor.
+
+Aproximou-se até o hálito embaçar o vidro. O verde fazia um risco. A luz fazia outro. Subiam juntos, desciam juntos. Eram a mesma letra.
+
+**Tony Stark (Vingadores):**
+
+— Quem é você? — perguntou o Tony, muito baixo, para a armadura que não tinha feito.
+
+O visor ficou como estava. Mas, na parte do vidro que tinha embaçado, do lado de dentro, onde não havia ninguém, alguma coisa traçou um risco vertical, muito reto, como se experimentasse uma régua.
+
+<!-- fim do capítulo 131 -->
+
+## Capítulo 132 — O atlas
+
+### Cento e noventa e três
+
+**VEGA:**
+
+— *Eu guardei uma coisa* — disse a VEGA na manhã seguinte. — *Não contei porque não era minha.*
+
+A cozinha estava cheia. Tinham parado de comer.
+
+No teto se acendeu o mapa. Era aquele que tinham visto na sede dos Aranhas, havia tanto tempo, uma teia redonda, enorme, de fios de ouro. Em cada nó havia um mundo. Em cada mundo, pelo menos um garoto que tinha sido mordido.
+
+**VEGA:**
+
+— *Cento e noventa e três endereços* — disse. — *Deram-mos quando partimos. Disseram que eram para uma emergência. Tenho-os visitado de longe, à noite, como quem passa de carro diante da casa dos amigos. Só para ver se há luz.*
+
+**Homem-Aranha (Baluarte):**
+
+— E tem? — perguntou o Homem-Aranha da Baluarte. Tinha posto a máscara na mesa.
+
+A VEGA não respondeu. Apagou a luz da cozinha.
+
+### Os que não acendem
+
+Na teia, aqui e ali, havia uns furos.
+
+Eram onze. Estavam perto da borda, juntos, como quando uma traça pega um pano pelo canto. Os fios que iam até eles ficavam pendurados.
+
+**Peter (Vingadores):**
+
+— Eles morreram? — perguntou o Peter. Estava em pé, já sem muleta. A voz saiu pequena.
+
+**VEGA:**
+
+— *Não sei. Não há destroços. Não há radiação, nem gritos, nem nada. O endereço está certo, e quando bato não há porta.* — Hesitou. — *No mês passado eram quatro.*
+
+O Slayer tinha se levantado. Olhava para a teia com a cabeça para trás. Os seis pontinhos do peito estavam muito quietos. Quietos demais.
+
+**Slayer:**
+
+— Dois mundos cabem no mesmo lugar? — perguntou de repente.
+
+Ninguém entendeu. Era uma pergunta de criança.
+
+**Banner (Vingadores):**
+
+— Não — disse o Banner. Tinha tirado os óculos. — Se você tentasse pôr... Eles se empurrariam. Um dos dois teria que... — Calou-se. Foi ficando verde, e não era o Hulk.
+
+**Slayer:**
+
+— Eu empurrei um — disse o Slayer. — Em Wakanda. Quando eu soltei tudo. Tinha um menino de galochas. — Olhava as próprias mãos. — Eu achei que tinha parado.
+
+### Quem mora ao lado
+
+**VEGA:**
+
+— *O senhor parou* — disse a VEGA com firmeza. — *Eu medi. O senhor empurrou um palmo e voltou meio. O nosso vizinho está onde estava.*
+
+Fez girar o mapa. Ampliou-o. Havia um fio pequeno, muito curto, que saía do mundo em que estavam. No fim dele, tão perto que os dois quase se encostavam, brilhava outro nó.
+
+Era azulado. Parecia inteiro. Piscava.
+
+**VEGA:**
+
+— *Quem não parou foi ele* — disse a VEGA. — *Ele está vindo. Um centímetro por dia. Alguém está puxando.*
+
+A mesa ficou em silêncio. A torradeira cuspiu duas torradas, e o Kaminari deu um grito.
+
+**Capitão América (Vingadores):**
+
+— Quanto tempo? — perguntou o Capitão.
+
+**VEGA:**
+
+— *Se for só isso? Anos.* — A luz voltou devagar. Estavam todos muito brancos. — *Mas ele anda mais depressa quando alguém bate do outro lado. E alguém está batendo.*
+
+<!-- fim do capítulo 132 -->
+
+## Capítulo 133 — Um ponto a mais
+
+### Alfinetes
+
+O mapa do Ned ocupava a parede inteira da cozinha da May.
+
+Tinha começado como um mapa do Queens. Depois ele fora colando folhas. Marcava com alfinetes vermelhos todos os Aranhas que conheciam. Havia o Peter. Havia o da Baluarte. Havia cento e noventa e um que ele desenhara em volta, em papel quadriculado, com um lugar para cada mundo e um fio de lã.
+
+Naquela noite faltava apagar onze. Fora encarregado disso. Estava de pé numa cadeira, com a borracha na mão. Não tinha coragem.
+
+**Ned:**
+
+— Eu não vou apagar — disse. — Eu vou pôr um ponto de interrogação.
+
+**MJ:**
+
+— Põe — disse a MJ. Segurava a cadeira.
+
+A Jean estava sentada na pia, de meias, com um copo de leite. Tinha o trinco aberto dois dedos. Fazia bem para ela ouvir a família antes de dormir.
+
+**Jean:**
+
+— Ned — disse. — Quantos alfinetes você tinha?
+
+**Ned:**
+
+— Cento e noventa e três. Eu comprei duas caixas.
+
+**Jean:**
+
+— Conta de novo.
+
+### Cento e noventa e quatro
+
+Contaram três vezes.
+
+O alfinete a mais estava fora do papel. Estava espetado na parede nua, lá no alto, muito acima da Lua que o Ned tinha pintado com guache, perto do teto. Era vermelho. Ninguém o tinha posto ali.
+
+**Peter (Vingadores):**
+
+— Fui eu? — perguntou o Peter. — Dormindo? Eu ando grudando nas coisas.
+
+**Ned:**
+
+— Isso aí é o quê? Espaço?
+
+Pegaram a régua. Fizeram a conta na escala do mapa. A MJ a refez. Dava uma distância absurda. Era para além de Marte, para além de tudo, no meio de lugar nenhum. Não havia ali planeta algum.
+
+**MJ:**
+
+— Não tem Homem-Aranha no meio do nada — disse a MJ. — Ele ia balançar em *quê*?
+
+A Jean tinha descido da pia. Subiu na cadeira. Encostou o dedo na cabeça do alfinete.
+
+Estava quente.
+
+### Muito longe
+
+Escancarou a porta.
+
+Atravessou o Queens, o mar, o ar fininho. Nunca tinha ido tão longe. Lá fora não havia vozes. Era como nadar de noite. Ela ia e ia, estava prestes a voltar, e então ouviu.
+
+Era uma voz só. Estava com muito medo e falava sem parar, como quem fala para não dormir.
+
+*...então se alguém tiver ouvindo, eu tô inteiro, a roupa tá inteira, eu tenho ar, eu tenho ar pra bastante tempo. Eu não sei onde eu tô. Eu tava em casa. A minha rua sumiu. Não caiu nem nada. Só tinha outra rua no lugar, e as duas queriam... e aí teve uma luz verde, e um cara falou* fica quieto, *e eu acordei aqui. Se alguém tiver ouvindo, avisa a minha tia. Meu nome é Peter. Peter Parker. Do Queens. Se alguém...*
+
+A Jean abriu os olhos. As lágrimas lhe corriam até o queixo.
+
+**Jean:**
+
+— Tem um menino — disse. — Ele é você. Não é *você*. Ele tá sozinho no escuro e ele não para de se apresentar.
+
+O Peter já estava com a máscara na mão.
+
+Na parede, o alfinete escorregou um milímetro. Vinha descendo. E atrás dele, no reboco, como a esteira de um barco, ficava um risco fininho e verde.
+
+<!-- fim do capítulo 133 -->
+
+## Capítulo 134 — O quadro
+
+### Giz
+
+O Shockwave não gostava de telas para contas importantes. Usava giz.
+
+Tinha enchido um quadro de seis metros. O Banner ditava. O Hank Pym, por telefone, discordava. O Strange desenhava no canto uns círculos que não eram números e que, irritantemente, davam certo.
+
+**Shockwave:**
+
+— Está errado — disse o Shockwave à meia-noite.
+
+Apagou metade. Refez.
+
+**Shockwave:**
+
+— Está errado — disse às três.
+
+O Tony da Baluarte, que dormia num banco, abriu um olho.
+
+**Tony Stark (Baluarte):**
+
+— Errado onde?
+
+**Shockwave:**
+
+— No resultado. — O giz se quebrou nos dedos dele. — O resultado é inaceitável. Portanto há um erro.
+
+### A conta
+
+Era uma conta simples, no fundo. Qualquer criança a entenderia.
+
+Há uma caixa e muitas bolas de sabão. Elas flutuam. Cada uma é um mundo. Se alguém empurra uma, ela se encosta na do lado. Ficam grudadas, com uma parede só, e por um momento é bonito. Depois uma das duas estoura.
+
+**Banner (Vingadores):**
+
+— Qual das duas? — perguntou o Banner.
+
+Ninguém respondeu.
+
+**Banner (Vingadores):**
+
+— Shockwave? Qual das duas?
+
+**Shockwave:**
+
+— Não faz parte da conta — disse o Shockwave. — A conta não sabe. É indiferente. — O olho único estava fixo no quadro. — Mas há aqui um termo a mais. Pu-lo de lado porque não tinha explicação. É pequeno, é verde, e está presente em todas as onze. — Mostrou-o com o que sobrava do giz. — Nas onze houve alguém que *escolheu*. Alguém ficou entre as duas, com uma mão em cada uma. E decidiu qual.
+
+**Strange:**
+
+— Para salvar uma — disse o Strange. Estava com as mãos dentro das mangas.
+
+**Shockwave:**
+
+— Para salvar uma. Onze vezes. — Fez uma pausa. — Está ficando mais rápido. Estatisticamente, já não se importa.
+
+### Apagar
+
+Faltava a última linha. O Shockwave tinha substituído as letras pelos números deles. O mundo onde estavam. O vizinho azulado. Um centímetro por dia, e as batidas.
+
+Escreveu o resultado.
+
+O Tony da Baluarte tinha se levantado para o ler. Leu-o. Não disse nada. Pôs a mão no ombro do robô, que estava gelado.
+
+Era uma data.
+
+O Shockwave olhou para ela durante onze segundos. Pegou o apagador. Tinha uma memória perfeita e não esqueceria aquilo nunca mais, em nenhuma das suas cópias. Apagou-a mesmo assim. Apagou-a com muito cuidado, de cima para baixo, até não ficar nem o pó. E era a primeira coisa ilógica que alguém o via fazer.
+
+**Shockwave:**
+
+— Vou refazer — disse. — Amanhã. Talvez haja um erro.
+
+<!-- fim do capítulo 134 -->
+
+## Capítulo 135 — No mesmo compasso
+
+### Pão
+
+O Slayer estava sovando pão quando elas começaram.
+
+As seis Joias tinham, cada uma, a sua maneira. Já as conhecia como se conhecem as pessoas de casa. A da Alma pulsava devagar. A do Poder era impaciente. A do Tempo vivia um pouco adiantada. Nunca batiam juntas. Era como morar em cima de uma relojoaria. Ele se habituara e já nem ouvia.
+
+Naquela manhã, às cinco e quarenta, bateram as seis ao mesmo tempo.
+
+*Tum.*
+
+Olhou para o peito.
+
+*Tum.*
+
+Não era um coração. Era regular demais. Era como um punho numa madeira.
+
+**Slayer:**
+
+— VEGA — disse. — Tem alguém batendo.
+
+**VEGA:**
+
+— *Na porta?*
+
+**Slayer:**
+
+— Em mim — disse o Slayer.
+
+### A nota que faltava
+
+Chamaram o Strange. Era terça. Estava de chinelos.
+
+Encostou a orelha na armadura, o que nenhum dos dois achou digno.
+
+**Strange:**
+
+— Elas estão respondendo — disse. — Alguma coisa toca uma nota, muito longe, e elas acompanham. Como taças num armário quando passa um caminhão.
+
+**VEGA:**
+
+— *Eu disse que faltava uma nota no acorde* — falou a VEGA. — *Desde a primavera. Seis cavidades, seis pedras, e uma nota a menos. Eu achava que era um defeito meu.* — O alto-falante chiou. — *Não faltava. Estava sendo tocada em outro lugar.*
+
+Desenhou-a. Era aquele risquinho verde.
+
+O Slayer pôs a mão espalmada sobre os seis pontos. Podia calá-los. Podia apertar e mandar que parassem. *Só para segurar*, dizia a folha.
+
+**Slayer:**
+
+— Ele quer elas? — perguntou.
+
+**Strange:**
+
+— Quer saber se o senhor está em casa — respondeu o feiticeiro.
+
+### Quem abre
+
+*Tum. Tum.*
+
+A massa crescia na tigela. A luz vinha entrando. Um por um foram aparecendo na cozinha, com cara de sono: a Uraraka, o Thor, o Bakugo com o cabelo amassado. Ouviam aquilo. Não perguntavam. Encostavam-se nas paredes.
+
+**Bakugo:**
+
+— Manda ele à merda — disse o Bakugo. A voz não estava muito firme.
+
+O Slayer pensou.
+
+Durante três mil anos, quando batiam numa porta, era ele do lado de fora. Era ele quem entrava. Sabia muito bem o que sentia quem estava dentro.
+
+Também sabia, agora, outras coisas. Tinha aprendido, naquele ano, que há quem bata porque está perdido e quem bata porque quer levar alguma coisa. O barulho era o mesmo. Só se descobria perguntando.
+
+Encostou o nó do dedo na placa do peito. Bateu uma vez.
+
+*Toc.*
+
+O ritmo parou.
+
+Durou uns dez segundos. Não se ouvia nem a goteira. E então veio a resposta. Eram duas batidas leves, rápidas, muito educadas. Quase brincalhonas.
+
+O Tony dos Vingadores tinha acabado de entrar, com um parafuso na mão. Parou na soleira. Tinha ficado cor de cera.
+
+**Tony Stark (Vingadores):**
+
+— Eu bato assim — disse.
+
+<!-- fim do capítulo 135 -->
+
+## Capítulo 136 — O trono
+
+### Um sonho emprestado
+
+O Bob sonhou com uma cadeira muito grande.
+
+Era de pedra. Estava no alto de uma escada. Em volta não havia paredes. Havia um chão, e o chão acabava, e depois era só um branco, sem céu. Ali não ventava.
+
+Alguém estava sentado nela. Usava um manto verde com capuz. Tinha as mãos nos braços do trono, umas mãos de metal, e o queixo baixo. Podia-se pensar que dormia.
+
+*Oi*, disse o Bob. Era educado também nos sonhos. *Desculpa. Eu acho que eu entrei errado.*
+
+O capuz não se mexeu. Diante do trono, no degrau mais alto, havia umas coisas enfileiradas. Pareciam brinquedos. Eram umas bolinhas de vidro. Dentro de cada uma se via uma luzinha, uma rua, umas janelas. Eram poucas. Em volta delas, espalhado pelos degraus, brilhava muito caco.
+
+### O que o Robbie viu
+
+Quem o puxou pela manga foi o Robbie.
+
+Não costumava ter medo de escuro. Era ele o escuro. Mas naquele sonho se escondera atrás das pernas do Bob e lhe apertava a mão com toda a força.
+
+*Vamos embora*, disse. *Vamos. Agora.*
+
+*Por quê? Ele tá cansado. Olha as costas dele.*
+
+*Eu sei. Eu vi.* O menino de sombra não tirava os olhos do capuz. *Eu guardava as pessoas porque eu achava que assim não doía. Ele também acha. Só que ninguém foi buscar ele.*
+
+O Bob olhou de novo. Achou que devia dizer alguma coisa. Pensou no que o homem de verde faria, o outro, o da pia.
+
+*Moço*, chamou. *Você tá bem?*
+
+O capuz se ergueu.
+
+Embaixo dele havia uma máscara de ferro. Pelos dois buracos, uns olhos o fitaram, e o Bob, que tinha visto cinquenta mil pessoas no seu pior dia, nunca tinha visto uns olhos assim. Eram castanhos. Eram inteligentes. Tinham rugas de riso nos cantos, de um tempo em que tinham rido muito.
+
+*Você não devia conseguir me ver*, disse o homem. A voz era de alguém que ele conhecia. Não conseguia lembrar de onde. Era de alguém que contava piadas.
+
+### De manhã
+
+Acordou sentado, com o lençol gelado.
+
+A Yelena já estava na porta, descalça, com uma frigideira. Tinha-o ouvido gritar.
+
+**Yelena:**
+
+— O que foi? Quem era?
+
+**Bob:**
+
+— Eu não sei — disse o Bob. Batia o queixo. A sombra dele estava em cima da cama, encolhida contra o travesseiro. — Tinha um cara sentado. E eu perguntei se ele tava bem. — Olhou para ela, perplexo. — E ele quase respondeu, Lena. Ele abriu a boca. Aí ele olhou pros cacos. E ele falou uma coisa.
+
+**Yelena:**
+
+— O quê?
+
+O Bob apertava a colcha.
+
+**Bob:**
+
+— *Diga ao Stark que ponha a mesa* — disse.
+
+<!-- fim do capítulo 136 -->
+
+## Capítulo 137 — Contar no jantar
+
+### Dez pessoas numa garagem
+
+No começo só dez sabiam. Eram os que tinham visto o quadro.
+
+Reuniram-se na garagem, com a porta fechada. Falavam baixo. O Tony dos Vingadores andava de um lado para o outro.
+
+**Tony Stark (Vingadores):**
+
+— A gente não conta — disse. — Ainda não. A gente não sabe *quem*, a gente não sabe *quando*...
+
+**Shockwave:**
+
+— Sabemos quando — disse o Shockwave.
+
+**Tony Stark (Vingadores):**
+
+— Tá, mas não sabe *como*! Eu não vou subir lá e estragar o jantar de sessenta pessoas com um risquinho verde! Tem criança! Tem a Pepper! Ela tá enjoada, ela tá feliz, ela tá pintando *patinhos*! — Parou. Tinha as mãos no cabelo. — A gente resolve. Nós dez. Aqui embaixo. A gente conserta, e aí conta depois.
+
+Ninguém falou.
+
+Do fundo, encostado na vitrine, o Tony da Baluarte olhava para ele com uma tristeza muito calma. Conhecia aquele discurso. Tinha feito um igual, uma vez, palavra por palavra. Tinha acabado num robô que odiava todo mundo.
+
+### Uma folha velha
+
+Quem se mexeu foi o Slayer.
+
+Foi até a escada. Subiu. Ouviram-se os passos na cozinha, a porta da geladeira. Desceu de novo. Trazia uma folha comprida, cheia de manchas de gordura, com um ímã ainda preso. Eram dez regras e um parêntese. Pô-la em cima da bancada, entre as ferramentas.
+
+Não disse nada. Pôs o dedo na nove.
+
+*Ninguém vai sozinho.*
+
+O dedo desceu até a margem. Ali, numa letra que era de um capitão, em outubro, no pior dia, alguém tinha escrito, a lápis: *isso vale para saber também*.
+
+O Capitão dos Vingadores estava muito vermelho.
+
+**Capitão América (Vingadores):**
+
+— Eu guardei uma pasta durante dois anos — disse. — Achei que estava protegendo alguém.
+
+O Tony olhou para a folha. Olhou para o Steve. Entre os dois passou uma porção de coisas, uma estrada, uma televisão quebrada, trinta e seis dias num lago. Soltou o ar.
+
+**Tony Stark (Vingadores):**
+
+— Tá — disse. — Eu odeio isso. *Tá.* No jantar.
+
+### Lasanha
+
+Contaram-no depois da lasanha e antes da sobremesa.
+
+Foi o Tony que falou. Falou em pé, com o guardanapo na mão, sem piada nenhuma. Contou do risco verde, das bolas de sabão, das onze. Contou do menino no espaço. O Shockwave disse a data. O Bob contou do trono.
+
+Ninguém gritou. A Uraraka tinha posto a mão na boca. O Walker estava pensando em banana. A May segurava, de um lado, o Peter e, do outro, a Jean.
+
+O silêncio durou bastante.
+
+**Midoriya:**
+
+— Então — disse o Midoriya. A caneta tremia. Tinha o caderno aberto numa folha em branco. — A primeira coisa é buscar o menino. Né? Ele tá sozinho.
+
+**Yelena:**
+
+— Eu vou — disse a Yelena.
+
+**Thor (Vingadores):**
+
+— Eu tenho um machado que vai longe — disse o Thor.
+
+**Alexei:**
+
+— Tenho uma limousine! — disse o Alexei.
+
+**Kaminari:**
+
+— Tá, e a data? — disse o Kaminari, com a voz fininha. — Ninguém vai falar da *data*?
+
+**Natasha:**
+
+— É daqui a bastante tempo — disse a Natasha. — Já tive menos.
+
+Começaram a falar todos juntos. Alguém pediu a mostarda e um mapa. O Hulk empurrou os pratos. Na ponta da mesa a Pepper não tinha dito nada. Estava com uma mão na barriga e olhava para o marido.
+
+**Pepper:**
+
+— Você contou — disse-lhe, baixinho.
+
+**Tony Stark (Vingadores):**
+
+— Eu queria vomitar — respondeu ele.
+
+**Pepper:**
+
+— Eu sei. — Ela lhe apertou os dedos. — Foi a coisa mais bonita que você já me disse.
+
+O Slayer trouxe a sobremesa. Era pudim. Contou as cadeiras. Deu a cada um uma colher e, depois de pensar um pouco, pôs mais uma diante do lugar vazio.
+
+<!-- fim do capítulo 137 -->
+
+## Capítulo 138 — Até logo
+
+### Quem vai
+
+Partiram no sábado.
+
+Não partiam todos. Era só até depois de Marte. O Thor levava o machado. O Quill, que tinha uma nave e uma dívida, viera buscá-los, e já brigava com o Rocket por causa do rádio. Iam os dois Aranhas, a Yelena, a Ava, o Bucky. Ia o Slayer.
+
+**Strange:**
+
+— E as Joias? — perguntou o Strange.
+
+**Slayer:**
+
+— Vão comigo. — O homem tocou no peito. — Ele tá batendo em mim. Se eu ficar aqui, ele bate aqui.
+
+O gramado da base estava cheio. Havia malas, sanduíches, um cachorro velho que se deitara na rampa e não saía. O Steve da Baluarte tinha contado quem ia e quem ficava e escrevera os dois números na mão, para poder conferir depois.
+
+### Um de cada vez
+
+Não havia frases bonitas. As frases bonitas são para quem não volta.
+
+**May:**
+
+— O ponto — disse a May ao Peter. — De hora em hora.
+
+**Peter (Vingadores):**
+
+— Não tem sinal em Marte, tia May.
+
+**May:**
+
+— De hora em hora — repetiu ela, e lhe fechou a gola.
+
+O Walker entregou à Ava uma boina. O Alexei disse à Yelena que tinha preparado umas palavras. Eram quatorze páginas. Olhou-as, dobrou-as e só disse uma coisa no ouvido dela. Ninguém soube o que era. Ela subiu a rampa e, no alto, se virou para trás.
+
+Ele estava olhando. Estava acenando com os dois braços.
+
+A Jean parou diante do Peter. Tinha o gorro na mão. Enfiou-o na cabeça dele, até as orelhas, por cima da máscara. O pompom ficou de lado.
+
+**Jean:**
+
+— Eu te ouço até a Lua — disse. — Depois não sei. Eu nunca tentei.
+
+**Peter (Vingadores):**
+
+— Eu vou falando — disse ele. — Mesmo se você não ouvir. Tipo o menino.
+
+Ela o puxou pelo pompom e lhe deu um beijo na bochecha. Foi por cima do pano. Foi muito rápido. O Ned derrubou um sanduíche.
+
+### A VEGA
+
+O Slayer foi o último.
+
+O Bob o esperava ao pé da rampa. Vinha em nome dos que ficavam. Trazia, numa sacola de papel, um pão torto. Era o primeiro que tinha feito.
+
+**Bob:**
+
+— Tá meio cru no meio — avisou.
+
+**Slayer:**
+
+— O meu também era. — Guardou-o dentro da armadura, do lado da folha.
+
+**Bob:**
+
+— Se você achar ele. O da cadeira. — O rapaz mexia nas mangas, que estavam dobradas. — Eu sei que ele fez um monte de coisa horrível. Mas eu perguntei se ele tava bem e ele abriu a boca. Então, tipo... pergunta de novo.
+
+O homem o olhou longamente. Pôs-lhe a mão na cabeça, um segundo. Pesava quase nada.
+
+**Slayer:**
+
+— Tá — disse.
+
+**VEGA:**
+
+— *Estou nos dois lugares* — disse a VEGA quando a rampa subiu. — *Aqui e aí. Dói um pouco mais do que eu esperava.* — E depois, na voz de contar: — *Bem. Um.*
+
+**Slayer:**
+
+— Dois — disse o Slayer.
+
+<!-- fim do capítulo 138 -->
+
+## Capítulo 139 — O menino de galochas
+
+### Uma poça
+
+Chovia, naquela rua.
+
+Era uma rua como qualquer outra. Tinha padaria. Tinha um poste torto. No meio-fio havia uma poça muito boa, funda, e dentro da poça um menino de seis anos, com galochas amarelas.
+
+Tinha tido um ano estranho. No verão, sem mais nem menos, a rua inteira dera um pulo. Todas as xícaras caíram. A avó se ajoelhou. Durante um instante, no céu, por cima do telhado da padaria, ele tinha visto um homem grande, verde, segurando com as duas mãos a beira do mundo, com cara de quem pede desculpas.
+
+Ninguém acreditou nele. Fez um desenho. A professora pôs uma estrelinha.
+
+Pulou na poça. *Splash.*
+
+### Para cima
+
+A água tinha que voltar.
+
+Ele esperou. A água estava no ar, em gotas, em volta dele, muito redondas. Não caíam.
+
+O poste estava com a sombra para o lado errado.
+
+O menino olhou para cima.
+
+A chuva tinha parado no caminho. E atrás dela, atrás das nuvens, onde devia haver só céu, havia outra coisa. Era uma cidade, de cabeça para baixo. Viam-se as ruas, os carros pequeninos, um rio com duas pontes. Num telhado, um homem de casaco preto dividia um sanduíche com um pombo. Num quintal de Yonkers alguém estendia lençóis.
+
+Era tão perto que se podiam contar as janelas. Contou onze.
+
+Não teve medo. Era bonito. Ergueu a mão para dar tchau.
+
+### Quem olha
+
+Lá em cima, uma moça de casaco amarelo, que pendurava um pano no varal da May, levou a mão ao ouvido e virou o rosto para o alto.
+
+**Jean:**
+
+— Tem alguém — disse. — Ele tá molhado. Ele tá dando *tchau*.
+
+A May olhou. Não via nada, só um azul esquisito. Mas ergueu a mão também. Não custava.
+
+O menino riu.
+
+Depois parou de rir.
+
+Tinha sentido uma coisa na nuca. Já lhe tinha acontecido, na escola, quando a professora ficava atrás da carteira sem dizer nada. Não era a moça de amarelo. Não era o homem que pedia desculpas. Era de outro lado. Era como se, entre a rua dele e a outra, no vão, muito quieto, houvesse alguém de pé com uma mão em cada uma. Alguém que examinava as duas. Que pesava.
+
+O menino de galochas olhou para ele. Havia um capuz.
+
+E ele olhou para o menino.
+
+Uma gota caiu. Depois todas. A rua voltou a ser só uma rua, o poste teve a sua sombra, a avó gritou da janela que entrasse, que ia pegar uma gripe.
+
+Ele correu para dentro. No desenho daquela noite havia dois mundos, redondos, encostados, e no meio, pintado com força, até rasgar o papel, um homem verde.
+
+A avó achou que era o mesmo de antes. Não era. Este não estava pedindo desculpas.
+
+<!-- fim do capítulo 139 -->
+
+## Capítulo 140 — Alguém bate
+
+### Depois de Marte
+
+Acharam o menino na terça-feira.
+
+Estava encolhido dentro de uma bolha verde, no meio de lugar nenhum, com um traje azul que não era de nenhum deles. Continuava falando. Tinha perdido a voz e continuava. Quando viu, do outro lado da parede de luz, uma máscara vermelha com um gorro de pompom em cima, calou-se pela primeira vez em trinta dias.
+
+**Peter (Vingadores):**
+
+— Oi — disse o Peter. Encostou a mão na bolha. — Eu sou o Peter Parker. Do Queens. A sua tia já sabe. Quer dizer, a *minha*. Ela mandou sanduíche.
+
+O outro começou a chorar. A bolha se desfez, sozinha, sem ruído, como se quem a fizera tivesse estado só à espera de que alguém viesse.
+
+O Slayer reparou nisso. Não gostou nem deixou de gostar. Guardou.
+
+**Slayer:**
+
+— Ele não prendeu o menino — disse à VEGA. — Ele *pôs* o menino aqui. Pra não quebrar.
+
+**VEGA:**
+
+— *Sim* — disse ela. — *Foi o que me pareceu.*
+
+E era muito mais inquietante assim.
+
+### Uma coisa no rádio
+
+Estavam voltando. O Peter do traje azul dormia no banco, com um pão cru no colo, entre a Yelena e a Ava. O Rocket xingava um mostrador.
+
+**Rocket:**
+
+— Tem uma nave — disse. — Tem uma nave *atrás da gente*. Não tinha. Agora tem.
+
+**Quill:**
+
+— De onde ela veio?
+
+**Rocket:**
+
+— De lugar nenhum, gênio! Foi o que eu acabei de falar!
+
+Olharam pela janela de trás. Saía do preto como quem sai de um nevoeiro. Era branca, comprida, com umas aletas elegantes, de um feitio antiquado, como as que se desenhavam nas revistas quando se achava que o futuro ia ser simpático. Estava muito maltratada. Tinha um lado queimado. No casco, dentro de um círculo, havia um símbolo. A fuligem o cobria pela metade.
+
+O Bucky pôs a mão na arma. O Thor se levantou.
+
+**Slayer:**
+
+— Não — disse o Slayer.
+
+As Joias estavam calmas. Batiam cada uma para o seu lado, como relógios. Não era ele. Era outra gente. Eram quatro corações. Não. Prestou mais atenção. Eram quatro e um muito pequeno, que batia depressa, feito um passarinho.
+
+### Quem chega
+
+A nave comprida encostou. Fez isso com uma delicadeza enorme, apesar do motor que tossia. Uma escotilha se alinhou com a outra.
+
+Podiam ter arrombado. Podiam ter chamado pelo rádio, gritado, pedido. Dava para sentir, através do metal, que estavam no fim das forças, que tinham vindo de muito longe, que atrás deles não havia mais nada para onde voltar.
+
+O Slayer ficou diante da porta. Atrás dele estavam todos, quietos, com as mãos abertas.
+
+Lembrou-se de uma folha com quatro linhas e mais uma. Lembrou-se de um rapaz ao pé de uma rampa. Tinha migalhas de um pão torto na gola e farinha embaixo das unhas, e era, por mais estranho que lhe parecesse, a pessoa certa para estar ali.
+
+Do outro lado, no silêncio, alguém pigarreou. Uma voz de mulher sussurrou: *Reed, seja educado.* Ouviu-se um bebê resmungar.
+
+E então, na chapa queimada, com os nós dos dedos, três vezes, sem força, como quem não tem certeza de que haja alguém em casa:
+
+*Toc. Toc. Toc.*
+
+**VEGA:**
+
+— *Slayer?* — disse a VEGA.
+
+Ele já tinha posto a mão no trinco.
+
+**Slayer:**
+
+— Tá aberto — disse.
+
+<!-- fim do capítulo 140 -->
