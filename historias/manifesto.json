@@ -6,9 +6,9 @@
       "titulo": "Crônicas da Baluarte: Onde os Deuses Sangram",
       "original": "originais/Crônicas de Baluarte_ Onde os Deuses Sangram.md.md",
       "pasta": "historias/cronicas-da-baluarte",
-      "bytes": 15680169,
-      "linhas": 343359,
-      "sha256": "fb1d0b2d95e2470dfc03c4c54dbbdc90cc381f03a4b50da2c7100aad4d25511e",
+      "bytes": 15774020,
+      "linhas": 346059,
+      "sha256": "d753197c2d97634606c19fc1502475b8d9a8494f6bd2be42b0f9767949539c15",
       "partes": [
         {
           "ordem": 0,
@@ -356,9 +356,9 @@
           "titulo": "Aranhaverso: As Rotas do Multiverso",
           "tipo": "texto",
           "linha_inicial": 338839,
-          "linhas": 4521,
-          "bytes": 144863,
-          "sha256": "f101b2e3915b2f8ae1728e22c75dc784f97f99ee80f80352e3324b6fea42b004"
+          "linhas": 7221,
+          "bytes": 238714,
+          "sha256": "74d4e07e402b91985e3c50884bf9e2fbbb12bb5a95ca1b439a4098ea24130b53"
         }
       ]
     },
