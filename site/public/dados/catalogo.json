@@ -4,9 +4,9 @@
       "id": "cronicas-da-baluarte",
       "titulo": "Crônicas da Baluarte: Onde os Deuses Sangram",
       "original": "originais/Crônicas de Baluarte_ Onde os Deuses Sangram.md.md",
-      "bytes": 16979609,
-      "linhas": 380744,
-      "sha256": "565660c6be00b2a64fa1c692040e3370486f46315e6935eb95e84cd4214f84d6",
+      "bytes": 16991052,
+      "linhas": 381012,
+      "sha256": "315399858d19e32501651f6d660501181459563834f7f3f67a5d4bd90783b2ca",
       "partes": [
         {
           "arquivo": "01-a-chegada-do-caos.md",
@@ -13608,10 +13608,10 @@
         {
           "arquivo": "36-era-de-ultron.md",
           "titulo": "Era de Ultron",
-          "bytes": 405392,
-          "linhas": 12225,
+          "bytes": 416835,
+          "linhas": 12493,
           "linha_inicial": 346060,
-          "sha256": "93a751c77c36e1493abe3756a3416454d57b9cf9c8cc2c2426d3896dc4fce00f",
+          "sha256": "f3d9f9b7e16566b18344cd7d79d51824736abd6e022db260bf00fb6b4a5f1bc4",
           "extra": false,
           "capitulos": [
             {
@@ -13785,19 +13785,19 @@
             {
               "t": "Capítulo 29 — O silêncio no quinjet",
               "n": "29",
-              "p": 447,
+              "p": 532,
               "x": false
             },
             {
               "t": "Capítulo 30 — A casa que ninguém conhecia",
               "n": "30",
-              "p": 598,
+              "p": 1040,
               "x": false
             },
             {
               "t": "Capítulo 31 — Quem não entra",
               "n": "31",
-              "p": 480,
+              "p": 498,
               "x": false
             },
             {
@@ -13809,7 +13809,7 @@
             {
               "t": "Capítulo 33 — O que Banner e Natasha não dizem",
               "n": "33",
-              "p": 614,
+              "p": 649,
               "x": false
             },
             {
@@ -13833,7 +13833,7 @@
             {
               "t": "Capítulo 37 — A borboleta",
               "n": "37",
-              "p": 509,
+              "p": 856,
               "x": false
             },
             {
@@ -13857,13 +13857,13 @@
             {
               "t": "Capítulo 41 — O caminhão",
               "n": "41",
-              "p": 540,
+              "p": 863,
               "x": false
             },
             {
               "t": "Capítulo 42 — O trem sem freio",
               "n": "42",
-              "p": 713,
+              "p": 1367,
               "x": false
             },
             {
@@ -13959,13 +13959,13 @@
             {
               "t": "Capítulo 58 — Uma pausa necessária",
               "n": "58",
-              "p": 597,
+              "p": 631,
               "x": false
             },
             {
               "t": "Capítulo 59 — O conselho",
               "n": "59",
-              "p": 654,
+              "p": 724,
               "x": false
             },
             {
@@ -14061,7 +14061,7 @@
             {
               "t": "Capítulo 75 — O navio que voa",
               "n": "75",
-              "p": 634,
+              "p": 642,
               "x": false
             },
             {
@@ -14341,7 +14341,7 @@
           "titulo": "Guerra Civil",
           "bytes": 305359,
           "linhas": 8279,
-          "linha_inicial": 358285,
+          "linha_inicial": 358553,
           "sha256": "0c26526cf107b0c24fad090ff2b27b82e44fc05d6bcde3296c8215891c86ff30",
           "extra": false,
           "capitulos": [
@@ -14832,7 +14832,7 @@
           "titulo": "Guerra Infinita",
           "bytes": 494136,
           "linhas": 14181,
-          "linha_inicial": 366564,
+          "linha_inicial": 366832,
           "sha256": "e01f76d6ddad81bc5cc3eed162f6cf7e4e8ecdbc67e9f4e9401dc9d93f0d2f44",
           "extra": false,
           "capitulos": [
@@ -17187,14 +17187,14 @@
     }
   ],
   "verificacao": {
-    "quando": "2026-12-23T15:45:23.013Z",
+    "quando": "2026-12-23T16:09:01.759Z",
     "por": "site/scripts/preparar.ts",
     "historias": [
       {
         "id": "cronicas-da-baluarte",
         "ok": true,
-        "bytes": 16979609,
-        "sha256": "565660c6be00b2a64fa1c692040e3370486f46315e6935eb95e84cd4214f84d6",
+        "bytes": 16991052,
+        "sha256": "315399858d19e32501651f6d660501181459563834f7f3f67a5d4bd90783b2ca",
         "partes": 38
       },
       {
