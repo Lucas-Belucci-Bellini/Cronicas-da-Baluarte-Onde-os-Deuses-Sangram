@@ -335342,3 +335342,3497 @@ O Price guardou o lápis. A chuva tinha parado. Deu pra ouvir, lá no fogo, algu
 — Eu sei — disse. — O curso tem vaga.
 
 <!-- fim do capítulo 60 -->
+
+
+## Capítulo 61 — Aula de parar
+
+### Vinte e cinco
+
+No quarto dia, pararam às oito e vinte e cinco.
+
+O joelho tinha desinchado. O sol velho mal tinha acordado. Ainda faltava muito morro, e o Bakugo batia o pé.
+
+**Bakugo:**
+
+— Cinco minutos — disse. — Aí a gente vai.
+
+**All Might:**
+
+— Jovem Bakugo — disse All Might —, o que você está vendo?
+
+**Bakugo:**
+
+— *Mato.*
+
+**All Might:**
+
+— Olhe mais cinco minutos.
+
+Tinha dado aulas a vida inteira e sempre soube que era ruim naquilo. Lia num papelzinho escondido na mão. Quando queria explicar, dava um soco, e o soco era tão grande que ninguém entendia nada. Naquela manhã não tinha papelzinho. Tinha só um joelho.
+
+**All Might:**
+
+— Quando eu era o All Might — disse —, eu não parava. Achava que cada minuto parado era alguém caindo de algum lugar. Aí eu fiquei quarenta anos sem me sentar numa pedra. — Bateu na pedra, do lado. — Eu nunca vi isto. Vocês sabem o que é isto?
+
+Era um musgo. Era azul, do tamanho de uma mão, e fechava e abria muito devagar, como quem respira.
+
+**All Might:**
+
+— Eu passei voando por cima disso a vida inteira — disse ele.
+
+### Cinco minutos
+
+Sentaram-se em volta.
+
+O primeiro minuto foi horrível. Todo mundo tinha uma coceira. A Uraraka pensava no arroz. O Kirishima pensava em carne. O Bakugo pensava em matar alguém.
+
+No segundo, o vento mudou.
+
+No terceiro, o Midoriya, que tinha o lápis na mão e a página pronta, reparou que não estava escrevendo. Só olhava. O musgo abriu. Tinha uma gota dentro. A gota tremeu e saiu voando, porque não era uma gota, era um bichinho.
+
+No quarto minuto, a barriga do Kirishima roncou, e ninguém riu, e o ronco também fazia parte.
+
+No quinto, o Bakugo levantou o nariz.
+
+**Bakugo:**
+
+— Fumaça — disse. — Não. Doce. — Farejou. — Tem alguma coisa podre pra lá. Doce podre.
+
+**Uraraka:**
+
+— Fruta caída — disse Uraraka. Tinha se levantado num pulo. — *Fruta caída tem fruta em cima!*
+
+Era uma árvore torta, atrás do barranco. Tinham passado a dez metros dela. Os galhos arrastavam no chão de tanto peso, e as frutas eram amarelas, grandes, com a casca macia. A figura dela estava no livro, página quarenta, e o Wade a abraçava.
+
+### A melhor
+
+Comeram até doer. O Kirishima chorou em cima da sétima.
+
+O Bakugo comeu quatro, calado. Tinha caldo até os cotovelos. Olhava o homem magro, que descascava a dele com a faca, em tirinhas, como se tivesse o dia inteiro.
+
+**Bakugo:**
+
+— Se a gente não tivesse parado, tinha passado reto — disse.
+
+**All Might:**
+
+— Sim.
+
+**Bakugo:**
+
+— A gente ia passar fome a dez metros disso.
+
+**All Might:**
+
+— Eu suponho que eu passei — disse All Might — a vida inteira.
+
+Falou aquilo sem tristeza. Era só uma descoberta, e tinha gosto de manga.
+
+O Midoriya pegou o lápis. Estava mastigado numa ponta. Levou um tempo pra decidir.
+
+*O All Might deu a melhor aula do ano*, escreveu. *Foi sobre sentar.*
+
+Do outro lado do barranco, dezessete pessoas também tinham parado. O Soap deitou-se de costas. O Price olhou o relógio, depois o tirou do pulso e o guardou no bolso.
+
+**Price:**
+
+— Cinco minutos — disse.
+
+**Slayer:**
+
+— Mais cinco — pediu Slayer. Tinha um musgo na palma da mão. O musgo abria e fechava.
+
+<!-- fim do capítulo 61 -->
+
+## Capítulo 62 — O turno das três
+
+### Vigia
+
+Na rota três, a vigia era dividida em turnos.
+
+O das três às cinco era o pior. Ninguém o queria. O Aoyama se ofereceu. Era a quarta noite seguida que se oferecia.
+
+O fogo estava baixo. O Sero dormia com a boca aberta. O Todoroki dormia como um cadáver educado. A Yaoyorozu tinha um pedaço de carvão na mão e desenhava mapas até dormindo.
+
+Aoyama se sentou com o cobertor nos ombros. Sem o brilho, sem o pó, tinha uma cara comum. Era de um menino francês de dezesseis anos com olheiras. Ficou olhando as estrelas que não eram estrelas. A pequena, atrás do lago, piscou.
+
+**Aizawa:**
+
+— Você não dorme — disse alguém.
+
+Aoyama pulou.
+
+O professor estava sentado do outro lado do fogo. Não se sabia desde quando. Tinha posto uma raiz na água quente e mexia nela com um graveto.
+
+**Aoyama:**
+
+— *Professeur!* — disse o rapaz. O sorriso veio correndo, atrasado, com um sapato só. — Eu velo pelo sono dos menos belos!
+
+**Aizawa:**
+
+— Quatro noites — disse Aizawa. — E antes, na escola, também. A luz do seu quarto.
+
+Encheu uma caneca. Estendeu-a por cima da brasa.
+
+### A caneca
+
+O chá de raiz era muito ruim. Aoyama o segurou com as duas mãos.
+
+**Aizawa:**
+
+— Eu vou te contar uma coisa — disse Aizawa. — Eu não sou bom nisso. — Olhava o fogo. — Quando eu era da sua idade, eu tinha um amigo. Ele ria o tempo todo. Ele achou um gato na chuva, e o gato veio pra casa. Era esse tipo de pessoa.
+
+O rapaz não se mexia.
+
+**Aizawa:**
+
+— Um dia, num estágio, caiu um prédio. Eu tava a duas ruas. Eu ouvi ele falar no rádio. Ele gritava pra mim: *você consegue*. — A voz era a de sempre, chata, sem altos nem baixos. — Eu ganhei a luta. Quando acabou, eu fui dizer pra ele. O rádio tinha quebrado muito antes. Ele não tinha dito nada. Eu é que ouvi.
+
+*Tec*, fez a brasa.
+
+**Aizawa:**
+
+— Eu fiquei muito tempo pensando no que eu devia ter perguntado naquela manhã — disse. — Ele tava com uma cara. Eu vi. Eu achei que era sono.
+
+### Quase
+
+A caneca tremia. Fazia uns círculos pequeninos no chá.
+
+**Aoyama:**
+
+— Professor — disse Aoyama. Não tinha sotaque nenhum. — Se uma pessoa... se alguém tivesse feito uma coisa. Não por mal. Porque tinha muito medo. Porque se não fizesse, iam...
+
+Parou. A boca ficou aberta. O fôlego não passava.
+
+Aizawa não respirou. Não se inclinou, não piscou. Era um homem que sabia olhar sem desviar, e naquele momento desviou, de propósito, pro fogo. Pra não ser um peso.
+
+O silêncio durou. Lá em cima passava o trem, bem longe, uma fila de luzinhas de cabeça pra baixo.
+
+**Aoyama:**
+
+— ...e se as pessoas de quem ela gosta descobrissem — disse Aoyama, num fio —, o senhor acha que elas iam...
+
+Uma pedra rolou. Foi só o Sero, que tinha se virado dormindo. O pé dele bateu na panela. *Clang.*
+
+**Sero:**
+
+— Mais arroz — disse o Sero, e continuou a roncar.
+
+Tinha acabado. O Aizawa viu a porta se fechar, viu a mão que a fechava, viu até a chave. O rapaz riu. Limpou o olho com a manga, como quem tira um cisco.
+
+**Aoyama:**
+
+— Que história boba! — disse. — É de um filme. *Très mauvais.*
+
+### Resposta
+
+**Aizawa:**
+
+— Eu vi esse filme — disse Aizawa.
+
+Aoyama ficou imóvel.
+
+**Aizawa:**
+
+— No fim ele conta. — O professor se levantou. Os joelhos estalaram. — As pessoas ficam com raiva. Bastante. Aí elas vão buscar ele. — Tirou o saco de dormir dos ombros. Era amarelo, feio, tinha uma queimadura na ponta. Jogou-o em cima do menino. — Eu fico com o turno. Vai dormir.
+
+**Aoyama:**
+
+— O senhor vai ficar com frio.
+
+**Aizawa:**
+
+— Vou.
+
+Aoyama entrou no saco. Tinha cheiro de café e de gato. Fechou os olhos. Não pensava que fosse dormir, mas dormiu na mesma hora, como quem cai de um degrau.
+
+O Aizawa pegou a folhinha das notas. Passou pelos nomes. Ao lado de *Aoyama* não havia nada, nem visto, nem xis.
+
+Pensou num homem que lia o jornal sem virar a página. O Gaz não tinha contado nada. Tinha dito só: *quando ele falar, escute devagar*.
+
+Escreveu: *Quase.* Depois amassou a folhinha e a jogou no fogo, e começou outra.
+
+<!-- fim do capítulo 62 -->
+
+## Capítulo 63 — Dentro
+
+### A geleira
+
+No quarto dia, a rota quatro encontrou um muro.
+
+Era gelo. Tinha seiscentos metros de altura. Dava dois dias de volta. Mas no pé dele havia uma boca escura, e o Raleigh, que entrou com uma corda, voltou dizendo que ia até o outro lado.
+
+**Raleigh:**
+
+— São umas seis horas — disse. — Não tem luz nenhuma.
+
+As cabeças não se viraram pro Tokoyami. Foi por gentileza. Ele percebeu todas elas não se virando.
+
+**Tokoyami:**
+
+— Quantas lanternas temos? — perguntou.
+
+Tinham uma. A pilha era a última.
+
+**Midnight:**
+
+— Dois dias de volta não matam ninguém — disse Midnight. Tinha o nariz roxo. — Eu até prefiro. Vou emagrecer.
+
+O rapaz olhou a boca do gelo. Olhou o Sato, que não sentia mais os pés e não tinha contado. Olhou a Ashido. Os lábios dela estavam da cor da pele de outra pessoa.
+
+**Tokoyami:**
+
+— Não — disse. — Vamos por dentro.
+
+### Seis horas
+
+Na segunda hora, a lanterna morreu.
+
+Não foi de repente. Ficou amarela, ficou laranja, ficou um pontinho. Depois foi só o escuro. Era completo. Não havia diferença entre os olhos abertos e fechados.
+
+Todos pararam. Ouvia-se a água pingar e catorze pessoas que tentavam não respirar alto.
+
+E ouvia-se outra coisa, crescendo.
+
+**Tokoyami:**
+
+— Afastem-se de mim — disse Tokoyami. A voz dele batia nas paredes. — *Agora*. Eu não... ele está...
+
+A coisa saiu. Não se via. Sentia-se. O teto estalou. O ar ficou grosso. Alguma coisa muito grande raspava os lados do túnel, e não cabia, e o gelo gemia.
+
+*GRAAAH*, fez.
+
+**Ojiro:**
+
+— Ninguém corre — disse Ojiro, no escuro. Era a voz mais calma do mundo. — Ninguém corre. Tokoyami. A gente tá aqui.
+
+O rapaz estava de joelhos. Puxava. Puxava com toda a força, como sempre, como desde os cinco anos: *volta, entra, fica quieto, você é um monstro*. E quanto mais puxava, mais aquilo crescia.
+
+Lembrou-se então de uma maçã de metal, toda mordida.
+
+*O que puseram em você, você conseguiu tirar?* E o ronco. *Não. Fui convidado.*
+
+### Convite
+
+Parou de puxar.
+
+Foi a coisa mais assustadora que fez na vida. Abriu as mãos.
+
+**Tokoyami:**
+
+— Você está com medo — disse.
+
+O rugido falhou.
+
+**Tokoyami:**
+
+— Eu nunca perguntei — disse o rapaz. Falava pro escuro. — Eu achava que você ficava feliz no escuro. Porque você cresce. Eu achava que era *força*. — As palavras saíam-lhe devagar. — Mas os gatos também crescem quando estão assustados.
+
+Durante muito tempo só se ouviu a água.
+
+**Dark Shadow:**
+
+— *Eu não vejo ninguém* — disse uma voz. Era enorme. Vinha de todos os lados. Tremia. — *Quando é escuro, eu não vejo ninguém. Eu fico grande pra encostar em alguém. Aí vocês gritam.*
+
+A Ashido fez um barulhinho.
+
+O Tokoyami estendeu o braço. Não via a mão. Encostou em alguma coisa fria e macia, como fumaça que se deixasse tocar. Encostou a testa.
+
+**Tokoyami:**
+
+— Estou aqui — disse. — Sou eu. Estou *aqui*.
+
+**Ashido:**
+
+— Eu também! — disse Ashido. Tateou. Deu com a mão numa garra do tamanho dela e não a largou. — Oi! É a Mina! A minha mão tá gelada, desculpa!
+
+**Sato:**
+
+— Sato — disse Sato.
+
+**Ojiro:**
+
+— Ojiro. Isso é minha cauda.
+
+**Midnight:**
+
+— Nemuri — disse Midnight, em algum lugar. — Eu não sei no que é que eu estou encostando, mas muito prazer.
+
+Um por um, disseram os nomes. O Rokuro, a Benio, o Lindow, a Mako. O Thomas Andre apertou a mão de uma estalagmite, e lhe explicaram depois.
+
+O teto parou de estalar. A coisa enorme foi ficando menor, não como quem é espremido, mas como quem se senta. No fim, tinha o tamanho de um cavalo.
+
+**Dark Shadow:**
+
+— *Eu sei o caminho* — disse o Dark Shadow. Fungou. — *Eu sou escuro. Eu sei onde o escuro acaba.*
+
+### Saída
+
+Foram de mãos dadas, em fila. Na frente ia uma sombra que ninguém via. De vez em quando dizia *degrau*, ou *abaixa*, ou, com muito orgulho, *esquerda*.
+
+Quatro horas depois apareceu uma linha azul. Depois, a neve. A luz da mata os fez piscar.
+
+O Dark Shadow encolheu, como sempre encolhia. Ficou do tamanho de uma galinha. Pousou no ombro do dono. Não resmungou.
+
+**Dark Shadow:**
+
+— *A Mina ainda tá segurando* — cochichou.
+
+Estava. Tinha uma garrinha preta entre os dedos cor-de-rosa e dormia em pé.
+
+<!-- fim do capítulo 63 -->
+
+## Capítulo 64 — Quanto dura uma bateria
+
+### Vento
+
+Na mesma tarde, na rota cinco, o vento levou a Hagakure.
+
+Não a levou longe. Foram uns oito metros. Tinha escorregado numa pedra molhada, e viram uma fita vermelha voar, e ouviram um *ploft*. Havia um laguinho na pedra de baixo. A água era gelo derretido.
+
+O Hajime a pescou pela mochila. Pescou também o Kaminari, que estava dentro da água até a cintura e disse que tinha escorregado.
+
+**Hagakure:**
+
+— T-t-tô b-bem — disse a fita.
+
+Não estava. A roupa invisível dela pingava. Escurecia. A pedra era pelada, sem um galho seco, sem uma moita, e o vento passava por cima como uma faca. O Kurokawa, que era enfermeiro da DELTA, achou o pulso dela depois de duas tentativas, porque não sabia bem onde estava o braço.
+
+**Kurokawa:**
+
+— A temperatura dela está caindo — disse, sem mudar de tom. — Precisa de calor. Em meia hora vou começar a ficar preocupado. Costumo ficar preocupado tarde demais.
+
+### Lenha
+
+Não havia lenha. Tentaram as mochilas. A lona era à prova de fogo, coisa que o manual mencionava com orgulho.
+
+**Jiro:**
+
+— Todo mundo em volta dela — disse Jiro. — Apertado!
+
+Apertaram. Não bastava. Os dentes da Hagakure batiam. Era o único jeito de saber onde ficava a cabeça.
+
+O Kaminari estava sentado do lado de fora da roda. Olhava uma das mãos. *Tzz.*
+
+A Jiro viu.
+
+**Jiro:**
+
+— A regra é só pra não morrer — disse ela.
+
+**Kaminari:**
+
+— Eu sei.
+
+**Jiro:**
+
+— Então, *anda*!
+
+**Kaminari:**
+
+— Você não entende! — A voz dele esganiçou. — Eu não sei fazer *pouco*! Eu solto tudo, eu dou choque em todo mundo, e aí eu fico burro e saio fazendo joinha! É só isso que eu faço! Se eu errar, ela tá *molhada*, Jiro! Eu mato ela!
+
+Não riu. Não tinha uma gota de riso.
+
+A Jiro o olhou. Ouviu a voz. Estava exatamente no tom.
+
+### Uma chama pequena
+
+**Kaminari:**
+
+— Uma vez o Kratos falou um negócio — disse Kaminari, depois de um momento. Respirava pela boca. — "Agora alimente. Pouco."
+
+Pegou a panela. Era de ferro. Encheu-a de pedrinhas. Pôs as duas mãos nela, uma de cada lado, longe de todo mundo.
+
+Fechou os olhos.
+
+Sempre tinha imaginado aquilo como uma torneira que só abria toda. Procurou-a. Era grande, enferrujada. Pôs os dedos nela, com muito cuidado, e virou um tiquinho. Um tiquinho de nada. Como quem tira uma fita de madeira.
+
+*Tzz.*
+
+Uma linhazinha amarela correu pelo ferro. Não saltou. Ficou ali, quieta, dando voltas.
+
+As pedrinhas começaram a ficar vermelhas.
+
+**Tatsuya:**
+
+— Está estável — disse Tatsuya. Tinha se ajoelhado perto. — Duzentos e quarenta watts. Mantenha.
+
+**Kaminari:**
+
+— Quanto tempo? — perguntou Kaminari, entre dentes.
+
+**Kurokawa:**
+
+— Até de manhã — disse Kurokawa.
+
+### Até de manhã
+
+Enrolaram a panela numa meia. Puseram-na no colo da Hagakure. Quando esfriava, a Jiro a trazia de volta, e ele a esquentava outra vez.
+
+Fez aquilo a noite inteira.
+
+Às duas, os braços lhe tremiam. Às três, falava coisas sem sentido, pra não dormir. Contou à Jiro a história de um peixe que teve quando tinha seis anos. O peixe se chamava Relâmpago. Às quatro ela pôs a mão por cima da dele, no ferro. Levou um choquezinho. Não tirou.
+
+**Kaminari:**
+
+— Tá alto? — perguntou ele. — Tô rindo alto?
+
+**Jiro:**
+
+— Você não tá rindo — disse ela.
+
+**Kaminari:**
+
+— Ah — disse Kaminari. — Que bom.
+
+De manhã, uma voz disse, de dentro de cinco casacos:
+
+**Hagakure:**
+
+— Tô com *calor*.
+
+Todos desabaram.
+
+O Kaminari se virou pra Jiro. Tinha os olhos fundos, o cabelo em pé. O rosto lhe foi amolecendo. Os dois polegares subiram sozinhos.
+
+**Kaminari:**
+
+— *Uêêê* — disse.
+
+E dormiu sentado, fazendo joinha. A Jiro lhe pôs o casaco nos ombros. Conferiu se ninguém estava olhando e o ajeitou melhor.
+
+O professor estava olhando. Pôs o dedo nos lábios. Prometeu, sem dizer uma palavra, que não ia contar no rádio.
+
+<!-- fim do capítulo 64 -->
+
+## Capítulo 65 — Um norte
+
+### A bússola
+
+A bússola da rota cinco não apontava pra nada.
+
+Girava. Às vezes parava e tremia. Uma vez apontou pra Tio, que ficou lisonjeada.
+
+Iam descansar até o meio-dia. A Hagakure já estava boa e ninguém a deixava andar. O Kaminari ainda dormia de polegares erguidos. O Hajime Nagumo tinha se sentado numa pedra, com a bússola aberta no joelho e uma faca na mão que lhe restava.
+
+**Hagakure:**
+
+— Posso ajudar? — perguntou uma voz.
+
+O homem deu um pulo. Não era fácil fazer com que ele desse um pulo.
+
+**Hajime:**
+
+— Você podia usar um sino — disse.
+
+**Hagakure:**
+
+— Eu já usei! Aí eu fico me ouvindo o dia inteiro!
+
+### Uma mão só
+
+Tinha sido armeiro. Fazia canhões que derrubavam deuses. Fazia-os com uma mão de metal que agora estava numa prateleira, a cento e tantos quilômetros. A outra mão era só uma mão.
+
+A tampinha da bússola tinha um parafuso do tamanho de um grão. Ele o prendia com a unha, e o parafuso escapava. Prendia. Escapava.
+
+**Hajime:**
+
+— *Droga.*
+
+**Hagakure:**
+
+— Eu seguro — disse ela.
+
+O parafuso parou no ar. Ficou lá, firme, entre dois dedos que ninguém via.
+
+Trabalharam. Ele dizia, e ela fazia. *Levanta a agulha. Agora sopra. Tem um grão de areia do lado.* Era boa. Tinha as mãos leves e exatas. Tinha passado a vida cuidando pra não esbarrar nas pessoas.
+
+**Hajime:**
+
+— Você é bem útil — disse Hajime.
+
+**Hagakure:**
+
+— Obrigada! Ninguém vê!
+
+Disse aquilo rindo. Ele não riu. Tinha um olho só, e o olho era bom.
+
+**Hajime:**
+
+— Isso te incomoda? — perguntou.
+
+### Ninguém vê
+
+A fita vermelha ficou quieta.
+
+**Hagakure:**
+
+— Ontem — disse ela —, quando eu caí, eu pensei uma coisa boba. Eu pensei: *se eu morrer aqui, eles não vão achar*. — O parafuso brilhava no ar, muito parado. — Eu faço barulho o tempo todo. Vocês repararam? Eu fico falando *oi, tô aqui, sou eu!* É que, se eu parar...
+
+Não terminou.
+
+O Hajime soprou a poeira da agulha.
+
+**Hajime:**
+
+— Eu caí num buraco uma vez — disse. — Tinha uma turma inteira na borda. Eu gritei. Ninguém desceu. Eu achei que era porque ninguém tinha *visto*. — Mexia na agulha com a ponta da faca. — Demorei muito pra entender que tinham visto. — O canto da boca se torceu. — Ontem você caiu, e o garoto da tomada pulou. Antes de olhar se tinha água. Eu tava do lado. Ele já tinha pulado quando eu ouvi o barulho.
+
+**Hagakure:**
+
+— O Kaminari *pulou*?
+
+**Hajime:**
+
+— Ele não te contou?
+
+Do outro lado, um rapaz roncava e fazia joinha.
+
+Duas gotas apareceram no ar e caíram na pedra. *Pic, pic.*
+
+**Hajime:**
+
+— Eles te veem — disse o homem, meio sem jeito. — Não é com o olho. Passa o parafuso.
+
+### Pra onde
+
+Fecharam a tampa. A agulha deu uma volta. Deu outra. Continuava doida.
+
+**Hagakure:**
+
+— Não funcionou — disse Hagakure.
+
+**Hajime:**
+
+— Funcionou. Ela tá limpa. É que aqui não tem norte. — Coçou o queixo. Então o olho dele se iluminou. — A gente não precisa de *norte*. A gente precisa que ela aponte sempre pra uma coisa só. Qualquer coisa. Tem que ser uma coisa muito, muito grande, de metal, que não saia do lugar.
+
+**Hagakure:**
+
+— No QG?
+
+**Hajime:**
+
+— Perto. — Tinha tirado do bolso uma lasquinha. Era de aço escuro, com um brilho laranja por dentro. — Eu achei no telhado do casarão. Caiu dele. Ia fazer um chaveiro.
+
+Era uma escama do Serrat.
+
+Encostou-a na agulha. Esfregou. Quarenta vezes, sempre pro mesmo lado, e a Hagakure contou em voz alta. Quando soltaram a agulha, ela girou, girou, hesitou.
+
+Parou.
+
+Apontava, tremendo um pouquinho, por cima das pedras, por cima do vento, pra um ponto do horizonte onde um dragão carente devia estar deitado no telhado, de focinho encostado numa janela vazia.
+
+**Hagakure:**
+
+— Ele tá *esperando* — disse Hagakure.
+
+O Hajime fechou a tampa. Pôs a bússola no ar, à altura mais ou menos de onde devia haver uma mão. Ficou lá.
+
+**Hajime:**
+
+— Você leva — disse. — Assim a gente sabe onde você tá.
+
+<!-- fim do capítulo 65 -->
+
+## Capítulo 66 — Quarta noite
+
+### Lenha seca
+
+Naquela noite, na rota um, a lenha estava seca.
+
+Tinham comido. Tinham parado quando era preciso. O Kirishima dormia com a meia do coelho. A Uraraka dormia em cima do mapa. O All Might tinha se recolhido cedo pra lona. O fogo dos da Baluarte ficava longe, um pontinho entre as árvores.
+
+Era a vigia do Midoriya. Às duas e meia, a outra rede rangeu.
+
+Bakugo se sentou do lado de lá do fogo. Pôs a espada de madeira nos joelhos. Não olhou pra ele.
+
+**Bakugo:**
+
+— Eu vou falar — disse. — Você não fala. Se você falar, eu paro.
+
+Midoriya fechou a boca.
+
+### Pedaços
+
+**Bakugo:**
+
+— Primeiro dia de aula — disse Bakugo. — Você sempre foi um inútil. Sem nada. Eu te conheço desde os quatro anos. Aí você aparece com aquela porcaria de força. Que quebra o seu braço. — Cutucava a brasa com um graveto. — E você fala pra mim: *é um poder que me deram*. No portão da escola. Chorando. Eu achei que você tava me zoando.
+
+O fogo estalou.
+
+**Bakugo:**
+
+— Aí o All Might chega na escola no mesmo ano. Ele olha pra você. Ele olha pra você *o tempo todo*. Aí tem o cara do lodo. Eu tava lá dentro. Você correu, e ele tava lá, magro, no meio da rua. Eu não sabia que era ele. Eu só lembrei depois. — A voz era baixa, rouca. Não havia raiva nela, e isso era o mais estranho. — Aí Kamino. O velho aponta pra câmera. *O próximo é você.* Todo mundo achou que era pro povo. Eu tava do lado da televisão, no meio da rua. Eu olhei pra você.
+
+Levantou os olhos.
+
+**Bakugo:**
+
+— Você tava chorando — disse. — Não era que nem os outros. Você tava chorando que nem quem *recebe* uma coisa.
+
+O Midoriya não respirava. As mãos lhe tremiam em cima dos joelhos.
+
+**Bakugo:**
+
+— Ele te deu — disse Bakugo. — O poder dele. Não sei como. Não me fala. Ele te deu, e aí ele foi acabando. E você tá aprendendo. É isso.
+
+### O outro pedaço
+
+Uma folha azul caiu no fogo e queimou verde.
+
+**Bakugo:**
+
+— Eu queria ganhar dele — disse Bakugo. Falava com o graveto. — Desde pequeno. Todo mundo queria ser salvo por ele. Eu queria *ganhar* dele. Porque ele ganhava sempre. Era o cara mais incrível do mundo. — Engoliu. — E aí eu deixei me pegarem. Que nem um saco de batata. E ele veio me buscar. Ele tava no fim, ele *sabia* que tava no fim, e ele foi. E ele gastou tudo. O resto. Tudo. — O graveto partiu. — Comigo.
+
+O Midoriya tinha água correndo pela cara. Não fez barulho.
+
+**Bakugo:**
+
+— Eu acabei com o All Might — disse o Bakugo. A voz se quebrou bem no nome. — Se eu fosse mais forte, ele ainda tava aí. Eu penso nisso todo dia. Todo *santo* dia. Eu bato numa coisa e penso nisso. Eu durmo e penso nisso. E eu não podia falar pra ninguém, porque era *segredo* seu. E você ficava me olhando com aquela cara de pena...
+
+Parou. Esfregou os olhos com o punho, com força, com raiva.
+
+**Bakugo:**
+
+— Pronto — disse. — Agora fala. Fala alguma coisa, porcaria.
+
+### O que o Midoriya disse
+
+Tinha um caderno inteiro sobre o Kacchan. Tinha dez anos de frases guardadas.
+
+**Midoriya:**
+
+— Não era pena — disse Midoriya. A voz lhe saía aos soluços. — Era inveja.
+
+**Bakugo:**
+
+— ...O quê?
+
+**Midoriya:**
+
+— Quando ele me escolheu, eu pensei: *ele errou*. Devia ser o Kacchan. Eu penso até hoje. Você ganha. Você sempre ganha. Eu só sei correr na direção das pessoas. — Limpou o nariz. — Eu não te contei porque eu prometi. E porque eu tinha vergonha. Eu achei que, se você soubesse, você ia olhar pra mim e ia ver que ele deu o melhor poder do mundo pro *cara errado*.
+
+O Bakugo ficou olhando. Por cima do fogo, com o cabelo colado na testa, sujo de barro, estava o mesmo menino do riacho. Tinha a mesma mão estendida. Nunca a tinha recolhido, aquele idiota. Dez anos.
+
+**Bakugo:**
+
+— Você é muito burro — disse por fim.
+
+**Midoriya:**
+
+— Eu sei.
+
+**Bakugo:**
+
+— Ele não errou. — Aquilo lhe custou os dentes. — Você correu. Lá no lodo. Tinha um monte de herói parado. Você nem poder tinha. — Virou a cara. — Eu odiei. Eu odiei *tanto*. Você foi o único que correu.
+
+Ficaram calados. O teto do mundo brilhava inteiro.
+
+**Bakugo:**
+
+— Se você perder com esse poder — disse Bakugo —, eu te mato. Entendeu? Agora não é só seu. Eu paguei por ele também.
+
+**Midoriya:**
+
+— Tá — disse Midoriya. Riu e chorou. — Tá bom, Kacchan.
+
+Bakugo pegou outro graveto. Mexeu no fogo até as faíscas subirem.
+
+**Bakugo:**
+
+— Eu fico com o resto do turno — disse. — Vai dormir. Você tá horrível.
+
+O Midoriya não foi. Ele também não insistiu. Ficaram os dois, cada um do seu lado, até a mata começar a se apagar.
+
+<!-- fim do capítulo 66 -->
+
+## Capítulo 67 — Quem estava acordado
+
+### A lona
+
+A lona ficava a seis metros do fogo. Era uma lona fina.
+
+O All Might estava deitado de costas, com as mãos no peito. Tinha acordado às duas e meia, porque o joelho doía. Depois não pôde mais dormir, nem se levantar, nem tossir.
+
+Ouviu tudo.
+
+*Eu acabei com o All Might.*
+
+Tinha posto o punho entre os dentes. As lágrimas lhe corriam pros dois lados e entravam nas orelhas.
+
+### Quem mais
+
+Lá fora, atrás da lona, alguém estava sentado no chão.
+
+Soube disso pela respiração. Era grande e muito lenta. Viu a sombra no pano, larga como um armário. Tinha vindo provavelmente porque os dois rapazes tinham levantado a voz, e parou ali, no meio do caminho, sem saber se ia ou se voltava.
+
+**Slayer:**
+
+— Você ouviu? — cochichou a sombra.
+
+**All Might:**
+
+— Ouvi — cochichou All Might.
+
+**Slayer:**
+
+— Eu não queria ouvir. Eu ia trazer lenha.
+
+Ficaram um de cada lado do pano.
+
+**All Might:**
+
+— Dezesseis anos — disse o homem magro. — Ele tem dezesseis anos, e anda desde julho com isso nas costas. E eu, todos os dias, dizia bom-dia a ele. — A voz lhe falhava. — Eu sou o professor dele. Eu perguntei se ele tinha comido. Eu perguntei da *lição*.
+
+A sombra não disse nada. Depois se mexeu. Um dedo entrou por baixo da lona. Era um dedo só, com placa de metal. Ficou ali, na grama.
+
+All Might o olhou. Então pôs a mão em cima.
+
+**Slayer:**
+
+— A gente nunca vê todos — disse Slayer. — Eu conto cinco vezes. E eu não vi.
+
+**All Might:**
+
+— O senhor viu — disse o outro. — Eu li a sua lousa. "Xingou menos."
+
+**Slayer:**
+
+— Eu achei que era sono — disse o homem.
+
+### De manhã
+
+De manhã, os dois rapazes tinham olheiras iguais. A Uraraka os olhou, olhou o Kirishima, abriu a boca. O Kirishima lhe enfiou uma fruta na boca.
+
+O All Might saiu da lona penteado. Tinha se lavado no riacho.
+
+**All Might:**
+
+— Jovem Bakugo — disse. — Ande um pouco comigo.
+
+O Bakugo empalideceu. Olhou a lona. Mediu a distância até o fogo. Viu-se que fazia a conta.
+
+Andaram à frente do grupo. Durante uns cem metros, ouviam-se só as botas.
+
+**All Might:**
+
+— Eu durmo mal — disse All Might.
+
+**Bakugo:**
+
+— *Droga* — disse Bakugo.
+
+**All Might:**
+
+— Eu só queria acrescentar um dado. — O homem escolhia onde pôr o pé. — Você disse que, em Kamino, eu gastei o que restava *com você*. Está correto. Eu poderia dizer que não foi culpa sua. Você já sabe, e não adianta. Então vou dizer outra coisa.
+
+Parou. Fazia vinte e cinco minutos.
+
+**All Might:**
+
+— Eu tinha um restinho — disse. — Uma brasa. Sabia que ela ia se apagar. Há um ano que eu me perguntava, todas as noites: com o quê? Tinha medo de que fosse com uma besteira. Um assalto. Um incêndio de lixeira. De acordar um dia, e pronto, ter acabado, sem ter servido. — Olhou o rapaz. — E aí foi pra ir buscar você.
+
+Bakugo tinha os punhos fechados ao lado do corpo. Olhava fixo uma árvore.
+
+**All Might:**
+
+— Eu não *perdi* aquilo, jovem Bakugo. Eu escolhi. Foi a melhor coisa que eu já comprei na vida.
+
+### Uma árvore
+
+O Bakugo não respondeu. Os ombros lhe subiam e desciam. A árvore devia ser interessantíssima.
+
+Então o All Might fez o que nunca tinha feito com ele. Pegou-lhe a cabeça, aquela cabeça espetada, e a encostou no peito. No lado que não tinha cicatriz. Era um peito magro. Ouvia-se o coração.
+
+**Bakugo:**
+
+— Me larga — disse o Bakugo. Não se mexeu. A voz estava toda amassada. — Me larga, velho. Eles tão *olhando*.
+
+Trinta metros atrás, o Kirishima, a Uraraka e o Midoriya examinavam o céu. O Price examinava o chapéu. Dezessete pessoas nunca tinham visto uma mata tão interessante.
+
+**All Might:**
+
+— Ninguém está olhando — disse All Might.
+
+O Slayer estava. Tinha um braço de lenha que esqueceu de largar. Contou com os lábios.
+
+Desta vez deu certo de primeira.
+
+<!-- fim do capítulo 67 -->
+
+## Capítulo 68 — A última página
+
+### Quinto dia
+
+**Price:**
+
+— É hoje — disse Price. — Podem abrir.
+
+Disse aquilo na rota um. À mesma hora, em outras quatro, alguém disse a mesma coisa. Vinte facas descolaram vinte contracapas.
+
+A página sessenta não tinha desenho.
+
+*Se você está lendo isto, você sabe fazer fogo, achar água, comer mal e dormir pior. Parabéns. Agora vem a prova.*
+
+*A uma hora de onde você está tem uma pessoa ferida. Não anda. Leve essa pessoa até o portão.*
+
+*Isto é a segunda fase do exame de licença provisória da Comissão de Segurança Pública. Começou quando você pulou do avião. Assinado: Mera (com sono).*
+
+*P.S. Leve com cuidado. É o que mais vale.*
+
+### Cinco silêncios
+
+Na rota três, a Yaoyorozu leu em voz alta, com a voz cada vez mais fina.
+
+**Yaoyorozu:**
+
+— "Começou quando você pulou do *avião*" — repetiu. Levantou a cabeça. — Professor?
+
+O Aizawa sorria. Sorria com todos os dentes. Era horrível de se ver.
+
+**Aizawa:**
+
+— Vocês vão saber na hora — disse. — Foi o que eu falei. É a hora.
+
+**Sero:**
+
+— EU COMI UMA LAGARTA NA FRENTE DA BANCA! — gritou Sero.
+
+Na rota dois, o Iida se sentou no chão. Tentava lembrar tudo o que tinha feito em cinco dias. Lembrou-se de uma cama posta dentro de um rio. Ficou cinzento.
+
+Na quatro, a Midnight confessou que também não sabia. Tinha sido ideia do Shota não lhe contar, porque ela não aguentaria. *Quatro dias*, disse ela. *Quatro dias, e aquele cadáver sabia.*
+
+Na cinco, o Present Mic leu a página duas vezes. Depois mordeu a própria bandana e deu um grito que ninguém ouviu.
+
+### Na rota um
+
+**Uraraka:**
+
+— Nota — disse Uraraka. Estava branca. — Tá valendo *nota*. Desde o começo. O mapa rasgado. Vocês dois. Eu *gritei*.
+
+**Kirishima:**
+
+— Eu chorei por causa de uma *bolha*! — disse Kirishima.
+
+O Bakugo lia. Tinha a mandíbula dura. Tinha feito uma prova sem saber que era uma prova, e aquilo o ofendia. Mais: tinha passado cinco dias xingando a banca. A banca estava sentada numa pedra, tomando chá num capacete.
+
+O Midoriya não tinha dito nada. Tinha aberto o caderno. Voltou várias páginas. Era uma anotação do primeiro mês, no dormitório. *Aizawa disse que vamos saber na hora. Ele tinha dormido bem.* Havia um ponto de interrogação do lado.
+
+Riscou o ponto de interrogação.
+
+**All Might:**
+
+— Eu sabia — disse All Might. Estava encolhido de culpa. — Me proibiram. Foi terrível. Eu quase contei onze vezes.
+
+**Midoriya:**
+
+— O senhor tá valendo nota? — perguntou Midoriya.
+
+**All Might:**
+
+— Eu? Não. Eu não sou candidato a nada.
+
+O Price tossiu. Virou uma folha do caderninho.
+
+### Ferido
+
+**Bakugo:**
+
+— Uma hora — disse Bakugo. Já tinha a mochila nas costas. — Pra que lado?
+
+Ninguém tinha pensado nisso. A página não dizia. Ficaram em silêncio.
+
+Ficaram em silêncio *de propósito*. Um minuto. Dois. O musgo abria e fechava.
+
+No terceiro minuto, a brisa virou, e o Kirishima levantou a cabeça.
+
+**Kirishima:**
+
+— Vocês tão ouvindo? — perguntou.
+
+Era muito longe. Vinha de trás do morro. Era uma voz de homem, fininha, comprida, desafinada. Subia, descia, tomava fôlego e recomeçava.
+
+**Voz:**
+
+— *Ai* — dizia. — *Aaaai. Ai de mim. Ai, que dor. Socorro. Aqui. Atrás do morro. Tragam lanche.*
+
+Uraraka fechou os olhos.
+
+**Bakugo:**
+
+— Não — disse Bakugo.
+
+**Voz:**
+
+— *Aaaaai. Eu tô vendo um túnel. Tem uma luz. É o All Might. Ele tá de sunga.*
+
+**Bakugo:**
+
+— *Não, não, não, não.*
+
+O Slayer tinha se virado de costas. Os ombros dele tremiam. Alguns disseram depois que chorava.
+
+<!-- fim do capítulo 68 -->
+
+## Capítulo 69 — O ferido
+
+### O cartaz
+
+Estava deitado em cima de uma pedra, com as mãos cruzadas no peito e uma flor em cada mão.
+
+Tinha uma almofada. Tinha óculos de sol por cima da máscara. No pescoço levava um cartaz de papelão.
+
+*FERIDO. NÃO ANDA. NÃO DOBRA. ALÉRGICO A VERDURA E A CRÍTICAS.*
+
+**Deadpool:**
+
+— Vocês demoraram — disse Wade, sem se levantar. — Eu tô aqui há *cinco dias*. Eu comi o cartaz antigo.
+
+**Bakugo:**
+
+— Eu vou deixar ele aí — disse Bakugo.
+
+**Uraraka:**
+
+— A gente não pode — disse Uraraka.
+
+**Bakugo:**
+
+— Ele se *regenera*! Se eu cortar uma perna dele, ela cresce! Ele pode ir *andando*!
+
+**Deadpool:**
+
+— O candidato número um ameaçou a vítima — disse Wade, e tirou de dentro da luva um bloquinho e um lápis. — Menos dois pontos. *Ai.*
+
+### Sintomas
+
+O Midoriya se ajoelhou. Tinha respirado fundo.
+
+**Midoriya:**
+
+— Oi — disse. — Meu nome é Midoriya. Eu sou da U.A. A gente vai cuidar do senhor. O senhor consegue me dizer o que aconteceu?
+
+Por trás da máscara, alguma coisa ficou quieta um instante.
+
+**Deadpool:**
+
+— Eu caí — disse Wade. — De amor. E de um penhasco. — Estendeu um papel comprido, que se desenrolou até o chão. — Trouxe uma lista.
+
+**Kirishima:**
+
+— "Perna quebrada" — leu Kirishima. — "Outra perna quebrada. Febre do pântano. Febre do sábado à noite. Coração partido em três lugares. Barriga vazia. Dor no cotovelo do meu melhor amigo. *Gravidez, talvez.*"
+
+**Uraraka:**
+
+— Quais são de verdade? — perguntou Uraraka.
+
+**Deadpool:**
+
+— Isso é o que os bombeiros perguntam — disse Wade.
+
+A Uraraka franziu a testa. Olhou pro homem com atenção. Ele falava, falava. Mexia as duas mãos. Mexia a cabeça. Uma das pernas se balançava ao ritmo da conversa. A outra, não. Tinha uma manchinha escura no tecido, em cima do joelho, do tamanho de uma moeda.
+
+Tinha um sujeito que contava piada quando tinha medo. O Gaz falava dele de vez em quando.
+
+**Uraraka:**
+
+— A perna esquerda — disse ela. — O senhor não mexeu essa.
+
+O papel parou de balançar.
+
+**Deadpool:**
+
+— Olha só — disse Wade, num tom bem diferente. — A de bochecha *vê*.
+
+Era de brincadeira, explicou o Price depois. Tinta de amora. Mas era a certa. O resto da lista era barulho. Tinha escrito aquela prova ele mesmo, e quem a corrigia era quem já tinha sido o ferido, muitas vezes, no meio de gente que só ouvia as piadas.
+
+### Maca
+
+Fizeram a maca com dois paus, a lona e as cordas. O Bakugo deu os nós. O Midoriya imobilizou a perna, com duas talas e a gaze. Ficou firme e não apertava.
+
+**Midoriya:**
+
+— Tá doendo? — perguntava, a cada volta. — E agora?
+
+**Deadpool:**
+
+— Só quando eu respiro. Ou quando ele me olha — disse Wade, e apontou o Bakugo.
+
+Ergueram-no. Era pesado. Era só músculo e conversa.
+
+**Deadpool:**
+
+— Atenção, passageiros! — disse ele, deitado, com as mãos atrás da cabeça. — Aqui é o seu ferido falando! Vamos fazer uma viagem de dois dias! Durante o percurso eu vou contar a minha vida, em ordem cronológica, com *vozes*!
+
+O Bakugo segurava a ponta da frente. Uma veia pulsava-lhe no pescoço. Pela boca lhe saía um sopro, como o de uma chaleira.
+
+**Bakugo:**
+
+— Capítulo onze — murmurava. — Capítulo onze. Capítulo onze.
+
+**Deadpool:**
+
+— Capítulo um! — disse Wade. — Era uma noite chuvosa no *Canadá*...
+
+### Duas horas depois
+
+Tinham parado. Vinte e cinco minutos.
+
+A Uraraka levou o cantil até a maca. Levantou-lhe a cabeça, com a mão na nuca, pra ele não engasgar. Ajeitou a almofada. Tinha uma mosca. Ela a espantou.
+
+O Wade não disse nada. Era a primeira vez em duas horas.
+
+**Uraraka:**
+
+— Que foi? — perguntou ela. — Apertou?
+
+**Deadpool:**
+
+— Não. — Os olhos brancos da máscara olhavam o teto do mundo. — É que geralmente me deixam no lugar e voltam depois. Eu cresço sozinho, né. Economiza tempo.
+
+Ela não sabia o que responder. Então ajeitou a flor na mão dele.
+
+Atrás da maca, sem que ninguém lhe pedisse, o Bakugo tinha posto uma camiseta dobrada embaixo da perna de mentira.
+
+**Deadpool:**
+
+— Mais dois pontos — disse Wade, baixinho. E escreveu.
+
+<!-- fim do capítulo 69 -->
+
+## Capítulo 70 — Mais um que não anda
+
+### Rota dois
+
+O ferido da rota dois estava comendo pizza.
+
+**Dante:**
+
+— Opa! — disse Dante. Estava encostado num tronco, com o pé pra cima. No pescoço, um cartaz: *TORNOZELO. QUASE CERTEZA.* — Foi feio. Eu tava andando e aí... poxa. Tropecei.
+
+**Iida:**
+
+— Como o senhor conseguiu uma *pizza*?! — perguntou Iida.
+
+**Dante:**
+
+— Eu tô ferido — disse Dante. — Não tô morto.
+
+Não deu nem um pedaço a ninguém. Disse que ferido não divide. O Mineta chorou.
+
+### O rio
+
+A Asui os levava bem. O chão era firme. Tinham carregado o Dante a manhã toda, quatro de cada vez, trocando nas pontas, e ele cantava.
+
+Ao meio-dia chegaram no lugar em que o rio subia de vez.
+
+Tinha sessenta metros de largura. A água corria pra esquerda, morro acima, e se levantava no meio numa lombada, como um tapete sacudido. Fazia um ronco surdo. Não havia ponte. A trilha continuava na outra margem.
+
+**Shoji:**
+
+— Sozinhos a gente passa — disse Shoji. Tinha feito um ouvido e o pôs na água. — Com ele deitado, a maca vira.
+
+**Iida:**
+
+— A correnteza levaria quem estivesse a jusante. Ou a montante. — O Iida ajustou os óculos. — Qual dos lados é qual?
+
+Todas as cabeças se voltaram pro Treze.
+
+O Treze era o maior especialista em resgate do Japão. Tinha tirado gente de avalanche, de enchente, de prédio caído. Tinha feito aquela travessia, uma muito parecida, onze vezes. Sabia exatamente o que fazer. Via a resposta. Era linda. Tinha quatro passos.
+
+### Dentro do capacete
+
+Ficou calado.
+
+Era insuportável. Do lado de dentro, sem que se visse, mordia o lábio.
+
+Viu o Iida propor uma jangada. *Não, ela vira.* Viu o Mineta propor que o Dante fosse a nado. *Não.* Viu o Shoji medir a corda. *Quente. Quente. Olha a árvore. Olha a árvore, Shoji.* Uma das luvas se levantou sozinha, com o dedo esticado. Ele a agarrou com a outra e a pôs no colo.
+
+O Ford Brody se sentou do lado.
+
+**Ford:**
+
+— A gente ensinava o pessoal novo a desarmar bomba — disse, baixinho. — A pior parte era tirar a mão.
+
+**Treze:**
+
+— E se eles errarem? — perguntou Treze. — E se ele cair?
+
+**Ford:**
+
+— Ele é o Dante.
+
+**Treze:**
+
+— Mas um dia não vai ser — disse o Treze.
+
+O outro concordou com a cabeça. Não disse mais nada. Ficaram os dois com as mãos presas entre os joelhos.
+
+A Asui não tinha falado. Estava na beira, de cócoras. Pôs a língua na água. Olhou a lombada. Olhou pra cima, pra um galho grosso que atravessava metade do rio.
+
+Falou uma vez, baixinho. O ronco cobriu.
+
+Olhou os outros. Encheu o papo.
+
+**Asui:**
+
+— *KERO!* — berrou. — *A ÁRVORE!*
+
+Os sapos se calaram em toda a margem.
+
+### Quatro passos
+
+Foram quatro.
+
+A Asui nadou com a corda na boca e a amarrou do outro lado. O Shoji passou a outra ponta pelo galho. A maca subiu, balançou, ficou pendurada como um bondinho. O Iida puxava de cá, descalço, com os calcanhares cravados na lama. Não corria. Puxava no compasso que a Asui batia numa pedra. E o Mineta, que era o mais leve, foi em cima da maca, segurando a cabeça do Dante.
+
+**Mineta:**
+
+— Não olha pra baixo! — dizia Mineta, de olhos fechados. — Tá tudo bem! Eu tô aqui! A gente já chegou! *A gente já chegou, né?!*
+
+**Dante:**
+
+— Quase — disse Dante. — Fala mais. Tá me ajudando.
+
+Quando a maca encostou na grama, o Mineta continuou agarrado nela. Depois abriu um olho. Tinha atravessado um rio de sessenta metros em cima de um homem de casaco vermelho. Não tinha gritado por ele mesmo nem uma vez.
+
+O Treze passou por último, pela corda. Chegou pingando. Sentou-se. Tirou a caderneta. O papel estava molhado, e ele escreveu assim mesmo.
+
+**Iida:**
+
+— Professor! — disse Iida. Estava coberto de lama até o peito, radiante. — O senhor teria feito de outra maneira?
+
+O Treze pensou nos quatro passos, na ordem. Eram os mesmos. Só que na dele não tinha o Mineta falando.
+
+**Treze:**
+
+— Um pouquinho pior — disse.
+
+<!-- fim do capítulo 70 -->
+
+## Capítulo 71 — Sem desempate
+
+### Um ferido famoso
+
+O ferido da rota três não estava sentado. Estava numa espreguiçadeira.
+
+**Tony Stark:**
+
+— Finalmente — disse Tony Stark. — Costela fraturada, possível concussão e ego intacto. Vocês têm café?
+
+Usava camiseta e bermuda. O cartaz dizia: *FERIDO. FRÁGIL. CARO.* A Mark 50 tinha ficado no QG, trancada num cofre, porque ele tinha prometido. De cinco em cinco minutos tocava o peito, no lugar vazio, e fazia uma careta.
+
+**Aoyama:**
+
+— Ele brilha até sem nada — disse Aoyama, com reverência.
+
+Não brilhava. Estava queimado de sol. Fazia cinco dias que não consertava coisa nenhuma, e tinha desmontado a espreguiçadeira duas vezes.
+
+### Bifurcação
+
+A trilha se abria em duas.
+
+**Todoroki:**
+
+— Pela esquerda — disse Todoroki. — É mais longe, mas é plano. A maca não balança. Ele tem uma costela quebrada.
+
+**Yaoyorozu:**
+
+— Pela direita — disse Yaoyorozu. — É íngreme, mas são seis horas a menos. Ele pode ter uma concussão. Cada hora conta.
+
+Não falaram em méritos. Não houve reverências. Estavam cara a cara, com o pó até os cílios, e nenhum dos dois desviou o olho.
+
+**Todoroki:**
+
+— Se ele cair, a costela fura o pulmão.
+
+**Yaoyorozu:**
+
+— Se demorar, o cérebro incha.
+
+**Tony Stark:**
+
+— Eu gostaria de não ter perguntado — disse Tony.
+
+O Sero e o Aoyama viraram a cabeça pra um, pro outro, pro um. Depois a viraram pro saco de dormir.
+
+**Sero:**
+
+— Professor — disse Sero. — O senhor desempata?
+
+**Aizawa:**
+
+— Não — disse Aizawa.
+
+**Sero:**
+
+— Mas qual é a certa?
+
+**Aizawa:**
+
+— As duas. — Bocejou. — É isso que é ruim.
+
+Yaoyorozu respirou fundo. Pôs a mão na testa do Tony. Olhou-lhe os olhos, um depois do outro, tapando a luz com a palma.
+
+**Yaoyorozu:**
+
+— Senhor Stark, que dia é hoje?
+
+**Tony Stark:**
+
+— Quinta. Ou o meu aniversário.
+
+**Yaoyorozu:**
+
+— O senhor vomitou? Vê dobrado?
+
+**Tony Stark:**
+
+— Vejo dois de um garoto com o cabelo de duas cores. Não, espera, é um só.
+
+Ela ficou de cócoras, pensando. Dava pra ver a biblioteca acendendo.
+
+**Yaoyorozu:**
+
+— As pupilas estão iguais — disse. — Ele está lúcido, infelizmente. A concussão, se houver, é leve. A costela é certa. — Levantou-se. — Eu estava errada. Vamos pela esquerda.
+
+### O outro lado
+
+**Todoroki:**
+
+— Espera — disse Todoroki.
+
+Tinha ficado olhando a trilha da direita.
+
+**Todoroki:**
+
+— Você disse que são seis horas a menos. — Falava devagar. — A água dá até hoje de noite. Pela esquerda não tem pedra porosa. Eu não tinha pensado na água.
+
+**Yaoyorozu:**
+
+— Eu também não tinha pensado no pulmão.
+
+Olharam-se. Começaram a falar ao mesmo tempo, pararam, recomeçaram. Em dois minutos estavam os dois ajoelhados no chão, desenhando com o dedo. *Se for pela esquerda até ali... e cortar por cima... o Sero amarra... aí a parte íngreme é só a do fim, com quatro na maca... e a gente enche o cantil naquela sombra...*
+
+Era uma terceira. Não estava no mapa. Não era de nenhum dos dois.
+
+**Tony Stark:**
+
+— Sabem quanto tempo os Vingadores levam pra fazer isso? — perguntou Tony ao Aizawa. — Uma vez a gente derrubou um aeroporto.
+
+**Aizawa:**
+
+— E resolveu?
+
+**Tony Stark:**
+
+— Demorou anos — disse Tony. Já não brincava. Tinha a mão no peito vazio. — A gente devia ter tido uma professora de quinze anos com um graveto.
+
+### Leve
+
+Carregaram-no até de noite.
+
+Ele falava muito. Reclamava da lona, do sol, da ergonomia. Mas, na parte íngreme, quando o pé do Todoroki escorregou e a maca se inclinou, o Aoyama meteu o ombro embaixo e aguentou o peso inteiro, sozinho, uns quatro segundos, até os outros se ajeitarem. Não disse nada em francês. Fez uma careta feia, suada, com todos os dentes.
+
+**Tony Stark:**
+
+— Ei — disse Tony, de cima. Tinha-o visto. — Garoto do cinto. Como é que você se chama?
+
+**Aoyama:**
+
+— ...Yuga — disse Aoyama.
+
+**Tony Stark:**
+
+— Bom trabalho, Yuga.
+
+O rapaz continuou andando. Demorou muito tempo pra pôr o sorriso de volta. Naquela noite, segundo o Sero, esqueceu.
+
+<!-- fim do capítulo 71 -->
+
+## Capítulo 72 — Atalho
+
+### Um senhor muito ferido
+
+**Vergil:**
+
+— Não estou ferido — disse Vergil.
+
+Estava em pé, no centro de uma pedra, com os braços cruzados. O cartaz pendia do pescoço. Alguém tinha escrito, com a letra do Dante: *FERIDO E COM VERGONHA.*
+
+**Koda:**
+
+— O livro diz que o senhor não anda — sussurrou Koda.
+
+**Vergil:**
+
+— Um homem da minha linhagem não é *carregado*.
+
+**Jiro:**
+
+— Foi sorteio? — perguntou Jiro.
+
+**Vergil:**
+
+— Foi um jogo de pedra, papel e tesoura — disse ele, olhando o horizonte. — Meu irmão trapaceou. Não sei como. Mas trapaceou.
+
+Levaram quarenta minutos. Foi a Hagakure quem o convenceu. Disse-lhe que nunca tinha visto ninguém ficar ferido com tanta elegância. O Vergil considerou aquilo. Deitou-se. Ficou na maca como uma estátua num túmulo, com a Yamato que não tinha trazido nos braços cruzados.
+
+### Neblina
+
+O atalho foi ideia do Kaminari.
+
+Era boa. A bússola mostrava o Serrat, bem em frente. A fila de pedras dava uma volta enorme. Mas ali do lado havia outras pedras, menores, que iam *retinho*.
+
+Entraram às três. Às quatro veio a neblina.
+
+Era branca e grossa. Subia do nada, porque ali embaixo não havia chão. Em cinco minutos não se via a ponta da maca. Em dez, o cipó em que o Koda tinha a mão desapareceu a um palmo dela.
+
+**Kaminari:**
+
+— A bússola! — disse Kaminari.
+
+**Hagakure:**
+
+— Ela aponta! — disse a voz da Hagakure. — Mas eu não vejo onde *pisar*!
+
+Era verdade. Sabiam pra onde. Não sabiam por onde. As pedras deslizavam. Ouvia-se uma roçar na outra, às vezes perto, às vezes longe. Um passo em falso, e era o vento.
+
+**Kaminari:**
+
+— Foi ideia minha — disse Kaminari. A risada começou a lhe subir. Ele a segurou. — Desculpa. Gente, desculpa.
+
+**Kurata:**
+
+— Quem anda perdido só fica perdido mais longe — recitou Kurata, da DELTA, pra se acalmar.
+
+**Itami:**
+
+— Faz chá — disse Itami. E se sentou.
+
+### Si bemol
+
+A Jiro tinha tirado os fones das orelhas.
+
+Pendiam, compridos. Ela pensava. Na primeira noite tinha dito: *é um si bemol*. Eram as pedras.
+
+**Jiro:**
+
+— Todo mundo quieto — disse. — *Todo mundo*. Professor.
+
+O Present Mic já tinha a bandana na boca.
+
+Espetou um fone na pedra. Fechou os olhos. Afundou naquilo. Havia um zumbido grave, lá embaixo. Era a pedra grande. Havia uma terça acima, tremida, que ia e vinha. Aquela era menor e girava. À esquerda, um ré, muito limpo, parado.
+
+Cada uma tinha a sua nota. Não sabia como não tinha entendido antes. Não era barulho. Era um acorde.
+
+**Jiro:**
+
+— Tem uma na frente — disse. — Dois passos. Ela sobe um pouquinho. Agora. *Agora!*
+
+O Koda pisou no branco. A bota achou capim.
+
+**Jiro:**
+
+— Espera. Ela tá afinando. A outra tá chegando. — Tinha a testa molhada. Um dedo marcava o compasso no ar. — Três, quatro... vai!
+
+Foram assim. Um passo, e uma pausa. Um passo. A maca ia no meio, com um homem muito digno. A Jiro ia na frente, de olhos fechados, com a mão no ombro do Kaminari, que tinha pedido pra ir primeiro, e se alguém fosse pisar no vazio seria ele.
+
+Às vezes ela perdia. As notas se embolavam. Então alguém, atrás, muito baixinho, por trás de um pano, cantarolava um si bemol. Certinho. Segurava-o até ela o achar.
+
+Tinha ouvido absoluto, o Present Mic. Nunca ninguém tinha descoberto, porque ele sempre cantava por cima.
+
+### Pedra firme
+
+Quando a neblina se abriu, estavam numa encosta de verdade.
+
+Era chão. Era grama. O Kaminari se jogou nela de braços abertos. O Koda beijou uma minhoca.
+
+**Vergil:**
+
+— Foi aceitável — disse Vergil, da maca.
+
+A Jiro tinha se sentado. As mãos dela tremiam. As orelhas estavam vermelhas. O professor se agachou diante dela. Tirou a bandana.
+
+**Present Mic:**
+
+— Jiro — cochichou. — Você tocou uma *montanha*.
+
+Ela tapou o rosto com o casaco. Demorou a sair dali.
+
+**Hagakure:**
+
+— Senhor Vergil — disse Hagakure —, o senhor tá com o cabelo despenteado.
+
+Uma mão se ergueu da maca, com dois dedos.
+
+**Vergil:**
+
+— ...Obrigado — disse o ferido.
+
+<!-- fim do capítulo 72 -->
+
+## Capítulo 73 — Três horas
+
+### No meio da trilha
+
+A encosta descia pra um vale, e a trilha passava pelo fundo. No fundo havia cinco filhotes.
+
+Cada um era do tamanho de um ônibus. Eram peludos, redondos, cor de mel, e tinham seis patas e nenhuma ideia do que fazer com elas. Dormiam embolados, bem no meio do caminho. Um chupava a cauda do outro.
+
+**Hagakure:**
+
+— *Ooooh* — disse Hagakure.
+
+**Hajime:**
+
+— Cadê a mãe? — disse Hajime.
+
+Todos pararam de dizer *oh*.
+
+De um lado a trilha tinha um paredão, do outro, um charco. Só se passava por ali. Já era o fim da tarde do quinto dia. Tinham perdido tempo na neblina. Ainda faltava muito chão, e levavam um ferido, e valia nota.
+
+**Kaminari:**
+
+— Dá pra ir na pontinha do pé? — sussurrou Kaminari.
+
+O morro da direita abriu os olhos.
+
+### A mãe
+
+Tinha oitenta metros, sem contar a cauda. Não rosnou. Não era preciso. Só olhou, e o ar do vale ficou pesado como água.
+
+**Yue:**
+
+— Eu poderia fazê-la dormir — disse Yue. Pensou. — Não. Regra.
+
+**Koda:**
+
+— Eu falo com ela — disse Koda.
+
+Pôs o coelho no colo da Jiro. Desceu.
+
+Era um menino grande, de cabeça de pedra, e foi ficando pequeno à medida que descia, até ser um pontinho amarelo diante de um focinho. Os da U.A. não respiravam. O Present Mic segurava a mão do Itami.
+
+O Koda não falou. Sentou-se no chão. Baixou a cabeça. Esperou.
+
+Passaram dez minutos. O focinho desceu. Cheirou-o. A respiração lhe achatou a roupa no corpo. Então ele disse qualquer coisa, muito baixo, e ela respondeu com um ronco que fez cair pedrinhas do paredão.
+
+O Koda voltou. Vinha sorrindo.
+
+**Koda:**
+
+— Eles demoraram muito pra dormir — disse. — É a primeira vez em três dias que os cinco dormem juntos. Ela tá *exausta*. — Torceu as mãos. — Ela pediu pra gente não acordar.
+
+**Kaminari:**
+
+— E quanto tempo eles dormem?
+
+**Koda:**
+
+— Três horas — disse Koda.
+
+### Votação
+
+Olharam o ferido. Olharam a luz, que baixava. Olharam a trilha.
+
+Três horas. Era a diferença entre chegar no sétimo dia e não chegar.
+
+**Vergil:**
+
+— Se quiserem — disse Vergil, do alto da sua maca —, há um modo de passar. Um grito, os filhotes se assustam, ela corre a protegê-los e abandona a trilha. São vinte segundos. — Fez uma pausa. — Digo-o porque alguém haverá de pensar nisso.
+
+Ninguém respondeu logo. O Kaminari olhou os próprios pés. Tinha pensado.
+
+**Jiro:**
+
+— Se fosse uma emergência — disse Jiro. — Se ele tivesse morrendo.
+
+**Hagakure:**
+
+— O senhor tá morrendo? — perguntou Hagakure ao Vergil.
+
+**Vergil:**
+
+— De tédio — disse Vergil. — Não é urgente.
+
+A Hagakure se sentou no chão. A fita vermelha fez um arco e pousou. O Kaminari se sentou do lado dela. O Present Mic desdobrou a lona e a estendeu em cima da maca, pro ferido não tomar sereno. Um depois do outro, os da DELTA, da JULIETT, da LIMA e da NOVEMBER tiraram as mochilas das costas, com o cuidado de quem descarrega vidro.
+
+O Rei Demônio da Tirania, que tinha reduzido castelos a pó por menos, tirou as botas. Tinham sola dura.
+
+**Anos:**
+
+— Faziam barulho — explicou.
+
+### Berçário
+
+Foram as três horas mais quietas da vida deles.
+
+A mata se acendeu. Um dos filhotes sonhava e corria com as seis patas. A mãe tinha pousado a cabeça no chão. Os olhos lhe iam fechando. Abriam-se de novo, assustados, iam até os cinco, contavam. Fechavam.
+
+**Jiro:**
+
+— Parece alguém — cochichou Jiro.
+
+O Koda se levantou sem ruído. Foi até o focinho. Fez um gesto com as mãos, um que tinha aprendido na beira de um rio: *dorme. Eu olho.*
+
+Ela o olhou um bom tempo. Soltou o ar.
+
+Durante duas horas e meia, no fundo do vale, uma criatura de oitenta metros dormiu a sono solto. E um garoto de dezesseis anos, sentado de pernas cruzadas, com um coelho no colo, contava filhotes. Um, dois, três, quatro, cinco.
+
+Quando acordaram, passaram em fila, na ponta dos pés. O menorzinho lambeu a maca. O Vergil ficou penteado pra cima.
+
+Ele não se queixou. Dizem que chegou a fechar os olhos.
+
+<!-- fim do capítulo 73 -->
+
+## Capítulo 74 — O sexto dia
+
+### Kratos
+
+O ferido da rota quatro pesava cento e trinta quilos e não ajudava.
+
+**Kratos:**
+
+— Estou ferido — tinha dito Kratos, quando o acharam. Estava sentado no gelo, de braços nus, com o cartaz no pescoço. Não estava escrito nada no cartaz. Ele tinha dito que era evidente.
+
+**Ashido:**
+
+— Onde é que dói? — perguntou Ashido.
+
+**Kratos:**
+
+— Por dentro — disse Kratos.
+
+Ninguém soube se era da prova.
+
+Carregavam-no em seis. O Sato ia na frente. O Thomas Andre segurava uma ponta com as duas mãos e chorava de alegria, porque pesava.
+
+### Chuva
+
+No sexto dia o gelo acabou. Começaram as colinas. Então choveu.
+
+Choveu de baixo pra cima, a tarde inteira. A água entrava pelas pernas das calças. Encharcou a lenha, a palha, as redes, o fundo da maca. O manual tinha uma página sobre aquilo. *Não tem jeito. Fique perto de alguém.* O desenho era o do buraco na neve, de novo, só que molhado. O pinguim tinha um guarda-chuva virado.
+
+Às oito da noite pararam. Nem o fogo do Kratos quis pegar.
+
+**Midnight:**
+
+— Eu vou dizer uma coisa — disse Midnight.
+
+Todos esperaram o *eu odeio*. Já vinha sendo o quadragésimo.
+
+Tinha o cabelo colado no rosto. Estava sem maquiagem, com o nariz descascado e uma bota de cada cor. Olhou a lona, que pingava pra cima. Olhou aquele bando de gente tremendo.
+
+**Midnight:**
+
+— Eu já fiz bailes de gala — disse. — Eu já fui jantar com um príncipe. Ele tinha um *iate*. — Tirou um inseto do ombro. — E eu nunca fui tão *pouco* sozinha na vida.
+
+A Ashido fungou e a abraçou pela cintura. Molhou tudo o que ainda estava seco.
+
+### Encostados
+
+Dormiram num monte.
+
+Não havia outro jeito. Puseram o Kratos no meio, porque era ferido e porque era quente. Encostaram-se nele. A cauda do Ojiro dava a volta em três pessoas. O Dark Shadow se estendeu por cima de todos, do tamanho de um lençol. Não era à prova d'água, mas se esforçava.
+
+**Dark Shadow:**
+
+— *Tem um pé na minha barriga* — disse.
+
+**Lindow:**
+
+— É meu — disse Lindow. — Desculpa. Você *tem* barriga?
+
+No meio do monte, muito quieto, com os braços ao longo do corpo, um homem de barba olhava o escuro. Tinha uma menina cor-de-rosa dormindo num ombro e um rapaz com bico de pássaro no outro. O Sato roncava em cima das suas pernas.
+
+**Tokoyami:**
+
+— O senhor está desconfortável? — perguntou Tokoyami, em voz baixa.
+
+**Kratos:**
+
+— Sim — disse Kratos.
+
+**Tokoyami:**
+
+— Quer que eu os afaste?
+
+A chuva subia, fina, morna, contando os dedos dos pés.
+
+**Kratos:**
+
+— Não — disse ele.
+
+### Um relatório
+
+Bem mais tarde, a Mako Mori, da MIKE, acordou e viu que ele não dormia. Tinha uma das mãos no ar. Era enorme, cheia de cicatrizes. Mantinha-a aberta, parada, por cima do rosto da menina, a um palmo.
+
+Levou um momento pra entender. Aparava os pingos. Subiam da grama, pela borda da lona, bem no queixo dela.
+
+**Mako:**
+
+— Ela não ia acordar — disse Mako.
+
+**Kratos:**
+
+— Não — concordou Kratos.
+
+A mão continuou ali.
+
+De manhã, a Ashido abriu os olhos. Tinha dormido oito horas, seca como um pão. Espreguiçou-se.
+
+**Ashido:**
+
+— Que noite *boa*! — disse. — E o ferido? Dormiu bem?
+
+O homem estava com o braço esquerdo dormente até o pescoço.
+
+**Kratos:**
+
+— Melhorei — disse.
+
+E ela se riu tanto, e ficou tão contente, que ele não teve coragem de explicar que era uma piada. Ou de descobrir que não era.
+
+<!-- fim do capítulo 74 -->
+
+## Capítulo 75 — A mochila da Uraraka
+
+### Contas
+
+A Uraraka fazia contas.
+
+Fazia isso quando estava cansada. *Faltam vinte quilômetros. São uns trinta mil passos. Divididos por vinte e cinco minutos.* Mas naquele sexto dia, por volta das quatro, os números começaram a cair. Ela juntava dois, e o primeiro já tinha ido embora.
+
+Levava a corda, a própria mochila e um lado da maca. O Wade estava na parte da vida dele em que tinha sido expulso de um circo.
+
+O morro era comprido. O chão estava molhado. Os dedos não fechavam direito em volta do pau. Tinha comido? Tinha dado a fruta a alguém. Ao Kirishima. Não, ao professor.
+
+*Eu não posso ser a que para*, pensou. Era a que costurava. Era a que gritava *calem a boca*. Se ela parasse, quem é que ia...
+
+Deu mais um passo. Deu outro.
+
+**Deadpool:**
+
+— Ei — disse Wade. Tinha interrompido o circo. — Bochecha. Você tá da cor de um papel.
+
+**Uraraka:**
+
+— Tô bem! — disse Uraraka. O sorriso saiu sozinho.
+
+Ouviu a própria voz. *Está ótimo. Eu só estou admirando a paisagem.* Ouviu um homem magro, com a pegada funda e a rasa. Ouviu uma parede fina.
+
+Parou.
+
+### Dizer
+
+A maca parou com ela.
+
+**Uraraka:**
+
+— Gente — disse.
+
+O Midoriya se virou. O Kirishima se virou. Ela ia dizer uma coisa simples. Tinha treinado com os outros o dia inteiro. Era só abrir a boca.
+
+O que saiu foi um soluço.
+
+**Uraraka:**
+
+— Eu não aguento mais — disse Uraraka.
+
+As pernas se dobraram. Ficou de joelhos na lama, com as mãos abertas. Olhava as palmas. Tinham bolhas nas almofadinhas dos dedos, nas dez.
+
+**Uraraka:**
+
+— Eu não quero puxar a corda — disse, chorando. — Eu quero chegar. Eu quero *muito* chegar. Mas eu não consigo levar mais nada. Eu não consigo nem levar *eu*. Desculpa. Desculpa, gente. Eu juro que eu tentei.
+
+A fila inteira ficou muda. A mata pingava.
+
+### Sem falar nada
+
+O Midoriya já tinha dado um passo. Abria a boca. Ia dizer uma coisa muito bonita. Tinha pelo menos quatro parágrafos.
+
+Alguém passou na frente dele.
+
+Bakugo se abaixou. Não olhou pra ela. Soltou-lhe uma tira da mochila, soltou a outra, com dois puxões. Pôs a dela em cima da dele. Pegou a corda e a enrolou no ombro. Depois foi até o lado da maca que era o dela, agarrou o pau e ficou ali, virado pra frente, à espera.
+
+Não disse nada.
+
+Ninguém disse. Passaram uns segundos. Dava pra ouvir a respiração de cada um.
+
+A Uraraka olhava aquelas costas. Tinham duas mochilas, uma corda, uma espada de madeira e um lado de um homem de cento e dez quilos. No festival, em maio, aquele rapaz tinha lutado com ela até o fim, sem um pingo de pena, e a arquibancada o vaiou por isso. Só ela tinha entendido que era a maior gentileza que ele sabia fazer.
+
+Era a mesma, agora. Só que do outro lado.
+
+Limpou o nariz no braço. Levantou-se. As pernas tremiam, mas eram só as pernas. Não pesava mais nada.
+
+**Uraraka:**
+
+— Obrigada — disse.
+
+**Bakugo:**
+
+— Anda — disse Bakugo.
+
+### Mais leve
+
+Andaram.
+
+O Midoriya foi pro lado dela. Não falou os quatro parágrafos. Deu-lhe uma fruta. Ela a comeu inteira, sozinha. Era a primeira que comia inteira em seis dias.
+
+**Deadpool:**
+
+— Onde é que eu tava? — disse Wade, depois de um tempo. A voz estava um pouco esquisita. Talvez fosse o cartaz. — Ah. No circo. Tinha uma foca.
+
+Uns vinte minutos depois, sem que ninguém tivesse visto como, uma das mochilas que o Bakugo levava estava nas costas do Kirishima. Um pouco mais tarde, a corda foi parar no Midoriya. No alto do morro, trocaram os lados da maca. No fim do dia, ninguém saberia dizer de quem era o quê.
+
+O Price escreveu uma linha. Mostrou-a ao Slayer. *Item 3: Divisão de tarefas.* Do lado havia um visto tão forte que tinha marcado a folha de baixo.
+
+**Slayer:**
+
+— Ele não falou nada — disse Slayer, admirado. — Ele fez e não falou nada.
+
+**Price:**
+
+— É.
+
+**Slayer:**
+
+— Eu também não ia saber o que falar — disse o homem.
+
+E ficou o resto da tarde muito contente, porque nunca tinha tido certeza de que aquilo servia.
+
+<!-- fim do capítulo 75 -->
+
+
+## Capítulo 76 — Ele percebe
+
+### Pedrinhas
+
+O Midoriya percebeu por causa de uma pedra.
+
+Era o fim do sexto dia. Tinham chegado a uma encruzilhada. Pararam, olharam o mapa costurado, olharam o musgo, o vento, a fila de luz lá em cima. Escolheram a direita. Acertaram. Tinham ficado bons naquilo.
+
+O Slayer vinha no fim da fila. Antes de fazer a curva, sem perceber, chutou uma pedrinha pro lado, pra ninguém tropeçar. Era uma pedra chata, meio enterrada, coberta de limo. Não se via. O homem nem tinha olhado pro chão.
+
+O Midoriya ficou com o pé no ar.
+
+### O que se junta
+
+Depois disso, viu tudo.
+
+Viu que o Slayer parava dois segundos antes de eles pararem. Que se abaixava embaixo de galhos que ainda não tinham aparecido. No primeiro dia, na clareira, quando perguntaram pra que lado, ele tinha se virado de costas. Achou que fosse pra não ajudar. Mas ele não se virou pra um lado qualquer. Tinha se virado *pro lado errado*. Pra que ninguém seguisse os olhos dele.
+
+Lembrou-se da árvore das frutas amarelas. Lembrou-se de um musgo na palma de uma mão enorme.
+
+Na beira da trilha, embaixo de umas folhas, havia uma marca num tronco. Era velha, cicatrizada. Eram uns risquinhos. Contou: cinco, dez, quinze. Alguém tinha contado cabeças ali, muito tempo antes.
+
+O homem sabia o caminho. Sabia desde o primeiro minuto. Sabia cada pedra. Tinha visto rasgarem o mapa. Tinha visto o Bakugo morder a fruta, viu a briga na chuva, viu a menina cair de joelhos a uma hora de um riacho cheio de peixe. A cada curva errada, tinha ido atrás, no fim da fila, pisando nas pegadas dos outros.
+
+*Eu posso ajudar e não ajudo. É ruim pra mim também.*
+
+O Midoriya tinha achado, na época, que entendia aquela frase.
+
+### Não perguntar
+
+**Midoriya:**
+
+— Senhor Slayer — disse.
+
+Tinha se deixado ficar pra trás. Andavam lado a lado. As botas novas do rapaz já não eram novas. Tinham pegado a forma do pé.
+
+**Slayer:**
+
+— Hum — disse o homem.
+
+Era só perguntar. *O senhor sabia?* O homem não sabia mentir. Olharia uma árvore, coçaria a nuca. Ia ficar com vergonha. Ia pedir desculpa pelos peixes.
+
+O rapaz abriu a boca.
+
+Olhou o rosto dele de lado. Tinha o elmo pendurado na mochila. Estava com a cara de um homem que passou seis dias segurando a respiração.
+
+**Midoriya:**
+
+— Tá uma noite bonita — disse Midoriya.
+
+O Slayer virou a cabeça. Olhou-o. Olhou durante bastante tempo. Tinha uns olhos claros, cansados, que contavam. E o Midoriya viu que *ele* também percebeu. Percebeu que o outro sabia, e percebeu que não ia perguntar.
+
+**Slayer:**
+
+— Tá — disse o homem. A voz saiu grossa.
+
+Andaram mais um pouco.
+
+**Slayer:**
+
+— Doeu mais na parte do peixe — confessou.
+
+O Midoriya riu. Riu com a mão na boca, pra ninguém ouvir.
+
+### Linha nova
+
+Antes de dormir abriu o caderno verde.
+
+Na última página do outro, o de número quinze, tinha escrito: *Ele percebe.* Tinha achado que era a conclusão. Com o lápis mastigado, começou a escrever embaixo da data daquele dia.
+
+*Quando a gente ama alguém e pode ajudar, é fácil ajudar.*
+
+Riscou. Não era bem isso.
+
+*Ele andou seis dias atrás de nós, e doeu, e ele deixou.*
+
+Ficou olhando. Era isso. Ao lado, espremido na margem, acrescentou, porque era o Midoriya e não sabia parar:
+
+*Acho que é assim que mãe faz.*
+
+<!-- fim do capítulo 76 -->
+
+## Capítulo 77 — A vez deles
+
+### Sétimo dia
+
+No sétimo dia, às dez da manhã, o joelho do All Might acabou.
+
+Não foi drama. Ele ia descendo de lado, direitinho, como tinha aprendido. O pé escorregou no molhado. Fez-se um estalo. Ele se sentou no barranco e olhou a perna com um ar pensativo, como quem olha um guarda-chuva que não abre.
+
+**All Might:**
+
+— Jovens — disse. — Isto aqui parou.
+
+Tentou ficar em pé. Tentou duas vezes. Na segunda, o rosto ficou da cor do cabelo.
+
+O Midoriya apalpou o joelho. Estava do tamanho de um melão.
+
+**Midoriya:**
+
+— Não dá pra pisar — disse. — Não dá *mesmo*.
+
+### Quanto falta
+
+Do alto do morro já se via.
+
+Lá embaixo, depois de uma última faixa de mata, depois de uma colina redonda, havia uma linha cinzenta com torres. Tinha roupa no varal. Eram umas quatro horas de caminhada.
+
+All Might a olhou. A boca lhe tremeu. Depois ele se ajeitou no barranco e pôs a mochilinha no colo.
+
+**All Might:**
+
+— Muito bem — disse. — Vocês têm um ferido, e ele vale nota. Eu puxo a corda vermelha. Vêm me buscar em vinte minutos, eu vou sentado, como um rei, e espero vocês no portão com um lanche. — Conseguiu sorrir. Era quase um bom sorriso. — Está decidido! Eu cheguei muito mais longe do que eu achava.
+
+A mão já estava na corda. Era fininha.
+
+**Kirishima:**
+
+— Não — disse Kirishima.
+
+**All Might:**
+
+— Jovem Kirishima...
+
+**Kirishima:**
+
+— Regra dois — disse o rapaz. — "Chegar *todos*."
+
+**All Might:**
+
+— Eu não sou candidato. Eu sou bagagem. Vocês já levam um de cento e dez quilos.
+
+O de cento e dez quilos levantou um dedo na maca.
+
+**Deadpool:**
+
+— Eu queria informar à banca — disse Wade — que aconteceu um milagre. — Sentou-se. Tirou a tala. Balançou a perna. — Olha só! Regenerou! Eu nem lembrava que fazia isso!
+
+**Bakugo:**
+
+— *VOCÊ PODIA ANDAR ESSE TEMPO TODO!* — berrou Bakugo.
+
+**Deadpool:**
+
+— Não, não. Foi *agora*. — O Wade já estava de pé. Alisou a lona da maca com a mão, deu dois tapinhas no meio, afastou-se. — Tá quentinha.
+
+### Colo
+
+All Might olhava a maca vazia.
+
+Tinha carregado milhares de pessoas. Lembrava-se do peso delas. Eram duas, quatro, dez de uma vez, uma escada inteira, um ônibus. Tinha rido com todas no colo, pra que não tivessem medo. Não se lembrava de nenhuma vez, desde menino, em que alguém o tivesse levado.
+
+**All Might:**
+
+— Eu não posso — disse. A voz era só um fio. — Meus jovens. Eu sou... eu era...
+
+O Midoriya se ajoelhou na lama à frente dele.
+
+Podia ter dito muita coisa. Mas tinha aprendido com um homem que falava pouco.
+
+**Midoriya:**
+
+— All Might — disse. — Tá tudo bem. — Os olhos lhe transbordavam. Sorriu. Tinha os dentes sujos de fruta, a cara cortada, uma folha no cabelo. — *Porque a gente tá aqui.*
+
+Ninguém se mexeu na mata. O All Might levou a mão ao rosto. Tapou os olhos. Os ombros começaram a sacudir.
+
+Pegaram-no com cuidado. A Uraraka lhe amparou a nuca. O Kirishima pegou por baixo dos braços. O Bakugo segurou a perna ruim, pelas duas pontas, e não a deixou balançar nem um centímetro. Pesava tão pouco. Foi o que assustou os quatro.
+
+**Bakugo:**
+
+— Um, dois — disse Bakugo. A voz era um arranhão. — *Três.*
+
+### Na colina
+
+Ele chorou até a metade do caminho. Depois ficou olhando.
+
+Ia de costas, com o rosto pro alto. Nunca tinha visto o mundo daquele jeito: folhas, passando devagar. Um pedaço de luz. O queixo do Midoriya. Um cabelo louro espetado.
+
+O Slayer andava ao lado. Tinha as mãos atrás das costas, uma segurando a outra.
+
+**All Might:**
+
+— Senhor Slayer — disse All Might, baixinho. — É assim que é?
+
+**Slayer:**
+
+— O quê?
+
+**All Might:**
+
+— Ser salvo.
+
+O homem pensou. Não tinha muita prática. Só se lembrava de umas poucas vezes: uma nave, onze vozes, uma mesa com uma cadeira puxada.
+
+**Slayer:**
+
+— É — disse. — No começo é ruim. Aí passa.
+
+<!-- fim do capítulo 77 -->
+
+## Capítulo 78 — A colina
+
+### Sem combinar
+
+Era uma colina redonda, com uma árvore em cima. Ficava a uma hora do portão.
+
+A rota um chegou às duas da tarde. Pousaram a maca na sombra. O Kirishima se deitou de bruços e abraçou o chão.
+
+Então, do lado esquerdo do capim, ouviu-se uma voz.
+
+**Voz:**
+
+— *Kero.*
+
+A Uraraka se sentou.
+
+A Asui saiu do meio do mato, de cócoras, com lama até as orelhas. Tinha uma flor atrás de uma delas. Vinham atrás o Shoji, o Mineta, *andando*, e um rapaz descalço, de calça arregaçada, com um pé inchado e os óculos remendados com cipó.
+
+**Uraraka:**
+
+— *IIDA?!*
+
+**Iida:**
+
+— URARAKA! — berrou Iida. — EU TIREI AS BOTAS!
+
+Correram. Bateram um no outro no meio da subida. Rolaram uns quatro metros.
+
+### Cinco
+
+Não tinham combinado. Não tinham rádio. As cinco rotas saíram de cinco pontos do mapa, a cem quilômetros umas das outras, e todas, na última hora, tinham pensado a mesma coisa: *dali de cima dá pra ver melhor*.
+
+A três chegou pelo sul. Vinham vermelhos dos pés à cabeça, como cinco estátuas de barro. O Todoroki e a Yaoyorozu discutiam. Discutiam alto, com as mãos. O Tony, na maca, dormia.
+
+**Yaoyorozu:**
+
+— *Você está errado, e eu vou lhe dizer por quê!*
+
+**Todoroki:**
+
+— Tá — disse Todoroki, encantado. — Fala.
+
+A quatro chegou com um dragão. Era o Serrat. Não aguentou esperar, tinha saído voando ao encontro do Tokoyami, e agora vinha a pé atrás dele, na ponta das garras, pisando nas árvores. A sombra ia sentada na cabeça do bicho, de peito estufado. Atrás vinha o Kratos na maca. O Kratos ainda não tinha dito que podia andar. Ninguém tinha perguntado.
+
+**Midnight:**
+
+— Eu vou beijar uma *banheira* — disse Midnight. — Eu vou me *casar* com uma banheira.
+
+Faltava uma.
+
+### Baixinho
+
+Esperaram. Passou meia hora. O Iida andava de um lado pro outro. A Ashido roía a unha. O Slayer, na ponta mais alta, tinha a mão em cima dos olhos. A outra contava na perna. *Dezesseis. Dezesseis.*
+
+**Shoji:**
+
+— Estou ouvindo — disse Shoji. Tinha feito seis orelhas. — Tem alguém... cantando?
+
+Era muito fraquinho. Vinha do leste. Eram várias vozes, em volume de berço, cada uma com a sua nota.
+
+Apareceu primeiro uma bússola. Flutuava no ar, segura por ninguém, com uma fita vermelha. Depois veio o Koda, com três passarinhos na cabeça. Depois a Jiro e o Kaminari, um de cada lado da maca, e em cima da maca um senhor de casaco azul, penteado pra cima. E o Present Mic, atrás, com uma bandana esfarrapada no pescoço, regendo tudo com um dedo.
+
+Os outros dezesseis encheram o peito e berraram.
+
+Os cinco da rota cinco puseram o dedo nos lábios. Todos ao mesmo tempo.
+
+**Hagakure:**
+
+— *Shhhh!* — fez Hagakure. — Tem um ninho aí na árvore!
+
+Olharam pra cima. Tinha.
+
+Foi a comemoração mais quieta da história da U.A. Pularam sem sapato. Abraçaram-se em silêncio, de boca aberta, com as lágrimas correndo. O Kirishima gritou dentro de um travesseiro de musgo.
+
+### Histórias
+
+Durante meia hora, falaram todos juntos, aos cochichos.
+
+**Mineta:**
+
+— Eu atravessei um rio *em cima do Dante*!
+
+**Sero:**
+
+— Eu descobri uma constelação!
+
+**Ashido:**
+
+— Eu dormi segurando a mão do Dark Shadow!
+
+**Kaminari:**
+
+— Eu fui uma *panela*!
+
+**Sato:**
+
+— Eu dormi embaixo do Kratos. — O Sato parou. — Não. Ele é que dormiu em cima... Não.
+
+O Midoriya olhava as caras. Eram as mesmas. Eram as vinte. Mas alguém tinha mexido nelas, pouquinho. O Koda *falava*. O Iida estava ouvindo. O Aoyama estava sem maquiagem nenhuma, sentado no chão, e o Sero lhe tirava um carrapicho do cabelo.
+
+A Uraraka procurou o Bakugo. Estava encostado na árvore, de braços cruzados. O Midoriya foi até lá e se encostou no mesmo tronco. Do outro lado. Não falaram nada. O Kaminari cutucou a Jiro.
+
+**Kaminari:**
+
+— Ué — disse. — O que é que aconteceu com esses dois?
+
+**Uraraka:**
+
+— Meia — disse Uraraka.
+
+Na ponta da colina, os lábios de um homem se mexiam.
+
+**Slayer:**
+
+— Vinte — disse ele. Fechou os olhos. — E cinco. — Um a um, os joelhos dele foram se dobrando, até ele ficar sentado no capim, com as mãos soltas. Tinha passado sete dias com a respiração presa. — Tá todo mundo.
+
+<!-- fim do capítulo 78 -->
+
+## Capítulo 79 — O portão
+
+### Juntos
+
+Desceram juntos.
+
+Eram quase noventa. Vinham em fila torta, sujos, mancando, cheirando a tudo. Cinco macas iam no meio. Numa iam um homem magro e um buquê de folhas.
+
+O Dante e o Tony já podiam andar. Foram consultados e preferiram não.
+
+**Vergil:**
+
+— Isto é indigno — disse Vergil, da terceira maca. — Mais devagar, por favor. Há uma pedra.
+
+A última hora foi a pior. O corpo sabia que faltava pouco e resolveu cobrar tudo. Ninguém cantava. As pernas iam porque as do lado iam.
+
+Então a mata acabou. Acabou de uma vez, como uma cortina. E ali estava o muro.
+
+### Gente em cima
+
+Os muros estavam cheios.
+
+Eram milhares. Tinham posto bancos. Tinha criança sentada no parapeito, com as pernas penduradas. Não gritavam. Era costume. Quem voltava da mata voltava com os ouvidos desacostumados. Só olhavam, e alguns acenavam devagarinho.
+
+O portão estava aberto. Tinha dez metros de largura. Bem no meio dele, em cima de um caixote, com um cobertor nos ombros, uma prancheta e umas olheiras que chegavam aos bigodes, estava um rato.
+
+Tinha dormido catorze horas em sete dias. O chá tinha acabado na quinta.
+
+**Nezu:**
+
+— Ah — disse Nezu. A voz lhe faltou. Teve de pigarrear. — *Bem-vindos.*
+
+O Iida foi o primeiro. Ia na frente. O pé descalço parou a um palmo da linha. Era uma linha de pedra, gasta no meio por muitos pés.
+
+Não passou.
+
+Olhou pra trás.
+
+### A linha
+
+**Kaminari:**
+
+— Que foi? — disse Kaminari. — Entra!
+
+**Iida:**
+
+— Ainda não chegamos — disse Iida.
+
+Havia gente espalhada por uns trezentos metros. O Sato vinha apoiado no Ojiro. O Treze tinha parado pra ajudar a Titta. O Koda tinha voltado, porque um dos passarinhos caiu. E muito atrás, ainda na beira da mata, vinha uma maca com um homem magro, de vinte e cinco em vinte e cinco minutos.
+
+O Iida deu um passo pro lado. Pôs-se junto ao batente, em posição de sentido, com um pé descalço em cima do outro.
+
+A Asui se pôs do outro lado. Foi chegando a Jiro, a Ashido. Encostavam no muro. Alguém se sentou. Dentro do portão havia banho, cama, um presunto. Dava pra sentir o cheiro. O estômago do Kirishima, que vinha com a maca, ouvia-se dali.
+
+Ninguém passou a linha.
+
+Não tinham combinado aquilo também.
+
+No alto do muro, uma velha que fazia sopa cutucou o vizinho.
+
+**Marta:**
+
+— Olha — disse. — Olha as crianças.
+
+### O último
+
+A maca chegou.
+
+Chegaram o Midoriya e o Bakugo na frente, a Uraraka e o Kirishima atrás. Todo mundo se apertou pra lhes dar lugar. Pousaram-na em cima da pedra, bem antes da linha.
+
+**All Might:**
+
+— Por favor — disse All Might. — Eu queria fazer isso em pé.
+
+Levantaram-no. O Midoriya se pôs embaixo de um braço. O Bakugo olhou pro céu, pro muro, pro chão, e se pôs embaixo do outro.
+
+**Iida:**
+
+— Estão todos? — perguntou Iida.
+
+O Slayer tinha ficado no fim. Era sempre o último. Olhou a mata, pra ver se não tinha ficado ninguém. Olhou o portão. Ali, naquele batente, era o lugar dele. Fazia anos que contava dali. Ficava do lado de dentro, com o coração na boca, e via os outros virem.
+
+Nunca tinha chegado com eles.
+
+O rato, do alto do caixote, fez sinal com a prancheta. Que viesse. Que ele tomava conta.
+
+O homem veio. Pôs-se na ponta da fila, ao lado do Mineta. Ajeitou a mochila, igual às outras. Olhou pra baixo, pra não pisar na linha antes da hora.
+
+**Uraraka:**
+
+— No três — disse Uraraka. — Um. Dois.
+
+Passaram todos juntos.
+
+Foi aí que o muro inteiro gritou.
+
+<!-- fim do capítulo 79 -->
+
+## Capítulo 80 — Todos
+
+### Contar
+
+Era o Gaz quem fazia a contagem.
+
+Era sempre ele. Estava sentado num caixote do lado de dentro, com uma lista. Tinha chegado com a rota um, com a barba por fazer, e não tinha nem tirado a mochila. Cada um que passava dizia o nome. Ele fazia um traço.
+
+Não era preciso. O Nezu tinha contado. A VEGA tinha contado quatro vezes. Mas uma pessoa que esteve longe precisa dizer o próprio nome a alguém.
+
+**Koda:**
+
+— Koda Koji — disse Koda. Em voz alta.
+
+O Gaz levantou os olhos. Sorriu. Fez o traço.
+
+### Um por um
+
+**Sato:**
+
+— Sato Rikido. Tem bolo?
+
+**Hagakure:**
+
+— Hagakure Toru! — disse uma bússola no ar. — Eu tô *aqui*!
+
+**Gaz:**
+
+— Eu sei — disse Gaz. — Eu tô te vendo.
+
+A bússola tremeu um pouco.
+
+**Todoroki:**
+
+— Todoroki Shoto.
+
+**Mineta:**
+
+— Mineta Minoru. Eu fui muito corajoso. Pode pôr aí.
+
+**Gaz:**
+
+— Já tá — disse Gaz. Estava mesmo. O Dante tinha mandado um recado.
+
+**Iida:**
+
+— IIDA TENYA! — Bateu os calcanhares. Descalços, não fizeram barulho nenhum.
+
+Passaram a Asui, o Shoji, o Tokoyami e uma sombra que insistiu em ter o próprio traço. Passaram a Jiro, o Kaminari, a Ashido, o Ojiro, o Sero. A Yaoyorozu soletrou o dela, por hábito. A Uraraka disse o nome e pôs em cima da mesa um mapa com uma cicatriz em ziguezague.
+
+**Uraraka:**
+
+— Desculpa — disse. — A gente rasgou.
+
+**Gaz:**
+
+— Vai pra parede — disse o Gaz.
+
+**Kirishima:**
+
+— KIRISHIMA EIJIRO!
+
+**Bakugo:**
+
+— Você sabe quem eu sou — disse Bakugo.
+
+O Gaz esperou, com o lápis no ar.
+
+**Bakugo:**
+
+— ...Bakugo Katsuki. Voltei.
+
+Não tinha intenção de dizer a segunda palavra. Escapou. O Gaz fez de conta que não tinha ouvido, e a escreveu bem pequenininha, do lado do traço.
+
+**Midoriya:**
+
+— Midoriya Izuku — disse Midoriya. Tinha a voz rouca.
+
+### O penúltimo
+
+Faltava um aluno.
+
+O Aoyama tinha deixado todos passarem na frente. Estava parado diante do caixote. Tinha o cinto torto, o cabelo cheio de terra. Não sorria. Olhava a lista.
+
+Tinha dezenove nomes riscados. A última linha estava em branco.
+
+**Aoyama:**
+
+— Eu posso não estar nela? — perguntou. Falava tão baixo que era quase só o movimento da boca. — Se eu não... se eu não merecer. Você pode deixar assim.
+
+O pátio era um barulho só. Ninguém ouviu.
+
+O Gaz virou o papel pra ele. Pôs o dedo na linha.
+
+**Gaz:**
+
+— Aqui não tem coluna de merecer — disse. — Tem quem foi e tem quem voltou. Você foi. Você voltou?
+
+O rapaz pensou na estrada vermelha, numa caneca de chá ruim. Pensou no peso de uma maca, em quatro segundos.
+
+**Aoyama:**
+
+— Eu ainda estou... — disse. Os olhos se encheram. — Eu ainda estou voltando.
+
+O Gaz assentiu. Pegou o lápis. Não fez um traço. Fez um pontinho, no lugar onde o traço ia começar.
+
+**Gaz:**
+
+— Eu espero — disse.
+
+Aoyama inclinou a cabeça. Foi andando. Depois de uns passos, o Sero o agarrou pelo pescoço e o arrastou pro refeitório.
+
+Se o Price fosse perguntar, o Gaz ia dizer que a lista estava completa. E estava.
+
+### Todos
+
+**Aizawa:**
+
+— Aizawa — disse Aizawa. Estava sem o saco de dormir. — Estão todos?
+
+**Gaz:**
+
+— Vinte e cinco — disse Gaz. — Mais os nossos.
+
+O professor pôs as duas mãos na mesa. Baixou a cabeça. O cabelo lhe escondeu a cara. Em julho tinha levado quarenta alunos pra uma floresta. Lembrava-se do ônibus da volta. Lembrava-se do lugar vazio na terceira fila.
+
+Ficou assim um momento. Ninguém o apressou.
+
+**Aizawa:**
+
+— Todos — repetiu, pra ouvir como soava.
+
+Do outro lado do pátio, o Slayer tinha encontrado uma torneira. Estava com a mochila aberta e lavava a panela. Ela já estava limpa. A Annette veio por trás, tirou-lhe a panela das mãos e fechou a água.
+
+**Annette:**
+
+— Vem comer — disse. — Já voltou todo mundo.
+
+Ele ficou com as mãos molhadas, sem saber onde pô-las.
+
+**Slayer:**
+
+— Já? — perguntou.
+
+<!-- fim do capítulo 80 -->
+
+## Capítulo 81 — Barulho de mato
+
+### Água quente
+
+A Midnight se trancou no banho às cinco da tarde e só saiu às nove.
+
+O Kirishima dormiu dentro da banheira. O Kaminari ficou parado embaixo do chuveiro, olhando a água.
+
+**Kaminari:**
+
+— Ela tá *caindo* — disse. — Olha só. Pra baixo.
+
+A água que saía da rota três era vermelha. A da rota dois tinha um peixe.
+
+Comeram. Comeram sem falar, com as duas mãos. Depois a Uraraka, por hábito, foi guardar um pão no bolso. Olhou o pão. Olhou a mesa, a pilha de pães, a moça que uma vez lhe tinha mostrado o forro do casaco. Pôs o pão de volta. Depois pensou melhor, pegou-o outra vez e comeu.
+
+### Cama
+
+Às dez estavam todos nos quartos.
+
+Tinham sonhado com aquilo durante uma semana. Eram lençóis limpos, travesseiro, uma toalha em triângulo. As luzes se apagaram. Ouvia-se um silêncio branco, macio, de paredes.
+
+Às onze, o Sero olhava o teto.
+
+Às onze e dez abriu-se uma porta. Às onze e quinze, outra. No corredor havia pés descalços.
+
+**Ashido:**
+
+— Você também? — cochichou Ashido.
+
+**Ojiro:**
+
+— É mole demais — cochichou Ojiro. — Eu sinto que eu tô afundando.
+
+**Hagakure:**
+
+— É *quieto* demais.
+
+**Jiro:**
+
+— Não tem nenhum bicho — disse Jiro. Tinha as olheiras do tamanho de moedas. — Eu não sabia que eu dormia *com* os bichos.
+
+Ficaram ali, uns oito, de pijama, com cara de quem perdeu alguma coisa. Uma porta se abriu no fundo. Era o Todoroki. Trazia a rede dele enrolada debaixo do braço.
+
+Não disse nada. Passou por eles e saiu pro gramado.
+
+### Gramado
+
+À meia-noite eram vinte.
+
+Tinham estendido as redes entre as árvores da beira da mata. O Bakugo pendurou a sua, por acaso, a um metro e meio de outra. O Koda ficou com três passarinhos. Alguém tinha acendido um fogo. Era pequeno. Tinha sido feito com pederneira, embora houvesse quatro pessoas ali que podiam acendê-lo com a mão.
+
+Um grilo começou.
+
+**Sato:**
+
+— Ah — suspirou Sato.
+
+O professor veio depois. Tinha recuperado o saco de dormir, que alguém tinha lavado e remendado na ponta. O remendo era de um tecido dourado, com purpurina. Aizawa olhou o remendo muito tempo. Deitou-se em cima dele.
+
+Vieram a Midnight, com o cabelo cheiroso, reclamando. Veio o Treze. Veio o Present Mic, na ponta dos pés, de dedo nos lábios. E veio o All Might, de muletas. O joelho estava enfaixado. O curativo era bem-feito. Tinha sido ele.
+
+**All Might:**
+
+— Tem lugar? — perguntou.
+
+Vinte redes se apertaram.
+
+### Quem faltava
+
+**Uraraka:**
+
+— E o senhor Slayer? — perguntou Uraraka, já meio dormindo.
+
+Ergueram as cabeças. Havia uma sombra grande parada na borda da luz, atrás do tronco de uma árvore muito mais fina do que ela. Tinha um cobertor em cada braço. Eram uns trinta.
+
+**Slayer:**
+
+— Eu vi vocês saindo — disse a sombra. — De noite faz frio.
+
+Distribuiu os cobertores. Fez isso um por um. Quando chegou no fim, sobrava um. Olhou pra ele. Olhou pra trás, pro caminho de casa.
+
+**Midoriya:**
+
+— Tem lugar aqui — disse Midoriya.
+
+Era um pedaço de grama entre a rede dele e o fogo. O homem ficou olhando aquele pedaço de grama. Depois se sentou nele, com cuidado, pra não sacudir ninguém. Encostou as costas numa pedra.
+
+O grilo cantava. O fogo estalava. Alguém, que era o Midoriya, roncava como um porco. A mata azul, de pontinhos azuis, ia até onde o mundo virava pra cima.
+
+De costas pra mata. Era a primeira vez em anos que se sentava de costas pra alguma coisa.
+
+*Dezoito, dezenove*, contou o Slayer.
+
+Não chegou ao vinte. Dormiu.
+
+A VEGA apagou as luzes do casarão. Depois apagou as da rua. Avisou à muralha inteira, janela por janela, no volume mais baixo que tinha, que quem fizesse barulho antes das dez ia se ver com ela.
+
+<!-- fim do capítulo 81 -->
+
+## Capítulo 82 — Notas
+
+### Quadro
+
+Três dias depois, o Aizawa mandou todos se sentarem.
+
+Era a sala de aula, com giz e janela. O quadro estava coberto com um lençol. Na mesa havia uma folha dobrada, cheia de terra e com uma mancha de fruta. Ao lado da mesa estava o Price. Ao lado do Price, na parede, uma tela mostrava um homem deitado num sofá, em outro universo.
+
+**Mera:**
+
+— Bom dia — disse Mera, bocejando. — Ou boa noite. Que horas são aí?
+
+**Slayer:**
+
+— A gente vota — disse Slayer, da porta.
+
+**Mera:**
+
+— Eu não quero saber — disse o homem da Comissão.
+
+Ninguém riu. Eram vinte e tinham as mãos em cima das carteiras. O Mineta tinha rezado.
+
+**Aizawa:**
+
+— São onze itens — disse Aizawa. — A nota de corte é cinquenta. Eu vou ler as notas de cada um. Em voz alta. Do jeito que o senhor Price escreveu. — Desdobrou a folha. — Não chorem antes do fim.
+
+### Rota por rota
+
+**Aizawa:**
+
+— Asui. Oitenta e nove. "Viu primeiro. Falou baixo. Depois falou alto. O segundo é que salvou."
+
+A Asui pôs o dedo no queixo. A língua ficou uma pontinha de fora.
+
+**Aizawa:**
+
+— Iida. Setenta e quatro. "Fez uma cama dentro de um rio." — Um gemido. — "Rasgou onze páginas e não pediu desculpa a si mesmo. Aprendeu mais rápido do que corre."
+
+**Aizawa:**
+
+— Mineta. Setenta e um.
+
+**Mineta:**
+
+— *QUÊ?!*
+
+**Aizawa:**
+
+— "Acalmou a vítima estando mais assustado que ela. É a definição do trabalho." — Virou a folha. — Shoji, oitenta e cinco. "Carregou o que não era dele e não contou. Desconto cinco pontos. Tem que contar."
+
+Foi lendo. A voz era a de sempre. O Koda tinha noventa e dois. *"Pediu licença."* O Kaminari tinha setenta e oito. *"Duzentos e quarenta watts. A noite toda."* A Hagakure, oitenta e um. *"Segurou o parafuso."* O Tokoyami, oitenta e quatro, e entre parênteses, com outra letra: *a sombra também*.
+
+**Aizawa:**
+
+— Todoroki e Yaoyorozu. Oitenta e oito os dois. "No primeiro dia, vinte e seis minutos de cortesia quase mataram o grupo. No quinto, brigaram em dois. Continuem brigando."
+
+Os dois se olharam por cima do corredor.
+
+**Todoroki:**
+
+— Eu acho que você merecia mais — disse Todoroki.
+
+**Yaoyorozu:**
+
+— *Discordo* — disse ela, felicíssima.
+
+### Rota um
+
+A folha estava quase no fim.
+
+**Aizawa:**
+
+— Kirishima. Oitenta. "Excelente relatório." — Uma fungada máscula. — Uraraka. Noventa. — O professor fez uma pausa. — "Costurou o mapa. Costurou o resto também. Disse que não aguentava na hora certa. É o item cinco, e é o mais difícil. Quase todo mundo reprova."
+
+A Uraraka tinha as duas mãos no rosto.
+
+**Aizawa:**
+
+— Bakugo.
+
+O rapaz tinha os pés na mesa. Olhava o teto. Uma das mãos, embaixo da carteira, apertava um papel dobrado.
+
+**Aizawa:**
+
+— "Chamou a banca de sete nomes, um deles novo. Rasgou o mapa. Comeu a fruta. Menos trinta." — O Kaminari escondeu a cara. — "Item um, calma com a vítima. Pôs uma camiseta embaixo de uma perna de mentira sem que ninguém pedisse. Item três, divisão de tarefas. Pegou uma mochila. Não falou nada." Oitenta e seis.
+
+Os pés do Bakugo desceram da mesa. Muito devagar.
+
+**Bakugo:**
+
+— ...Quem foi que viu a camiseta? — perguntou, rouco.
+
+**Deadpool:**
+
+— Eu tava *deitado nela*, docinho — disse Wade, da janela.
+
+**Aizawa:**
+
+— Midoriya. Oitenta e seis.
+
+**Bakugo:**
+
+— *O MESMO?!*
+
+**Aizawa:**
+
+— "Perguntou a cada volta da gaze se doía. Anota demais, mas aprendeu a parar. No sexto dia percebeu uma coisa e não disse." — Aizawa franziu a testa. — Aqui não explica o que foi.
+
+Na porta, o Slayer olhava o batente.
+
+### O último nome
+
+Faltava um. O giz do sol velho entrava pela janela.
+
+**Aizawa:**
+
+— Aoyama — disse o professor.
+
+Não leu logo. Olhava a folha, e a folha tinha uma ruga no meio, como se tivesse sido amassada e alisada.
+
+**Aizawa:**
+
+— Setenta e sete. "Deu a comida. Aguentou a maca. Ficou com a pior vigia quatro noites." — Levantou os olhos. Eram muito cansados e muito firmes. — E tem uma observação. É minha, não é dele. "Pode terminar a frase quando quiser. Eu tenho tempo."
+
+Ninguém entendeu. O Sero achou que era sobre o francês.
+
+O Aoyama estava muito direito na cadeira. O lábio de baixo lhe tremia. Fez que sim com a cabeça uma vez, muito curto.
+
+**Kaminari:**
+
+— Peraí — disse Kaminari. Contava nos dedos. — A nota de corte é cinquenta. E ninguém... então...
+
+O Aizawa puxou o lençol.
+
+<!-- fim do capítulo 82 -->
+
+## Capítulo 83 — Vinte
+
+### Embaixo do lençol
+
+Eram vinte quadradinhos.
+
+Alguém os tinha desenhado com régua, um pouco tortos. Eram de vinte cores. Embaixo, na letra feia do professor, lia-se uma palavra só.
+
+*APROVADOS.*
+
+Durante um segundo ninguém se mexeu. Era como se tivessem apertado a argola e estivessem à espera de o pano abrir.
+
+Abriu.
+
+As carteiras voaram. A Uraraka tocou em todo mundo, sem querer, e a turma inteira foi parar no teto, aos gritos, embolada. O Kirishima abraçava o lustre. O Iida tentava fazer uma reverência de cabeça pra baixo.
+
+**Mera:**
+
+— Isso é normal? — perguntou Mera, da tela.
+
+**Aizawa:**
+
+— É — disse Aizawa. Tinha se afastado, com a prancheta em cima da cabeça. — É assim todo dia.
+
+### O que é que se ganha
+
+**Aizawa:**
+
+— Desçam — mandou, passados uns minutos. — Tem uma coisa.
+
+Desceram. Uns caíram.
+
+**Aizawa:**
+
+— A licença é provisória. Vale pra emergência. Quer dizer que, se vocês estiverem na rua e alguém precisar, vocês *podem*. — Deixou a palavra no ar. — Em julho não podiam. Em Hosu não podiam. Vocês foram mesmo assim, e eu briguei com todo mundo, e eu tinha razão. Agora vocês podem.
+
+O Iida tinha tirado os óculos. A Yaoyorozu tinha a mão na cabeça, no lugar da cicatriz. O Todoroki olhava as mãos.
+
+*Podem.* Era uma palavrinha tão pequena.
+
+**Kaminari:**
+
+— Cadê a carteirinha? — disse Kaminari. — Tem foto?
+
+**Aizawa:**
+
+— Tem foto. Tá na escola. Na minha gaveta. Trancada. — Deu de ombros. — Eu disse que era *na volta*. Eu não mudo de ideia porque vocês aprenderam a cozinhar raiz.
+
+**Ashido:**
+
+— Aaaah, professor!
+
+**Aizawa:**
+
+— Voltem inteiros e eu entrego.
+
+**Bakugo:**
+
+— Eu quero ver a minha foto — disse Bakugo. — Se eu tiver de olho fechado, eu mato alguém.
+
+### Uma que não existe
+
+O Price tinha ficado no canto. Pigarreou.
+
+**Price:**
+
+— Tem mais uma — disse.
+
+Tirou do bolso um cartão. Era de papelão, recortado à mão. Tinha uma foto três por quatro, tirada no capô de um jipe. Mostrava um homem magro, despenteado, com cinza no nariz.
+
+**Price:**
+
+— Não vale nada — avisou. — A Comissão não reconhece. A impressora tava quebrada, então fui eu mesmo que fiz.
+
+Foi até a última carteira. O All Might estava sentado nela, com as muletas no colo. Batia palmas pelos outros fazia vinte minutos. As mãos já estavam vermelhas.
+
+Leu o cartão.
+
+*LICENÇA PROVISÓRIA DE GENTE. Portador: Yagi Toshinori. Categoria: anda, para, pede. Nota: não cabe.*
+
+Não disse nada. Virou-o. No verso havia uma linha em letra torta. *vale em qualquer mundo.*
+
+O homem abriu a boca. Fechou. A sala inteira tinha parado.
+
+**All Might:**
+
+— Eu tive uma — disse, por fim. — Uma licença. Quando tinha a idade de vocês. Era de plástico. Eu perdi. — Passou o polegar pela foto. — Esta aqui eu não vou perder.
+
+Pôs o cartão no bolso da camisa. Depois o tirou, conferiu e o pôs de novo.
+
+### Telefone
+
+Às oito da noite havia fila no aparelho.
+
+**Uraraka:**
+
+— Mãe? Pai? Eu passei! — Uma pausa. — Não, eu tô chorando de *bom*!
+
+**Iida:**
+
+— TENSEI!
+
+**Todoroki:**
+
+— Passei — disse Todoroki. Ouviu. — Oitenta e oito. — Ouviu mais. — A Yaoyorozu. É. — Ouviu por muito tempo. Os olhos se abriram um pouco. — ...Ele chorou? Em cima da *soba*?
+
+O Bakugo discou, esperou, disse:
+
+**Bakugo:**
+
+— Passei. — E desligou.
+
+Ficou com a mão no aparelho. A fila atrás dele não respirava.
+
+Discou de novo.
+
+**Bakugo:**
+
+— Oitenta e seis — disse. — Tô inteiro. — E, com enorme sofrimento: — *Boa noite.*
+
+O último foi o Midoriya. Falou por meia hora. Contou tudo, com gráficos. No fim, ficou um tempo quieto, escutando, com o fone apertado na orelha.
+
+**Midoriya:**
+
+— Tá — disse. — Eu passo pra ele.
+
+Estendeu o fone por cima do ombro. O Slayer secava um prato. Pegou o fone com o indicador e o polegar.
+
+**Slayer:**
+
+— Oi — disse. Ouviu. Coçou a nuca. — Não. Eu só andei atrás.
+
+<!-- fim do capítulo 83 -->
+
+## Capítulo 84 — Tinham coragem
+
+### Telhado
+
+O diretor estava no telhado do casarão, com um chá.
+
+O Slayer subiu pela parede. Sentou-se. As telhas se queixaram um pouco menos. Alguém as tinha reforçado.
+
+As árvores do outro chão piscavam. A Fita do Sero dobrava num cotovelo, bem em cima da cabeça deles. O Nezu já a chamava assim. Todo mundo já a chamava assim.
+
+Ficaram um tempo sem dizer nada.
+
+**Nezu:**
+
+— O senhor me fez uma pergunta aqui — disse o rato.
+
+**Slayer:**
+
+— Fiz.
+
+**Nezu:**
+
+— *Eles têm coragem?*
+
+**Slayer:**
+
+— É.
+
+O Nezu soprou o chá.
+
+**Nezu:**
+
+— E então? — disse. — Tinham coragem?
+
+O homem mexia na telha torta. Pensou em cada um. Levou o tempo que era preciso. Pensou no dedo de uma menina no peito de um rapaz. Num pulo no escuro, pra dentro de uma água que ninguém tinha visto. Num *com licença*.
+
+**Slayer:**
+
+— Tinham — disse. — Já tinham antes.
+
+### Antes
+
+**Nezu:**
+
+— Então pra que serviu? — perguntou Nezu. Não era uma provocação. Queria a resposta de verdade, e era tão raro que não a soubesse. — A fome, o frio. O senhor sofreu mais do que eles. Eu vi a armadura.
+
+**Slayer:**
+
+— O senhor falou. Aqui. Que eles não tinham certeza.
+
+**Nezu:**
+
+— E agora têm?
+
+Lá embaixo, no gramado, as redes ainda estavam penduradas. Fazia quatro noites que ninguém dormia no quarto. O Kaminari contava uma história. Ouviu-se uma gargalhada. O homem inclinou a cabeça, escutou o tom, tornou a endireitá-la.
+
+**Slayer:**
+
+— Agora eles viram — disse. — Eles viram um ao outro. Você não vê que você é corajoso. Quem vê é o cara do lado. — Procurava. — O menino do cabelo amarelo acha que ficou com medo. A menina dos fones viu ele a noite inteira com a mão na panela. Agora ela sabe. Aí, quando ele esquecer, ela fala.
+
+O Nezu pousou a xícara.
+
+Tinha a inteligência mais alta do seu mundo. Tinha escrito nove livros sobre educação. Procurou uma ficha nos bolsos. As quatrocentas tinham acabado.
+
+**Nezu:**
+
+— Eu posso usar isso? — perguntou. — No discurso de formatura?
+
+**Slayer:**
+
+— Pode — disse Slayer. Ficou preocupado. — Mas arruma. Eu falei "aí" muitas vezes.
+
+### O portão
+
+**Slayer:**
+
+— E o portão? — perguntou o homem, depois.
+
+O rato não respondeu logo.
+
+**Nezu:**
+
+— Eu fiquei sete dias — disse. — No terceiro, o fogo da rota cinco não acendeu. Eu tinha todas as explicações. Vento, pedra molhada. Eu calculei que a probabilidade de alguma coisa grave era de quatro por cento. — As orelhas dele tinham baixado. — Eu nunca tinha entendido o que são quatro por cento. Eu andei em volta do caixote até as cinco da manhã. O menino Milo me deu a maçã dele.
+
+O Slayer olhava as mãos.
+
+**Slayer:**
+
+— É assim — disse.
+
+**Nezu:**
+
+— *Sempre?*
+
+**Slayer:**
+
+— Todo ano.
+
+**Nezu:**
+
+— E como é que o senhor aguenta?
+
+**Slayer:**
+
+— Eu lavo louça.
+
+O Nezu começou a rir. Riu até lhe escorrerem lágrimas pelo focinho. Depois ficou só com as lágrimas, um momento, e as limpou com a gravata.
+
+**Nezu:**
+
+— Eu dirijo aquela escola há muitos anos — disse. — Eu sempre fiquei na sala. Com câmeras. Vou mudar isso. Quando eles saírem pra alguma coisa, eu vou pro portão. — Endireitou-se. — Eu vou precisar de um caixote.
+
+**Slayer:**
+
+— Leva aquele — disse Slayer.
+
+Ficou decidido. Muito tempo depois, os alunos do primeiro ano da U.A. ainda iam perguntar o que era aquele caixote velho na entrada, do lado de dentro do portão, com uma almofadinha em cima. Ninguém tinha licença de tirá-lo dali. Nos dias de estágio, às cinco da tarde, tinha sempre alguém nele, com uma prancheta.
+
+<!-- fim do capítulo 84 -->
+
+## Capítulo 85 — Convite
+
+### Aula vaga
+
+Na segunda-feira, a professora Tio ficou resfriada, e faltou alguém pra dar aula aos pequenos.
+
+**Annette:**
+
+— Você pode ficar com eles? — perguntou Annette ao All Might. — É só uma hora! Eles têm entre oito e doze anos! Eles mordem, mas é de *brincadeira*!
+
+All Might olhou a sala. Havia trinta crianças. Tinha asas, chifres, um rabo. Um menino estava em cima do armário.
+
+Pôs as muletas no chão. Pensou no papelzinho. Não tinha papelzinho.
+
+**All Might:**
+
+— Bom dia — disse. — Eu sou o Yagi. Eu queria mostrar uma coisa pra vocês. Mas a gente precisa parar cinco minutos.
+
+### Cinco minutos
+
+O Kratos passou pelo corredor e achou que a sala estivesse vazia.
+
+Olhou pela porta. Trinta crianças estavam deitadas no chão, de bruços, com o queixo nas mãos. No centro havia um prato. No prato, um musgo azul.
+
+O menino do armário tinha descido.
+
+**Menino do armário:**
+
+— *Abriu* — cochichou.
+
+**All Might:**
+
+— Abriu — cochichou All Might. Estava deitado também. O joelho lhe doía. — Tem alguém dentro. Se a gente ficar quieto, ele sai.
+
+O Kratos ficou no batente. Depois chamou com a mão alguém que ia passando. Era o Price, que chamou o Arthur, que chamou a Tessia. Quando o sinal tocou, havia onze pessoas na porta, na ponta dos pés.
+
+Do prato, saiu voando um bichinho do tamanho de uma lágrima.
+
+Ninguém bateu palmas, porque ele ainda estava na sala.
+
+### Sala dos professores
+
+**Price:**
+
+— A gente conversou — disse Price.
+
+Eram quatro. Tinham posto uma cadeira. O All Might se sentou nela, com a sensação de ter quebrado uma vidraça.
+
+**Arthur:**
+
+— Nós temos quem ensine a lutar — disse Arthur. — Temos demais, na verdade. Eu ensinei. O Kratos ensina. O Vergil ensina, à maneira dele.
+
+**Kratos:**
+
+— Não temos quem ensine a parar — disse Kratos.
+
+**Price:**
+
+— Quem vem de guerra não sabe — disse Price. — Eu conheço a teoria. Eu escrevi o capítulo. Mas eu fico de pé quando eu falo, e eles ficam de pé também. — Empurrou uma folha pela mesa. — Uma semana por mês. Aqui. O resto, lá, na sua escola. O Shockwave deixa a porta aberta. É no quinto andar, você vai ter que subir escada.
+
+Era um contrato. Tinha uma linha só. *Matéria: Parar.*
+
+All Might o leu. A mão com o papel começou a tremer.
+
+**All Might:**
+
+— Eu achei que o meu trabalho tinha acabado em Kamino — disse. — Eu apontei pra câmera e falei: *agora é com vocês*. E aí eu fui pra casa e fiquei olhando a parede. Eu tinha feito um discurso tão bom. Eu não sabia o que se faz na manhã seguinte. — Olhou os quatro. — Eu não sou bom professor. Pergunte a qualquer um.
+
+**Tessia:**
+
+— Trinta crianças ficaram quietas uma hora — disse Tessia. — O senhor sabe quantas vezes isso aconteceu nesta base?
+
+**All Might:**
+
+— Quantas?
+
+**Price:**
+
+— Uma — disse Price.
+
+### Uma promessa
+
+O Midoriya o encontrou no banco do pátio, com a folha no joelho.
+
+Contou-lhe. O rapaz gritou. Depois se sentou do lado dele, com os pés juntos.
+
+**Midoriya:**
+
+— O senhor vai aceitar?
+
+**All Might:**
+
+— Eu prometi uma coisa à sua mãe — disse All Might. — Você lembra?
+
+**Midoriya:**
+
+— Que o senhor ia viver.
+
+**All Might:**
+
+— Isso. — Girava a caneta. — Eu fiquei pensando. Eu achava que era uma promessa sobre não morrer. Eu achei que era só *evitar* uma coisa. Eu estava me saindo bem! Tomava os remédios. Não fazia besteira. — A luz mansa do meio do mundo lhe batia no rosto magro. — Acho que ela quis dizer outra coisa. Acho que ela é muito mais esperta do que nós dois.
+
+Assinou. A assinatura era enorme. Era a de antes, de quando dava autógrafos, e atravessava a folha de lado a lado. Olhou-a, sem graça. Riscou-a. Fez outra embaixo, menorzinha.
+
+*T. Yagi.*
+
+**All Might:**
+
+— Pronto — disse. — Eu tenho um emprego.
+
+**Midoriya:**
+
+— O senhor já tinha um emprego — disse Midoriya.
+
+**All Might:**
+
+— Eu tinha uma *estátua* — disse o outro. E, muito contente, olhou o relógio. — Já são vinte e cinco minutos? Vamos ficar mais um pouco.
+
+<!-- fim do capítulo 85 -->
+
+## Capítulo 86 — Tambores
+
+### Barcos
+
+Os Iwi mandaram buscá-los em barcos.
+
+Era o costume. Quem atravessava a mata a pé era recebido em Malenka. Não importava de onde vinha. A mata tinha olhado pra ele durante sete dias e tinha deixado que passasse.
+
+A Jia estava na proa do primeiro. Viu o Shoji de longe. As mãos dela já falavam antes de o barco encostar.
+
+*Você demorou, irmão.*
+
+Três pares de braços responderam ao mesmo tempo. *Rio. Lama. Pizza.*
+
+Ela franziu a testa. *Pizza?*
+
+*Eu explico*, disse o Shoji.
+
+### Pintura
+
+Pintaram-lhes o rosto.
+
+Uma velhinha se plantou diante do Bakugo. Era a do banquinho. Tinha uma cuia de tinta. Olhou-o de cima a baixo, viu as bolhas das mãos, os lábios rachados, a tira da mochila marcada no ombro. Fez que sim. Desenhou-lhe um traço na testa, dois embaixo dos olhos. Depois molhou de novo o dedo e lhe fez uma coisinha a mais, no meio do queixo.
+
+**Bakugo:**
+
+— Isso é o quê? — perguntou.
+
+**Koda:**
+
+— É... — O Koda hesitou. — É o que põem em quem carregou alguém.
+
+O Bakugo olhou em volta. O Kirishima tinha um. O Todoroki tinha. A Asui, o Sato, o Ojiro. Todos os vinte tinham. E o All Might também tinha um, no queixo, só que o dele era diferente. Era um círculo vazio.
+
+**Uraraka:**
+
+— E o dele?
+
+**Koda:**
+
+— É de quem deixou — disse Koda.
+
+### Sem música
+
+A festa não tinha música, porque os Iwi não a ouviam assim.
+
+Tinha chão.
+
+Havia uma praça de pedra, lisa, no meio das pirâmides. Tiraram os sapatos. Os mais velhos se puseram em círculo com uns pilões de madeira. Um deles bateu.
+
+*Tum.*
+
+Subiu pela sola. Subiu pela perna, pela barriga, pela garganta. A Jiro soltou um som baixinho. Era a batida do bosque. Era uma por minuto. Bateram de novo. Agora era mais depressa. Era a das asas, a dos passos de alguém enorme, a do coração de cinco filhotes embolados.
+
+Dançaram o que ouviam pelos pés.
+
+A Hagakure tinha se pintado inteira de luz. O Ojiro a fazia girar. O Iida, descalço, dançava muito melhor. O Tokoyami e o Dark Shadow faziam cada um a própria coisa e davam no mesmo lugar. O Aizawa estava sentado com três velhos. Ninguém dizia nada. Ele tinha a expressão de quem morreu e foi bem tratado.
+
+No céu passou uma luz larga, dourada e azul, com asas de mariposa. Não fez vento. Caíram dela umas escamas pequeninas, que brilhavam e sumiam antes de tocar a pele.
+
+**Slayer:**
+
+— Ela gosta quando batem — disse Slayer.
+
+Do outro lado do rio, sentado, com a água pela cintura, o Kong batia também. Batia com um dedo só, na margem, bem de leve. Mesmo assim, a cada batida, a praça inteira pulava dois centímetros.
+
+### O que ficou no chão
+
+No fim, cada um deixou uma coisa.
+
+Também era costume. Na base da pirâmide maior havia um nicho. Punha-se ali alguma coisa que se tinha levado na mata e da qual não se precisava mais.
+
+O Iida pôs os onze pedacinhos do cronograma. A Jiro, uma palheta. O Present Mic, com muita cerimônia, uma bandana com furos de dentes. A Yaoyorozu deixou um lápis de carvão. O Kaminari pensou bastante e deixou um dos nove carregadores que, afinal, tinha escondido na meia.
+
+O Aoyama foi o último. Mexia numa coisinha dentro do bolso. Era um pedaço de papel com uma letra impressa. Tinha outros, na certa, mas aquele era o último. Segurou-o em cima do nicho muito tempo.
+
+Não o soltou. Tornou a guardá-lo.
+
+*Ainda precisa*, disse uma mão, na frente dele.
+
+Era a Jia. Ela não sabia do que se tratava. Só tinha visto a cara. Apontou o nicho, apontou o rio, a mata, o teto do mundo. Fez um gesto redondo, sem pressa.
+
+*Ele não sai daqui.*
+
+O rapaz não sabia aquela língua. Curvou-se mesmo assim.
+
+<!-- fim do capítulo 86 -->
+
+## Capítulo 87 — Três e uma
+
+### Última tarde
+
+O Slayer tinha feito mais cadeiras.
+
+Eram tortas. A varanda era pequena e ficou atulhada. Tinha a grande, a do Midoriya e vinte banquinhos, cada um de um tamanho. O da Asui era baixo. O do Shoji era largo. Tinham começado a aparecer de madrugada, um por dia, desde que voltaram.
+
+**Slayer:**
+
+— De tarde passa aquele bicho — tinha dito no almoço, olhando a sopa.
+
+Foram todos.
+
+### Espera
+
+Subiram a trilha em fila. Já sabiam andar em fila.
+
+Ninguém falava alto. Tinham se sentado. O Mineta estava no colo de um banquinho com o próprio nome. O sol velho não se mexia. A mata descia até a água, e agora cada um reconhecia alguma coisa nela. *Ali é o morro das bolhas. Ali foi onde a gente perdeu a panela. Ali atrás é a neblina.*
+
+Era engraçado. Um mês antes era um lugar bonito e enorme. Agora era menor. Tinham sentido fome nele.
+
+**Midoriya:**
+
+— Agora — cochichou Midoriya.
+
+O Slayer o olhou. Ia dizer exatamente aquilo.
+
+### Os quatro
+
+Primeiro mexeu a cortina.
+
+Depois vieram as asas, oito, uma depois da outra, como remos. A sombra passou por cima dos banquinhos. Ninguém respirava. A criatura abriu a boca.
+
+*Uuuu.*
+
+Os copos vibraram. As vinte costelas vibraram. O Koda tinha as mãos no peito. Alguém agarrou a mão de alguém.
+
+*Ui. Ui*, responderam da mata. *Ui.*
+
+Subiram os três. Já não estavam tortos. O menorzinho tinha crescido. Batia as oito asas quase na ordem. Quase. Deu uma volta inteira em torno da mãe, todo exibido, e errou a última curva e lhe bateu na barriga. Ela fechou as asas em cima dele.
+
+E então aconteceu uma coisa nova. Um deles, não o menor, o do meio, saiu da roda. Desceu. Veio vindo, cada vez maior, até ficar parado no ar, a uns dez metros da varanda. Tinha os olhos do tamanho de pratos, dourados, curiosos. Olhou os vinte banquinhos. Olhou as vinte e uma caras.
+
+*Ui?*, fez.
+
+Ninguém sabia o que se responde.
+
+Foi o Bakugo. Ninguém nunca ia acreditar. Tinha o cotovelo no joelho e o queixo na mão. Olhava o bicho com a testa franzida, como se fosse um problema de matemática. Os lábios se mexeram.
+
+**Bakugo:**
+
+— *Ui* — disse Bakugo.
+
+O filhote deu uma cambalhota. Foi embora, aos gritinhos, contar pra mãe.
+
+**Kaminari:**
+
+— Mano... — começou Kaminari.
+
+**Bakugo:**
+
+— *Se você falar alguma coisa eu te jogo dessa varanda.*
+
+### O que ele pensou
+
+Ficaram até a mata acender.
+
+A Ashido dormiu no ombro da Jiro. O Todoroki tinha feito na grade, com a ponta do dedo, oito asinhas de gelo. A Uraraka contava as luzes.
+
+O Slayer estava na cadeira grande. Tinha feito aquela casa com as próprias mãos, muitos anos antes, quando não aguentava teto. Tinha feito a varanda por último. Pôs uma cadeira só. Vinha todas as tardes ver uma mãe chamar os filhos, e depois entrava, passava por uma porta fechada e lavava um prato.
+
+Olhou a porta. Dali da varanda dava pra vê-la. Estava aberta.
+
+Não sabia quem tinha sido. Talvez o vento. Lá dentro havia uma caminha, um coelho de pano, uma coisa pendurada no teto que girava. A Uraraka tinha ido procurar o banheiro, uma hora antes. Tinha voltado muito calada. Tinha se sentado e não disse nada. Mas a partir dali, de vez em quando, sem olhar pra ele, encostava o ombro no braço da cadeira grande.
+
+Ele não se levantou pra fechar.
+
+**Midoriya:**
+
+— Senhor Slayer — disse Midoriya. — Amanhã a gente vai embora.
+
+**Slayer:**
+
+— É.
+
+**Midoriya:**
+
+— Os banquinhos ficam?
+
+O homem olhou os vinte banquinhos. Eram um estorvo. Não ia dar pra passar.
+
+**Slayer:**
+
+— Ficam — disse.
+
+<!-- fim do capítulo 87 -->
+
+## Capítulo 88 — As malas
+
+### Dez quilos
+
+**Aizawa:**
+
+— Dez quilos — disse Aizawa.
+
+Tinha trazido a balança. Atravessara dois universos com ela.
+
+A mochila do Todoroki, que tinha vindo com dois quilos e quatrocentos, agora pesava dezenove. Continha uma lasca do gelo da Shimo, embrulhada em palha, que não derretia. Continha uma andorinha talhada por um rapaz que não falava. Continha seis bolinhos.
+
+**Aizawa:**
+
+— O que é isso?
+
+**Todoroki:**
+
+— Lembrança — disse Todoroki.
+
+**Aizawa:**
+
+— E *isso*?
+
+**Todoroki:**
+
+— Uma pedra.
+
+**Aizawa:**
+
+— Pra quê?
+
+**Todoroki:**
+
+— Pra ter.
+
+O professor olhou a pedra. Olhou a fila atrás. Todos os vinte abraçavam as mochilas e tinham os olhos de quem vai ser revistado. Olhou a balança.
+
+Virou-a de frente pra parede.
+
+**Aizawa:**
+
+— Quebrou — disse. — Próximo.
+
+### Lembranças
+
+A Uraraka levava seis fichas de madeira. Nunca tinha gastado nenhuma. Dava pra comprar arroz, ou favores. Levava-as costuradas na barra da blusa.
+
+A Yaoyorozu levava um tubo de vidro, tampado, vazio. *É a chuva*, explicou. O Kirishima levava uma meia com um coelhinho e se recusava a devolvê-la. O Koda levava uma formiga. Ela tinha pedido.
+
+O Tokoyami tinha se despedido no telhado. Ninguém viu. Só se soube que, a certa altura, uma maçã de metal, muito mordida, tinha rolado até os pés do Dark Shadow. A sombra a empurrou de volta com o bico.
+
+**Dark Shadow:**
+
+— *Fica* — tinha dito. — *Aí eu tenho que vir buscar.*
+
+O Bakugo não levava nada. Dizia que era tudo porcaria. No bolso lateral, embaixo da espada de madeira, tinha uma tirinha de papel dobrada. Era do caderninho do Price. Tinha pedido, tarde da noite, sem testemunhas. *Item 3. Pegou uma mochila. Não falou nada.*
+
+E tinha embrulhado, numa camiseta velha, um cristal azul do tamanho de um polegar. Era pro Monoma.
+
+**Bakugo:**
+
+— Pra ele *calar a boca* — disse, quando o Kirishima viu.
+
+### Uma mala que não se fecha
+
+O Midoriya não conseguia fechar a dele.
+
+Tinha o casaco, as botas, o livro triste, sete pares de meias e o manual. Tinha o caderno verde de quinhentas folhas. Restavam onze em branco. Sentou-se em cima. Não fechou.
+
+O Slayer se ajoelhou e pôs um dedo no zíper. *Zzzip.*
+
+**Midoriya:**
+
+— Obrigado — disse Midoriya.
+
+Ficaram olhando a mochila.
+
+**Midoriya:**
+
+— A gente volta? — perguntou o rapaz.
+
+**Slayer:**
+
+— Tem os banquinhos — disse o homem.
+
+Era uma resposta.
+
+### A pergunta do Aizawa
+
+Às três da tarde estavam todos no pátio grande.
+
+Era como na chegada. Havia as mochilas, a gente em volta, um cartaz. Era o mesmo cartaz. Tinham riscado o *BEM VINDOS* e escrito por cima *VOUTEM LOGO*. A Marta distribuía potes de sopa. A Infinity esperava, lá no alto, com as luzes acesas.
+
+O Aizawa contou. Contava pela terceira vez no dia e não achou graça nenhuma em reparar nisso.
+
+**Aizawa:**
+
+— Vinte — disse.
+
+Foi até o Slayer. O homem estava parado no meio do pátio, no centro de um círculo de grama. Era a grama da U.A. A Tessia a tinha replantado ali, na chegada, e tinha pegado. No meio havia uma margarida. Ninguém sabia de onde ela tinha vindo.
+
+Aizawa parou do lado dele. Puseram-se os dois a olhar pra frente, como dois homens num ponto de ônibus.
+
+**Aizawa:**
+
+— Eu nunca agradeci pela cadeira — disse Aizawa.
+
+**Slayer:**
+
+— Que cadeira?
+
+**Aizawa:**
+
+— A que tava no corredor na segunda noite. Quando eu cheguei com a minha, já tinha uma. Tinha uma almofada.
+
+O Slayer coçou a nuca.
+
+O professor enfiou as mãos nos bolsos. Tinha pela frente uma pilha de provas, uma turma, um país meio torto. Tinha dormido bem. Sentia falta da mata, e aquilo o irritava.
+
+**Aizawa:**
+
+— Então? — disse. — Já podemos voltar?
+
+O homem abriu a boca pra dizer que sim.
+
+<!-- fim do capítulo 88 -->
+
+## Capítulo 89 — O quão fora
+
+### Um som
+
+O alarme não era alto.
+
+Foi isso que assustou os que sabiam. Havia vários naquela base. O dos Titãs era grave. O de incêndio era um sino. O de invasão fazia tremer os dentes. Aquele era uma nota só, fina, comprida, contínua. Ninguém com menos de dez anos de casa o tinha ouvido. Os mais antigos o tinham ouvido no dia em que foi instalado, num teste, e depois disso só de vez em quando, em sonhos.
+
+A sanfona parou. O pote de sopa da Marta caiu e rolou.
+
+**Kaminari:**
+
+— Isso é de despedida? — perguntou Kaminari.
+
+Ninguém respondeu.
+
+Olhou em volta. E viu uma coisa que nunca tinha visto, em um ano de convivência. Viu os vinte e sete mudarem de rosto. O Dante tinha uma melancia na mão. Pousou-a no chão. O Wade não disse nada. O Vergil já não estava onde estava, estava dois passos à frente do Bakugo. O Price tinha posto o chapéu.
+
+### Velho hábito
+
+**Aizawa:**
+
+— Um-A — disse Aizawa. A voz não subiu. — Aqui. Atrás de mim. Agora.
+
+Vieram. Não correram. O Iida abriu os braços, a Asui puxou o Mineta pela gola, a Yaoyorozu contou. Em quatro segundos estavam em roda, de costas uns pros outros, com os joelhos dobrados. Não tinham sido ensinados a fazer aquilo. Tinham sido sete dias de mata.
+
+Dezenas de pés batiam nas muralhas. As mães já recolhiam as crianças. Não havia gritos. Aquela gente toda já tinha perdido uma casa. Sabia andar depressa sem correr.
+
+O Slayer tinha posto o elmo.
+
+Não era o homem dos banquinhos. Era a mesma armadura, a mesma placa no ombro, com um arrozinho pintado. Mas o Midoriya sentiu o ar ficar pesado em volta e, pela primeira vez em muito tempo, lembrou-se do que ele era.
+
+**Slayer:**
+
+— Shockwave — disse o homem, com um dedo no elmo. — De onde?
+
+### Shockwave
+
+O Shockwave vinha atravessando o pátio. Não vinha depressa. Vinha com o canhão abaixado e o olho fixo num painel que segurava na mão.
+
+**Shockwave:**
+
+— Não é daqui — disse.
+
+**Price:**
+
+— Superfície? — perguntou Price.
+
+**Shockwave:**
+
+— Não.
+
+**Chief:**
+
+— Órbita?
+
+**Shockwave:**
+
+— Não. — Parou diante do Slayer. — Vem de fora.
+
+Fez-se um silêncio. A nota continuava, fininha, por cima de tudo.
+
+A Yaoyorozu conhecia aquele cientista. Tinha passado três semanas ao lado dele, segurando tubos. Sabia que ele tinha quatro hipóteses pra cada coisa. Ficou à espera da primeira. Não veio nenhuma.
+
+O Slayer inclinou a cabeça.
+
+**Slayer:**
+
+— O quão fora? — perguntou.
+
+O Shockwave levantou o olho do painel. Olhou pra ele. A luz vermelha não piscava.
+
+**Shockwave:**
+
+— Outro multiverso — disse. — Algo conseguiu atravessar os multiversos e vir para cá.
+
+### O que isso quer dizer
+
+**Uraraka:**
+
+— Mas vocês fazem isso — sussurrou Uraraka. — Vocês vão de um mundo pro outro. Não vão?
+
+Foi o Arthur quem lhe respondeu. Não tirava os olhos do alto.
+
+**Arthur:**
+
+— Imagine que os mundos são casas — disse. — Nós aprendemos a andar pela rua. A bater nas portas. Demoramos muito. Morreu gente.
+
+**Uraraka:**
+
+— E isso é uma casa mais longe?
+
+**Arthur:**
+
+— Não. — Engoliu. — Isso veio de *outra cidade*.
+
+No teto do mundo, bem ao lado da luz velha, alguma coisa se rasgou.
+
+Não fez barulho. Era só um risco. Um risco branco, retinho, como os que ficam no olho depois de um relâmpago. Abriu-se um palmo. Dali saiu um pontinho preto.
+
+Depois o risco se fechou, e o pontinho começou a cair.
+
+Caía muito devagar. Deixava atrás de si um fio de fumaça. De vez em quando soltava uma faísca azul, tossia, endireitava-se, como uma coisa que se esforça pra continuar no ar. Vinha direto pra eles.
+
+**Soap:**
+
+— Em posição! — gritou Soap.
+
+Vinte armas subiram. O Vergil tinha a mão no cabo. O Kong, do outro lado da muralha, tinha se posto de pé.
+
+Uma voz falou. Não era de comando. Era até meio distraída.
+
+**Tony Stark:**
+
+— Não atirem — disse Tony Stark.
+
+Tinha dado uns passos à frente. Trazia na mão um pote de sopa. Olhava pra cima com os olhos apertados. A cor lhe tinha fugido do rosto.
+
+**Tony Stark:**
+
+— Eu conheço esse barulho — disse. — É um repulsor.
+
+<!-- fim do capítulo 89 -->
+
+## Capítulo 90 — Mark 72
+
+### No círculo de grama
+
+Pousou na grama da U.A.
+
+Pousou de pé. Não por força. Foi como alguém que chega em casa muito cansado e se recusa a cair na frente dos outros. Os joelhos estalaram. Uma das mãos se abriu, fechou, abriu. Depois a coisa ficou parada, ao lado da margarida, com um fio de fumaça saindo do ombro.
+
+Era uma armadura. Era preta. Um preto fundo, que não refletia nada, como se fosse um pedaço do lugar de onde tinha vindo. Tinha detalhes em vermelho e em ouro, e no meio do peito uma luz redonda.
+
+A luz estava fraca. Batia. *Tum. Tum.*
+
+O peito tinha uma rachadura, de um lado ao outro. Tinha marcas de garras. Tinha queimaduras de uma cor que nenhum dos presentes conhecia, e que doía de olhar.
+
+**Tony Stark:**
+
+— Ninguém respira — disse Tony.
+
+### Vazia
+
+Chegou perto. Andava como se o chão pudesse quebrar.
+
+O Slayer foi junto. Não disse nada. Pôs-se meio passo à frente dele, do lado esquerdo, com a mão aberta. Tony não reclamou.
+
+**Tony Stark:**
+
+— VEGA. Me fala.
+
+**VEGA:**
+
+— *Não há ninguém dentro* — disse a voz da cidade. Falava baixo. — *Nenhum sinal vital. Está vazia. O reator tem quatro por cento. O material não consta em nenhum dos meus arquivos. Também não consta nos do senhor.*
+
+**Tony Stark:**
+
+— Claro que não consta. — Tony tinha a mão estendida, sem encostar. Passava os olhos pelas juntas, pelos parafusos, pelo jeito como o pulso encaixava. — Não fui eu que fiz.
+
+Baixou a mão. A voz tinha ficado rouca.
+
+**Tony Stark:**
+
+— Mas é a minha letra.
+
+Na parte de dentro do antebraço, onde ele sempre punha, porque era vaidoso e porque era o último lugar em que alguém ia procurar, havia uma gravação pequenina. O Midoriya, que estava longe, atrás de quatro pessoas, viu-o ler. Viu os lábios se moverem.
+
+**Tony Stark:**
+
+— Mark 72 — disse Tony.
+
+Olhou o próprio peito. A que tinha guardada no cofre era a cinquenta.
+
+### A mensagem
+
+A luz do peito mudou de ritmo.
+
+A cabeça da armadura se ergueu, com um rangido. Virou-se. Os olhos, que eram duas fendas apagadas, acenderam-se aos poucos. Passaram pelo Slayer, pelo Chief, pelo Dante, pelo gigante de olhos azuis. Não se detiveram em nenhum. Estavam procurando.
+
+Acharam.
+
+Fez-se um chiado. Depois se ouviu uma voz. Era baixa, cortada por estática. Vinha de alguém que falava depressa porque não ia ter tempo de falar outra vez. Era um homem. Tentava fazer graça e não conseguia.
+
+Todos conheciam aquela voz. Estava ali do lado, segurando um pote de sopa.
+
+**Outro Tony:**
+
+— *Oi, Tony* — disse ela. — *Eu sei que você está longe de casa.*
+
+O pote caiu.
+
+**Outro Tony:**
+
+— *Eu também estava. Escuta, eu tenho...*
+
+Tony levantou a mão num gesto seco. A armadura se calou. Só o reator continuava. *Tum. Tum.*
+
+**Tony Stark:**
+
+— Aqui não — disse Tony. Não olhava pra ninguém. — É pra mim. Eu ouço primeiro. — E então, com um esforço que lhe repuxou a cara inteira: — Slayer. Vem comigo.
+
+O homem fez que sim.
+
+Quarenta minutos ficaram os dois dentro do hangar. Ninguém no pátio foi embora. As mochilas continuavam no chão, em fila. A sopa esfriou.
+
+### Quarenta minutos
+
+Quando a porta se abriu, o Tony Stark parecia ter dez anos a mais.
+
+Não disse o que tinha ouvido. Passou por eles sem piada. Foi até a armadura preta, pôs-lhe a mão no ombro, em cima da queimadura, e ficou assim, de costas pra todo mundo.
+
+O Slayer veio atrás. Andava devagar. Tinha tirado o elmo. Os vinte procuraram o rosto dele, porque tinham aprendido a ler aquele rosto, e o Midoriya, que o lia melhor que ninguém, sentiu as pernas ficarem moles.
+
+Estava contando. Não eram vinte, nem vinte e seis. Os lábios se mexiam sem parar. Era um número muito grande.
+
+O Shockwave olhava o painel. O Price olhava o Shockwave. Nas muralhas, as armas não tinham baixado.
+
+Foi o Aizawa quem se mexeu.
+
+Tinha uma turma atrás de si. Tinha uma escola, longe dali, com um caixote que ainda não estava no portão. Tinha um país inteiro que não sabia de nada, que àquela hora devia estar pondo a mesa pro jantar. Atravessou o círculo de grama. Parou diante do homem.
+
+**Aizawa:**
+
+— Você consegue mandar tropas pro nosso mundo? — perguntou. — Pra proteger o universo da U.A.?
+
+O Slayer olhou pra ele.
+
+**Slayer:**
+
+— Por quê? — perguntou.
+
+O professor não respondeu logo. Virou a cabeça. Olhou a armadura vazia, que tinha atravessado o que não se atravessa pra trazer um recado. Olhou a rachadura no peito dela. Olhou os vinte. Tinham posto as mochilas nas costas sem que ninguém mandasse. O Bakugo e o Midoriya estavam na frente, ombro com ombro. O homem magro, de muletas, estava com eles. Nenhum deles tinha medo de dizer que tinha medo. E nenhum tinha saído do lugar.
+
+Quando Aizawa tornou a falar, já não era só um pedido.
+
+**Aizawa:**
+
+— Pelo que parece, uma guerra está vindo — disse. — E vocês vão precisar de toda ajuda possível.
+
+O alarme parou.
+
+No silêncio, ouvia-se só uma coisa. Era a luz no peito da armadura, fraca, teimosa, que ainda batia.
+
+<!-- fim do capítulo 90 -->
