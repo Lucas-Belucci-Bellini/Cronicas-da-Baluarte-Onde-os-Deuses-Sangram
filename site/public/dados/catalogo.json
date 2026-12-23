@@ -4,9 +4,9 @@
       "id": "cronicas-da-baluarte",
       "titulo": "Crônicas da Baluarte: Onde os Deuses Sangram",
       "original": "originais/Crônicas de Baluarte_ Onde os Deuses Sangram.md.md",
-      "bytes": 17087688,
-      "linhas": 383455,
-      "sha256": "f72e94353f2e67d266c702897904f621625fc3e9521f82f9940e80dda914be4b",
+      "bytes": 17088456,
+      "linhas": 383459,
+      "sha256": "f77ce15ef8ac778ea502a592509713c141588a352ec20f11e2f0129b7741c970",
       "partes": [
         {
           "arquivo": "01-a-chegada-do-caos.md",
@@ -14830,10 +14830,10 @@
         {
           "arquivo": "38-guerra-infinita.md",
           "titulo": "Guerra Infinita",
-          "bytes": 504217,
-          "linhas": 14427,
+          "bytes": 504985,
+          "linhas": 14431,
           "linha_inicial": 367362,
-          "sha256": "32030948fc5b8deeb1459ba72d1cf56ff8266a1d813633fc0d76501a58f17801",
+          "sha256": "5071a0fb0b82085a76c7715af882aecb55e7c8ecce7a326bdaadd1c4328135db",
           "extra": false,
           "capitulos": [
             {
@@ -15211,7 +15211,7 @@
             {
               "t": "Capítulo 63 — A chegada",
               "n": "63",
-              "p": 851,
+              "p": 869,
               "x": false
             },
             {
@@ -15241,7 +15241,7 @@
             {
               "t": "Capítulo 68 — A defesa",
               "n": "68",
-              "p": 733,
+              "p": 779,
               "x": false
             },
             {
@@ -15373,7 +15373,7 @@
             {
               "t": "Capítulo 90 — O horizonte",
               "n": "90",
-              "p": 519,
+              "p": 528,
               "x": false
             },
             {
@@ -15433,7 +15433,7 @@
             {
               "t": "Capítulo 100 — As naves",
               "n": "100",
-              "p": 483,
+              "p": 486,
               "x": false
             },
             {
@@ -15451,7 +15451,7 @@
             {
               "t": "Capítulo 103 — A Baluarte toma posição",
               "n": "103",
-              "p": 423,
+              "p": 448,
               "x": false
             },
             {
@@ -15469,7 +15469,7 @@
             {
               "t": "Capítulo 106 — As feras na barreira",
               "n": "106",
-              "p": 493,
+              "p": 501,
               "x": false
             },
             {
@@ -15481,7 +15481,7 @@
             {
               "t": "Capítulo 108 — A corrida",
               "n": "108",
-              "p": 611,
+              "p": 634,
               "x": false
             },
             {
@@ -15493,7 +15493,7 @@
             {
               "t": "Capítulo 110 — Quase soterrados",
               "n": "110",
-              "p": 637,
+              "p": 640,
               "x": false
             },
             {
@@ -15655,7 +15655,7 @@
             {
               "t": "Capítulo 137 — O céu em pedaços",
               "n": "137",
-              "p": 843,
+              "p": 854,
               "x": false
             },
             {
@@ -15863,7 +15863,7 @@
           "titulo": "Thunderbolts: O Sentinela",
           "bytes": 63652,
           "linhas": 1667,
-          "linha_inicial": 381789,
+          "linha_inicial": 381793,
           "sha256": "f079366abf454e76598c0460e2a7c96b94e72c85634333071b01c9beae983958",
           "extra": false,
           "capitulos": [
@@ -17318,14 +17318,14 @@
     }
   ],
   "verificacao": {
-    "quando": "2026-12-23T16:54:50.514Z",
+    "quando": "2026-12-23T17:03:39.877Z",
     "por": "site/scripts/preparar.ts",
     "historias": [
       {
         "id": "cronicas-da-baluarte",
         "ok": true,
-        "bytes": 17087688,
-        "sha256": "f72e94353f2e67d266c702897904f621625fc3e9521f82f9940e80dda914be4b",
+        "bytes": 17088456,
+        "sha256": "f77ce15ef8ac778ea502a592509713c141588a352ec20f11e2f0129b7741c970",
         "partes": 39
       },
       {
