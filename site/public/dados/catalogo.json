@@ -4,9 +4,9 @@
       "id": "cronicas-da-baluarte",
       "titulo": "Crônicas da Baluarte: Onde os Deuses Sangram",
       "original": "originais/Crônicas de Baluarte_ Onde os Deuses Sangram.md.md",
-      "bytes": 15178202,
-      "linhas": 328055,
-      "sha256": "f061db6a2c861e849a121794781852b8ca783bfdbf1d0d6aae0c9f2ebf36d09a",
+      "bytes": 15187166,
+      "linhas": 328243,
+      "sha256": "12711a3691686bc82db8961a140057e1c413bc495bb39045a22c7ef8d4d928bd",
       "partes": [
         {
           "arquivo": "01-a-chegada-do-caos.md",
@@ -12195,10 +12195,10 @@
         {
           "arquivo": "33-herois-alem-das-individualidades-iii.md",
           "titulo": "Heróis Além das Individualidades III",
-          "bytes": 398957,
-          "linhas": 12115,
+          "bytes": 407921,
+          "linhas": 12303,
           "linha_inicial": 315941,
-          "sha256": "5a68da41e356e3771be202710b49327b1dc101411056f8f2ac15a776743f808b",
+          "sha256": "a12ccda7650ba0fd52d79e3f9fbfecbdf8d27795c19ba3239271fe37763ef1a0",
           "extra": false,
           "capitulos": [
             {
@@ -12228,7 +12228,7 @@
             {
               "t": "Capítulo 5 — O que não se pode roubar",
               "n": "5",
-              "p": 943,
+              "p": 969,
               "x": false
             },
             {
@@ -12318,13 +12318,13 @@
             {
               "t": "Capítulo 20 — A conta que não fecha",
               "n": "20",
-              "p": 845,
+              "p": 913,
               "x": false
             },
             {
               "t": "Capítulo 21 — Azul",
               "n": "21",
-              "p": 823,
+              "p": 1207,
               "x": false
             },
             {
@@ -12342,7 +12342,7 @@
             {
               "t": "Capítulo 24 — Regra três",
               "n": "24",
-              "p": 804,
+              "p": 1097,
               "x": false
             },
             {
@@ -12360,7 +12360,7 @@
             {
               "t": "Capítulo 27 — Viaduto",
               "n": "27",
-              "p": 794,
+              "p": 851,
               "x": false
             },
             {
@@ -12396,25 +12396,25 @@
             {
               "t": "Capítulo 33 — Tarde",
               "n": "33",
-              "p": 772,
+              "p": 801,
               "x": false
             },
             {
               "t": "Capítulo 34 — De manhã",
               "n": "34",
-              "p": 884,
+              "p": 1242,
               "x": false
             },
             {
               "t": "Capítulo 35 — Quem sabia",
               "n": "35",
-              "p": 766,
+              "p": 895,
               "x": false
             },
             {
               "t": "Capítulo 36 — O que se trouxe de volta",
               "n": "36",
-              "p": 884,
+              "p": 1045,
               "x": false
             },
             {
@@ -12450,7 +12450,7 @@
             {
               "t": "Capítulo 42 — Disfarces",
               "n": "42",
-              "p": 816,
+              "p": 910,
               "x": false
             },
             {
@@ -12474,7 +12474,7 @@
             {
               "t": "Capítulo 46 — A outra mão",
               "n": "46",
-              "p": 949,
+              "p": 959,
               "x": false
             },
             {
@@ -14012,14 +14012,14 @@
     }
   ],
   "verificacao": {
-    "quando": "2026-12-22T23:27:36.288Z",
+    "quando": "2026-12-23T01:57:58.180Z",
     "por": "site/scripts/preparar.ts",
     "historias": [
       {
         "id": "cronicas-da-baluarte",
         "ok": true,
-        "bytes": 15178202,
-        "sha256": "f061db6a2c861e849a121794781852b8ca783bfdbf1d0d6aae0c9f2ebf36d09a",
+        "bytes": 15187166,
+        "sha256": "12711a3691686bc82db8961a140057e1c413bc495bb39045a22c7ef8d4d928bd",
         "partes": 33
       },
       {
