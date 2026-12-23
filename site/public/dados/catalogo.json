@@ -4,9 +4,9 @@
       "id": "cronicas-da-baluarte",
       "titulo": "Crônicas da Baluarte: Onde os Deuses Sangram",
       "original": "originais/Crônicas de Baluarte_ Onde os Deuses Sangram.md.md",
-      "bytes": 15680169,
-      "linhas": 343359,
-      "sha256": "fb1d0b2d95e2470dfc03c4c54dbbdc90cc381f03a4b50da2c7100aad4d25511e",
+      "bytes": 15774020,
+      "linhas": 346059,
+      "sha256": "d753197c2d97634606c19fc1502475b8d9a8494f6bd2be42b0f9767949539c15",
       "partes": [
         {
           "arquivo": "01-a-chegada-do-caos.md",
@@ -13237,10 +13237,10 @@
         {
           "arquivo": "35-aranhaverso-as-rotas-do-multiverso.md",
           "titulo": "Aranhaverso: As Rotas do Multiverso",
-          "bytes": 144863,
-          "linhas": 4521,
+          "bytes": 238714,
+          "linhas": 7221,
           "linha_inicial": 338839,
-          "sha256": "f101b2e3915b2f8ae1728e22c75dc784f97f99ee80f80352e3324b6fea42b004",
+          "sha256": "74d4e07e402b91985e3c50884bf9e2fbbb12bb5a95ca1b439a4098ea24130b53",
           "extra": false,
           "capitulos": [
             {
@@ -13451,6 +13451,156 @@
               "t": "Capítulo 35 — Sábado",
               "n": "35",
               "p": 660,
+              "x": false
+            },
+            {
+              "t": "Capítulo 36 — Sete da noite",
+              "n": "36",
+              "p": 736,
+              "x": false
+            },
+            {
+              "t": "Capítulo 37 — O telhado",
+              "n": "37",
+              "p": 851,
+              "x": false
+            },
+            {
+              "t": "Capítulo 38 — O arquivo",
+              "n": "38",
+              "p": 652,
+              "x": false
+            },
+            {
+              "t": "Capítulo 39 — Véspera",
+              "n": "39",
+              "p": 615,
+              "x": false
+            },
+            {
+              "t": "Capítulo 40 — Nueva York localizada",
+              "n": "40",
+              "p": 480,
+              "x": false
+            },
+            {
+              "t": "Capítulo 41 — A inquietação",
+              "n": "41",
+              "p": 630,
+              "x": false
+            },
+            {
+              "t": "Capítulo 42 — O relatório",
+              "n": "42",
+              "p": 489,
+              "x": false
+            },
+            {
+              "t": "Capítulo 43 — A pressão",
+              "n": "43",
+              "p": 529,
+              "x": false
+            },
+            {
+              "t": "Capítulo 44 — A ausência de Miles",
+              "n": "44",
+              "p": 750,
+              "x": false
+            },
+            {
+              "t": "Capítulo 45 — A suspeita",
+              "n": "45",
+              "p": 535,
+              "x": false
+            },
+            {
+              "t": "Capítulo 46 — O céu estranho",
+              "n": "46",
+              "p": 596,
+              "x": false
+            },
+            {
+              "t": "Capítulo 47 — A anomalia",
+              "n": "47",
+              "p": 630,
+              "x": false
+            },
+            {
+              "t": "Capítulo 48 — O fenômeno impossível",
+              "n": "48",
+              "p": 726,
+              "x": false
+            },
+            {
+              "t": "Capítulo 49 — Sem respostas",
+              "n": "49",
+              "p": 556,
+              "x": false
+            },
+            {
+              "t": "Capítulo 50 — A chegada da Baluarte",
+              "n": "50",
+              "p": 629,
+              "x": false
+            },
+            {
+              "t": "Capítulo 51 — Duas autoridades",
+              "n": "51",
+              "p": 631,
+              "x": false
+            },
+            {
+              "t": "Capítulo 52 — A Sociedade resiste",
+              "n": "52",
+              "p": 529,
+              "x": false
+            },
+            {
+              "t": "Capítulo 53 — Gwen diante da crise",
+              "n": "53",
+              "p": 681,
+              "x": false
+            },
+            {
+              "t": "Capítulo 54 — A dimensão do conflito",
+              "n": "54",
+              "p": 732,
+              "x": false
+            },
+            {
+              "t": "Capítulo 55 — O arquivo multiversal",
+              "n": "55",
+              "p": 740,
+              "x": false
+            },
+            {
+              "t": "Capítulo 56 — O peso das decisões",
+              "n": "56",
+              "p": 680,
+              "x": false
+            },
+            {
+              "t": "Capítulo 57 — Miguel e Slayer",
+              "n": "57",
+              "p": 773,
+              "x": false
+            },
+            {
+              "t": "Capítulo 58 — As rotas",
+              "n": "58",
+              "p": 720,
+              "x": false
+            },
+            {
+              "t": "Capítulo 59 — O retorno à Infinity",
+              "n": "59",
+              "p": 706,
+              "x": false
+            },
+            {
+              "t": "Capítulo 60 — Além do multiverso",
+              "n": "60",
+              "p": 906,
               "x": false
             }
           ]
@@ -14784,14 +14934,14 @@
     }
   ],
   "verificacao": {
-    "quando": "2026-12-23T04:35:48.015Z",
+    "quando": "2026-12-23T04:41:27.548Z",
     "por": "site/scripts/preparar.ts",
     "historias": [
       {
         "id": "cronicas-da-baluarte",
         "ok": true,
-        "bytes": 15680169,
-        "sha256": "fb1d0b2d95e2470dfc03c4c54dbbdc90cc381f03a4b50da2c7100aad4d25511e",
+        "bytes": 15774020,
+        "sha256": "d753197c2d97634606c19fc1502475b8d9a8494f6bd2be42b0f9767949539c15",
         "partes": 35
       },
       {
