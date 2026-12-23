@@ -4,9 +4,9 @@
       "id": "cronicas-da-baluarte",
       "titulo": "Crônicas da Baluarte: Onde os Deuses Sangram",
       "original": "originais/Crônicas de Baluarte_ Onde os Deuses Sangram.md.md",
-      "bytes": 17001563,
-      "linhas": 381250,
-      "sha256": "691a2295294fc2116beaaa75e9ca5500094c2c8a4909304c5757f03f28768250",
+      "bytes": 17003202,
+      "linhas": 381290,
+      "sha256": "3bf8971f41a77d44fa0943b1b2c0b5a1074feec47ac38a08aa5bc77942e3a8cf",
       "partes": [
         {
           "arquivo": "01-a-chegada-do-caos.md",
@@ -13608,10 +13608,10 @@
         {
           "arquivo": "36-era-de-ultron.md",
           "titulo": "Era de Ultron",
-          "bytes": 427346,
-          "linhas": 12731,
+          "bytes": 428985,
+          "linhas": 12771,
           "linha_inicial": 346060,
-          "sha256": "afaaed8d976b9e0a1b5c4e282d82fa844da3b887329ee87692d82c2923fc5753",
+          "sha256": "62b04ce83c9f101549812240da8f856028840c441555ac7207a48872e1e83938",
           "extra": false,
           "capitulos": [
             {
@@ -13965,7 +13965,7 @@
             {
               "t": "Capítulo 59 — O conselho",
               "n": "59",
-              "p": 1050,
+              "p": 1125,
               "x": false
             },
             {
@@ -14067,7 +14067,7 @@
             {
               "t": "Capítulo 76 — Os botes",
               "n": "76",
-              "p": 919,
+              "p": 1100,
               "x": false
             },
             {
@@ -14289,7 +14289,7 @@
             {
               "t": "Capítulo 113 — A volta de Clint",
               "n": "113",
-              "p": 483,
+              "p": 525,
               "x": false
             },
             {
@@ -14341,7 +14341,7 @@
           "titulo": "Guerra Civil",
           "bytes": 305359,
           "linhas": 8279,
-          "linha_inicial": 358791,
+          "linha_inicial": 358831,
           "sha256": "0c26526cf107b0c24fad090ff2b27b82e44fc05d6bcde3296c8215891c86ff30",
           "extra": false,
           "capitulos": [
@@ -14832,7 +14832,7 @@
           "titulo": "Guerra Infinita",
           "bytes": 494136,
           "linhas": 14181,
-          "linha_inicial": 367070,
+          "linha_inicial": 367110,
           "sha256": "e01f76d6ddad81bc5cc3eed162f6cf7e4e8ecdbc67e9f4e9401dc9d93f0d2f44",
           "extra": false,
           "capitulos": [
@@ -17187,14 +17187,14 @@
     }
   ],
   "verificacao": {
-    "quando": "2026-12-23T16:15:25.609Z",
+    "quando": "2026-12-23T16:20:34.059Z",
     "por": "site/scripts/preparar.ts",
     "historias": [
       {
         "id": "cronicas-da-baluarte",
         "ok": true,
-        "bytes": 17001563,
-        "sha256": "691a2295294fc2116beaaa75e9ca5500094c2c8a4909304c5757f03f28768250",
+        "bytes": 17003202,
+        "sha256": "3bf8971f41a77d44fa0943b1b2c0b5a1074feec47ac38a08aa5bc77942e3a8cf",
         "partes": 38
       },
       {
