@@ -3659,7 +3659,7 @@ Do meio do rio, uma voz tranquila disse:
 
 ## Capítulo 33 — O manual
 
-### Capítulo um
+### Água
 
 O livrinho tinha sessenta páginas e chamava-se *VOCÊ NÃO MORREU AINDA*.
 
@@ -3679,7 +3679,7 @@ Era um livro excelente. Isso era o pior. Ensinava a fazer fogo no molhado, a ach
 
 E embaixo de cada uma, o Wade.
 
-### Capítulo quatro
+### Bichos
 
 **Jiro:**
 
@@ -3711,7 +3711,7 @@ O Price tirou um lápis de trás da orelha e corrigiu na hora. *Pág. 31. A laga
 
 Koda ficou da cor de um tijolo. Tinha mais onze.
 
-### Capítulo onze
+### O grupo
 
 O Iida já tinha decorado o livro. Recitava-o andando.
 
@@ -6120,7 +6120,7 @@ Ela estava acostumada. Tinha passado uns meses comendo só arroz, quando a obra 
 
 Ainda não era meio-dia e o Bakugo já tinha brigado com o Midoriya, com um cipó, com o próprio sapato e com o conceito de terça-feira.
 
-### Capítulo três
+### Comida
 
 **Midoriya:**
 
