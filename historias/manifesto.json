@@ -6,9 +6,9 @@
       "titulo": "Crônicas da Baluarte: Onde os Deuses Sangram",
       "original": "originais/Crônicas de Baluarte_ Onde os Deuses Sangram.md.md",
       "pasta": "historias/cronicas-da-baluarte",
-      "bytes": 17024036,
-      "linhas": 381788,
-      "sha256": "6c50c9c91395b4d0a9490529502fae3f8880d6344669de77978bf00851fa095c",
+      "bytes": 17087688,
+      "linhas": 383455,
+      "sha256": "f72e94353f2e67d266c702897904f621625fc3e9521f82f9940e80dda914be4b",
       "partes": [
         {
           "ordem": 0,
@@ -389,6 +389,16 @@
           "linhas": 14427,
           "bytes": 504217,
           "sha256": "32030948fc5b8deeb1459ba72d1cf56ff8266a1d813633fc0d76501a58f17801"
+        },
+        {
+          "ordem": 38,
+          "arquivo": "39-thunderbolts-o-sentinela.md",
+          "titulo": "Thunderbolts: O Sentinela",
+          "tipo": "texto",
+          "linha_inicial": 381789,
+          "linhas": 1667,
+          "bytes": 63652,
+          "sha256": "f079366abf454e76598c0460e2a7c96b94e72c85634333071b01c9beae983958"
         }
       ]
     },
