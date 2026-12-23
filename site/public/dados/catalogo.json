@@ -4,9 +4,9 @@
       "id": "cronicas-da-baluarte",
       "titulo": "Crônicas da Baluarte: Onde os Deuses Sangram",
       "original": "originais/Crônicas de Baluarte_ Onde os Deuses Sangram.md.md",
-      "bytes": 15187166,
-      "linhas": 328243,
-      "sha256": "12711a3691686bc82db8961a140057e1c413bc495bb39045a22c7ef8d4d928bd",
+      "bytes": 15295762,
+      "linhas": 331622,
+      "sha256": "3f0d5d9e59ccd5f9a1d9ec2e2b532a0d9aa243b81ef8fd99309eb03f5bbaf0a4",
       "partes": [
         {
           "arquivo": "01-a-chegada-do-caos.md",
@@ -12682,6 +12682,197 @@
               "x": false
             }
           ]
+        },
+        {
+          "arquivo": "34-herois-alem-das-individualidades-iv.md",
+          "titulo": "Heróis Além das Individualidades IV",
+          "bytes": 108596,
+          "linhas": 3379,
+          "linha_inicial": 328244,
+          "sha256": "324e2680ca2d8d3d5f744948df32d17da2ceaa6e0d1afb4f3dc8e725f2e3f67d",
+          "extra": false,
+          "capitulos": [
+            {
+              "t": "Capítulo 1 — Vinte envelopes",
+              "n": "1",
+              "p": 515,
+              "x": false
+            },
+            {
+              "t": "Capítulo 2 — Cara de surpresa",
+              "n": "2",
+              "p": 629,
+              "x": false
+            },
+            {
+              "t": "Capítulo 3 — O pai da Yaoyorozu",
+              "n": "3",
+              "p": 715,
+              "x": false
+            },
+            {
+              "t": "Capítulo 4 — Os Todoroki",
+              "n": "4",
+              "p": 620,
+              "x": false
+            },
+            {
+              "t": "Capítulo 5 — O que o Gaz viu",
+              "n": "5",
+              "p": 693,
+              "x": false
+            },
+            {
+              "t": "Capítulo 6 — Falta um",
+              "n": "6",
+              "p": 771,
+              "x": false
+            },
+            {
+              "t": "Capítulo 7 — A nota",
+              "n": "7",
+              "p": 622,
+              "x": false
+            },
+            {
+              "t": "Capítulo 8 — Uma mochila",
+              "n": "8",
+              "p": 630,
+              "x": false
+            },
+            {
+              "t": "Capítulo 9 — O Monoma não está com inveja",
+              "n": "9",
+              "p": 614,
+              "x": false
+            },
+            {
+              "t": "Capítulo 10 — Arrozinho",
+              "n": "10",
+              "p": 658,
+              "x": false
+            },
+            {
+              "t": "Capítulo 11 — A fila do Iida",
+              "n": "11",
+              "p": 767,
+              "x": false
+            },
+            {
+              "t": "Capítulo 12 — Simples",
+              "n": "12",
+              "p": 640,
+              "x": false
+            },
+            {
+              "t": "Capítulo 13 — A escola some",
+              "n": "13",
+              "p": 548,
+              "x": false
+            },
+            {
+              "t": "Capítulo 14 — Dois caminhões",
+              "n": "14",
+              "p": 619,
+              "x": false
+            },
+            {
+              "t": "Capítulo 15 — O degrau que não tem",
+              "n": "15",
+              "p": 622,
+              "x": false
+            },
+            {
+              "t": "Capítulo 16 — Igual, só que não",
+              "n": "16",
+              "p": 668,
+              "x": false
+            },
+            {
+              "t": "Capítulo 17 — Pra dentro",
+              "n": "17",
+              "p": 631,
+              "x": false
+            },
+            {
+              "t": "Capítulo 18 — Outro chão",
+              "n": "18",
+              "p": 657,
+              "x": false
+            },
+            {
+              "t": "Capítulo 19 — O cartaz",
+              "n": "19",
+              "p": 628,
+              "x": false
+            },
+            {
+              "t": "Capítulo 20 — Toalhas",
+              "n": "20",
+              "p": 568,
+              "x": false
+            },
+            {
+              "t": "Capítulo 21 — De tarde passa um bicho",
+              "n": "21",
+              "p": 545,
+              "x": false
+            },
+            {
+              "t": "Capítulo 22 — Mercado",
+              "n": "22",
+              "p": 604,
+              "x": false
+            },
+            {
+              "t": "Capítulo 23 — Meio carente",
+              "n": "23",
+              "p": 530,
+              "x": false
+            },
+            {
+              "t": "Capítulo 24 — Ficar parado",
+              "n": "24",
+              "p": 595,
+              "x": false
+            },
+            {
+              "t": "Capítulo 25 — Sem palavras",
+              "n": "25",
+              "p": 599,
+              "x": false
+            },
+            {
+              "t": "Capítulo 26 — O livro sem título",
+              "n": "26",
+              "p": 602,
+              "x": false
+            },
+            {
+              "t": "Capítulo 27 — Aula com desconhecidos",
+              "n": "27",
+              "p": 719,
+              "x": false
+            },
+            {
+              "t": "Capítulo 28 — O jeito deles",
+              "n": "28",
+              "p": 554,
+              "x": false
+            },
+            {
+              "t": "Capítulo 29 — A gente quer isso",
+              "n": "29",
+              "p": 658,
+              "x": false
+            },
+            {
+              "t": "Capítulo 30 — Coragem",
+              "n": "30",
+              "p": 667,
+              "x": false
+            }
+          ]
         }
       ],
       "partesOcultas": []
@@ -14012,15 +14203,15 @@
     }
   ],
   "verificacao": {
-    "quando": "2026-12-23T01:57:58.180Z",
+    "quando": "2026-12-23T02:35:38.556Z",
     "por": "site/scripts/preparar.ts",
     "historias": [
       {
         "id": "cronicas-da-baluarte",
         "ok": true,
-        "bytes": 15187166,
-        "sha256": "12711a3691686bc82db8961a140057e1c413bc495bb39045a22c7ef8d4d928bd",
-        "partes": 33
+        "bytes": 15295762,
+        "sha256": "3f0d5d9e59ccd5f9a1d9ec2e2b532a0d9aa243b81ef8fd99309eb03f5bbaf0a4",
+        "partes": 34
       },
       {
         "id": "equipes-da-baluarte",
