@@ -13760,6 +13760,16 @@ Ele abriu a boca. Era um homem que falava desde que acordava até que dormia, e 
 
 Às três da manhã seguinte ele acordou. Ficou um tempo olhando o teto da barraca. O telefone estava no lugar. Do outro lado do barbante, em cima de uma caixa virada, havia um copo amarelo com água.
 
+**JARVIS:**
+
+— *São três e quatro, senhor* — disse o JARVIS no telefone, muito baixo, para não acordar a Pepper. — *Dez graus. Não há ninguém bravo com o senhor. Verifiquei duas vezes.*
+
+**Tony Stark (Vingadores):**
+
+— Boa noite, J.
+
+Olhou o copo mais um pouco.
+
 Não era para ninguém ainda. Ele o tinha enchido por via das dúvidas.
 
 Virou-se e dormiu.

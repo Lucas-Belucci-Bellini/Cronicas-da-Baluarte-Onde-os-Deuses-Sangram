@@ -4946,6 +4946,12 @@ Durante trinta e seis dias, o Tony dos Vingadores não atendeu o telefone.
 
 Assentava tijolos. A Pepper lhe levava o almoço e não perguntava nada. A parede do lado norte ficou pronta. Ficou reta. Ele a olhou, achou que tinha alguma coisa errada e derrubou um pedaço.
 
+**JARVIS:**
+
+— *Bom dia, senhor. Faz quatro graus* — dizia o JARVIS todas as manhãs, pelo rádio da obra. — *Ninguém está bravo com o senhor hoje.* — E acrescentava, baixinho: — *O senhor está bravo com uma pessoa.*
+
+Ele resmungava e pegava a colher de pedreiro.
+
 O outro Tony telefonava todas as noites. Não falava com ele. Falava com a Pepper. *Comeu? Dormiu? Xingou?* Se ela respondia que sim às três, ele desligava contente.
 
 Uma noite ele atendeu.
