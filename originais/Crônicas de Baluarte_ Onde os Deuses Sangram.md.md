@@ -352631,13 +352631,21 @@ Não disse nada. Olhou primeiro para a tampa de garrafa, depois para o outro lad
 
 **VEGA:**
 
-— *Desceram o Jack Cooper e o BT* — disse ela. — *O BT tem seis metros de altura e está deitado no celeiro, embaixo de uma lona, ao lado do trator. O seu filho já descobriu. Ficou muito impressionado porque o piloto tem o nome dele.*
+— *Cinco Grey Knights e quinze soldados nossos* — disse ela. — *Os quinze estão em volta do pasto, deitados no capim, e trocam de turno a cada duas horas. Os cinco ficaram perto da casa. Têm armadura de prata, dois metros e meio de altura e uma espada cada um. Não cabem na cozinha.*
 
 O Gavião passou a mão no rosto. Estava rindo, e não queria que vissem.
 
-**BT:**
+**Justicar dos Grey Knights:**
 
-— *Informo que o perímetro está seguro* — disse outra voz, grave e muito educada, de dentro do mesmo rádio. — *Probabilidade de um inimigo chegar à varanda: zero vírgula três por cento. A senhora Barton me pediu para falar mais baixo.*
+— *Mestre Barton* — disse outra voz, grave, de dentro do mesmo rádio. Falava como quem está ajoelhado. — *Nada que voe, ande ou pense chegará a esta varanda sem passar pelas nossas lâminas. Nem homem, nem máquina, nem sonho. Eu lhe dou a minha palavra.* — Fez uma pausa. — *O seu filho pendurou um pano de prato no meu ombro. Diz que agora eu sou da casa.*
+
+**Gavião:**
+
+— É assim que funciona — disse o Gavião. — E o pessoal do capim? Comeu?
+
+**Justicar dos Grey Knights:**
+
+— *A senhora Barton já serviu café duas vezes. Um dos soldados está ordenhando a vaca.*
 
 **Gavião:**
 
@@ -354268,6 +354276,36 @@ A Ashido se deitou nele. Prendeu as mãos numa beirada, os pés na outra.
 **Ashido:**
 
 — Pisa! — gritou. — Pisa em mim! Eu sou forte!
+
+### Um bote sem motor
+
+Um robô furou a escolta e se agarrou ao motor do bote sete. Levou o motor com ele.
+
+O bote inclinou o nariz. Havia nele trinta e uma pessoas e nada embaixo.
+
+**Jack Cooper:**
+
+— BT! — gritou alguém no convés da *Infinity*. — Bote sete!
+
+**BT:**
+
+— Já calculei, piloto — respondeu o BT. — Segure-se.
+
+O titã correu entre as duas filas de tanques, com o Jack Cooper dentro do peito, e pulou da beirada. Tinha seis metros de altura e um cabo preso nas costas. Apanhou o bote com os dois braços, no ar, como quem apanha uma travessa que escorrega da mesa. O cabo esticou. Ficaram pendurados debaixo da nave, a balançar.
+
+Ninguém no bote respirava. Uma mulher tinha o rosto a um palmo daquele olho azul.
+
+**BT:**
+
+— Bom dia — disse o BT a ela. — Informo que a senhora está segura. A probabilidade de eu a soltar é zero.
+
+**Jack Cooper:**
+
+— Você nunca diz zero — falou o Cooper, lá de dentro.
+
+**BT:**
+
+— Hoje eu digo, piloto.
 
 ### Do lado do sol
 
@@ -357998,6 +358036,8 @@ Tinha uma costela enfaixada, um olho roxo e uma garrafa em cada mão. Subiu os d
 — Veio uma turma no domingo — disse a Laura, da porta. — Um loirinho muito mal-educado. Falou que não ia deixar serviço pela metade.
 
 O homem ficou olhando a tábua queimada.
+
+No poste da varanda, pendurado num prego, havia um pano de prato muito bem dobrado. Os cinco de armadura de prata tinham ido embora com os quinze soldados, quando chegou a notícia de que tudo tinha acabado. O pano, tinham lavado antes.
 
 **Gavião:**
 
