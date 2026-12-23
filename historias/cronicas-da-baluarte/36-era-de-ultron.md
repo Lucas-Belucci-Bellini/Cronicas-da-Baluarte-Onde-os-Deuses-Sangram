@@ -6534,6 +6534,66 @@ Ninguém respondeu logo.
 
 Foram repetindo, um depois do outro, em volta do círculo. Quando chegou a vez do Pietro, ele olhou para a irmã. Disse também.
 
+### Uma tampa de garrafa
+
+**Midoriya:**
+
+— E a *Infinity*? — perguntou o Midoriya, com a caneta parada no ar. — Cabe todo mundo nela.
+
+**Price:**
+
+— Cabe — disse o Price. — E ela vem. Só que não vem na frente. Se ele olhar pela janela e vir uma nave daquele tamanho em cima da cidade, liga o motor na hora, com vinte e três mil pessoas ainda de pijama.
+
+**Tony Stark (Baluarte):**
+
+— Então ela fica aqui atrás — disse o Tony da Baluarte, e pôs uma tampa de garrafa atrás das montanhas do mapa. — Apagada, fazendo cara de nuvem. No minuto em que a cidade sair do chão, não tem mais segredo pra guardar. Aí ela entra com tudo.
+
+**Midoriya:**
+
+— Com tudo o quê?
+
+**Price:**
+
+— Teto, cama, médico, avião — disse o Price. — E os tanques da Lydianne.
+
+O Gavião levantou a cabeça.
+
+Não disse nada. Olhou primeiro para a tampa de garrafa, depois para o outro lado do mapa, onde não havia nada desenhado. Era onde ficava a casa dele.
+
+### Quem ficou na varanda
+
+**VEGA:**
+
+— *Senhor Barton* — disse a VEGA, no rádio de joaninha. — *Eu não saí sem avisar. Falei com a Laura ontem de noite, na cozinha. Ela me perguntou se vocês iam precisar de mim. Eu disse que sim. Então ela me mandou vir.*
+
+**Gavião:**
+
+— E quem está lá?
+
+**VEGA:**
+
+— *Desceram o Jack Cooper e o BT* — disse ela. — *O BT tem seis metros de altura e está deitado no celeiro, embaixo de uma lona, ao lado do trator. O seu filho já descobriu. Ficou muito impressionado porque o piloto tem o nome dele.*
+
+O Gavião passou a mão no rosto. Estava rindo, e não queria que vissem.
+
+**BT:**
+
+— *Informo que o perímetro está seguro* — disse outra voz, grave e muito educada, de dentro do mesmo rádio. — *Probabilidade de um inimigo chegar à varanda: zero vírgula três por cento. A senhora Barton me pediu para falar mais baixo.*
+
+**Gavião:**
+
+— E a história das nove?
+
+**VEGA:**
+
+— *Contei o final para a Lila antes de sair* — disse a VEGA. — *Os dois cavalos voltaram para casa.*
+
+O homem dobrou o papel da borboleta, guardou-o e fez que sim com a cabeça, várias vezes.
+
+**Gavião:**
+
+— Tá bom — disse. — Então vem. Traz tudo.
+
 ### A objeção do Shockwave
 
 **Shockwave:**
@@ -6547,16 +6607,6 @@ Foram repetindo, um depois do outro, em volta do círculo. Quando chegou a vez d
 **Shockwave:**
 
 — Deixaria de existir.
-
-**Midoriya:**
-
-— E a *Infinity*? — perguntou o Midoriya. — Cabe todo mundo nela.
-
-**Shockwave:**
-
-— Ela não pode chegar perto — respondeu a voz. — O motor que está embaixo daquela cidade e o nosso reator, no mesmo céu, afinam a barreira. O outro mundo encostaria neste. Ela deve ficar onde está.
-
-O Gavião não disse nada, mas soltou o ar. Onde ela estava havia três pessoas e meia.
 
 A Wanda tinha baixado os olhos. Era feia, aquela cidade. Tinha pichações, muros com buracos de bala e um inverno que durava sete meses. Lá havia uma escada.
 
@@ -7516,6 +7566,40 @@ A Uraraka viu aquilo. Tinha acabado de soltar um caminhão. Estava verde de enjo
 
 Lá no alto, muito pequeno, o homem do boné olhou para a própria mão. Depois acenou com a outra.
 
+### O que estava atrás das montanhas
+
+A cidade já entrava nas primeiras nuvens quando caiu a primeira pedra. Era do tamanho de um ônibus. Bateu no rio e levantou uma parede de água.
+
+Vinham outras. O fundo da cidade se esfarelava enquanto subia. Eram raízes, canos, pedaços de porão, e embaixo de tudo aquilo havia dezenove mil pessoas numa margem sem nenhum telhado.
+
+**Aizawa:**
+
+— Cobre a cabeça! — gritou o Aizawa, puxando os cinco para baixo dele. — Todo mundo! *Cobre a cabeça!*
+
+Ficou escuro.
+
+Esperou a pancada. O que veio foi um barulho de chuva grossa num telhado de zinco, muito alto, e muito longe.
+
+Abriu um olho. Entre a cidade e a margem havia agora uma terceira coisa. Era cinzenta e comprida, e ia de um lado ao outro do vale. As nuvens lhe escorriam pelos lados como a água pelas costas de uma baleia. As pedras batiam nela e se partiam. Embaixo não caía nem poeira.
+
+Então ela acendeu as luzes. Eram milhares, fileira depois de fileira, amarelas como as de uma cozinha.
+
+**VEGA:**
+
+— *Bom dia* — disse a VEGA. Falava por todos os alto-falantes, e falava baixo, para não assustar as crianças. — *Eu sou a* Infinity*. Podem ficar embaixo de mim. Eu aguento.*
+
+De um portão aberto na barriga da nave já saíam os helicópteros da CHARLIE, com macas penduradas. Vinham buscar primeiro os velhos. O delegado de bigode, de pé em cima de uma carroça, mandava os outros subirem para o barranco de trás, longe da sombra. Levou meia hora. Ninguém correu.
+
+A dona Zorka olhou para aquilo de ponta a ponta, com o lenço na mão.
+
+**Dona Zorka:**
+
+— Quem é que varre isso tudo? — perguntou.
+
+**Aizawa:**
+
+— Um sujeito de verde — disse o Aizawa.
+
 <!-- fim do capítulo 69 -->
 
 ## Capítulo 70 — A promessa de Steve
@@ -7962,7 +8046,7 @@ Não havia mais terra. Só nuvens, até onde a vista alcançava, com o sol em ci
 
 **Capitão América (Vingadores):**
 
-— Quarenta minutos — disse o Capitão. — Quatro mil pessoas. A *Infinity* não pode chegar perto desse motor. Eu tenho dois aviões.
+— Quarenta minutos — disse o Capitão. — Quatro mil pessoas. A *Infinity* está lá embaixo, fazendo de telhado para dezenove mil. Se ela sair antes da hora, a pedra cai neles. Eu tenho dois aviões.
 
 **Natasha:**
 
@@ -8042,6 +8126,38 @@ O Fury juntou as mãos atrás das costas. Diante dele, no vidro, flutuava uma ci
 
 — Baixem as rampas — disse. — E alguém ponha água pra ferver. Vai chegar visita.
 
+### A vizinha de baixo
+
+**VEGA:**
+
+— *Diretor Fury* — disse o painel do meio, sem que ninguém o tivesse ligado. — *Aqui é a sua vizinha de baixo. O senhor tem botes. Eu tenho quatro mil camas, onze médicos e uma cozinha. Podemos dividir.*
+
+O Fury olhou para baixo pelo vidro. Entre as nuvens, por um rasgo, via-se um convés onde caberiam uns trinta navios iguais ao dele.
+
+**Nick Fury:**
+
+— Eu jantei embaixo *disso*? — perguntou.
+
+**Gaz:**
+
+— E repetiu, senhor — disse o Gaz.
+
+**Nick Fury:**
+
+— Eu não vi nada.
+
+**Gaz:**
+
+— Ela vai gostar de saber.
+
+**Maria Hill:**
+
+— Os botes um a doze ficam aqui, do treze em diante descem para ela — disse a Hill, que não tinha tempo para aquilo. — E digam àquela nave que a porta tem que estar *aberta* quando eles chegarem.
+
+**VEGA:**
+
+— *Está aberta desde as sete e quarenta* — disse a VEGA.
+
 ### Uma avó no convés
 
 O primeiro bote a encostar no navio trazia trinta e oito pessoas e uma cabra.
@@ -8094,11 +8210,55 @@ A Ashido se deitou nele. Prendeu as mãos numa beirada, os pés na outra.
 
 — Pisa! — gritou. — Pisa em mim! Eu sou forte!
 
-### O homem no telhado
+### Do lado do sol
 
-Vieram robôs, é claro. Vinham em nuvem, do lado do sol.
+Vieram robôs, é claro. Vinham em nuvem, do lado do sol. Eram tantos que o sol diminuiu.
 
-Uma armadura cinza, com um canhão no ombro, atravessou a nuvem de ponta a ponta. Saiu do outro lado com fumaça.
+**VEGA:**
+
+— *A margem está vazia* — disse a VEGA. — *O delegado levou todos para o barranco. Já posso sair daqui. Capitão, com a sua licença, eu vou subir.*
+
+**Capitão América (Vingadores):**
+
+— Por favor — disse o Capitão.
+
+### A Lydianne e os tanques
+
+Quem estava nos botes viu primeiro as pontas dos canhões.
+
+Saíram das nuvens todas juntas, em fila, como uma cerca. Depois vieram as torres e as lagartas, e por fim o convés inteiro. A *Infinity* subia ao lado da cidade, borda com borda. Em cima dela, na pista onde costumavam pousar os aviões, havia cento e vinte tanques estacionados, muito bem alinhados, presos ao chão com correntes.
+
+Na escotilha do primeiro estava uma moça de roupa de couro e capacete de tanquista. Dava uns tapinhas na blindagem.
+
+**Lydianne:**
+
+— Eu sei, eu sei, você nunca atirou de cima de uma nave — dizia ela ao tanque. — Eu também não. Vai ser lindo. — Ajeitou o microfone. — KILO pronta! Quem é que manda aqui?
+
+**Price:**
+
+— *Eu* — disse o Price no rádio. Estava num telhado, com o mapa do Pietro aberto no joelho. — *Regra um. Ninguém atira para dentro. Nem perto. Cada casa dessa cidade tem um nome neste papel. Regra dois. Tem botes no ar. Eles passam por baixo, vocês atiram por cima.*
+
+**Lydianne:**
+
+— Por cima, para fora, nada de casa — repetiu ela. — KILO, ouviram? Granada que abre no ar. *Fogo!*
+
+Os cento e vinte atiraram de uma vez.
+
+A nave nem balançou. Lá longe, do lado do sol, o céu se encheu de flores pretas, uma ao lado da outra, numa linha muito reta. A nuvem de robôs entrou nela com um tamanho e saiu com a metade.
+
+No bote quatro, um menino tirou as mãos dos ouvidos.
+
+**Menino do bote:**
+
+— De novo! — pediu.
+
+Foi de novo. E, no intervalo entre uma salva e outra, passaram os aviões. Primeiro os cinzentos da ECHO, lisos e rápidos. Depois a FOXTROTT, asa com asa, exibida. Por último vieram os da GOLF, feios, lentos, com aquele canhão no nariz que faz um barulho de pano rasgando. Punham-se dos dois lados de cada bote, um à esquerda, outro à direita, e iam com ele até a porta do navio, como quem leva uma senhora pelo braço.
+
+### O homem do canhão no ombro
+
+Nem tudo ficou na linha. Os que passaram vieram baixo, colados na pedra, onde os tanques não podiam atirar sem acertar uma casa.
+
+Uma armadura cinza, com um canhão no ombro, atravessou o bando de ponta a ponta. Saiu do outro lado com fumaça.
 
 **James Rhodes:**
 
@@ -8294,6 +8454,42 @@ Todos os outros robôs pararam. Olharam para o lugar onde ele estivera. Depois, 
 
 Subiu. O Rhodes já estava no ar. Do outro lado, a Sylvie tinha crescido até ficar do tamanho de uma casa, e o Arthur ia no pescoço dela. O céu se encheu de fachos.
 
+### A porta de baixo
+
+Eram centenas, e pulavam de todos os lados ao mesmo tempo. Três voando não bastavam.
+
+**Capitão América (Vingadores):**
+
+— VEGA — disse o Capitão no rádio. — Eles estão descendo. Você consegue fechar embaixo?
+
+**VEGA:**
+
+— *Consigo* — disse ela. — *Segurem-se, por favor. Quem estiver com sopa, segure a sopa.*
+
+A *Infinity* desceu como um elevador. Passou pelas raízes penduradas, longe da luz verde, e se pôs atravessada debaixo das nuvens, entre a cidade e a terra. As torres dos tanques giraram todas para cima.
+
+Os robôs caíam de braços colados ao corpo, como gotas. Viram o convés tarde demais.
+
+**Lydianne:**
+
+— Nenhum chega ao chão! — gritava a Lydianne. Já não tinha voz. — Fila da esquerda, à esquerda! Fila do meio, espera... espera... *agora!* Muito bem, meu amor! Você também! Todos vocês!
+
+Os que os canhões não pegavam a HOTEL pegava, com aqueles aviões que param no ar de nariz para cima. Os que passavam pela HOTEL davam com o Visão. Os que passavam pelo Visão davam com um dragão.
+
+Um, muito esperto, tinha se escondido atrás de um pedaço de chaminé que caía. Bateu no convés, rolou, levantou-se inteiro e correu para a beirada. Faltava-lhe um passo.
+
+A torre de um tanque girou um palmo, sozinha, e o cano lhe bateu na nuca.
+
+A Lydianne olhou para o tanque. Olhou para o banco do artilheiro, que estava vazio.
+
+**Lydianne:**
+
+— Eu *falei* que você era grande — disse ela, e lhe deu um beijo na blindagem.
+
+**VEGA:**
+
+— *Contei quatrocentos e doze* — disse a VEGA. — *Nenhum passou por mim. Vou contar de novo.*
+
 ### Alguém tem que ficar
 
 **Capitão América (Vingadores):**
@@ -8396,9 +8592,17 @@ Era o quinjet. O deles.
 
 Vinha baixo, por cima dos telhados, meio de lado. Dentro dele, sentado na cadeira do piloto, ia uma coisa retorcida. Tinha metade do rosto. O metal lhe pendia do queixo em fios. Tinha achado o avião vazio, atrás do asilo. Já não tinha plano. Não tinha exército. Tinha um botão debaixo do polegar e muita vontade de que alguém mais sentisse aquilo.
 
+No convés da *Infinity*, a Lydianne o teve na mira durante dois segundos. Era o avião do Capitão. Tinha as cores do Capitão, o número do Capitão, e voava rente às casas, com a rua do mercado inteira atrás dele.
+
+**Lydianne:**
+
+— Price! — gritou. — Esse é nosso?
+
+Levou um segundo para que alguém respondesse que não. Àquela altura já estava entre os prédios, e não havia tiro que o alcançasse sem derrubar uma casa.
+
 A metralhadora começou a girar.
 
-O Gavião vinha pela rua, com um menino no colo e um peixe. Viu o avião no fim da avenida. Olhou para os lados. Era uma rua sem portas.
+O Gavião vinha pela rua, com um menino no colo e um peixe. Viu o avião no fim da avenida, já virado para ele. Olhou para os lados. Era uma rua sem portas.
 
 Virou-se de costas para as balas e fechou os braços em volta do menino.
 
@@ -8892,6 +9096,16 @@ Era o menor. Era o parque, o bonde, uma praça com bancos. Virava, no ar, como u
 
 — *Devagar* — repetiu ela.
 
+### Um pouco pra lá
+
+Debaixo dos sete pedaços, na sombra, continuava parada uma nave comprida.
+
+**VEGA:**
+
+— *Todos os botes estão a bordo* — disse a VEGA. — *Senhores, eu estou no lugar da cidade. Vou dar licença.*
+
+Chegou para o lado, por cima das montanhas, como tinha feito uma vez por causa de um lençol. O sol voltou para o vale. Os aviões se abriram em duas filas, uma de cada lado, e baixaram a velocidade até quase cair. A Lydianne mandou desligar os motores. No convés, cento e vinte tripulações saíram pelas escotilhas, tiraram o capacete e ficaram de pé em cima dos tanques, sem fazer barulho nenhum.
+
 ### O chão
 
 Da margem viram-na chegar.
@@ -9082,7 +9296,7 @@ Era o Capitão. Ele não perguntou nada. Tirou o casaco dos ombros e o pôs nos 
 
 ### A enfermaria
 
-No porão do navio havia trinta camas.
+No porão do navio havia trinta camas. Os outros feridos tinham ido para a *Infinity*, que tinha leitos de sobra. Aquele não. O bote nove tinha encostado ali, e a Helen Cho não deixara que o mexessem nem um metro.
 
 Na sexta estava o Pietro. Estava muito branco e tinha tubos. A Helen Cho, com um braço na tipoia, dava ordens com o outro. Havia uma máquina que tecia pele, a mesma que tinha feito um corpo alguns dias antes. Um homem enorme de armadura branca, com uma serra no pulso e mãos de bordadeira, tirava uma bala.
 
@@ -9158,7 +9372,7 @@ Pegou o cachorro. O bicho cheirou os óculos no bolso dela, demoradamente, e aba
 
 O Midoriya fez a conta quatro vezes.
 
-Fizeram-na numa mesa, na margem do rio, com três listas. O Fury tinha a dos botes. A Yaoyorozu tinha a da ponte. O delegado de bigode tinha a sua, escrita atrás de umas multas, e era a melhor de todas, porque ele conhecia os apelidos.
+Fizeram-na numa mesa, na margem do rio, com três listas. O Fury tinha a dos botes, a que a VEGA somara os que tinham ido para a *Infinity*. A Yaoyorozu tinha a da ponte. O delegado de bigode tinha a sua, escrita atrás de umas multas, e era a melhor de todas, porque ele conhecia os apelidos.
 
 Era meio-dia. Ninguém tinha comido. Em volta da mesa foram se juntando pessoas, em silêncio.
 
@@ -9201,6 +9415,30 @@ O Bakugo não gritou. Estava sentado na lama. O Kirishima tinha lhe caído em ci
 — Dezoito — disse. — Dezenove. — Chegou ao Aoyama. O rapaz estava um pouco afastado, com os olhos inchados, e não levantou a cara. A mão ficou ali um pouco mais do que nas outras. — Vinte.
 
 Depois o professor foi para trás de um caminhão. Quando voltou, tinha os olhos vermelhos. Disse que era o cansaço.
+
+### Chá e bolacha
+
+A *Infinity* tinha pousado a ponta da rampa na margem, como quem põe o pé na água. Os da cidade subiam e desciam por ela com cobertores.
+
+A dona Zorka tinha pedido para ver o convés. Deu a volta em torno do primeiro tanque, com as mãos nas costas. Já tinha visto muitos entrarem naquela cidade. Nenhum tinha ido para defendê-la.
+
+**Dona Zorka:**
+
+— E este aponta pra onde? — perguntou.
+
+**Lydianne:**
+
+— Pra fora — disse a Lydianne. Estava sentada na esteira, com a cara preta de fumaça e a voz acabada. — Hoje foi só pra fora.
+
+A velha pensou. Depois tirou uma bolacha do avental e a pôs em cima da blindagem, com muito cuidado, para não cair.
+
+**Lydianne:**
+
+— Ele agradece — disse a moça.
+
+**Dona Zorka:**
+
+— Eu sei — respondeu a dona Zorka. — Eu ouvi.
 
 ### Perto da água
 
