@@ -6,9 +6,9 @@
       "titulo": "Crônicas da Baluarte: Onde os Deuses Sangram",
       "original": "originais/Crônicas de Baluarte_ Onde os Deuses Sangram.md.md",
       "pasta": "historias/cronicas-da-baluarte",
-      "bytes": 15774020,
-      "linhas": 346059,
-      "sha256": "d753197c2d97634606c19fc1502475b8d9a8494f6bd2be42b0f9767949539c15",
+      "bytes": 16169559,
+      "linhas": 358284,
+      "sha256": "0d9bf840bcbb2fe6db0b840cd452aa67b76ddbff3db2e80069bfd8595c91fe59",
       "partes": [
         {
           "ordem": 0,
@@ -359,6 +359,16 @@
           "linhas": 7221,
           "bytes": 238714,
           "sha256": "74d4e07e402b91985e3c50884bf9e2fbbb12bb5a95ca1b439a4098ea24130b53"
+        },
+        {
+          "ordem": 35,
+          "arquivo": "36-era-de-ultron.md",
+          "titulo": "Era de Ultron",
+          "tipo": "texto",
+          "linha_inicial": 346060,
+          "linhas": 12225,
+          "bytes": 395539,
+          "sha256": "b2c0d6f17735b714d3595772d82dbbce547986662fb8fe9fc8369598995c01ae"
         }
       ]
     },
