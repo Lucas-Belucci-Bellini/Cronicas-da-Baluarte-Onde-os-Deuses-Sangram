@@ -4,9 +4,9 @@
       "id": "cronicas-da-baluarte",
       "titulo": "Crônicas da Baluarte: Onde os Deuses Sangram",
       "original": "originais/Crônicas de Baluarte_ Onde os Deuses Sangram.md.md",
-      "bytes": 15591287,
-      "linhas": 340649,
-      "sha256": "e6f11cebafe76a1d766d98f5d282a2eadf6c60de4a664c32507b94264fa50f12",
+      "bytes": 15680169,
+      "linhas": 343359,
+      "sha256": "fb1d0b2d95e2470dfc03c4c54dbbdc90cc381f03a4b50da2c7100aad4d25511e",
       "partes": [
         {
           "arquivo": "01-a-chegada-do-caos.md",
@@ -13237,10 +13237,10 @@
         {
           "arquivo": "35-aranhaverso-as-rotas-do-multiverso.md",
           "titulo": "Aranhaverso: As Rotas do Multiverso",
-          "bytes": 55981,
-          "linhas": 1811,
+          "bytes": 144863,
+          "linhas": 4521,
           "linha_inicial": 338839,
-          "sha256": "81c08b8ae6ba1743f667e2f1c3b375db886a7a5d2eaa65b675606fb8dd4613cf",
+          "sha256": "f101b2e3915b2f8ae1728e22c75dc784f97f99ee80f80352e3324b6fea42b004",
           "extra": false,
           "capitulos": [
             {
@@ -13301,6 +13301,156 @@
               "t": "Capítulo 10 — Do outro lado",
               "n": "10",
               "p": 966,
+              "x": false
+            },
+            {
+              "t": "Capítulo 11 — A cidade de cabeça para cima",
+              "n": "11",
+              "p": 725,
+              "x": false
+            },
+            {
+              "t": "Capítulo 12 — Miguel O'Hara",
+              "n": "12",
+              "p": 740,
+              "x": false
+            },
+            {
+              "t": "Capítulo 13 — A fuga",
+              "n": "13",
+              "p": 804,
+              "x": false
+            },
+            {
+              "t": "Capítulo 14 — Gwen",
+              "n": "14",
+              "p": 779,
+              "x": false
+            },
+            {
+              "t": "Capítulo 15 — Peter B. Parker",
+              "n": "15",
+              "p": 695,
+              "x": false
+            },
+            {
+              "t": "Capítulo 16 — Hobie",
+              "n": "16",
+              "p": 640,
+              "x": false
+            },
+            {
+              "t": "Capítulo 17 — O peso do cânone",
+              "n": "17",
+              "p": 661,
+              "x": false
+            },
+            {
+              "t": "Capítulo 18 — Uma crise sem resposta",
+              "n": "18",
+              "p": 693,
+              "x": false
+            },
+            {
+              "t": "Capítulo 19 — Duas escolas",
+              "n": "19",
+              "p": 570,
+              "x": false
+            },
+            {
+              "t": "Capítulo 20 — O dia em que todos correram",
+              "n": "20",
+              "p": 628,
+              "x": false
+            },
+            {
+              "t": "Capítulo 21 — Uma linha sagrada",
+              "n": "21",
+              "p": 492,
+              "x": false
+            },
+            {
+              "t": "Capítulo 22 — O alerta",
+              "n": "22",
+              "p": 526,
+              "x": false
+            },
+            {
+              "t": "Capítulo 23 — O impossível",
+              "n": "23",
+              "p": 569,
+              "x": false
+            },
+            {
+              "t": "Capítulo 24 — Gwen e os outros",
+              "n": "24",
+              "p": 707,
+              "x": false
+            },
+            {
+              "t": "Capítulo 25 — Uma realidade silenciosa",
+              "n": "25",
+              "p": 380,
+              "x": false
+            },
+            {
+              "t": "Capítulo 26 — Nada encontrado",
+              "n": "26",
+              "p": 585,
+              "x": false
+            },
+            {
+              "t": "Capítulo 27 — O retorno",
+              "n": "27",
+              "p": 584,
+              "x": false
+            },
+            {
+              "t": "Capítulo 28 — O olhar de Shockwave",
+              "n": "28",
+              "p": 557,
+              "x": false
+            },
+            {
+              "t": "Capítulo 29 — Uma assinatura",
+              "n": "29",
+              "p": 538,
+              "x": false
+            },
+            {
+              "t": "Capítulo 30 — A dúvida de Miguel",
+              "n": "30",
+              "p": 621,
+              "x": false
+            },
+            {
+              "t": "Capítulo 31 — O sino da cozinha",
+              "n": "31",
+              "p": 655,
+              "x": false
+            },
+            {
+              "t": "Capítulo 32 — O que V ouviu",
+              "n": "32",
+              "p": 465,
+              "x": false
+            },
+            {
+              "t": "Capítulo 33 — Tio Ben",
+              "n": "33",
+              "p": 718,
+              "x": false
+            },
+            {
+              "t": "Capítulo 34 — A perspectiva de V",
+              "n": "34",
+              "p": 670,
+              "x": false
+            },
+            {
+              "t": "Capítulo 35 — Sábado",
+              "n": "35",
+              "p": 660,
               "x": false
             }
           ]
@@ -14634,14 +14784,14 @@
     }
   ],
   "verificacao": {
-    "quando": "2026-12-23T04:01:56.141Z",
+    "quando": "2026-12-23T04:35:48.015Z",
     "por": "site/scripts/preparar.ts",
     "historias": [
       {
         "id": "cronicas-da-baluarte",
         "ok": true,
-        "bytes": 15591287,
-        "sha256": "e6f11cebafe76a1d766d98f5d282a2eadf6c60de4a664c32507b94264fa50f12",
+        "bytes": 15680169,
+        "sha256": "fb1d0b2d95e2470dfc03c4c54dbbdc90cc381f03a4b50da2c7100aad4d25511e",
         "partes": 35
       },
       {
