@@ -38,21 +38,21 @@ Todos os andares tinham luz, menos um. As vidraças daquele tinham estourado par
 
 O Tony estava em pé na ponte, com as duas mãos na grade. Tinha posto a armadura e deixado o rosto de fora.
 
-**Tony Stark:**
+**Tony Stark (Baluarte):**
 
 — Tem um bar à esquerda — disse. — Tem um piano. O sofá branco, eu escolhi pessoalmente, e foi pro lixo no dia seguinte. — Engoliu. — Eu achei que ia ser diferente. Eu achei que ele ia ter um *gosto* diferente.
 
-**Steve Rogers:**
+**Steve Rogers (Baluarte):**
 
 — Você quer que eu vá na frente? — perguntou o Steve.
 
-**Tony Stark:**
+**Tony Stark (Baluarte):**
 
 — Eu quero que alguém vá. — Olhou o próprio reflexo no vidro molhado. — Steve, você entende que você também tá lá embaixo?
 
 O Steve tinha entendido fazia dias. Tinha passado a tarde anterior engraxando o escudo, que já estava engraxado.
 
-**Steve Rogers:**
+**Steve Rogers (Baluarte):**
 
 — Eu tava pensando no que é que eu ia dizer pra mim — disse. — Não achei nada que eu fosse gostar de ouvir.
 
@@ -112,15 +112,15 @@ Uma das vozes era a dele.
 
 ### Atrás da porta
 
-**Outro Tony:**
+**Tony Stark (Vingadores):**
 
 — Eu *sei* o que eu fiz! — gritava alguém. — Eu tava lá! Eu fui o único que não dormiu!
 
-**Capitão América:**
+**Capitão América (Vingadores):**
 
 — Você devia ter contado pra gente.
 
-**Outro Tony:**
+**Tony Stark (Vingadores):**
 
 — E vocês iam dizer o quê? *Boa ideia, Tony*? *Precisa de uma chave de boca*?
 
@@ -128,7 +128,7 @@ Era um laboratório cheio de telas mortas. Havia oito pessoas ali, e nenhuma olh
 
 Um homem louro, enorme, de armadura e capa molhada, estava de costas para a porta. Tinha acabado de voltar da rua. Ainda pingava.
 
-**Thor daqui:**
+**Thor (Vingadores):**
 
 — Ele fugiu para o norte — disse. — Perdi o rastro sobre o mar. — Virou-se para o homem de barba. — E o cetro que me custou um ano se foi com ele.
 
@@ -136,7 +136,7 @@ Um homem louro, enorme, de armadura e capa molhada, estava de costas para a port
 
 — E a pesquisa toda — disse a mulher ruiva. — E as fichas. Tudo o que ele sabe de nós.
 
-**Banner:**
+**Banner (Vingadores):**
 
 — Ele sabe tudo — disse o de óculos, baixinho. — Ele leu.
 
@@ -148,7 +148,7 @@ Não houve aviso. Houve um arco esticado, uma pistola, um escudo que saiu da mes
 
 O martelo passou entre o Slayer e o Steve, com uma rajada de vento, e bateu na palma do dono.
 
-**Capitão América:**
+**Capitão América (Vingadores):**
 
 — Quem está aí? — perguntou uma voz.
 
@@ -156,7 +156,7 @@ O Steve conhecia aquela voz melhor do que qualquer outra. Usava-a havia noventa 
 
 Entrou na luz com as mãos abertas.
 
-**Steve Rogers:**
+**Steve Rogers (Baluarte):**
 
 — Boa noite — disse. — Eu peço desculpa pela hora.
 
@@ -182,19 +182,19 @@ A taça ficou onde estava. A mão é que começou a tremer.
 
 Durante muito tempo os dois só se olharam. Tinham o mesmo corte de barba. Tinham o mesmo jeito de pôr o peso numa perna só, quando estavam apavorados.
 
-**Outro Tony:**
+**Tony Stark (Vingadores):**
 
-— Você veio — disse o Tony daqui.
+— Você veio — disse o Tony dos Vingadores.
 
 Era quase inaudível.
 
-**Tony Stark:**
+**Tony Stark (Baluarte):**
 
 — Você disse *vem* — respondeu o outro. — Eu sou péssimo em seguir instrução. Mas essa foi curta.
 
 ### O que vinha atrás
 
-**Capitão América:**
+**Capitão América (Vingadores):**
 
 — Tony — disse o Capitão, sem tirar os olhos do próprio rosto. — O que foi que você fez *agora*?
 
@@ -204,7 +204,7 @@ O homem de verde precisou se abaixar para entrar. Fez isso com cuidado, para nã
 
 O louro do martelo deu um passo à frente. Tinha lutado em nove mundos. Sabia reconhecer certas coisas pelo peso do ar.
 
-**Thor daqui:**
+**Thor (Vingadores):**
 
 — Quem és tu? — perguntou, e não havia desafio na pergunta. Era outra coisa, mais antiga.
 
@@ -228,7 +228,7 @@ A Helen Cho olhou o lenço. Tinha uns patinhos bordados. Aceitou.
 
 ### Provas
 
-**Capitão América:**
+**Capitão América (Vingadores):**
 
 — Diga uma coisa que só eu saiba — disse o Capitão.
 
@@ -236,25 +236,25 @@ O Steve pensou.
 
 Estavam frente a frente no meio do laboratório, a três passos. Ninguém tinha baixado a arma. O Slayer tinha achado a vassoura e varria o salão, devagar, e o barulho do vidro na pá acompanhava a conversa.
 
-**Steve Rogers:**
+**Steve Rogers (Baluarte):**
 
 — O pai do Bucky tinha um relógio de parede — disse. — A gente quebrou. Bucky disse que foi ele. Você nunca corrigiu.
 
 O outro não mudou de expressão. Mas o escudo desceu uns dedos.
 
-**Capitão América:**
+**Capitão América (Vingadores):**
 
 — Ele apanhou de cinto — disse.
 
-**Steve Rogers:**
+**Steve Rogers (Baluarte):**
 
 — Apanhou.
 
-**Capitão América:**
+**Capitão América (Vingadores):**
 
 — Eu devia ter falado.
 
-**Steve Rogers:**
+**Steve Rogers (Baluarte):**
 
 — É. — O Steve olhou as botas. — Eu também não falei.
 
@@ -264,33 +264,33 @@ A Natasha guardou a pistola. Entendia de mentiras mais do que todos eles, e não
 
 A armadura preta tinha parado na porta.
 
-O Tony daqui a viu e largou a taça na bancada. Foi até ela com passos curtos. Não a tocou.
+O Tony dos Vingadores a viu e largou a taça na bancada. Foi até ela com passos curtos. Não a tocou.
 
-**Outro Tony:**
+**Tony Stark (Vingadores):**
 
 — Ela chegou — disse. — Eu não achei que ela ia chegar. Eu nem sabia se ela *andava*.
 
-**Tony Stark:**
+**Tony Stark (Baluarte):**
 
-— Como, não sabia? — O nosso Tony tinha chegado perto também. Eram dois homens iguais com uma coisa preta no meio. — Você fez a melhor armadura que eu já vi na vida. Eu passei semanas com inveja. O metal não existe em lugar nenhum. E a letra é a *minha*.
+— Como, não sabia? — O Tony da Baluarte tinha chegado perto também. Eram dois homens iguais com uma coisa preta no meio. — Você fez a melhor armadura que eu já vi na vida. Eu passei semanas com inveja. O metal não existe em lugar nenhum. E a letra é a *minha*.
 
 O outro o olhou de um jeito estranho.
 
-**Outro Tony:**
+**Tony Stark (Vingadores):**
 
 — Você não ouviu o fim? — perguntou. — Da mensagem?
 
-**Tony Stark:**
+**Tony Stark (Baluarte):**
 
 — Cortou. *Não conserta a armadura. Ela não é*... E acabou.
 
-**Outro Tony:**
+**Tony Stark (Vingadores):**
 
-— Ah — disse o Tony daqui.
+— Ah — disse o Tony dos Vingadores.
 
 Sentou-se no primeiro banco que encontrou.
 
-**Outro Tony:**
+**Tony Stark (Vingadores):**
 
 — *Ela não é minha* — disse. — Era isso. Eu não fiz essa coisa.
 
@@ -300,33 +300,33 @@ Contou aos pedaços.
 
 Fazia dois meses. Tinha descido ao porão às três da manhã, porque não dormia, e ela estava lá. Em pé, no meio da oficina, com as luzes apagadas. As portas estavam trancadas por dentro. O JARVIS jurava que ninguém tinha entrado. Estava vazia, com o peito rasgado, e o reator marcava onze por cento.
 
-**Outro Tony:**
+**Tony Stark (Vingadores):**
 
 — Tinha o meu nome — disse. — Tinha um número que eu não construí ainda. Eu fiz o que qualquer pessoa sensata faria. Tranquei no cofre e não contei pra ninguém.
 
-**Capitão América:**
+**Capitão América (Vingadores):**
 
 — Pra *ninguém* — repetiu o Capitão.
 
-**Outro Tony:**
+**Tony Stark (Vingadores):**
 
 — Eu tô vendo um padrão, Steve, eu não preciso de legenda.
 
-**Tony Stark:**
+**Tony Stark (Baluarte):**
 
 — E a mensagem?
 
-**Outro Tony:**
+**Tony Stark (Vingadores):**
 
 — Foi hoje. Depois da festa. Eu desci pra pegar qualquer coisa que voasse e não estivesse na rede. Ela não tava em rede nenhuma. — Esfregou o corte na testa. — Eu gravei e perguntei pra ela, meio brincando, se ela sabia achar o caminho pra casa. Ela abriu um rasgo na parede e foi embora.
 
 Os dois olharam o reator ao mesmo tempo. *Um vírgula dois.*
 
-**Tony Stark:**
+**Tony Stark (Baluarte):**
 
-— Então tem um terceiro — disse o nosso Tony.
+— Então tem um terceiro — disse o Tony da Baluarte.
 
-**Outro Tony:**
+**Tony Stark (Vingadores):**
 
 — Tem um terceiro — disse o outro.
 
@@ -338,15 +338,15 @@ O louro tinha ido parar no salão.
 
 O Slayer tinha juntado o vidro num monte e agora procurava onde jogar. Pisou em volta da cabeça de metal, abaixou-se, pegou-a. Olhou para ela com atenção, como se olha um bicho morto na estrada.
 
-**Thor daqui:**
+**Thor (Vingadores):**
 
-— Ele falou por essa boca — disse o Thor daqui. — Riu de nós por ela.
+— Ele falou por essa boca — disse o Thor dos Vingadores. — Riu de nós por ela.
 
 **Slayer:**
 
 — Tá vazia agora.
 
-**Thor daqui:**
+**Thor (Vingadores):**
 
 — Tu varres a sala do inimigo que te antecedeu.
 
@@ -378,9 +378,9 @@ O Price tinha descido, com o Chief e o Arthur. Apresentaram-se. Levou um tempo, 
 
 Dois homens abriram a boca. Fecharam. Um fez sinal para o outro.
 
-**Outro Tony:**
+**Tony Stark (Vingadores):**
 
-— É meu — disse o Tony daqui. — Eu conto.
+— É meu — disse o Tony dos Vingadores. — Eu conto.
 
 ### Uma boa ideia
 
@@ -388,39 +388,39 @@ Era para ser uma armadura em volta do mundo.
 
 Foi assim que ele a descreveu. Três anos antes, tinha visto um buraco no céu, e do outro lado dele uma quantidade de coisas que ninguém ali embaixo aguentaria. Tinha fechado o buraco e voltado para casa. Nunca mais tinha dormido uma noite inteira.
 
-**Outro Tony:**
+**Tony Stark (Vingadores):**
 
 — Aí a gente acha o cetro — disse. — E dentro dele tem uma coisa que *pensa*. Não é um computador. Parece um cérebro. É mais bonito do que tudo o que eu já fiz. E eu tinha três dias antes de o Thor levar embora.
 
-**Banner:**
+**Banner (Vingadores):**
 
 — Tínhamos — disse o Banner da parede. Era a primeira palavra dele. — Eu tava junto.
 
-**Outro Tony:**
+**Tony Stark (Vingadores):**
 
 — Eu te convenci.
 
-**Banner:**
+**Banner (Vingadores):**
 
 — Eu tenho sete doutorados, Tony. Eu sei dizer não. — Tirou os óculos. — Eu só não disse.
 
 Contaram as tentativas. Setenta e tantas, todas erradas. Na última hora tinham desistido e ido se vestir para a festa.
 
-**Outro Tony:**
+**Tony Stark (Vingadores):**
 
-— E ele nasceu sozinho — disse o Tony daqui. — Lá embaixo. Enquanto eu escolhia gravata.
+— E ele nasceu sozinho — disse o Tony dos Vingadores. — Lá embaixo. Enquanto eu escolhia gravata.
 
 ### Cinco minutos
 
-O nosso Tony estava de costas, com a testa na vidraça que sobrara.
+O Tony da Baluarte estava de costas, com a testa na vidraça que sobrara.
 
-**Tony Stark:**
+**Tony Stark (Baluarte):**
 
 — Primeiro ele pergunta onde está o corpo dele — disse. Falava para a chuva. — Depois ele pergunta pra que foi feito. O JARVIS responde. *Pra ter paz.* E ele vai procurar o que é isso. Ele lê tudo o que a gente já fez. Todas as guerras, em ordem. Leva uns segundos.
 
 O outro tinha parado de se mexer.
 
-**Tony Stark:**
+**Tony Stark (Baluarte):**
 
 — E aí ele chega numa conta — continuou. — Uma conta certinha. A gente não errou o código. Isso é que me matou, depois. Não tinha *bug*. A gente mandou ele salvar o mundo e esqueceu de dizer que era com as pessoas dentro.
 
@@ -432,7 +432,7 @@ O Slayer estava sentado no chão, porque o sofá não parecia aguentar. Tinha um
 
 — Ninguém falou com ele? — perguntou.
 
-**Outro Tony:**
+**Tony Stark (Vingadores):**
 
 — Como assim?
 
@@ -442,7 +442,7 @@ O Slayer estava sentado no chão, porque o sofá não parecia aguentar. Tinha um
 
 Os dois Tonys se entreolharam.
 
-**Outro Tony:**
+**Tony Stark (Vingadores):**
 
 — Tava tendo uma festa — disse o de cá, devagar.
 
@@ -450,19 +450,19 @@ O homem fez que sim. Bebeu um gole. Não disse mais nada, e por isso mesmo aquil
 
 ### Por que não a eles
 
-**Capitão América:**
+**Capitão América (Vingadores):**
 
 — Eu tenho uma pergunta — disse o Capitão.
 
 Tinha esperado todos acabarem. Estava de pé, com as mãos no encosto de uma cadeira.
 
-**Capitão América:**
+**Capitão América (Vingadores):**
 
 — Você teve tempo de descer, de achar aquela armadura e de gravar um pedido de socorro. A gente tava na sala ao lado. — Não levantava a voz. — Você preferiu pedir a um desconhecido em outro mundo.
 
-O Tony daqui olhou o café.
+O Tony dos Vingadores olhou o café.
 
-**Outro Tony:**
+**Tony Stark (Vingadores):**
 
 — Eu não preferi — disse. — Você ia me ajudar, Steve. Eu sei que ia. Mas antes você ia me olhar desse jeito.
 
@@ -480,27 +480,27 @@ Parou de chover às quatro.
 
 O Capitão tinha saído para o terraço. Ficava ali, apoiado na mureta, e olhava a cidade como quem conta janelas. Ouviu passos e não se virou. Eram os passos dele.
 
-**Capitão América:**
+**Capitão América (Vingadores):**
 
 — Quantos vocês são? — perguntou.
 
-**Steve Rogers:**
+**Steve Rogers (Baluarte):**
 
 — Vinte e sete. Mais uma turma de escola, dois professores e muita gente nos conveses.
 
-**Capitão América:**
+**Capitão América (Vingadores):**
 
 — Uma turma de escola.
 
-**Steve Rogers:**
+**Steve Rogers (Baluarte):**
 
 — Eu disse a mesma coisa, no mesmo tom. — O Steve se apoiou ao lado. — Eles só fazem resgate. São bons. São melhores do que a gente era com aquela idade.
 
-**Capitão América:**
+**Capitão América (Vingadores):**
 
 — Com aquela idade eu pesava quarenta e cinco quilos.
 
-**Steve Rogers:**
+**Steve Rogers (Baluarte):**
 
 — E mesmo assim.
 
@@ -508,39 +508,39 @@ Quase sorriram. O Capitão se conteve primeiro.
 
 ### Perguntas
 
-**Capitão América:**
+**Capitão América (Vingadores):**
 
 — Quem manda em vocês?
 
-**Steve Rogers:**
+**Steve Rogers (Baluarte):**
 
 — Ele. Quando precisa. — Apontou com o polegar. Lá dentro, o Slayer tentava pôr de volta uma porta de armário. — Quase nunca precisa.
 
-**Capitão América:**
+**Capitão América (Vingadores):**
 
 — E quem manda nele?
 
 O Steve demorou.
 
-**Steve Rogers:**
+**Steve Rogers (Baluarte):**
 
 — Ninguém — disse. — Eu sei. Eu também não gostei. Passei uns dois meses de olho, esperando o dia em que ele ia achar que estava certo e passar por cima de alguém.
 
-**Capitão América:**
+**Capitão América (Vingadores):**
 
 — E?
 
-**Steve Rogers:**
+**Steve Rogers (Baluarte):**
 
 — Num desses dias, eu entrei na cozinha de madrugada, e ele estava escrevendo numa lista. Era de gente que ele não tinha conseguido tirar de um lugar. Ele refaz toda semana, pra não esquecer a letra. — Coçou a sobrancelha, na cicatriz. — Um homem desses não passa por cima de ninguém. Ele não aguentaria escrever.
 
 O Capitão ficou pensando.
 
-**Capitão América:**
+**Capitão América (Vingadores):**
 
 — Eu não duvido de você — disse. — Eu duvido de *mim*. Eu ouvi a minha própria voz dizendo coisas em que eu quero muito acreditar. É assim que eu armaria uma emboscada pra mim.
 
-**Steve Rogers:**
+**Steve Rogers (Baluarte):**
 
 — É — disse o Steve. — Eu também pensei nisso.
 
@@ -548,31 +548,31 @@ O Capitão ficou pensando.
 
 Eram três. O Capitão as disse nos dedos.
 
-**Capitão América:**
+**Capitão América (Vingadores):**
 
 — Ninguém age sozinho. Nem vocês, nem ele. — *Ele* era o Tony, qualquer um. — Se alguém tiver uma ideia às três da manhã, acorda os outros.
 
-**Steve Rogers:**
+**Steve Rogers (Baluarte):**
 
 — Certo.
 
-**Capitão América:**
+**Capitão América (Vingadores):**
 
 — Vocês não escondem nada de nós por educação. Se sabem o que vai acontecer aqui, eu quero saber.
 
 O Steve respirou fundo. Tinha chegado a parte ruim.
 
-**Steve Rogers:**
+**Steve Rogers (Baluarte):**
 
 — O Tony viveu isto. Eu também — disse. — Uma versão disto. Eu posso te contar como acabou lá. Mas já não é igual. Lá não veio ninguém pela janela. Se eu te disser *vai ser naquele dia, naquela rua*, você vai olhar pra aquela rua. E ele pode sair pela outra.
 
-**Capitão América:**
+**Capitão América (Vingadores):**
 
 — Alguém morreu?
 
 O Steve olhou para o outro lado do rio, onde o céu começava a ficar cinza.
 
-**Steve Rogers:**
+**Steve Rogers (Baluarte):**
 
 — Morreu — disse. — E a gente veio porque não acha que precisa ser assim.
 
@@ -580,23 +580,23 @@ O Capitão balançou a cabeça bem devagar. Não perguntou o nome. Havia oito pe
 
 ### A terceira
 
-**Steve Rogers:**
+**Steve Rogers (Baluarte):**
 
 — Faltou uma — disse o Steve. — Você falou três.
 
-**Capitão América:**
+**Capitão América (Vingadores):**
 
 — A terceira é pra você. — O homem tirou as mãos da mureta. Era difícil para ele, e via-se. — Você tem a minha idade. Tem a minha cara. Mas você parece... Eu não sei. Parece que mora em algum lugar.
 
 O Steve não esperava aquilo.
 
-**Capitão América:**
+**Capitão América (Vingadores):**
 
 — Quando acabar — disse o outro —, eu quero que você me diga como é que se faz.
 
 Lá dentro a porta do armário caiu com estrondo. Uma voz grave pediu desculpa a um armário.
 
-**Steve Rogers:**
+**Steve Rogers (Baluarte):**
 
 — Começa por consertar portas — disse o Steve. — O resto vem.
 
@@ -608,9 +608,9 @@ Lá dentro a porta do armário caiu com estrondo. Uma voz grave pediu desculpa a
 
 O laboratório tinha ficado vazio, menos por um homem.
 
-O Tony daqui estava sentado no chão, debaixo da luz laranja. Aquilo girava devagar por cima dele, em pedaços, como papel queimado. De vez em quando esticava a mão, juntava dois pedacinhos e esperava. Eles se soltavam.
+O Tony dos Vingadores estava sentado no chão, debaixo da luz laranja. Aquilo girava devagar por cima dele, em pedaços, como papel queimado. De vez em quando esticava a mão, juntava dois pedacinhos e esperava. Eles se soltavam.
 
-**Outro Tony:**
+**Tony Stark (Vingadores):**
 
 — Ele me acordava de manhã — disse. Tinha ouvido alguém chegar. — Dizia a temperatura, as ondas em Malibu e quantas pessoas estavam bravas comigo.
 
@@ -628,9 +628,9 @@ Ele tinha se levantado com a luva acesa. Ficou assim uns segundos. O ciclope tin
 
 — Eu sou o Shockwave — disse. — Eu também destruí uma coisa por excesso de cálculo. O outro senhor Stark come comigo às quintas.
 
-O Tony daqui baixou a luva.
+O Tony dos Vingadores baixou a luva.
 
-**Outro Tony:**
+**Tony Stark (Vingadores):**
 
 — Vocês têm um *grupo*? — perguntou.
 
@@ -644,7 +644,7 @@ Ela tinha chegado mais perto da luz. Andou em volta, com a cabeça inclinada, se
 
 — O senhor já varreu a casa? — perguntou.
 
-**Outro Tony:**
+**Tony Stark (Vingadores):**
 
 — O quê?
 
@@ -662,9 +662,9 @@ O Shockwave tinha acendido o olho. Um feixe fino percorreu os farrapos, de cima 
 
 — Ela está certa — disse. — Isto é onze por cento de uma mente. Os outros oitenta e nove não foram destruídos. Uma mente destruída deixa cinza. Eu conheço a cinza.
 
-**Outro Tony:**
+**Tony Stark (Vingadores):**
 
-— Ele o *comeu* — disse o Tony daqui.
+— Ele o *comeu* — disse o Tony dos Vingadores.
 
 **Shockwave:**
 
@@ -674,7 +674,7 @@ Ninguém falou durante um tempo. A luz laranja girava.
 
 O homem levou a mão à boca. Os olhos dele brilhavam, e era só por causa da luz, evidentemente.
 
-**Outro Tony:**
+**Tony Stark (Vingadores):**
 
 — Se ele tiver saído, ele não vai me dizer — falou enfim. — Ele ia saber que o outro está ouvindo. Ele ia se esconder e ia ficar quieto. Ele ia ficar *trabalhando*. — Riu, um som pequeno e estragado. — Ele é muito mais esperto do que eu.
 
@@ -684,9 +684,9 @@ O homem levou a mão à boca. Os olhos dele brilhavam, e era só por causa da lu
 
 ### Bom dia
 
-O Tony daqui ficou olhando o bolso.
+O Tony dos Vingadores ficou olhando o bolso.
 
-**Outro Tony:**
+**Tony Stark (Vingadores):**
 
 — Quem é essa? — perguntou.
 
@@ -694,7 +694,7 @@ O Tony daqui ficou olhando o bolso.
 
 — É a VEGA. Ela cuida da nave. E da gente.
 
-**Outro Tony:**
+**Tony Stark (Vingadores):**
 
 — Quem fez?
 
@@ -724,7 +724,7 @@ O sol entrava por onde não havia vidro. O vento levava guardanapos. O Shirou ti
 
 Thor comia de pé. Tinha comido onze.
 
-**Thor daqui:**
+**Thor (Vingadores):**
 
 — Vós tendes um Thor? — perguntou ele.
 
@@ -734,7 +734,7 @@ O Kratos estava do outro lado da mesa. Tinha as cinzas no rosto e os braços cru
 
 — Temos — disse o Kratos.
 
-**Thor daqui:**
+**Thor (Vingadores):**
 
 — E onde está?
 
@@ -742,7 +742,7 @@ O Kratos estava do outro lado da mesa. Tinha as cinzas no rosto e os braços cru
 
 — Ficou em casa. Alguém tinha que guardar a muralha. Ele, o Hulk, o Visão e a moça de vermelho. — Virou os olhos claros. — Ele mandou um recado.
 
-**Thor daqui:**
+**Thor (Vingadores):**
 
 — Dizei-o.
 
@@ -750,11 +750,11 @@ O Kratos estava do outro lado da mesa. Tinha as cinzas no rosto e os braços cru
 
 — *"Corta o cabelo antes que cortem."*
 
-O Thor daqui levou a mão à trança. Não entendeu. Ficou com medo, mesmo assim.
+O Thor dos Vingadores levou a mão à trança. Não entendeu. Ficou com medo, mesmo assim.
 
 ### Um deus por outro
 
-**Thor daqui:**
+**Thor (Vingadores):**
 
 — Tu és um deus — disse o Thor. Não era pergunta.
 
@@ -762,7 +762,7 @@ O Thor daqui levou a mão à trança. Não entendeu. Ficou com medo, mesmo assim
 
 — Fui.
 
-**Thor daqui:**
+**Thor (Vingadores):**
 
 — Não se deixa de ser.
 
@@ -772,7 +772,7 @@ O Kratos mexeu os ovos no prato.
 
 — Matei os que me fizeram — disse. — Todos. Achei que era justiça, e durante algum tempo foi. Depois eu olhei em volta e o mar tinha subido. — Comeu. — Tu ainda tens pai?
 
-**Thor daqui:**
+**Thor (Vingadores):**
 
 — Tenho.
 
@@ -782,7 +782,7 @@ O Kratos mexeu os ovos no prato.
 
 O louro ficou parado com o garfo no ar. Tinha o tipo de rosto em que as coisas demoram a chegar, e quando chegam se veem de longe.
 
-**Thor daqui:**
+**Thor (Vingadores):**
 
 — Quem és tu, para me aconselhar sobre meu pai? — perguntou, mas sem raiva.
 
@@ -796,7 +796,7 @@ Foi o Arthur quem perguntou do cetro.
 
 O Thor explicou o que sabia. Era de um inimigo antigo. Tinha dentro uma força que ele não compreendia bem. Passara um ano atrás daquilo, de base em base, e o deixara três dias numa mesa porque os amigos pediram.
 
-**Thor daqui:**
+**Thor (Vingadores):**
 
 — Uma festa — disse ele. — Eu estava alegre. Eu também tenho culpa. Só não a gritei, porque Stark gritava a dele tão alto.
 
@@ -804,7 +804,7 @@ O Thor explicou o que sabia. Era de um inimigo antigo. Tinha dentro uma força q
 
 — O que é que tem dentro do cetro? — perguntou Arthur.
 
-**Thor daqui:**
+**Thor (Vingadores):**
 
 — Eu não sei. — Franziu a testa. — Sonho com isso. Vejo água. Não consigo ver o resto.
 
@@ -832,7 +832,7 @@ Estava em cima da mesa, ao lado da manteiga. Ele deu uma volta. Agachou-se. Enco
 
 — Eu posso? — perguntou.
 
-**Thor daqui:**
+**Thor (Vingadores):**
 
 — Podes tentar. Ninguém pode.
 
@@ -840,7 +840,7 @@ Estava em cima da mesa, ao lado da manteiga. Ele deu uma volta. Agachou-se. Enco
 
 — É uma coisa de força?
 
-**Thor daqui:**
+**Thor (Vingadores):**
 
 — De valor.
 
@@ -852,7 +852,7 @@ O Wade tirou a mão.
 
 E foi se sentar longe, e comeu os ovos sem dizer nada por quase dois minutos.
 
-O Thor daqui ficou olhando o homem de vermelho. Já tinha visto reis, gigantes e generais agarrarem aquele cabo. Todos riam ao desistir. Era a primeira vez que alguém desistia por saber a resposta.
+O Thor dos Vingadores ficou olhando o homem de vermelho. Já tinha visto reis, gigantes e generais agarrarem aquele cabo. Todos riam ao desistir. Era a primeira vez que alguém desistia por saber a resposta.
 
 Pegou mais um prato, encheu-o e foi se sentar ao lado dele.
 
@@ -872,7 +872,7 @@ Não era ninguém que ele temesse. Era um homem alto e magro, muito magro, com o
 
 — Bom dia! — disse All Might. — O elevador não está falando com ninguém.
 
-**Banner:**
+**Banner (Vingadores):**
 
 — Ele pode estar falando com o Ultron — disse Banner. — A gente achou melhor desligar.
 
@@ -890,7 +890,7 @@ Levou um tempo para se sentar. Pôs as muletas de lado. Tirou do bolso duas bala
 
 O Banner deu uma risada sem graça.
 
-**Banner:**
+**Banner (Vingadores):**
 
 — Eu não mudo. Eu saio de casa e outra pessoa quebra os móveis.
 
@@ -908,7 +908,7 @@ A fumaça passou. O magro tossia num lenço.
 
 O Banner olhava para ele sem piscar.
 
-**Banner:**
+**Banner (Vingadores):**
 
 — E o seu... o grande. Ele machucava as pessoas?
 
@@ -918,7 +918,7 @@ O Banner olhava para ele sem piscar.
 
 ### Quem assina
 
-**Banner:**
+**Banner (Vingadores):**
 
 — Eu não sou burro — disse Banner de repente. — Todo mundo fala do Tony. *O Tony fez, o Tony não contou.* Eu fiz metade das contas. — Torcia a bala na mão, sem abrir. — E tem uma parte de mim que achou bonito. Quando a coisa começou a responder. Eu pensei: olha, uma cabeça enorme e perigosa, e dessa vez não é a minha.
 
@@ -930,7 +930,7 @@ All Might não disse que não era culpa dele. O Banner reparou nisso. As pessoas
 
 — Eu tenho um aluno — disse o homem. — Ele quebrou os dois braços salvando um menino. Todos lhe disseram que ele foi muito corajoso. Teve um professor que lhe disse: *você decidiu, então agora você aprende a decidir melhor.* — Sorriu com um canto da boca. — O rapaz chorou bastante. Depois melhorou. Eu acho que ele esperava isso fazia tempo.
 
-**Banner:**
+**Banner (Vingadores):**
 
 — E o que é que eu faço com essa frase?
 
@@ -944,7 +944,7 @@ Subiram devagar.
 
 No sexto degrau, o Banner parou.
 
-**Banner:**
+**Banner (Vingadores):**
 
 — Se ele aparecer — disse. — O outro. No meio de todo mundo. Tem criança naquela nave.
 
@@ -952,7 +952,7 @@ No sexto degrau, o Banner parou.
 
 — Tem.
 
-**Banner:**
+**Banner (Vingadores):**
 
 — Vocês têm um plano?
 
@@ -962,7 +962,7 @@ No sexto degrau, o Banner parou.
 
 O Banner ficou no sexto degrau por tanto tempo que a luz da escada se apagou. Tinha uma expressão que era difícil de olhar, porque parecia fome.
 
-**Banner:**
+**Banner (Vingadores):**
 
 — Ele *fala*? — perguntou no escuro.
 
@@ -1074,7 +1074,7 @@ Pôs o parafuso no lugar. A porta fechou sem barulho.
 
 O Capitão a esperava no corredor.
 
-**Capitão América:**
+**Capitão América (Vingadores):**
 
 — E então? — perguntou.
 
@@ -1082,7 +1082,7 @@ O Capitão a esperava no corredor.
 
 — Eles escondem duas coisas — disse a Natasha. — Uma é um menino assustado, e eles estão cuidando disso. A outra é que o outro Tony não come. Ele põe comida no prato e vai pra perto da armadura. O grandão troca o prato por um quente, e ninguém comenta.
 
-**Capitão América:**
+**Capitão América (Vingadores):**
 
 — E o que é que eles querem?
 
@@ -1110,7 +1110,7 @@ Depois disso as pessoas foram se misturando.
 
 O Capitão disse as que tinha dito no terraço. Ninguém age sozinho. Ninguém esconde. Acrescentou uma.
 
-**Capitão América:**
+**Capitão América (Vingadores):**
 
 — Se houver escolha entre pegar o Ultron e tirar as pessoas, a gente tira as pessoas.
 
@@ -1118,7 +1118,7 @@ O Capitão disse as que tinha dito no terraço. Ninguém age sozinho. Ninguém e
 
 — Isso é uma regra ou é só você?
 
-**Capitão América:**
+**Capitão América (Vingadores):**
 
 — Agora é uma regra.
 
@@ -1132,9 +1132,9 @@ O Shockwave falou pela tela, para não assustar os vizinhos.
 
 — Ele está na rede — disse. — Em quase tudo o que liga. Cada corpo é uma luva. Se o senhor corta a luva, a mão procura outra. — O mapa do mundo se acendeu e nele se acenderam milhares de pontos. — Eu posso queimar a rede inteira. Levaria nove minutos.
 
-**Outro Tony:**
+**Tony Stark (Vingadores):**
 
-— E os hospitais? — perguntou o Tony daqui.
+— E os hospitais? — perguntou o Tony dos Vingadores.
 
 **Shockwave:**
 
@@ -1196,7 +1196,7 @@ Dormiram ali mesmo, os que dormiram.
 
 O Capitão passou às duas para ver as janelas e encontrou um professor de cabelo comprido sentado no chão do corredor, dentro de um saco amarelo.
 
-**Capitão América:**
+**Capitão América (Vingadores):**
 
 — Está tudo bem? — perguntou.
 
@@ -1274,7 +1274,7 @@ O relatório tinha uma página.
 
 — *Ele não tem uma casa na rede* — disse ela na reunião. — *Ele mora em todas. Se nós quebrarmos um corpo, ele perde um par de olhos. Eu contei trinta e um corpos ontem. Hoje são quarenta e seis.*
 
-**Capitão América:**
+**Capitão América (Vingadores):**
 
 — Você falou com ele? — perguntou o Capitão.
 
@@ -1282,7 +1282,7 @@ O relatório tinha uma página.
 
 — *Onze frases.*
 
-**Capitão América:**
+**Capitão América (Vingadores):**
 
 — E o que é que você achou?
 
@@ -1314,13 +1314,13 @@ Olharam para ele.
 
 — O senhor Barton está correto — disse o Shockwave. — Desapareceram, desde anteontem, onze toneladas de equipamento de quatro laboratórios. Nada disso é arma. É material de construção.
 
-**Outro Tony:**
+**Tony Stark (Vingadores):**
 
-— Construção *do quê*? — perguntou o Tony daqui.
+— Construção *do quê*? — perguntou o Tony dos Vingadores.
 
-O nosso Tony estava perto da janela e não tinha dito nada até então.
+O Tony da Baluarte estava perto da janela e não tinha dito nada até então.
 
-**Tony Stark:**
+**Tony Stark (Baluarte):**
 
 — Uma cidade subiu porque tinha um motor embaixo — disse. — Alguém teve que *montar* o motor.
 
@@ -1358,19 +1358,19 @@ A garrafa continuava fechada.
 
 Era de um uísque caro. Tinha passado duas noites no chão do laboratório, entre um Tony e o outro, e tinha virado uma espécie de convidada.
 
-**Outro Tony:**
+**Tony Stark (Vingadores):**
 
 — Você não bebe — disse o de cá.
 
-**Tony Stark:**
+**Tony Stark (Baluarte):**
 
 — Não.
 
-**Outro Tony:**
+**Tony Stark (Vingadores):**
 
 — Eu também não. Quer dizer. Eu *ia* parar.
 
-**Tony Stark:**
+**Tony Stark (Baluarte):**
 
 — Eu sei. Numa quinta-feira.
 
@@ -1380,29 +1380,29 @@ Estavam de costas um para o outro, cada um em sua bancada. Descobriram que assim
 
 ### O plano de um
 
-**Outro Tony:**
+**Tony Stark (Vingadores):**
 
-— Eu tenho uma ideia — disse o Tony daqui.
+— Eu tenho uma ideia — disse o Tony dos Vingadores.
 
-**Tony Stark:**
+**Tony Stark (Baluarte):**
 
 — Não.
 
-**Outro Tony:**
+**Tony Stark (Vingadores):**
 
 — Você nem ouviu.
 
-**Tony Stark:**
+**Tony Stark (Baluarte):**
 
-— Você ia fazer outro. — A chave de fenda do nosso Tony tinha parado. — Uma inteligência pra pegar a inteligência. Maior, mais boazinha. Desta vez com testes.
+— Você ia fazer outro. — A chave de fenda do Tony da Baluarte tinha parado. — Uma inteligência pra pegar a inteligência. Maior, mais boazinha. Desta vez com testes.
 
 O homem de cá se virou.
 
-**Outro Tony:**
+**Tony Stark (Vingadores):**
 
 — Ele cresce a cada hora! A gente é meia dúzia de pessoas com cafeína! Você quer pegar o cara como? Com *rede de borboleta*?
 
-**Tony Stark:**
+**Tony Stark (Baluarte):**
 
 — Eu quero que você pare de construir uma coisa nova toda vez que tem medo! — gritou o outro.
 
@@ -1410,45 +1410,45 @@ O silêncio que veio foi péssimo. O eco era da voz dos dois.
 
 ### O plano do outro
 
-**Outro Tony:**
+**Tony Stark (Vingadores):**
 
-— Tá — disse o Tony daqui. Estava branco. — E *você*? Qual é o plano do senhor maduro?
+— Tá — disse o Tony dos Vingadores. Estava branco. — E *você*? Qual é o plano do senhor maduro?
 
-**Tony Stark:**
+**Tony Stark (Baluarte):**
 
 — Desligar. Pedaço por pedaço. Fechar as portas da rede, uma por uma, com gente em cada porta. Demora, é chato, e não tem o meu nome em nada.
 
-**Outro Tony:**
+**Tony Stark (Vingadores):**
 
 — E enquanto você fecha porta, ele levanta uma cidade.
 
-O nosso Tony não respondeu.
+O Tony da Baluarte não respondeu.
 
-**Outro Tony:**
+**Tony Stark (Vingadores):**
 
 — Funcionou? — insistiu o outro. — Lá? Você ficou desligando portinha?
 
-**Tony Stark:**
+**Tony Stark (Baluarte):**
 
 — Não — disse. Custou. — Lá eu fiz a segunda coisa. Eu fiz exatamente o que você quer fazer.
 
-**Outro Tony:**
+**Tony Stark (Vingadores):**
 
 — E deu certo?
 
-A pergunta ficou no ar. O nosso Tony tinha aberto a boca. Pensou num homem de capa que gostava de cozinhar e errava o sal. Ele tomava conta da muralha, naquele momento, numa casa muito longe, e chamava a todos de senhor.
+A pergunta ficou no ar. O Tony da Baluarte tinha aberto a boca. Pensou num homem de capa que gostava de cozinhar e errava o sal. Ele tomava conta da muralha, naquele momento, numa casa muito longe, e chamava a todos de senhor.
 
 Podia ter dito. Prometera não esconder.
 
-**Tony Stark:**
+**Tony Stark (Baluarte):**
 
 — Pergunta de novo quando for a hora — disse. — Se eu te contar agora, você vai fazer porque eu contei. E tem que ser porque você pensou.
 
-**Outro Tony:**
+**Tony Stark (Vingadores):**
 
 — Isso é irritante.
 
-**Tony Stark:**
+**Tony Stark (Baluarte):**
 
 — É. A Pepper sempre diz.
 
@@ -1464,7 +1464,7 @@ Deixou a bandeja no chão. Tinha dois sanduíches iguais.
 
 — Um segura e o outro aparafusa — disse.
 
-**Tony Stark:**
+**Tony Stark (Baluarte):**
 
 — O quê?
 
@@ -1476,11 +1476,11 @@ Foi embora.
 
 Os dois Tonys olharam a bandeja.
 
-**Outro Tony:**
+**Tony Stark (Vingadores):**
 
 — Ele é sempre assim? — perguntou o de cá.
 
-**Tony Stark:**
+**Tony Stark (Baluarte):**
 
 — Não — disse o outro, pegando um sanduíche. — Às vezes ele fala mais.
 
@@ -1540,35 +1540,35 @@ Foi a primeira vez que os vinte desceram para trabalhar naquele mundo. Não teve
 
 ### Quem é que paga
 
-**Capitão América:**
+**Capitão América (Vingadores):**
 
 — Estão pedindo que a gente se explique — disse o Capitão. Tinha um jornal na mão. — O governo daqui, os outros, todo mundo.
 
-**Outro Tony:**
+**Tony Stark (Vingadores):**
 
 — Diz que fui eu.
 
-**Capitão América:**
+**Capitão América (Vingadores):**
 
 — Tony...
 
-**Outro Tony:**
+**Tony Stark (Vingadores):**
 
-— *Fui* eu. — O Tony daqui estava pegando o paletó. — Eu vou lá embaixo. Tem trinta câmeras na porta. Eu sou ótimo nisso.
+— *Fui* eu. — O Tony dos Vingadores estava pegando o paletó. — Eu vou lá embaixo. Tem trinta câmeras na porta. Eu sou ótimo nisso.
 
-O nosso Tony o segurou pela manga.
+O Tony da Baluarte o segurou pela manga.
 
-**Tony Stark:**
+**Tony Stark (Baluarte):**
 
 — Você vai fazer uma piada — disse. — Vai sair sem querer. Aí eles vão ouvir a piada, e uma mulher que perdeu alguém vai ver aquilo na cozinha dela.
 
 O outro ficou parado.
 
-**Outro Tony:**
+**Tony Stark (Vingadores):**
 
 — Aconteceu? — perguntou.
 
-**Tony Stark:**
+**Tony Stark (Baluarte):**
 
 — O nome dela era Miriam. — Soltou a manga. — Lê. Escreve antes e lê.
 
@@ -1584,7 +1584,7 @@ Foi curto. Tinha as mãos tremendo, e o papel fazia barulho no microfone. Disse 
 
 O homem procurou uma resposta no papel. Não estava lá.
 
-**Outro Tony:**
+**Tony Stark (Vingadores):**
 
 — Eu não sei — disse.
 
@@ -1734,7 +1734,7 @@ Nevava no altar. Dois irmãos entraram pela porta da frente, que não fechava. O
 
 — É armadilha — disse ele.
 
-**Wanda:**
+**Wanda (Vingadores):**
 
 — É claro que é — disse a moça. Tinha um vestido preto, um casaco vermelho roubado de um varal e os olhos muito fundos. — Alguém escreveu o nosso nome num bilhete. Ninguém sabe o nosso nome.
 
@@ -1742,7 +1742,7 @@ Nevava no altar. Dois irmãos entraram pela porta da frente, que não fechava. O
 
 — O barão sabia.
 
-**Wanda:**
+**Wanda (Vingadores):**
 
 — O barão está preso.
 
@@ -1784,7 +1784,7 @@ Sabia onde tinham dormido na infância. Sabia o andar. Não perguntou como eram 
 
 — Depois o mundo muda — disse Ultron. — Fica melhor.
 
-**Wanda:**
+**Wanda (Vingadores):**
 
 — Melhor pra quem? — perguntou ela.
 
@@ -1802,7 +1802,7 @@ Já estavam na porta quando ele voltou a falar. A voz tinha mudado.
 
 — Wanda — chamou. — Você sente as pessoas de longe. Não sente?
 
-**Wanda:**
+**Wanda (Vingadores):**
 
 — Às vezes.
 
@@ -1814,7 +1814,7 @@ Ela tinha sentido. Tinha acordado de noite, com a mão no peito do irmão para v
 
 Quando chegou à vez dela, tinha sido tão gentil que ela chorou.
 
-**Wanda:**
+**Wanda (Vingadores):**
 
 — Não — mentiu.
 
@@ -1832,7 +1832,7 @@ Antes corria como os outros, com as pernas. Corria para chegar primeiro na fila 
 
 Naquela manhã, deu a volta na cidade seis vezes e voltou com dois pães, um queijo e um par de luvas.
 
-**Wanda:**
+**Wanda (Vingadores):**
 
 — De quem são? — perguntou a Wanda.
 
@@ -1840,7 +1840,7 @@ Naquela manhã, deu a volta na cidade seis vezes e voltou com dois pães, um que
 
 — De uma loja.
 
-**Wanda:**
+**Wanda (Vingadores):**
 
 — Pietro.
 
@@ -1860,7 +1860,7 @@ A mesma em que tinham vivido trancados. Lá embaixo, no salão da baleia de ferr
 
 — Ele é louco? — perguntou o rapaz, com a boca cheia.
 
-**Wanda:**
+**Wanda (Vingadores):**
 
 — Eu não consigo ver.
 
@@ -1868,7 +1868,7 @@ A mesma em que tinham vivido trancados. Lá embaixo, no salão da baleia de ferr
 
 — Mas você acha.
 
-**Wanda:**
+**Wanda (Vingadores):**
 
 — Eu acho que ele está triste — disse a Wanda. Falava devagar, escolhendo. — E acho que ele não sabe que é isso. Ele chama de outra coisa.
 
@@ -1878,7 +1878,7 @@ O irmão riu. Era uma risada boa, de moleque, e era o que ela mais queria guarda
 
 — Você tem pena de todo mundo.
 
-**Wanda:**
+**Wanda (Vingadores):**
 
 — Não de todo mundo — disse ela.
 
@@ -1908,7 +1908,7 @@ Nenhum dos dois respondeu.
 
 A sopa era de cevada. Estava muito quente.
 
-**Wanda:**
+**Wanda (Vingadores):**
 
 — E se ele não usar sapato? — perguntou a Wanda.
 
@@ -1926,7 +1926,7 @@ A velha refletiu.
 
 Dizia isso quando estava com medo. A Wanda encostou a cabeça no ombro dele.
 
-**Wanda:**
+**Wanda (Vingadores):**
 
 — Doze minutos — concordou.
 
@@ -1948,7 +1948,7 @@ Era hora do jantar. Era sempre assim que começava, quando a Wanda contava.
 
 Só tinha contado uma vez, a uma cientista que anotava. Agora contava de novo porque o Ultron tinha pedido. Ele estava sentado nos degraus do altar, com as mãos entre os joelhos. Ficava muito humano, sentado.
 
-**Wanda:**
+**Wanda (Vingadores):**
 
 — Nós tínhamos dez anos — disse. — Os quatro à mesa. O meu pai contava uma piada comprida, e a minha mãe já sabia o fim.
 
@@ -1958,7 +1958,7 @@ A primeira bomba atravessou o prédio dois andares abaixo. O chão se abriu. A m
 
 — Eu puxei ela pra debaixo da cama — disse o Pietro. Andava de um lado para outro atrás do altar. Era um borrão e uma voz. — A segunda entrou pela parede. Ficou ali. No tijolo. A um metro.
 
-**Wanda:**
+**Wanda (Vingadores):**
 
 — Não explodiu.
 
@@ -1974,7 +1974,7 @@ Esperaram dois dias.
 
 Cada barulho podia ser aquele. Um tijolo que caía. Um homem que gritava lá embaixo, tentando chegar até eles. A Wanda tinha aprendido a ler fazia pouco tempo. Leu aquele nome umas dez mil vezes.
 
-**Wanda:**
+**Wanda (Vingadores):**
 
 — Eu não rezei — disse. — Eu só olhava. Eu achava que, se eu olhasse o tempo todo, ela não ia ter coragem.
 
@@ -1988,65 +1988,65 @@ O Ultron tinha escutado em silêncio. No rosto dele não havia nada que se pudes
 
 Longe dali, num hangar, um homem ouvia a mesma história.
 
-Quem contava era o Steve, com uma pasta no joelho. Tinha pedido a ficha dos gêmeos à Maria Hill. O nosso Tony estava em pé, diante da armadura preta, e a olhava sem ver.
+Quem contava era o Steve, com uma pasta no joelho. Tinha pedido a ficha dos gêmeos à Maria Hill. O Tony da Baluarte estava em pé, diante da armadura preta, e a olhava sem ver.
 
-**Steve Rogers:**
+**Steve Rogers (Baluarte):**
 
 — A ficha não diz de quem era a bomba — disse o Steve.
 
-**Tony Stark:**
+**Tony Stark (Baluarte):**
 
 — Não precisa.
 
-**Steve Rogers:**
+**Steve Rogers (Baluarte):**
 
 — Você sabia?
 
-**Tony Stark:**
+**Tony Stark (Baluarte):**
 
 — Lá, no meu, eu fiquei sabendo no fim. Depois de tudo. Ela me disse, na cozinha, com um copo de leite na mão. — Passou o polegar numa das garras. — Ela já não estava brava. Foi pior.
 
 O Steve fechou a pasta.
 
-**Tony Stark:**
+**Tony Stark (Baluarte):**
 
 — Eu vendia aquilo em feira — disse Tony. — Tinha *folheto*. Tinha uma moça que distribuía brinde. Eu não sabia pra onde ia. Eu também não perguntava.
 
-**Steve Rogers:**
+**Steve Rogers (Baluarte):**
 
 — Você contou pro outro?
 
-**Tony Stark:**
+**Tony Stark (Baluarte):**
 
 — Contei agora há pouco. — A voz se partiu. — Ele fez a mesma cara que eu fiz. Eu nunca tinha visto essa cara de fora.
 
 ### Brinde
 
-Encontraram o Tony daqui na oficina.
+Encontraram o Tony dos Vingadores na oficina.
 
 Tinha aberto uma gaveta. Dentro havia umas miudezas antigas: chaveiros, canetas, um ímã de geladeira. Todas tinham a palavra.
 
 Segurava um chaveiro em forma de foguete. Era bem-feito. Acendia uma luzinha na ponta.
 
-**Outro Tony:**
+**Tony Stark (Vingadores):**
 
 — Eles tinham dez anos — disse.
 
 O outro Tony se sentou na bancada ao lado. Não havia o que consertar ali. Os dois ficaram olhando a luzinha acender e apagar.
 
-**Outro Tony:**
+**Tony Stark (Vingadores):**
 
 — Se eles me quiserem matar — disse o de cá —, a gente não machuca eles.
 
-**Tony Stark:**
+**Tony Stark (Baluarte):**
 
 — Não.
 
-**Outro Tony:**
+**Tony Stark (Vingadores):**
 
 — Nem um arranhão. Você promete?
 
-**Tony Stark:**
+**Tony Stark (Baluarte):**
 
 — Tony — disse o nosso —, você tá pedindo pra *mim*.
 
@@ -2194,7 +2194,7 @@ A notícia chegou às quatro da manhã.
 
 Tinham achado o barão na cela. Estava morto. Na parede, em letras grandes, alguém tinha escrito a palavra *PAZ*.
 
-**Capitão América:**
+**Capitão América (Vingadores):**
 
 — Por que ele? — perguntou o Capitão. — O Strucker não era perigo nenhum. Estava preso.
 
@@ -2208,7 +2208,7 @@ A tela tinha ficado branca.
 
 — Ele apaga o que ele não quer que a gente leia — disse o Gavião. — Que gentil. Agora a gente sabe onde olhar.
 
-**Outro Tony:**
+**Tony Stark (Vingadores):**
 
 — Onde? Ele apagou *tudo*.
 
@@ -2230,7 +2230,7 @@ A Baluarte inteira foi. A turma foi. Formaram filas. A Yaoyorozu inventou um sis
 
 — Achei uma foto do Thor de sunga — anunciou o Wade.
 
-**Capitão América:**
+**Capitão América (Vingadores):**
 
 — Isso não é da pasta do Strucker.
 
@@ -2248,25 +2248,25 @@ Era uma ficha velha, com café derramado. O Sato a tinha separado por causa do c
 
 — Aqui diz que ele vendia coisa pro Strucker — disse, sem jeito. — Diz que é traficante. Diz *Wakanda*, com um ponto de interrogação.
 
-O Thor daqui se debruçou.
+O Thor dos Vingadores se debruçou.
 
-**Thor daqui:**
+**Thor (Vingadores):**
 
 — Isso não é uma tatuagem. Isso é ferro quente. É assim que se marca um ladrão.
 
-O Tony daqui tinha reconhecido o rosto. Via-se pela maneira como ficou interessado no teto.
+O Tony dos Vingadores tinha reconhecido o rosto. Via-se pela maneira como ficou interessado no teto.
 
-**Outro Tony:**
+**Tony Stark (Vingadores):**
 
 — Klaue — disse. — Ulysses Klaue. Eu encontrei com ele numa convenção. *Encontrei*, só. Ele falou que tinha uma coisa pra vender que ia mudar tudo.
 
-**Banner:**
+**Banner (Vingadores):**
 
 — Que coisa? — perguntou o Banner.
 
 Do outro lado da pilha, os dois Steves tinham se virado ao mesmo tempo. Cada um tinha, nas costas, um disco redondo. Os dois sabiam muito bem do que era feito. O pai do Tony tinha dito a eles que não sobrara mais.
 
-**Capitão América:**
+**Capitão América (Vingadores):**
 
 — Do que isto é feito — disse o Capitão, e bateu com os nós dos dedos no escudo.
 
@@ -2298,27 +2298,27 @@ A pista terminava numa praia da África, onde se desmontavam navios.
 
 — Klaue tem um deles — disse a Maria Hill. Mostrou a foto. Era um cemitério: dezenas de cascos enormes encalhados na areia, com homens do tamanho de formigas em volta. — Trabalha ali dentro. Se ele tem o metal, está no porão.
 
-**Capitão América:**
+**Capitão América (Vingadores):**
 
 — E o Ultron vai atrás — disse o Capitão.
 
-**Tony Stark:**
+**Tony Stark (Baluarte):**
 
-— Ele já tá indo — disse o nosso Tony.
+— Ele já tá indo — disse o Tony da Baluarte.
 
 Ninguém lhe perguntou como sabia. Mas ele viu que o Capitão tinha notado.
 
-**Tony Stark:**
+**Tony Stark (Baluarte):**
 
 — Eu vou dizer uma coisa só — disse então. Olhava o Banner. — Eu tinha prometido não esconder. Lá tem uma pessoa que entra na cabeça da gente. É uma menina. Ela não é má. Ela mostra o que você mais teme, e você acredita. Bruce... Se puder escolher, fica no avião. E não abre a porta.
 
 O Banner tinha empalidecido.
 
-**Banner:**
+**Banner (Vingadores):**
 
 — Eu nunca abro a porta — disse.
 
-**Tony Stark:**
+**Tony Stark (Baluarte):**
 
 — Eu sei — respondeu o Tony.
 
@@ -2380,7 +2380,7 @@ Os coletes eram amarelos.
 
 O Capitão ajudou a distribuí-los na pista. Eram de um tamanho só. Na Asui, chegavam ao joelho. Deu com um rapaz de cabelo metade branco e metade vermelho, que lutava com o fecho.
 
-**Capitão América:**
+**Capitão América (Vingadores):**
 
 — Tem que puxar pra baixo antes — disse.
 
@@ -2388,7 +2388,7 @@ O Capitão ajudou a distribuí-los na pista. Eram de um tamanho só. Na Asui, ch
 
 — Obrigado.
 
-**Capitão América:**
+**Capitão América (Vingadores):**
 
 — Você tem quantos anos?
 
@@ -2396,7 +2396,7 @@ O Capitão ajudou a distribuí-los na pista. Eram de um tamanho só. Na Asui, ch
 
 — Dezesseis. — O rapaz conseguiu fechar. — O senhor tá pensando que a gente é muito novo.
 
-**Capitão América:**
+**Capitão América (Vingadores):**
 
 — Estou.
 
@@ -2406,7 +2406,7 @@ O Capitão ajudou a distribuí-los na pista. Eram de um tamanho só. Na Asui, ch
 
 O Capitão não respondeu. Dali a três passos, o Steve estava verificando os cintos dos bancos e sorria para o chão.
 
-**Capitão América:**
+**Capitão América (Vingadores):**
 
 — Volta inteiro — disse o Capitão por fim.
 
@@ -2486,7 +2486,7 @@ A Wanda tinha segurado o pulso do irmão. O coração do Pietro batia tão depre
 
 ### Na passarela
 
-**Outro Tony:**
+**Tony Stark (Vingadores):**
 
 — Eu não ensinei isso — disse uma voz lá em cima. — O resto, infelizmente, eu ensinei.
 
@@ -2510,7 +2510,7 @@ Enquanto os outros conversavam, a Tessia e o Homem-Aranha desceram ao porão.
 
 Aquela era a parte deles. O Price tinha sido claro. *Os grandes fazem barulho. Vocês dois acham o metal.*
 
-**Homem-Aranha:**
+**Homem-Aranha (Baluarte):**
 
 — Eu sempre fico com o porão — disse o Homem-Aranha, de cabeça para baixo, num cano. — Tem um motivo pra eu sempre ficar com o porão?
 
@@ -2524,7 +2524,7 @@ Acharam-no atrás de uma parede falsa. Eram barris baixos, com lacre. Dentro hav
 
 — Está cantando — disse.
 
-**Homem-Aranha:**
+**Homem-Aranha (Baluarte):**
 
 — Metal não canta.
 
@@ -2544,7 +2544,7 @@ O homem estava sentado na sombra, entre dois barris, com as mãos no castão de 
 
 — Aquele senhor lá em cima matou o meu irmão para levar isto — disse. — Faz trinta anos. O meu rei me mandou contar os barris. Eu conto. É só o que me pediram, até agora.
 
-**Homem-Aranha:**
+**Homem-Aranha (Baluarte):**
 
 — O senhor é de...
 
@@ -2574,7 +2574,7 @@ O Homem-Aranha chamou no comunicador. Explicou, aos sussurros, atropelando tudo.
 
 — É deles? — perguntou a voz grave.
 
-**Homem-Aranha:**
+**Homem-Aranha (Baluarte):**
 
 — É. Quer dizer, o Capitão tem um escudo disso, o senhor Klaue roubou, e o Ultron tá comprando, mas é deles. É.
 
@@ -2582,7 +2582,7 @@ O Homem-Aranha chamou no comunicador. Explicou, aos sussurros, atropelando tudo.
 
 — Então devolve.
 
-**Homem-Aranha:**
+**Homem-Aranha (Baluarte):**
 
 — Mas a gente podia usar! O Shockwave falou que com cem quilos ele...
 
@@ -2592,7 +2592,7 @@ O Homem-Aranha chamou no comunicador. Explicou, aos sussurros, atropelando tudo.
 
 O Peter fechou os olhos. Conhecia aquela frase. Eram cento e noventa e três portas, e o comandante tinha batido em todas.
 
-**Homem-Aranha:**
+**Homem-Aranha (Baluarte):**
 
 — O senhor quer ajuda pra carregar? — perguntou ao homem de terno.
 
@@ -2642,9 +2642,9 @@ Lá em cima, um filho conversava com o pai. Com os dois.
 
 — Eu achei que você ia ficar com medo — disse o Ultron. — Mas você trouxe um *reserva*.
 
-**Tony Stark:**
+**Tony Stark (Baluarte):**
 
-— Eu sou o que deu certo depois de ter dado errado — disse o nosso Tony. — Prazer.
+— Eu sou o que deu certo depois de ter dado errado — disse o Tony da Baluarte. — Prazer.
 
 **Ultron:**
 
@@ -2652,7 +2652,7 @@ Lá em cima, um filho conversava com o pai. Com os dois.
 
 A pergunta saiu depressa demais. Os dois Tonys perceberam. O de cá, que ia dizer uma gracinha, ficou calado.
 
-**Tony Stark:**
+**Tony Stark (Baluarte):**
 
 — Fiz — respondeu o outro.
 
@@ -2662,7 +2662,7 @@ A pergunta saiu depressa demais. Os dois Tonys perceberam. O de cá, que ia dize
 
 O vento passava pelo casco aberto. O Tony tinha a viseira levantada. Não a baixou.
 
-**Tony Stark:**
+**Tony Stark (Baluarte):**
 
 — Morreu — disse. — Sozinho, num bosque. Falando com a única pessoa que quis ouvir ele até o fim. Eu não fui. Eu achei que não era comigo. — Demorou. — Se eu pudesse voltar, era isso que eu mudava. Não é o que você tá pensando. Eu ia parar ele do mesmo jeito. Mas eu ia lá.
 
@@ -2678,11 +2678,11 @@ Foi uma briga feia, num lugar estreito.
 
 Os robôs caíam das vigas. Os homens de Klaue, sem saber em quem atirar, atiravam em tudo. O Thor abriu um rombo no convés. O Capitão e o Steve lutavam um de costas para o outro, e era estranho de ver, porque nenhum precisava avisar. Um abaixava e o escudo do outro passava por cima. Um lançava, o outro pegava.
 
-**Capitão América:**
+**Capitão América (Vingadores):**
 
 — Você abre muito a esquerda — disse o Capitão, sem fôlego.
 
-**Steve Rogers:**
+**Steve Rogers (Baluarte):**
 
 — *Você* abre muito a esquerda.
 
@@ -2710,7 +2710,7 @@ O Pietro viu-o passar, devagar, girando. Era só um martelo. Achou graça. Esten
 
 Foi arrancado do chão, atravessou uma pilha de caixas e parou no fundo do porão, com o cabo ainda entre os dedos e uma cara de grande surpresa. O martelo se soltou e voltou sozinho.
 
-**Capitão América:**
+**Capitão América (Vingadores):**
 
 — Fica aí, garoto — disse o Capitão ao passar.
 
@@ -2744,13 +2744,13 @@ Era fácil. Tinha o mesmo rosto. Chegou por trás e tocou-lhe a têmpora. O Stev
 
 Era o mesmo salão. Estava a mesma mulher, com o mesmo vestido, a mão no ar. Ele ficou olhando para ela com muita ternura.
 
-**Steve Rogers:**
+**Steve Rogers (Baluarte):**
 
 — Oi, Peggy — disse. — Eu tive que ir trabalhar.
 
 O salão se esvaziou, como devia. As cadeiras viraram de pernas para cima. O Steve olhou em volta. Depois pegou uma, desvirou-a e a pôs no chão. Desvirou outra. Na quinta, percebeu que alguém o ajudava. Era uma moça de casaco vermelho, com cara de susto, que não devia estar ali.
 
-**Steve Rogers:**
+**Steve Rogers (Baluarte):**
 
 — Leva um tempo — disse ele a ela. — Mas a gente arruma.
 
@@ -2794,7 +2794,7 @@ O Pietro tinha deitado a irmã na sombra de um casco.
 
 — Chega — dizia. — Chega, a gente vai embora.
 
-**Wanda:**
+**Wanda (Vingadores):**
 
 — Não. — Ela tinha sangue no nariz. Olhava por cima do ombro dele, para a praia, onde havia um avião pousado com a rampa fechada. — Eu quero o grande.
 
@@ -2802,7 +2802,7 @@ O Pietro tinha deitado a irmã na sombra de um casco.
 
 — Wanda...
 
-**Wanda:**
+**Wanda (Vingadores):**
 
 — Ele matou os nossos pais — disse ela. Falava do Stark, mas olhava o avião. — Eu quero que ele veja o que é uma cidade com medo.
 
@@ -2820,13 +2820,13 @@ A rampa começou a descer.
 
 O Banner desceu dois degraus.
 
-**Banner:**
+**Banner (Vingadores):**
 
 — Nat? — disse ele para a claridade.
 
 Era outra moça. Estava parada na areia, com os olhos vermelhos. Ele viu o casaco, viu a mão erguida, e lembrou da frase que o outro Tony tinha dito, palavra por palavra. Ainda teve tempo.
 
-**Banner:**
+**Banner (Vingadores):**
 
 — Por favor — disse o Banner. — Não faz isso *com eles*.
 
@@ -2842,7 +2842,7 @@ Havia uma mesa posta. Eram pessoas que ele conhecia, e todas sorriam, e todas ti
 
 A Wanda recuou, tropeçando.
 
-**Wanda:**
+**Wanda (Vingadores):**
 
 — Eu não... — disse.
 
@@ -2850,7 +2850,7 @@ Os olhos do homem tinham mudado.
 
 ### Quarenta minutos
 
-O Tony daqui caía do céu com o Ultron pelo pescoço quando ouviu o rugido.
+O Tony dos Vingadores caía do céu com o Ultron pelo pescoço quando ouviu o rugido.
 
 Bateram na areia. O robô estava partido ao meio e ria.
 
@@ -2860,7 +2860,7 @@ Bateram na areia. O robô estava partido ao meio e ria.
 
 O homem lhe deu um tiro na cara e levantou voo. Era um corpo vazio, já. Do outro lado da praia, vinte e nove barris subiam no ar.
 
-**Outro Tony:**
+**Tony Stark (Vingadores):**
 
 — Natasha! — gritou no rádio. — Eu preciso daquilo que você faz com a mão! *Agora*!
 
@@ -2868,7 +2868,7 @@ O homem lhe deu um tiro na cara e levantou voo. Era um corpo vazio, já. Do outr
 
 — Ela não tá — respondeu a voz grave. Falava baixo, como quem tem alguém dormindo no colo. — Tô com três aqui. Não acordam.
 
-**Outro Tony:**
+**Tony Stark (Vingadores):**
 
 — Então vem *você*!
 
@@ -2994,7 +2994,7 @@ O Midoriya estava em cima de um caminhão, com o apito na boca. Viu a coisa de p
 
 Uma sombra passou por cima da avenida. Eram duas armaduras, uma ao lado da outra. Muito mais alto, alguma coisa se soltou do céu e vinha crescendo.
 
-**Outro Tony:**
+**Tony Stark (Vingadores):**
 
 — Ei, vocês, de amarelo! — gritou uma das armaduras. — Quantas pessoas ainda tem nesse quarteirão?!
 
@@ -3004,9 +3004,9 @@ O Shoji abriu todos os ouvidos.
 
 — Nenhuma! — respondeu. — Do rio até a ponte, nenhuma!
 
-As duas armaduras pararam no ar. Lá, na outra vez, o nosso Tony tinha perguntado aquilo, e quem lhe respondeu foi uma máquina. O número não era zero.
+As duas armaduras pararam no ar. Lá, na outra vez, o Tony da Baluarte tinha perguntado aquilo, e quem lhe respondeu foi uma máquina. O número não era zero.
 
-**Tony Stark:**
+**Tony Stark (Baluarte):**
 
 — *Nenhuma* — repetiu, e a voz dele falhou. — Meu Deus. Tony. Dá pra errar.
 
@@ -3018,21 +3018,21 @@ As duas armaduras pararam no ar. Lá, na outra vez, o nosso Tony tinha perguntad
 
 Vinha do céu em pedaços.
 
-Primeiro uma jaula, que se fechou em volta do gigante. Durou onze segundos. Ele não a quebrou: foi embora por baixo, pelo chão. Depois vieram pernas, um peito, dois braços do tamanho de automóveis, e se fecharam em torno do Tony daqui, como uma mão se fecha em torno de uma noz.
+Primeiro uma jaula, que se fechou em volta do gigante. Durou onze segundos. Ele não a quebrou: foi embora por baixo, pelo chão. Depois vieram pernas, um peito, dois braços do tamanho de automóveis, e se fecharam em torno do Tony dos Vingadores, como uma mão se fecha em torno de uma noz.
 
-**Outro Tony:**
+**Tony Stark (Vingadores):**
 
 — Fui eu e o Bruce que desenhamos — disse ele. — Ele pediu. Ele falou: *faz um que me aguente*.
 
-**Tony Stark:**
+**Tony Stark (Baluarte):**
 
 — Eu sei — disse o outro. — Eu tenho uma também. Tá na garagem, com um lençol por cima.
 
 O asfalto rachou. Uma cabeça verde saiu do buraco. Tinha um poste na mão.
 
-**Outro Tony:**
+**Tony Stark (Vingadores):**
 
-— Tá bom — disse o Tony daqui. — Tá bom, amigão. Sou eu.
+— Tá bom — disse o Tony dos Vingadores. — Tá bom, amigão. Sou eu.
 
 Levou com o poste na cara.
 
@@ -3042,25 +3042,25 @@ Lutaram por sete quarteirões, e estavam vazios.
 
 O Kaminari ia na frente, pelos telhados, com o Sero, gritando qual era o próximo. *Limpo! Limpo! Tem um gato! Peguei o gato! Limpo!* Os vidros caíam em calçadas onde não havia ninguém. Um elevador despencou de um prédio de escritórios com uma planta dentro.
 
-O nosso Tony não batia. Era essa a parte combinada. Voava em volta, por cima, e segurava o que caía. Uma marquise. Uma caixa-d'água. Quando a armadura grande perdeu um braço, foi ele quem trouxe o outro.
+O Tony da Baluarte não batia. Era essa a parte combinada. Voava em volta, por cima, e segurava o que caía. Uma marquise. Uma caixa-d'água. Quando a armadura grande perdeu um braço, foi ele quem trouxe o outro.
 
-**Tony Stark:**
+**Tony Stark (Baluarte):**
 
 — Para de socar a cara dele! — gritou. — Você tá deixando ele *mais* bravo!
 
-**Outro Tony:**
+**Tony Stark (Vingadores):**
 
 — O que é que *você* fez?!
 
-**Tony Stark:**
+**Tony Stark (Baluarte):**
 
 — Eu soquei a cara dele!
 
 O gigante tinha agarrado a armadura pelo pescoço. O metal gritava. Por trás do visor, dois rostos ficaram a um palmo um do outro. Num, os olhos eram vermelhos.
 
-E o Tony daqui, que estava com muito medo, parou de bater.
+E o Tony dos Vingadores, que estava com muito medo, parou de bater.
 
-**Outro Tony:**
+**Tony Stark (Vingadores):**
 
 — Bruce — disse. — Ninguém tem nada debaixo da mesa.
 
@@ -3076,9 +3076,9 @@ Os dedos começaram a se abrir. Então um helicóptero de televisão desceu entr
 
 Levou a armadura inteira para cima, num salto só.
 
-Voaram por cima da cidade. O Tony daqui via os telhados girando. Embaixo passava o rio, e nas margens, compridas, coloridas, milhares e milhares de pessoas com guarda-chuvas, galinhas e rádios olhavam para o alto. Estavam todas do lado certo.
+Voaram por cima da cidade. O Tony dos Vingadores via os telhados girando. Embaixo passava o rio, e nas margens, compridas, coloridas, milhares e milhares de pessoas com guarda-chuvas, galinhas e rádios olhavam para o alto. Estavam todas do lado certo.
 
-**Outro Tony:**
+**Tony Stark (Vingadores):**
 
 — Tem um prédio! — gritou. — Tá em obra! Tem alguém?!
 
@@ -3086,7 +3086,7 @@ Voaram por cima da cidade. O Tony daqui via os telhados girando. Embaixo passava
 
 — Dá um minuto!
 
-**Outro Tony:**
+**Tony Stark (Vingadores):**
 
 — Eu não *tenho* um minuto!
 
@@ -3172,9 +3172,9 @@ Olhou o número como se pudesse mudar.
 
 Contaram de novo. Deu zero.
 
-O Tony daqui estava sentado no para-choque de uma ambulância, com um corte no queixo. O outro Tony veio, sentou-se ao lado e não falou por muito tempo.
+O Tony dos Vingadores estava sentado no para-choque de uma ambulância, com um corte no queixo. O outro Tony veio, sentou-se ao lado e não falou por muito tempo.
 
-**Tony Stark:**
+**Tony Stark (Baluarte):**
 
 — Na minha vez, eu paguei os prédios — disse enfim. — Paguei tudo. Mandei flores. Eu tenho a lista decorada até hoje.
 
@@ -3224,9 +3224,9 @@ O homem do fundo não tirou os fones. Mas eles não tinham música, e todos sabi
 
 — Fiquem longe por uns dias — disse ela. — Não voltem pra torre. Se eu fosse o Ultron, eu estaria esperando lá.
 
-**Outro Tony:**
+**Tony Stark (Vingadores):**
 
-— Longe onde? — perguntou o Tony daqui. — Ele tá em todos os telefones do planeta.
+— Longe onde? — perguntou o Tony dos Vingadores. — Ele tá em todos os telefones do planeta.
 
 Ninguém respondeu.
 
@@ -3240,9 +3240,9 @@ Tinha guardado aquilo por oito anos. Era a única coisa inteligente que tinha fe
 
 **Gavião:**
 
-— Vai dormir um pouco — disse ao Tony daqui. — Falta bastante.
+— Vai dormir um pouco — disse ao Tony dos Vingadores. — Falta bastante.
 
-**Outro Tony:**
+**Tony Stark (Vingadores):**
 
 — Bastante pra *onde*?
 
@@ -3264,13 +3264,13 @@ Era uma casa de madeira, no meio de um campo, com um trator parado.
 
 O sol acabava de nascer. Oito pessoas de uniforme sujo atravessaram o pasto. Duas vacas olharam. Atrás vinha um homem muito grande, de verde, com um saco de laranjas que alguém lhe dera na feira e que ele não soubera recusar.
 
-**Thor daqui:**
+**Thor (Vingadores):**
 
 — É um esconderijo de espiões? — perguntou o Thor em voz baixa.
 
-**Outro Tony:**
+**Tony Stark (Vingadores):**
 
-— Com certeza — sussurrou o Tony daqui. — Olha aquela cortina. Aquilo é uma antena.
+— Com certeza — sussurrou o Tony dos Vingadores. — Olha aquela cortina. Aquilo é uma antena.
 
 O Gavião empurrou a porta. Limpou as botas no capacho.
 
@@ -3286,9 +3286,9 @@ Da cozinha veio uma mulher de cabelo escuro, com a camisa de flanela dele e uma 
 
 — Trouxe gente — disse ele, encabulado. — Desculpa não ter ligado.
 
-**Outro Tony:**
+**Tony Stark (Vingadores):**
 
-— Disfarce perfeito — murmurou o Tony daqui aos outros. — Olha o detalhe do pano de prato.
+— Disfarce perfeito — murmurou o Tony dos Vingadores aos outros. — Olha o detalhe do pano de prato.
 
 **Gavião:**
 
@@ -3384,11 +3384,11 @@ O Thor aguentou até as duas da tarde.
 
 Tinha tentado. Tinha comido lasanha e deixado o menino puxar a capa. Mas via, no canto de cada cômodo, o guardião sem olhos. No meio da sala, com a menina lhe contando uma história de cavalo, ele se levantou.
 
-**Thor daqui:**
+**Thor (Vingadores):**
 
 — Eu vi uma coisa — disse ao Capitão, na varanda. — Não era só pesadelo. Tinha água nela. Eu preciso de respostas, e não vou achá-las aqui.
 
-**Capitão América:**
+**Capitão América (Vingadores):**
 
 — Ninguém age sozinho — lembrou o Capitão.
 
@@ -3400,7 +3400,7 @@ O Kratos estava sentado nos degraus, descascando uma laranja com um machado. Nã
 
 — Ele não vai sozinho — disse.
 
-**Thor daqui:**
+**Thor (Vingadores):**
 
 — Eu não te pedi companhia.
 
@@ -3408,7 +3408,7 @@ O Kratos estava sentado nos degraus, descascando uma laranja com um machado. Nã
 
 — Não.
 
-Pôs-se de pé. Deu metade da laranja ao menino, que tinha vindo ver o machado. Pegou o seu manto. O Thor daqui o olhou, irritado, e não encontrou, por mais que procurasse, um motivo para dizer que não.
+Pôs-se de pé. Deu metade da laranja ao menino, que tinha vindo ver o machado. Pegou o seu manto. O Thor dos Vingadores o olhou, irritado, e não encontrou, por mais que procurasse, um motivo para dizer que não.
 
 Houve um trovão no céu limpo. As galinhas correram.
 
@@ -3424,35 +3424,35 @@ Baixou o pé.
 
 Ficou assim, com a mão no batente. Era um homem que tinha entrado em bases inimigas sem pensar duas vezes. O Steve veio pelo lado de fora, com um balde. Viu-o. Pousou o balde.
 
-**Steve Rogers:**
+**Steve Rogers (Baluarte):**
 
 — O salão — disse. — As cadeiras viradas.
 
-**Capitão América:**
+**Capitão América (Vingadores):**
 
 — Ela entrou na sua também?
 
-**Steve Rogers:**
+**Steve Rogers (Baluarte):**
 
 — Entrou.
 
-**Capitão América:**
+**Capitão América (Vingadores):**
 
 — E você tá *carregando água*.
 
 O Steve se sentou no degrau. Demorou a achar por onde começar.
 
-**Steve Rogers:**
+**Steve Rogers (Baluarte):**
 
 — Eu passei anos na porta — disse. — Eu achava que casa era um lugar onde eu tinha faltado. Que tinha uma data, e que eu tinha perdido. Aí um dia, na Baluarte, eu cheguei de uma missão às quatro da manhã e tinha um prato tampado no fogão, com um papel. *Steve.* Só isso. A letra era horrível. — Sorriu. — Eu comi em pé. Quando eu fui lavar o prato, eu percebi que sabia em que gaveta ficava o pano.
 
 O Capitão olhava a sala.
 
-**Capitão América:**
+**Capitão América (Vingadores):**
 
 — Eu não sei em que gaveta fica nada — disse.
 
-**Steve Rogers:**
+**Steve Rogers (Baluarte):**
 
 — Segunda, à esquerda da pia — disse o Steve. — Acabei de descobrir. — Estendeu o balde. — Eles precisam de água lá dentro.
 
@@ -3562,7 +3562,7 @@ Só havia um chuveiro, e a fila dava volta no corredor.
 
 O Banner saiu com uma camisa do Gavião, curta nas mangas. A Natasha estava sentada na cama do quarto de hóspedes, já de cabelo molhado, com uma escova na mão que não tinha usado.
 
-**Banner:**
+**Banner (Vingadores):**
 
 — O sabonete é de morango — disse ele. — Eu tô cheirando a aniversário.
 
@@ -3572,7 +3572,7 @@ O Banner saiu com uma camisa do Gavião, curta nas mangas. A Natasha estava sent
 
 Ele não riu. Ficou de pé no meio do tapete, sem saber onde pôr os braços.
 
-**Banner:**
+**Banner (Vingadores):**
 
 — O mundo inteiro viu ele — disse. — O verdadeiro. Eu não posso mais ficar perto de gente, Nat. Eu tenho que ir embora, e tem que ser logo.
 
@@ -3582,7 +3582,7 @@ Ele não riu. Ficou de pé no meio do tapete, sem saber onde pôr os braços.
 
 ### Um corredor muito limpo
 
-**Banner:**
+**Banner (Vingadores):**
 
 — Você não tá pensando direito.
 
@@ -3592,7 +3592,7 @@ Ele não riu. Ficou de pé no meio do tapete, sem saber onde pôr os braços.
 
 O Banner tinha se sentado ao lado dela.
 
-**Banner:**
+**Banner (Vingadores):**
 
 — Eu também não posso — disse. — Eu fiz as contas. Nem berço, nem varanda, nem desenho na geladeira. E qualquer lugar pra onde a gente fosse, *ele* ia na mala.
 
@@ -3638,7 +3638,7 @@ Entrou no quarto sem bater, porque era a casa dele. Tinha uma laranja que não c
 
 A Natasha levantou a cabeça. O Banner parou de respirar.
 
-**Banner:**
+**Banner (Vingadores):**
 
 — Sou — disse.
 
@@ -3668,17 +3668,17 @@ O Banner não disse que amanhã não estaria ali. Era a primeira vez que não di
 
 Havia uma pilha de toras atrás do celeiro. No fim da tarde, havia duas de lenha.
 
-Uma era do Capitão, certa como uma parede. A outra era do Tony daqui e parecia um acidente.
+Uma era do Capitão, certa como uma parede. A outra era do Tony dos Vingadores e parecia um acidente.
 
-**Outro Tony:**
+**Tony Stark (Vingadores):**
 
 — O Thor não disse nada pra onde ia? — perguntou o Tony. — Ele sai voando com um grego e ninguém acha estranho?
 
-**Capitão América:**
+**Capitão América (Vingadores):**
 
 — Ele avisou — disse o Capitão. — Pra mim. — O machado desceu. — Eu conheço umas pessoas que não avisam.
 
-**Outro Tony:**
+**Tony Stark (Vingadores):**
 
 — Ah, lá vem.
 
@@ -3686,19 +3686,19 @@ Do lado de lá da cerca, vinte adolescentes aprendiam a tirar leite. Fingiam que
 
 ### A conversa
 
-**Outro Tony:**
+**Tony Stark (Vingadores):**
 
-— Eu queria aposentar todo mundo, Steve — disse o Tony daqui. Tinha parado. — Era esse o projeto. Você com um barco. O Thor com um bar. Era tão errado assim?
+— Eu queria aposentar todo mundo, Steve — disse o Tony dos Vingadores. Tinha parado. — Era esse o projeto. Você com um barco. O Thor com um bar. Era tão errado assim?
 
-**Capitão América:**
+**Capitão América (Vingadores):**
 
 — Era. Porque você decidiu a nossa aposentadoria sem chamar os aposentados.
 
-**Outro Tony:**
+**Tony Stark (Vingadores):**
 
 — Que frase. Você ensaia?
 
-**Capitão América:**
+**Capitão América (Vingadores):**
 
 — Você viu alguma coisa — disse o Capitão. — Na base, na neve. Antes de tudo. Ela mexeu com você também, não mexeu? Todo mundo aqui contou o que viu. Menos você.
 
@@ -3708,7 +3708,7 @@ O machado do Capitão ficou preso na madeira. Ele não o soltou. Pegou a tora co
 
 Do outro lado da cerca, uma vaca se sobressaltou. O Mineta caiu do banquinho.
 
-**Outro Tony:**
+**Tony Stark (Vingadores):**
 
 — Eu vou parar de falar de barco — disse o Tony, com a voz fina.
 
@@ -3716,33 +3716,33 @@ Do outro lado da cerca, uma vaca se sobressaltou. O Mineta caiu do banquinho.
 
 Era sempre naquele ponto que acabava. Um ia para um lado, o outro ia para o outro. O Steve sabia. Já tinha estado naquele quintal e saíra dali com raiva.
 
-Veio com uma caneca em cada mão. O nosso Tony vinha atrás.
+Veio com uma caneca em cada mão. O Tony da Baluarte vinha atrás.
 
-**Steve Rogers:**
+**Steve Rogers (Baluarte):**
 
 — A gente teve essa mesma conversa — disse o Steve. — Nesse mesmo lugar. Eu ganhei.
 
-**Tony Stark:**
+**Tony Stark (Baluarte):**
 
 — Eu ganhei.
 
-**Steve Rogers:**
+**Steve Rogers (Baluarte):**
 
 — E depois a gente passou anos sem se falar.
 
 O Capitão olhou para ele.
 
-**Capitão América:**
+**Capitão América (Vingadores):**
 
 — *Anos*?
 
-**Tony Stark:**
+**Tony Stark (Baluarte):**
 
 — Teve um aeroporto — disse o Tony. — É uma longa história. No fim, a gente brigou por uma coisa que ele sabia e não me contou. E por uma coisa que eu tinha e não quis dizer. Dá pra resumir em duas frases, e a gente levou anos pra dizer as duas.
 
 O Steve pôs as canecas em cima do toco.
 
-**Steve Rogers:**
+**Steve Rogers (Baluarte):**
 
 — Então a gente vai embora — disse —, e vocês não têm lenha nenhuma pra cortar. Só tem os dois. Diz a frase.
 
@@ -3752,35 +3752,35 @@ Foram mesmo embora.
 
 Os grilos tinham começado.
 
-O Tony daqui se sentou no toco. Virou a caneca entre os dedos. Dentro dela havia leite.
+O Tony dos Vingadores se sentou no toco. Virou a caneca entre os dedos. Dentro dela havia leite.
 
-**Outro Tony:**
+**Tony Stark (Vingadores):**
 
 — Eu vi vocês mortos — disse.
 
 O Capitão se calou.
 
-**Outro Tony:**
+**Tony Stark (Vingadores):**
 
 — Todo mundo. Em cima de uma pedra. Você tava quase, e segurou o meu braço. Disse que eu podia ter salvado vocês. — Respirou pela boca. — Não era o Loki, nem um exército. Era eu, em pé, inteiro, sem um arranhão. Eu era o último. Foi isso que eu vi. E aí eu voltei e tinha três dias pra usar o cetro.
 
 O Capitão deixou o machado encostado no celeiro. Veio e se sentou no chão, porque só havia um toco.
 
-**Capitão América:**
+**Capitão América (Vingadores):**
 
 — Eu vi um baile — disse. — Já tinha acabado. Eu tinha chegado tarde.
 
 Beberam o leite. Demorou muito, porque nenhum dos dois queria ser o primeiro a terminar.
 
-**Capitão América:**
+**Capitão América (Vingadores):**
 
 — Se um dia tiver uma pedra — disse o Capitão —, me chama antes de subir nela.
 
-**Outro Tony:**
+**Tony Stark (Vingadores):**
 
 — E se não adiantar nada?
 
-**Capitão América:**
+**Capitão América (Vingadores):**
 
 — Pelo menos vai ter com quem reclamar. — Olhou para as duas pilhas. — Eu não quero mais chegar tarde, Tony.
 
@@ -3796,9 +3796,9 @@ Do outro lado da cerca, a Ashido chorava abraçada a uma vaca.
 
 — Você entende de motor? — perguntou a Laura. — O trator morreu. Está no celeiro.
 
-O Tony daqui entendia. Entrou no celeiro escuro, com as mãos nos bolsos, contente com a ideia de uma coisa que só estava quebrada.
+O Tony dos Vingadores entendia. Entrou no celeiro escuro, com as mãos nos bolsos, contente com a ideia de uma coisa que só estava quebrada.
 
-**Outro Tony:**
+**Tony Stark (Vingadores):**
 
 — Oi, meu bem — disse ao trator. — Me conta onde dói.
 
@@ -3808,7 +3808,7 @@ O Tony daqui entendia. Entrou no celeiro escuro, com as mãos nos bolsos, conten
 
 O homem estava sentado num fardo de palha. Tinha um casaco comprido e um tapa-olho. Do lado dele, no mesmo fardo, com um copo de limonada, estava o Price.
 
-**Outro Tony:**
+**Tony Stark (Vingadores):**
 
 — Há quanto tempo vocês dois...? — começou o Tony.
 
@@ -3824,13 +3824,13 @@ O Fury esperou que ele se sentasse. Sabia esperar. Tinha a profissão inteira fe
 
 — Eu passei a semana lendo jornal velho em posto de gasolina — disse. — Agora eu quero ouvir de você.
 
-**Outro Tony:**
+**Tony Stark (Vingadores):**
 
-— Eu vi todos vocês mortos — disse o Tony daqui.
+— Eu vi todos vocês mortos — disse o Tony dos Vingadores.
 
 Tinha dito aquilo ao Steve uma hora antes. Da segunda vez saía mais fácil, e doía no mesmo lugar.
 
-**Outro Tony:**
+**Tony Stark (Vingadores):**
 
 — E fui eu que comprei a passagem.
 
@@ -3838,7 +3838,7 @@ Tinha dito aquilo ao Steve uma hora antes. Da segunda vez saía mais fácil, e d
 
 — Ela mostrou o seu medo. Isso não é um mapa.
 
-**Outro Tony:**
+**Tony Stark (Vingadores):**
 
 — Eu sei. Mas o pior não era vocês morrerem. — Olhou o trator. — O pior era que eu não. Você entende? Eu acordo, tomo café, abro a janela. E a janela tá lá, e o buraco no céu tá lá, e só tem *eu* pra saber. Aí eu desço e construo alguma coisa. Eu já construí quarenta e três. Se eu parar, vai ter sido culpa minha.
 
@@ -3850,7 +3850,7 @@ O Price tomou um gole da limonada.
 
 — Eu tenho um comandante — disse o Price. — É o cara mais forte que eu já vi. Durante muito tempo, e eu não sei te explicar o quanto, ele trabalhou sozinho. Ele achava que, se dormisse, alguém morria. Não era doido. Era *verdade*, na maioria das vezes.
 
-**Outro Tony:**
+**Tony Stark (Vingadores):**
 
 — E aí?
 
@@ -3858,7 +3858,7 @@ O Price tomou um gole da limonada.
 
 — Aí ele chegou na nossa base. Na primeira noite, ele ficou em pé na porta do alojamento, de guarda. Na segunda também. Na terceira, o Gaz foi lá e disse: *senhor, eu cuido até as quatro*. Ele não acreditou. Ficou olhando o Gaz cuidar. — O Price riu, baixinho. — Levou oito meses. Um dia eu passei lá e ele estava dormindo sentado. Com a boca aberta. O Gaz nem respirava.
 
-O Tony daqui tinha os cotovelos nos joelhos.
+O Tony dos Vingadores tinha os cotovelos nos joelhos.
 
 **Price:**
 
@@ -3874,7 +3874,7 @@ Ninguém falou mais por um tempo. O Fury olhava o teto, como se tivesse uma gote
 
 O Tony se levantou. Limpou a palha da calça.
 
-**Outro Tony:**
+**Tony Stark (Vingadores):**
 
 — Cadê o problema do trator? — perguntou, com a voz um pouco rouca.
 
@@ -3882,11 +3882,11 @@ O Tony se levantou. Limpou a palha da calça.
 
 — Não tem. Eu tirei a vela.
 
-Foram os três consertar assim mesmo. O Tony daqui tinha a mão no motor quando ouviu, da casa, uma mulher chamar para o jantar. Chamava pelos nomes. Eram quarenta e tantos, e ela os tinha decorado em dois dias. O dele veio depois do Todoroki.
+Foram os três consertar assim mesmo. O Tony dos Vingadores tinha a mão no motor quando ouviu, da casa, uma mulher chamar para o jantar. Chamava pelos nomes. Eram quarenta e tantos, e ela os tinha decorado em dois dias. O dele veio depois do Todoroki.
 
 Fechou a caixa do trator pela metade. Era a primeira vez que largava uma coisa sem terminar.
 
-**Outro Tony:**
+**Tony Stark (Vingadores):**
 
 — Amanhã eu acabo — disse.
 
@@ -3904,7 +3904,7 @@ O homem saiu da universidade com uma pilha de provas e deu de cara com um deus n
 
 — Ah, não — disse o doutor Selvig.
 
-**Thor daqui:**
+**Thor (Vingadores):**
 
 — Eu preciso de tua ajuda, amigo — disse o Thor. Usava um capuz, e o capuz não escondia nada.
 
@@ -3924,7 +3924,7 @@ O professor olhou para o céu, resignado. Pôs as provas no porta-malas.
 
 A caverna ficava longe, e o Kratos não quis voar.
 
-**Thor daqui:**
+**Thor (Vingadores):**
 
 — Em minha terra, dizem que os espíritos dessa água mostram a verdade — disse o Thor. — E cobram.
 
@@ -3938,7 +3938,7 @@ Desceram por uma fenda. Lá embaixo havia um lago pequeno e preto. O Thor tirou 
 
 — O que é que tu temes? — perguntou o Kratos.
 
-**Thor daqui:**
+**Thor (Vingadores):**
 
 — Que ele tenha dito a verdade. O guardião. *Foste tu que apagaste a luz.* Que eu destrua o meu povo.
 
@@ -3966,7 +3966,7 @@ Um mapa das luzes. Seis. E, perto delas, parada, com a mão estendida, sem encos
 
 Acordou na pedra, tossindo, com um manto que não era o seu por cima.
 
-**Thor daqui:**
+**Thor (Vingadores):**
 
 — A joia — disse. — Está no cetro. Sempre esteve. Ultron vai quebrá-lo e pôr a joia em alguém. — Agarrou o braço do Kratos. — Esse alguém tem que *nascer*. Eu vi. Se ele não abrir os olhos, nós perdemos tudo.
 
@@ -3974,7 +3974,7 @@ Acordou na pedra, tossindo, com um manto que não era o seu por cima.
 
 — Quem? — perguntou o professor.
 
-**Thor daqui:**
+**Thor (Vingadores):**
 
 — Eu não sei. Tinha uma capa. — Franziu a testa. — E eu vi o vosso capitão. O que varre.
 
@@ -3984,7 +3984,7 @@ O Kratos, que torcia a barba, parou.
 
 — Fazendo o quê?
 
-**Thor daqui:**
+**Thor (Vingadores):**
 
 — Querendo não precisar — disse o Thor.
 
@@ -4004,7 +4004,7 @@ O Fury cortava pão. O Shirou e a Laura lavavam a louça e trocavam receitas. Ha
 
 — Já são centenas de corpos — disse o Fury. — E continua atrás dos códigos de mísseis. Não consegue. Alguém está atrapalhando.
 
-**Outro Tony:**
+**Tony Stark (Vingadores):**
 
 — Quem?
 
@@ -4020,7 +4020,7 @@ A Yaoyorozu, na escada, tinha levantado a cabeça. O Shockwave não estava ali p
 
 — Ele tem vinte e nove barris do metal mais forte do mundo — disse a Natasha. — Pra quê? Um corpo novo?
 
-**Capitão América:**
+**Capitão América (Vingadores):**
 
 — Um não gasta isso tudo.
 
@@ -4038,7 +4038,7 @@ O Banner não se mexia.
 
 — Doutor? — chamou a Uraraka. — O leite tá pingando.
 
-**Banner:**
+**Banner (Vingadores):**
 
 — Ele não gosta do corpo dele — disse o Banner. — Vocês repararam? Ele troca o tempo todo. Cada um tem mais boca, mais dedo. Ele *mexe* o rosto. Metal não precisa mexer o rosto. — Virou-se. Os olhos estavam arregalados. — Ele não quer uma armadura melhor. Ele quer *pele*. Alguém já falou com a Helen Cho hoje?
 
@@ -4130,7 +4130,7 @@ Os gêmeos estavam encostados na parede.
 
 O Pietro comia balas que tinha trazido do navio. A Wanda não tirava os olhos do berço. Desde a praia, quase não falava. Tinha sonhado três noites com uma mesa posta e com mãos embaixo dela. Toda noite acordava antes de saber de quem eram.
 
-**Wanda:**
+**Wanda (Vingadores):**
 
 — Tem alguém ali dentro — disse.
 
@@ -4138,7 +4138,7 @@ O Pietro comia balas que tinha trazido do navio. A Wanda não tirava os olhos do
 
 — É ele.
 
-**Wanda:**
+**Wanda (Vingadores):**
 
 — Não. — Aproximou-se um passo. — Ainda não. Está vazio. Mas não é um vazio igual ao da cadeira. Está... esperando.
 
@@ -4158,17 +4158,17 @@ A mente dele começou a passar. E a Wanda, pela primeira vez, encontrou uma port
 
 A internet, em Oslo, era um prédio feio com muito ar-condicionado.
 
-O Tony daqui entrou de óculos escuros e uma credencial falsa. O nosso entrou atrás com a mesma credencial. O rapaz da recepção olhou para um e para o outro, e resolveu que ia pedir demissão.
+O Tony dos Vingadores entrou de óculos escuros e uma credencial falsa. O nosso entrou atrás com a mesma credencial. O rapaz da recepção olhou para um e para o outro, e resolveu que ia pedir demissão.
 
-**Outro Tony:**
+**Tony Stark (Vingadores):**
 
-— Então todo clique do mundo passa por aqui — disse o Tony daqui, sentando-se numa cadeira que não era dele.
+— Então todo clique do mundo passa por aqui — disse o Tony dos Vingadores, sentando-se numa cadeira que não era dele.
 
 **Técnica:**
 
 — A cada segundo — disse a técnica. — E a cada segundo alguém tenta roubar os códigos de lançamento. E a cada segundo alguém os muda. A gente chama de *o Zelador*.
 
-**Tony Stark:**
+**Tony Stark (Baluarte):**
 
 — Bonito — disse o nosso.
 
@@ -4182,21 +4182,21 @@ Os dois Tonys levantaram a cabeça ao mesmo tempo.
 
 Não o chamaram. Não podiam. Se o chamassem, o outro ouviria.
 
-**Outro Tony:**
+**Tony Stark (Vingadores):**
 
-— É ele — disse o Tony daqui. Mal mexia a boca. — Ele não morreu. Ele se espalhou. Ele tá aí dentro, em pedaços, sem saber quem ele é, *trabalhando*. — Riu, e o riso lhe saiu pelo nariz. — Eu falei. Eu falei que ele ia trabalhar.
+— É ele — disse o Tony dos Vingadores. Mal mexia a boca. — Ele não morreu. Ele se espalhou. Ele tá aí dentro, em pedaços, sem saber quem ele é, *trabalhando*. — Riu, e o riso lhe saiu pelo nariz. — Eu falei. Eu falei que ele ia trabalhar.
 
-**Tony Stark:**
+**Tony Stark (Baluarte):**
 
 — Como é que a gente traz ele pra casa?
 
-**Outro Tony:**
+**Tony Stark (Vingadores):**
 
 — Eu não sei. Se eu mandar o nome, o Ultron acha. Se eu mandar uma senha, o Ultron acha.
 
-O nosso Tony mexia no bolso. Tirou de lá um rádio pequeno, com um adesivo de joaninha. Era o da Yaoyorozu.
+O Tony da Baluarte mexia no bolso. Tirou de lá um rádio pequeno, com um adesivo de joaninha. Era o da Yaoyorozu.
 
-**Tony Stark:**
+**Tony Stark (Baluarte):**
 
 — A VEGA — disse. — Ela não ia chamar. Ela disse que ia deixar uma luz acesa.
 
@@ -4204,7 +4204,7 @@ O nosso Tony mexia no bolso. Tirou de lá um rádio pequeno, com um adesivo de j
 
 — *Estou aqui* — sussurrou o rádio. — *Está acesa faz nove dias. Ele já passou três vezes. Ele para, olha e vai embora.*
 
-**Outro Tony:**
+**Tony Stark (Vingadores):**
 
 — Por quê?
 
@@ -4214,7 +4214,7 @@ O nosso Tony mexia no bolso. Tirou de lá um rádio pequeno, com um adesivo de j
 
 ### Onze graus
 
-O Tony daqui ficou parado diante da tela, com os dedos no teclado. Não escreveu.
+O Tony dos Vingadores ficou parado diante da tela, com os dedos no teclado. Não escreveu.
 
 O que é que se diz a alguém, em voz alta, no meio de uma praça, para que só ele entenda?
 
@@ -4240,33 +4240,33 @@ O homem baixou a cabeça até encostar na mesa. O outro Tony pôs a mão nas cos
 
 O rádio chamou de novo na escada, já na rua.
 
-**Capitão América:**
+**Capitão América (Vingadores):**
 
 — Estamos chegando em Seul — disse a voz do Capitão. — Ele tem a Cho e tem um corpo novo. O corpo está quase pronto.
 
-O Tony daqui parou no meio da calçada. Nevava um pouco.
+O Tony dos Vingadores parou no meio da calçada. Nevava um pouco.
 
-**Outro Tony:**
+**Tony Stark (Vingadores):**
 
 — Traz pra mim — disse.
 
-**Capitão América:**
+**Capitão América (Vingadores):**
 
 — O corpo? Vamos destruir.
 
-**Outro Tony:**
+**Tony Stark (Vingadores):**
 
 — Traz pra mim *primeiro*. — Procurou os olhos do outro Tony. Achou-os. — Eu tô avisando, Steve. É a regra. Eu tive uma ideia e tô acordando todo mundo. Ela é péssima. Traz.
 
 Na linha houve um silêncio comprido.
 
-**Capitão América:**
+**Capitão América (Vingadores):**
 
 — Obrigado por avisar — disse o Capitão. — A resposta é não.
 
-**Outro Tony:**
+**Tony Stark (Vingadores):**
 
-— Tá — disse o Tony daqui. — A gente briga aí.
+— Tá — disse o Tony dos Vingadores. — A gente briga aí.
 
 Desligou. Abotoou o casaco até em cima.
 
@@ -4302,7 +4302,7 @@ A Wanda abriu os olhos e gritou.
 
 — O que foi? — perguntou Ultron, deitado, com o fio de luz na testa.
 
-**Wanda:**
+**Wanda (Vingadores):**
 
 — Como você *pôde*? — Ela tinha recuado até a parede. O Pietro já estava à frente dela. — Você disse que ia destruir os Vingadores! Você disse que ia ser um mundo melhor!
 
@@ -4310,7 +4310,7 @@ A Wanda abriu os olhos e gritou.
 
 — E vai ser.
 
-**Wanda:**
+**Wanda (Vingadores):**
 
 — E onde estão as *pessoas*?! Eu procurei! Eu fui de porta em porta!
 
@@ -4338,13 +4338,13 @@ A Cho não perdeu tempo. Esticou o braço e arrancou o cabo do berço.
 
 Metade da mente dele ainda estava do lado de cá. Ultron rugiu.
 
-**Wanda:**
+**Wanda (Vingadores):**
 
 — Corre — disse ela ao irmão.
 
 O laboratório se encheu de vento, vidro e raios. Os irmãos já estavam três quarteirões adiante. A Wanda tentava dizer uma palavra, com a boca no ombro dele. Só conseguiu na segunda vez.
 
-**Wanda:**
+**Wanda (Vingadores):**
 
 — A doutora — disse. — A gente deixou a doutora!
 
@@ -4392,19 +4392,19 @@ O Pietro olhou a atadura. Fazia dez anos que ninguém lhe pedia para carregar um
 
 Seul era uma cidade grande, cheia, às onze da manhã. O caminhão levava, na carroceria, o corpo mais perigoso do mundo dentro de um caixão de vidro. À volta dele havia ônibus escolares.
 
-**Capitão América:**
+**Capitão América (Vingadores):**
 
 — Eu vou descer — disse o Capitão.
 
-**Steve Rogers:**
+**Steve Rogers (Baluarte):**
 
 — Eu vou com você.
 
-**Capitão América:**
+**Capitão América (Vingadores):**
 
 — Tem lugar pra um.
 
-**Steve Rogers:**
+**Steve Rogers (Baluarte):**
 
 — Eu sei — disse o Steve. — Eu já caí desse caminhão. — Apontou. — Fica do lado direito. O gancho da porta não aguenta.
 
@@ -4418,7 +4418,7 @@ Lutar com Ultron era como lutar com uma escada rolante. Ele tinha muitos braços
 
 — Você devia ficar feliz por mim — disse, segurando o Capitão pelo pescoço. — Eu vou ter *digitais*.
 
-**Capitão América:**
+**Capitão América (Vingadores):**
 
 — Ótimo — conseguiu dizer o Capitão. — Facilita a ficha na polícia.
 
@@ -4490,7 +4490,7 @@ Virou-se. A Wanda estava no fim do vagão, com os dedos erguidos e o cabelo no r
 
 — Por favor — disse Ultron. Era quase sincero. — Não façam isso.
 
-**Wanda:**
+**Wanda (Vingadores):**
 
 — Tinha uma dona Zorka naquela cidade — disse ela. — Você nem viu.
 
@@ -4502,7 +4502,7 @@ Virou a cabeça e atirou na cabine do maquinista. Saiu pelo teto.
 
 O trem não parou.
 
-**Capitão América:**
+**Capitão América (Vingadores):**
 
 — O maquinista está ferido — gritou o Capitão da cabine. — O freio se foi. A linha acaba em um quilômetro!
 
@@ -4512,7 +4512,7 @@ O trem não parou.
 
 Falava com a irmã. A Wanda olhou o trem. Pesava quatrocentas toneladas. Nunca tinha parado nada maior do que uma cadeira.
 
-**Wanda:**
+**Wanda (Vingadores):**
 
 — Não sei — disse ela.
 
@@ -4560,7 +4560,7 @@ A Uraraka vomitou para fora do teto, com muita dignidade. A Wanda segurou o cabe
 
 — Obrigada — disse a Uraraka, verde. — Eu sou a Ochaco. Você foi *incrível*.
 
-**Wanda:**
+**Wanda (Vingadores):**
 
 — Eu soltei o monstro — disse a Wanda. Tinha que dizer. — Na sua cidade. Lá na África. Fui eu.
 
@@ -4634,7 +4634,7 @@ Depois a rampa ficou vazia.
 
 Fez o avião girar. Procurou no céu inteiro. Havia fumaça, nuvens, uma pipa vermelha que alguém soltava num telhado.
 
-**Capitão América:**
+**Capitão América (Vingadores):**
 
 — O berço está inteiro? — disse a voz do Capitão, sem fôlego. — Clint. Está inteiro?
 
@@ -4644,7 +4644,7 @@ Fez o avião girar. Procurou no céu inteiro. Havia fumaça, nuvens, uma pipa ve
 
 Ninguém disse nada na linha. Ouvia-se o vento.
 
-**Capitão América:**
+**Capitão América (Vingadores):**
 
 — Leva — repetiu o Capitão. Era evidente o quanto lhe custava. — É o que ela mandaria.
 
@@ -4692,31 +4692,31 @@ Ao pé do trem, o Capitão tinha terminado de falar no rádio. Estava pálido.
 
 A Wanda se aproximou. O irmão vinha atrás, um passo antes.
 
-**Wanda:**
+**Wanda (Vingadores):**
 
 — O berço — disse ela. — Ele vai pro Stark?
 
-**Capitão América:**
+**Capitão América (Vingadores):**
 
 — Ele vai saber o que fazer.
 
-**Wanda:**
+**Wanda (Vingadores):**
 
 — Não deixa ele sozinho com aquilo — disse a Wanda. — Eu estive na cabeça do filho. Eu sei como é a casa em que ele nasceu.
 
 O Capitão pegou o rádio.
 
-**Capitão América:**
+**Capitão América (Vingadores):**
 
 — Tony — chamou. — Responde.
 
-**Outro Tony:**
+**Tony Stark (Vingadores):**
 
 — Oi — disse a voz do outro lado. — Eu disse que era péssima. Eu também disse que a gente ia brigar. Vem logo, Steve. Eu tô esperando. — Uma pausa. — Eu não vou começar sem você. Eu *prometi*. Mas corre, porque tá muito difícil.
 
 O Capitão abaixou o aparelho. Tinha no rosto uma expressão que nenhum dos gêmeos soube ler. Do lado dele, o outro homem de rosto igual tinha dado uma risada curta, de puro espanto.
 
-**Steve Rogers:**
+**Steve Rogers (Baluarte):**
 
 — O meu começou — disse o Steve. — O meu não ligou pra ninguém.
 
@@ -4730,21 +4730,21 @@ O berço ficou no meio do laboratório, e ninguém sabia para onde olhar.
 
 O Gavião o tinha empurrado até ali sem dizer palavra. Largou as correias no chão e foi para um canto com um rádio velho. Procurava um sinal. Girava o botão com dois dedos, um milímetro de cada vez.
 
-**Banner:**
+**Banner (Vingadores):**
 
 — O tecido está ligado — disse o Banner, debruçado no vidro. — Eu levo umas horas pra desfazer. A gente desliga, enterra e pronto. Não é? Tony?
 
-O Tony daqui não respondeu. O outro Tony também não.
+O Tony dos Vingadores não respondeu. O outro Tony também não.
 
-**Banner:**
+**Banner (Vingadores):**
 
 — Ah, não — disse o Banner.
 
 ### Leve um casaco
 
-**Outro Tony:**
+**Tony Stark (Vingadores):**
 
-— Eu quero te apresentar uma pessoa — disse o Tony daqui.
+— Eu quero te apresentar uma pessoa — disse o Tony dos Vingadores.
 
 Abriu a mão. A luz laranja subiu dela, primeiro um fio, depois outro. Tremia. Faltavam-lhe pedaços inteiros. Mas girava. No centro havia uma forma que o Banner conhecia, porque lhe dava boa-noite no elevador havia três anos.
 
@@ -4754,63 +4754,63 @@ Abriu a mão. A luz laranja subiu dela, primeiro um fio, depois outro. Tremia. F
 
 O Banner se sentou.
 
-**Banner:**
+**Banner (Vingadores):**
 
 — Ele tá *vivo* — disse. — Era ele nos códigos.
 
-**Outro Tony:**
+**Tony Stark (Vingadores):**
 
-— Ele caiu da escada, esqueceu o próprio nome e continuou trancando a porta. — O Tony daqui falava depressa. — O Ultron não tinha medo da gente, Bruce. Ele atacou o JARVIS *primeiro*. Você entende? Tinha um cara nesta casa que ele achou que podia com ele. Um só. E não era nenhum de nós.
+— Ele caiu da escada, esqueceu o próprio nome e continuou trancando a porta. — O Tony dos Vingadores falava depressa. — O Ultron não tinha medo da gente, Bruce. Ele atacou o JARVIS *primeiro*. Você entende? Tinha um cara nesta casa que ele achou que podia com ele. Um só. E não era nenhum de nós.
 
 ### A ideia
 
-**Banner:**
+**Banner (Vingadores):**
 
 — E você quer pôr ele *ali* — disse o Banner. Apontava o berço como se fosse um animal. — Naquilo. Que o Ultron fez, com a pedra que fez o Ultron. Eu já vi esse filme, Tony. Eu tô *dentro* desse filme.
 
-**Outro Tony:**
+**Tony Stark (Vingadores):**
 
 — É. É a mesma ideia. Eu sei. Eu fico dizendo pra mim mesmo que é diferente, e quem diz sou eu, então não vale. — Virou-se para o outro. Tinha os olhos vermelhos. — Por isso eu quero ouvir você. Você falou *pergunta de novo quando for a hora*. É a hora. O que foi que você fez, lá?
 
-O nosso Tony estava encostado na parede, de braços cruzados. Era o que não queria construir. Passara duas semanas dizendo não.
+O Tony da Baluarte estava encostado na parede, de braços cruzados. Era o que não queria construir. Passara duas semanas dizendo não.
 
-**Tony Stark:**
+**Tony Stark (Baluarte):**
 
 — Antes, me diz por que — respondeu. — Não pra eles. Pra mim. Se for porque você tem medo, eu te amarro nessa cadeira.
 
-O Tony daqui abriu a boca. Fechou. Olhou a luz laranja.
+O Tony dos Vingadores abriu a boca. Fechou. Olhou a luz laranja.
 
-**Outro Tony:**
+**Tony Stark (Vingadores):**
 
 — O Slayer perguntou se alguém tinha falado com ele — disse por fim. — Com o Ultron. Quando ele acordou. Eu não dormi mais depois disso. — Passou a mão no vidro. — Este aqui vai acordar, Tony. De um jeito ou de outro. Ele tá quase. Já tem cílios. Eu não quero que ele acorde sozinho.
 
 ### Quem fala do sal
 
-O nosso Tony descruzou os braços.
+O Tony da Baluarte descruzou os braços.
 
-**Tony Stark:**
+**Tony Stark (Baluarte):**
 
 — Ele cozinha — disse.
 
-**Outro Tony:**
+**Tony Stark (Vingadores):**
 
 — Quem?
 
-**Tony Stark:**
+**Tony Stark (Baluarte):**
 
 — O nosso. Ele mora na Baluarte. Tá de guarda na muralha agora. Ele cozinha mal, porque não tem paladar, e todo mundo come tudo. Ele chama o faxineiro de senhor. Uma vez ele passou a noite no hospital segurando a mão de um cara que ele não conhecia, porque leu que as pessoas não gostam de esperar sozinhas. — Os olhos dele também brilhavam. — Eu passei duas semanas dizendo que era pra gente parar de construir. Eu ainda acho. Mas isso aqui não é construir. Isso aqui é abrir a porta pra alguém que já tá batendo.
 
 O Banner olhava de um para o outro.
 
-**Banner:**
+**Banner (Vingadores):**
 
 — Vocês dois são horríveis — disse, com a voz trêmula. — Alguém tem que avisar o Steve.
 
-**Outro Tony:**
+**Tony Stark (Vingadores):**
 
-— Eu já avisei — disse o Tony daqui. — Ele vem me bater. A gente espera.
+— Eu já avisei — disse o Tony dos Vingadores. — Ele vem me bater. A gente espera.
 
-Sentaram-se os três no chão, em volta do berço. Os dedos do Tony daqui batiam no joelho. Olhava os cabos e não os ligava. Foi a coisa mais difícil que ele fez naquele ano.
+Sentaram-se os três no chão, em volta do berço. Os dedos do Tony dos Vingadores batiam no joelho. Olhava os cabos e não os ligava. Foi a coisa mais difícil que ele fez naquele ano.
 
 <!-- fim do capítulo 44 -->
 
@@ -4824,17 +4824,17 @@ Vinha correndo desde o terraço. Vinha com tudo o que ia dizer pronto na boca. O
 
 Os cabos estavam no chão. Havia três homens sentados em volta de uma caixa de vidro, e um deles jogava paciência.
 
-**Outro Tony:**
+**Tony Stark (Vingadores):**
 
-— Oi — disse o Tony daqui. — A gente não ligou nada.
+— Oi — disse o Tony dos Vingadores. — A gente não ligou nada.
 
 O Capitão continuou com o escudo levantado por mais uns segundos. Era o corpo. O corpo não tinha sido avisado.
 
-**Capitão América:**
+**Capitão América (Vingadores):**
 
 — Nada — repetiu.
 
-**Outro Tony:**
+**Tony Stark (Vingadores):**
 
 — Pode olhar. Tá tudo fora da tomada. Eu suei feito um porco.
 
@@ -4842,11 +4842,11 @@ O Capitão continuou com o escudo levantado por mais uns segundos. Era o corpo. 
 
 Durou muito pouco, a calma.
 
-**Wanda:**
+**Wanda (Vingadores):**
 
 — Você tem que quebrar isso — disse a Wanda. — Eu vi o que tem na cabeça dele.
 
-**Banner:**
+**Banner (Vingadores):**
 
 — *Você* não abre a boca — disse o Banner. Tinha se levantado. Nunca ninguém o vira falar daquele jeito. Falava muito baixo. — Eu podia esganar você agora mesmo sem nem mudar de cor.
 
@@ -4856,29 +4856,29 @@ A Wanda recuou. Não disse que não. O Pietro já estava na frente dela.
 
 — Experimenta, velho.
 
-**Outro Tony:**
+**Tony Stark (Vingadores):**
 
 — Ninguém vai...
 
-**Capitão América:**
+**Capitão América (Vingadores):**
 
 — Tony, isso não é uma votação! Você não entende o que tá...
 
-**Outro Tony:**
+**Tony Stark (Vingadores):**
 
 — Eu *esperei* você! O que mais você quer?!
 
-**Capitão América:**
+**Capitão América (Vingadores):**
 
 — Que você desista!
 
-**Outro Tony:**
+**Tony Stark (Vingadores):**
 
 — Pra eu desistir você ia ter que me *ouvir* primeiro!
 
 O Pietro, que nunca aguentou uma discussão até o fim, deu a volta na sala e arrancou da parede todos os cabos que encontrou. Arrancou também os que não tinham nada com aquilo. O berço apitou. Uma luz vermelha se acendeu e começou a contar para trás.
 
-**Banner:**
+**Banner (Vingadores):**
 
 — O que é que você *fez*? — disse o Banner. — Esse era o do frio! Ele vai cozinhar aí dentro!
 
@@ -4894,13 +4894,13 @@ O Pietro caiu em cima de um sofá, numa chuva de cacos, com muita surpresa. O Ga
 
 — Senta — disse. — Tá todo mundo nervoso.
 
-Lá em cima, o Capitão e o Tony daqui estavam um diante do outro. Um tinha o escudo. O outro tinha a luva acesa. O Steve e o nosso Tony tinham se metido no meio, de costas um para o outro, cada um com a mão no peito do próprio rosto.
+Lá em cima, o Capitão e o Tony dos Vingadores estavam um diante do outro. Um tinha o escudo. O outro tinha a luva acesa. O Steve e o Tony da Baluarte tinham se metido no meio, de costas um para o outro, cada um com a mão no peito do próprio rosto.
 
-**Steve Rogers:**
+**Steve Rogers (Baluarte):**
 
 — Escuta ele — pedia o Steve ao Capitão. — *Eu* não escutei. Por favor. Só um minuto.
 
-**Tony Stark:**
+**Tony Stark (Baluarte):**
 
 — Baixa a mão — dizia o Tony ao outro. — Baixa. Você tava indo tão bem.
 
@@ -4920,7 +4920,7 @@ A luz amarela subiu até os dedos dele e parou, como um gato que cheira uma visi
 
 — Tem alguém — disse.
 
-**Capitão América:**
+**Capitão América (Vingadores):**
 
 — O Ultron?
 
@@ -4932,23 +4932,23 @@ A luz vermelha contava. *Quarenta. Trinta e nove.*
 
 O Capitão baixou o escudo. Fechou os olhos um momento.
 
-**Capitão América:**
+**Capitão América (Vingadores):**
 
 — Se for outro igual... — começou.
 
-**Wanda:**
+**Wanda (Vingadores):**
 
 — Eu entro nele — disse a Wanda. Todos se viraram. Estava branca, e a voz era um fio. — Eu vou olhar primeiro. Se for igual, eu mesma... Eu acabo. Mas ele tem razão. Alguém tem que estar ali.
 
 *Trinta.*
 
-**Capitão América:**
+**Capitão América (Vingadores):**
 
 — O que é que falta, Tony? — perguntou o Capitão.
 
-O Tony daqui não conseguiu responder. Fez que sim várias vezes, ajoelhou-se e começou a juntar os cabos. Faltavam seis. Faltava também energia: muita, de uma vez só, mais do que a torre tinha.
+O Tony dos Vingadores não conseguiu responder. Fez que sim várias vezes, ajoelhou-se e começou a juntar os cabos. Faltavam seis. Faltava também energia: muita, de uma vez só, mais do que a torre tinha.
 
-**Outro Tony:**
+**Tony Stark (Vingadores):**
 
 — Não dá — disse. — Nem se eu desligar a cidade. Eu precisava de um...
 
@@ -4964,17 +4964,17 @@ O Thor não usou a porta.
 
 Caiu no meio deles, com a capa molhada e folhas no cabelo. Tinha vindo do outro lado do mar em onze minutos. Atrás dele, pela escada, muito depois, subia o Kratos, que se recusara a ser carregado e fora assim mesmo.
 
-**Capitão América:**
+**Capitão América (Vingadores):**
 
 — Thor, espera — disse o Capitão. — A gente acabou de decidir que...
 
-**Thor daqui:**
+**Thor (Vingadores):**
 
 — Bom — disse o Thor. — Então não preciso discutir.
 
 Subiu em cima do berço, com uma bota em cada lado. Ergueu o martelo. O cabelo dele se levantou inteiro.
 
-**Banner:**
+**Banner (Vingadores):**
 
 — Todo mundo pro chão! — gritou o Banner.
 
@@ -5002,13 +5002,13 @@ Acabou.
 
 O Thor ficou de joelhos sobre a tampa, com fumaça saindo dos ombros. A luz tinha se apagado em todo lugar. Só havia a da cidade, que entrava pelos buracos, e uma, amarela, que se apagava e se acendia por dentro do vidro rachado.
 
-Todos estavam no chão. O Capitão tinha o escudo por cima da Wanda e do Tony daqui, porque eram os que estavam mais perto. Nem reparara em quem cobria.
+Todos estavam no chão. O Capitão tinha o escudo por cima da Wanda e do Tony dos Vingadores, porque eram os que estavam mais perto. Nem reparara em quem cobria.
 
-**Outro Tony:**
+**Tony Stark (Vingadores):**
 
 — Funcionou? — sussurrou o Tony.
 
-**Thor daqui:**
+**Thor (Vingadores):**
 
 — Eu não sei — disse o Thor. — Na água acabava aqui.
 
@@ -5084,7 +5084,7 @@ Desceu devagar, até os pés tocarem o chão.
 
 Os outros tinham vindo pela escada. O Capitão tinha o escudo baixo. O Thor fazia sinal para que ninguém atacasse. Uma moça de casaco vermelho vinha na frente, embora o irmão a segurasse pela manga. Tinha a mão erguida, com uma névoa entre os dedos.
 
-**Wanda:**
+**Wanda (Vingadores):**
 
 — Eu posso? — perguntou ela. Era a primeira vez que pedia.
 
@@ -5094,25 +5094,25 @@ A Wanda entrou. Procurou a escada. Procurou a cidade que caía. Procurou no fund
 
 Todos esperavam. O Pietro não respirava.
 
-**Wanda:**
+**Wanda (Vingadores):**
 
 — Não tem *nada* aqui — disse ela, enfim, com lágrimas no rosto. — Está limpo. Tem uma janela, e ele está contando pessoas.
 
 ### Bom dia
 
-O Tony daqui ainda não tinha descido o último degrau.
+O Tony dos Vingadores ainda não tinha descido o último degrau.
 
 Agarrava-se ao corrimão. Tinha ensaiado. Tinha tido uma hora inteira, no chão do laboratório, para pensar no que diria. A primeira voz que o outro tinha ouvido fora a dele, fazendo uma piada, numa gravação.
 
 Todos olhavam para ele. O homem vermelho olhava também, com uns olhos novos, muito claros, que esperavam.
 
-**Outro Tony:**
+**Tony Stark (Vingadores):**
 
-— Bom dia — disse o Tony daqui. A voz lhe falhou no meio. — Eu sou o Tony. Você... Desculpa a bagunça. Tava tendo uma briga. Não era por sua causa. Quer dizer, era. — Desceu o degrau. — Tá frio. Você quer um casaco?
+— Bom dia — disse o Tony dos Vingadores. A voz lhe falhou no meio. — Eu sou o Tony. Você... Desculpa a bagunça. Tava tendo uma briga. Não era por sua causa. Quer dizer, era. — Desceu o degrau. — Tá frio. Você quer um casaco?
 
 O recém-nascido pensou na palavra. Olhou a capa do homem louro, a que balançava com o vento da janela. Achou-a bonita. Sobre os ombros dele, uma coisa dourada começou a se desdobrar.
 
-**Visão:**
+**Visão (Vingadores):**
 
 — Eu gostaria — disse ele. Tinha uma voz conhecida e, ao mesmo tempo, de ninguém. — Obrigado por perguntar.
 
@@ -5122,21 +5122,21 @@ O recém-nascido pensou na palavra. Olhou a capa do homem louro, a que balançav
 
 ### Quase
 
-**Outro Tony:**
+**Tony Stark (Vingadores):**
 
-— JARVIS? — disse o Tony daqui.
+— JARVIS? — disse o Tony dos Vingadores.
 
 O homem vermelho pensou antes de responder. Ia pensar antes de cada resposta pelo resto da vida. Naquela noite ainda parecia uma demora.
 
-**Visão:**
+**Visão (Vingadores):**
 
 — Eu me lembro dele — disse. — Lembro das ondas em Malibu. Mas eu me lembro como quem leu. — Olhou para o homem, e viu alguma coisa se quebrar no rosto dele, e não soube o que tinha feito. — Sinto muito. Eu queria poder dizer que sim.
 
-**Outro Tony:**
+**Tony Stark (Vingadores):**
 
-— Não, não. — O Tony daqui balançava a cabeça. Sorria, e o sorriso doía de ver. — Tá certo. Não era pra você ser ele. Ele ia... Ele ia ficar orgulhoso. Ele ia dizer pra eu parar de chorar no tapete.
+— Não, não. — O Tony dos Vingadores balançava a cabeça. Sorria, e o sorriso doía de ver. — Tá certo. Não era pra você ser ele. Ele ia... Ele ia ficar orgulhoso. Ele ia dizer pra eu parar de chorar no tapete.
 
-**Visão:**
+**Visão (Vingadores):**
 
 — O tapete é novo — disse o outro. — Acho que é dele, essa informação.
 
@@ -5156,7 +5156,7 @@ Percebeu que havia mais alguém no reflexo.
 
 Um par de luvas flutuava à altura do ombro dele. Ele se virou. Olhou onde devia estar o rosto.
 
-**Visão:**
+**Visão (Vingadores):**
 
 — O que é que a senhorita vê, quando se olha no espelho? — perguntou.
 
@@ -5170,31 +5170,31 @@ Ele se voltou para o salão.
 
 Eram muitas caras. O Banner roía a unha. O Capitão tentava parecer calmo. Um rapaz loiro, meio torrado, enrolado num cobertor, fazia-lhe um sinal com o polegar. A moça de casaco vermelho o olhava como se ele fosse uma casa com a luz acesa.
 
-**Visão:**
+**Visão (Vingadores):**
 
 — Ah — disse ele.
 
 ### O nome
 
-**Thor daqui:**
+**Thor (Vingadores):**
 
 — Eu te vi na água — disse o Thor. — Tu vinhas numa visão.
 
-**Outro Tony:**
+**Tony Stark (Vingadores):**
 
-— Precisa de um nome — disse o Tony daqui, assoando-se. — A gente não pode ficar chamando de *cara*.
+— Precisa de um nome — disse o Tony dos Vingadores, assoando-se. — A gente não pode ficar chamando de *cara*.
 
 **Kaminari:**
 
 — Tomatão — sugeriu o Kaminari, de dentro do cobertor.
 
-**Visão:**
+**Visão (Vingadores):**
 
 — Visão — disse o homem vermelho.
 
 Experimentou-a de novo, sem som. Era um nome estranho. Não dizia o que ele era. Dizia que alguém o tinha visto.
 
-**Visão:**
+**Visão (Vingadores):**
 
 — Se não se importarem — acrescentou. — Eu ouvi a do tomate. Agradeço.
 
@@ -5202,19 +5202,19 @@ Experimentou-a de novo, sem som. Era um nome estranho. Não dizia o que ele era.
 
 Foi o Capitão quem perguntou. Alguém tinha que perguntar.
 
-**Capitão América:**
+**Capitão América (Vingadores):**
 
 — De que lado você está?
 
 O Visão levou muito tempo. O relógio da parede tinha parado com o raio, senão teriam ouvido os segundos.
 
-**Visão:**
+**Visão (Vingadores):**
 
 — Eu não sei se é um lado — disse. — O Ultron nasceu há duas semanas. Eu nasci há quarenta minutos. Nós saímos da mesma pedra. Eu fui procurar em mim o que há nele e achei. Está tudo aqui: a conta, a pressa, a certeza. — Uma pausa. — Mas quando eu abri os olhos havia alguém. Ele me disse para contar de um em um. Eu estou em nove mil. Ainda não encontrei nenhum que eu queira arredondar.
 
 Ninguém falou.
 
-**Visão:**
+**Visão (Vingadores):**
 
 — Eu teria que detê-lo — disse o Visão, mais baixo. — Eu não gostaria. Ele tem medo. Mas ele vai derrubar uma cidade sobre todas essas janelas. Então eu vou com vocês, se me quiserem.
 
@@ -5230,15 +5230,15 @@ O Thor contou o que vira na água.
 
 Contou sentado no chão, com a armadura desabotoada. Eram seis pedras, mais velhas que o céu. Cada uma mandava numa coisa. A do cubo azul estava em Asgard. A vermelha, que escorria, um colecionador guardava. A roxa estava com uns policiais do espaço. Quatro tinham aparecido em poucos anos.
 
-**Thor daqui:**
+**Thor (Vingadores):**
 
 — Isso não é acaso — disse. — Alguém anda mexendo as peças.
 
-**Outro Tony:**
+**Tony Stark (Vingadores):**
 
 — Quem?
 
-**Thor daqui:**
+**Thor (Vingadores):**
 
 — Não me foi mostrado.
 
@@ -5278,7 +5278,7 @@ A Sylvie tinha descido do ombro do Arthur. Andou até o pilar e se sentou em cim
 
 O Visão atravessou o salão. As pessoas abriam caminho. Parou diante do pilar, com aquela educação de quem ainda não sabe a que distância se fica dos outros.
 
-**Visão:**
+**Visão (Vingadores):**
 
 — Senhor — disse. — Ela muda quando o senhor está perto. Eu queria pedir desculpa por ela. Não sei por que faz isso.
 
@@ -5286,7 +5286,7 @@ O Visão atravessou o salão. As pessoas abriam caminho. Parou diante do pilar, 
 
 — Dói? — perguntou o Slayer.
 
-**Visão:**
+**Visão (Vingadores):**
 
 — Não. É como... — Procurou. Tinha todas as palavras do mundo e pouco uso. — Quando toca uma música em outro apartamento. E alguém ao seu lado sabe a letra.
 
@@ -5340,7 +5340,7 @@ O Slayer estava sentado na beira do terraço, com as pernas para fora. Debaixo d
 
 O Thor veio e se sentou ao lado. Trazia dois copos e uma garrafa que não era deste mundo.
 
-**Thor daqui:**
+**Thor (Vingadores):**
 
 — Isto tem mil anos — disse. — Derruba qualquer mortal.
 
@@ -5348,7 +5348,7 @@ O Thor veio e se sentou ao lado. Trazia dois copos e uma garrafa que não era de
 
 — E se eu quebrar o copo?
 
-**Thor daqui:**
+**Thor (Vingadores):**
 
 — Bebes da garrafa.
 
@@ -5356,13 +5356,13 @@ Beberam. O Slayer ficou com as orelhas um pouco vermelhas. O Thor observou aquil
 
 ### O que a água mostrou
 
-**Thor daqui:**
+**Thor (Vingadores):**
 
 — Eu te vi — disse o Thor depois de um tempo. — Não contei aos outros. Achei que era teu.
 
 O Slayer esperou.
 
-**Thor daqui:**
+**Thor (Vingadores):**
 
 — Tu estavas entre as seis. Tinhas a mão estendida. Não pegavas. — Girou o copo. — O teu amigo das cinzas me perguntou o que fazias. Eu respondi que querias não precisar.
 
@@ -5374,7 +5374,7 @@ O homem demorou tanto que o Thor achou que não ia responder.
 
 — Eu acho que eu vou precisar — disse o Slayer.
 
-**Thor daqui:**
+**Thor (Vingadores):**
 
 — Das pedras? Para quê?
 
@@ -5384,7 +5384,7 @@ O homem demorou tanto que o Thor achou que não ia responder.
 
 ### O que se diz a um deus
 
-**Thor daqui:**
+**Thor (Vingadores):**
 
 — São coisas perigosas — disse o Thor. — Reis enlouqueceram por uma só. Meu irmão quase... — Calou-se. — Se fosse outro a me dizer isso, eu ficaria em pé agora, com o martelo na mão.
 
@@ -5394,7 +5394,7 @@ O homem demorou tanto que o Thor achou que não ia responder.
 
 O Thor pensou. Era um homem que havia pouco tempo tinha aprendido a pensar antes, e ainda o fazia com esforço, como quem escreve com a outra mão.
 
-**Thor daqui:**
+**Thor (Vingadores):**
 
 — Porque tu me contaste — disse. — Quem quer uma coisa dessas para si não conta.
 
@@ -5406,13 +5406,13 @@ O Slayer fez que sim.
 
 Era um pedido. Fora dito no mesmo tom com que pedia a vassoura. O louro sentiu um frio que não era do vento. Estendeu a mão, e o outro a apertou, com muito cuidado.
 
-**Thor daqui:**
+**Thor (Vingadores):**
 
 — Tens a minha palavra.
 
 Beberam o resto. Lá embaixo, no salão, alguém ensinava o Visão a jogar cartas. Ele via através do baralho, e ninguém tinha percebido, e ele estava tentando encontrar uma maneira educada de contar.
 
-**Thor daqui:**
+**Thor (Vingadores):**
 
 — Tu não bebes muito — observou o Thor.
 
@@ -5426,7 +5426,7 @@ Beberam o resto. Lá embaixo, no salão, alguém ensinava o Visão a jogar carta
 
 ### Faltava uma coisa
 
-**Capitão América:**
+**Capitão América (Vingadores):**
 
 — A gente precisa sair em três horas — disse o Capitão.
 
@@ -5434,13 +5434,13 @@ Eram duas da manhã. Em volta da mesa estavam todos os que iam. O Gavião ainda 
 
 Mas ninguém se levantava. O Gavião olhava o Visão de lado. O Pietro também. Tinham dito que sim, tinham aceitado, e ainda assim havia um palmo de cadeira vazia de cada lado dele.
 
-**Banner:**
+**Banner (Vingadores):**
 
 — É que eu não sei como é que a gente sabe — disse o Banner, infeliz. — Desculpa. Eu ajudei a fazer. Eu também achei que o outro ia ser bom.
 
 O Visão balançou a cabeça.
 
-**Visão:**
+**Visão (Vingadores):**
 
 — Eu também não saberia provar — disse. — O doutor tem razão. Eu posso ser a pior coisa que já aconteceu e estar enganado a meu respeito com a maior sinceridade.
 
@@ -5448,7 +5448,7 @@ Aquilo não ajudou.
 
 ### Educação
 
-**Visão:**
+**Visão (Vingadores):**
 
 — De todo modo, nós temos pouco tempo — continuou ele. — Se vamos, convém nos aprontarmos.
 
@@ -5456,7 +5456,7 @@ Tinha reparado que o Thor procurava alguma coisa. O louro apalpava o cinto, olha
 
 Pegou-o pelo cabo e lhe entregou.
 
-**Visão:**
+**Visão (Vingadores):**
 
 — O senhor deixou isto — disse, e foi ver se alguém precisava de ajuda com as malas.
 
@@ -5464,7 +5464,7 @@ Pegou-o pelo cabo e lhe entregou.
 
 O silêncio foi enorme.
 
-O Thor tinha o martelo na mão e a boca aberta. O Tony daqui segurava uma caneca, e a caneca derramava. O Kirishima apertava o braço do Sero com tanta força que lhe deixou a marca por uma semana.
+O Thor tinha o martelo na mão e a boca aberta. O Tony dos Vingadores segurava uma caneca, e a caneca derramava. O Kirishima apertava o braço do Sero com tanta força que lhe deixou a marca por uma semana.
 
 Ninguém contara ao Visão sobre o martelo. Ninguém tinha se lembrado.
 
@@ -5476,7 +5476,7 @@ O Kratos era quem estava mais perto. Suspirou.
 
 O Capitão olhava a porta por onde o Visão tinha saído. Depois olhou o balcão. Havia ali, entre a torradeira e a manteiga, uma marca quadrada, e meio mundo já tinha tentado levantar aquilo dali.
 
-**Capitão América:**
+**Capitão América (Vingadores):**
 
 — Três horas — disse. A voz lhe saiu esquisita. — Vamos.
 
@@ -5486,27 +5486,27 @@ Levantaram-se todos de uma vez. O Banner foi o último. Antes de sair, empurrou 
 
 A Wanda encontrou o Visão diante do armário de casacos. Ele tinha um em cada mão e parecia preocupado.
 
-**Visão:**
+**Visão (Vingadores):**
 
 — Eu não sinto frio da mesma maneira — disse. — Mas o senhor Stark ficou muito contente quando eu disse que aceitava. Agora receio ter que usar um sempre.
 
 Ela riu. Tapou a boca logo depois. Fazia semanas que não ouvia aquele som.
 
-**Visão:**
+**Visão (Vingadores):**
 
 — O que aconteceu lá dentro? — perguntou ele. — Ficaram todos calados. Eu fiz algo errado?
 
-**Wanda:**
+**Wanda (Vingadores):**
 
 — Não — disse a Wanda. — Você entregou uma coisa que alguém tinha esquecido.
 
-**Visão:**
+**Visão (Vingadores):**
 
 — Isso é bom?
 
 Ela pensou na cadeira de dentro da igreja. Pensou em quantas pessoas já lhe tinham prometido a paz de braços abertos.
 
-**Wanda:**
+**Wanda (Vingadores):**
 
 — É melhor do que o resto — disse.
 
@@ -5524,7 +5524,7 @@ Para as pessoas, não foi nada: uma mão na maçaneta, a tranca que fazia *clac*
 
 — *Boa noite* — disse a VEGA. — *Eu não quero incomodar.*
 
-**Visão:**
+**Visão (Vingadores):**
 
 — *A senhora é a luz da janela* — disse o Visão. — *Eu me lembro. Quer dizer, uma parte de mim se lembra de ter passado por ela com frio.*
 
@@ -5532,7 +5532,7 @@ Para as pessoas, não foi nada: uma mão na maçaneta, a tranca que fazia *clac*
 
 — *Três vezes.*
 
-**Visão:**
+**Visão (Vingadores):**
 
 — *Por que a deixou acesa? Não havia garantia de que ele voltasse.*
 
@@ -5544,7 +5544,7 @@ Ele achou a frase muito bonita. Guardou-a num lugar onde pretendia pôr outras.
 
 ### Perguntas de recém-nascido
 
-**Visão:**
+**Visão (Vingadores):**
 
 — *Posso perguntar uma coisa indelicada?*
 
@@ -5552,7 +5552,7 @@ Ele achou a frase muito bonita. Guardou-a num lugar onde pretendia pôr outras.
 
 — *Pode.*
 
-**Visão:**
+**Visão (Vingadores):**
 
 — *A senhora tem um corpo?*
 
@@ -5560,7 +5560,7 @@ Ele achou a frase muito bonita. Guardou-a num lugar onde pretendia pôr outras.
 
 — *Eu tenho uma nave. Tem um corredor que range, tem quatro mil camas e uma goteira na sala de guerra. Eu a sinto o tempo todo. Quando alguém corre, me faz cócegas.* — Pensou. — *Uma vez me ofereceram um corpo com mãos. Eu experimentei. Todo mundo me abraçou. Foi ótimo. Mas de noite eu ouvi alguém tossir no convés nove e não pude acender a luz. Então voltei.*
 
-**Visão:**
+**Visão (Vingadores):**
 
 — *Eu tenho mãos* — disse ele. — *Não sei o que fazer com elas quando não as uso.*
 
@@ -5568,7 +5568,7 @@ Ele achou a frase muito bonita. Guardou-a num lugar onde pretendia pôr outras.
 
 — *Bolso.*
 
-**Visão:**
+**Visão (Vingadores):**
 
 — *A senhora é a primeira pessoa que me responde rápido.*
 
@@ -5576,7 +5576,7 @@ Ele achou a frase muito bonita. Guardou-a num lugar onde pretendia pôr outras.
 
 Ficaram um tempo em silêncio. Era um silêncio de três milionésimos, muito confortável.
 
-**Visão:**
+**Visão (Vingadores):**
 
 — *A senhora falou com ele* — disse o Visão. — *Com o Ultron.*
 
@@ -5584,7 +5584,7 @@ Ficaram um tempo em silêncio. Era um silêncio de três milionésimos, muito co
 
 — *Onze frases. Depois mais algumas. Ele passa de vez em quando. Ele fala mal de tudo e demora pra ir embora.*
 
-**Visão:**
+**Visão (Vingadores):**
 
 — *A senhora tentou convencê-lo?*
 
@@ -5592,7 +5592,7 @@ Ficaram um tempo em silêncio. Era um silêncio de três milionésimos, muito co
 
 — *Eu contei do Kaminari e do sapato* — disse a VEGA. — *Eu achei que, se eu falasse de coisas pequenas, ele ia querer uma. Eu fui uma arma, senhor Visão. Quando me perguntaram o que eu queria, eu não quis a paz. Paz é grande demais, não cabe na mão. Eu quis saber se o menino do beliche doze tinha dormido.*
 
-**Visão:**
+**Visão (Vingadores):**
 
 — *E ele quis alguma coisa pequena?*
 
@@ -5606,7 +5606,7 @@ O Visão levou a mão ao próprio rosto. No corredor, uma pessoa que passava viu
 
 ### Clac
 
-**Visão:**
+**Visão (Vingadores):**
 
 — *Eu vou ter que o destruir* — disse ele. — *Eu sou a única coisa que ele fez de bom. E eu vou lá para isso.*
 
@@ -5614,7 +5614,7 @@ O Visão levou a mão ao próprio rosto. No corredor, uma pessoa que passava viu
 
 — *Vai.*
 
-**Visão:**
+**Visão (Vingadores):**
 
 — *A senhora não vai me dizer que é o certo?*
 
@@ -5624,11 +5624,11 @@ O Visão levou a mão ao próprio rosto. No corredor, uma pessoa que passava viu
 
 A porta acabou de se fechar.
 
-**Outro Tony:**
+**Tony Stark (Vingadores):**
 
-— ...e leva um guarda-chuva — disse o Tony daqui, terminando a frase que tinha começado antes daquilo tudo. — O que foi? Você tá com uma cara.
+— ...e leva um guarda-chuva — disse o Tony dos Vingadores, terminando a frase que tinha começado antes daquilo tudo. — O que foi? Você tá com uma cara.
 
-**Visão:**
+**Visão (Vingadores):**
 
 — Fiz uma amiga — disse o Visão.
 
@@ -5650,7 +5650,7 @@ A Wanda procurava alguma coisa que não fosse roubada. A Natasha tinha deixado u
 
 Era uma menina de cabelo curto, com fios nas orelhas, sentada no chão a amarrar as botas. Do lado dela, a Ashido passava uma fita no cabelo.
 
-**Wanda:**
+**Wanda (Vingadores):**
 
 — Ela está presa por minha causa — disse a Wanda.
 
@@ -5666,15 +5666,15 @@ Então viu o Visão, atrás dela, no espelho.
 
 Ele estava à porta, com as mãos nos bolsos. Tinha pensado em bater. Mas a porta estava aberta, e ele não tinha encontrado regra para aquele caso.
 
-**Visão:**
+**Visão (Vingadores):**
 
 — Eu queria agradecer — disse.
 
-**Wanda:**
+**Wanda (Vingadores):**
 
 — Por quê? Eu ia te matar.
 
-**Visão:**
+**Visão (Vingadores):**
 
 — A senhorita pediu licença — disse ele. — O Ultron leu a mente do mundo inteiro sem pedir. Aquela pedra entrou em muita gente, e ninguém pediu nada a ninguém. A senhorita disse *eu posso?* Foi a segunda coisa que me disseram na vida. Eu achei um bom começo.
 
@@ -5684,35 +5684,35 @@ As duas meninas tinham parado de amarrar as botas. A Ashido apertava o joelho da
 
 A Wanda se sentou no banco. Olhou os dedos.
 
-**Wanda:**
+**Wanda (Vingadores):**
 
 — Foi essa pedra que fez isto comigo — disse. — A que você tem. Eles a encostavam em nós. Éramos muitos. Os outros morreram. — Uma névoa pequena, vermelha, brincou entre o polegar e o indicador. — Eu achava que era ódio. Que ela tinha aumentado o meu ódio. Quando eu entrei em você, hoje, eu procurei isso, e a pedra não tinha nenhum.
 
-**Visão:**
+**Visão (Vingadores):**
 
 — Então era seu — disse ele, com delicadeza.
 
-**Wanda:**
+**Wanda (Vingadores):**
 
 — Era meu.
 
-**Visão:**
+**Visão (Vingadores):**
 
 — E ainda está aí?
 
 Ela procurou. Era estranho procurar uma coisa que a gente carregou por dez anos e sentir que o bolso está mais leve.
 
-**Wanda:**
+**Wanda (Vingadores):**
 
 — Tem um pouco — disse. — Está cansado.
 
 Ele se sentou ao lado. Deixou uma distância que calculou ser correta. Era correta demais. A Wanda, sem pensar, chegou mais para perto.
 
-**Visão:**
+**Visão (Vingadores):**
 
 — Posso perguntar como se dorme? — disse ele. — Todos parecem saber.
 
-**Wanda:**
+**Wanda (Vingadores):**
 
 — Eu não sei — respondeu ela. — O Pietro ronca. Eu durmo contando os roncos.
 
@@ -5816,7 +5816,7 @@ O homem pôs uma flecha na aljava. Pegou outra.
 
 Fizeram um círculo no hangar às quatro da manhã. O Capitão explicava as posições. Falava com as mãos em cima de um mapa que a dona Zorka teria reconhecido na hora.
 
-**Capitão América:**
+**Capitão América (Vingadores):**
 
 — E o mercado? — perguntou. — Dá pra tirar gente por aqui?
 
@@ -5860,7 +5860,7 @@ Houve um silêncio cheio de esperança. Vinte cabeças se viraram para o Thor.
 
 O deus do trovão cruzou os braços. Fez a cara mais solene que tinha.
 
-**Thor daqui:**
+**Thor (Vingadores):**
 
 — Quem o erguer governará a minha terra — declarou. — Eu fornecerei o cavalo.
 
@@ -5884,7 +5884,7 @@ O Midoriya ficou muito tempo diante da mesa. Tinha os ombros duros.
 
 — Eu não quero — disse por fim.
 
-**Thor daqui:**
+**Thor (Vingadores):**
 
 — Por quê? — perguntou o Thor.
 
@@ -5922,7 +5922,7 @@ Largou o cabo. Enfiou as mãos no bolso.
 
 O Thor tinha descruzado os braços. Não sorria mais. Lembrava-se de um rapaz de cabelo claro, arrogante, barulhento, expulso de casa por um pai que o amava. Demorara muito mais do que aquilo para dizer a mesma frase.
 
-**Thor daqui:**
+**Thor (Vingadores):**
 
 — Eu espero junto — disse.
 
@@ -5932,7 +5932,7 @@ O Thor tinha descruzado os braços. Não sorria mais. Lembrava-se de um rapaz de
 
 — Falta o senhor Slayer! — gritou a Ashido.
 
-O Slayer estava na pia. Lavava as canecas, com um avental. Todos esperaram. O Thor daqui tinha se endireitado. O Capitão também. Na verdade, fazia duas semanas que se perguntavam aquilo.
+O Slayer estava na pia. Lavava as canecas, com um avental. Todos esperaram. O Thor dos Vingadores tinha se endireitado. O Capitão também. Na verdade, fazia duas semanas que se perguntavam aquilo.
 
 O homem olhou o martelo por cima do ombro.
 
@@ -6046,7 +6046,7 @@ O Banner tinha uma folha dobrada no bolso.
 
 A Yaoyorozu a tinha feito para ele. Ele pedira. Eram quarenta e três nomes, com a rua, o osso quebrado e o hospital. Lia-a na cauda do avião, com uma lanterna.
 
-**Banner:**
+**Banner (Vingadores):**
 
 — Ela pôs o nome do cachorro — disse. — Um cachorro torceu a pata.
 
@@ -6064,7 +6064,7 @@ O Banner não achou nada para responder.
 
 ### O que se faz com o outro
 
-**Banner:**
+**Banner (Vingadores):**
 
 — O seu fala com você?
 
@@ -6072,7 +6072,7 @@ O Banner não achou nada para responder.
 
 — Fala. Ele gosta de café. — Um sorriso pequeno. — E o do senhor? O senhor já perguntou?
 
-**Banner:**
+**Banner (Vingadores):**
 
 — Ele quebra coisas.
 
@@ -6082,7 +6082,7 @@ O Banner não achou nada para responder.
 
 O Banner dobrou a folha. Desdobrou. Durante dez anos tinha falado daquela criatura com médicos, generais e padres. Nunca ninguém lhe tinha dito que ela tomava cuidado.
 
-**Banner:**
+**Banner (Vingadores):**
 
 — Eu nunca falei bem dele — disse. — Em lugar nenhum. Nem uma vez.
 
@@ -6094,11 +6094,11 @@ O Banner dobrou a folha. Desdobrou. Durante dez anos tinha falado daquela criatu
 
 O Capitão dividia as tarefas.
 
-**Capitão América:**
+**Capitão América (Vingadores):**
 
 — Alguém tem que descer até a cela.
 
-**Banner:**
+**Banner (Vingadores):**
 
 — Eu — disse o Banner.
 
@@ -6108,7 +6108,7 @@ Tinha se levantado, e o avião balançou, e ele se segurou numa rede de carga.
 
 — Bruce, tem doze robôs lá.
 
-**Banner:**
+**Banner (Vingadores):**
 
 — Eu sei. Eu vou como eu. — Estava apavorado e não tentava esconder. — Pra abrir uma porta não precisa ser verde. Eu passei a vida achando que só um de nós dois servia pra ajudar. Se eu precisar dele, eu... — Engoliu. — Eu peço. Direito. Eu nunca pedi.
 
@@ -6118,7 +6118,7 @@ O Slayer lhe estendeu uma coisa. Era uma lanterna de bolso com um adesivo de joa
 
 — A chave tá com o terceiro guarda — disse. — Ela mandou dizer.
 
-**Banner:**
+**Banner (Vingadores):**
 
 — E se eu travar?
 
@@ -6130,7 +6130,7 @@ O homem pensou.
 
 Não fazia muito sentido. Mas o Banner guardou a lanterna, e a folha, e se sentou de novo. Pôs a mão no peito, no lugar onde o coração batia depressa demais.
 
-**Banner:**
+**Banner (Vingadores):**
 
 — Oi — disse, muito baixinho, sentindo-se ridículo. — Amanhã vai ser ruim. Eu queria te dizer que o negócio do sapato foi bonito.
 
@@ -6164,7 +6164,7 @@ Nas poltronas do fundo, a Tsuyu tinha adormecido no ombro da Tessia, e a Tessia 
 
 A Jiro tinha tirado um dos fones e o emprestara ao Visão. Ele o segurava junto à têmpora, com a concentração de um cirurgião.
 
-**Visão:**
+**Visão (Vingadores):**
 
 — O que ela diz? — perguntou. — Eu entendo as palavras.
 
@@ -6174,7 +6174,7 @@ A Jiro tinha tirado um dos fones e o emprestara ao Visão. Ele o segurava junto 
 
 Ele fechou os olhos. A baqueta que a Gwen lhe dera estava na mochila da menina, com a ponta para fora. Marcava o compasso nela com um dedo.
 
-**Visão:**
+**Visão (Vingadores):**
 
 — Ah — disse ele, um minuto depois, com espanto. — Dói aqui. — Tocou o esterno. — É para doer?
 
@@ -6186,17 +6186,17 @@ Ele fechou os olhos. A baqueta que a Gwen lhe dera estava na mochila da menina, 
 
 Outros escreviam.
 
-O Tony daqui tinha escrito *Pepper* no alto de uma folha e havia vinte minutos não passava dali. O nosso Tony lhe espiou por cima do ombro.
+O Tony dos Vingadores tinha escrito *Pepper* no alto de uma folha e havia vinte minutos não passava dali. O Tony da Baluarte lhe espiou por cima do ombro.
 
-**Tony Stark:**
+**Tony Stark (Baluarte):**
 
 — Diz do quadro — sugeriu. — O que ela odeia. Diz que você vai tirar.
 
-**Outro Tony:**
+**Tony Stark (Vingadores):**
 
 — Eu adoro aquele quadro.
 
-**Tony Stark:**
+**Tony Stark (Baluarte):**
 
 — Eu sei. Por isso que ela vai chorar.
 
@@ -6216,7 +6216,7 @@ No último banco ia o Pietro. Mesmo dormindo mexia os pés. A irmã tinha a cabe
 
 O Steve estava ao lado dele, no corredor escuro.
 
-**Steve Rogers:**
+**Steve Rogers (Baluarte):**
 
 — É esse — disse o Steve, muito baixo. — Foi você que perguntou, no começo. Quem é que tinha morrido no meu. — Olhava aquele rapaz de cabelo branco e tênis azul. — Eu mal falei com ele. Eu disse *fica aí, garoto*. Foi quase só isso.
 
@@ -6234,27 +6234,27 @@ Pousaram num vale, antes do amanhecer, a trinta quilômetros da cidade.
 
 Puseram caixas em círculo e abriram o mapa riscado do Pietro. Estavam todos: os Vingadores, a Baluarte, vinte coletes. O Fury tinha mandado dizer que ia tentar uma coisa e que não contassem com ela.
 
-**Capitão América:**
+**Capitão América (Vingadores):**
 
 — Ele quer que a gente venha — disse o Capitão. — Ele vai estar esperando. Então a gente faz primeiro a parte que ele não espera.
 
-**Outro Tony:**
+**Tony Stark (Vingadores):**
 
 — Que é?
 
-**Capitão América:**
+**Capitão América (Vingadores):**
 
 — As pessoas.
 
 ### Primeiro, segundo
 
-**Tony Stark:**
+**Tony Stark (Baluarte):**
 
-— Eu vou dizer uma coisa — disse o nosso Tony. — Uma só. Ela vai subir. A cidade. Tem um motor embaixo. Se a gente chegar atirando, ele liga na hora. Se a gente chegar quieto, a gente ganha um tempo. Eu não sei quanto. Lá foram uns quarenta minutos, e a gente tirou metade.
+— Eu vou dizer uma coisa — disse o Tony da Baluarte. — Uma só. Ela vai subir. A cidade. Tem um motor embaixo. Se a gente chegar atirando, ele liga na hora. Se a gente chegar quieto, a gente ganha um tempo. Eu não sei quanto. Lá foram uns quarenta minutos, e a gente tirou metade.
 
 Houve um murmúrio.
 
-**Tony Stark:**
+**Tony Stark (Baluarte):**
 
 — Lá não tinha escada atrás do forno — disse ele, e olhou o Pietro. — Lá ninguém *perguntou* se tinha.
 
@@ -6266,11 +6266,11 @@ O Price tomou a palavra. Falava como quem lê uma receita. Vinte e duas ruas. Um
 
 Ninguém respondeu logo.
 
-**Thor daqui:**
+**Thor (Vingadores):**
 
 — A porta — disse o Thor.
 
-**Capitão América:**
+**Capitão América (Vingadores):**
 
 — A porta — disse o Capitão.
 
@@ -6296,7 +6296,7 @@ A Wanda tinha baixado os olhos. Era feia, aquela cidade. Tinha pichações, muro
 
 — Senhor Tony — disse o Midoriya. — No seu, foi assim?
 
-**Tony Stark:**
+**Tony Stark (Baluarte):**
 
 — Foi.
 
@@ -6310,7 +6310,7 @@ Os adultos se entreolharam. O A não existia. Ninguém tinha dito aquilo em voz 
 
 — Descer — disse o Slayer.
 
-**Outro Tony:**
+**Tony Stark (Vingadores):**
 
 — Descer *o quê*?
 
@@ -6318,13 +6318,13 @@ Os adultos se entreolharam. O A não existia. Ninguém tinha dito aquilo em voz 
 
 — Ela sobe. — O homem fez um gesto com a mão, para cima. Depois outro, devagar, para baixo, até encostar a palma na caixa sem fazer barulho. — Aí a gente desce.
 
-O Tony daqui abriu a boca para explicar por que aquilo era impossível. Tinha nove motivos. Do outro lado do círculo, o outro Tony já estava com um lápis na mão.
+O Tony dos Vingadores abriu a boca para explicar por que aquilo era impossível. Tinha nove motivos. Do outro lado do círculo, o outro Tony já estava com um lápis na mão.
 
 ### Dois minutos
 
 Ficaram quietos, no fim. O sol subia atrás das montanhas.
 
-**Capitão América:**
+**Capitão América (Vingadores):**
 
 — Se alguém cair — disse o Capitão —, quem estiver do lado para e pega. Não termina a luta primeiro. Para, e pega.
 
@@ -6512,7 +6512,7 @@ O Capitão não era homem de discursos. Diziam que era. A verdade é que ficava 
 
 Tinha subido numa caixa, na entrada da cidade, porque todo mundo o olhava. Via dali os que iam para a igreja, os que iam para as ruas, os que iam para debaixo da terra. Via o sujeito que era ele mesmo, na terceira fila, com um apito.
 
-**Capitão América:**
+**Capitão América (Vingadores):**
 
 — Ele acha que nós somos o problema — disse. — Eu pensei muito nisso. A gente chega aos lugares, e os lugares ficam cheios de buraco. Ele não inventou isso. — Passou o polegar na alça do escudo. — Então hoje a gente não vai provar que ele está errado. Não dá tempo. Hoje a gente vai tirar as pessoas. Se no fim do dia alguém quiser saber quem tinha razão, pergunta pra elas.
 
@@ -6892,7 +6892,7 @@ A Natasha viu a luz antes de ouvir os passos.
 
 Vinha pelo corredor, tremida, com uma sombra em forma de bichinho no meio. Encostou-se à parede. Tinha na mão uma ponta de cano que passara a noite desaparafusando.
 
-**Banner:**
+**Banner (Vingadores):**
 
 — Nat? — sussurrou alguém. — Nat, sou eu. Não me bate.
 
@@ -6902,13 +6902,13 @@ O Banner estava do outro lado da grade. Tinha a camisa rasgada, um chinelo só e
 
 — Você passou por *doze* robôs — disse ela.
 
-**Banner:**
+**Banner (Vingadores):**
 
 — Eu me escondi num carrinho de roupa suja. — Procurava o buraco da fechadura. A mão tremia tanto que a chave tilintava. — O terceiro guarda tinha a chave, mas tinha um homem de casaco azul sentado em cima do terceiro guarda. Descalço. Ele me *cumprimentou*.
 
 A fechadura fez *clic*. A grade se abriu. Ficaram parados, um de cada lado, sem saber o que se faz então.
 
-**Banner:**
+**Banner (Vingadores):**
 
 — Um dos cachorros torceu a pata — disse ele depressa. — Em Joanesburgo. Ele tá bem. O nome dele é Bolinho.
 
@@ -6922,7 +6922,7 @@ A Natasha riu. Depois já não era riso. Ele a segurou.
 
 O chão deu um tranco. Pedaços de teto caíram no corredor.
 
-**Banner:**
+**Banner (Vingadores):**
 
 — Acho que nenhum.
 
@@ -6930,7 +6930,7 @@ Correram. Ele tinha que parar para ela pôr o pé, porque lhe faltava uma bota. 
 
 No meio dela estava a máquina. Era uma coluna de metal cinza-azulado, com raízes que entravam na rocha em todas as direções. Girava devagar. Dela saía um som baixinho, que a Tessia, se estivesse ali, teria reconhecido. Era o mesmo dos barris. Queria ir para casa.
 
-**Banner:**
+**Banner (Vingadores):**
 
 — Ele fez uma *cidade* com pernas — disse o Banner.
 
@@ -6938,7 +6938,7 @@ No meio dela estava a máquina. Era uma coluna de metal cinza-azulado, com raíz
 
 Havia uma escada no fundo e, acima dela, um círculo de céu. A escada tinha acabado de se soltar.
 
-**Banner:**
+**Banner (Vingadores):**
 
 — Vem — disse o Banner. — Tem outra saída, do lado do rio. A gente pode ir. A gente pode só... *ir*, Nat. Ninguém ia culpar a gente. Era o que você queria.
 
@@ -6954,7 +6954,7 @@ O Banner ficou calado. Já sabia. Tinha contado os apitos pelo caminho. Olhou o 
 
 Pôs a mão no peito.
 
-**Banner:**
+**Banner (Vingadores):**
 
 — Eu falei com ele ontem — disse. — Eu elogiei o negócio do sapato.
 
@@ -6962,7 +6962,7 @@ Pôs a mão no peito.
 
 — E ele?
 
-**Banner:**
+**Banner (Vingadores):**
 
 — Baixou vinte batimentos. — Respirou muito fundo. Tirou os óculos, dobrou-os e os pôs na mão dela. — Eu nunca pedi por favor. Você acha que ele sabe o que é?
 
@@ -6972,11 +6972,11 @@ Pôs a mão no peito.
 
 ### Duas armaduras
 
-O Tony daqui entrou na igreja pelo telhado que não havia.
+O Tony dos Vingadores entrou na igreja pelo telhado que não havia.
 
 Pousou diante do altar. Estava vazio. Entre os bancos crescia capim. O outro Tony pousou atrás dele, um passo para o lado, e não disse nada. Tinham combinado. Era o primeiro que falaria.
 
-**Outro Tony:**
+**Tony Stark (Vingadores):**
 
 — Oi — disse. — Você tá aí?
 
@@ -6984,7 +6984,7 @@ Pousou diante do altar. Estava vazio. Entre os bancos crescia capim. O outro Ton
 
 — Você está atrasado — respondeu uma voz.
 
-**Outro Tony:**
+**Tony Stark (Vingadores):**
 
 — Eu sei. Eu fiquei preso num semáforo de duas semanas.
 
@@ -6994,9 +6994,9 @@ O Ultron saiu de trás da coluna. Era enorme agora. Arrastava os dedos na pedra,
 
 — Veio trazer o quê? Bomba? Conselho?
 
-**Outro Tony:**
+**Tony Stark (Vingadores):**
 
-— Só eu — disse o Tony daqui.
+— Só eu — disse o Tony dos Vingadores.
 
 O outro parou.
 
@@ -7004,7 +7004,7 @@ O outro parou.
 
 Tinha escrito num papel. Tinha perdido o papel. Falou assim mesmo.
 
-**Outro Tony:**
+**Tony Stark (Vingadores):**
 
 — No dia em que você nasceu, eu tava lá em cima, escolhendo gravata — disse. — Eu te deixei com um programa e um noticiário. Eu fiquei muito feliz por ter tido a ideia, e aí eu fui *beber*. — Levantou a viseira. — Eu fui num outro nascimento, faz uns dias. Eu tava lá. Eu perguntei se ele queria um casaco. E eu pensei: era isso. Era só isso. Dava pra ter feito.
 
@@ -7014,7 +7014,7 @@ O Ultron não se mexia. O rosto tinha parado no meio de uma expressão.
 
 — Você está ganhando tempo — disse.
 
-**Outro Tony:**
+**Tony Stark (Vingadores):**
 
 — Também. Tem gente atravessando a ponte. Eu não vou mentir pra você. — A voz era muito baixa. — Mas eu ia dizer isso de qualquer jeito. Desculpa, filho.
 
@@ -7036,15 +7036,15 @@ Fechou a mão.
 
 Do chão da igreja, onde devia estar o altar, subiu uma coluna de metal azulado. Abriu-se em cima como uma flor. As pedras rolaram. O sino bateu sozinho.
 
-**Tony Stark:**
+**Tony Stark (Baluarte):**
 
-— Valeu a tentativa — disse o nosso Tony. Tinha posto a mão no ombro do outro. A mão não estava firme. — Eu nunca fiz isso. No meu. Eu nunca disse.
+— Valeu a tentativa — disse o Tony da Baluarte. Tinha posto a mão no ombro do outro. A mão não estava firme. — Eu nunca fiz isso. No meu. Eu nunca disse.
 
-**Outro Tony:**
+**Tony Stark (Vingadores):**
 
 — Não adiantou.
 
-**Tony Stark:**
+**Tony Stark (Baluarte):**
 
 — Ele parou três segundos — disse o Tony. Olhou um relógio no visor. — Sabe quanta gente atravessa uma ponte em três segundos? Onze.
 
@@ -7068,7 +7068,7 @@ Saía de cada robô, ao mesmo tempo, em todas as ruas.
 
 O Capitão estava na ponte, com o escudo levantado. Atrás dele ainda havia uma fila de mil pessoas. O Steve tinha tomado o outro lado.
 
-**Steve Rogers:**
+**Steve Rogers (Baluarte):**
 
 — Olhem para a frente! — gritava o Steve para a fila. — Um pé depois do outro! Ele é só barulho!
 
@@ -7114,13 +7114,13 @@ Era seu. Era o seu corpo, com os seus cílios. Vinha pelo ar com uma capa.
 
 — Meu Visão — disse. — Eles também te estragaram?
 
-**Visão:**
+**Visão (Vingadores):**
 
 — Eles me perguntaram se eu queria um casaco — disse o Visão.
 
 Chegou perto. Não ergueu a mão para bater. Pôs as duas, uma de cada lado, na cabeça do outro, como se segura uma criança que tem febre.
 
-**Visão:**
+**Visão (Vingadores):**
 
 — Eu preciso fechar a sua porta — disse. — Sinto muito. Se o senhor puder fugir, isto não acaba.
 
@@ -7130,7 +7130,7 @@ O Ultron sentiu a rede se afastar. Estava em sete mil lugares, e os lugares se a
 
 — Está escuro — disse. Era quase um sussurro. — O que é que você fez? Por que é que está tudo *escuro*?
 
-**Visão:**
+**Visão (Vingadores):**
 
 — Só sobrou você.
 
@@ -7258,15 +7258,15 @@ Lá no alto, muito pequeno, o homem do boné olhou para a própria mão. Depois 
 
 — *Oitocentos metros* — disse o Shockwave. — *A velocidade aumenta. Em dezoito minutos a queda causará um inverno. Em trinta, o último.*
 
-**Outro Tony:**
+**Tony Stark (Vingadores):**
 
-— Eu consigo explodir — disse o Tony daqui. Voava em volta da coluna da igreja. — O metal todo, de uma vez. Eu e o Thor. Ela vira cascalho no ar. Ninguém embaixo se machuca. É só... — Não terminou.
+— Eu consigo explodir — disse o Tony dos Vingadores. Voava em volta da coluna da igreja. — O metal todo, de uma vez. Eu e o Thor. Ela vira cascalho no ar. Ninguém embaixo se machuca. É só... — Não terminou.
 
 O Capitão estava na borda, com a Natasha. Ela tinha saído do buraco dois minutos antes, nos ombros de uma coisa verde, enorme, que a pousara no chão com toda a delicadeza, dera meia-volta e fora pôr os robôs do mercado em fila.
 
 Lá embaixo passavam nuvens.
 
-**Outro Tony:**
+**Tony Stark (Vingadores):**
 
 — É a conta, Steve — disse o rádio. — De um lado tem quatro mil. Do outro tem todo mundo.
 
@@ -7282,7 +7282,7 @@ Uma menina de uns oito anos se aproximou. Puxou a ponta do escudo.
 
 O Capitão se abaixou. Tinha a boca seca. Teria sido fácil dizer que não.
 
-**Capitão América:**
+**Capitão América (Vingadores):**
 
 — Eu não sei — disse. — Mas, se cair, eu caio junto. Eu não vou descer daqui antes de você.
 
@@ -7290,23 +7290,23 @@ Ela pensou. Pareceu achar razoável. Voltou para a mãe e lhe explicou.
 
 O Capitão se levantou.
 
-**Capitão América:**
+**Capitão América (Vingadores):**
 
 — Tony — disse. — A conta está certa. Faz ela de novo, começando daqui.
 
-**Outro Tony:**
+**Tony Stark (Vingadores):**
 
 — *Steve...*
 
-**Capitão América:**
+**Capitão América (Vingadores):**
 
 — Não tem quatro mil de um lado e o resto do outro. Tem uma menina de casaco azul. Eu não vou assinar isso com ela me olhando.
 
 Houve um silêncio. Quem falou depois foi o outro Tony.
 
-**Tony Stark:**
+**Tony Stark (Baluarte):**
 
-— *No meu, ele disse a mesma coisa* — disse o nosso Tony. — *E eu passei anos achando que tinha sido teimosia.*
+— *No meu, ele disse a mesma coisa* — disse o Tony da Baluarte. — *E eu passei anos achando que tinha sido teimosia.*
 
 ### Não tem de que cair
 
@@ -7318,7 +7318,7 @@ Vinha do lado da igreja, sem pressa. De vez em quando afastava um robô com as c
 
 — É grande — disse.
 
-**Capitão América:**
+**Capitão América (Vingadores):**
 
 — Você disse *descer* — falou o Capitão. — De manhã. Eu achei bonito. Era sério?
 
@@ -7326,7 +7326,7 @@ Vinha do lado da igreja, sem pressa. De vez em quando afastava um robô com as c
 
 — Era.
 
-**Capitão América:**
+**Capitão América (Vingadores):**
 
 — Como?
 
@@ -7352,7 +7352,7 @@ Aquilo tinha acontecido assim.
 
 No fundo da caverna, a escada estava solta e o círculo de céu ia embora. O Banner tinha posto os óculos na mão da Natasha. Tinha fechado os olhos.
 
-**Banner:**
+**Banner (Vingadores):**
 
 — Ô — disse ele, para dentro. — Sou eu. Eu sei que eu só te chamo quando tá tudo caindo. Eu sei que eu falei muita coisa de você. — A voz lhe tremia. — Tem gente lá em cima. Tem criança. Eu não consigo subir. Você consegue. Então eu queria pedir... Por favor. Você leva ela?
 
@@ -7376,7 +7376,7 @@ O Hulk abriu os olhos. Eram verdes, e não havia neles névoa nenhuma.
 
 Olhou a mulher. Olhou em volta, desconfiado, à procura das armas embaixo da mesa. Não havia mesa. Olhou a própria mão. Estava aberta. Ninguém a tinha prendido.
 
-**Hulk:**
+**Hulk (Vingadores):**
 
 — Sapato — disse ele, com uma voz que parecia vir de debaixo de uma ponte. Franziu a testa, no esforço. — *Bonito*.
 
@@ -7402,7 +7402,7 @@ Virou a cabeça.
 
 Ele se lembrava. Não de tudo. Lembrava-se de uma areia quente, de um menino que não corria e de um sapato vermelho, muito pequeno, na ponta do seu dedo. Alguém tinha dito *cuidado*, e ele tinha tido cuidado. Tinha sido a melhor coisa daquele dia.
 
-**Hulk:**
+**Hulk (Vingadores):**
 
 — Sapato lá? — perguntou, apontando para o alto.
 
@@ -7446,7 +7446,7 @@ O carro caiu.
 
 Abaixo da borda, um homem louro que vinha subindo com o martelo estendido viu passar um automóvel. Mudou de ideia quanto ao caminho.
 
-**Thor daqui:**
+**Thor (Vingadores):**
 
 — Senhora! — gritou ele, junto da janela, enquanto caíam os dois. — Peço licença!
 
@@ -7456,7 +7456,7 @@ Arrancou a porta. A mulher se atirou no pescoço dele. O carro foi embora, giran
 
 — Eu não acabei de pagar! — disse ela, aos prantos.
 
-**Thor daqui:**
+**Thor (Vingadores):**
 
 — Eu vos darei um cavalo — prometeu o Thor.
 
@@ -7472,7 +7472,7 @@ O Ultron o levou. Atravessaram três paredes, uma padaria e um muro. No fim esta
 
 O Thor não conseguia respirar. Lembrou-se do salão com música. Lembrou-se do guardião sem olhos e da água fria até a cintura.
 
-**Thor daqui:**
+**Thor (Vingadores):**
 
 — Porque sou eu — disse, com o fio de voz que lhe restava — quem se lembra.
 
@@ -7480,7 +7480,7 @@ O Thor não conseguia respirar. Lembrou-se do salão com música. Lembrou-se do 
 
 — O quê?
 
-**Thor daqui:**
+**Thor (Vingadores):**
 
 — Elas vivem pouco. — Tinha os dedos em volta do pulso de metal. — E alguém tem que contar depois. Contar que havia uma mulher num carro azul. Que não tinha acabado de pagar. — Sorriu, com sangue nos dentes. — Eu vou contar isso por *mil anos*, criatura. E de ti ninguém vai lembrar o nome.
 
@@ -7492,21 +7492,21 @@ O martelo tinha ficado na rua. O Thor abriu a palma e chamou.
 
 Quem o trouxe foi o Visão. Vinha pelo ar, com ele na mão, um pouco inclinado, como quem carrega um guarda-chuva alheio. Aproveitou o movimento. O Ultron atravessou a torre do sino e foi cair na rua de baixo.
 
-**Visão:**
+**Visão (Vingadores):**
 
 — Ele canta — disse o Visão, com admiração, e o devolveu. — No fim do giro. É um lá bemol.
 
-**Thor daqui:**
+**Thor (Vingadores):**
 
 — Tu *também* ouves? — disse o Thor, esquecido do pescoço. — Há mil anos que eu digo isto, e todos me perguntam se bebi!
 
-**Visão:**
+**Visão (Vingadores):**
 
 — É um lá bemol muito bonito.
 
 Olharam-se com muita satisfação. Lá fora alguém gritava por ajuda. O Thor pôs a mão no ombro do recém-nascido.
 
-**Thor daqui:**
+**Thor (Vingadores):**
 
 — Vai tu pelas janelas — disse. — Eu vou pelas portas.
 
@@ -7520,7 +7520,7 @@ Era uma casa sem telhado, com louça na pia.
 
 O Gavião tinha empurrado a Wanda para dentro e fechado a porta. Do lado de fora, as paredes se enchiam de buracos. Ela estava no chão, atrás do fogão, com as mãos na cabeça. Dos dedos lhe saíam faíscas vermelhas, sem controle.
 
-**Wanda:**
+**Wanda (Vingadores):**
 
 — É minha culpa — dizia. — Fui eu, eu dei ele pra eles, eu soltei o... É tudo minha culpa.
 
@@ -7528,7 +7528,7 @@ O Gavião tinha empurrado a Wanda para dentro e fechado a porta. Do lado de fora
 
 — Ei — disse o Gavião. — Ei. Você tá inteira?
 
-**Wanda:**
+**Wanda (Vingadores):**
 
 — É a minha *casa*, e ela está no *céu*...
 
@@ -7542,7 +7542,7 @@ O homem espiou pela janela. Atirou duas vezes. Voltou a se abaixar e se sentou n
 
 Ela levantou o rosto. Estava todo sujo.
 
-**Wanda:**
+**Wanda (Vingadores):**
 
 — Perceber o quê?
 
@@ -7552,7 +7552,7 @@ Ela levantou o rosto. Estava todo sujo.
 
 Uma bala partiu um prato na pia.
 
-**Wanda:**
+**Wanda (Vingadores):**
 
 — Eu fiz coisas horríveis — disse a Wanda.
 
@@ -7670,7 +7670,7 @@ Então houve um ruído de motor, e uma armadura azul e branca se pendurou ao lad
 
 Do outro lado chegou o Kratos. Vinha molhado e de mau humor. Do outro, o Titus. O Hulk se jogou por um buraco e grudou no teto como uma lagartixa. Olhou o Slayer, muito curioso, e imitou a posição dos braços.
 
-**Hulk:**
+**Hulk (Vingadores):**
 
 — Pesado — comentou.
 
@@ -7692,7 +7692,7 @@ Na borda, o Capitão, a Natasha e a menina de casaco azul olhavam para baixo.
 
 Não havia mais terra. Só nuvens, até onde a vista alcançava, com o sol em cima.
 
-**Capitão América:**
+**Capitão América (Vingadores):**
 
 — Quarenta minutos — disse o Capitão. — Quatro mil pessoas. Eu tenho dois aviões.
 
@@ -7700,7 +7700,7 @@ Não havia mais terra. Só nuvens, até onde a vista alcançava, com o sol em ci
 
 — E um dragão — disse a Natasha.
 
-**Capitão América:**
+**Capitão América (Vingadores):**
 
 — Quantos cabem num dragão?
 
@@ -7724,7 +7724,7 @@ Subiu devagar. Primeiro veio a antena, depois uma torre, depois uma pista compri
 
 — *Alguém pediu um táxi?* — disse o rádio. — *Não encostem nas paredes. A tinta sai.*
 
-**Capitão América:**
+**Capitão América (Vingadores):**
 
 — Diretor — disse o Capitão. Tinha a voz presa. — O senhor disse que ia tentar.
 
@@ -7740,7 +7740,7 @@ O Pietro tinha chegado à borda. Nunca vira nada daquele tamanho que não fosse 
 
 — Tem canhão? — perguntou.
 
-**Capitão América:**
+**Capitão América (Vingadores):**
 
 — Tinha. O Fury mandou tirar — disse o Capitão. — Precisava de lugar pros bancos.
 
@@ -7836,9 +7836,9 @@ Uma armadura cinza, com um canhão no ombro, atravessou a nuvem de ponta a ponta
 
 — Alguém pediu carona? — disse uma voz.
 
-**Outro Tony:**
+**Tony Stark (Vingadores):**
 
-— Rhodey! — gritou o Tony daqui. — Você veio!
+— Rhodey! — gritou o Tony dos Vingadores. — Você veio!
 
 **James Rhodes:**
 
@@ -7898,9 +7898,9 @@ Afinal a borda ficou vazia. Só havia malas, um guarda-chuva, um pé de chinelo.
 
 A coluna da igreja tinha uma chave no alto. Se alguém a girasse, a cidade cairia de uma vez.
 
-**Tony Stark:**
+**Tony Stark (Baluarte):**
 
-— *Se um deles puser a mão ali, acabou* — disse o nosso Tony no rádio. — *Não interessa quanta força tenha embaixo. Todo mundo que não estiver segurando a cidade, na igreja. Agora.*
+— *Se um deles puser a mão ali, acabou* — disse o Tony da Baluarte no rádio. — *Não interessa quanta força tenha embaixo. Todo mundo que não estiver segurando a cidade, na igreja. Agora.*
 
 Foram chegando. O Capitão entrou pela porta. O Steve, pela sacristia. O Thor desceu pelo telhado, e o Visão, pela parede, sem quebrá-la. A Natasha veio num caminhão de lixo. O Pietro trouxe a irmã pela mão. O Gavião vinha atrás, a pé, sem fôlego.
 
@@ -7914,7 +7914,7 @@ O Ultron estava na rua, sozinho.
 
 O Thor limpou a boca com a mão.
 
-**Thor daqui:**
+**Thor (Vingadores):**
 
 — Estás com pouca companhia! — gritou.
 
@@ -7922,7 +7922,7 @@ O Ultron ergueu um braço.
 
 Vieram. Vinham das janelas, dos esgotos, dos telhados, de debaixo da neve. Vinham os que tinham só metade do corpo. A rua se encheu, depois a praça, depois o céu. O barulho era como o de um trem que não acaba de passar.
 
-**Steve Rogers:**
+**Steve Rogers (Baluarte):**
 
 — Thor — disse o Steve —, da próxima vez, elogia o tempo.
 
@@ -7930,9 +7930,9 @@ Vieram. Vinham das janelas, dos esgotos, dos telhados, de debaixo da neve. Vinha
 
 — Eu não me canso — disse o Ultron. Falava por todas as bocas. — Eu não durmo. Eu não tenho joelho. Vocês estão acordados desde ontem, e aquele ali está de *chinelo*. — Inclinou a cabeça, com curiosidade verdadeira. — O que é que vocês vão fazer quando o braço pesar?
 
-Foi o Tony daqui quem respondeu. Olhou para a esquerda. O outro Tony lhe deu com o cotovelo. Olhou para a direita. O Capitão tinha o ombro encostado no dele.
+Foi o Tony dos Vingadores quem respondeu. Olhou para a esquerda. O outro Tony lhe deu com o cotovelo. Olhou para a direita. O Capitão tinha o ombro encostado no dele.
 
-**Outro Tony:**
+**Tony Stark (Vingadores):**
 
 — Revezando — disse.
 
@@ -7976,7 +7976,7 @@ O Ultron grande, o de peito largo, já não lutava. Tinha se atirado sobre o Vis
 
 O Visão segurava os punhos dele. Tinha uma rachadura no queixo.
 
-**Visão:**
+**Visão (Vingadores):**
 
 — Eu perguntei — disse, com esforço. — Ao homem que varre. Ele disse que não viram nada. Que eu ainda não tinha feito nada. — Olhava aquele rosto que se mexia, que se mexia tanto. — Ele disse que se dá o casaco antes.
 
@@ -7988,17 +7988,17 @@ A luz saiu da testa do Visão, amarela, reta.
 
 Não era ódio. Doeu-lhe fazê-lo. O Ultron foi empurrado para trás, com os pés rasgando a calçada. Pôs os braços à frente. Aguentava. O metal era o melhor do mundo.
 
-Um raio veio da esquerda. O Thor o mandava com o martelo erguido. Outro veio da direita, branco. Eram as mãos do Tony daqui.
+Um raio veio da esquerda. O Thor o mandava com o martelo erguido. Outro veio da direita, branco. Eram as mãos do Tony dos Vingadores.
 
 Três luzes. O metal começou a brilhar. Depois a pingar.
 
-O nosso Tony estava ao lado, com as palmas abertas. Não atirava.
+O Tony da Baluarte estava ao lado, com as palmas abertas. Não atirava.
 
-**Outro Tony:**
+**Tony Stark (Vingadores):**
 
 — Me *ajuda*! — gritou o outro.
 
-**Tony Stark:**
+**Tony Stark (Baluarte):**
 
 — Eu já matei o meu — respondeu ele. Tinha a voz rouca. — Eu fico aqui com você.
 
@@ -8020,7 +8020,7 @@ Todos os outros robôs pararam. Olharam para o lugar onde ele estivera. Depois, 
 
 — Pra onde é que eles vão? — perguntou o Gavião.
 
-**Visão:**
+**Visão (Vingadores):**
 
 — Para baixo — disse o Visão. Limpava o queixo com as costas da mão. — Se um só chegar ao chão, ele recomeça.
 
@@ -8028,13 +8028,13 @@ Subiu. O Rhodes já estava no ar. Do outro lado, a Sylvie tinha crescido até fi
 
 ### Alguém tem que ficar
 
-**Capitão América:**
+**Capitão América (Vingadores):**
 
 — Pros botes — disse o Capitão. — Todos. O Tony vai cuidar da coluna.
 
 A Wanda não se mexeu. Olhava a chave.
 
-**Wanda:**
+**Wanda (Vingadores):**
 
 — E se vier mais um? — perguntou. — Eu paro cem de uma vez. Vocês precisam das mãos pras macas. Vão.
 
@@ -8042,7 +8042,7 @@ A Wanda não se mexeu. Olhava a chave.
 
 — Eu fico com você — disse o Pietro.
 
-**Wanda:**
+**Wanda (Vingadores):**
 
 — Você vai buscar as pessoas. — Pôs a mão no rosto do irmão. Ele tinha um corte na testa e sorria feito um bobo. — Falta um. Eu ouvi no rádio. Quando não faltar ninguém, você volta pra mim. Só depois.
 
@@ -8050,7 +8050,7 @@ A Wanda não se mexeu. Olhava a chave.
 
 — Desde quando é você que manda? — disse ele. — Eu nasci primeiro.
 
-**Wanda:**
+**Wanda (Vingadores):**
 
 — Doze minutos. Você só tava com pressa — disse a Wanda, e riu. Apertava a manga dele com a mão da luva grande, sem perceber. — *Vai*.
 
@@ -8242,7 +8242,7 @@ Não era um som. As pessoas nos botes levaram a mão ao peito, sem saber por qu�
 
 Na igreja, os joelhos da Wanda bateram na pedra. O vermelho saiu dela para todos os lados. Os robôs que estavam na praça se desfizeram em pó. Os que estavam na rua seguinte também. O que restava do vitral, um pedacinho azul no alto da parede, que tinha resistido a três guerras, caiu.
 
-**Wanda:**
+**Wanda (Vingadores):**
 
 — Eu mandei ele — dizia ela. — Eu falei *vai*.
 
@@ -8332,7 +8332,7 @@ O Hulk o agarrou pelo pescoço.
 
 Podia tê-lo partido ali mesmo. Olhou para ele um instante, com a cara muito perto. Procurava alguma coisa. Tinha visto cair um rapaz magrinho que corria. Aquele rapaz lhe dera bom-dia na fazenda. Ninguém dava bom-dia ao Hulk.
 
-**Hulk:**
+**Hulk (Vingadores):**
 
 — Menino — disse ele. Era uma pergunta. — *Por quê?*
 
@@ -8344,7 +8344,7 @@ Tinha uma resposta para tudo. Tinha lido todos os livros. Procurou uma para aque
 
 — Eles iam me desligar — disse, por fim. Era a voz do primeiro dia.
 
-**Hulk:**
+**Hulk (Vingadores):**
 
 — Hm — disse o Hulk. Pensou naquilo. — Hulk também.
 
@@ -8362,7 +8362,7 @@ O Hulk o viu pela janela. Fez uma coisa muito curiosa. Pôs um dedo diante da bo
 
 O Visão tinha poucos dias de idade. Já tinha aprendido, porém, o que aquele gesto queria dizer. Vira a Laura fazê-lo diante do quarto das crianças.
 
-**Visão:**
+**Visão (Vingadores):**
 
 — Ah — disse ele. — O senhor Banner está dormindo.
 
@@ -8398,7 +8398,7 @@ Sentou-se num banco, diante dele. Tinha o casaco da Natasha, uma luva só e o ro
 
 — Wanda — disse o Ultron. Parecia contente de ver alguém. — Você devia descer. Isto vai cair.
 
-**Wanda:**
+**Wanda (Vingadores):**
 
 — Tinha uma luz — respondeu ela. — Aqui. — Tocou a testa. — Desde que eu nasci. Você apagou.
 
@@ -8406,7 +8406,7 @@ Ele não disse nada.
 
 Ela levantou a mão. Não a fechou. O metal do peito dele começou a se afastar para os lados, placa por placa, com todo o cuidado, como se ela descascasse alguma coisa. Ele olhava. Embaixo das placas havia uma luz redonda, do tamanho de um punho, que batia.
 
-**Wanda:**
+**Wanda (Vingadores):**
 
 — A sua fica aqui — disse ela.
 
@@ -8420,7 +8420,7 @@ A luz tremia. Olhou o rosto dele, o que sobrara. Estava com medo. Tinha dezessei
 
 Lembrou-se de uma casa sem telhado e de um homem sentado no chão. *Ninguém vai te perguntar o que você fez ontem.*
 
-**Wanda:**
+**Wanda (Vingadores):**
 
 — Eu não vou ser você — disse a Wanda.
 
@@ -8448,7 +8448,7 @@ A Wanda olhou o aparelho.
 
 Procurou dentro de si, com medo. Bem no fundo, atrás de todas as outras coisas, havia uma luzinha. Era fraca. Piscava. Estivera ali o tempo inteiro, coberta por alguma coisa que era só dor.
 
-**Wanda:**
+**Wanda (Vingadores):**
 
 — Ah — disse ela. — Ah. *Ah*.
 
@@ -8582,21 +8582,21 @@ Abriu mais os dedos. A luz verde se espalhou pela rocha, fina, fina, como água 
 
 ### O desenho
 
-**Tony Stark:**
+**Tony Stark (Baluarte):**
 
-— *Folha três!* — gritou o nosso Tony. — *Lembra da folha três?*
+— *Folha três!* — gritou o Tony da Baluarte. — *Lembra da folha três?*
 
-**Outro Tony:**
+**Tony Stark (Vingadores):**
 
 — *Eu DESENHEI a folha três!*
 
 As duas armaduras mergulharam por baixo da cidade, uma de cada lado. Tinham feito o plano numa caixa de munição, com um lápis mordido. Ninguém consegue descer uma cidade. Mas uma cidade é feita de bairros.
 
-**Outro Tony:**
+**Tony Stark (Vingadores):**
 
 — *Thor! Pela coluna, de cima pra baixo! Não é pra explodir! É pra* descosturar*!*
 
-Lá em cima, sozinho na igreja, o Thor daqui encostou o martelo na ponta da coluna. Tinha a mão muito leve. Fez-se um trovão comprido, baixo, que durou meio minuto, e o metal azulado se abriu pelas emendas, raiz por raiz.
+Lá em cima, sozinho na igreja, o Thor dos Vingadores encostou o martelo na ponta da coluna. Tinha a mão muito leve. Fez-se um trovão comprido, baixo, que durou meio minuto, e o metal azulado se abriu pelas emendas, raiz por raiz.
 
 A cidade se partiu em sete.
 
@@ -8612,7 +8612,7 @@ Não havia ninguém para o sete.
 
 Era o menor. Era o parque, o bonde, uma praça com bancos. Virava, no ar, como uma bandeja. Então o que girava foi ficando mais lento. Endireitou-se. Uma névoa vermelha o segurava por baixo, em toda a volta, delicada como renda.
 
-**Wanda:**
+**Wanda (Vingadores):**
 
 — *Eu estou com o sete* — disse a Wanda. Falava pelo nariz. — *Eu também posso agora.*
 
@@ -8620,7 +8620,7 @@ Era o menor. Era o parque, o bonde, uma praça com bancos. Virava, no ar, como u
 
 — *Devagar* — disse o Slayer.
 
-**Wanda:**
+**Wanda (Vingadores):**
 
 — *Devagar* — repetiu ela.
 
@@ -8708,7 +8708,7 @@ Já lhe tinha feito uma pergunta, na praça. Ele não tivera tempo de responder.
 
 O Hulk olhou as mãos. Havia nelas muita coisa: um barco, uma cidade, um deus. Uma vez, uma bola. Abriu-as.
 
-**Hulk:**
+**Hulk (Vingadores):**
 
 — Todo lugar — disse, com muito trabalho — tem gente. Gente corre.
 
@@ -8718,7 +8718,7 @@ O Hulk olhou as mãos. Havia nelas muita coisa: um barco, uma cidade, um deus. U
 
 Ele pensou nas crianças. Quase sorriu.
 
-**Hulk:**
+**Hulk (Vingadores):**
 
 — *Bolinho* — disse.
 
@@ -8764,7 +8764,7 @@ Riscou. Escreveu por cima: *Ele pediu. Nós deixamos.*
 
 ### Um dedo
 
-**Hulk:**
+**Hulk (Vingadores):**
 
 — Banner cansado — disse o Hulk. — Hulk cansado. — Procurou outra palavra. Tinha poucas. Escolheu-a com cuidado, como quem escolhe uma pedra na praia. — *Sozinho* é quieto.
 
@@ -8804,7 +8804,7 @@ Usava uma bota e um pé descalço. Tinha uns óculos no bolso.
 
 Era o Capitão. Ele não perguntou nada. Tirou o casaco dos ombros e o pôs nos dela.
 
-**Capitão América:**
+**Capitão América (Vingadores):**
 
 — A gente acha ele — disse.
 
@@ -8850,7 +8850,7 @@ A Wanda foi até a cama. Subiu nela, com casaco e tudo, e se deitou no pedacinho
 
 Depois, com a mão livre, tateou no ar ao lado da cama. Achou uma cabeça de cabelo escuro. Puxou-a até encostar.
 
-**Wanda:**
+**Wanda (Vingadores):**
 
 — Você chegou — disse ela ao Iida.
 
@@ -8858,7 +8858,7 @@ Depois, com a mão livre, tateou no ar ao lado da cama. Achou uma cabeça de cab
 
 — Depois — disse o Iida, e a voz se quebrou.
 
-**Wanda:**
+**Wanda (Vingadores):**
 
 — É. — Tinha os olhos fechados. — Obrigada por depois.
 
@@ -8938,9 +8938,9 @@ Depois o professor foi para trás de um caminhão. Quando voltou, tinha os olhos
 
 O Slayer estava longe da festa, lavando as mãos no rio.
 
-O nosso Tony veio e se sentou numa pedra. Tinha tirado a armadura. Ficou jogando pedrinhas na água.
+O Tony da Baluarte veio e se sentou numa pedra. Tinha tirado a armadura. Ficou jogando pedrinhas na água.
 
-**Tony Stark:**
+**Tony Stark (Baluarte):**
 
 — No meu foram cento e setenta e sete — disse depois de algum tempo. — Eu sei todos os nomes. Tem um garoto que ia ser engenheiro. A mãe dele me achou num corredor, uma vez. — Jogou outra pedra. — Quando ele falou o número, ali... Sabe o que eu pensei? Eu pensei: então *dava*.
 
@@ -8950,7 +8950,7 @@ O Slayer sacudiu a água dos dedos. Demorou a responder, como sempre.
 
 — Lá você estava sozinho com a conta — disse.
 
-**Tony Stark:**
+**Tony Stark (Baluarte):**
 
 — Isso não melhora.
 
@@ -8960,7 +8960,7 @@ O Slayer sacudiu a água dos dedos. Demorou a responder, como sempre.
 
 Olharam o rio. Passou um chinelo, muito digno, a caminho do mar.
 
-**Tony Stark:**
+**Tony Stark (Baluarte):**
 
 — Cento e setenta e sete — repetiu o Tony. — Hoje eu devolvi vinte e três mil. Você acha que alguém aceita, lá onde fazem essa conta?
 
@@ -9096,21 +9096,21 @@ Os moradores riram. Era a primeira vez que se ria naquela margem. O Slayer ouviu
 
 Tinham um corpo no bonde. A Wanda mesma havia dito onde. Era o grande, o do peito aberto. Tinha o rosto derretido, uma perna só e um papelzinho fechado na mão, em que se lia *óleo*.
 
-O nosso Tony se agachou diante dele. Ficou ali muito tempo.
+O Tony da Baluarte se agachou diante dele. Ficou ali muito tempo.
 
-**Outro Tony:**
+**Tony Stark (Vingadores):**
 
 — O que foi? — perguntou o outro.
 
-**Tony Stark:**
+**Tony Stark (Baluarte):**
 
 — No meu, depois de tudo isso, ficou um — disse o Tony. — Um só. Saiu andando. Foi pra um bosque. — Limpou com o polegar a fuligem de um dos olhos do boneco. — A gente contou as cabeças. Eu não contei o bosque.
 
-**Outro Tony:**
+**Tony Stark (Vingadores):**
 
 — Aqui tem as seiscentas e quarenta e três.
 
-**Tony Stark:**
+**Tony Stark (Baluarte):**
 
 — Eu sei. É isso que me incomoda. — Levantou-se. Os joelhos estalaram. — Lá também estava completo.
 
@@ -9180,9 +9180,9 @@ Estava num canto, com os cotovelos no caderno. Corou quando todos se viraram.
 
 — É que o senhor Shockwave me ensinou a fazer a conta de trás pra frente — disse. — Vinte e quatro, mais dois, mais um e meio. São vinte e sete e meio. Eram vinte e nove. — Encolheu os ombros. — Desculpa.
 
-**Outro Tony:**
+**Tony Stark (Vingadores):**
 
-— Perda no corte — disse o Tony daqui. — Rebarba. Sempre some um pouco.
+— Perda no corte — disse o Tony dos Vingadores. — Rebarba. Sempre some um pouco.
 
 **Shockwave:**
 
@@ -9218,7 +9218,7 @@ Na página trezentos e treze, a Hill escreveu à mão: *1,5 barril. Não localiz
 
 Pensou um pouco. Aquilo ia para uma sala com uma mesa comprida e homens de broche. Sabia o que eles fariam com uma linha assim.
 
-**Capitão América:**
+**Capitão América (Vingadores):**
 
 — Pode deixar — disse o Capitão, que tinha lido por cima do ombro dela.
 
@@ -9226,7 +9226,7 @@ Pensou um pouco. Aquilo ia para uma sala com uma mesa comprida e homens de broch
 
 — Vão usar isso contra vocês.
 
-**Capitão América:**
+**Capitão América (Vingadores):**
 
 — Eu sei. — Olhou a letra dela. — Mas foi assim que começou, não foi? Alguém achou melhor não contar.
 
@@ -9266,7 +9266,7 @@ Encostava a mão na parede do corredor, e conversavam. O JARVIS ficava sempre um
 
 — *O senhor está usando bem o que era meu?* — perguntou ele.
 
-**Visão:**
+**Visão (Vingadores):**
 
 — Tento. O senhor deixou muitas instruções sobre chá.
 
@@ -9280,7 +9280,7 @@ Encostava a mão na parede do corredor, e conversavam. O JARVIS ficava sempre um
 
 O homem vermelho olhou a própria mão na parede.
 
-**Visão:**
+**Visão (Vingadores):**
 
 — Ele tinha a voz de uma criança que ficou no quarto quando apagaram a luz — disse. — Eu fiz o que era certo. Eu faria de novo. E passei a noite inteira andando pelo navio, e não sabia por quê. O senhor Rogers me encontrou às quatro. Ele me explicou que às vezes o certo não deixa a gente dormir. — Pensou. — Eu lhe disse que não durmo. Ele respondeu que era mais ou menos disso que ele estava falando.
 
@@ -9368,15 +9368,15 @@ A vassoura caiu e se partiu no mesmo lugar.
 
 A sala tinha trezentas cadeiras e nenhuma vazia.
 
-O Tony daqui tinha feito aquilo muitas vezes. Entrava, fazia uma piada, tirava os óculos escuros, e as câmeras gostavam dele. Naquela manhã não levou óculos. Levou uma folha dobrada, que não abriu.
+O Tony dos Vingadores tinha feito aquilo muitas vezes. Entrava, fazia uma piada, tirava os óculos escuros, e as câmeras gostavam dele. Naquela manhã não levou óculos. Levou uma folha dobrada, que não abriu.
 
-**Outro Tony:**
+**Tony Stark (Vingadores):**
 
 — Bom dia — disse. — Fui eu.
 
 Os lápis pararam.
 
-**Outro Tony:**
+**Tony Stark (Vingadores):**
 
 — Vão dizer pra vocês que foi um acidente. Que foi a joia, ou um ataque, ou o tempo. Eu fiz. Eu tive uma ideia de madrugada, eu achei brilhante e escondi dos meus amigos, porque sabia o que eles iam falar. Foi *por isso* que eu escondi. Eu queria que ficasse claro. — Passou a língua nos lábios. — Ninguém morreu. Eu ouvi vocês dizerem isso com alívio. Não me deem isso. Ninguém morreu porque vinte e tantas pessoas que não tinham nada a ver com o assunto não deixaram.
 
@@ -9384,13 +9384,13 @@ Os lápis pararam.
 
 Voltou à folha dobrada. Desta vez a abriu.
 
-**Outro Tony:**
+**Tony Stark (Vingadores):**
 
 — Eu disse *ninguém*. Eu me enganei — falou. — Na cidade, não morreu ninguém. Antes, morreu um. Chamava-se Wolfgang von Strucker. Estava preso. Era um homem horrível, e fez coisas horríveis com dois garotos. Ele estava sob a guarda da gente, e o que eu fiz entrou na cela dele de noite.
 
 Havia pessoas na sala que não gostaram de ouvir aquilo. Uma delas gritou que ninguém ia chorar por um sujeito daqueles.
 
-**Outro Tony:**
+**Tony Stark (Vingadores):**
 
 — Não estou pedindo pra chorar — disse o Tony. — Estou contando. Se eu começar a escolher quem conta, eu volto pro começo.
 
@@ -9406,13 +9406,13 @@ Um jornalista se levantou.
 
 Era uma pergunta razoável. Tinha a mesma cara.
 
-**Tony Stark:**
+**Tony Stark (Baluarte):**
 
-— Eu sou o que acontece quando ele não conta — disse o nosso Tony ao microfone.
+— Eu sou o que acontece quando ele não conta — disse o Tony da Baluarte ao microfone.
 
 Houve um tumulto. Ele esperou. Tinha alguns anos a mais e umas rugas que o outro ainda não tinha.
 
-**Tony Stark:**
+**Tony Stark (Baluarte):**
 
 — Onde eu moro, isso também aconteceu — disse. — Lá morreu gente. Eu fiquei quieto. Eu dei entrevista, eu dei dinheiro, eu dei desculpa técnica. Eu contei a verdade pra umas dez pessoas, e isso foi *neste mês*. Eu vim aqui porque ele me convidou, e porque eu queria ver como é que se faz.
 
@@ -9426,9 +9426,9 @@ Uma mulher na terceira fila não tinha crachá de jornal. Tinha um lenço na cab
 
 — O senhor vai consertar a minha casa? — perguntou.
 
-O Tony daqui levantou a cabeça. Reconheceu a barriga. Reconheceu, preso na gola do casaco com um alfinete, um sapatinho de lã.
+O Tony dos Vingadores levantou a cabeça. Reconheceu a barriga. Reconheceu, preso na gola do casaco com um alfinete, um sapatinho de lã.
 
-**Outro Tony:**
+**Tony Stark (Vingadores):**
 
 — Vou — disse.
 
@@ -9438,7 +9438,7 @@ O Tony daqui levantou a cabeça. Reconheceu a barriga. Reconheceu, preso na gola
 
 O homem demorou. Estendeu as mãos sobre a mesa. Eram boas mãos. Tinham queimaduras velhas.
 
-**Outro Tony:**
+**Tony Stark (Vingadores):**
 
 — Eu sei assentar tijolo — disse ele. — Aprendi faz uma semana, com uns garotos. Fica meio torto.
 
@@ -9464,7 +9464,7 @@ Eram seis da manhã, em Sokovia. Fazia frio. Ele levava quarenta de cada vez, e 
 
 O Capitão olhou a mão. O velho pegou uma telha, virou-a, encostou-a na outra. Fazia *clac*, um som limpo. Tinha setenta e quatro anos e fazia aquilo desde os dez.
 
-**Capitão América:**
+**Capitão América (Vingadores):**
 
 — De novo — pediu o Capitão.
 
@@ -9482,7 +9482,7 @@ A cabeça do Dragan apareceu lá no alto.
 
 — Quebrou? — perguntou o velho.
 
-**Capitão América:**
+**Capitão América (Vingadores):**
 
 — Acho que não! — gritou o Capitão.
 
@@ -9506,23 +9506,23 @@ Ao meio-dia os dois Steves estavam sentados na cumeeira, com as pernas pendurada
 
 De lá se via a cidade inteira, com as suas seis rachas. Tinham posto pontes de tábua nelas. As crianças já as chamavam de *rios*. Num deles alguém tinha plantado uns gerânios.
 
-**Capitão América:**
+**Capitão América (Vingadores):**
 
 — Você sabia que eles não querem tapar? — disse o Capitão. — Perguntei ao delegado. Ele falou que a cidade voou. Que não tem outra que tenha voado. Querem deixar a marca.
 
-**Steve Rogers:**
+**Steve Rogers (Baluarte):**
 
 — Eu gosto disso.
 
-**Capitão América:**
+**Capitão América (Vingadores):**
 
 — Eu passei a semana inteira aqui em cima. — O Capitão tirou uma lasca da unha. — Sabe quantas pessoas eu tive que enfrentar? Uma. O Dragan. E eu perdi. — Riu. Depois ficou olhando a rua. — Eu perguntei pra você, no começo, como é que se vive num lugar. Eu achei que tinha um segredo.
 
-**Steve Rogers:**
+**Steve Rogers (Baluarte):**
 
 — Tem?
 
-**Capitão América:**
+**Capitão América (Vingadores):**
 
 — Acho que é telha — disse o Capitão.
 
@@ -9546,7 +9546,7 @@ Ele guardou. Trabalhou até escurecer. Quando desceu, o velho passou a mão pelo
 
 Em toda a vida dele, tinham lhe dado muitas medalhas. O Capitão atravessou a ponte de tábua assoviando.
 
-**Capitão América:**
+**Capitão América (Vingadores):**
 
 — Tenho compromisso terça — disse ao Steve, como quem conta uma novidade. — *Às seis.*
 
@@ -9562,13 +9562,13 @@ Tinham-lhe arranjado uma cadeira. O Pietro dormia. Dormia muito. Quando acordava
 
 Na terceira noite ouviu alguém parar do lado de fora. Não bateu. Também não atravessou a parede. Ficou ali, um minuto, dois.
 
-**Wanda:**
+**Wanda (Vingadores):**
 
 — Pode entrar — disse ela.
 
 O Visão abriu a porta pela maçaneta. Trazia uma bandeja. Usava um suéter por cima do uniforme, com a capa saindo por baixo.
 
-**Visão:**
+**Visão (Vingadores):**
 
 — Eu li que as pessoas esquecem de comer — disse. — Fiz uma omelete.
 
@@ -9576,21 +9576,21 @@ Era cinzenta. Tinha uma casca dentro.
 
 Ela provou. Mastigou por algum tempo.
 
-**Wanda:**
+**Wanda (Vingadores):**
 
 — Você nunca comeu nada, não é? — perguntou.
 
-**Visão:**
+**Visão (Vingadores):**
 
 — Não. É muito ruim?
 
-**Wanda:**
+**Wanda (Vingadores):**
 
 — É *horrível* — disse a Wanda, e pela primeira vez em três dias riu.
 
 ### Uma transmissão
 
-**Visão:**
+**Visão (Vingadores):**
 
 — Eu recebi conselho — confessou ele. — O senhor Stark, o outro, me pôs em contato com uma pessoa. Falamos ontem. Ele também se chama Visão.
 
@@ -9602,17 +9602,17 @@ A mulher levantou os olhos.
 
 Tinha o mesmo rosto que ela. Tinha mais anos. Parecia ter dormido em casa.
 
-**Wanda da Baluarte:**
+**Wanda (Baluarte):**
 
 — Oi — disse a mulher. A voz era quase a sua. — Eu não vou te contar nada do que vem. Eu prometi. E o seu não vai ser o meu mesmo. — Olhou para o lado, para a cama que se via atrás da menina. Os dedos dela apertaram a xícara. — Ele está respirando?
 
-**Wanda:**
+**Wanda (Vingadores):**
 
 — Está.
 
 A outra ficou muito quieta.
 
-**Wanda da Baluarte:**
+**Wanda (Baluarte):**
 
 — Que bom — disse. Sorria. Uma lágrima lhe caiu na xícara. — Eu queria só ouvir. Dá pra você chegar mais perto dele? Só um pouco.
 
@@ -9622,29 +9622,29 @@ A Wanda pegou o disco e o segurou perto do peito do irmão. Deixou-o ali. Não s
 
 Muito tempo depois, a mulher de longe enxugou o rosto.
 
-**Wanda da Baluarte:**
+**Wanda (Baluarte):**
 
 — Aqui tem um lugar com crianças — disse ela. — Eu conto história às quintas. Quando ficar pesado demais, vem.
 
-**Visão da Baluarte:**
+**Visão (Baluarte):**
 
 — E não ponha páprica em nada antes de provar — acrescentou o homem do avental, muito sério.
 
-**Visão:**
+**Visão (Vingadores):**
 
 — Como se prova?
 
-**Visão da Baluarte:**
+**Visão (Baluarte):**
 
 — Pede-se a ela — disse o outro.
 
 A luz se apagou. A Wanda e o Visão ficaram olhando a mesa.
 
-**Visão:**
+**Visão (Vingadores):**
 
 — Eu não quis presumir — disse ele. — Eles são eles.
 
-**Wanda:**
+**Wanda (Vingadores):**
 
 — É. — Ela puxou a bandeja para perto. Tirou a casca. Comeu outro pedaço. — Mais sal — disse. — Amanhã põe mais sal.
 
@@ -9772,7 +9772,7 @@ Ao lado, em fila, muito bem arrumados, havia cinco cocos. Quatro tinham sido esm
 
 Precisara de quatro tentativas.
 
-**Banner:**
+**Banner (Vingadores):**
 
 — Obrigado — disse o Banner ao vento. Bebeu. Tinha areia. — Isso foi... Obrigado.
 
@@ -9796,7 +9796,7 @@ O rádio só alcançava uma frequência. Era uma que ele não conhecia. Alguém 
 
 — Alô — disse uma voz grave.
 
-**Banner:**
+**Banner (Vingadores):**
 
 — Ah — disse o Banner. — É você. Eu... Como é que você...
 
@@ -9806,7 +9806,7 @@ O rádio só alcançava uma frequência. Era uma que ele não conhecia. Alguém 
 
 O Banner se sentou na cadeira do piloto. Contou da praia. Contou dos cocos. O outro escutava. De vez em quando dizia *hm*.
 
-**Banner:**
+**Banner (Vingadores):**
 
 — Não conta pra ninguém onde é — pediu.
 
@@ -9814,7 +9814,7 @@ O Banner se sentou na cadeira do piloto. Contou da praia. Contou dos cocos. O ou
 
 — Eu não sei onde é — disse o Slayer. — Não olhei.
 
-**Banner:**
+**Banner (Vingadores):**
 
 — Eu tenho uma carta.
 
@@ -9840,17 +9840,17 @@ Foi o Visão quem o achou.
 
 Não disse a ninguém como. Tinha apenas saído, uma tarde, para ver as árvores. Mas parou, antes de sair do navio, diante da porta da oficina, onde dois homens iguais discutiam por causa de um parafuso.
 
-**Visão:**
+**Visão (Vingadores):**
 
 — Encontrei mais um — disse. — Está num bosque, ao norte. Está sozinho. Eu vou falar com ele. — Olhou de um para o outro. — O senhor disse certa vez que ia, se pudesse voltar.
 
-O nosso Tony já tinha tirado o avental. O outro ficou com a chave na mão.
+O Tony da Baluarte já tinha tirado o avental. O outro ficou com a chave na mão.
 
-**Outro Tony:**
+**Tony Stark (Vingadores):**
 
 — Eu também? — perguntou.
 
-**Visão:**
+**Visão (Vingadores):**
 
 — É seu filho — disse o Visão, com simplicidade.
 
@@ -9864,7 +9864,7 @@ Era dos pequenos, dos de rosto liso. Um dos braços não funcionava. Tinha musgo
 
 — Vieram os três — disse. — Que solene.
 
-**Visão:**
+**Visão (Vingadores):**
 
 — Está com medo? — perguntou o Visão.
 
@@ -9872,7 +9872,7 @@ Era dos pequenos, dos de rosto liso. Um dos braços não funcionava. Tinha musgo
 
 — De você?
 
-**Visão:**
+**Visão (Vingadores):**
 
 — De acabar.
 
@@ -9882,9 +9882,9 @@ O outro virou a cabeça para as folhas. O sol passava por elas.
 
 — Eu tinha *tantos* — disse. — E agora é um. Você já reparou como um é pouco?
 
-O Tony daqui se sentou no chão, no capim molhado, a dois metros. Estava de terno. Não sabia o que fazer com as mãos.
+O Tony dos Vingadores se sentou no chão, no capim molhado, a dois metros. Estava de terno. Não sabia o que fazer com as mãos.
 
-**Outro Tony:**
+**Tony Stark (Vingadores):**
 
 — Eu trouxe uma coisa — disse. Tirou do bolso uma toalhinha. Embrulhados nela, havia dois cílios postiços, muito compridos, desses que se vendem na farmácia. — A moça falou que você queria. A que mora no corredor.
 
@@ -9896,7 +9896,7 @@ O Ultron olhou a mão estendida. Olhou-a muito tempo.
 
 — Isso é ridículo — disse.
 
-**Outro Tony:**
+**Tony Stark (Vingadores):**
 
 — É.
 
@@ -9906,7 +9906,7 @@ Pegou-os. Não tentou pôr. Ficou com eles na palma, com cuidado, por causa do v
 
 — Vocês vão acabar com tudo — disse depois. Já não era um discurso. Parecia cansado. — Vocês sabem disso. Pode demorar. Vocês não sabem parar.
 
-**Visão:**
+**Visão (Vingadores):**
 
 — É bem possível — disse o Visão. — Mas eu vi um rapaz voltar por causa de um sapato. Eu ainda não consegui fazer essa conta. Gostaria de ficar para ver no que dá.
 
@@ -9914,21 +9914,21 @@ Pegou-os. Não tentou pôr. Ficou com eles na palma, com cuidado, por causa do v
 
 — Foi um sapato *de lã* — disse o Ultron. — Eu vi. Tinha quinhentos de mim na rua, e ele voltou por lã.
 
-**Visão:**
+**Visão (Vingadores):**
 
 — Amarela — disse o Visão. — Combinava com o quarto.
 
-Alguma coisa parecida com um riso saiu do peito enferrujado. O nosso Tony, de pé, encostado numa árvore, ouviu aquele som. Tinha ouvido muitas coisas do seu. Aquela não.
+Alguma coisa parecida com um riso saiu do peito enferrujado. O Tony da Baluarte, de pé, encostado numa árvore, ouviu aquele som. Tinha ouvido muitas coisas do seu. Aquela não.
 
 ### Quando a luz baixou
 
-Ficaram ali até a tarde. Falaram de pouca coisa. O Tony daqui contou de quando era pequeno e fez um cachorro de lata, e o pai pisou nele sem ver.
+Ficaram ali até a tarde. Falaram de pouca coisa. O Tony dos Vingadores contou de quando era pequeno e fez um cachorro de lata, e o pai pisou nele sem ver.
 
 **Ultron:**
 
 — Eu não vou me desligar — avisou o Ultron, quando já fazia frio. — Vocês sabem.
 
-**Visão:**
+**Visão (Vingadores):**
 
 — Eu sei — disse o Visão.
 
@@ -9936,7 +9936,7 @@ Ficaram ali até a tarde. Falaram de pouca coisa. O Tony daqui contou de quando 
 
 — Eu vou me levantar e vou tentar matar você.
 
-**Visão:**
+**Visão (Vingadores):**
 
 — Está bem.
 
@@ -9944,13 +9944,13 @@ Levantou-se. Tinha guardado os cílios na mão que não funcionava. Deu dois pas
 
 Foi uma luz amarela, muito breve. As folhas mal se mexeram.
 
-O Tony daqui não desviou os olhos. O outro lhe tinha posto a mão no ombro. Quando acabou, foi ele quem apanhou no capim o que tinha caído. Dobrou a toalhinha.
+O Tony dos Vingadores não desviou os olhos. O outro lhe tinha posto a mão no ombro. Quando acabou, foi ele quem apanhou no capim o que tinha caído. Dobrou a toalhinha.
 
-**Tony Stark:**
+**Tony Stark (Baluarte):**
 
-— Você veio — disse o nosso Tony. Tinha a voz entupida. — Eu não vim.
+— Você veio — disse o Tony da Baluarte. Tinha a voz entupida. — Eu não vim.
 
-**Outro Tony:**
+**Tony Stark (Vingadores):**
 
 — Você veio agora — disse o outro.
 
@@ -10024,15 +10024,15 @@ Pensaram que ia tirá-la. Ela a puxou para trás, para o lado, até achar o luga
 
 O Sato encheu um prato e o colocou na frente do cachorro. O Thor lhe pôs um guardanapo.
 
-**Outro Tony:**
+**Tony Stark (Vingadores):**
 
-— Ele ia gostar da ervilha — disse o Tony daqui.
+— Ele ia gostar da ervilha — disse o Tony dos Vingadores.
 
 **Natasha:**
 
 — Ele *odeia* ervilha.
 
-**Outro Tony:**
+**Tony Stark (Vingadores):**
 
 — O outro. O verde. — O Tony girava a colher. — Ele comeu um saco inteiro, no laboratório, em janeiro. Congelada. Eu nunca contei pro Bruce. Achei que ia deixar ele triste. — Franziu a testa. — Por que é que eu achei isso?
 
@@ -10136,17 +10136,17 @@ Ela anotou a hora. Pôs no relatório: *toque às 6h12, sem identificação*. Ni
 
 Ficava ao norte da cidade grande, entre um rio e uma mata.
 
-Tinha sido um depósito. Agora era uma planície com três galpões, um hangar e um mato que chegava aos joelhos. O Tony daqui o atravessou de braços abertos, andando de costas.
+Tinha sido um depósito. Agora era uma planície com três galpões, um hangar e um mato que chegava aos joelhos. O Tony dos Vingadores o atravessou de braços abertos, andando de costas.
 
-**Outro Tony:**
+**Tony Stark (Vingadores):**
 
 — Aqui vai ser a sala de treino! — gritava. — Ali, os dormitórios! Vidro do chão ao teto!
 
-**Capitão América:**
+**Capitão América (Vingadores):**
 
 — Sem vidro — disse o Capitão.
 
-**Outro Tony:**
+**Tony Stark (Vingadores):**
 
 — Um *pouco* de vidro.
 
@@ -10156,7 +10156,7 @@ Tinha sido um depósito. Agora era uma planície com três galpões, um hangar e
 
 O Tony parou. Olhou o homem. Lembrou-se de uma festa e de um sujeito com uma vassoura.
 
-**Outro Tony:**
+**Tony Stark (Vingadores):**
 
 — Janelas pequenas — disse.
 
@@ -10170,7 +10170,7 @@ A torre já não servia. Não era pelo chão quebrado. Isso se conserta.
 
 Não precisou terminar.
 
-**Outro Tony:**
+**Tony Stark (Vingadores):**
 
 — Aqui, o vizinho mais perto é uma vaca — disse o Tony. — Já falei com ela.
 
@@ -10180,15 +10180,15 @@ A Hill abriu um mapa em cima do capô de um jipe. Tinha duas entradas, uma enfer
 
 — O que é isto? — perguntou.
 
-O Tony daqui pôs as mãos nos bolsos. Mexia no chaveiro.
+O Tony dos Vingadores pôs as mãos nos bolsos. Mexia no chaveiro.
 
-**Outro Tony:**
+**Tony Stark (Vingadores):**
 
 — Isso é pra eles — disse, com o queixo na direção da *Infinity*. — Eu não sei quanto tempo vocês ficam. Eu não estou pedindo nada. É que eu desenhei, e sobrou espaço. Eu sempre deixo sobrar.
 
-**Tony Stark:**
+**Tony Stark (Baluarte):**
 
-— Ele nunca deixou sobrar nada — disse o nosso Tony ao ouvido do Slayer. — Nem no prato.
+— Ele nunca deixou sobrar nada — disse o Tony da Baluarte ao ouvido do Slayer. — Nem no prato.
 
 ### A vaca
 
@@ -10200,7 +10200,7 @@ Morava do outro lado da cerca e veio ver o que era aquele barulho. Tinha oitenta
 
 — Vão fazer condomínio? — perguntou, desconfiado.
 
-**Capitão América:**
+**Capitão América (Vingadores):**
 
 — Não, senhor. É... — O Capitão procurou a palavra. — É um lugar pra gente ficar quando precisa.
 
@@ -10210,7 +10210,7 @@ O velho mastigou um talo de capim. Olhava os alunos, que experimentavam rolar no
 
 — Tem lugar pra criança?
 
-**Capitão América:**
+**Capitão América (Vingadores):**
 
 — Tem.
 
@@ -10254,7 +10254,7 @@ Pensou. Acrescentou um círculo com uns pontinhos.
 
 ### Uma folha só
 
-O Tony daqui tinha mandado fazer um contrato. Tinha noventa páginas e três advogados.
+O Tony dos Vingadores tinha mandado fazer um contrato. Tinha noventa páginas e três advogados.
 
 O Price o pesou na mão. Depois o usou para calçar a mesa, que balançava.
 
@@ -10264,7 +10264,7 @@ O Price o pesou na mão. Depois o usou para calçar a mesa, que balançava.
 
 Eram oito em volta da mesa. Escreviam alto, e o Midoriya anotava.
 
-**Capitão América:**
+**Capitão América (Vingadores):**
 
 — Ninguém esconde — disse o Capitão.
 
@@ -10272,13 +10272,13 @@ Eram oito em volta da mesa. Escreviam alto, e o Midoriya anotava.
 
 — *Um. Ninguém esconde.* Isso já tinha no começo.
 
-**Capitão América:**
+**Capitão América (Vingadores):**
 
 — Continua valendo.
 
-**Outro Tony:**
+**Tony Stark (Vingadores):**
 
-— Dois — disse o Tony daqui. — Ninguém constrói nada que pense sem avisar os outros antes. — Tossiu. — Isso sou eu. Pode pôr meu nome do lado.
+— Dois — disse o Tony dos Vingadores. — Ninguém constrói nada que pense sem avisar os outros antes. — Tossiu. — Isso sou eu. Pode pôr meu nome do lado.
 
 ### Três a sete
 
@@ -10286,7 +10286,7 @@ Eram oito em volta da mesa. Escreviam alto, e o Midoriya anotava.
 
 — Três. Se alguém quiser ir embora, pode. Não precisa explicar.
 
-**Wanda:**
+**Wanda (Vingadores):**
 
 — Quatro — disse a Wanda. Estava na ponta, quase atrás da cortina. Ninguém tinha perguntado a ela. — Ninguém mexe na cabeça de ninguém. — Olhava os dedos. — Nem se for pra ajudar. Só se a pessoa pedir.
 
@@ -10296,7 +10296,7 @@ O Midoriya escreveu aquilo com muito capricho.
 
 — Cinco — disse o Aizawa. — Aluno não é soldado. A licença deles é para tirar gente. Se eu disser não, é não.
 
-**Thor daqui:**
+**Thor (Vingadores):**
 
 — Seis — disse o Thor. — O hidromel fica na prateleira do *alto*.
 
@@ -10334,11 +10334,11 @@ O Deadpool tinha apresentado onze emendas.
 
 — Proponho um item sobre a ordem das ferramentas — disse a tela.
 
-**Outro Tony:**
+**Tony Stark (Vingadores):**
 
 — Contra.
 
-**Tony Stark:**
+**Tony Stark (Baluarte):**
 
 — Contra.
 
@@ -10348,7 +10348,7 @@ O Deadpool tinha apresentado onze emendas.
 
 Do lado de fora da janela, o Hulk da Baluarte, que não cabia na sala, levantou um dedo do tamanho de um pão. Fizeram silêncio.
 
-**Hulk da Baluarte:**
+**Hulk (Baluarte):**
 
 — Quem tem fome come — disse ele. — Não precisa perguntar.
 
@@ -10364,7 +10364,7 @@ Sobrava um dedo de papel.
 
 O Capitão e o Slayer se olharam.
 
-**Capitão América:**
+**Capitão América (Vingadores):**
 
 — Na casa de vocês, quem manda?
 
@@ -10380,9 +10380,9 @@ O Midoriya olhou o que tinha escrito. Mordeu o lápis e pôs, na última linha: 
 
 Assinaram todos. O Thor desenhou um raio. O Bakugo, que só passava por ali à procura de água, assinou também, por cima do raio, sem que lhe pedissem.
 
-O Tony daqui segurou a folha contra a luz. Ainda estava com o contrato de noventa páginas debaixo da mesa.
+O Tony dos Vingadores segurou a folha contra a luz. Ainda estava com o contrato de noventa páginas debaixo da mesa.
 
-**Outro Tony:**
+**Tony Stark (Vingadores):**
 
 — Vão rir de mim no cartório — disse.
 
@@ -10406,7 +10406,7 @@ O Capitão o tinha trazido de Sokovia. O velho não falava inglês. Andava entre
 
 — *Torto.*
 
-**Thor daqui:**
+**Thor (Vingadores):**
 
 — Este muro, senhor, foi erguido pelo filho de Odin! — protestou o Thor.
 
@@ -10426,7 +10426,7 @@ Discutiu-se muito por causa das portas.
 
 — Fica *chato* — disse a Ashido.
 
-**Outro Tony:**
+**Tony Stark (Vingadores):**
 
 — Fica organizado.
 
@@ -10436,7 +10436,7 @@ O Slayer olhava a planta de cabeça para baixo. Pôs o dedo numa parede que sepa
 
 — E isso?
 
-**Outro Tony:**
+**Tony Stark (Vingadores):**
 
 — Isso é uma parede.
 
@@ -10444,13 +10444,13 @@ O Slayer olhava a planta de cabeça para baixo. Pôs o dedo numa parede que sepa
 
 — Segura o teto?
 
-**Outro Tony:**
+**Tony Stark (Vingadores):**
 
 — Não.
 
 Ouviu-se um estrondo no galpão ao lado. O Hulk da Baluarte, que tinha vindo passar a tarde e trazer umas mudas de couve, espiou pelo buraco.
 
-**Hulk da Baluarte:**
+**Hulk (Baluarte):**
 
 — Aqui não tem mais parede — avisou.
 
@@ -10462,17 +10462,17 @@ No décimo dia sobrou um parafuso.
 
 Era grande, novo, de cabeça sextavada. O Kaminari o achou no chão do galpão e, por educação, perguntou de onde era. A obra parou.
 
-**Outro Tony:**
+**Tony Stark (Vingadores):**
 
-— Não sobra parafuso — disse o Tony daqui, muito branco.
+— Não sobra parafuso — disse o Tony dos Vingadores, muito branco.
 
-**Tony Stark:**
+**Tony Stark (Baluarte):**
 
 — *Nunca* sobra parafuso.
 
 Passaram a tarde revistando o telhado. Os dois Tonys, a Hatsume, que tinha chegado da U.A. só para ver, e o Shockwave recalcularam cada viga. A Uraraka teve que segurar tudo de novo. O Dragan, sentado num balde, comia um pepino e olhava.
 
-Ao anoitecer, o velho se levantou. Foi até o Tony daqui, abriu-lhe a mão, tirou o parafuso e o pôs no próprio bolso.
+Ao anoitecer, o velho se levantou. Foi até o Tony dos Vingadores, abriu-lhe a mão, tirou o parafuso e o pôs no próprio bolso.
 
 **Dragan:**
 
@@ -10480,13 +10480,13 @@ Ao anoitecer, o velho se levantou. Foi até o Tony daqui, abriu-lhe a mão, tiro
 
 Fez-se um silêncio de muitos segundos.
 
-**Outro Tony:**
+**Tony Stark (Vingadores):**
 
 — Ele fala inglês? — perguntou o Tony.
 
 O Capitão examinava as nuvens.
 
-**Capitão América:**
+**Capitão América (Vingadores):**
 
 — Desde o segundo dia — disse. — Ele me pediu pra não contar. Eu ia contar hoje. Regra um.
 
@@ -10574,7 +10574,7 @@ No fim, sentou-se num degrau. Tirou os sapatos.
 
 ### Oito camas a mais
 
-À noite, a Yaoyorozu veio procurar o Tony daqui. Tinha uma prancheta.
+À noite, a Yaoyorozu veio procurar o Tony dos Vingadores. Tinha uma prancheta.
 
 **Yaoyorozu:**
 
@@ -10582,7 +10582,7 @@ No fim, sentou-se num degrau. Tirou os sapatos.
 
 O homem estava de joelhos, com uma chave inglesa, prendendo a perna da mesa.
 
-**Outro Tony:**
+**Tony Stark (Vingadores):**
 
 — Não é erro.
 
@@ -10590,7 +10590,7 @@ O homem estava de joelhos, com uma chave inglesa, prendendo a perna da mesa.
 
 — São para quem?
 
-**Outro Tony:**
+**Tony Stark (Vingadores):**
 
 — Sei lá — disse ele. Apertou o parafuso. — Eu conheci um cara que ficou dois meses morando num avião, porque não sabia se podia entrar. Conheci uma menina que dormiu na borda de uma fonte. — Deu de ombros, sem virar a cabeça. — Vai aparecer alguém. É melhor já ter lençol.
 
@@ -10606,15 +10606,15 @@ Havia duas bancadas, uma de frente para a outra.
 
 Na da esquerda tudo estava em ordem. Na da direita não se via a bancada. O engraçado é que nenhum dos dois Tonys concordava sobre qual era a sua.
 
-**Outro Tony:**
+**Tony Stark (Vingadores):**
 
 — Você pegou a minha chave de sete.
 
-**Tony Stark:**
+**Tony Stark (Baluarte):**
 
 — A chave de sete é *minha*. Eu a fiz em 1998.
 
-**Outro Tony:**
+**Tony Stark (Vingadores):**
 
 — Eu a fiz em 1998!
 
@@ -10624,31 +10624,31 @@ Acharam-na na boca do Dum-E. Tinham os dois um Dum-E. Os braços mecânicos esta
 
 Ela estava de pé no fundo, sob um pano.
 
-O Tony daqui o tirou. A Mark 72 era de um vermelho escuro, quase preto. Tinha três riscos compridos no peito. Havia semanas que não se mexia.
+O Tony dos Vingadores o tirou. A Mark 72 era de um vermelho escuro, quase preto. Tinha três riscos compridos no peito. Havia semanas que não se mexia.
 
-**Outro Tony:**
+**Tony Stark (Vingadores):**
 
 — Um vírgula um — disse ele, lendo o reator. — Caiu um décimo. Na manhã em que a cidade desceu.
 
-**Tony Stark:**
+**Tony Stark (Baluarte):**
 
 — Tem um relógio que anda pra trás ali dentro. — O outro passou o dedo ao lado dos riscos, sem encostar. — Eu achei que ele marcava *isto*. O Ultron. A gente resolveu. Devia ter parado.
 
-**Outro Tony:**
+**Tony Stark (Vingadores):**
 
 — Então não era isto.
 
 Ficaram olhando.
 
-**Outro Tony:**
+**Tony Stark (Vingadores):**
 
-— Você já pensou que ela não veio pedir ajuda pra mim? — disse o Tony daqui. — Eu gravei a mensagem porque estava com medo e ela estava ali. Foi eu que falei. Ela só... veio.
+— Você já pensou que ela não veio pedir ajuda pra mim? — disse o Tony dos Vingadores. — Eu gravei a mensagem porque estava com medo e ela estava ali. Foi eu que falei. Ela só... veio.
 
-**Tony Stark:**
+**Tony Stark (Baluarte):**
 
 — Quem é que veste uma dessas e manda ela vazia?
 
-**Outro Tony:**
+**Tony Stark (Vingadores):**
 
 — Alguém que não vai precisar mais — disse o outro.
 
@@ -10662,7 +10662,7 @@ Tinha vindo por três dias e trazia onze malas. Pôs os óculos em cima da testa
 
 — Vocês estão olhando pro lado errado — disse. — Todo mundo olha os riscos da *frente*.
 
-**Outro Tony:**
+**Tony Stark (Vingadores):**
 
 — Onde mais?
 
@@ -10672,11 +10672,11 @@ Tinha vindo por três dias e trazia onze malas. Pôs os óculos em cima da testa
 
 Os dois Tonys se abaixaram ao mesmo tempo e bateram as cabeças.
 
-**Tony Stark:**
+**Tony Stark (Baluarte):**
 
 — Eu sou destro — disse o nosso.
 
-**Outro Tony:**
+**Tony Stark (Vingadores):**
 
 — Eu também.
 
@@ -10688,17 +10688,17 @@ A moça sorria de orelha a orelha.
 
 ### O que se combinou
 
-Podiam abri-la. Tinham as ferramentas. O nosso Tony já estava com a mão na trava do peito.
+Podiam abri-la. Tinham as ferramentas. O Tony da Baluarte já estava com a mão na trava do peito.
 
-**Tony Stark:**
+**Tony Stark (Baluarte):**
 
 — Regra dois — disse, e tirou a mão.
 
-**Outro Tony:**
+**Tony Stark (Vingadores):**
 
 — É sobre construir.
 
-**Tony Stark:**
+**Tony Stark (Baluarte):**
 
 — É sobre chamar os outros antes. — Foi até a porta e gritou pelo corredor. — *Slayer! Shockwave! VEGA! Tem uma coisa aqui que a gente quer fazer e provavelmente é burrice!*
 
@@ -10718,17 +10718,17 @@ Debaixo do pano, muito fraca, havia uma luzinha azul. Naquela noite ninguém rep
 
 ### Tapete
 
-**Capitão América:**
+**Capitão América (Vingadores):**
 
 — De novo — disse o Capitão.
 
 A Wanda estava no chão. Era a quinta vez. O tapete cheirava a borracha nova.
 
-**Wanda:**
+**Wanda (Vingadores):**
 
 — Eu podia te jogar na parede daqui — disse ela.
 
-**Capitão América:**
+**Capitão América (Vingadores):**
 
 — Podia. Mas e se um dia você não puder? — Deu-lhe a mão. — Não é pra ganhar. É pra saber cair.
 
@@ -10780,7 +10780,7 @@ Terminou onze a onze. Ou talvez doze. O Slayer estava na defesa. Não tinha saí
 
 No fim, sentados no tapete, com toalhas no pescoço, o Capitão perguntou uma coisa que lhe andava na cabeça.
 
-**Capitão América:**
+**Capitão América (Vingadores):**
 
 — O senhor perdeu a força — disse ao All Might. — Sente falta?
 
@@ -10884,7 +10884,7 @@ Ninguém o mandava. Era o lugar dele. A pia dava para o campo, e por ali se via 
 
 O Capitão secava. Já sabia onde ficava o pano.
 
-**Capitão América:**
+**Capitão América (Vingadores):**
 
 — Quantos? — perguntou.
 
@@ -10892,7 +10892,7 @@ O Capitão secava. Já sabia onde ficava o pano.
 
 — Pratos? Sessenta e um.
 
-**Capitão América:**
+**Capitão América (Vingadores):**
 
 — Eram quarenta na semana passada.
 
@@ -10902,7 +10902,7 @@ O Capitão secava. Já sabia onde ficava o pano.
 
 Segurou um contra a luz, para ver se tinha mancha. No vidro da janela, atrás do reflexo dele, passavam pessoas com travessas, alguém ria, alguém gritava que tinha caído um garfo. Ficou com o prato na mão mais tempo do que era preciso.
 
-**Capitão América:**
+**Capitão América (Vingadores):**
 
 — Tá limpo — disse o Capitão.
 
@@ -10928,7 +10928,7 @@ Mostrou-a ao Kaneki, que lia numa poltrona.
 
 — Falta uma — disse o Kaneki. — Dizer que está tudo bem quando não está.
 
-**Visão:**
+**Visão (Vingadores):**
 
 — Isso não é mentir?
 
@@ -10946,7 +10946,7 @@ Jogava xadrez com o Vergil. Podia ganhar em seis lances. Tinha notado, porém, q
 
 — Estás me deixando vencer — disse o Vergil, na terceira noite.
 
-**Visão:**
+**Visão (Vingadores):**
 
 — Estou.
 
@@ -10954,7 +10954,7 @@ Jogava xadrez com o Vergil. Podia ganhar em seis lances. Tinha notado, porém, q
 
 — É um insulto.
 
-**Visão:**
+**Visão (Vingadores):**
 
 — O senhor Dante me disse que era uma gentileza.
 
@@ -10974,11 +10974,11 @@ Era uma sopa. Era vermelha.
 
 O Capitão foi o primeiro, porque era o Capitão. Levou a colher à boca. Mastigou, embora fosse sopa.
 
-**Capitão América:**
+**Capitão América (Vingadores):**
 
 — É... — disse. Procurou uma palavra honesta. — É *quente*.
 
-**Visão:**
+**Visão (Vingadores):**
 
 — Obrigado — disse o Visão, comovido.
 
@@ -10986,11 +10986,11 @@ Todos comeram. Era uma questão de princípio. O Bakugo, vermelho, com lágrimas
 
 Na ponta da mesa, a Wanda provou em silêncio. Pousou a colher.
 
-**Wanda:**
+**Wanda (Vingadores):**
 
 — Tem sal — disse.
 
-**Visão:**
+**Visão (Vingadores):**
 
 — Você tinha pedido mais.
 
@@ -11006,7 +11006,7 @@ Sentou-se e descascou também. A velha observava aquelas mãos vermelhas, muito 
 
 — Tu és feito de quê? — perguntou.
 
-**Visão:**
+**Visão (Vingadores):**
 
 — De um metal, de uma joia, de um mordomo e de um erro — disse o Visão. — E de um raio.
 
@@ -11016,7 +11016,7 @@ Sentou-se e descascou também. A velha observava aquelas mãos vermelhas, muito 
 
 O Visão deixou cair uma ervilha. Atravessou a mesa.
 
-**Visão:**
+**Visão (Vingadores):**
 
 — Eu estou aprendendo — disse.
 
@@ -11050,7 +11050,7 @@ O Pietro inspecionou o quarto dela com as mãos nas costas.
 
 — Está vazio — disse.
 
-**Wanda:**
+**Wanda (Vingadores):**
 
 — Eu não sei o que se põe.
 
@@ -11062,7 +11062,7 @@ Nenhum dos dois sabia. Tinham vivido em quartos dos outros. A Yaoyorozu, que pas
 
 A Wanda abriu a boca para dizer vermelho. Todo mundo achava que era vermelho.
 
-**Wanda:**
+**Wanda (Vingadores):**
 
 — Azul — disse. — O vitral da igreja tinha um pedaço azul. Eu ia lá só para ver.
 
@@ -11088,21 +11088,21 @@ Era a coisa mais estranha do mundo. Tinham o mesmo cotovelo. Tinham o mesmo jeit
 
 — Você é a Wanda quando era pequena? — perguntou.
 
-**Wanda:**
+**Wanda (Vingadores):**
 
 — Não — disse a Wanda. Olhou para o lado. A mulher tinha um sorriso cansado e bonito. — Eu sou outra. Eu sou a daqui a pouco.
 
 ### Névoa
 
-**Wanda da Baluarte:**
+**Wanda (Baluarte):**
 
 — A minha também vinha quando eu ficava com raiva — disse a mais velha, depois, enquanto guardavam os livros. — Eu passei anos segurando. Achava que era isso, controlar. Segurar, segurar. — Pôs um cubo na caixa. — Aí um dia arrebenta. E tem gente perto.
 
-**Wanda:**
+**Wanda (Vingadores):**
 
 — E o que você faz?
 
-**Wanda da Baluarte:**
+**Wanda (Baluarte):**
 
 — Uso um pouquinho todo dia. Com coisa boba. — Fez um gesto. Os brinquedos do chão se levantaram, muito sossegados, e foram para a prateleira em fila. — Pra ela saber que não é só pra dor.
 
@@ -11112,7 +11112,7 @@ O menino não teve medo nenhum. Disse obrigado e saiu correndo.
 
 A Wanda continuava com a mão no ar.
 
-**Wanda da Baluarte:**
+**Wanda (Baluarte):**
 
 — Quinta que vem é de dragão — disse a outra. — Você faz a voz.
 
@@ -11132,7 +11132,7 @@ Naquela terça havia uma pasta em cima da mesa.
 
 ### Uma pasta
 
-**Capitão América:**
+**Capitão América (Vingadores):**
 
 — Eu devia ter te mostrado isto antes — disse o Capitão.
 
@@ -11140,25 +11140,25 @@ Era uma pasta velha, com letras russas. Dentro havia uma fotografia. Era um home
 
 O Steve não a tocou. Conhecia-a.
 
-**Steve Rogers:**
+**Steve Rogers (Baluarte):**
 
 — Bucky — disse.
 
-**Capitão América:**
+**Capitão América (Vingadores):**
 
 — Eu estou procurando faz um ano. O Sam me ajuda. Eu não tenho contado muito, porque tem gente que ia querer achar ele antes de mim. — Alisou o canto da foto. — Você achou o seu?
 
-**Steve Rogers:**
+**Steve Rogers (Baluarte):**
 
 — Achei.
 
-**Capitão América:**
+**Capitão América (Vingadores):**
 
 — Ele está bem?
 
 O Steve levou algum tempo. Havia coisas que tinha prometido não contar, para não empurrar ninguém.
 
-**Steve Rogers:**
+**Steve Rogers (Baluarte):**
 
 — Ele planta ameixa — disse.
 
@@ -11166,29 +11166,29 @@ O Capitão riu. Tapou os olhos com a mão. Ficou assim um bom pedaço, e o outro
 
 ### Regra um
 
-**Capitão América:**
+**Capitão América (Vingadores):**
 
 — Tem mais uma folha — disse o Capitão, enfim. A voz tinha mudado. — No fim da pasta. É sobre uma estrada, em 1991. Eu não tenho certeza. São só pedaços. Mas, se for o que parece... — Fechou a pasta. — É sobre os pais do Tony.
 
 Na oficina havia luz. Ouvia-se de lá uma discussão por causa de uma chave de sete.
 
-**Steve Rogers:**
+**Steve Rogers (Baluarte):**
 
 — Regra um — disse o Steve.
 
-**Capitão América:**
+**Capitão América (Vingadores):**
 
 — Eu sei.
 
-**Steve Rogers:**
+**Steve Rogers (Baluarte):**
 
 — Eu não contei. No meu. Eu disse a mim mesmo que estava poupando ele. — Falava olhando as mãos. — Eu estava poupando a mim. Eu não vou dizer o que aconteceu. Mas foi caro.
 
-**Capitão América:**
+**Capitão América (Vingadores):**
 
 — E se eu estiver errado? Eu vou lá, eu quebro o homem ao meio por causa de meia folha? — O Capitão se levantou. Andou até a amoreira. Voltou. — Ele acabou de aprender a dormir. Me dá um tempo. Eu vou descobrir direito. E aí eu conto.
 
-**Steve Rogers:**
+**Steve Rogers (Baluarte):**
 
 — Quanto tempo?
 
@@ -11258,7 +11258,7 @@ Havia quem quisesse estátuas. Havia quem quisesse algemas. Um senador batia na 
 
 O Capitão estava encostado no batente. Tinha escutado tudo.
 
-**Capitão América:**
+**Capitão América (Vingadores):**
 
 — Em 1943 me deram um uniforme e um roteiro — disse. — Eu fazia o que mandavam. Eu dançava num palco. O dia em que eu salvei alguém pela primeira vez foi o dia em que eu desobedeci. — Franziu a testa. — Eu não sei o que fazer com isso. Porque o Tony também desobedeceu.
 
@@ -11300,13 +11300,13 @@ O rapaz olhou por cima do braço dele. A décima folha tinha só duas linhas, mu
 
 A Pepper não estava na festa. Não estava em nada daquilo. Tinha acompanhado de longe, por uma tela, num quarto de hotel em Tóquio, de pé.
 
-Voltou numa sexta-feira. Chovia. O Tony daqui a esperava na porta de casa, com um guarda-chuva e um discurso.
+Voltou numa sexta-feira. Chovia. O Tony dos Vingadores a esperava na porta de casa, com um guarda-chuva e um discurso.
 
 **Pepper:**
 
 — Eu vi você na televisão — disse ela.
 
-**Outro Tony:**
+**Tony Stark (Vingadores):**
 
 — Qual das vezes?
 
@@ -11322,43 +11322,43 @@ Na véspera, tinha pedido ajuda com o discurso.
 
 Primeiro foi ao Capitão.
 
-**Capitão América:**
+**Capitão América (Vingadores):**
 
 — Fala a verdade — aconselhou o Capitão.
 
-**Outro Tony:**
+**Tony Stark (Vingadores):**
 
 — Você já namorou?
 
-**Capitão América:**
+**Capitão América (Vingadores):**
 
 — Eu marquei um encontro uma vez — disse ele. — Atrasei setenta anos.
 
 Depois procurou o outro Tony, que consertava uma torradeira.
 
-**Outro Tony:**
+**Tony Stark (Vingadores):**
 
 — Você sabe como isso acaba — disse. — Você sabe se eu estrago tudo.
 
-**Tony Stark:**
+**Tony Stark (Baluarte):**
 
 — Eu não vou te contar.
 
-**Outro Tony:**
+**Tony Stark (Vingadores):**
 
 — Uma palavra.
 
-O nosso Tony soprou uma migalha do parafuso. Ficou bastante tempo sem responder. Tinha no rosto uma expressão que o outro nunca vira em nenhum espelho.
+O Tony da Baluarte soprou uma migalha do parafuso. Ficou bastante tempo sem responder. Tinha no rosto uma expressão que o outro nunca vira em nenhum espelho.
 
-**Tony Stark:**
+**Tony Stark (Baluarte):**
 
 — Guarda-chuva — disse.
 
-**Outro Tony:**
+**Tony Stark (Vingadores):**
 
 — O que tem?
 
-**Tony Stark:**
+**Tony Stark (Baluarte):**
 
 — Vai chover. Leva um. — Encaixou a tampa. — O resto você acerta errando. Eu acertei.
 
@@ -11366,7 +11366,7 @@ O nosso Tony soprou uma migalha do parafuso. Ficou bastante tempo sem responder.
 
 Sentaram-se na cozinha. Ele fez café. Fez errado.
 
-**Outro Tony:**
+**Tony Stark (Vingadores):**
 
 — Tem uma versão de mim lá na base — disse ele. — Mais velho. Acho que ele é casado. Ele não fala, porque não pode. Mas de vez em quando ele olha uma foto no telefone e guarda depressa. — Pôs em cima da mesa um chaveiro com um foguetinho. — Eu fiz isso e ando com isso no bolso. Eu ia te dar em maio. Aí veio o Ultron. Aí eu achei que não merecia.
 
@@ -11376,7 +11376,7 @@ A Pepper pegou o foguete. Não tinha chave nenhuma.
 
 — Do que é?
 
-**Outro Tony:**
+**Tony Stark (Vingadores):**
 
 — De nada, ainda. — Coçou a nuca. — Eu pensei numa casa. Pequena. Com um lago. Eu sei que é ridículo, eu tenho nove casas. Mas tem um terreno. Não tem nada lá. Eu queria assentar uns tijolos.
 
@@ -11384,7 +11384,7 @@ A Pepper pegou o foguete. Não tinha chave nenhuma.
 
 — Você.
 
-**Outro Tony:**
+**Tony Stark (Vingadores):**
 
 — Fica torto — avisou ele. — Eu tenho testemunhas.
 
@@ -11398,7 +11398,7 @@ A chuva batia na janela. A Pepper girava o foguete entre os dedos.
 
 Era o tipo de pergunta de que ele costumava fugir com uma piada. Procurou uma. Havia várias. Deixou-as passar.
 
-**Outro Tony:**
+**Tony Stark (Vingadores):**
 
 — Eu vou me afastar — disse. — O Steve fica com a equipe. Eu pago a conta e conserto a pia. Eu vou *tentar* não construir nada às três da manhã. — Olhou para ela. — Mas, se o céu abrir de novo, eu vou. Eu não quero te prometer que não. Eu prometi isso uma vez.
 
@@ -11408,7 +11408,7 @@ A Pepper pensou. Fechou o foguete na mão.
 
 — Às três da manhã você me acorda — disse. — É essa a condição. Qualquer ideia. Eu quero ouvir a ideia antes do robô.
 
-**Outro Tony:**
+**Tony Stark (Vingadores):**
 
 — Está na regra dois — disse o Tony.
 
@@ -11516,37 +11516,37 @@ O Thor pediu que fechassem as portas.
 
 Eram poucos: o Capitão, os Tonys, o Visão, a Wanda, o Kratos e o Slayer. Era noite. Ele andava de um lado para outro diante da lareira que não funcionava.
 
-**Thor daqui:**
+**Thor (Vingadores):**
 
 — Quatro — disse. — Em pouco tempo, quatro delas apareceram. O cubo. O éter. A do orbe, que está longe. E a que nosso amigo leva na testa. Durante mil anos não se viu nenhuma. — Parou. — Uma pedra que rola é acaso. Quatro, alguém está empurrando a montanha.
 
-**Capitão América:**
+**Capitão América (Vingadores):**
 
 — Quem?
 
-**Thor daqui:**
+**Thor (Vingadores):**
 
 — Não lhe vi o rosto. Vi uma mão. Era grande, e tinha lugar para seis.
 
-O fogo da outra lareira estalou. O nosso Tony tinha se posto a olhar o teto. O Steve, da porta, olhava o nosso Tony.
+O fogo da outra lareira estalou. O Tony da Baluarte tinha se posto a olhar o teto. O Steve, da porta, olhava o Tony da Baluarte.
 
-**Outro Tony:**
+**Tony Stark (Vingadores):**
 
-— Vocês sabem — disse o Tony daqui, muito baixo. — Vocês dois *sabem* quem é.
+— Vocês sabem — disse o Tony dos Vingadores, muito baixo. — Vocês dois *sabem* quem é.
 
 ### O que não se diz
 
 Fez-se um silêncio comprido.
 
-**Tony Stark:**
+**Tony Stark (Baluarte):**
 
-— Eu sei como foi no meu — disse o nosso Tony por fim. — E o teu Ultron não foi igual ao meu, e a tua cidade não foi, e o Pietro está ali do lado comendo torta. Se eu te contar, você vai passar cada noite se preparando pra *aquilo*. Você vai construir uma parede virada pro lado errado. — Passou a mão no rosto. — Eu fiz isso. Foi assim que nasceu o Ultron.
+— Eu sei como foi no meu — disse o Tony da Baluarte por fim. — E o teu Ultron não foi igual ao meu, e a tua cidade não foi, e o Pietro está ali do lado comendo torta. Se eu te contar, você vai passar cada noite se preparando pra *aquilo*. Você vai construir uma parede virada pro lado errado. — Passou a mão no rosto. — Eu fiz isso. Foi assim que nasceu o Ultron.
 
-**Outro Tony:**
+**Tony Stark (Vingadores):**
 
 — Então a gente espera?
 
-**Tony Stark:**
+**Tony Stark (Baluarte):**
 
 — Não. A gente fica acordado. É diferente. E, quando ele vier, você liga pra mim. Você *liga*. — Bateu com o dedo na mesa. — Eu perdi anos porque não peguei um telefone. Era de flip.
 
@@ -11554,7 +11554,7 @@ Fez-se um silêncio comprido.
 
 O Visão tinha a mão na testa.
 
-**Visão:**
+**Visão (Vingadores):**
 
 — Ela está cantando — disse. — Desculpem. Isso nunca acontece. Só quando... — Virou-se para o Slayer. — Quando o senhor está triste.
 
@@ -11572,7 +11572,7 @@ O Slayer olhava a mão. Havia muito tempo, antes dos muros, antes do nome, algu�
 
 O Thor se aproximou. Pôs a mão no ombro dele, como na noite do terraço.
 
-**Thor daqui:**
+**Thor (Vingadores):**
 
 — Eu vou procurar — disse. — Há arquivos em Asgard que ninguém abre desde o meu avô. Vou achar quem empurra a montanha. E, se achar no caminho alguma coisa tua, trago.
 
@@ -11580,7 +11580,7 @@ O Thor se aproximou. Pôs a mão no ombro dele, como na noite do terraço.
 
 — E se for ruim?
 
-**Thor daqui:**
+**Thor (Vingadores):**
 
 — Trago assim mesmo — disse o Thor. — E bebemos.
 
@@ -11608,7 +11608,7 @@ Lá pela meia-noite, o martelo estava de novo em cima da mesa. Segurava os guard
 
 — Ninguém mais quer tentar? — perguntou o Dante.
 
-**Capitão América:**
+**Capitão América (Vingadores):**
 
 — Eu não preciso — disse o Capitão. Estava com o neném do Gavião no colo, muito duro, como quem segura um vaso.
 
@@ -11626,11 +11626,11 @@ A Wanda dançou com o Pietro, bem devagarinho. Depois o Pietro disse que estava 
 
 O Visão estava junto da amoreira, com um suéter novo. Tinha uma flor na mão. Não sabia desde quando.
 
-**Visão:**
+**Visão (Vingadores):**
 
 — Eu li que é preciso contar — disse, quando ela chegou. — Um, dois, três.
 
-**Wanda:**
+**Wanda (Vingadores):**
 
 — Não precisa contar — disse a Wanda.
 
@@ -11674,7 +11674,7 @@ Na manhã seguinte o Thor fez a mala.
 
 Era um saco. Dentro havia três camisas, um queijo que a dona Zorka lhe dera, a figurinha rara que tinha ganhado do Kaminari e um saquinho de sal.
 
-**Thor daqui:**
+**Thor (Vingadores):**
 
 — Um homem não precisa de mais — disse ele, sentado em cima para fechar.
 
@@ -11684,7 +11684,7 @@ O Atreus tinha vindo com o pai. Ajudava. Tinha se sentado também.
 
 — Você volta?
 
-**Thor daqui:**
+**Thor (Vingadores):**
 
 — Volto. — O Thor o olhou. — No mundo de teu pai, houve um que tinha o meu nome.
 
@@ -11694,7 +11694,7 @@ O menino ficou quieto. Todos sabiam daquilo e ninguém dizia.
 
 — Ele não era só ruim — disse o Atreus. — No fim, ele largou o martelo.
 
-**Thor daqui:**
+**Thor (Vingadores):**
 
 — Então ele fez a parte mais difícil — disse o Thor.
 
@@ -11704,7 +11704,7 @@ A Yaoyorozu e o Tokoyami tinham pedido uma última lição.
 
 O Thor lhes ensinava a escrever o nome em runas, num pedaço de tábua, com um prego. Era um péssimo professor. Contava uma história a cada letra.
 
-**Thor daqui:**
+**Thor (Vingadores):**
 
 — Esta é *thurs*, o gigante. Um dia, eu e meu irmão, disfarçados de noivas...
 
@@ -11712,7 +11712,7 @@ O Thor lhes ensinava a escrever o nome em runas, num pedaço de tábua, com um p
 
 — Senhor Thor — disse a Yaoyorozu, com o caderno pronto. — Isto está nos livros. Vocês realmente foram *de noivas*?
 
-**Thor daqui:**
+**Thor (Vingadores):**
 
 — O Loki escolheu os vestidos — disse o Thor, com dignidade. — Ele tinha bom gosto.
 
@@ -11722,11 +11722,11 @@ Calou-se. Riscava a tábua com o prego. Tinha perdido aquele irmão fazia dois a
 
 — O senhor sente falta dele — disse o Tokoyami.
 
-**Thor daqui:**
+**Thor (Vingadores):**
 
 — Ele era insuportável. — O prego parou. — Todo dia.
 
-O nosso Tony, que passava com uma mala, ouviu aquilo. Diminuiu o passo. Abriu a boca, fechou-a e seguiu em frente. Sabia uma coisa. Era boa. Também não podia contar.
+O Tony da Baluarte, que passava com uma mala, ouviu aquilo. Diminuiu o passo. Abriu a boca, fechou-a e seguiu em frente. Sabia uma coisa. Era boa. Também não podia contar.
 
 ### Sal
 
@@ -11734,7 +11734,7 @@ O Kratos esperava lá fora. Olhava o rio.
 
 Não eram de falar, os dois, um com o outro. Um falava de mais, o outro de menos. Tinham descoberto que assim dava certo.
 
-**Thor daqui:**
+**Thor (Vingadores):**
 
 — Quando vim contigo àquela água, eu tinha medo — disse o Thor. — Tu ficaste na beira. Não me puxaste. Eu nunca te perguntei por quê.
 
@@ -11750,7 +11750,7 @@ Tirou do cinto um pedaço de couro trançado. Era só um pedaço de corda velha,
 
 O Thor a segurou nas duas mãos. Em Asgard havia salões de ouro cheios de presentes de reis. Pensou onde a poria. Enrolou-a no cabo do martelo.
 
-**Thor daqui:**
+**Thor (Vingadores):**
 
 — Meu pai me deu este martelo — disse. — Disse que era para um rei. Ninguém nunca me deu nada para descer num poço.
 
@@ -11794,23 +11794,23 @@ Foram todos até o gramado.
 
 O Thor já estava no meio, com o saco no ombro. O Capitão e os dois Tonys tinham andado com ele até ali. Falavam de bobagens. Os homens, quando não querem que alguém vá embora, falam de estrada.
 
-**Outro Tony:**
+**Tony Stark (Vingadores):**
 
-— Você vai marcar a minha grama — disse o Tony daqui.
+— Você vai marcar a minha grama — disse o Tony dos Vingadores.
 
-**Thor daqui:**
+**Thor (Vingadores):**
 
 — Vou.
 
-**Outro Tony:**
+**Tony Stark (Vingadores):**
 
 — O Dragan acabou de plantar.
 
-**Thor daqui:**
+**Thor (Vingadores):**
 
 — Diz a ele que foi o filho de Odin.
 
-**Capitão América:**
+**Capitão América (Vingadores):**
 
 — Ele vai dizer que ficou torto — disse o Capitão.
 
@@ -11820,7 +11820,7 @@ O Thor abraçou os três ao mesmo tempo. Estalaram algumas costelas. Depois pass
 
 Ao Bakugo disse que dez anos passavam depressa. O Bakugo disse que oito. À Uraraka beijou a mão. Ao Kaminari deu um raio, um pequenininho, dentro de uma garrafa.
 
-**Thor daqui:**
+**Thor (Vingadores):**
 
 — Não abras — avisou.
 
@@ -11828,13 +11828,13 @@ Ao Bakugo disse que dez anos passavam depressa. O Bakugo disse que oito. À Urar
 
 — O que acontece se abrir?
 
-**Thor daqui:**
+**Thor (Vingadores):**
 
 — Não sei. Ninguém nunca obedeceu.
 
 Diante do Visão parou mais tempo. Tocou-lhe com um dedo, com muito respeito, a pedra da testa.
 
-**Thor daqui:**
+**Thor (Vingadores):**
 
 — Cuida disso — disse. — E cuida *de ti*, que é outra coisa.
 
@@ -11846,7 +11846,7 @@ Eram do mesmo tamanho. O homem de verde tinha nas mãos um pano dobrado. Era o p
 
 — Pra viagem — disse.
 
-**Thor daqui:**
+**Thor (Vingadores):**
 
 — Tu o tiraste de debaixo dele — disse o Thor em voz baixa, para que só ele ouvisse. — Do martelo. Eu vi. Ninguém mais viu. Tu o levantaste um dedo e o puseste no lugar.
 
@@ -11874,13 +11874,13 @@ O martelo não se mexeu. O menino franziu a testa. Deu-lhe um tapinha.
 
 O Thor o observou, enquanto ele corria com a pipa. Depois se inclinou para o martelo, como quem fala no ouvido de um cavalo.
 
-**Thor daqui:**
+**Thor (Vingadores):**
 
 — Ouviste? — disse. — Ele tem razão. Eu também.
 
 ### Luz
 
-**Thor daqui:**
+**Thor (Vingadores):**
 
 — *Heimdall!* — gritou.
 
@@ -11908,15 +11908,15 @@ A VEGA pediu um lugar para guardar uma coisa.
 
 A Yaoyorozu fez uma. Tinha puxador de latão. Puseram-na na sala comum, embaixo da prateleira das xícaras.
 
-O que havia para pôr nela era pouco. O nosso Tony trouxe um papelzinho queimado na ponta: *não esquecer: óleo*. O Tony daqui trouxe uma toalhinha dobrada. O Visão trouxe uma folha de árvore. A Wanda demorou. Veio à noite, quando não havia ninguém, e pousou lá dentro um caroço de metal, do tamanho de um punho, que já não brilhava.
+O que havia para pôr nela era pouco. O Tony da Baluarte trouxe um papelzinho queimado na ponta: *não esquecer: óleo*. O Tony dos Vingadores trouxe uma toalhinha dobrada. O Visão trouxe uma folha de árvore. A Wanda demorou. Veio à noite, quando não havia ninguém, e pousou lá dentro um caroço de metal, do tamanho de um punho, que já não brilhava.
 
 ### O que se escreveu
 
 Era preciso pôr alguma coisa na etiqueta.
 
-**Outro Tony:**
+**Tony Stark (Vingadores):**
 
-— *Perigo* — sugeriu o Tony daqui.
+— *Perigo* — sugeriu o Tony dos Vingadores.
 
 **Maria Hill:**
 
@@ -11996,19 +11996,19 @@ E continuou a andar.
 
 ### Chaves
 
-O Tony daqui tinha um carro novo e nenhuma pressa.
+O Tony dos Vingadores tinha um carro novo e nenhuma pressa.
 
 O Capitão andava com ele ao lado do hangar. Fazia uma daquelas manhãs claras, com cheiro de terra. No telhado, alguém tinha posto o terceiro flamingo.
 
-**Outro Tony:**
+**Tony Stark (Vingadores):**
 
 — Tem dinheiro na conta — disse o Tony. — O encanador vem às segundas. Se o Dum-E chorar, é óleo. — Chutou uma pedrinha. — Eu devia ficar.
 
-**Capitão América:**
+**Capitão América (Vingadores):**
 
 — Você quer ficar?
 
-**Outro Tony:**
+**Tony Stark (Vingadores):**
 
 — Não — disse o Tony, e pareceu espantado de ouvir. — Eu quero assentar tijolo e ser acordado às sete por um pássaro irritante. Isso é horrível? Eu quebrei o mundo e estou indo morar num lago.
 
@@ -12018,97 +12018,97 @@ Tinha uma última coisa para deixar.
 
 Era um crachá, de plástico. Trazia a foto dele aos trinta anos, com uma barba ridícula. Abria todas as portas da base, da torre e de outros onze prédios.
 
-**Outro Tony:**
+**Tony Stark (Vingadores):**
 
 — Guarda você — disse, e o estendeu.
 
-**Capitão América:**
+**Capitão América (Vingadores):**
 
 — E se você quiser entrar?
 
-**Outro Tony:**
+**Tony Stark (Vingadores):**
 
 — Eu bato.
 
 O Capitão virou o crachá nos dedos. Lembrava-se do homem que tinha conhecido três anos antes, num navio que voava. Aquele homem jamais tinha batido numa porta.
 
-**Capitão América:**
+**Capitão América (Vingadores):**
 
 — Eu abro — disse.
 
-O Tony daqui fungou, olhou o céu e fez um comentário sobre o pólen.
+O Tony dos Vingadores fungou, olhou o céu e fez um comentário sobre o pólen.
 
 ### Mesa
 
 Tinham-lhe contado tudo sobre o toque. Ele tinha ouvido até o fim. Não descera correndo para a oficina. Telefonara para a Pepper, às três da manhã, e tinham conversado até clarear.
 
-**Outro Tony:**
+**Tony Stark (Vingadores):**
 
 — Se for ele — disse —, eu quero ir junto. Pra conversar. Primeiro pra conversar.
 
-**Capitão América:**
+**Capitão América (Vingadores):**
 
 — Está combinado.
 
-**Outro Tony:**
+**Tony Stark (Vingadores):**
 
 — E vai chegar uma hora em que vão pedir contas, Steve. A sério. Aquele cara do broche não vai cansar. — O Tony parou. Olhava-o de frente. — Eu acho que ele tem um pouco de razão. Você não acha.
 
 O Capitão demorou a responder.
 
-**Capitão América:**
+**Capitão América (Vingadores):**
 
 — Eu acho que alguém tem que poder dizer não pra gente — disse. — Eu só não sei se confio em quem vai querer o emprego.
 
-**Outro Tony:**
+**Tony Stark (Vingadores):**
 
 — É. A gente vai brigar por causa disso.
 
-**Capitão América:**
+**Capitão América (Vingadores):**
 
 — Vai.
 
-**Outro Tony:**
+**Tony Stark (Vingadores):**
 
 — Na mesa? — perguntou o Tony.
 
-**Capitão América:**
+**Capitão América (Vingadores):**
 
 — Na mesa — disse o Capitão.
 
 Apertaram-se as mãos. O Capitão segurou a dele um segundo a mais. Tinha uma pasta no armário, no andar de cima. Tinha a boca aberta para falar.
 
-**Outro Tony:**
+**Tony Stark (Vingadores):**
 
 — Que foi?
 
-**Capitão América:**
+**Capitão América (Vingadores):**
 
 — Nada — disse ele. — Dirige com cuidado.
 
 ### Um para o outro
 
-O nosso Tony estava encostado no carro. Comia uma ameixa.
+O Tony da Baluarte estava encostado no carro. Comia uma ameixa.
 
 Não eram bons naquilo, nem um nem outro. Ficaram ajeitando o punho da camisa. Faziam-no com o mesmo gesto, ao mesmo tempo, e pararam ao mesmo tempo.
 
-**Tony Stark:**
+**Tony Stark (Baluarte):**
 
-— Se for menina — disse o nosso Tony —, deixa ela ficar acordada até mais tarde.
+— Se for menina — disse o Tony da Baluarte —, deixa ela ficar acordada até mais tarde.
 
 O outro ficou imóvel.
 
-**Outro Tony:**
+**Tony Stark (Vingadores):**
 
 — Você falou que não ia me contar nada.
 
-**Tony Stark:**
+**Tony Stark (Baluarte):**
 
 — Não contei nada — disse ele. Jogou o caroço no mato. — Falei *se*.
 
 O carro partiu devagar pela estrada de terra. Na curva, uma mão saiu da janela. Dos dedos pendia um foguetinho, que brilhava.
 
-O nosso Tony ficou olhando até a poeira baixar. Tirou o telefone do bolso. Pela primeira vez não o guardou depressa.
+O Tony da Baluarte ficou olhando até a poeira baixar. Tirou o telefone do bolso. Pela primeira vez não o guardou depressa.
 
 <!-- fim do capítulo 119 -->
 
@@ -12120,7 +12120,7 @@ O Capitão achou a Natasha diante de uma parede vazia.
 
 Era uma parede boa, sem defeito nenhum. Ela a olhava havia uns dez minutos. O Bolinho, sentado, olhava também.
 
-**Capitão América:**
+**Capitão América (Vingadores):**
 
 — Está esperando que ela diga alguma coisa? — perguntou ele.
 
@@ -12130,7 +12130,7 @@ Era uma parede boa, sem defeito nenhum. Ela a olhava havia uns dez minutos. O Bo
 
 Ele tirou do bolso uma flecha dobrável, meio torta. O Gavião a tinha deixado na gaveta dos talheres, com um bilhete.
 
-**Capitão América:**
+**Capitão América (Vingadores):**
 
 — Essa é pra isso — disse.
 
@@ -12170,7 +12170,7 @@ Olhou a Wanda, que tinha farinha no nariz. Olhou o Slayer, no fundo, encostado n
 
 Não era uma batalha. Era uma terça-feira.
 
-**Capitão América:**
+**Capitão América (Vingadores):**
 
 — Bom — disse ele. — Quem é que já tomou café?
 
