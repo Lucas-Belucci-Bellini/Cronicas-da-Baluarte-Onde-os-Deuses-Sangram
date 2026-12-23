@@ -10486,7 +10486,7 @@ A luz estava fraca. Batia. *Tum. Tum.*
 
 O peito tinha uma rachadura, de um lado ao outro. Tinha marcas de garras. Tinha queimaduras de uma cor que nenhum dos presentes conhecia, e que doía de olhar.
 
-**Tony Stark:**
+**Tony Stark (Baluarte):**
 
 — Ninguém respira — disse Tony.
 
@@ -10496,7 +10496,7 @@ Chegou perto. Andava como se o chão pudesse quebrar.
 
 O Slayer foi junto. Não disse nada. Pôs-se meio passo à frente dele, do lado esquerdo, com a mão aberta. Tony não reclamou.
 
-**Tony Stark:**
+**Tony Stark (Baluarte):**
 
 — VEGA. Me fala.
 
@@ -10504,19 +10504,19 @@ O Slayer foi junto. Não disse nada. Pôs-se meio passo à frente dele, do lado 
 
 — *Não há ninguém dentro* — disse a voz da cidade. Falava baixo. — *Nenhum sinal vital. Está vazia. O reator tem quatro por cento. O material não consta em nenhum dos meus arquivos. Também não consta nos do senhor.*
 
-**Tony Stark:**
+**Tony Stark (Baluarte):**
 
 — Claro que não consta. — Tony tinha a mão estendida, sem encostar. Passava os olhos pelas juntas, pelos parafusos, pelo jeito como o pulso encaixava. — Não fui eu que fiz.
 
 Baixou a mão. A voz tinha ficado rouca.
 
-**Tony Stark:**
+**Tony Stark (Baluarte):**
 
 — Mas é a minha letra.
 
 Na parte de dentro do antebraço, onde ele sempre punha, porque era vaidoso e porque era o último lugar em que alguém ia procurar, havia uma gravação pequenina. O Midoriya, que estava longe, atrás de quatro pessoas, viu-o ler. Viu os lábios se moverem.
 
-**Tony Stark:**
+**Tony Stark (Baluarte):**
 
 — Mark 72 — disse Tony.
 
@@ -10534,19 +10534,19 @@ Fez-se um chiado. Depois se ouviu uma voz. Era baixa, cortada por estática. Vin
 
 Todos conheciam aquela voz. Estava ali do lado, segurando um pote de sopa.
 
-**Outro Tony:**
+**Tony Stark (Vingadores):**
 
 — *Oi, Tony* — disse ela. — *Eu sei que você está longe de casa.*
 
 O pote caiu.
 
-**Outro Tony:**
+**Tony Stark (Vingadores):**
 
 — *Eu também estava. Escuta, eu tenho...*
 
 Tony levantou a mão num gesto seco. A armadura se calou. Só o reator continuava. *Tum. Tum.*
 
-**Tony Stark:**
+**Tony Stark (Baluarte):**
 
 — Aqui não — disse Tony. Não olhava pra ninguém. — É pra mim. Eu ouço primeiro. — E então, com um esforço que lhe repuxou a cara inteira: — Slayer. Vem comigo.
 
