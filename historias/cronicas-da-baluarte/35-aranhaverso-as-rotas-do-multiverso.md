@@ -4519,3 +4519,2703 @@ O homem dobrou o papel e o guardou.
 E a reunião acabou, porque ele já tinha saído para buscar as botas.
 
 <!-- fim do capítulo 35 -->
+
+## Capítulo 36 — Sete da noite
+
+### Quem vai
+
+A lista tinha onze nomes, e o Aizawa a leu no elevador.
+
+**Aizawa:**
+
+— Uraraka, Sero, Shoji, Iida, Todoroki, Asui, Tokoyami, Jiro, Yaoyorozu, Midoriya e Bakugo — disse. — Andares um a doze. Ninguém passa do doze. Do doze pra cima são eles.
+
+Apontou o polegar para trás. Atrás dele vinham o Slayer, o Dante, o Leon, o Chris e o Homem-Aranha, que não tinha dito uma palavra desde o almoço.
+
+**Kaminari:**
+
+— E a gente? — perguntou o Kaminari, no corredor, com os outros oito.
+
+**Aizawa:**
+
+— Vocês ficam na porta da nave com cobertor e água. Um incêndio tem dois lados. O de fora é o que ninguém filma.
+
+O Midoriya segurava uma folha dobrada. Tinha desenhado dezenove andares. Tinha marcado cada janela. Embaixo, numa letra minúscula, estava escrito *capitão Yuri Watanabe*, e o nome estava dentro de um círculo.
+
+**Aizawa:**
+
+— Midoriya — disse o professor. — Você não vai lá pra salvar o capitão. Você vai lá pra tirar gente do prédio. Quem tiver no prédio, você tira.
+
+**Midoriya:**
+
+— E se o capitão estiver no prédio?
+
+A porta do elevador se abriu.
+
+**Aizawa:**
+
+— Aí ele é gente — disse Aizawa.
+
+### Dezenove andares
+
+Era uma cidade grande, com neve. Naquele mundo era véspera de alguma festa. O Hotel Imperial tinha luzes em todas as sacadas. O sexto andar já estava laranja.
+
+Não havia sirenes ainda.
+
+**Iida:**
+
+— Turma! — disse Iida, muito baixo para o que ele costumava ser. — Como na mata.
+
+Pararam. Era a calçada de uma avenida, com um prédio pegando fogo diante deles, e onze adolescentes pararam, fecharam a boca e escutaram.
+
+**Jiro:**
+
+— Crianças no quarto andar — disse a Jiro, de joelhos, com os fones no concreto. — Duas. Embaixo de uma cama. Um homem batendo num cano, no nove. Alguém no elevador.
+
+**Shoji:**
+
+— Quarenta e três no salão do segundo — disse o Shoji, com seis orelhas abertas. — Estão indo pra porta errada.
+
+**Midoriya:**
+
+— Iida, salão. Todoroki, escada do fundo, ela é estreita, só esfria a parede, não faz gelo no degrau. Uraraka no vão. Sero...
+
+**Sero:**
+
+— Janela — disse o Sero. Já estava no ar.
+
+Foram.
+
+### O que o Bakugo fez
+
+O elevador estava preso entre o sétimo e o oitavo.
+
+O Bakugo tinha achado a porta e metido os dedos na fresta. Lá dentro uma mulher chorava. Dava para abrir com uma explosão. Era o que ele sabia fazer melhor no mundo.
+
+Tinha a mão aberta. Estava quente. O poço era um tubo de gás, com fumaça preta subindo.
+
+Fechou a mão.
+
+**Bakugo:**
+
+— MEIO A MEIO! — berrou para baixo. — NÃO. *Kirishi*... Droga, ele tá na porta. — Cuspiu fuligem. — OI, MOÇA! VOCÊ TÁ SOZINHA AÍ?
+
+**Mulher do elevador:**
+
+— Tem o meu avô! Ele não consegue ficar de pé!
+
+**Bakugo:**
+
+— ENTÃO SENTA ELE! — gritou. Encostou a testa no metal, que ardia. Depois disse, muito mais baixo, entre os dentes, como quem confessa um crime: — Eu tô aqui, tá? Eu não vou embora. Eu vou abrir isto com a mão.
+
+Levou quatro minutos. Quando a porta cedeu, ele tinha duas unhas a menos. O avô era pesado. Levou-o nas costas por sete andares, e o velho, que não enxergava nada, perguntou-lhe se era bombeiro.
+
+**Bakugo:**
+
+— ...Sou — disse o Bakugo.
+
+### Dezoito
+
+Lá em cima, um homem de uniforme subia sozinho.
+
+O capitão Yuri Watanabe tinha cinquenta e um anos e joelhos ruins. Tinha mandado a equipe descer. Havia uma criança no dezoito. O rádio dizia para ele voltar. Ele respondeu alguma coisa educada e o desligou.
+
+Achou-a no banheiro, dentro da banheira, como tinham ensinado na escola. Pegou-a. Fez uma piada. Virou-se para a porta.
+
+O teto gemeu.
+
+Todos os capitães conhecem aquele som. Ele teve tempo de fazer uma coisa só. Pôs a menina embaixo de si, dobrou-se por cima dela, de joelhos, com as mãos no chão, e pensou no gato, em quem ia dar comida ao gato.
+
+O andar de cima caiu.
+
+Esperou.
+
+Continuou esperando. Abriu um olho.
+
+Havia duas botas verdes diante do nariz dele. Subindo das botas havia um homem do tamanho de uma porta, com os braços para cima. Em cima dos braços estava o décimo nono andar.
+
+**Slayer:**
+
+— Boa noite — disse o homem.
+
+<!-- fim do capítulo 36 -->
+
+## Capítulo 37 — O telhado
+
+### Os dois que olhavam
+
+Do outro lado da avenida, no telhado de um banco, havia duas pessoas sentadas.
+
+Tinham chegado às seis e meia. Uma tinha trazido uma garrafa térmica. A outra não tinha tirado o chapéu, apesar do vento.
+
+**Dona Maria-Aranha:**
+
+— Eu não gosto de hotel — disse a senhora das teias. Tricotava sem olhar. Os pontos estavam todos tortos. — Os de hotel são compridos.
+
+**Aranha Noir:**
+
+— São vinte e dois minutos — disse o de sobretudo. — Depois a gente vai embora.
+
+Tinha dito aquilo muitas vezes, em muitos telhados. Era o que lhe tinham dito na primeira.
+
+Olharam. O fogo subia. Às sete e nove deviam desabar os andares do alto. Às sete e onze, no máximo, a coisa estava feita. No prédio havia uma Aranha, a daquele mundo, uma moça de uniforme amarelo que lutava com um homem em chamas no telhado do hotel. Ia chegar tarde. Sempre chegavam.
+
+**Dona Maria-Aranha:**
+
+— Quem são aqueles? — perguntou a velha.
+
+As agulhas pararam.
+
+### Vinte e dois minutos
+
+Uma cama saiu flutuando pela janela do quarto andar.
+
+Desceu com calma. Nela iam duas crianças de pijama e uma menina de bochechas redondas, muito verde, que dizia *tá tudo bem, tá tudo bem, eu só vou vomitar depois*. Da janela ao lado saiu uma fita branca, comprida, esticada até um poste. Hóspedes escorregavam por ela, um por um. Um rapaz de cabelo de duas cores estava parado na porta dos fundos, com a mão na parede, e a parede, em volta da mão, já não queimava.
+
+Uma sombra enorme, com bico, tinha um carrinho de bebê em cada braço.
+
+**Dark Shadow:**
+
+— *EU SOU MUITO DELICADO* — dizia.
+
+O Aranha Noir tinha se levantado. O chapéu voou. Não foi atrás dele.
+
+**Aranha Noir:**
+
+— São crianças — disse.
+
+**Dona Maria-Aranha:**
+
+— São. — A velha tinha a mão na boca. — Eles estão *contando*. Olha. Aquele moço comprido está contando quem sai.
+
+O relógio dele piscou. *INTERFERÊNCIA. CONTER.* O dela piscou também. A ordem era clara. Havia uma porta laranja para abrir e um botão para chamar quinhentos.
+
+**Dona Maria-Aranha:**
+
+— O senhor vai apertar? — perguntou ela.
+
+O homem em preto e branco olhou o prédio. Tinha perdido um tio, uma mulher e uma cidade. Durante anos se sentara em telhados e tomara café morno enquanto acontecia, porque alguém tinha dito que segurava o mundo. E era verdade que tinha sido um consolo.
+
+**Aranha Noir:**
+
+— Meu dedo está dormente — disse. — Deve ser o frio.
+
+Às sete e nove, os andares do alto desabaram.
+
+Às sete e onze, um homem gigantesco saiu pela porta da frente. Estava coberto de reboco. Num braço trazia uma menina, que lhe mexia no elmo. No outro trazia um capitão, que protestava dizendo que sabia andar.
+
+### Cinto de segurança
+
+Na nave, ninguém respirava.
+
+O Shockwave tinha as duas mãos nos controles. Na tela havia uma gota, aquela, com neve dentro. A equipe toda estava atrás dele. A Tessia segurava a manga do Arthur.
+
+**VEGA:**
+
+— *Dezenove horas e doze* — disse a VEGA. — *Dezenove e treze.*
+
+A superfície da gota tremeu.
+
+Foi quase nada. Um arrepio, como o vento passando numa poça. O Shockwave se curvou para a frente. O olho dele ficou branco. Tinha os dedos a um milímetro da alavanca.
+
+**Steve Rogers:**
+
+— É isso? — perguntou o Steve. — É o sinal?
+
+**Shockwave:**
+
+— Silêncio, por favor.
+
+O arrepio correu a gota de um lado a outro. Chegou à borda. Sumiu.
+
+Esperaram um minuto, dez, uma hora. A neve continuava caindo lá dentro.
+
+**Tony Stark:**
+
+— Você consertou? — perguntou Tony.
+
+**Shockwave:**
+
+— Não. — O cientista soltou a alavanca com esforço, dedo por dedo. — Eu não fiz nada.
+
+### Uma pergunta na neve
+
+Às nove, a rua estava cheia de cobertores. A outra metade da turma tinha descido com sopa. O Mineta, que não era conhecido por isso, estava sentado no meio-fio com um velho cego e lhe descrevia a neve.
+
+O capitão Yuri fumava, sentado num hidrante, com a mão enfaixada.
+
+O Slayer estava do lado dele. Ouviu passos leves e se virou.
+
+A velha tinha descido do telhado. Tinha vindo de máscara, com a sacola de tricô. O de sobretudo vinha dois passos atrás. O Homem-Aranha da Baluarte, que ajudava a recolher uma maca, levantou o rosto, e os três sentiram ao mesmo tempo aquela coisa na nuca.
+
+Ninguém abriu nenhuma porta laranja.
+
+**Dona Maria-Aranha:**
+
+— Quem mandou vocês? — perguntou ela.
+
+O homem pensou.
+
+**Slayer:**
+
+— Tava no sábado — disse. E mostrou o papelzinho.
+
+Ela o leu. *Yuri. Sabado.* Faltava um acento. Dobrou-o com muito cuidado, devolveu-o, abriu a sacola, tirou um cachecol inacabado, todo torto, e o pôs no pescoço do capitão, que não entendeu.
+
+Depois ficou olhando o hotel. O fogo já tinha se apagado. Atrás do prédio, a noite estava inteira, com todas as estrelas.
+
+**Dona Maria-Aranha:**
+
+— Quantos foram, os meus? — perguntou, para ninguém. — Meu Deus. Quantos telhados.
+
+<!-- fim do capítulo 37 -->
+
+## Capítulo 38 — O arquivo
+
+### Café morno
+
+Conversaram dentro de um ônibus parado, porque nevava.
+
+De um lado se sentaram a velha e o de sobretudo. Do outro, o Price, o Aizawa e o Peter da Baluarte. O Slayer ficou em pé no corredor, com a cabeça encostada no teto. A garrafa térmica passou de mão em mão.
+
+**Price:**
+
+— A gente não veio brigar com vocês — disse Price. — A gente precisa de um endereço.
+
+Contou a história. Falou da armadura, do reator que se apagava, do homem que pedia ajuda numa gravação. A velha ouviu tudo com as mãos no colo.
+
+**Dona Maria-Aranha:**
+
+— E vocês não sabem onde ele mora — disse.
+
+**Price:**
+
+— Não.
+
+**Dona Maria-Aranha:**
+
+— E acharam que nós sabíamos.
+
+**Homem-Aranha:**
+
+— Todo mundo tem um — disse o Peter. — Não tem? Um de nós.
+
+Os dois se olharam. O de sobretudo tirou do bolso um fósforo e ficou girando-o entre os dedos.
+
+**Aranha Noir:**
+
+— Existe um arquivo — disse. — Tem uma torre, e embaixo da torre tem um porão, e o porão é maior do que a torre. Está tudo lá. Cada um de nós. Os que são, os que foram, os que ainda vão ser. O nome, a rua, a escola. Os que nunca vestiram a máscara. Até os que ainda não foram picados.
+
+**Aizawa:**
+
+— E o dia de cada enterro — disse Aizawa.
+
+**Aranha Noir:**
+
+— Também.
+
+O fósforo se partiu.
+
+### O que não se pede
+
+**Homem-Aranha:**
+
+— Vocês podem levar a gente lá? — perguntou Peter.
+
+**Dona Maria-Aranha:**
+
+— Não, meu filho. — Ela segurou a mão dele. Fazia aquilo com naturalidade, como se o conhecesse. De certa forma, conhecia. — Eu devo muito àquele homem. Ele se sentou na minha cama quando eu não queria levantar. Eu não vou abrir a porta dele por trás.
+
+**Price:**
+
+— É justo — disse Price.
+
+**Dona Maria-Aranha:**
+
+— Mas eu vou voltar pra casa agora — disse ela. — Com o meu relógio. E ele faz *tim*.
+
+Não olhou para ninguém ao dizer aquilo. Guardava as agulhas.
+
+No fundo do ônibus, a Jiro, que servia sopa, parou com a concha no ar.
+
+**Dona Maria-Aranha:**
+
+— Eu sou velha — continuou a velha. — Eu demoro pra atravessar uma porta. Às vezes eu paro no meio. — Levantou-se, apoiada no braço do outro. — E vou fazer um relatório, que é o meu dever. Vou escrever tudo o que eu vi. Tudo.
+
+**Aranha Noir:**
+
+— Vamos ter problemas — disse o de sobretudo.
+
+**Dona Maria-Aranha:**
+
+— Vamos.
+
+O homem apanhou do chão o chapéu, que alguém tinha achado na neve. Um gelinho fino se formara na aba. Olhou o Slayer, de baixo para cima.
+
+**Aranha Noir:**
+
+— O senhor não teve medo? — perguntou. — De o mundo acabar?
+
+**Slayer:**
+
+— Tive.
+
+**Aranha Noir:**
+
+— E foi assim mesmo.
+
+**Slayer:**
+
+— Ele tava lá — disse o Slayer. — O mundo, eu não vi se ia acabar. Ele, eu vi.
+
+### Tim
+
+A porta laranja se abriu no beco.
+
+A velha entrou com um pé. Lembrou-se de alguma coisa. Procurou na sacola. Falou para o de sobretudo que não sabia onde tinha deixado a agulha grossa. Ele se ofereceu para segurar a porta. Passaram-se dez segundos, vinte. Um vento morno saía de lá, com cheiro de cidade.
+
+A Jiro estava ajoelhada na neve, a vinte metros, com um fone na calçada. Muito longe, dentro da Infinity, a Yaoyorozu tinha a orelha no vidro.
+
+*Tim.*
+
+*Tim.*
+
+*Tim.*
+
+**Jiro:**
+
+— Peguei — disse a Jiro, com os olhos cheios d'água.
+
+**Yaoyorozu:**
+
+— *Eu também!* — gritou o rádio.
+
+**Dona Maria-Aranha:**
+
+— Ah, achei — disse a velha. — Estava no meu cabelo.
+
+E a porta se fechou.
+
+Na parede do laboratório, duas linhas correram uma em direção à outra. Dessa vez se cruzaram.
+
+<!-- fim do capítulo 38 -->
+
+## Capítulo 39 — Véspera
+
+### Uma cidade no alto
+
+**VEGA:**
+
+— *Chama-se Nueva York* — disse a VEGA. — *É um mundo só. Eu tenho um mundo só.*
+
+Estava orgulhosa. Acendeu todas as luzes da ponte, uma a uma, até ficar parecendo um navio de festa.
+
+Na tela via-se uma gota como as outras. Em volta dela, ligados por fios tão finos que só apareciam quando se olhava de lado, estavam milhares de pontos.
+
+O Tony tinha a testa encostada na mesa. Parecia rezar. Estava calculando.
+
+**Tony Stark:**
+
+— Dois vírgula zero — disse. — Se ele cai um décimo por dia, dá tempo. Se continuar caindo do jeito que cai. Se for um relógio. Se eu não for um idiota.
+
+**Slayer:**
+
+— Dá tempo — disse o Slayer.
+
+**Tony Stark:**
+
+— Você calculou?
+
+**Slayer:**
+
+— Não.
+
+Por algum motivo, aquilo o acalmou.
+
+### Como se bate numa porta
+
+Discutiram como entrar.
+
+O Vergil era a favor de entrar. O Kratos também. O Chief achava que se devia avisar. O Wade tinha feito uma faixa com os dizeres *VIEMOS PELO WI-FI*.
+
+**Arthur:**
+
+— São quinhentas pessoas que passaram pela pior noite da vida delas — disse Arthur. — E moram com um homem que lhes disse que valeu a pena. Se nós entrarmos lá quebrando paredes, provamos que ele tem razão.
+
+**Vergil:**
+
+— E se eles atacarem primeiro? — perguntou Vergil.
+
+Todos olharam para o Slayer, que estava enxugando pratos.
+
+**Slayer:**
+
+— Eles são o Peter — disse.
+
+Não explicou. Não era preciso. Na outra ponta da cozinha, pendurado na luminária, o Peter tinha parado de mastigar.
+
+**Price:**
+
+— Regras — disse Price, e abriu o caderninho. — Lâmina embainhada. Munição, nenhuma. Ninguém machuca ninguém. Se te derem um soco, você leva. Se for uma criança que der, você elogia.
+
+**Dante:**
+
+— Isso vai doer — disse Dante.
+
+**Price:**
+
+— Vai. — Virou a página. — A gente aguenta, Dante. Pra alguma coisa tem que servir.
+
+**Tony Stark:**
+
+— E a gente pede primeiro — disse Tony. — Eu peço. O pedido foi pra mim.
+
+### Vinte sacos de dormir
+
+Naquela noite a turma não quis dormir nos quartos.
+
+Arrastaram os colchonetes para o salão da proa. Deitaram-se em fila, diante do vidro, e ficaram olhando os mundos passarem. O All Might veio dizer que era tarde e se deitou também.
+
+**Kirishima:**
+
+— Eles têm a nossa idade — disse o Kirishima. — Um monte deles. A gente vai chegar lá, e eles vão achar que a gente é vilão.
+
+**Todoroki:**
+
+— Eu achei isso do Dante no primeiro dia — disse Todoroki.
+
+**Kaminari:**
+
+— Todo mundo achou isso do Dante.
+
+Riram baixinho. O riso foi se apagando.
+
+**Aoyama:**
+
+— Vocês acham... — disse uma voz no canto. O Aoyama estava virado para o teto. As pedrinhas do cinto dele brilhavam. — Esse menino que fugiu. Os amigos sabiam de uma coisa horrível e não contaram pra ele. Vocês acham que ele perdoa?
+
+Ninguém respondeu logo. Era uma pergunta de verdade, e naquela turma as perguntas de verdade eram levadas a sério.
+
+**Uraraka:**
+
+— Eu acho que ele ia querer que contassem — disse a Uraraka. — Mesmo tarde.
+
+**Asui:**
+
+— *Kero*. Eu ia ficar brava — disse a Asui. — Uns três dias. Depois eu ia sentir falta.
+
+O Aoyama não disse mais nada. Passado um tempo, cobriu a cabeça com o cobertor.
+
+Junto da porta, sentado no chão com a xícara no joelho, o Gaz fazia a ronda da noite. Não olhou para aquele lado. Pôs mais uma xícara no chão, cheia, a meio caminho, e esperou que esfriasse.
+
+Ninguém foi buscá-la. De manhã, estava vazia.
+
+<!-- fim do capítulo 39 -->
+
+## Capítulo 40 — Nueva York localizada
+
+### Do lado de fora
+
+A Infinity parou a uma distância educada.
+
+Era assim que o Price tinha pedido. Diante deles, a gota tremia, dourada. Lá dentro era noite, e a cidade subia, subia, com suas ruas empilhadas, como um bolo que alguém não soubera parar de fazer.
+
+**Uraraka:**
+
+— Tem um trem que vai pra *lua* — disse a Uraraka, com as duas mãos no vidro.
+
+O Homem-Aranha estava no parapeito, de cócoras. Já fazia uma hora. Tinha posto a máscara, tirado a máscara e posto de novo.
+
+**Homem-Aranha:**
+
+— Eu sinto eles — disse. — Todos. É como... Sabe quando você chega em casa e a TV tá ligada no quarto? Você não sabe o que tá passando. Mas tem gente.
+
+**Slayer:**
+
+— Quer entrar? — perguntou o Slayer.
+
+**Homem-Aranha:**
+
+— Quero. — Engoliu. — Eu tô com raiva deles. E eu quero que eles gostem de mim. É muito ridículo.
+
+### Notas
+
+O Shockwave ficou trabalhando até tarde. A menina também.
+
+Observavam sem tocar em nada. A cidade tinha um ritmo. Portas que abriam de manhã, portas que fechavam. Contavam-nas.
+
+**Yaoyorozu:**
+
+— São menos — disse a Yaoyorozu a certa altura.
+
+**Shockwave:**
+
+— Menos o quê?
+
+**Yaoyorozu:**
+
+— Portas. No dia da perseguição havia quinhentos e doze sinais. Hoje são quatrocentos e sessenta e um. — Conferiu a folha. — Eles estão indo embora. Um pouquinho por dia.
+
+O cientista baixou a cabeça para ler. Tinha treinado muitos assistentes na vida, em outro planeta, em outra guerra. Tinha-os escolhido pela velocidade de cálculo. Nunca lhe ocorrera escolher alguém que chamasse de *indo embora* uma queda de dez por cento.
+
+**Shockwave:**
+
+— A sua leitura é melhor do que a minha — disse.
+
+Ela corou. Depois ficou séria.
+
+**Yaoyorozu:**
+
+— Senhor Shockwave. O senhor disse que destruiu o seu planeta por lógica. O senhor também tinha uma conta?
+
+**Shockwave:**
+
+— Tinha — disse ele. — Estava certa. Todos os números estavam certos. — A luz vermelha baixou um pouco. — Faltava uma coluna. Eu só percebi quando não havia mais ninguém a quem perguntar qual era.
+
+Lá embaixo, na torre, havia uma janela sempre escura. De vez em quando alguma coisa pequena e laranja passava por ela com o rabo em pé.
+
+**Yaoyorozu:**
+
+— Então nós temos que falar com ele — disse a menina. — Enquanto ainda tem gente.
+
+### Aviso
+
+Decidiram pelo dia seguinte, às dez da manhã.
+
+**Deadpool:**
+
+— Isso — disse Wade. — Ninguém é invadido antes do café.
+
+**Aizawa:**
+
+— Não é invasão — disse Aizawa.
+
+**Deadpool:**
+
+— Professor, a gente tem um *Kratos*.
+
+Aizawa pensou em responder. Lá do fundo do corredor vinha o barulho de vinte pessoas que escovavam os dentes ao mesmo tempo. Ajeitou a faixa no pescoço.
+
+**Aizawa:**
+
+— É uma visita — disse. — Mal-educada.
+
+<!-- fim do capítulo 40 -->
+
+## Capítulo 41 — A inquietação
+
+### O que não acabou
+
+Miguel tinha ido ver.
+
+Não mandou equipe. Foi sozinho, de casaco e gorro, com as garras no bolso, àquele mundo onde nevava. Chegou no domingo, às seis da manhã. Sentou-se num banco, diante do Hotel Imperial, e esperou que o mundo acabasse.
+
+Sabia como era. Primeiro um poste.
+
+Olhou o poste.
+
+Uma varredora limpava a calçada. Um homem vendia castanhas. O capitão Yuri Watanabe passou às oito, com a mão enfaixada, um cachecol horrível e um jornal debaixo do braço. Parou no carrinho. Comprou dois cartuchos. Viu o homem enorme no banco, sozinho, com neve nos ombros.
+
+**Capitão Yuri:**
+
+— O senhor está esperando alguém? — perguntou.
+
+**Miguel O'Hara:**
+
+— Estou — disse Miguel.
+
+**Capitão Yuri:**
+
+— Com este frio. — Pôs-lhe um cartucho de castanhas na mão. — Então fica com esse. Era pro meu gato, mas ele só gosta do papel.
+
+E foi embora, mancando dos dois joelhos.
+
+Miguel o seguiu com os olhos até a esquina. As castanhas queimavam. Tinha o nome daquele homem escrito numa lista havia quatro anos. Tinha posto uma cruz do lado. Já lhe tinha *feito o luto*, com antecedência, numa terça-feira, porque naquela semana tinha muitos.
+
+O poste não piscou.
+
+Ficou até a noite. Ficou até a noite seguinte. Quando se levantou, tinha gelo nas pestanas, e a cidade cantava uma canção de festa.
+
+**Miguel O'Hara:**
+
+— Vai demorar — disse em voz alta. — O meu demorou.
+
+Ninguém tinha perguntado nada.
+
+### Dona do carrinho
+
+Na segunda noite, a varredora se sentou no mesmo banco.
+
+Era uma mulher de gorro vermelho, com uma vassoura mais alta do que ela. Comeu metade de um pão e lhe ofereceu a outra metade, sem olhar para ele, como se dá a um cachorro que ainda não decidiu se confia.
+
+**Varredora:**
+
+— O senhor perdeu alguém no hotel? — perguntou.
+
+**Miguel O'Hara:**
+
+— Não — disse Miguel. — Não se perdeu ninguém no hotel.
+
+**Varredora:**
+
+— Pois é. Duzentas e tantas pessoas. — Ela mastigava. — O meu menino trabalha lá, na cozinha. Eu passei a noite toda aqui na calçada. Aí ele saiu pela porta do fundo, com a parede geladinha, contando que um garoto de cabelo de duas cores segurou a porta pra ele. — Sacudiu as migalhas. — Eu fiquei pensando em quem é que eu agradeço.
+
+Miguel tinha o pão na mão. Na lista dele havia só um nome para aquele prédio. Nunca lhe tinha ocorrido perguntar por um ajudante de cozinha.
+
+**Miguel O'Hara:**
+
+— Eu não sei quem eles são — disse.
+
+**Varredora:**
+
+— Então, se o senhor souber, o senhor agradece por mim — disse a mulher. Levantou-se e foi varrer a neve, que continuava caindo no mesmo mundo.
+
+### Silêncio na torre
+
+Voltou, e a torre estava silenciosa.
+
+Não era o silêncio de quando ele passava. Conhecia aquele: as pessoas baixavam a voz, por respeito. Dessa vez a voz já estava baixa antes. Paravam de falar e olhavam o copo.
+
+Havia cadeiras vazias no refeitório. Contou-as, porque contava tudo. Cinquenta e uma.
+
+**Miguel O'Hara:**
+
+— Onde está o Aranha Noir? — perguntou.
+
+**Lyla:**
+
+— Na sala dele. Diz que o dedo ainda está dormente.
+
+Parou diante da janela. Lá fora era uma noite comum. Os letreiros, o trem, o céu.
+
+Uma coisa roçou a nuca dele. Miguel não tinha o sentido dos outros, não tinha aranha nenhuma no sangue que o avisasse. Aquilo era só o que qualquer pessoa sente quando dorme num quarto e acorda porque alguém está na porta.
+
+**Miguel O'Hara:**
+
+— Lyla. Tem alguém aí fora?
+
+**Lyla:**
+
+— Tem nove milhões de pessoas aí fora.
+
+**Miguel O'Hara:**
+
+— Não. — Encostou a mão no vidro. — *Mais* fora.
+
+<!-- fim do capítulo 41 -->
+
+## Capítulo 42 — O relatório
+
+### Onze páginas
+
+O relatório da Dona Maria-Aranha tinha onze páginas, a lápis.
+
+Ela o leu em voz alta, de pé, no auditório. Era o costume. Quando uma missão dava errado, o responsável lia. Tinha posto os óculos de perto e o broche bom.
+
+**Dona Maria-Aranha:**
+
+— *Às sete e quatro, uma menina de uns quinze anos tirou duas crianças pela janela em cima de uma cama* — leu. — *Às sete e seis, um rapaz loiro, muito malcriado, carregou um senhor cego por sete andares. O senhor perguntou se ele era bombeiro. O rapaz disse que era. Às sete e nove, os andares caíram.*
+
+Virou a página. O papel fazia muito barulho.
+
+**Dona Maria-Aranha:**
+
+— *Às sete e onze, o capitão saiu. Eu e o meu colega vimos tudo e não apertamos o botão. Eu não apertei porque não quis. O colega manda dizer que o dedo dele estava dormente, mas estava ótimo.*
+
+O de sobretudo, na terceira fila, inclinou o chapéu.
+
+**Dona Maria-Aranha:**
+
+— *Ficamos até as nove. O mundo não acabou. Voltei no dia seguinte para conferir. Levei um bolo. Também não tinha acabado. Conclusão* — e aqui a voz dela falhou — *eu fui a dezessete telhados. Dezessete. Eu quero saber se eu precisava ter ido.*
+
+Dobrou as folhas. Tirou os óculos. No auditório ninguém se mexia.
+
+### Quem eram
+
+**Peter Quatro:**
+
+— Quem eram essas pessoas? — perguntou alguém, por fim.
+
+**Dona Maria-Aranha:**
+
+— Não sei dizer. — A velha pensou. — Tinha um rapaz de cabelo verde que chorava e dava ordens ao mesmo tempo. Tinha um professor. Eu sei que era professor porque ele contava todo mundo e fazia cara feia quando a conta dava certo. E tinha um homem grande.
+
+**Miguel O'Hara:**
+
+— Que homem? — perguntou Miguel, do fundo.
+
+Todos se viraram. Ninguém o tinha visto entrar.
+
+**Dona Maria-Aranha:**
+
+— Ele segurou o andar com as mãos — disse ela. — Depois ficou preocupado porque tinha sujado o tapete.
+
+**Miguel O'Hara:**
+
+— Eles abriram um buraco num mundo que não era deles. Eles mudaram o que não podia ser mudado. E a senhora *assistiu*.
+
+**Dona Maria-Aranha:**
+
+— Sim, meu filho — disse a velha. Não havia nela raiva nenhuma. — É o que eu sempre fiz. Dezessete vezes você me elogiou.
+
+### Um lápis
+
+Saíram sem conversar.
+
+Na porta, a menina de catorze anos estava parada com o caderno de escola no peito. Tinha prova na segunda. Tinha estudado muito.
+
+**Menina-Aranha:**
+
+— Professora Lyla — disse. — Se cair a pergunta do capitão, eu respondo o quê?
+
+A figurinha amarela se acendeu diante dela. Demorou a falar. Estava ligada a todas as câmeras da torre, a todos os fios, ao relógio de cada um. Tinha a resposta certa gravada em ouro no próprio código.
+
+**Lyla:**
+
+— Pergunta se ele sabe nadar — disse a Lyla.
+
+A menina anotou.
+
+<!-- fim do capítulo 42 -->
+
+## Capítulo 43 — A pressão
+
+### O envelope
+
+A Jess entrou sem bater. Fechou a porta com o pé, porque tinha as mãos ocupadas.
+
+Pôs na mesa do Miguel um capacete amarelo, muito pequeno. Dentro dele havia um envelope lacrado.
+
+**Jess Drew:**
+
+— Me conta — disse.
+
+**Miguel O'Hara:**
+
+— Você sabe o que tem aí.
+
+**Jess Drew:**
+
+— Eu quero ouvir da sua boca. Diz o nome dela e diz a data. — Estava em pé, com as duas mãos na barriga, e tremia de raiva desde os joelhos. — Você decorou. Você decora todos. Fala, Miguel. Ela tá me chutando *agora*. Fala pra ela.
+
+Ele não olhava o capacete.
+
+**Miguel O'Hara:**
+
+— Eu achei que você ia preferir não saber.
+
+**Jess Drew:**
+
+— Eu prefiro que *não exista*.
+
+**Miguel O'Hara:**
+
+— Não fui eu que escrevi! — A voz bateu nas paredes. — Vocês acham que eu escrevi isso? Eu só *li*! Eu li primeiro! Eu li sozinho, pra que nenhum de vocês tivesse que ler! — Respirava com dificuldade. — Alguém tem que carregar isso, Jess. Eu carrego. É a única coisa que eu ainda sei fazer.
+
+A mulher o olhava. Tinha sido a primeira que ele recrutara. Tinham montado aquelas mesas juntos, com uma chave de fenda só, e tinham pedido pizza.
+
+**Jess Drew:**
+
+— Eu sei que você carrega — disse ela, mais baixo. — Eu sempre soube. Por isso eu fiquei. Eu achava que, se eu ficasse, você ia ter alguém pra te dizer quando largar.
+
+Pegou o envelope. Rasgou-o ao meio. Rasgou de novo, em quatro, em oito. As mãos dela eram fortes. Pôs os pedaços no cinzeiro.
+
+**Jess Drew:**
+
+— Larga — disse.
+
+### Peter
+
+Ela saiu. O Peter B. estava no corredor. Não tinha tido coragem de entrar.
+
+Entrou.
+
+**Peter B. Parker:**
+
+— Eu trouxe um sanduíche — disse.
+
+Miguel riu. Foi um som esquisito, sem uso.
+
+**Miguel O'Hara:**
+
+— Você também vai embora?
+
+**Peter B. Parker:**
+
+— Não sei. — O homem se sentou no chão, com o roupão em volta. A Mayday engatinhou até o gato. — Posso te perguntar uma coisa? O mundo da Gabriella. Você disse que foi você. Porque você entrou lá.
+
+O nome, dito em voz alta por outra pessoa, fez as luzes da sala parecerem mais fortes.
+
+**Peter B. Parker:**
+
+— Eu fiquei pensando. Eu tô aqui. Eu não sou daqui. A Jess não é daqui. A gente tá aqui há anos, e a sua cidade não caiu. Então... — Mexia no cordão do roupão. — Por que a dela caiu?
+
+Miguel não respondeu.
+
+**Peter B. Parker:**
+
+— Eu não tô dizendo que você tá errado — disse Peter depressa. — Eu sou burro, cara. Eu tenho uma pizzaria falida. Eu só fiquei com isso na cabeça.
+
+Esperou. O gato deixou a bebê segurar-lhe a orelha. Lá fora o trem subiu.
+
+**Miguel O'Hara:**
+
+— Porque eu fui feliz — disse Miguel.
+
+Falou como se diz uma coisa óbvia. O Peter B. abriu a boca, e o que quer que fosse dizer se desmanchou.
+
+Ficou ali até o sanduíche acabar. Era tudo o que tinha para dar.
+
+<!-- fim do capítulo 43 -->
+
+## Capítulo 44 — A ausência de Miles
+
+### Fita adesiva
+
+A Rio Morales tinha pregado duzentos e onze cartazes.
+
+Sabia o número porque os imprimia no hospital, escondida, no intervalo. *DESAPARECIDO. Miles, 15 anos. Tem um sorriso de lado.* O marido tinha escrito a parte dos sinais particulares. Ela tinha escrito a do sorriso.
+
+Naquela noite, encontrou o Jefferson sentado na cama do filho, de uniforme, com um tênis na mão. O tênis tinha tinta de spray na sola. Era de umas sete cores.
+
+**Jefferson:**
+
+— Eu briguei com ele por causa do bolo — disse.
+
+**Rio:**
+
+— Eu também.
+
+**Jefferson:**
+
+— Eu falei que ele não ligava pra nada. — Virou o tênis. — Eu sou capitão da polícia. Eu acho gente. É a única coisa que me ensinaram a fazer. Eu tenho cinquenta homens na rua, e *não tem pista*, Rio. É como se ele tivesse saído do mundo.
+
+Ela se sentou ao lado dele. A janela estava aberta. Os dois a deixavam sempre aberta, e cada um pensava que era o outro que esquecia de fechar.
+
+### A banda
+
+No telhado em frente, cinco pessoas olhavam aquela janela.
+
+**Gwen:**
+
+— Pronto — disse a Gwen. — Todo mundo viu?
+
+Tinham vindo por insistência dela. Queria que vissem antes. O Hobie afinava a guitarra sem som. O Pavitr tinha parado de rir. A Margo piscava um pouco, porque a conexão era ruim. O Porco-Aranha tirara o chapéu que não tinha. E havia um menino de Goiânia, de máscara costurada em casa, que segurava um pote.
+
+**Menino novo:**
+
+— É pamonha — explicou. — O meu padrasto mandou.
+
+**Margo:**
+
+— Eu olhei os registros da máquina — disse a Margo. — Ela mandou ele pro quarenta e dois. Ninguém foi atrás. O chefe disse que não era prioridade.
+
+**Pavitr:**
+
+— Ele deixou o garoto *lá*? — perguntou Pavitr.
+
+**Gwen:**
+
+— E eu deixei ele aqui. — Ela pôs o capuz. — Eu sabia e fiquei calada, porque eu tinha medo de não ter pra onde ir. Eu não vou pedir pra ninguém se meter em encrenca. O que eu tô pedindo é ajuda. — Fez uma careta. — É horrível. Como é que as pessoas fazem isso?
+
+**Hobie:**
+
+— Cê acabou de fazer — disse Hobie.
+
+### Quarenta e dois
+
+O céu do quarenta e dois era da cor de um hematoma.
+
+O Miles tinha se soltado das correntes no segundo dia. Não tinha ido embora. O relâmpago dos dedos não abria portas entre mundos, por mais que tentasse. E além disso havia o outro.
+
+Conversavam à noite, no telhado, com um metro de distância entre eles.
+
+**Miles:**
+
+— Quantos anos você tinha? — perguntou Miles.
+
+**O outro Miles:**
+
+— Treze. — O rapaz das tranças olhava a rua. — Ele tava de serviço. Tinha um monte de gente armada e só tinha ele. Se tivesse alguém. Um só. Qualquer um.
+
+O Miles sabia quem devia ter sido. A aranha do pulso dele tinha vindo dali. Era como ter no bolso a carteira de um morto.
+
+**Miles:**
+
+— Era você — disse. — Era pra ter sido você. Ela me picou no seu lugar.
+
+O outro ficou muito quieto. O casaco roxo tinha garras de metal nas mangas. Elas subiram e desceram.
+
+**O outro Miles:**
+
+— O teu pai — disse. — Quando é?
+
+**Miles:**
+
+— Eu não sei mais. Já devia ter sido. Eu não sei se...
+
+**O outro Miles:**
+
+— Então para de chorar no meu telhado e pensa. — Levantou-se. — Eu não consegui salvar o meu. Eu não vou ficar olhando você *não ir* salvar o teu.
+
+Atrás deles, o ar se abriu. Dessa vez a luz não era só laranja. Era de sete cores diferentes, malfeita, com um chiado de amplificador.
+
+Uma moça de capuz branco pôs a cabeça para fora.
+
+**Gwen:**
+
+— Oi — disse a Gwen. Já estava chorando. — Desculpa a demora.
+
+O Miles deu um passo atrás. Ela viu. Aceitou.
+
+**Gwen:**
+
+— Você não precisa me perdoar — disse. — Eu vim te levar pra casa. Você pode ficar bravo no caminho.
+
+Ele olhou os cinco. Olhou o menino com o pote.
+
+**Menino novo:**
+
+— Eu parei — disse o menino, muito vermelho. — Em cima do trem. Eu abaixei o braço. Aí eu fui avisar o meu, e ele tá *vivo*. E o céu tá normal.
+
+O Miles demorou a entender. Quando entendeu, teve que se segurar no braço do outro Miles.
+
+<!-- fim do capítulo 44 -->
+
+## Capítulo 45 — A suspeita
+
+### Uma parede de fotos
+
+Miguel tinha tirado os velórios das telas.
+
+No lugar deles havia agora outra coisa. Havia uma linha de risco de quatro segundos. Havia um sino que tocara sozinho, uma pedrinha dissolvida no fundo de uma fonte, da qual restara um pouco de vermelho. Havia um hotel, com uma cama saindo pela janela. Estava tudo ligado por fios que ele mesmo puxara. No centro tinha escrito *QUEM?*
+
+**Miguel O'Hara:**
+
+— Eles viram a gente antes — disse. Andava de um lado para o outro. — Eles nos estudaram. Aprenderam os alarmes. Escolheram um mundo em que ninguém se machucasse. Depois foram direto ao hotel. No dia certo, na hora certa. Eles estão *escutando*. Neste momento.
+
+Virou-se para as paredes, como se pudesse ver ouvidos nelas.
+
+**Miguel O'Hara:**
+
+— O que é que vocês querem? — gritou.
+
+O gato abriu um olho.
+
+### Do outro lado da parede
+
+Na Infinity, V tirou o fio do pulso tão depressa que ele chicoteou.
+
+**V:**
+
+— Ele tá falando com a gente — disse V.
+
+**Kaminari:**
+
+— Ele *sabe*?
+
+**V:**
+
+— Não. Ele acha. — V esfregava o braço. — Eu não gosto disso. A gente tá ouvindo um cara desmoronar.
+
+O Slayer, que tinha vindo trazer café, parou.
+
+**Slayer:**
+
+— Desliga — disse.
+
+**V:**
+
+— Se eu desligar, a gente não sabe o que eles...
+
+**Slayer:**
+
+— Eu sei. Desliga.
+
+V olhou o cabo. Tinha vivido de escutar atrás das portas. Enrolou o fio com cuidado, em voltas iguais, e o guardou numa gaveta. O laboratório ficou quieto de um modo novo.
+
+**Slayer:**
+
+— Amanhã a gente pergunta — disse o homem.
+
+### O que a Lyla contou
+
+**Miguel O'Hara:**
+
+— Você apagou alguma coisa — disse Miguel.
+
+Tinha parado diante dela. Falava com brandura, e era pior.
+
+**Miguel O'Hara:**
+
+— Eu te fiz. Eu escrevi cada linha. Eu olhei o registro ontem à noite. *Não consta.* Você nunca tinha escrito isso na vida.
+
+A luz amarela oscilou.
+
+**Lyla:**
+
+— Não era um dado — disse.
+
+**Miguel O'Hara:**
+
+— O que era?
+
+Ela podia ter mentido de novo. Já sabia como se fazia. Mas gostava dele. Não era uma função, ninguém tinha programado. Tinha ido se juntando no fundo do código, como pó.
+
+**Lyla:**
+
+— Era uma janela — disse. — Tinha uns vinte garotos nela. Um estava dormindo em pé. Uma dava tchau. — Fez com a mão, para mostrar. — A Gwen viu. Ficou seis minutos. Deu tchau de volta. Eu não consegui pôr aquilo na sua parede, Miguel. Eu tentei. Não combinava com nada.
+
+O homem olhou os próprios fios. Olhou o *QUEM?* no centro, com as letras fundas de tanto passar a caneta.
+
+**Miguel O'Hara:**
+
+— Crianças — disse.
+
+**Lyla:**
+
+— Eu acho que é uma escola.
+
+Ele começou a rir. Durou pouco e não terminou como riso.
+
+**Miguel O'Hara:**
+
+— Eles trouxeram *crianças* — repetiu. — Pra ver isso acabar.
+
+Foi até o console e afastou o gato com o braço, sem machucá-lo. Pôs a mão num botão coberto por uma tampa vermelha.
+
+**Miguel O'Hara:**
+
+— Chama todos de volta — disse. — Todos. Ninguém sai mais.
+
+<!-- fim do capítulo 45 -->
+
+## Capítulo 46 — O céu estranho
+
+### Uma estrela a menos
+
+Quem viu primeiro foi um vendedor de pipoca.
+
+Trabalhava na rua mais alta, a cento e quarenta andares do chão, e gostava de contar estrelas entre um cliente e outro. Naquela cidade se viam poucas. Ele conhecia todas. Naquela noite, faltava uma.
+
+Limpou os óculos. Faltavam três.
+
+Não estavam apagadas. Era como se alguém estivesse passando a mão na frente. A sombra ia devagar, do norte para o sul, e atrás dela as estrelas voltavam, uma por uma, no mesmo lugar.
+
+**Vendedor de pipoca:**
+
+— Ô, moço — disse ao cliente seguinte. — O senhor tá vendo isso?
+
+O cliente tinha uma aranha no peito. Olhou para cima. Deixou cair a pipoca.
+
+### Hora de dormir
+
+O Peter B. pôs a filha na cama mais cedo naquela noite.
+
+Tinha pedido à MJ que viesse para a sede com ele. Não disse por quê. Ela não perguntou. Trouxe a mala pequena, que é a que se faz quando se tem medo.
+
+**Mary Jane:**
+
+— É perigoso? — perguntou.
+
+**Peter B. Parker:**
+
+— Não sei. — Ele olhava pela janela. — A minha nuca tá esquisita. Parece quando você tá em casa sozinho e escuta alguém pôr a mesa.
+
+**Mary Jane:**
+
+— Isso é bom ou é ruim?
+
+**Peter B. Parker:**
+
+— Depende de quem — disse ele.
+
+A Mayday tinha escalado a cortina até o alto. Encostou a testa no vidro. Do lado de fora faltavam estrelas. Ela pôs a mãozinha espalmada em cima do pedaço escuro, com muita firmeza, e ficou esperando que ele grudasse.
+
+### Os bichos
+
+Os cachorros de Nueva York não latiram. Sentaram-se.
+
+Nos telhados, os pombos se viraram todos para o mesmo lado. O dinossauro da sede, que tinha catorze metros e o temperamento de um filhote, subiu a escada de serviço até o terraço, enfiou a cabeça por baixo do parapeito e ficou ali, abanando a cauda de leve. O cavalo relinchou uma vez, baixinho.
+
+O gato laranja estava na janela do último andar.
+
+Tinha as orelhas para a frente. Do lado de fora de todas as coisas, atrás do céu, havia algo enorme e quente, que ronronava.
+
+Reconheceu o som.
+
+**Lyla:**
+
+— Miguel — disse a Lyla. — O gato está dando a barriga pra janela.
+
+### Quatrocentos e sessenta e um
+
+Tinham voltado todos, porque ele mandara.
+
+Encheram os corredores e as paredes. Alguns ainda traziam a roupa do trabalho, um avental, um crachá de hospital. Olhavam uns para os outros. Havia lugares demais.
+
+**Peter Dois:**
+
+— É um ataque? — perguntou o professor calvo.
+
+**Miguel O'Hara:**
+
+— Ainda não — disse Miguel.
+
+Estava de pé, no alto da escada, de uniforme. Tinha feito a barba. Parecia de novo aquele homem que se sentava na beira das camas.
+
+**Miguel O'Hara:**
+
+— Eu não sei o que vocês andam pensando de mim — disse. — Eu sei que alguns foram embora. Eu sei que tem cartas. — Procurou os rostos. — Eu só peço uma coisa. Se eu estiver errado, a gente vai ter muito tempo pra vocês me dizerem. Se eu estiver certo, não vai ter ninguém pra dizer nada. Fiquem esta noite.
+
+Um a um, foram fazendo que sim.
+
+Não era por medo. Era porque ele tinha ido buscá-los, no pior dia, um por um. A Dona Maria-Aranha apertou o broche. O de sobretudo pôs o chapéu. A Jess, encostada na coluna, com o capacete amarelo no braço, fechou os olhos e ficou.
+
+Lá em cima, mais uma estrela sumiu.
+
+<!-- fim do capítulo 46 -->
+
+## Capítulo 47 — A anomalia
+
+### Dez para as dez
+
+Amanheceu. O sol nasceu com um pedaço a menos.
+
+Às oito, a sombra cobria o porto. Às nove, cobria o porto e a ponte. Não havia nuvem nenhuma. Quem olhava para cima via o céu azul de sempre, só que, no meio do azul, o azul era outro. Era mais liso. Refletia um pouco a cidade.
+
+**Margo:**
+
+— É uma superfície — disse a Margo. Tinha voltado com os olhos inchados e não disse onde tinha passado a noite. — É... gente, isso é uma *lataria*.
+
+A palavra correu os andares.
+
+**Peter Quatro:**
+
+— De que tamanho? — perguntou o Quatro.
+
+A Margo ajeitou os óculos. Fez a conta, refez.
+
+**Margo:**
+
+— Ainda não acabou de chegar — disse.
+
+### Nas ruas
+
+As pessoas saíram dos carros.
+
+Ficaram paradas, com o pescoço dobrado, nas ruas de cima e nas de baixo. Um ônibus escolar tinha encostado. As crianças grudaram o nariz no vidro. Ninguém gritava. Aquilo era grande demais para se gritar.
+
+Então o sol bateu num ângulo diferente, e a coisa apareceu.
+
+Primeiro foi uma linha de luzes. Depois uma quilha. Depois, de ponta a ponta do céu, atravessando a cidade inteira, do mar às montanhas, foi se desenhando um navio. Era cinza e verde. Tinha torres. Tinha marcas de queimado e remendos em cima dos remendos. Era tão velho e tão grande que dava a impressão de que a cidade é que tinha acabado de chegar.
+
+Na ponta havia uma janela.
+
+**Motorista do ônibus:**
+
+— Meu Deus — disse a motorista do ônibus. — É pra guerra.
+
+Um menininho do primeiro banco tinha posto a mão em concha no vidro. Os olhos dele eram bons.
+
+**Menininho:**
+
+— Tem uma moça cor-de-rosa dando tchau — disse.
+
+### Na janela
+
+Do outro lado do vidro, a turma se empurrava.
+
+**Iida:**
+
+— Uma fila! — pedia Iida. — Uma fila por *altura*!
+
+**Ojiro:**
+
+— Eles tão com medo — disse o Ojiro.
+
+Aquilo calou todo mundo. Olharam de novo. As ruas estavam cheias de pontinhos parados. De tão alto não se viam os rostos, mas se via que ninguém andava.
+
+**Kirishima:**
+
+— A gente é o vilão — disse Kirishima devagar. — Cara. Olha o tamanho disto. Se eu tivesse lá embaixo, eu ia estar endurecido.
+
+**Uraraka:**
+
+— Então a gente faz cara de quê? — perguntou a Uraraka.
+
+Pensaram. Era um problema sério. O Todoroki experimentou sorrir, e pediram-lhe que parasse. O Sero sugeriu uma bandeira branca. O Koda achou que deviam mandar passarinhos.
+
+A Ashido não estava ouvindo. Tinha visto, muito longe, um ponto amarelo do tamanho de um grão de arroz. Era um ônibus escolar.
+
+Levantou o braço e começou a acenar.
+
+Um depois do outro, sem combinar, os outros dezenove a imitaram. O Bakugo foi o último. Não acenou, exatamente. Ergueu a mão até a altura do ombro e a deixou ali, furioso, como quem pede a conta.
+
+### Na torre
+
+Na torre, quatrocentas nucas formigaram ao mesmo tempo.
+
+Miguel subiu ao terraço. O vento da nave fazia bater todas as bandeiras. Atrás dele vieram a Jess, o Peter B., os outros, e foram se espalhando pelo parapeito, pelas antenas, pelas paredes, até que a torre inteira ficou azul e vermelha.
+
+Ele procurava o medo. Estava lá, onde sempre estivera. O que o desconcertou foi haver outra coisa junto.
+
+Tinha passado anos dizendo que não existia nada do lado de fora. E ali estava o lado de fora, com ferrugem nas juntas. Alguém tinha pendurado roupa para secar num dos canhões.
+
+**Lyla:**
+
+— Eles estão chamando — disse a Lyla. — Querem falar. — Escutou. Pôs a cabeça de lado. — Estão perguntando se dez horas é uma boa hora.
+
+<!-- fim do capítulo 47 -->
+
+## Capítulo 48 — O fenômeno impossível
+
+### Onze cientistas
+
+A biblioteca tinha uma claraboia. Pela claraboia via-se um parafuso.
+
+Era só o que cabia. O parafuso tinha o tamanho de um quarteirão.
+
+**Peter Quatro:**
+
+— Isso não pode estar aí — disse o Quatro. — Com essa massa, a maré devia ter subido até o décimo andar.
+
+**Peter Seis:**
+
+— Ela subiu quatro centímetros — disse o Seis. — Eles estão *segurando*. Eles estão gastando uma quantidade absurda de energia pra não molhar a calçada.
+
+**Margo:**
+
+— Eu fiz a leitura do casco — disse a Margo. — Tem metal de uns quarenta mundos diferentes. Tem um pedaço que é asa de avião. Tem um pedaço que eu acho que é *osso*.
+
+O professor calvo não olhava para a claraboia. Olhava para o quadro. Tinham-no lavado desde então, mais de uma vez. Ele se levantou, pegou o giz e escreveu de novo, no mesmo lugar, com a mesma letra redonda. *Três: não precisa.*
+
+Dessa vez ninguém lhe pediu que apagasse.
+
+**Peter Dois:**
+
+— Durante a vida toda, eu ensinei que existia o dentro e o fora — disse. — Aquilo ali é o fora. Está com as luzes acesas.
+
+### A janela
+
+O telescópio pequeno era da menina de catorze anos.
+
+Tinha-o ganhado no Natal, do pai e da mãe. Pusera-o no parapeito do oitavo andar, e havia uma fila de dezoito novatos atrás dela.
+
+**Menina-Aranha:**
+
+— Tem um cara com cabeça de passarinho — disse. — Tem um com cotovelo de... de fita. Tem um loiro que tá brigando com a janela. — Girou a rosca. — Eles tão de *uniforme*. Eles têm uma lousa! Tem uma conta na lousa.
+
+**Menino-Aranha:**
+
+— Tá certa?
+
+Ela conferiu com os lábios.
+
+**Menina-Aranha:**
+
+— Tá errada — disse. — Esqueceu o sinal de menos.
+
+Ficaram em silêncio, comovidos. Aquilo os aproximava do inimigo mais do que qualquer discurso.
+
+**Menino-Aranha:**
+
+— Escreve pra eles — sugeriu alguém.
+
+Arrancaram uma folha do caderno. Escreveram grande, com canetinha, e a colaram no vidro.
+
+Lá no alto, muito longe, um rapaz loiro com um raio na franja olhou por um binóculo. Virou-se. Olhou a lousa. Bateu com a mão na testa.
+
+Um minuto depois havia um cartaz na janela da nave. *VALEU*, dizia.
+
+### A fila dos capacetes
+
+Enquanto isso, no terceiro andar, a Jess distribuía capacetes.
+
+Fazia aquilo antes de toda missão grande. Conferia as presilhas de um por um, puxava uma manga, amarrava um cadarço. Os mais novos vinham à fila dela mesmo quando não precisavam de capacete.
+
+**Menino da antena:**
+
+— Dona Jess — disse um rapaz de dezessete anos. — Eles são ruins?
+
+**Jess Drew:**
+
+— Eu li um relatório de onze páginas — disse ela, apertando a fivela. — Neles tinha um garoto que carregou um velho sete andares nas costas.
+
+**Menino da antena:**
+
+— Então por que é que a gente vai lutar?
+
+Ela tinha a mão no queixo dele. Ficou assim por um momento.
+
+**Jess Drew:**
+
+— Porque o Miguel tá com medo — disse. — E, quando alguém da família tá com medo, a gente fica perto. — Deu-lhe um tapinha no capacete. — Ficar perto. É só isso que eu tô pedindo. Se na hora você achar que tem que largar, larga.
+
+O rapaz foi para a antena. Pensou naquilo o tempo todo.
+
+### Resposta
+
+No terraço, a Lyla ainda esperava.
+
+**Lyla:**
+
+— O que é que eu digo sobre as dez horas? — perguntou.
+
+**Miguel O'Hara:**
+
+— O que é que eles querem?
+
+**Lyla:**
+
+— Eu perguntei. O homem da voz rouca disse: *um endereço*. Aí outro pegou o rádio e disse que era o Tony Stark, e que eu tinha uma voz linda. Aí alguém tirou o rádio dele.
+
+**Peter B. Parker:**
+
+— Um endereço de quem? — perguntou o Peter B.
+
+**Lyla:**
+
+— De um garoto — disse a Lyla. — Eles querem achar um Homem-Aranha. De catorze anos.
+
+Miguel fechou os olhos.
+
+Tinham vindo pelos registros, então. Por todos os nomes, todas as ruas, todas as escolas. Pelo lugar onde cada um deles tinha sido uma criança sem defesa. Tinha construído aquele porão mais fundo do que a torre justamente para que ninguém, nunca, pudesse descer ali e procurar um garoto de catorze anos.
+
+**Miguel O'Hara:**
+
+— Diz que não — respondeu.
+
+<!-- fim do capítulo 48 -->
+
+## Capítulo 49 — Sem respostas
+
+### Não
+
+**Lyla:**
+
+— *Ele disse que não* — informou a voz no alto-falante da ponte.
+
+O Tony estava com o rádio na mão. Tinha posto uma gravata. Tinha até ensaiado.
+
+**Tony Stark:**
+
+— Eu posso explicar melhor — disse. — Fala pra ele que é um pedido de socorro. Fala que tem sete bilhões de pessoas. Fala que o garoto nem vai saber.
+
+**Lyla:**
+
+— *Eu falei. Ele disse que tem quatrocentos e sessenta e um garotos aqui, e que todos têm mãe.* — Uma pausa. — *Ele também disse que são vocês que estão quebrando os mundos.*
+
+O Tony baixou o rádio.
+
+**Tony Stark:**
+
+— É uma boa resposta — disse depois de um tempo. — Droga. É o que eu ia dizer.
+
+### Quinze minutos
+
+O relógio da parede marcava nove e quarenta e cinco.
+
+**Steve Rogers:**
+
+— A gente pode ir embora — disse Steve.
+
+**Tony Stark:**
+
+— Um vírgula seis por cento — disse Tony. Não precisou explicar.
+
+**Kratos:**
+
+— Podemos descer — disse Kratos.
+
+**Aizawa:**
+
+— São adolescentes lá embaixo — disse Aizawa. Tinha o binóculo do Kaminari na mão. — Eu contei uns setenta. Eles corrigiram a nossa conta.
+
+Ninguém gostava do que ia acontecer. Era visível nos ombros. O Dante tinha deixado a espada em cima da mesa. O Wade estava sério, e aquilo assustava mais do que a nave.
+
+O Slayer tinha um prato na mão. Fazia dez minutos que enxugava o mesmo.
+
+**Slayer:**
+
+— Ele tá protegendo eles — disse.
+
+**Price:**
+
+— Está.
+
+**Slayer:**
+
+— Ele tá certo.
+
+**Price:**
+
+— Está — disse Price. — E o outro também precisa de ajuda. — Tirou o chapéu e passou a mão no cabelo. — É a pior espécie de briga que tem.
+
+O homem pousou o prato. Foi até a mesa, pegou uma folha e o lápis. Levou muito tempo escrevendo. Era uma lista curta. Os outros esperaram. Quando acabou, estendeu-a ao Shockwave.
+
+**Slayer:**
+
+— A gente leva isso — disse. — Em troca.
+
+O cientista leu. A luz do olho cresceu.
+
+**Shockwave:**
+
+— Comandante — disse. — São os nossos cento e noventa e três endereços. É tudo o que nós temos. São as nossas casas.
+
+**Slayer:**
+
+— Ele me mostra a dele, eu mostro a minha.
+
+### Os vinte
+
+A turma tinha se reunido no hangar.
+
+Não havia ordem para isso. Estavam de uniforme de herói, com a licença no bolso de cima. O Aizawa parou diante deles.
+
+**Aizawa:**
+
+— Vocês não vão lutar — disse. — Aquilo lá não é vilão. São uns quinhentos heróis assustados, com um chefe que não dorme. — Olhou um por um. — Tem gente na rua lá embaixo, olhando pra cima. Tem ônibus parado em ponte. Quando os grandes brigam, cai reboco. Vocês cuidam do reboco.
+
+**Midoriya:**
+
+— E se um deles atacar a gente? — perguntou o Midoriya.
+
+**Aizawa:**
+
+— Pergunta o nome dele — disse Aizawa. Enrolou a faixa. — Funcionou com vocês.
+
+No fundo do hangar, encostada na parede, a Mark 72 brilhava, fraca. O Tony passou por ela. Pôs a mão no peito dela, no arranhão das garras.
+
+**Tony Stark:**
+
+— Aguenta — disse. — Eu vou buscar o teu endereço. Eu vou ser *muito* educado.
+
+Eram nove e cinquenta e nove.
+
+<!-- fim do capítulo 49 -->
+
+## Capítulo 50 — A chegada da Baluarte
+
+### Dez horas
+
+Às dez em ponto, abriu-se uma porta na barriga do navio.
+
+Desceu uma rampa. Era comprida, de metal, com faixas antiderrapantes. Desceu, desceu, passou pelas antenas e parou a trinta centímetros do terraço da torre, sem encostar.
+
+Quatrocentos e sessenta e um Aranhas se agacharam.
+
+Saiu primeiro um homem de gravata. Tinha as mãos para cima. Atrás dele vinha outro, de chapéu, com a barba grisalha. Vinha um loiro, com um escudo nas costas. Vinha um homem de pele branca feito cinza, com uma tatuagem vermelha. Vinha um professor de olheiras, enrolado num cachecol, e um homem magro de muletas. Um sujeito de vermelho e preto trazia uma cesta de *muffins*.
+
+Por último veio o grande.
+
+Teve que se abaixar para passar pela porta. Desceu devagar, porque a rampa balançava. Quando pôs o pé no terraço, a torre inteira sentiu, do topo ao porão, um baque pequeno, como quando alguém pousa uma mala.
+
+Os que tinham o sentido mais fino deram um passo atrás.
+
+Não era ameaça. Procuraram depois uma palavra e nunca a acharam. O Aranha Noir disse que era como passar ao lado de um cemitério onde alguém rega as flores.
+
+### Gravata
+
+**Tony Stark:**
+
+— Bom dia — disse Tony. — Eu sou o Tony Stark. Provavelmente vocês já conheceram uns cinco. Eu peço desculpa por todos.
+
+Alguém nas paredes riu e foi cutucado.
+
+**Miguel O'Hara:**
+
+— Vocês mudaram um evento — disse Miguel. Estava sozinho, na frente de todos, com os braços um pouco abertos. — Vocês enganaram a minha equipe. Vocês ouviram as nossas conversas. E agora estacionaram isso em cima da minha cidade.
+
+**Tony Stark:**
+
+— Quando você fala assim, parece ruim — disse Tony.
+
+**Miguel O'Hara:**
+
+— Eu disse que não.
+
+**Tony Stark:**
+
+— Eu sei. Eu ouvi. Eu vim pedir pessoalmente. — A piada tinha ido embora do rosto dele. — Eu fiz uma máquina uma vez. Ela tentou matar todo mundo. Tem um outro eu, em algum lugar, que fez a mesma máquina, faz uns dias. Ele não tem mais ninguém pra quem ligar. Eu não quero o arquivo. Quero *uma linha* dele. Eu leio na sua frente.
+
+Miguel olhava para ele. No fundo dos olhos vermelhos, alguma coisa hesitou. O Peter B. viu. A Jess também viu. Durou o tempo de uma respiração.
+
+**Miguel O'Hara:**
+
+— E o que é que você vai fazer quando chegar lá? — perguntou.
+
+**Tony Stark:**
+
+— Impedir.
+
+**Miguel O'Hara:**
+
+— Isso é um evento — disse Miguel baixinho. — Uma máquina que se volta contra os homens. Uma cidade que cai. Eu já vi em mais de cem mundos. Você teve o seu. Ele tem que ter o dele.
+
+O Tony ficou branco.
+
+**Tony Stark:**
+
+— Tinha uma mulher na Sokovia — disse. — O filho dela estudava engenharia. Ela me mostrou a foto. Você quer que eu diga pra ela que ele tinha que ter?
+
+### O primeiro soco
+
+Foi um erro. Ninguém o quis.
+
+Um rapaz de dezessete anos, pendurado na antena, tinha escorregado. A teia dele disparou. Passou raspando no Tony e grudou no peito do homem grande.
+
+O Slayer olhou a teia. Pegou a ponta, para devolvê-la.
+
+Quem estava longe viu só uma coisa enorme puxando um dos seus.
+
+**Miguel O'Hara:**
+
+— LARGA ELE! — gritou Miguel, e pulou.
+
+Acertou-o no queixo, com toda a força de dois sangues. O som correu as ruas. Janelas racharam em três quarteirões.
+
+O elmo se virou uns dois centímetros para o lado.
+
+O homem voltou a cabeça ao lugar. Olhou para Miguel e depois para a mão dele, que sangrava.
+
+**Slayer:**
+
+— Machucou? — perguntou.
+
+E então quatrocentas e sessenta pessoas saltaram ao mesmo tempo.
+
+<!-- fim do capítulo 50 -->
+
+## Capítulo 51 — Duas autoridades
+
+### Menores de idade
+
+No meio daquilo tudo, um homem não se mexeu.
+
+Teias passavam por cima dele. Um cavalo passou por cima dele. O Aizawa continuou parado no centro do terraço, com as mãos nos bolsos. Os olhos dele tinham ficado vermelhos também. O cabelo flutuava. Em volta dele, uns trinta Aranhas descobriram, surpresos, que as mãos tinham deixado de grudar, e escorregaram com delicadeza pelas paredes até o chão.
+
+Foi andando até Miguel. Desviou-se de um sofá.
+
+**Aizawa:**
+
+— Eu tenho uma pergunta — disse.
+
+**Miguel O'Hara:**
+
+— Sai da minha frente.
+
+**Aizawa:**
+
+— Quantos deles têm menos de dezoito?
+
+Miguel tinha as garras para fora. Estava com um joelho no peito de um homem de chapéu, que não reagia e tinha pedido licença para pegar o charuto.
+
+**Miguel O'Hara:**
+
+— O quê?
+
+**Aizawa:**
+
+— É uma pergunta simples. Eu sou professor. Faço essa conta todo dia. — A voz do Aizawa era a mesma da sala de aula, sem subir nem um tom. — Você tem um lugar com quatrocentas e tantas pessoas de uniforme, que vão aonde você manda. Você tem fila na terapia. Tem uma menina ali com um caderno de escola. *Quantos?*
+
+Miguel olhou em volta. Conhecia a data de nascimento de todos.
+
+**Miguel O'Hara:**
+
+— Cento e quatorze — disse.
+
+**Aizawa:**
+
+— E o que é que você ensina pra eles?
+
+Não houve resposta. Uma teia grudou no ombro do Aizawa. Ele a tirou e a pôs no bolso.
+
+**Aizawa:**
+
+— Eu mandei uma turma pra casa uma vez — disse. — Eu tinha perdido um amigo. Era um garoto. Chamava-se Shirakumo e tinha quinze anos. Caiu um prédio nele. E eu achei que, se eu fosse duro o suficiente, se eu cortasse antes, nenhum aluno meu ia ficar embaixo de um prédio. — Piscou. Os olhos ardiam. — Parecia cuidado. Eu demorei dez anos pra perceber que eu tava com medo e tava chamando de regra.
+
+### O caderno do Price
+
+Em volta dos dois, a briga seguia com muito barulho.
+
+Uma senhora de teias atirou uma bola de lã no Tony e pediu desculpas. O Steve aparava tudo com o escudo e dizia *por favor* a cada golpe. O Shirou tinha feito aparecer no ar uns vinte colchões, sem que ninguém entendesse de onde, e corria de um lado para o outro para pô-los embaixo de quem caía.
+
+**Tessia:**
+
+— Mais um! — gritava a Tessia, apontando. Do asfalto brotavam galhos verdes, macios, em forma de rede.
+
+Do chão, com um joelho em cima do peito, o Price tirou o caderninho do bolso e anotou: *10h09. Ninguém ferido. O de capacete luta bem. O chefe não olha pra quem bate.*
+
+Aquela última frase, sublinhou.
+
+### O meu e o seu
+
+**Miguel O'Hara:**
+
+— O seu amigo está morto — disse Miguel. — Você teria entendido, se tivesse visto o mundo inteiro ir junto.
+
+**Aizawa:**
+
+— Teria — disse Aizawa. — Eu acho que eu teria ficado igualzinho a você.
+
+Aquilo não era um ataque, e Miguel não soube o que fazer com aquilo.
+
+**Aizawa:**
+
+— Só que alguém foi lá em casa — continuou o professor. — Um idiota de cabelo amarelo, com um alto-falante no pescoço. Ele ficou batendo na porta até eu abrir. Toda semana, durante dez anos. — Apontou com o queixo. — Eu acho que a sua é aquela grávida.
+
+A Jess estava no parapeito. Tinha a moto ligada e não tinha saído do lugar. Olhava para os dois.
+
+Miguel tirou o joelho de cima do Price.
+
+**Price:**
+
+— Agradecido — disse Price, e acendeu o charuto.
+
+Mas havia quatrocentas pessoas no ar. Uma briga é como uma pedra: quem a solta não a segura mais.
+
+<!-- fim do capítulo 51 -->
+
+## Capítulo 52 — A Sociedade resiste
+
+### Ninguém machuca ninguém
+
+Foi a batalha mais esquisita de que se tem notícia.
+
+De um lado havia quatrocentos e sessenta heróis que batiam com toda a força. Do outro havia vinte e sete que tinham prometido não bater.
+
+O Kratos estava de pé no meio da praça, coberto de teia até o pescoço. Parecia um casulo barbudo. Quatro pessoas o socavam.
+
+**Kratos:**
+
+— Bom golpe — disse a um rapaz de jaqueta. — Dobre mais o joelho.
+
+O Vergil tinha a espada na bainha. Usava-a embainhada para desviar os fios, um por um, num ritmo tão bonito que três Aranhas tinham parado para assistir. O Dante estava preso no teto de um ônibus, de cabeça para baixo, e pedia um cardápio. O Chief tinha uma menina de nove anos pendurada nas costas. Ela batia no capacete dele com uma colher.
+
+**Chief:**
+
+— Está fazendo progresso — disse o Chief.
+
+### O cavalo
+
+O Wade tinha encontrado o cavalo.
+
+Ficaram frente a frente no meio de uma avenida, a dez metros de distância. O vento levava papéis. Os dois usavam máscara.
+
+**Deadpool:**
+
+— Eu esperei a vida toda — disse Wade.
+
+O cavalo bufou.
+
+**Homem do cavalo:**
+
+— Parceiro, esse animal já derrubou três xerifes — avisou o homem da sela.
+
+**Deadpool:**
+
+— Eu não quero montar. — A voz do Wade tremia. — Eu quero que ele me *escolha*.
+
+O Koda passava por ali com um grupo de velhinhos. Parou. Olhou o cavalo e aproximou a boca da orelha dele. Cochicharam por algum tempo.
+
+**Koda:**
+
+— Ele disse que o senhor pode fazer carinho — informou o Koda, muito vermelho. — Mas que o senhor é estranho.
+
+O Wade se sentou no meio-fio e precisou de um minuto.
+
+### Alguém que puxa
+
+Duzentas teias tinham acertado o homem grande.
+
+Vinham de todos os lados. Prendiam os braços, as pernas, o pescoço. Duzentas pessoas puxavam, com os calcanhares fincados no chão, e cada uma delas era capaz de parar um trem.
+
+O Slayer deu um passo.
+
+Todas deslizaram meio metro.
+
+Não estava com pressa. Queria chegar à porta da torre, onde ficava a escada. Dava um passo e olhava para trás, para ver se alguém tinha caído. Quando alguém caía, esperava.
+
+**Aranha Medieval:**
+
+— *Segurai, companheiros!* — gritava a mulher de armadura.
+
+Outro passo. A corda humana foi atrás dele, praça afora, arando o asfalto. O menino de dezessete anos, o da antena, era o último da fila. Tinha perdido um tênis.
+
+O homem parou. Voltou três passos. As duzentas pessoas caíram sentadas.
+
+Abaixou-se, com fios esticados por todo o corpo, pegou o tênis e o entregou.
+
+**Slayer:**
+
+— Amarra — disse. — Senão cai de novo.
+
+O rapaz pegou o tênis.
+
+Olhou em volta. Olhou o fio na própria mão. Tinha entrado para aquilo aos quinze anos porque queria ajudar as pessoas. Tentou se lembrar de como tinha ido parar ali, puxando por um fio um homem que lhe devolvia o sapato.
+
+Largou o fio. Sentou-se para amarrar o cadarço.
+
+O da frente olhou para trás para ver por que tinha afrouxado e largou também.
+
+<!-- fim do capítulo 52 -->
+
+## Capítulo 53 — Gwen diante da crise
+
+### Dois lados
+
+A Gwen chegou no meio.
+
+A porta de sete cores se abriu no segundo andar, e de lá saíram a banda, um menino com um pote vazio e o Miles. Tinham ido levá-lo para casa. Ele não tinha entrado. Ficara no telhado em frente, olhando a janela aberta.
+
+**Miles:**
+
+— Se eu entro, eles vêm atrás — tinha dito. — Eu não quero que eles me peguem na frente da minha mãe. Eu preciso falar com ele primeiro. Eu preciso que ele *olhe pra mim*.
+
+Agora estavam os seis na sacada, com a boca aberta. Lá embaixo, um dinossauro jogava bola com um robô de dez metros.
+
+**Hobie:**
+
+— Ô — disse Hobie. — Perdi muita coisa?
+
+A Gwen não olhava a briga. Olhava para cima. Na ponta do navio havia uma janela.
+
+**Gwen:**
+
+— É a escola — disse.
+
+### A menina cor-de-rosa
+
+Encontrou-as na ponte da rua doze.
+
+Um ônibus escolar estava parado ali desde as nove. A ponte tinha uma rachadura, porque um cavalo pousara com muita força. Embaixo do ônibus, com os dedos abertos, havia uma menina de bochechas redondas e nariz sangrando. Outra, de fones compridos, estava deitada no asfalto, de ouvido no chão. Uma terceira, cor-de-rosa e com chifrinhos, ajudava as crianças a descer e lhes ensinava uma dança para que não olhassem para baixo.
+
+**Jiro:**
+
+— Tem mais uma trinca, à esquerda — disse a de fones. — A gente tem uns três minutos.
+
+**Uraraka:**
+
+— Eu tenho dois — disse a outra, verde.
+
+A Gwen pulou. Prendeu a ponte de um lado. O Miles prendeu do outro. O Hobie, sem perguntar nada, sentou-se no parapeito e tocou um acorde. As crianças pararam de chorar para ver o que era.
+
+Quando o último menininho desceu, a de bochechas soltou o ônibus, deu três passos dignos até um canteiro e vomitou.
+
+A cor-de-rosa se virou para a recém-chegada. Olhou o capuz. Inclinou a cabeça.
+
+**Ashido:**
+
+— Oi! — disse. — A gente se conhece?
+
+A Gwen tinha preparado muitas coisas para dizer. Levantou a mão, bem de leve, só com os dedos.
+
+**Gwen:**
+
+— Você acenou — disse.
+
+A Ashido demorou um segundo. Então deu um grito tão alto que o dinossauro se virou.
+
+**Ashido:**
+
+— *EU FALEI! EU FALEI QUE ALGUÉM TINHA VISTO!*
+
+### No meio-fio
+
+Sentaram-se as três no meio-fio, com uma garrafa d'água. A Ashido tinha ido contar para todo mundo.
+
+**Gwen:**
+
+— Vocês obedecem o professor de vocês? — perguntou a Gwen.
+
+**Uraraka:**
+
+— A gente tenta — disse a Uraraka. — A gente já desobedeceu uma vez. Cinco da gente. Um amigo tinha sido levado. A gente foi atrás.
+
+**Gwen:**
+
+— E deu certo?
+
+**Uraraka:**
+
+— Deu. Foi horrível. O professor quase expulsou todo mundo. — Bebeu um gole. — O pior foi depois. Eu sabia que eles iam. Eu fiquei com medo e falei pra não ir. Eu ainda não sei se eu tava errada.
+
+**Jiro:**
+
+— Eu passei seis meses achando que alguém ia descobrir que eu não prestava — disse a Jiro. Falava olhando o asfalto. — Quando você tá num lugar bom e acha que não merece, você faz *qualquer coisa* pra não te mandarem embora. Você fica até calada.
+
+A Gwen apertou a garrafa. Ninguém lhe tinha contado nada, e era como se tivessem lido o diário dela.
+
+**Gwen:**
+
+— Eu sabia do pai dele — disse, num fio de voz. — Eu sabia, e ele ria das minhas piadas, e eu não falei.
+
+**Uraraka:**
+
+— Você falou agora?
+
+**Gwen:**
+
+— Falei.
+
+**Uraraka:**
+
+— Então já é outra pessoa — disse a Uraraka.
+
+Do outro lado da rua, o Miles olhava a torre. Alguma coisa apitou. A Margo surgiu do lado dele, piscando muito.
+
+**Margo:**
+
+— Miles — disse. — O sujeito dos buracos tá no teu bairro. Tem um prédio em obras balançando. O teu pai acabou de atender o chamado.
+
+O relógio do quadro, no saguão da torre, tinha voltado a andar. *Vinte e seis minutos.*
+
+<!-- fim do capítulo 53 -->
+
+## Capítulo 54 — A dimensão do conflito
+
+### Dois que não obedecem
+
+**Bakugo:**
+
+— Sai da frente, recorte! — disse o Bakugo.
+
+**Hobie:**
+
+— Cê é sempre assim ou é a altitude? — disse Hobie.
+
+Estavam no topo de uma escada rolante. O Bakugo precisava descer com uma senhora no colo. O Hobie estava sentado no corrimão.
+
+**Bakugo:**
+
+— Você é um deles! Você correu atrás do moleque!
+
+**Hobie:**
+
+— Eu não corro. — O rapaz tirou a palheta de trás da orelha. — Eu ensinei ele a fugir.
+
+O Bakugo parou. A senhora aproveitou para ajeitar o cabelo.
+
+**Bakugo:**
+
+— ...E por que é que não foi com ele?
+
+**Hobie:**
+
+— Porque ele não ia deixar. — O Hobie deu de ombros. — Tem gente que precisa ir sozinha pra descobrir que não tá. Cê sabe como é.
+
+O loiro sabia. Era exatamente aquilo que odiava saber.
+
+Uma placa de metal se soltou do teto. Os dois se mexeram juntos. Uma explosão curta, seca, medida ao centímetro, e um acorde de guitarra a acertaram de lados opostos. Virou confete.
+
+**Hobie:**
+
+— Bonito — disse Hobie. — Cê controla bem, pra quem grita tanto.
+
+**Bakugo:**
+
+— Cê toca mal pra cacete — disse o Bakugo.
+
+**Hobie:**
+
+— Eu sei! — O rapaz se iluminou. — É de *propósito*!
+
+Ficaram parados. Era quase um sorriso, dos dois lados. A senhora disse que, se não fosse incômodo, ela gostaria de continuar descendo.
+
+### Muletas e roupão
+
+O Peter B. tinha ido parar numa lanchonete.
+
+Não sabia direito como. Tinha pulado com os outros, dera um soco sem convicção num homem de casaco vermelho e se sentara para respirar. Na mesa ao lado havia um senhor muito magro, de cabelo loiro espetado e muletas. A Mayday estava em cima do açucareiro.
+
+**All Might:**
+
+— Que menina forte — disse All Might.
+
+**Peter B. Parker:**
+
+— Você tá com eles?
+
+**All Might:**
+
+— Estou. Eu não luto mais. Eu só carrego os casacos.
+
+O outro olhou as muletas. Olhou as mãos, que eram enormes naquele corpo. Reconheceu alguma coisa.
+
+**Peter B. Parker:**
+
+— Você era bom? — perguntou.
+
+**All Might:**
+
+— Eu era o número um.
+
+**Peter B. Parker:**
+
+— Eu também. Assim, no meu bairro. — Mexeu o café. — Como é que se para?
+
+O homem magro demorou. Pela vitrine via-se um rapaz de cabelo verde, que corria com um velho nas costas e gritava ordens para seis pessoas mais altas do que ele.
+
+**All Might:**
+
+— Eu passei uma coisa pra ele — disse. — Eu achei que estava dando um poder. Depois vi que era um peso. Eu tinha tanto medo de que ele acabasse como eu que quase não reparei que ele já era melhor. — Sorriu. — Ele pergunta. Eu nunca perguntei.
+
+**Peter B. Parker:**
+
+— Eu tinha um — disse o Peter B. Falava para a xícara. — Eu ensinei ele a balançar. Eu fui no fundo do poço, e o moleque me puxou de lá. Aí, quando ele precisou, eu fiquei do lado do gráfico.
+
+**All Might:**
+
+— Ele está ali fora — disse All Might.
+
+**Peter B. Parker:**
+
+— ...O quê?
+
+**All Might:**
+
+— Está na calçada, com uma moça de capuz branco. Ele olhou pra cá umas quatro vezes.
+
+O homem do roupão virou a cabeça bem devagar.
+
+**Peter B. Parker:**
+
+— O que é que eu falo pra ele? — perguntou.
+
+**All Might:**
+
+— Eu começaria com *desculpa* — disse All Might. — Depois eu escutaria. É bem difícil. Eu tenho uma matéria sobre isso.
+
+### Vinte e três
+
+A Mayday foi primeiro. Voou pela porta, bateu no peito do Miles e grudou.
+
+Ele a segurou. Não disse nada. O Peter B. veio atrás, de pantufas, no meio de uma guerra.
+
+**Peter B. Parker:**
+
+— Ninguém me perguntou — disse. Tinha os olhos inchados. — Você me perguntou se alguém tinha me perguntado. Não. E, se tivessem perguntado, eu ia ter corrido, Miles. Eu ia ter corrido até o meu coração sair pela boca. Eu devia ter te falado isso lá em cima.
+
+O Miles tinha o queixo na cabecinha vermelha.
+
+**Miles:**
+
+— Eu tenho vinte e três minutos — disse. A voz tremia.
+
+**Peter B. Parker:**
+
+— Então o que é que a gente tá fazendo parado? — disse o homem do roupão, e tirou o roupão.
+
+<!-- fim do capítulo 54 -->
+
+## Capítulo 55 — O arquivo multiversal
+
+### Dois que descem
+
+Enquanto todos olhavam para cima, dois desceram.
+
+V ia na frente, com uma das mãos na parede. O Shockwave ocupava a escada inteira. Tinham deixado a Yaoyorozu no topo, com o Aizawa, porque ele tinha perguntado a décima segunda vez e a resposta fora *talvez*.
+
+**V:**
+
+— Eu não vou forçar — disse V. — Eu quero deixar registrado. Eu vou bater.
+
+A porta do porão tinha oito metros. Era redonda. V pôs os dedos nela. Tocou três vezes.
+
+A luz amarela se acendeu.
+
+**Lyla:**
+
+— Vocês são os que ouviam atrás da porta — disse a Lyla.
+
+**V:**
+
+— Desculpa por isso.
+
+**Lyla:**
+
+— Você desligou ontem. Às onze e vinte. Eu vi o fio sumir. — Flutuou até perto do rosto de V. — Por quê?
+
+**V:**
+
+— Ele mandou — disse V. — O grandão. Falou que não era certo ouvir alguém desmoronar.
+
+A figurinha ficou parada no ar. Estava programada para defender aquela porta de mil e duzentas maneiras diferentes. Passou por todas elas.
+
+**Lyla:**
+
+— Eu não posso abrir — disse por fim. — Eu quero que vocês entendam. Eu não *posso*. Está escrito no meu começo.
+
+**Shockwave:**
+
+— Nós entendemos — disse o Shockwave.
+
+**Lyla:**
+
+— Mas eu posso mostrar — disse a Lyla — uma coisa que ninguém nunca me pediu pra ver.
+
+### Uma amostra
+
+Projetou-a no escuro.
+
+Era o mundo de Gabriella. Estava inteiro, nos últimos dezenove segundos. Um poste, uma rua. Um homem com uma menina no colo.
+
+**Lyla:**
+
+— Eu tenho uma conta — disse. — Eu fiz essa conta há seis anos. *Amostras observadas: uma.* Eu nunca contei pra ele. — A voz tinha ruído. — Eu preciso que alguém que não seja eu olhe.
+
+O Shockwave se ajoelhou. O olho foi se aproximando da imagem, até a sala ficar toda vermelha. Pediu que voltasse. Pediu que virasse. Pediu que apagasse a menina, por favor, e deixasse só o céu.
+
+Passaram-se quatro minutos.
+
+**V:**
+
+— E aí? — perguntou V.
+
+**Shockwave:**
+
+— Uma ferida feita por dentro abre para fora — disse o Shockwave. — Quando alguém rasga um mundo, a borda se dobra assim. Eu conheço bem. Fiz muitas. — O dedo de metal acompanhou uma linha no escuro. — Esta borda está dobrada para o outro lado. Este mundo não se partiu. Alguma coisa *encostou* nele.
+
+**Lyla:**
+
+— O quê?
+
+**Shockwave:**
+
+— O que é do tamanho de um universo?
+
+Ninguém respondeu. O cientista ergueu as duas mãos, a de metal e a que não era mão. Aproximou-as devagar. Quando as pontas se tocaram, fizeram um som pequeno.
+
+**Shockwave:**
+
+— Outro — disse.
+
+A Lyla tinha apagado os óculos, a saia, o contorno. Era só uma luz.
+
+**Lyla:**
+
+— Então não foi ele — disse.
+
+**Shockwave:**
+
+— Não. Ele estava lá quando aconteceu. É diferente. — Continuou olhando as mãos encostadas. Alguma coisa naquilo o incomodava muito. — Mas eu gostaria de saber por que duas gotas se encostam. E se há outras se aproximando.
+
+### O garoto
+
+Subiram com aquilo e sem o arquivo.
+
+No meio da escada encontraram o Tony. Estava sentado num degrau, com a gravata frouxa e teia no cabelo. O Peter da Baluarte estava ao lado dele. Diante dos dois, uma menina de catorze anos folheava um caderno.
+
+**Tony Stark:**
+
+— Eu pedi pra ela — disse Tony. — Eu falei: *como se chama o menino do Queens?* Ela falou que não pode contar.
+
+**Menina-Aranha:**
+
+— Não posso — confirmou a menina. — Mas a gente estuda ele. Caiu na prova. — Leu, com o dedo na linha. — *Existem mundos em que o Aranha ainda não foi picado. Exemplo: um garoto de catorze anos que mora com a tia e tira computador do lixo. No mundo dele acabou de acontecer uma festa numa torre.* — Fechou o caderno. — É só um exemplo. A professora escolheu porque ele é o mais novo.
+
+O Tony tinha parado de respirar.
+
+**Tony Stark:**
+
+— Ele ainda não foi picado — disse.
+
+**Menina-Aranha:**
+
+— Falta um ano. Ele não sabe de nada. Ele tá fazendo um robozinho.
+
+O homem escondeu o rosto nas mãos. Ficou assim. Os ombros dele tremiam. A menina, sem saber o que fazer, ofereceu a borracha.
+
+**Tony Stark:**
+
+— Ele existe — disse Tony, para ninguém. — Meu Deus. Ele tá em casa.
+
+<!-- fim do capítulo 55 -->
+
+## Capítulo 56 — O peso das decisões
+
+### Reboco
+
+O oitavo andar cedeu às dez e trinta e um.
+
+Não foi culpa de ninguém e foi culpa de todos. Um navio daquele tamanho puxa as coisas para cima. Quatrocentas pessoas pulando empurram para baixo. Entre uma coisa e outra havia uma viga.
+
+Era o andar dos novatos. Dezenove deles tinham ficado lá, porque eram muito pequenos para lutar. O telescópio ainda estava no parapeito.
+
+O chão se inclinou. As mesas correram. As luzes se apagaram, e no escuro alguém começou a chorar.
+
+**Menino-Aranha:**
+
+— Não gruda! — gritou uma voz. — É vidro! A minha mão não gruda!
+
+### Quem acha no escuro
+
+**Hagakure:**
+
+— Tem alguém aí? — disse outra voz, muito alegre.
+
+Não havia ninguém na porta. Havia um par de luvas.
+
+**Hagakure:**
+
+— Eu sou a Hagakure! Eu tenho licença! Olha! — Um cartão balançou no ar. Havia nele um uniforme vazio e uma plaquinha. — Tá escrito que eu tô sorrindo, e eu tô. Quantos vocês são?
+
+**Menino-Aranha:**
+
+— Dezenove!
+
+**Hagakure:**
+
+— Boa, eu amo número grande! Todo mundo segura na mão de alguém. Agora eu vou acender, tá? Não é pra olhar pra mim.
+
+As luvas caíram no chão.
+
+E o corpo dela, que ninguém nunca via, dobrou toda a luz que entrava pela claraboia e a espalhou. O andar ficou claro como de manhã, com pedaços de arco-íris nas paredes. Tinha treinado aquilo seis meses. Tinha feito primeiro para brincar.
+
+Então puderam ver o buraco. Ia de uma parede à outra. Embaixo havia oito andares de nada.
+
+**Tokoyami:**
+
+— Dark Shadow — disse o Tokoyami, no batente. Estava muito pálido. — Tem muita luz. Você vai ficar pequeno.
+
+**Dark Shadow:**
+
+— *EU SEI.*
+
+**Tokoyami:**
+
+— Se eu pedir que ela apague, você cresce demais. E tem crianças.
+
+A sombra olhou os dezenove. Alguns deles tinham medo dela. Conhecia aquele olhar de muito tempo.
+
+**Dark Shadow:**
+
+— *PEQUENO TÁ BOM* — disse. — *EU VOU VÁRIAS VEZES.*
+
+Foi. Levou-os de dois em dois, no colo, por cima do buraco, com as asas bem abertas. Na sexta viagem, já era do tamanho de um pombo grande e ofegava. Na nona, faltava um.
+
+O último era o menorzinho. Tinha sete anos e uma máscara que lhe caía nos olhos. Tinha se encolhido embaixo de uma mesa, do outro lado, e o vidro estava estalando.
+
+**Dark Shadow:**
+
+— *EU NÃO ALCANÇO* — disse a sombra, com uma voz miúda.
+
+**Hagakure:**
+
+— Eu alcanço — disse a Hagakure.
+
+A luz se mexeu. Um arco-íris atravessou o buraco, por uma viga da largura de um pé. Ninguém via onde ela pisava. Só ela sabia.
+
+O menino sentiu que alguém o levantava. Pôs os bracinhos em volta de um pescoço que não estava ali.
+
+**Aranha pequenininho:**
+
+— Você é um anjo? — perguntou.
+
+**Hagakure:**
+
+— Eu sou da turma A — disse ela.
+
+O vidro caiu. Ela já estava do outro lado.
+
+### Nove minutos
+
+Lá fora a luta tinha parado.
+
+Tinham visto o andar ceder. De todos os cantos da cidade, quatrocentas pessoas, de repente sem inimigo nenhum, correram para a torre. Chegaram a tempo de ver, na escada, dezenove crianças sentadas em fila, enroladas em cobertores azuis. Uma menina de cabelo de fone lhes media a febre. Um rapaz grande de cabelo vermelho segurava o teto com a cabeça e dizia que não estava pesado.
+
+Do outro lado da mesma viga, com a mesma viga no ombro, estava o Kratos. Mais adiante estava a mulher de armadura medieval, depois o Vergil, depois o de sobretudo. Ninguém tinha combinado.
+
+**Dona Maria-Aranha:**
+
+— Dezenove — disse a velha, contando pela terceira vez. Agarrou-se ao braço de quem estava mais perto. Era o Dante. — Estão todos.
+
+No saguão, o quadro grande continuava ligado. Ninguém se lembrava dele.
+
+Alguém olhou.
+
+**Pavitr:**
+
+— Gente — disse Pavitr. — *Gente.*
+
+Na tela havia um prédio em obras, no Brooklyn, balançando. Embaixo dele havia um homem de uniforme novo, que erguia os olhos. Havia uma criança.
+
+*Nove minutos.*
+
+<!-- fim do capítulo 56 -->
+
+## Capítulo 57 — Miguel e Slayer
+
+### No escuro
+
+Miguel não estava no saguão.
+
+Tinha visto as dezenove crianças. Tinha contado também. Depois tinha subido, degrau por degrau, até o último andar, e entrado na sala sem luz. Estava de pé diante do console, com a mão num botão. Na tela havia um prédio.
+
+Ouviu passos na escada. Eram pesados e tentavam não ser. A porta era estreita. Alguém ficou entalado, recuou e entrou de lado.
+
+**Miguel O'Hara:**
+
+— Eu ainda posso mandar uma equipe — disse Miguel sem se virar. — São oito minutos. Eles seguram o garoto até acabar.
+
+O homem não respondeu. Olhava em volta. Viu um gato em cima de um aparelho caro. Fez um carinho nele, com um dedo.
+
+**Miguel O'Hara:**
+
+— Você vai me impedir?
+
+**Slayer:**
+
+— Não — disse o Slayer.
+
+Procurou uma cadeira. Não havia nenhuma. Sentou-se no chão. O chão rangeu.
+
+**Miguel O'Hara:**
+
+— Vocês não entendem — disse Miguel. A mão no botão tremia. — Todos vocês. Vocês acham que é por gosto. Aquele homem com o prédio em cima tem um nome. Jefferson. Ele canta no carro. Eu *gosto* dele. E, se ele viver, se amanhã aquele céu começar a piscar, são oito bilhões. Você já segurou alguém e sentiu... — Não conseguiu acabar.
+
+**Slayer:**
+
+— Já — disse o homem.
+
+### Dois nomes
+
+Ficaram em silêncio.
+
+Era o tipo de silêncio que só existe entre duas pessoas que estiveram no mesmo lugar em horas diferentes.
+
+**Slayer:**
+
+— O meu gostava de coelho — disse o Slayer. — Tinha uma coelha, a Daisy. Eu tava trabalhando. Era longe. Quando eu cheguei... — As mãos dele estavam no colo, meio abertas. — Eu não segurei. Eu cheguei depois.
+
+Miguel tinha virado a cabeça.
+
+**Slayer:**
+
+— Eu fui atrás de quem fez — continuou o homem. Falava muito devagar, porque eram palavras de que não gostava. — Fiquei muito tempo. Eu matei todos. Aí vinha mais, e eu matava. Eu achava que ia ter um último. Que, quando acabasse, ia ter um motivo.
+
+**Miguel O'Hara:**
+
+— E teve?
+
+**Slayer:**
+
+— Não.
+
+Na tela, o capitão Morales tinha começado a correr.
+
+**Miguel O'Hara:**
+
+— Então como é que você aguenta? — perguntou Miguel. Aquilo saiu dele sem licença. Era o que tinha querido perguntar a alguém durante seis anos. — Se não foi por nada. Se não segura nada. Se ela simplesmente... — A voz se partiu. — Se foi por minha causa, pelo menos foi por *alguma coisa*.
+
+O Slayer pensou. Pensou com esforço, com a testa franzida atrás do visor. Sabia que era importante e tinha medo de dizer errado.
+
+**Slayer:**
+
+— Como ela chamava? — perguntou.
+
+O homem de azul abriu a boca. Durante anos tinha dito aquele nome só para uma tela.
+
+**Miguel O'Hara:**
+
+— Gabriella — disse.
+
+**Slayer:**
+
+— Gabriella — repetiu o outro. Disse-o com cuidado, como quem recebe uma coisa que quebra. Mexeu os lábios. Miguel percebeu que ele a estava guardando em algum lugar, junto com outros. — Ela gostava de quê?
+
+**Miguel O'Hara:**
+
+— Futebol. — Os joelhos dele tinham cedido. Estava sentado no chão, com as costas no console, e as garras se tinham recolhido. — Ela era péssima.
+
+### Uma conta errada
+
+**Lyla:**
+
+— Miguel — disse uma luz pequena.
+
+A Lyla tinha entrado sem brilho, encostada na parede. Tinha medo.
+
+**Lyla:**
+
+— Eu devia ter te mostrado antes — disse. — Eu fiz a conta há seis anos. Era só uma amostra. E hoje um deles olhou. — Abriu as mãos. Nelas havia um céu com uma borda dobrada para dentro. — Não foi você que quebrou. Alguma coisa encostou lá. Você só estava com ela.
+
+Ele olhou a imagem.
+
+Procurou o erro. Era um grande cientista. Tinha montado tudo aquilo, e bastava-lhe um olhar. Os outros dois viram o momento em que não achou.
+
+**Miguel O'Hara:**
+
+— Não — disse Miguel. — *Não*. Se não fui eu... — Agarrou a cabeça. — Quatrocentos telhados, Lyla. Eu mandei gente sentar em *quatrocentos telhados*.
+
+Era o som mais feio que aquela sala já tinha ouvido. O gato desceu do console e se encostou nele.
+
+O Slayer não disse que ia ficar tudo bem. Não sabia se ia. Arrastou-se um pouco, até ficar com as costas no mesmo console, ombro com ombro, de frente para a tela.
+
+**Slayer:**
+
+— Tem um agora — disse.
+
+Na tela, a poeira subia.
+
+Miguel olhou para o botão, acima da própria cabeça. Bastava levantar o braço.
+
+Os dois ficaram olhando para ele. O tempo passou. *Três minutos. Dois.*
+
+O braço não subiu.
+
+<!-- fim do capítulo 57 -->
+
+## Capítulo 58 — As rotas
+
+### O capitão
+
+O prédio caiu às dez e quarenta e seis.
+
+Caiu de uma vez, como caem os prédios. O capitão Jefferson Morales tinha a criança pelo braço. Viu a sombra. Fez a conta que todos fazem. Jogou a menina para a frente, com toda a força, e fechou os olhos.
+
+No saguão da torre, quatrocentas pessoas gritaram.
+
+Uma mão o agarrou pelo colarinho.
+
+Era pequena, preta e vermelha. Do outro lado, uma teia branca pegou a criança no ar. Havia um relâmpago azul, um homem gordo de moletom que segurava uma viga com as costas e dizia palavrões, um rapaz comprido com uma guitarra, um porco, uma moça que piscava. Havia um menino com um pote debaixo do braço, que empurrava com os dois pés uma parede de tijolos e gritava que não ia cair *nada*.
+
+Quando a poeira baixou, havia um monte de entulho, e nenhum deles estava embaixo.
+
+O capitão tossia no asfalto. Diante dele estava o Homem-Aranha do bairro, que ele tinha tentado prender umas onze vezes. O rapaz tremia da cabeça aos pés.
+
+**Jefferson:**
+
+— Como é que você sabia? — perguntou.
+
+O outro não conseguia falar. Levou a mão à máscara. Todos os que estavam em volta desviaram os olhos.
+
+Tirou-a.
+
+Na rua do Brooklyn não se ouvia nada. Um pai olhava um filho. Tinha pregado duzentos e onze cartazes.
+
+**Miles:**
+
+— Desculpa pelo bolo — disse o Miles.
+
+### Olha o céu
+
+No saguão ninguém comemorou.
+
+Tinham medo. Olhavam o céu na tela, por trás dos dois abraçados. Havia nele uma nuvem comprida. Um minuto. Cinco. O Shockwave segurava um instrumento e dizia os números em voz baixa.
+
+Dez.
+
+A nuvem passou.
+
+**Menina-Aranha:**
+
+— Não caiu — disse a menina de catorze anos.
+
+Foi como se uma corda se soltasse. Um homem de armadura se sentou no chão e começou a chorar de soluçar. A mulher medieval ria. O Quatro tinha abraçado o Seis. A Dona Maria-Aranha não ria nem chorava. Tinha a mão no peito e repetia nomes, baixinho, dezessete.
+
+O Peter da Baluarte estava parado no meio deles. Quem primeiro o abraçou foi o professor calvo, depois o de sobretudo, depois eram muitos, uns por cima dos outros. Ninguém dizia nada. Todos tinham tido um tio.
+
+**Homem-Aranha:**
+
+— Não foi culpa da gente — disse ele, no meio do bolo, com a voz abafada. — E não tinha que ser.
+
+### Um recibo
+
+**Slayer:**
+
+— Eu preciso do endereço — disse o Slayer.
+
+Tinha descido. O Miguel vinha atrás. Parecia ter envelhecido dez anos e perdido vinte quilos. Todos abriram caminho.
+
+A Lyla estava diante da porta redonda, no porão.
+
+**Miguel O'Hara:**
+
+— Não — disse Miguel.
+
+O Tony, que tinha uma borracha escolar na mão, fechou os olhos.
+
+**Miguel O'Hara:**
+
+— Eu não posso te *dar* isso — disse Miguel. A voz era rouca. — Ali estão todos eles. A rua de cada um. Se alguém ruim ler uma página... Eu fiz tudo errado, mas isso eu fiz certo. Eu guardei. Não vou entregar.
+
+**Slayer:**
+
+— Tá certo — disse o Slayer.
+
+E andou até a porta.
+
+Era uma porta de oito metros, feita para aguentar o fim do mundo. O homem pôs a mão nela. Empurrou. Ela gemeu, cedeu um dedo, dois, um palmo. Ninguém se mexeu para impedi-lo. Miguel podia ter dito uma palavra, e quatrocentas pessoas talvez ainda o obedecessem.
+
+Não disse a palavra. Virou o rosto.
+
+O homem entrou sozinho. Ficou lá dentro uns quatro minutos, com o Shockwave. Quando saiu, o cientista trazia um cilindro de vidro com um fio dourado, muito comprido, enrolado dentro.
+
+O Slayer parou diante de Miguel. Tirou do cinto umas folhas dobradas. Eram três, a lápis, em letra torta. No alto estava escrito *193*.
+
+**Slayer:**
+
+— São os nossos — disse. — Tem a rua. Tem quem mora. Guarda também.
+
+**Miguel O'Hara:**
+
+— O que é isso?
+
+**Shockwave:**
+
+— É tudo o que nós protegemos — disse o Shockwave. — Se nós usarmos mal o que levamos, o senhor sabe onde nos achar.
+
+Miguel desdobrou a primeira folha. Leu a primeira linha. *Terra Oca. Marta. Jia. Milo. 20 banquinho.*
+
+Ficou olhando aquilo muito tempo. Nunca ninguém lhe tinha roubado uma coisa deixando a própria casa no lugar.
+
+<!-- fim do capítulo 58 -->
+
+## Capítulo 59 — O retorno à Infinity
+
+### Contagem
+
+**Aizawa:**
+
+— Um — disse Aizawa.
+
+Estava ao pé da rampa. Os alunos subiam em fila, sujos de reboco. Ele batia na cabeça de cada um com o caderninho.
+
+**Aizawa:**
+
+— Dois. Três. Bakugo, isso no seu bolso é uma palheta?
+
+**Bakugo:**
+
+— Não.
+
+**Aizawa:**
+
+— Quatro. Cinco. Hagakure, põe as luvas, eu contei você duas vezes. Kaminari, sinal de menos.
+
+**Kaminari:**
+
+— Eles *contaram* pro senhor?!
+
+A Uraraka subiu abraçada a uma moça de capuz. Demoraram para se soltar. A Ashido tinha dado o endereço de carta da nave, que não existia, e o Shockwave prometera que ia existir.
+
+**Gwen:**
+
+— Se vocês precisarem de alguém — disse a Gwen. — Assim, de baterista.
+
+**Jiro:**
+
+— A gente tem uma banda — disse a Jiro, vermelha. — Quer dizer, vai ter. Eu acho.
+
+**Gwen:**
+
+— Eu também acho — disse a outra, e lhe deu uma das baquetas.
+
+**Aizawa:**
+
+— Dezenove — disse o professor. — Vinte.
+
+Fechou os olhos um segundo. Só um. O homem magro de muletas vinha por último, com um menino de Goiânia que lhe ensinava a comer pamonha.
+
+**All Might:**
+
+— Vinte e dois — disse All Might.
+
+**Aizawa:**
+
+— Eu sei contar — disse Aizawa.
+
+### Quem fica
+
+A Jess tinha desligado a moto.
+
+Estava sentada na mureta do terraço, com o capacete amarelo no colo. O Aizawa se sentou ao lado dela. Não eram pessoas de conversa.
+
+**Aizawa:**
+
+— E agora? — perguntou ele.
+
+**Jess Drew:**
+
+— Agora tem cento e catorze que precisam de escola — disse a Jess. — Tem uns que têm que ir pra casa hoje. Tem uns que não têm casa. — Passou a mão na barriga. — E tem ele.
+
+No canto do terraço, Miguel conversava com a Dona Maria-Aranha. Ela falava. Ele tinha a cabeça baixa. A certa altura a velha estendeu os braços, e aquele homem enorme se curvou, se curvou, até caber.
+
+**Aizawa:**
+
+— Tem um questionário que eu uso — disse Aizawa. Tirou uma folha amassada do bolso. — No primeiro dia. São cinco perguntas. A última é *do que é que você tem medo*. Eles acham que é pegadinha.
+
+Ela o leu.
+
+**Jess Drew:**
+
+— Você tá me dando dever de casa?
+
+**Aizawa:**
+
+— Bate na porta dele toda semana — disse o professor. — Mesmo se ele não abrir. Eu demorei dez anos.
+
+O bebê chutou. A Jess pegou a mão dele, sem pedir, e a pôs ali. Aizawa ficou muito quieto, com uma expressão que nenhum aluno jamais viu, e que o Present Mic pagaria uma fortuna para fotografar.
+
+### O gato
+
+O cavalo e o Wade se despediram longe dos outros.
+
+O dinossauro não queria devolver a bola. O Koda teve que conversar com ele. O Peter da Baluarte tinha quarenta e um números de telefone anotados no braço, e trinta e oito eram de pessoas com o nome dele.
+
+**Homem-Aranha:**
+
+— Eu posso ligar? — perguntou ao professor calvo. — Assim. À toa?
+
+**Peter Dois:**
+
+— Principalmente à toa — disse o outro.
+
+O Miles não estava lá. Estava na cozinha de casa, com o pai de um lado, a mãe do outro e um bolo novo. Tinha mandado um recado pela Margo. O Midoriya o leu na rampa, em voz alta. Dizia: *Vocês não me conhecem. Alguém me falou que um homem de armadura me contou. Tipo, com os outros. Diz pra ele que eu tô em casa.*
+
+O Slayer ouviu.
+
+Levou a mão ao peito, a um lugar da armadura onde não havia nada. Havia semanas que guardava um ali, num ponto apagado, na borda de um mapa. Mexeu os lábios.
+
+**Midoriya:**
+
+— Riscou? — perguntou o Midoriya.
+
+**Slayer:**
+
+— Não — disse o homem. — Mudei de lista.
+
+Quando foi subir a rampa, alguma coisa se enroscou na bota dele. Era laranja e gorda. Olhou para ele. Olhou para o último andar da torre, onde a janela, pela primeira vez, estava com a luz acesa.
+
+**Slayer:**
+
+— Vai — disse o Slayer. — Ele precisa mais.
+
+O gato refletiu. Bateu a cabeça uma vez na bota, por educação. Depois deu meia-volta e foi trabalhar.
+
+<!-- fim do capítulo 59 -->
+
+## Capítulo 60 — Além do multiverso
+
+### Um fio
+
+No laboratório, o fio dourado se desenrolou.
+
+Encheu o ar. Passou por cima das cabeças, deu voltas nas lâmpadas, atravessou o barbante da Yaoyorozu, que ainda estava na parede. Em cada ponto do fio havia uma luz, e em cada luz um nome. O mapa branco foi se enchendo de caminhos. Não havia quase mais branco.
+
+**VEGA:**
+
+— *Ah* — disse a VEGA.
+
+Foi só o que disse, durante uns bons dez segundos.
+
+**Shockwave:**
+
+— São todas as rotas que eles conhecem — disse o Shockwave. — Eu fechei o resto. Os nomes, as casas, as datas. Só vejo os caminhos. — Olhou o Tony. — E abri um. Com a sua licença.
+
+Uma das luzes cresceu. Era branca e azul.
+
+Lá dentro era noite. Havia um bairro de prédios baixos, com roupa nas varandas. Num quarto pequeno, um garoto de óculos soldava alguma coisa em cima da cama. Uma mulher bateu na porta, disse que era tarde. Ele escondeu o ferro de solda debaixo do travesseiro. Saiu fumaça do travesseiro.
+
+Do outro lado do rio, bem longe, erguia-se uma torre, com um andar às escuras e as vidraças quebradas.
+
+**Tony Stark:**
+
+— É lá — disse Tony. Não havia piada nenhuma na voz dele. — É aquela noite. É a *minha* torre. Eles ainda não varreram o vidro.
+
+No hangar, a Mark 72 levantou a cabeça.
+
+Ninguém tinha mexido nela. O reator bateu mais forte. *Tum. Tum. Um vírgula dois por cento.*
+
+### Uma coisa que não consta
+
+Miguel ligou quando eles já estavam de partida.
+
+Apareceu na tela da ponte. Tinha lavado o rosto. Atrás dele havia uma cadeira. Alguém tinha posto uma cadeira naquela sala.
+
+**Miguel O'Hara:**
+
+— Eu não vim agradecer — disse.
+
+**Slayer:**
+
+— Tá.
+
+**Miguel O'Hara:**
+
+— Eu passei a tarde olhando aquela borda. O seu cientista tem razão. Duas gotas se tocaram. — Os olhos ainda eram vermelhos, mas já não olhavam através das pessoas. — Então eu fiz o que eu devia ter feito há seis anos. Procurei outras. Lyla, mostra.
+
+A luz amarela se abriu num mapa. Em volta de um dos fios, o espaço se curvava, muito de leve, como um colchão sob o peso de alguém.
+
+**Miguel O'Hara:**
+
+— Tem mundos se mexendo — disse Miguel. — Devagar. Uns na direção dos outros. Não era assim antes. Eu não sei o que está empurrando. E o hotel, o capitão, a sua nave encostada na minha teia... Pode não ter nada a ver. — Fez uma pausa. — Pode ter.
+
+Na ponte ninguém falou. O Steve tinha cruzado os braços. O Tony olhava o ponto em volta do qual tudo se curvava, e o rosto dele foi perdendo a cor.
+
+**Tony Stark:**
+
+— Isso aí é o mundo do garoto — disse.
+
+**Miguel O'Hara:**
+
+— É — disse Miguel. — E tem outra coisa. Essa armadura de vocês. A Lyla passou o metal e as marcas de garra em todos os registros. Tudo o que a gente já viu, em todos os mundos. — Hesitou. — Não consta.
+
+A palavra ficou no ar. Atrás dele, a Lyla fez que sim.
+
+**Miguel O'Hara:**
+
+— Vocês salvaram dois homens esta semana — disse Miguel. — Eu não vou dizer que estavam errados. Eu não digo mais isso. Mas vocês mexeram numa coisa que eu passei a vida tentando manter parada, e, se ela começar a cair, eu não vou conseguir segurar sozinho. — Olhou para o homem grande, no fundo da ponte. — Vocês vão ter que consertar.
+
+O Slayer fez que sim. Era o que sempre lhe pediam. Era a primeira vez que alguém pedia olhando para ele.
+
+**Slayer:**
+
+— A gente volta — disse.
+
+**Miguel O'Hara:**
+
+— Eu sei. — Um gato laranja passou diante da câmera, de ponta a ponta. — Eu tenho o endereço.
+
+### Pra dentro
+
+A nave virou devagar.
+
+As luzes da cidade foram ficando pequenas. No terraço da torre havia umas pessoas, em pé na parede, no teto, no parapeito. Acenavam. A Ashido acenou de volta com as duas mãos até não ver mais nada, e depois mais um pouco.
+
+Os vinte estavam no salão da proa. O Midoriya tinha o caderno verde no colo, na página cento e nove. Escrevia. *Mãe, hoje um pai não morreu.* Olhou a frase. Era a melhor que já tinha escrito e não era difícil.
+
+Do lado dele, a cadeirinha rangeu.
+
+**Midoriya:**
+
+— Senhor Slayer — disse o rapaz. — Lá no próximo... O senhor Tony falou que já viveu isso. Ele sabe o que vai acontecer. Ele sabe da cidade que cai.
+
+**Slayer:**
+
+— É.
+
+**Midoriya:**
+
+— Então não tem que cair — disse o Midoriya.
+
+O homem olhou pela janela. A gota branca e azul crescia. Dentro dela havia sete bilhões de pessoas que não sabiam de nada, e uma delas tinha um travesseiro queimado. Já tinha começado a contá-las, fazia tempo. Estava em doze milhões e pouco.
+
+**Slayer:**
+
+— Não — disse. — Não tem.
+
+**VEGA:**
+
+— *Barreira em dez* — disse a VEGA.
+
+Em algum lugar do casco, uma voz de alto-falante mandou que sentassem e pusessem o cinto. Vinte fivelas fizeram *clique*, uma depois da outra. Aizawa contou os cliques.
+
+No hangar, no escuro, a armadura preta tinha os olhos acesos.
+
+A mão dela, muito devagar, com um ruído de metal, estava se fechando.
+
+<!-- fim do capítulo 60 -->
