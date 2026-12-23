@@ -4,9 +4,9 @@
       "id": "cronicas-da-baluarte",
       "titulo": "Crônicas da Baluarte: Onde os Deuses Sangram",
       "original": "originais/Crônicas de Baluarte_ Onde os Deuses Sangram.md.md",
-      "bytes": 15295762,
-      "linhas": 331622,
-      "sha256": "3f0d5d9e59ccd5f9a1d9ec2e2b532a0d9aa243b81ef8fd99309eb03f5bbaf0a4",
+      "bytes": 15415445,
+      "linhas": 335344,
+      "sha256": "90dfcc9e9ae3c1e5bd7ec087aa8acd9f295f72b0e192a150a7c766775b8da76b",
       "partes": [
         {
           "arquivo": "01-a-chegada-do-caos.md",
@@ -12686,10 +12686,10 @@
         {
           "arquivo": "34-herois-alem-das-individualidades-iv.md",
           "titulo": "Heróis Além das Individualidades IV",
-          "bytes": 108596,
-          "linhas": 3379,
+          "bytes": 228279,
+          "linhas": 7101,
           "linha_inicial": 328244,
-          "sha256": "324e2680ca2d8d3d5f744948df32d17da2ceaa6e0d1afb4f3dc8e725f2e3f67d",
+          "sha256": "2a76d23311d93db2d66c230a1b0873706943a23ac4245d808147bba4ba9a622a",
           "extra": false,
           "capitulos": [
             {
@@ -12870,6 +12870,204 @@
               "t": "Capítulo 30 — Coragem",
               "n": "30",
               "p": 667,
+              "x": false
+            },
+            {
+              "t": "Capítulo 31 — O kit",
+              "n": "31",
+              "p": 769,
+              "x": false
+            },
+            {
+              "t": "Capítulo 32 — Três semanas",
+              "n": "32",
+              "p": 695,
+              "x": false
+            },
+            {
+              "t": "Capítulo um",
+              "n": null,
+              "p": 161,
+              "x": false
+            },
+            {
+              "t": "Capítulo quatro",
+              "n": null,
+              "p": 172,
+              "x": false
+            },
+            {
+              "t": "Capítulo onze",
+              "n": null,
+              "p": 377,
+              "x": false
+            },
+            {
+              "t": "Capítulo 34 — A chuva que sobe",
+              "n": "34",
+              "p": 611,
+              "x": false
+            },
+            {
+              "t": "Capítulo 35 — Fogo",
+              "n": "35",
+              "p": 729,
+              "x": false
+            },
+            {
+              "t": "Capítulo 36 — A livraria",
+              "n": "36",
+              "p": 728,
+              "x": false
+            },
+            {
+              "t": "Capítulo 37 — Um, dois, um dois três",
+              "n": "37",
+              "p": 636,
+              "x": false
+            },
+            {
+              "t": "Capítulo 38 — Duas e meia",
+              "n": "38",
+              "p": 695,
+              "x": false
+            },
+            {
+              "t": "Capítulo 39 — Gelo",
+              "n": "39",
+              "p": 659,
+              "x": false
+            },
+            {
+              "t": "Capítulo 40 — Aluno novo",
+              "n": "40",
+              "p": 745,
+              "x": false
+            },
+            {
+              "t": "Capítulo 41 — Cartas para casa",
+              "n": "41",
+              "p": 696,
+              "x": false
+            },
+            {
+              "t": "Capítulo 42 — A festa",
+              "n": "42",
+              "p": 697,
+              "x": false
+            },
+            {
+              "t": "Capítulo 43 — A lousa",
+              "n": "43",
+              "p": 697,
+              "x": false
+            },
+            {
+              "t": "Capítulo 44 — Véspera",
+              "n": "44",
+              "p": 659,
+              "x": false
+            },
+            {
+              "t": "Capítulo 45 — A rampa",
+              "n": "45",
+              "p": 682,
+              "x": false
+            },
+            {
+              "t": "Capítulo 46 — Cada um pula como é",
+              "n": "46",
+              "p": 762,
+              "x": false
+            },
+            {
+              "t": "Capítulo 47 — Rota um: para que lado",
+              "n": "47",
+              "p": 723,
+              "x": false
+            },
+            {
+              "t": "Capítulo 48 — Rota dois: gente que sabe nadar",
+              "n": "48",
+              "p": 600,
+              "x": false
+            },
+            {
+              "t": "Capítulo 49 — Rota três: dois recomendados",
+              "n": "49",
+              "p": 638,
+              "x": false
+            },
+            {
+              "t": "Capítulo 50 — Rota quatro: o frio",
+              "n": "50",
+              "p": 637,
+              "x": false
+            },
+            {
+              "t": "Capítulo 51 — Rota cinco: não olhe",
+              "n": "51",
+              "p": 647,
+              "x": false
+            },
+            {
+              "t": "Capítulo 52 — Primeira noite",
+              "n": "52",
+              "p": 662,
+              "x": false
+            },
+            {
+              "t": "Capítulo 53 — O segundo dia",
+              "n": "53",
+              "p": 124,
+              "x": false
+            },
+            {
+              "t": "Capítulo três",
+              "n": null,
+              "p": 560,
+              "x": false
+            },
+            {
+              "t": "Capítulo 54 — O formigueiro",
+              "n": "54",
+              "p": 700,
+              "x": false
+            },
+            {
+              "t": "Capítulo 55 — A menina sem armário",
+              "n": "55",
+              "p": 683,
+              "x": false
+            },
+            {
+              "t": "Capítulo 56 — Licença",
+              "n": "56",
+              "p": 690,
+              "x": false
+            },
+            {
+              "t": "Capítulo 57 — O terceiro dia",
+              "n": "57",
+              "p": 735,
+              "x": false
+            },
+            {
+              "t": "Capítulo 58 — Duas mochilas",
+              "n": "58",
+              "p": 779,
+              "x": false
+            },
+            {
+              "t": "Capítulo 59 — As estrelas erradas",
+              "n": "59",
+              "p": 730,
+              "x": false
+            },
+            {
+              "t": "Capítulo 60 — O homem que mancava",
+              "n": "60",
+              "p": 752,
               "x": false
             }
           ]
@@ -14203,14 +14401,14 @@
     }
   ],
   "verificacao": {
-    "quando": "2026-12-23T02:35:38.556Z",
+    "quando": "2026-12-23T02:45:12.253Z",
     "por": "site/scripts/preparar.ts",
     "historias": [
       {
         "id": "cronicas-da-baluarte",
         "ok": true,
-        "bytes": 15295762,
-        "sha256": "3f0d5d9e59ccd5f9a1d9ec2e2b532a0d9aa243b81ef8fd99309eb03f5bbaf0a4",
+        "bytes": 15415445,
+        "sha256": "90dfcc9e9ae3c1e5bd7ec087aa8acd9f295f72b0e192a150a7c766775b8da76b",
         "partes": 34
       },
       {
