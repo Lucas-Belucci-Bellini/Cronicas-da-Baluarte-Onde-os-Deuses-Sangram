@@ -5964,7 +5964,15 @@ O Price olhou em volta. Não havia pedrinha que servisse. Pôs o chapéu.
 
 **Shockwave:**
 
-— Queimam argent — disse o Shockwave no colar dela. — Estou refazendo umas contas a esse respeito. Até que eu termine, ficam frios. Peço que não insista. Não gosto do resultado.
+— Queimam argent — disse o Shockwave no colar dela. — Com a força toda, sacodem coisas que não devem ser sacudidas. Refiz a conta. A um décimo, não sacodem nada. Portanto, atiram. A um décimo.
+
+**Okoye:**
+
+— E um décimo faz o quê?
+
+**Shockwave:**
+
+— Um décimo — disse o Shockwave — faz um vale.
 
 A Okoye tirou o chapéu da cabeça do Price e o pousou na areia, ao norte.
 
@@ -9240,6 +9248,12 @@ Então o céu, às costas deles, rugiu.
 
 Foram cento e vinte tiros quase ao mesmo tempo. Saíram de cima das minas, passaram muito alto pelos trens e pelas torres e passaram pela linha com um som de lençol rasgado. Caíram lá adiante, na boca da porta, onde as feras vinham tão juntas que não se via o chão. A terra se levantou em leque. Por uns segundos não entrou nada.
 
+Atrás dos tanques, mais grave, falou a nave. Era um canhão só, a um décimo da força, como tinham combinado. Um risco verde passou por cima de tudo, sem pressa, e abriu no fundo da coluna uma vala de cem metros. As feras que vinham correndo caíram nela, umas sobre as outras.
+
+**VEGA:**
+
+— *Um décimo* — disse a VEGA. — *O mundo vizinho não sentiu nada. Verifiquei. Recarregando.*
+
 **M'Baku:**
 
 — *Isso é nosso?* — gritou o M'Baku, correndo, com as mãos na cabeça.
@@ -10874,15 +10888,15 @@ O Slayer tinha ido até a árvore. Era a árvore do Tony da Baluarte, a que aind
 
 **VEGA:**
 
-— *Está carregado desde ontem. Mas queima o mesmo que o senhor queima, e a linha é uma só para os dois.* — Pausa. — *Cada tiro que eu der é um pedaço que lhe falta. Fiz a conta com o Shockwave. Ele pediu para não ficar na sala.*
+— *A um décimo, como até agora, eu atiro o dia inteiro e não empurro ninguém. Com a força toda, a linha é uma só para nós dois.* — Pausa. — *Cada tiro cheio que eu desse seria um pedaço que lhe falta. Fiz a conta com o Shockwave. Ele pediu para não ficar na sala.*
 
 **Slayer:**
 
-— Então guarda.
+— Então fica no décimo.
 
 **VEGA:**
 
-— *Posso servir de parede* — disse ela. — *Isso não gasta nada.*
+— *Fico* — disse ela. — *E, se não bastar, posso servir de parede. Isso não gasta nada.*
 
 ### A hora do chá
 
@@ -11560,7 +11574,7 @@ A *Infinity* tinha saído de cima das minas. Vinha baixa, tão baixa que as band
 
 — Pra cima! — berrava a Lydianne. — Tudo pra cima! Agora pode! Os grandes viram pequenos, e os pequenos são da criançada! *Fogo!*
 
-Os cento e vinte canos se ergueram juntos. Pedaços do tamanho de casas se abriam em pleno ar e desciam em cascalho. O que passava pelos tanques batia na nave. Ela não se mexia. Recebeu o primeiro nas costas, e o segundo, e o quinto. A cada um, nos abrigos, as lâmpadas balançavam, e uma voz muito calma dizia pelos alto-falantes que aquilo era só o telhado.
+Os cento e vinte canos se ergueram juntos. No meio deles se ergueu o canhão da nave. Atirava a um décimo, um risco verde de cada vez, e escolhia os maiores. Partia-os em quatro, em oito. Os tanques cuidavam do resto. Pedaços do tamanho de casas se abriam em pleno ar e desciam em cascalho. O que passava pelos tanques batia na nave. Ela não se mexia. Recebeu o primeiro nas costas, e o segundo, e o quinto. A cada um, nos abrigos, as lâmpadas balançavam, e uma voz muito calma dizia pelos alto-falantes que aquilo era só o telhado.
 
 No décimo primeiro, um motor se apagou. No décimo segundo, outro. A nave se inclinou para o lado das minas, para longe das casas, e desceu de barriga no planalto, com um gemido que se ouviu no vale todo.
 
@@ -11572,7 +11586,7 @@ Debaixo de onde estivera não havia uma janela quebrada.
 
 **VEGA:**
 
-— *Estou bem. Estou sentada* — disse ela. — *Aizawa. A Avenida dos Reis fica fora do meu alcance. Vem um muito grande.*
+— *Estou bem. Estou sentada* — disse ela. — *O canhão ficou embaixo de mim. Aizawa. A Avenida dos Reis fica fora do meu alcance. Vem um muito grande.*
 
 ### O maior
 
