@@ -6,9 +6,9 @@
       "titulo": "Crônicas da Baluarte: Onde os Deuses Sangram",
       "original": "originais/Crônicas de Baluarte_ Onde os Deuses Sangram.md.md",
       "pasta": "historias/cronicas-da-baluarte",
-      "bytes": 16949945,
+      "bytes": 16979517,
       "linhas": 380744,
-      "sha256": "f02f65997275f45bd396c2a3487c627efde6a34f32a405d0852f4a96f32fac71",
+      "sha256": "3ad21536789b664f38548a899df582de99a7431bb4978a264e2a73e91b9e4441",
       "partes": [
         {
           "ordem": 0,
@@ -357,8 +357,8 @@
           "tipo": "texto",
           "linha_inicial": 338839,
           "linhas": 7221,
-          "bytes": 238714,
-          "sha256": "74d4e07e402b91985e3c50884bf9e2fbbb12bb5a95ca1b439a4098ea24130b53"
+          "bytes": 239324,
+          "sha256": "ee9d68b514c438566895d2b080404061e86024f3c42c9a82d0498eddf373ac2f"
         },
         {
           "ordem": 35,
@@ -367,8 +367,8 @@
           "tipo": "texto",
           "linha_inicial": 346060,
           "linhas": 12225,
-          "bytes": 395539,
-          "sha256": "b2c0d6f17735b714d3595772d82dbbce547986662fb8fe9fc8369598995c01ae"
+          "bytes": 405392,
+          "sha256": "93a751c77c36e1493abe3756a3416454d57b9cf9c8cc2c2426d3896dc4fce00f"
         },
         {
           "ordem": 36,
@@ -377,8 +377,8 @@
           "tipo": "texto",
           "linha_inicial": 358285,
           "linhas": 8279,
-          "bytes": 296852,
-          "sha256": "6e2dd121c702f3d9f52b7fb806671bcf9bf473216ed0e71f22e639765c893a9a"
+          "bytes": 305359,
+          "sha256": "0c26526cf107b0c24fad090ff2b27b82e44fc05d6bcde3296c8215891c86ff30"
         },
         {
           "ordem": 37,
@@ -387,8 +387,8 @@
           "tipo": "texto",
           "linha_inicial": 366564,
           "linhas": 14181,
-          "bytes": 483534,
-          "sha256": "57110520e50a93eb454569940bdf55b5302427638cf21db3586d4334d8d789d1"
+          "bytes": 494136,
+          "sha256": "e01f76d6ddad81bc5cc3eed162f6cf7e4e8ecdbc67e9f4e9401dc9d93f0d2f44"
         }
       ]
     },

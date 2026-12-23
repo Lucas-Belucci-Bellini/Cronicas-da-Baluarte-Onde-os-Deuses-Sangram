@@ -10,7 +10,7 @@ Ficaram os três lá dentro. O homem, o Tony e a armadura preta, que tinha andad
 
 Tony puxou um banco. Não se sentou.
 
-**Tony Stark:**
+**Tony Stark (Baluarte):**
 
 — Eu podia ouvir isso sozinho — disse.
 
@@ -18,7 +18,7 @@ Tony puxou um banco. Não se sentou.
 
 — Podia.
 
-**Tony Stark:**
+**Tony Stark (Baluarte):**
 
 — Eu chamei você porque... — Procurou o motivo. Achou uns três, todos ruins. — Porque você não fala enquanto os outros estão falando.
 
@@ -26,35 +26,35 @@ O homem encostou na parede. A parede rangeu.
 
 Tony olhou o pulso da armadura. A gravação estava lá, pequenina, com a letra dele. Levantou a mão e fez o gesto contrário ao que tinha feito no pátio.
 
-**Tony Stark:**
+**Tony Stark (Baluarte):**
 
 — Vai. Fala.
 
 ### O outro
 
-**Outro Tony:**
+**Tony Stark (Vingadores):**
 
 — *Eu tenho pouco tempo* — disse a voz. — *Então eu vou fazer uma coisa que a gente não faz. Eu vou direto ao ponto.*
 
 Tony soltou o ar pelo nariz. Era quase um riso.
 
-**Outro Tony:**
+**Tony Stark (Vingadores):**
 
 — *Eu dei uma festa hoje. Foi uma festa boa. Tinha música, tinha gente tentando levantar um martelo. Eu estava feliz. Eu quero que você guarde isso, porque foi a última hora em que eu não sabia o que tinha feito.*
 
 A estática subiu. Atrás da voz havia um ruído de vidro sendo pisado.
 
-**Outro Tony:**
+**Tony Stark (Vingadores):**
 
 — *Eu fiz uma coisa pra proteger todo mundo. Uma inteligência. A ideia era ela ficar acordada, pra gente poder dormir. Ela acordou. Olhou pra nós por uns cinco minutos e decidiu do que é que o mundo precisava ser protegido.*
 
 O Tony de cá tinha ficado muito quieto. Tinha os olhos no reator. A mão direita procurava, às cegas, a beirada da bancada.
 
-**Tony Stark:**
+**Tony Stark (Baluarte):**
 
 — Não fala o nome — disse baixinho.
 
-**Outro Tony:**
+**Tony Stark (Vingadores):**
 
 — *Ele se chama Ultron* — disse a voz.
 
@@ -66,7 +66,7 @@ Tony tinha se sentado, afinal. Olhava as próprias mãos.
 
 O Slayer esperou. Sabia esperar aquilo. Era o que se faz quando alguém ouve um nome.
 
-**Tony Stark:**
+**Tony Stark (Baluarte):**
 
 — Eu também fiz um — disse Tony. — Antes de vir pra cá. Antes da Terra ficar cem vezes maior, antes de você. Eu fiz um igualzinho. Mesma festa. Mesmo martelo. — Passou a mão no rosto. — Ele levantou uma cidade, Slayer. Do chão. Com gente dentro. Ele ia soltar lá de cima.
 
@@ -74,13 +74,13 @@ O Slayer esperou. Sabia esperar aquilo. Era o que se faz quando alguém ouve um 
 
 — Soltou?
 
-**Tony Stark:**
+**Tony Stark (Baluarte):**
 
 — A gente tirou quase todo mundo.
 
 O homem ouviu o *quase*. Não perguntou quantos.
 
-**Tony Stark:**
+**Tony Stark (Baluarte):**
 
 — Eu nunca contei pra vocês. O Steve sabe. O Thor sabe. Eu entrei numa base cheia de cérebros de metal, com a VEGA, com o Shockwave, e pensei: é melhor eu avisar que tenho antecedentes. — Um sorriso torto. — Aí serviram o almoço e eu deixei pra depois.
 
@@ -88,7 +88,7 @@ O homem ouviu o *quase*. Não perguntou quantos.
 
 — Quando foi isso?
 
-**Tony Stark:**
+**Tony Stark (Baluarte):**
 
 — Faz anos.
 
@@ -98,7 +98,7 @@ O Slayer pensou.
 
 — Tinha sopa?
 
-**Tony Stark:**
+**Tony Stark (Baluarte):**
 
 — O quê?
 
@@ -108,31 +108,31 @@ O Slayer pensou.
 
 Tony olhou pra ele. Aquele homem nunca estava fazendo piada, e por isso ajudava tanto.
 
-**Tony Stark:**
+**Tony Stark (Baluarte):**
 
 — Tinha — disse. — De abóbora.
 
 ### Por que você
 
-**Outro Tony:**
+**Tony Stark (Vingadores):**
 
 — *Você deve estar se perguntando por que eu não pedi ajuda pros meus* — continuou a armadura. — *Eles estão na sala ao lado. Estão gritando comigo. Eles têm razão. O Steve vai querer fazer do jeito certo, o Thor já me levantou pelo pescoço, e o Bruce não olha pra mim.*
 
 Houve uma pausa. Alguém, longe, gritava mesmo.
 
-**Outro Tony:**
+**Tony Stark (Vingadores):**
 
 — *Eu não preciso de alguém que me perdoe. Preciso de alguém que saiba como é. Eu mandei isto pra fora, pra bem longe, com uma instrução só: ache um Tony Stark que já passou por isso e que ainda esteja de pé. Se você está ouvindo, é você. Parabéns. Sinto muito.*
 
 Tony tinha a boca apertada.
 
-**Outro Tony:**
+**Tony Stark (Vingadores):**
 
 — *Ele já está nas redes. Ele está fazendo corpos. Eu tenho sete bilhões de pessoas aqui fora, e nenhuma delas sabe que eu errei. Eu tenho uns dias. Talvez menos.* — A voz falhou, voltou. — *Eu não sei onde você está. Não sei se dá pra vir. Mas se der, vem. E traz alguém que não seja a gente.*
 
 Um estalo.
 
-**Outro Tony:**
+**Tony Stark (Vingadores):**
 
 — *Ah. E não conserta a armadura. Ela não é*...
 
@@ -140,7 +140,7 @@ Acabou.
 
 Tony se levantou de um pulo. Bateu duas vezes no peito da coisa, com a palma aberta. Apertou, girou, pediu. O reator continuou batendo, fraco e teimoso. A voz não voltou.
 
-**Tony Stark:**
+**Tony Stark (Baluarte):**
 
 — Ela não é o quê? — perguntou ele. — *Ela não é o quê?!*
 
@@ -148,7 +148,7 @@ Tony se levantou de um pulo. Bateu duas vezes no peito da coisa, com a palma abe
 
 Trabalharam nela meia hora. Tony trabalhou. O Slayer segurou a lâmpada.
 
-**Tony Stark:**
+**Tony Stark (Baluarte):**
 
 — Tem uma coisa errada — disse Tony, de bruços debaixo do braço dela. — No dia da minha festa, eu usava a quarenta e três. Ele está no mesmo dia. Tem a mesma ressaca. Então o que é que ele faz com uma *setenta e dois*?
 
@@ -156,7 +156,7 @@ Trabalharam nela meia hora. Tony trabalhou. O Slayer segurou a lâmpada.
 
 — Ele trabalha mais que você.
 
-**Tony Stark:**
+**Tony Stark (Baluarte):**
 
 — Ninguém trabalha mais que eu. — Saiu de lá com fuligem na testa. — Esse metal não existe. Eu mandei a VEGA procurar em todos os mundos que a gente visitou. E isto aqui. — Pôs o dedo na borda de uma das garras, sem encostar no fundo. — Ultron não tem garra.
 
@@ -168,7 +168,7 @@ O Slayer se abaixou. Olhou as marcas de perto por muito tempo. Conhecia garras. 
 
 Era a frase que Tony menos queria ouvir daquela boca.
 
-**Tony Stark:**
+**Tony Stark (Baluarte):**
 
 — Ele não contou tudo — disse.
 
@@ -176,7 +176,7 @@ Era a frase que Tony menos queria ouvir daquela boca.
 
 — Não.
 
-**Tony Stark:**
+**Tony Stark (Baluarte):**
 
 — Eu também não teria contado.
 
@@ -184,7 +184,7 @@ O homem apagou a lâmpada. A luz do reator ficou sozinha no escuro. *Tum. Tum.*
 
 Os lábios dele tinham começado a se mexer.
 
-**Tony Stark:**
+**Tony Stark (Baluarte):**
 
 — O que é que você tá fazendo? — perguntou Tony.
 
@@ -192,7 +192,7 @@ Os lábios dele tinham começado a se mexer.
 
 — Contando.
 
-**Tony Stark:**
+**Tony Stark (Baluarte):**
 
 — Contando o quê?
 
@@ -1184,7 +1184,7 @@ Tinha feito a quinta hipótese, a sexta e a trigésima. Na parede do laboratóri
 
 — Dois vírgula nove — disse Tony. Não tinha feito a barba. — Tava em três.
 
-**Homem-Aranha:**
+**Homem-Aranha (Baluarte):**
 
 — O senhor devia dormir — disse uma voz.
 
@@ -1194,7 +1194,7 @@ Vinha de cima. O Homem-Aranha estava sentado no teto, de cabeça para baixo, com
 
 — O senhor gruda? — perguntou. — É a mão inteira ou são os dedos? E no molhado?
 
-**Homem-Aranha:**
+**Homem-Aranha (Baluarte):**
 
 — Quem é esse? — perguntou o outro. — Eu *adorei* ele.
 
@@ -1208,13 +1208,13 @@ O Homem-Aranha parou de mastigar.
 
 ### Uma mulher no telhado
 
-**Homem-Aranha:**
+**Homem-Aranha (Baluarte):**
 
 — Talvez — disse devagar.
 
 Desceu por um fio e ficou pendurado na altura dos olhos deles. Tirou a máscara para falar. Tinha um rosto comum, simpático, cansado.
 
-**Homem-Aranha:**
+**Homem-Aranha (Baluarte):**
 
 — Foi em Itogami. Eu tava de vigia naquela torre, invisível. O Kojou tava embaixo, comprando pão. Aí a minha nuca formigou. — Pôs a mão ali. — Só que não era perigo. Eu não sei explicar. Era como ouvir a própria voz numa gravação.
 
@@ -1222,13 +1222,13 @@ Desceu por um fio e ficou pendurado na altura dos olhos deles. Tirou a máscara 
 
 — E o que era? — perguntou Arthur.
 
-**Homem-Aranha:**
+**Homem-Aranha (Baluarte):**
 
 — Tinha uma mulher no telhado do lado. Ela olhava *pra mim*. E eu tava invisível. — Engoliu. — Ela tinha uma aranha no peito. Igual à minha. Não era a minha.
 
 A sala tinha ficado muito quieta.
 
-**Homem-Aranha:**
+**Homem-Aranha (Baluarte):**
 
 — Ela olhou um relógio no pulso. Falou com alguém. Eu ouvi um pedaço. Disse: *"Tem um aqui. Tá fora do lugar dele. Cataloga."* Aí abriu uma porta no ar, toda feita de pedaços, e entrou. Não durou dois segundos.
 
@@ -1236,7 +1236,7 @@ A sala tinha ficado muito quieta.
 
 — E você não relatou — disse Price.
 
-**Homem-Aranha:**
+**Homem-Aranha (Baluarte):**
 
 — Eu relatei! — disse ele. — Eu contei pro Wade.
 
@@ -1260,7 +1260,7 @@ O Shockwave se virou muito devagar.
 
 — Senhor Aranha — disse ela. — Ela disse que o senhor estava fora do *seu* lugar. Então ela sabia qual era.
 
-**Homem-Aranha:**
+**Homem-Aranha (Baluarte):**
 
 — ...É.
 
@@ -1294,7 +1294,7 @@ Tony tinha se posto de pé. Olhava o Peter. Não era o Peter que ele estava vend
 
 O Shockwave ergueu a mão. Na ponta do canhão pulsava uma luz laranja, em pedaços, como um vidro quebrado. O Homem-Aranha deu um pulo para trás.
 
-**Homem-Aranha:**
+**Homem-Aranha (Baluarte):**
 
 — É *isso*! É a cor da porta!
 
@@ -1552,7 +1552,7 @@ Fazia quatro dias que o armário não fazia nada.
 
 ### Tony e o garoto
 
-**Homem-Aranha:**
+**Homem-Aranha (Baluarte):**
 
 — O senhor quer falar disso? — perguntou o Homem-Aranha.
 
@@ -1562,7 +1562,7 @@ Estavam no hangar um. O Peter tinha se pendurado de um gancho. O Tony, sentado n
 
 — Falar de quê?
 
-**Homem-Aranha:**
+**Homem-Aranha (Baluarte):**
 
 — O senhor disse "tem um garoto no Queens". O senhor não disse "um Homem-Aranha". — Balançou um pouco. — O senhor falou como quem lembra.
 
@@ -1572,7 +1572,7 @@ Tony continuou polindo.
 
 — Eu fui buscar um, uma vez — disse. — No meu mundo. Ele tinha uma tia, um computador feito de lixo e uma meia na cabeça. Eu levei ele pra uma briga de adulto porque eu precisava ganhar uma discussão. — Soprou a unha de metal. — A gente derrubou um aeroporto. Eu conto rindo.
 
-**Homem-Aranha:**
+**Homem-Aranha (Baluarte):**
 
 — E ele?
 
@@ -1586,7 +1586,7 @@ O gancho rangeu.
 
 — Desta vez a gente acha o garoto pra *endereço* — disse Tony. — Só pra endereço. Ninguém bate na porta dele. Ninguém dá roupa nova. Ele vai pra aula na segunda-feira. — Apontou a luva para cima. — Se eu tiver uma ideia, você me gruda no teto.
 
-**Homem-Aranha:**
+**Homem-Aranha (Baluarte):**
 
 — Sim, senhor — disse Peter.
 
@@ -1608,13 +1608,13 @@ Todos ouviram. O giz do Aizawa parou no meio de um tratado.
 
 O laboratório ficou pequeno. Na tela, dentro de uma gota que ninguém tinha batizado, via-se uma cidade de prédios tortos, e entre dois prédios um risco laranja. Uma figura saiu dele. Era pequena, vermelha, de capuz. Lançou um fio e sumiu numa esquina. O risco se fechou.
 
-**Homem-Aranha:**
+**Homem-Aranha (Baluarte):**
 
 — Um — disse o Homem-Aranha. Tinha todos os pelos dos braços em pé.
 
 *Clique.* Em outra gota, muito longe dali, uma mulher de moto saiu de um muro.
 
-**Homem-Aranha:**
+**Homem-Aranha (Baluarte):**
 
 — Dois.
 
@@ -1624,7 +1624,7 @@ O laboratório ficou pequeno. Na tela, dentro de uma gota que ninguém tinha bat
 
 — O *cavalo* tem máscara — disse Wade. — Por que é que *eu* não tenho um cavalo com máscara?
 
-**Homem-Aranha:**
+**Homem-Aranha (Baluarte):**
 
 — Três — disse Peter. A voz falhou. Tinha passado a vida achando que era o único, e depois tinha caído num lugar onde ninguém era do lugar. — Tem *três*.
 
@@ -2926,7 +2926,7 @@ O rapaz apertava o caderno contra o peito. Os outros também tinham vindo. O Bak
 
 — Quinhentos contra um — disse. — Que *nojo*.
 
-**Homem-Aranha:**
+**Homem-Aranha (Baluarte):**
 
 — Não pode ser — disse o Homem-Aranha. Estava no teto, onde sempre ficava, mas tinha encolhido as pernas. — A gente não faz isso. Quer dizer, *eu*... Se todos eles são como eu, eles não iam fazer isso. A gente é o cara que tá na frente. A gente é *sempre* o cara que tá na frente.
 
@@ -4210,25 +4210,25 @@ O Homem-Aranha leu a lista sentado no chão.
 
 Ninguém o tinha visto sentado no chão antes. Estava sem máscara. Leu a folha do Kaminari até o fim, com o dedo embaixo das linhas, porque a letra era ruim. Voltou para o começo.
 
-**Homem-Aranha:**
+**Homem-Aranha (Baluarte):**
 
 — *Tio Ben, cumprido* — leu. — Trezentas e doze vezes.
 
 O Price tinha puxado uma cadeira. O Aizawa estava na porta. O Slayer olhava para a folha e não para ele, porque sabia que às vezes é melhor.
 
-**Homem-Aranha:**
+**Homem-Aranha (Baluarte):**
 
 — O meu também se chamava Ben — disse Peter.
 
 Contou. A maioria ali não sabia. Ele era o que fazia piada, o que ficava de cabeça para baixo, e nunca lhes tinha ocorrido perguntar por quê. Tinha sido uma briga boba, por causa da louça. Ele saíra batendo a porta. Tinha visto um homem fugindo com uma sacola e podia ter esticado o pé. Era só esticar o pé. Estava com raiva e não esticou.
 
-**Homem-Aranha:**
+**Homem-Aranha (Baluarte):**
 
 — Eu fui pra casa pedir desculpa — disse. — Eu já tinha pensado na frase.
 
 Dobrou a folha ao meio. Dobrou de novo.
 
-**Homem-Aranha:**
+**Homem-Aranha (Baluarte):**
 
 — E eles tavam no telhado? — perguntou. — No meu? Tinha uma equipe no meu telhado?
 
@@ -4238,7 +4238,7 @@ A notícia correu a nave antes do jantar.
 
 Ninguém a espalhou. Ela passou de um para outro como passa o frio. O Dante veio e não fez piada. O Shirou veio e deixou um prato coberto no chão, do lado do Peter, sem dizer que era para ele. O Kaneki ficou um tempo na porta. Tinha uma maneira de estar perto sem ocupar lugar.
 
-**Homem-Aranha:**
+**Homem-Aranha (Baluarte):**
 
 — Vocês também têm? — perguntou Peter. — Um... — Procurou a palavra. — Um telhado?
 
@@ -4282,7 +4282,7 @@ Ninguém falou.
 
 O Homem-Aranha se levantou. Foi até a parede e pôs a mão nela. Não subiu.
 
-**Homem-Aranha:**
+**Homem-Aranha (Baluarte):**
 
 — Sabe o que é que me irrita? — disse. Falava baixo. — É que ia ser *bom*. Se fosse verdade. Se tinha que acontecer, então não foi porque eu não estiquei o pé. Eu ia dormir. — Encostou a testa na parede. — Eles devem ter chegado pra cada um e falado isso. *Não foi culpa sua. Tinha que ser.* Eu ia ter aceitado, gente. Eu ia ter posto o relógio na hora.
 
@@ -4796,7 +4796,7 @@ Contou a história. Falou da armadura, do reator que se apagava, do homem que pe
 
 — E acharam que nós sabíamos.
 
-**Homem-Aranha:**
+**Homem-Aranha (Baluarte):**
 
 — Todo mundo tem um — disse o Peter. — Não tem? Um de nós.
 
@@ -4818,7 +4818,7 @@ O fósforo se partiu.
 
 ### O que não se pede
 
-**Homem-Aranha:**
+**Homem-Aranha (Baluarte):**
 
 — Vocês podem levar a gente lá? — perguntou Peter.
 
@@ -5026,7 +5026,7 @@ Era assim que o Price tinha pedido. Diante deles, a gota tremia, dourada. Lá de
 
 O Homem-Aranha estava no parapeito, de cócoras. Já fazia uma hora. Tinha posto a máscara, tirado a máscara e posto de novo.
 
-**Homem-Aranha:**
+**Homem-Aranha (Baluarte):**
 
 — Eu sinto eles — disse. — Todos. É como... Sabe quando você chega em casa e a TV tá ligada no quarto? Você não sabe o que tá passando. Mas tem gente.
 
@@ -5034,7 +5034,7 @@ O Homem-Aranha estava no parapeito, de cócoras. Já fazia uma hora. Tinha posto
 
 — Quer entrar? — perguntou o Slayer.
 
-**Homem-Aranha:**
+**Homem-Aranha (Baluarte):**
 
 — Quero. — Engoliu. — Eu tô com raiva deles. E eu quero que eles gostem de mim. É muito ridículo.
 
@@ -6918,7 +6918,7 @@ Foi como se uma corda se soltasse. Um homem de armadura se sentou no chão e com
 
 O Peter da Baluarte estava parado no meio deles. Quem primeiro o abraçou foi o professor calvo, depois o de sobretudo, depois eram muitos, uns por cima dos outros. Ninguém dizia nada. Todos tinham tido um tio.
 
-**Homem-Aranha:**
+**Homem-Aranha (Baluarte):**
 
 — Não foi culpa da gente — disse ele, no meio do bolo, com a voz abafada. — E não tinha que ser.
 
@@ -7066,7 +7066,7 @@ O cavalo e o Wade se despediram longe dos outros.
 
 O dinossauro não queria devolver a bola. O Koda teve que conversar com ele. O Peter da Baluarte tinha quarenta e um números de telefone anotados no braço, e trinta e oito eram de pessoas com o nome dele.
 
-**Homem-Aranha:**
+**Homem-Aranha (Baluarte):**
 
 — Eu posso ligar? — perguntou ao professor calvo. — Assim. À toa?
 
