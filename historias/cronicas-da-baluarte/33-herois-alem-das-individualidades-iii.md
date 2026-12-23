@@ -728,17 +728,17 @@ O velhinho apertou os lábios. Atrás dele, um corredor descia no escuro. Dos do
 
 **All For One:**
 
-— Vão nos contar uma história. — A mão procurou a dele, no ar, e deu-lhe dois tapinhas. — E, na frente deles, uma multidão. O Giran sabe onde arranjar. Dois mil homens, digamos. Gente que deve dinheiro, gente que tem raiva. Não precisam ser bons. Precisam ser *muitos*. Eu quero saber quantos ele consegue segurar antes de esquecer de ser gentil.
+— Vão nos contar uma história. — A mão procurou a dele, no ar, e deu-lhe dois tapinhas. — E, na frente deles, uma multidão. O Giran sabe onde arranjar. Dois mil homens, digamos. Assassinos. Fugitivos, matadores de aluguel, gente que faz isso por gosto. Dê-lhes fuzis. E a ordem é não deixar ninguém respirando. Eu já vi como esse homem é quando é gentil. Quero ver o que ele faz quando a gentileza *mata* alguém.
 
 **Doutor:**
 
-— E se ele não esquecer?
+— E se ele matar todos os dois mil?
 
 Houve um silêncio. Um dos aparelhos perdeu uma batida e a recuperou.
 
 **All For One:**
 
-— Então eu vou saber exatamente onde apertar — disse All For One.
+— Dois mil homens a gente compra de novo — disse All For One. — Eu quero saber *por quem* ele para.
 
 O doutor foi avisar os meninos. Era assim que os chamava. Caminhou entre os tanques com uma prancheta, e em cada um batia no vidro com a unha. *Tec, tec.* Lá dentro, olhos sem pálpebra seguiam o dedo.
 
@@ -3007,7 +3007,7 @@ E no pé da montanha havia uma vila. Eram cinquenta casas. Era de lá que vinha 
 
 **Leon:**
 
-— Eles pararam na vila — disse Leon. Tinha tirado o binóculo da mão do Soap. — Tão descendo. Eles tão *batendo nas portas*.
+— Eles pararam na vila — disse Leon. Tinha tirado o binóculo da mão do Soap. — Tão descendo. Tão armados. Fuzil, todos eles. — A voz dele mudou. — Tão jogando gasolina nas *portas*.
 
 **Gaz:**
 
@@ -3034,6 +3034,16 @@ Não havia tempo de pensar, e ele pensou mesmo assim. Uma vila sem um único her
 **Aizawa:**
 
 — A estrada — disse. — Segurem a estrada e tirem aquela gente das casas. Ninguém sobe. — Já ia enrolando a faixa no braço. — Dos meus alunos cuido eu.
+
+**Price:**
+
+— São fuzis, professor — disse Price. — Gente assim não se amarra com faixa. Se for eles ou a vila, não vai ser a vila.
+
+Aizawa parou por um segundo. Era herói havia quinze anos. Sabia muito bem o que o outro estava perguntando.
+
+**Aizawa:**
+
+— Eu sei o que eu tô pedindo — disse.
 
 Era a decisão certa. Qualquer pessoa que entendesse um pouco daquilo teria dado a mesma ordem. Alguém tinha contado com isso.
 
@@ -3144,57 +3154,65 @@ Honenuki estava enterrado até o pescoço, esperando o próximo susto. Sentiu um
 
 ### Na estrada
 
-A cinco quilômetros dali, um homem gordo arrombava uma casa com um pé de cabra.
+A cinco quilômetros dali, um homem de colete arrombava uma casa com o pé.
 
-Devia trezentos mil ienes a uma pessoa ruim. Tinham lhe dito que era só ir, quebrar umas coisas, fazer barulho e subir a serra. Tinham dito que eram dois mil e que nada ia acontecer com ele.
+Tinha fugido de três prisões. Tinham lhe dado um fuzil, dois carregadores, um galão de gasolina e metade do dinheiro. A ordem cabia numa linha: *a vila primeiro, a casa depois, ninguém respirando*. Já tinha feito coisa parecida por menos.
 
 A porta cedeu. Do lado de dentro, uma velhinha de camisola levantou as mãos.
 
 **Capanga:**
 
-— Fica quieta, vó, eu só tô... — começou ele.
+— Nada pessoal, vó — disse ele. E levantou o cano.
 
-Uma mão de luva preta lhe tirou o pé de cabra. Fez isso com educação, por cima do ombro.
+O tiro veio de trás. Foi um só. O homem caiu na soleira, e o fuzil dele não chegou a disparar.
 
 **Ghost:**
 
-— Boa noite — disse uma caveira.
+— Boa noite, senhora — disse uma caveira, na porta. — Não olha pra baixo. Me dá a mão.
 
-O homem se sentou no chão por conta própria.
-
-A vila inteira fervia. Batiam portas. Choravam bebês. Um caminhão tinha entrado numa horta. Pela rua principal subia uma massa de gente com paus, canos, garras, línguas de fogo, dentes. Eram braços de pedra, eram cabeças de touro. E, no meio daquilo tudo, misturados, estavam os moradores, de pijama, sem saber pra onde correr.
+A vila inteira acordava. Choravam bebês. Um caminhão tinha entrado numa horta. Pela rua principal vinha uma massa de homens com fuzis, escopetas, garras, línguas de fogo. As tochas já estavam acesas. E, no meio daquilo tudo, de pijama, estavam os moradores, sem saber pra onde correr.
 
 Do lado de cima da rua, a Baluarte desceu.
 
-**Price:**
-
-— Regra um! — A voz do velho passou por cima do barulho sem se esforçar. — Tem gente dentro das casas! Ninguém atira! Ninguém explode! Dante, isso é com você!
-
-**Dante:**
-
-— Por que é que é *sempre* comigo?!
-
-**Price:**
-
-— Regra dois! Metade desses caras tá aqui porque deve dinheiro! Quero todo mundo respirando! — Ajeitou o chapéu. — Regra três: *ninguém sobe*.
-
-Lindow estalou o pescoço. Benio e Rokuro bateram os punhos um no outro. Kratos largou o machado no chão, porque ia ser covardia, e arregaçou uma manga que não tinha.
-
-Jin-Woo parou no meio da rua. As luzes dos faróis lhe batiam nas costas, e a sombra dele cresceu pela ladeira, comprida, passando por baixo dos pés de duas mil pessoas.
+Jin-Woo parou no meio do asfalto. Os faróis lhe batiam no rosto, e a sombra dele cresceu pra trás, ladeira acima, por baixo das portas, por dentro das casas.
 
 **Jin-Woo:**
 
-— São uns trezentos moradores — calculou, com sono. — Uma sombra pra cada um. — E disse, sem levantar a voz: — *Levantem.*
+— São uns trezentos moradores — calculou. — Uma sombra pra cada um. — E disse, sem levantar a voz: — *Levantem.*
+
+Em cada quarto alguma coisa grande e preta se ergueu do chão e se pôs entre a janela e a cama. Annette bateu as duas mãos na terra. Um muro de cristal subiu de um lado da rua, depois do outro, na frente das cinquenta casas. O que ficou no meio era só a estrada.
+
+De um lado dela havia vinte e poucas pessoas. Do outro havia duas mil.
+
+Price andou até a frente, sozinho. Tinha o fuzil apontado pro chão.
+
+**Price:**
+
+— Vocês aí! — A voz do velho passou por cima dos motores. — Larguem as armas e deitem! Quem deitar vai preso e vai *vivo*! Eu só vou falar uma vez!
+
+Alguém riu. Um homem de cabeça de touro, em cima de um capô, olhou em volta. Procurou a coisa mais fácil. No fim da rua, um avô corria com uma menina no colo.
+
+Atirou nos dois.
+
+A sombra que ia atrás do velho abriu os braços e ficou com as nove balas. O avô nem percebeu. A menina olhou por cima do ombro dele.
+
+Então os dois mil abriram fogo.
+
+**Price:**
+
+— Tá respondido — disse Price, já de joelho no chão, atrás de um trator. O chapéu tinha um furo novo. — Escutem! Isso aqui é a gente ou aquela gente das casas, e eu já escolhi! Regra um: ninguém atira pro lado das janelas! Regra dois: quem largar a arma, vive! Regra três... — Encostou a coronha no ombro. — *Ninguém sobe!* Fogo à vontade!
+
+E a Baluarte respondeu.
 
 ### Na ponta da vila
 
 A creche se chamava Arrozinho. Ficava aberta de noite, porque metade dos pais trabalhava no turno do moinho.
 
-Eram onze crianças e uma moça de vinte anos chamada Fumi. Tinha empurrado uma estante contra a porta. Pela janela via vir uns quarenta homens com tochas. A estante era de brinquedos. Não ia segurar nada.
+Eram onze crianças e uma moça de vinte anos chamada Fumi. Tinha empurrado uma estante contra a porta. Pela janela via vir uns quarenta homens com fuzis e tochas. A estante era de brinquedos. Não ia segurar nada.
 
 **Fumi:**
 
-— Vamos brincar de silêncio — dizia ela. — Vamos ver quem fica mais quietinho.
+— Vamos brincar de silêncio — dizia ela. — Todo mundo deitado. Vamos ver quem fica mais quietinho.
 
 Alguma coisa caiu do céu, no jardim, com o ruído de um cofre. As tochas pararam.
 
@@ -3202,13 +3220,41 @@ Fumi espiou pela fresta da estante. Viu umas costas. Tapavam o jardim inteiro.
 
 **Slayer:**
 
-— Boa noite — disse Slayer aos quarenta.
+— Boa noite — disse Slayer aos quarenta. Tinha aprendido aquilo na primavera. — Aqui tem criança. Vão embora.
 
-Tinha aprendido aquilo na primavera, e andava orgulhoso.
+Esperou. Era uma chance, e era de verdade.
 
-Não houve luta. Houve quarenta tochas no chão, e um dos homens ainda pisou na dele, pra apagar.
+**Capanga:**
 
-Slayer se virou, abaixou-se e olhou pela fresta. Doze pares de olhos olharam de volta.
+— A gente *sabe* que tem criança — disse o da frente.
+
+E os quarenta atiraram.
+
+Não miraram nele. Tinham sido avisados de que não adiantava. Miraram na janela.
+
+Slayer abriu os braços. As balas batiam nas costas, nos ombros, no elmo, e fizeram durante três segundos um barulho de granizo em telhado de lata. Nenhuma passou. Ele tinha se virado pra ficar de frente pra estante. Pela fresta, encontrou os olhos da moça.
+
+**Slayer:**
+
+— Fumi, né? — Estava escrito no avental dela. — Tapa o ouvido deles. E canta uma coisa. Alto.
+
+**Fumi:**
+
+— O... o quê?
+
+**Slayer:**
+
+— Qualquer uma. Não para até eu bater na porta.
+
+Ela juntou os onze embaixo dos braços e começou a do sapo.
+
+Lá fora, o homem se virou. Tirou das costas uma escopeta de cano duplo. Não estava com raiva. Pra raiva precisava de tempo, e ele tinha a janela atrás. Havia quarenta canos levantados pra ela. Enquanto um deles estivesse de pé, uma daquelas crianças podia não acordar no dia seguinte.
+
+Ela cantou duas vezes a do sapo. Na segunda vez já não havia barulho nenhum por baixo.
+
+Bateram na porta. *Toc, toc.* Com um dedo só.
+
+Fumi tirou a estante. O homem estava parado bem no meio do batente, de um jeito que não deixava ver o jardim. O cano da escopeta soltava fumaça por cima do ombro dele.
 
 **Slayer:**
 
@@ -3224,7 +3270,11 @@ Slayer se virou, abaixou-se e olhou pela fresta. Doze pares de olhos olharam de 
 
 Um menininho de fralda levantou a mão.
 
-Lá no alto, atrás do homem, o céu da montanha estava todo azul.
+**Slayer:**
+
+— A gente vai sair pelos fundos — disse Slayer. — Tem ônibus?
+
+Lá no alto, atrás dele, o céu da montanha estava todo azul.
 
 <!-- fim do capítulo 21 -->
 
@@ -3492,21 +3542,49 @@ Apontou com o queixo, porque as mãos não serviam mais. Apontou o fogo.
 
 Nenhum homem tinha subido.
 
-Fazia oito minutos. Na rua principal da vila havia um tapete de gente gemendo. Kratos andava por cima da multidão como quem anda num trigal, e a cada passo uns dez se deitavam. Benio e Rokuro já tinham enchido um celeiro. Tony puxava as armas pelo ar com um raio e as amontoava num galinheiro, sob protesto das galinhas.
+Fazia oito minutos que os dois lados atiravam sem parar.
 
-Atrás de cada morador havia uma sombra com dois olhos roxos. Dava susto na primeira vez. Depois a sombra oferecia o braço, pra ajudar a descer o degrau.
+Era a coisa mais simples do mundo, e a mais feia. De um lado, queriam matar trezentas pessoas de pijama. Do outro, não iam deixar. No meio não cabia nada.
 
-**Morador:**
+**Chief:**
 
-— Muito obrigado — dizia um velho à dele. — Muito gentil. A senhora conhece o meu filho?
+— Esquerda, atrás do ônibus. Doze — disse Chief. Falava como quem lê um termômetro. — Dez. Sete.
 
 **Soap:**
 
-— Tá indo bem demais — disse Soap. Tinha um homem embaixo de cada braço.
+— Recarregando!
 
-Price não respondia. Tinha subido no teto de um caminhão e olhava.
+**Ghost:**
 
-Olhava como se olha um truque de baralho. Não o que está na mão. A outra.
+— Cobrindo.
+
+Trabalhavam. Chris e Leon tinham uma esquina. Quando um abaixava, o outro levantava. Lindow, com o canhão no lugar do braço, abria os caminhões um por um, pelo motor. Dante atirava com as duas mãos e, pela primeira vez em muito tempo, não falava. Rokuro e Benio seguravam a boca de um beco. Tinham atrás deles nove moradores e na frente uma metralhadora, e a metralhadora calou.
+
+Kratos subia a rua a pé, com o escudo na frente, no meio do fogo. Atrás do escudo iam uma mulher e dois meninos.
+
+**Kratos:**
+
+— Não olhem — dizia ele, a cada passo. — Olhem pro meu cinto.
+
+Tinha gente que largava a arma. Não eram poucos. Jogavam o fuzil longe e se deitavam de cara no asfalto, com as mãos na nuca, e a regra dois valia. Tony puxava as armas deles pelo ar com um raio e as amontoava num galinheiro, sob protesto das galinhas. Ninguém tocou em nenhum que tivesse se deitado.
+
+Os que não largavam continuavam mirando nas janelas.
+
+Atrás de cada morador havia uma sombra com dois olhos roxos. Dava susto na primeira vez. Depois a sombra curvava as costas por cima da pessoa, e as balas ficavam nela.
+
+**Morador:**
+
+— Muito obrigado — dizia um velho à dele, embaixo da mesa da cozinha. — Muito gentil. O senhor quer entrar?
+
+E então, aos poucos, o barulho foi ficando com buracos. Os buracos foram ficando compridos.
+
+**Soap:**
+
+— Acabou? — disse Soap. Tinha um corte na testa e nem sabia. — Capitão, foi depressa demais. Dois mil caras. Eles vieram pra morrer?
+
+Price não respondia. Tinha subido no teto de um caminhão. Olhava a rua, porque tinha dado a ordem, e quem dá a ordem olha.
+
+Depois levantou a cabeça e olhou o resto como se olha um truque de baralho. Não o que está na mão. A outra.
 
 ### Quem dirige mal
 
@@ -3526,9 +3604,9 @@ Um silêncio curto.
 
 **Gaz:**
 
-— *Nenhum. Eu tô procurando faz oito minutos. Não tem ninguém gritando ordem. Ninguém sabe pra onde ir. Falaram pra eles "subam". Só isso.*
+— *Nenhum. Eu tô procurando faz oito minutos. Não tem ninguém gritando ordem. Falaram pra eles "matem a vila e subam". Só isso. Não tem plano de saída, Price. Ninguém contava que eles fossem voltar.*
 
-Price agachou-se. Agarrou pela gola um rapaz de chifres, que estava caído em cima do para-brisa.
+Price desceu. Agachou-se ao lado de um rapaz de chifres, deitado no asfalto com as mãos na nuca. O fuzil dele estava a dez metros. O carregador estava cheio. Não tinha dado um tiro.
 
 **Price:**
 
@@ -3536,13 +3614,13 @@ Price agachou-se. Agarrou pela gola um rapaz de chifres, que estava caído em ci
 
 **Capanga:**
 
-— Um... um cara! De óculos! Deu metade antes! — O rapaz não tinha nem vinte anos. — Falou que tinha um grandão de verde! Falou que quem *encostasse* nele ganhava em dobro! Só encostar! E que tinha que ser todo mundo junto!
+— Um... um cara! De óculos! Deu metade antes! — O rapaz não tinha nem vinte anos. — Falou que era pra não deixar ninguém vivo! E que tinha um grandão de verde! Que quem *acertasse* ele ganhava em dobro! Não precisava matar! Só acertar! — Tremia tanto que os chifres batiam no chão. — Eu não consegui. Tinha uma velha na janela. Eu não consegui.
 
 **Price:**
 
-— Encostar — repetiu Price.
+— Acertar — repetiu Price.
 
-Pôs o garoto no chão. Fechou os olhos um instante. Lembrou-se da USJ, de um homem de mãos na cara, coçando o pescoço. *Quantos por cento ele usou?*
+Pôs a mão um momento na cabeça do garoto, entre os chifres. *Vive*, dizia a regra. Fechou os olhos um instante. Lembrou-se da USJ, de um homem de mãos na cara, coçando o pescoço. *Quantos por cento ele usou?*
 
 **Wesker:**
 
@@ -3560,7 +3638,7 @@ O corvo estourou. Vergil já estava embainhando a espada.
 
 **Price:**
 
-— Todo mundo pro acampamento — disse Price. — AGORA. Deixem os caídos. Jin-Woo, as sombras ficam com os moradores. *Vai, vai, vai!*
+— Todo mundo pro acampamento — disse Price. — AGORA. Jin-Woo, as sombras ficam com os moradores e com os que se renderam. *Vai, vai, vai!*
 
 Vergil já tinha ido.
 
@@ -3950,7 +4028,7 @@ Slayer olhou os da frente. Virou a cabeça e olhou os de trás. Entre uns e outr
 
 **Slayer:**
 
-— Fumi — disse. Tinha guardado o nome dela. — Tranca. E continua cantando.
+— Fumi — disse. Tinha guardado a escopeta. — Tranca. E continua cantando.
 
 **Fumi:**
 
@@ -3972,7 +4050,7 @@ Ficaram parados, balançando. Esperavam alguma coisa. Slayer aproveitou. Deu um 
 
 — Tem alguém aí? — perguntou.
 
-Perguntava sempre. Tinha perguntado em Hosu. Nenhum tinha respondido, mas uma vez um assobio tinha parado.
+Aos quarenta do jardim tinha perguntado uma vez, e eles tinham respondido. Estes não podiam responder. Por isso perguntava sempre. Tinha perguntado em Hosu. Nenhum tinha respondido, mas uma vez um assobio tinha parado.
 
 **Slayer:**
 
@@ -4044,9 +4122,13 @@ O doutor chegou o nariz à tela.
 
 **Doutor:**
 
-— Ele... — Tirou os óculos. — Ele está tentando não *machucar*.
+— Ele... — Tirou os óculos. — Ele está tentando não *machucar*. Mas, na creche... eram quarenta homens, Mestre. Ele não deixou *um* de pé. Eu não entendo!
 
 A voz bonita não disse nada por um momento. Quando falou, falava como um homem que acaba de encontrar uma chave.
+
+**All For One:**
+
+— Os quarenta escolheram — disse. — Os seus meninos, não. Ele sabe a diferença. Que coisa mais *inconveniente* pra ele.
 
 **All For One:**
 
@@ -4870,6 +4952,14 @@ Price esperava na ponta da varanda. Tinha o chapéu na mão. Slayer passou por e
 
 — A vila tá inteira — disse Price. — Trezentos e doze moradores. Nem um arranhão. A creche também. Os vinte tão respirando.
 
+**Slayer:**
+
+— E os outros?
+
+**Price:**
+
+— Oitocentos e oito largaram a arma. — Price rodou o chapéu, e o dedo dele passou pelo furo. — O resto, não.
+
 Dizia aquilo como quem lê uma sentença.
 
 **Slayer:**
@@ -4916,7 +5006,9 @@ Aizawa tinha os números num papel. Ficou lendo-o em pé, no gramado, com o sol 
 
 *Três vilões presos.* Um menino de catorze anos, um assassino que falava de carne e um gigante que precisaram tirar da montanha com britadeira.
 
-*Dois mil e catorze detidos na vila.* A polícia tinha pedido ônibus a quatro províncias.
+*Na vila, dois mil e catorze homens armados. Oitocentos e oito rendidos. Mil duzentos e seis mortos.* A linha seguinte era a única que o Price tinha sublinhado: *Moradores: 312 vivos, de 312.*
+
+Aizawa leu a primeira parte três vezes. Leu a sublinhada mais uma.
 
 E, embaixo de tudo, na letra do Gaz, igualzinha à de sempre:
 
@@ -4965,6 +5057,50 @@ Aizawa não disse nada por muito tempo.
 — A minha também não.
 
 Era quase uma conversa entre amigos. Aizawa fechou a maleta e, em vez de trancá-la, a pôs no banco, entre os dois.
+
+### Quem pergunta
+
+Foi o Iida quem perguntou. Tinha de ser alguém, e ele era o representante.
+
+Tinha descido até a vila com o Vlad King, pra levar cobertores. A rua principal estava coberta com lonas, de ponta a ponta. Eram muitas. Price estava sentado no degrau de uma casa, com o fuzil desmontado em cima de um pano. Limpava-o peça por peça.
+
+**Iida:**
+
+— Senhor Price — disse Iida. Estava muito pálido e muito reto. — O senhor... matou aqueles homens?
+
+**Price:**
+
+— Matei — disse Price.
+
+Não abaixou os olhos nem parou de limpar.
+
+**Iida:**
+
+— Um herói não... — A voz do Iida quebrou. — A lei diz que um herói *captura*!
+
+**Price:**
+
+— Diz. É uma lei boa. Eu espero que você possa cumprir ela a vida inteira. — Pôs a mola no pano. — Eu pedi pra largarem as armas. Uma vez, bem alto. Eles responderam atirando num velho com uma menina no colo. Eram dois mil fuzis e trezentas pessoas de pijama. Se eu escolho amarrar o primeiro, o segundo queima uma casa. Ali não tinha prender ou matar, filho. Tinha matar ou ser morto. E nem era eu que ia ser morto.
+
+Iida olhou as lonas. Ele próprio, numa viela, em Hosu, tinha querido matar um homem. Sabia o que era aquele desejo. Procurou-o no rosto do velho e não o achou. Só achou cansaço.
+
+**Iida:**
+
+— O senhor... se arrepende?
+
+Price levou um tempo.
+
+**Price:**
+
+— De ter que fazer, sempre — disse. — De ter feito, não.
+
+A porta atrás dele se abriu. Uma velhinha de camisola saiu devagar, com uma bandeja. Tinha três xícaras. Pôs uma ao lado do fuzil, pôs outra na mão do Iida. Suas mãos tremiam. A louça fazia barulho.
+
+**Velhinha:**
+
+— Ele falou "nada pessoal, vó" — disse ela, pra ninguém. — Eu nunca tinha visto aquele homem na vida.
+
+Sentou-se no degrau entre os dois. Iida bebeu o chá. Não fez mais perguntas.
 
 ### Vinte camas
 
@@ -5111,15 +5247,27 @@ Price estava em pé junto à porta. Tinham pedido que ele viesse contar da estra
 
 Present Mic abriu a boca e a fechou. Era exatamente o que tinha pensado às quatro da manhã. Tinha tido vergonha.
 
+**Snipe:**
+
+— E tem a vila — disse Snipe. Era o único ali que usava arma de fogo, e falava olhando a dele. — Mil duzentos e seis. Isso nunca aconteceu neste país. Vão perguntar.
+
 **Price:**
 
-— Podem revistar tudo — disse Price. — Celular, quarto, bolso. O Gaz tem um caderno com o que cada um de nós comeu no café. Ele empresta.
+— Então respondam — disse Price. — A gente não é herói. A gente é soldado. Eles vieram pra matar a vila e matar esta escola, nessa ordem. Eu ofereci cadeia, e oitocentos aceitaram. Os outros atiraram. — Pôs em cima da mesa um chapéu com um furo. — O detetive tem a gravação do rádio, as armas e trezentas e doze testemunhas. Se quiserem julgar alguém, fui eu que dei a ordem.
 
 **Aizawa:**
 
-— Eu mandei vocês pra estrada — disse Aizawa.
+— Eu também — disse uma voz da janela.
 
-Estava encostado na janela, de terno. Tinha feito a barba. Ficava parecendo outra pessoa, mais nova e mais cansada.
+**Price:**
+
+— Podem revistar tudo — continuou Price. — Celular, quarto, bolso. O Gaz tem um caderno com o que cada um de nós comeu no café. Ele empresta.
+
+**Aizawa:**
+
+— Eu mandei vocês pra estrada — disse Aizawa. — E você me avisou o que isso queria dizer.
+
+Estava encostado no vidro, de terno. Tinha feito a barba. Ficava parecendo outra pessoa, mais nova e mais cansada.
 
 **Aizawa:**
 
@@ -5310,6 +5458,36 @@ E ficou a parede verde. Tinham todos se esquecido dela. Era fácil, quando ela n
 — Eu tava dormindo — disse Slayer.
 
 Midoriya olhou a viseira. Era a pior mentira que já tinha ouvido na vida.
+
+A televisão do corredor falava baixinho. Falava da vila. Dizia um número, e depois o repetia.
+
+**Midoriya:**
+
+— É verdade? — perguntou. — Os homens da estrada?
+
+**Slayer:**
+
+— É.
+
+O garoto apertou o lençol com a ponta dos dedos que ainda se mexiam. Pensou num homem de dentes separados, no alto de um morro. Tinha dado nele tudo o que tinha, e o homem ainda respirava, e se não tivesse caído...
+
+**Slayer:**
+
+— Eles atiraram na janela da creche — disse Slayer. — Eu falei pra irem embora. Se eu esperasse mais um pouco, era um dos pequenos.
+
+**Midoriya:**
+
+— E os Nomus o senhor não matou.
+
+**Slayer:**
+
+— Os Nomus não podiam ir embora.
+
+Midoriya ficou olhando o melão. Não sabia se conseguiria. Esperava nunca precisar saber. Mas entendeu uma coisa: aquele homem tinha perguntado primeiro, das duas vezes.
+
+**Slayer:**
+
+— Você não tem que fazer igual — disse o homem. — Eu fui lá pra você não ter.
 
 <!-- fim do capítulo 36 -->
 
@@ -6149,6 +6327,16 @@ Midoriya sentiu o ar mudar. Era aquilo, então. Lembrou-se de um banco de shoppi
 
 Não tinha precisado acordá-las. Bastava ligar a televisão.
 
+**Repórter:**
+
+— *E os mil e duzentos mortos da vila?* — gritou alguém, atrás das câmeras. — *Aquela gente é da sua turma! Isso é coisa de herói?*
+
+**Aizawa:**
+
+— *Não* — disse o professor. — *Heróis chegam quando ainda dá pra capturar. Ali não dava. Dois mil homens foram queimar trezentas pessoas vivas. Foi minha a ordem de segurá-los.* — Levantou a cabeça. — *Eu peço desculpas pelos meus alunos. Pela vila, eu não peço. Perguntem aos trezentos e doze.*
+
+Na praça ninguém gritou nada. Uma mulher tinha apertado a mão do filho.
+
 **Yaoyorozu:**
 
 — O sinal é por ali — disse Yaoyorozu, baixinho, com o receptor na mão. — Está a novecentos metros.
@@ -6648,7 +6836,7 @@ Slayer tinha guardado os cartões no cinto, com cuidado. Pôs-se entre o homem e
 
 **All For One:**
 
-— Fui eu o quê? Há tantas coisas. — O capacete se inclinou. — Eu queria muito conhecer o senhor. Soube que segura portas. Soube que cumprimenta gatos. O país inteiro dorme melhor por sua causa. E o senhor nem *percebeu*. Me diga uma coisa, por curiosidade de velho. O senhor quer o lugar dele?
+— Fui eu o quê? Há tantas coisas. — O capacete se inclinou. — Eu queria muito conhecer o senhor. Soube que segura portas. Soube que cumprimenta gatos. Soube também o que faz com quem mira numa creche. O país inteiro dorme melhor por sua causa. E o senhor nem *percebeu*. Me diga uma coisa, por curiosidade de velho. O senhor quer o lugar dele?
 
 **Slayer:**
 
