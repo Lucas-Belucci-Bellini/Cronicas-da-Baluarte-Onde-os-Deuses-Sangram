@@ -4,9 +4,9 @@
       "id": "cronicas-da-baluarte",
       "titulo": "Crônicas da Baluarte: Onde os Deuses Sangram",
       "original": "originais/Crônicas de Baluarte_ Onde os Deuses Sangram.md.md",
-      "bytes": 15415445,
-      "linhas": 335344,
-      "sha256": "90dfcc9e9ae3c1e5bd7ec087aa8acd9f295f72b0e192a150a7c766775b8da76b",
+      "bytes": 15535339,
+      "linhas": 338838,
+      "sha256": "2dcf9440635d96a1e92cbb96dcfd48f7addeb39abf6d5bc1b83b1fe44011a9be",
       "partes": [
         {
           "arquivo": "01-a-chegada-do-caos.md",
@@ -12686,10 +12686,10 @@
         {
           "arquivo": "34-herois-alem-das-individualidades-iv.md",
           "titulo": "Heróis Além das Individualidades IV",
-          "bytes": 228279,
-          "linhas": 7101,
+          "bytes": 348173,
+          "linhas": 10595,
           "linha_inicial": 328244,
-          "sha256": "2a76d23311d93db2d66c230a1b0873706943a23ac4245d808147bba4ba9a622a",
+          "sha256": "5f21bf86cbde37a0a0121fea771d2adbadfb66dd5e187fdddb8c22b7cc92e117",
           "extra": false,
           "capitulos": [
             {
@@ -13068,6 +13068,186 @@
               "t": "Capítulo 60 — O homem que mancava",
               "n": "60",
               "p": 752,
+              "x": false
+            },
+            {
+              "t": "Capítulo 61 — Aula de parar",
+              "n": "61",
+              "p": 580,
+              "x": false
+            },
+            {
+              "t": "Capítulo 62 — O turno das três",
+              "n": "62",
+              "p": 755,
+              "x": false
+            },
+            {
+              "t": "Capítulo 63 — Dentro",
+              "n": "63",
+              "p": 748,
+              "x": false
+            },
+            {
+              "t": "Capítulo 64 — Quanto dura uma bateria",
+              "n": "64",
+              "p": 677,
+              "x": false
+            },
+            {
+              "t": "Capítulo 65 — Um norte",
+              "n": "65",
+              "p": 712,
+              "x": false
+            },
+            {
+              "t": "Capítulo 66 — Quarta noite",
+              "n": "66",
+              "p": 870,
+              "x": false
+            },
+            {
+              "t": "Capítulo 67 — Quem estava acordado",
+              "n": "67",
+              "p": 707,
+              "x": false
+            },
+            {
+              "t": "Capítulo 68 — A última página",
+              "n": "68",
+              "p": 616,
+              "x": false
+            },
+            {
+              "t": "Capítulo 69 — O ferido",
+              "n": "69",
+              "p": 725,
+              "x": false
+            },
+            {
+              "t": "Capítulo 70 — Mais um que não anda",
+              "n": "70",
+              "p": 713,
+              "x": false
+            },
+            {
+              "t": "Capítulo 71 — Sem desempate",
+              "n": "71",
+              "p": 695,
+              "x": false
+            },
+            {
+              "t": "Capítulo 72 — Atalho",
+              "n": "72",
+              "p": 705,
+              "x": false
+            },
+            {
+              "t": "Capítulo 73 — Três horas",
+              "n": "73",
+              "p": 720,
+              "x": false
+            },
+            {
+              "t": "Capítulo 74 — O sexto dia",
+              "n": "74",
+              "p": 611,
+              "x": false
+            },
+            {
+              "t": "Capítulo 75 — A mochila da Uraraka",
+              "n": "75",
+              "p": 731,
+              "x": false
+            },
+            {
+              "t": "Capítulo 76 — Ele percebe",
+              "n": "76",
+              "p": 585,
+              "x": false
+            },
+            {
+              "t": "Capítulo 77 — A vez deles",
+              "n": "77",
+              "p": 702,
+              "x": false
+            },
+            {
+              "t": "Capítulo 78 — A colina",
+              "n": "78",
+              "p": 736,
+              "x": false
+            },
+            {
+              "t": "Capítulo 79 — O portão",
+              "n": "79",
+              "p": 629,
+              "x": false
+            },
+            {
+              "t": "Capítulo 80 — Todos",
+              "n": "80",
+              "p": 691,
+              "x": false
+            },
+            {
+              "t": "Capítulo 81 — Barulho de mato",
+              "n": "81",
+              "p": 662,
+              "x": false
+            },
+            {
+              "t": "Capítulo 82 — Notas",
+              "n": "82",
+              "p": 776,
+              "x": false
+            },
+            {
+              "t": "Capítulo 83 — Vinte",
+              "n": "83",
+              "p": 691,
+              "x": false
+            },
+            {
+              "t": "Capítulo 84 — Tinham coragem",
+              "n": "84",
+              "p": 639,
+              "x": false
+            },
+            {
+              "t": "Capítulo 85 — Convite",
+              "n": "85",
+              "p": 727,
+              "x": false
+            },
+            {
+              "t": "Capítulo 86 — Tambores",
+              "n": "86",
+              "p": 663,
+              "x": false
+            },
+            {
+              "t": "Capítulo 87 — Três e uma",
+              "n": "87",
+              "p": 634,
+              "x": false
+            },
+            {
+              "t": "Capítulo 88 — As malas",
+              "n": "88",
+              "p": 648,
+              "x": false
+            },
+            {
+              "t": "Capítulo 89 — O quão fora",
+              "n": "89",
+              "p": 732,
+              "x": false
+            },
+            {
+              "t": "Capítulo 90 — Mark 72",
+              "n": "90",
+              "p": 896,
               "x": false
             }
           ]
@@ -14401,14 +14581,14 @@
     }
   ],
   "verificacao": {
-    "quando": "2026-12-23T02:45:12.253Z",
+    "quando": "2026-12-23T02:58:19.086Z",
     "por": "site/scripts/preparar.ts",
     "historias": [
       {
         "id": "cronicas-da-baluarte",
         "ok": true,
-        "bytes": 15415445,
-        "sha256": "90dfcc9e9ae3c1e5bd7ec087aa8acd9f295f72b0e192a150a7c766775b8da76b",
+        "bytes": 15535339,
+        "sha256": "2dcf9440635d96a1e92cbb96dcfd48f7addeb39abf6d5bc1b83b1fe44011a9be",
         "partes": 34
       },
       {
