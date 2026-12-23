@@ -4,9 +4,9 @@
       "id": "cronicas-da-baluarte",
       "titulo": "Crônicas da Baluarte: Onde os Deuses Sangram",
       "original": "originais/Crônicas de Baluarte_ Onde os Deuses Sangram.md.md",
-      "bytes": 17024036,
-      "linhas": 381788,
-      "sha256": "6c50c9c91395b4d0a9490529502fae3f8880d6344669de77978bf00851fa095c",
+      "bytes": 17087688,
+      "linhas": 383455,
+      "sha256": "f72e94353f2e67d266c702897904f621625fc3e9521f82f9940e80dda914be4b",
       "partes": [
         {
           "arquivo": "01-a-chegada-do-caos.md",
@@ -15857,6 +15857,137 @@
               "x": false
             }
           ]
+        },
+        {
+          "arquivo": "39-thunderbolts-o-sentinela.md",
+          "titulo": "Thunderbolts: O Sentinela",
+          "bytes": 63652,
+          "linhas": 1667,
+          "linha_inicial": 381789,
+          "sha256": "f079366abf454e76598c0460e2a7c96b94e72c85634333071b01c9beae983958",
+          "extra": false,
+          "capitulos": [
+            {
+              "t": "Capítulo 1 — Domingo",
+              "n": "1",
+              "p": 603,
+              "x": false
+            },
+            {
+              "t": "Capítulo 2 — A mesma coisa outra vez",
+              "n": "2",
+              "p": 592,
+              "x": false
+            },
+            {
+              "t": "Capítulo 3 — Uma sala vazia",
+              "n": "3",
+              "p": 548,
+              "x": false
+            },
+            {
+              "t": "Capítulo 4 — Item quatro",
+              "n": "4",
+              "p": 522,
+              "x": false
+            },
+            {
+              "t": "Capítulo 5 — A luz entre os dedos",
+              "n": "5",
+              "p": 544,
+              "x": false
+            },
+            {
+              "t": "Capítulo 6 — O nome ausente",
+              "n": "6",
+              "p": 537,
+              "x": false
+            },
+            {
+              "t": "Capítulo 7 — A carta",
+              "n": "7",
+              "p": 567,
+              "x": false
+            },
+            {
+              "t": "Capítulo 8 — Valentina",
+              "n": "8",
+              "p": 553,
+              "x": false
+            },
+            {
+              "t": "Capítulo 9 — O homem chamado Bob",
+              "n": "9",
+              "p": 522,
+              "x": false
+            },
+            {
+              "t": "Capítulo 10 — Dois mistérios",
+              "n": "10",
+              "p": 558,
+              "x": false
+            },
+            {
+              "t": "Capítulo 11 — Yelena salta",
+              "n": "11",
+              "p": 519,
+              "x": false
+            },
+            {
+              "t": "Capítulo 12 — Alexei",
+              "n": "12",
+              "p": 594,
+              "x": false
+            },
+            {
+              "t": "Capítulo 13 — Ava",
+              "n": "13",
+              "p": 453,
+              "x": false
+            },
+            {
+              "t": "Capítulo 14 — Walker",
+              "n": "14",
+              "p": 488,
+              "x": false
+            },
+            {
+              "t": "Capítulo 15 — Uma máscara",
+              "n": "15",
+              "p": 538,
+              "x": false
+            },
+            {
+              "t": "Capítulo 16 — A gaveta",
+              "n": "16",
+              "p": 582,
+              "x": false
+            },
+            {
+              "t": "Capítulo 17 — O corredor",
+              "n": "17",
+              "p": 632,
+              "x": false
+            },
+            {
+              "t": "Capítulo 18 — O cofre",
+              "n": "18",
+              "p": 521,
+              "x": false
+            },
+            {
+              "t": "Capítulo 19 — Quem é esse?",
+              "n": "19",
+              "p": 645,
+              "x": false
+            },
+            {
+              "t": "Capítulo 20 — De costas",
+              "n": "20",
+              "p": 652,
+              "x": false
+            }
+          ]
         }
       ],
       "partesOcultas": []
@@ -17187,15 +17318,15 @@
     }
   ],
   "verificacao": {
-    "quando": "2026-12-23T16:46:48.033Z",
+    "quando": "2026-12-23T16:54:50.514Z",
     "por": "site/scripts/preparar.ts",
     "historias": [
       {
         "id": "cronicas-da-baluarte",
         "ok": true,
-        "bytes": 17024036,
-        "sha256": "6c50c9c91395b4d0a9490529502fae3f8880d6344669de77978bf00851fa095c",
-        "partes": 38
+        "bytes": 17087688,
+        "sha256": "f72e94353f2e67d266c702897904f621625fc3e9521f82f9940e80dda914be4b",
+        "partes": 39
       },
       {
         "id": "equipes-da-baluarte",
