@@ -4,9 +4,9 @@
       "id": "cronicas-da-baluarte",
       "titulo": "Crônicas da Baluarte: Onde os Deuses Sangram",
       "original": "originais/Crônicas de Baluarte_ Onde os Deuses Sangram.md.md",
-      "bytes": 15774020,
-      "linhas": 346059,
-      "sha256": "d753197c2d97634606c19fc1502475b8d9a8494f6bd2be42b0f9767949539c15",
+      "bytes": 16169559,
+      "linhas": 358284,
+      "sha256": "0d9bf840bcbb2fe6db0b840cd452aa67b76ddbff3db2e80069bfd8595c91fe59",
       "partes": [
         {
           "arquivo": "01-a-chegada-do-caos.md",
@@ -13604,6 +13604,737 @@
               "x": false
             }
           ]
+        },
+        {
+          "arquivo": "36-era-de-ultron.md",
+          "titulo": "Era de Ultron",
+          "bytes": 395539,
+          "linhas": 12225,
+          "linha_inicial": 346060,
+          "sha256": "b2c0d6f17735b714d3595772d82dbbce547986662fb8fe9fc8369598995c01ae",
+          "extra": false,
+          "capitulos": [
+            {
+              "t": "Capítulo 1 — A travessia concluída",
+              "n": "1",
+              "p": 650,
+              "x": false
+            },
+            {
+              "t": "Capítulo 2 — Uma festa interrompida",
+              "n": "2",
+              "p": 741,
+              "x": false
+            },
+            {
+              "t": "Capítulo 3 — Visitantes impossíveis",
+              "n": "3",
+              "p": 731,
+              "x": false
+            },
+            {
+              "t": "Capítulo 4 — O nome de Ultron",
+              "n": "4",
+              "p": 694,
+              "x": false
+            },
+            {
+              "t": "Capítulo 5 — A desconfiança de Steve",
+              "n": "5",
+              "p": 656,
+              "x": false
+            },
+            {
+              "t": "Capítulo 6 — A voz de JARVIS",
+              "n": "6",
+              "p": 700,
+              "x": false
+            },
+            {
+              "t": "Capítulo 7 — Thor e os estrangeiros",
+              "n": "7",
+              "p": 652,
+              "x": false
+            },
+            {
+              "t": "Capítulo 8 — Banner e a responsabilidade",
+              "n": "8",
+              "p": 642,
+              "x": false
+            },
+            {
+              "t": "Capítulo 9 — Natasha observa",
+              "n": "9",
+              "p": 626,
+              "x": false
+            },
+            {
+              "t": "Capítulo 10 — Uma aliança provisória",
+              "n": "10",
+              "p": 728,
+              "x": false
+            },
+            {
+              "t": "Capítulo 11 — O relatório de VEGA",
+              "n": "11",
+              "p": 631,
+              "x": false
+            },
+            {
+              "t": "Capítulo 12 — Dois Tonys",
+              "n": "12",
+              "p": 614,
+              "x": false
+            },
+            {
+              "t": "Capítulo 13 — O mundo reage",
+              "n": "13",
+              "p": 630,
+              "x": false
+            },
+            {
+              "t": "Capítulo 14 — A perspectiva de Clint",
+              "n": "14",
+              "p": 609,
+              "x": false
+            },
+            {
+              "t": "Capítulo 15 — O trono na igreja",
+              "n": "15",
+              "p": 617,
+              "x": false
+            },
+            {
+              "t": "Capítulo 16 — Os irmãos Maximoff",
+              "n": "16",
+              "p": 581,
+              "x": false
+            },
+            {
+              "t": "Capítulo 17 — A memória de Sokovia",
+              "n": "17",
+              "p": 660,
+              "x": false
+            },
+            {
+              "t": "Capítulo 18 — O argumento de Ultron",
+              "n": "18",
+              "p": 651,
+              "x": false
+            },
+            {
+              "t": "Capítulo 19 — As caixas de papel",
+              "n": "19",
+              "p": 604,
+              "x": false
+            },
+            {
+              "t": "Capítulo 20 — O compromisso",
+              "n": "20",
+              "p": 638,
+              "x": false
+            },
+            {
+              "t": "Capítulo 21 — O cemitério de navios",
+              "n": "21",
+              "p": 520,
+              "x": false
+            },
+            {
+              "t": "Capítulo 22 — O legado de Wakanda",
+              "n": "22",
+              "p": 680,
+              "x": false
+            },
+            {
+              "t": "Capítulo 23 — O confronto",
+              "n": "23",
+              "p": 533,
+              "x": false
+            },
+            {
+              "t": "Capítulo 24 — O que Wanda mostra",
+              "n": "24",
+              "p": 677,
+              "x": false
+            },
+            {
+              "t": "Capítulo 25 — O peso do gigante",
+              "n": "25",
+              "p": 567,
+              "x": false
+            },
+            {
+              "t": "Capítulo 26 — A primeira evacuação",
+              "n": "26",
+              "p": 656,
+              "x": false
+            },
+            {
+              "t": "Capítulo 27 — A armadura maior",
+              "n": "27",
+              "p": 542,
+              "x": false
+            },
+            {
+              "t": "Capítulo 28 — A poeira",
+              "n": "28",
+              "p": 619,
+              "x": false
+            },
+            {
+              "t": "Capítulo 29 — O silêncio no quinjet",
+              "n": "29",
+              "p": 443,
+              "x": false
+            },
+            {
+              "t": "Capítulo 30 — A casa que ninguém conhecia",
+              "n": "30",
+              "p": 594,
+              "x": false
+            },
+            {
+              "t": "Capítulo 31 — Quem não entra",
+              "n": "31",
+              "p": 471,
+              "x": false
+            },
+            {
+              "t": "Capítulo 32 — A conversa de Laura",
+              "n": "32",
+              "p": 540,
+              "x": false
+            },
+            {
+              "t": "Capítulo 33 — O que Banner e Natasha não dizem",
+              "n": "33",
+              "p": 609,
+              "x": false
+            },
+            {
+              "t": "Capítulo 34 — Lenha",
+              "n": "34",
+              "p": 695,
+              "x": false
+            },
+            {
+              "t": "Capítulo 35 — O medo de Tony",
+              "n": "35",
+              "p": 656,
+              "x": false
+            },
+            {
+              "t": "Capítulo 36 — A água da caverna",
+              "n": "36",
+              "p": 608,
+              "x": false
+            },
+            {
+              "t": "Capítulo 37 — A borboleta",
+              "n": "37",
+              "p": 506,
+              "x": false
+            },
+            {
+              "t": "Capítulo 38 — Helen Cho",
+              "n": "38",
+              "p": 559,
+              "x": false
+            },
+            {
+              "t": "Capítulo 39 — Alguém protege os códigos",
+              "n": "39",
+              "p": 665,
+              "x": false
+            },
+            {
+              "t": "Capítulo 40 — A ruptura dos irmãos",
+              "n": "40",
+              "p": 686,
+              "x": false
+            },
+            {
+              "t": "Capítulo 41 — O caminhão",
+              "n": "41",
+              "p": 535,
+              "x": false
+            },
+            {
+              "t": "Capítulo 42 — O trem sem freio",
+              "n": "42",
+              "p": 709,
+              "x": false
+            },
+            {
+              "t": "Capítulo 43 — Natasha não volta",
+              "n": "43",
+              "p": 668,
+              "x": false
+            },
+            {
+              "t": "Capítulo 44 — JARVIS retorna",
+              "n": "44",
+              "p": 705,
+              "x": false
+            },
+            {
+              "t": "Capítulo 45 — Uma decisão contestada",
+              "n": "45",
+              "p": 740,
+              "x": false
+            },
+            {
+              "t": "Capítulo 46 — O trovão",
+              "n": "46",
+              "p": 527,
+              "x": false
+            },
+            {
+              "t": "Capítulo 47 — O nascimento",
+              "n": "47",
+              "p": 602,
+              "x": false
+            },
+            {
+              "t": "Capítulo 48 — Quem sou eu?",
+              "n": "48",
+              "p": 697,
+              "x": false
+            },
+            {
+              "t": "Capítulo 49 — A Joia da Mente",
+              "n": "49",
+              "p": 546,
+              "x": false
+            },
+            {
+              "t": "Capítulo 50 — Um pressentimento",
+              "n": "50",
+              "p": 455,
+              "x": false
+            },
+            {
+              "t": "Capítulo 51 — O martelo na mão certa",
+              "n": "51",
+              "p": 541,
+              "x": false
+            },
+            {
+              "t": "Capítulo 52 — Uma conversa impossível",
+              "n": "52",
+              "p": 568,
+              "x": false
+            },
+            {
+              "t": "Capítulo 53 — Wanda diante do novo",
+              "n": "53",
+              "p": 541,
+              "x": false
+            },
+            {
+              "t": "Capítulo 54 — Pietro e os Vingadores",
+              "n": "54",
+              "p": 577,
+              "x": false
+            },
+            {
+              "t": "Capítulo 55 — O martelo e o mérito",
+              "n": "55",
+              "p": 592,
+              "x": false
+            },
+            {
+              "t": "Capítulo 56 — A cela",
+              "n": "56",
+              "p": 497,
+              "x": false
+            },
+            {
+              "t": "Capítulo 57 — A culpa de Banner",
+              "n": "57",
+              "p": 555,
+              "x": false
+            },
+            {
+              "t": "Capítulo 58 — Uma pausa necessária",
+              "n": "58",
+              "p": 589,
+              "x": false
+            },
+            {
+              "t": "Capítulo 59 — O conselho",
+              "n": "59",
+              "p": 643,
+              "x": false
+            },
+            {
+              "t": "Capítulo 60 — O mundo não espera",
+              "n": "60",
+              "p": 453,
+              "x": false
+            },
+            {
+              "t": "Capítulo 61 — A cidade ameaçada",
+              "n": "61",
+              "p": 485,
+              "x": false
+            },
+            {
+              "t": "Capítulo 62 — O chamado",
+              "n": "62",
+              "p": 592,
+              "x": false
+            },
+            {
+              "t": "Capítulo 63 — A chegada",
+              "n": "63",
+              "p": 488,
+              "x": false
+            },
+            {
+              "t": "Capítulo 64 — A escola",
+              "n": "64",
+              "p": 671,
+              "x": false
+            },
+            {
+              "t": "Capítulo 65 — A família separada",
+              "n": "65",
+              "p": 514,
+              "x": false
+            },
+            {
+              "t": "Capítulo 66 — A cela aberta",
+              "n": "66",
+              "p": 503,
+              "x": false
+            },
+            {
+              "t": "Capítulo 67 — A igreja",
+              "n": "67",
+              "p": 519,
+              "x": false
+            },
+            {
+              "t": "Capítulo 68 — A voz de Ultron",
+              "n": "68",
+              "p": 583,
+              "x": false
+            },
+            {
+              "t": "Capítulo 69 — A cidade em transformação",
+              "n": "69",
+              "p": 624,
+              "x": false
+            },
+            {
+              "t": "Capítulo 70 — A promessa de Steve",
+              "n": "70",
+              "p": 498,
+              "x": false
+            },
+            {
+              "t": "Capítulo 71 — O salto",
+              "n": "71",
+              "p": 623,
+              "x": false
+            },
+            {
+              "t": "Capítulo 72 — A decisão de Thor",
+              "n": "72",
+              "p": 514,
+              "x": false
+            },
+            {
+              "t": "Capítulo 73 — A porta",
+              "n": "73",
+              "p": 526,
+              "x": false
+            },
+            {
+              "t": "Capítulo 74 — O limite do Slayer",
+              "n": "74",
+              "p": 636,
+              "x": false
+            },
+            {
+              "t": "Capítulo 75 — O navio que voa",
+              "n": "75",
+              "p": 630,
+              "x": false
+            },
+            {
+              "t": "Capítulo 76 — Os botes",
+              "n": "76",
+              "p": 493,
+              "x": false
+            },
+            {
+              "t": "Capítulo 77 — Em volta do núcleo",
+              "n": "77",
+              "p": 541,
+              "x": false
+            },
+            {
+              "t": "Capítulo 78 — Visão e seu criador",
+              "n": "78",
+              "p": 622,
+              "x": false
+            },
+            {
+              "t": "Capítulo 79 — O menino que ficou para trás",
+              "n": "79",
+              "p": 539,
+              "x": false
+            },
+            {
+              "t": "Capítulo 80 — Pietro decide",
+              "n": "80",
+              "p": 569,
+              "x": false
+            },
+            {
+              "t": "Capítulo 81 — O grito de Wanda",
+              "n": "81",
+              "p": 590,
+              "x": false
+            },
+            {
+              "t": "Capítulo 82 — Ultron se recusa",
+              "n": "82",
+              "p": 559,
+              "x": false
+            },
+            {
+              "t": "Capítulo 83 — O bonde",
+              "n": "83",
+              "p": 481,
+              "x": false
+            },
+            {
+              "t": "Capítulo 84 — Ninguém na guarda",
+              "n": "84",
+              "p": 581,
+              "x": false
+            },
+            {
+              "t": "Capítulo 85 — A cidade desce",
+              "n": "85",
+              "p": 685,
+              "x": false
+            },
+            {
+              "t": "Capítulo 86 — A escolha de Hulk",
+              "n": "86",
+              "p": 573,
+              "x": false
+            },
+            {
+              "t": "Capítulo 87 — Natasha e a despedida",
+              "n": "87",
+              "p": 525,
+              "x": false
+            },
+            {
+              "t": "Capítulo 88 — A cidade preservada",
+              "n": "88",
+              "p": 543,
+              "x": false
+            },
+            {
+              "t": "Capítulo 89 — O mundo observa",
+              "n": "89",
+              "p": 484,
+              "x": false
+            },
+            {
+              "t": "Capítulo 90 — Uma ausência inquietante",
+              "n": "90",
+              "p": 544,
+              "x": false
+            },
+            {
+              "t": "Capítulo 91 — O relatório incompleto",
+              "n": "91",
+              "p": 510,
+              "x": false
+            },
+            {
+              "t": "Capítulo 92 — A dúvida de VEGA",
+              "n": "92",
+              "p": 592,
+              "x": false
+            },
+            {
+              "t": "Capítulo 93 — Tony assume",
+              "n": "93",
+              "p": 575,
+              "x": false
+            },
+            {
+              "t": "Capítulo 94 — Steve e a reconstrução",
+              "n": "94",
+              "p": 573,
+              "x": false
+            },
+            {
+              "t": "Capítulo 95 — Wanda e Visão",
+              "n": "95",
+              "p": 513,
+              "x": false
+            },
+            {
+              "t": "Capítulo 96 — O futuro de Pietro",
+              "n": "96",
+              "p": 531,
+              "x": false
+            },
+            {
+              "t": "Capítulo 97 — A partida de Hulk",
+              "n": "97",
+              "p": 493,
+              "x": false
+            },
+            {
+              "t": "Capítulo 98 — A última conversa com Ultron",
+              "n": "98",
+              "p": 620,
+              "x": false
+            },
+            {
+              "t": "Capítulo 99 — Uma vitória imperfeita",
+              "n": "99",
+              "p": 540,
+              "x": false
+            },
+            {
+              "t": "Capítulo 100 — Ultron escapa",
+              "n": "100",
+              "p": 481,
+              "x": false
+            },
+            {
+              "t": "Capítulo 101 — Um novo endereço",
+              "n": "101",
+              "p": 591,
+              "x": false
+            },
+            {
+              "t": "Capítulo 102 — O acordo de convivência",
+              "n": "102",
+              "p": 614,
+              "x": false
+            },
+            {
+              "t": "Capítulo 103 — Os espaços compartilhados",
+              "n": "103",
+              "p": 549,
+              "x": false
+            },
+            {
+              "t": "Capítulo 104 — O primeiro dia",
+              "n": "104",
+              "p": 521,
+              "x": false
+            },
+            {
+              "t": "Capítulo 105 — A oficina",
+              "n": "105",
+              "p": 588,
+              "x": false
+            },
+            {
+              "t": "Capítulo 106 — A sala de treinamento",
+              "n": "106",
+              "p": 563,
+              "x": false
+            },
+            {
+              "t": "Capítulo 107 — A cozinha",
+              "n": "107",
+              "p": 535,
+              "x": false
+            },
+            {
+              "t": "Capítulo 108 — Visão aprende",
+              "n": "108",
+              "p": 571,
+              "x": false
+            },
+            {
+              "t": "Capítulo 109 — Wanda encontra espaço",
+              "n": "109",
+              "p": 607,
+              "x": false
+            },
+            {
+              "t": "Capítulo 110 — Steve e o futuro",
+              "n": "110",
+              "p": 487,
+              "x": false
+            },
+            {
+              "t": "Capítulo 111 — O mundo depois de Sokovia",
+              "n": "111",
+              "p": 612,
+              "x": false
+            },
+            {
+              "t": "Capítulo 112 — Tony e Pepper",
+              "n": "112",
+              "p": 601,
+              "x": false
+            },
+            {
+              "t": "Capítulo 113 — A volta de Clint",
+              "n": "113",
+              "p": 483,
+              "x": false
+            },
+            {
+              "t": "Capítulo 114 — Thor e as Joias",
+              "n": "114",
+              "p": 513,
+              "x": false
+            },
+            {
+              "t": "Capítulo 115 — Uma noite entre amigos",
+              "n": "115",
+              "p": 495,
+              "x": false
+            },
+            {
+              "t": "Capítulo 116 — O que fica",
+              "n": "116",
+              "p": 637,
+              "x": false
+            },
+            {
+              "t": "Capítulo 117 — A despedida do trovão",
+              "n": "117",
+              "p": 545,
+              "x": false
+            },
+            {
+              "t": "Capítulo 118 — O arquivo de Ultron",
+              "n": "118",
+              "p": 513,
+              "x": false
+            },
+            {
+              "t": "Capítulo 119 — A responsabilidade dos heróis",
+              "n": "119",
+              "p": 582,
+              "x": false
+            },
+            {
+              "t": "Capítulo 120 — Uma nova família de aliados",
+              "n": "120",
+              "p": 616,
+              "x": false
+            }
+          ]
         }
       ],
       "partesOcultas": []
@@ -14934,15 +15665,15 @@
     }
   ],
   "verificacao": {
-    "quando": "2026-12-23T04:41:27.548Z",
+    "quando": "2026-12-23T05:31:58.204Z",
     "por": "site/scripts/preparar.ts",
     "historias": [
       {
         "id": "cronicas-da-baluarte",
         "ok": true,
-        "bytes": 15774020,
-        "sha256": "d753197c2d97634606c19fc1502475b8d9a8494f6bd2be42b0f9767949539c15",
-        "partes": 35
+        "bytes": 16169559,
+        "sha256": "0d9bf840bcbb2fe6db0b840cd452aa67b76ddbff3db2e80069bfd8595c91fe59",
+        "partes": 36
       },
       {
         "id": "equipes-da-baluarte",
