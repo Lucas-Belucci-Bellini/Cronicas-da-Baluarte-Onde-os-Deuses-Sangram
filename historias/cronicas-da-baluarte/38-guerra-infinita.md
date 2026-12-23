@@ -5490,7 +5490,7 @@ A sombra da *Infinity* desceu pela encosta e chegou às primeiras ruas. As pesso
 
 — Pergunta se pode.
 
-Perguntou-se. Podia. A nave foi parar em cima do planalto das minas, bem quieta, como um boi que se deita. Atrás dela a cortina azul se fechou, com um solavanco no fim.
+Perguntou-se. Podia. A nave foi parar bem no fundo do vale, por cima do planalto das minas. Ali se virou de lado, devagar, com o costado para a planície, e ficou quieta, como um boi que se deita. Atrás dela a cortina azul se fechou, com um solavanco no fim.
 
 **Okoye:**
 
@@ -5942,7 +5942,7 @@ A Okoye olhou o Price.
 
 ### Aquilo ali
 
-A Okoye se levantou e apontou com a lança para a janela. Atrás dos telhados, em cima das minas, a *Infinity* ocupava um pedaço do céu.
+A Okoye se levantou e apontou com a lança para a janela. Atrás dos telhados, no fundo do vale, a *Infinity* ocupava um pedaço do céu. Estava de lado. Do nariz à popa, em três fileiras, viam-se as bocas das baterias.
 
 **Okoye:**
 
@@ -5952,19 +5952,19 @@ O Price olhou em volta. Não havia pedrinha que servisse. Pôs o chapéu.
 
 **Price:**
 
-— Ela fica atrás das casas — disse ele. — É teto, é hospital e é artilharia. Tem cento e vinte tanques no convés. A moça que manda neles fez isso em Sokovia e não quebrou uma telha.
+— Ela fica no fundo, de lado — disse ele. — Assim a bateria inteira do costado olha para o campo. Os tanques descem. Cento e vinte, em terra, na encosta entre a cidade e a linha. A moça que manda neles fez Sokovia e não quebrou uma telha.
 
 **Lydianne:**
 
-— Quebrei uma — disse a Lydianne da porta. Tinha graxa até o cotovelo. — Eu mandei outra pra dona. — Agachou-se junto da areia e mediu com a mão aberta, da nave até o campo. — Dá. Passa por cima da cidade e cai lá na frente. Mas só lá na *frente*, general. Se eles chegarem na linha, eu paro. Eu não atiro em cima de amigo e não atiro em cima de telhado.
+— Quebrei uma — disse a Lydianne da porta. Tinha graxa até o cotovelo. — Eu mandei outra pra dona. — Agachou-se junto da areia e mediu com a mão aberta, da encosta até o campo. — Dá. Eu atiro por cima da linha, de terra. A nave atira por cima de todo mundo, lá do fundo. Mas só lá na *frente*, general. Se eles chegarem na linha, a gente para. Eu não atiro em cima de amigo e não atiro em cima de telhado.
 
 **Okoye:**
 
-— E os canhões grandes? — A Okoye tinha contado as bocas no casco. — Os que não são tanques.
+— E aquele maior? — A Okoye tinha contado as bocas do costado. Uma, no meio, não era como as outras.
 
 **Shockwave:**
 
-— Queimam argent — disse o Shockwave no colar dela. — Com a força toda, sacodem coisas que não devem ser sacudidas. Refiz a conta. A um décimo, não sacodem nada. Portanto, atiram. A um décimo.
+— As baterias do costado atiram aço — disse o Shockwave no colar dela. — O do meio queima argent. Com a força toda, sacode coisas que não devem ser sacudidas. Refiz a conta. A um décimo, não sacode nada. Portanto, atira. A um décimo.
 
 **Okoye:**
 
@@ -7740,7 +7740,7 @@ A VEGA hesitou. Havia uma regra. Quem sabe conta.
 
 Às cinco da tarde não havia mais nada a fazer.
 
-Isso era o pior. Todos os pães tinham sido entregues. Todos os abrigos estavam varridos. O Price verificava pela oitava vez uma lista de sete itens. Sem que ninguém combinasse, foram subindo a colina e se sentando na grama. Dali se via o campo, a floresta, o rio, a cidade às costas e, por cima dela, a *Infinity*, tão quieta que os pássaros já tinham feito uso do convés.
+Isso era o pior. Todos os pães tinham sido entregues. Todos os abrigos estavam varridos. O Price verificava pela oitava vez uma lista de sete itens. Sem que ninguém combinasse, foram subindo a colina e se sentando na grama. Dali se via o campo, a floresta, o rio, duas fileiras de tanques cobertos de capim e, às costas de tudo, atrás da cidade, a *Infinity*, de lado, tão quieta que os pássaros já tinham feito uso das baterias.
 
 O sol estava imenso. Havia uma nuvem só. Tinha a forma de um sapato.
 
@@ -8602,7 +8602,7 @@ Vinham seis. Eram pretas e compridas, em forma de cunha, e caíam de ponta. A pr
 
 **Lydianne:**
 
-— *KILO, mão no colo!* — repetiu a Lydianne no convés. — *É isca! Não gasta!*
+— *KILO, mão no colo!* — repetiu a Lydianne na torre do primeiro tanque. — *É isca! Não gasta!*
 
 A segunda se partiu. A terceira. Pedaços em brasa escorriam pelo escudo e caíam na floresta, do lado de fora. Ninguém tinha gastado uma bala.
 
@@ -8838,9 +8838,13 @@ O capim tremia. Do outro lado, contra o vidro azul, o granizo tinha parado um in
 
 **Lydianne:**
 
-— *Convés da* Infinity — disse a Lydianne. — *Cento e vinte canos por cima da cidade. Quem for alto, abaixa a cabeça.*
+— *Encosta* — disse a Lydianne. — *Cento e vinte tanques em terra, atrás de vocês. Quem for alto, abaixa a cabeça.*
 
-Um por um. Tirando a nave, não ocupavam uma linha. Tinham visto o mapa da Okoye e se metido nos intervalos, onde duas companhias não se encostavam bem, onde o terreno descia, onde um homem se cansaria primeiro. Era o modo deles. Quando um exército é um muro, eles são a argamassa.
+**VEGA:**
+
+— *Fundo do vale* — disse a VEGA. — *Estou de lado. Quarenta baterias no costado e um canhão que se comporta.*
+
+Um por um. Tirando a nave e os tanques, não ocupavam uma linha. Tinham visto o mapa da Okoye e se metido nos intervalos, onde duas companhias não se encostavam bem, onde o terreno descia, onde um homem se cansaria primeiro. Era o modo deles. Quando um exército é um muro, eles são a argamassa.
 
 ### Regras de luta
 
@@ -9102,7 +9106,7 @@ Fez-se um silêncio na linha. Todos viam o mesmo mapa. A cúpula era redonda, e 
 
 **Lydianne:**
 
-— *Eu alcanço atrás* — disse a Lydianne. — *Alcanço todas. Mas ali elas já vão estar nos telhados, general. Se eu atirar, quem derruba as casas sou eu.*
+— *A nave alcança atrás* — disse a Lydianne. — *Eu viro os tanques e alcanço também. Mas ali elas já vão estar nos telhados, general. Se a gente atirar, quem derruba as casas é a gente.*
 
 Ninguém lhe pediu que atirasse.
 
@@ -9246,9 +9250,9 @@ Bateram na onda no mesmo passo.
 
 Então o céu, às costas deles, rugiu.
 
-Foram cento e vinte tiros quase ao mesmo tempo. Saíram de cima das minas, passaram muito alto pelos trens e pelas torres e passaram pela linha com um som de lençol rasgado. Caíram lá adiante, na boca da porta, onde as feras vinham tão juntas que não se via o chão. A terra se levantou em leque. Por uns segundos não entrou nada.
+Foram cento e vinte tiros quase ao mesmo tempo. Saíram da encosta, dos tanques em terra, e passaram pela linha com um som de lençol rasgado. Um segundo depois, do fundo do vale, respondeu o costado inteiro da nave, bateria por bateria, do nariz à popa, muito alto por cima dos trens e das torres. Caiu tudo lá adiante, na boca da porta, onde as feras vinham tão juntas que não se via o chão. A terra se levantou em leque. Por uns segundos não entrou nada.
 
-Atrás dos tanques, mais grave, falou a nave. Era um canhão só, a um décimo da força, como tinham combinado. Um risco verde passou por cima de tudo, sem pressa, e abriu no fundo da coluna uma vala de cem metros. As feras que vinham correndo caíram nela, umas sobre as outras.
+Depois, mais grave, falou o canhão do meio. Era um só, a um décimo da força, como tinham combinado. Um risco verde passou por cima de tudo, sem pressa, e abriu no fundo da coluna uma vala de cem metros. As feras que vinham correndo caíram nela, umas sobre as outras.
 
 **VEGA:**
 
@@ -9394,7 +9398,7 @@ Não havia outro jeito de dizer. Quando se derrubavam dez, vinham trinta por cim
 
 **Lydianne:**
 
-— *Parei* — disse a Lydianne. A voz lhe saiu estrangulada. — *Parei tudo. Não tem mais raso nem fundo. Onde tem bicho tem gente. General, eu tô com cento e vinte canos quentes e não tenho onde pôr um tiro.*
+— *Parei* — disse a Lydianne. A voz lhe saiu estrangulada. — *Parei tudo. Não tem mais raso nem fundo. Onde tem bicho tem gente. General, eu tô com cento e vinte tanques e um costado inteiro e não tenho onde pôr um tiro.*
 
 Da nave desceram então os homens. Vieram de rampa aberta, com macas, e começaram a tirar os feridos por baixo das patas dos rinocerontes.
 
@@ -9958,7 +9962,7 @@ O chão se rasgou.
 
 Eram rodas dentadas, da altura de casas, em pares, e entre elas uma mó que moía. Saíram da terra com a naturalidade das toupeiras. O que estava na frente, pedra, árvore, fera, passava para dentro e não saía. Tinham sido feitas para arar mundos.
 
-No convés, a Lydianne pediu licença e acertou a primeira. Acertou-a três vezes, no mesmo dente. As granadas ricochetearam como ervilhas.
+Na encosta, a Lydianne pediu licença e acertou a primeira. Acertou-a três vezes, no mesmo dente. As granadas ricochetearam como ervilhas.
 
 ### Uma fila
 
@@ -11568,13 +11572,13 @@ O Midoriya corria. Era um risco verde. Não socava os pedaços. Chegava embaixo 
 
 — *Setor norte* — disse a VEGA. — *Não olhem para cima. Sou eu.*
 
-A *Infinity* tinha saído de cima das minas. Vinha baixa, tão baixa que as bandeiras das torres se deitavam. Parou por cima do hospital e dos abrigos e ali ficou, atravessada, com o convés para o céu.
+A *Infinity* tinha saído do fundo do vale. Vinha baixa, tão baixa que as bandeiras das torres se deitavam. Parou por cima do hospital e dos abrigos e ali ficou, atravessada.
 
 **Lydianne:**
 
 — Pra cima! — berrava a Lydianne. — Tudo pra cima! Agora pode! Os grandes viram pequenos, e os pequenos são da criançada! *Fogo!*
 
-Os cento e vinte canos se ergueram juntos. No meio deles se ergueu o canhão da nave. Atirava a um décimo, um risco verde de cada vez, e escolhia os maiores. Partia-os em quatro, em oito. Os tanques cuidavam do resto. Pedaços do tamanho de casas se abriam em pleno ar e desciam em cascalho. O que passava pelos tanques batia na nave. Ela não se mexia. Recebeu o primeiro nas costas, e o segundo, e o quinto. A cada um, nos abrigos, as lâmpadas balançavam, e uma voz muito calma dizia pelos alto-falantes que aquilo era só o telhado.
+Na encosta, os cento e vinte tanques ergueram os canos juntos. Por cima dos telhados, a nave se inclinou até pôr para o céu as baterias do costado, com o canhão no meio. Ele atirava a um décimo, um risco verde de cada vez, e escolhia os maiores. Partia-os em quatro, em oito. Os tanques cuidavam do resto. Pedaços do tamanho de casas se abriam em pleno ar e desciam em cascalho. O que passava pelos tiros batia na nave. Ela não se mexia. Recebeu o primeiro nas costas, e o segundo, e o quinto. A cada um, nos abrigos, as lâmpadas balançavam, e uma voz muito calma dizia pelos alto-falantes que aquilo era só o telhado.
 
 No décimo primeiro, um motor se apagou. No décimo segundo, outro. A nave se inclinou para o lado das minas, para longe das casas, e desceu de barriga no planalto, com um gemido que se ouviu no vale todo.
 
