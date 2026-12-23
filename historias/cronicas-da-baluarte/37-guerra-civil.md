@@ -1110,7 +1110,7 @@ Aquele discurso, ele conhecia. Tinha feito um muito parecido. Tinha sido mais bo
 
 **Tony Stark (Vingadores):**
 
-— Vai — disse o daqui, sem se virar. — Fala. Você tá com cara de azia.
+— Vai — disse o Tony dos Vingadores, sem se virar. — Fala. Você tá com cara de azia.
 
 **Tony Stark (Baluarte):**
 
@@ -1276,7 +1276,7 @@ Era um aparelho simples, que ele levava sempre com o som desligado. Leu a tela. 
 
 Saiu pela porta da cozinha. Ouviram-no chegar à escada. Subiu dois degraus. Depois não se ouviu mais nada.
 
-O Sam fez menção de ir atrás. O Steve, o nosso, já tinha se levantado. Estava muito pálido.
+O Sam fez menção de ir atrás. O Steve da Baluarte já tinha se levantado. Estava muito pálido.
 
 **Steve Rogers (Baluarte):**
 
@@ -1966,7 +1966,7 @@ Na calçada, os dois Steves esperaram o táxi, lado a lado. Chovia fino.
 
 **Steve Rogers (Baluarte):**
 
-— Você tem a pasta aí — disse o nosso. Não estava perguntando. Ela fazia um volume debaixo do casaco do outro. — Você trouxe a pasta para um enterro.
+— Você tem a pasta aí — disse o Steve da Baluarte. Não estava perguntando. Ela fazia um volume debaixo do casaco do outro. — Você trouxe a pasta para um enterro.
 
 **Capitão América (Vingadores):**
 
@@ -3224,7 +3224,7 @@ A Natasha encostou a testa na parede. Ao lado dela estava o quadro do caranguejo
 
 O jato era pequeno para tanta gente calada.
 
-O Tony dos Vingadores pilotava. O nosso ia ao lado, com os pés no painel. Atrás havia dois bancos compridos, um de frente para o outro. Num deles estavam o Bucky, o Steve e o Slayer, com o capacete nos joelhos. No outro, sozinho, ia o T'Challa.
+O Tony dos Vingadores pilotava. O Tony da Baluarte ia ao lado, com os pés no painel. Atrás havia dois bancos compridos, um de frente para o outro. Num deles estavam o Bucky, o Steve e o Slayer, com o capacete nos joelhos. No outro, sozinho, ia o T'Challa.
 
 Havia três horas que ele olhava o Bucky. Não piscava muito.
 
@@ -3420,7 +3420,7 @@ O Tony dos Vingadores tinha ligado o piloto automático e não sabia o que fazer
 
 **Tony Stark (Vingadores):**
 
-— Você tá quieto — disse ele ao nosso. — Você nunca tá quieto. Eu nunca tô quieto. É horrível de ver.
+— Você tá quieto — disse ele ao Tony da Baluarte. — Você nunca tá quieto. Eu nunca tô quieto. É horrível de ver.
 
 **Tony Stark (Baluarte):**
 
@@ -3442,7 +3442,7 @@ O Tony da Baluarte olhou pela janela. Havia uma nuvem só, muito longe.
 
 — Minha mãe tocava quando ele viajava — disse o Tony, depois de um tempo. — Era só quando ele viajava. Ela dizia que era pra não atrapalhar. Eu acho que era porque ele elogiava. Ela não sabia o que fazer com elogio. — Sorriu. — Tinha uma música que ela errava sempre no mesmo lugar. Aí ela ria. Eu não lembro a música, acredita? Eu refiz a sala inteira naquela máquina, eu refiz a *poeira*. E tive que chutar a música.
 
-O nosso conhecia a música. Conhecia o lugar do erro. Assobiou três notas, baixinho, e parou na quarta, meio tom acima do que devia.
+O Tony da Baluarte conhecia a música. Conhecia o lugar do erro. Assobiou três notas, baixinho, e parou na quarta, meio tom acima do que devia.
 
 O outro virou a cabeça muito devagar.
 
@@ -3954,7 +3954,7 @@ Não o chamou. Quando o da frente parava, ele parava. Quando o da frente deu um 
 
 Andaram assim por meia hora.
 
-Afinal o daqui se deixou cair de joelhos, no alto, e ali ficou. O Tony da Baluarte o alcançou. Pôs-lhe um casaco nas costas. Sentou-se ao lado dele, na neve, com o outro.
+Afinal o Tony dos Vingadores se deixou cair de joelhos, no alto, e ali ficou. O Tony da Baluarte o alcançou. Pôs-lhe um casaco nas costas. Sentou-se ao lado dele, na neve, com o outro.
 
 Olhou para a frente. Não disse nada.
 
@@ -3970,7 +3970,7 @@ O Tony da Baluarte arrancou um pouco de neve com a mão nua. Apertou-a. Pensou q
 
 **Tony Stark (Vingadores):**
 
-— Você também? — perguntou o daqui, depois de muito tempo.
+— Você também? — perguntou o Tony dos Vingadores, depois de muito tempo.
 
 **Tony Stark (Baluarte):**
 
@@ -3980,7 +3980,7 @@ O Tony da Baluarte arrancou um pouco de neve com a mão nua. Apertou-a. Pensou q
 
 — Você atirou na televisão?
 
-O nosso demorou.
+O Tony da Baluarte demorou.
 
 **Tony Stark (Baluarte):**
 
@@ -3998,7 +3998,7 @@ O Tony dos Vingadores assobiou. Foram três notas. Na quarta errou, no lugar cer
 
 A voz não lhe saiu mais. O outro continuou por ele. Errou duas vezes. Ela também errava.
 
-Quando voltaram, não falavam. Mas o daqui trazia o casaco abotoado, e o nosso tinha a mão entre as omoplatas dele, como se faz com uma criança que está aprendendo a andar de bicicleta e ainda não sabe que já a largaram.
+Quando voltaram, não falavam. Mas o Tony dos Vingadores trazia o casaco abotoado, e o Tony da Baluarte tinha a mão entre as omoplatas dele, como se faz com uma criança que está aprendendo a andar de bicicleta e ainda não sabe que já a largaram.
 
 <!-- fim do capítulo 39 -->
 
@@ -4898,7 +4898,7 @@ Era o seu rosto. Tinha umas rugas a mais, ao lado dos olhos. Levou um tempo até
 
 — Oi — disse o outro. — Eu te trouxe isso. — Pôs o caixote no chão. Estava cheio de ameixas, enormes, quase pretas. — São do meu quintal. A gente perde metade pros pássaros.
 
-O daqui não conseguia falar. Olhava a mão dele, a terra debaixo das unhas de verdade.
+O Bucky dos Vingadores não conseguia falar. Olhava a mão dele, a terra debaixo das unhas de verdade.
 
 **Bucky (Baluarte):**
 
@@ -4968,7 +4968,7 @@ Uma noite ele atendeu.
 
 — E valeu a pena? Os dois anos?
 
-O nosso olhava o teto da oficina. Ao lado, debaixo de um pano, uma luz andava.
+O Tony da Baluarte olhava o teto da oficina. Ao lado, debaixo de um pano, uma luz andava.
 
 **Tony Stark (Baluarte):**
 
@@ -6026,7 +6026,7 @@ Atendeu o Todoroki.
 
 Acharam-no em oito minutos. Estava num cais, no meio de uns contêineres. Tinha seguido três homens que vendiam umas armas que brilhavam. Eram feitas de pedaços de robô, dos de Sokovia. Uma delas tinha disparado. Um guindaste tinha caído. Ninguém estava embaixo. Podia ter estado.
 
-O garoto estava sentado no chão, com a manga queimada. O Tony da Baluarte tinha combinado que não iria. Foi o daqui. Desceu devagar e mandou a armadura ficar longe.
+O garoto estava sentado no chão, com a manga queimada. O Tony da Baluarte tinha combinado que não iria. Foi o Tony dos Vingadores. Desceu devagar e mandou a armadura ficar longe.
 
 ### Sem gritar
 
@@ -7618,15 +7618,15 @@ O Peter não riu. Pensou um pouco. Ouvia-se a campainha da escola.
 
 O Tony ficou deitado no chão da oficina.
 
-No outro canto, o nosso limpava uma chave de fenda que estava limpa havia dez minutos. Tinha escutado tudo. Não disse nada.
+No outro canto, o Tony da Baluarte limpava uma chave de fenda que estava limpa havia dez minutos. Tinha escutado tudo. Não disse nada.
 
 **Tony Stark (Vingadores):**
 
-— O teu te ligava? — perguntou o daqui, para o teto.
+— O teu te ligava? — perguntou o Tony dos Vingadores, para o teto.
 
 **Tony Stark (Baluarte):**
 
-— Todo dia, no começo. Eu mandava cair num assistente. — O nosso pôs a chave no lugar. — Ele deixava uns recados enormes. Sobre churro. Eu ouvi todos depois, de uma vez só.
+— Todo dia, no começo. Eu mandava cair num assistente. — O Tony da Baluarte pôs a chave no lugar. — Ele deixava uns recados enormes. Sobre churro. Eu ouvi todos depois, de uma vez só.
 
 Às onze e quarenta, o aparelho vibrou.
 
@@ -7678,7 +7678,7 @@ Na volta passaram pela base. O T'Challa tinha pedido uma coisa, com muita cerim�
 
 — Dizem que os senhores têm uma armadura marcada por garras — disse. — A minha gente trabalha com garras há muitos séculos. Eu gostaria de vê-la.
 
-O nosso puxou o pano.
+O Tony da Baluarte puxou o pano.
 
 A Mark 72 estava de pé no canto. Era de um vermelho quase preto. O reator marcava um vírgula zero. No peito, de um ombro até a cintura, desciam três riscos.
 
@@ -7712,7 +7712,7 @@ Os dois Tonys se entreolharam.
 
 **Tony Stark (Vingadores):**
 
-— Miguel, com cento e noventa e três mundos, disse a mesma coisa — falou o daqui.
+— Miguel, com cento e noventa e três mundos, disse a mesma coisa — falou o Tony dos Vingadores.
 
 ### Rei e Tony
 
@@ -8014,9 +8014,9 @@ Ninguém falou. O Steve da Baluarte olhou para o Tony da Baluarte. Foi um olhar 
 
 **Tony Stark (Baluarte):**
 
-— Eu sei o que foi no meu — disse o nosso, com dificuldade. — Eu não sei se é. O teu não é o meu. Me dá até de manhã. Eu quero contar direito. Eu quero contar *tudo*. Com café.
+— Eu sei o que foi no meu — disse o Tony da Baluarte, com dificuldade. — Eu não sei se é. O teu não é o meu. Me dá até de manhã. Eu quero contar direito. Eu quero contar *tudo*. Com café.
 
-O daqui o encarou. Foi um momento longo.
+O Tony dos Vingadores o encarou. Foi um momento longo.
 
 **Tony Stark (Vingadores):**
 
@@ -8062,7 +8062,7 @@ O Tony da Baluarte contou. Levou duas horas. Não fez nenhuma piada. O Steve da 
 
 — Só falta uma coisa — avisou o Tony da Baluarte, no fim. — Um nome. Eu tô escondendo, e eu tô avisando que tô escondendo. Eu passei seis anos vendo esse cara em cada sombra. Eu não quero que vocês cacem um fantasma que talvez nem exista aqui. No dia em que você me ligar, eu falo.
 
-O daqui o olhou durante um bom tempo. Regra um. Mas aquilo não era esconder. Era pedir.
+O Tony dos Vingadores o olhou durante um bom tempo. Regra um. Mas aquilo não era esconder. Era pedir.
 
 **Tony Stark (Vingadores):**
 
@@ -8184,11 +8184,11 @@ O pano tinha escorregado. Do canto, a armadura olhava para eles.
 
 **Tony Stark (Vingadores):**
 
-— Você acha que ela veio por causa disso? — perguntou o daqui. — Do que vem aí?
+— Você acha que ela veio por causa disso? — perguntou o Tony dos Vingadores. — Do que vem aí?
 
 **Tony Stark (Baluarte):**
 
-— Eu não sei. — O nosso mastigava devagar. — Alguém no teu porão. Alguém que não soltava. — Limpou os dedos. — Eu acho que ela é um recado também. Só que ninguém leu até o fim.
+— Eu não sei. — O Tony da Baluarte mastigava devagar. — Alguém no teu porão. Alguém que não soltava. — Limpou os dedos. — Eu acho que ela é um recado também. Só que ninguém leu até o fim.
 
 **Tony Stark (Vingadores):**
 
@@ -8200,7 +8200,7 @@ O pano tinha escorregado. Do canto, a armadura olhava para eles.
 
 **Tony Stark (Vingadores):**
 
-— Também. — O daqui pegou a última fatia. Olhou-a. Partiu-a em duas. — É engraçado. Eu passei anos com medo *sozinho*. Era muito pior. Eu fazia um robô atrás do outro.
+— Também. — O Tony dos Vingadores pegou a última fatia. Olhou-a. Partiu-a em duas. — É engraçado. Eu passei anos com medo *sozinho*. Era muito pior. Eu fazia um robô atrás do outro.
 
 **Tony Stark (Baluarte):**
 

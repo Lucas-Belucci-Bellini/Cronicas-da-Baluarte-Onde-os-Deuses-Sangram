@@ -2048,7 +2048,7 @@ O outro Tony se sentou na bancada ao lado. Não havia o que consertar ali. Os do
 
 **Tony Stark (Baluarte):**
 
-— Tony — disse o nosso —, você tá pedindo pra *mim*.
+— Tony — disse o Tony da Baluarte —, você tá pedindo pra *mim*.
 
 O outro tentou rir. Fechou a gaveta. Ficou com o chaveiro no bolso, e não o tirou dali até o fim.
 
@@ -4278,7 +4278,7 @@ A mente dele começou a passar. E a Wanda, pela primeira vez, encontrou uma port
 
 A internet, em Oslo, era um prédio feio com muito ar-condicionado.
 
-O Tony dos Vingadores entrou de óculos escuros e uma credencial falsa. O nosso entrou atrás com a mesma credencial. O rapaz da recepção olhou para um e para o outro, e resolveu que ia pedir demissão.
+O Tony dos Vingadores entrou de óculos escuros e uma credencial falsa. O Tony da Baluarte entrou atrás com a mesma credencial. O rapaz da recepção olhou para um e para o outro, e resolveu que ia pedir demissão.
 
 **Tony Stark (Vingadores):**
 
@@ -4290,7 +4290,7 @@ O Tony dos Vingadores entrou de óculos escuros e uma credencial falsa. O nosso 
 
 **Tony Stark (Baluarte):**
 
-— Bonito — disse o nosso.
+— Bonito — disse o Tony da Baluarte.
 
 **Técnica:**
 
@@ -11464,7 +11464,7 @@ Os dois Tonys se abaixaram ao mesmo tempo e bateram as cabeças.
 
 **Tony Stark (Baluarte):**
 
-— Eu sou destro — disse o nosso.
+— Eu sou destro — disse o Tony da Baluarte.
 
 **Tony Stark (Vingadores):**
 
@@ -11984,7 +11984,7 @@ Na oficina havia luz. Ouvia-se de lá uma discussão por causa de uma chave de s
 
 O Capitão não respondeu. Era um homem honesto e não quis dizer um número que não soubesse cumprir.
 
-Guardou a pasta debaixo do braço. A luz da oficina se apagou. Os dois Tonys saíram juntos, falando alto, e o daqui acenou de longe, com a chave na mão.
+Guardou a pasta debaixo do braço. A luz da oficina se apagou. Os dois Tonys saíram juntos, falando alto, e o Tony dos Vingadores acenou de longe, com a chave na mão.
 
 Ele acenou de volta.
 
