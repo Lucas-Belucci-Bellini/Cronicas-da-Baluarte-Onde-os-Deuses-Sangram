@@ -4,9 +4,9 @@
       "id": "cronicas-da-baluarte",
       "titulo": "Crônicas da Baluarte: Onde os Deuses Sangram",
       "original": "originais/Crônicas de Baluarte_ Onde os Deuses Sangram.md.md",
-      "bytes": 17003202,
-      "linhas": 381290,
-      "sha256": "3bf8971f41a77d44fa0943b1b2c0b5a1074feec47ac38a08aa5bc77942e3a8cf",
+      "bytes": 17008053,
+      "linhas": 381426,
+      "sha256": "b471133a043480626ae28fe0d926a1bd9a843d98f51ce93a978a1cf84e045ae5",
       "partes": [
         {
           "arquivo": "01-a-chegada-do-caos.md",
@@ -13608,10 +13608,10 @@
         {
           "arquivo": "36-era-de-ultron.md",
           "titulo": "Era de Ultron",
-          "bytes": 428985,
-          "linhas": 12771,
+          "bytes": 433836,
+          "linhas": 12907,
           "linha_inicial": 346060,
-          "sha256": "62b04ce83c9f101549812240da8f856028840c441555ac7207a48872e1e83938",
+          "sha256": "be13eb59d4d9643c06d170f6be8a779a9c81d7def17b7f2b17e4a4b289d5f27a",
           "extra": false,
           "capitulos": [
             {
@@ -13833,7 +13833,7 @@
             {
               "t": "Capítulo 37 — A borboleta",
               "n": "37",
-              "p": 856,
+              "p": 879,
               "x": false
             },
             {
@@ -13857,13 +13857,13 @@
             {
               "t": "Capítulo 41 — O caminhão",
               "n": "41",
-              "p": 863,
+              "p": 1440,
               "x": false
             },
             {
               "t": "Capítulo 42 — O trem sem freio",
               "n": "42",
-              "p": 1367,
+              "p": 1596,
               "x": false
             },
             {
@@ -13947,7 +13947,7 @@
             {
               "t": "Capítulo 56 — A cela",
               "n": "56",
-              "p": 497,
+              "p": 519,
               "x": false
             },
             {
@@ -14341,7 +14341,7 @@
           "titulo": "Guerra Civil",
           "bytes": 305359,
           "linhas": 8279,
-          "linha_inicial": 358831,
+          "linha_inicial": 358967,
           "sha256": "0c26526cf107b0c24fad090ff2b27b82e44fc05d6bcde3296c8215891c86ff30",
           "extra": false,
           "capitulos": [
@@ -14832,7 +14832,7 @@
           "titulo": "Guerra Infinita",
           "bytes": 494136,
           "linhas": 14181,
-          "linha_inicial": 367110,
+          "linha_inicial": 367246,
           "sha256": "e01f76d6ddad81bc5cc3eed162f6cf7e4e8ecdbc67e9f4e9401dc9d93f0d2f44",
           "extra": false,
           "capitulos": [
@@ -17187,14 +17187,14 @@
     }
   ],
   "verificacao": {
-    "quando": "2026-12-23T16:20:34.059Z",
+    "quando": "2026-12-23T16:29:02.435Z",
     "por": "site/scripts/preparar.ts",
     "historias": [
       {
         "id": "cronicas-da-baluarte",
         "ok": true,
-        "bytes": 17003202,
-        "sha256": "3bf8971f41a77d44fa0943b1b2c0b5a1074feec47ac38a08aa5bc77942e3a8cf",
+        "bytes": 17008053,
+        "sha256": "b471133a043480626ae28fe0d926a1bd9a843d98f51ce93a978a1cf84e045ae5",
         "partes": 38
       },
       {
