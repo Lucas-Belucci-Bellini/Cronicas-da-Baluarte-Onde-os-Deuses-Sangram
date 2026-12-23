@@ -4,9 +4,9 @@
       "id": "cronicas-da-baluarte",
       "titulo": "Crônicas da Baluarte: Onde os Deuses Sangram",
       "original": "originais/Crônicas de Baluarte_ Onde os Deuses Sangram.md.md",
-      "bytes": 16979517,
+      "bytes": 16979609,
       "linhas": 380744,
-      "sha256": "3ad21536789b664f38548a899df582de99a7431bb4978a264e2a73e91b9e4441",
+      "sha256": "565660c6be00b2a64fa1c692040e3370486f46315e6935eb95e84cd4214f84d6",
       "partes": [
         {
           "arquivo": "01-a-chegada-do-caos.md",
@@ -12686,10 +12686,10 @@
         {
           "arquivo": "34-herois-alem-das-individualidades-iv.md",
           "titulo": "Heróis Além das Individualidades IV",
-          "bytes": 348140,
+          "bytes": 348232,
           "linhas": 10595,
           "linha_inicial": 328244,
-          "sha256": "653d7d0029d20dd985e368660c6e76381d232df7d00994092ba1b5efcb1aab80",
+          "sha256": "f0bde8a906d7deccff4c579a4f756f5c612addf85af01560ece9146494f81db0",
           "extra": false,
           "capitulos": [
             {
@@ -13229,7 +13229,7 @@
             {
               "t": "Capítulo 90 — Mark 72",
               "n": "90",
-              "p": 896,
+              "p": 904,
               "x": false
             }
           ]
@@ -17187,14 +17187,14 @@
     }
   ],
   "verificacao": {
-    "quando": "2026-12-23T15:43:08.294Z",
+    "quando": "2026-12-23T15:45:23.013Z",
     "por": "site/scripts/preparar.ts",
     "historias": [
       {
         "id": "cronicas-da-baluarte",
         "ok": true,
-        "bytes": 16979517,
-        "sha256": "3ad21536789b664f38548a899df582de99a7431bb4978a264e2a73e91b9e4441",
+        "bytes": 16979609,
+        "sha256": "565660c6be00b2a64fa1c692040e3370486f46315e6935eb95e84cd4214f84d6",
         "partes": 38
       },
       {
