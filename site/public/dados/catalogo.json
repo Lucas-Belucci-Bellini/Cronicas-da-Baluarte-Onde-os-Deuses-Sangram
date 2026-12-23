@@ -4,9 +4,9 @@
       "id": "cronicas-da-baluarte",
       "titulo": "Crônicas da Baluarte: Onde os Deuses Sangram",
       "original": "originais/Crônicas de Baluarte_ Onde os Deuses Sangram.md.md",
-      "bytes": 15535306,
-      "linhas": 338838,
-      "sha256": "87ca706c4cf7c192be82547fe22a5ef082763a42f735450084ed270332a4ffd4",
+      "bytes": 15591287,
+      "linhas": 340649,
+      "sha256": "e6f11cebafe76a1d766d98f5d282a2eadf6c60de4a664c32507b94264fa50f12",
       "partes": [
         {
           "arquivo": "01-a-chegada-do-caos.md",
@@ -13233,6 +13233,77 @@
               "x": false
             }
           ]
+        },
+        {
+          "arquivo": "35-aranhaverso-as-rotas-do-multiverso.md",
+          "titulo": "Aranhaverso: As Rotas do Multiverso",
+          "bytes": 55981,
+          "linhas": 1811,
+          "linha_inicial": 338839,
+          "sha256": "81c08b8ae6ba1743f667e2f1c3b375db886a7a5d2eaa65b675606fb8dd4613cf",
+          "extra": false,
+          "capitulos": [
+            {
+              "t": "Capítulo 1 — Quarenta minutos",
+              "n": "1",
+              "p": 1115,
+              "x": false
+            },
+            {
+              "t": "Capítulo 2 — Sem endereço",
+              "n": "2",
+              "p": 928,
+              "x": false
+            },
+            {
+              "t": "Capítulo 3 — Dois Capítulos",
+              "n": "3",
+              "p": 983,
+              "x": false
+            },
+            {
+              "t": "Capítulo 4 — A gaveta",
+              "n": "4",
+              "p": 943,
+              "x": false
+            },
+            {
+              "t": "Capítulo 5 — Intercâmbio",
+              "n": "5",
+              "p": 1071,
+              "x": false
+            },
+            {
+              "t": "Capítulo 6 — Vinte licenças",
+              "n": "6",
+              "p": 895,
+              "x": false
+            },
+            {
+              "t": "Capítulo 7 — Um em cada mundo",
+              "n": "7",
+              "p": 986,
+              "x": false
+            },
+            {
+              "t": "Capítulo 8 — Além da barreira",
+              "n": "8",
+              "p": 902,
+              "x": false
+            },
+            {
+              "t": "Capítulo 9 — O mapa vazio",
+              "n": "9",
+              "p": 950,
+              "x": false
+            },
+            {
+              "t": "Capítulo 10 — Do outro lado",
+              "n": "10",
+              "p": 966,
+              "x": false
+            }
+          ]
         }
       ],
       "partesOcultas": []
@@ -14563,15 +14634,15 @@
     }
   ],
   "verificacao": {
-    "quando": "2026-12-23T03:25:51.797Z",
+    "quando": "2026-12-23T04:01:56.141Z",
     "por": "site/scripts/preparar.ts",
     "historias": [
       {
         "id": "cronicas-da-baluarte",
         "ok": true,
-        "bytes": 15535306,
-        "sha256": "87ca706c4cf7c192be82547fe22a5ef082763a42f735450084ed270332a4ffd4",
-        "partes": 34
+        "bytes": 15591287,
+        "sha256": "e6f11cebafe76a1d766d98f5d282a2eadf6c60de4a664c32507b94264fa50f12",
+        "partes": 35
       },
       {
         "id": "equipes-da-baluarte",
