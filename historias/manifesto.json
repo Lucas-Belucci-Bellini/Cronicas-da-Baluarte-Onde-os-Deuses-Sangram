@@ -6,9 +6,9 @@
       "titulo": "Crônicas da Baluarte: Onde os Deuses Sangram",
       "original": "originais/Crônicas de Baluarte_ Onde os Deuses Sangram.md.md",
       "pasta": "historias/cronicas-da-baluarte",
-      "bytes": 16169559,
-      "linhas": 358284,
-      "sha256": "0d9bf840bcbb2fe6db0b840cd452aa67b76ddbff3db2e80069bfd8595c91fe59",
+      "bytes": 16466411,
+      "linhas": 366563,
+      "sha256": "8222755a9a7304d922bbbf669d76132d1ed7be9feddaa8a880be3bc5262a3a6d",
       "partes": [
         {
           "ordem": 0,
@@ -369,6 +369,16 @@
           "linhas": 12225,
           "bytes": 395539,
           "sha256": "b2c0d6f17735b714d3595772d82dbbce547986662fb8fe9fc8369598995c01ae"
+        },
+        {
+          "ordem": 36,
+          "arquivo": "37-guerra-civil.md",
+          "titulo": "Guerra Civil",
+          "tipo": "texto",
+          "linha_inicial": 358285,
+          "linhas": 8279,
+          "bytes": 296852,
+          "sha256": "6e2dd121c702f3d9f52b7fb806671bcf9bf473216ed0e71f22e639765c893a9a"
         }
       ]
     },
