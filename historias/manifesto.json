@@ -6,9 +6,9 @@
       "titulo": "Crônicas da Baluarte: Onde os Deuses Sangram",
       "original": "originais/Crônicas de Baluarte_ Onde os Deuses Sangram.md.md",
       "pasta": "historias/cronicas-da-baluarte",
-      "bytes": 16466411,
-      "linhas": 366563,
-      "sha256": "8222755a9a7304d922bbbf669d76132d1ed7be9feddaa8a880be3bc5262a3a6d",
+      "bytes": 16949945,
+      "linhas": 380744,
+      "sha256": "f02f65997275f45bd396c2a3487c627efde6a34f32a405d0852f4a96f32fac71",
       "partes": [
         {
           "ordem": 0,
@@ -379,6 +379,16 @@
           "linhas": 8279,
           "bytes": 296852,
           "sha256": "6e2dd121c702f3d9f52b7fb806671bcf9bf473216ed0e71f22e639765c893a9a"
+        },
+        {
+          "ordem": 37,
+          "arquivo": "38-guerra-infinita.md",
+          "titulo": "Guerra Infinita",
+          "tipo": "texto",
+          "linha_inicial": 366564,
+          "linhas": 14181,
+          "bytes": 483534,
+          "sha256": "57110520e50a93eb454569940bdf55b5302427638cf21db3586d4334d8d789d1"
         }
       ]
     },
