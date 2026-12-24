@@ -4,9 +4,9 @@
       "id": "cronicas-da-baluarte",
       "titulo": "Crônicas da Baluarte: Onde os Deuses Sangram",
       "original": "originais/Crônicas de Baluarte_ Onde os Deuses Sangram.md.md",
-      "bytes": 17088456,
-      "linhas": 383459,
-      "sha256": "f77ce15ef8ac778ea502a592509713c141588a352ec20f11e2f0129b7741c970",
+      "bytes": 18793360,
+      "linhas": 430073,
+      "sha256": "535ad62c38c53cc9c160a1f972733390c506160950d958a612b3e2812a487c25",
       "partes": [
         {
           "arquivo": "01-a-chegada-do-caos.md",
@@ -2040,10 +2040,10 @@
         {
           "arquivo": "12-o-comeco-do-fim.md",
           "titulo": "O Começo do Fim",
-          "bytes": 152196,
+          "bytes": 152215,
           "linhas": 1672,
           "linha_inicial": 15955,
-          "sha256": "edc30758102517e6fc94fb3a10c23d49f22e2720bc2438887c2b993b8299e526",
+          "sha256": "378e96936182e90d46f3bb59094b93c7446c973f228caed5d1592a79d7cd06fa",
           "extra": false,
           "capitulos": [
             {
@@ -2313,7 +2313,7 @@
             {
               "t": "Capítulo 44 — O Labirinto da Alma e a Vontade de Ferro",
               "n": "44",
-              "p": 608,
+              "p": 616,
               "x": false
             },
             {
@@ -11677,7 +11677,7 @@
           "bytes": 518462,
           "linhas": 15586,
           "linha_inicial": 300355,
-          "sha256": "82471fa60b39ca06e58c167fd33659c4f8e2032757b1cd25d3d35f1d12df2d56",
+          "sha256": "742e6eefd7c113e5e5fb6a46b2252d06e1b2dc9599a578786e3869b30294a271",
           "extra": false,
           "capitulos": [
             {
@@ -12067,7 +12067,7 @@
             {
               "t": "Capítulo 65 — O que não disse",
               "n": "65",
-              "p": 897,
+              "p": 899,
               "x": false
             },
             {
@@ -12195,10 +12195,10 @@
         {
           "arquivo": "33-herois-alem-das-individualidades-iii.md",
           "titulo": "Heróis Além das Individualidades III",
-          "bytes": 407921,
+          "bytes": 407961,
           "linhas": 12303,
           "linha_inicial": 315941,
-          "sha256": "a12ccda7650ba0fd52d79e3f9fbfecbdf8d27795c19ba3239271fe37763ef1a0",
+          "sha256": "08192900bd2c2f431484862f1abdec557319f6c618842992f448b96a5566f6a8",
           "extra": false,
           "capitulos": [
             {
@@ -12306,7 +12306,7 @@
             {
               "t": "Capítulo 18 — Gente que fica",
               "n": "18",
-              "p": 776,
+              "p": 785,
               "x": false
             },
             {
@@ -12686,10 +12686,10 @@
         {
           "arquivo": "34-herois-alem-das-individualidades-iv.md",
           "titulo": "Heróis Além das Individualidades IV",
-          "bytes": 348232,
+          "bytes": 348269,
           "linhas": 10595,
           "linha_inicial": 328244,
-          "sha256": "f0bde8a906d7deccff4c579a4f756f5c612addf85af01560ece9146494f81db0",
+          "sha256": "59a1caaff88b2a931b02fb5a0913e1f8ad26cdec0ecb956a487cdcdf1c98b4ed",
           "extra": false,
           "capitulos": [
             {
@@ -12707,7 +12707,7 @@
             {
               "t": "Capítulo 3 — O pai da Yaoyorozu",
               "n": "3",
-              "p": 715,
+              "p": 723,
               "x": false
             },
             {
@@ -13237,10 +13237,10 @@
         {
           "arquivo": "35-aranhaverso-as-rotas-do-multiverso.md",
           "titulo": "Aranhaverso: As Rotas do Multiverso",
-          "bytes": 239324,
+          "bytes": 239336,
           "linhas": 7221,
           "linha_inicial": 338839,
-          "sha256": "ee9d68b514c438566895d2b080404061e86024f3c42c9a82d0498eddf373ac2f",
+          "sha256": "78c229dabc44d03e693850edae29e4b02d116696fb8e7ed2cb0d7ff4695579db",
           "extra": false,
           "capitulos": [
             {
@@ -13582,7 +13582,7 @@
             {
               "t": "Capítulo 57 — Miguel e Slayer",
               "n": "57",
-              "p": 773,
+              "p": 776,
               "x": false
             },
             {
@@ -14339,10 +14339,10 @@
         {
           "arquivo": "37-guerra-civil.md",
           "titulo": "Guerra Civil",
-          "bytes": 305941,
-          "linhas": 8285,
+          "bytes": 320569,
+          "linhas": 8567,
           "linha_inicial": 359077,
-          "sha256": "bc36ec5d148371f9efb42790d0b6c624a0ad6add5444441655d06ae9c83cbc23",
+          "sha256": "53e1750afbf10ff516ba1c0dc0dfba169cb7b036c866be90607fee9389af9ff1",
           "extra": false,
           "capitulos": [
             {
@@ -14390,13 +14390,13 @@
             {
               "t": "Capítulo 8 — O convite",
               "n": "8",
-              "p": 683,
+              "p": 698,
               "x": false
             },
             {
               "t": "Capítulo 9 — A posição da Baluarte",
               "n": "9",
-              "p": 664,
+              "p": 755,
               "x": false
             },
             {
@@ -14408,13 +14408,13 @@
             {
               "t": "Capítulo 11 — O documento",
               "n": "11",
-              "p": 573,
+              "p": 586,
               "x": false
             },
             {
               "t": "Capítulo 12 — A voz de Tony",
               "n": "12",
-              "p": 644,
+              "p": 659,
               "x": false
             },
             {
@@ -14426,55 +14426,55 @@
             {
               "t": "Capítulo 14 — A posição de Natasha",
               "n": "14",
-              "p": 621,
+              "p": 625,
               "x": false
             },
             {
               "t": "Capítulo 15 — O dilema de Rhodey",
               "n": "15",
-              "p": 614,
+              "p": 695,
               "x": false
             },
             {
               "t": "Capítulo 16 — Visão e a responsabilidade",
               "n": "16",
-              "p": 661,
+              "p": 662,
               "x": false
             },
             {
               "t": "Capítulo 17 — Wanda não é um objeto",
               "n": "17",
-              "p": 708,
+              "p": 811,
               "x": false
             },
             {
               "t": "Capítulo 18 — A recusa de Slayer",
               "n": "18",
-              "p": 631,
+              "p": 995,
               "x": false
             },
             {
               "t": "Capítulo 19 — Uma alternativa",
               "n": "19",
-              "p": 685,
+              "p": 720,
               "x": false
             },
             {
               "t": "Capítulo 20 — A mesa permanece aberta",
               "n": "20",
-              "p": 722,
+              "p": 796,
               "x": false
             },
             {
               "t": "Capítulo 21 — O encontro em Viena",
               "n": "21",
-              "p": 599,
+              "p": 747,
               "x": false
             },
             {
               "t": "Capítulo 22 — A tragédia",
               "n": "22",
-              "p": 502,
+              "p": 505,
               "x": false
             },
             {
@@ -14498,7 +14498,7 @@
             {
               "t": "Capítulo 26 — A busca pela verdade",
               "n": "26",
-              "p": 670,
+              "p": 666,
               "x": false
             },
             {
@@ -14510,7 +14510,7 @@
             {
               "t": "Capítulo 28 — O soldado que voltou",
               "n": "28",
-              "p": 811,
+              "p": 903,
               "x": false
             },
             {
@@ -14624,7 +14624,7 @@
             {
               "t": "Capítulo 47 — A justiça",
               "n": "47",
-              "p": 621,
+              "p": 632,
               "x": false
             },
             {
@@ -14708,13 +14708,13 @@
             {
               "t": "Capítulo 61 — O retorno de Ross",
               "n": "61",
-              "p": 652,
+              "p": 910,
               "x": false
             },
             {
               "t": "Capítulo 62 — A posição comum",
               "n": "62",
-              "p": 594,
+              "p": 788,
               "x": false
             },
             {
@@ -14732,31 +14732,31 @@
             {
               "t": "Capítulo 65 — A soberania",
               "n": "65",
-              "p": 646,
+              "p": 703,
               "x": false
             },
             {
               "t": "Capítulo 66 — O papel da Baluarte",
               "n": "66",
-              "p": 567,
+              "p": 565,
               "x": false
             },
             {
-              "t": "Capítulo 67 — O impasse",
+              "t": "Capítulo 67 — Quem teve a ideia",
               "n": "67",
-              "p": 570,
+              "p": 1406,
               "x": false
             },
             {
               "t": "Capítulo 68 — O compromisso provisório",
               "n": "68",
-              "p": 624,
+              "p": 756,
               "x": false
             },
             {
               "t": "Capítulo 69 — A opinião pública",
               "n": "69",
-              "p": 560,
+              "p": 603,
               "x": false
             },
             {
@@ -14774,7 +14774,7 @@
             {
               "t": "Capítulo 72 — Tony e Steve",
               "n": "72",
-              "p": 713,
+              "p": 721,
               "x": false
             },
             {
@@ -14830,10 +14830,10 @@
         {
           "arquivo": "38-guerra-infinita.md",
           "titulo": "Guerra Infinita",
-          "bytes": 504985,
-          "linhas": 14431,
-          "linha_inicial": 367362,
-          "sha256": "5071a0fb0b82085a76c7715af882aecb55e7c8ecce7a326bdaadd1c4328135db",
+          "bytes": 505074,
+          "linhas": 14433,
+          "linha_inicial": 367644,
+          "sha256": "25090f60de8bdeb3d3a1c791f104cfba508978403e9271d55ff663cca6f76f77",
           "extra": false,
           "capitulos": [
             {
@@ -15079,7 +15079,7 @@
             {
               "t": "Capítulo 41 — O Steve volta à sala",
               "n": "41",
-              "p": 645,
+              "p": 673,
               "x": false
             },
             {
@@ -15523,7 +15523,7 @@
             {
               "t": "Capítulo 115 — O que os arquivos diziam",
               "n": "115",
-              "p": 583,
+              "p": 581,
               "x": false
             },
             {
@@ -15763,7 +15763,7 @@
             {
               "t": "Capítulo 155 — O luto do Thor",
               "n": "155",
-              "p": 581,
+              "p": 574,
               "x": false
             },
             {
@@ -15861,10 +15861,10 @@
         {
           "arquivo": "39-thunderbolts-o-sentinela.md",
           "titulo": "Thunderbolts: O Sentinela",
-          "bytes": 63652,
-          "linhas": 1667,
-          "linha_inicial": 381793,
-          "sha256": "f079366abf454e76598c0460e2a7c96b94e72c85634333071b01c9beae983958",
+          "bytes": 452642,
+          "linhas": 11939,
+          "linha_inicial": 382077,
+          "sha256": "6e81c70258fb1762ad810c319c79c60e6664fcd30f3c06f18589cfb9674ec0ae",
           "extra": false,
           "capitulos": [
             {
@@ -15985,6 +15985,3748 @@
               "t": "Capítulo 20 — De costas",
               "n": "20",
               "p": 652,
+              "x": false
+            },
+            {
+              "t": "Capítulo 21 — Queens",
+              "n": "21",
+              "p": 613,
+              "x": false
+            },
+            {
+              "t": "Capítulo 22 — O tanque",
+              "n": "22",
+              "p": 645,
+              "x": false
+            },
+            {
+              "t": "Capítulo 23 — O corpo muda",
+              "n": "23",
+              "p": 570,
+              "x": false
+            },
+            {
+              "t": "Capítulo 24 — Casaco amarelo",
+              "n": "24",
+              "p": 585,
+              "x": false
+            },
+            {
+              "t": "Capítulo 25 — A primeira conversa",
+              "n": "25",
+              "p": 618,
+              "x": false
+            },
+            {
+              "t": "Capítulo 26 — A semana do casulo",
+              "n": "26",
+              "p": 665,
+              "x": false
+            },
+            {
+              "t": "Capítulo 27 — Metade",
+              "n": "27",
+              "p": 567,
+              "x": false
+            },
+            {
+              "t": "Capítulo 28 — Você está ouvindo agora?",
+              "n": "28",
+              "p": 594,
+              "x": false
+            },
+            {
+              "t": "Capítulo 29 — Lanche na casa da May",
+              "n": "29",
+              "p": 560,
+              "x": false
+            },
+            {
+              "t": "Capítulo 30 — A Sara",
+              "n": "30",
+              "p": 640,
+              "x": false
+            },
+            {
+              "t": "Capítulo 31 — O nome Justiceiro",
+              "n": "31",
+              "p": 548,
+              "x": false
+            },
+            {
+              "t": "Capítulo 32 — O capô do furgão",
+              "n": "32",
+              "p": 598,
+              "x": false
+            },
+            {
+              "t": "Capítulo 33 — Uma pessoa em perigo",
+              "n": "33",
+              "p": 552,
+              "x": false
+            },
+            {
+              "t": "Capítulo 34 — O Escorpião",
+              "n": "34",
+              "p": 466,
+              "x": false
+            },
+            {
+              "t": "Capítulo 35 — Parou",
+              "n": "35",
+              "p": 591,
+              "x": false
+            },
+            {
+              "t": "Capítulo 36 — O barco",
+              "n": "36",
+              "p": 492,
+              "x": false
+            },
+            {
+              "t": "Capítulo 37 — O limite",
+              "n": "37",
+              "p": 594,
+              "x": false
+            },
+            {
+              "t": "Capítulo 38 — A cabeça mais barulhenta",
+              "n": "38",
+              "p": 594,
+              "x": false
+            },
+            {
+              "t": "Capítulo 39 — Chips",
+              "n": "39",
+              "p": 697,
+              "x": false
+            },
+            {
+              "t": "Capítulo 40 — Uma conversa horrível",
+              "n": "40",
+              "p": 595,
+              "x": false
+            },
+            {
+              "t": "Capítulo 41 — O arquivo",
+              "n": "41",
+              "p": 530,
+              "x": false
+            },
+            {
+              "t": "Capítulo 42 — Quem toca vê",
+              "n": "42",
+              "p": 515,
+              "x": false
+            },
+            {
+              "t": "Capítulo 43 — Alguém melhor",
+              "n": "43",
+              "p": 478,
+              "x": false
+            },
+            {
+              "t": "Capítulo 44 — Quarenta fuzis",
+              "n": "44",
+              "p": 461,
+              "x": false
+            },
+            {
+              "t": "Capítulo 45 — A subida e a queda",
+              "n": "45",
+              "p": 613,
+              "x": false
+            },
+            {
+              "t": "Capítulo 46 — O que dá para medir",
+              "n": "46",
+              "p": 495,
+              "x": false
+            },
+            {
+              "t": "Capítulo 47 — Os papéis",
+              "n": "47",
+              "p": 576,
+              "x": false
+            },
+            {
+              "t": "Capítulo 48 — Um conselho ruim",
+              "n": "48",
+              "p": 479,
+              "x": false
+            },
+            {
+              "t": "Capítulo 49 — O traje dourado",
+              "n": "49",
+              "p": 614,
+              "x": false
+            },
+            {
+              "t": "Capítulo 50 — O nome",
+              "n": "50",
+              "p": 506,
+              "x": false
+            },
+            {
+              "t": "Capítulo 51 — Transportes de luxo",
+              "n": "51",
+              "p": 546,
+              "x": false
+            },
+            {
+              "t": "Capítulo 52 — O que ele fingiu não ver",
+              "n": "52",
+              "p": 540,
+              "x": false
+            },
+            {
+              "t": "Capítulo 53 — A janela",
+              "n": "53",
+              "p": 544,
+              "x": false
+            },
+            {
+              "t": "Capítulo 54 — Alguém já te perguntou?",
+              "n": "54",
+              "p": 512,
+              "x": false
+            },
+            {
+              "t": "Capítulo 55 — A irmã",
+              "n": "55",
+              "p": 610,
+              "x": false
+            },
+            {
+              "t": "Capítulo 56 — A laje",
+              "n": "56",
+              "p": 633,
+              "x": false
+            },
+            {
+              "t": "Capítulo 57 — A imprensa não gosta deles",
+              "n": "57",
+              "p": 536,
+              "x": false
+            },
+            {
+              "t": "Capítulo 58 — A Valentina gosta",
+              "n": "58",
+              "p": 538,
+              "x": false
+            },
+            {
+              "t": "Capítulo 59 — O Bob assiste",
+              "n": "59",
+              "p": 540,
+              "x": false
+            },
+            {
+              "t": "Capítulo 60 — Thunderbolts",
+              "n": "60",
+              "p": 604,
+              "x": false
+            },
+            {
+              "t": "Capítulo 61 — Um dia comum",
+              "n": "61",
+              "p": 522,
+              "x": false
+            },
+            {
+              "t": "Capítulo 62 — Três mil e oitocentas peças",
+              "n": "62",
+              "p": 574,
+              "x": false
+            },
+            {
+              "t": "Capítulo 63 — Sem frase pronta",
+              "n": "63",
+              "p": 601,
+              "x": false
+            },
+            {
+              "t": "Capítulo 64 — Uma porta com trinco",
+              "n": "64",
+              "p": 569,
+              "x": false
+            },
+            {
+              "t": "Capítulo 65 — Bom-dia",
+              "n": "65",
+              "p": 612,
+              "x": false
+            },
+            {
+              "t": "Capítulo 66 — Nenhuma armadura",
+              "n": "66",
+              "p": 570,
+              "x": false
+            },
+            {
+              "t": "Capítulo 67 — A cadeira do Hulk",
+              "n": "67",
+              "p": 667,
+              "x": false
+            },
+            {
+              "t": "Capítulo 68 — Um telefonema",
+              "n": "68",
+              "p": 703,
+              "x": false
+            },
+            {
+              "t": "Capítulo 69 — Sorvete",
+              "n": "69",
+              "p": 521,
+              "x": false
+            },
+            {
+              "t": "Capítulo 70 — Assim mesmo",
+              "n": "70",
+              "p": 568,
+              "x": false
+            },
+            {
+              "t": "Capítulo 71 — A alteração volta",
+              "n": "71",
+              "p": 567,
+              "x": false
+            },
+            {
+              "t": "Capítulo 72 — Quem não dorme",
+              "n": "72",
+              "p": 606,
+              "x": false
+            },
+            {
+              "t": "Capítulo 73 — O Vácuo",
+              "n": "73",
+              "p": 499,
+              "x": false
+            },
+            {
+              "t": "Capítulo 74 — Uma cidade inquieta",
+              "n": "74",
+              "p": 552,
+              "x": false
+            },
+            {
+              "t": "Capítulo 75 — Um corvo na janela",
+              "n": "75",
+              "p": 643,
+              "x": false
+            },
+            {
+              "t": "Capítulo 76 — Metzger",
+              "n": "76",
+              "p": 633,
+              "x": false
+            },
+            {
+              "t": "Capítulo 77 — O Sentinela",
+              "n": "77",
+              "p": 584,
+              "x": false
+            },
+            {
+              "t": "Capítulo 78 — A luta na torre",
+              "n": "78",
+              "p": 747,
+              "x": false
+            },
+            {
+              "t": "Capítulo 79 — O único soco",
+              "n": "79",
+              "p": 648,
+              "x": false
+            },
+            {
+              "t": "Capítulo 80 — Quanto você segura?",
+              "n": "80",
+              "p": 674,
+              "x": false
+            },
+            {
+              "t": "Capítulo 81 — Quem bate às onze",
+              "n": "81",
+              "p": 498,
+              "x": false
+            },
+            {
+              "t": "Capítulo 82 — Duas listas",
+              "n": "82",
+              "p": 564,
+              "x": false
+            },
+            {
+              "t": "Capítulo 83 — Do poço ao quarto dourado",
+              "n": "83",
+              "p": 503,
+              "x": false
+            },
+            {
+              "t": "Capítulo 84 — A casa de banhos",
+              "n": "84",
+              "p": 661,
+              "x": false
+            },
+            {
+              "t": "Capítulo 85 — Um brinde muito comprido",
+              "n": "85",
+              "p": 604,
+              "x": false
+            },
+            {
+              "t": "Capítulo 86 — Não estar inteira",
+              "n": "86",
+              "p": 638,
+              "x": false
+            },
+            {
+              "t": "Capítulo 87 — Em cima da mesa",
+              "n": "87",
+              "p": 614,
+              "x": false
+            },
+            {
+              "t": "Capítulo 88 — A máscara",
+              "n": "88",
+              "p": 701,
+              "x": false
+            },
+            {
+              "t": "Capítulo 89 — Dois pratos",
+              "n": "89",
+              "p": 637,
+              "x": false
+            },
+            {
+              "t": "Capítulo 90 — O botão",
+              "n": "90",
+              "p": 694,
+              "x": false
+            },
+            {
+              "t": "Capítulo 91 — O céu muda",
+              "n": "91",
+              "p": 518,
+              "x": false
+            },
+            {
+              "t": "Capítulo 92 — A sombra na calçada",
+              "n": "92",
+              "p": 485,
+              "x": false
+            },
+            {
+              "t": "Capítulo 93 — Ruas de luz",
+              "n": "93",
+              "p": 591,
+              "x": false
+            },
+            {
+              "t": "Capítulo 94 — Acende tudo",
+              "n": "94",
+              "p": 585,
+              "x": false
+            },
+            {
+              "t": "Capítulo 95 — Uma cadeira para a sombra",
+              "n": "95",
+              "p": 575,
+              "x": false
+            },
+            {
+              "t": "Capítulo 96 — Um degrau",
+              "n": "96",
+              "p": 761,
+              "x": false
+            },
+            {
+              "t": "Capítulo 97 — A cidade grita",
+              "n": "97",
+              "p": 523,
+              "x": false
+            },
+            {
+              "t": "Capítulo 98 — O barco do sábado",
+              "n": "98",
+              "p": 518,
+              "x": false
+            },
+            {
+              "t": "Capítulo 99 — A mira",
+              "n": "99",
+              "p": 567,
+              "x": false
+            },
+            {
+              "t": "Capítulo 100 — Entrar",
+              "n": "100",
+              "p": 598,
+              "x": false
+            },
+            {
+              "t": "Capítulo 101 — A menina das tranças",
+              "n": "101",
+              "p": 512,
+              "x": false
+            },
+            {
+              "t": "Capítulo 102 — Salas",
+              "n": "102",
+              "p": 577,
+              "x": false
+            },
+            {
+              "t": "Capítulo 103 — A cadeira",
+              "n": "103",
+              "p": 464,
+              "x": false
+            },
+            {
+              "t": "Capítulo 104 — O sótão",
+              "n": "104",
+              "p": 597,
+              "x": false
+            },
+            {
+              "t": "Capítulo 105 — A casa resiste",
+              "n": "105",
+              "p": 648,
+              "x": false
+            },
+            {
+              "t": "Capítulo 106 — O quintal",
+              "n": "106",
+              "p": 506,
+              "x": false
+            },
+            {
+              "t": "Capítulo 107 — O nome",
+              "n": "107",
+              "p": 706,
+              "x": false
+            },
+            {
+              "t": "Capítulo 108 — O que o Peter mostrou",
+              "n": "108",
+              "p": 654,
+              "x": false
+            },
+            {
+              "t": "Capítulo 109 — A bala",
+              "n": "109",
+              "p": 633,
+              "x": false
+            },
+            {
+              "t": "Capítulo 110 — O último a chegar",
+              "n": "110",
+              "p": 853,
+              "x": false
+            },
+            {
+              "t": "Capítulo 111 — Pão queimado",
+              "n": "111",
+              "p": 678,
+              "x": false
+            },
+            {
+              "t": "Capítulo 112 — A cadeira do corredor",
+              "n": "112",
+              "p": 504,
+              "x": false
+            },
+            {
+              "t": "Capítulo 113 — A May não grita",
+              "n": "113",
+              "p": 594,
+              "x": false
+            },
+            {
+              "t": "Capítulo 114 — Novos, com letra maiúscula",
+              "n": "114",
+              "p": 512,
+              "x": false
+            },
+            {
+              "t": "Capítulo 115 — Noventa páginas",
+              "n": "115",
+              "p": 632,
+              "x": false
+            },
+            {
+              "t": "Capítulo 116 — A Sara e o xampu",
+              "n": "116",
+              "p": 557,
+              "x": false
+            },
+            {
+              "t": "Capítulo 117 — Letra de forma",
+              "n": "117",
+              "p": 501,
+              "x": false
+            },
+            {
+              "t": "Capítulo 118 — Sem dona",
+              "n": "118",
+              "p": 569,
+              "x": false
+            },
+            {
+              "t": "Capítulo 119 — Uma briga por causa de um nome",
+              "n": "119",
+              "p": 553,
+              "x": false
+            },
+            {
+              "t": "Capítulo 120 — Uma cópia",
+              "n": "120",
+              "p": 563,
+              "x": false
+            },
+            {
+              "t": "Capítulo 121 — De muleta",
+              "n": "121",
+              "p": 543,
+              "x": false
+            },
+            {
+              "t": "Capítulo 122 — Três dias de ônibus",
+              "n": "122",
+              "p": 522,
+              "x": false
+            },
+            {
+              "t": "Capítulo 123 — O capítulo inteiro",
+              "n": "123",
+              "p": 578,
+              "x": false
+            },
+            {
+              "t": "Capítulo 124 — O que não se resolve",
+              "n": "124",
+              "p": 604,
+              "x": false
+            },
+            {
+              "t": "Capítulo 125 — O copo amarelo",
+              "n": "125",
+              "p": 535,
+              "x": false
+            },
+            {
+              "t": "Capítulo 126 — O lago",
+              "n": "126",
+              "p": 527,
+              "x": false
+            },
+            {
+              "t": "Capítulo 127 — Louça",
+              "n": "127",
+              "p": 548,
+              "x": false
+            },
+            {
+              "t": "Capítulo 128 — Três cartas",
+              "n": "128",
+              "p": 543,
+              "x": false
+            },
+            {
+              "t": "Capítulo 129 — Edição limitada",
+              "n": "129",
+              "p": 469,
+              "x": false
+            },
+            {
+              "t": "Capítulo 130 — A cama já estava pronta",
+              "n": "130",
+              "p": 565,
+              "x": false
+            },
+            {
+              "t": "Capítulo 131 — Outra assinatura",
+              "n": "131",
+              "p": 460,
+              "x": false
+            },
+            {
+              "t": "Capítulo 132 — O atlas",
+              "n": "132",
+              "p": 505,
+              "x": false
+            },
+            {
+              "t": "Capítulo 133 — Um ponto a mais",
+              "n": "133",
+              "p": 541,
+              "x": false
+            },
+            {
+              "t": "Capítulo 134 — O quadro",
+              "n": "134",
+              "p": 433,
+              "x": false
+            },
+            {
+              "t": "Capítulo 135 — No mesmo compasso",
+              "n": "135",
+              "p": 468,
+              "x": false
+            },
+            {
+              "t": "Capítulo 136 — O trono",
+              "n": "136",
+              "p": 460,
+              "x": false
+            },
+            {
+              "t": "Capítulo 137 — Contar no jantar",
+              "n": "137",
+              "p": 634,
+              "x": false
+            },
+            {
+              "t": "Capítulo 138 — Até logo",
+              "n": "138",
+              "p": 507,
+              "x": false
+            },
+            {
+              "t": "Capítulo 139 — O menino de galochas",
+              "n": "139",
+              "p": 472,
+              "x": false
+            },
+            {
+              "t": "Capítulo 140 — Alguém bate",
+              "n": "140",
+              "p": 565,
+              "x": false
+            }
+          ]
+        },
+        {
+          "arquivo": "40-doomsday-a-guerra-dos-criadores.md",
+          "titulo": "Doomsday: A Guerra dos Criadores",
+          "bytes": 587693,
+          "linhas": 15949,
+          "linha_inicial": 394016,
+          "sha256": "6a1a43c56266303b092dbf191e48a40be8d604afa17932f4c589881ada29a24d",
+          "extra": false,
+          "capitulos": [
+            {
+              "t": "Capítulo 1 — Tá aberto",
+              "n": "1",
+              "p": 641,
+              "x": false
+            },
+            {
+              "t": "Capítulo 2 — O homem na cozinha",
+              "n": "2",
+              "p": 458,
+              "x": false
+            },
+            {
+              "t": "Capítulo 3 — A linha que não consta",
+              "n": "3",
+              "p": 601,
+              "x": false
+            },
+            {
+              "t": "Capítulo 4 — O bilhete",
+              "n": "4",
+              "p": 554,
+              "x": false
+            },
+            {
+              "t": "Capítulo 5 — As perguntas",
+              "n": "5",
+              "p": 488,
+              "x": false
+            },
+            {
+              "t": "Capítulo 6 — O que ele segura",
+              "n": "6",
+              "p": 483,
+              "x": false
+            },
+            {
+              "t": "Capítulo 7 — Os criadores escondidos",
+              "n": "7",
+              "p": 495,
+              "x": false
+            },
+            {
+              "t": "Capítulo 8 — O homem do terno branco",
+              "n": "8",
+              "p": 576,
+              "x": false
+            },
+            {
+              "t": "Capítulo 9 — A cadeira de Davoth",
+              "n": "9",
+              "p": 590,
+              "x": false
+            },
+            {
+              "t": "Capítulo 10 — A decisão",
+              "n": "10",
+              "p": 543,
+              "x": false
+            },
+            {
+              "t": "Capítulo 11 — Sem cabeceira",
+              "n": "11",
+              "p": 676,
+              "x": false
+            },
+            {
+              "t": "Capítulo 12 — A palavra da VEGA",
+              "n": "12",
+              "p": 498,
+              "x": false
+            },
+            {
+              "t": "Capítulo 13 — As seis Joias",
+              "n": "13",
+              "p": 476,
+              "x": false
+            },
+            {
+              "t": "Capítulo 14 — Argent",
+              "n": "14",
+              "p": 464,
+              "x": false
+            },
+            {
+              "t": "Capítulo 15 — Tony e Steve",
+              "n": "15",
+              "p": 535,
+              "x": false
+            },
+            {
+              "t": "Capítulo 16 — A casa em Edimburgo",
+              "n": "16",
+              "p": 542,
+              "x": false
+            },
+            {
+              "t": "Capítulo 17 — Dez minutos",
+              "n": "17",
+              "p": 495,
+              "x": false
+            },
+            {
+              "t": "Capítulo 18 — Dois irmãos",
+              "n": "18",
+              "p": 526,
+              "x": false
+            },
+            {
+              "t": "Capítulo 19 — A equipe sem dona",
+              "n": "19",
+              "p": 528,
+              "x": false
+            },
+            {
+              "t": "Capítulo 20 — Quem deve",
+              "n": "20",
+              "p": 508,
+              "x": false
+            },
+            {
+              "t": "Capítulo 21 — A taverna que perdeu a rua",
+              "n": "21",
+              "p": 543,
+              "x": false
+            },
+            {
+              "t": "Capítulo 22 — A mulher das frutas",
+              "n": "22",
+              "p": 503,
+              "x": false
+            },
+            {
+              "t": "Capítulo 23 — O quarto de hóspedes",
+              "n": "23",
+              "p": 560,
+              "x": false
+            },
+            {
+              "t": "Capítulo 24 — O que o Rocket não diz",
+              "n": "24",
+              "p": 541,
+              "x": false
+            },
+            {
+              "t": "Capítulo 25 — Groot escuta",
+              "n": "25",
+              "p": 541,
+              "x": false
+            },
+            {
+              "t": "Capítulo 26 — O que é invisível",
+              "n": "26",
+              "p": 505,
+              "x": false
+            },
+            {
+              "t": "Capítulo 27 — Dois céus",
+              "n": "27",
+              "p": 507,
+              "x": false
+            },
+            {
+              "t": "Capítulo 28 — Uma ausência",
+              "n": "28",
+              "p": 517,
+              "x": false
+            },
+            {
+              "t": "Capítulo 29 — Uma votação",
+              "n": "29",
+              "p": 588,
+              "x": false
+            },
+            {
+              "t": "Capítulo 30 — O mapa incompleto",
+              "n": "30",
+              "p": 509,
+              "x": false
+            },
+            {
+              "t": "Capítulo 31 — Uma escola",
+              "n": "31",
+              "p": 494,
+              "x": false
+            },
+            {
+              "t": "Capítulo 32 — Quem pergunta antes",
+              "n": "32",
+              "p": 540,
+              "x": false
+            },
+            {
+              "t": "Capítulo 33 — Magneto não acredita em visitas",
+              "n": "33",
+              "p": 570,
+              "x": false
+            },
+            {
+              "t": "Capítulo 34 — A chamada",
+              "n": "34",
+              "p": 529,
+              "x": false
+            },
+            {
+              "t": "Capítulo 35 — Logan contra Logan",
+              "n": "35",
+              "p": 672,
+              "x": false
+            },
+            {
+              "t": "Capítulo 36 — A chuva",
+              "n": "36",
+              "p": 573,
+              "x": false
+            },
+            {
+              "t": "Capítulo 37 — Jean e Jean",
+              "n": "37",
+              "p": 604,
+              "x": false
+            },
+            {
+              "t": "Capítulo 38 — Aula de improviso",
+              "n": "38",
+              "p": 531,
+              "x": false
+            },
+            {
+              "t": "Capítulo 39 — A conta deles",
+              "n": "39",
+              "p": 541,
+              "x": false
+            },
+            {
+              "t": "Capítulo 40 — Aliados, sem assinatura",
+              "n": "40",
+              "p": 467,
+              "x": false
+            },
+            {
+              "t": "Capítulo 41 — O que havia na janela",
+              "n": "41",
+              "p": 615,
+              "x": false
+            },
+            {
+              "t": "Capítulo 42 — A conta certa",
+              "n": "42",
+              "p": 584,
+              "x": false
+            },
+            {
+              "t": "Capítulo 43 — As mamadeiras",
+              "n": "43",
+              "p": 614,
+              "x": false
+            },
+            {
+              "t": "Capítulo 44 — A louça",
+              "n": "44",
+              "p": 497,
+              "x": false
+            },
+            {
+              "t": "Capítulo 45 — Dois fogos",
+              "n": "45",
+              "p": 533,
+              "x": false
+            },
+            {
+              "t": "Capítulo 46 — Um nome comum",
+              "n": "46",
+              "p": 584,
+              "x": false
+            },
+            {
+              "t": "Capítulo 47 — Reed e Strange discordam",
+              "n": "47",
+              "p": 600,
+              "x": false
+            },
+            {
+              "t": "Capítulo 48 — Duas garagens",
+              "n": "48",
+              "p": 504,
+              "x": false
+            },
+            {
+              "t": "Capítulo 49 — A noite do Reed",
+              "n": "49",
+              "p": 613,
+              "x": false
+            },
+            {
+              "t": "Capítulo 50 — Ficar",
+              "n": "50",
+              "p": 578,
+              "x": false
+            },
+            {
+              "t": "Capítulo 51 — O quarto trancado",
+              "n": "51",
+              "p": 481,
+              "x": false
+            },
+            {
+              "t": "Capítulo 52 — Duzentos anos",
+              "n": "52",
+              "p": 465,
+              "x": false
+            },
+            {
+              "t": "Capítulo 53 — As outras Wandas",
+              "n": "53",
+              "p": 589,
+              "x": false
+            },
+            {
+              "t": "Capítulo 54 — O caos tem borda",
+              "n": "54",
+              "p": 538,
+              "x": false
+            },
+            {
+              "t": "Capítulo 55 — Wanda e Jean",
+              "n": "55",
+              "p": 514,
+              "x": false
+            },
+            {
+              "t": "Capítulo 56 — Strange pede",
+              "n": "56",
+              "p": 499,
+              "x": false
+            },
+            {
+              "t": "Capítulo 57 — Quem disse?",
+              "n": "57",
+              "p": 521,
+              "x": false
+            },
+            {
+              "t": "Capítulo 58 — Uma cidade que pisca",
+              "n": "58",
+              "p": 544,
+              "x": false
+            },
+            {
+              "t": "Capítulo 59 — O Visão escolhe",
+              "n": "59",
+              "p": 536,
+              "x": false
+            },
+            {
+              "t": "Capítulo 60 — Ela também",
+              "n": "60",
+              "p": 528,
+              "x": false
+            },
+            {
+              "t": "Capítulo 61 — Cadeiras em Nueva York",
+              "n": "61",
+              "p": 486,
+              "x": false
+            },
+            {
+              "t": "Capítulo 62 — Miguel dorme mal",
+              "n": "62",
+              "p": 582,
+              "x": false
+            },
+            {
+              "t": "Capítulo 63 — A acusação",
+              "n": "63",
+              "p": 531,
+              "x": false
+            },
+            {
+              "t": "Capítulo 64 — Miles",
+              "n": "64",
+              "p": 530,
+              "x": false
+            },
+            {
+              "t": "Capítulo 65 — Gwen",
+              "n": "65",
+              "p": 569,
+              "x": false
+            },
+            {
+              "t": "Capítulo 66 — O que se sabe",
+              "n": "66",
+              "p": 466,
+              "x": false
+            },
+            {
+              "t": "Capítulo 67 — O cânone, de novo",
+              "n": "67",
+              "p": 522,
+              "x": false
+            },
+            {
+              "t": "Capítulo 68 — Um rapaz de azul",
+              "n": "68",
+              "p": 509,
+              "x": false
+            },
+            {
+              "t": "Capítulo 69 — A tia dele",
+              "n": "69",
+              "p": 538,
+              "x": false
+            },
+            {
+              "t": "Capítulo 70 — O nome de cada um",
+              "n": "70",
+              "p": 534,
+              "x": false
+            },
+            {
+              "t": "Capítulo 71 — Uma feira na Latvéria",
+              "n": "71",
+              "p": 484,
+              "x": false
+            },
+            {
+              "t": "Capítulo 72 — O menino que consertava relógios",
+              "n": "72",
+              "p": 426,
+              "x": false
+            },
+            {
+              "t": "Capítulo 73 — Dois homens com o mesmo rosto",
+              "n": "73",
+              "p": 505,
+              "x": false
+            },
+            {
+              "t": "Capítulo 74 — A primeira vez",
+              "n": "74",
+              "p": 481,
+              "x": false
+            },
+            {
+              "t": "Capítulo 75 — A segunda vez",
+              "n": "75",
+              "p": 452,
+              "x": false
+            },
+            {
+              "t": "Capítulo 76 — O Loki entende",
+              "n": "76",
+              "p": 574,
+              "x": false
+            },
+            {
+              "t": "Capítulo 77 — O que os Beyonders não responderam",
+              "n": "77",
+              "p": 448,
+              "x": false
+            },
+            {
+              "t": "Capítulo 78 — As bolinhas de vidro",
+              "n": "78",
+              "p": 494,
+              "x": false
+            },
+            {
+              "t": "Capítulo 79 — O outro Victor",
+              "n": "79",
+              "p": 535,
+              "x": false
+            },
+            {
+              "t": "Capítulo 80 — Uma cadeira sozinha",
+              "n": "80",
+              "p": 495,
+              "x": false
+            },
+            {
+              "t": "Capítulo 81 — Dois céus sobre um arquipélago",
+              "n": "81",
+              "p": 499,
+              "x": false
+            },
+            {
+              "t": "Capítulo 82 — Quarenta mil e trinta mil",
+              "n": "82",
+              "p": 495,
+              "x": false
+            },
+            {
+              "t": "Capítulo 83 — O chamado",
+              "n": "83",
+              "p": 501,
+              "x": false
+            },
+            {
+              "t": "Capítulo 84 — O porto",
+              "n": "84",
+              "p": 625,
+              "x": false
+            },
+            {
+              "t": "Capítulo 85 — Uma praça",
+              "n": "85",
+              "p": 541,
+              "x": false
+            },
+            {
+              "t": "Capítulo 86 — No meio",
+              "n": "86",
+              "p": 522,
+              "x": false
+            },
+            {
+              "t": "Capítulo 87 — Os barcos",
+              "n": "87",
+              "p": 562,
+              "x": false
+            },
+            {
+              "t": "Capítulo 88 — Não sei",
+              "n": "88",
+              "p": 507,
+              "x": false
+            },
+            {
+              "t": "Capítulo 89 — O Loki segura mais uma",
+              "n": "89",
+              "p": 559,
+              "x": false
+            },
+            {
+              "t": "Capítulo 90 — Um mundo cai vazio",
+              "n": "90",
+              "p": 529,
+              "x": false
+            },
+            {
+              "t": "Capítulo 91 — Uma mesa comprida demais",
+              "n": "91",
+              "p": 432,
+              "x": false
+            },
+            {
+              "t": "Capítulo 92 — Ninguém comanda",
+              "n": "92",
+              "p": 450,
+              "x": false
+            },
+            {
+              "t": "Capítulo 93 — Dois reis",
+              "n": "93",
+              "p": 472,
+              "x": false
+            },
+            {
+              "t": "Capítulo 94 — Uma conta a quatro mãos",
+              "n": "94",
+              "p": 512,
+              "x": false
+            },
+            {
+              "t": "Capítulo 95 — Metade da culpa",
+              "n": "95",
+              "p": 537,
+              "x": false
+            },
+            {
+              "t": "Capítulo 96 — Wanda e Strange",
+              "n": "96",
+              "p": 496,
+              "x": false
+            },
+            {
+              "t": "Capítulo 97 — O cesto",
+              "n": "97",
+              "p": 552,
+              "x": false
+            },
+            {
+              "t": "Capítulo 98 — Os que ninguém chamou",
+              "n": "98",
+              "p": 558,
+              "x": false
+            },
+            {
+              "t": "Capítulo 99 — Um compromisso sem folha",
+              "n": "99",
+              "p": 469,
+              "x": false
+            },
+            {
+              "t": "Capítulo 100 — Um lugar a mais",
+              "n": "100",
+              "p": 525,
+              "x": false
+            },
+            {
+              "t": "Capítulo 101 — Toc, toc",
+              "n": "101",
+              "p": 516,
+              "x": false
+            },
+            {
+              "t": "Capítulo 102 — Ele repete o prato",
+              "n": "102",
+              "p": 530,
+              "x": false
+            },
+            {
+              "t": "Capítulo 103 — A proposta",
+              "n": "103",
+              "p": 544,
+              "x": false
+            },
+            {
+              "t": "Capítulo 104 — E quem escolhe?",
+              "n": "104",
+              "p": 545,
+              "x": false
+            },
+            {
+              "t": "Capítulo 105 — O Reed",
+              "n": "105",
+              "p": 526,
+              "x": false
+            },
+            {
+              "t": "Capítulo 106 — O que a Wanda viu",
+              "n": "106",
+              "p": 479,
+              "x": false
+            },
+            {
+              "t": "Capítulo 107 — Com a louça na mesa",
+              "n": "107",
+              "p": 613,
+              "x": false
+            },
+            {
+              "t": "Capítulo 108 — Ninguém ganha",
+              "n": "108",
+              "p": 526,
+              "x": false
+            },
+            {
+              "t": "Capítulo 109 — Obrigado pela sopa",
+              "n": "109",
+              "p": 486,
+              "x": false
+            },
+            {
+              "t": "Capítulo 110 — A louça",
+              "n": "110",
+              "p": 673,
+              "x": false
+            },
+            {
+              "t": "Capítulo 111 — O homem do terno branco",
+              "n": "111",
+              "p": 525,
+              "x": false
+            },
+            {
+              "t": "Capítulo 112 — A arrogância de quem fez",
+              "n": "112",
+              "p": 732,
+              "x": false
+            },
+            {
+              "t": "Capítulo 113 — O lugar do Davoth",
+              "n": "113",
+              "p": 478,
+              "x": false
+            },
+            {
+              "t": "Capítulo 114 — O fogo mudou de casa",
+              "n": "114",
+              "p": 483,
+              "x": false
+            },
+            {
+              "t": "Capítulo 115 — Ferramenta e origem",
+              "n": "115",
+              "p": 492,
+              "x": false
+            },
+            {
+              "t": "Capítulo 116 — \"Você é um de nós\"",
+              "n": "116",
+              "p": 542,
+              "x": false
+            },
+            {
+              "t": "Capítulo 117 — Nem todos confiam",
+              "n": "117",
+              "p": 514,
+              "x": false
+            },
+            {
+              "t": "Capítulo 118 — As costas",
+              "n": "118",
+              "p": 512,
+              "x": false
+            },
+            {
+              "t": "Capítulo 119 — Um a menos",
+              "n": "119",
+              "p": 434,
+              "x": false
+            },
+            {
+              "t": "Capítulo 120 — A data foi adiantada",
+              "n": "120",
+              "p": 553,
+              "x": false
+            },
+            {
+              "t": "Capítulo 121 — Gente na frente",
+              "n": "121",
+              "p": 539,
+              "x": false
+            },
+            {
+              "t": "Capítulo 122 — O Thor",
+              "n": "122",
+              "p": 576,
+              "x": false
+            },
+            {
+              "t": "Capítulo 123 — O menino de galochas",
+              "n": "123",
+              "p": 526,
+              "x": false
+            },
+            {
+              "t": "Capítulo 124 — A Wanda",
+              "n": "124",
+              "p": 595,
+              "x": false
+            },
+            {
+              "t": "Capítulo 125 — Duas ruivas e um rapaz",
+              "n": "125",
+              "p": 554,
+              "x": false
+            },
+            {
+              "t": "Capítulo 126 — Dez minutos e uma linha",
+              "n": "126",
+              "p": 524,
+              "x": false
+            },
+            {
+              "t": "Capítulo 127 — O nome na mão",
+              "n": "127",
+              "p": 519,
+              "x": false
+            },
+            {
+              "t": "Capítulo 128 — Os criadores",
+              "n": "128",
+              "p": 568,
+              "x": false
+            },
+            {
+              "t": "Capítulo 129 — O que ele tomou e o que perdeu",
+              "n": "129",
+              "p": 554,
+              "x": false
+            },
+            {
+              "t": "Capítulo 130 — Deus Imperador Doom",
+              "n": "130",
+              "p": 496,
+              "x": false
+            },
+            {
+              "t": "Capítulo 131 — Acordar",
+              "n": "131",
+              "p": 448,
+              "x": false
+            },
+            {
+              "t": "Capítulo 132 — O Queens faz divisa com Wakanda",
+              "n": "132",
+              "p": 466,
+              "x": false
+            },
+            {
+              "t": "Capítulo 133 — Quem tem lista",
+              "n": "133",
+              "p": 471,
+              "x": false
+            },
+            {
+              "t": "Capítulo 134 — A escola e o muro",
+              "n": "134",
+              "p": 526,
+              "x": false
+            },
+            {
+              "t": "Capítulo 135 — Cinco anos",
+              "n": "135",
+              "p": 504,
+              "x": false
+            },
+            {
+              "t": "Capítulo 136 — O cheiro",
+              "n": "136",
+              "p": 509,
+              "x": false
+            },
+            {
+              "t": "Capítulo 137 — Os do porão",
+              "n": "137",
+              "p": 477,
+              "x": false
+            },
+            {
+              "t": "Capítulo 138 — As estrelas que faltam",
+              "n": "138",
+              "p": 527,
+              "x": false
+            },
+            {
+              "t": "Capítulo 139 — O que não devia existir",
+              "n": "139",
+              "p": 528,
+              "x": false
+            },
+            {
+              "t": "Capítulo 140 — Cada casa no seu lugar",
+              "n": "140",
+              "p": 565,
+              "x": false
+            },
+            {
+              "t": "Capítulo 141 — O conselho no porão",
+              "n": "141",
+              "p": 706,
+              "x": false
+            },
+            {
+              "t": "Capítulo 142 — A mão da Mark 72",
+              "n": "142",
+              "p": 623,
+              "x": false
+            },
+            {
+              "t": "Capítulo 143 — O tempo de todos",
+              "n": "143",
+              "p": 502,
+              "x": false
+            },
+            {
+              "t": "Capítulo 144 — Uma casa na praia",
+              "n": "144",
+              "p": 481,
+              "x": false
+            },
+            {
+              "t": "Capítulo 145 — Valeria",
+              "n": "145",
+              "p": 567,
+              "x": false
+            },
+            {
+              "t": "Capítulo 146 — Encosto",
+              "n": "146",
+              "p": 560,
+              "x": false
+            },
+            {
+              "t": "Capítulo 147 — Quem pergunta",
+              "n": "147",
+              "p": 560,
+              "x": false
+            },
+            {
+              "t": "Capítulo 148 — O argent acorda",
+              "n": "148",
+              "p": 507,
+              "x": false
+            },
+            {
+              "t": "Capítulo 149 — Em voz alta",
+              "n": "149",
+              "p": 510,
+              "x": false
+            },
+            {
+              "t": "Capítulo 150 — Frente a frente",
+              "n": "150",
+              "p": 487,
+              "x": false
+            },
+            {
+              "t": "Capítulo 151 — Dois jeitos de guardar",
+              "n": "151",
+              "p": 493,
+              "x": false
+            },
+            {
+              "t": "Capítulo 152 — O poder dele",
+              "n": "152",
+              "p": 432,
+              "x": false
+            },
+            {
+              "t": "Capítulo 153 — As Joias e o argent",
+              "n": "153",
+              "p": 408,
+              "x": false
+            },
+            {
+              "t": "Capítulo 154 — As bordas tremem",
+              "n": "154",
+              "p": 477,
+              "x": false
+            },
+            {
+              "t": "Capítulo 155 — Ele não cai",
+              "n": "155",
+              "p": 443,
+              "x": false
+            },
+            {
+              "t": "Capítulo 156 — O que ele percebeu",
+              "n": "156",
+              "p": 404,
+              "x": false
+            },
+            {
+              "t": "Capítulo 157 — \"Agora eu posso ir com tudo\"",
+              "n": "157",
+              "p": 506,
+              "x": false
+            },
+            {
+              "t": "Capítulo 158 — O que se viu de longe",
+              "n": "158",
+              "p": 542,
+              "x": false
+            },
+            {
+              "t": "Capítulo 159 — Uma rachadura",
+              "n": "159",
+              "p": 430,
+              "x": false
+            },
+            {
+              "t": "Capítulo 160 — Quem está embaixo",
+              "n": "160",
+              "p": 441,
+              "x": false
+            },
+            {
+              "t": "Capítulo 161 — Bater não resolve",
+              "n": "161",
+              "p": 469,
+              "x": false
+            },
+            {
+              "t": "Capítulo 162 — A verdade número um",
+              "n": "162",
+              "p": 490,
+              "x": false
+            },
+            {
+              "t": "Capítulo 163 — Os nomes",
+              "n": "163",
+              "p": 500,
+              "x": false
+            },
+            {
+              "t": "Capítulo 164 — Cada um para a sua borda",
+              "n": "164",
+              "p": 458,
+              "x": false
+            },
+            {
+              "t": "Capítulo 165 — Escolher não escolher",
+              "n": "165",
+              "p": 499,
+              "x": false
+            },
+            {
+              "t": "Capítulo 166 — A máscara quebra",
+              "n": "166",
+              "p": 476,
+              "x": false
+            },
+            {
+              "t": "Capítulo 167 — \"Você tá bem?\"",
+              "n": "167",
+              "p": 453,
+              "x": false
+            },
+            {
+              "t": "Capítulo 168 — Um de cada vez",
+              "n": "168",
+              "p": 414,
+              "x": false
+            },
+            {
+              "t": "Capítulo 169 — Os onze",
+              "n": "169",
+              "p": 573,
+              "x": false
+            },
+            {
+              "t": "Capítulo 170 — Outro como ele",
+              "n": "170",
+              "p": 616,
+              "x": false
+            },
+            {
+              "t": "Capítulo 171 — A chuva cai para baixo",
+              "n": "171",
+              "p": 548,
+              "x": false
+            },
+            {
+              "t": "Capítulo 172 — A avó",
+              "n": "172",
+              "p": 494,
+              "x": false
+            },
+            {
+              "t": "Capítulo 173 — A escola do Xavier",
+              "n": "173",
+              "p": 490,
+              "x": false
+            },
+            {
+              "t": "Capítulo 174 — Cinco anos a mais",
+              "n": "174",
+              "p": 461,
+              "x": false
+            },
+            {
+              "t": "Capítulo 175 — Um quarto amarelo",
+              "n": "175",
+              "p": 483,
+              "x": false
+            },
+            {
+              "t": "Capítulo 176 — Peter e Jean",
+              "n": "176",
+              "p": 459,
+              "x": false
+            },
+            {
+              "t": "Capítulo 177 — Bucky e os outros",
+              "n": "177",
+              "p": 491,
+              "x": false
+            },
+            {
+              "t": "Capítulo 178 — Quill e Gamora",
+              "n": "178",
+              "p": 490,
+              "x": false
+            },
+            {
+              "t": "Capítulo 179 — Miguel e Miles",
+              "n": "179",
+              "p": 519,
+              "x": false
+            },
+            {
+              "t": "Capítulo 180 — Uma hora",
+              "n": "180",
+              "p": 576,
+              "x": false
+            },
+            {
+              "t": "Capítulo 181 — Um conselho com pudim",
+              "n": "181",
+              "p": 600,
+              "x": false
+            },
+            {
+              "t": "Capítulo 182 — O atlas",
+              "n": "182",
+              "p": 387,
+              "x": false
+            },
+            {
+              "t": "Capítulo 183 — Shockwave e o quadro",
+              "n": "183",
+              "p": 422,
+              "x": false
+            },
+            {
+              "t": "Capítulo 184 — Tony e Steve",
+              "n": "184",
+              "p": 503,
+              "x": false
+            },
+            {
+              "t": "Capítulo 185 — Os nomes de Nidavellir",
+              "n": "185",
+              "p": 436,
+              "x": false
+            },
+            {
+              "t": "Capítulo 186 — O relojoeiro",
+              "n": "186",
+              "p": 456,
+              "x": false
+            },
+            {
+              "t": "Capítulo 187 — Bob",
+              "n": "187",
+              "p": 444,
+              "x": false
+            },
+            {
+              "t": "Capítulo 188 — Pedir desculpas",
+              "n": "188",
+              "p": 454,
+              "x": false
+            },
+            {
+              "t": "Capítulo 189 — O criador que não quer trono",
+              "n": "189",
+              "p": 506,
+              "x": false
+            },
+            {
+              "t": "Capítulo 190 — Até logo",
+              "n": "190",
+              "p": 485,
+              "x": false
+            },
+            {
+              "t": "Capítulo 191 — A Infinity",
+              "n": "191",
+              "p": 589,
+              "x": false
+            },
+            {
+              "t": "Capítulo 192 — A Terra Oca",
+              "n": "192",
+              "p": 458,
+              "x": false
+            },
+            {
+              "t": "Capítulo 193 — Um recorte de jornal",
+              "n": "193",
+              "p": 401,
+              "x": false
+            },
+            {
+              "t": "Capítulo 194 — Dois Victors",
+              "n": "194",
+              "p": 529,
+              "x": false
+            },
+            {
+              "t": "Capítulo 195 — As linhas que o Loki segura",
+              "n": "195",
+              "p": 452,
+              "x": false
+            },
+            {
+              "t": "Capítulo 196 — A escola, de novo",
+              "n": "196",
+              "p": 426,
+              "x": false
+            },
+            {
+              "t": "Capítulo 197 — Luz verde",
+              "n": "197",
+              "p": 528,
+              "x": false
+            },
+            {
+              "t": "Capítulo 198 — As seis Joias",
+              "n": "198",
+              "p": 497,
+              "x": false
+            },
+            {
+              "t": "Capítulo 199 — O fogo aceso",
+              "n": "199",
+              "p": 486,
+              "x": false
+            },
+            {
+              "t": "Capítulo 200 — Tá aberto",
+              "n": "200",
+              "p": 567,
+              "x": false
+            }
+          ]
+        },
+        {
+          "arquivo": "41-doom-a-ascensao-do-deus-imperador.md",
+          "titulo": "Doom: A Ascensão do Deus Imperador",
+          "bytes": 713396,
+          "linhas": 20109,
+          "linha_inicial": 409965,
+          "sha256": "ebc3e534173df3be0e58269271a74b010ab8ec242180f888844e526729d96a80",
+          "extra": false,
+          "capitulos": [
+            {
+              "t": "Capítulo 1 — Três dias para a primavera",
+              "n": "1",
+              "p": 402,
+              "x": false
+            },
+            {
+              "t": "Capítulo 2 — A mão que apanha",
+              "n": "2",
+              "p": 529,
+              "x": false
+            },
+            {
+              "t": "Capítulo 3 — A coleção",
+              "n": "3",
+              "p": 477,
+              "x": false
+            },
+            {
+              "t": "Capítulo 4 — Os da igreja",
+              "n": "4",
+              "p": 460,
+              "x": false
+            },
+            {
+              "t": "Capítulo 5 — Uma perna quebrada",
+              "n": "5",
+              "p": 491,
+              "x": false
+            },
+            {
+              "t": "Capítulo 6 — Quem pode ficar",
+              "n": "6",
+              "p": 452,
+              "x": false
+            },
+            {
+              "t": "Capítulo 7 — O que ele não consegue",
+              "n": "7",
+              "p": 453,
+              "x": false
+            },
+            {
+              "t": "Capítulo 8 — A dimensão que sobra",
+              "n": "8",
+              "p": 476,
+              "x": false
+            },
+            {
+              "t": "Capítulo 9 — O nome que não está escrito",
+              "n": "9",
+              "p": 483,
+              "x": false
+            },
+            {
+              "t": "Capítulo 10 — Parecido com um deles",
+              "n": "10",
+              "p": 487,
+              "x": false
+            },
+            {
+              "t": "Capítulo 11 — A pista fria",
+              "n": "11",
+              "p": 432,
+              "x": false
+            },
+            {
+              "t": "Capítulo 12 — Um lugar com regras próprias",
+              "n": "12",
+              "p": 404,
+              "x": false
+            },
+            {
+              "t": "Capítulo 13 — Um pote de biscoitos",
+              "n": "13",
+              "p": 451,
+              "x": false
+            },
+            {
+              "t": "Capítulo 14 — Argent",
+              "n": "14",
+              "p": 466,
+              "x": false
+            },
+            {
+              "t": "Capítulo 15 — O que o Davoth deixou",
+              "n": "15",
+              "p": 454,
+              "x": false
+            },
+            {
+              "t": "Capítulo 16 — A conversa das duas horas",
+              "n": "16",
+              "p": 529,
+              "x": false
+            },
+            {
+              "t": "Capítulo 17 — Ele bate no vazio",
+              "n": "17",
+              "p": 458,
+              "x": false
+            },
+            {
+              "t": "Capítulo 18 — Mário pede a palavra",
+              "n": "18",
+              "p": 498,
+              "x": false
+            },
+            {
+              "t": "Capítulo 19 — Às claras",
+              "n": "19",
+              "p": 525,
+              "x": false
+            },
+            {
+              "t": "Capítulo 20 — A chave da casa sem chave",
+              "n": "20",
+              "p": 461,
+              "x": false
+            },
+            {
+              "t": "Capítulo 21 — Uma casa com quatro cantos",
+              "n": "21",
+              "p": 479,
+              "x": false
+            },
+            {
+              "t": "Capítulo 22 — O laboratório do Reed",
+              "n": "22",
+              "p": 495,
+              "x": false
+            },
+            {
+              "t": "Capítulo 23 — Primeiro as crianças",
+              "n": "23",
+              "p": 418,
+              "x": false
+            },
+            {
+              "t": "Capítulo 24 — O rapaz que pega fogo",
+              "n": "24",
+              "p": 471,
+              "x": false
+            },
+            {
+              "t": "Capítulo 25 — Ben e a turma das quatro",
+              "n": "25",
+              "p": 467,
+              "x": false
+            },
+            {
+              "t": "Capítulo 26 — Franklin e Valeria vão à escola",
+              "n": "26",
+              "p": 425,
+              "x": false
+            },
+            {
+              "t": "Capítulo 27 — Por onde a água passa",
+              "n": "27",
+              "p": 433,
+              "x": false
+            },
+            {
+              "t": "Capítulo 28 — A nave",
+              "n": "28",
+              "p": 443,
+              "x": false
+            },
+            {
+              "t": "Capítulo 29 — Gente que estuda",
+              "n": "29",
+              "p": 411,
+              "x": false
+            },
+            {
+              "t": "Capítulo 30 — Isto não é um país",
+              "n": "30",
+              "p": 435,
+              "x": false
+            },
+            {
+              "t": "Capítulo 31 — O homem que cola cartazes",
+              "n": "31",
+              "p": 479,
+              "x": false
+            },
+            {
+              "t": "Capítulo 32 — Um milhão de sóis, com cuidado",
+              "n": "32",
+              "p": 457,
+              "x": false
+            },
+            {
+              "t": "Capítulo 33 — Quem é o Bob",
+              "n": "33",
+              "p": 422,
+              "x": false
+            },
+            {
+              "t": "Capítulo 34 — O que mora embaixo",
+              "n": "34",
+              "p": 453,
+              "x": false
+            },
+            {
+              "t": "Capítulo 35 — Conversa de quem lava",
+              "n": "35",
+              "p": 443,
+              "x": false
+            },
+            {
+              "t": "Capítulo 36 — O que não se testa",
+              "n": "36",
+              "p": 434,
+              "x": false
+            },
+            {
+              "t": "Capítulo 37 — Franklin vê",
+              "n": "37",
+              "p": 444,
+              "x": false
+            },
+            {
+              "t": "Capítulo 38 — A hipótese de Valeria",
+              "n": "38",
+              "p": 455,
+              "x": false
+            },
+            {
+              "t": "Capítulo 39 — Baile de sábado",
+              "n": "39",
+              "p": 468,
+              "x": false
+            },
+            {
+              "t": "Capítulo 40 — Terça-feira",
+              "n": "40",
+              "p": 443,
+              "x": false
+            },
+            {
+              "t": "Capítulo 41 — O que sobrou do gramado",
+              "n": "41",
+              "p": 457,
+              "x": false
+            },
+            {
+              "t": "Capítulo 42 — Como se rouba um mundo",
+              "n": "42",
+              "p": 510,
+              "x": false
+            },
+            {
+              "t": "Capítulo 43 — O professor e a praça",
+              "n": "43",
+              "p": 448,
+              "x": false
+            },
+            {
+              "t": "Capítulo 44 — Quem é que comanda",
+              "n": "44",
+              "p": 459,
+              "x": false
+            },
+            {
+              "t": "Capítulo 45 — Os veteranos",
+              "n": "45",
+              "p": 473,
+              "x": false
+            },
+            {
+              "t": "Capítulo 46 — Um céu de pedra",
+              "n": "46",
+              "p": 448,
+              "x": false
+            },
+            {
+              "t": "Capítulo 47 — O que a Jean ouve",
+              "n": "47",
+              "p": 443,
+              "x": false
+            },
+            {
+              "t": "Capítulo 48 — A Fênix, por enquanto",
+              "n": "48",
+              "p": 486,
+              "x": false
+            },
+            {
+              "t": "Capítulo 49 — Magneto pede para ver os porões",
+              "n": "49",
+              "p": 492,
+              "x": false
+            },
+            {
+              "t": "Capítulo 50 — Trinta e dois copos",
+              "n": "50",
+              "p": 458,
+              "x": false
+            },
+            {
+              "t": "Capítulo 51 — O sujeito no telhado",
+              "n": "51",
+              "p": 426,
+              "x": false
+            },
+            {
+              "t": "Capítulo 52 — Dois",
+              "n": "52",
+              "p": 439,
+              "x": false
+            },
+            {
+              "t": "Capítulo 53 — Qual é qual",
+              "n": "53",
+              "p": 398,
+              "x": false
+            },
+            {
+              "t": "Capítulo 54 — Papelada",
+              "n": "54",
+              "p": 422,
+              "x": false
+            },
+            {
+              "t": "Capítulo 55 — Quatro no mesmo carro",
+              "n": "55",
+              "p": 487,
+              "x": false
+            },
+            {
+              "t": "Capítulo 56 — Dois azuis",
+              "n": "56",
+              "p": 487,
+              "x": false
+            },
+            {
+              "t": "Capítulo 57 — Mais jovens",
+              "n": "57",
+              "p": 458,
+              "x": false
+            },
+            {
+              "t": "Capítulo 58 — De onde vem",
+              "n": "58",
+              "p": 444,
+              "x": false
+            },
+            {
+              "t": "Capítulo 59 — De quem é esta casa",
+              "n": "59",
+              "p": 459,
+              "x": false
+            },
+            {
+              "t": "Capítulo 60 — A fotografia",
+              "n": "60",
+              "p": 477,
+              "x": false
+            },
+            {
+              "t": "Capítulo 61 — Rotina",
+              "n": "61",
+              "p": 415,
+              "x": false
+            },
+            {
+              "t": "Capítulo 62 — O problema do pote",
+              "n": "62",
+              "p": 405,
+              "x": false
+            },
+            {
+              "t": "Capítulo 63 — A visita da duquesa",
+              "n": "63",
+              "p": 437,
+              "x": false
+            },
+            {
+              "t": "Capítulo 64 — Johnny e o motor grande",
+              "n": "64",
+              "p": 436,
+              "x": false
+            },
+            {
+              "t": "Capítulo 65 — A ponte da Bá",
+              "n": "65",
+              "p": 399,
+              "x": false
+            },
+            {
+              "t": "Capítulo 66 — Os deveres do Franklin",
+              "n": "66",
+              "p": 340,
+              "x": false
+            },
+            {
+              "t": "Capítulo 67 — Valeria interroga o Kezess",
+              "n": "67",
+              "p": 472,
+              "x": false
+            },
+            {
+              "t": "Capítulo 68 — A sala dos professores",
+              "n": "68",
+              "p": 388,
+              "x": false
+            },
+            {
+              "t": "Capítulo 69 — Etiqueta",
+              "n": "69",
+              "p": 352,
+              "x": false
+            },
+            {
+              "t": "Capítulo 70 — Oito quilômetros",
+              "n": "70",
+              "p": 417,
+              "x": false
+            },
+            {
+              "t": "Capítulo 71 — Rodinhas",
+              "n": "71",
+              "p": 408,
+              "x": false
+            },
+            {
+              "t": "Capítulo 72 — O plantão da Ivone",
+              "n": "72",
+              "p": 407,
+              "x": false
+            },
+            {
+              "t": "Capítulo 73 — Gente que não está na foto",
+              "n": "73",
+              "p": 372,
+              "x": false
+            },
+            {
+              "t": "Capítulo 74 — A carta que ficou por entregar",
+              "n": "74",
+              "p": 402,
+              "x": false
+            },
+            {
+              "t": "Capítulo 75 — O dia em que um deles foi sério",
+              "n": "75",
+              "p": 485,
+              "x": false
+            },
+            {
+              "t": "Capítulo 76 — Oitenta metros",
+              "n": "76",
+              "p": 467,
+              "x": false
+            },
+            {
+              "t": "Capítulo 77 — De onde a gente veio",
+              "n": "77",
+              "p": 461,
+              "x": false
+            },
+            {
+              "t": "Capítulo 78 — Quatro na cama",
+              "n": "78",
+              "p": 419,
+              "x": false
+            },
+            {
+              "t": "Capítulo 79 — O Mário olha",
+              "n": "79",
+              "p": 510,
+              "x": false
+            },
+            {
+              "t": "Capítulo 80 — O altar",
+              "n": "80",
+              "p": 521,
+              "x": false
+            },
+            {
+              "t": "Capítulo 81 — De volta à véspera",
+              "n": "81",
+              "p": 449,
+              "x": false
+            },
+            {
+              "t": "Capítulo 82 — Cartografia",
+              "n": "82",
+              "p": 418,
+              "x": false
+            },
+            {
+              "t": "Capítulo 83 — As testemunhas",
+              "n": "83",
+              "p": 463,
+              "x": false
+            },
+            {
+              "t": "Capítulo 84 — O que um deus não sabe",
+              "n": "84",
+              "p": 472,
+              "x": false
+            },
+            {
+              "t": "Capítulo 85 — A outra hipótese",
+              "n": "85",
+              "p": 468,
+              "x": false
+            },
+            {
+              "t": "Capítulo 86 — Um embrulho",
+              "n": "86",
+              "p": 359,
+              "x": false
+            },
+            {
+              "t": "Capítulo 87 — O que fica de pé sozinho",
+              "n": "87",
+              "p": 420,
+              "x": false
+            },
+            {
+              "t": "Capítulo 88 — A corte",
+              "n": "88",
+              "p": 461,
+              "x": false
+            },
+            {
+              "t": "Capítulo 89 — As dúvidas",
+              "n": "89",
+              "p": 508,
+              "x": false
+            },
+            {
+              "t": "Capítulo 90 — Duas vezes",
+              "n": "90",
+              "p": 454,
+              "x": false
+            },
+            {
+              "t": "Capítulo 91 — A pista",
+              "n": "91",
+              "p": 373,
+              "x": false
+            },
+            {
+              "t": "Capítulo 92 — A fronteira vista de dentro",
+              "n": "92",
+              "p": 378,
+              "x": false
+            },
+            {
+              "t": "Capítulo 93 — O que quer dizer Slayer",
+              "n": "93",
+              "p": 425,
+              "x": false
+            },
+            {
+              "t": "Capítulo 94 — A natureza dele",
+              "n": "94",
+              "p": 396,
+              "x": false
+            },
+            {
+              "t": "Capítulo 95 — O décimo segundo banco",
+              "n": "95",
+              "p": 444,
+              "x": false
+            },
+            {
+              "t": "Capítulo 96 — O prego",
+              "n": "96",
+              "p": 426,
+              "x": false
+            },
+            {
+              "t": "Capítulo 97 — Decisão",
+              "n": "97",
+              "p": 390,
+              "x": false
+            },
+            {
+              "t": "Capítulo 98 — O caminho",
+              "n": "98",
+              "p": 417,
+              "x": false
+            },
+            {
+              "t": "Capítulo 99 — Obsessão",
+              "n": "99",
+              "p": 391,
+              "x": false
+            },
+            {
+              "t": "Capítulo 100 — Uma luz no fim",
+              "n": "100",
+              "p": 474,
+              "x": false
+            },
+            {
+              "t": "Capítulo 101 — O que o Franklin fez",
+              "n": "101",
+              "p": 381,
+              "x": false
+            },
+            {
+              "t": "Capítulo 102 — A investigação de Valeria",
+              "n": "102",
+              "p": 359,
+              "x": false
+            },
+            {
+              "t": "Capítulo 103 — Os cálculos de um pai",
+              "n": "103",
+              "p": 394,
+              "x": false
+            },
+            {
+              "t": "Capítulo 104 — A mãe",
+              "n": "104",
+              "p": 408,
+              "x": false
+            },
+            {
+              "t": "Capítulo 105 — Duas pessoas que podem demais",
+              "n": "105",
+              "p": 448,
+              "x": false
+            },
+            {
+              "t": "Capítulo 106 — Quem é esse aqui",
+              "n": "106",
+              "p": 364,
+              "x": false
+            },
+            {
+              "t": "Capítulo 107 — O fogo de Jean",
+              "n": "107",
+              "p": 427,
+              "x": false
+            },
+            {
+              "t": "Capítulo 108 — O velho relojoeiro",
+              "n": "108",
+              "p": 394,
+              "x": false
+            },
+            {
+              "t": "Capítulo 109 — Maneiras de fazer",
+              "n": "109",
+              "p": 399,
+              "x": false
+            },
+            {
+              "t": "Capítulo 110 — O tamanho do menino",
+              "n": "110",
+              "p": 400,
+              "x": false
+            },
+            {
+              "t": "Capítulo 111 — A teoria de Valeria",
+              "n": "111",
+              "p": 415,
+              "x": false
+            },
+            {
+              "t": "Capítulo 112 — O que Reed não alcança",
+              "n": "112",
+              "p": 401,
+              "x": false
+            },
+            {
+              "t": "Capítulo 113 — Um dia ruim",
+              "n": "113",
+              "p": 368,
+              "x": false
+            },
+            {
+              "t": "Capítulo 114 — Os que ficaram no corredor",
+              "n": "114",
+              "p": 373,
+              "x": false
+            },
+            {
+              "t": "Capítulo 115 — Besouros",
+              "n": "115",
+              "p": 369,
+              "x": false
+            },
+            {
+              "t": "Capítulo 116 — Quanto vale",
+              "n": "116",
+              "p": 387,
+              "x": false
+            },
+            {
+              "t": "Capítulo 117 — A assembleia do pote",
+              "n": "117",
+              "p": 385,
+              "x": false
+            },
+            {
+              "t": "Capítulo 118 — O calço da estante",
+              "n": "118",
+              "p": 414,
+              "x": false
+            },
+            {
+              "t": "Capítulo 119 — Cada um com o seu",
+              "n": "119",
+              "p": 422,
+              "x": false
+            },
+            {
+              "t": "Capítulo 120 — Oito velas",
+              "n": "120",
+              "p": 401,
+              "x": false
+            },
+            {
+              "t": "Capítulo 121 — Neve em fevereiro",
+              "n": "121",
+              "p": 368,
+              "x": false
+            },
+            {
+              "t": "Capítulo 122 — O segundo sol",
+              "n": "122",
+              "p": 366,
+              "x": false
+            },
+            {
+              "t": "Capítulo 123 — Os dois mapas",
+              "n": "123",
+              "p": 389,
+              "x": false
+            },
+            {
+              "t": "Capítulo 124 — Interferência",
+              "n": "124",
+              "p": 402,
+              "x": false
+            },
+            {
+              "t": "Capítulo 125 — A língua da avó",
+              "n": "125",
+              "p": 408,
+              "x": false
+            },
+            {
+              "t": "Capítulo 126 — Do outro lado do rio",
+              "n": "126",
+              "p": 407,
+              "x": false
+            },
+            {
+              "t": "Capítulo 127 — A linha",
+              "n": "127",
+              "p": 387,
+              "x": false
+            },
+            {
+              "t": "Capítulo 128 — De quem é o chão",
+              "n": "128",
+              "p": 327,
+              "x": false
+            },
+            {
+              "t": "Capítulo 129 — Diplomacia de vizinhança",
+              "n": "129",
+              "p": 369,
+              "x": false
+            },
+            {
+              "t": "Capítulo 130 — O que se dizia na fila do pão",
+              "n": "130",
+              "p": 377,
+              "x": false
+            },
+            {
+              "t": "Capítulo 131 — Museu",
+              "n": "131",
+              "p": 433,
+              "x": false
+            },
+            {
+              "t": "Capítulo 132 — Três cidades",
+              "n": "132",
+              "p": 373,
+              "x": false
+            },
+            {
+              "t": "Capítulo 133 — Os que moram lá",
+              "n": "133",
+              "p": 377,
+              "x": false
+            },
+            {
+              "t": "Capítulo 134 — Repartições",
+              "n": "134",
+              "p": 397,
+              "x": false
+            },
+            {
+              "t": "Capítulo 135 — O brasão",
+              "n": "135",
+              "p": 339,
+              "x": false
+            },
+            {
+              "t": "Capítulo 136 — Hipóteses do doutor Richards",
+              "n": "136",
+              "p": 385,
+              "x": false
+            },
+            {
+              "t": "Capítulo 137 — O nome",
+              "n": "137",
+              "p": 392,
+              "x": false
+            },
+            {
+              "t": "Capítulo 138 — Um país fora do lugar",
+              "n": "138",
+              "p": 400,
+              "x": false
+            },
+            {
+              "t": "Capítulo 139 — Bandeira",
+              "n": "139",
+              "p": 372,
+              "x": false
+            },
+            {
+              "t": "Capítulo 140 — Uma nação inteira",
+              "n": "140",
+              "p": 404,
+              "x": false
+            },
+            {
+              "t": "Capítulo 141 — Festa das Luzes",
+              "n": "141",
+              "p": 384,
+              "x": false
+            },
+            {
+              "t": "Capítulo 142 — O castelo",
+              "n": "142",
+              "p": 304,
+              "x": false
+            },
+            {
+              "t": "Capítulo 143 — O que o Reed reconheceu",
+              "n": "143",
+              "p": 322,
+              "x": false
+            },
+            {
+              "t": "Capítulo 144 — Quatro opiniões",
+              "n": "144",
+              "p": 397,
+              "x": false
+            },
+            {
+              "t": "Capítulo 145 — Mensagem oficial",
+              "n": "145",
+              "p": 400,
+              "x": false
+            },
+            {
+              "t": "Capítulo 146 — Os que vieram antes dele",
+              "n": "146",
+              "p": 392,
+              "x": false
+            },
+            {
+              "t": "Capítulo 147 — Sexta, às sete",
+              "n": "147",
+              "p": 485,
+              "x": false
+            },
+            {
+              "t": "Capítulo 148 — \"Bom, acho que só você para segurar ele\"",
+              "n": "148",
+              "p": 522,
+              "x": false
+            },
+            {
+              "t": "Capítulo 149 — O homem das muletas",
+              "n": "149",
+              "p": 456,
+              "x": false
+            },
+            {
+              "t": "Capítulo 150 — Dois donos de casa",
+              "n": "150",
+              "p": 470,
+              "x": false
+            },
+            {
+              "t": "Capítulo 151 — Negociações",
+              "n": "151",
+              "p": 292,
+              "x": false
+            },
+            {
+              "t": "Capítulo 152 — Quem saiu",
+              "n": "152",
+              "p": 395,
+              "x": false
+            },
+            {
+              "t": "Capítulo 153 — A página nove",
+              "n": "153",
+              "p": 427,
+              "x": false
+            },
+            {
+              "t": "Capítulo 154 — Rivalidade",
+              "n": "154",
+              "p": 398,
+              "x": false
+            },
+            {
+              "t": "Capítulo 155 — Tio Victor Dois",
+              "n": "155",
+              "p": 475,
+              "x": false
+            },
+            {
+              "t": "Capítulo 156 — O limite da Sue",
+              "n": "156",
+              "p": 434,
+              "x": false
+            },
+            {
+              "t": "Capítulo 157 — Uma tarde em Doomstadt",
+              "n": "157",
+              "p": 385,
+              "x": false
+            },
+            {
+              "t": "Capítulo 158 — O laboratório",
+              "n": "158",
+              "p": 454,
+              "x": false
+            },
+            {
+              "t": "Capítulo 159 — Vela e parafuso",
+              "n": "159",
+              "p": 431,
+              "x": false
+            },
+            {
+              "t": "Capítulo 160 — Visita à Infinity",
+              "n": "160",
+              "p": 422,
+              "x": false
+            },
+            {
+              "t": "Capítulo 161 — Plantas da casa",
+              "n": "161",
+              "p": 384,
+              "x": false
+            },
+            {
+              "t": "Capítulo 162 — Quem faz o quê",
+              "n": "162",
+              "p": 344,
+              "x": false
+            },
+            {
+              "t": "Capítulo 163 — Quem manda aqui",
+              "n": "163",
+              "p": 372,
+              "x": false
+            },
+            {
+              "t": "Capítulo 164 — O debate",
+              "n": "164",
+              "p": 469,
+              "x": false
+            },
+            {
+              "t": "Capítulo 165 — Intercâmbio",
+              "n": "165",
+              "p": 385,
+              "x": false
+            },
+            {
+              "t": "Capítulo 166 — Economia",
+              "n": "166",
+              "p": 365,
+              "x": false
+            },
+            {
+              "t": "Capítulo 167 — Pesquisa",
+              "n": "167",
+              "p": 386,
+              "x": false
+            },
+            {
+              "t": "Capítulo 168 — Papéis de identidade",
+              "n": "168",
+              "p": 411,
+              "x": false
+            },
+            {
+              "t": "Capítulo 169 — Mutirão",
+              "n": "169",
+              "p": 344,
+              "x": false
+            },
+            {
+              "t": "Capítulo 170 — O tratado que ninguém assinou",
+              "n": "170",
+              "p": 389,
+              "x": false
+            },
+            {
+              "t": "Capítulo 171 — A mesma letra",
+              "n": "171",
+              "p": 355,
+              "x": false
+            },
+            {
+              "t": "Capítulo 172 — Quantos havia",
+              "n": "172",
+              "p": 416,
+              "x": false
+            },
+            {
+              "t": "Capítulo 173 — O barbeiro, o papa e o outro",
+              "n": "173",
+              "p": 439,
+              "x": false
+            },
+            {
+              "t": "Capítulo 174 — A coroa branca",
+              "n": "174",
+              "p": 398,
+              "x": false
+            },
+            {
+              "t": "Capítulo 175 — O que o Beyonder viu",
+              "n": "175",
+              "p": 504,
+              "x": false
+            },
+            {
+              "t": "Capítulo 176 — O império visto de uma janela",
+              "n": "176",
+              "p": 394,
+              "x": false
+            },
+            {
+              "t": "Capítulo 177 — Admiração",
+              "n": "177",
+              "p": 330,
+              "x": false
+            },
+            {
+              "t": "Capítulo 178 — O preço da véspera",
+              "n": "178",
+              "p": 365,
+              "x": false
+            },
+            {
+              "t": "Capítulo 179 — O que Victor quer",
+              "n": "179",
+              "p": 376,
+              "x": false
+            },
+            {
+              "t": "Capítulo 180 — O nome do rei",
+              "n": "180",
+              "p": 385,
+              "x": false
+            },
+            {
+              "t": "Capítulo 181 — As duas luvas",
+              "n": "181",
+              "p": 363,
+              "x": false
+            },
+            {
+              "t": "Capítulo 182 — O que o povo achou",
+              "n": "182",
+              "p": 323,
+              "x": false
+            },
+            {
+              "t": "Capítulo 183 — Promessas",
+              "n": "183",
+              "p": 373,
+              "x": false
+            },
+            {
+              "t": "Capítulo 184 — Escolhas diferentes",
+              "n": "184",
+              "p": 337,
+              "x": false
+            },
+            {
+              "t": "Capítulo 185 — Carta para quem vem",
+              "n": "185",
+              "p": 352,
+              "x": false
+            },
+            {
+              "t": "Capítulo 186 — Por que ele procura",
+              "n": "186",
+              "p": 369,
+              "x": false
+            },
+            {
+              "t": "Capítulo 187 — De onde vem a força",
+              "n": "187",
+              "p": 412,
+              "x": false
+            },
+            {
+              "t": "Capítulo 188 — O poder não tem dono",
+              "n": "188",
+              "p": 385,
+              "x": false
+            },
+            {
+              "t": "Capítulo 189 — Aviso",
+              "n": "189",
+              "p": 371,
+              "x": false
+            },
+            {
+              "t": "Capítulo 190 — Cada um com o seu jeito",
+              "n": "190",
+              "p": 394,
+              "x": false
+            },
+            {
+              "t": "Capítulo 191 — Sombras a mais",
+              "n": "191",
+              "p": 375,
+              "x": false
+            },
+            {
+              "t": "Capítulo 192 — O chão respira",
+              "n": "192",
+              "p": 343,
+              "x": false
+            },
+            {
+              "t": "Capítulo 193 — O que a Infinity viu",
+              "n": "193",
+              "p": 344,
+              "x": false
+            },
+            {
+              "t": "Capítulo 194 — A assinatura",
+              "n": "194",
+              "p": 309,
+              "x": false
+            },
+            {
+              "t": "Capítulo 195 — O sonho do Mário",
+              "n": "195",
+              "p": 357,
+              "x": false
+            },
+            {
+              "t": "Capítulo 196 — Todo mundo na mesma sala",
+              "n": "196",
+              "p": 311,
+              "x": false
+            },
+            {
+              "t": "Capítulo 197 — Sem estrelas",
+              "n": "197",
+              "p": 395,
+              "x": false
+            },
+            {
+              "t": "Capítulo 198 — De fora",
+              "n": "198",
+              "p": 348,
+              "x": false
+            },
+            {
+              "t": "Capítulo 199 — A última noite comum",
+              "n": "199",
+              "p": 386,
+              "x": false
+            },
+            {
+              "t": "Capítulo 200 — CORRAM",
+              "n": "200",
+              "p": 678,
+              "x": false
+            },
+            {
+              "t": "Capítulo 201 — A lista do Imperador",
+              "n": "201",
+              "p": 327,
+              "x": false
+            },
+            {
+              "t": "Capítulo 202 — Não",
+              "n": "202",
+              "p": 404,
+              "x": false
+            },
+            {
+              "t": "Capítulo 203 — O peso",
+              "n": "203",
+              "p": 472,
+              "x": false
+            },
+            {
+              "t": "Capítulo 204 — Relojoeiros",
+              "n": "204",
+              "p": 270,
+              "x": false
+            },
+            {
+              "t": "Capítulo 205 — Os dois Victors",
+              "n": "205",
+              "p": 377,
+              "x": false
+            },
+            {
+              "t": "Capítulo 206 — Para que serve a coroa",
+              "n": "206",
+              "p": 367,
+              "x": false
+            },
+            {
+              "t": "Capítulo 207 — Desprezo",
+              "n": "207",
+              "p": 384,
+              "x": false
+            },
+            {
+              "t": "Capítulo 208 — O homem errado",
+              "n": "208",
+              "p": 373,
+              "x": false
+            },
+            {
+              "t": "Capítulo 209 — O 145º",
+              "n": "209",
+              "p": 415,
+              "x": false
+            },
+            {
+              "t": "Capítulo 210 — A segunda recusa",
+              "n": "210",
+              "p": 474,
+              "x": false
+            },
+            {
+              "t": "Capítulo 211 — Aula de filosofia",
+              "n": "211",
+              "p": 390,
+              "x": false
+            },
+            {
+              "t": "Capítulo 212 — De quem é uma pessoa",
+              "n": "212",
+              "p": 383,
+              "x": false
+            },
+            {
+              "t": "Capítulo 213 — O gancho da caneca",
+              "n": "213",
+              "p": 384,
+              "x": false
+            },
+            {
+              "t": "Capítulo 214 — Divididos",
+              "n": "214",
+              "p": 403,
+              "x": false
+            },
+            {
+              "t": "Capítulo 215 — O arco",
+              "n": "215",
+              "p": 426,
+              "x": false
+            },
+            {
+              "t": "Capítulo 216 — Filhos",
+              "n": "216",
+              "p": 437,
+              "x": false
+            },
+            {
+              "t": "Capítulo 217 — O homem de ouro",
+              "n": "217",
+              "p": 407,
+              "x": false
+            },
+            {
+              "t": "Capítulo 218 — A que queima",
+              "n": "218",
+              "p": 354,
+              "x": false
+            },
+            {
+              "t": "Capítulo 219 — A pergunta do professor",
+              "n": "219",
+              "p": 422,
+              "x": false
+            },
+            {
+              "t": "Capítulo 220 — Os que mudam",
+              "n": "220",
+              "p": 491,
+              "x": false
+            },
+            {
+              "t": "Capítulo 221 — O que se dizia em Hassenstadt",
+              "n": "221",
+              "p": 412,
+              "x": false
+            },
+            {
+              "t": "Capítulo 222 — Fora do meu país",
+              "n": "222",
+              "p": 448,
+              "x": false
+            },
+            {
+              "t": "Capítulo 223 — Quando ele se zanga",
+              "n": "223",
+              "p": 476,
+              "x": false
+            },
+            {
+              "t": "Capítulo 224 — Por que não",
+              "n": "224",
+              "p": 388,
+              "x": false
+            },
+            {
+              "t": "Capítulo 225 — Como se vira um deus",
+              "n": "225",
+              "p": 404,
+              "x": false
+            },
+            {
+              "t": "Capítulo 226 — O homem do nó",
+              "n": "226",
+              "p": 448,
+              "x": false
+            },
+            {
+              "t": "Capítulo 227 — O que o poder quer",
+              "n": "227",
+              "p": 394,
+              "x": false
+            },
+            {
+              "t": "Capítulo 228 — Do lado de dentro do vidro",
+              "n": "228",
+              "p": 397,
+              "x": false
+            },
+            {
+              "t": "Capítulo 229 — A resposta",
+              "n": "229",
+              "p": 409,
+              "x": false
+            },
+            {
+              "t": "Capítulo 230 — Impasse",
+              "n": "230",
+              "p": 426,
+              "x": false
+            },
+            {
+              "t": "Capítulo 231 — Reunião sem ele",
+              "n": "231",
+              "p": 337,
+              "x": false
+            },
+            {
+              "t": "Capítulo 232 — Os que mandam",
+              "n": "232",
+              "p": 330,
+              "x": false
+            },
+            {
+              "t": "Capítulo 233 — Os fortes",
+              "n": "233",
+              "p": 384,
+              "x": false
+            },
+            {
+              "t": "Capítulo 234 — Um rei de sombras",
+              "n": "234",
+              "p": 380,
+              "x": false
+            },
+            {
+              "t": "Capítulo 235 — O avô e a neta",
+              "n": "235",
+              "p": 353,
+              "x": false
+            },
+            {
+              "t": "Capítulo 236 — Queens, Wakanda, Musutafu",
+              "n": "236",
+              "p": 329,
+              "x": false
+            },
+            {
+              "t": "Capítulo 237 — A tripulação",
+              "n": "237",
+              "p": 379,
+              "x": false
+            },
+            {
+              "t": "Capítulo 238 — Os que remendam",
+              "n": "238",
+              "p": 351,
+              "x": false
+            },
+            {
+              "t": "Capítulo 239 — O chão",
+              "n": "239",
+              "p": 330,
+              "x": false
+            },
+            {
+              "t": "Capítulo 240 — Gente",
+              "n": "240",
+              "p": 324,
+              "x": false
+            },
+            {
+              "t": "Capítulo 241 — A cadeira da oposição",
+              "n": "241",
+              "p": 389,
+              "x": false
+            },
+            {
+              "t": "Capítulo 242 — A última conta",
+              "n": "242",
+              "p": 359,
+              "x": false
+            },
+            {
+              "t": "Capítulo 243 — O Franklin decide",
+              "n": "243",
+              "p": 368,
+              "x": false
+            },
+            {
+              "t": "Capítulo 244 — Leis da Valeria",
+              "n": "244",
+              "p": 364,
+              "x": false
+            },
+            {
+              "t": "Capítulo 245 — Onde o Bob vai ficar",
+              "n": "245",
+              "p": 366,
+              "x": false
+            },
+            {
+              "t": "Capítulo 246 — Jean e o passarinho",
+              "n": "246",
+              "p": 376,
+              "x": false
+            },
+            {
+              "t": "Capítulo 247 — O capítulo dos Deadpools",
+              "n": "247",
+              "p": 604,
+              "x": false
+            },
+            {
+              "t": "Capítulo 248 — Última oferta",
+              "n": "248",
+              "p": 389,
+              "x": false
+            },
+            {
+              "t": "Capítulo 249 — Sete e quatro",
+              "n": "249",
+              "p": 440,
+              "x": false
+            },
+            {
+              "t": "Capítulo 250 — Como segurar",
+              "n": "250",
+              "p": 507,
+              "x": false
+            },
+            {
+              "t": "Capítulo 251 — O primeiro golpe",
+              "n": "251",
+              "p": 456,
+              "x": false
+            },
+            {
+              "t": "Capítulo 252 — Vidro e remendo",
+              "n": "252",
+              "p": 539,
+              "x": false
+            },
+            {
+              "t": "Capítulo 253 — Coisas que se viram no céu",
+              "n": "253",
+              "p": 437,
+              "x": false
+            },
+            {
+              "t": "Capítulo 254 — No banco",
+              "n": "254",
+              "p": 375,
+              "x": false
+            },
+            {
+              "t": "Capítulo 255 — Segunda noite",
+              "n": "255",
+              "p": 476,
+              "x": false
+            },
+            {
+              "t": "Capítulo 256 — O orgulho de Victor",
+              "n": "256",
+              "p": 402,
+              "x": false
+            },
+            {
+              "t": "Capítulo 257 — Onde a conta não chega",
+              "n": "257",
+              "p": 347,
+              "x": false
+            },
+            {
+              "t": "Capítulo 258 — O pote",
+              "n": "258",
+              "p": 353,
+              "x": false
+            },
+            {
+              "t": "Capítulo 259 — A arma do primeiro",
+              "n": "259",
+              "p": 679,
+              "x": false
+            },
+            {
+              "t": "Capítulo 260 — Até aqui",
+              "n": "260",
+              "p": 476,
+              "x": false
+            },
+            {
+              "t": "Capítulo 261 — O que o Mário tinha para dizer",
+              "n": "261",
+              "p": 573,
+              "x": false
+            },
+            {
+              "t": "Capítulo 262 — Dois homens de ferro",
+              "n": "262",
+              "p": 494,
+              "x": false
+            },
+            {
+              "t": "Capítulo 263 — Do mesmo desenho",
+              "n": "263",
+              "p": 456,
+              "x": false
+            },
+            {
+              "t": "Capítulo 264 — O que Victor queria",
+              "n": "264",
+              "p": 408,
+              "x": false
+            },
+            {
+              "t": "Capítulo 265 — O Emil",
+              "n": "265",
+              "p": 458,
+              "x": false
+            },
+            {
+              "t": "Capítulo 266 — Franklin fica sentado",
+              "n": "266",
+              "p": 393,
+              "x": false
+            },
+            {
+              "t": "Capítulo 267 — De quem são os mundos",
+              "n": "267",
+              "p": 434,
+              "x": false
+            },
+            {
+              "t": "Capítulo 268 — O fio arrebenta",
+              "n": "268",
+              "p": 405,
+              "x": false
+            },
+            {
+              "t": "Capítulo 269 — Tudo de uma vez",
+              "n": "269",
+              "p": 415,
+              "x": false
+            },
+            {
+              "t": "Capítulo 270 — Sem morte",
+              "n": "270",
+              "p": 406,
+              "x": false
+            },
+            {
+              "t": "Capítulo 271 — Manhã seguinte",
+              "n": "271",
+              "p": 429,
+              "x": false
+            },
+            {
+              "t": "Capítulo 272 — O que fazer com um império",
+              "n": "272",
+              "p": 368,
+              "x": false
+            },
+            {
+              "t": "Capítulo 273 — Gente demais",
+              "n": "273",
+              "p": 404,
+              "x": false
+            },
+            {
+              "t": "Capítulo 274 — Quando ele acordou",
+              "n": "274",
+              "p": 478,
+              "x": false
+            },
+            {
+              "t": "Capítulo 275 — Devolver",
+              "n": "275",
+              "p": 427,
+              "x": false
+            },
+            {
+              "t": "Capítulo 276 — O que segura",
+              "n": "276",
+              "p": 381,
+              "x": false
+            },
+            {
+              "t": "Capítulo 277 — O aniversário de ninguém",
+              "n": "277",
+              "p": 335,
+              "x": false
+            },
+            {
+              "t": "Capítulo 278 — A carta do Mário",
+              "n": "278",
+              "p": 354,
+              "x": false
+            },
+            {
+              "t": "Capítulo 279 — Quarta-feira",
+              "n": "279",
+              "p": 407,
+              "x": false
+            },
+            {
+              "t": "Capítulo 280 — O pássaro",
+              "n": "280",
+              "p": 400,
+              "x": false
+            },
+            {
+              "t": "Capítulo 281 — Reparação",
+              "n": "281",
+              "p": 409,
+              "x": false
+            },
+            {
+              "t": "Capítulo 282 — A proposta do Reed",
+              "n": "282",
+              "p": 360,
+              "x": false
+            },
+            {
+              "t": "Capítulo 283 — O rei volta para casa",
+              "n": "283",
+              "p": 345,
+              "x": false
+            },
+            {
+              "t": "Capítulo 284 — Segunda-feira, às nove",
+              "n": "284",
+              "p": 366,
+              "x": false
+            },
+            {
+              "t": "Capítulo 285 — Os nomes dele",
+              "n": "285",
+              "p": 388,
+              "x": false
+            },
+            {
+              "t": "Capítulo 286 — Revisão do acordo da ponte",
+              "n": "286",
+              "p": 381,
+              "x": false
+            },
+            {
+              "t": "Capítulo 287 — Quem vai, quem fica",
+              "n": "287",
+              "p": 356,
+              "x": false
+            },
+            {
+              "t": "Capítulo 288 — Baxter",
+              "n": "288",
+              "p": 347,
+              "x": false
+            },
+            {
+              "t": "Capítulo 289 — A escola de Xavier",
+              "n": "289",
+              "p": 324,
+              "x": false
+            },
+            {
+              "t": "Capítulo 290 — O lugar de Latvéria",
+              "n": "290",
+              "p": 362,
+              "x": false
+            },
+            {
+              "t": "Capítulo 291 — Um dia qualquer",
+              "n": "291",
+              "p": 332,
+              "x": false
+            },
+            {
+              "t": "Capítulo 292 — Pesquisa em andamento",
+              "n": "292",
+              "p": 361,
+              "x": false
+            },
+            {
+              "t": "Capítulo 293 — O dente do Franklin",
+              "n": "293",
+              "p": 331,
+              "x": false
+            },
+            {
+              "t": "Capítulo 294 — Dezesseis",
+              "n": "294",
+              "p": 397,
+              "x": false
+            },
+            {
+              "t": "Capítulo 295 — Cena pós-créditos",
+              "n": "295",
+              "p": 551,
+              "x": false
+            },
+            {
+              "t": "Capítulo 296 — Do outro lado da cerca",
+              "n": "296",
+              "p": 345,
+              "x": false
+            },
+            {
+              "t": "Capítulo 297 — Conversa entre vizinhos",
+              "n": "297",
+              "p": 857,
+              "x": false
+            },
+            {
+              "t": "Capítulo 298 — O que o Mário fez quando cresceu",
+              "n": "298",
+              "p": 366,
+              "x": false
+            },
+            {
+              "t": "Capítulo 299 — Ecos",
+              "n": "299",
+              "p": 418,
+              "x": false
+            },
+            {
+              "t": "Capítulo 300 — Onde os deuses sangram",
+              "n": "300",
+              "p": 650,
               "x": false
             }
           ]
@@ -17318,15 +21060,15 @@
     }
   ],
   "verificacao": {
-    "quando": "2026-12-23T17:03:39.877Z",
+    "quando": "2026-12-24T01:33:32.167Z",
     "por": "site/scripts/preparar.ts",
     "historias": [
       {
         "id": "cronicas-da-baluarte",
         "ok": true,
-        "bytes": 17088456,
-        "sha256": "f77ce15ef8ac778ea502a592509713c141588a352ec20f11e2f0129b7741c970",
-        "partes": 39
+        "bytes": 18793360,
+        "sha256": "535ad62c38c53cc9c160a1f972733390c506160950d958a612b3e2812a487c25",
+        "partes": 41
       },
       {
         "id": "equipes-da-baluarte",
