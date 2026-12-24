@@ -298,11 +298,11 @@ Lá fora, um jardineiro podava uma árvore. *Tec, tec.*
 
 **Slayer:**
 
-— Eu tive um filho — disse Slayer.
+— Eu tenho uma filha — disse Slayer. — A Annette. Ela segura um trem com uma mão. Eu conto ela também.
 
 O Dante pousou o biscoito.
 
-O homem não disse mais nada sobre aquilo. Não explicou o tempo do verbo. O senhor Yaoyorozu ficou olhando aquele rosto enorme, riscado, com a gravatinha pendurada embaixo. Era um homem de negócios. Tinha passado a vida lendo o que as pessoas não punham no contrato.
+O homem não disse mais nada sobre aquilo. O senhor Yaoyorozu ficou olhando aquele rosto enorme, riscado, com a gravatinha pendurada embaixo. Era um homem de negócios. Tinha passado a vida lendo o que as pessoas não punham no contrato.
 
 **Senhor Yaoyorozu:**
 
@@ -1736,7 +1736,7 @@ De tarde apareceu a Annette, com uma bandeja.
 
 **Annette:**
 
-— Gengibre! — anunciou. — É da minha mãe! Tira o enjoo de qualquer um! A gente fica com o nariz ardendo, mas tira!
+— Gengibre! — anunciou. — É do meu pai! Tira o enjoo de qualquer um! A gente fica com o nariz ardendo, mas tira!
 
 **Iida:**
 

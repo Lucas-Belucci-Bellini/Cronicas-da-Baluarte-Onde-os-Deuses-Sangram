@@ -2723,13 +2723,13 @@ Slayer ficou quieto por um tempo tão comprido que o menino achou que ele não t
 
 **Slayer:**
 
-— Eu tinha um filho — disse.
+— Eu tinha uma coelha — disse. — A Daisy.
 
 O vento passou na manta, dentro da gruta.
 
 **Slayer:**
 
-— Era do seu tamanho. Eu saí pra trabalhar. O trabalho era segurar uns monstros longe. — Fazia pausas compridas entre uma frase e outra. Pareciam vir de longe, a pé. — Eu segurei. Naquele dia eu segurei todos. Eu era bom nisso.
+— Era só ela e eu. Ela me esperava na porta. Eu saí pra trabalhar. O trabalho era segurar uns monstros longe. — Fazia pausas compridas entre uma frase e outra. Pareciam vir de longe, a pé. — Eu segurei. Naquele dia eu segurei todos. Eu era bom nisso.
 
 Olhou as mãos.
 
@@ -2761,7 +2761,7 @@ Quando acabou, a lua tinha saído.
 
 **Kota:**
 
-— O seu filho morreu? — perguntou Kota, com a manga no nariz.
+— A sua coelha morreu? — perguntou Kota, com a manga no nariz.
 
 **Slayer:**
 
@@ -2769,11 +2769,11 @@ Quando acabou, a lua tinha saído.
 
 **Kota:**
 
-— E você ficou com raiva dele?
+— E você ficou com raiva dela?
 
 **Slayer:**
 
-— Dele não. — Slayer pensou. — De todo o resto.
+— Dela não. — Slayer pensou. — De todo o resto.
 
 **Kota:**
 

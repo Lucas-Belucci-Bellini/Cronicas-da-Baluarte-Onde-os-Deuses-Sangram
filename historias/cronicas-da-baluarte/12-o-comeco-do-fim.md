@@ -1444,7 +1444,7 @@ O cenário transformou-se em uma casa simples, em um mundo que não conhecia o c
 
 Odin projetou ilusões tecidas com a energia da própria alma do Slayer:
 
-* **A Família Perdida:** Uma mulher e uma criança apareceram na varanda da casa, chamando por um nome que o Slayer não ouvia há milénios. O rosto delas era claro, cheio de uma paz que ele havia esquecido que existia.  
+* **A Casa Perdida:** A porta da varanda estava aberta, com a luz da cozinha acesa, e o vento parecia chamar por um nome que o Slayer não ouvia há milénios. Tudo ali era claro, cheio de uma paz que ele havia esquecido que existia.  
 * **O Coelho Daisy:** No chão, o coelho de estimação do Slayer saltitava, vivo e ileso. A imagem era tão perfeita que o Slayer sentiu o peso da sua armadura tornar-se insuportável, como se o Traje Pretor fosse uma prisão.
 
 — "Você lutou por tanto tempo que esqueceu por que começou," — a voz de Odin ecoou de todos os lados, embora ele estivesse invisível na névoa. — "Abandone a fúria. Fique aqui. Este é o único lugar onde você não precisa ser um monstro."
@@ -1457,7 +1457,7 @@ O Slayer parou. Pela primeira vez em toda a saga, ele baixou a Super Escopeta. A
 
 Odin apareceu atrás do Slayer, com a Gungnir pronta para o golpe de misericórdia enquanto o Algoz parecia perdido em suas memórias. Mas o Pai de Todos cometeu um erro fundamental: ele subestimou a natureza da vontade do Slayer.
 
-O Slayer não olhou para as imagens com saudade; ele olhou com a lembrança do que o Inferno tirou dele. A visão de sua família não o enfraqueceu — ela serviu como o **combustível definitivo** para o seu ódio.
+O Slayer não olhou para as imagens com saudade; ele olhou com a lembrança do que o Inferno tirou dele. A visão de sua casa e de Daisy não o enfraqueceu — ela serviu como o **combustível definitivo** para o seu ódio.
 
 As luzes do capacete do Slayer brilharam em um vermelho intenso. Ele não falou, mas o som do **Soco de Sangue** carregando ecoou como um trovão. Em um movimento violento, ele atravessou a ilusão de sua casa com um soco que quebrou a projeção rúnica de Odin.
 
