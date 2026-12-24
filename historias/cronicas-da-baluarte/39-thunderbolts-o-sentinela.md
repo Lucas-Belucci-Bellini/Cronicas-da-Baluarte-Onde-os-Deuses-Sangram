@@ -9032,15 +9032,15 @@ Pôs-lhe a mão no lombo. Estava quente. Dava para sentir o coração, muito rá
 
 ### De costas
 
-Atrás da cerca, na parte em que a grama ficava alta, uma criança ria.
+Atrás da cerca, na parte em que a grama ficava alta, um menino ria.
 
-Estava agachada, de costas para ele. Via-se a nuca. Via-se uma fita, ou seria uma gola. O cabelo tinha sol. Fazia alguma coisa com a terra, muito concentrada, e falava sozinha, a meia-voz, como falam as crianças que estão contando uma história para ninguém.
+Estava agachado, de costas para ele. Via-se a nuca. Era a sua. Era ele, antes de tudo. O cabelo tinha sol. Fazia alguma coisa com a terra, muito concentrado, e falava sozinho, a meia-voz, como falam as crianças que estão contando uma história para ninguém.
 
 Ele ficou parado.
 
 Tinha andado três mil anos para chegar àquela cerca. Tinha passado por cima de coisas que não têm nome. E não conseguia dar os últimos seis passos.
 
-Porque se ela se virasse ele veria o rosto. E ele não se lembrava do rosto. Se ela se virasse, e não houvesse nada ali...
+Porque se o menino se virasse ele veria o rosto que tinha tido. E não se lembrava dele. Se ele se virasse, e não houvesse nada ali...
 
 *Pode ficar*, disse a voz.
 
@@ -9074,7 +9074,7 @@ Abriu os olhos. O céu, por cima do telhado do vizinho, tinha uma manchinha cinz
 
 **Slayer:**
 
-— Porque eu vou lá falar com ela — disse o Slayer. Levantou-se. As pernas não estavam firmes. — E eu não quero ir sozinho.
+— Porque eu vou lá falar com ele — disse o Slayer. Levantou-se. As pernas não estavam firmes. — E eu não quero ir sozinho.
 
 <!-- fim do capítulo 106 -->
 
@@ -9084,9 +9084,9 @@ Abriu os olhos. O céu, por cima do telhado do vizinho, tinha uma manchinha cinz
 
 A sombra foi. Não sabia por que ia.
 
-A criança estava fazendo um buraco com uma colher. Ao lado havia três cenouras em fila, por tamanho.
+O menino estava fazendo um buraco com uma colher. Ao lado havia três cenouras em fila, por tamanho.
 
-**Criança:**
+**Menino:**
 
 — É pra Daisy — explicou, sem se voltar. — Se a gente plantar as cenouras, nasce mais. Mas ela quer comer *agora*. Ela não entende.
 
@@ -9100,13 +9100,13 @@ Tinha parado atrás dela. A mão se levantou, enorme, e ficou no ar por cima daq
 
 — Eu preciso te falar uma coisa — disse.
 
-**Criança:**
+**Menino:**
 
 — Tá.
 
 **Slayer:**
 
-— Eu esqueci o seu nome.
+— Eu esqueci o nosso nome.
 
 ### O que se esquece
 
@@ -9116,7 +9116,7 @@ O Slayer se ajoelhou na terra. Não foi uma decisão. Os joelhos é que quiseram
 
 **Slayer:**
 
-— Eu procurei — disse. — Eu procurei em tudo. Eu lembro do nome da coelha. Eu lembro do pão. Eu lembro da sua mão. Eu fiquei com tanta raiva, tanto tempo, que eu acho que eu gastei. Eu batia neles e falava o seu nome. No começo eu falava. E um dia eu fui falar, e não tinha. — Chorava sem mudar de cara. As lágrimas lhe pingavam do queixo na camisa. — Eu tenho agora umas pedras que sabem tudo. Eu perguntei pra todas. Nenhuma sabe. Eu contei sete bilhões de pessoas. Eu sei o nome do padeiro. E o *seu*... — A voz acabou.
+— Eu procurei — disse. — Eu procurei em tudo. Eu lembro do nome da coelha. Eu lembro do pão. Eu fiquei com tanta raiva, tanto tempo, que eu acho que eu gastei. Eu batia neles e falava o meu nome, pra eles saberem quem era. No começo eu falava. E um dia eu fui falar, e não tinha. — Chorava sem mudar de cara. As lágrimas lhe pingavam do queixo na camisa. — Eu tenho agora umas pedras que sabem tudo. Eu perguntei pra todas. Nenhuma sabe. Eu contei sete bilhões de pessoas. Eu sei o nome do padeiro. E o *meu*... — A voz acabou.
 
 *Não faça isso*, disse a sombra. Tinha recuado para perto da cerca. Parecia assustada. *Isso é o pior. Isso a gente não olha. Dá para mim. Eu guardo.*
 
@@ -9132,37 +9132,37 @@ Sabia o que vinha. Eram quatro minutos. Podia correr até o portão, como corria
 
 O Slayer se sentou.
 
-Sentou-se no chão, ao lado dela, com as pernas cruzadas. Pegou outra colher.
+Sentou-se no chão, ao lado dele, com as pernas cruzadas. Pegou outra colher.
 
 **Slayer:**
 
 — Onde vai essa? — perguntou.
 
-**Criança:**
+**Menino:**
 
-— Aqui — disse a criança. Mostrou.
+— Aqui — disse o menino. Mostrou.
 
-Ele plantou a cenoura. Tinha as mãos muito desajeitadas. Ela lhe corrigiu o ângulo, com dois dedos. Os dedos eram pequenos e estavam sujos, e o homem ficou olhando para eles como se nunca, em lugar nenhum, tivesse visto coisa igual.
+Ele plantou a cenoura. Tinha as mãos muito desajeitadas. O outro lhe corrigiu o ângulo, com dois dedos. Os dedos eram pequenos e estavam sujos, e o homem ficou olhando para eles como se nunca, em lugar nenhum, tivesse visto coisa igual.
 
-**Criança:**
+**Menino:**
 
-— Você tá triste porque esqueceu? — perguntou ela.
+— Você tá triste porque esqueceu? — perguntou o menino.
 
 **Slayer:**
 
 — Tô.
 
-**Criança:**
+**Menino:**
 
 — Mas você veio.
 
-A cinza caía. A luz tinha ficado cor de ferrugem. Ela se encostou nele, com naturalidade, com o peso todo, como se encosta numa parede da própria casa. Continuava de costas. Ele via só o alto da cabeça. Não pediu que se virasse. Passou o braço em volta dela, devagar, sem apertar, e segurou. Segurava noventa e nove em cem. Segurava como nunca segurou nada.
+A cinza caía. A luz tinha ficado cor de ferrugem. O menino se encostou nele, com naturalidade, com o peso todo, como se encosta numa parede da própria casa. Continuava de costas. Ele via só o alto da cabeça. Não pediu que se virasse. Passou o braço em volta dele, devagar, sem apertar, e segurou. Segurava noventa e nove em cem. Segurava como nunca segurou nada.
 
 **Slayer:**
 
-— Eu não sei como você chama — disse no cabelo dela. — Eu vou ficar aqui assim mesmo.
+— Eu não sei como a gente chama — disse no cabelo dele. — Eu vou ficar aqui assim mesmo.
 
-Ouviu-se o primeiro estrondo, no fim da rua. Ele não se virou. Tapou-lhe os ouvidos com as mãos, e cantou. Era uma cantiga sem letra, que nem sabia que sabia. A fumaça desceu, o quintal escureceu, os lençóis pegaram fogo, e o homem ficou sentado no meio, curvado em volta de uma criança, cantando.
+Ouviu-se o primeiro estrondo, no fim da rua. Ele não se virou. Tapou-lhe os ouvidos com as mãos, e cantou. Era uma cantiga sem letra, que nem sabia que sabia. A fumaça desceu, o quintal escureceu, os lençóis pegaram fogo, e o homem ficou sentado no meio, curvado em volta de um menino, cantando.
 
 Encostada na cerca, a sombra olhava.
 

@@ -6788,7 +6788,7 @@ Era o tipo de silêncio que só existe entre duas pessoas que estiveram no mesmo
 
 **Slayer:**
 
-— O meu gostava de coelho — disse o Slayer. — Tinha uma coelha, a Daisy. Eu tava trabalhando. Era longe. Quando eu cheguei... — As mãos dele estavam no colo, meio abertas. — Eu não segurei. Eu cheguei depois.
+— A minha chamava Daisy — disse o Slayer. — Era uma coelha. Era tudo o que eu tinha. Eu tava trabalhando. Era longe. Quando eu cheguei... — As mãos dele estavam no colo, meio abertas. — Eu não segurei. Eu cheguei depois.
 
 Miguel tinha virado a cabeça.
 

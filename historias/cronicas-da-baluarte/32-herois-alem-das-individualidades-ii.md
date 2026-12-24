@@ -12204,7 +12204,7 @@ Slayer juntou a perna no lugar. Segurou. Tinha que segurar trinta segundos, dizi
 
 **Slayer:**
 
-— Eu tive uma família antes da Annette — disse.
+— Eu tive uma casa antes da Annette — disse.
 
 All Might tirou a mão do rosto.
 
@@ -12212,7 +12212,7 @@ Na escola toda não havia ninguém que tivesse ouvido aquilo. O homem falava olh
 
 **Slayer:**
 
-— Não foi neste... foi num lugar longe. Uma mulher. Uma criança. Eu saí pra lutar. Era importante. Eu sabia que podia não voltar. Não falei pra elas. Falei que voltava pra janta. — Vinte segundos. — Eu voltei. *Elas* não tavam mais.
+— Não foi neste... foi num lugar longe. Tinha alguém que me esperava na porta. Eu saí pra lutar. Era importante. Eu sabia que podia não voltar. Não falei pra ela. Falei que voltava pra janta. — Vinte segundos. — Eu voltei. *Ela* não tava mais.
 
 O relógio da sala fazia tique-taque.
 
@@ -12288,11 +12288,11 @@ Slayer lavava a louça. Ela enxugava.
 
 **Annette:**
 
-— Da Daisy também?
+— Da Daisy?
 
 **Slayer:**
 
-— Só da janta. Não falei da coelha.
+— Da janta. Não falei que era coelha.
 
 Um prato passou de uma mão pra outra. No prédio em frente, no segundo andar, uma janela estava acesa. Atrás da cortina, uma sombra de cabelo espetado dava pulinhos no mesmo lugar, e outra sombra, mais redonda, batia no teto do vizinho de baixo com o cabo da vassoura e pedia desculpas aos gritos.
 

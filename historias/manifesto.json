@@ -6,9 +6,9 @@
       "titulo": "Crônicas da Baluarte: Onde os Deuses Sangram",
       "original": "originais/Crônicas de Baluarte_ Onde os Deuses Sangram.md.md",
       "pasta": "historias/cronicas-da-baluarte",
-      "bytes": 17477433,
-      "linhas": 393731,
-      "sha256": "add0fdaffe830cbd7210edd75c66e6031df334a4990aaddd78ee5ca3b2de4ddb",
+      "bytes": 18793360,
+      "linhas": 430073,
+      "sha256": "535ad62c38c53cc9c160a1f972733390c506160950d958a612b3e2812a487c25",
       "partes": [
         {
           "ordem": 0,
@@ -127,8 +127,8 @@
           "tipo": "texto",
           "linha_inicial": 15955,
           "linhas": 1672,
-          "bytes": 152196,
-          "sha256": "edc30758102517e6fc94fb3a10c23d49f22e2720bc2438887c2b993b8299e526"
+          "bytes": 152215,
+          "sha256": "378e96936182e90d46f3bb59094b93c7446c973f228caed5d1592a79d7cd06fa"
         },
         {
           "ordem": 12,
@@ -328,7 +328,7 @@
           "linha_inicial": 300355,
           "linhas": 15586,
           "bytes": 518462,
-          "sha256": "82471fa60b39ca06e58c167fd33659c4f8e2032757b1cd25d3d35f1d12df2d56"
+          "sha256": "742e6eefd7c113e5e5fb6a46b2252d06e1b2dc9599a578786e3869b30294a271"
         },
         {
           "ordem": 32,
@@ -337,8 +337,8 @@
           "tipo": "texto",
           "linha_inicial": 315941,
           "linhas": 12303,
-          "bytes": 407921,
-          "sha256": "a12ccda7650ba0fd52d79e3f9fbfecbdf8d27795c19ba3239271fe37763ef1a0"
+          "bytes": 407961,
+          "sha256": "08192900bd2c2f431484862f1abdec557319f6c618842992f448b96a5566f6a8"
         },
         {
           "ordem": 33,
@@ -347,8 +347,8 @@
           "tipo": "texto",
           "linha_inicial": 328244,
           "linhas": 10595,
-          "bytes": 348232,
-          "sha256": "f0bde8a906d7deccff4c579a4f756f5c612addf85af01560ece9146494f81db0"
+          "bytes": 348269,
+          "sha256": "59a1caaff88b2a931b02fb5a0913e1f8ad26cdec0ecb956a487cdcdf1c98b4ed"
         },
         {
           "ordem": 34,
@@ -357,8 +357,8 @@
           "tipo": "texto",
           "linha_inicial": 338839,
           "linhas": 7221,
-          "bytes": 239324,
-          "sha256": "ee9d68b514c438566895d2b080404061e86024f3c42c9a82d0498eddf373ac2f"
+          "bytes": 239336,
+          "sha256": "78c229dabc44d03e693850edae29e4b02d116696fb8e7ed2cb0d7ff4695579db"
         },
         {
           "ordem": 35,
@@ -376,29 +376,49 @@
           "titulo": "Guerra Civil",
           "tipo": "texto",
           "linha_inicial": 359077,
-          "linhas": 8285,
-          "bytes": 305941,
-          "sha256": "bc36ec5d148371f9efb42790d0b6c624a0ad6add5444441655d06ae9c83cbc23"
+          "linhas": 8567,
+          "bytes": 320569,
+          "sha256": "53e1750afbf10ff516ba1c0dc0dfba169cb7b036c866be90607fee9389af9ff1"
         },
         {
           "ordem": 37,
           "arquivo": "38-guerra-infinita.md",
           "titulo": "Guerra Infinita",
           "tipo": "texto",
-          "linha_inicial": 367362,
-          "linhas": 14431,
-          "bytes": 504985,
-          "sha256": "5071a0fb0b82085a76c7715af882aecb55e7c8ecce7a326bdaadd1c4328135db"
+          "linha_inicial": 367644,
+          "linhas": 14433,
+          "bytes": 505074,
+          "sha256": "25090f60de8bdeb3d3a1c791f104cfba508978403e9271d55ff663cca6f76f77"
         },
         {
           "ordem": 38,
           "arquivo": "39-thunderbolts-o-sentinela.md",
           "titulo": "Thunderbolts: O Sentinela",
           "tipo": "texto",
-          "linha_inicial": 381793,
+          "linha_inicial": 382077,
           "linhas": 11939,
-          "bytes": 452629,
-          "sha256": "da4b9a02e854021abc03c99ff960a52a210497fbaeb67642f92c2330ff4ae82b"
+          "bytes": 452642,
+          "sha256": "6e81c70258fb1762ad810c319c79c60e6664fcd30f3c06f18589cfb9674ec0ae"
+        },
+        {
+          "ordem": 39,
+          "arquivo": "40-doomsday-a-guerra-dos-criadores.md",
+          "titulo": "Doomsday: A Guerra dos Criadores",
+          "tipo": "texto",
+          "linha_inicial": 394016,
+          "linhas": 15949,
+          "bytes": 587693,
+          "sha256": "6a1a43c56266303b092dbf191e48a40be8d604afa17932f4c589881ada29a24d"
+        },
+        {
+          "ordem": 40,
+          "arquivo": "41-doom-a-ascensao-do-deus-imperador.md",
+          "titulo": "Doom: A Ascensão do Deus Imperador",
+          "tipo": "texto",
+          "linha_inicial": 409965,
+          "linhas": 20109,
+          "bytes": 713396,
+          "sha256": "ebc3e534173df3be0e58269271a74b010ab8ec242180f888844e526729d96a80"
         }
       ]
     },

@@ -3498,7 +3498,9 @@ O Rhodes estava sozinho diante dele. Tinha uma mão atrás das costas, e nela um
 
 **Rhodes:**
 
-— Existe — concordou o Rhodes. — Foi arquivada em *cadeiras*. O senhor assinou o protocolo. Está entre uma poltrona e um banquinho de cozinha.
+— Existe — concordou o Rhodes. — Foi arquivada em *cadeiras*. O senhor assinou o protocolo. Está entre uma poltrona e um banquinho de cozinha. — Tomou um gole. — O senhor quer que eu desarquive? Eu teria que avisar o Slayer.
+
+O secretário olhou por cima do ombro dele, para a porta.
 
 ### A porta
 
@@ -9854,7 +9856,7 @@ Desistiu.
 
 O Slayer levantou os olhos.
 
-Fazia muito tempo, num lugar com sol, uma menina tinha tido um. Era pequeno, tinha uma orelha mais caída. Ele não se lembrava do rosto dela. Do coelho se lembrava. Levou dois dedos a um ponto, por baixo do coração, onde a armadura fazia desde sempre uma pequena elevação que nenhum engenheiro soubera explicar.
+Fazia muito tempo, num lugar com sol, ele tinha tido um. Era pequeno, tinha uma orelha mais caída. Do próprio nome não se lembrava. Do coelho se lembrava. Levou dois dedos a um ponto, por baixo do coração, onde a armadura fazia desde sempre uma pequena elevação que nenhum engenheiro soubera explicar.
 
 **Slayer:**
 
@@ -13046,11 +13048,11 @@ O Thor ergueu a cabeça.
 
 **Slayer:**
 
-— Daisy. Do nome dela eu lembro. — Esfregava o prato com o polegar. — Tinha uma criança também. O nome da criança eu perdi. Eu lembro da mão dela segurando a cenoura. — O prato já estava limpo havia muito tempo. — Eu achei que, se eu acabasse com todo mundo que tinha culpa, eles iam sair de trás da árvore. Demorou bastante, porque tinha bastante gente.
+— Daisy. Do nome dela eu lembro. — Esfregava o prato com o polegar. — Do meu não. Eu lembro da minha mão segurando a cenoura. — O prato já estava limpo havia muito tempo. — Eu achei que, se eu acabasse com todo mundo que tinha culpa, ela ia sair de trás da árvore. Demorou bastante, porque tinha bastante gente.
 
 **Thor (Vingadores):**
 
-— E saíram?
+— E saiu?
 
 **Slayer:**
 

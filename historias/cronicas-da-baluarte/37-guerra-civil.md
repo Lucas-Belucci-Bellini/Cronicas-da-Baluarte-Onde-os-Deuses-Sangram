@@ -770,7 +770,7 @@ Falou aquilo com educação. Passou pela fileira da parede em direção à saíd
 
 **Secretário Ross:**
 
-— Tem uma cópia para vocês também — disse. — Eu li o que há sobre o senhor. São duas linhas. Uma delas é um ponto de interrogação.
+— Tem uma cópia para vocês também — disse. — Não fui eu que escrevi. Eu só entrego. — Mediu-o de alto a baixo. — Eu li o que há sobre o senhor. São duas linhas. Uma delas é um ponto de interrogação.
 
 Estendeu-lhe um segundo tijolo cinzento.
 
@@ -860,13 +860,19 @@ O Slayer olhava o livro. Tinha chegado à página dezenove. Havia um dedo de ter
 
 **Slayer:**
 
-— A mulher tem razão — disse. — A da loja. O rei também.
+— A mulher tem razão — disse. — A da loja. O rei também. Isso é com eles. Eles perguntam, e eu respondo.
 
 **Price:**
 
-— Então você assina?
+— E isto aqui? — O Price apontou o tijolo. — A gente assina?
 
-Demorou tanto que o Gaz chegou a pensar que ele não tinha escutado.
+O Slayer levantou a cabeça. O Gaz contaria depois que a lâmpada pareceu ficar mais fraca.
+
+**Slayer:**
+
+— Não — disse. — Ninguém manda na Baluarte. Ninguém manda em equipe nenhuma que esteja comigo. Nem um país. Nem cento e dezessete.
+
+Não tinha levantado a voz. Do lado de fora, o Optimus endireitou o corpo.
 
 **Slayer:**
 
@@ -876,7 +882,15 @@ Ninguém se mexia. A lâmpada balançava um pouco.
 
 **Slayer:**
 
-— Nunca mais espero — disse. — Mas eu quero ler até o fim.
+— Nunca mais espero — disse. — Nunca mais tem dono.
+
+**Arthur:**
+
+— Então por que o senhor continua lendo? — perguntou o Arthur.
+
+**Slayer:**
+
+— Isso aqui não nasceu sozinho — disse o Slayer. — Alguém teve a ideia. Eu quero saber quem.
 
 Levantou-se com o tijolo debaixo do braço. Foi sentar-se à luz da cozinha, com o dedo embaixo das palavras.
 
@@ -1014,7 +1028,7 @@ O Rhodes tinha descido de camiseta. Escutava, de braços cruzados, com o própri
 
 **Rhodes:**
 
-— Isso é a primeira versão — disse. — Lei se emenda. Mas só emenda quem está na sala.
+— Eu vim com a caneta no bolso — disse. — Eu ia assinar isso. — Bateu com o lápis na linha. — Lei se emenda. Era nisso que eu estava pensando.
 
 **Iida:**
 
@@ -1124,7 +1138,7 @@ O Tony da Baluarte pensou se aquilo se podia contar. Achou que sim. Achou que de
 
 **Tony Stark (Baluarte):**
 
-— Assinei — disse. — Eu tava certo em metade. — Ofereceu-lhe a lata. — Eu passei tanto tempo defendendo a metade certa que não olhei a outra. É só isso. Pega um biscoito.
+— Assinei — disse. — Foi antes da Baluarte. Hoje eu não assinava nem recibo. — Coçou a barba. — Eu tava certo em metade. — Ofereceu-lhe a lata. — Eu passei tanto tempo defendendo a metade certa que não olhei a outra. É só isso. Pega um biscoito.
 
 O Tony dos Vingadores pegou. Olhou para o Capitão, que estava do outro lado da mesa com a cabeça baixa.
 
@@ -1244,11 +1258,11 @@ A Natasha não tinha dito de que lado estava. Perguntaram-lhe três vezes, e das
 
 **Sam Wilson:**
 
-— Você vai assinar — disse o Sam. Tinha estudado gente por ofício. — Você já decidiu.
+— Você vai a Viena — disse o Sam. Tinha estudado gente por ofício. — Você vai assinar?
 
 **Natasha:**
 
-— Eu decidi que quero estar na sala — respondeu ela. — Nem que seja servindo o café.
+— Eu vou estar na sala — respondeu ela. — Nem que seja servindo o café. Assinar é outra coisa.
 
 **Sam Wilson:**
 
@@ -1262,7 +1276,7 @@ O Bolinho, debaixo da mesa, deitou a cabeça no pé dela.
 
 **Natasha:**
 
-— Se a gente ficar junto, dá pra consertar o livro por dentro — disse. — Se a gente se separar, não importa quem tem razão. É só isso. Eu não ligo pra quem tem razão. Eu ligo pra quantos pratos eu ponho na mesa.
+— Se a gente ficar junto, ninguém empurra esse livro pra cima da gente — disse. — Se a gente se separar, não importa quem tem razão. É só isso. Eu não ligo pra quem tem razão. Eu ligo pra quantos pratos eu ponho na mesa.
 
 ### Uma mensagem
 
@@ -1348,19 +1362,21 @@ O Tony se jogou na cama feita. Desarrumou-a.
 
 **Tony Stark (Vingadores):**
 
-— Você assina — disse, olhando o teto.
+— Você vai assinar — disse, olhando o teto.
 
 **Rhodes:**
 
-— Assino.
+— Eu ia.
+
+O Tony virou a cabeça no travesseiro.
 
 **Tony Stark (Vingadores):**
 
-— Por minha causa?
+— *Ia?*
 
 **Rhodes:**
 
-— Você tem uma ideia muito alta de você mesmo — disse o Rhodes, e virou a manga.
+— Sai de cima da calça — disse o Rhodes, e virou a manga.
 
 ### De pé
 
@@ -1372,25 +1388,33 @@ Encostou o ferro.
 
 **Rhodes:**
 
-— É isso que essa turma não entende, Tony. O Steve fala de ordem como se fosse uma coleira. Pra mim é uma *mesa*. Você entra na sala, você bate continência, e diz na cara deles que estão errados. Mas a sala tem que existir.
+— O Steve fala de ordem como se fosse uma coleira. Pra mim é uma *mesa*. Você entra na sala, você bate continência, e diz na cara deles que estão errados. Eu passei a noite procurando a mesa naquele livro. Seiscentas páginas. Não tem mesa. Tem um porão.
 
 **Tony Stark (Vingadores):**
 
-— E se a sala for o Ross?
+— A cento e oitenta e três.
 
 **Rhodes:**
 
-— Aí eu vou estar nela — disse o Rhodes. — Alguém que gosta de vocês tem que estar.
+— Um garoto de dezesseis anos me perguntou onde se conserta — disse o Rhodes. — Eu sou coronel, e não soube responder. Então eu vou a Viena, de farda. Eu vou dizer não na cara deles, de pé. Alguém que respeita aquela sala tem que dizer.
 
 O Tony se apoiou no cotovelo. Já não brincava.
 
 **Tony Stark (Vingadores):**
 
-— Vão te chamar de vendido. O Sam já chamou.
+— Vão te chamar de traidor.
 
 **Rhodes:**
 
-— O Sam é meu amigo e tem a boca grande. — Vestiu a camisa ainda quente. Abotoou-a até em cima. — Já me chamaram de tanta coisa nesse uniforme. Quando eu entro num lugar, eu sou o único com esta cara em metade das vezes. Você acha que eu nunca pensei em ir embora? Eu fico *porque* querem que eu vá.
+— Já me chamaram de tanta coisa nesse uniforme. — Vestiu a camisa ainda quente. Abotoou-a até em cima. — Quando eu entro num lugar, eu sou o único com esta cara em metade das vezes. Você acha que eu nunca pensei em ir embora? Eu fico *porque* querem que eu vá. — Olhou-o. — E você?
+
+**Tony Stark (Vingadores):**
+
+— Eu preciso de um freio, Rhodey.
+
+**Rhodes:**
+
+— Eu sei que precisa — disse o Rhodes. — Isso não é um freio.
 
 ### Cadeado
 
@@ -1398,7 +1422,7 @@ Na porta bateram duas vezes. Era o Kirishima, com uma dúvida. Tinha dúvidas em
 
 **Kirishima:**
 
-— Coronel, desculpa. É que o Bakugo disse que quem assina é covarde. Eu acho que não é. Só que eu não soube explicar. Eu queria saber explicar.
+— Coronel, desculpa. É que o Bakugo disse que quem pensou em assinar é covarde. Eu acho que não é. Só que eu não soube explicar. Eu queria saber explicar.
 
 O Rhodes fez sinal para que entrasse. Pensou um pouco. Depois tirou da gaveta um cadeado velho, de latão.
 
@@ -1410,7 +1434,11 @@ O Kirishima repetiu a frase sem voz, mexendo os lábios.
 
 **Kirishima:**
 
-— Isso é muito másculo — disse, comovido.
+— Isso é muito másculo — disse, comovido. — E por que o senhor não vai assinar?
+
+**Rhodes:**
+
+— Porque o caderno pedia a chave — disse o Rhodes. — Esse livro pede o meu pai.
 
 **Tony Stark (Vingadores):**
 
@@ -1422,7 +1450,7 @@ Quando o garoto saiu, o Rhodes ajeitou o quepe diante do espelho.
 
 **Rhodes:**
 
-— Me promete uma coisa — disse. — Se eu estiver naquela sala e me mandarem fazer uma coisa contra eles. Contra o Sam. Contra a menina.
+— Me promete uma coisa — disse. — Eu continuo de farda. Se um dia me mandarem fazer uma coisa contra eles. Contra o Sam. Contra a menina.
 
 **Tony Stark (Vingadores):**
 
@@ -1534,7 +1562,7 @@ A Wanda riu pelo nariz. Foi a primeira vez em nove dias.
 
 **Tony Stark (Vingadores):**
 
-— Visão, me faz um favor. A coisa tá feia lá fora. Tem gente com cartaz no portão. Tem um senador falando em *arma sem visto*. — Ouvia-se a chuva. — Fica com a Wanda. Não deixa ela sair da base, tá? Uns dias. Só até assinar. É pra proteger.
+— Visão, me faz um favor. A coisa tá feia lá fora. Tem gente com cartaz no portão. Tem um senador falando em *arma sem visto*. — Ouvia-se a chuva. — Fica com a Wanda. Não deixa ela sair da base, tá? Uns dias. Só até passar Viena. É pra proteger.
 
 **Visão (Vingadores):**
 
@@ -1600,7 +1628,7 @@ Ela chegou à porta. O Visão estava na frente. Não tinha andado. Tinha simples
 
 **Visão (Vingadores):**
 
-— Seria melhor esperar — disse. Segurava ainda a colher. — O senhor Stark entende que, até que haja um acordo... as pessoas estão com medo, Wanda. Ele quer evitar um novo incidente.
+— Seria melhor esperar — disse. Segurava ainda a colher. — O senhor Stark entende que, até passar a cerimônia... as pessoas estão com medo, Wanda. Ele quer evitar um novo incidente.
 
 Ela não disse nada, por um momento longo.
 
@@ -1672,7 +1700,17 @@ A letra da linha três era a dele. Lembrava-se do dia. Tinha achado aquela tão 
 
 — Era pra proteger — disse, para o quarto vazio.
 
-Ouviu a frase. Ouviu com que voz a tinha dito. Eram três da manhã.
+Ouviu a frase. Ouviu com que voz a tinha dito.
+
+Na mesinha estava o livro cinzento, aberto na última página. Havia uma linha em branco com o nome dele embaixo. Ao lado, num estojo, estavam duas canetas velhas que tinham sido do pai. Ele as trouxera para aquilo.
+
+Folheou para trás. Cento e oitenta e três. *Recolhido, para avaliação.* Alguém tinha escrito aquela linha às três da manhã, em algum lugar, muito seguro de si. Ele conhecia o tipo. Tinha acabado de trancar uma moça em casa por telefone.
+
+**Tony Stark (Vingadores):**
+
+— Não é um freio — disse. — É só mais um de mim, com chave.
+
+Fechou o livro. Fechou o estojo. Eram três da manhã.
 
 Ligou para a Pepper.
 
@@ -1682,9 +1720,9 @@ Ligou para a Pepper.
 
 ### Última página
 
-O Slayer acabou de ler o livro numa quarta-feira, às onze e quarenta da noite.
+O Slayer acabou de ler o livro numa terça-feira, às onze e quarenta da noite.
 
-Tinha seiscentas e quatro páginas. Levara três dias. Não pulara os anexos. Sentou-se um tempo com a capa fechada debaixo da mão.
+Tinha seiscentas e quatro páginas. Levara dois dias. Não pulara os anexos. Sentou-se um tempo com a capa fechada debaixo da mão.
 
 Depois foi acordar o Price.
 
@@ -1700,95 +1738,131 @@ Depois foi acordar o Price.
 
 — Chama o homem.
 
-### O homem de broche
+### No gramado
 
-Não veio o Ross. Tinha embarcado para Viena. Veio outro, às oito da manhã, num carro só, com uma pasta gasta.
+O Ross veio às oito da manhã. Tinha um avião para Viena ao meio-dia e um cronômetro no lugar do rosto.
 
-Era de estatura mediana, de cabelos claros, e falava baixo. Tinha um broche na lapela. Limpou os pés no capacho e, ao ler o que estava escrito, procurou o cachorro.
+Trazia atrás de si um funcionário, de estatura mediana, de cabelos claros, com uma pasta gasta e um broche na lapela. O funcionário limpou os pés no capacho e, ao ler o que estava escrito, procurou o cachorro. O secretário passou por cima.
 
-**Homem do broche:**
+Ficaram no gramado, porque o Slayer não os convidou a entrar. Estavam todos: o Kratos, o Arthur e a Tessia, o Dante com o irmão, o Kaneki, o Leon, os homens do Price. Atrás vinham as máquinas grandes. Mais atrás, vinte adolescentes que fingiam regar a horta.
 
-— O secretário manda lembranças — disse. — Quer dizer, não manda. Mas eu acho feio chegar sem dizer nada.
-
-Reuniram-se no gramado, porque fazia sol. Estavam todos: o Kratos, o Arthur e a Tessia, o Dante com o irmão, o Kaneki, o Leon, os homens do Price. Atrás vinham as máquinas grandes. Mais atrás, vinte adolescentes que fingiam regar a horta.
-
-O Slayer lhe entregou o livro. Dele saíam dois marcadores. Havia um clipe verde. Havia uma página dobrada, com um risco que atravessava o papel.
+O Slayer estendeu o livro. Havia nele uma página dobrada, com um risco que atravessava o papel.
 
 **Slayer:**
 
 — Li tudo — disse.
 
+**Secretário Ross:**
+
+— Então sabe onde se assina.
+
+**Slayer:**
+
+— Quem teve a ideia?
+
+O Ross franziu a testa. Não era a pergunta que esperava.
+
+**Secretário Ross:**
+
+— Cento e dezessete países.
+
+**Slayer:**
+
+— País não tem ideia — disse o Slayer. — Gente tem.
+
+O secretário não respondeu. O funcionário do broche, atrás dele, olhou para os próprios sapatos.
+
+### Com licença
+
+O Ross preferiu apontar a horta.
+
+**Secretário Ross:**
+
+— Há menores aqui — disse. — Em ação, em dois continentes. O anexo C trata deles. Passam à guarda da comissão até completarem a idade. Eles têm ao menos uma licença?
+
+Um saco amarelo se levantou de trás das couves. O Aizawa tinha a barba por fazer e os olhos vermelhos. Andou até ficar na frente da turma.
+
+**Aizawa:**
+
+— Têm — disse. — Eu mesmo cobrei cada uma. Mas uma coisa é você ter licença. Esses garotos salvaram muita gente sem ela. — Não tinha pressa. — Outra coisa é eles só poderem salvar alguém se o governo quiser que essa pessoa seja salva.
+
+O regador do Midoriya pingava. O Iida tinha tirado os óculos.
+
+**Aizawa:**
+
+— A licença diz que eles sabem o que estão fazendo — continuou o Aizawa. — Não diz *quem merece*. O senhor trouxe um papel que diz. Leve-o de volta.
+
+**Bakugo:**
+
+— É isso aí — disse o Bakugo, para o chão.
+
+### Estamos entendidos
+
+**Secretário Ross:**
+
+— O senhor não compreendeu a sua situação — disse o Ross, e se voltou para o Slayer. — Isto não é um convite. Vai existir uma comissão. Vai haver fiscalização. Sobre o senhor, sobre as suas máquinas e sobre cada um desses...
+
+O Slayer deu um passo.
+
+Foi um só. O secretário tinha comandado homens a vida inteira e nunca recuara diante de nenhum. Descobriu que tinha recuado quando sentiu a cerca nas costas.
+
+**Slayer:**
+
+— Se alguém vier com esse papo de tratado, sobre controle ou fiscalização de quem está sob o meu comando — disse o Slayer —, pode começar a cavar as covas no cemitério, porque vai voltar só o cadáver. — Falava baixo. — Estamos entendidos, general Ross?
+
+Não se ouvia um pássaro.
+
+**Slayer:**
+
+— E isso vale pra eles também. — Apontou a casa, com o quadro torto na parede. — Se alguém tentar assinar isso, ou botar um deles pra assinar, vai ter que me enfrentar. Eu e a Baluarte.
+
+Atrás dele ninguém tinha dado ordem nenhuma. Mas o Kratos já estava de pé, e o Vergil tinha o polegar na guarda da espada. O chão tremeu um pouco. Eram os Autobots, que se levantavam.
+
+**Secretário Ross:**
+
+— Isto é uma ameaça a um membro do gabinete — disse o Ross. A voz lhe saiu quase firme.
+
+**Slayer:**
+
+— É um aviso — disse o Slayer. — Se vier com isso de novo, eu vou até chegar no cara que teve a ideia.
+
+O secretário ajeitou o paletó. Foi até o carro sem correr. Via-se que pensava em não correr.
+
+### O preço
+
+O homem do broche ficou para trás. Tinha deixado cair a pasta e juntava os papéis, um por um, muito devagar.
+
 **Homem do broche:**
 
-— Acredito que o senhor seja o primeiro — disse o homem. — Eu mesmo pulei o anexo C.
+— O senhor é o primeiro que lê até o fim — disse. — Eu mesmo pulei o anexo C.
 
 **Slayer:**
 
 — É o pior.
 
-### Não
+**Homem do broche:**
 
-O homem esperava, com a caneta na mão. Não a oferecia. Tinha só esquecido de guardá-la.
+— O senhor entende o que acontece agora? — Tirou os óculos para limpá-los. — Eu não estou ameaçando. Nem saberia. Sem assinatura, os senhores não existem. Não entram num hospital. Se amanhã cair um prédio do outro lado da rua, vai haver uma linha no chão. Eu acho que o senhor devia saber o preço, antes de comprar.
 
-**Slayer:**
-
-— Não — disse o Slayer.
-
-Falou baixo. O Dante contaria depois que tinha ouvido aquela palavra muitas vezes na vida, dita aos gritos, e que nunca soara tão grande.
+O Slayer olhou para trás. Viu a turma, que já nem fingia.
 
 **Slayer:**
 
-— A quarenta é boa. A gente paga o que quebrar. A gente atende o telefone. Quem quiser gritar com a gente, pode vir. — Respirou. Para ele, aquilo já era um discurso. — A cento e oitenta e três não. Ninguém guarda ninguém. Nem me manda buscar.
+— Linha no chão eu piso — disse. — Mas, se eu assino, um dia me mandam ficar parado. E morre gente. — Quando se virou de novo, tinha a cara de quem fez uma soma. — O preço eu pago. E eu vou saber o nome de cada um.
+
+O homem o examinou por um momento. O Price notou que ele não tinha recuado, em nenhuma hora, e gostou dele.
 
 **Homem do broche:**
 
-— E se for uma pessoa perigosa?
+— O senhor perguntou quem teve a ideia — disse, quase sem mexer a boca. — Eu também já perguntei. O secretário desce a um porão, às quintas. Quando sobe, traz páginas novas. Eu só carrego a pasta.
 
-**Slayer:**
-
-— Eu sou uma pessoa perigosa.
-
-O homem não recuou. O Price notou isso e gostou dele.
+Fechou-a. Na hora de ir, hesitou, com a mão na porta do outro carro.
 
 **Homem do broche:**
 
-— O senhor entende o que acontece agora? — perguntou. — Sem assinatura, os senhores não existem. Não entram em Viena. Não entram num hospital. Se amanhã cair um prédio do outro lado da rua, existe uma linha no chão, e eu vou ter que lhe pedir que fique atrás dela. — Tirou os óculos para limpá-los. — Eu não estou ameaçando. Eu acho que o senhor devia saber o preço, antes de comprar.
+— Se eu descobrir mais alguma coisa — disse —, a quem se telefona?
 
-### O preço
-
-O Slayer olhou para trás. Viu a turma, que já nem fingia. O Midoriya segurava um regador vazio.
-
-Quando se virou, tinha a cara de quem fez uma soma.
-
-**Slayer:**
-
-— Alguém vai morrer por causa disso — disse. — Porque eu não vou estar lá.
-
-**Homem do broche:**
-
-— Pode ser.
-
-**Slayer:**
-
-— E, se eu assino, um dia me mandam ficar parado. E morre mais.
-
-**Homem do broche:**
-
-— Também pode ser — disse o homem. Dobrou os óculos. — Eu queria ter uma resposta melhor. Não durmo desde Sokovia.
-
-Ficaram os dois calados, diante da horta. Pareciam dois homens a olhar um rio que não sabiam onde atravessar.
-
-**Slayer:**
-
-— Então eu pago — disse o Slayer. — Mas eu vou saber o nome.
-
-O homem de broche guardou enfim a caneta. Na hora de ir, hesitou, com a porta do carro aberta.
-
-**Homem do broche:**
-
-— O senhor falou que atende o telefone — disse. — Que telefone?
-
-Ninguém soube responder. Não havia nenhum.
+Ninguém soube responder. Não havia nenhum telefone.
 
 <!-- fim do capítulo 18 -->
 
@@ -1798,9 +1872,9 @@ Ninguém soube responder. Não havia nenhum.
 
 **Arthur:**
 
-— Ele tem razão — disse o Arthur, quando o carro sumiu na estrada. — Dizer não é fácil. Dizer *o que então* dá trabalho.
+— O do broche tem razão numa coisa — disse o Arthur, quando os carros sumiram na estrada. — Dizer não é fácil. Mas, se alguém daqui precisar da gente, a quem telefona?
 
-Sentaram-se à mesa comprida, a de fora. O Arthur tinha sido rei uma vez e ainda sabia começar uma lei. Pegou uma folha. Escreveu no alto, com letra bonita: *DO QUE SE FAZ*.
+Sentaram-se à mesa comprida, a de fora. Lei para a Baluarte ninguém ia fazer, e isso já estava dito. Era só uma combinação entre vizinhos. O Arthur tinha sido rei uma vez e ainda sabia começar uma folha. Pegou uma folha. Escreveu no alto, com letra bonita: *DO QUE SE FAZ*.
 
 O Dante quis saber se podia ser *DO QUE SE FAZ, E DA PIZZA*. Foi vencido por nove votos a quatro.
 
@@ -1822,7 +1896,7 @@ De um lado escreveu *PARA*. Do outro escreveu *VAI*.
 
 **Price:**
 
-— E o *para*? — perguntou o Price. — Quem segura a corda?
+— E o *para*? — perguntou o Price. — Quem grita, se a gente estiver errado?
 
 Discutiram o resto da manhã. O Kratos queria anciãos. O Shockwave propôs um cálculo. O Leon, que tinha trabalhado para governos e carregava as marcas, queria qualquer coisa que coubesse num bolso.
 
@@ -1840,7 +1914,7 @@ O Arthur parou de escrever. O Kratos olhou aquela menina com um respeito novo.
 
 ### Uma linha
 
-Às três da tarde havia onze folhas amassadas e nenhuma lei.
+Às três da tarde havia onze folhas amassadas e nenhuma que prestasse.
 
 O Slayer não tinha participado. Estava embaixo da amoreira, mexendo numa caixa. Quando se levantou, trazia um aparelho preto, antigo, de disco. O Gaz o reconheceu. Tinha vindo da casa da fazenda, dentro de um caixote, com as panelas.
 
@@ -1860,7 +1934,7 @@ Tirou a caneta da mão do Arthur. Escreveu na folha uma linha só, muito torta, 
 
 **Slayer:**
 
-— É a primeira coisa. Alguém liga. Toca. — Bateu no aparelho com o dedo. — Alguém atende. Uma pessoa. Toda vez. De noite também. Se a gente vai pra rua dela, liga antes. Se quebrar, ela liga depois. Se ela disser *para*, a gente para. E conversa.
+— É a primeira coisa. Alguém liga. Toca. — Bateu no aparelho com o dedo. — Alguém atende. Uma pessoa. Toda vez. De noite também. Se a gente vai pra rua dela, liga antes. Se quebrar, ela liga depois. Se ela disser *para*, eu escuto. Ela mora lá. Não é ordem. É vizinha.
 
 **Shockwave:**
 
@@ -1930,21 +2004,29 @@ Ouviu saltos na pedra. Reconheceu-os. Só uma pessoa no mundo fazia barulho de p
 
 **Natasha:**
 
-— Meu avião sai às seis. — Ela parou ao lado dele. — O Tony assina. O Rhodes. O Visão. Eu assino. O Clint falou que está aposentado e desligou na minha cara. A Wanda não sabe. — Deixou passar um tempo. — Os vizinhos disseram não. O grandão leu tudo primeiro. Seiscentas páginas.
+— Meu avião sai às seis. — Ela parou ao lado dele. — Ninguém vai assinar, Steve. O Rhodes vai de farda, pra dizer não de pé. O Visão refez a conta e falou que falta uma linha. O Clint disse que está aposentado e desligou na minha cara. Eu não assino. O Tony levou as canetas do pai. — Deixou passar um tempo. — Mas eu acho que ele também não.
+
+**Capitão América (Vingadores):**
+
+— E os vizinhos?
+
+**Natasha:**
+
+— O grandão leu tudo primeiro. Seiscentas páginas. Depois mandou o Ross ir cavando — disse ela. — Eu te conto fora da igreja.
 
 O Capitão sorriu um pouco.
 
 **Capitão América (Vingadores):**
 
-— E eu?
+— Então por que você vai?
 
 **Natasha:**
 
-— Tem um lugar no avião.
+— Porque uma sala vazia assina por qualquer um. Eu quero que olhem pra minha cara. — Mexeu numa flor. — Tem um lugar no avião.
 
 **Capitão América (Vingadores):**
 
-— Eu não posso, Nat.
+— Hoje eu não posso, Nat.
 
 **Natasha:**
 
@@ -2014,13 +2096,15 @@ O policial a virou dos dois lados. Tinha um rato na foto.
 
 — Eu sei. Por isso a gente está aqui, e não ali.
 
-O Slayer estava em pé, ao lado do poste, com a ponta da bota a um dedo da fita. Não a tocava. De vez em quando olhava o prédio. Era alto, todo de vidro.
+O Slayer estava em pé, ao lado do poste, com a ponta da bota a um dedo da fita. Não era a fita que o segurava. Era uma carta, dobrada na palma da luva, com letra de rei. *Peço-lhe um favor de velho*, dizia. *Deixe-me falar hoje sem gigantes na janela. Depois venha jantar.* Era a única pessoa daquele prédio que lhe tinha pedido alguma coisa por favor. De vez em quando ele olhava o prédio. Era alto, todo de vidro.
 
 ### Do outro lado
 
 Lá dentro as pessoas falavam baixo e se cumprimentavam com a cabeça.
 
-A Natasha estava de preto. Tinha assinado três papéis e sorrido para quatro ministros. Um rapaz de terno a observava, junto de uma coluna. Não disfarçava.
+No centro, numa mesa comprida, estava o livro, aberto na última página. Havia uma fila de linhas com os nomes impressos embaixo. *Stark. Rhodes. Romanoff. Rogers.* Todas estavam em branco. O Rhodes, de farda de gala, já tinha dito não duas vezes, de pé. O Tony explicava a um ministro que tinha esquecido a caneta. Tinha duas no bolso.
+
+A Natasha estava de preto. Tinha recusado três canetas e sorrido para quatro ministros. Um rapaz de terno a observava, junto de uma coluna. Não disfarçava.
 
 **Natasha:**
 
@@ -2064,11 +2148,11 @@ Tinha no dedo um anel de prata, com uma cabeça de pantera. Rodou-o. Estava larg
 
 **T'Challa:**
 
-— Estão atrás de uma fita, a três quarteirões. Não quiseram assinar.
+— Estão atrás de uma fita, a três quarteirões. Não quiseram assinar. Ninguém quis.
 
 **T'Chaka:**
 
-— Eu soube. Mandei uma carta ao grandão. — O velho sorriu. — Pedi que viesse jantar. Eu quero discutir com um homem que lê o anexo C.
+— Eu também não assinei — disse o velho, e gostou da cara que o filho fez. — Vim pedir uma cerca. Ontem li o livro outra vez, e a cerca tem teto. Vou dizer isso a eles. — Sorriu. — Mandei uma carta ao grandão. Pedi que me deixasse falar sozinho e que depois viesse jantar. Eu quero discutir com um homem que lê o anexo C.
 
 Chamaram-no. Era a vez dele. O T'Challa lhe beijou a mão.
 
@@ -2166,7 +2250,7 @@ Passou muito tempo.
 
 — Ele queria discutir com o senhor. Ele estava contente. Ele tinha separado argumentos.
 
-O homem baixou a cabeça. Olhou o velho. Tinha estado três quarteirões longe, por causa de uma palavra dita num gramado. Dissera que pagaria. Não sabia então quanto era.
+O homem baixou a cabeça. Olhou o velho. Tinha estado três quarteirões longe, porque um rei lhe pedira por favor. Num gramado dissera que pagaria o preço. Não sabia então quanto era.
 
 **Slayer:**
 
@@ -2574,7 +2658,7 @@ Alguém praguejou. O Price esfregava o queixo.
 
 **Price:**
 
-— É nessas horas que a assinatura faz falta — disse. — Não vou fingir que não faz.
+— É nessas horas que eu queria um carimbo — disse. — Já passa.
 
 O telefone preto estava em cima do armário. O Iida tinha o turno das cinco às oito, de gravata. Olhou o aparelho. Depois olhou o papel com os dois números que o Slayer pregara ao lado.
 
@@ -2748,27 +2832,37 @@ Numa sala envidraçada, no alto, estava o Tony dos Vingadores, com a tipoia e um
 
 **Tony Stark (Vingadores):**
 
-— Um presidente assinou com elas uma lei que ajudou o teu lado a ganhar a guerra — disse. — Meu pai comprou num leilão. Assina, Steve. Ontem some. O Barnes vai pra um hospital de verdade, com médico, e não pra um buraco. Eu consigo. Eu já consegui.
+— Um presidente assinou com elas uma lei que ajudou o teu lado a ganhar a guerra — disse. — Meu pai comprou num leilão. Eu levei pra Viena. Eu ia assinar aquele troço com elas. — Empurrou o estojo. — Não assinei. Ninguém assinou. Você sabia?
+
+**Capitão América (Vingadores):**
+
+— A Nat me falou.
+
+**Tony Stark (Vingadores):**
+
+— Pois é. Agora o Ross achou o preço. — Falava olhando a mesa. — Se *você* assina, o Barnes vai pra um hospital de verdade, com médico, e não pra um buraco. Ele me mandou te oferecer. Eu disse que ia oferecer. Tô oferecendo.
 
 O Capitão pegou uma das canetas. Era leve. Olhava por cima do ombro do outro, para uma tela, onde o amigo respirava dentro de uma caixa.
 
-Estava a ponto. O Tony via que estava.
+Estava a ponto. O Tony viu que estava. Estendeu a mão e lhe tirou a caneta dos dedos.
 
 **Tony Stark (Vingadores):**
 
-— E a Wanda pode voltar a sair — acrescentou ele, com alívio. — Quer dizer, ela já saiu. A gente trancou por uns dias, eu fiz besteira, eu liguei pra ela e pedi...
+— Não — disse. — Nem por ele. No dia seguinte eles te põem na porta dele, de guarda. — Guardou-a. — Fica aqui comigo. Todo mundo do mesmo lado da mesa. A gente tira ele de lá com advogado. Até a Wanda já pode sair, e a gente...
 
 **Capitão América (Vingadores):**
 
-— Você *trancou* a Wanda?
+— Pode *sair*? — disse o Capitão. — De onde?
+
+O Tony fechou os olhos.
 
 **Tony Stark (Vingadores):**
 
-— Pra proteger. Eu já me arrependi. Eu ia te contar.
+— Eu tranquei a porta. Por um dia. Pra proteger. Eu já me arrependi. Eu ia te contar.
 
 **Capitão América (Vingadores):**
 
-— Regra três — disse o Capitão. Tinha pousado a caneta. — Ela morou numa jaula, Tony.
+— Regra três — disse o Capitão. — Ela morou numa jaula, Tony.
 
 **Tony Stark (Vingadores):**
 
@@ -4820,11 +4914,11 @@ Os microfones giraram todos ao mesmo tempo, como girassóis.
 
 **Secretário Ross:**
 
-— Alteza, o senhor é signatário!
+— Alteza, o seu pai apoiava os Acordos!
 
 **T'Challa:**
 
-— O meu pai assinou — disse o rei. Voltou-se, dois degraus abaixo. Tinha vinte e poucos anos e uma calma muito antiga. — Ele queria uma cerca. Eu li o livro ontem. O senhor lhe vendeu uma jaula. Vamos conversar sobre isso. Na mesa. Eu levo a cadeira.
+— O meu pai morreu sem assinar — disse o rei. Voltou-se, dois degraus abaixo. Tinha vinte e poucos anos e uma calma muito antiga. — Ele queria uma cerca. Eu li o livro ontem. O senhor lhe ofereceu uma jaula, e ele ia dizer isso ao mundo. Vamos conversar sobre isso. Na mesa. Eu levo a cadeira.
 
 O Ross ficou no degrau de cima. Pela primeira vez na carreira, um repórter lhe perguntou o que dizia a página cento e oitenta e três.
 
@@ -6308,13 +6402,19 @@ Vieram pelo corredor sapatos de sola dura.
 
 **Secretário Ross:**
 
-— Tem os nomes de quem não assinou. É a lei. A página cento e oitenta e três.
+— Tem os nomes de quem não quis assinar. A página cento e oitenta e três.
 
 **Tony Stark (Vingadores):**
 
 — Eu li a cento e oitenta e três — disse o Tony. — Um garoto de dezesseis anos leu pra mim, com clipe.
 
-Virou-se para sair. Estava enjoado. Foi então que viu a sexta. Era a última do círculo, ao lado da escada, um pouco na sombra. O aço da porta era mais grosso. Por dentro, as paredes tinham um revestimento que ele conhecia. Era próprio para armaduras.
+O secretário abotoou o paletó.
+
+**Secretário Ross:**
+
+— Vocês disseram não a uma versão — respondeu. — Há outra. No dia nove eu a apresento.
+
+O Tony virou-se para sair. Estava enjoado. Foi então que viu a sexta. Era a última do círculo, ao lado da escada, um pouco na sombra. O aço da porta era mais grosso. Por dentro, as paredes tinham um revestimento que ele conhecia. Era próprio para armaduras.
 
 Chegou perto. Leu.
 
@@ -6324,11 +6424,11 @@ Durante um momento só se ouviu o mar.
 
 **Tony Stark (Vingadores):**
 
-— Eu assinei — disse ele.
+— Eu fui o único que quase assinou — disse ele.
 
 **Secretário Ross:**
 
-— Hoje — respondeu o secretário. — O senhor tem um histórico, Stark. É só uma porta.
+— Quase — respondeu o secretário. — O senhor tem um histórico, Stark. É só uma porta.
 
 O Tony olhou para aquelas letras. Estavam muito bem parafusadas. Lembrou-se de um telhado, de uma boca cheia de pregos. *Eu não aceito que me deem um alvo.*
 
@@ -6337,6 +6437,28 @@ O Tony olhou para aquelas letras. Estavam muito bem parafusadas. Lembrou-se de u
 — Todas as portas são só uma porta — disse. — Até alguém fechar. Eu sei. Eu já fechei uma.
 
 Tirou uma fotografia. Ninguém o impediu, porque o homem do depósito tinha, por azar, deixado cair o guarda-chuva no meio dos guardas.
+
+### O andar de baixo
+
+Foi na saída, com o secretário já longe, que o Everett Ross errou de botão no elevador. Pediu desculpas ao elevador.
+
+O andar de baixo era mais estreito. Tinha papel de parede. Havia uma sala com carteiras e um relógio sem ponteiros. Depois vinham vinte portas, e por trás de cada porta uma cama.
+
+Eram camas curtas.
+
+**Everett Ross:**
+
+— Anexo C — disse o homem.
+
+As plaquinhas ainda não estavam nas portas. Estavam num carrinho, embrulhadas em papel de seda. O Tony desembrulhou a de cima. *ASUI, T.* Desembrulhou a segunda. *BAKUGO, K.* Não quis desembrulhar a terceira.
+
+**Tony Stark (Vingadores):**
+
+— O Ross pensou nisso? — perguntou. — Ele tem uma *neta*.
+
+**Everett Ross:**
+
+— O secretário não pensou em nada disto. Ele acha que pensou. — O homem olhou o corredor, para um lado e para o outro. — Havia um biólogo, Samuel Sterns. Mexeu com o sangue do doutor Banner, no ano do Harlem, e uma gota lhe entrou na cabeça. A cabeça cresceu. O secretário o guarda num porão há anos, porque ele acerta as contas. Todas. — Tirou da pasta uma folha de cálculo. A letra era miúda, verde, sem nenhuma rasura. — Ele calculou que os senhores nunca seriam vencidos juntos. Então escreveu seiscentas e quatro páginas. Não é uma lei, senhor Stark. É uma cunha.
 
 <!-- fim do capítulo 61 -->
 
@@ -6350,7 +6472,7 @@ A Wanda olhou a dela por mais tempo do que os outros. Tocou o próprio pescoço.
 
 **Rhodes:**
 
-— Eu assinei isso — disse o Rhodes. Estava de pé. — Eu fui a Viena, de farda de gala, e assinei isso.
+— Eu ia assinar isso — disse o Rhodes. Estava de pé. — Eu passei a camisa pra ir assinar isso.
 
 **Sam Wilson:**
 
@@ -6367,6 +6489,34 @@ O Sam olhou a plaquinha com o próprio nome. Tinha a frase pronta. Todo mundo sa
 — Eu ia dizer que a cama parece melhor do que a daqui — disse.
 
 O Rhodes teve que se sentar.
+
+### A sétima
+
+Havia uma sétima fotografia. O Tony a tinha deixado no bolso, e foi o Slayer quem reparou no bolso.
+
+**Slayer:**
+
+— Mostra — disse.
+
+Era um corredor com papel de parede. Eram vinte portas e vinte camas curtas. O Slayer a segurou pela beirada, com dois dedos, para não estragar.
+
+O Tony contou o resto. Contou as plaquinhas, o porão, a letra verde. Falou baixo, porque no quintal a turma jogava bola.
+
+**Slayer:**
+
+— Sterns — repetiu o Slayer. Era o modo dele de guardar uma coisa. — Ele teve a ideia.
+
+**Tony Stark (Vingadores):**
+
+— É o que parece.
+
+O homem foi até a janela. A Uraraka tinha feito a bola flutuar, e o Bakugo gritava que aquilo não valia. Ficou olhando durante um bom tempo.
+
+**Slayer:**
+
+— Eu avisei uma vez — disse. — Vamos ver se escutaram.
+
+Pôs a fotografia no bolso, do lado de dentro. Não a devolveu.
 
 ### Uma gaveta ou duas
 
@@ -6404,7 +6554,7 @@ O Arthur já tinha posto em cima da mesa a folha dele, a de meses antes, com o r
 
 Trabalharam três dias.
 
-Era estranho. Quem tinha assinado e quem não tinha se sentavam intercalados, porque o Pietro mandara. O Iida e a Yaoyorozu liam em voz alta. A cada artigo, levantava-se um clipe. Os verdes ficavam. Eram muitos, e o Capitão, que não os tinha contado, coçou a cabeça ao ver quantos eram.
+Não era para emendar o livro do Ross. Nisso ninguém mais tocava. Era para ver se, no meio de seiscentas páginas, havia alguma coisa que valesse a pena *eles* fazerem por conta própria, sem dono. O Iida e a Yaoyorozu liam em voz alta. A cada artigo, levantava-se um clipe. Os verdes ficavam. Eram muitos, e o Capitão, que não os tinha contado, coçou a cabeça ao ver quantos eram.
 
 **Capitão América (Vingadores):**
 
@@ -6412,9 +6562,9 @@ Era estranho. Quem tinha assinado e quem não tinha se sentavam intercalados, po
 
 **Tony Stark (Vingadores):**
 
-— Eu também — disse o Tony. — Eu li até a parte de que eu gostei.
+— Foi assim que ele quase me pegou — disse o Tony. — Eu li até a parte de que eu gostei.
 
-Os vermelhos iam para uma lata. No fim do terceiro dia, o Slayer trouxe a dele. Abriu-a na página do risco. Arrancou-a inteira, sem raiva, e a pôs em cima das outras.
+Os vermelhos iam para uma lata. No fim do terceiro dia, o Slayer trouxe o exemplar dele. Abriu-o na página do risco. Arrancou-a inteira, sem raiva, e a pôs em cima das outras. O que sobrava do livro guardou debaixo do braço. Tinha uma mesa que balançava.
 
 Ninguém acendeu fósforo nenhum. O Todoroki só olhou a lata, com educação, e perguntou:
 
@@ -6426,15 +6576,15 @@ Ninguém acendeu fósforo nenhum. O Todoroki só olhou a lata, com educação, e
 
 **Natasha:**
 
-— O Ross vai convocar uma sessão — disse a Natasha. — Viena, dia nove. Ele quer que a gente responda por não ter respondido. Ele espera ver metade de um lado e metade do outro.
+— O Ross convocou a sessão — disse a Natasha. — Viena, dia nove. É a segunda versão. Ele acha que, com o susto, metade de nós assina e metade não.
 
 **Visão (Vingadores):**
 
-— Seria estatisticamente provável — disse o Visão.
+— Alguém fez essa conta para ele — disse o Visão.
 
 **Natasha:**
 
-— Pois é. — Ela sorriu, e era um sorriso que o Clint conhecia de Budapeste. — Quem assinou entra por uma porta, e quem não assinou entra por outra. Está no regulamento.
+— Pois é. — Ela sorriu, e era um sorriso que o Clint conhecia de Budapeste. — Quem vai assinar entra por uma porta, e quem não vai entra por outra. Está no regulamento. Tem até um tapete.
 
 **Rhodes:**
 
@@ -6442,7 +6592,7 @@ Ninguém acendeu fósforo nenhum. O Todoroki só olhou a lata, com educação, e
 
 **Natasha:**
 
-— E eu fui ver. As portas são do lado uma da outra. — Mostrou com dois dedos. — Dá para entrar de mão dada.
+— E a conta está errada — disse ela. — A gente entra todo mundo pela mesma. De mão dada, pra ninguém se perder.
 
 <!-- fim do capítulo 62 -->
 
@@ -6642,11 +6792,15 @@ Era um ponto.
 
 No dia nove, em Viena, a imprensa esperava diante de duas portas.
 
-A da esquerda era a dos signatários. A da direita era a dos outros. Tinham posto uma corda no meio.
+A da esquerda era a dos signatários. Tinha um tapete azul e um rapaz com uma bandeja de canetas. A da direita era a dos outros. Tinham posto uma corda no meio.
 
-Às dez, chegaram todos no mesmo ônibus. Era azul e estava muito limpo. O Rhodes desceu de farda. O Sam desceu de terno. Foram até a corda. Um se pôs de um lado, o outro, do outro. Esticaram o braço por cima.
+Às dez, chegaram todos no mesmo ônibus. Era azul e estava muito limpo. O Rhodes desceu de farda. O Sam desceu de terno. O rapaz das canetas deu um passo à frente, com esperança.
 
-A fotografia daquele instante deu a volta ao mundo. O Rhodes e o Sam de mãos dadas, muito sérios. A Natasha e o Clint. O Visão e a Wanda, que coraram. O Tony e o Capitão atrás de todos, um pouco sem jeito. Não estavam de mãos dadas. O Tony levava uma ponta do escudo, e o Capitão levava a outra, como dois homens que carregam uma mesa.
+O Rhodes lhe bateu continência e passou direto.
+
+A fotografia daquele instante deu a volta ao mundo. Iam todos pela porta da direita, dois a dois. O Rhodes e o Sam de mãos dadas, muito sérios. A Natasha e o Clint. O Visão e a Wanda, que coraram. O Tony e o Capitão atrás de todos, um pouco sem jeito. Não estavam de mãos dadas. O Tony levava uma ponta do escudo, e o Capitão levava a outra, como dois homens que carregam uma mesa.
+
+Do outro lado da corda, o tapete azul continuava sem uma pegada.
 
 ### Cento e dezessete cadeiras
 
@@ -6656,7 +6810,7 @@ O secretário Ross falou por vinte minutos. Mostrou as mesmas quatro imagens, e 
 
 **Secretário Ross:**
 
-— Uma lei não é uma sugestão — concluiu. — Ou eles respondem a nós, ou não respondem a ninguém.
+— Esta é a segunda versão — concluiu, e pôs na mesa outro tijolo cinzento. — Se for preciso, haverá uma terceira. Ou eles respondem a nós, ou não respondem a ninguém.
 
 **Presidente da sessão:**
 
@@ -6684,11 +6838,11 @@ Alguém, na fileira de trás, escondeu o rosto.
 
 — O secretário lhes oferece uma mesa com cento e dezessete cadeiras. É uma boa mesa. Eu contei os lugares. Não há nenhum para a dona Nomsa. Há um para o meu país, e nenhum para a mãe do Themba. — Pôs a mão no encosto da cadeira de madeira. — Quando um avião de guerra entra no céu de um país, tem que pedir licença a esse país. É a soberania. Eu acredito nela. Eu a defendo com a minha vida. Mas a soberania não começa no palácio. Começa na calçada.
 
-### Uma proposta curta
+### Uma linha só
 
 **T'Challa:**
 
-— Eu trago uma emenda — continuou. — Tem uma linha. *Pode dizer* PARA *quem mora onde se vai pisar.* O governo pode dizer. A cidade pode dizer. A mulher do mercado pode dizer. Ninguém pode dizer VAI. Para isso basta que alguém peça socorro.
+— Eu não vim emendar esse livro — continuou. — Vim dizer o que Wakanda vai fazer no lugar dele. Tem uma linha. *Pode dizer* PARA *quem mora onde se vai pisar.* O governo pode dizer. A cidade pode dizer. A mulher do mercado pode dizer. Ninguém pode dizer VAI. Para isso basta que alguém peça socorro.
 
 **Secretário Ross:**
 
@@ -6714,7 +6868,7 @@ O rei esperou que o barulho passasse. Tinha a mesma idade de muitos dos assessor
 
 **Secretário Ross:**
 
-— E esses? — disse o secretário. Apontava a galeria. — Vamos fingir que não os vemos? Não têm país. Não têm passaporte. Entraram num rio em Berlim, num prédio em Viena e num tribunal. Quem responde por *eles*?
+— E esses? — disse o secretário. Apontava a galeria. — Vamos fingir que não os vemos? Não têm país. Não têm passaporte. Entraram num rio em Berlim, num prédio em Viena e num tribunal. A segunda versão trata deles. Capítulo quatro. Quem responde por *eles*?
 
 O presidente da sessão consultou o regulamento. Era um senhor miúdo, da Islândia. Procurou durante algum tempo.
 
@@ -6722,21 +6876,21 @@ O presidente da sessão consultou o regulamento. Era um senhor miúdo, da Islân
 
 — Não encontro nada que os autorize a falar — disse. — Também não encontro nada que os proíba. — Olhou por cima dos óculos. — O cavalheiro grande deseja usar a palavra?
 
-O Slayer não desejava. O Gaz lhe deu um empurrãozinho nas costas.
+O Slayer já estava descendo.
 
 ### Vizinho
 
-Ele desceu os degraus. O microfone lhe chegava ao umbigo. Ninguém se atreveu a levantá-lo.
+O microfone lhe chegava ao umbigo. Ninguém se atreveu a levantá-lo. Não foi preciso.
 
 **Slayer:**
 
-— A gente não é daqui — disse.
+— Eu respondo por eles — disse. — Eu. Mais ninguém.
 
 O silêncio era tão grande que se ouvia o tradutor virar a página. Não havia o que traduzir.
 
 **Slayer:**
 
-— A gente é vizinho — continuou. — Vizinho não é dono. Não é polícia. — Tinha uma folhinha na palma da luva. Tinha-a escrito com o Midoriya, e cada linha tinha seis palavras. — Vizinho escuta barulho e bate na porta. Se ninguém abre, chama. Se tem fumaça, entra.
+— A gente não é daqui. A gente é vizinho. Vizinho não é dono. Não é polícia. — Olhou o tijolo novo em cima da mesa. — E não é empregado. Vizinho escuta barulho e bate na porta. Se ninguém abre, chama. Se tem fumaça, entra.
 
 **Secretário Ross:**
 
@@ -6746,35 +6900,41 @@ O silêncio era tão grande que se ouvia o tradutor virar a página. Não havia 
 
 — Todo mundo vê fumaça — disse o Slayer.
 
-### O que se deve
+### A segunda versão
+
+Ele pegou o livro novo. Era igual ao outro. Mudara a cor do fitilho.
 
 **Slayer:**
 
-— Eu não assinei — disse. — Doze pessoas morreram, e eu tava atrás de uma fita. Eu penso nisso. Se eu tivesse assinado, eu tava na sala. — Fez uma pausa muito longa. — Talvez. E aí iam ter me mandado buscar o Barnes. E eu ia ter que dizer não do mesmo jeito. Só que mais tarde.
+— Eu avisei o senhor num gramado — disse.
 
-Virou a folhinha. Do outro lado havia pouca coisa.
-
-**Slayer:**
-
-— Então é assim. A gente paga o que quebra. Atende o telefone. Manda o ponto. Se a dona da rua fala *para*, a gente para. — Procurou a fileira de cima, onde havia uma mulher pequena, de casaco verde. — Se for pra prender gente que não fez nada, a gente não ajuda. Se *vocês* forem prender, a gente fica na porta. — Dobrou o papel. — Não é ameaça. É só pra saberem onde a gente vai estar.
-
-Os delegados se entreolhavam. Havia naquilo menos garantias do que em qualquer tratado do século. Muitos perceberam, com certo espanto, que tinham acreditado em cada palavra.
-
-**Presidente da sessão:**
-
-— O senhor tem... — O islandês pigarreou. — O senhor tem ideia de por quanto tempo pretendem ficar?
+O secretário Ross ficou da cor do papel. À volta dele, alguns delegados tinham ouvido contar do gramado. Afastaram um pouco as cadeiras.
 
 **Slayer:**
 
-— Até a gente ter que ir pra casa — disse o Slayer. — Depois a gente deixa o número.
+— Ninguém da Baluarte assina. Ninguém dos Vingadores assina. Quem tentar botar um deles pra assinar vai ter que passar por mim. — Procurou a galeria, onde vinte pessoas de colete estavam sentadas em fila. — E, se vocês forem prender alguém, a gente vai estar na porta.
 
-### Uma foto na parede
+Tirou do bolso uma fotografia. Pousou-a na mesa, virada para eles. Era um corredor com papel de parede.
 
-Quando ele subia de volta, uma delegada de um país muito pequeno, uma ilha, levantou a mão. Falava baixo. Tiveram que lhe passar um microfone.
+**Slayer:**
+
+— Vinte camas — disse. — Alguém mediu. — Correu os olhos pela sala, cadeira por cadeira. — Eu vou perguntar outra vez. Quem teve a ideia?
+
+Ninguém falou. Mas ele tinha caçado a vida inteira e sabia ver para onde as pessoas não olham. O secretário olhou para a pasta, para a janela, para o relógio. Era quinta-feira. Fechou depressa o punho da camisa por cima do mostrador.
+
+**Slayer:**
+
+— Tá — disse o Slayer.
+
+E subiu a escada, com calma. O Capitão, na segunda fileira, foi o único que não gostou daquela calma.
+
+### Uma mão no ar
+
+Quando ele passava pela galeria, uma delegada de um país muito pequeno, uma ilha, levantou a mão. Falava baixo. Tiveram que lhe passar um microfone.
 
 **Delegada:**
 
-— Na minha terra o mar está subindo — disse ela. — Não tem robô. Não tem vilão. Não é o tipo de coisa que passa na televisão. A gente pode ligar também?
+— Na minha terra o mar está subindo — disse ela. — Não tem robô. Não tem vilão. Não é o tipo de coisa que passa na televisão. Eu não quero que o senhor assine nada. A gente pode ligar também?
 
 O Slayer parou no meio da escada.
 
@@ -6782,27 +6942,27 @@ Atrás do Capitão, uma linha torta, traçada um dia no ar por um dedo enorme, v
 
 **Slayer:**
 
-— Pode — disse o Slayer. — Quinta-feira?
+— Pode — disse o Slayer. — Semana que vem?
 
 <!-- fim do capítulo 66 -->
 
-## Capítulo 67 — O impasse
+## Capítulo 67 — Quem teve a ideia
 
 ### Contagem
 
 Votaram às seis da tarde. Votaram de novo às oito.
 
-Nem uma coisa nem outra. Cinquenta e oito queriam o livro novo, o dos clipes verdes, com a linha do rei. Quarenta e um queriam o antigo, sem tirar uma vírgula. Dezoito queriam jantar.
+Não havia uma assinatura só no livro novo. Cinquenta e oito países queriam jogá-lo fora e ficar com a linha do rei. Quarenta e um queriam continuar tentando. Dezoito queriam jantar.
 
 **Presidente da sessão:**
 
-— Sem dois terços, nada se altera — anunciou o islandês, com pesar.
+— Sem dois terços, nada se aprova — anunciou o islandês. Não parecia triste.
 
 O secretário Ross recolhia os papéis. Tinha o rosto fechado e a coluna muito reta.
 
 **Secretário Ross:**
 
-— Então vale o que está assinado — disse. — Os Estados Unidos o cumprirão. Quem não se apresentar em trinta dias será considerado foragido. — Olhou para as fileiras de cima. — Eu não gosto disso. Os senhores acham que eu gosto.
+— Então os Estados Unidos o cumprirão sozinhos — disse. — A ordem já está assinada. Quem não se apresentar em trinta dias será considerado foragido. — Olhou para as fileiras de cima. — Eu não gosto disso. Os senhores acham que eu gosto.
 
 ### Corredor
 
@@ -6844,47 +7004,151 @@ O secretário vestiu o sobretudo. Errou a manga. Acertou na segunda tentativa.
 
 — Trinta dias — disse, e desceu.
 
-### No ônibus
+### Uma base vazia
 
-Voltaram para o hotel calados. Chovia. O Pietro tinha a testa encostada no vidro.
+Voaram para casa naquela noite. O Pietro dormiu com a testa encostada no vidro.
 
-**Pietro:**
+Quando chegaram, faltava gente. O barracão estava apagado. Não havia ninguém no saco amarelo, nem música no quarto do Dante. A *Infinity* tinha subido até sumir. O Slayer mandara embarcar todos. Naquela noite não haveria, na base dos Vingadores, uma única pessoa ligada à Baluarte. O que ele ia fazer não ia ter o endereço de mais ninguém.
 
-— Então a gente perdeu — disse.
+**Price:**
 
-**Natasha:**
+— Quer companhia? — tinha perguntado o Price, na rampa.
 
-— Empatou — corrigiu a Natasha.
+**Slayer:**
 
-**Sam Wilson:**
+— Não.
 
-— Eu sou foragido em trinta dias — disse o Sam. — Eu queria saber se dá tempo de devolver um livro na biblioteca.
+**Price:**
 
-Ninguém riu muito. O Tony olhava as luzes. Tinha a mão no bolso, em cima de uma fotografia com seis portas.
+— Eu tenho que perguntar se você pensou bem.
 
-**Tony Stark (Vingadores):**
+O Slayer lhe mostrou a fotografia das camas. O Price a olhou por um instante. Depois lhe devolveu a foto e apertou o botão da rampa.
 
-— Eu achei que, se a gente fosse *razoável*... — disse ele. — A gente foi tão razoável, Steve. A gente fez *clipe*.
+### O porão
+
+A trilha era curta. Começava num secretário que descia a um porão às quintas.
+
+O lugar ficava embaixo de um depósito de sementes, no meio de um campo. Havia três portas de aço. Na primeira, dois guardas olharam para cima, depois um para o outro, e puseram as armas no chão. O Slayer lhes fez um sinal com a cabeça. As outras duas portas não tiveram essa ideia. Ele passou assim mesmo.
+
+Lá embaixo havia onze homens e mulheres em volta de uma mesa. Eram políticos, de vários países, os que mais tinham insistido naquela tarde. O Ross estava em pé, com uma pasta nova nas mãos. Na cabeceira, numa cadeira de rodas, sentava-se um homem magro, de avental. A testa lhe subia muito além do lugar onde as testas acabam. Era esverdeada e pulsava devagar.
+
+**Sterns:**
+
+— Onze minutos antes do que eu calculei — disse o Samuel Sterns. Tinha uma voz simpática. — Entre. São duas linhas o que há sobre o senhor. Eu escrevi a segunda.
+
+Na mesa, em ordem, havia três pilhas de papel. *Versão três. Versão quatro.* A última ainda não tinha título.
+
+**Slayer:**
+
+— Foi você — disse o Slayer.
+
+**Sterns:**
+
+— O medo foi deles. O bigode foi do general. A *ideia*? — O homem sorriu, com modéstia. — Juntos, os Vingadores ganham sempre. Eu fiz a conta de trezentas maneiras. Era preciso pôr alguma coisa entre eles. Uma pergunta em que todos tivessem um pouco de razão. É muito bonito, sabe? Quase funcionou.
+
+O Ross tinha virado a cabeça para ele, muito devagar.
+
+**Secretário Ross:**
+
+— O senhor me disse que era para proteger as pessoas — disse.
+
+**Sterns:**
+
+— E o senhor acreditou — respondeu o Sterns, com paciência. — Também estava na conta.
+
+**Slayer:**
+
+— E as vinte camas?
+
+**Sterns:**
+
+— Quem tem os filhos tem a equipe. — Ajeitou os óculos. — Se recusarem a terceira versão, há a quarta. Eu tenho muito tempo. O senhor não vai fazer nada. O capitão ficaria decepcionado, e a probabilidade...
+
+Não acabou a frase. Aquela conta estava errada.
+
+Foi um tiro só. As pilhas de papel nem saíram do lugar.
+
+### Um aviso
+
+Ninguém gritou. A cadeira de rodas andou um palmo para trás e bateu na parede.
+
+O Slayer pôs a arma nas costas. Depois se virou para a mesa. Onze pessoas muito importantes descobriram que não sabiam onde pôr as mãos.
+
+**Slayer:**
+
+— Se eu ouvir que vocês querem controlar quem tem poder, quem pode fazer o quê, eu volto aqui e mato cada um de vocês — disse. — Isso é um aviso. Não é uma sugestão de que vocês podem criar uma segunda, terceira, quarta versão do Tratado de Sokovia. Esse tratado não funciona.
+
+Pegou as pilhas, uma por uma. Rasgou-as ao meio. Cada uma tinha a grossura de um tijolo.
+
+**Slayer:**
+
+— E vocês não vão ter nada da Baluarte. Disso eu tenho certeza. — Largou o papel no colo do mais próximo. — E uma coisa. Não somos ONG para nos importar com o que vocês acham. Foda-se o que vocês acham. Vocês são uns merdas que têm cargo político. Na minha sincera opinião, vocês é que são o motivo das merdas do mundo estarem acontecendo.
+
+Era o discurso mais comprido que alguém já lhe tinha ouvido. Não havia ali ninguém da Baluarte para contar.
+
+Passou pelo Ross. O secretário não recuou. Segurava ainda a pasta nova, com as duas mãos, como quem segura uma coisa que achou no lixo.
+
+**Slayer:**
+
+— O senhor tem uma neta — disse o Slayer. — Vai pra casa.
+
+### Varanda
+
+O Capitão estava acordado. Tinha se sentado no degrau da varanda, no escuro, com duas canecas.
+
+O Slayer chegou a pé, perto das cinco. Parou no gramado. Não entrou.
 
 **Capitão América (Vingadores):**
 
-— Cinquenta e oito — disse o Capitão.
+— Você achou quem era — disse o Capitão.
 
-**Tony Stark (Vingadores):**
+**Slayer:**
 
-— Não chega.
+— Achei.
 
 **Capitão América (Vingadores):**
 
-— No começo do ano era zero.
+— E?
+
+**Slayer:**
+
+— Apaguei.
+
+Um galo cantou, longe. O Capitão rodava a caneca. Tinha desconfiado desde a escada, em Viena.
+
+**Capitão América (Vingadores):**
+
+— A briga é na mesa — disse.
+
+**Slayer:**
+
+— Com vocês, é — respondeu o Slayer. — Mesa é pra quem senta. Ele tava fazendo cama pra criança.
+
+**Capitão América (Vingadores):**
+
+— Eu não teria feito isso.
+
+**Slayer:**
+
+— Eu sei. — Não havia desafio nenhum na voz dele. — Por isso eu tirei todo mundo daqui e fui sozinho. Você não precisa gostar.
+
+**Capitão América (Vingadores):**
+
+— Eu não gosto — disse o Capitão. Olhou as janelas do andar de cima, onde a turma costumava esquecer uma luz acesa. Pensou em plaquinhas embrulhadas em papel de seda. — E não vou dizer que não entendo. — Estendeu-lhe a segunda caneca. — O Banner conhecia ele.
+
+**Slayer:**
+
+— Quarta eu conto. Eu mesmo. — O Slayer pegou a caneca. — Regra um.
+
+De manhã, uma nota do governo, de três linhas, informou que um consultor tinha falecido de mal súbito. Não dizia o nome. O tratado não voltou a ter outra versão.
 
 ### Um bilhete
 
-Na portaria do hotel havia um envelope para a Nomsa Dlamini.
+No mesmo dia, na portaria de um hotel em Viena, entregaram um envelope à Nomsa Dlamini.
 
 Vinha da delegada da ilha. Tinha sido escrito às pressas, num guardanapo do bufê. A Nomsa o leu de pé, com os óculos na ponta do nariz. Leu-o outra vez. Passou-o à Folake.
 
-*Prezada senhora*, dizia. *Eles não mudam o livro. Mas ninguém pode impedir cinquenta e oito países de atender o mesmo telefone. A senhora sabe onde se compra um?*
+*Prezada senhora*, dizia. *O livro acabou. E ninguém pode impedir cinquenta e oito países de atender o mesmo telefone. A senhora sabe onde se compra um?*
 
 <!-- fim do capítulo 67 -->
 
@@ -6892,11 +7156,11 @@ Vinha da delegada da ilha. Tinha sido escrito às pressas, num guardanapo do buf
 
 ### Uma folha
 
-Assinaram-no três dias depois, na sala do café da manhã de um hotel de duas estrelas.
+Ficou pronta três dias depois, na sala do café da manhã de um hotel de duas estrelas.
 
-Não era um tratado. O Arthur fez questão de que não se chamasse assim. Tinha uma página, de um lado só. No alto estava escrito: *ENQUANTO NÃO SE ACHA COISA MELHOR*. O Dante ganhara essa votação.
+Não era um tratado. O Slayer fez questão de que ninguém usasse aquela palavra perto dele. Era o que cada um se dispunha a fazer, por vontade própria. Tinha uma página, de um lado só. No alto estava escrito: *ENQUANTO NÃO SE ACHA COISA MELHOR*. O Dante ganhara essa votação.
 
-Dizia que alguém atende. Que se vai quando chamam. Que quem mora na rua pode dizer para. Que se manda o ponto. Que se conta em um dia, com o erro em cima. Que se paga o que se quebra em noventa dias, conforme a página quarenta, que era boa. Que ninguém guarda ninguém.
+Dizia que alguém atende. Que se vai quando chamam. Que quem mora na rua pode dizer *para* e vai ser ouvido. Que se manda o ponto. Que se conta em um dia, com o erro em cima. Que se paga o que se quebra em noventa dias, conforme a página quarenta, que era boa. Que ninguém guarda ninguém.
 
 Em letra pequena, no pé, vinha uma última linha, da Asui: *A vizinha fica com a chave.*
 
@@ -6916,17 +7180,23 @@ A Nomsa estava passando manteiga numa torrada.
 
 **Capitão América (Vingadores):**
 
-— A senhora perguntou quem decide onde vai ser — disse o Capitão. — A gente procurou essa pessoa durante um ano. Não tem. Mas dava para ter umas doze. — Falava com um respeito um pouco tímido. — Doze pessoas de rua. Que varrem. Quando a gente fizer uma besteira, elas chamam a gente, a gente vai, e a gente senta, e escuta. Se elas acharem que a gente tem que parar por um tempo, a gente para.
+— A senhora perguntou quem decide onde vai ser — disse o Capitão. — A gente procurou essa pessoa durante um ano. Não tem. Mas dava para ter umas doze. — Falava com um respeito um pouco tímido. — Doze pessoas de rua. Que varrem. Quando a gente fizer uma besteira, elas chamam a gente, a gente vai, e a gente senta, e escuta. Se elas acharem que a gente tem que parar por um tempo, a gente quer saber por quê.
 
 **Nomsa:**
 
 — E se eu achar que *ele* tem que parar? — A Nomsa apontou a torrada para o Slayer.
 
+A sala inteira prendeu a respiração.
+
 **Slayer:**
 
-— Eu paro — disse o Slayer.
+— Ninguém manda na Baluarte — disse o Slayer. — Mas a senhora eu escuto.
 
 Ela o examinou por cima dos óculos. Era o homem que tinha feito a parede torta.
+
+**Nomsa:**
+
+— Mandar dá muito trabalho — respondeu ela. — Escutar está bom. O meu marido nem isso.
 
 **Nomsa:**
 
@@ -6946,31 +7216,35 @@ Ela o examinou por cima dos óculos. Era o homem que tinha feito a parede torta.
 
 Tinha mandado trazer a cadeira de madeira. Pousou-a na cabeceira. A Nomsa limpou os dedos no guardanapo, alisou a saia e se sentou. Era alta para ela. Os pés não chegavam ao chão.
 
-### Quem assina o quê
+### Sem linha
 
-O Rhodes assinou os dois. O livro antigo, dizia, ele não ia abandonar.
+O Arthur, por hábito de rei, tinha riscado no pé da folha uma fila de linhas para as assinaturas.
 
-**Rhodes:**
+O Slayer pediu uma tesoura à moça do café. Cortou aquela tira, com muito capricho, e a pôs no bolso.
 
-— Alguém tem que ficar naquela sala — explicou. — O Ross vai estar lá com quarenta e um. Eu vou estar também. Todo dia. De camisa passada.
+**Slayer:**
 
-O Visão, que tinha assinado em Viena, ficou também. O Tony riscou o nome dele. Usou uma das canetas velhas, a do leilão.
+— Quem quiser, faz — disse. — Quem não fizer, a gente vê.
+
+Ninguém assinou nada. O Rhodes confessou que era a primeira vez, em trinta anos de farda, que saía de uma reunião sem rubricar uma página. Ia continuar indo à outra sala, contou, a do Ross e dos quarenta e um. Todo dia, de camisa passada. Não para obedecer. Para que alguém ali se lembrasse da cara deles.
+
+O Tony tirou do bolso o estojo das canetas do leilão. Olhou-as. Tinham viajado meio mundo para assinar um livro.
 
 **Tony Stark (Vingadores):**
 
-— Não é que eu não precise de freio — disse. — É que aquele não tem freio. Só tem porta.
+— Não é que eu não precise de freio — disse. — É que aquele não tinha freio. Só tinha porta.
 
-O Capitão foi o último. Pegou a caneta. Leu a folha inteira, da primeira linha à última, e depois leu o verso, que estava em branco.
+Deu uma ao Daniel, que queria desenhar. Com a outra a Nomsa anotou o turno das quintas.
 
-Assinou devagar. *Steve Rogers*. Não pôs *capitão*.
+O Capitão foi o último a pegar a folha. Leu-a inteira, da primeira linha à última, e depois leu o verso, que estava em branco.
 
 **Natasha:**
 
-— Você assinou uma coisa — disse a Natasha, atrás dele.
+— Dessa você gostou — disse a Natasha, atrás dele.
 
 **Capitão América (Vingadores):**
 
-— Cabia numa página — disse ele.
+— Cabe numa página — disse ele. — E ninguém me pediu o nome.
 
 ### Provisório
 
@@ -7008,6 +7282,14 @@ O homem mexeu o café. Agora podia usar a mão direita.
 
 — Eles perguntaram — respondeu ele, depois de pensar.
 
+**Freguês:**
+
+— Dizem que o grandão foi atrás do homem que inventou o tratado. Sozinho. — O freguês baixou a voz. — Dizem que não teve conversa.
+
+**Dono da loja:**
+
+— Dizem que tinha cama de criança — respondeu o homem, e pediu outro café.
+
 ### Cartas
 
 Continuavam a chegar em sacos. O Midoriya, agora, fazia cinco montes.
@@ -7030,7 +7312,7 @@ No país inteiro era assim. Uma cidade do norte pendurou uma faixa. *BEM-VINDOS.
 
 Mas havia os que não eram engraçados.
 
-Uma professora escreveu de Washington. Tinha votado a favor do livro cinzento. Explicava por quê, em três páginas, sem insultar ninguém. *O senhor Rogers é um bom homem*, dizia. *Eu não duvido. Mas eu ensino História. Eu dou aula sobre bons homens todos os dias. O que acontece quando vier um que não seja? A folha de vocês confia em que as pessoas atendam. E se um dia não atenderem?*
+Uma professora escreveu de Washington. Tinha defendido o livro cinzento. Explicava por quê, em três páginas, sem insultar ninguém. *O senhor Rogers é um bom homem*, dizia. *Eu não duvido. Mas eu ensino História. Eu dou aula sobre bons homens todos os dias. O que acontece quando vier um que não seja? A folha de vocês confia em que as pessoas atendam. E se um dia não atenderem?*
 
 O Capitão a leu na varanda. Leu-a outra vez depois do almoço. Mostrou-a ao Tony.
 
@@ -7298,11 +7580,11 @@ Uma mulher de Odessa tinha contado. Eram onze páginas. No fim dizia: *Não o pe
 
 Os trinta dias do secretário Ross tinham acabado havia muito.
 
-A ordem existia. O secretário a tinha assinado. Fora mandada por engano para um depósito, onde um homem com um broche a arquivou, conforme o regulamento, na letra *C*, de *cadeiras*. Ainda a procuravam.
+A ordem existia. O secretário a tinha assinado antes daquela noite no porão. Fora mandada por engano para um depósito, onde um homem com um broche a arquivou, conforme o regulamento, na letra *C*, de *cadeiras*. Ainda a procuravam.
 
 **Rhodes:**
 
-— Eu perguntei por ela na reunião de quinta — contou o Rhodes. — O Ross disse *está em andamento*. Ficou vermelho. — Mexia o café. — Eu acho que ele podia assinar outra. Ele não assina. Ele também não me conta por quê.
+— Eu perguntei por ela na reunião de quinta — contou o Rhodes. — O Ross disse *está em andamento*. Ficou vermelho. — Mexia o café. — Eu acho que ele podia assinar outra. Ele não assina. Quando alguém fala em *versão*, ele olha para a porta.
 
 ### O terceiro monte
 
