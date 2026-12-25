@@ -430145,63 +430145,31 @@ O senhor Olavo Quintela tinha dito *perfeitamente, obrigado* durante vinte e sei
 
 — Então come e dorme — disse o Slayer. — Amanhã a gente conversa.
 
-Levantou-se. Limpou a mão no avental. Foi até a parede do corredor, onde ficava pendurado o quadro das camas, que era uma tábua com pregos e, em cada prego, uma chapinha de madeira com um nome.
-
-Procurou um prego vazio.
+Levantou-se. Limpou a mão no avental. Fez sinal para que ele o seguisse.
 
 ### Quadro
 
-O senhor Olavo conhecia aquele silêncio.
+Na parede do corredor ficava pendurado o quadro das camas. Era uma tábua com pregos e, em cada prego, uma chapinha de madeira com um nome.
 
-Tinha estado do outro lado dele muitas vezes. Conhecia até as costas: há um jeito de as costas de um homem ficarem, diante de um quadro de chaves, no momento em que ele percebe. Primeiro param. Depois o dedo volta ao começo e desce outra vez, mais devagar, como se um quarto pudesse ter se escondido atrás de outro.
-
-O dedo do Slayer desceu a primeira coluna. Desceu a segunda. Foi até a décima nona. Havia chapinhas penduradas por cima de chapinhas. Num prego só, na casa da pedra, contavam-se quatro.
+O senhor Olavo o examinou com olho de profissional. Conhecia a casa pelo quadro, como um médico pela língua. Aquele era um quadro bom. Tinha nomes de muitos sotaques, corrigidos à mão, e uns trinta pregos vazios.
 
 **Slayer:**
 
-— VEGA — disse baixo. — O sótão.
-
-**VEGA:**
-
-— *Vítor. Um casal de Porto Alto. O bebê do casal* — respondeu a voz do teto, mais baixo ainda.
-
-**Slayer:**
-
-— O celeiro.
-
-**VEGA:**
-
-— *Cento e vinte. Eles revezam a palha.*
-
-**Slayer:**
-
-— A Infinity.
-
-**VEGA:**
-
-— *Os beliches estão em três turnos desde abril, senhor. O capitão Price lhe disse. Duas vezes. O senhor respondeu que ia ver.*
-
-**Slayer:**
-
-— E eu vi?
-
-**VEGA:**
-
-— *O senhor levou mais cobertores.*
-
-O homem canhoto tinha parado de descascar. Olhava as costas do outro. Também ele conhecia aquilo; tivera uma vez quatrocentos mundos nas mãos, e lhe faltara um dedo.
-
-### Plaquinha
+— Tem com janela pro rio e tem com janela pra horta — disse o Slayer. — O da horta tem um galo.
 
 **Olavo:**
 
-— Com licença — disse o senhor Olavo.
+— Qualquer um me serve, senhor.
 
-Viraram-se. Tinha se levantado, com a colher ainda na mão. Falava no tom macio de quem está habituado a dar notícias ruins à uma da manhã.
+**Slayer:**
+
+— Não. Escolhe.
+
+Ninguém dizia aquilo ao senhor Olavo havia muito tempo. Escolheu o do rio. O outro escreveu *Olavo* numa chapinha nova, com um toco de lápis, soprou o pó e a pendurou. Ficou torta. Ele a endireitou com o mindinho.
 
 **Olavo:**
 
-— Isso acontece. Não é culpa da casa. Uma vez, no congresso dos oculistas, eu pus um senador na sala da caldeira. — Sorriu. — O que se faz é o seguinte. Pede-se desculpa. Indica-se outro estabelecimento. E apaga-se a plaquinha.
+— Com licença — disse o porteiro. Estava com a colher ainda na mão. — Se me permite uma observação do ramo. Falta a plaquinha.
 
 **Slayer:**
 
@@ -430209,49 +430177,13 @@ Viraram-se. Tinha se levantado, com a colher ainda na mão. Falava no tom macio 
 
 **Olavo:**
 
-— A de fora. Todo hotel tem. *Há vagas.* Em vermelho. Quando lota, desliga-se. — Olhou para a janela, para o lampião no peitoril. — É por delicadeza, compreende? Para que a pessoa não ande até aqui à toa. Não existe nada pior do que ver a luz, andar a noite inteira e chegar. Eu sempre fui muito rigoroso com a plaquinha.
+— A de fora. Todo hotel tem. *Há vagas.* Em vermelho. — Olhou para a janela, para o lampião no peitoril. — A luz é muito boa. Mas a luz só diz que há alguém. Não diz que *cabe*. Eu fiquei quase uma hora na curva do moinho, com os sapatos na mão, sem saber se podia.
 
-Ninguém disse nada. A cozinha, com as suas quarenta panelas, parecia ter encolhido.
+O homem enorme olhou para o lampião. Via-se que nunca lhe passara pela cabeça que aquilo pudesse deixar dúvida.
 
-O Slayer olhou para o lampião. Via-se que nunca lhe passara pela cabeça que aquilo pudesse ter dois lados. Era só uma luz. Punha-a ali porque alguém podia estar vindo. E agora pensava nos que tinham vindo, em toda a estrada, em todos os que estavam talvez a uma hora dali, a um dia, com os sapatos na mão, contando com ele.
+### Volte amanhã
 
-Foi até a janela. Chegou a estender o braço.
-
-A mão ficou no ar.
-
-**Slayer:**
-
-— Eu não consigo — disse.
-
-**Olavo:**
-
-— É só girar.
-
-**Slayer:**
-
-— Não. Eu sei como gira. — Baixou o braço. — Eu não consigo.
-
-### Prego
-
-Resolveu-se do modo mais simples. Ele tirou do quadro a sua própria chapinha, que era a primeira de todas e tão antiga que o nome já se apagara. Virou-a. No verso, com o toco de lápis, escreveu *Olavo*. Pendurou-a.
-
-**Olavo:**
-
-— Mas esse quarto é o do senhor — disse o porteiro, que não era homem de se deixar enganar por um quadro.
-
-**Slayer:**
-
-— Eu não uso muito.
-
-**Olavo:**
-
-— E onde o senhor vai dormir?
-
-**Slayer:**
-
-— Eu acordo às seis — disse o Slayer, como se isso respondesse.
-
-Levou-o pelo corredor. Era um quarto pequeno. Tinha uma cama grande demais para ele, uma cadeira, um capacete verde em cima da cadeira, um coelho de pano encardido no travesseiro. O dono pegou o coelho. Deixou o capacete. Sacudiu a manta, estendeu-a, dobrou a ponta de cima num triângulo perfeito.
+O quarto era pequeno e cheirava a sabão. O dono da casa sacudiu a manta, estendeu-a, dobrou a ponta de cima num triângulo perfeito.
 
 O senhor Olavo observou o triângulo. Fazia quatro anos que ninguém lhe fazia aquela dobra. Quem a fazia, no Miramar, era ele.
 
@@ -430267,163 +430199,159 @@ O outro se sentara na beira da cama. Tinha posto os sapatos no chão, lado a lad
 
 **Olavo:**
 
-— Eu dizia: *volte amanhã*. — Alisou o joelho da calça. — Uma noite veio uma moça com uma criança. Estava chovendo. Eu disse. Ela agradeceu muito. Foi a noite em que o mar subiu.
+— Eu dizia: *volte amanhã*. — Alisou o joelho da calça. — Durante vinte e seis anos deu certo. As pessoas voltavam. Nunca me ocorreu fazer a conta do dia em que não desse. — Respirou. — Uma noite veio uma moça com uma criança. Estava chovendo. Eu disse. Ela agradeceu muito. Foi a noite em que o mar subiu.
 
 A porta ficou aberta. O homem enorme não se mexia no vão. Via-se que procurava alguma coisa para dizer, que não achava, e que não iria embora por causa disso.
 
+**Slayer:**
+
+— Aqui tem lugar — disse afinal.
+
 **Olavo:**
 
-— Eu não apaguei a luz — disse por fim o senhor Olavo, muito baixo. — Naquela noite. Esqueci. Ela veio porque eu tinha *esquecido*.
+— Eu vi, senhor. Contei os pregos. — O porteiro sorriu para os sapatos. — A gente sempre conta os de *hoje*.
 
-### Três da manhã
+### Sino
 
-Ghost fazia a ronda. Às três passou pela cozinha.
+O sino tocou às três e dez da manhã.
 
-O Slayer dormia no chão, entre o fogão e a mesa, de costas, com as mãos cruzadas no peito e o coelho dentro do avental. Ocupava tudo. Para chegar à pia era preciso passar por cima dele. O gato se deitara na sua barriga e subia e descia.
+Não era o da escola nem o da missa. Era um pequeno, de cobre, que ficava em cima da pia, e tocava quando alguém, em qualquer lugar, gritava. Não tocava desde março. Tinha até uma aranha.
 
-Na cadeira ao lado, acordado, estava o Vítor do Sótão. Tinha uma folha de papel nos joelhos. Escrevera nela dois números, um embaixo do outro, e passara um traço, e não tivera coragem de fazer a conta.
+O senhor Olavo saiu ao corredor de meias. Em vinte e seis anos vira hotéis acordarem de muitos jeitos. Nunca vira aquilo. Não houve um grito. Portas se abriam dos dois lados e delas saía gente já calçada. O sujeito do moicano passou abotoando um colete. Passou um rapaz de cabelo preto cuja sombra ia na frente. Passaram dois irmãos de casaco comprido, discutindo. Um menino lhe entregou um bebê, disse *segura um pouquinho, é da minha tia*, e correu.
 
-**Ghost:**
+**VEGA:**
 
-— O que é isso? — perguntou o Ghost.
+— *Quilômetro quatro vírgula um* — dizia a voz do teto, tranquila. — *A aldeia dos pequenos. Há uma rachadura na represa. São novecentas pessoas, de doze centímetros cada uma.*
 
-**Vítor:**
+**Slayer:**
 
-— As camas — disse o Vítor. — E as pessoas. — Virou o papel para baixo. — Eu já fui este homem, tenente. Quando se tem mais gente do que mãos, a gente começa a escolher o que jogar fora.
+— Quanto tempo elas têm? — perguntou o Slayer. Já não estava de avental.
 
-**Ghost:**
+**VEGA:**
 
-— Ele não joga nada fora.
+— *Duas horas, senhor.*
 
-**Vítor:**
+**Slayer:**
 
-— Não — concordou o outro. Olhava o homem no chão. — Ele dá o que é dele. Mas *também acaba*.
+— Então dá.
 
-Na janela o lampião fumegava um pouco. O Ghost foi até lá. Aparou o pavio com a faca, limpou o vidro com a manga, e o deixou aceso.
+E deu. Do lado de fora, no fundo do vale, uma coisa que o senhor Olavo tomara por uma serra acendeu todas as janelas. Tinha oito quilômetros. Subiu devagar, sem barulho, por cima da festa, das mesas, da pipa rasgada. As toalhas voaram.
+
+Onze minutos. Ele olhara no relógio do corredor, por hábito.
+
+A casa ficou quieta. O bebê o fitava. No quadro, trezentas chapinhas balançavam nos pregos.
+
+### Do outro lado do rio
+
+Havia mais uma janela acesa àquela hora.
+
+Do alto do castelo de Doomstadt, em robe de chambre, Victor von Doom viu a Infinity passar. Aprovou o tempo. Aprovou a manobra. Era incapaz de presenciar uma coisa bem feita sem uma pontada de inveja, e a teve, e a anotou.
+
+Depois, quando já não havia nave nenhuma para olhar, continuou à janela. Qualquer outro teria ido dormir. Mas ele tinha a mania dos vazios, e olhava o lugar de onde ela saíra. Era uma cova comprida na terra, com uns andaimes, uns cabos soltos, uma escada. Só havia uma. Um cachorro foi até a beirada, cheirou e se sentou.
+
+O rei abriu o caderninho da oposição. Lambeu o lápis.
+
+*E se tocar outra vez?*, escreveu.
 
 <!-- fim do capítulo 1 -->
 
-## Capítulo 2 — A conta das camas
+## Capítulo 2 — A conta das missões
 
-### Reunião
+### Zero
 
-O Price a convocou para as sete, no depósito, e fechou a porta. Era a primeira vez que fechava uma porta naquela casa. Teve de procurar a maçaneta.
+Às nove da manhã estavam todos de volta.
 
-**Price:**
+Tinham tapado a represa com um dedo de cimento e a boina do Price. Os novecentos pequenos lhes haviam dado um banquete, que coubera num pires. Ninguém se ferira. O Soap trazia no bolso do colete um prefeito que quisera conhecer a cozinha.
 
-— Setenta e uma mil, duzentas e nove pessoas — disse ele. Tinha o quadro-negro atrás. — Trinta e oito mil camas. Contando redes, sacas de farinha e o Optimus.
+O Price escreveu no quadro do depósito, com capricho: *Missão: uma. Perdas: zero.* Sublinhou o zero. Virou-se, e deu com o rei de Latvéria sentado num saco de batatas.
 
-**Optimus Prime:**
+**Victor:**
 
-— Transformado, acomodo doze — explicou o Optimus Prime, do lado de fora, pela claraboia. — Dezesseis, se forem crianças. Elas pedem que eu ligue a seta.
-
-Antes de março eram quarenta mil. Depois os mundos do Imperador tinham voltado para os seus lugares e quase todo mundo voltara com eles. Quase. Havia os que acordaram num lugar de que não gostavam. Havia os casais que se tinham feito na Beirada, metade de um mundo e metade de outro. E havia, sobretudo, os que vinham de antes, dos trezentos e nove que caíram, e que durante anos vagaram pelo escuro. Agora viam uma luz.
+— Vim discordar da ata da festa — disse o Victor. — Há três erros de concordância. Mas isso pode esperar. Capitão, quantas naves os senhores têm?
 
 **Price:**
 
-— Chegam noventa por dia — disse o Price. — Ontem, cento e três. É o verão.
+— Uma.
 
-### Ideias
+**Victor:**
 
-Cada um tinha uma. O Tony da Baluarte tinha oito. Beliches de cinco andares. Casas dependuradas no teto de pedra, como morcegos. O Shockwave propôs que se reduzisse o tamanho das pessoas, e apresentou um gráfico.
-
-**Shockwave:**
-
-— *É lógico.*
-
-**Tony Stark (Baluarte):**
-
-— É lógico e *não* — disse o Tony.
-
-**Reed:**
-
-— Eu poderia dobrar o espaço — disse o Reed. — Victor fez isso no vale, e fez muito bem. Mas é como papel. Esta caverna já foi dobrada uma vez para caber um país. Se a dobro de novo, o vinco passa pelo meio do rio. Na terceira dobra rasga.
-
-**Arthur:**
-
-— E os mundos vizinhos? — perguntou o Arthur. — São quatrocentos e sete. Muitos ofereceram.
-
-**Tessia:**
-
-— Eu perguntei na fila — disse a Tessia. Tinha olheiras; fazia três noites que cedia o quarto. — Eles agradecem. São gentis. Um senhor me disse: *a gente vai ser visita, moça. Eu já fui visita cinco anos. Eu queria pregar um prego.*
-
-Ficaram um instante calados, por causa do prego.
-
-### A solução
-
-Foi o Scott que a disse. Não a achava bonita. Mas fora ele que, em dezembro, se apresentara ali com um cronograma de saída, e sabia melhor do que ninguém quanto custa uma cama; não queria deixar aquilo para os outros.
-
-Desenrolou o mapa. Pousou o dedo numa mancha verde, ao norte. Ia do rio até as montanhas.
-
-**Scott:**
-
-— Aqui — disse. — É plano. Tem água. Dá para dois milhões.
-
-Todos sabiam o que era a mancha verde. Olharam para a claraboia, para além dela. Muito longe, entre as copas, alguma coisa do tamanho de um morro se coçava ao sol da manhã.
+— E docas?
 
 **Price:**
 
-— É a única conta que fecha — disse o Price sem alegria. — Eu fiz de todos os jeitos. Tirando a mata, a gente fica tranquilo por vinte anos.
+— Uma. Pra que duas, se a nave é uma?
 
-**Slayer:**
+**Victor:**
 
-— Não — disse o Slayer.
+— Precisamente — disse o Victor.
 
-Estava no fundo, sentado num saco de batatas. Tinha palha no cabelo e um vinco do piso da cozinha na bochecha.
+### Março
+
+Pediu os registros. Leu-os de pé, rápido, passando as folhas com um dedo de ferro.
+
+**Victor:**
+
+— Em março os senhores receberam dois mil, cento e quatro feridos. Onde os puseram?
 
 **Price:**
 
-— Chefe, eu não estou *propondo*. Eu estou dizendo que é o que...
+— A Ivone pôs duzentas camas no celeiro. O resto foi em mesa, em porta, no colo. — O Price cruzou os braços. — Não morreu ninguém.
 
-**Slayer:**
+**Victor:**
 
-— Eu sei. Tá certa a conta. — Ele se levantou. O saco ficou com a forma dele. — A casa é do Kong. Ele deixou a gente morar. A gente não vai chegar pra ele e falar *encolhe*.
+— Eu sei. É extraordinário. — Dizia-o sem ironia. — O telhado do celeiro caiu.
 
-**Scott:**
+**Price:**
 
-— E às noventa pessoas de hoje à noite? — perguntou o Scott. Não era um ataque. Queria realmente saber. — O que se diz a elas?
+— O Bakugo segurou.
 
-O homem abriu a boca. Olhou para o chão do depósito. Media dez metros por quatro.
+**Victor:**
 
-**Slayer:**
+— Catorze horas. Está aqui. — Virou a folha. — E a nave precisou de uma peça do motor três. Quem a fez?
 
-— Dá pra tirar as prateleiras — disse.
+**Price:**
+
+— A Lydianne. Na mão. Com uma panela.
+
+**Victor:**
+
+— E se a Lydianne estivesse com gripe?
+
+O Price não respondeu. Tirou a boina, viu que estava cheia de cimento e tornou a pô-la.
+
+**Price:**
+
+— O senhor tá dizendo que a gente trabalha mal.
+
+**Victor:**
+
+— Estou dizendo que trabalham *magnificamente* — respondeu o Victor, irritado. — É esse o problema. Tudo aqui funciona porque alguém extraordinário estava acordado na hora certa. Não falta nada. Eu procurei. Hoje não falta *nada*. — Fechou a pasta. — Quantas missões houve de abril para cá?
+
+**Price:**
+
+— Uma. A de ontem.
+
+**Victor:**
+
+— E quantos mundos aprenderam, em março, que quando se grita alguém vem?
+
+Do lado de fora passava uma cabra. Ouviu-se o sininho dela até a esquina.
+
+**Price:**
+
+— Quatrocentos e sete — disse o Price.
+
+**Victor:**
+
+— Isso não se desaprende, capitão — disse o rei de Latvéria.
 
 <!-- fim do capítulo 2 -->
 
 ## Capítulo 3 — O vizinho repara
 
-### Caderninho
-
-Victor von Doom atravessou a ponte às oito da manhã seguinte, com o propósito declarado de discordar da ata da festa.
-
-Havia nela, a seu ver, três erros de concordância. Trazia-os anotados. Mas ao chegar ao largo tropeçou.
-
-Aquilo não lhe acontecia desde a infância. Olhou para baixo, indignado. Eram pernas. Saíam de baixo de uma mesa. Eram quatro, de dois donos diferentes, e estavam cobertas com uma toalha de festa.
-
-**Victor:**
-
-— Há pessoas dormindo na *praça* — disse ao robô que o acompanhava.
-
-**Robô de Latvéria:**
-
-— *Trezentas e doze, Majestade.*
-
-**Victor:**
-
-— Por quê?
-
-O robô consultou os dados. Era um modelo honesto.
-
-**Robô de Latvéria:**
-
-— *Porque estão com sono* — respondeu.
-
 ### Um guia
 
-O rei guardou a ata. Tirou do bolso o caderninho, o da oposição. Lambeu o lápis.
-
-Precisava de um guia que não soubesse mentir por educação. Encontrou-o sentado na mureta, de pernas balançando, à espera da hora de entrar na escola. Tinha um gorro novo e um dente novo.
+Precisava de alguém que não soubesse mentir por educação. Encontrou-o na manhã seguinte sentado na mureta, de pernas balançando, à espera da hora de entrar na escola. Tinha um gorro novo e um dente novo.
 
 **Victor:**
 
@@ -430435,105 +430363,139 @@ Precisava de um guia que não soubesse mentir por educação. Encontrou-o sentad
 
 **Victor:**
 
-— Serve. Mostre-me o que está errado.
+— Serve. Mostre-me o que só existe um.
 
-O menino refletiu. Pulou da mureta. Deu-lhe a mão, porque era assim que se andava ali com as pessoas, e o levou.
+O menino refletiu. Era uma pergunta boa. Pulou da mureta. Deu-lhe a mão, porque era assim que se andava ali com as pessoas, e o levou.
 
-Mostrou-lhe a fila do banheiro. Dava a volta na casa amarela e entrava pelo pomar. Mostrou-lhe a lavanderia, onde a roupa já não secava porque as cordas estavam ocupadas por redes e as redes por gente. No moinho a dona passava farinha por cima de um casal adormecido, com uma peneira, tomando o cuidado de desviar dos rostos. Na oficina, o Vergil estava de pé, encostado numa coluna, com os olhos fechados e as mãos no punho da espada.
+### O que só existe um
+
+Mostrou-lhe o forno grande. Mostrou-lhe a corda do sino, que tinha dezenove emendas. Na oficina havia uma prensa, e em volta da prensa, sentados em caixotes, com senha na mão, esperavam a Hatsume, dois Tonys, um ferreiro anão e o Optimus Prime, a quem faltava um parafuso no ombro.
+
+**Optimus Prime:**
+
+— Não tenho pressa — disse o Optimus Prime. — Sou o número seis.
 
 **Victor:**
 
-— Ele medita?
+— E se tivesse?
 
-**Dante:**
+O robô de seis metros pensou naquilo com honestidade.
 
-— Dorme — disse o Dante, passando com uma escada. — Deu a cama dele pra três velhinhas de Hassenstadt do lado de lá. Se você contar que eu contei, ele me mata. — Parou. — Eu dei a minha também. Mas isso pode espalhar.
+**Optimus Prime:**
 
-A cada parada o rei anotava. *Item 1. Item 2.* A letra era miúda e inclinada para trás. No item 40 parou de numerar.
+— Os outros cinco me cederiam a vez — disse.
 
-### Sala dos pequenos
+**Victor:**
+
+— Não duvido. Mas e se *os seis* tivessem?
+
+Na enfermaria a Ivone tinha doze leitos e onze estavam vazios. No décimo segundo, um dos Thors tratava uma bolha. Num armário com chave havia uma máquina que o doutor Strange e o Tony tinham montado juntos, brigando, e que consertava pulmões. Era a única. O Victor pediu para ver as plantas. Não havia plantas. *Tá na cabeça deles*, explicou a Ivone.
+
+No terreno atrás do galinheiro o Arthur ensinava a uma turma nova como cair. Caíam bem. De quinze em quinze minutos paravam, porque era a vez de outra turma; e às onze paravam todas, por causa das galinhas, que não punham com o barulho.
+
+**Arthur:**
+
+— A gente se reveza — disse o Arthur. — Funciona. A equipe SIERRA treina de madrugada, eles dizem que gostam.
+
+**Victor:**
+
+— Gostam?
+
+**Arthur:**
+
+— Eles dizem — repetiu o Arthur, e coçou a nuca.
+
+A cada parada o rei anotava. Não achou um defeito. Não havia uma goteira, uma cama faltando, uma criança sem sapato; era uma casa em ordem, limpa, alegre, feita de coisas únicas. No item 40 parou de numerar.
+
+### A cova
 
 **Emil:**
 
-— Aqui tem que tirar o sapato — cochichou o Emil.
+— E tem a nave — disse o Emil. — Mas você já viu.
 
-Era a sala dos pequenos, na escola do cavalo. Às oito e meia da manhã as cortinas estavam fechadas. O Victor hesitou, curvou-se e descalçou as botas de ferro. Ficou de meias. Eram de lã, com um remendo.
-
-Dentro estava escuro e quente. Cheirava a criança dormindo. No chão, em esteiras, lado a lado, sem um palmo livre, havia umas noventa. Os alunos da manhã, já de mochila, esperavam em pé, encostados à parede. Ninguém os mandara fazer silêncio.
-
-**Professor cavalo:**
-
-— É a troca — explicou, num sussurro, o professor cavalo. Tinha tirado as ferraduras. — A escola é das nove às cinco. Das seis da tarde às duas da manhã dorme uma turma aqui. Das duas às nove dorme outra. A gente acorda essa agora.
-
-Foi tocando nos ombros, um por um, com o focinho. As crianças se sentavam. Ninguém chorava. Dobravam a manta em quatro, com uma perícia medonha, e a punham na pilha.
-
-Uma demorou mais. Teria sete anos. Era miúda, sardenta, com um olho de cada cor. Alisou a esteira com a palma da mão. Tirou debaixo dela um pente, um botão e um retrato, embrulhou-os num lenço e deu um nó. Quando ergueu a cabeça deu com um homem de máscara de ferro ajoelhado diante dela, de meias.
-
-Não se assustou. Tinha visto de tudo.
-
-**Dália:**
-
-— O senhor é da próxima? — perguntou. — Pode deitar. Tá quentinho.
-
-### Das duas às nove
+A Infinity estava deitada na sua cova, com as escadas encostadas. Cinquenta pessoas lhe andavam pelo casco, feito formigas numa baleia. A Lydianne gritava de dentro de um tubo. Era quinta-feira, e na rampa, ao lado das caixas de ferramentas, vendia-se verdura, porque a doca da Baluarte era também a feira.
 
 **Victor:**
 
-— Não sou — disse o Victor. — Como se chama?
+— Quando ela está aqui — perguntou o Victor para dentro do tubo — em quanto tempo pode subir?
 
-**Dália:**
+**Lydianne:**
 
-— Dália.
-
-**Victor:**
-
-— E onde é a sua cama, Dália?
-
-A menina olhou-o com paciência. Era evidente que ele não era dali.
-
-**Dália:**
-
-— É essa — disse. — Das duas às nove.
+— Onze minutos! — respondeu o tubo, com orgulho.
 
 **Victor:**
 
-— E das nove às duas?
+— Aberta como está?
 
-**Dália:**
+Fez-se um silêncio. Apareceu uma cara preta de graxa.
 
-— Aí é do chão.
+**Lydianne:**
 
-**Victor:**
-
-— E o pente? — Ele apontou o lenço com o nó. — Por que o leva? Poderia guardá-lo aqui.
-
-**Dália:**
-
-— *Aqui* onde? — perguntou a Dália.
-
-E como ele não respondia, e como na escola do cavalo se ensinava a ajudar os outros quando não sabiam a resposta, ela explicou:
-
-**Dália:**
-
-— Coisa que é da gente só fica quando o lugar é da gente. Senão atrapalha o próximo. — Prendeu o lenço no cós. — Mas eu sei fazer rapidinho. Eu sou a segunda mais rápida.
-
-O rei de Latvéria tinha posto quatro milhões de pessoas numa bolsa em dezoito minutos. Nenhuma ficara sem cama. Verificara pessoalmente: na primeira noite, enquanto o chão ainda tremia, andara de casa em casa contando travesseiros. Era das poucas coisas de sua vida em que não encontrava um erro.
+— Aberta, não — disse a Lydianne. — Aberta, uns quatro dias. Mas a gente só abre quando tá tudo calmo.
 
 **Victor:**
 
-— E quem é a primeira? — perguntou. A voz saiu abafada pelo ferro.
+— E como sabem que está calmo?
+
+**Lydianne:**
+
+— Ué — disse ela. — Porque o sino não tocou.
+
+### Sanduíche
+
+Num banco junto da rampa estava uma menina.
+
+Teria sete anos. Era miúda, sardenta, com um olho de cada cor. Tinha no colo um lenço com um nó, e ao lado, dormindo de boca aberta, um irmão menor. Não parecia triste. Tinha a cara de quem está no emprego.
+
+**Emil:**
+
+— É a Dália — cochichou o Emil. — Ela senta aí.
+
+O rei de Latvéria dobrou os joelhos de ferro, até ficar da altura do banco.
+
+**Victor:**
+
+— O que espera, Dália?
 
 **Dália:**
 
-— É o Tito. Mas ele não tem retrato.
+— Minha mãe. Ela solda. — A menina apontou um ponto de luz azul, lá no alto do casco. — Hoje ela tá aqui, é só pra dar o sanduíche. Mas quando a nave sobe eu fico também.
+
+**Victor:**
+
+— Até ela voltar?
+
+**Dália:**
+
+— É. O Tito dorme, eu não. — Desfez o nó do lenço, para que ele visse. Havia um sanduíche, um pente e um botão. — O pente é porque ela volta com o cabelo feio.
+
+**Victor:**
+
+— E sempre volta.
+
+**Dália:**
+
+— Sempre — disse a Dália. — Porque se a nave quebrar lá, o Slayer vai buscar.
+
+**Victor:**
+
+— É verdade.
+
+Ela balançou os pés. Olhava a luzinha azul com um olho verde e um castanho. Tinha tido, naquele banco, bastante tempo para pensar.
+
+**Dália:**
+
+— Moço — disse. — E se ele já tiver ido buscar outra pessoa?
 
 ### Volta
 
-Calçou as botas no corredor. O Emil segurava uma, à espera.
+O Victor atravessou o largo sem ver ninguém.
+
+Gostava de perguntas difíceis; vivia delas. Passara dois dias a procurar aquela, com quarenta itens e um caderninho, e uma menina de sete anos a tinha guardada num lenço, junto com um pente.
 
 **Emil:**
 
-— O senhor ficou bravo? — perguntou.
+— O senhor ficou bravo? — perguntou o Emil, trotando ao lado.
 
 **Victor:**
 
@@ -430543,35 +430505,25 @@ Calçou as botas no corredor. O Emil segurava uma, à espera.
 
 — Com quem?
 
-Era uma ótima pergunta. O Victor a examinou enquanto afivelava a perneira. Com o padeiro? O padeiro dormia no chão; ele acabara de vê-lo pela janela, com um gato em cima. Com os noventa por dia? Caminhavam até uma luz. Teria sido confortável achar um culpado. Em trinta anos de governo aquele era o primeiro problema sério que encontrava sem um dentro.
+Examinou a questão. Com o padeiro? O padeiro fizera tudo direito; fizera tanto, e tão bem, que ninguém ali notava que era sempre ele. Teria sido confortável achar um culpado. Em trinta anos de governo aquele era o primeiro problema sério que encontrava antes de acontecer, e não havia nele um só erro para castigar.
 
-Atravessou o largo com cuidado, por entre as pernas. No meio da ponte parou.
+No meio da ponte parou. Do lado de lá estava Latvéria: três cidades, a neve, o sino certo. Cada coisa tinha ali duas reservas e uma lista. Do lado de cá havia uma casa em que cada coisa tinha um nome e nenhuma tinha irmã.
 
-Do lado de lá estava Latvéria: três cidades, a neve, o sino certo. Cento e noventa quilômetros dobrados com perfeição, sem uma ruga. Cada casa tinha o número exato de quartos. Ele o calculara. Não havia ali um centímetro sobrando.
-
-*Um lugar sem sobra*, pensou Doom. Tivera sempre aquilo na conta de elogio.
+Lembrou-se do que sentira em março, com os mundos todos nas mãos. Também dele se dissera que sempre dava conta.
 
 **Victor:**
 
-— Robô — disse. — Quantos quartos vagos temos?
+— Robô — disse. — Papel. O maior que houver.
 
 **Robô de Latvéria:**
 
-— *Dezessete, Majestade. São os do castelo.*
+— *Para uma carta, Majestade?*
+
+A mão direita, a que guardava a sobra, estava muito quente. As flores do barranco já se viravam para ela.
 
 **Victor:**
 
-— Mande arejá-los. Avise ao professor cavalo que esta noite os menores dormem lá. *Todas* as horas da noite.
-
-**Robô de Latvéria:**
-
-— *Cabem trinta e quatro, Majestade. São cento e oitenta.*
-
-O rei apertou o parapeito. A pedra gemeu um pouquinho. A mão direita, a que guardava a sobra, estava muito quente; as flores do barranco já se viravam para ela.
-
-**Victor:**
-
-— Eu sei quantos são — disse Victor von Doom. — Quatro em cada cama, atravessados. Deem à menina do lenço uma gaveta com chave.
+— Para um chão — disse Victor von Doom.
 
 <!-- fim do capítulo 3 -->
 
@@ -430581,7 +430533,7 @@ O rei apertou o parapeito. A pedra gemeu um pouquinho. A mão direita, a que gua
 
 Era sexta-feira e o Slayer escolhia feijão.
 
-Fazia-o na mesa da cozinha, às onze da noite, porque durante o dia não havia mais mesa. O Vítor do Sótão lavava. O Ben Grimm enxugava. O Tony da Baluarte tentava consertar uma torradeira para sessenta fatias. No corredor ouvia-se ressonar, em muitas línguas.
+Fazia-o na mesa da cozinha, às onze da noite. O Vítor do Sótão lavava. O Ben Grimm enxugava. O Tony da Baluarte tentava consertar a torradeira, que não estava quebrada. Era uma noite mansa. Pela janela entrava um cheiro de horta molhada.
 
 O Victor entrou sem bater. Aquilo, por si só, fez com que todos erguessem a cabeça. Trazia um rolo de papel debaixo do braço e estava com o cabelo despenteado, o que se percebia mesmo com a máscara.
 
@@ -430599,13 +430551,55 @@ O Victor entrou sem bater. Aquilo, por si só, fez com que todos erguessem a cab
 
 O Slayer abriu com o braço uma clareira. O rei desenrolou o papel e o prendeu nos cantos com o que achou: um pires, a torradeira, a mão do Ben, uma cebola.
 
-Era um círculo.
+Não era um desenho. Era uma linha. Começava embaixo, à esquerda, quase deitada, e ia subindo.
 
-### O desenho
+### A linha
 
 **Ben:**
 
-— É uma bola — disse o Ben, depois de um tempo.
+— É uma ladeira — disse o Ben, depois de um tempo.
+
+**Victor:**
+
+— São os pedidos de socorro. — O dedo de ferro pousou no começo. — Aqui estamos nós. Um, em três meses. Os senhores comemoraram com pão doce. Aqui é o Natal: um por semana. Aqui, a primavera que vem. Cada mundo que os senhores socorrem conta aos vizinhos, e os vizinhos têm vizinhos que nem estão na roda.
+
+**Tony Stark (Baluarte):**
+
+— Tá, a demanda cresce — disse o Tony. — A gente cresce junto. A gente sempre deu um jeito.
+
+**Victor:**
+
+— Sim. Está aqui o jeito. — E traçou por cima, com o lápis, uma segunda linha. Era reta. Não subia. — Uma nave. Uma doca. Uma prensa. Doze leitos. Um terreno, dividido com galinhas. Uma máquina de pulmões, sem planta. Um homem que vai buscar os outros. — Olhou para o Slayer. — As equipes são as melhores que já vi. Não lhes falta coragem, nem gente, nem cama. Falta-lhes *onde pôr os pés*. Por enquanto não se nota.
+
+As duas linhas se encontravam. No ponto exato ele fizera uma cruzinha.
+
+**Slayer:**
+
+— O que é isso?
+
+**Victor:**
+
+— Um sábado. Daqui a catorze meses, com margem de três semanas. O sino tocará, a nave sairá, como sai sempre, em onze minutos. E então o sino tocará outra vez.
+
+A torneira pingou. O Vítor a fechou.
+
+**Victor:**
+
+— Nesse dia os senhores escolherão — disse o rei. Já não discursava. — Escolherão muito bem. E alguém, num lugar que nunca saberemos qual é, ficará olhando para o céu.
+
+### A solução
+
+**Slayer:**
+
+— E tem jeito? — perguntou o Slayer.
+
+Foi aí que o Victor virou o papel.
+
+Do outro lado havia um círculo.
+
+**Ben:**
+
+— É uma bola.
 
 **Victor:**
 
@@ -430617,25 +430611,17 @@ Era um círculo.
 
 **Victor:**
 
-— Não dormi — disse o Victor. Andava de um lado para o outro nos dois passos que a cozinha lhe permitia. — Há seis noites. O senhor tem setenta e uma mil pessoas em trinta e oito mil camas. O senhor tem um macaco cuja floresta não quer tocar, no que tem razão. O senhor tem um crescimento de noventa por dia, que vai subir, porque *não apaga aquela lâmpada*. — Apontou-a, acusador. — Pode-se pôr beliches. Podem-se tirar prateleiras. Eu fiz a curva. Em outubro começarão a dormir em pé. Os Sparda já começaram.
-
-**Slayer:**
-
-— Eu sei.
-
-**Victor:**
-
-— Então o problema não é de camas. É de *chão*. — O dedo de ferro desceu sobre o papel. — Faça-se chão.
+— Aqui não há onde crescer. Fiz a conta. Para uma segunda doca seria preciso derrubar a mata do macaco, e o senhor não o fará, no que tem razão. — Andava de um lado para o outro nos dois passos que a cozinha lhe permitia. — Então o que falta é *chão*. Pois faça-se chão. Docas: vinte, e uma só para a Infinity, porque uma nave daquele tamanho deitada numa feira é uma falta de respeito. Oficinas em que cada peça tenha irmãs. Hospitais, no plural, com as plantas na parede. Campos de treino longe de qualquer galinha. Escolas, para que haja uma segunda Lydianne, e uma décima. Um trem que ligue tudo. Já pensei na bitola.
 
 O Tony tinha largado a chave de fenda. Inclinara-se. Havia ao pé do círculo, em letra minúscula, umas cifras. Leu-as. Leu de novo, com os lábios.
 
 **Tony Stark (Baluarte):**
 
-— Esse número aqui — disse ele. — Embaixo. É o quê?
+— Esse número aqui — disse ele. — Embaixo. É o raio?
 
 **Victor:**
 
-— O raio.
+— Sim.
 
 **Tony Stark (Baluarte):**
 
@@ -430647,7 +430633,7 @@ O Tony tinha largado a chave de fenda. Inclinara-se. Havia ao pé do círculo, e
 
 **Tony Stark (Baluarte):**
 
-— Sessenta e três mil *quilômetros*. — O Tony riu. Era um riso fino, de homem que vê passar uma coisa muito grande perto da sua cabeça. — A Terra tem seis. Isso aí é quase Júpiter. Victor, isso são cem Terras. Em superfície. Você abriu a planilha, viu que faltavam trinta e três mil camas e desenhou *cem Terras?*
+— Sessenta e três mil *quilômetros*. — O Tony riu. Era um riso fino, de homem que vê passar uma coisa muito grande perto da sua cabeça. — A Terra tem seis. Isso aí é quase Júpiter. Victor, isso são cem Terras. Em superfície. Você reparou que faltava uma *vaga de estacionamento* e desenhou cem Terras?
 
 **Victor:**
 
@@ -430671,25 +430657,25 @@ Não disse nada. E foi reparando naquilo que o Slayer foi deixando de rir, aos p
 
 — Raramente faço outra coisa.
 
-### O que caberia
+### O que mais caberia
 
 Então ele o explicou. Falava rápido, sem uma citação. Os outros o tinham ouvido discursar muitas vezes. Aquilo era diferente. Era como ouvir uma criança contar o que há no fundo do quintal.
 
-Caberia a Terra Oca, para começar. Inteira, com o macaco dentro. Não se tiraria uma folha: pôr-se-ia um mundo em volta. Caberiam mares; mares no plural. Um para o outro bicho, o de escamas, que vivia de mau humor por falta de fundura. Caberia uma cidade em que cada equipe tivesse sua casa, e uma doca para a Infinity, *porque uma nave daquele tamanho sem lugar para encostar é uma falta de respeito*. Caberiam escolas às quais se fosse de trem. Caberia ferrovia. Ele já tinha pensado na bitola.
+Caberia a Terra Oca, para começar. Inteira, com o macaco dentro. Não se tiraria uma folha: pôr-se-ia um mundo em volta. Caberiam mares; mares no plural. Um para o outro bicho, o de escamas, que vivia de mau humor por falta de fundura. Caberia uma cidade em que cada equipe tivesse sua casa. Caberia quem quisesse vir.
 
 **Victor:**
 
-— E portas — disse. — Uma para cada um dos seus quatrocentos e sete, e para os que vierem. Os rapazes da U.A. não precisariam subir pelo galinheiro. — Parou. Tinha chegado ao ponto. — E poderia mover-se. Já fiz isso com um país. O planeta teria o seu coração, e o coração, um leme. Se um dia o chão em volta apodrecer, não se põe o povo numa bolsa. *Leva-se a casa.*
+— E portas — disse. — Uma para cada um dos seus quatrocentos e sete, e para os que vierem. Quando alguém gritar, não será preciso uma nave. Será preciso um *corredor*. — Parou. Tinha chegado ao ponto. — E poderia mover-se. Já fiz isso com um país. O planeta teria o seu coração, e o coração, um leme. Se um dia for longe demais para uma porta, não se manda a nave. *Leva-se a casa.*
 
-Ninguém mais ria. O Vítor fechara a torneira.
+Ninguém mais ria.
 
 **Slayer:**
 
-— E quem ia morar?
+— Mas hoje não tá faltando nada — disse o Slayer.
 
 **Victor:**
 
-— Quem quisesse. É a parte que não calculei. Suponho que seja a sua.
+— Não. É por isso que vim hoje.
 
 ### Não
 
@@ -430705,7 +430691,7 @@ O Slayer pôs o dedo no círculo. O dedo cobria três continentes. Ficou muito t
 
 **Slayer:**
 
-— Aqui eu sei quem tá dormindo onde. — Falava com dificuldade. — Mais ou menos. Eu escuto. Se alguém chora no celeiro, dá pra ouvir da pia. Num negócio desse... — O dedo andou um pouco pelo papel, perdeu-se. — Quem é que ouve?
+— Aqui, quando eles voltam, eu conto os pratos. — Falava com dificuldade. — Se falta um, eu sei quem é. Se alguém chora no celeiro, dá pra ouvir da pia. Num negócio desse... — O dedo andou um pouco pelo papel, perdeu-se. — Quem é que ouve?
 
 O Victor abriu a boca.
 
@@ -430713,7 +430699,7 @@ Tinha resposta para tudo. Tinha setenta páginas. Trouxera resposta para a gravi
 
 **Slayer:**
 
-— Não — disse o Slayer. E empurrou o papel de volta, com cuidado para não amassar. — Obrigado. É bonito. Mas não.
+— Não — disse o Slayer. E empurrou o papel de volta, com cuidado para não amassar. — Obrigado. É bonito. E você tem razão no negócio do sino, eu vou pensar. Mas isso não.
 
 **Victor:**
 
@@ -430723,7 +430709,7 @@ Tinha resposta para tudo. Tinha setenta páginas. Trouxera resposta para a gravi
 
 — É.
 
-A torradeira do Tony escolheu aquele momento para funcionar. Saltaram sessenta fatias. Choveu torrada durante algum tempo.
+A torradeira do Tony escolheu aquele momento para funcionar. Choveu torrada durante algum tempo.
 
 **Victor:**
 
@@ -430757,9 +430743,9 @@ O Slayer ainda estava à mesa. O feijão, separado em dois montes. Olhava para t
 
 O Slayer não disse nada. Pegou o feijão da mão dele, olhou, jogou fora.
 
-Pouco depois ouviu-se no celeiro uma tosse de criança. Os dois ergueram a cabeça ao mesmo tempo. E, antes que se levantassem, ouviram uma porta, uns chinelos, uma voz de mulher com sotaque de outro mundo, *já vou, já vou*; e a tosse parou.
+Pouco depois ouviu-se no fim do corredor uma tosse de criança. Os dois ergueram a cabeça ao mesmo tempo. E, antes que se levantassem, ouviram uma porta, uns chinelos, uma voz de mulher com sotaque de outro mundo, *já vou, já vou*; e a tosse parou.
 
-Não era ninguém que eles conhecessem.
+Não era ninguém que eles tivessem mandado.
 
 <!-- fim do capítulo 4 -->
 
@@ -430771,7 +430757,17 @@ O Slayer não sabia pedir.
 
 Descobriu-o naquela semana. Sabia dar, sabia carregar. Sabia ir. Quando precisava de uma coisa, ia buscá-la, ou passava sem. Em toda a sua vida, que era longuíssima, ninguém o ensinara a parar na frente de outra pessoa com as mãos vazias.
 
-Na terça tinham chegado cento e quarenta. Um homem dormira no poço, dentro do balde. O senhor Olavo, que se nomeara por conta própria recepcionista da noite, fizera uma escala tão engenhosa que já ninguém dormia mais de cinco horas e todos lhe agradeciam. Na quarta o Slayer pegara no sono em pé, com o pão na pá, e queimara o pão. Aquilo nunca tinha acontecido.
+Tentou primeiro dar um jeito. No sábado mediu o largo a passos, para ver se cabia outra doca; cabia, se tirassem a escola. No domingo pediu à Lydianne que ensinasse a alguém a peça do motor três, e a Lydianne ensinou a quatro, que a aprenderam muito bem e tiveram de esperar a vez na prensa. Na segunda construiu ele mesmo uma enfermaria maior. Ficou boa. Ficou em cima da horta.
+
+Na terça, às quatro da manhã, o sino tocou.
+
+A nave subiu em onze minutos. Era um incêndio num mundo de trigo, coisa simples. O Slayer ia pôr o pé na rampa quando ouviu atrás de si, na cozinha vazia, o sino tocar de novo.
+
+Ficou parado com um pé no ar.
+
+Foi. Correu a pé, sozinho, por uma portinhola, com o coração na boca. Era no quilômetro sete. Era um gato num telhado. A dona do gato, uma senhora muito distinta, puxara a corda errada, e morria de vergonha, e lhe deu um pote de geleia.
+
+Todos riram muito daquilo no café. O Soap imitava o gato. O Slayer riu também. Na quarta pegou no sono em pé, com o pão na pá, e queimou o pão. Aquilo nunca tinha acontecido. Não tinha dormido: passara a noite ouvindo um sino que não tocava, e pensando que podia não ter sido um gato.
 
 Na quinta de manhã foi até trás da porta. Tirou o rolo de papel de junto das vassouras. Pôs outra gola na camisa. E atravessou a ponte.
 
@@ -430881,7 +430877,7 @@ Tornou a pegar o machado. Escolheu um tronco.
 
 Foi de noite. Nem um nem outro tinha marcado nada.
 
-O Slayer vinha pela ponte. O Victor vinha pela ponte também, do lado contrário, com o pretexto de medir a neve. Encontraram-se na pedra do meio, a que tinha forma de broa. O rio passava embaixo. De uma das margens vinha o rumor do lugar que não cabia mais em si, um rumor de colmeia, que nem de madrugada cessava.
+O Slayer vinha pela ponte. O Victor vinha pela ponte também, do lado contrário, com o pretexto de medir a neve. Encontraram-se na pedra do meio, a que tinha forma de broa. O rio passava embaixo. Numa das margens dormia uma casa em que não faltava nada.
 
 Encostaram-se no parapeito.
 
@@ -430901,7 +430897,7 @@ O outro não o interrompeu. Aprendera isso no inverno; ainda lhe exigia esforço
 
 **Slayer:**
 
-— Mas ontem eu queimei o pão. E teve um moço no balde. E o seu Olavo me falou da moça da chuva, e eu fico ouvindo, toda noite, eu fico pensando se tem alguém na curva, e eu não tenho *onde pôr*. — Respirou. — Eu levei cobertor. Eu tirei as prateleiras. Eu fiz tudo que eu sabia. Acabou o que eu sei.
+— Mas era um gato. — Respirou. — Tocou duas vezes e era um gato. E o seu Olavo me falou que ele nunca fez a conta do dia que não ia dar. Aí eu fiz. Eu medi o largo. Eu fiz uma enfermaria em cima da alface. Eu posso correr mais rápido, só que eu sou *um*. E as equipes vão pra onde eu mando, e um dia eu vou mandar e não vai ter nave pra trazer. — A voz lhe falhou. — Não aconteceu ainda. Eu não quero ficar esperando acontecer. Eu fiz tudo que eu sabia. Acabou o que eu sei.
 
 Virou-se. Estendeu o rolo, com as duas mãos, como se entrega uma travessa quente.
 
@@ -430947,7 +430943,7 @@ O sino de Doomstadt bateu a meia hora. Do outro lado o da Baluarte bateu também
 
 **Victor:**
 
-— Agora — disse o rei, e na voz dele havia uma coisa que o robô, se estivesse ali, teria registrado como alegria — *agora* começa a papelada. Tenho de pedir licença ao meu parlamento, o senhor à sua gente e nós dois ao macaco.
+— Agora — disse o rei, e na voz dele havia uma coisa que o robô, se estivesse ali, teria registrado como alegria — *agora* começa a papelada. E temos de falar com o macaco. O chão é dele.
 
 Ficaram ainda um pouco, para não parecer que tinham pressa.
 
@@ -430979,9 +430975,9 @@ Sentiu-os chegar muito antes de os ver. Virou a cabeça. Os olhos eram do tamanh
 
 A menina ficou de pé numa pedra, para ele a enxergar bem. Falou com as mãos.
 
-Contou-lhe tudo. Que havia gente demais. Que dormiam nas mesas. Que uma pessoa tinha apontado a mata dele num mapa, e que o amigo dela dissera *não*. Que o homem de ferro sabia fazer um mundo. Que era grande, maior do que ele podia imaginar, e que queriam pôr a casa inteira lá dentro, o rio, a montanha, tudo; e que só fariam se ele deixasse.
+Contou-lhe tudo. Que a casa ia bem, mas que um dia ia tocar mais sino do que havia nave. Que para fazer outra doca ali era preciso derrubar a mata dele, e que o amigo dela dissera *não*. Que o homem de ferro sabia fazer um mundo. Que era grande, maior do que ele podia imaginar, e que queriam pôr a casa inteira lá dentro, o rio, a montanha, tudo; e que só fariam se ele deixasse.
 
-O Kong escutava. Quando ela chegou à parte do mapa, parou de mastigar.
+O Kong escutava. Quando ela chegou à parte da mata, parou de mastigar.
 
 **Victor:**
 
@@ -430989,11 +430985,11 @@ O Kong escutava. Quando ela chegou à parte do mapa, parou de mastigar.
 
 **Jia:**
 
-— *Nada ainda* — escreveu a Jia na lousinha que trazia pendurada ao pescoço. — *Ele está pensando no homem do mapa.*
+— *Nada ainda* — escreveu a Jia na lousinha que trazia pendurada ao pescoço. — *Ele está pensando na parte da mata.*
 
 **Slayer:**
 
-— Fala que fui eu também — disse o Slayer. — Eu não apontei. Mas eu olhei. Por um segundo eu olhei e fiz a conta.
+— Fala que fui eu também — disse o Slayer. — Eu medi o largo. Aí eu olhei pra mata. Por um segundo eu olhei e fiz a conta.
 
 Ela o encarou. Passou aquilo para as mãos com cuidado.
 
@@ -431011,7 +431007,7 @@ Então o Kong se levantou e fez sinal para que o seguissem.
 
 Andou devagar, para os passos deles. Cada pegada sua dava uma piscina. Levou-os pela mata adentro, por onde ninguém da base costumava ir. Afastou com dois dedos umas ramagens. Havia um ninho, com três filhotes de uma coisa que tinha asas de couro e chorava como gato. Esperou que olhassem. Cobriu-o. Adiante levantou uma rocha, e embaixo dela, na água gelada, tremiam milhares de ovos translúcidos, cada um com um pontinho de luz. Mais adiante mostrou-lhes uma árvore. Era só uma árvore, bem velha. Encostou nela a testa e ficou assim.
 
-Mostrou-lhes, durante quatro horas, tudo o que cabia na mancha verde. Não explicava. Punha o dedo ao lado de cada coisa, e olhava para eles, e só ia para a seguinte quando lhes via na cara que tinham compreendido.
+Mostrou-lhes, durante quatro horas, tudo o que cabia naquele verde. Não explicava. Punha o dedo ao lado de cada coisa, e olhava para eles, e só ia para a seguinte quando lhes via na cara que tinham compreendido.
 
 O Victor deixara de se queixar dos carrapichos. No começo tentara tomar notas. Depois guardara o lápis. Às tantas pisou num formigueiro; pediu desculpas, em latveriano, às formigas.
 
@@ -431095,7 +431091,7 @@ Não precisou da lousa para entender aquilo. Tirou o lenço do pescoço, embrulh
 
 O cano estourou às seis e dez da manhã, no largo, debaixo da macieira.
 
-A água subiu a quatro metros. As crianças da troca das duas às nove, que já tinham acordado, consideraram aquilo uma festa. Pela rua de baixo veio correndo o Slayer, com uma chave de grifo. Pela ponte veio correndo o rei de Latvéria, com outra.
+A água subiu a quatro metros. As crianças, que ainda não tinham acordado, acordaram, e consideraram aquilo uma festa. Pela rua de baixo veio correndo o Slayer, com uma chave de grifo. Pela ponte veio correndo o rei de Latvéria, com outra.
 
 Chegaram juntos. Olharam o buraco. Olharam a chave um do outro.
 
@@ -431205,111 +431201,201 @@ A Tessia escreveu a pergunta na metade em branco. Encheu-a inteira.
 
 <!-- fim do capítulo 7 -->
 
-## Capítulo 8 — Os oitenta e quatro
+## Capítulo 8 — Pode entrar
 
-### Ordem do dia
+### Setenta páginas
 
-A sessão foi aberta numa segunda-feira, às nove, e às nove e cinco já havia três deputados de pé.
+O pedido tinha setenta páginas, onze anexos e uma fita.
 
-Era o que mais orgulhava o ministro velho. Durante trinta anos o parlamento de Latvéria se reunira toda segunda, concordara e fora almoçar. Fazia quase quatro meses que discordavam. Já se tinham atirado um tinteiro. O ministro mandara emoldurar a mancha.
+Victor von Doom o escrevera em quatro noites. Era o documento mais difícil de sua vida. Na primavera, diante de quatrocentos e sete mundos, ele declarara que Latvéria não entraria. Ficaria ao lado, junto à parede, discordando. Dissera-o de manto. Havia testemunhas.
+
+Atravessou a ponte às oito da manhã, com o ministro velho, seis robôs e a pasta. O Slayer estava na porta da cozinha, sentado no degrau, consertando o cabo de uma vassoura.
+
+**Victor:**
+
+— Senhor — disse o rei. — Venho tratar de uma questão de Estado.
+
+**Slayer:**
+
+— Oi, Victor.
+
+**Victor:**
+
+— Anexo primeiro. — Abriu a pasta. — *Considerando* que me comprometi a construir a casa dos senhores. *Considerando* que não se constrói bem uma casa olhando-a da calçada. *Considerando* que o reino de Latvéria, com quatro milhões de almas, três cidades, uma banda e...
+
+**Slayer:**
+
+— Você quer entrar?
+
+O rei perdeu a linha.
+
+**Victor:**
+
+— Estou na página *um*.
+
+**Slayer:**
+
+— Na Baluarte. Vocês. — O Slayer apontou com a vassoura o vale do outro lado do rio, a neve, as torres. — Quer entrar?
+
+Não havia aquilo no roteiro. O Victor previra objeções. Tinha um anexo inteiro de objeções, em ordem alfabética, com as respostas: a guerra de dezembro, a bolsa, os espiões, o próprio nome. Previra uma comissão. Previra um prazo, um período de prova, uma votação que perderia da primeira vez por pouco, com dignidade.
+
+**Victor:**
+
+— Quero — disse.
+
+**Slayer:**
+
+— Pode — disse o Slayer.
+
+E voltou ao cabo da vassoura.
+
+### Anexos
+
+Passou uma galinha.
+
+**Victor:**
+
+— Como, *pode?*
+
+**Slayer:**
+
+— Pode entrar.
+
+**Victor:**
+
+— O senhor precisa consultar alguém.
+
+**Slayer:**
+
+— Não.
+
+**Victor:**
+
+— Há de haver uma *votação*. Os senhores votam a hora do sino! Votaram a cabra!
+
+**Slayer:**
+
+— Isso é a hora do sino — explicou o Slayer com paciência. — Quem entra é comigo. Sempre foi. O cara chega, eu olho, eu falo que pode. — Experimentou o cabo. Estava firme. — Eu olhei você faz tempo.
+
+O ministro velho tinha tirado os óculos e os limpava com muita força.
+
+**Victor:**
+
+— Eu ataquei a sua casa — disse o rei. Falava baixo agora. — O senhor nem abriu os anexos. Está tudo aí. Está no onze. Eu não omiti nada.
+
+**Slayer:**
+
+— Eu sei. Eu tava lá.
+
+**Victor:**
+
+— E isso não pesa?
+
+O homem pensou. Via-se que procurava ser justo.
+
+**Slayer:**
+
+— Você consertou a calha — disse. — Você gritou o nome de todo mundo em março, duas horas, sem papel. Aí mês passado você ficou três noites sem dormir porque um dia a gente ia precisar de uma doca. — Encolheu os ombros. — Vizinho não faz isso. Isso aí é gente de casa.
+
+Levantou-se. Encostou a vassoura.
+
+**Slayer:**
+
+— Já tomou café?
+
+Victor von Doom ficou um momento no terreiro, com setenta páginas nas mãos. Olhou-as. Tinha trabalhado tanto nas vírgulas. Entregou-as ao robô.
+
+Passou pela porta. Ela rangeu, como fazia com todo mundo.
+
+### A cancela
+
+Na ponte havia ainda uma cancela. Era a última. Fazia meses que ninguém a baixava, mas estava lá, listrada, com um rapaz ao lado.
+
+**Rapaz da cancela:**
+
+— Senhor? — perguntou o rapaz, quando viu o Slayer chegar com uma chave de grifo, às nove, de boca cheia. — Aconteceu alguma coisa?
+
+**Slayer:**
+
+— Vocês entraram.
+
+**Rapaz da cancela:**
+
+— Entramos onde?
+
+**Slayer:**
+
+— Aqui — disse o Slayer, e começou a desaparafusar.
+
+O rapaz olhou a cancela. Olhou o rio. Era um bom funcionário. Foi buscar a outra chave.
+
+Levaram-na para o pomar. Deu um varal excelente.
+
+### Doomstadt
+
+A notícia chegou a Latvéria antes do ministro, por intermédio do Emil.
+
+Os deputados estavam reunidos; era segunda-feira. Discutiam havia uma hora se convinha autorizar Sua Majestade a apresentar um pedido, e em que termos, e o Klaus já atirara um chapéu.
 
 **Ministro velho:**
 
-— Item único — leu. — *Pedido de empréstimo do rei.* Solicitante: a Baluarte. Finalidade: um planeta. Prazo: a combinar.
-
-Os oitenta e quatro sentavam-se juntos, à esquerda. Eram os que em março, de sobretudo por cima do pijama, tinham dito *não* a um rei pela primeira vez, e desde então guardavam lugar uns para os outros.
-
-Na galeria não cabia um guarda-chuva. O Slayer estava na primeira fila, de gola nova. Ao lado dele, a Annette comia o programa.
-
-O Victor ficou onde a Lei do Trator mandava que ficasse: em pé, junto da porta, calado. Podia ouvir tudo. Só podia falar se lhe perguntassem.
-
-### A favor e contra
-
-**Pai do Emil:**
-
-— Eu sou a favor — começou o pai do Emil. — O homem veio e pediu. Eu vi na ponte. Ele não é de pedir. Quando a gente estava na bolsa, sem mundo, quem abriu a porta foi eles.
-
-**Vendedora de castanhas:**
-
-— A favor — disse a dona das castanhas. — Eles me pagaram com um pato.
+— Senhores — disse o ministro da porta, sem fôlego. — Entramos.
 
 **Klaus:**
 
-— Contra! — gritou o Klaus, cuja tosse tinha melhorado muito. — O rei é *nosso!* Demorou trinta anos pra ficar bom! Agora que ficou, empresta?
-
-Houve palmas. O Victor, à porta, olhava para o teto.
-
-**Deputada de Hassenstadt:**
-
-— Eu tenho uma questão técnica — disse uma mulher magra, de Hassenstadt. Era costureira. — O poder dele. Essa sobra. Um planeta é grande. Se gastar tudo, ele volta como? Volta *normal?*
+— *Quem deixou?*
 
 **Ministro velho:**
 
-— Pergunta dirigida a Sua Majestade?
+— O senhor do avental.
 
-**Deputada de Hassenstadt:**
+**Klaus:**
 
-— Pode ser.
+— E o que ele disse?
 
-O rei deu um passo à frente.
-
-**Victor:**
-
-— Não sei — disse.
-
-Eram duas palavras que até março ninguém em Latvéria lhe ouvira. Ainda causavam um arrepio.
-
-**Victor:**
-
-— O doutor Richards acredita que ela cresce quando é dada e míngua quando é guardada. Eu acredito que o doutor Richards é um sentimental. Um de nós tem razão. — Fez uma pausa. — Se voltar sem ela, voltarei com um alicate. Já comecei com menos.
-
-**Deputada de Hassenstadt:**
-
-— Pra mim serve — disse a costureira, e se sentou.
-
-### O que o ministro temia
-
-Falou o ministro, então. Pediu licença para descer da mesa, porque ia falar como pessoa.
+O ministro consultou o papel. Fizera questão de anotar.
 
 **Ministro velho:**
 
-— Eu carreguei a pasta de Vossa Majestade durante trinta anos. — As mãos dele tremiam, como sempre; era da idade. — E houve uma noite, na cratera, em que Vossa Majestade cresceu. Os senhores lembram. Só se lhe via o joelho. Nós dissemos *não está bom, senhor*, os oitenta e quatro, de chapéu na mão. E o senhor olhou para baixo e não nos *viu*.
+— *"Pode"* — leu.
 
-Não se ouvia uma tosse.
+Esperaram o resto. Não havia. Fez-se na sala um silêncio enorme, e nele, aos poucos, aquelas pessoas que tinham vivido trinta anos atrás de um muro, e um inverno dentro de uma bolsa, compreenderam que tinha acabado. Não vinha mais ninguém carimbar nada. A dona das castanhas começou a chorar dentro do avental.
+
+**Vendedora de castanhas:**
+
+— Eu sabia — dizia. — Ele me pagou com um *pato*.
+
+**Klaus:**
+
+— Continuamos tendo rei? — quis saber o Klaus.
 
 **Ministro velho:**
 
-— Foi o menino que o chamou de volta. O senhor desceu. Está tudo bem. — Dobrou o papel em que não tinha nada escrito. — Durou pouco. Mas eu estava lá embaixo, e a mim não pareceu pouco. E agora o senhor vai para o escuro, com aquilo na mão, fazer um *mundo*. Quanto tempo leva um mundo? Quem vai estar perto para gritar?
-
-O Emil, na galeria, escorregou um pouco no banco.
-
-Pai e mãe lhe tinham explicado que aquilo não era tarefa dele. Que tinha sido uma vez. Ele tinha nove anos e fora naquele dia o único a caber na fresta de um deus. Às vezes ainda sonhava.
-
-**Victor:**
-
-— O Emil não irá — disse o Victor. Não lhe tinham perguntado. O ministro não o repreendeu. — Isso está fora de discussão. Doom não pendurará o próprio juízo no pescoço de uma criança.
+— Continuamos. Ele perguntou isso também. O senhor do avental disse: *ué, e por que não?*
 
 ### Agulhas
 
-A velha do lenço estava no seu lugar. Tricotava uma coisa comprida, cinzenta, de utilidade incerta.
+À tarde a velha do lenço foi procurar o seu rei. Encontrou-o na ponte, no lugar onde estivera a cancela, olhando os quatro buracos dos parafusos.
+
+Sentou-se no parapeito. Tirou da sacola o tricô. Era uma coisa comprida, cinzenta, de utilidade incerta.
 
 **Velha de lenço:**
 
-— Posso? — perguntou.
+— Vitinho — disse. — E esse planeta?
 
-Calaram-se.
+**Victor:**
 
-**Velha de lenço:**
-
-— Tá todo mundo com medo de ele não conseguir. Ou de se machucar. Ou de crescer. — As agulhas iam e vinham. — Eu tenho medo é de outra coisa. Eu tenho medo de ele *gostar*.
-
-O rei tirou os olhos do teto.
+— Ele me pediu. A lei está cumprida. Começo em agosto.
 
 **Velha de lenço:**
 
-— Fazer um mundo deve ser uma beleza — continuou ela. — Tudo no lugar. Ninguém pra atrapalhar. Deve ser a melhor coisa que existe. Eu, quando faço uma meia, já não quero que ninguém ponha o pé. — Olhou-o por cima dos óculos. — Vitinho. Você vai gostar, não vai?
+— Tá todo mundo com medo de você não conseguir. Ou de se machucar. — As agulhas iam e vinham. — Eu tenho medo é de outra coisa. Eu tenho medo de você *gostar*.
 
-A pergunta era dirigida a ele. Pela lei, podia responder; e, pela mesma lei, não podia mentir.
+O rei tirou os olhos dos buracos.
+
+**Velha de lenço:**
+
+— Fazer um mundo deve ser uma beleza — continuou ela. — Tudo no lugar. Ninguém pra atrapalhar. Eu, quando faço uma meia, já não quero que ninguém ponha o pé. — Olhou-o por cima dos óculos. — Você vai gostar, não vai?
 
 Demorou muito.
 
@@ -431323,71 +431409,43 @@ Demorou muito.
 
 **Victor:**
 
-— E aí não sei. — Tinha posto a mão direita atrás das costas, e com a esquerda a segurava pelo pulso. — Sonho com isso desde que a recebi. Acordo com o relevo pronto. Há uma cordilheira que é... — Parou. — Sim. A senhora tem razão em ter medo. Eu também tenho.
-
-Uma coisa curiosa aconteceu na galeria. Um murmúrio começara a se levantar, e era de susto, e foi virando outra coisa. As pessoas se endireitavam nos bancos. Olhavam para ele com uma espécie de carinho consternado, como se olha um parente que confessa que bebe.
-
-### Condições
+— E aí não sei. — Tinha posto a mão direita atrás das costas, e com a esquerda a segurava pelo pulso. — Sonho com isso desde que a recebi. Acordo com o relevo pronto. Há uma cordilheira que é... — Parou. — Sim. A senhora tem razão em ter medo. Em março eu cresci até não ver mais ninguém. Foi um menino que me chamou, e eu não pendurarei outra vez o meu juízo no pescoço de uma criança.
 
 **Velha de lenço:**
 
-— Então põe aí — disse a velha ao escrivão. — Empresta. Mas com três coisas.
-
-Contou-as nas agulhas.
-
-**Velha de lenço:**
-
-— Uma. Ele não vai só. Vai alguém junto, sentado, que não tenha nada que ver com planeta. Pra perguntar bobagem. — Puxou o fio. — Duas. Janta em casa. Nem que seja frio. Quem janta em casa não vira céu. E três. Quando ficar pronto, ele larga. O poder, não, que isso é dele. O *planeta*. Ele entrega e sai de perto. Aí se chamarem, ele volta.
-
-O escrivão escrevia. O Klaus queria saber se dava para acrescentar que o rei, em compensação, passaria a cantar no aniversário do coro. Foi aprovado como emenda.
-
-**Ministro velho:**
-
-— E quem seria a pessoa sentada? — perguntou o ministro. — O regulamento exigiria alguém de paciência comprovada, sem ambições, que não se impressione com... — Hesitou. — Com nada.
-
-Todos tinham se virado para o mesmo lado.
-
-**Velha de lenço:**
-
-— Eu tenho um cachecol pra acabar — disse a velha do lenço, com resignação. — Aqui ou lá, pra mim dá no mesmo.
-
-Votaram. Deu duzentos e noventa e um a favor e noventa e três contra.
-
-Mas foi só quando se leram os nomes que a sala entendeu. Os noventa e três eram todos dos outros, dos que em março tinham dito *sim* por hábito, e que agora estreavam o seu primeiro *não*, de orelhas vermelhas. Os oitenta e quatro da esquerda tinham votado a favor. Todos.
+— Então eu vou junto — disse a velha. — Fico sentada. Pergunto bobagem. E você janta em casa. Nem que seja frio. Quem janta em casa não vira céu.
 
 **Victor:**
 
-— Não compreendo — disse o rei. Esquecera-se de que não podia falar. — Os senhores são a *oposição*.
+— Isso é uma condição?
 
-**Ministro velho:**
+**Velha de lenço:**
 
-— Somos, Majestade — disse o ministro. — Por isso mesmo. Em março o senhor não perguntou o que a gente achava de *ir junto*. — Ajeitou os óculos tortos. — Vamos revezar. Uma fila de cadeiras, na porta. Quando Vossa Majestade sair para jantar, haverá alguém ali para dizer se não está bom.
+— É um cachecol — disse ela. — Eu preciso acabar em algum lugar.
 
-O rei, da porta, agradeceu com a cabeça a cada um dos noventa e três. Era um costume novo. Tinha-o copiado dos vizinhos e negava. Aos oitenta e quatro não conseguiu agradecer. Olhou para o teto durante um tempo.
+### Jantar
 
-### Escadaria
+Naquela noite houve um prato a mais. Não era o de sempre, o que a Marta punha. Era outro, com um *VICTOR* no fundo, e que já estava no armário fazia tempo.
 
-Saíram para a neve. O Slayer alcançou-o no terceiro degrau.
-
-**Slayer:**
-
-— Você falou a verdade lá.
+Ele se sentou. Desdobrou o guardanapo. Ninguém fez discurso. Passaram-lhe o arroz.
 
 **Victor:**
 
-— Fui coagido por uma senhora de oitenta e um anos.
+— Nem uma cerimônia — disse ao vizinho do lado, que era o Vítor do Sótão. — Um hino. Uma *chave*. Eu recebia embaixadores com quarenta trompetes.
+
+**Vítor:**
+
+— Comigo foi igual — respondeu o outro. — Ele perguntou se eu gostava de batata.
+
+O rei de Latvéria comeu. O molho estava salgado. Em outros tempos teria anotado.
 
 **Slayer:**
 
-— Eu também ia gostar — disse o Slayer.
+— Você tá bem? — perguntou o Slayer, da ponta da mesa.
 
-O Victor o examinou de lado. Não era homem de quem se esperasse aquilo.
+**Victor:**
 
-**Slayer:**
-
-— De fazer. — Olhava as mãos. — Eu só quebrei coisa, muito tempo. Quebrar é rápido. Aí eu fiz um banco. Ficou torto. Eu fiquei olhando pra ele o dia inteiro. — Encolheu os ombros. — Então, se você demorar pra descer, eu vou entender por quê. Eu vou te buscar igual. Mas eu vou entender.
-
-Atrás deles, na porta do parlamento, trezentos e tantos deputados tentavam sair todos ao mesmo tempo, abrindo os guarda-chuvas, e continuavam a discutir.
+— Perfeitamente — disse o Victor. E, como o outro continuasse a olhar: — Falta sal — mentiu.
 
 <!-- fim do capítulo 8 -->
 
@@ -431395,15 +431453,15 @@ Atrás deles, na porta do parlamento, trezentos e tantos deputados tentavam sair
 
 ### Porta a porta
 
-Price tinha dito que era preciso perguntar a cada um. Não numa assembleia, onde quem fala alto fala por três. Na porta.
+O Slayer já tinha decidido. Mas queria saber de cada um, e o Price disse que o jeito era perguntar. Não numa assembleia, onde quem fala alto fala por três. Na porta.
 
-Eram setenta e quatro mil. Dividiram as ruas. As equipes saíram de duas em duas, de prancheta. Cada dupla levava uma folha com uma pergunta só, *a casa toda vai mudar de lugar; o que você acha?*, e muito espaço embaixo.
+Eram quarenta mil. Dividiram as ruas. As equipes saíram de duas em duas, de prancheta. Cada dupla levava uma folha com uma pergunta só, *a casa toda vai mudar de lugar; o que você acha?*, e muito espaço embaixo.
 
 Voltaram à noite com histórias.
 
-O Chief fora recebido por uma avó que quis saber se ele comia. Comera quatro vezes. O Soap jurava que um papagaio tinha votado. O Jin-Woo tinha batido na porta de um casal que não sabia ler e ficara até tarde, porque depois da pergunta lhe pediram que lesse também umas cartas antigas, e ele as lera, todas, com a mesma voz neutra com que mandava exércitos; e o Igris, atrás dele, segurava a lamparina.
+O Chief fora recebido por uma avó que quis saber se ele comia. Comera quatro vezes. O Soap jurava que um papagaio tinha dado opinião. O Jin-Woo tinha batido na porta de um casal que não sabia ler e ficara até tarde, porque depois da pergunta lhe pediram que lesse também umas cartas antigas, e ele as lera, todas, com a mesma voz neutra com que mandava exércitos; e o Igris, atrás dele, segurava a lamparina.
 
-A maioria queria ir. Quem dorme numa mesa vai para qualquer lugar.
+A maioria queria ir. Quase todos tinham um filho, uma irmã, um vizinho que saía quando o sino tocava. Sabiam o que era ficar olhando para o céu.
 
 Mas havia os outros.
 
@@ -431435,7 +431493,7 @@ Pela janelinha se via, encostada à parede, uma vara com quatro folhas.
 
 Mostrou-lhes a mão. Tremia mesmo.
 
-O Arthur Leywin tinha sido um rei em outro mundo, e um menino em outro, e em nenhum dos dois soubera direito onde punha os pés. Não disse nada. Escreveu na folha, com letra boa: *Dona do moinho. Contra. O corpo não acredita.* Mostrou-lhe para ver se estava certo.
+O Arthur Leywin tinha sido um rei em outro mundo, e um menino em outro, e em nenhum dos dois soubera direito onde punha os pés. Não disse nada. Escreveu na folha, com letra boa: *Dona do moinho. Não quer. O corpo não acredita.* Mostrou-lhe para ver se estava certo.
 
 **Mulher do moinho:**
 
@@ -431443,7 +431501,7 @@ O Arthur Leywin tinha sido um rei em outro mundo, e um menino em outro, e em nen
 
 ### A maré
 
-O homem de barba ruiva também era contra. Por outra razão.
+O homem de barba ruiva também não queria. Por outra razão.
 
 Não foi preciso ir à casa dele. Era terça-feira, cinco da manhã, e às terças, às cinco, ele pescava com o Mário Silva.
 
@@ -431475,7 +431533,7 @@ Passou-se um tempo. Um peixe pulou longe, por gosto.
 
 **Homem de barba ruiva:**
 
-— Foi ela que levou ele. E era ela que dava as conchas. — Puxou a linha. Estava vazia. — Eu continuo contra. Você põe aí. Mas se for ter, põe um sino. Um negócio que toque quando estiver virando. Lá não tinha sino.
+— Foi ela que levou ele. E era ela que dava as conchas. — Puxou a linha. Estava vazia. — Eu continuo não querendo. Você põe aí. Mas se for ter, põe um sino. Um negócio que toque quando estiver virando. Lá não tinha sino.
 
 O Mário anotou *sino* na palma da mão, com caneta. Remou de volta com uma mão só, para não borrar.
 
@@ -431489,7 +431547,7 @@ Ninguém a queria. A Tessia a passou ao Price, o Price a passou ao Kratos. O Kra
 
 — É sua — disse ao Slayer.
 
-Ele foi de noite. Ela morava na segunda casa mais antiga da Terra Oca, um quarto e meio. Tinha cedido o quarto. Estava sentada na soleira do meio que lhe sobrava, com a caderneta das trocas no colo, a que nunca fechava.
+Ele foi de noite. Ela morava na segunda casa mais antiga da Terra Oca, um quarto e meio, com um pé de arruda. Estava sentada na soleira, com a caderneta das trocas no colo, a que nunca fechava.
 
 A Marta tinha chegado antes do moinho e antes da escola. Vinha da ilha de Santa Brígida, que tinha uma igreja, um poço e quatrocentas cabras, e que afundara numa quinta-feira. Fora ela que fizera a primeira sopa na panela grande. Quando os que vinham chegando perguntavam quem mandava ali, os mais velhos riam e apontavam para ela, que passava um pano.
 
@@ -431505,7 +431563,7 @@ Sentou-se. Era cedo ainda para os grilos; tinham aparecido em maio, ninguém sab
 
 **Marta:**
 
-— Eu sou contra — disse a Marta.
+— Eu não quero — disse a Marta.
 
 O homem não se mexeu. Foi como se um andaime, em algum lugar, tivesse perdido um pino.
 
@@ -431547,7 +431605,7 @@ O homem não se mexeu. Foi como se um andaime, em algum lugar, tivesse perdido u
 
 — Eu sei que vai, filho. O degrau, a panela. Vocês vão pôr tudo no mesmo lugar, eu sei que sim, você ia vir de madrugada medir com barbante. — A voz desceu. — Não é o degrau. É que tá *acabando*. Essa casa, do jeito que ela foi. A gente cabia num pátio. Eu sabia o nome dos cachorros. Hoje eu fui no poço e tinha uma moça que me perguntou se eu era nova.
 
-O Slayer arrancou um fiapo de capim. Tinha vindo com uma ideia do que diria. A Tessia o ajudara. Era sobre crianças em esteiras, e sobre uma menina com um lenço. A Marta sabia tudo aquilo. Era ela que lavava as esteiras.
+O Slayer arrancou um fiapo de capim. Tinha vindo com uma ideia do que diria. A Tessia o ajudara. Era sobre um sino que tocava duas vezes, e sobre uma menina num banco com um sanduíche. A Marta sabia tudo aquilo. Era ela que fazia o sanduíche.
 
 **Slayer:**
 
@@ -431567,13 +431625,13 @@ Ela o olhou.
 
 — Era.
 
-Ficaram olhando a rua. Estava cheia de gente deitada. De vez em quando um se virava, e a onda se propagava por ali afora, de vizinho em vizinho, até a esquina.
+Ficaram olhando a rua. Estava vazia e varrida. Numa janela alguém regava um vaso, no escuro, para não acordar ninguém.
 
 **Marta:**
 
-— Põe *contra* — disse ela por fim. — Põe bem grande. E põe o meu nome, que eu não tenho vergonha.
+— Põe *não quero* — disse ela por fim. — Põe bem grande. E põe o meu nome, que eu não tenho vergonha.
 
-Ele escreveu. A letra era a de sempre, de criança grande. *MARTA. CONTRA.* Depois ficou com o lápis parado.
+Ele escreveu. A letra era a de sempre, de criança grande. *MARTA. NÃO QUERO.* Depois ficou com o lápis parado.
 
 **Slayer:**
 
@@ -431707,17 +431765,17 @@ O Imperador recolhera mundos. Este não recolheria nenhum. Não se tocaria em na
 
 **Prefeito de Porto Alto:**
 
-— E no voto?
+— E vai mandar na minha?
 
 **Slayer:**
 
-— Um — disse o Slayer.
+— Não — disse o Slayer.
 
 Estava no chão, perto da porta, porque tinha dado o lugar. Tinha no colo um vaso de barro com um pouco de terra preta, e pusera a mão em cima, por causa do vento.
 
 **Slayer:**
 
-— Um voto. Igual ao seu. Se um dia tiver um bilhão de pessoas morando lá, é um. E ninguém é obrigado a passar por lá pra ir pra lugar nenhum. As portinholas ficam. A da ferradura fica.
+— É uma cadeira igual à sua. Se um dia tiver um bilhão de pessoas morando lá, é uma. E ninguém é obrigado a passar por lá pra ir pra lugar nenhum. As portinholas ficam. A da ferradura fica.
 
 O prefeito resmungou. Mas anotou.
 
@@ -431831,13 +431889,13 @@ Eram onze. Leu todos. O último estava escrito com outra tinta.
 
 Desceu por entre as cadeiras. Foi até a parede do fundo. O Steve se levantara. Estendeu-lhe o maço, e ele, com um pedaço de fita que tinha no caderno, o colou no espaldar, embaixo da palavra *OPOSIÇÃO*, bem onde ficariam as costas de quem se sentasse.
 
-### Voto
+### Portas
 
-Votaram à tarde. Cada mundo, um.
+Não houve votação. O planeta seria feito; aquilo não estava em discussão. O que o Slayer queria saber era quem ia querer uma porta.
 
-Trezentos e trinta e oito a favor. Quarenta contra. Vinte e nove disseram que preferiam esperar para ver, e o Reed criou na hora uma coluna para eles.
+Trezentos e trinta e oito quiseram. Quarenta agradeceram e disseram que não. Vinte e nove preferiam esperar para ver, e o Reed criou na hora uma coluna para eles.
 
-A Samira votara a favor. Na saída parou diante do vaso de barro. Curvou-se para olhar. Havia só terra, e um furinho por onde passara uma minhoca.
+A Samira pedira a sua com a dobradiça para fora. Na saída parou diante do vaso de barro. Curvou-se para olhar. Havia só terra, e um furinho por onde passara uma minhoca.
 
 **Prefeita do Deserto:**
 
@@ -431855,61 +431913,67 @@ A Samira refletiu sobre aquilo. O outro, o do trono, tinha dado ao mundo dela um
 
 <!-- fim do capítulo 11 -->
 
-## Capítulo 12 — A contagem
+## Capítulo 12 — A casa muda
 
-### Três caixas
+### No caixote
 
-A votação da Terra Oca foi no último dia de julho, no largo, e durou a noite inteira.
+O Slayer disse na última noite de julho. Subiu num caixote, porque a Tessia mandou.
 
-A regra era velha. Vinha do tempo em que eram trinta e dois. Os votos não se somavam por dentro de uma máquina: liam-se. Quem era a favor punha um feijão numa caixa. Quem era contra punha um papel em outra, e o papel, se a pessoa quisesse, dizia por quê. Havia a caixa do *não sei*. Era a favorita das crianças.
+Estavam todos no largo, até a ponte. Tinham vindo os de Latvéria também, e se misturavam com os outros, já que não havia mais onde ficar separados.
 
-Os feijões se contavam por peso. Os papéis se liam em voz alta. Todos.
+**Slayer:**
+
+— Então — disse o Slayer. Não gostava de falar em público. Tinha o vaso de barro debaixo do braço. — Vocês já sabem. O Victor vai fazer um chão. Um grande. A casa vai pra lá, com tudo, com o rio. A mata vai primeiro.
+
+Fez uma pausa. Parecia ter terminado.
+
+**Tessia:**
+
+— O *porquê* — soprou a Tessia.
+
+**Slayer:**
+
+— Ah. Porque um dia o sino vai tocar duas vezes e não vai ser gato. — Olhou para baixo, para um banco na primeira fila, onde uma menina segurava um lenço com um nó. — Aí vai ter outra nave. E gente que sabe consertar. E lugar. Eu não quero que ninguém fique esperando porque eu tava ocupado.
+
+**Mulher de xale:**
+
+— E já está *decidido?* — perguntou a dona Lurdes, de braços cruzados, em nome da ordem.
+
+**Slayer:**
+
+— Tá. Eu decidi.
+
+O murmúrio correu até a ponte e voltou. Não era de zanga. Era o barulho que fazem as pessoas quando a casa em que moram pigarreia.
+
+**Slayer:**
+
+— Quem não quiser ir me fala, e eu levo pra onde quiser, e a porta fica — disse ele. — Mas eu li os papéis. Tem gente que tá triste. E isso não dá pra eu decidir. — Coçou a nuca. — Então eu queria ler. Alto. Pode ser?
+
+### Por que ler
 
 **Olavo:**
 
-— Todos? — perguntou o senhor Olavo, que fora nomeado mesário por ter a letra bonita. — Mas, com licença, e se forem milhares?
+— Com licença — cochichou o senhor Olavo, que fora nomeado escrivão por ter a letra bonita. — São quatro mil e novecentas folhas. Se já está resolvido, para que...
 
 **Price:**
 
-— Aí a gente faz café — disse o Price.
+— Porque eles falaram — disse o Price. — Vou fazer café.
 
-### Fila
+### Folhas
 
-Votaram a partir das seis da tarde. A fila ia do largo à ponte, dava a volta no moinho e voltava.
-
-Votavam os que tinham chegado primeiro, no tempo de uma mesa só, e os que tinham chegado na véspera. O Titã de concreto do posto três votou com um feijão entre dois dedos e o esmagou, e foi buscar outro. O Godzilla não apareceu; mandou-se um barco perguntar, e ele afundou o barco, e a comissão achou por bem anotar *não sei*. O Kaneki segurou a porta para uma senhora que segurava a porta para ele. A Dália, com o lenço no cós, ficou na ponta dos pés para alcançar a caixa. Pusera três feijões na mão e não sabia que era um só.
-
-**Dália:**
-
-— Um é meu — explicou. — Um é do Tito. Ele tá dormindo, é a hora dele. E um é pra se faltar.
-
-O senhor Olavo consultou o regulamento, que era uma folha. Não previa aquilo.
-
-**Olavo:**
-
-— Vamos fazer assim — disse o porteiro. — O terceiro a senhorita planta.
-
-A Marta votou às nove. Vinha de vestido. Os que estavam perto se afastaram um pouco para que passasse. Ela pôs o papel dela na caixa dos contra, sem dobrar. Depois foi para trás da mesa, tirou a jarra da mão de uma moça que não estava sabendo servir, e serviu café aos mesários até de manhã.
-
-### Leitura
-
-Começaram à meia-noite.
-
-Pesaram os feijões. Davam cinquenta e oito mil e uns quebrados. A conta estava decidida, então; qualquer um podia ir dormir. Ninguém foi. Puseram as redes de lado, sentaram-se pelo chão, nos muros, nos ombros dos robôs, nas asas dos dragões. Eram seis mil e novecentos os papéis.
-
-Leram em turnos. Lia quem tinha voz.
+Leram em turnos. Lia quem tinha voz. Sentaram-se pelo chão, nos muros, nos ombros dos robôs, nas asas dos dragões. Ninguém foi dormir.
 
 **Arthur:**
 
-— *"Contra. Tenho medo de altura e me disseram que vai voar"* — leu o Arthur.
+— *"Tenho medo de altura e me disseram que vai voar"* — leu o Arthur.
 
 **Jin-Woo:**
 
-— *"Contra. O meu filho está enterrado perto do rio"* — leu o Jin-Woo. Virou o papel. Do outro lado havia um desenho do lugar. Ele o passou à Tessia, que se levantou e foi buscar o mapa.
+— *"O meu filho está enterrado perto do rio"* — leu o Jin-Woo. Virou o papel. Do outro lado havia um desenho do lugar. Ele o passou à Tessia, que se levantou e foi buscar o mapa.
 
 **Kratos:**
 
-— *"Contra. Não gosto do rei"* — leu o Kratos.
+— *"Não gosto do rei"* — leu o Kratos.
 
 **Victor:**
 
@@ -431925,21 +431989,21 @@ Leram em turnos. Lia quem tinha voz.
 
 **Sylvie:**
 
-— *"Contra. Ninguém me perguntou antes. Agora perguntaram, mas eu já tinha escrito"* — leu a Sylvie, que por uma noite aceitara usar a voz.
+— *"Ninguém me perguntou antes. Agora perguntaram, mas eu já tinha ficado bravo"* — leu a Sylvie, que por uma noite aceitara usar a voz.
 
 **Deadpool (Baluarte):**
 
-— *"Contra. Li o resumo e não tem vilão. Sessenta capítulos sem vilão. Quem aprovou isso?"* — leu o Deadpool. Dobrou o papel com cuidado. — Esse é anônimo, gente. Não sei de quem é. Letra maravilhosa.
+— *"Li o resumo e não tem vilão. Sessenta capítulos sem vilão. Quem aprovou isso?"* — leu o Deadpool. Dobrou o papel com cuidado. — Esse é anônimo, gente. Não sei de quem é. Letra maravilhosa.
 
 **Price:**
 
-— *"Contra. Continuo achando uma péssima ideia"* — leu o Price. — Também não está assinado.
+— *"Continuo achando uma péssima ideia"* — leu o Price. — Também não está assinado.
 
 Todos olharam para a dona Lurdes, que ajeitou o xale.
 
 Riu-se bastante. Depois veio um que dizia só *não quero esquecer o cheiro daqui*, e não se riu mais por algum tempo.
 
-A cada voto o escrivão perguntava ao largo: *ouvimos?* E o largo respondia: *ouvimos*. Não era mais que isso. Ninguém rebatia, ninguém explicava. À medida que a noite avançava o *ouvimos* ia ficando mais baixo e mais junto, como uma respiração.
+A cada folha o escrivão perguntava ao largo: *ouvimos?* E o largo respondia: *ouvimos*. Não era mais que isso. Ninguém rebatia, ninguém explicava. À medida que a noite avançava o *ouvimos* ia ficando mais baixo e mais junto, como uma respiração.
 
 ### Quatro da manhã
 
@@ -431949,7 +432013,7 @@ Ele não gostava de ler em público. Lia devagar. Sentou-se no banquinho, que ra
 
 **Slayer:**
 
-— *"Contra"* — leu. *Con-tra.* Levava o dedo por baixo das letras. — *"Eu tenho nove anos e tenho meu lugar no muro. Do lado da ponte. Se mudar vai ter muito muro e eu não vou achar o meu."*
+— *"Eu não quero"* — leu. Levava o dedo por baixo das letras. — *"Eu tenho nove anos e tenho meu lugar no muro. Do lado da ponte. Se mudar vai ter muito muro e eu não vou achar o meu."*
 
 Ouvimos, disse o largo.
 
@@ -431957,7 +432021,7 @@ Pegou outro.
 
 **Slayer:**
 
-— *"Contra. Os lugares grandes me perdem."*
+— *"Os lugares grandes me perdem."*
 
 Ouvimos.
 
@@ -431969,7 +432033,7 @@ A voz não saiu de primeira.
 
 **Slayer:**
 
-— *"Marta"* — leu. — *"Contra."* — Parou. Olhou por cima da lamparina. Ela estava de pé atrás da mesa, com a jarra na mão e o queixo erguido. — *"Porque era bom."*
+— *"Marta"* — leu. — *"Não quero."* — Parou. Olhou por cima da lamparina. Ela estava de pé atrás da mesa, com a jarra na mão e o queixo erguido. — *"Porque era bom."*
 
 O largo ficou calado muito mais do que o costume. O escrivão não perguntou nada.
 
@@ -431983,25 +432047,29 @@ Foi o homem de barba ruiva quem disse, sozinho, do fundo:
 
 — Ouvimos — disse a dona do moinho.
 
-E aquilo foi e voltou, até a ponte, até o outro lado da ponte, onde uns latverianos que nem votavam tinham ficado de janela aberta a noite toda.
+E aquilo foi e voltou, até a ponte, até o outro lado da ponte, onde uns velhos que não aguentavam ficar em pé tinham deixado a janela aberta a noite toda.
 
 ### Manhã
 
-O último papel foi lido às sete e dez. Dizia: *contra, mas se for, me chamem, que eu tenho carroça.*
+A última folha foi lida às sete e dez. Dizia: *não quero, mas se for, me chamem, que eu tenho carroça.*
 
-**Olavo:**
-
-— A favor, cinquenta e oito mil, trezentos e seis — anunciou o senhor Olavo. Estava rouco e radiante. — Contra, seis mil, novecentos e doze. Não sei, quatro mil e setenta. E uma planta. — Pigarreou. — A casa muda.
-
-Não houve gritaria. Houve um suspiro muito comprido. Algumas pessoas se abraçaram. Umas choravam por ter ganhado, outras por ter perdido, e estavam todas misturadas, de modo que ficava difícil saber quem consolava quem.
+Fez-se um suspiro muito comprido. Algumas pessoas se abraçaram. Não tinha mudado nada. A casa ia mudar, como já ia na véspera. Mas os tristes pareciam um pouco menos sozinhos, e os contentes, um pouco menos contentes, e estavam todos misturados, de modo que ficava difícil saber quem consolava quem.
 
 A Marta pousou a jarra. Alisou o vestido. Todos olhavam para ela e fingiam que não.
 
 **Marta:**
 
-— Bom — disse. — Perdi. — Olhou em volta, para as mesas, as redes, a pilha de xícaras. E de repente a voz dela encheu o largo, a voz com que chamava para o almoço desde a primeira panela. — E vocês tão esperando *o quê?* Isso aqui não vai se empacotar sozinho! Quero jornal. Quero barbante. E ninguém põe a mão na panela grande, que a panela grande quem leva sou eu!
+— Bom — disse. — Eu falei o que eu tinha pra falar. — Olhou em volta, para as mesas, os bancos, a pilha de xícaras. E de repente a voz dela encheu o largo, a voz com que chamava para o almoço desde a primeira panela. — E vocês tão esperando *o quê?* Isso aqui não vai se empacotar sozinho! Quero jornal. Quero barbante. E ninguém põe a mão na panela grande, que a panela grande quem leva sou eu!
 
-Setenta mil pessoas se levantaram ao mesmo tempo.
+Quarenta mil pessoas se levantaram ao mesmo tempo.
+
+**Dália:**
+
+— Moço — disse a Dália ao Slayer, puxando-lhe o avental. O Tito dormia no ombro dela. — O meu banco vai?
+
+**Slayer:**
+
+— Vai — disse ele. — O seu vai no trem da frente.
 
 ### Lampião
 
@@ -432015,7 +432083,7 @@ Era uma plaquinha. Pintara-a ele mesmo, de vermelho, com a sua linda letra de ho
 
 E embaixo, menorzinho:
 
-*(Estamos fazendo. Entre enquanto isso.)*
+*(Vamos mudar. Entre e venha junto.)*
 
 **Slayer:**
 
