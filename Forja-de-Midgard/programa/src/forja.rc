@@ -1,0 +1,14 @@
+#include <windows.h>
+1 ICON "forja.ico"
+1 24 "forja.manifest"
+1 VERSIONINFO
+FILEVERSION 2,0,0,0
+PRODUCTVERSION 2,0,0,0
+BEGIN
+ BLOCK "StringFileInfo" BEGIN BLOCK "041604B0" BEGIN
+  VALUE "FileDescription","Forja de Midgard"
+  VALUE "ProductName","Forja de Midgard"
+  VALUE "FileVersion","2.0.0"
+ END END
+ BLOCK "VarFileInfo" BEGIN VALUE "Translation",0x416,1200 END
+END
