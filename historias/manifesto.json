@@ -6,9 +6,9 @@
       "titulo": "Crônicas da Baluarte: Onde os Deuses Sangram",
       "original": "originais/Crônicas de Baluarte_ Onde os Deuses Sangram.md.md",
       "pasta": "historias/cronicas-da-baluarte",
-      "bytes": 18793360,
-      "linhas": 430073,
-      "sha256": "535ad62c38c53cc9c160a1f972733390c506160950d958a612b3e2812a487c25",
+      "bytes": 18869231,
+      "linhas": 432030,
+      "sha256": "ce3540bce67f9269ac05e52d04821df2bbce867e0d0aaa597f1115011d31f210",
       "partes": [
         {
           "ordem": 0,
@@ -419,6 +419,16 @@
           "linhas": 20109,
           "bytes": 713396,
           "sha256": "ebc3e534173df3be0e58269271a74b010ab8ec242180f888844e526729d96a80"
+        },
+        {
+          "ordem": 41,
+          "arquivo": "42-the-final-world.md",
+          "titulo": "The Final World",
+          "tipo": "texto",
+          "linha_inicial": 430074,
+          "linhas": 1957,
+          "bytes": 75871,
+          "sha256": "4308abaff0f97d463a7d398bae630241dee4ad213e3f4c8b47977361144f9293"
         }
       ]
     },
