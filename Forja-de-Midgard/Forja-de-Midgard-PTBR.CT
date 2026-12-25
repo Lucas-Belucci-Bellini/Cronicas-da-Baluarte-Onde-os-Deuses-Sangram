@@ -46385,9 +46385,7 @@ function queue.start(record, title, raw, isSingle, quantity, approved, v6Test, t
     for _,name in ipairs({'helixForm','previewForm','vikingDialog','vikingForm'}) do
       if queue[name] then pcall(function() queue[name].hide() end) end
     end
-    if VikingTrainer and VikingTrainer.form then
-      pcall(function() VikingTrainer.form.show(); VikingTrainer.form.bringToFront() end)
-    end
+    -- Iniciar a fila nunca deve tirar o foco do jogo.
     job.timer.Enabled = true
   end)
   if not ok then
@@ -60287,7 +60285,7 @@ do
 end
 
 
--- Forja de Midgard 1.0 | Menu PT-BR baseado no Raven Legacy 1.3.0.
+-- Forja de Midgard 1.1 | Menu PT-BR baseado no Raven Legacy 1.3.0.
 -- Controles de interface e selecao. A fila e a verificacao pertencem ao Raven.
 do
   local q=assert(ValhallaQueue)
@@ -60446,7 +60444,8 @@ do
     m.fav=carregar(m,'Favoritos')
     local f=createForm(false)
     M.form=f
-    f.Caption='Forja de Midgard   |   Inventário   •   PT-BR'
+    f.Caption='Forja de Midgard 1.1   |   Inventário   •   PT-BR'
+    pcall(function() f.ShowInTaskBar='stAlways' end)
     f.DoNotSaveInTable=true
     f.ClientWidth=1000;f.ClientHeight=706;f.Position='poScreenCenter'
     local function cor(hex)
@@ -60504,17 +60503,16 @@ do
       informar('Clique no item para marcar e na estrela para favoritar.  •  '..#m.todos..' registros no catálogo.  •  Ctrl + Shift + M')
     end
     boasVindas()
-    texto('FORJA DE MIDGARD   /   Inventário',22,9,545,38,17,gold)
-    botao('Ler inventário',590,12,170,32,function()
+    texto('FORJA DE MIDGARD',22,10,306,38,17,gold)
+    botao('Ler inventário',330,12,155,32,function()
       limparLeitura(m);atualizar()
       local n,p=ler(m)
       informar(('Leitura concluída. %d aptos para revisão e %d registrados, incluindo espaços vazios.'):format(n,p),mint)
       atualizar()
     end,destaque,mint)
-    botao('Voltar ao Raven',770,12,208,32,function()
-      f.hide()
-      if VikingTrainer and VikingTrainer.form then VikingTrainer.form.show();VikingTrainer.form.bringToFront() end
-    end)
+    dica(botao('Minipainel',493,12,136,32,M.compacto), 'Acompanhar a fila  •  Ctrl + Shift + K')
+    dica(botao('Segundo plano',637,12,171,32,M.fundo,destaque,mint), 'Recolher as janelas  •  Ctrl + Shift + M')
+    botao('Voltar ao Raven',816,12,162,32,M.voltar)
     texto('BUSCAR POR NOME, TIPO OU ID',22,76,414,19,9,suave)
     texto('CATEGORIA',552,76,258,19,9,suave)
     local busca=createEdit(f);busca.Text='';lugar(busca,22,96,520,32,11,branco,mid)
@@ -60592,10 +60590,8 @@ do
     dica(tudo,'Abre a revisão do catálogo principal inteiro. Ignora a busca e a categoria. O Raven verifica o que pode ser adicionado.')
     texto('Puxar tudo usa o catálogo principal completo. Para usar o filtro, marque os resultados e escolha Puxar lista.',22,625,954,23,10,suave)
     local fila=texto('',22,663,623,28,10,mint)
-    local pausa=botao('Pausar',657,655,151,34,function()
-      if q.current and not q.current.stopped then q.current.paused=not q.current.paused end
-      atualizarFila()
-    end)
+    local pausa=botao('Pausar',657,655,151,34,M.pausar)
+    dica(pausa,'Pausar ou retomar a fila  •  Ctrl + Shift + P')
     local parar=botao('Parar fila',816,655,162,34,function()
       local job=q.current
       if job and not job.stopped and perguntar('Interromper a fila? Os itens que já entraram continuam no inventário.') then
@@ -60660,48 +60656,259 @@ do
     tempo.Interval=700
     tempo.OnTimer=function(t)
       if ValhallaQueue~=q or not f.Visible then t.Enabled=false;return end
+      if f.WindowState=='wsMinimized' or tonumber(f.WindowState)==1 then return end
       local ok=pcall(atualizarFila)
       if not ok then t.Enabled=false;informar('Feche e reabra o painel para atualizar a fila.',gold) end
     end
-    M.tempo=tempo
-    f.OnClose=function() tempo.Enabled=false;return caHide end
+    M.tempo=tempo;M.atualizarFila=atualizarFila
+    f.OnClose=function() M.tentar(M.fundo);return caNone end
     atualizar()
     local layout=vikingFitWindow(f,1000,706,true)
     f.OnShow=function() layout();atualizarFila();tempo.Enabled=true end
   end
-  function M.open()
-    atual()
-    if not M.form then
-      local ok,err=pcall(montar)
-      if not ok then
-        if M.form then pcall(function() M.form.destroy() end) end
-        M.form=nil;M.tempo=nil;error(err)
+  -- Forja de Midgard 1.1. Interface local do CE. Nenhuma operação da fila
+  -- depende da visibilidade destas janelas ou dos seus timers de desenho.
+  M.modo='raven'
+  local function minimizada(f)
+    if not f then return false end
+    local ok,v=pcall(function() return f.WindowState end)
+    return ok and (v=='wsMinimized' or tonumber(v)==1)
+  end
+  local function visivel(f)
+    return f and f.Visible and not minimizada(f)
+  end
+  local function raven()
+    return VikingTrainer and VikingTrainer.form
+  end
+  local function vivo()
+    return not M.fechado and ValhallaQueue==q and not (VikingTrainer and VikingTrainer.closing)
+  end
+  function M.ravenVisivel()
+    return visivel(raven()) and true or false
+  end
+  local function revisando()
+    return q.vikingDialog and q.vikingDialog.Visible
+  end
+  local function apresentar(f)
+    if minimizada(f) then f.WindowState='wsNormal' end
+    if not f.Visible then f.show() end
+    f.bringToFront()
+  end
+  local function recolherRaven()
+    local v=VikingTrainer
+    if not v or not v.form then return end
+    if v.musicWindow and v.musicWindow.Visible then v.musicWindow.hide() end
+    -- A janela do Raven continua acessível pela barra de tarefas mesmo sem atalhos.
+    if visivel(v.form) then
+      local ok=pcall(function() v.form.WindowState='wsMinimized' end)
+      if (not ok or not minimizada(v.form)) and M.modo=='fundo' then
+        -- Não minimizar o host inteiro. Alertas e confirmações continuam acessíveis.
+        M.modo='raven'
+        if not M.avisoMinimizar then
+          M.avisoMinimizar=true
+          showMessage('Use o botão de minimizar do Raven para deixá-lo em segundo plano nesta versão do Cheat Engine.')
+        end
       end
     end
-    M.form.show();M.form.bringToFront()
+  end
+  local function ocultarPaineis()
+    if M.tempo then M.tempo.Enabled=false end
+    if M.pulso then M.pulso.Enabled=false end
+    if M.form and M.form.Visible then M.form.hide() end
+    if M.mini and M.mini.Visible then M.mini.hide() end
+  end
+  local function podeTrocar()
+    if not vivo() then return false end
+    -- Não cobrir a revisão com outro painel nem dispensá-la por acidente.
+    if revisando() then
+      apresentar(q.vikingDialog)
+      return false
+    end
+    return true
+  end
+  function M.fundo()
+    if not podeTrocar() then return end
+    M.modo='fundo'
+    ocultarPaineis()
+    recolherRaven()
+  end
+  M.hide=M.fundo
+  function M.voltar()
+    if not podeTrocar() then return end
+    M.modo='raven'
+    ocultarPaineis()
+    local alvo=raven() or getMainForm()
+    apresentar(alvo)
+  end
+  function M.pausar()
+    if not vivo() or revisando() then return end
+    local job=q.current
+    if not job or job.stopped or job.finalEvent then return end
+    if job.pid and tonumber(job.pid)~=tonumber(getOpenedProcessID()) then return end
+    job.paused=not job.paused
+    if M.atualizarMini and visivel(M.mini) then M.atualizarMini() end
+    if M.atualizarFila and visivel(M.form) then M.atualizarFila() end
+  end
+
+  local function montarMini()
+    local mini=createForm(false)
+    M.mini=mini
+    mini.Caption='Forja de Midgard    •    Ctrl + Shift + K'
+    mini.DoNotSaveInTable=true
+    mini.BorderStyle='bsSingle'
+    mini.ClientWidth=406;mini.ClientHeight=154
+    mini.Color=0x1D150C
+    pcall(function() mini.ShowInTaskBar='stAlways' end)
+    if not pcall(function() mini.FormStyle='fsSystemStayOnTop'; assert(mini.FormStyle=='fsSystemStayOnTop' or tonumber(mini.FormStyle)==3) end) then
+      pcall(function() mini.FormStyle='fsStayOnTop' end)
+    end
+    local function bloco(txt,x,y,w,h,fg,bg,acao,sz)
+      local b=createPanel(mini)
+      b.BevelOuter='bvNone';b.ParentColor=false
+      pcall(function() b.ParentBackground=false;b.ParentFont=false end)
+      b.Left=x;b.Top=y;b.Width=w;b.Height=h
+      b.Font.Name='Segoe UI';b.Font.Size=sz or 10;b.Font.Color=fg
+      b.Caption=txt;b.Color=bg
+      if acao then b.OnClick=function() M.tentar(acao) end;pcall(function() b.Cursor=-21 end) end
+      return b
+    end
+    local bg,caixa,ouro,claro,verde=mini.Color,0x40311B,0x7DC8F2,0xEFF0EA,0xCCE486
+    bloco('FORJA DE MIDGARD',10,6,223,27,ouro,bg,nil,11)
+    local fase=bloco('Aguardando',240,6,156,27,verde,bg)
+    local contagem=bloco('',10,34,386,25,claro,bg)
+    local trilho=bloco('',14,63,378,5,claro,caixa)
+    local barra=bloco('',14,63,378,5,verde,verde)
+    bloco('Inventário',14,79,122,37,verde,0x495121,function() M.open() end)
+    local play=bloco('Pausar',142,79,122,37,claro,caixa,M.pausar)
+    bloco('Recolher',270,79,122,37,claro,caixa,M.fundo)
+    bloco('Ctrl + Shift     M   Menu      K   Mini      P   Pausa',10,120,386,26,0xCDC0A8,bg,nil,9)
+    local function pintar()
+      local j=q.current or (not q.existingUpgradeJob and q.recent)
+      local ativo=q.current~=nil and q.current~=false
+      local total=j and j.ids and #j.ids or 0
+      local n=j and tonumber(j.sent) or 0
+      local texto,estado,cor='Carregue a campanha e conecte o Raven.','Sem conexão',ouro
+      if j and total&gt;0 then
+        if ativo then
+          estado=j.stopped and 'Parando' or j.paused and 'Em pausa' or 'Em andamento'
+          cor=(j.stopped or j.paused) and ouro or verde
+        elseif j.finalEvent=='job_error' then estado='Verifique o Raven';cor=0x8DA4F4
+        elseif j.finalEvent=='job_stopped' then estado='Interrompida'
+        elseif j.finalEvent=='job_finished' then estado='Concluída';cor=verde
+        else estado='Última fila' end
+        texto=('%d / %d enviados    •    %d verificados    •    %d ignorados'):format(n,total,j.verified or 0,j.skipped or 0)
+      elseif q.existingUpgradeJob then
+        estado='Melhoria ativa';texto='Acompanhe o equipamento na janela do Raven.'
+      elseif (tonumber(getOpenedProcessID()) or 0)&gt;0 then
+        estado='Sem fila';texto='Use Inventário para selecionar e revisar itens.';cor=verde
+      end
+      if fase.Caption~=estado then fase.Caption=estado;fase.Font.Color=cor end
+      if contagem.Caption~=texto then contagem.Caption=texto end
+      local parte=total&gt;0 and math.max(0,math.min(1,n/total)) or 0
+      barra.Visible=parte&gt;0;barra.Color=cor
+      barra.Width=math.max(1,math.floor(trilho.Width*parte+0.5))
+      play.Enabled=ativo and not j.stopped and not j.finalEvent
+      play.Caption=ativo and j.paused and 'Retomar' or 'Pausar'
+      play.Font.Color=play.Enabled and claro or 0x94836F
+    end
+    M.atualizarMini=pintar
+    local function posicao()
+      pcall(function()
+        local largura=(getWorkAreaWidth and getWorkAreaWidth()) or getScreenWidth()
+        mini.Left=math.max(0,largura-mini.Width-22);mini.Top=52
+      end)
+    end
+    local layout=vikingFitWindow(mini,406,154,false)
+    posicao()
+    local t=createTimer(mini,false);M.pulso=t;t.Interval=650
+    t.OnTimer=function()
+      if not vivo() or not mini.Visible then t.Enabled=false;return end
+      if minimizada(mini) then return end
+      local ok=pcall(pintar)
+      if not ok then t.Enabled=false;fase.Caption='Reabra o painel' end
+    end
+    mini.OnShow=function() layout();pintar();t.Enabled=true end
+    mini.OnClose=function() M.tentar(M.fundo);return caNone end
+  end
+  local function criarUmaVez(chave,fn)
+    if M[chave] then return end
+    local ok,err=pcall(fn)
+    if ok then return end
+    if M[chave] then pcall(function() M[chave].destroy() end) end
+    M[chave]=nil
+    if chave=='form' then M.tempo=nil else M.pulso=nil end
+    error(err)
+  end
+  function M.open()
+    if not podeTrocar() then return end
+    criarUmaVez('form',montar)
+    M.modo='menu'
+    if M.pulso then M.pulso.Enabled=false end
+    if M.mini and M.mini.Visible then M.mini.hide() end
+    recolherRaven()
+    apresentar(M.form)
     M.tempo.Enabled=true
   end
-  function M.hide()
+  function M.compacto()
+    if not podeTrocar() then return end
+    criarUmaVez('mini',montarMini)
+    M.modo='mini'
     if M.tempo then M.tempo.Enabled=false end
-    if M.form then M.form.hide() end
+    if M.form and M.form.Visible then M.form.hide() end
+    recolherRaven()
+    apresentar(M.mini)
+    M.pulso.Enabled=true
   end
-  function M.dispose()
-    if M.hotkey then pcall(function() M.hotkey.destroy() end);M.hotkey=nil end
-    if M.form then pcall(function() M.form.destroy() end);M.form=nil end
-    M.tempo=nil
+  function M.tentar(fn)
+    if not vivo() then return end
+    local ok,err=pcall(fn)
+    if not ok then
+      pcall(M.voltar)
+      showMessage('Forja de Midgard — '..tostring(err))
+    end
+  end
+  local function temFoco()
+    local frente=tonumber(getForegroundProcess())
+    if not frente or frente==0 then return false end
+    if frente==tonumber(getCheatEngineProcessID()) then
+      local function ativa(f)
+        return visivel(f) and f.isForegroundWindow()
+      end
+      return ativa(M.form) or ativa(M.mini) or ativa(raven()) or ativa(getMainForm())
+    end
+    return frente==tonumber(getProcessIDFromProcessName('ACValhalla.exe')) or
+           frente==tonumber(getProcessIDFromProcessName('ACValhalla_plus.exe'))
+  end
+  local function registrar(chave,letra,acao)
+    if M[chave] then return end
+    local ok,h=pcall(createHotkey,function()
+      if not vivo() then return end
+      local lido,foco=pcall(temFoco)
+      if not lido or not foco then return end
+      M.tentar(acao)
+    end,0x11,0x10,letra)
+    if ok and h then
+      M[chave]=h
+      pcall(function() h.DelayBetweenActivate=450 end)
+    end
   end
   function M.atalho()
-    if M.hotkey or type(createHotkey)~='function' then return end
-    pcall(function()
-      M.hotkey=createHotkey(function()
-        if ValhallaQueue~=q then return end
-        local ok,err=pcall(function()
-          if M.form and M.form.Visible then M.hide() else M.open() end
-        end)
-        if not ok then showMessage(tostring(err)) end
-      end,0x11,0x10,0x4D)
-      M.hotkey.DelayBetweenActivate=350
+    if not vivo() or type(createHotkey)~='function' then return end
+    registrar('hotkey',0x4D,function()
+      if visivel(M.form) then M.fundo() else M.open() end
     end)
+    registrar('teclaK',0x4B,function()
+      if visivel(M.mini) then M.fundo() else M.compacto() end
+    end)
+    registrar('teclaP',0x50,M.pausar)
+  end
+  function M.dispose()
+    M.fechado=true
+    for _,chave in ipairs({'hotkey','teclaK','teclaP','mini','form'}) do
+      local o=M[chave];M[chave]=nil
+      if o then pcall(function() o.destroy() end) end
+    end
+    M.tempo=nil;M.pulso=nil;M.atualizarMini=nil;M.atualizarFila=nil
   end
 end
 
@@ -61521,9 +61728,14 @@ do
       end
       pcall(function() mainCE.show() end)
     end
-    -- Both close controls request a real host shutdown, never minimize.
+    -- X recolhe as janelas. Somente o botão Sair pede o encerramento.
     form.OnClose = function(sender)
       if vt.closing then return caNone end
+      if not vt.sairPeloBotao then
+        q.painelPT.tentar(q.painelPT.fundo)
+        return caNone
+      end
+      vt.sairPeloBotao=false
       if q.current or q.existingUpgradeJob then
         showMessage(langCode=='AR' and 'أوقف عملية الإضافة أو انتظر اكتمالها أولاً.' or 'Please finish or stop the active operation first.')
         return caNone
@@ -61561,7 +61773,12 @@ do
       shutdown.Enabled=true
       return caHide
     end
-    local closeBtn=button(tr('close'),713,720,263,34,function() form.close() end)
+    local closeBtn=button(tr('close'),713,720,263,34,function()
+      vt.sairPeloBotao=true
+      local ok,err=pcall(function() form.close() end)
+      vt.sairPeloBotao=false
+      if not ok then error(err) end
+    end)
     -- Footer removed to give the music player its own bottom-left position.
     local footerLabel=nil
 
@@ -61867,7 +62084,7 @@ do
     legacy.report=button('',774,596,358,36,function()
       if q.current then q.stop(q.current.record) else vt.openManualHash() end
     end)
-    legacy.version=label('Forja de Midgard 1.0  •  Raven Legacy 1.3.0',774,717,358,24,10,0x72BDE8)
+    legacy.version=label('Forja de Midgard 1.1  •  Raven Legacy 1.3.0',774,717,358,24,10,0x72BDE8)
     legacy.version.Alignment='taCenter'
     local legacyWords={
       EN={'Catalog items','Categories','Ready • No active operation','Queue progress','Latest report','Sent %d / %d   |   Skipped %d   |   Verified %d'},
@@ -62360,8 +62577,14 @@ do
       vt.welcomeArtwork=false;helixMode=true;helixCombo.ItemIndex=ix;refreshGallery();q.helixReview(ix,true)
     end)
     -- Dedicated local menu button. This edition does not change firewall settings.
-    local menuPT=galleryButton(22,642,425,32,q.painelPT.open)
-    menuPT.Caption='FORJA DE MIDGARD    •    Ctrl + Shift + M'
+    do
+      local menuPT=galleryButton(22,642,208,32,q.painelPT.open)
+      menuPT.Caption='FORJA DE MIDGARD'
+      local miniPT=galleryButton(236,642,68,32,q.painelPT.compacto)
+      miniPT.Caption='Mini'
+      local fundoPT=galleryButton(310,642,137,32,q.painelPT.fundo)
+      fundoPT.Caption='Segundo plano'
+    end
     q.painelPT.atalho()
     local statsWords={
       EN={'Inventory overview','Catalog','Present','Not detected','Refresh scan','Close','Registered hashes, including empty slots; not proof of usable items.','Stop the active addition first.','Scan failed'},
@@ -62478,7 +62701,7 @@ do
     refreshGallery()
     -- The approved gallery is now the primary UI. Keep existing engine and close path.
     q.vikingOpen=function()
-      form.show();form.bringToFront();getMainForm().hide()
+      q.painelPT.voltar();getMainForm().hide()
     end
 
     -- Apply once for the initial controls, then once more after the form
@@ -62538,6 +62761,7 @@ do
           activation.connected=connected;activation.sensor=sensor;activation.engine=engine
           renderActivation()
         end
+        if not q.painelPT.ravenVisivel() then return end
         vt.pulsePhase=not vt.pulsePhase
         for key,b in pairs(activationButtons) do
           if activation[key] then b.Color=vt.pulsePhase and 0x2D3D19 or 0x314421 end
@@ -62556,6 +62780,7 @@ do
       vt.hideTimer = nil
       local ok, err = pcall(function()
         mainCE.hide()
+        if not q.painelPT.ravenVisivel() then return end
         form.bringToFront()
         -- Repeat the exact theme update used by the language/theme selector,
         -- but only after the window is visibly created and CE is hidden.
